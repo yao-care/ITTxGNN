@@ -5,10 +5,10 @@ parent: Solo previsione del modello (L5)
 nav_order: 146
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "DIENOGEST"
 predicted_indications: ["amenorrhea (disease)", "primary ovarian failure", "breast fibrocystic disease", "isolated growth hormone deficiency", "symptomatic form of fragile X syndrome in female carrier", "blepharophimosis-epicanthus inversus-ptosis", "hypogonadotropic hypogonadism with or without anosmia", "partial trisomy/tetrasomy of the short arm of chromosome 5", "blepharophimosis-epicanthus inversus-ptosis due to 3q23 rearrangement syndrome", "partial trisomy/tetrasomy of the short arm of chromosome 18"]
-description: "Dienogest: nuova indicazione prevista, Amenorrea (amenorrhea (disease)) (livello di evidenza L5). In Italia, confezioni AIFA: 14 (autorizzate: 14)"
+description: "Dienogest: nuova indicazione prevista, Amenorrea (amenorrhea (disease)) (livello di evidenza L5). In Italia, confezioni AIFA: 14 (autorizzate: 13)"
 ---
 
 # Dienogest
@@ -48,8 +48,8 @@ Dienogest è un progestinico selettivo, autorizzato in Italia in numerosi medici
 | Nuova indicazione prevista | Amenorrea (amenorrhea (disease)) |
 | Punteggio di predizione TxGNN | 0.9971 |
 | Livello di evidenza | L5 |
-| Stato di mercato in Italia | In commercio (autorizzazioni valide: 14 su 14) |
-| Numero di autorizzazioni | 14 (valide: 14) |
+| Stato di mercato in Italia | In commercio (autorizzazioni valide: 13 su 14) |
+| Numero di autorizzazioni | 14 (valide: 13) |
 | Decisione raccomandata | Hold |
 
 ## Perché questa predizione è plausibile?
@@ -80,7 +80,6 @@ Nessuno degli studi raccolti verifica dienogest come trattamento dell'amenorrea:
 
 | Numero di autorizzazione | Nome del prodotto | Titolare | Stato |
 |------|------|------|------|
-| 051177018 | VISANNE\*28 cpr 2 mg | GMM FARMA Srl | Autorizzata |
 | 046307029 | DEVICIUS\*84 cpr rivestite 2 mg | STRAGEN NORDIC A/S | Autorizzata |
 | 041407014 | VISANNE\*28 cpr 2 mg | BAYER SpA | Autorizzata |
 | 046899011 | ENDOVELLE\*1x28 cpr 2 mg confezione calendario | EXELTIS HEALTHCARE S.L. | Autorizzata |
@@ -94,8 +93,10 @@ Nessuno degli studi raccolti verifica dienogest come trattamento dell'amenorrea:
 | 046307017 | DEVICIUS\*28 cpr rivestite 2 mg | STRAGEN NORDIC A/S | Autorizzata |
 | 046899023 | ENDOVELLE\*3x28 cpr 2 mg confezione calendario | EXELTIS HEALTHCARE S.L. | Autorizzata |
 | 046180016 | DIENOGEST\*28 cpr 2 mg | ARISTO PHARMA GMBH | Autorizzata |
+| 051177018 | VISANNE\*28 cpr 2 mg | GMM FARMA Srl | Non più autorizzata |
 
 Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrativo; confezioni autorizzate per prime.
+«Non più autorizzata»: la confezione non figura più nell'elenco AIFA delle confezioni autorizzate.
 
 <!-- licenses:end -->
 

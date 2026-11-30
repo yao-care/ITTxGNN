@@ -1870,17 +1870,6 @@
     "x": 0
    },
    {
-    "t": "Dienogest",
-    "u": "/drugs/dienogest/",
-    "l": "L5",
-    "i": "Amenorrea",
-    "lt": 14,
-    "lv": 14,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Fosfomycin",
     "u": "/drugs/fosfomycin/",
     "l": "L5",
@@ -1911,6 +1900,17 @@
     "lv": 14,
     "r": 1,
     "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": 0
+   },
+   {
+    "t": "Dienogest",
+    "u": "/drugs/dienogest/",
+    "l": "L5",
+    "i": "Amenorrea",
+    "lt": 14,
+    "lv": 13,
+    "r": 0,
+    "rs": "",
     "x": 0
    },
    {
