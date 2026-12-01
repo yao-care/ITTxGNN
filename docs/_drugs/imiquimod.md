@@ -55,7 +55,7 @@ Il modello TxGNN ne predice l'efficacia per le **neoplasie pre-maligne** (punteg
 
 ## Perché questa predizione è plausibile?
 
-L'imiquimod è un agonista del recettore TLR7. Attiva localmente l'immunità innata e adattativa (interferone alfa, TNF-alfa, IL-12) e favorisce l'eliminazione dell'epitelio displastico e pre-maligno. È lo stesso meccanismo alla base dell'uso nella cheratosi attinica e nel carcinoma basocellulare superficiale. Secondo la sezione «Mechanism of Action» delle informazioni di prescrizione approvate dalla FDA statunitense (Prescribing Information) per Imiquimod (traduzione non ufficiale): «Il meccanismo d'azione di ZYCLARA nel trattamento della AK e dei EGW non è noto.» Testo originale in inglese: "The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown." ([DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d), versione del 2025-05-23; consultato il 2026-11-19).
+L'imiquimod è un agonista del recettore TLR7. Attiva localmente l'immunità innata e adattativa (interferone alfa, TNF-alfa, IL-12) e favorisce l'eliminazione dell'epitelio displastico e pre-maligno. È lo stesso meccanismo alla base dell'uso nella cheratosi attinica e nel carcinoma basocellulare superficiale. Secondo ChEMBL (EMBL-EBI), il meccanismo d'azione registrato per Imiquimod è (traduzione non ufficiale): «Agonista del recettore Toll-like 7». Testo originale in inglese: "Toll-like receptor 7 agonist" ([ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282), CC BY-SA 3.0; consultato il 2026-12-01).
 
 La cheratosi attinica è essa stessa una lesione pre-maligna, quindi l'estensione ad altre neoplasie intraepiteliali (anali, vulvari, cervicali), spesso HPV-correlate, è coerente. Le revisioni Cochrane su VIN e AIN e le rassegne sulla terapia topica delle lesioni cutanee precancerose sostengono questa direzione.
 
@@ -138,11 +138,11 @@ Per le neoplasie pre-maligne il meccanismo TLR7 è coerente con gli usi consolid
 
 ## Registro delle verifiche
 
-Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti. La frase secondo cui non erano disponibili dati sul meccanismo d'azione è stata sostituita da un estratto delle informazioni di prescrizione ufficiali citate (con traduzione non ufficiale).
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti. La frase secondo cui non erano disponibili dati sul meccanismo d'azione è stata sostituita da un estratto delle informazioni di prescrizione ufficiali o della banca dati citate (con traduzione non ufficiale).
 
 | Data di verifica | Voce | Intervento | Fonte |
 |------|------|------|------|
-| 2026-11-19 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d) |
+| 2026-12-01 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto della banca dati ChEMBL | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte (rivisto il 2026-12-01; versione precedente conservata nel registro) | [ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282) |
 | 2026-12-01 | „Tutte e tre le autorizzazioni risultano valide: attualmente imiquimod è in commercio in It…“ → „Lo stato aggiornato di ciascuna autorizzazione è nella tabella qui sopra e lo stato di mer…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
