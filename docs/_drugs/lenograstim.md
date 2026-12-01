@@ -138,7 +138,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 | 2026-11-17 | Frase ripristinata: l'autorizzazione non è più presente nell'elenco AIFA (2026-11-17) | Nota aggiunta (rivisto il 2026-11-17; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-17 | Frase ripristinata: l'autorizzazione non è più presente nell'elenco AIFA (2026-11-17) | Nota aggiunta (rivisto il 2026-11-17; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-17 | Frase ripristinata: l'autorizzazione non è più presente nell'elenco AIFA (2026-11-17) | Nota aggiunta (rivisto il 2026-11-17; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
-| 2026-11-19 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte (rivisto il 2026-11-20; versione precedente conservata nel registro) | [ChEMBL CHEMBL2109128 (lenograstim): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109128) |
+| 2026-11-19 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto della banca dati ChEMBL | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte (rivisto il 2026-11-20; versione precedente conservata nel registro) | [ChEMBL CHEMBL2109128 (lenograstim): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109128) |
 
 <!-- review:end log -->
 
