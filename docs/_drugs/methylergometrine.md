@@ -5,7 +5,7 @@ parent: Solo previsione del modello (L5)
 nav_order: 291
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Methylergometrine: nuova indicazione prevista, Ipertricosi (livello di evidenza L5). Indicazione originale: Non disponibile nei dati compilati (i testi delle indicazioni nelle a…"
 monitor_inn: "methylergometrine"
 drugbank_id: DB00353
@@ -59,7 +59,7 @@ La metilergometrina (methylergometrine) è un alcaloide semisintetico della sega
 
 ## Perché questa predizione è ragionevole?
 
-I dati di meccanismo d'azione (MOA) non sono al momento disponibili. In base alle informazioni generali, la metilergometrina è un derivato semisintetico dell'ergot che agisce come ligando dei recettori serotoninergici 5-HT2, alfa-adrenergici e dopaminergici, con effetto uterotonico.
+Secondo la sezione «Mechanism of Action» delle informazioni di prescrizione approvate dalla FDA statunitense (Prescribing Information) per Methylergometrine (traduzione non ufficiale): «La metilergometrina maleato agisce direttamente sulla muscolatura liscia dell'utero e aumenta il tono, la frequenza e l'ampiezza delle contrazioni ritmiche. Pertanto, induce un effetto uterotonico tetanico rapido e prolungato che abbrevia il terzo stadio del travaglio e riduce la perdita ematica.» Testo originale in inglese: "Methylergonovine maleate acts directly on the smooth muscle of the uterus and increases the tone, rate, and amplitude of rhythmic contractions. Thus, it induces a rapid and sustained tetanic uterotonic effect which shortens the third stage of labor and reduces blood loss." ([DailyMed: methylergonovine maleate prescribing information, Breckenridge Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bccff44-2a39-400a-b8a4-2eb5249fdbc8), versione del 2026-10-23; consultato il 2026-12-01). In base alle informazioni generali, la metilergometrina è un derivato semisintetico dell'ergot che agisce come ligando dei recettori serotoninergici 5-HT2, alfa-adrenergici e dopaminergici, con effetto uterotonico.
 
 **Per l'ipertricosi non è stato individuato alcun razionale meccanicistico.** Il punteggio molto alto (0,9987) proviene dal modello TxGNN (deep learning), senza dati clinici o di letteratura a supporto, e può riflettere somiglianze apprese dal modello tra malattie correlate, non evidenze biologiche. L'ipertricosi indotta da farmaci non è un effetto noto dei derivati dell'ergot.
 
@@ -158,13 +158,14 @@ La predizione principale (ipertricosi) ha solo supporto computazionale (L5), nes
 
 ## Registro delle verifiche
 
-Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti. La frase secondo cui non erano disponibili dati sul meccanismo d'azione è stata sostituita da un estratto delle informazioni di prescrizione ufficiali citate (con traduzione non ufficiale).
 
 | Data di verifica | Voce | Intervento | Fonte |
 |------|------|------|------|
 | 2026-11-24 | Rimosso: «Entrambe le autorizzazioni, intestate a Essential Pharma (M) Ltd, risultano cancellate» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-24 | Rimosso: «e le autorizzazioni italiane sono tutte cancellate» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-24 | Rimosso: «dato che tutte le autorizzazioni sono cancellate» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+| 2026-12-01 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [DailyMed: methylergonovine maleate prescribing information, Breckenridge Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bccff44-2a39-400a-b8a4-2eb5249fdbc8) |
 
 <!-- review:end log -->
 
