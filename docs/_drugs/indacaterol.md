@@ -60,7 +60,7 @@ Nota: la predizione di rango 1 per punteggio (sindrome nefrogenica di inappropri
 
 ## Perché questa predizione è plausibile?
 
-Al momento non sono disponibili dati dettagliati sul meccanismo d'azione nel DrugBank. In base alle informazioni note, indacaterolo è un agonista beta-2 adrenergico a lunga durata d'azione: attiva la via Gs-cAMP, induce il rilassamento della muscolatura liscia bronchiale e produce una broncodilatazione prolungata, compatibile con la somministrazione una volta al giorno.
+Secondo ChEMBL (EMBL-EBI), il meccanismo d'azione registrato per Indacaterol è (traduzione non ufficiale): «Agonista del recettore adrenergico beta-2». Testo originale in inglese: "Beta-2 adrenergic receptor agonist" ([ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842), CC BY-SA 3.0; consultato il 2026-12-01). In base alle informazioni note, indacaterolo è un agonista beta-2 adrenergico a lunga durata d'azione: attiva la via Gs-cAMP, induce il rilassamento della muscolatura liscia bronchiale e produce una broncodilatazione prolungata, compatibile con la somministrazione una volta al giorno.
 
 Questo meccanismo è direttamente coerente con le malattie bronchiali come asma e BPCO. La relazione tra "indicazione originale" e "nuova indicazione" è quindi molto stretta: la malattia bronchiale è la categoria generale in cui rientra l'uso della classe. Gli studi raccolti riguardano soprattutto l'asma, sia con indacaterolo da solo sia in combinazione (con mometasone, QMF149, o con glicopirronio e mometasone, QVM149).
 
@@ -165,12 +165,13 @@ Per la malattia bronchiale esistono numerosi studi di fase 2 e 3 completati e un
 
 ## Registro delle verifiche
 
-Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti. La frase secondo cui non erano disponibili dati sul meccanismo d'azione è stata sostituita da un estratto delle informazioni di prescrizione ufficiali o della banca dati citate (con traduzione non ufficiale).
 
 | Data di verifica | Voce | Intervento | Fonte |
 |------|------|------|------|
 | 2026-11-24 | Rimosso: «Tutte le 6 autorizzazioni (titolare: Novartis Europharm Ltd) risultano cancellate; non ve ne sono di valide» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-24 | Rimosso: «poiché in Italia risultano solo autorizzazioni cancellate» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+| 2026-12-01 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto della banca dati ChEMBL | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
 
 <!-- review:end log -->
 

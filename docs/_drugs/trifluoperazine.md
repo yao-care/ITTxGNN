@@ -61,7 +61,7 @@ Il modello TxGNN prevede che possa essere efficace per il **disturbo affettivo b
 
 ## Perché questa previsione è ragionevole?
 
-I dati dettagliati sul meccanismo d'azione non sono attualmente disponibili. In base alla classe farmacologica, la trifluoperazina è un antipsicotico fenotiazinico la cui azione principale è l'antagonismo del recettore dopaminergico D2. I dati farmacologici compilati indicano inoltre l'interazione con i recettori 5-HT2A, 5-HT2C, D4 e H1.
+Secondo ChEMBL (EMBL-EBI), il meccanismo d'azione registrato per Trifluoperazine è (traduzione non ufficiale): «Antagonista del recettore della serotonina 2a (5-HT2a); antagonista del recettore della serotonina 2c (5-HT2c); antagonista dei recettori della dopamina di tipo D2». Testo originale in inglese: "Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist; D2-like dopamine receptor antagonist" ([ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040), CC BY-SA 3.0; consultato il 2026-12-01). In base alla classe farmacologica, la trifluoperazina è un antipsicotico fenotiazinico la cui azione principale è l'antagonismo del recettore dopaminergico D2. I dati farmacologici compilati indicano inoltre l'interazione con i recettori 5-HT2A, 5-HT2C, D4 e H1.
 
 Il blocco D2 è il meccanismo condiviso dagli antipsicotici impiegati nella mania acuta, e ciò rende il collegamento biologicamente plausibile. Schizofrenia e mania bipolare sono entrambe condizioni psichiatriche con componente psicotica e disregolazione dopaminergica.
 
@@ -156,13 +156,14 @@ La previsione è biologicamente plausibile (antagonismo D2, classe antipsicotica
 
 ## Registro delle verifiche
 
-Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti. La frase secondo cui non erano disponibili dati sul meccanismo d'azione è stata sostituita da un estratto delle informazioni di prescrizione ufficiali o della banca dati citate (con traduzione non ufficiale).
 
 | Data di verifica | Voce | Intervento | Fonte |
 |------|------|------|------|
 | 2026-11-24 | Rimosso: «Entrambe le autorizzazioni risultano cancellate: attualmente non vi sono prodotti a base di trifluoperazina in commercio in Italia» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-24 | Rimosso: «Inoltre, in Italia il farmaco non è più autorizzato e il profilo di sicurezza non è stato verificato sul foglio illustrativo» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-24 | Rimosso: «dato che tutte le autorizzazioni italiane sono cancellate» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+| 2026-12-01 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto della banca dati ChEMBL | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040) |
 
 <!-- review:end log -->
 

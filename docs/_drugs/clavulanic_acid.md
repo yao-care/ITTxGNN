@@ -54,7 +54,7 @@ L'acido clavulanico è un inibitore delle beta-lattamasi, utilizzato in associaz
 
 ## Perché questa previsione è ragionevole?
 
-I dati sul meccanismo d'azione non sono al momento disponibili nei dati compilati. In termini generali, l'acido clavulanico inibisce le beta-lattamasi batteriche e ripristina l'attività dell'amoxicillina contro i ceppi produttori di questi enzimi.
+Secondo ChEMBL (EMBL-EBI), il meccanismo d'azione registrato per Clavulanic Acid è (traduzione non ufficiale): «Inibitore della beta-lattamasi batterica TEM». Testo originale in inglese: "Bacterial beta-lactamase TEM inhibitor" ([ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003), CC BY-SA 3.0; consultato il 2026-12-01). In termini generali, l'acido clavulanico inibisce le beta-lattamasi batteriche e ripristina l'attività dell'amoxicillina contro i ceppi produttori di questi enzimi.
 
 Tuttavia, il razionale farmacologico per questa previsione è debole. Gli *Ureaplasma* sono privi di parete cellulare e sono quindi intrinsecamente resistenti ai beta-lattamici; un inibitore delle beta-lattamasi non ha attività propria su questi microrganismi. Il punteggio elevato del modello riflette verosimilmente la vicinanza, nella rete di relazioni, ad altre indicazioni di uretrite, più che una reale motivazione farmacologica. Questa previsione va quindi considerata con particolare cautela.
 
@@ -124,6 +124,19 @@ La previsione non ha studi clinici né pubblicazioni dirette sull'uretrite da *U
 - Dati di sensibilità in vitro di *Ureaplasma* all'associazione amoxicillina-acido clavulanico
 - Studi clinici o osservazionali che valutino direttamente questa condizione
 - Dati sul meccanismo d'azione e sulle avvertenze e controindicazioni dal foglietto illustrativo AIFA
+
+<!-- review:begin log -->
+
+## Registro delle verifiche
+
+Di seguito il registro delle verifiche di questa pagina. La frase secondo cui non erano disponibili dati sul meccanismo d'azione è stata sostituita da un estratto delle informazioni di prescrizione ufficiali o della banca dati citate (con traduzione non ufficiale); le predizioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+
+| Data di verifica | Voce | Intervento | Fonte |
+|------|------|------|------|
+| 2026-12-01 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto della banca dati ChEMBL | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003) |
+
+<!-- review:end log -->
+
 ## Avvertenza
 
 Questo contenuto è solo a scopo di ricerca e non costituisce un parere medico.

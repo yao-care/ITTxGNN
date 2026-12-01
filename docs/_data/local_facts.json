@@ -21,13 +21,13 @@
   "items_current": 1821
  },
  "reviews": {
-  "records": 853,
-  "pages": 368,
-  "public_pages_with_records": 363,
+  "records": 859,
+  "pages": 370,
+  "public_pages_with_records": 365,
   "by_action": {
    "annotate": 3,
    "correct": 609,
-   "mechanism": 241
+   "mechanism": 247
   }
  },
  "fhir": {
@@ -95,7 +95,7 @@
    "l": "L5",
    "lt": 18,
    "lv": 18,
-   "r": 3,
+   "r": 4,
    "i": "rheumatoid arthritis"
   },
   {

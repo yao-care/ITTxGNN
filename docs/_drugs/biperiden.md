@@ -54,7 +54,7 @@ Il biperidene è un anticolinergico ad azione centrale, utilizzato nei disturbi 
 
 ## Perché questa predizione è plausibile?
 
-I dati sul meccanismo d'azione dettagliato non sono al momento disponibili nei dati compilati per questo report. Il biperidene è un anticolinergico muscarinico con selettività per il recettore M1, che agisce a livello centrale.
+Secondo ChEMBL (EMBL-EBI), il meccanismo d'azione registrato per Biperiden è (traduzione non ufficiale): «Antagonista del recettore muscarinico dell'acetilcolina M1». Testo originale in inglese: "Muscarinic acetylcholine receptor M1 antagonist" ([ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035), CC BY-SA 3.0; consultato il 2026-12-01). Il biperidene è un anticolinergico muscarinico con selettività per il recettore M1, che agisce a livello centrale.
 
 L'encefalite di Rasmussen è una encefalite focale cronica, immuno-mediata e guidata dai linfociti T, associata a epilessia. Non è noto un legame stabilito tra l'antagonismo muscarinico e la patologia di questa malattia: il punteggio elevato riflette probabilmente la vicinanza nella rete di relazioni del modello più che una base biologica dimostrata. Un eventuale ruolo del farmaco sarebbe, al massimo, sintomatico e non modificante la malattia, e andrebbe verificato con studi specifici.
 
@@ -99,6 +99,19 @@ La predizione si fonda solo sul punteggio del modello, senza studi clinici né l
 - Evidenze precliniche o cliniche dirette sulla malattia
 - Avvertenze e controindicazioni dal foglio illustrativo AIFA, per completare la valutazione di sicurezza
 - Verifica della compatibilità delle vie di somministrazione e delle forme farmaceutiche
+
+<!-- review:begin log -->
+
+## Registro delle verifiche
+
+Di seguito il registro delle verifiche di questa pagina. La frase secondo cui non erano disponibili dati sul meccanismo d'azione è stata sostituita da un estratto delle informazioni di prescrizione ufficiali o della banca dati citate (con traduzione non ufficiale); le predizioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+
+| Data di verifica | Voce | Intervento | Fonte |
+|------|------|------|------|
+| 2026-12-01 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto della banca dati ChEMBL | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035) |
+
+<!-- review:end log -->
+
 ## Avvertenza
 
 Questo contenuto è solo a scopo di ricerca e non costituisce un parere medico.

@@ -54,7 +54,7 @@ La bacampicillina è un profarmaco dell'ampicillina, un antibiotico beta-lattami
 
 ## Perché questa predizione è plausibile?
 
-Non sono disponibili dati dettagliati sul meccanismo d'azione registrati per questo farmaco. In base alle conoscenze generali, la bacampicillina viene convertita in ampicillina, un beta-lattamico che inibisce la sintesi della parete batterica ed è attivo contro diversi patogeni delle vie respiratorie superiori, tra cui *Haemophilus influenzae*, causa classica di epiglottite.
+Secondo ChEMBL (EMBL-EBI), il meccanismo d'azione registrato per Bacampicillin è (traduzione non ufficiale): «Inibitore delle proteine leganti la penicillina batteriche». Testo originale in inglese: "Bacterial penicillin-binding protein inhibitor" ([ChEMBL CHEMBL1200965 (bacampicillin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200965), CC BY-SA 3.0; consultato il 2026-12-01). In base alle conoscenze generali, la bacampicillina viene convertita in ampicillina, un beta-lattamico che inibisce la sintesi della parete batterica ed è attivo contro diversi patogeni delle vie respiratorie superiori, tra cui *Haemophilus influenzae*, causa classica di epiglottite.
 
 Il collegamento è quindi plausibile ma indiretto: si basa sullo spettro antibatterico dell'ampicillina, non su prove cliniche specifiche. Nella pratica attuale, a causa della resistenza all'ampicillina, si preferiscono cefalosporine di terza generazione e agenti resistenti alle beta-lattamasi, il che riduce ulteriormente l'interesse per questa ipotesi.
 
@@ -125,13 +125,14 @@ La predizione per l'epiglottite non è supportata da studi clinici né da pubbli
 
 ## Registro delle verifiche
 
-Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti. La frase secondo cui non erano disponibili dati sul meccanismo d'azione è stata sostituita da un estratto delle informazioni di prescrizione ufficiali o della banca dati citate (con traduzione non ufficiale).
 
 | Data di verifica | Voce | Intervento | Fonte |
 |------|------|------|------|
 | 2026-11-24 | Rimosso: «Inoltre il prodotto locale risulta annullato» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-24 | Rimosso: «con stato annullato (titolare: K24 Pharmaceuticals Srl)» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-24 | Rimosso: «La resistenza all'ampicillina, l'esistenza di alternative standard e l'autorizzazione locale annullata rendono la proposta poco praticabile» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+| 2026-12-01 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto della banca dati ChEMBL | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [ChEMBL CHEMBL1200965 (bacampicillin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200965) |
 
 <!-- review:end log -->
 

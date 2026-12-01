@@ -58,7 +58,7 @@ La piperacillina è un antibiotico beta-lattamico (classe delle penicilline) uti
 
 ## Perché questa predizione è plausibile (o meno)?
 
-Al momento non sono disponibili dati dettagliati sul meccanismo d'azione. In base alle conoscenze generali, la piperacillina inibisce la sintesi della parete cellulare batterica e non ha un'azione antinfiammatoria o immunomodulante nota rilevante per l'artrite reumatoide.
+Secondo ChEMBL (EMBL-EBI), il meccanismo d'azione registrato per Piperacillin è (traduzione non ufficiale): «Inibitore delle proteine leganti la penicillina batteriche». Testo originale in inglese: "Bacterial penicillin-binding protein inhibitor" ([ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820), CC BY-SA 3.0; consultato il 2026-12-01). In base alle conoscenze generali, la piperacillina inibisce la sintesi della parete cellulare batterica e non ha un'azione antinfiammatoria o immunomodulante nota rilevante per l'artrite reumatoide.
 
 Non è stato individuato un legame meccanicistico credibile tra l'uso originale (infezioni batteriche) e la nuova indicazione. L'elevato punteggio TxGNN (0,9994) deriva dal modello TxGNN (deep learning) e può riflettere similarità apprese dal modello tra malattie correlate, non evidenze biologiche; non è supportato dalle evidenze cliniche o bibliografiche raccolte.
 
@@ -176,13 +176,14 @@ Dalla letteratura emergono inoltre segnali di cautela: possibile danno epatico i
 
 ## Registro delle verifiche
 
-Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti. La frase secondo cui non erano disponibili dati sul meccanismo d'azione è stata sostituita da un estratto delle informazioni di prescrizione ufficiali o della banca dati citate (con traduzione non ufficiale).
 
 | Data di verifica | Voce | Intervento | Fonte |
 |------|------|------|------|
 | 2026-11-24 | Rimosso: «Tutte le 18 autorizzazioni risultano cancellate; non esistono autorizzazioni valide» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-24 | Rimosso: «poiché tutte le autorizzazioni italiane sono cancellate» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-12-01 | „nessun legame meccanicistico plausibile; il farmaco è in commercio in Italia con 18 autori…“ → „nessun legame meccanicistico plausibile.“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+| 2026-12-01 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto della banca dati ChEMBL | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820) |
 
 <!-- review:end log -->
 

@@ -723,7 +723,7 @@
   "with_current": 356,
   "none_current": 2,
   "without_data": 76,
-  "with_reviews": 309,
+  "with_reviews": 311,
   "rows": [
    {
     "t": "Anastrozole",
@@ -798,8 +798,8 @@
     "i": "Uretrite da Ureaplasma",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto della banca dati ChEMBL",
     "x": 0
    },
    {
@@ -1557,7 +1557,7 @@
     "i": "rheumatoid arthritis",
     "lt": 18,
     "lv": 18,
-    "r": 3,
+    "r": 4,
     "rs": "„nessun legame meccanicistico plausibile; il farmaco è in commercio in Italia con 18 autori…“ → „nessun…",
     "x": 0
    },
@@ -2580,7 +2580,7 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 6,
     "lv": 6,
-    "r": 2,
+    "r": 3,
     "rs": "Rimosso: «poiché in Italia risultano solo autorizzazioni cancellate»",
     "x": 0
    },
@@ -3097,8 +3097,8 @@
     "i": "Encefalite subacuta di Rasmussen",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto della banca dati ChEMBL",
     "x": 0
    },
    {
@@ -3999,7 +3999,7 @@
     "i": "manic bipolar affective disorder",
     "lt": 2,
     "lv": 2,
-    "r": 3,
+    "r": 4,
     "rs": "Rimosso: «dato che tutte le autorizzazioni italiane sono cancellate»",
     "x": 0
    },
@@ -4098,7 +4098,7 @@
     "i": "Epiglottite",
     "lt": 1,
     "lv": 1,
-    "r": 3,
+    "r": 4,
     "rs": "Rimosso: «La resistenza all'ampicillina, l'esistenza di alternative standard e l'autorizzazione locale…",
     "x": 0
    },
