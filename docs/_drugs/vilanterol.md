@@ -68,7 +68,13 @@ Attualmente non è disponibile letteratura correlata a questa indicazione.
 
 ## Informazioni sul mercato italiano
 
-Tutte e 8 le autorizzazioni registrate risultano valide.
+Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sotto.
+
+<!-- review:begin it-lic-20261201s-vilanterol-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Tutte e 8 le autorizzazioni registrate risultano valide.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-vilanterol-1 -->
 
 <!-- licenses:begin -->
 
@@ -111,11 +117,12 @@ La predizione si basa solo sul modello (L5): non esiste alcuno studio su vilante
 
 ## Registro delle verifiche
 
-Di seguito il registro delle verifiche di questa pagina. La frase secondo cui non erano disponibili dati sul meccanismo d'azione è stata sostituita da un estratto delle informazioni di prescrizione ufficiali citate (con traduzione non ufficiale); le predizioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti. La frase secondo cui non erano disponibili dati sul meccanismo d'azione è stata sostituita da un estratto delle informazioni di prescrizione ufficiali citate (con traduzione non ufficiale).
 
 | Data di verifica | Voce | Intervento | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [DailyMed: fluticasone furoate and vilanterol prescribing information, Prasco Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3a761487-c300-451a-8537-3196c00c11b5) |
+| 2026-12-01 | „Tutte e 8 le autorizzazioni registrate risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sotto.“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

@@ -84,7 +84,13 @@ Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrati
 
 <!-- licenses:end -->
 
-Tutte e 4 le autorizzazioni risultano valide.
+Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.
+
+<!-- review:begin it-lic-20261201s-calcifediol-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Tutte e 4 le autorizzazioni risultano valide.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-calcifediol-1 -->
 
 ## Considerazioni sulla sicurezza
 
@@ -106,6 +112,18 @@ La previsione ha un punteggio alto ma nessun sostegno clinico o bibliografico, e
 - Avvertenze e controindicazioni dal foglio illustrativo AIFA
 - Valutazione del rischio di ipercalciuria, ipercalcemia e nefrocalcinosi nei pazienti target
 - Verifica della compatibilità di vie di somministrazione e formulazioni
+
+<!-- review:begin log -->
+
+## Registro delle verifiche
+
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+
+| Data di verifica | Voce | Intervento | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Tutte e 4 le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+
+<!-- review:end log -->
 
 ## Avvertenza
 

@@ -108,7 +108,13 @@ Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrati
 
 <!-- licenses:end -->
 
-Tutte le autorizzazioni registrate sono valide.
+Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.
+
+<!-- review:begin it-lic-20261201s-clozapina-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Tutte le autorizzazioni registrate sono valide.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-clozapina-1 -->
 
 ## Considerazioni di sicurezza
 
@@ -137,6 +143,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 |------|------|------|------|
 | 2026-11-06 | Rimosso: «Nessuna autorizzazione normativa è stata trovata per CLOZAPINA nel database del mercato interrogato. La query TFDA (2026-03-29) ha restituit» | Non più presente dopo la rigenerazione del rapporto (2026-11-16: il rapporto è stato rigenerato a novembre 2026 e non contiene più questa affermazione; prima: Corretto) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-06 | Rimosso: «TFDA o» | Non più presente dopo la rigenerazione del rapporto (2026-11-16: il rapporto è stato rigenerato a novembre 2026 e non contiene più questa affermazione; prima: Corretto) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+| 2026-12-01 | „Tutte le autorizzazioni registrate sono valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

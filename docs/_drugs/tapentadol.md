@@ -85,7 +85,13 @@ Per l'indicazione principale (disturbo emicranico) non c'è letteratura. Per il 
 
 ## Informazioni sul mercato italiano
 
-Tutte le 19 autorizzazioni sono valide. Testo dell'indicazione e forma farmaceutica non sono riportati.
+Numero e stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella qui sotto. Testo dell'indicazione e forma farmaceutica non sono riportati.
+
+<!-- review:begin it-lic-20261201s-tapentadol-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Tutte le 19 autorizzazioni sono valide.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-tapentadol-1 -->
 
 <!-- licenses:begin -->
 
@@ -146,6 +152,19 @@ Il supporto è limitato al punteggio del modello (livello L5), senza studi clini
 - Avvertenze e controindicazioni dal foglio illustrativo AIFA
 - Studi preclinici o clinici specifici sul tapentadolo nell'emicrania
 - Una valutazione del rapporto rischio-beneficio rispetto alle terapie standard (triptani, FANS), con attenzione al rischio di sindrome serotoninergica
+
+<!-- review:begin log -->
+
+## Registro delle verifiche
+
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+
+| Data di verifica | Voce | Intervento | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Tutte le 19 autorizzazioni sono valide.“ → „Numero e stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabell…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+
+<!-- review:end log -->
+
 ## Avvertenza
 
 Questo contenuto è solo a scopo di ricerca e non costituisce un parere medico.

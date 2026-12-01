@@ -2849,9 +2849,9 @@
    "file": "estriol.md",
    "action": "correct",
    "claim": "L'estriolo è un estrogeno debole, commercializzato in Italia (prodotto COLPOGYN) per uso vaginale, ma le due autorizzazioni risultano oggi tutte revocate.",
-   "replacement": "L'estriolo è un estrogeno debole, commercializzato in Italia (prodotto COLPOGYN) per uso vaginale.",
-   "note": "Rimosso: l'affermazione che le autorizzazioni fossero revocate, annullate o non valide non corrispondeva ai dati delle autorizzazioni (AIFA, elenco delle confezioni autorizzate, al 2026-11-06). I numeri aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
-   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）",
+   "replacement": "L'estriolo è un estrogeno debole; nei dati AIFA figura per uso vaginale con il prodotto COLPOGYN (stato aggiornato delle confezioni nella panoramica rapida e nella tabella delle informazioni sul mercato).",
+   "note": "Rimosso: l'affermazione che le autorizzazioni fossero revocate, annullate o non valide non corrispondeva ai dati delle autorizzazioni (AIFA, elenco delle confezioni autorizzate, al 2026-11-06). I numeri aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Aggiornato il 2026-12-01: rimossi i numeri e gli stati fissi delle autorizzazioni; la situazione aggiornata è nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）；2026-12-01 寫死狀態句改寫：summary sentence inside existing record replacement: 'marketed in Italy' hard-codes status; product and route kept (both COLPOGYN rows are vaginal)",
    "sources": [
     {
      "title": "AIFA – Elenco confezioni (open data)",
@@ -2859,9 +2859,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "summary": "Rimosso: «ma le due autorizzazioni risultano oggi tutte revocate»",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：dfe5baa8（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "it-lic-20261106-estriol-1",
@@ -2884,6 +2884,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：dfe5baa8（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定"
+    },
+    {
+     "id": "it-lic-20261106-estriol-1",
+     "drug": "estriol",
+     "file": "estriol.md",
+     "action": "correct",
+     "claim": "L'estriolo è un estrogeno debole, commercializzato in Italia (prodotto COLPOGYN) per uso vaginale, ma le due autorizzazioni risultano oggi tutte revocate.",
+     "replacement": "L'estriolo è un estrogeno debole, commercializzato in Italia (prodotto COLPOGYN) per uso vaginale.",
+     "note": "Rimosso: l'affermazione che le autorizzazioni fossero revocate, annullate o non valide non corrispondeva ai dati delle autorizzazioni (AIFA, elenco delle confezioni autorizzate, al 2026-11-06). I numeri aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）",
+     "sources": [
+      {
+       "title": "AIFA – Elenco confezioni (open data)",
+       "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-24",
+     "summary": "Rimosso: «ma le due autorizzazioni risultano oggi tutte revocate»",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：dfe5baa8（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -20362,10 +20384,10 @@
    "file": "tobramycin.md",
    "action": "correct",
    "claim": "Le altre quattro autorizzazioni (Nebicina 100 mg e 150 mg; Tobramicina 100 mg e 150 mg di I.B.I. Giovanni Lorenzini) sono ugualmente cancellate.",
-   "replacement": "Delle altre quattro autorizzazioni, Nebicina 100 mg e 150 mg (Teofarma) risultano valide, mentre Tobramicina 100 mg e 150 mg di I.B.I. Giovanni Lorenzini non sono più autorizzate.",
+   "replacement": "Lo stato aggiornato di Nebicina 100 mg e 150 mg (Teofarma) e di Tobramicina 100 mg e 150 mg (I.B.I. Giovanni Lorenzini) è riportato nella tabella qui sopra.",
    "summary": "Nebicina 100/150 mg valide; Tobramicina Lorenzini 100/150 mg non più autorizzate",
-   "note": "Corretto secondo l'elenco AIFA delle confezioni autorizzate (dati al 2026-11-17): le confezioni che non vi compaiono più (né nella Banca Dati Farmaci) non sono più autorizzate. I numeri aggiornati sono nella panoramica rapida.",
-   "finding": "Nebicina 023189018／023189057 在 confezioni 為 Autorizzata（原句寫成註銷，是 11-17 前就有的錯）；Lorenzini 033973013／033973025 confezioni、BDF 都不列（AIFA sunset clause Determina 7 del 16.10.2025 的失效名單有 AIC 033973）",
+   "note": "Corretto secondo l'elenco AIFA delle confezioni autorizzate (dati al 2026-11-17): le confezioni che non vi compaiono più (né nella Banca Dati Farmaci) non sono più autorizzate. I numeri aggiornati sono nella panoramica rapida. Aggiornato il 2026-12-01: rimossi i numeri e gli stati fissi delle autorizzazioni; la situazione aggiornata è nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "Nebicina 023189018／023189057 在 confezioni 為 Autorizzata（原句寫成註銷，是 11-17 前就有的錯）；Lorenzini 033973013／033973025 confezioni、BDF 都不列（AIFA sunset clause Determina 7 del 16.10.2025 的失效名單有 AIC 033973）；2026-12-01 寫死狀態句改寫：existing record replacement hard-codes per-licence status; all four are in the program table",
    "sources": [
     {
      "title": "AIFA – Elenco confezioni (open data)",
@@ -20383,8 +20405,42 @@
      "accessed": "2026-11-17"
     }
    ],
-   "checked": "2026-11-17",
-   "method": "2026-11-17 新資料查不到的許可證：confezioni.csv（AIFA 現行許可登錄）與 Banca Dati Farmaci 都不列的 AIC 標為已不在現行清單"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "it-lic-20261117-tobramycin-1",
+     "drug": "tobramycin",
+     "file": "tobramycin.md",
+     "action": "correct",
+     "claim": "Le altre quattro autorizzazioni (Nebicina 100 mg e 150 mg; Tobramicina 100 mg e 150 mg di I.B.I. Giovanni Lorenzini) sono ugualmente cancellate.",
+     "replacement": "Delle altre quattro autorizzazioni, Nebicina 100 mg e 150 mg (Teofarma) risultano valide, mentre Tobramicina 100 mg e 150 mg di I.B.I. Giovanni Lorenzini non sono più autorizzate.",
+     "summary": "Nebicina 100/150 mg valide; Tobramicina Lorenzini 100/150 mg non più autorizzate",
+     "note": "Corretto secondo l'elenco AIFA delle confezioni autorizzate (dati al 2026-11-17): le confezioni che non vi compaiono più (né nella Banca Dati Farmaci) non sono più autorizzate. I numeri aggiornati sono nella panoramica rapida.",
+     "finding": "Nebicina 023189018／023189057 在 confezioni 為 Autorizzata（原句寫成註銷，是 11-17 前就有的錯）；Lorenzini 033973013／033973025 confezioni、BDF 都不列（AIFA sunset clause Determina 7 del 16.10.2025 的失效名單有 AIC 033973）",
+     "sources": [
+      {
+       "title": "AIFA – Elenco confezioni (open data)",
+       "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+       "accessed": "2026-11-17"
+      },
+      {
+       "title": "AIFA – Banca Dati Farmaci (ricerca medicinali autorizzati)",
+       "url": "https://medicinali.aifa.gov.it/",
+       "accessed": "2026-11-17"
+      },
+      {
+       "title": "AIFA – Liste dei farmaci di Classe A (30/09/2025)",
+       "url": "https://www.aifa.gov.it/liste-farmaci-a-h",
+       "accessed": "2026-11-17"
+      }
+     ],
+     "checked": "2026-11-17",
+     "method": "2026-11-17 新資料查不到的許可證：confezioni.csv（AIFA 現行許可登錄）與 Banca Dati Farmaci 都不列的 AIC 標為已不在現行清單",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "it-lic-20261117-meloxicam-1",
@@ -20392,10 +20448,10 @@
    "file": "meloxicam.md",
    "action": "correct",
    "claim": "(Zentiva Italia, n. 037322260), entrambe cancellate.",
-   "replacement": "(Zentiva Italia, n. 037322260), entrambe valide.",
+   "replacement": "(Zentiva Italia, n. 037322260); lo stato aggiornato di ciascuna è nella tabella qui sopra.",
    "summary": "MOBIC fiale 035464015 e MELOXICAM Zentiva 037322260: valide, non cancellate",
-   "note": "Corretto secondo l'elenco AIFA delle confezioni autorizzate (dati al 2026-11-17): le confezioni che non vi compaiono più (né nella Banca Dati Farmaci) non sono più autorizzate. I numeri aggiornati sono nella panoramica rapida.",
-   "finding": "035464015、037322260 在 2026-11-17 confezioni 都是 Autorizzata（11-17 前就有的錯；註銷的 2 張是 Mylan 037069073／037069224，已在表格）",
+   "note": "Corretto secondo l'elenco AIFA delle confezioni autorizzate (dati al 2026-11-17): le confezioni che non vi compaiono più (né nella Banca Dati Farmaci) non sono più autorizzate. I numeri aggiornati sono nella panoramica rapida. Aggiornato il 2026-12-01: rimossi i numeri e gli stati fissi delle autorizzazioni; la situazione aggiornata è nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "035464015、037322260 在 2026-11-17 confezioni 都是 Autorizzata（11-17 前就有的錯；註銷的 2 張是 Mylan 037069073／037069224，已在表格）；2026-12-01 寫死狀態句改寫：existing record replacement hard-codes status of two named licences",
    "sources": [
     {
      "title": "AIFA – Elenco confezioni (open data)",
@@ -20413,8 +20469,42 @@
      "accessed": "2026-11-17"
     }
    ],
-   "checked": "2026-11-17",
-   "method": "2026-11-17 新資料查不到的許可證：confezioni.csv（AIFA 現行許可登錄）與 Banca Dati Farmaci 都不列的 AIC 標為已不在現行清單"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "it-lic-20261117-meloxicam-1",
+     "drug": "meloxicam",
+     "file": "meloxicam.md",
+     "action": "correct",
+     "claim": "(Zentiva Italia, n. 037322260), entrambe cancellate.",
+     "replacement": "(Zentiva Italia, n. 037322260), entrambe valide.",
+     "summary": "MOBIC fiale 035464015 e MELOXICAM Zentiva 037322260: valide, non cancellate",
+     "note": "Corretto secondo l'elenco AIFA delle confezioni autorizzate (dati al 2026-11-17): le confezioni che non vi compaiono più (né nella Banca Dati Farmaci) non sono più autorizzate. I numeri aggiornati sono nella panoramica rapida.",
+     "finding": "035464015、037322260 在 2026-11-17 confezioni 都是 Autorizzata（11-17 前就有的錯；註銷的 2 張是 Mylan 037069073／037069224，已在表格）",
+     "sources": [
+      {
+       "title": "AIFA – Elenco confezioni (open data)",
+       "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+       "accessed": "2026-11-17"
+      },
+      {
+       "title": "AIFA – Banca Dati Farmaci (ricerca medicinali autorizzati)",
+       "url": "https://medicinali.aifa.gov.it/",
+       "accessed": "2026-11-17"
+      },
+      {
+       "title": "AIFA – Liste dei farmaci di Classe A (30/09/2025)",
+       "url": "https://www.aifa.gov.it/liste-farmaci-a-h",
+       "accessed": "2026-11-17"
+      }
+     ],
+     "checked": "2026-11-17",
+     "method": "2026-11-17 新資料查不到的許可證：confezioni.csv（AIFA 現行許可登錄）與 Banca Dati Farmaci 都不列的 AIC 標為已不在現行清單",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "it-moa-20261119-acebutolol-1",
@@ -27435,6 +27525,1066 @@
    "checked": "2026-11-24",
    "summary": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
    "method": "2026-11-24 第二輪獨立寬偵測逐句對照快照事實層與證據包（用戶決定）"
+  },
+  {
+   "id": "it-lic-20261201s-adrenalina-1",
+   "drug": "adrenalina",
+   "file": "adrenalina.md",
+   "action": "correct",
+   "claim": "Tutte le autorizzazioni elencate sono valide e relative a prodotti a singolo principio attivo.",
+   "replacement": "Le autorizzazioni elencate riguardano prodotti a singolo principio attivo; lo stato aggiornato di ciascuna è nella tabella qui sopra.",
+   "summary": "„Tutte le autorizzazioni elencate sono valide e relative a prodotti a singolo principio att…“ → „Le autorizzazioni elencate riguardano prodotti a singolo principio attivo; lo stato aggior…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded count/status removed; composition kept (every row of the program table matches)",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-almotriptan-1",
+   "drug": "almotriptan",
+   "file": "almotriptan.md",
+   "action": "correct",
+   "claim": "Secondo i dati locali, 12 autorizzazioni risultano valide.",
+   "replacement": "Secondo i dati locali, numero e stato aggiornati sono nella panoramica rapida e nella tabella qui sotto.",
+   "summary": "„Secondo i dati locali, 12 autorizzazioni risultano valide.“ → „Secondo i dati locali, numero e stato aggiornati sono nella panoramica rapida e nella tabe…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-amikacin-1",
+   "drug": "amikacin",
+   "file": "amikacin.md",
+   "action": "correct",
+   "claim": "Secondo i dati compilati, risultano 9 autorizzazioni, tutte di tipo monocomponente.",
+   "replacement": "Secondo i dati compilati, le autorizzazioni riguardano medicinali monocomponente; numero e stato aggiornati sono nella panoramica rapida e nella tabella qui sotto.",
+   "summary": "„Secondo i dati compilati, risultano 9 autorizzazioni, tutte di tipo monocomponente.“ → „Secondo i dati compilati, le autorizzazioni riguardano medicinali monocomponente; numero e…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded count/status removed; composition kept (every row of the program table matches)",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-ampicillin-1",
+   "drug": "ampicillin",
+   "file": "ampicillin.md",
+   "action": "correct",
+   "claim": "Entrambe le autorizzazioni risultano valide.",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.",
+   "summary": "„Entrambe le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-apixaban-1",
+   "drug": "apixaban",
+   "file": "apixaban.md",
+   "action": "correct",
+   "claim": "Tutte e 5 le autorizzazioni risultano valide.",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.",
+   "summary": "„Tutte e 5 le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-bosentan-1",
+   "drug": "bosentan",
+   "file": "bosentan.md",
+   "action": "correct",
+   "claim": "Secondo i dati compilati per questo report, risultano 14 autorizzazioni, tutte relative a prodotti monocomponente a base di bosentan (tra cui Tracleer e vari generici in compresse rivestite da 62,5 mg e 125 mg).",
+   "replacement": "Secondo i dati compilati per questo report, le autorizzazioni riguardano prodotti monocomponente a base di bosentan (tra cui Tracleer e vari generici in compresse rivestite da 62,5 mg e 125 mg); numero e stato aggiornati sono nella panoramica rapida e nella tabella qui sotto.",
+   "summary": "„Secondo i dati compilati per questo report, risultano 14 autorizzazioni, tutte relative a …“ → „Secondo i dati compilati per questo report, le autorizzazioni riguardano prodotti monocomp…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded count/status removed; composition kept (every row of the program table matches)",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-cabergoline-1",
+   "drug": "cabergoline",
+   "file": "cabergoline.md",
+   "action": "correct",
+   "claim": "Nei dati locali sono presenti 7 autorizzazioni, tutte di medicinali a singolo principio attivo.",
+   "replacement": "Nei dati locali le autorizzazioni riguardano medicinali a singolo principio attivo; numero e stato aggiornati sono nella panoramica rapida e nella tabella qui sotto.",
+   "summary": "„Nei dati locali sono presenti 7 autorizzazioni, tutte di medicinali a singolo principio at…“ → „Nei dati locali le autorizzazioni riguardano medicinali a singolo principio attivo; numero…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded count/status removed; composition kept (every row of the program table matches)",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-calcifediol-1",
+   "drug": "calcifediol",
+   "file": "calcifediol.md",
+   "action": "correct",
+   "claim": "Tutte e 4 le autorizzazioni risultano valide.",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.",
+   "summary": "„Tutte e 4 le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-calcipotriol-1",
+   "drug": "calcipotriol",
+   "file": "calcipotriol.md",
+   "action": "correct",
+   "claim": "Tutte le 15 autorizzazioni risultano valide (15 su 15); le forme farmaceutiche e i testi delle indicazioni non sono riportati.",
+   "replacement": "Numero e stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella qui sotto; le forme farmaceutiche e i testi delle indicazioni non sono riportati.",
+   "summary": "„Tutte le 15 autorizzazioni risultano valide (15 su 15); le forme farmaceutiche e i testi d…“ → „Numero e stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabell…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-capecitabine-1",
+   "drug": "capecitabine",
+   "file": "capecitabine.md",
+   "action": "correct",
+   "claim": "Sono presenti 9 autorizzazioni valide a base del solo principio attivo.",
+   "replacement": "Le autorizzazioni riguardano medicinali a base del solo principio attivo; lo stato aggiornato di ciascuna è nella tabella qui sopra.",
+   "summary": "„Sono presenti 9 autorizzazioni valide a base del solo principio attivo.“ → „Le autorizzazioni riguardano medicinali a base del solo principio attivo; lo stato aggiorn…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded count/status removed; composition kept (every row of the program table matches)",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-cefditoren-1",
+   "drug": "cefditoren",
+   "file": "cefditoren.md",
+   "action": "correct",
+   "claim": "Tutte e tre le autorizzazioni sono valide e riguardano il principio attivo singolo.",
+   "replacement": "Le autorizzazioni riguardano il principio attivo singolo; lo stato aggiornato di ciascuna è nella tabella qui sopra.",
+   "summary": "„Tutte e tre le autorizzazioni sono valide e riguardano il principio attivo singolo.“ → „Le autorizzazioni riguardano il principio attivo singolo; lo stato aggiornato di ciascuna …“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded count/status removed; composition kept (every row of the program table matches)",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-ceftazidime-1",
+   "drug": "ceftazidime",
+   "file": "ceftazidime.md",
+   "action": "correct",
+   "claim": "Secondo i dati locali, tutte le 17 autorizzazioni registrate risultano valide e riferite a prodotti monocomponente (ceftazidima).",
+   "replacement": "Secondo i dati locali, le autorizzazioni registrate si riferiscono a prodotti monocomponente (ceftazidima); numero e stato aggiornati sono nella panoramica rapida e nella tabella qui sotto.",
+   "summary": "„Secondo i dati locali, tutte le 17 autorizzazioni registrate risultano valide e riferite a…“ → „Secondo i dati locali, le autorizzazioni registrate si riferiscono a prodotti monocomponen…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded count/status removed; composition kept (every row of the program table matches)",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-clozapina-1",
+   "drug": "clozapina",
+   "file": "clozapina.md",
+   "action": "correct",
+   "claim": "Tutte le autorizzazioni registrate sono valide.",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.",
+   "summary": "„Tutte le autorizzazioni registrate sono valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-colchicina-1",
+   "drug": "colchicina",
+   "file": "colchicina.md",
+   "action": "correct",
+   "claim": "Entrambe le autorizzazioni sono valide e riguardano medicinali a singolo principio attivo (titolare: ACARPIA FARMACEUTICI Srl).",
+   "replacement": "Le autorizzazioni riguardano medicinali a singolo principio attivo (titolare: ACARPIA FARMACEUTICI Srl); lo stato aggiornato di ciascuna è nella tabella qui sopra.",
+   "summary": "„Entrambe le autorizzazioni sono valide e riguardano medicinali a singolo principio attivo …“ → „Le autorizzazioni riguardano medicinali a singolo principio attivo (titolare: ACARPIA FARM…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded count/status removed; composition kept (every row of the program table matches)",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-cortisone-1",
+   "drug": "cortisone",
+   "file": "cortisone.md",
+   "action": "correct",
+   "claim": "Lo stato di mercato in Italia è \"In commercio\": l'autorizzazione elencata risulta valida.",
+   "replacement": "Lo stato di mercato in Italia e quello dell'autorizzazione elencata sono riportati nella panoramica rapida e nella tabella qui sopra.",
+   "summary": "„Lo stato di mercato in Italia è \"In commercio\": l'autorizzazione elencata risulta valida.“ → „Lo stato di mercato in Italia e quello dell'autorizzazione elencata sono riportati nella p…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-danazol-1",
+   "drug": "danazol",
+   "file": "danazol.md",
+   "action": "correct",
+   "claim": "Entrambe le autorizzazioni risultano valide.",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.",
+   "summary": "„Entrambe le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-everolimus-1",
+   "drug": "everolimus",
+   "file": "everolimus.md",
+   "action": "correct",
+   "claim": "Tutte le 5 autorizzazioni risultano valide; il farmaco è in commercio.",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è nella tabella qui sopra e lo stato di mercato nella panoramica rapida.",
+   "summary": "„Tutte le 5 autorizzazioni risultano valide; il farmaco è in commercio.“ → „Lo stato aggiornato di ciascuna autorizzazione è nella tabella qui sopra e lo stato di mer…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-fenofibrate-1",
+   "drug": "fenofibrate",
+   "file": "fenofibrate.md",
+   "action": "correct",
+   "claim": "Sono presenti 12 autorizzazioni valide, tutte per il principio attivo singolo.",
+   "replacement": "Le autorizzazioni riguardano il principio attivo singolo; lo stato aggiornato di ciascuna è nella tabella qui sopra.",
+   "summary": "„Sono presenti 12 autorizzazioni valide, tutte per il principio attivo singolo.“ → „Le autorizzazioni riguardano il principio attivo singolo; lo stato aggiornato di ciascuna …“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded count/status removed; composition kept (every row of the program table matches)",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-fluocinolone_acetonide-1",
+   "drug": "fluocinolone_acetonide",
+   "file": "fluocinolone_acetonide.md",
+   "action": "correct",
+   "claim": "- La verifica della disponibilità di prodotti topici a base di fluocinolone acetonide attualmente in commercio in Italia e della compatibilità di via di somministrazione",
+   "replacement": "- La verifica della disponibilità in Italia di prodotti topici a base di fluocinolone acetonide e della compatibilità di via di somministrazione",
+   "summary": "„- La verifica della disponibilità di prodotti topici a base di fluocinolone acetonide attu…“ → „- La verifica della disponibilità in Italia di prodotti topici a base di fluocinolone acet…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "to-do bullet: only the premise 'currently marketed' removed; recommendation kept",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-flurbiprofen-1",
+   "drug": "flurbiprofen",
+   "file": "flurbiprofen.md",
+   "action": "correct",
+   "claim": "Entrambe le autorizzazioni risultano valide.",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.",
+   "summary": "„Entrambe le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-fluvoxamine-1",
+   "drug": "fluvoxamine",
+   "file": "fluvoxamine.md",
+   "action": "correct",
+   "claim": "Entrambe le autorizzazioni (titolare: EG SpA) risultano valide.",
+   "replacement": "Titolare delle autorizzazioni: EG SpA; lo stato aggiornato di ciascuna è nella tabella qui sopra.",
+   "summary": "„Entrambe le autorizzazioni (titolare: EG SpA) risultano valide.“ → „Titolare delle autorizzazioni: EG SpA; lo stato aggiornato di ciascuna è nella tabella qui…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-fosfomycin-1",
+   "drug": "fosfomycin",
+   "file": "fosfomycin.md",
+   "action": "correct",
+   "claim": "Sono presenti in totale 14 autorizzazioni valide per il principio attivo singolo.",
+   "replacement": "Le autorizzazioni riguardano il principio attivo singolo; lo stato aggiornato di ciascuna è nella tabella qui sopra.",
+   "summary": "„Sono presenti in totale 14 autorizzazioni valide per il principio attivo singolo.“ → „Le autorizzazioni riguardano il principio attivo singolo; lo stato aggiornato di ciascuna …“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded count/status removed; composition kept (every row of the program table matches)",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-glecaprevir-1",
+   "drug": "glecaprevir",
+   "file": "glecaprevir.md",
+   "action": "correct",
+   "claim": "Entrambe le autorizzazioni risultano valide.",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.",
+   "summary": "„Entrambe le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-iloprost-1",
+   "drug": "iloprost",
+   "file": "iloprost.md",
+   "action": "correct",
+   "claim": "Tutte e quattro le autorizzazioni risultano valide.",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.",
+   "summary": "„Tutte e quattro le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-imiquimod-1",
+   "drug": "imiquimod",
+   "file": "imiquimod.md",
+   "action": "correct",
+   "claim": "Tutte e tre le autorizzazioni risultano valide: attualmente imiquimod è in commercio in Italia secondo i dati compilati (3 autorizzazioni valide su 3).",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è nella tabella qui sopra e lo stato di mercato nella panoramica rapida.",
+   "summary": "„Tutte e tre le autorizzazioni risultano valide: attualmente imiquimod è in commercio in It…“ → „Lo stato aggiornato di ciascuna autorizzazione è nella tabella qui sopra e lo stato di mer…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-insulin_glulisine-1",
+   "drug": "insulin_glulisine",
+   "file": "insulin_glulisine.md",
+   "action": "correct",
+   "claim": "Titolare di tutte e tre le autorizzazioni: Sanofi Aventis Deutschland GmbH.",
+   "replacement": "Titolare delle autorizzazioni: Sanofi Aventis Deutschland GmbH; lo stato aggiornato di ciascuna è nella tabella qui sopra.",
+   "summary": "„Titolare di tutte e tre le autorizzazioni: Sanofi Aventis Deutschland GmbH.“ → „Titolare delle autorizzazioni: Sanofi Aventis Deutschland GmbH; lo stato aggiornato di cia…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "holder kept (shown in table); count 'tutte e tre' removed",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-lanadelumab-1",
+   "drug": "lanadelumab",
+   "file": "lanadelumab.md",
+   "action": "correct",
+   "claim": "Entrambe le autorizzazioni risultano valide.",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.",
+   "summary": "„Entrambe le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-lidocaine-1",
+   "drug": "lidocaine",
+   "file": "lidocaine.md",
+   "action": "correct",
+   "claim": "Entrambe le autorizzazioni sono valide, relative a prodotto monocomponente, e intestate a Grünenthal Italia Srl.",
+   "replacement": "Le autorizzazioni riguardano un prodotto monocomponente e sono intestate a Grünenthal Italia Srl; lo stato aggiornato di ciascuna è nella tabella qui sopra.",
+   "summary": "„Entrambe le autorizzazioni sono valide, relative a prodotto monocomponente, e intestate a …“ → „Le autorizzazioni riguardano un prodotto monocomponente e sono intestate a Grünenthal Ital…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded count/status removed; composition kept (every row of the program table matches)",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-lovastatin-1",
+   "drug": "lovastatin",
+   "file": "lovastatin.md",
+   "action": "correct",
+   "claim": "Le 14 autorizzazioni sono tutte valide e riguardano prodotti a singolo principio attivo.",
+   "replacement": "Le autorizzazioni riguardano prodotti a singolo principio attivo; numero e stato aggiornati sono nella panoramica rapida e nella tabella qui sotto.",
+   "summary": "„Le 14 autorizzazioni sono tutte valide e riguardano prodotti a singolo principio attivo.“ → „Le autorizzazioni riguardano prodotti a singolo principio attivo; numero e stato aggiornat…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded count/status removed; composition kept (every row of the program table matches)",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-mebendazole-1",
+   "drug": "mebendazole",
+   "file": "mebendazole.md",
+   "action": "correct",
+   "claim": "Tutte e 3 le autorizzazioni risultano valide: i prodotti a base di mebendazolo in forma singola o in associazione sono attualmente in commercio.",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è nella tabella qui sopra e lo stato di mercato nella panoramica rapida.",
+   "summary": "„Tutte e 3 le autorizzazioni risultano valide: i prodotti a base di mebendazolo in forma si…“ → „Lo stato aggiornato di ciascuna autorizzazione è nella tabella qui sopra e lo stato di mer…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: status/count removed; 'singola o in associazione' dropped (table shows only single-ingredient Vermox)",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-methadone-1",
+   "drug": "methadone",
+   "file": "methadone.md",
+   "action": "correct",
+   "claim": "Tutte e 9 le autorizzazioni (titolare: Molteni & C.",
+   "replacement": "Titolare delle autorizzazioni: Molteni & C. F.lli Alitti SpA; lo stato aggiornato di ciascuna è nella tabella qui sopra.",
+   "summary": "„Tutte e 9 le autorizzazioni (titolare: Molteni & C.“ → „Titolare delle autorizzazioni: Molteni & C. F.lli Alitti SpA; lo stato aggiornato di ciasc…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: sentence says all cancelled but current table shows them authorised; holder kept, status pointer",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-metoprolol-1",
+   "drug": "metoprolol",
+   "file": "metoprolol.md",
+   "action": "correct",
+   "claim": "Sono presenti 15 autorizzazioni valide, tutte per prodotti a singolo principio attivo.",
+   "replacement": "Le autorizzazioni riguardano prodotti a singolo principio attivo; numero e stato aggiornati sono nella panoramica rapida e nella tabella qui sotto.",
+   "summary": "„Sono presenti 15 autorizzazioni valide, tutte per prodotti a singolo principio attivo.“ → „Le autorizzazioni riguardano prodotti a singolo principio attivo; numero e stato aggiornat…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded count/status removed; composition kept (every row of the program table matches)",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-mirtazapine-1",
+   "drug": "mirtazapine",
+   "file": "mirtazapine.md",
+   "action": "correct",
+   "claim": "Il farmaco è in commercio: tutte le 17 autorizzazioni risultano valide (17 su 17).",
+   "replacement": "Lo stato di mercato e quello di ciascuna autorizzazione sono riportati nella panoramica rapida e nella tabella qui sotto.",
+   "summary": "„Il farmaco è in commercio: tutte le 17 autorizzazioni risultano valide (17 su 17).“ → „Lo stato di mercato e quello di ciascuna autorizzazione sono riportati nella panoramica ra…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-nitisinone-1",
+   "drug": "nitisinone",
+   "file": "nitisinone.md",
+   "action": "correct",
+   "claim": "Il farmaco è in commercio in Italia: tutte le 9 autorizzazioni risultano valide.",
+   "replacement": "Lo stato di mercato e quello di ciascuna autorizzazione sono riportati nella panoramica rapida e nella tabella qui sotto.",
+   "summary": "„Il farmaco è in commercio in Italia: tutte le 9 autorizzazioni risultano valide.“ → „Lo stato di mercato e quello di ciascuna autorizzazione sono riportati nella panoramica ra…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-nystatin-1",
+   "drug": "nystatin",
+   "file": "nystatin.md",
+   "action": "correct",
+   "claim": "Il titolare indicato è SUBSTIPHARM; l'autorizzazione risulta valida.",
+   "replacement": "Il titolare indicato è SUBSTIPHARM; lo stato aggiornato delle autorizzazioni è nella tabella qui sopra.",
+   "summary": "„Il titolare indicato è SUBSTIPHARM; l'autorizzazione risulta valida.“ → „Il titolare indicato è SUBSTIPHARM; lo stato aggiornato delle autorizzazioni è nella tabel…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-omalizumab-1",
+   "drug": "omalizumab",
+   "file": "omalizumab.md",
+   "action": "correct",
+   "claim": "Entrambe le autorizzazioni risultano valide.",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.",
+   "summary": "„Entrambe le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-piperacillin-1",
+   "drug": "piperacillin",
+   "file": "piperacillin.md",
+   "action": "correct",
+   "claim": "nessun legame meccanicistico plausibile; il farmaco è in commercio in Italia con 18 autorizzazioni valide su 18.",
+   "replacement": "nessun legame meccanicistico plausibile.",
+   "summary": "„nessun legame meccanicistico plausibile; il farmaco è in commercio in Italia con 18 autori…“ → „nessun legame meccanicistico plausibile.“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "decision rationale bullet: only the market-status premise removed; decision unchanged",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-pitolisant-1",
+   "drug": "pitolisant",
+   "file": "pitolisant.md",
+   "action": "correct",
+   "claim": "Titolare di tutte le autorizzazioni: BIOPROJET PHARMA. Tutte e 4 le autorizzazioni risultano valide.",
+   "replacement": "Titolare delle autorizzazioni: BIOPROJET PHARMA; lo stato aggiornato di ciascuna è nella tabella qui sopra.",
+   "summary": "„Titolare di tutte le autorizzazioni: BIOPROJET PHARMA. Tutte e 4 le autorizzazioni risulta…“ → „Titolare delle autorizzazioni: BIOPROJET PHARMA; lo stato aggiornato di ciascuna è nella t…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-tapentadol-1",
+   "drug": "tapentadol",
+   "file": "tapentadol.md",
+   "action": "correct",
+   "claim": "Tutte le 19 autorizzazioni sono valide.",
+   "replacement": "Numero e stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella qui sotto.",
+   "summary": "„Tutte le 19 autorizzazioni sono valide.“ → „Numero e stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabell…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-tegafur-1",
+   "drug": "tegafur",
+   "file": "tegafur.md",
+   "action": "correct",
+   "claim": "Entrambe le autorizzazioni, intestate a Nordic Group BV, risultano valide.",
+   "replacement": "Le autorizzazioni sono intestate a Nordic Group BV; lo stato aggiornato di ciascuna è nella tabella qui sopra.",
+   "summary": "„Entrambe le autorizzazioni, intestate a Nordic Group BV, risultano valide.“ → „Le autorizzazioni sono intestate a Nordic Group BV; lo stato aggiornato di ciascuna è nell…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-tipiracil-1",
+   "drug": "tipiracil",
+   "file": "tipiracil.md",
+   "action": "correct",
+   "claim": "Tutte e quattro le autorizzazioni risultano valide.",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.",
+   "summary": "„Tutte e quattro le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-vancomycin-1",
+   "drug": "vancomycin",
+   "file": "vancomycin.md",
+   "action": "correct",
+   "claim": "In Italia il farmaco è in commercio, con 2 autorizzazioni valide su 2.",
+   "replacement": "Lo stato di mercato in Italia è riportato nella panoramica rapida.",
+   "summary": "„In Italia il farmaco è in commercio, con 2 autorizzazioni valide su 2.“ → „Lo stato di mercato in Italia è riportato nella panoramica rapida.“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "decision rationale bullet: hard-coded market status/count replaced by pointer; decision unchanged",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-vilanterol-1",
+   "drug": "vilanterol",
+   "file": "vilanterol.md",
+   "action": "correct",
+   "claim": "Tutte e 8 le autorizzazioni registrate risultano valide.",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sotto.",
+   "summary": "„Tutte e 8 le autorizzazioni registrate risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sotto.“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-vortioxetine-1",
+   "drug": "vortioxetine",
+   "file": "vortioxetine.md",
+   "action": "correct",
+   "claim": "Tutte e 3 le autorizzazioni risultano valide.",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.",
+   "summary": "„Tutte e 3 le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-ziprasidone-1",
+   "drug": "ziprasidone",
+   "file": "ziprasidone.md",
+   "action": "correct",
+   "claim": "Tutte e 3 le autorizzazioni risultano valide.",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.",
+   "summary": "„Tutte e 3 le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-amiodarone-1",
+   "drug": "amiodarone",
+   "file": "amiodarone.md",
+   "action": "correct",
+   "claim": "Le autorizzazioni elencate sono tutte valide; il testo",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è nella tabella qui sotto; il testo",
+   "summary": "„Le autorizzazioni elencate sono tutte valide; il testo“ → „Lo stato aggiornato di ciascuna autorizzazione è nella tabella qui sotto; il testo“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-cefpodoxime-1",
+   "drug": "cefpodoxime",
+   "file": "cefpodoxime.md",
+   "action": "correct",
+   "claim": "Sono presenti 11 autorizzazioni, tutte valide e tutte per il medicinale a singolo principio attivo.",
+   "replacement": "Le autorizzazioni riguardano il medicinale a singolo principio attivo; lo stato aggiornato di ciascuna è nella tabella qui sopra.",
+   "summary": "„Sono presenti 11 autorizzazioni, tutte valide e tutte per il medicinale a singolo principi…“ → „Le autorizzazioni riguardano il medicinale a singolo principio attivo; lo stato aggiornato…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded count/status removed; composition kept (every row of the program table matches)",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-morphine-1",
+   "drug": "morphine",
+   "file": "morphine.md",
+   "action": "correct",
+   "claim": "Risultano 9 autorizzazioni, tutte valide.",
+   "replacement": "Numero e stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella qui sotto.",
+   "summary": "„Risultano 9 autorizzazioni, tutte valide.“ → „Numero e stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabell…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-riluzole-1",
+   "drug": "riluzole",
+   "file": "riluzole.md",
+   "action": "correct",
+   "claim": "Sono presenti 6 autorizzazioni in totale, tutte valide.",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.",
+   "summary": "„Sono presenti 6 autorizzazioni in totale, tutte valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-sapropterin-1",
+   "drug": "sapropterin",
+   "file": "sapropterin.md",
+   "action": "correct",
+   "claim": "Sono presenti 8 autorizzazioni, tutte in corso di validità.",
+   "replacement": "Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.",
+   "summary": "„Sono presenti 8 autorizzazioni, tutte in corso di validità.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded licence count/status replaced by pointer to the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-tamoxifen-1",
+   "drug": "tamoxifen",
+   "file": "tamoxifen.md",
+   "action": "correct",
+   "claim": "Nei dati locali risultano 11 autorizzazioni, tutte valide, per prodotti a base di tamoxifene (monocomponente).",
+   "replacement": "Nei dati locali le autorizzazioni riguardano prodotti a base di tamoxifene (monocomponente); numero e stato aggiornati sono nella panoramica rapida e nella tabella qui sotto.",
+   "summary": "„Nei dati locali risultano 11 autorizzazioni, tutte valide, per prodotti a base di tamoxife…“ → „Nei dati locali le autorizzazioni riguardano prodotti a base di tamoxifene (monocomponente…“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "market section: hard-coded count/status removed; composition kept (every row of the program table matches)",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-fluticasone-1",
+   "drug": "fluticasone",
+   "file": "fluticasone.md",
+   "action": "correct",
+   "claim": "- Chiarire la compatibilità della via di somministrazione, dato che nessun prodotto è oggi in commercio in Italia.",
+   "replacement": "- Chiarire la compatibilità della via di somministrazione.",
+   "summary": "„- Chiarire la compatibilità della via di somministrazione, dato che nessun prodotto è oggi…“ → „- Chiarire la compatibilità della via di somministrazione.“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "to-do bullet premise 'no product marketed in Italy' is already false (all licences authorised); premise removed, recommendation kept",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "it-lic-20261201s-meloxicam-1",
+   "drug": "meloxicam",
+   "file": "meloxicam.md",
+   "action": "correct",
+   "claim": "Complessivamente le autorizzazioni sono 7; le altre due sono",
+   "replacement": "Tra le autorizzazioni figurano anche",
+   "summary": "„Complessivamente le autorizzazioni sono 7; le altre due sono“ → „Tra le autorizzazioni figurano anche“",
+   "note": "Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato.",
+   "finding": "hard-coded total and 'the other two' (relative to an old 5-row table) removed; the two named products are in the program table",
+   "sources": [
+    {
+     "title": "AIFA – Elenco confezioni (open data)",
+     "url": "https://drive.aifa.gov.it/farmaci/confezioni.csv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
   }
  ]
 }

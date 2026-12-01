@@ -93,7 +93,13 @@ Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrati
 
 <!-- licenses:end -->
 
-Tutte e 9 le autorizzazioni (titolare: Molteni & C. F.lli Alitti SpA) risultano cancellate.
+Titolare delle autorizzazioni: Molteni & C. F.lli Alitti SpA; lo stato aggiornato di ciascuna è nella tabella qui sopra. F.lli Alitti SpA) risultano cancellate.
+
+<!-- review:begin it-lic-20261201s-methadone-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Tutte e 9 le autorizzazioni (titolare: Molteni & C.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-methadone-1 -->
 
 ## Considerazioni di sicurezza
 
@@ -151,6 +157,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 | 2026-11-24 | Rimosso: «Inoltre tutte le autorizzazioni italiane risultano cancellate» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-24 | Rimosso: «(autorizzazioni cancellate)» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-19 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [DailyMed: Methadose Dispersible (methadone hydrochloride) prescribing information, SpecGx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=544483e6-6f9d-4371-9e93-313e54e0ea05) |
+| 2026-12-01 | „Tutte e 9 le autorizzazioni (titolare: Molteni & C.“ → „Titolare delle autorizzazioni: Molteni & C. F.lli Alitti SpA; lo stato aggiornato di ciasc…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

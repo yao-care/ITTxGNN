@@ -80,7 +80,13 @@ Attualmente non risulta letteratura correlata disponibile per l'acidosi tubulare
 
 ## Informazioni sul mercato italiano
 
-Il farmaco è in commercio in Italia: tutte le 9 autorizzazioni risultano valide.
+Lo stato di mercato e quello di ciascuna autorizzazione sono riportati nella panoramica rapida e nella tabella qui sotto.
+
+<!-- review:begin it-lic-20261201s-nitisinone-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Il farmaco è in commercio in Italia: tutte le 9 autorizzazioni risultano valide.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-nitisinone-1 -->
 
 <!-- licenses:begin -->
 
@@ -149,6 +155,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 |------|------|------|------|
 | 2026-11-24 | Rimosso: «Sono presenti inoltre quattro autorizzazioni annullate per nitisinone generico (2, 5, 10 e 20 mg, titolare Dipharma Arzneimittel GmbH)» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-19 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [DailyMed: Nityr (nitisinone) prescribing information, Cycle Pharmaceuticals Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00fd1905-27e4-420e-8dc5-a69e4ddc1526) |
+| 2026-12-01 | „Il farmaco è in commercio in Italia: tutte le 9 autorizzazioni risultano valide.“ → „Lo stato di mercato e quello di ciascuna autorizzazione sono riportati nella panoramica ra…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

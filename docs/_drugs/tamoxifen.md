@@ -80,7 +80,13 @@ La malattia di Paget mammaria si associa spesso a un carcinoma duttale in situ o
 
 ## Informazioni sul mercato italiano
 
-Nei dati locali risultano 11 autorizzazioni, tutte valide, per prodotti a base di tamoxifene (monocomponente). Il testo dell'indicazione approvata non è registrato.
+Nei dati locali le autorizzazioni riguardano prodotti a base di tamoxifene (monocomponente); numero e stato aggiornati sono nella panoramica rapida e nella tabella qui sotto. Il testo dell'indicazione approvata non è registrato.
+
+<!-- review:begin it-lic-20261201s-tamoxifen-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Nei dati locali risultano 11 autorizzazioni, tutte valide, per prodotti a base di tamoxifene (monocomponente).» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-tamoxifen-1 -->
 
 <!-- licenses:begin -->
 
@@ -135,11 +141,12 @@ Nessuno studio testa il tamoxifene nella malattia di Paget mammaria: il solo stu
 
 ## Registro delle verifiche
 
-Di seguito il registro delle verifiche di questa pagina. La frase secondo cui non erano disponibili dati sul meccanismo d'azione è stata sostituita da un estratto delle informazioni di prescrizione ufficiali citate (con traduzione non ufficiale); le predizioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti. La frase secondo cui non erano disponibili dati sul meccanismo d'azione è stata sostituita da un estratto delle informazioni di prescrizione ufficiali citate (con traduzione non ufficiale).
 
 | Data di verifica | Voce | Intervento | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [DailyMed: Soltamox (tamoxifen citrate) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6ff055-590c-41e6-9530-1fdf04cdbd02) |
+| 2026-12-01 | „Nei dati locali risultano 11 autorizzazioni, tutte valide, per prodotti a base di tamoxife…“ → „Nei dati locali le autorizzazioni riguardano prodotti a base di tamoxifene (monocomponente…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

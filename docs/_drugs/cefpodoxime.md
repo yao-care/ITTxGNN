@@ -88,7 +88,13 @@ Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrati
 
 <!-- licenses:end -->
 
-Sono presenti 11 autorizzazioni, tutte valide e tutte per il medicinale a singolo principio attivo.
+Le autorizzazioni riguardano il medicinale a singolo principio attivo; lo stato aggiornato di ciascuna è nella tabella qui sopra.
+
+<!-- review:begin it-lic-20261201s-cefpodoxime-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Sono presenti 11 autorizzazioni, tutte valide e tutte per il medicinale a singolo principio attivo.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-cefpodoxime-1 -->
 
 ## Considerazioni sulla sicurezza
 
@@ -112,6 +118,19 @@ La predizione si basa solo sul modello, senza studi clinici o letteratura e senz
 - Dati sul meccanismo d'azione e una verifica di plausibilità biologica rispetto all'osteoartrosi
 - Una ricerca sistematica della letteratura e dei registri di studi sul rapporto tra cefpodoxime e osteoartrosi
 - Le avvertenze e controindicazioni dal foglietto illustrativo AIFA per la valutazione di sicurezza
+
+<!-- review:begin log -->
+
+## Registro delle verifiche
+
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+
+| Data di verifica | Voce | Intervento | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Sono presenti 11 autorizzazioni, tutte valide e tutte per il medicinale a singolo principi…“ → „Le autorizzazioni riguardano il medicinale a singolo principio attivo; lo stato aggiornato…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+
+<!-- review:end log -->
+
 ## Avvertenza
 
 Questo contenuto è solo a scopo di ricerca e non costituisce un parere medico.

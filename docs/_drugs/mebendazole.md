@@ -94,7 +94,13 @@ Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrati
 
 <!-- licenses:end -->
 
-Tutte e 3 le autorizzazioni risultano valide: i prodotti a base di mebendazolo in forma singola o in associazione sono attualmente in commercio.
+Lo stato aggiornato di ciascuna autorizzazione è nella tabella qui sopra e lo stato di mercato nella panoramica rapida.
+
+<!-- review:begin it-lic-20261201s-mebendazole-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Tutte e 3 le autorizzazioni risultano valide: i prodotti a base di mebendazolo in forma singola o in associazione sono attualmente in commercio.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-mebendazole-1 -->
 
 ---
 
@@ -138,6 +144,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 | Data di verifica | Voce | Intervento | Fonte |
 |------|------|------|------|
 | 2026-11-24 | Rimosso: «dato che non esistono autorizzazioni valide in Italia» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+| 2026-12-01 | „Tutte e 3 le autorizzazioni risultano valide: i prodotti a base di mebendazolo in forma si…“ → „Lo stato aggiornato di ciascuna autorizzazione è nella tabella qui sopra e lo stato di mer…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

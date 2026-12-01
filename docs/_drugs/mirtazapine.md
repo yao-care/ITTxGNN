@@ -73,7 +73,13 @@ Attualmente non risulta alcuna letteratura correlata.
 
 ## Informazioni sul mercato italiano
 
-Il farmaco è in commercio: tutte le 17 autorizzazioni risultano valide (17 su 17).
+Lo stato di mercato e quello di ciascuna autorizzazione sono riportati nella panoramica rapida e nella tabella qui sotto.
+
+<!-- review:begin it-lic-20261201s-mirtazapine-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Il farmaco è in commercio: tutte le 17 autorizzazioni risultano valide (17 su 17).» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-mirtazapine-1 -->
 
 <!-- licenses:begin -->
 
@@ -150,6 +156,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 | 2026-11-24 | Rimosso: «A ciò si aggiungono lo stato di mercato "solo autorizzazioni revocate" e le preoccupazioni di sicurezza, soprattutto in ambito pediatrico» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-24 | Rimosso: «dato che in Italia non risultano autorizzazioni valide» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-19 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [DailyMed: Remeronsoltab (mirtazapine) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887) |
+| 2026-12-01 | „Il farmaco è in commercio: tutte le 17 autorizzazioni risultano valide (17 su 17).“ → „Lo stato di mercato e quello di ciascuna autorizzazione sono riportati nella panoramica ra…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

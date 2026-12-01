@@ -68,7 +68,13 @@ Attualmente non è disponibile alcuna letteratura correlata.
 
 ## Informazioni sul mercato italiano
 
-Secondo i dati locali, tutte le 17 autorizzazioni registrate risultano valide e riferite a prodotti monocomponente (ceftazidima).
+Secondo i dati locali, le autorizzazioni registrate si riferiscono a prodotti monocomponente (ceftazidima); numero e stato aggiornati sono nella panoramica rapida e nella tabella qui sotto.
+
+<!-- review:begin it-lic-20261201s-ceftazidime-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Secondo i dati locali, tutte le 17 autorizzazioni registrate risultano valide e riferite a prodotti monocomponente (ceftazidima).» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-ceftazidime-1 -->
 
 <!-- licenses:begin -->
 
@@ -114,6 +120,19 @@ Per le avvertenze e le controindicazioni si rimanda al foglio illustrativo.
 - Dati sul meccanismo d'azione
 - Avvertenze e controindicazioni dal foglio illustrativo AIFA
 - Verifica dell'indicazione approvata e della forma farmaceutica nei dati locali
+
+<!-- review:begin log -->
+
+## Registro delle verifiche
+
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+
+| Data di verifica | Voce | Intervento | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Secondo i dati locali, tutte le 17 autorizzazioni registrate risultano valide e riferite a…“ → „Secondo i dati locali, le autorizzazioni registrate si riferiscono a prodotti monocomponen…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+
+<!-- review:end log -->
+
 ## Avvertenza
 
 Questo contenuto è solo a scopo di ricerca e non costituisce un parere medico.

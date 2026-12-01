@@ -98,7 +98,13 @@ Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrati
 
 <!-- licenses:end -->
 
-Sono presenti in totale 14 autorizzazioni valide per il principio attivo singolo.
+Le autorizzazioni riguardano il principio attivo singolo; lo stato aggiornato di ciascuna è nella tabella qui sopra.
+
+<!-- review:begin it-lic-20261201s-fosfomycin-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Sono presenti in totale 14 autorizzazioni valide per il principio attivo singolo.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-fosfomycin-1 -->
 
 ## Considerazioni di sicurezza
 
@@ -122,6 +128,19 @@ Nessuno studio o pubblicazione affronta direttamente la malattia infiammatoria u
 - Dati sul meccanismo d'azione e sulla penetrazione nel tessuto uterino
 - Avvertenze e controindicazioni dal foglio illustrativo AIFA
 - Valutazione della compatibilità della via di somministrazione (orale) con l'uso previsto
+
+<!-- review:begin log -->
+
+## Registro delle verifiche
+
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+
+| Data di verifica | Voce | Intervento | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Sono presenti in totale 14 autorizzazioni valide per il principio attivo singolo.“ → „Le autorizzazioni riguardano il principio attivo singolo; lo stato aggiornato di ciascuna …“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+
+<!-- review:end log -->
+
 ## Avvertenza
 
 Questo contenuto è solo a scopo di ricerca e non costituisce un parere medico.

@@ -150,7 +150,13 @@ La previsione si basa quasi esclusivamente sul punteggio del modello TxGNN. Non 
 - Acquisire i dati sul meccanismo d'azione (ad es. tramite DrugBank).
 - Individuare le indicazioni originali approvate e le forme farmaceutiche.
 - Cercare evidenze precliniche o cliniche sull'uso di corticosteroidi nell'emicrania, valutando il segnale neuropsichiatrico.
-- Chiarire la compatibilità della via di somministrazione, dato che nessun prodotto è oggi in commercio in Italia.
+- Chiarire la compatibilità della via di somministrazione.
+
+<!-- review:begin it-lic-20261201s-fluticasone-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Chiarire la compatibilità della via di somministrazione, dato che nessun prodotto è oggi in commercio in Italia.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-fluticasone-1 -->
 
 <!-- review:begin log -->
 
@@ -162,6 +168,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 |------|------|------|------|
 | 2026-11-24 | Rimosso: «e tutte le autorizzazioni italiane sono cancellate» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-19 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [DailyMed: Xhance (fluticasone propionate) prescribing information, Paratek Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=44fcea33-8cfa-3a5c-e063-6394a90aafb2) |
+| 2026-12-01 | „- Chiarire la compatibilità della via di somministrazione, dato che nessun prodotto è oggi…“ → „- Chiarire la compatibilità della via di somministrazione.“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

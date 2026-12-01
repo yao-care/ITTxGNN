@@ -82,7 +82,13 @@ Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrati
 
 <!-- licenses:end -->
 
-Tutte e tre le autorizzazioni sono valide e riguardano il principio attivo singolo.
+Le autorizzazioni riguardano il principio attivo singolo; lo stato aggiornato di ciascuna è nella tabella qui sopra.
+
+<!-- review:begin it-lic-20261201s-cefditoren-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Tutte e tre le autorizzazioni sono valide e riguardano il principio attivo singolo.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-cefditoren-1 -->
 
 ## Considerazioni sulla sicurezza
 
@@ -108,6 +114,19 @@ La previsione per l'artrite reumatoide poggia solo sul punteggio del modello, se
 - Avvertenze e controindicazioni dal foglio illustrativo AIFA, necessarie per lo screening di sicurezza
 - Studi preclinici o clinici che valutino direttamente cefditoren nell'artrite reumatoide
 - Valutazione della compatibilità delle vie di somministrazione e della similarità con l'indicazione originale
+
+<!-- review:begin log -->
+
+## Registro delle verifiche
+
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+
+| Data di verifica | Voce | Intervento | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Tutte e tre le autorizzazioni sono valide e riguardano il principio attivo singolo.“ → „Le autorizzazioni riguardano il principio attivo singolo; lo stato aggiornato di ciascuna …“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+
+<!-- review:end log -->
+
 ## Avvertenza
 
 Questo contenuto è solo a scopo di ricerca e non costituisce un parere medico.

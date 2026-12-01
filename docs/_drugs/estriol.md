@@ -38,11 +38,11 @@ Livello di evidenza: **L3** | Indicazioni previste: **1**
 
 ## Riepilogo in una frase
 
-L'estriolo è un estrogeno debole, commercializzato in Italia (prodotto COLPOGYN) per uso vaginale. Il modello TxGNN predice una possibile efficacia nell'**amenorrea**, con **nessuno studio clinico registrato** e **6 pubblicazioni**, di cui solo 2 realmente pertinenti (amenorrea ipotalamica funzionale).
+L'estriolo è un estrogeno debole; nei dati AIFA figura per uso vaginale con il prodotto COLPOGYN (stato aggiornato delle confezioni nella panoramica rapida e nella tabella delle informazioni sul mercato). Il modello TxGNN predice una possibile efficacia nell'**amenorrea**, con **nessuno studio clinico registrato** e **6 pubblicazioni**, di cui solo 2 realmente pertinenti (amenorrea ipotalamica funzionale).
 
 <!-- review:begin it-lic-20261106-estriol-1 -->
 
-> **Correzione di verifica (2026-11-24)**: Testo originale: «L'estriolo è un estrogeno debole, commercializzato in Italia (prodotto COLPOGYN) per uso vaginale, ma le due autorizzazioni risultano oggi tutte revocate.» Rimosso: l'affermazione che le autorizzazioni fossero revocate, annullate o non valide non corrispondeva ai dati delle autorizzazioni (AIFA, elenco delle confezioni autorizzate, al 2026-11-06). I numeri aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+> **Correzione di verifica (2026-12-01)**: Testo originale: «L'estriolo è un estrogeno debole, commercializzato in Italia (prodotto COLPOGYN) per uso vaginale, ma le due autorizzazioni risultano oggi tutte revocate.» Rimosso: l'affermazione che le autorizzazioni fossero revocate, annullate o non valide non corrispondeva ai dati delle autorizzazioni (AIFA, elenco delle confezioni autorizzate, al 2026-11-06). I numeri aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Aggiornato il 2026-12-01: rimossi i numeri e gli stati fissi delle autorizzazioni; la situazione aggiornata è nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
 
 <!-- review:end it-lic-20261106-estriol-1 -->
 
@@ -130,7 +130,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 
 | Data di verifica | Voce | Intervento | Fonte |
 |------|------|------|------|
-| 2026-11-24 | Rimosso: «ma le due autorizzazioni risultano oggi tutte revocate» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+| 2026-12-01 | Rimosso: «ma le due autorizzazioni risultano oggi tutte revocate» | Corretto (rivisto il 2026-12-01; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-24 | Rimosso: «Le autorizzazioni italiane sono tutte revocate e m» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->

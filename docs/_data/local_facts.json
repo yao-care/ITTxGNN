@@ -21,12 +21,12 @@
   "items_current": 1821
  },
  "reviews": {
-  "records": 780,
-  "pages": 346,
-  "public_pages_with_records": 341,
+  "records": 833,
+  "pages": 364,
+  "public_pages_with_records": 359,
   "by_action": {
    "annotate": 3,
-   "correct": 537,
+   "correct": 590,
    "mechanism": 240
   }
  },
@@ -41,7 +41,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 2,
+   "r": 3,
    "i": "Emicrania"
   },
   {
@@ -59,7 +59,7 @@
    "l": "L5",
    "lt": 19,
    "lv": 19,
-   "r": 0,
+   "r": 1,
    "i": "Disturbo emicranico"
   },
   {
@@ -95,7 +95,7 @@
    "l": "L5",
    "lt": 18,
    "lv": 18,
-   "r": 2,
+   "r": 3,
    "i": "rheumatoid arthritis"
   },
   {
@@ -158,6 +158,15 @@
    "i": "Disturbo da cefalea"
   },
   {
+   "t": "Meloxicam",
+   "u": "/drugs/meloxicam/",
+   "l": "L5",
+   "lt": 7,
+   "lv": 5,
+   "r": 5,
+   "i": "tipo Hunter-Thompson"
+  },
+  {
    "t": "Urofollitropin",
    "u": "/drugs/urofollitropin/",
    "l": "L5",
@@ -174,15 +183,6 @@
    "lv": 4,
    "r": 4,
    "i": "acne (disease)"
-  },
-  {
-   "t": "Buserelin",
-   "u": "/drugs/buserelin/",
-   "l": "L5",
-   "lt": 4,
-   "lv": 4,
-   "r": 4,
-   "i": "hypertrichosis (disease)"
   }
  ],
  "example": {
@@ -196,198 +196,198 @@
  },
  "recent_reviews": [
   {
-   "t": "Topiramate",
-   "u": "/drugs/topiramate/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Ziprasidone",
+   "u": "/drugs/ziprasidone/",
+   "s": "„Tutte e 3 le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Rosuvastatin",
-   "u": "/drugs/rosuvastatin/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Vortioxetine",
+   "u": "/drugs/vortioxetine/",
+   "s": "„Tutte e 3 le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Rivaroxaban",
-   "u": "/drugs/rivaroxaban/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Vilanterol",
+   "u": "/drugs/vilanterol/",
+   "s": "„Tutte e 8 le autorizzazioni registrate risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Rasagiline",
-   "u": "/drugs/rasagiline/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Vancomycin",
+   "u": "/drugs/vancomycin/",
+   "s": "„In Italia il farmaco è in commercio, con 2 autorizzazioni valide su 2.“ → „Lo stato di mercato in Italia è…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Paliperidone",
-   "u": "/drugs/paliperidone/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Tipiracil",
+   "u": "/drugs/tipiracil/",
+   "s": "„Tutte e quattro le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Insulin Glulisine",
-   "u": "/drugs/insulin-glulisine/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Tegafur",
+   "u": "/drugs/tegafur/",
+   "s": "„Entrambe le autorizzazioni, intestate a Nordic Group BV, risultano valide.“ → „Le autorizzazioni sono…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Insulin Detemir",
-   "u": "/drugs/insulin-detemir/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Tapentadol",
+   "u": "/drugs/tapentadol/",
+   "s": "„Tutte le 19 autorizzazioni sono valide.“ → „Numero e stato aggiornati delle autorizzazioni sono nella…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Insulin Aspart",
-   "u": "/drugs/insulin-aspart/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Tamoxifen",
+   "u": "/drugs/tamoxifen/",
+   "s": "„Nei dati locali risultano 11 autorizzazioni, tutte valide, per prodotti a base di tamoxife…“ → „Nei dati…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Silodosin",
-   "u": "/drugs/silodosin/",
-   "s": "Le altre confezioni di silodosina risultano autorizzate",
-   "d": "2026-11-24"
+   "t": "Sapropterin",
+   "u": "/drugs/sapropterin/",
+   "s": "„Sono presenti 8 autorizzazioni, tutte in corso di validità.“ → „Lo stato aggiornato di ciascuna…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Salmeterol",
-   "u": "/drugs/salmeterol/",
-   "s": "Tabella: la frase «solo prodotti a singolo principio attivo» non vale per la nuova tabella",
-   "d": "2026-11-24"
+   "t": "Riluzole",
+   "u": "/drugs/riluzole/",
+   "s": "„Sono presenti 6 autorizzazioni in totale, tutte valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Reboxetine",
-   "u": "/drugs/reboxetine/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Pitolisant",
+   "u": "/drugs/pitolisant/",
+   "s": "„Titolare di tutte le autorizzazioni: BIOPROJET PHARMA. Tutte e 4 le autorizzazioni risulta…“ → „Titolare…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Piroxicam",
-   "u": "/drugs/piroxicam/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Piperacillin",
+   "u": "/drugs/piperacillin/",
+   "s": "„nessun legame meccanicistico plausibile; il farmaco è in commercio in Italia con 18 autori…“ → „nessun…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Nebivolol",
-   "u": "/drugs/nebivolol/",
-   "s": "Nebiscon e Nobistar risultano autorizzate",
-   "d": "2026-11-24"
+   "t": "Omalizumab",
+   "u": "/drugs/omalizumab/",
+   "s": "„Entrambe le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Midazolam",
-   "u": "/drugs/midazolam/",
-   "s": "Le confezioni BUCCOLAM risultano autorizzate, non cancellate",
-   "d": "2026-11-24"
+   "t": "Nystatin",
+   "u": "/drugs/nystatin/",
+   "s": "„Il titolare indicato è SUBSTIPHARM; l'autorizzazione risulta valida.“ → „Il titolare indicato è SUBSTIPHARM…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Irbesartan",
-   "u": "/drugs/irbesartan/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Nitisinone",
+   "u": "/drugs/nitisinone/",
+   "s": "„Il farmaco è in commercio in Italia: tutte le 9 autorizzazioni risultano valide.“ → „Lo stato di mercato e…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Insulin Degludec",
-   "u": "/drugs/insulin-degludec/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Morphine",
+   "u": "/drugs/morphine/",
+   "s": "„Risultano 9 autorizzazioni, tutte valide.“ → „Numero e stato aggiornati delle autorizzazioni sono nella…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Galantamine",
-   "u": "/drugs/galantamine/",
-   "s": "REMINYL 24 mg (034752170) risulta autorizzata, non cancellata",
-   "d": "2026-11-24"
+   "t": "Mirtazapine",
+   "u": "/drugs/mirtazapine/",
+   "s": "„Il farmaco è in commercio: tutte le 17 autorizzazioni risultano valide (17 su 17).“ → „Lo stato di mercato e…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Fluorouracil",
-   "u": "/drugs/fluorouracil/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Metoprolol",
+   "u": "/drugs/metoprolol/",
+   "s": "„Sono presenti 15 autorizzazioni valide, tutte per prodotti a singolo principio attivo.“ → „Le autorizzazioni…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Salbutamol",
-   "u": "/drugs/salbutamol/",
-   "s": "«18 autorizzazioni valide» → 17 valide su 18",
-   "d": "2026-11-24"
+   "t": "Methadone",
+   "u": "/drugs/methadone/",
+   "s": "„Tutte e 9 le autorizzazioni (titolare: Molteni & C.“ → „Titolare delle autorizzazioni: Molteni & C. F.lli…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Misoprostol",
-   "u": "/drugs/misoprostol/",
-   "s": "«4 autorizzazioni valide su 4» → 3 su 4",
-   "d": "2026-11-24"
+   "t": "Meloxicam",
+   "u": "/drugs/meloxicam/",
+   "s": "„Complessivamente le autorizzazioni sono 7; le altre due sono“ → „Tra le autorizzazioni figurano anche“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ketorolac",
-   "u": "/drugs/ketorolac/",
-   "s": "«13 autorizzazioni valide su 13» → 11 su 13",
-   "d": "2026-11-24"
+   "t": "Mebendazole",
+   "u": "/drugs/mebendazole/",
+   "s": "„Tutte e 3 le autorizzazioni risultano valide: i prodotti a base di mebendazolo in forma si…“ → „Lo stato…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Fluvastatin",
-   "u": "/drugs/fluvastatin/",
-   "s": "«8 autorizzazioni valide» → 8 autorizzazioni, di cui 6 valide",
-   "d": "2026-11-24"
+   "t": "Lovastatin",
+   "u": "/drugs/lovastatin/",
+   "s": "„Le 14 autorizzazioni sono tutte valide e riguardano prodotti a singolo principio attivo.“ → „Le…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Entecavir",
-   "u": "/drugs/entecavir/",
-   "s": "«tutte le 20 autorizzazioni risultano valide» → 18 valide su 20",
-   "d": "2026-11-24"
+   "t": "Lidocaine",
+   "u": "/drugs/lidocaine/",
+   "s": "„Entrambe le autorizzazioni sono valide, relative a prodotto monocomponente, e intestate a …“ → „Le…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Doxazosina",
-   "u": "/drugs/doxazosina/",
-   "s": "«almeno 20 autorizzazioni…, tutte valide» → 2 delle 20 raccolte non più autorizzate",
-   "d": "2026-11-24"
+   "t": "Lanadelumab",
+   "u": "/drugs/lanadelumab/",
+   "s": "„Entrambe le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato…",
+   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Topiramate",
-   "u": "/drugs/topiramate/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Ziprasidone",
+   "u": "/drugs/ziprasidone/",
+   "s": "„Tutte e 3 le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Rosuvastatin",
-   "u": "/drugs/rosuvastatin/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Vortioxetine",
+   "u": "/drugs/vortioxetine/",
+   "s": "„Tutte e 3 le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Rivaroxaban",
-   "u": "/drugs/rivaroxaban/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Vilanterol",
+   "u": "/drugs/vilanterol/",
+   "s": "„Tutte e 8 le autorizzazioni registrate risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Rasagiline",
-   "u": "/drugs/rasagiline/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Vancomycin",
+   "u": "/drugs/vancomycin/",
+   "s": "„In Italia il farmaco è in commercio, con 2 autorizzazioni valide su 2.“ → „Lo stato di mercato in Italia è…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Paliperidone",
-   "u": "/drugs/paliperidone/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Tipiracil",
+   "u": "/drugs/tipiracil/",
+   "s": "„Tutte e quattro le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Insulin Glulisine",
-   "u": "/drugs/insulin-glulisine/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Tegafur",
+   "u": "/drugs/tegafur/",
+   "s": "„Entrambe le autorizzazioni, intestate a Nordic Group BV, risultano valide.“ → „Le autorizzazioni sono…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Insulin Detemir",
-   "u": "/drugs/insulin-detemir/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Tapentadol",
+   "u": "/drugs/tapentadol/",
+   "s": "„Tutte le 19 autorizzazioni sono valide.“ → „Numero e stato aggiornati delle autorizzazioni sono nella…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Insulin Aspart",
-   "u": "/drugs/insulin-aspart/",
-   "s": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
-   "d": "2026-11-24"
+   "t": "Tamoxifen",
+   "u": "/drugs/tamoxifen/",
+   "s": "„Nei dati locali risultano 11 autorizzazioni, tutte valide, per prodotti a base di tamoxife…“ → „Nei dati…",
+   "d": "2026-12-01"
   }
  ],
  "files": {

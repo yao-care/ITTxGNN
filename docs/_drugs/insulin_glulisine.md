@@ -112,7 +112,13 @@ Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrati
 
 <!-- licenses:end -->
 
-Titolare di tutte e tre le autorizzazioni: Sanofi Aventis Deutschland GmbH.
+Titolare delle autorizzazioni: Sanofi Aventis Deutschland GmbH; lo stato aggiornato di ciascuna è nella tabella qui sopra.
+
+<!-- review:begin it-lic-20261201s-insulin_glulisine-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Titolare di tutte e tre le autorizzazioni: Sanofi Aventis Deutschland GmbH.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-insulin_glulisine-1 -->
 
 ## Considerazioni di sicurezza
 
@@ -162,6 +168,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 | 2026-11-24 | Rimosso: «Le tre autorizzazioni italiane sono revocate, quindi la disponibilità deve essere verificata» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-24 | Rimosso: «(autorizzazioni revocate)» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-24 | Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+| 2026-12-01 | „Titolare di tutte e tre le autorizzazioni: Sanofi Aventis Deutschland GmbH.“ → „Titolare delle autorizzazioni: Sanofi Aventis Deutschland GmbH; lo stato aggiornato di cia…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

@@ -68,7 +68,13 @@ Attualmente non risulta letteratura correlata.
 
 ## Informazioni sul mercato italiano
 
-Nei dati locali sono presenti 7 autorizzazioni, tutte di medicinali a singolo principio attivo. Il testo dell'indicazione approvata non è registrato nei dati locali.
+Nei dati locali le autorizzazioni riguardano medicinali a singolo principio attivo; numero e stato aggiornati sono nella panoramica rapida e nella tabella qui sotto. Il testo dell'indicazione approvata non è registrato nei dati locali.
+
+<!-- review:begin it-lic-20261201s-cabergoline-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Nei dati locali sono presenti 7 autorizzazioni, tutte di medicinali a singolo principio attivo.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-cabergoline-1 -->
 
 <!-- licenses:begin -->
 
@@ -105,6 +111,19 @@ Dal profilo farmacologico emerge solo che la cabergolina interagisce con più si
 - Una ricerca sistematica di letteratura e di registri di studi su questa sindrome.
 - Dati di meccanismo d'azione dettagliati e le avvertenze e controindicazioni dalla scheda tecnica AIFA.
 - Studi preclinici di base prima di qualunque valutazione clinica.
+
+<!-- review:begin log -->
+
+## Registro delle verifiche
+
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+
+| Data di verifica | Voce | Intervento | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Nei dati locali sono presenti 7 autorizzazioni, tutte di medicinali a singolo principio at…“ → „Nei dati locali le autorizzazioni riguardano medicinali a singolo principio attivo; numero…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+
+<!-- review:end log -->
+
 ## Avvertenza
 
 Questo contenuto è solo a scopo di ricerca e non costituisce un parere medico.

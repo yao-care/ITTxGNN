@@ -107,7 +107,13 @@ Per avvertenze e controindicazioni ufficiali si rimanda al foglietto illustrativ
 **Decisione: Hold**
 
 **Motivazione:**
-- Per la sclerodermia diffusa non esistono studi clinici né letteratura di supporto, e il meccanismo antibatterico della vancomicina non offre alcun razionale; il punteggio TxGNN, pur elevato, deriva dal modello (deep learning) e può riflettere similarità apprese tra malattie correlate, non evidenza biologica. In Italia il farmaco è in commercio, con 2 autorizzazioni valide su 2.
+- Per la sclerodermia diffusa non esistono studi clinici né letteratura di supporto, e il meccanismo antibatterico della vancomicina non offre alcun razionale; il punteggio TxGNN, pur elevato, deriva dal modello (deep learning) e può riflettere similarità apprese tra malattie correlate, non evidenza biologica. Lo stato di mercato in Italia è riportato nella panoramica rapida.
+
+<!-- review:begin it-lic-20261201s-vancomycin-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «In Italia il farmaco è in commercio, con 2 autorizzazioni valide su 2.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-vancomycin-1 -->
 
 **Per procedere sarebbe necessario:**
 - Un razionale biologico credibile per un effetto antifibrotico o immunomodulante, assente allo stato attuale.
@@ -124,6 +130,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 | Data di verifica | Voce | Intervento | Fonte |
 |------|------|------|------|
 | 2026-11-24 | Rimosso: «Entrambe le autorizzazioni, intestate a GENETIC SpA, risultano revocate: non vi sono prodotti attualmente validi in Italia con questo princi» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+| 2026-12-01 | „In Italia il farmaco è in commercio, con 2 autorizzazioni valide su 2.“ → „Lo stato di mercato in Italia è riportato nella panoramica rapida.“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

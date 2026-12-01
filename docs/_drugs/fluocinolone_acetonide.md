@@ -103,8 +103,14 @@ La predizione si basa solo sul modello TxGNN e su un razionale di classe, senza 
 - Una ricerca mirata di letteratura e studi clinici sui corticosteroidi topici nel lichen planus ipertrofico
 - I dati sul meccanismo d'azione da DrugBank
 - Il foglio illustrativo AIFA con avvertenze e controindicazioni (lacuna bloccante per lo screening di sicurezza)
-- La verifica della disponibilità di prodotti topici a base di fluocinolone acetonide attualmente in commercio in Italia e della compatibilità di via di somministrazione
+- La verifica della disponibilità in Italia di prodotti topici a base di fluocinolone acetonide e della compatibilità di via di somministrazione
 - Una valutazione del rischio di atrofia cutanea, in particolare per la variante atrofica anulare
+
+<!-- review:begin it-lic-20261201s-fluocinolone_acetonide-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «La verifica della disponibilità di prodotti topici a base di fluocinolone acetonide attualmente in commercio in Italia e della compatibilità di via di somministrazione» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-fluocinolone_acetonide-1 -->
 
 <!-- review:begin log -->
 
@@ -116,6 +122,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 |------|------|------|------|
 | 2026-11-24 | Rimosso: «In più, l'unica autorizzazione italiana è cancellata, il che limita la disponibilità pratica a breve termine» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-19 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [DailyMed: Derma-Smoothe/Fs (fluocinolone acetonide) prescribing information, Royal Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=113e167a-a9fe-440e-9446-d6d87963ef46) |
+| 2026-12-01 | „- La verifica della disponibilità di prodotti topici a base di fluocinolone acetonide attu…“ → „- La verifica della disponibilità in Italia di prodotti topici a base di fluocinolone acet…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

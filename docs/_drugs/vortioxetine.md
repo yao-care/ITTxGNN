@@ -82,7 +82,13 @@ Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrati
 
 <!-- licenses:end -->
 
-Titolare: H. Lundbeck A/S. Tutte e 3 le autorizzazioni risultano valide.
+Titolare: H. Lundbeck A/S. Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.
+
+<!-- review:begin it-lic-20261201s-vortioxetine-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Tutte e 3 le autorizzazioni risultano valide.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-vortioxetine-1 -->
 
 ## Considerazioni sulla sicurezza
 
@@ -112,6 +118,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 | Data di verifica | Voce | Intervento | Fonte |
 |------|------|------|------|
 | 2026-10-31 | Rimosso: «Si tratta però di sovrapposizione con l'indicazione già approvata e non di un riposizionamento nuovo, e lo stato regolatorio in Italia (solo» | Non più presente dopo la rigenerazione del rapporto (2026-11-12: il rapporto è stato rigenerato a novembre 2026 e non contiene più questa affermazione; prima: Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro)) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+| 2026-12-01 | „Tutte e 3 le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sopra.“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

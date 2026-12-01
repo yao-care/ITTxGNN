@@ -77,7 +77,13 @@ Al momento non risultano sperimentazioni cliniche correlate registrate.
 
 ## Informazioni sul mercato italiano
 
-Secondo i dati compilati per questo report, risultano 14 autorizzazioni, tutte relative a prodotti monocomponente a base di bosentan (tra cui Tracleer e vari generici in compresse rivestite da 62,5 mg e 125 mg). Nei dati locali non è registrato il testo dell'indicazione approvata.
+Secondo i dati compilati per questo report, le autorizzazioni riguardano prodotti monocomponente a base di bosentan (tra cui Tracleer e vari generici in compresse rivestite da 62,5 mg e 125 mg); numero e stato aggiornati sono nella panoramica rapida e nella tabella qui sotto. Nei dati locali non è registrato il testo dell'indicazione approvata.
+
+<!-- review:begin it-lic-20261201s-bosentan-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Secondo i dati compilati per questo report, risultano 14 autorizzazioni, tutte relative a prodotti monocomponente a base di bosentan (tra cui Tracleer e vari generici in compresse rivestite da 62,5 mg e 125 mg).» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-bosentan-1 -->
 
 <!-- licenses:begin -->
 
@@ -121,6 +127,19 @@ La predizione ha un punteggio molto alto (0,9980), ma non esistono studi clinici
 - Studi clinici esplorativi (fase 2) in pazienti con artrite reumatoide
 - Analisi della scheda tecnica AIFA (avvertenze e controindicazioni)
 - Piano di monitoraggio epatico ed ematologico per un eventuale uso in questa popolazione
+
+<!-- review:begin log -->
+
+## Registro delle verifiche
+
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+
+| Data di verifica | Voce | Intervento | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Secondo i dati compilati per questo report, risultano 14 autorizzazioni, tutte relative a …“ → „Secondo i dati compilati per questo report, le autorizzazioni riguardano prodotti monocomp…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+
+<!-- review:end log -->
+
 ## Avvertenza
 
 Questo contenuto è solo a scopo di ricerca e non costituisce un parere medico.

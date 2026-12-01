@@ -79,7 +79,13 @@ Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrati
 
 <!-- licenses:end -->
 
-Entrambe le autorizzazioni, intestate a Nordic Group BV, risultano valide.
+Le autorizzazioni sono intestate a Nordic Group BV; lo stato aggiornato di ciascuna è nella tabella qui sopra.
+
+<!-- review:begin it-lic-20261201s-tegafur-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Entrambe le autorizzazioni, intestate a Nordic Group BV, risultano valide.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-tegafur-1 -->
 
 ## Citotossicità
 
@@ -107,6 +113,18 @@ La previsione si basa soltanto sul punteggio del modello (livello di evidenza L5
 - Studi preclinici o clinici che valutino direttamente questa condizione
 - Avvertenze e controindicazioni dal foglio illustrativo AIFA
 - Una valutazione del rapporto rischio-beneficio, dato il carattere benigno della lesione
+
+<!-- review:begin log -->
+
+## Registro delle verifiche
+
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+
+| Data di verifica | Voce | Intervento | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Entrambe le autorizzazioni, intestate a Nordic Group BV, risultano valide.“ → „Le autorizzazioni sono intestate a Nordic Group BV; lo stato aggiornato di ciascuna è nell…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+
+<!-- review:end log -->
 
 ## Avvertenza
 

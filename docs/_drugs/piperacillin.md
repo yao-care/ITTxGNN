@@ -152,7 +152,13 @@ Dalla letteratura emergono inoltre segnali di cautela: possibile danno epatico i
 **Decisione: Hold**
 
 **Motivazione:**
-- La predizione si basa unicamente sul modello (livello di evidenza L5): nessuno studio clinico e nessun legame meccanicistico plausibile; il farmaco è in commercio in Italia con 18 autorizzazioni valide su 18. La letteratura disponibile non indica alcun beneficio terapeutico.
+- La predizione si basa unicamente sul modello (livello di evidenza L5): nessuno studio clinico e nessun legame meccanicistico plausibile. La letteratura disponibile non indica alcun beneficio terapeutico.
+
+<!-- review:begin it-lic-20261201s-piperacillin-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «nessun legame meccanicistico plausibile; il farmaco è in commercio in Italia con 18 autorizzazioni valide su 18.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-piperacillin-1 -->
 
 **Per procedere sarebbe necessario:**
 - Dati sul meccanismo d'azione e una solida ipotesi biologica che colleghi la piperacillina all'artrite reumatoide
@@ -176,6 +182,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 |------|------|------|------|
 | 2026-11-24 | Rimosso: «Tutte le 18 autorizzazioni risultano cancellate; non esistono autorizzazioni valide» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-24 | Rimosso: «poiché tutte le autorizzazioni italiane sono cancellate» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+| 2026-12-01 | „nessun legame meccanicistico plausibile; il farmaco è in commercio in Italia con 18 autori…“ → „nessun legame meccanicistico plausibile.“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

@@ -79,7 +79,13 @@ Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrati
 
 <!-- licenses:end -->
 
-Entrambe le autorizzazioni sono valide, relative a prodotto monocomponente, e intestate a Grünenthal Italia Srl.
+Le autorizzazioni riguardano un prodotto monocomponente e sono intestate a Grünenthal Italia Srl; lo stato aggiornato di ciascuna è nella tabella qui sopra.
+
+<!-- review:begin it-lic-20261201s-lidocaine-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Entrambe le autorizzazioni sono valide, relative a prodotto monocomponente, e intestate a Grünenthal Italia Srl.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-lidocaine-1 -->
 
 ## Considerazioni di sicurezza
 
@@ -125,6 +131,19 @@ La predizione per la cheratocongiuntivite epiteliale puntata ha un punteggio mol
 - Testo del foglio illustrativo AIFA con avvertenze e controindicazioni
 - Studi preclinici o clinici che valutino direttamente la lidocaina in questa malattia, con attenzione alla tossicità corneale
 - Valutazione della compatibilità della via di somministrazione: gli unici prodotti autorizzati in Italia sono cerotti medicati, non formulazioni oftalmiche
+
+<!-- review:begin log -->
+
+## Registro delle verifiche
+
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+
+| Data di verifica | Voce | Intervento | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Entrambe le autorizzazioni sono valide, relative a prodotto monocomponente, e intestate a …“ → „Le autorizzazioni riguardano un prodotto monocomponente e sono intestate a Grünenthal Ital…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+
+<!-- review:end log -->
+
 ## Avvertenza
 
 Questo contenuto è solo a scopo di ricerca e non costituisce un parere medico.

@@ -111,7 +111,13 @@ Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrati
 
 <!-- licenses:end -->
 
-Tutte le autorizzazioni elencate sono valide e relative a prodotti a singolo principio attivo.
+Le autorizzazioni elencate riguardano prodotti a singolo principio attivo; lo stato aggiornato di ciascuna è nella tabella qui sopra.
+
+<!-- review:begin it-lic-20261201s-adrenalina-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Tutte le autorizzazioni elencate sono valide e relative a prodotti a singolo principio attivo.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-adrenalina-1 -->
 
 ## Considerazioni sulla sicurezza
 
@@ -130,6 +136,19 @@ Il meccanismo farmacologico è diretto e coerente con l'ostruzione delle vie aer
 - Valutazione della compatibilità tra via di somministrazione (inalatoria o intramuscolare) e formulazioni disponibili
 - Definizione di restrizioni d'uso per la bronchiolite del lattante, dove il beneficio è incerto
 - Piano di monitoraggio della sicurezza cardiovascolare e per le popolazioni speciali (bambini, gravidanza)
+
+<!-- review:begin log -->
+
+## Registro delle verifiche
+
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+
+| Data di verifica | Voce | Intervento | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Tutte le autorizzazioni elencate sono valide e relative a prodotti a singolo principio att…“ → „Le autorizzazioni elencate riguardano prodotti a singolo principio attivo; lo stato aggior…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+
+<!-- review:end log -->
+
 ## Avvertenza
 
 Questo contenuto è solo a scopo di ricerca e non costituisce un parere medico.

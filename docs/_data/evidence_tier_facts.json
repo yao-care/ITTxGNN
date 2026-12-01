@@ -51,8 +51,8 @@
     "i": "pre-malignant neoplasm",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Tutte e tre le autorizzazioni risultano valide: attualmente imiquimod è in commercio in It…“ → „Lo stato…",
     "x": 0
    },
    {
@@ -106,8 +106,8 @@
     "i": "Disturbo affettivo bipolare maniacale",
     "lt": 14,
     "lv": 14,
-    "r": 2,
-    "rs": "Rimosso: «TFDA o»",
+    "r": 3,
+    "rs": "„Tutte le autorizzazioni registrate sono valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è…",
     "x": 0
    },
    {
@@ -117,8 +117,8 @@
     "i": "liposarcoma",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Rimosso: «(autorizzazioni attualmente tutte revocate)»",
+    "r": 2,
+    "rs": "„Tutte le 5 autorizzazioni risultano valide; il farmaco è in commercio.“ → „Lo stato aggiornato di ciascuna…",
     "x": 0
    },
    {
@@ -260,8 +260,8 @@
     "i": "seborrheic keratosis",
     "lt": 15,
     "lv": 15,
-    "r": 1,
-    "rs": "Rimosso: «noltre non esistono autorizzazioni italiane valide per il calcipotriolo e i»",
+    "r": 2,
+    "rs": "„Tutte le 15 autorizzazioni risultano valide (15 su 15); le forme farmaceutiche e i testi d…“ → „Numero e…",
     "x": 0
    },
    {
@@ -316,7 +316,7 @@
     "lt": 2,
     "lv": 1,
     "r": 2,
-    "rs": "Rimosso: «Le autorizzazioni italiane sono tutte revocate e m»",
+    "rs": "Rimosso: «ma le due autorizzazioni risultano oggi tutte revocate»",
     "x": 0
    },
    {
@@ -579,8 +579,8 @@
     "i": "Tourette syndrome",
     "lt": 9,
     "lv": 9,
-    "r": 3,
-    "rs": "Rimosso: «(autorizzazioni cancellate)»",
+    "r": 4,
+    "rs": "„Tutte e 9 le autorizzazioni (titolare: Molteni & C.“ → „Titolare delle autorizzazioni: Molteni & C. F.lli…",
     "x": 0
    },
    {
@@ -679,7 +679,7 @@
     "lt": 9,
     "lv": 6,
     "r": 3,
-    "rs": "Rimosso: «Le evidenze indirette segnalano inoltre un rischio di tossicità corneale e tutte le autorizzazioni…",
+    "rs": "Nebicina 100/150 mg valide; Tobramicina Lorenzini 100/150 mg non più autorizzate",
     "x": 0
    },
    {
@@ -723,7 +723,7 @@
   "with_current": 356,
   "none_current": 2,
   "without_data": 76,
-  "with_reviews": 287,
+  "with_reviews": 305,
   "rows": [
    {
     "t": "Anastrozole",
@@ -919,8 +919,8 @@
     "i": "Emicrania",
     "lt": 20,
     "lv": 20,
-    "r": 2,
-    "rs": "Rimosso: «e tutte le autorizzazioni italiane sono cancellate»",
+    "r": 3,
+    "rs": "„- Chiarire la compatibilità della via di somministrazione, dato che nessun prodotto è oggi…“ → „- Chiarire…",
     "x": 0
    },
    {
@@ -1469,8 +1469,8 @@
     "i": "Disturbo emicranico",
     "lt": 19,
     "lv": 19,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Tutte le 19 autorizzazioni sono valide.“ → „Numero e stato aggiornati delle autorizzazioni sono nella…",
     "x": 0
    },
    {
@@ -1557,8 +1557,8 @@
     "i": "rheumatoid arthritis",
     "lt": 18,
     "lv": 18,
-    "r": 2,
-    "rs": "Rimosso: «poiché tutte le autorizzazioni italiane sono cancellate»",
+    "r": 3,
+    "rs": "„nessun legame meccanicistico plausibile; il farmaco è in commercio in Italia con 18 autori…“ → „nessun…",
     "x": 0
    },
    {
@@ -1612,8 +1612,8 @@
     "i": "Iperamilasemia",
     "lt": 17,
     "lv": 17,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Secondo i dati locali, tutte le 17 autorizzazioni registrate risultano valide e riferite a…“ → „Secondo i…",
     "x": 0
    },
    {
@@ -1634,8 +1634,8 @@
     "i": "Sindrome di Ohdo e varianti",
     "lt": 17,
     "lv": 17,
-    "r": 3,
-    "rs": "Rimosso: «dato che in Italia non risultano autorizzazioni valide»",
+    "r": 4,
+    "rs": "„Il farmaco è in commercio: tutte le 17 autorizzazioni risultano valide (17 su 17).“ → „Lo stato di mercato e…",
     "x": 0
    },
    {
@@ -1810,8 +1810,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 15,
     "lv": 15,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Sono presenti 15 autorizzazioni valide, tutte per prodotti a singolo principio attivo.“ → „Le autorizzazioni…",
     "x": 0
    },
    {
@@ -1843,8 +1843,8 @@
     "i": "Artrite reumatoide",
     "lt": 14,
     "lv": 14,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Secondo i dati compilati per questo report, risultano 14 autorizzazioni, tutte relative a …“ → „Secondo i…",
     "x": 0
    },
    {
@@ -1876,8 +1876,8 @@
     "i": "uterine inflammatory disease",
     "lt": 14,
     "lv": 14,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Sono presenti in totale 14 autorizzazioni valide per il principio attivo singolo.“ → „Le autorizzazioni…",
     "x": 0
    },
    {
@@ -1887,8 +1887,8 @@
     "i": "cholesterol-ester transfer protein deficiency",
     "lt": 14,
     "lv": 14,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Le 14 autorizzazioni sono tutte valide e riguardano prodotti a singolo principio attivo.“ → „Le…",
     "x": 0
    },
    {
@@ -1920,8 +1920,8 @@
     "i": "Atrofoderma vermicolare",
     "lt": 12,
     "lv": 12,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Secondo i dati locali, 12 autorizzazioni risultano valide.“ → „Secondo i dati locali, numero e stato…",
     "x": 0
    },
    {
@@ -1975,8 +1975,8 @@
     "i": "cholesterol-ester transfer protein deficiency",
     "lt": 12,
     "lv": 12,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Sono presenti 12 autorizzazioni valide, tutte per il principio attivo singolo.“ → „Le autorizzazioni…",
     "x": 0
    },
    {
@@ -2019,8 +2019,8 @@
     "i": "osteoartrosi",
     "lt": 11,
     "lv": 11,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Sono presenti 11 autorizzazioni, tutte valide e tutte per il medicinale a singolo principi…“ → „Le…",
     "x": 0
    },
    {
@@ -2063,8 +2063,8 @@
     "i": "Malattia di Paget mammaria",
     "lt": 11,
     "lv": 11,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Nei dati locali risultano 11 autorizzazioni, tutte valide, per prodotti a base di tamoxife…“ → „Nei dati…",
     "x": 0
    },
    {
@@ -2173,8 +2173,8 @@
     "i": "Febbre paratifoide",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Secondo i dati compilati, risultano 9 autorizzazioni, tutte di tipo monocomponente.“ → „Secondo i dati…",
     "x": 0
    },
    {
@@ -2184,8 +2184,8 @@
     "i": "gastric adenocarcinoma and proximal polyposis of the stomach",
     "lt": 9,
     "lv": 9,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Sono presenti 9 autorizzazioni valide a base del solo principio attivo.“ → „Le autorizzazioni riguardano…",
     "x": 0
    },
    {
@@ -2250,8 +2250,8 @@
     "i": "sindrome miofasciale dolorosa",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Risultano 9 autorizzazioni, tutte valide.“ → „Numero e stato aggiornati delle autorizzazioni sono nella…",
     "x": 0
    },
    {
@@ -2272,8 +2272,8 @@
     "i": "renal tubular acidosis",
     "lt": 9,
     "lv": 9,
-    "r": 2,
-    "rs": "Rimosso: «Sono presenti inoltre quattro autorizzazioni annullate per nitisinone generico (2, 5, 10 e 20 mg…",
+    "r": 3,
+    "rs": "„Il farmaco è in commercio in Italia: tutte le 9 autorizzazioni risultano valide.“ → „Lo stato di mercato e…",
     "x": 0
    },
    {
@@ -2316,8 +2316,8 @@
     "i": "Tachicardia ventricolare polimorfa catecolaminergica",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Le autorizzazioni elencate sono tutte valide; il testo“ → „Lo stato aggiornato di ciascuna autorizzazione è…",
     "x": 0
    },
    {
@@ -2382,8 +2382,8 @@
     "i": "Disturbo del metabolismo della tirosina",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Sono presenti 8 autorizzazioni, tutte in corso di validità.“ → „Lo stato aggiornato di ciascuna…",
     "x": 0
    },
    {
@@ -2415,8 +2415,8 @@
     "i": "Polmone iperlucente",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Tutte e 8 le autorizzazioni registrate risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione…",
     "x": 0
    },
    {
@@ -2536,8 +2536,8 @@
     "i": "Sindrome progeria-bassa statura-nevi pigmentati",
     "lt": 7,
     "lv": 6,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Nei dati locali sono presenti 7 autorizzazioni, tutte di medicinali a singolo principio at…“ → „Nei dati…",
     "x": 0
    },
    {
@@ -2624,8 +2624,8 @@
     "i": "Polimicrogiria parieto-occipitale parasagittale bilaterale",
     "lt": 6,
     "lv": 6,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Sono presenti 6 autorizzazioni in totale, tutte valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è…",
     "x": 0
    },
    {
@@ -2690,8 +2690,8 @@
     "i": "Disturbo emicranico",
     "lt": 5,
     "lv": 5,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Tutte e 5 le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato…",
     "x": 0
    },
    {
@@ -2800,8 +2800,8 @@
     "i": "tipo Hunter-Thompson",
     "lt": 7,
     "lv": 5,
-    "r": 4,
-    "rs": "Rimosso: «Chiarire la situazione regolatoria: poiché non risultano autorizzazioni valide, andrebbe verificato…",
+    "r": 5,
+    "rs": "„Complessivamente le autorizzazioni sono 7; le altre due sono“ → „Tra le autorizzazioni figurano anche“",
     "x": 0
    },
    {
@@ -2877,8 +2877,8 @@
     "i": "Malattia polmonare ostruttiva",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Tutte le autorizzazioni elencate sono valide e relative a prodotti a singolo principio att…“ → „Le…",
     "x": 0
    },
    {
@@ -2910,8 +2910,8 @@
     "i": "Acidosi tubulare renale",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Tutte e 4 le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato…",
     "x": 0
    },
    {
@@ -2954,8 +2954,8 @@
     "i": "Ipotricosi semplice del cuoio capelluto",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Tutte e quattro le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è…",
     "x": 0
    },
    {
@@ -3020,8 +3020,8 @@
     "i": "Insonnia",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Titolare di tutte le autorizzazioni: BIOPROJET PHARMA. Tutte e 4 le autorizzazioni risulta…“ → „Titolare…",
     "x": 0
    },
    {
@@ -3064,8 +3064,8 @@
     "i": "Adenoma villoso del cieco",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Tutte e quattro le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è…",
     "x": 0
    },
    {
@@ -3119,8 +3119,8 @@
     "i": "rheumatoid arthritis",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Tutte e tre le autorizzazioni sono valide e riguardano il principio attivo singolo.“ → „Le autorizzazioni…",
     "x": 0
    },
    {
@@ -3196,8 +3196,8 @@
     "i": "thiamine-responsive dysfunction syndrome",
     "lt": 3,
     "lv": 3,
-    "r": 3,
-    "rs": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
+    "r": 4,
+    "rs": "„Titolare di tutte e tre le autorizzazioni: Sanofi Aventis Deutschland GmbH.“ → „Titolare delle…",
     "x": 0
    },
    {
@@ -3218,8 +3218,8 @@
     "i": "Acne",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Rimosso: «dato che non esistono autorizzazioni valide in Italia»",
+    "r": 2,
+    "rs": "„Tutte e 3 le autorizzazioni risultano valide: i prodotti a base di mebendazolo in forma si…“ → „Lo stato…",
     "x": 0
    },
    {
@@ -3317,8 +3317,8 @@
     "i": "Disturbo nevrotico",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Rimosso: «Si tratta però di sovrapposizione con l'indicazione già approvata e non di un riposizionamento…",
+    "r": 2,
+    "rs": "„Tutte e 3 le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato…",
     "x": 0
    },
    {
@@ -3328,8 +3328,8 @@
     "i": "Tricotillomania",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Tutte e 3 le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato…",
     "x": 0
    },
    {
@@ -3361,8 +3361,8 @@
     "i": "Laringite",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Entrambe le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato…",
     "x": 0
    },
    {
@@ -3438,8 +3438,8 @@
     "i": "Malaria da Plasmodium falciparum",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Rimosso: «poiché il risultato di 0 licenze attuali può riflettere una limitazione dell'ambito della query…",
+    "r": 4,
+    "rs": "„Entrambe le autorizzazioni sono valide e riguardano medicinali a singolo principio attivo …“ → „Le…",
     "x": 0
    },
    {
@@ -3471,8 +3471,8 @@
     "i": "Amenorrea",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Entrambe le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato…",
     "x": 0
    },
    {
@@ -3592,8 +3592,8 @@
     "i": "Displasia acromesomelica tipo Hunter-Thompson",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Entrambe le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato…",
     "x": 0
    },
    {
@@ -3603,8 +3603,8 @@
     "i": "Disturbo schizotipico di personalità",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Entrambe le autorizzazioni (titolare: EG SpA) risultano valide.“ → „Titolare delle autorizzazioni: EG SpA…",
     "x": 0
    },
    {
@@ -3636,8 +3636,8 @@
     "i": "Infezione da HIV",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Entrambe le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato…",
     "x": 0
    },
    {
@@ -3691,8 +3691,8 @@
     "i": "Malattia da polimerizzazione tossica delle serpine",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Entrambe le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato…",
     "x": 0
    },
    {
@@ -3713,8 +3713,8 @@
     "i": "punctate epithelial keratoconjunctivitis",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Entrambe le autorizzazioni sono valide, relative a prodotto monocomponente, e intestate a …“ → „Le…",
     "x": 0
    },
    {
@@ -3801,8 +3801,8 @@
     "i": "Bronchite",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Entrambe le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato…",
     "x": 0
    },
    {
@@ -3977,8 +3977,8 @@
     "i": "Adenoma villoso del cieco",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Entrambe le autorizzazioni, intestate a Nordic Group BV, risultano valide.“ → „Le autorizzazioni sono…",
     "x": 0
    },
    {
@@ -4021,8 +4021,8 @@
     "i": "diffuse scleroderma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Rimosso: «Entrambe le autorizzazioni, intestate a GENETIC SpA, risultano revocate: non vi sono prodotti…",
+    "r": 2,
+    "rs": "„In Italia il farmaco è in commercio, con 2 autorizzazioni valide su 2.“ → „Lo stato di mercato in Italia è…",
     "x": 0
    },
    {
@@ -4175,8 +4175,8 @@
     "i": "Linfoma cutaneo a cellule T primario",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Lo stato di mercato in Italia è \"In commercio\": l'autorizzazione elencata risulta valida.“ → „Lo stato di…",
     "x": 0
    },
    {
@@ -4241,8 +4241,8 @@
     "i": "lichen planus pemphigoides",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Rimosso: «In più, l'unica autorizzazione italiana è cancellata, il che limita la disponibilità pratica a…",
+    "r": 3,
+    "rs": "„- La verifica della disponibilità di prodotti topici a base di fluocinolone acetonide attu…“ → „- La…",
     "x": 0
    },
    {
@@ -4417,8 +4417,8 @@
     "i": "Malattia della regione orbitale",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Il titolare indicato è SUBSTIPHARM; l'autorizzazione risulta valida.“ → „Il titolare indicato è SUBSTIPHARM…",
     "x": 0
    },
    {

@@ -72,7 +72,13 @@ Attualmente non risultano studi clinici correlati registrati.
 
 ## Informazioni sul mercato italiano
 
-Le 14 autorizzazioni sono tutte valide e riguardano prodotti a singolo principio attivo. Il testo dell'indicazione approvata e la forma farmaceutica non sono riportati nei dati.
+Le autorizzazioni riguardano prodotti a singolo principio attivo; numero e stato aggiornati sono nella panoramica rapida e nella tabella qui sotto. Il testo dell'indicazione approvata e la forma farmaceutica non sono riportati nei dati.
+
+<!-- review:begin it-lic-20261201s-lovastatin-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Le 14 autorizzazioni sono tutte valide e riguardano prodotti a singolo principio attivo.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-lovastatin-1 -->
 
 <!-- licenses:begin -->
 
@@ -121,11 +127,12 @@ Non esiste alcuno studio clinico né alcuna pubblicazione che studi direttamente
 
 ## Registro delle verifiche
 
-Di seguito il registro delle verifiche di questa pagina. La frase secondo cui non erano disponibili dati sul meccanismo d'azione è stata sostituita da un estratto delle informazioni di prescrizione ufficiali citate (con traduzione non ufficiale); le predizioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti. La frase secondo cui non erano disponibili dati sul meccanismo d'azione è stata sostituita da un estratto delle informazioni di prescrizione ufficiali citate (con traduzione non ufficiale).
 
 | Data di verifica | Voce | Intervento | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [DailyMed: lovastatin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac86821f-d741-4ab1-bd03-ce8797dd4f34) |
+| 2026-12-01 | „Le 14 autorizzazioni sono tutte valide e riguardano prodotti a singolo principio attivo.“ → „Le autorizzazioni riguardano prodotti a singolo principio attivo; numero e stato aggiornat…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

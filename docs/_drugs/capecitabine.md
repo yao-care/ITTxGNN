@@ -88,7 +88,13 @@ Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrati
 
 <!-- licenses:end -->
 
-Sono presenti 9 autorizzazioni valide a base del solo principio attivo.
+Le autorizzazioni riguardano medicinali a base del solo principio attivo; lo stato aggiornato di ciascuna è nella tabella qui sopra.
+
+<!-- review:begin it-lic-20261201s-capecitabine-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Sono presenti 9 autorizzazioni valide a base del solo principio attivo.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201s-capecitabine-1 -->
 
 ## Citotossicità
 
@@ -119,6 +125,19 @@ La previsione ha un punteggio alto (0,9994) ma è priva di qualsiasi studio clin
 - Dati sul meccanismo d'azione e valutazione della sua applicabilità alla GAPPS
 - Avvertenze e controindicazioni dal foglio illustrativo AIFA, per completare lo screening di sicurezza
 - Verifica della compatibilità delle vie di somministrazione e della similarità con l'indicazione originale
+
+<!-- review:begin log -->
+
+## Registro delle verifiche
+
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+
+| Data di verifica | Voce | Intervento | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Sono presenti 9 autorizzazioni valide a base del solo principio attivo.“ → „Le autorizzazioni riguardano medicinali a base del solo principio attivo; lo stato aggiorn…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+
+<!-- review:end log -->
+
 ## Avvertenza
 
 Questo contenuto è solo a scopo di ricerca e non costituisce un parere medico.
