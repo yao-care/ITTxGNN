@@ -139,3 +139,10 @@ gate（licenses.py 的 page_problems 第 5 項）擋「公開頁快照有程式�
 - 部分收錄頁（證據包只存部分許可證、checker 不檢查的頁）：沒有保留語的全稱或寫死張數的狀態句一律改寫（用戶 2026-12-01 決定），新紀錄 `it-lic-20261201p-*` 19 筆；「至少 N」這類保留句不動。
 - 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
 - 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
+
+## 概覽表同義列由程式同步（2026-12-01）
+
+用戶 2026-12-01 決定（30 站量測，有不一致的照 FRTxGNN／ThTxGNN 做法改程式同步）：報告（AI）在概覽表另寫了跟程式狀態列「Stato di mercato in Italia」、張數列「Numero di autorizzazioni」同義的列，每週排程的 sync_market_rows 不認，一直停在舊值。
+- `scripts/sync_known_rows.py`：「Stato di mercato in Italy」（狀態），照同頁程式列的值同步（狀態類照狀態列、張數類照張數列）；寫「見上列」的指向寫法、頁上沒有程式列的頁、轉址頁、查核紀錄 claim／replacement／anchor 用到的列不動。`apply_drug_reviews.py`（非 --check）結尾每次跑（sync_notes_to_docs.py、每週排程 4b 都經過）；`check_seo_docs.py` 第 23 項擋兩列不一致。
+- 2026-12-01 套用：0 頁（noindex 0 頁）同步，last_modified_at 改 2026-12-01；受查核紀錄保護而沒同步的 0 列；正文沒有因此矛盾的句子，沒有新查核紀錄。2 列目前跟狀態列一致，沒有改頁；程式照樣每次跑、gate 擋之後不一致。
+- 驗證：apply --check 0、gate exit 0、full_check.sh 通過。
