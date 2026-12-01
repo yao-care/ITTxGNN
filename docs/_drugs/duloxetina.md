@@ -69,7 +69,13 @@ Al momento non risulta letteratura correlata disponibile per questa indicazione.
 
 ## Informazioni sul mercato italiano
 
-In Italia sono presenti almeno 20 autorizzazioni valide per medicinali a base di duloxetina in monocomponente (l'elenco potrebbe essere parziale). Nei dati locali non è riportato il testo dell'indicazione approvata.
+In Italia sono presenti autorizzazioni per medicinali a base di duloxetina in monocomponente (l'elenco potrebbe essere parziale); numero e stato aggiornati sono nella panoramica rapida e nella tabella qui sotto. Nei dati locali non è riportato il testo dell'indicazione approvata.
+
+<!-- review:begin it-lic-20261201p-duloxetina-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «In Italia sono presenti almeno 20 autorizzazioni valide per medicinali a base di duloxetina in monocomponente (l'elenco potrebbe essere parziale).» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201p-duloxetina-1 -->
 
 <!-- licenses:begin -->
 
@@ -129,6 +135,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 | 2026-11-06 | Rimosso: «Nessuna autorizzazione è stata trovata nel database normativo italiano per il termine di interrogazione **"DULOXETINA"**» | Non più presente dopo la rigenerazione del rapporto (2026-11-16: il rapporto è stato rigenerato a novembre 2026 e non contiene più questa affermazione; prima: Corretto) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-06 | Rimosso: «A/TFD» | Non più presente dopo la rigenerazione del rapporto (2026-11-16: il rapporto è stato rigenerato a novembre 2026 e non contiene più questa affermazione; prima: Corretto) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-19 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [DailyMed: Duloxetine Delayed-Release (duloxetine hydrochloride) prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00628e5e-4c5b-2573-e063-6294a90a0e3b) |
+| 2026-12-01 | „In Italia sono presenti almeno 20 autorizzazioni valide per medicinali a base di duloxetin…“ → „In Italia sono presenti autorizzazioni per medicinali a base di duloxetina in monocomponen…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

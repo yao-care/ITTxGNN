@@ -135,8 +135,14 @@ La predizione è puramente computazionale (livello L5), senza sperimentazioni n�
 - Dati sul meccanismo d'azione e un'ipotesi biologica che colleghi il tramadolo alla malattia
 - Acquisizione e analisi del foglio illustrativo AIFA (avvertenze e controindicazioni), attualmente mancante e bloccante per la valutazione di sicurezza
 - Evidenze precliniche o cliniche specifiche per l'indicazione prevista
-- Valutazione della compatibilità di via di somministrazione e della situazione autorizzativa (in commercio, 20 autorizzazioni valide)
+- Valutazione della compatibilità di via di somministrazione e della situazione autorizzativa (in commercio; numero e stato aggiornati delle autorizzazioni nella panoramica rapida e nella tabella delle informazioni sul mercato)
 - Se l'obiettivo è il controllo sintomatico del dolore, valutare l'indicazione come gestione generale del dolore anziché come riposizionamento
+
+<!-- review:begin it-lic-20261201p-tramadol-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Valutazione della compatibilità di via di somministrazione e della situazione autorizzativa (in commercio, 20 autorizzazioni valide)» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201p-tramadol-1 -->
 
 <!-- review:begin log -->
 
@@ -148,6 +154,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 |------|------|------|------|
 | 2026-11-06 | Rimosso: «Sono state registrate in totale 20 autorizzazioni, tutte cancellate; non è disponibile il testo delle indicazioni approvate» | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-06 | Rimosso: «Inoltre, in Italia tutte le autorizzazioni sono cancellate e il profilo di interazioni è ampio» | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+| 2026-12-01 | „- Valutazione della compatibilità di via di somministrazione e della situazione autorizzat…“ → „- Valutazione della compatibilità di via di somministrazione e della situazione autorizzat…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

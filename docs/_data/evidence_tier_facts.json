@@ -150,8 +150,8 @@
     "i": "Bronchite",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Rimosso: «Sono elencate 5 delle 20 autorizzazioni, tutte con stato \"revocata\"»",
+    "r": 2,
+    "rs": "„- Le 20 autorizzazioni italiane risultano valide, il farmaco è in commercio, e pesano i se…“ → „- Il farmaco…",
     "x": 0
    },
    {
@@ -381,8 +381,8 @@
     "i": "alopecia areata",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Le autorizzazioni sono 20, tutte in corso di validità; l'elenco dei dati disponibili potre…“ → „L'elenco dei…",
     "x": 0
    },
    {
@@ -723,7 +723,7 @@
   "with_current": 356,
   "none_current": 2,
   "without_data": 76,
-  "with_reviews": 305,
+  "with_reviews": 309,
   "rows": [
    {
     "t": "Anastrozole",
@@ -831,8 +831,8 @@
     "i": "Ipertricosi universale congenita di tipo Ambras",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Rimosso: «Inoltre, in Italia non esistono autorizzazioni attualmente valide»",
+    "r": 3,
+    "rs": "„- Valutazione della fattibilità regolatoria, data la mancanza di autorizzazioni valide in …“ → „-…",
     "x": 0
    },
    {
@@ -886,8 +886,8 @@
     "i": "Ipertricosi universale congenita di tipo Ambras",
     "lt": 0,
     "lv": 20,
-    "r": 3,
-    "rs": "Rimosso: «dato che tutte le autorizzazioni sono cancellate»",
+    "r": 4,
+    "rs": "„Il farmaco è commercializzato in Italia, con 20 autorizzazioni valide.“ → „Il farmaco è commercializzato in…",
     "x": 0
    },
    {
@@ -1040,8 +1040,8 @@
     "i": "Sindrome della gamba rigida focale",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Rimosso: «Inoltre, tutte le autorizzazioni italiane del principio attivo risultano cancellate»",
+    "r": 3,
+    "rs": "„- Chiarimento sulla situazione regolatoria in Italia (motivo delle cancellazioni e disponi…“ → „-…",
     "x": 0
    },
    {
@@ -1106,8 +1106,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Rimosso: «Inoltre, tutte le autorizzazioni italiane sono cancellate»",
+    "r": 2,
+    "rs": "„- Verifica della possibilità di riammissione in commercio di prodotti a base di perindopri…“ → „- Verifica…",
     "x": 0
    },
    {
@@ -1150,8 +1150,8 @@
     "i": "glaucoma",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Rimosso: «Inoltre le autorizzazioni italiane sono tutte cancellate e l»",
+    "r": 3,
+    "rs": "„- Verifica della fattibilità regolatoria, data l'assenza di autorizzazioni valide in Itali…“ → „- Verifica…",
     "x": 0
    },
    {
@@ -1194,8 +1194,8 @@
     "i": "Disturbo schizoide di personalità",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Nei dati compilati sono presenti 20 autorizzazioni, tutte valide; l'elenco potrebbe essere…“ → „Nei dati…",
     "x": 0
    },
    {
@@ -1238,8 +1238,8 @@
     "i": "Ipotricosi semplice del cuoio capelluto",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Rimosso: «dato che non esistono autorizzazioni valide in Italia»",
+    "r": 4,
+    "rs": "„Inoltre il farmaco è in commercio in Italia con 20 autorizzazioni valide.“ → „Inoltre il farmaco è in…",
     "x": 0
    },
    {
@@ -1271,8 +1271,8 @@
     "i": "tipo Hunter-Thompson",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Rimosso: «Inoltre, in Italia tutte le autorizzazioni sono cancellate e il profilo di interazioni è ampio»",
+    "r": 3,
+    "rs": "„- Valutazione della compatibilità di via di somministrazione e della situazione autorizzat…“ → „-…",
     "x": 0
    },
    {
@@ -1282,8 +1282,8 @@
     "i": "Neoplasma del nervo trigemino",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Rimosso: «l prodotto non ha autorizzazioni valide in Italia, e i»",
+    "r": 4,
+    "rs": "„- Verifica dello stato regolatorio attuale in Italia, dato che il farmaco è commercializza…“ → „- Verifica…",
     "x": 0
    },
    {
@@ -1326,8 +1326,8 @@
     "i": "Sindrome da iperviscosità policlonale",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„Secondo i dati compilati, in Italia le autorizzazioni di ceftriaxone risultano valide e il…“ → „Secondo i…",
     "x": 0
    },
    {
@@ -1392,8 +1392,8 @@
     "i": "Disturbo schizotipico di personalità",
     "lt": 0,
     "lv": 19,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Risultano almeno 20 autorizzazioni valide per medicinali a base di fluoxetina (singolo pri…“ → „Risultano…",
     "x": 0
    },
    {
@@ -1447,8 +1447,8 @@
     "i": "Distrofia retinica con o senza anomalie extraoculari",
     "lt": 0,
     "lv": 19,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Secondo i dati locali, il farmaco risulta commercializzato in Italia, con 20 autorizzazion…“ → „Secondo i…",
     "x": 0
    },
    {
@@ -1491,8 +1491,8 @@
     "i": "Nefropatia ipertensiva maligna",
     "lt": 0,
     "lv": 18,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "r": 2,
+    "rs": "„L'elenco delle autorizzazioni è parziale: sono presenti almeno 20 autorizzazioni valide, t…“ → „L'elenco…",
     "x": 0
    },
    {
@@ -1524,8 +1524,8 @@
     "i": "Torcicollo parossistico benigno dell'infanzia",
     "lt": 0,
     "lv": 18,
-    "r": 3,
-    "rs": "Rimosso: «A/TFD»",
+    "r": 4,
+    "rs": "„In Italia sono presenti almeno 20 autorizzazioni valide per medicinali a base di duloxetin…“ → „In Italia…",
     "x": 0
    },
    {
@@ -1678,8 +1678,8 @@
     "i": "Infarto del tronco encefalico",
     "lt": 0,
     "lv": 16,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Tra i titoli elencati, tutti quelli presenti sono validi.“ → „Lo stato aggiornato di ciascuna autorizzazione…",
     "x": 0
    },
    {

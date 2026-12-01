@@ -140,8 +140,14 @@ La previsione per l'ipertricosi di Ambras si basa solo sul punteggio del modello
 - Dati sul meccanismo d'azione registrato (DrugBank)
 - Avvertenze e controindicazioni dal foglio illustrativo AIFA (lacuna bloccante per lo screening di sicurezza)
 - Evidenze precliniche o cliniche specifiche per la sindrome di Ambras
-- Valutazione della fattibilità regolatoria, data la mancanza di autorizzazioni valide in Italia
+- Valutazione della fattibilità regolatoria in Italia
 - Valutazione di indicazioni correlate più plausibili (ad es. ipertricosi/irsutismo androgeno-dipendente o alopecia androgenetica), da considerare come domande di ricerca distinte
+
+<!-- review:begin it-lic-20261201p-dutasteride-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Valutazione della fattibilità regolatoria, data la mancanza di autorizzazioni valide in Italia» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201p-dutasteride-1 -->
 
 <!-- review:begin log -->
 
@@ -153,6 +159,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 |------|------|------|------|
 | 2026-11-06 | Rimosso: «Inoltre, in Italia non esistono autorizzazioni attualmente valide» | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-19 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [DailyMed: dutasteride prescribing information, Strides Pharma Science Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c78d18cf-05df-4154-b2f9-39cc374ca9e3) |
+| 2026-12-01 | „- Valutazione della fattibilità regolatoria, data la mancanza di autorizzazioni valide in …“ → „- Valutazione della fattibilità regolatoria in Italia“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

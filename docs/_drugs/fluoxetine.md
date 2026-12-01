@@ -80,7 +80,13 @@ Attualmente non risultano studi clinici registrati correlati al disturbo schizot
 
 ## Informazioni sul mercato italiano
 
-Risultano almeno 20 autorizzazioni valide per medicinali a base di fluoxetina (singolo principio attivo); l'elenco potrebbe essere parziale.
+Risultano autorizzazioni per medicinali a base di fluoxetina (singolo principio attivo); l'elenco potrebbe essere parziale. Numero e stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella qui sotto.
+
+<!-- review:begin it-lic-20261201p-fluoxetine-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Risultano almeno 20 autorizzazioni valide per medicinali a base di fluoxetina (singolo principio attivo); l'elenco potrebbe essere parziale.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201p-fluoxetine-1 -->
 
 <!-- licenses:begin -->
 
@@ -132,6 +138,18 @@ Non esistono sperimentazioni cliniche né studi controllati sul disturbo schizot
 - Dati dettagliati sul meccanismo d'azione
 - Un piano di monitoraggio della sicurezza, in particolare per il rischio di sintomi psicotici
 - Il foglio illustrativo AIFA con avvertenze e controindicazioni
+
+<!-- review:begin log -->
+
+## Registro delle verifiche
+
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+
+| Data di verifica | Voce | Intervento | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Risultano almeno 20 autorizzazioni valide per medicinali a base di fluoxetina (singolo pri…“ → „Risultano autorizzazioni per medicinali a base di fluoxetina (singolo principio attivo); l…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+
+<!-- review:end log -->
 
 ## Avvertenza
 

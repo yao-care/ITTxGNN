@@ -145,7 +145,13 @@ La previsione ha un punteggio elevato ma nessun supporto da studi clinici o lett
 - Avvertenze e controindicazioni dal foglietto illustrativo AIFA (attualmente non disponibili, impediscono la valutazione di sicurezza)
 - Una revisione sistematica della letteratura specifica sull'uso degli ACE-inibitori nell'ipertensione renovascolare maligna
 - Una valutazione del rischio renale (stenosi bilaterale dell'arteria renale/rene singolo) e un piano di monitoraggio
-- Verifica della possibilità di riammissione in commercio di prodotti a base di perindopril in Italia
+- Verifica della situazione regolatoria dei prodotti a base di perindopril in Italia
+
+<!-- review:begin it-lic-20261201p-perindopril-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Verifica della possibilità di riammissione in commercio di prodotti a base di perindopril in Italia» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201p-perindopril-1 -->
 
 <!-- review:begin log -->
 
@@ -156,6 +162,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 | Data di verifica | Voce | Intervento | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Rimosso: «Inoltre, tutte le autorizzazioni italiane sono cancellate» | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+| 2026-12-01 | „- Verifica della possibilità di riammissione in commercio di prodotti a base di perindopri…“ → „- Verifica della situazione regolatoria dei prodotti a base di perindopril in Italia“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

@@ -70,7 +70,13 @@ Al momento non risultano studi clinici registrati correlati.
 
 ## Informazioni sul mercato italiano
 
-Nei dati compilati sono presenti 20 autorizzazioni, tutte valide; l'elenco potrebbe essere parziale.
+Nei dati compilati l'elenco delle autorizzazioni potrebbe essere parziale; lo stato aggiornato di ciascuna è nella tabella qui sotto.
+
+<!-- review:begin it-lic-20261201p-sertraline-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Nei dati compilati sono presenti 20 autorizzazioni, tutte valide; l'elenco potrebbe essere parziale.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201p-sertraline-1 -->
 
 <!-- licenses:begin -->
 
@@ -121,6 +127,18 @@ Non esistono studi clinici né pubblicazioni che valutino la sertralina nel dist
 - Dati sul meccanismo d'azione e un'ipotesi meccanicistica specifica
 - Avvertenze e controindicazioni dal foglio illustrativo AIFA
 - Valutazione della compatibilità delle vie di somministrazione e della popolazione target
+
+<!-- review:begin log -->
+
+## Registro delle verifiche
+
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+
+| Data di verifica | Voce | Intervento | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Nei dati compilati sono presenti 20 autorizzazioni, tutte valide; l'elenco potrebbe essere…“ → „Nei dati compilati l'elenco delle autorizzazioni potrebbe essere parziale; lo stato aggior…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+
+<!-- review:end log -->
 
 ## Avvertenza
 

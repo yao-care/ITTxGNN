@@ -154,9 +154,15 @@ La predizione si basa unicamente sul modello (livello L5), senza sperimentazioni
 **Per procedere sono necessari:**
 - Dati sul meccanismo d'azione verificati da una fonte primaria (es. DrugBank) e analisi di un eventuale legame meccanicistico
 - Scheda tecnica/foglio illustrativo AIFA con avvertenze e controindicazioni (lacuna bloccante per lo screening di sicurezza)
-- Chiarimento sulla situazione regolatoria in Italia (motivo delle cancellazioni e disponibilità di prodotti attualmente commercializzati)
+- Chiarimento sulla situazione regolatoria in Italia (disponibilità di prodotti attualmente commercializzati)
 - Revisione sistematica della letteratura ed eventuali studi preclinici sulle indicazioni previste
 - Valutazione della compatibilità delle vie di somministrazione (ancora in sospeso)
+
+<!-- review:begin it-lic-20261201p-metformin-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Chiarimento sulla situazione regolatoria in Italia (motivo delle cancellazioni e disponibilità di prodotti attualmente commercializzati)» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201p-metformin-1 -->
 
 <!-- review:begin log -->
 
@@ -168,6 +174,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 |------|------|------|------|
 | 2026-11-06 | Rimosso: «Di seguito le principali 5 autorizzazioni (tutte cancellate):» | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-06 | Rimosso: «Inoltre, tutte le autorizzazioni italiane del principio attivo risultano cancellate» | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+| 2026-12-01 | „- Chiarimento sulla situazione regolatoria in Italia (motivo delle cancellazioni e disponi…“ → „- Chiarimento sulla situazione regolatoria in Italia (disponibilità di prodotti attualment…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

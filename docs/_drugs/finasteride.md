@@ -146,7 +146,13 @@ Per avvertenze e controindicazioni ufficiali, consultare il foglietto illustrati
 **Decisione: Hold**
 
 **Motivazione:**
-Le predizioni hanno punteggi TxGNN molto alti, ma derivano dal modello TxGNN (deep learning) e possono riflettere somiglianze apprese tra malattie correlate, non evidenza biologica: nessuno studio clinico, letteratura solo di contesto, meccanismo poco plausibile (ipertricosi non androgeno-dipendente). Il farmaco è commercializzato in Italia, con 20 autorizzazioni valide. Per l'ipertricosi (rango 2) può essere considerata al più una domanda di ricerca (L4).
+Le predizioni hanno punteggi TxGNN molto alti, ma derivano dal modello TxGNN (deep learning) e possono riflettere somiglianze apprese tra malattie correlate, non evidenza biologica: nessuno studio clinico, letteratura solo di contesto, meccanismo poco plausibile (ipertricosi non androgeno-dipendente). Il farmaco è commercializzato in Italia (numero e stato aggiornati delle autorizzazioni nella panoramica rapida e nella tabella delle informazioni sul mercato). Per l'ipertricosi (rango 2) può essere considerata al più una domanda di ricerca (L4).
+
+<!-- review:begin it-lic-20261201p-finasteride-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Il farmaco è commercializzato in Italia, con 20 autorizzazioni valide.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201p-finasteride-1 -->
 
 **Per procedere sono necessari:**
 - Dati sul meccanismo d'azione da DrugBank
@@ -172,6 +178,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 | 2026-11-06 | Rimosso: «Tutte le 20 autorizzazioni risultano cancellate; non ve ne sono di valide» | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-06 | Rimosso: «dato che tutte le autorizzazioni sono cancellate» | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-19 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [DailyMed: Proscar (finasteride) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6f988153-fc74-4ca4-b29a-111f750c4a4b) |
+| 2026-12-01 | „Il farmaco è commercializzato in Italia, con 20 autorizzazioni valide.“ → „Il farmaco è commercializzato in Italia (numero e stato aggiornati delle autorizzazioni ne…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

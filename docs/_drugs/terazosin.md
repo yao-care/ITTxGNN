@@ -96,7 +96,13 @@ Per la previsione affine **alopecia** è stata individuata una pubblicazione, di
 
 ## Informazioni sul mercato italiano
 
-Risultano valide 20 autorizzazioni in Italia; il farmaco è in commercio.
+Il farmaco è in commercio in Italia; numero e stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella qui sotto.
+
+<!-- review:begin it-lic-20261201p-terazosin-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Risultano valide 20 autorizzazioni in Italia; il farmaco è in commercio.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201p-terazosin-1 -->
 
 <!-- licenses:begin -->
 
@@ -144,7 +150,13 @@ Per le avvertenze complete si rimanda al foglietto illustrativo.
 **Decisione: Hold**
 
 **Motivazione:**
-L'indicazione prevista si basa solo sul punteggio del modello TxGNN (deep learning, livello L5), che può riflettere somiglianze apprese dal modello tra malattie correlate, non evidenze biologiche, senza studi clinici, letteratura né un meccanismo plausibile. Inoltre il farmaco è in commercio in Italia con 20 autorizzazioni valide.
+L'indicazione prevista si basa solo sul punteggio del modello TxGNN (deep learning, livello L5), che può riflettere somiglianze apprese dal modello tra malattie correlate, non evidenze biologiche, senza studi clinici, letteratura né un meccanismo plausibile. Inoltre il farmaco è in commercio in Italia.
+
+<!-- review:begin it-lic-20261201p-terazosin-2 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Inoltre il farmaco è in commercio in Italia con 20 autorizzazioni valide.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201p-terazosin-2 -->
 
 **Per procedere sono necessari:**
 - Dati sul meccanismo d'azione (ad es. da DrugBank) e valutazione di un nesso con la biologia del follicolo pilifero
@@ -169,6 +181,8 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 |------|------|------|------|
 | 2026-11-06 | Rimosso: «dato che non esistono autorizzazioni valide in Italia» | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-19 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [DailyMed: Tezruly (terazosin) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69582e0c-6569-490c-8c14-999f3750336f) |
+| 2026-12-01 | „Risultano valide 20 autorizzazioni in Italia; il farmaco è in commercio.“ → „Il farmaco è in commercio in Italia; numero e stato aggiornati delle autorizzazioni sono n…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+| 2026-12-01 | „Inoltre il farmaco è in commercio in Italia con 20 autorizzazioni valide.“ → „Inoltre il farmaco è in commercio in Italia.“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

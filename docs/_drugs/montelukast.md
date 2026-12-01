@@ -158,7 +158,13 @@ Per avvertenze e controindicazioni ufficiali si rimanda alla scheda tecnica.
 
 **Motivazione:**
 - La plausibilità meccanicistica è reale, ma le evidenze nella bronchite sono eterogenee: gli studi sulla bronchiolite virale mostrano benefici incoerenti, mentre gli studi su BOS e bronchite eosinofila sono piccoli ed esplorativi. Non risultano studi di fase 3 completati con esito positivo specifico per questa indicazione (NCT00076973 è di fase 3, ma privo di una valutazione di rilevanza nei dati).
-- Le 20 autorizzazioni italiane risultano valide, il farmaco è in commercio, e pesano i segnali neuropsichiatrici.
+- Il farmaco è in commercio in Italia e pesano i segnali neuropsichiatrici.
+
+<!-- review:begin it-lic-20261201p-montelukast-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Le 20 autorizzazioni italiane risultano valide, il farmaco è in commercio, e pesano i segnali neuropsichiatrici.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201p-montelukast-1 -->
 
 **Per procedere, è necessario:**
 - Reperire e analizzare la scheda tecnica AIFA (avvertenze e controindicazioni), attualmente mancante e bloccante per la valutazione di sicurezza.
@@ -178,6 +184,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 | Data di verifica | Voce | Intervento | Fonte |
 |------|------|------|------|
 | 2026-11-06 | Rimosso: «Sono elencate 5 delle 20 autorizzazioni, tutte con stato "revocata"» | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+| 2026-12-01 | „- Le 20 autorizzazioni italiane risultano valide, il farmaco è in commercio, e pesano i se…“ → „- Il farmaco è in commercio in Italia e pesano i segnali neuropsichiatrici.“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

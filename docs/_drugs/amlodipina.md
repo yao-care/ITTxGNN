@@ -69,7 +69,13 @@ Attualmente non è disponibile letteratura correlata a questa indicazione.
 
 ## Informazioni sul mercato italiano
 
-Secondo i dati locali, l'amlodipina risulta commercializzata come singolo principio attivo. Tra i titoli elencati, tutti quelli presenti sono validi.
+Secondo i dati locali, l'amlodipina risulta commercializzata come singolo principio attivo. Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sotto.
+
+<!-- review:begin it-lic-20261201p-amlodipina-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Tra i titoli elencati, tutti quelli presenti sono validi.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201p-amlodipina-1 -->
 
 <!-- licenses:begin -->
 
@@ -121,6 +127,19 @@ Per l'infarto del tronco encefalico non esistono studi clinici né pubblicazioni
 - Il foglio illustrativo AIFA, per una valutazione completa di controindicazioni e avvertenze.
 - Una definizione chiara dell'obiettivo (prevenzione secondaria o trattamento), con valutazione del rapporto beneficio-rischio, in particolare per il rischio di ipotensione.
 - Una revisione separata delle altre previsioni elencate per il farmaco, in particolare dell'emorragia intracerebrale. Questa ha sperimentazioni con associazioni antipertensive, in cui il contributo dell'amlodipina non è isolabile. Tali evidenze non si trasferiscono all'indicazione principale qui valutata.
+
+<!-- review:begin log -->
+
+## Registro delle verifiche
+
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+
+| Data di verifica | Voce | Intervento | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Tra i titoli elencati, tutti quelli presenti sono validi.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato nella tabella qui sotto.“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+
+<!-- review:end log -->
+
 ## Avvertenza
 
 Questo contenuto è solo a scopo di ricerca e non costituisce un parere medico.

@@ -140,7 +140,13 @@ L'evidenza è limitata a un solo studio preclinico sul coniglio e a revisioni, s
 - Acquisizione e analisi del foglio illustrativo AIFA (avvertenze e controindicazioni)
 - Studi preclinici aggiuntivi su modelli di glaucoma (non solo animali normotesi) e sviluppo di una formulazione oftalmica topica
 - Valutazione della tollerabilità oculare e sistemica (miosi, spasmo di accomodazione, effetti colinergici)
-- Verifica della fattibilità regolatoria, data l'assenza di autorizzazioni valide in Italia
+- Verifica della fattibilità regolatoria in Italia
+
+<!-- review:begin it-lic-20261201p-rivastigmine-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Verifica della fattibilità regolatoria, data l'assenza di autorizzazioni valide in Italia» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201p-rivastigmine-1 -->
 
 <!-- review:begin log -->
 
@@ -152,6 +158,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 |------|------|------|------|
 | 2026-11-06 | Rimosso: «Tutte le 20 autorizzazioni risultano cancellate» | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-06 | Rimosso: «Inoltre le autorizzazioni italiane sono tutte cancellate e l» | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+| 2026-12-01 | „- Verifica della fattibilità regolatoria, data l'assenza di autorizzazioni valide in Itali…“ → „- Verifica della fattibilità regolatoria in Italia“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

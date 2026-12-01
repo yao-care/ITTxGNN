@@ -82,7 +82,13 @@ Attualmente non risultano studi clinici registrati correlati.
 
 ## Informazioni sul mercato italiano
 
-Il farmaco è commercializzato e risultano 20 autorizzazioni valide; il testo dell'indicazione approvata non è disponibile.
+Il farmaco è commercializzato (numero e stato aggiornati delle autorizzazioni nella panoramica rapida e nella tabella qui sotto); il testo dell'indicazione approvata non è disponibile.
+
+<!-- review:begin it-lic-20261201p-valproic_acid-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Il farmaco è commercializzato e risultano 20 autorizzazioni valide; il testo dell'indicazione approvata non è disponibile.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201p-valproic_acid-1 -->
 
 <!-- licenses:begin -->
 
@@ -145,8 +151,14 @@ Per avvertenze e precauzioni d'uso fare riferimento al foglio illustrativo, non 
 **Per procedere sono necessari:**
 - Dati sul meccanismo d'azione (MOA) e prove precliniche dell'effetto antitumorale del valproato su tumori del trigemino/nervi cranici.
 - Recupero e analisi del foglio illustrativo AIFA (avvertenze e controindicazioni), attualmente mancante e bloccante per la valutazione di sicurezza.
-- Verifica dello stato regolatorio attuale in Italia, dato che il farmaco è commercializzato con 20 autorizzazioni valide.
+- Verifica dello stato regolatorio attuale in Italia, dato che il farmaco è commercializzato.
 - Se l'obiettivo è clinicamente più realistico, dare priorità a indicazioni con razionale più solido (ad esempio l'epilessia visiva o la nevralgia del trigemino), con revisione sistematica dedicata al valproato.
+
+<!-- review:begin it-lic-20261201p-valproic_acid-2 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Verifica dello stato regolatorio attuale in Italia, dato che il farmaco è commercializzato con 20 autorizzazioni valide.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201p-valproic_acid-2 -->
 
 <!-- review:begin log -->
 
@@ -158,6 +170,8 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 |------|------|------|------|
 | 2026-11-06 | Rimosso: «l prodotto non ha autorizzazioni valide in Italia, e i» | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-19 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [DailyMed: Valproic (valproic acid) prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34a0d45a-4388-7d8b-e063-6394a90a6c3f) |
+| 2026-12-01 | „Il farmaco è commercializzato e risultano 20 autorizzazioni valide; il testo dell'indicazi…“ → „Il farmaco è commercializzato (numero e stato aggiornati delle autorizzazioni nella panora…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+| 2026-12-01 | „- Verifica dello stato regolatorio attuale in Italia, dato che il farmaco è commercializza…“ → „- Verifica dello stato regolatorio attuale in Italia, dato che il farmaco è commercializza…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

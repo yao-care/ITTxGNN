@@ -68,7 +68,13 @@ Attualmente non risulta letteratura correlata disponibile per questa indicazione
 
 ## Informazioni sul mercato italiano
 
-L'elenco delle autorizzazioni è parziale: sono presenti almeno 20 autorizzazioni valide, tutte per medicinali a base di solo atenololo.
+L'elenco delle autorizzazioni è parziale: le autorizzazioni raccolte riguardano medicinali a base di solo atenololo. Numero e stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella qui sotto.
+
+<!-- review:begin it-lic-20261201p-atenolol-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «L'elenco delle autorizzazioni è parziale: sono presenti almeno 20 autorizzazioni valide, tutte per medicinali a base di solo atenololo.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201p-atenolol-1 -->
 
 <!-- licenses:begin -->
 
@@ -124,11 +130,12 @@ La predizione si basa solo sul modello computazionale (livello L5), senza studi 
 
 ## Registro delle verifiche
 
-Di seguito il registro delle verifiche di questa pagina. La frase secondo cui non erano disponibili dati sul meccanismo d'azione è stata sostituita da un estratto delle informazioni di prescrizione ufficiali citate (con traduzione non ufficiale); le predizioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti. La frase secondo cui non erano disponibili dati sul meccanismo d'azione è stata sostituita da un estratto delle informazioni di prescrizione ufficiali citate (con traduzione non ufficiale).
 
 | Data di verifica | Voce | Intervento | Fonte |
 |------|------|------|------|
 | 2026-11-19 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte | [DailyMed: Tenormin (atenolol) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e850b1e-28a4-4ff8-8ed7-bb0b29faa28a) |
+| 2026-12-01 | „L'elenco delle autorizzazioni è parziale: sono presenti almeno 20 autorizzazioni valide, t…“ → „L'elenco delle autorizzazioni è parziale: le autorizzazioni raccolte riguardano medicinali…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 
 <!-- review:end log -->
 

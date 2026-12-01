@@ -68,7 +68,13 @@ Attualmente non è disponibile letteratura correlata.
 
 ## Informazioni sul mercato italiano
 
-Secondo i dati locali, il farmaco risulta commercializzato in Italia, con 20 autorizzazioni valide. L'elenco seguente può essere parziale; non è riportato il testo dell'indicazione approvata.
+Secondo i dati locali, il farmaco risulta commercializzato in Italia; numero e stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella qui sotto. L'elenco seguente può essere parziale; non è riportato il testo dell'indicazione approvata.
+
+<!-- review:begin it-lic-20261201p-quetiapine-1 -->
+
+> **Correzione di verifica (2026-12-01)**: Testo originale: «Secondo i dati locali, il farmaco risulta commercializzato in Italia, con 20 autorizzazioni valide.» Rimossi i numeri e gli stati fissi delle autorizzazioni (verifica del 2026-12-01), perché cambiano con i dati AIFA aggiornati ogni settimana; i numeri e lo stato aggiornati delle autorizzazioni sono nella panoramica rapida e nella tabella delle informazioni sul mercato. Fonte: [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv).
+
+<!-- review:end it-lic-20261201p-quetiapine-1 -->
 
 <!-- licenses:begin -->
 
@@ -121,6 +127,18 @@ Per la distrofia retinica con o senza anomalie extraoculari non esiste alcuno st
 - Dati dettagliati sul meccanismo d'azione
 - Estrazione delle avvertenze e controindicazioni dal foglio illustrativo AIFA per la valutazione di sicurezza
 - Una ricerca bibliografica mirata sull'uso della quetiapina in questa patologia
+
+<!-- review:begin log -->
+
+## Registro delle verifiche
+
+Di seguito il registro delle verifiche di questa pagina: affermazioni controllate sui dati ufficiali delle autorizzazioni (AIFA, elenco delle confezioni autorizzate). Le correzioni riguardano solo dati di base; le previsioni del modello, i livelli di evidenza e le conclusioni non sono stati riscritti.
+
+| Data di verifica | Voce | Intervento | Fonte |
+|------|------|------|------|
+| 2026-12-01 | „Secondo i dati locali, il farmaco risulta commercializzato in Italia, con 20 autorizzazion…“ → „Secondo i dati locali, il farmaco risulta commercializzato in Italia; numero e stato aggio…“ | Corretto | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
+
+<!-- review:end log -->
 
 ## Avvertenza
 
