@@ -1,0 +1,130 @@
+---
+layout: default
+title: "Notizie su Vildagliptin"
+parent: Notizie sulla salute
+nav_exclude: true
+description: "Notizie sulla salute relative a Vildagliptin. 9 indicazioni previste."
+permalink: /news/vildagliptin/
+last_modified_at: 2026-12-03
+---
+
+# Notizie su Vildagliptin
+
+[← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quali notizie riguardano Vildagliptin?">
+<strong>Vildagliptin</strong> conta attualmente <strong>4 notizie</strong> e 9 indicazioni previste.
+</p>
+
+<div class="key-takeaway">
+Questa pagina combina le indicazioni previste dall’IA per Vildagliptin con le ultime notizie sulla salute. Le indicazioni evidenziate in arancione sono state oggetto di notizie recenti.
+</div>
+
+<div class="drug-info-card">
+<strong>Informazioni sul farmaco</strong>
+<ul>
+<li><strong>Livello di evidenza</strong>: L5</li>
+<li><strong>Indicazioni previste (9)</strong>:<ul>
+<li>Sindrome della persona rigida classica (classic stiff person syndrome)</li>
+<li>sindrome dell'arto rigido focale (focal stiff limb syndrome)</li>
+<li>thiamine-responsive dysfunction syndrome</li>
+<li>Opsismodisplasia (opsismodysplasia)</li>
+<li>drug-induced localized lipodystrophy</li>
+<li>centrifugal lipodystrophy</li>
+<li>pressure-induced localized lipoatrophy</li>
+<li>idiopathic localized lipodystrophy</li>
+<li>pancreatic agenesis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
+</div>
+
+## Notizie correlate (4)
+
+### [Diabete. Il Registro nazionale è in dirittura d’arrivo. Dai farmaci alle tecnologie, dal monitoraggio delle complicanze alla qualità delle cure. Ecco cosa cambia per pazienti e medici - Quotidiano Sanità](https://news.google.com/rss/articles/CBMi0gJBVV95cUxONzh2M2Etd0tXSnI4OHJfSjg2czdOdTltR2JEMjkwY09IUHRGOVlCOGtFNjh0eUY4Wmh3Tl80eHhZMzlvMWtXWDlNMTMxT2dnaXRqWGZWeEZ5WG5WQ0FoUWl2S1BTeFh6QjdDa21sQy1TeXRodHA1a1E1WjhZakFzZ05xMDI0aFRRZU1MWUZCdmdQN19nMU91SWswazQ5RWVxZS1MMWN4LU9mUVVZWTRSVGRLSlM0QmxfMmgzeThJYk9zNWhxdktyWjhzMXpMYXpidkM3SS1UbnU2QWszNEQyN3pDVHNGbHUyVzRLbTAxT3o3bmtFVFpVQmFnRHd2RHZPR0lCakpqV183QjFHbDQ3ZmxrOU5LSm5lZVBZb0Vrd2o5dkRZT2p6dkRmRExnYm0xWGRyRzJpRDVYVTFqN01USWFQZmY2YWtjVjIxdTB3VW56Zw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMi0gJBVV95cUxONzh2M2Etd0tXSnI4OHJfSjg2czdOdTltR2JEMjkwY09IUHRGOVlCOGtFNjh0eUY4Wmh3Tl80eHhZMzlvMWtXWDlNMTMxT2dnaXRqWGZWeEZ5WG5WQ0FoUWl2S1BTeFh6QjdDa21sQy1TeXRodHA1a1E1WjhZakFzZ05xMDI0aFRRZU1MWUZCdmdQN19nMU91SWswazQ5RWVxZS1MMWN4LU9mUVVZWTRSVGRLSlM0QmxfMmgzeThJYk9zNWhxdktyWjhzMXpMYXpidkM3SS1UbnU2QWszNEQyN3pDVHNGbHUyVzRLbTAxT3o3bmtFVFpVQmFnRHd2RHZPR0lCakpqV183QjFHbDQ3ZmxrOU5LSm5lZVBZb0Vrd2o5dkRZT2p6dkRmRExnYm0xWGRyRzJpRDVYVTFqN01USWFQZmY2YWtjVjIxdTB3VW56Zw?oc=5)
+
+---
+
+### [Diabete e malanni d'inverno: perché la glicemia può salire anche quando si mangia poco](https://news.google.com/rss/articles/CBMizAFBVV95cUxQUG43eUpVS2s0RVdwTUZkVjZHVVJtbW81VEx4TVFhazVaeko1NlhQTDJKcDg1NHgzOEgyOUIzRmNVaGk5dVBpRVhnQTB3MW9LV2lVUmkteDktVzJUX2hWTTAxNk1KejRjZGk0UDhPclltOTBUU2owZElfNDV2X3RxVllDQ3p1cC1TVnR3djNycVBzS1g5SEdjc2hTb0otR0RiQ3pfZkw3LXNjQkNTQnJxbUZfWE9IdDM4b1NYVjRHQkh4dVlRMFhOcF9GZk0?oc=5)
+
+2026-12-02 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMizAFBVV95cUxQUG43eUpVS2s0RVdwTUZkVjZHVVJtbW81VEx4TVFhazVaeko1NlhQTDJKcDg1NHgzOEgyOUIzRmNVaGk5dVBpRVhnQTB3MW9LV2lVUmkteDktVzJUX2hWTTAxNk1KejRjZGk0UDhPclltOTBUU2owZElfNDV2X3RxVllDQ3p1cC1TVnR3djNycVBzS1g5SEdjc2hTb0otR0RiQ3pfZkw3LXNjQkNTQnJxbUZfWE9IdDM4b1NYVjRHQkh4dVlRMFhOcF9GZk0?oc=5)
+
+---
+
+### [Diabete e vista, il rischio invisibile: «Può danneggiare gli occhi anche senza sintomi» – I segnali pericolosi - Il Tirreno](https://news.google.com/rss/articles/CBMigwJBVV95cUxOOFA4cVNoU242NG5jYnJMck8wWjg2cEVXNGVmQmNOeEYwV2IycUUtU2RPY1FOcE5zU200MlpWWjdvcmxoRUVpelNVeDlXUzNiM185SWtEZC1LZmhYVFJ0ZFgxTVgzcDVmY3cxNktxNml2Q0NtNGQzTTV3cUptZFpHQXRXbjRERXRFWF9tUENTSzQzOGtNdWFncGF3aHMyYUJERF9Fb2J3U2xSZUtrZEJtWmRzZldvVkQzQ0xFTy1CbnFJTGx1aGRGOFRqYWhid01FOEhZRHRNSndwd0tOUGt2dE5kLXUtSmxaQUNsYkxpTzM0Q1BsX01fSFBhZVBnVVlRank0?oc=5)
+
+2026-12-02 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Il Tirreno](https://news.google.com/rss/articles/CBMigwJBVV95cUxOOFA4cVNoU242NG5jYnJMck8wWjg2cEVXNGVmQmNOeEYwV2IycUUtU2RPY1FOcE5zU200MlpWWjdvcmxoRUVpelNVeDlXUzNiM185SWtEZC1LZmhYVFJ0ZFgxTVgzcDVmY3cxNktxNml2Q0NtNGQzTTV3cUptZFpHQXRXbjRERXRFWF9tUENTSzQzOGtNdWFncGF3aHMyYUJERF9Fb2J3U2xSZUtrZEJtWmRzZldvVkQzQ0xFTy1CbnFJTGx1aGRGOFRqYWhid01FOEhZRHRNSndwd0tOUGt2dE5kLXUtSmxaQUNsYkxpTzM0Q1BsX01fSFBhZVBnVVlRank0?oc=5)
+
+---
+
+### [Farmaci per diabete e obesità: dopo un anno migliora la qualità degli spermatozoi, cosa rivela lo studio](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5)
+
+2026-12-02 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avvertenza</strong>: Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

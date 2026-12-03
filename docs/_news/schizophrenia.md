@@ -1,0 +1,108 @@
+---
+layout: default
+title: "Notizie su schizofrenia (schizophrenia)"
+parent: Notizie sulla salute
+nav_exclude: true
+description: "Notizie sulla salute su schizofrenia (schizophrenia). 7 notizie, 8 farmaci correlati."
+permalink: /news/schizophrenia/
+last_modified_at: 2026-12-03
+---
+
+# Notizie su schizofrenia (schizophrenia)
+
+[← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quali notizie riguardano schizofrenia (schizophrenia)?">
+<strong>schizofrenia (schizophrenia)</strong> conta attualmente <strong>7 notizie</strong> e 8 farmaci correlati.
+</p>
+
+<div class="key-takeaway">
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «schizofrenia» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Farmaci con un'indicazione prevista correlata</strong>
+<p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/apomorphine/' | relative_url }}">Apomorphine</a></li>
+<li><a href="{{ '/drugs/bromocriptine/' | relative_url }}">Bromocriptine</a></li>
+<li><a href="{{ '/drugs/orphenadrine/' | relative_url }}">Orphenadrine</a></li>
+<li><a href="{{ '/drugs/pramipexole/' | relative_url }}">Pramipexole</a></li>
+<li><a href="{{ '/drugs/ropinirole/' | relative_url }}">Ropinirole</a></li>
+<li><a href="{{ '/drugs/rotigotine/' | relative_url }}">Rotigotine</a></li>
+<li><a href="{{ '/drugs/selegiline/' | relative_url }}">Selegiline</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Farmaci la cui indicazione originale menziona questa malattia</strong>
+<p>Il testo dell'indicazione originale dei seguenti farmaci menziona questa malattia. Si tratta di un uso esistente, non di una previsione:</p>
+<ul>
+<li><a href="{{ '/drugs/trifluoperazine/' | relative_url }}">Trifluoperazine</a></li>
+</ul>
+</div>
+
+## Notizie correlate (7)
+
+### [La moglie di Tyson Fury fa marcia indietro affermando che il pugile soffre di schizofrenia - Oltre la Linea](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHREd1lOZTN3NjZLd3BxX3BDVVl3RmNEODZ6d2hyeFhOZjdMRTRhNmtPb1VUcmhWajZKeXBsMFIwTjRBSkh4M2xlb0NicTZ3YXVmTk1oaVhTS0dveXRnb3NfODQyeEJuZ2gySk05SW5IemUzMlA1dWw1NFh5UUpjaWtFemVCNkpXX0plLTFvRmpxQ3ZIRlRRVEo5RmtjWVpYdlI0Y3R6Y0hBcTV5N2ZzcnVmb3NqUnVH?oc=5)
+
+2026-12-01
+
+Fonte: [Oltre la Linea](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHREd1lOZTN3NjZLd3BxX3BDVVl3RmNEODZ6d2hyeFhOZjdMRTRhNmtPb1VUcmhWajZKeXBsMFIwTjRBSkh4M2xlb0NicTZ3YXVmTk1oaVhTS0dveXRnb3NfODQyeEJuZ2gySk05SW5IemUzMlA1dWw1NFh5UUpjaWtFemVCNkpXX0plLTFvRmpxQ3ZIRlRRVEo5RmtjWVpYdlI0Y3R6Y0hBcTV5N2ZzcnVmb3NqUnVH?oc=5)
+
+---
+
+### [Vivere in una città inquinata può lasciare il segno sulla mente: il legame con la schizofrenia - Sanità Informazione](https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1FHcS1HU3V0enI0LWFQeFpyMm95VlRxNldEa1ZNSEZBYVluZEFtc0lKdDVJRGV1SC00bXNSSE5lWVQ3OWlmRUhtTnJSTUtmcTVNYlVvRDQxRkJ2Vjlhcm9BUU95U1hZQ3IzYzN0LW5QMm5fUXIzWmtxc1U5WDRWUTRxb1pNbnFpM1gyTGlGRE1ZSTJPbU4wY1hHbkg5Y0l6WWRYbw?oc=5)
+
+2026-12-01
+
+Fonte: [Sanità Informazione](https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1FHcS1HU3V0enI0LWFQeFpyMm95VlRxNldEa1ZNSEZBYVluZEFtc0lKdDVJRGV1SC00bXNSSE5lWVQ3OWlmRUhtTnJSTUtmcTVNYlVvRDQxRkJ2Vjlhcm9BUU95U1hZQ3IzYzN0LW5QMm5fUXIzWmtxc1U5WDRWUTRxb1pNbnFpM1gyTGlGRE1ZSTJPbU4wY1hHbkg5Y0l6WWRYbw?oc=5)
+
+---
+
+### [Tyson Fury e la schizofrenia | sintomi e campanelli d' allarme pure nello sport secondo l' esperto - Zazoom Social News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSV9wUlZJVEtWVF9KdlpmbnBSUjN2Smt6amNpWFR3VnRZMTFKN0liWmlWLW5ScUdvdkRycmd0NU1iejR0Um5fRU5PWGpCOG1Xd1NOXzZiVWFCUnpldFJHaDhrX2NKLVpiR01rc3hONGY1ZF95Q2RtZ05iWmxoZnp5eHZlMERyeXNBbVRwWnRKSS04M05SNUVCYUhXY3JvYTB1NWprd0pLNWt2OXJtMHo3WC1HUDRDMUhkckg3QUtibV9MTFlGODE3SVd5TVpDQjBp?oc=5)
+
+2026-11-28
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSV9wUlZJVEtWVF9KdlpmbnBSUjN2Smt6amNpWFR3VnRZMTFKN0liWmlWLW5ScUdvdkRycmd0NU1iejR0Um5fRU5PWGpCOG1Xd1NOXzZiVWFCUnpldFJHaDhrX2NKLVpiR01rc3hONGY1ZF95Q2RtZ05iWmxoZnp5eHZlMERyeXNBbVRwWnRKSS04M05SNUVCYUhXY3JvYTB1NWprd0pLNWt2OXJtMHo3WC1HUDRDMUhkckg3QUtibV9MTFlGODE3SVd5TVpDQjBp?oc=5) · [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZkJsU21ldllwRHFGODRDLTBiekRJQXVGaDB3Vnl6ZWJTcGJkMG1sN3c0MFJJbTFLT2FzTUxyZzZQcE5TaXg5dFRPY2VsOW5oQW5kTU5ocXpjc0tIdEdzbUIyZnpab3ZHSXRKZWdhbkd5Ql9WWmg5N3g2eGVVNHBPekRmSllxdy1teFhpenZWcEE0VWhKTGdyYWJMbS1VRDh6b0dCQVJrWUpwa0VBckdfRU01RmY5Sk1hTmU1QlVCUTB6ZXQzenhCUzFGV29Ddk5M0gHIAUFVX3lxTE0zOTl6UFE0Ny1ldWRZMnRRYUFjWTcwVHFqUTZVYjdMMUFndGp5ajBVMnFfc3VxQXZkV1BBUkdUYnVGdHdobEkzN1BYZzNYR3FjYURHUlZVdnpFajdqNlctTklrR0QzRFFnN3JUblNEOC16WXNWWlVJRHBzNG82SU53bjFUc2p5ZzhEYkxjRHJCbExHYXZtUWxjSUJQNVUzTFRZbS1rM3d3eVA5ZkNHVVN4YUJ2bEljVnJicXRRSF9mSmpTeWtBQlhF?oc=5)
+
+---
+
+### [Michelotti: "Mps, un futuro di nuove opportunità. Schizofrenia a sinistra" - La Nazione](https://news.google.com/rss/articles/CBMigAFBVV95cUxPS3lBLXc5R2tzSHhybVlWRTlxeTlPRkdJSlZjb0ZTb3VqZGFpTEYyUDFvOGpYY0pWQ3R4Z0lVVWdMYUpRdWViWHdpalF6bmtkczc5bFFYcHNyMXZuVGFMWlAzTEVWRUZtN3pVRkJtR2tXNTJNVHA1RHJaWnNXRllOUw?oc=5)
+
+2026-11-28
+
+Fonte: [La Nazione](https://news.google.com/rss/articles/CBMigAFBVV95cUxPS3lBLXc5R2tzSHhybVlWRTlxeTlPRkdJSlZjb0ZTb3VqZGFpTEYyUDFvOGpYY0pWQ3R4Z0lVVWdMYUpRdWViWHdpalF6bmtkczc5bFFYcHNyMXZuVGFMWlAzTEVWRUZtN3pVRkJtR2tXNTJNVHA1RHJaWnNXRllOUw?oc=5)
+
+---
+
+### [Tyson Fury racconta la battaglia con i suoi demoni in un doc Netflix. La moglie parla di schizofrenia, poi deve ritrattare](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVWZTY0g4ZUt3Vk1zQXg5VExabGc1OUo1eEc4WWU1U3E1ZHBsc3ByRDh1dTRhSklyYm5OdkIwVHg3VkNMVUNxaVYxTmdDT0JROUxhdGcycEtQbG9hekM1RnVHMGxrbHZtWDVPRzdiVW5vRk1lNTk0Qll2N0RKcHNpSXlmZlNyYlNYeVFuR0ltelAwazFLamk2R0RudU5tWXQ2Vjg5SndFQVdRaGxaU0lVVnl1ZW43RzZlb2RmR3l4VGhNLW5oZ0VjNVdKWi03MlBJaHhMS2tzVjBvYURLU1BqT1FWQ0RMN3drVzBVbUZn0gH0AUFVX3lxTE44Z3dPdXRkYUVmVjUwZUlicDJsYzI1Ty1jVHRXNDBGUXVCQmp3SDVYR19BQ0NBNVlhVExxSjJRQzhpcmdZZWM3TTk4X2JtejFwazRpVWxoYUtHZlpxNHNuUjZKOEJJQXlSZTRrbmRkNUVfV01SWFNuYnp4OUdmZXU1d1RvM1ZPbkpBMGwtTU1YRlZWVmR4QlZBUDVVN1IwZmNoTFlXNGUyb2dGWmsyNXhJM1MxTEY4amlUeUFKQnNmQXFmZHdZQ3BGMk5TbWZBSXZaVFhSdWJwMm9iMzc3NGZnSURfM1RMTzd0LW5aMDJhZWxhVG8?oc=5)
+
+2026-11-27
+
+Fonte: [Virgilio](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVWZTY0g4ZUt3Vk1zQXg5VExabGc1OUo1eEc4WWU1U3E1ZHBsc3ByRDh1dTRhSklyYm5OdkIwVHg3VkNMVUNxaVYxTmdDT0JROUxhdGcycEtQbG9hekM1RnVHMGxrbHZtWDVPRzdiVW5vRk1lNTk0Qll2N0RKcHNpSXlmZlNyYlNYeVFuR0ltelAwazFLamk2R0RudU5tWXQ2Vjg5SndFQVdRaGxaU0lVVnl1ZW43RzZlb2RmR3l4VGhNLW5oZ0VjNVdKWi03MlBJaHhMS2tzVjBvYURLU1BqT1FWQ0RMN3drVzBVbUZn0gH0AUFVX3lxTE44Z3dPdXRkYUVmVjUwZUlicDJsYzI1Ty1jVHRXNDBGUXVCQmp3SDVYR19BQ0NBNVlhVExxSjJRQzhpcmdZZWM3TTk4X2JtejFwazRpVWxoYUtHZlpxNHNuUjZKOEJJQXlSZTRrbmRkNUVfV01SWFNuYnp4OUdmZXU1d1RvM1ZPbkpBMGwtTU1YRlZWVmR4QlZBUDVVN1IwZmNoTFlXNGUyb2dGWmsyNXhJM1MxTEY4amlUeUFKQnNmQXFmZHdZQ3BGMk5TbWZBSXZaVFhSdWJwMm9iMzc3NGZnSURfM1RMTzd0LW5aMDJhZWxhVG8?oc=5)
+
+---
+
+### [Schizofrenia e varianti genetica neandertaliane - Pikaia – Il portale dell’evoluzione](https://news.google.com/rss/articles/CBMieEFVX3lxTE5Mam9Fek5iaXdtdE5wRjVBTWJkdDZjQUdQVEVtMjh6RldHNkR1M3NRTHp4U2x4Nl9DWHpJdHRqLW9wZnh3N0xfNkFSYTRROWVmOVlvUm13dHp5elhvSkt6X1R2SGQ5RG4xSmlodmpNZG9Lc1hON0ZCMQ?oc=5)
+
+2026-11-27
+
+Fonte: [Pikaia – Il portale dell’evoluzione](https://news.google.com/rss/articles/CBMieEFVX3lxTE5Mam9Fek5iaXdtdE5wRjVBTWJkdDZjQUdQVEVtMjh6RldHNkR1M3NRTHp4U2x4Nl9DWHpJdHRqLW9wZnh3N0xfNkFSYTRROWVmOVlvUm13dHp5elhvSkt6X1R2SGQ5RG4xSmlodmpNZG9Lc1hON0ZCMQ?oc=5)
+
+---
+
+### [Coltivava piante di marijuana in casa per curare la schizofrenia: 58enne di Montebelluna assolto](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY1lPNWMwNEtjLXNaU1pRYVd6R3JkWkQ1a3RUOTNJX25ER0R4Qkc3ZmdQRVFPSXU4a1lfWDVkR2tEQW1ydDJtWUhMQlNQTEtVU2YwX0I4OGJRMFNsbGQ2X3NUcmVwcWJVTnAtWFpUTmpRSXhLTEpoajBrLUpQTm5lb24yV2ZsX3VOQzJNZ0puN3NrdjFDamhOb2ZKSDhIbW5ReHhmQ01YOWFpaGtkZHBkNUhZaEk3WWk1Z3BaZ0U1YWt6NzVJVFE?oc=5)
+
+2026-11-26
+
+Fonte: [OggiTreviso](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY1lPNWMwNEtjLXNaU1pRYVd6R3JkWkQ1a3RUOTNJX25ER0R4Qkc3ZmdQRVFPSXU4a1lfWDVkR2tEQW1ydDJtWUhMQlNQTEtVU2YwX0I4OGJRMFNsbGQ2X3NUcmVwcWJVTnAtWFpUTmpRSXhLTEpoajBrLUpQTm5lb24yV2ZsX3VOQzJNZ0puN3NrdjFDamhOb2ZKSDhIbW5ReHhmQ01YOWFpaGtkZHBkNUhZaEk3WWk1Z3BaZ0U1YWt6NzVJVFE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avvertenza</strong>: Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.
+</div>

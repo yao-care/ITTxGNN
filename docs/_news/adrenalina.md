@@ -1,0 +1,104 @@
+---
+layout: default
+title: "Notizie su Adrenalina"
+parent: Notizie sulla salute
+nav_exclude: true
+description: "Notizie sulla salute relative a Adrenalina. 3 indicazioni previste."
+permalink: /news/adrenalina/
+last_modified_at: 2026-12-03
+---
+
+# Notizie su Adrenalina
+
+[← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quali notizie riguardano Adrenalina?">
+<strong>Adrenalina</strong> conta attualmente <strong>2 notizie</strong> e 3 indicazioni previste.
+</p>
+
+<div class="key-takeaway">
+Questa pagina combina le indicazioni previste dall’IA per Adrenalina con le ultime notizie sulla salute. Le indicazioni evidenziate in arancione sono state oggetto di notizie recenti.
+</div>
+
+<div class="drug-info-card">
+<strong>Informazioni sul farmaco</strong>
+<ul>
+<li><strong>Livello di evidenza</strong>: L5</li>
+<li><strong>Indicazioni previste (3)</strong>:<ul>
+<li>Malattia polmonare ostruttiva (obstructive lung disease)</li>
+<li>Rienhoff syndrome</li>
+<li>respiratory malformation</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/adrenalina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
+</div>
+
+## Notizie correlate (2)
+
+### [Bpco, Vultaggio (Aou Careggi): "Necessario individuare candidati alle nuove terapie" - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa24zaEtWV0tUMkpCcFVubHdYMlc5cGhXc0hzSUxYSnZDSnFNa05CTFlxY1JvZTczOVpxa2V4UDBxZUQzeE91SU84N0R5bTZLbWpsLTlpaXFnV0pHTFYyR1FHNGxmYm9aMkpIR3ZOTzNNUl85X3huNGxBWXpkM2QwTHBWZmJWZzRtWkVPZGE4ZDF5b2NZb1ZQMDh2cC1vZmd3ZUdxNUdVNnhfNGFSa3libERFRkM1N0R5Vm9CcVFiTnpUZ3hmX3pEOEhKSEN6bS00ZVBhQ0pLM19HQ2NPclJz0gHeAUFVX3lxTE80TWx6bmxLTW8yY1hjMG5NeW92ZTQ5bFNWbmpWaEVvMENWYVI4WG45ZHpfM2FseHZydjB1RUVLbDZQbTY5T0thbVBoNXBzbTFBS2d3Rkh4UUJoMkgxaDZmOXBYclljOUdlQ0lHZUJBcW5vXzZMM3NoblZpM3EtY1FmZVZDYVo2dmJxQ3BjWFNBWldaUE9HZFdobXlUV2V6blExQTc2Q2J0azdfVkFoOGxhUE5PTlZHcFlRSWYwUWdnRlZ1MTFyUmRtQVdzbnJaVFFWdVhfM21VV2R5c2tDZw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa24zaEtWV0tUMkpCcFVubHdYMlc5cGhXc0hzSUxYSnZDSnFNa05CTFlxY1JvZTczOVpxa2V4UDBxZUQzeE91SU84N0R5bTZLbWpsLTlpaXFnV0pHTFYyR1FHNGxmYm9aMkpIR3ZOTzNNUl85X3huNGxBWXpkM2QwTHBWZmJWZzRtWkVPZGE4ZDF5b2NZb1ZQMDh2cC1vZmd3ZUdxNUdVNnhfNGFSa3libERFRkM1N0R5Vm9CcVFiTnpUZ3hmX3pEOEhKSEN6bS00ZVBhQ0pLM19HQ2NPclJz0gHeAUFVX3lxTE80TWx6bmxLTW8yY1hjMG5NeW92ZTQ5bFNWbmpWaEVvMENWYVI4WG45ZHpfM2FseHZydjB1RUVLbDZQbTY5T0thbVBoNXBzbTFBS2d3Rkh4UUJoMkgxaDZmOXBYclljOUdlQ0lHZUJBcW5vXzZMM3NoblZpM3EtY1FmZVZDYVo2dmJxQ3BjWFNBWldaUE9HZFdobXlUV2V6blExQTc2Q2J0azdfVkFoOGxhUE5PTlZHcFlRSWYwUWdnRlZ1MTFyUmRtQVdzbnJaVFFWdVhfM21VV2R5c2tDZw?oc=5)
+
+---
+
+### [Salute Bpco | pneumologo Braido identificare tipo di infiammazione per terapie mirate - Zazoom Social News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNNjJBcXQ5UXhXSV9jYzNPMWVNbE1mNm9LaEVhaGJsTTVSckdkQlBIcGJzaktZc2lna3N2c1RsaU04amtvU1ZtSGhINVRnR2x1LUp0R0xmdWE2SU5SNzlTWGJwTF9mcWVzcmxiS3dWVnpsU19pSUpCdWlnRlBtR2ltTEFWeldwSy11T1RrMXhJMzhmZ3lhMGpmakNiTGt2UklibHlWRWhxMm4yalF3dE82Tk5BWERNQmlaZEFhVlVpUGNpNWxq?oc=5)
+
+2026-12-02 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNNjJBcXQ5UXhXSV9jYzNPMWVNbE1mNm9LaEVhaGJsTTVSckdkQlBIcGJzaktZc2lna3N2c1RsaU04amtvU1ZtSGhINVRnR2x1LUp0R0xmdWE2SU5SNzlTWGJwTF9mcWVzcmxiS3dWVnpsU19pSUpCdWlnRlBtR2ltTEFWeldwSy11T1RrMXhJMzhmZ3lhMGpmakNiTGt2UklibHlWRWhxMm4yalF3dE82Tk5BWERNQmlaZEFhVlVpUGNpNWxq?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avvertenza</strong>: Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

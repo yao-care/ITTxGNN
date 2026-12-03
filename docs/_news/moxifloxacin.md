@@ -1,0 +1,100 @@
+---
+layout: default
+title: "Notizie su Moxifloxacin"
+parent: Notizie sulla salute
+nav_exclude: true
+description: "Notizie sulla salute relative a Moxifloxacin. 9 indicazioni previste."
+permalink: /news/moxifloxacin/
+last_modified_at: 2026-12-03
+---
+
+# Notizie su Moxifloxacin
+
+[← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quali notizie riguardano Moxifloxacin?">
+<strong>Moxifloxacin</strong> conta attualmente <strong>1 notizie</strong> e 9 indicazioni previste.
+</p>
+
+<div class="key-takeaway">
+Questa pagina combina le indicazioni previste dall’IA per Moxifloxacin con le ultime notizie sulla salute. Le indicazioni evidenziate in arancione sono state oggetto di notizie recenti.
+</div>
+
+<div class="drug-info-card">
+<strong>Informazioni sul farmaco</strong>
+<ul>
+<li><strong>Livello di evidenza</strong>: L5</li>
+<li><strong>Indicazioni previste (9)</strong>:<ul>
+<li>sindrome da iperviscosità policlonale (polyclonal hyperviscosity syndrome)</li>
+<li>iperamilasemia (hyperamylasemia)</li>
+<li>congenital analbuminemia</li>
+<li>blood group incompatibility</li>
+<li>premalignant hematological system disease</li>
+<li>monoclonal gammopathy</li>
+<li>hematological disease associated with an acquired peripheral neuropathy</li>
+<li>congenital hematological disorder</li>
+<li>hematopoietic and lymphoid system neoplasm</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
+</div>
+
+## Notizie correlate (1)
+
+### [Grave polmonite, bimba di 2 anni trasferita d'urgenza al Gemelli di Roma](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Z9IB_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Zw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Z9IB_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Zw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avvertenza</strong>: Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -1,0 +1,123 @@
+---
+layout: default
+title: "Notizie su Denosumab"
+parent: Notizie sulla salute
+nav_exclude: true
+description: "Notizie sulla salute relative a Denosumab. 2 indicazioni previste."
+permalink: /news/denosumab/
+last_modified_at: 2026-12-03
+---
+
+# Notizie su Denosumab
+
+[← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quali notizie riguardano Denosumab?">
+<strong>Denosumab</strong> conta attualmente <strong>4 notizie</strong> e 2 indicazioni previste.
+</p>
+
+<div class="key-takeaway">
+Questa pagina combina le indicazioni previste dall’IA per Denosumab con le ultime notizie sulla salute. Le indicazioni evidenziate in arancione sono state oggetto di notizie recenti.
+</div>
+
+<div class="drug-info-card">
+<strong>Informazioni sul farmaco</strong>
+<ul>
+<li><strong>Livello di evidenza</strong>: L5</li>
+<li><strong>Indicazioni previste (2)</strong>:<ul>
+<li>Retinopatia diabetica non proliferante grave (severe nonproliferative diabetic retinopathy)</li>
+<li class="indication-matched">diabetic retinopathy<span class="indication-tag">📰 retinopatia diabetica</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/denosumab/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
+</div>
+
+## Notizie correlate (4)
+
+### [La diagnosi precoce della retinopatia diabetica protegge la vista.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRS1CYXVOb2hzdTg1S0lQaTNyTXlJenh6UXFOY0t1Ui16UEg1YjRHenFySUgyZmRKdEQ4NkZVeVoxdGFRRDVWOFhHdk1JRE9Hc0l3Z0YxUjJQZTRGakJyNU1VVnJ0M0haeE1uNEhDSUJpN0ZRNVpwU3J4bW5CSmJBTXRDX2QzNEtNTTVR?oc=5)
+
+2026-12-01 <span class="news-indication-tag">retinopatia diabetica</span>
+
+<span class="news-basis">Collegamento: “retinopatia diabetica” → indicazione prevista «diabetic retinopathy» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRS1CYXVOb2hzdTg1S0lQaTNyTXlJenh6UXFOY0t1Ui16UEg1YjRHenFySUgyZmRKdEQ4NkZVeVoxdGFRRDVWOFhHdk1JRE9Hc0l3Z0YxUjJQZTRGakJyNU1VVnJ0M0haeE1uNEhDSUJpN0ZRNVpwU3J4bW5CSmJBTXRDX2QzNEtNTTVR?oc=5)
+
+---
+
+### [Retinopatia diabetica, l’intelligenza artificiale aiuta la prevenzione: premiata l’ASL TO5 - Torino Top News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMThTWVBPdG1HS0FVQmtKWTJmX2Nub1B2S2VUdDV0TlhIZWJvQzFERnZuYWlFdExZUTNUcjk4d2JlTUhxOHVHU01vMjc5UWlFem00Nktub3NZc0ZQQ3pSMUVQUlFQZFJZX3otOGVYbndsTjRHYUtZenF2UFJXSlJSV1BYOWNZX3B2UlYxM3VEdw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">retinopatia diabetica</span>
+
+<span class="news-basis">Collegamento: “retinopatia diabetica” → indicazione prevista «diabetic retinopathy» (L5)</span>
+
+Fonte: [Torino Top News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMThTWVBPdG1HS0FVQmtKWTJmX2Nub1B2S2VUdDV0TlhIZWJvQzFERnZuYWlFdExZUTNUcjk4d2JlTUhxOHVHU01vMjc5UWlFem00Nktub3NZc0ZQQ3pSMUVQUlFQZFJZX3otOGVYbndsTjRHYUtZenF2UFJXSlJSV1BYOWNZX3B2UlYxM3VEdw?oc=5)
+
+---
+
+### [L'Asl To5 si aggiudica l'AI Award 2026: premiato il progetto di intelligenza artificiale per lo screening della retinopatia diabetica - Torino Oggi](https://news.google.com/rss/articles/CBMijAJBVV95cUxNcldwem5xMnh1dUFPa1N5a3JwSDZOWFdoUnlNV05SSWJTM0NRcXYtQVh2cTBndnJ2NWo3QmJ3NWp4Z0JicGRCSGpZSmZfcW44ejNVMGF2OGFUYmVZalVCV0ZQZFh2OFktbm9rdTdEMmtEbDVraldXbFhMVmRRbDRwdDVCcFFfckd5SklXV0R6ZlZIX0k1cFZTMkprRHlrQnoyTUR0allfQl8wN25aWGZ4VVFKUk5SYU1JcFJkcjFnUmxTRU9SNVAteU1iajZjR2lXdi1ubTBmSF9rd1FwWWVGUzlkTUxHcVE4d0NfZnBDU1lXQ1YzS0xhX1ZsVHFtYmJJb2I3M1BvTlNBaVNL0gH_AUFVX3lxTFB5UWhXOVlyY1lxeFBpMG1KX3N0cExDbHcyRWZCcWIwNEFscHpRb0MwY1R5RHdhbWJuSnRtTnd2Uy0wVTNrd25sdzk1aE0xem1pMHlFNERrU205cXNhaEZzRXN1NWszNXZCa3czejZfQ1cyRG51dWpFX2pOLWxYQmtfTmRmSDdJUnY0ZDB5RkhpbG9fUmlFR1Y5QTQ3cE5pRGE0WGxkaTJYclZRa3BFM1ZDMl9JODJIeUdsNUJKWFhUSnN1TFg4TnNLNEc2QTNnN2UtQUdDRWk5NEtPS3o1RGRmSXZ6VzMzeUUyRXB0RGlHTHB2STZKRm03bEVOMGJsYw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">retinopatia diabetica</span>
+
+<span class="news-basis">Collegamento: “retinopatia diabetica” → indicazione prevista «diabetic retinopathy» (L5)</span>
+
+Fonte: [Torino Oggi](https://news.google.com/rss/articles/CBMijAJBVV95cUxNcldwem5xMnh1dUFPa1N5a3JwSDZOWFdoUnlNV05SSWJTM0NRcXYtQVh2cTBndnJ2NWo3QmJ3NWp4Z0JicGRCSGpZSmZfcW44ejNVMGF2OGFUYmVZalVCV0ZQZFh2OFktbm9rdTdEMmtEbDVraldXbFhMVmRRbDRwdDVCcFFfckd5SklXV0R6ZlZIX0k1cFZTMkprRHlrQnoyTUR0allfQl8wN25aWGZ4VVFKUk5SYU1JcFJkcjFnUmxTRU9SNVAteU1iajZjR2lXdi1ubTBmSF9rd1FwWWVGUzlkTUxHcVE4d0NfZnBDU1lXQ1YzS0xhX1ZsVHFtYmJJb2I3M1BvTlNBaVNL0gH_AUFVX3lxTFB5UWhXOVlyY1lxeFBpMG1KX3N0cExDbHcyRWZCcWIwNEFscHpRb0MwY1R5RHdhbWJuSnRtTnd2Uy0wVTNrd25sdzk1aE0xem1pMHlFNERrU205cXNhaEZzRXN1NWszNXZCa3czejZfQ1cyRG51dWpFX2pOLWxYQmtfTmRmSDdJUnY0ZDB5RkhpbG9fUmlFR1Y5QTQ3cE5pRGE0WGxkaTJYclZRa3BFM1ZDMl9JODJIeUdsNUJKWFhUSnN1TFg4TnNLNEc2QTNnN2UtQUdDRWk5NEtPS3o1RGRmSXZ6VzMzeUUyRXB0RGlHTHB2STZKRm03bEVOMGJsYw?oc=5)
+
+---
+
+### [La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWDBkc2VjZU5OYmRiVFdEaDVLLV9kZ0hhdXptQ19CdFEyU25HS2gwd2FIcmZPXzJEenNkb0RaRWRZeHMtNXBRVW82ZEdUSFlMcFlXaGVnYXJUVmFTeDNYUkdMVXlmNXVEZTB6TTRGbzlmVW9XQ2xPbm5nWlc1LVlzaXFmaUJCWGoxWENPVFAzaUpyQjZsUEJQWEc3ZnJJVGp6RThCWmxDNXEwT3pMWUoyRXk4YkhqT25RUWc?oc=5)
+
+2026-11-29 <span class="news-indication-tag">retinopatia diabetica</span>
+
+<span class="news-basis">Collegamento: “retinopatia diabetica” → indicazione prevista «diabetic retinopathy» (L5)</span>
+
+Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWDBkc2VjZU5OYmRiVFdEaDVLLV9kZ0hhdXptQ19CdFEyU25HS2gwd2FIcmZPXzJEenNkb0RaRWRZeHMtNXBRVW82ZEdUSFlMcFlXaGVnYXJUVmFTeDNYUkdMVXlmNXVEZTB6TTRGbzlmVW9XQ2xPbm5nWlc1LVlzaXFmaUJCWGoxWENPVFAzaUpyQjZsUEJQWEc3ZnJJVGp6RThCWmxDNXEwT3pMWUoyRXk4YkhqT25RUWc?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avvertenza</strong>: Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

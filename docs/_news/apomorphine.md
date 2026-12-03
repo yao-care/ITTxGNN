@@ -1,0 +1,161 @@
+---
+layout: default
+title: "Notizie su Apomorphine"
+parent: Notizie sulla salute
+nav_exclude: true
+description: "Notizie sulla salute relative a Apomorphine. 10 indicazioni previste."
+permalink: /news/apomorphine/
+last_modified_at: 2026-12-03
+---
+
+# Notizie su Apomorphine
+
+[← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quali notizie riguardano Apomorphine?">
+<strong>Apomorphine</strong> conta attualmente <strong>7 notizie</strong> e 10 indicazioni previste.
+</p>
+
+<div class="key-takeaway">
+Questa pagina combina le indicazioni previste dall’IA per Apomorphine con le ultime notizie sulla salute. Le indicazioni evidenziate in arancione sono state oggetto di notizie recenti.
+</div>
+
+<div class="drug-info-card">
+<strong>Informazioni sul farmaco</strong>
+<ul>
+<li><strong>Livello di evidenza</strong>: L5</li>
+<li><strong>Indicazioni previste (10)</strong>:<ul>
+<li>Polimicrogiria perisilviana con ipoplasia cerebellare e artrogriposi (polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis)</li>
+<li>Malattia congenita della glicosilazione con difetto di fucosilazione (congenital disorder of glycosylation with defective fucosylation)</li>
+<li>distrofia retinica con o senza anomalie extraoculari (retinal dystrophy with or without extraocular anomalies)</li>
+<li>Charcot-Marie-Tooth disease, demyelinating, type 1G</li>
+<li class="indication-matched">schizophrenia<span class="indication-tag">📰 schizofrenia</span></li>
+<li>myopia X-linked</li>
+<li>atypical glycine encephalopathy</li>
+<li>myopia 26, X-linked, female-limited</li>
+<li>syndromic myopia</li>
+<li>hydranencephaly (disease)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/apomorphine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
+</div>
+
+## Notizie correlate (7)
+
+### [La moglie di Tyson Fury fa marcia indietro affermando che il pugile soffre di schizofrenia - Oltre la Linea](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHREd1lOZTN3NjZLd3BxX3BDVVl3RmNEODZ6d2hyeFhOZjdMRTRhNmtPb1VUcmhWajZKeXBsMFIwTjRBSkh4M2xlb0NicTZ3YXVmTk1oaVhTS0dveXRnb3NfODQyeEJuZ2gySk05SW5IemUzMlA1dWw1NFh5UUpjaWtFemVCNkpXX0plLTFvRmpxQ3ZIRlRRVEo5RmtjWVpYdlI0Y3R6Y0hBcTV5N2ZzcnVmb3NqUnVH?oc=5)
+
+2026-12-01 <span class="news-indication-tag">schizofrenia</span>
+
+<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
+
+Fonte: [Oltre la Linea](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHREd1lOZTN3NjZLd3BxX3BDVVl3RmNEODZ6d2hyeFhOZjdMRTRhNmtPb1VUcmhWajZKeXBsMFIwTjRBSkh4M2xlb0NicTZ3YXVmTk1oaVhTS0dveXRnb3NfODQyeEJuZ2gySk05SW5IemUzMlA1dWw1NFh5UUpjaWtFemVCNkpXX0plLTFvRmpxQ3ZIRlRRVEo5RmtjWVpYdlI0Y3R6Y0hBcTV5N2ZzcnVmb3NqUnVH?oc=5)
+
+---
+
+### [Vivere in una città inquinata può lasciare il segno sulla mente: il legame con la schizofrenia - Sanità Informazione](https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1FHcS1HU3V0enI0LWFQeFpyMm95VlRxNldEa1ZNSEZBYVluZEFtc0lKdDVJRGV1SC00bXNSSE5lWVQ3OWlmRUhtTnJSTUtmcTVNYlVvRDQxRkJ2Vjlhcm9BUU95U1hZQ3IzYzN0LW5QMm5fUXIzWmtxc1U5WDRWUTRxb1pNbnFpM1gyTGlGRE1ZSTJPbU4wY1hHbkg5Y0l6WWRYbw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">schizofrenia</span>
+
+<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
+
+Fonte: [Sanità Informazione](https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1FHcS1HU3V0enI0LWFQeFpyMm95VlRxNldEa1ZNSEZBYVluZEFtc0lKdDVJRGV1SC00bXNSSE5lWVQ3OWlmRUhtTnJSTUtmcTVNYlVvRDQxRkJ2Vjlhcm9BUU95U1hZQ3IzYzN0LW5QMm5fUXIzWmtxc1U5WDRWUTRxb1pNbnFpM1gyTGlGRE1ZSTJPbU4wY1hHbkg5Y0l6WWRYbw?oc=5)
+
+---
+
+### [Tyson Fury e la schizofrenia | sintomi e campanelli d' allarme pure nello sport secondo l' esperto - Zazoom Social News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSV9wUlZJVEtWVF9KdlpmbnBSUjN2Smt6amNpWFR3VnRZMTFKN0liWmlWLW5ScUdvdkRycmd0NU1iejR0Um5fRU5PWGpCOG1Xd1NOXzZiVWFCUnpldFJHaDhrX2NKLVpiR01rc3hONGY1ZF95Q2RtZ05iWmxoZnp5eHZlMERyeXNBbVRwWnRKSS04M05SNUVCYUhXY3JvYTB1NWprd0pLNWt2OXJtMHo3WC1HUDRDMUhkckg3QUtibV9MTFlGODE3SVd5TVpDQjBp?oc=5)
+
+2026-11-28 <span class="news-indication-tag">schizofrenia</span>
+
+<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSV9wUlZJVEtWVF9KdlpmbnBSUjN2Smt6amNpWFR3VnRZMTFKN0liWmlWLW5ScUdvdkRycmd0NU1iejR0Um5fRU5PWGpCOG1Xd1NOXzZiVWFCUnpldFJHaDhrX2NKLVpiR01rc3hONGY1ZF95Q2RtZ05iWmxoZnp5eHZlMERyeXNBbVRwWnRKSS04M05SNUVCYUhXY3JvYTB1NWprd0pLNWt2OXJtMHo3WC1HUDRDMUhkckg3QUtibV9MTFlGODE3SVd5TVpDQjBp?oc=5) · [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZkJsU21ldllwRHFGODRDLTBiekRJQXVGaDB3Vnl6ZWJTcGJkMG1sN3c0MFJJbTFLT2FzTUxyZzZQcE5TaXg5dFRPY2VsOW5oQW5kTU5ocXpjc0tIdEdzbUIyZnpab3ZHSXRKZWdhbkd5Ql9WWmg5N3g2eGVVNHBPekRmSllxdy1teFhpenZWcEE0VWhKTGdyYWJMbS1VRDh6b0dCQVJrWUpwa0VBckdfRU01RmY5Sk1hTmU1QlVCUTB6ZXQzenhCUzFGV29Ddk5M0gHIAUFVX3lxTE0zOTl6UFE0Ny1ldWRZMnRRYUFjWTcwVHFqUTZVYjdMMUFndGp5ajBVMnFfc3VxQXZkV1BBUkdUYnVGdHdobEkzN1BYZzNYR3FjYURHUlZVdnpFajdqNlctTklrR0QzRFFnN3JUblNEOC16WXNWWlVJRHBzNG82SU53bjFUc2p5ZzhEYkxjRHJCbExHYXZtUWxjSUJQNVUzTFRZbS1rM3d3eVA5ZkNHVVN4YUJ2bEljVnJicXRRSF9mSmpTeWtBQlhF?oc=5)
+
+---
+
+### [Michelotti: "Mps, un futuro di nuove opportunità. Schizofrenia a sinistra" - La Nazione](https://news.google.com/rss/articles/CBMigAFBVV95cUxPS3lBLXc5R2tzSHhybVlWRTlxeTlPRkdJSlZjb0ZTb3VqZGFpTEYyUDFvOGpYY0pWQ3R4Z0lVVWdMYUpRdWViWHdpalF6bmtkczc5bFFYcHNyMXZuVGFMWlAzTEVWRUZtN3pVRkJtR2tXNTJNVHA1RHJaWnNXRllOUw?oc=5)
+
+2026-11-28 <span class="news-indication-tag">schizofrenia</span>
+
+<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
+
+Fonte: [La Nazione](https://news.google.com/rss/articles/CBMigAFBVV95cUxPS3lBLXc5R2tzSHhybVlWRTlxeTlPRkdJSlZjb0ZTb3VqZGFpTEYyUDFvOGpYY0pWQ3R4Z0lVVWdMYUpRdWViWHdpalF6bmtkczc5bFFYcHNyMXZuVGFMWlAzTEVWRUZtN3pVRkJtR2tXNTJNVHA1RHJaWnNXRllOUw?oc=5)
+
+---
+
+### [Tyson Fury racconta la battaglia con i suoi demoni in un doc Netflix. La moglie parla di schizofrenia, poi deve ritrattare](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVWZTY0g4ZUt3Vk1zQXg5VExabGc1OUo1eEc4WWU1U3E1ZHBsc3ByRDh1dTRhSklyYm5OdkIwVHg3VkNMVUNxaVYxTmdDT0JROUxhdGcycEtQbG9hekM1RnVHMGxrbHZtWDVPRzdiVW5vRk1lNTk0Qll2N0RKcHNpSXlmZlNyYlNYeVFuR0ltelAwazFLamk2R0RudU5tWXQ2Vjg5SndFQVdRaGxaU0lVVnl1ZW43RzZlb2RmR3l4VGhNLW5oZ0VjNVdKWi03MlBJaHhMS2tzVjBvYURLU1BqT1FWQ0RMN3drVzBVbUZn0gH0AUFVX3lxTE44Z3dPdXRkYUVmVjUwZUlicDJsYzI1Ty1jVHRXNDBGUXVCQmp3SDVYR19BQ0NBNVlhVExxSjJRQzhpcmdZZWM3TTk4X2JtejFwazRpVWxoYUtHZlpxNHNuUjZKOEJJQXlSZTRrbmRkNUVfV01SWFNuYnp4OUdmZXU1d1RvM1ZPbkpBMGwtTU1YRlZWVmR4QlZBUDVVN1IwZmNoTFlXNGUyb2dGWmsyNXhJM1MxTEY4amlUeUFKQnNmQXFmZHdZQ3BGMk5TbWZBSXZaVFhSdWJwMm9iMzc3NGZnSURfM1RMTzd0LW5aMDJhZWxhVG8?oc=5)
+
+2026-11-27 <span class="news-indication-tag">schizofrenia</span>
+
+<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
+
+Fonte: [Virgilio](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVWZTY0g4ZUt3Vk1zQXg5VExabGc1OUo1eEc4WWU1U3E1ZHBsc3ByRDh1dTRhSklyYm5OdkIwVHg3VkNMVUNxaVYxTmdDT0JROUxhdGcycEtQbG9hekM1RnVHMGxrbHZtWDVPRzdiVW5vRk1lNTk0Qll2N0RKcHNpSXlmZlNyYlNYeVFuR0ltelAwazFLamk2R0RudU5tWXQ2Vjg5SndFQVdRaGxaU0lVVnl1ZW43RzZlb2RmR3l4VGhNLW5oZ0VjNVdKWi03MlBJaHhMS2tzVjBvYURLU1BqT1FWQ0RMN3drVzBVbUZn0gH0AUFVX3lxTE44Z3dPdXRkYUVmVjUwZUlicDJsYzI1Ty1jVHRXNDBGUXVCQmp3SDVYR19BQ0NBNVlhVExxSjJRQzhpcmdZZWM3TTk4X2JtejFwazRpVWxoYUtHZlpxNHNuUjZKOEJJQXlSZTRrbmRkNUVfV01SWFNuYnp4OUdmZXU1d1RvM1ZPbkpBMGwtTU1YRlZWVmR4QlZBUDVVN1IwZmNoTFlXNGUyb2dGWmsyNXhJM1MxTEY4amlUeUFKQnNmQXFmZHdZQ3BGMk5TbWZBSXZaVFhSdWJwMm9iMzc3NGZnSURfM1RMTzd0LW5aMDJhZWxhVG8?oc=5)
+
+---
+
+### [Schizofrenia e varianti genetica neandertaliane - Pikaia – Il portale dell’evoluzione](https://news.google.com/rss/articles/CBMieEFVX3lxTE5Mam9Fek5iaXdtdE5wRjVBTWJkdDZjQUdQVEVtMjh6RldHNkR1M3NRTHp4U2x4Nl9DWHpJdHRqLW9wZnh3N0xfNkFSYTRROWVmOVlvUm13dHp5elhvSkt6X1R2SGQ5RG4xSmlodmpNZG9Lc1hON0ZCMQ?oc=5)
+
+2026-11-27 <span class="news-indication-tag">schizofrenia</span>
+
+<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
+
+Fonte: [Pikaia – Il portale dell’evoluzione](https://news.google.com/rss/articles/CBMieEFVX3lxTE5Mam9Fek5iaXdtdE5wRjVBTWJkdDZjQUdQVEVtMjh6RldHNkR1M3NRTHp4U2x4Nl9DWHpJdHRqLW9wZnh3N0xfNkFSYTRROWVmOVlvUm13dHp5elhvSkt6X1R2SGQ5RG4xSmlodmpNZG9Lc1hON0ZCMQ?oc=5)
+
+---
+
+### [Coltivava piante di marijuana in casa per curare la schizofrenia: 58enne di Montebelluna assolto](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY1lPNWMwNEtjLXNaU1pRYVd6R3JkWkQ1a3RUOTNJX25ER0R4Qkc3ZmdQRVFPSXU4a1lfWDVkR2tEQW1ydDJtWUhMQlNQTEtVU2YwX0I4OGJRMFNsbGQ2X3NUcmVwcWJVTnAtWFpUTmpRSXhLTEpoajBrLUpQTm5lb24yV2ZsX3VOQzJNZ0puN3NrdjFDamhOb2ZKSDhIbW5ReHhmQ01YOWFpaGtkZHBkNUhZaEk3WWk1Z3BaZ0U1YWt6NzVJVFE?oc=5)
+
+2026-11-26 <span class="news-indication-tag">schizofrenia</span>
+
+<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
+
+Fonte: [OggiTreviso](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY1lPNWMwNEtjLXNaU1pRYVd6R3JkWkQ1a3RUOTNJX25ER0R4Qkc3ZmdQRVFPSXU4a1lfWDVkR2tEQW1ydDJtWUhMQlNQTEtVU2YwX0I4OGJRMFNsbGQ2X3NUcmVwcWJVTnAtWFpUTmpRSXhLTEpoajBrLUpQTm5lb24yV2ZsX3VOQzJNZ0puN3NrdjFDamhOb2ZKSDhIbW5ReHhmQ01YOWFpaGtkZHBkNUhZaEk3WWk1Z3BaZ0U1YWt6NzVJVFE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avvertenza</strong>: Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

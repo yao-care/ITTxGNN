@@ -1,1 +1,348 @@
-{}
+{
+  "/drugs/adrenalina/": [
+    {
+      "url": "/news/adrenalina/",
+      "title": "Notizie su Adrenalina",
+      "count": 2
+    },
+    {
+      "url": "/news/obstructive-lung-disease/",
+      "title": "Notizie su BPCO (obstructive lung disease)",
+      "count": 2
+    }
+  ],
+  "/drugs/amikacin/": [
+    {
+      "url": "/news/amikacin/",
+      "title": "Notizie su Amikacin",
+      "count": 9
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Notizie su salmonella (salmonellosis)",
+      "count": 8
+    },
+    {
+      "url": "/news/typhoid-fever/",
+      "title": "Notizie su febbre tifoide (typhoid fever)",
+      "count": 1
+    }
+  ],
+  "/drugs/apomorphine/": [
+    {
+      "url": "/news/apomorphine/",
+      "title": "Notizie su Apomorphine",
+      "count": 7
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Notizie su schizofrenia (schizophrenia)",
+      "count": 7
+    }
+  ],
+  "/drugs/bromocriptine/": [
+    {
+      "url": "/news/bromocriptine/",
+      "title": "Notizie su Bromocriptine",
+      "count": 7
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Notizie su schizofrenia (schizophrenia)",
+      "count": 7
+    }
+  ],
+  "/drugs/cefazolin/": [
+    {
+      "url": "/news/cefazolin/",
+      "title": "Notizie su Cefazolin",
+      "count": 1
+    },
+    {
+      "url": "/news/pneumonia/",
+      "title": "Notizie su polmonite (pneumonia)",
+      "count": 1
+    }
+  ],
+  "/drugs/cefprozil/": [
+    {
+      "url": "/news/cefprozil/",
+      "title": "Notizie su Cefprozil",
+      "count": 1
+    },
+    {
+      "url": "/news/pneumonia/",
+      "title": "Notizie su polmonite (pneumonia)",
+      "count": 1
+    }
+  ],
+  "/drugs/clobetasol/": [
+    {
+      "url": "/news/clobetasol/",
+      "title": "Notizie su Clobetasol",
+      "count": 11
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Notizie su oncologia (cancer)",
+      "count": 11
+    }
+  ],
+  "/drugs/denosumab/": [
+    {
+      "url": "/news/denosumab/",
+      "title": "Notizie su Denosumab",
+      "count": 4
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Notizie su retinopatia diabetica (diabetic retinopathy)",
+      "count": 4
+    }
+  ],
+  "/drugs/everolimus/": [
+    {
+      "url": "/news/everolimus/",
+      "title": "Notizie su Everolimus",
+      "count": 11
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Notizie su oncologia (cancer)",
+      "count": 11
+    }
+  ],
+  "/drugs/famciclovir/": [
+    {
+      "url": "/news/famciclovir/",
+      "title": "Notizie su Famciclovir",
+      "count": 1
+    },
+    {
+      "url": "/news/chickenpox/",
+      "title": "Notizie su varicella (chickenpox)",
+      "count": 1
+    }
+  ],
+  "/drugs/glimepiride/": [
+    {
+      "url": "/news/glimepiride/",
+      "title": "Notizie su Glimepiride",
+      "count": 4
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Notizie su diabete (diabetes mellitus)",
+      "count": 4
+    }
+  ],
+  "/drugs/indacaterol/": [
+    {
+      "url": "/news/indacaterol/",
+      "title": "Notizie su Indacaterol",
+      "count": 3
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Notizie su reazione anafilattica (anaphylaxis)",
+      "count": 3
+    }
+  ],
+  "/drugs/lipegfilgrastim/": [
+    {
+      "url": "/news/lipegfilgrastim/",
+      "title": "Notizie su Lipegfilgrastim",
+      "count": 4
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Notizie su retinopatia diabetica (diabetic retinopathy)",
+      "count": 4
+    }
+  ],
+  "/drugs/mercaptopurine/": [
+    {
+      "url": "/news/mercaptopurine/",
+      "title": "Notizie su Mercaptopurine",
+      "count": 11
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Notizie su oncologia (cancer)",
+      "count": 11
+    }
+  ],
+  "/drugs/moxifloxacin/": [
+    {
+      "url": "/news/moxifloxacin/",
+      "title": "Notizie su Moxifloxacin",
+      "count": 1
+    },
+    {
+      "url": "/news/pneumonia/",
+      "title": "Notizie su polmonite (pneumonia)",
+      "count": 1
+    }
+  ],
+  "/drugs/orphenadrine/": [
+    {
+      "url": "/news/orphenadrine/",
+      "title": "Notizie su Orphenadrine",
+      "count": 7
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Notizie su schizofrenia (schizophrenia)",
+      "count": 7
+    }
+  ],
+  "/drugs/pegfilgrastim/": [
+    {
+      "url": "/news/pegfilgrastim/",
+      "title": "Notizie su Pegfilgrastim",
+      "count": 4
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Notizie su retinopatia diabetica (diabetic retinopathy)",
+      "count": 4
+    }
+  ],
+  "/drugs/pramipexole/": [
+    {
+      "url": "/news/pramipexole/",
+      "title": "Notizie su Pramipexole",
+      "count": 7
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Notizie su schizofrenia (schizophrenia)",
+      "count": 7
+    }
+  ],
+  "/drugs/procarbazine/": [
+    {
+      "url": "/news/procarbazine/",
+      "title": "Notizie su Procarbazine",
+      "count": 11
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Notizie su oncologia (cancer)",
+      "count": 11
+    }
+  ],
+  "/drugs/regorafenib/": [
+    {
+      "url": "/news/regorafenib/",
+      "title": "Notizie su Regorafenib",
+      "count": 11
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Notizie su oncologia (cancer)",
+      "count": 11
+    }
+  ],
+  "/drugs/ropinirole/": [
+    {
+      "url": "/news/ropinirole/",
+      "title": "Notizie su Ropinirole",
+      "count": 7
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Notizie su schizofrenia (schizophrenia)",
+      "count": 7
+    }
+  ],
+  "/drugs/rotigotine/": [
+    {
+      "url": "/news/rotigotine/",
+      "title": "Notizie su Rotigotine",
+      "count": 7
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Notizie su schizofrenia (schizophrenia)",
+      "count": 7
+    }
+  ],
+  "/drugs/salbutamol/": [
+    {
+      "url": "/news/salbutamol/",
+      "title": "Notizie su Salbutamol",
+      "count": 3
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Notizie su reazione anafilattica (anaphylaxis)",
+      "count": 3
+    }
+  ],
+  "/drugs/selegiline/": [
+    {
+      "url": "/news/selegiline/",
+      "title": "Notizie su Selegiline",
+      "count": 7
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Notizie su schizofrenia (schizophrenia)",
+      "count": 7
+    }
+  ],
+  "/drugs/trifluoperazine/": [
+    {
+      "url": "/news/trifluoperazine/",
+      "title": "Notizie su Trifluoperazine",
+      "count": 7
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Notizie su schizofrenia (schizophrenia)",
+      "count": 7
+    }
+  ],
+  "/drugs/vancomycin/": [
+    {
+      "url": "/news/vancomycin/",
+      "title": "Notizie su Vancomycin",
+      "count": 9
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Notizie su salmonella (salmonellosis)",
+      "count": 8
+    },
+    {
+      "url": "/news/typhoid-fever/",
+      "title": "Notizie su febbre tifoide (typhoid fever)",
+      "count": 1
+    }
+  ],
+  "/drugs/vildagliptin/": [
+    {
+      "url": "/news/vildagliptin/",
+      "title": "Notizie su Vildagliptin",
+      "count": 4
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Notizie su diabete (diabetes mellitus)",
+      "count": 4
+    }
+  ],
+  "/drugs/vinorelbine/": [
+    {
+      "url": "/news/vinorelbine/",
+      "title": "Notizie su Vinorelbine",
+      "count": 11
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Notizie su oncologia (cancer)",
+      "count": 11
+    }
+  ]
+}

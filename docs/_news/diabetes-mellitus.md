@@ -1,0 +1,71 @@
+---
+layout: default
+title: "Notizie su diabete (diabetes mellitus)"
+parent: Notizie sulla salute
+nav_exclude: true
+description: "Notizie sulla salute su diabete (diabetes mellitus). 4 notizie, 2 farmaci correlati."
+permalink: /news/diabetes-mellitus/
+last_modified_at: 2026-12-03
+---
+
+# Notizie su diabete (diabetes mellitus)
+
+[← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quali notizie riguardano diabete (diabetes mellitus)?">
+<strong>diabete (diabetes mellitus)</strong> conta attualmente <strong>4 notizie</strong> e 2 farmaci correlati.
+</p>
+
+<div class="key-takeaway">
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «diabete» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Farmaci la cui indicazione originale menziona questa malattia</strong>
+<p>Il testo dell'indicazione originale dei seguenti farmaci menziona questa malattia. Si tratta di un uso esistente, non di una previsione:</p>
+<ul>
+<li><a href="{{ '/drugs/glimepiride/' | relative_url }}">Glimepiride</a></li>
+<li><a href="{{ '/drugs/vildagliptin/' | relative_url }}">Vildagliptin</a></li>
+</ul>
+</div>
+
+## Notizie correlate (4)
+
+### [Diabete. Il Registro nazionale è in dirittura d’arrivo. Dai farmaci alle tecnologie, dal monitoraggio delle complicanze alla qualità delle cure. Ecco cosa cambia per pazienti e medici - Quotidiano Sanità](https://news.google.com/rss/articles/CBMi0gJBVV95cUxONzh2M2Etd0tXSnI4OHJfSjg2czdOdTltR2JEMjkwY09IUHRGOVlCOGtFNjh0eUY4Wmh3Tl80eHhZMzlvMWtXWDlNMTMxT2dnaXRqWGZWeEZ5WG5WQ0FoUWl2S1BTeFh6QjdDa21sQy1TeXRodHA1a1E1WjhZakFzZ05xMDI0aFRRZU1MWUZCdmdQN19nMU91SWswazQ5RWVxZS1MMWN4LU9mUVVZWTRSVGRLSlM0QmxfMmgzeThJYk9zNWhxdktyWjhzMXpMYXpidkM3SS1UbnU2QWszNEQyN3pDVHNGbHUyVzRLbTAxT3o3bmtFVFpVQmFnRHd2RHZPR0lCakpqV183QjFHbDQ3ZmxrOU5LSm5lZVBZb0Vrd2o5dkRZT2p6dkRmRExnYm0xWGRyRzJpRDVYVTFqN01USWFQZmY2YWtjVjIxdTB3VW56Zw?oc=5)
+
+2026-12-03
+
+Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMi0gJBVV95cUxONzh2M2Etd0tXSnI4OHJfSjg2czdOdTltR2JEMjkwY09IUHRGOVlCOGtFNjh0eUY4Wmh3Tl80eHhZMzlvMWtXWDlNMTMxT2dnaXRqWGZWeEZ5WG5WQ0FoUWl2S1BTeFh6QjdDa21sQy1TeXRodHA1a1E1WjhZakFzZ05xMDI0aFRRZU1MWUZCdmdQN19nMU91SWswazQ5RWVxZS1MMWN4LU9mUVVZWTRSVGRLSlM0QmxfMmgzeThJYk9zNWhxdktyWjhzMXpMYXpidkM3SS1UbnU2QWszNEQyN3pDVHNGbHUyVzRLbTAxT3o3bmtFVFpVQmFnRHd2RHZPR0lCakpqV183QjFHbDQ3ZmxrOU5LSm5lZVBZb0Vrd2o5dkRZT2p6dkRmRExnYm0xWGRyRzJpRDVYVTFqN01USWFQZmY2YWtjVjIxdTB3VW56Zw?oc=5)
+
+---
+
+### [Diabete e malanni d'inverno: perché la glicemia può salire anche quando si mangia poco](https://news.google.com/rss/articles/CBMizAFBVV95cUxQUG43eUpVS2s0RVdwTUZkVjZHVVJtbW81VEx4TVFhazVaeko1NlhQTDJKcDg1NHgzOEgyOUIzRmNVaGk5dVBpRVhnQTB3MW9LV2lVUmkteDktVzJUX2hWTTAxNk1KejRjZGk0UDhPclltOTBUU2owZElfNDV2X3RxVllDQ3p1cC1TVnR3djNycVBzS1g5SEdjc2hTb0otR0RiQ3pfZkw3LXNjQkNTQnJxbUZfWE9IdDM4b1NYVjRHQkh4dVlRMFhOcF9GZk0?oc=5)
+
+2026-12-02
+
+Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMizAFBVV95cUxQUG43eUpVS2s0RVdwTUZkVjZHVVJtbW81VEx4TVFhazVaeko1NlhQTDJKcDg1NHgzOEgyOUIzRmNVaGk5dVBpRVhnQTB3MW9LV2lVUmkteDktVzJUX2hWTTAxNk1KejRjZGk0UDhPclltOTBUU2owZElfNDV2X3RxVllDQ3p1cC1TVnR3djNycVBzS1g5SEdjc2hTb0otR0RiQ3pfZkw3LXNjQkNTQnJxbUZfWE9IdDM4b1NYVjRHQkh4dVlRMFhOcF9GZk0?oc=5)
+
+---
+
+### [Diabete e vista, il rischio invisibile: «Può danneggiare gli occhi anche senza sintomi» – I segnali pericolosi - Il Tirreno](https://news.google.com/rss/articles/CBMigwJBVV95cUxOOFA4cVNoU242NG5jYnJMck8wWjg2cEVXNGVmQmNOeEYwV2IycUUtU2RPY1FOcE5zU200MlpWWjdvcmxoRUVpelNVeDlXUzNiM185SWtEZC1LZmhYVFJ0ZFgxTVgzcDVmY3cxNktxNml2Q0NtNGQzTTV3cUptZFpHQXRXbjRERXRFWF9tUENTSzQzOGtNdWFncGF3aHMyYUJERF9Fb2J3U2xSZUtrZEJtWmRzZldvVkQzQ0xFTy1CbnFJTGx1aGRGOFRqYWhid01FOEhZRHRNSndwd0tOUGt2dE5kLXUtSmxaQUNsYkxpTzM0Q1BsX01fSFBhZVBnVVlRank0?oc=5)
+
+2026-12-02
+
+Fonte: [Il Tirreno](https://news.google.com/rss/articles/CBMigwJBVV95cUxOOFA4cVNoU242NG5jYnJMck8wWjg2cEVXNGVmQmNOeEYwV2IycUUtU2RPY1FOcE5zU200MlpWWjdvcmxoRUVpelNVeDlXUzNiM185SWtEZC1LZmhYVFJ0ZFgxTVgzcDVmY3cxNktxNml2Q0NtNGQzTTV3cUptZFpHQXRXbjRERXRFWF9tUENTSzQzOGtNdWFncGF3aHMyYUJERF9Fb2J3U2xSZUtrZEJtWmRzZldvVkQzQ0xFTy1CbnFJTGx1aGRGOFRqYWhid01FOEhZRHRNSndwd0tOUGt2dE5kLXUtSmxaQUNsYkxpTzM0Q1BsX01fSFBhZVBnVVlRank0?oc=5)
+
+---
+
+### [Farmaci per diabete e obesità: dopo un anno migliora la qualità degli spermatozoi, cosa rivela lo studio](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5)
+
+2026-12-02
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avvertenza</strong>: Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.
+</div>
