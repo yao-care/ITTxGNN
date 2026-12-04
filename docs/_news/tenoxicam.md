@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Tenoxicam?">
-<strong>Tenoxicam</strong> conta attualmente <strong>1 notizie</strong> e 8 indicazioni previste.
+<strong>Tenoxicam</strong> conta attualmente <strong>4 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,33 @@ Questa pagina combina le indicazioni previste dall’IA per Tenoxicam con le ult
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
 <li>trigeminal autonomic cephalalgia</li>
-<li>alopecia</li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 calvizie</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (4)
+
+### [Pettine elettrico contro la calvizie: cosa dice lo studio sui topi - Donne Magazine](https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTVHNlk5QWRMTkx5NS1iLVpkTWx1TDNlaGNaa180QzF6a3BoZjRZd1NaOFl4ZXhfRlBMUFFEYlFGbS1ZVHZPeFUyT3VNT1ZvMUZ1MEZiM0pjbU5NLXhJTlFPaEZsbjl6SU9lZHFoSE5yS2xmZFFETTRmYjhjUDZxMVA5dE9nZTdwYmEwbGxXaGFWRDc4QTJsNVNrUQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">calvizie</span>
+
+<span class="news-basis">Collegamento: “calvizie” → indicazione prevista «alopecia» (L5)</span>
+
+Fonte: [Donne Magazine](https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTVHNlk5QWRMTkx5NS1iLVpkTWx1TDNlaGNaa180QzF6a3BoZjRZd1NaOFl4ZXhfRlBMUFFEYlFGbS1ZVHZPeFUyT3VNT1ZvMUZ1MEZiM0pjbU5NLXhJTlFPaEZsbjl6SU9lZHFoSE5yS2xmZFFETTRmYjhjUDZxMVA5dE9nZTdwYmEwbGxXaGFWRDc4QTJsNVNrUQ?oc=5)
+
+---
+
+### [Addio calvizie? Il pettine bioelettronico che rigenera i follicoli in un mese promette magie - Everyeye Tech](https://news.google.com/rss/articles/CBMivgFBVV95cUxPT1pDWkowTDJxRnZOOENhT19CSUQtcFkxb3dHQ0VyUFBnZVhtdkZLdTVwY2dNOXJ2OTlUbU9wa0FOMlozU2lpaWFSRzlSNlZmRURZUThGbC1RWm14Tm9OU0tWWHdSMWNWeENVU3lCMzlPd1JWOWJhRGg1bkNVanhKejBVTXVZNGs5cThqMm1FUk9PVjEyVUdPRW5qZ0VkaFdRZXF6cjhtQkxOanZYVnNaYnU3Ym11dFlneWxNWjNB?oc=5)
+
+2026-12-01 <span class="news-indication-tag">calvizie</span>
+
+<span class="news-basis">Collegamento: “calvizie” → indicazione prevista «alopecia» (L5)</span>
+
+Fonte: [Everyeye Tech](https://news.google.com/rss/articles/CBMivgFBVV95cUxPT1pDWkowTDJxRnZOOENhT19CSUQtcFkxb3dHQ0VyUFBnZVhtdkZLdTVwY2dNOXJ2OTlUbU9wa0FOMlozU2lpaWFSRzlSNlZmRURZUThGbC1RWm14Tm9OU0tWWHdSMWNWeENVU3lCMzlPd1JWOWJhRGg1bkNVanhKejBVTXVZNGs5cThqMm1FUk9PVjEyVUdPRW5qZ0VkaFdRZXF6cjhtQkxOanZYVnNaYnU3Ym11dFlneWxNWjNB?oc=5)
+
+---
 
 ### [Emicrania. Non posso mica prendere una pastiglia ogni volta che ho mal di testa](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
 
@@ -49,6 +69,16 @@ Questa pagina combina le indicazioni previste dall’IA per Tenoxicam con le ult
 <span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
+
+---
+
+### [Un pettine elettrico contro la calvizie? Cosa dice lo studio che ha fatto ricrescere il pelo nei topi in 28 giorni](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaXQwZ2FQdF8wcmExanNnMUhKcGFTQXA1SVBnY0Nld3d2eUNsYkhRQmZicFdEU0lQOERkckVrVy1rTkR2TTFZUVR5QmttUWJxVk5HNWxxUjVoUWl1aDhxRngxLUZfZ0NhZW5HZHpPbFVqYk5mUWdnTkJFYVhSRzRoTk9KSXZVNEhiYTFRX3hzSGJRMWFTRXl1V0Y4WUtBSzVUYzIyUGlldExuZ0xGNHZYcGgtNlhvei1XbDBscWZMbUVMYkRjdUFIS2lROVZrbnVYanE0Zi1mcUc5V29kZlhvSXFUYlZfZGhmLXA2WkJOSzZINUJZYmFv?oc=5)
+
+2026-11-29 <span class="news-indication-tag">calvizie</span>
+
+<span class="news-basis">Collegamento: “calvizie” → indicazione prevista «alopecia» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaXQwZ2FQdF8wcmExanNnMUhKcGFTQXA1SVBnY0Nld3d2eUNsYkhRQmZicFdEU0lQOERkckVrVy1rTkR2TTFZUVR5QmttUWJxVk5HNWxxUjVoUWl1aDhxRngxLUZfZ0NhZW5HZHpPbFVqYk5mUWdnTkJFYVhSRzRoTk9KSXZVNEhiYTFRX3hzSGJRMWFTRXl1V0Y4WUtBSzVUYzIyUGlldExuZ0xGNHZYcGgtNlhvei1XbDBscWZMbUVMYkRjdUFIS2lROVZrbnVYanE0Zi1mcUc5V29kZlhvSXFUYlZfZGhmLXA2WkJOSzZINUJZYmFv?oc=5)
 
 ---
 

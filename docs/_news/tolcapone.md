@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Tolcapone?">
-<strong>Tolcapone</strong> conta attualmente <strong>8 notizie</strong> e 10 indicazioni previste.
+<strong>Tolcapone</strong> conta attualmente <strong>11 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Questa pagina combina le indicazioni previste dall’IA per Tolcapone con le ult
 <p><a href="{{ '/drugs/tolcapone/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (8)
+## Notizie correlate (11)
+
+### [Business plan con IA](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LekNSQXBodXk5QjJ0QUhpYlhYM3lnZzJsaEd0NUprQmRHV2F2dVFOSjFSVHFCZHo1UnBfeF9nYVBkd19qYXRSTXNHdlFvaGZ1cWI4NHl1TFhqbUxvT1JwRlc4SQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [remio](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LekNSQXBodXk5QjJ0QUhpYlhYM3lnZzJsaEd0NUprQmRHV2F2dVFOSjFSVHFCZHo1UnBfeF9nYVBkd19qYXRSTXNHdlFvaGZ1cWI4NHl1TFhqbUxvT1JwRlc4SQ?oc=5)
+
+---
+
+### [Previsioni Meteo Plan Checrouit Oggi - Fino a 15 Giorni](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HT1lRR0ROSFE5cmMyeHYtRXZLemROVnlDN1BFdV9aX0dJSXJOdnRuRTh5dGw0bVdEdXdpd2x3cHJhZG5QeVlBcFlqSEswSVdrd0VtVGJxTQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [3BMeteo](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HT1lRR0ROSFE5cmMyeHYtRXZLemROVnlDN1BFdV9aX0dJSXJOdnRuRTh5dGw0bVdEdXdpd2x3cHJhZG5QeVlBcFlqSEswSVdrd0VtVGJxTQ?oc=5)
+
+---
+
+### [Nvidia and Partners Plan Over 200,000 GPUs in Israel by 2030. That’s Good News for Nebius](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzdzTUpLZEFqaDBoZkVmV2tSS1JWQkZ4a25GVHNaV2JmaHlYSlQxMFZweEtITlBSTUtfVHAtaHRLRG1oY3ZHcTdXdERSMkxMQmJOXzdFaHR0VVJ3aGtibzhxOTYxMDB5SVhxV2tSOFhjeEpocTdESENxYnlsVXNaem1fYmlpMmJlbWxGOEpJbHI1Y2EwdW0xVE9nZlNLbVZDQ25uR3Nyb0lmWUhoQ2J0X2JBbUU4dw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzdzTUpLZEFqaDBoZkVmV2tSS1JWQkZ4a25GVHNaV2JmaHlYSlQxMFZweEtITlBSTUtfVHAtaHRLRG1oY3ZHcTdXdERSMkxMQmJOXzdFaHR0VVJ3aGtibzhxOTYxMDB5SVhxV2tSOFhjeEpocTdESENxYnlsVXNaem1fYmlpMmJlbWxGOEpJbHI1Y2EwdW0xVE9nZlNLbVZDQ25uR3Nyb0lmWUhoQ2J0X2JBbUU4dw?oc=5)
+
+---
 
 ### [La piazza Ragazze e Ragazzi del Salvemini 1990 di Casalecchio di Reno finalista al The Plan Award 2026](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNk54T3hOTllzak44RVdSd3JIa3FwMEhkLWpqWGp4QXhYaGN5QjB3YkJqY1RxTHJ6eDFhY3NaSi15OElrMFNOMGtKdGlKMmZtOEZqYWVBNm5CYkoxdm03eV9ibW54WWZTTUlXWTlVSVRDSDNEeV94eGE1OHAtYzVnaENFTTJaRFBZazdHM1NjQ05wMHNQU3VZbFR3VHMyTDZtZTlORURhdVpHcmNoUkcwTHI5WUQxY0RUMmh0RlRGTWptS19NNENkWHNsRzc2WFFTdDkyeg?oc=5)
 
@@ -54,16 +84,6 @@ Fonte: [Zarabazà](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNk54T3hO
 
 ---
 
-### [YouTube TV Hikes Price of Base Plan as Content Costs Rise](https://news.google.com/rss/articles/CBMiakFVX3lxTE5LNVhQM19UV09kTkN5RERaM2dTeS1hbTd3SHJBOVR0dDJTYl8zRmNraVNDT19lTmxCTGFhWkhrbkxza3pDdHREdzFwckpzQXI4c3lSUVVlcVc4OEJsbXBFWl8tbDcxMmpuNUE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE5LNVhQM19UV09kTkN5RERaM2dTeS1hbTd3SHJBOVR0dDJTYl8zRmNraVNDT19lTmxCTGFhWkhrbkxza3pDdHREdzFwckpzQXI4c3lSUVVlcVc4OEJsbXBFWl8tbDcxMmpuNUE?oc=5)
-
----
-
 ### [YouTube TV Raises Base Plan Price by $7 to $89.99 per Month](https://news.google.com/rss/articles/CBMiakFVX3lxTE9qLTlzOHZQUDJ3NENjTy1IWTM2WDBHem41X3ZnRENod2RDU0VBOGlBS3VDQnpPM3RpRmMxT1hQOXpsUzdIX0ltRFQybHlSN3hJUzhNbVB3R2QwdnJnOXZaVlJaOERqdnJXTlE?oc=5)
 
 2026-12-03 <span class="news-indication-tag">PLAN</span>
@@ -71,6 +91,16 @@ Fonte: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE5LNVhQM19UV09kT
 <span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fonte: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE9qLTlzOHZQUDJ3NENjTy1IWTM2WDBHem41X3ZnRENod2RDU0VBOGlBS3VDQnpPM3RpRmMxT1hQOXpsUzdIX0ltRFQybHlSN3hJUzhNbVB3R2QwdnJnOXZaVlJaOERqdnJXTlE?oc=5)
+
+---
+
+### [YouTube TV Hikes Price of Base Plan as Content Costs Rise](https://news.google.com/rss/articles/CBMiakFVX3lxTE5LNVhQM19UV09kTkN5RERaM2dTeS1hbTd3SHJBOVR0dDJTYl8zRmNraVNDT19lTmxCTGFhWkhrbkxza3pDdHREdzFwckpzQXI4c3lSUVVlcVc4OEJsbXBFWl8tbDcxMmpuNUE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE5LNVhQM19UV09kTkN5RERaM2dTeS1hbTd3SHJBOVR0dDJTYl8zRmNraVNDT19lTmxCTGFhWkhrbkxza3pDdHREdzFwckpzQXI4c3lSUVVlcVc4OEJsbXBFWl8tbDcxMmpuNUE?oc=5)
 
 ---
 

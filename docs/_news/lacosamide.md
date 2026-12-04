@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Lacosamide?">
-<strong>Lacosamide</strong> conta attualmente <strong>16 notizie</strong> e 10 indicazioni previste.
+<strong>Lacosamide</strong> conta attualmente <strong>19 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Lacosamide con le ul
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (16)
+## Notizie correlate (19)
+
+### [Le parole che John non voleva dire. La Tourette raccontata da I Swear - HuffPost Italia](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ01nUDVobVI2WnJNTFRGa3JNeldVM29IWFFUY0VXMUtUX3czajkzcjZidjZJNWxXM2JsM081bFhCaV9IZ19qaE51VlUxYV90QmFjeUptRmEzTzlpbjdNVDlOMnZwdEktMVZZSzNvdHBOT1hBNi1oM1F3ZWF1VDUyMmxmMWR3TXA0eUlQRzFFLVdfWnBYSlI0SDZiRFlob0lHS1lZeWg4RXZCU2pwbzg4djR5bmtVMklmcW4tYUhfSV90UjBzUXpFMWNPcVE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [HuffPost Italia](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ01nUDVobVI2WnJNTFRGa3JNeldVM29IWFFUY0VXMUtUX3czajkzcjZidjZJNWxXM2JsM081bFhCaV9IZ19qaE51VlUxYV90QmFjeUptRmEzTzlpbjdNVDlOMnZwdEktMVZZSzNvdHBOT1hBNi1oM1F3ZWF1VDUyMmxmMWR3TXA0eUlQRzFFLVdfWnBYSlI0SDZiRFlob0lHS1lZeWg4RXZCU2pwbzg4djR5bmtVMklmcW4tYUhfSV90UjBzUXpFMWNPcVE?oc=5)
+
+---
 
 ### [Corso Ecm (3 crediti) Fad gratuito per infermieri: "L'insonnia cronica nelle fragilità complesse: un nuovo approccio terapeutico nel rispetto della fisiologia del sonno" - Nurse Times](https://news.google.com/rss/articles/CBMikwJBVV95cUxPOFJKay1HeTM5bTVSSTEzYU9vR1F1SDMxaUdkc1ZPUXcwbTE2VHVua3ZyVk9fcEtEWVJDbV8tN3F1RjUzTWJpaWRLOUJEY3FrYkpRQW1TM3k1ZVJxXzBYcWZmMlhKWGpRd0xsZ0NLTlBuTDF5dWJVRjREQ2FzNUttMk9TNW1BRHVHeVBjSmQ2cE1jczZFaWhVbnFCTV9iYjJEeEtqWk1tZFk3Y3BWcHJiVnRnWkI3V2tGOVZoQ0ZUVUZCbFdZZURvMGMzWDYwXzBRa3F3STIyS0t3UzFlX1ZnSkNaRkJoR0ZSeFlteWFPaUhjREpXZnBQd25mOEdEVlhwS0E4anhNYVJuVGdvdW16ekZhSQ?oc=5)
 
@@ -74,13 +84,23 @@ Fonte: [Demócrata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNGhvbXh
 
 ---
 
+### [La sindrome di Tourette mi esaurisce arrivo a fine giornata molto provato Con Lillo? Ci tiene insieme ricatto reciproco conosciamo le nefandezze Zalone Crozza e Fiorello non sono il mio genere | parla Greg - Zazoom Social News](https://news.google.com/rss/articles/CBMiywJBVV95cUxQY0dpY3JyOUdTcklTOFF5NUJDWW41YkFTZEdKX2h0NGVwV3NCS2duWko0bWF4aFNoQWhiaTBNM2NuUWlEYkdvSDFKU1FkdjY1ZklmM3kxSmtmZ2JjMjRQNTJFRkxJN1JyQW9rcFZzVXB0QUxPbHNDSTc5U0h3OG5MYXlnRUVHdkIybm54N2ZwVm85M25zdW42SG9HbkNybnR3ajd6QXZ0aGtsdWxfN2VnVjlPOTE1bTAtZmVMR3l5eFllY2dTN1BXRDU0Z0lxTmZzOEgzbl9RQWtrNC16QjZKUGM1VGlnRnVrUXA1TGE4VHVzVDJyOWZWWUU5ZWZZUENxVS15UlBnNDI3eFlmQ1hiTWRaVTAwdERlUk5EV0VvZjE4TzZuYU91RVd4cHNhc1ZVaVkteGdhUW1OeXo5VUxUSnNvVGlka1dxUm9V?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywJBVV95cUxQY0dpY3JyOUdTcklTOFF5NUJDWW41YkFTZEdKX2h0NGVwV3NCS2duWko0bWF4aFNoQWhiaTBNM2NuUWlEYkdvSDFKU1FkdjY1ZklmM3kxSmtmZ2JjMjRQNTJFRkxJN1JyQW9rcFZzVXB0QUxPbHNDSTc5U0h3OG5MYXlnRUVHdkIybm54N2ZwVm85M25zdW42SG9HbkNybnR3ajd6QXZ0aGtsdWxfN2VnVjlPOTE1bTAtZmVMR3l5eFllY2dTN1BXRDU0Z0lxTmZzOEgzbl9RQWtrNC16QjZKUGM1VGlnRnVrUXA1TGE4VHVzVDJyOWZWWUU5ZWZZUENxVS15UlBnNDI3eFlmQ1hiTWRaVTAwdERlUk5EV0VvZjE4TzZuYU91RVd4cHNhc1ZVaVkteGdhUW1OeXo5VUxUSnNvVGlka1dxUm9V?oc=5) · [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMi4gJBVV95cUxNLUtoSnhaeWhCX2VqUnZaYko1VWd1V0xPemdsQ004MWFIWmxJZjZQNDR5NzJka2t1dFhDYzRnTFVnU1M3WWQyV1RNNHRiSjdhTzUwSFpuUGo1eFJBVUZSbmREcmstTTgxOE1OMDBkZHZoYmw3ZWlfam9HWEgzcW1ZVXpESE5ZU0NvVnNxTVpDRHJGT0J6dWNlUVZYSTkxRlBvcVhCYjhjd25fUy1mTEhyeWZXSzVMdUFGLTZlV2tyeEMweXFqTW02WFNTeHAtVVNTUU03cmpOYWs0YVpiemNoell2Q3hRWmJ2MndxQm0zMlVmTUR1a1gtQk51Z3I2Szlka3NMSjhQX1ZBSTRvN2sybG4zUEZLcThlNzJnYzRNVnlxcXVIWmlHVXJOYnlqUmFXT2xMWWtCRE1pck1xS3dXcElsY2JEZ0VLVVVmVHFJOFdMeUE0elBpck1yemV6MHN1Umc?oc=5)
+
+---
+
 ### [Insonnia, un ddl per riconoscerla e inserirla nel Piano cronicità](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYzNOSVEzdC1mQUZ1ZGFiOHdqdjlHbEJZb2hoY0dWSFZvN0pWc0ZJN0hCcGRsZlBoQU5jSWdrV0dVX0pHcDlYY2JaSC1IRFhoNkpPdFBDaC02WnlKWDFiS1UzbkZ2dWRqWDFHZUtycEJyRi1QYS1FelZBUGZJZnJ6TVJqWmRzYXhPa09CTXI5ckwwd2MwbVVPMGhyX3V2S3lXdG9aeWx0UjBjT0hKcUlmbEhWSjF5QWNDOHVDekNMZTNoU0JmQ2xTcVVQUGNqbldjM19JaHZhOGJmSmhnY25qajI2VzhYQ1p4aEtMWjdTTlN3eXJTQkVN?oc=5)
 
 2026-12-02 <span class="news-indication-tag">Insonnia</span>
 
 <span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
 
-Fonte: [ANSA](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYzNOSVEzdC1mQUZ1ZGFiOHdqdjlHbEJZb2hoY0dWSFZvN0pWc0ZJN0hCcGRsZlBoQU5jSWdrV0dVX0pHcDlYY2JaSC1IRFhoNkpPdFBDaC02WnlKWDFiS1UzbkZ2dWRqWDFHZUtycEJyRi1QYS1FelZBUGZJZnJ6TVJqWmRzYXhPa09CTXI5ckwwd2MwbVVPMGhyX3V2S3lXdG9aeWx0UjBjT0hKcUlmbEhWSjF5QWNDOHVDekNMZTNoU0JmQ2xTcVVQUGNqbldjM19JaHZhOGJmSmhnY25qajI2VzhYQ1p4aEtMWjdTTlN3eXJTQkVN?oc=5) · [ANSA](https://news.google.com/rss/articles/CBMilAJBVV95cUxNRXo4czd6WlM0ajlZeUVHczNqN2FIQ3BrR3NDWEtyczFwNlJHWlNvRTA1VnQ4OE9IRGpzQXhMMW9LRXJ0T19IbWFaNzRKcDNPVHlmZktYWGtoRUd3bUNTdXpVU2lDN1N5ZFZPLW9uUDRCdDJ1dmVvWEdlUHhvS3I2empObWxtR3RpZ3MteHI0cXl0NTlvMmx1MWZTQ0JKYTVWWk1XZEd1U2ZvaExJTnR0SEttb2syWnFnLURqOU51TGk1MlJ2cllQMmw2WjhFbVBpNmJCVTJ2SzZQcHZTSFdoc1JwMExvT2Y3dGgxNGQyRFVlZ1RQRGV1U2s1LU85bEowbHVJRHdYSDdMVnlPNTNxaXhyQnE?oc=5)
+Fonte: [ANSA](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYzNOSVEzdC1mQUZ1ZGFiOHdqdjlHbEJZb2hoY0dWSFZvN0pWc0ZJN0hCcGRsZlBoQU5jSWdrV0dVX0pHcDlYY2JaSC1IRFhoNkpPdFBDaC02WnlKWDFiS1UzbkZ2dWRqWDFHZUtycEJyRi1QYS1FelZBUGZJZnJ6TVJqWmRzYXhPa09CTXI5ckwwd2MwbVVPMGhyX3V2S3lXdG9aeWx0UjBjT0hKcUlmbEhWSjF5QWNDOHVDekNMZTNoU0JmQ2xTcVVQUGNqbldjM19JaHZhOGJmSmhnY25qajI2VzhYQ1p4aEtMWjdTTlN3eXJTQkVN?oc=5)
 
 ---
 
@@ -141,6 +161,16 @@ Fonte: [ANSA](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGR3UGdtMnVfM
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [Sanità Oggi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE9FT0Ntc1M2LTNXZmpEOHVENjUwOVQtNEVQQ2dya0ZPbWpLdDJnTmV1aHJUVFdmOTcxeGtDZUNQMmptQkhyY3g4M3B1ZTRJUjhkVm5iUjhFd29GVmRFVEZtMmE3ZGFTMmsyaDg0YUdlcGZCVHk1cHlsSV80MkpWSVdHb0pKYWpjV2xNLW5WWFFtS0hfNkpPSTM2MA?oc=5)
+
+---
+
+### [I Swear - È più forte di me, recensione: uno straordinario Robert Aramayo racconta la Tourette](https://news.google.com/rss/articles/CBMicEFVX3lxTE1DLVFVWDB2X3ZaMmtUbVFkZjg3VFBGQXgxSHBDQ2FScUpZdlBXZUNobHBVZnBXMGluTnJGc3o1cmZ1R0FSek5vTWZyYlVvVUJHVzU1N0dBaDNWMy12Ull2ZVRaQy0xZnQwR3IxazhpUlU?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Spettacolo.eu](https://news.google.com/rss/articles/CBMicEFVX3lxTE1DLVFVWDB2X3ZaMmtUbVFkZjg3VFBGQXgxSHBDQ2FScUpZdlBXZUNobHBVZnBXMGluTnJGc3o1cmZ1R0FSek5vTWZyYlVvVUJHVzU1N0dBaDNWMy12Ull2ZVRaQy0xZnQwR3IxazhpUlU?oc=5)
 
 ---
 

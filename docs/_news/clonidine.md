@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Clonidine?">
-<strong>Clonidine</strong> conta attualmente <strong>10 notizie</strong> e 10 indicazioni previste.
+<strong>Clonidine</strong> conta attualmente <strong>13 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Clonidine con le ult
 <p><a href="{{ '/drugs/clonidine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (10)
+## Notizie correlate (13)
+
+### [Le parole che John non voleva dire. La Tourette raccontata da I Swear - HuffPost Italia](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ01nUDVobVI2WnJNTFRGa3JNeldVM29IWFFUY0VXMUtUX3czajkzcjZidjZJNWxXM2JsM081bFhCaV9IZ19qaE51VlUxYV90QmFjeUptRmEzTzlpbjdNVDlOMnZwdEktMVZZSzNvdHBOT1hBNi1oM1F3ZWF1VDUyMmxmMWR3TXA0eUlQRzFFLVdfWnBYSlI0SDZiRFlob0lHS1lZeWg4RXZCU2pwbzg4djR5bmtVMklmcW4tYUhfSV90UjBzUXpFMWNPcVE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [HuffPost Italia](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ01nUDVobVI2WnJNTFRGa3JNeldVM29IWFFUY0VXMUtUX3czajkzcjZidjZJNWxXM2JsM081bFhCaV9IZ19qaE51VlUxYV90QmFjeUptRmEzTzlpbjdNVDlOMnZwdEktMVZZSzNvdHBOT1hBNi1oM1F3ZWF1VDUyMmxmMWR3TXA0eUlQRzFFLVdfWnBYSlI0SDZiRFlob0lHS1lZeWg4RXZCU2pwbzg4djR5bmtVMklmcW4tYUhfSV90UjBzUXpFMWNPcVE?oc=5)
+
+---
 
 ### [Falsi miti sull'emicrania: i 10 errori più comuni su farmaci e crisi - My Personal Trainer](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWlhXM2tkUlZTa0pPWlQ1WWR1VkNsRGRlU2pma1lzT0xmYno1OWRoVEhOUzVqRDFDUnI5a0M4YnVXT01FZ01QdW1TeVJtb3RTaEFkRGFPdkgzTUpkbjd1TlBOVjVOOV9lcVlJdVlXcW9aakFoeWNaN0xQMU9ISzNwaVZ3NV82N19QSG8yRHhCWG8zUXNZdVQyM002Mk1vbzY0ZGhTVHR1WnVpMWNnOFJoZFRGNUFDSG9uU0JrU3BwTWVJS0dMWnNTSHQxSmxhTlVjbG1UbEw1clJOZw?oc=5)
 
@@ -61,6 +71,16 @@ Fonte: [My Personal Trainer](https://news.google.com/rss/articles/CBMi2gFBVV95cU
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [Demócrata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNGhvbXhNLXRXZ3J1WjFuMlJLalEwcEdNZDBRWnZfRlY2cXBTeVJmMThRUDdXemVLWlpGSUc1eFZoOXB2eTN4V3N3eURnc0tSVm5HazNCdlBkS1pGQnJTY2w4ZjJzcHFjaG5leENUU0c0OC10c2xBbU5pYk1EczhkYXZmdzlkZDBOeXlXcGh5RW50bmdHYnlXdHY1VDNSNV8zVnBvRzFjTFIxSGFhOGE3QWhVRElCWHhGbzFZc0h4LUYzQTFVZ2xqLVU3UnFHRmdlRjVBb3RQbDhySEtDZ0xndWdXdl9WZjlOczFQODVZaVnSAfABQVVfeXFMTTRob214TS10V2dydVoxbjJSS2pRMHBHTWQwUVp2X0ZWNnFwU3lSZjE4UVA3V3plS1paRklHNXhWaDlwdnkzeFdzd3lEZ3NLUlZuR2szQnZQZEtaRkJyU2NsOGYyc3BxY2huZXhDVFNHNDgtdHNsQW1OaWJNRHM4ZGF2Znc5ZGQwTnl5V3BoeUVudG5nR2J5V3R2NVQzUjVfM1Zwb0cxY0xSMUhhYThhN0FoVURJQlh4Rm8xWXNIeC1GM0ExVWdsai1VN1JxR0ZnZUY1QW90UGw4ckhLQ2dMZ3VnV3ZfVmY5TnMxUDg1WWlZ?oc=5)
+
+---
+
+### [La sindrome di Tourette mi esaurisce arrivo a fine giornata molto provato Con Lillo? Ci tiene insieme ricatto reciproco conosciamo le nefandezze Zalone Crozza e Fiorello non sono il mio genere | parla Greg - Zazoom Social News](https://news.google.com/rss/articles/CBMiywJBVV95cUxQY0dpY3JyOUdTcklTOFF5NUJDWW41YkFTZEdKX2h0NGVwV3NCS2duWko0bWF4aFNoQWhiaTBNM2NuUWlEYkdvSDFKU1FkdjY1ZklmM3kxSmtmZ2JjMjRQNTJFRkxJN1JyQW9rcFZzVXB0QUxPbHNDSTc5U0h3OG5MYXlnRUVHdkIybm54N2ZwVm85M25zdW42SG9HbkNybnR3ajd6QXZ0aGtsdWxfN2VnVjlPOTE1bTAtZmVMR3l5eFllY2dTN1BXRDU0Z0lxTmZzOEgzbl9RQWtrNC16QjZKUGM1VGlnRnVrUXA1TGE4VHVzVDJyOWZWWUU5ZWZZUENxVS15UlBnNDI3eFlmQ1hiTWRaVTAwdERlUk5EV0VvZjE4TzZuYU91RVd4cHNhc1ZVaVkteGdhUW1OeXo5VUxUSnNvVGlka1dxUm9V?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywJBVV95cUxQY0dpY3JyOUdTcklTOFF5NUJDWW41YkFTZEdKX2h0NGVwV3NCS2duWko0bWF4aFNoQWhiaTBNM2NuUWlEYkdvSDFKU1FkdjY1ZklmM3kxSmtmZ2JjMjRQNTJFRkxJN1JyQW9rcFZzVXB0QUxPbHNDSTc5U0h3OG5MYXlnRUVHdkIybm54N2ZwVm85M25zdW42SG9HbkNybnR3ajd6QXZ0aGtsdWxfN2VnVjlPOTE1bTAtZmVMR3l5eFllY2dTN1BXRDU0Z0lxTmZzOEgzbl9RQWtrNC16QjZKUGM1VGlnRnVrUXA1TGE4VHVzVDJyOWZWWUU5ZWZZUENxVS15UlBnNDI3eFlmQ1hiTWRaVTAwdERlUk5EV0VvZjE4TzZuYU91RVd4cHNhc1ZVaVkteGdhUW1OeXo5VUxUSnNvVGlka1dxUm9V?oc=5) · [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMi4gJBVV95cUxNLUtoSnhaeWhCX2VqUnZaYko1VWd1V0xPemdsQ004MWFIWmxJZjZQNDR5NzJka2t1dFhDYzRnTFVnU1M3WWQyV1RNNHRiSjdhTzUwSFpuUGo1eFJBVUZSbmREcmstTTgxOE1OMDBkZHZoYmw3ZWlfam9HWEgzcW1ZVXpESE5ZU0NvVnNxTVpDRHJGT0J6dWNlUVZYSTkxRlBvcVhCYjhjd25fUy1mTEhyeWZXSzVMdUFGLTZlV2tyeEMweXFqTW02WFNTeHAtVVNTUU03cmpOYWs0YVpiemNoell2Q3hRWmJ2MndxQm0zMlVmTUR1a1gtQk51Z3I2Szlka3NMSjhQX1ZBSTRvN2sybG4zUEZLcThlNzJnYzRNVnlxcXVIWmlHVXJOYnlqUmFXT2xMWWtCRE1pck1xS3dXcElsY2JEZ0VLVVVmVHFJOFdMeUE0elBpck1yemV6MHN1Umc?oc=5)
 
 ---
 
@@ -111,6 +131,16 @@ Fonte: [Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.goog
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [Sanità Oggi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE9FT0Ntc1M2LTNXZmpEOHVENjUwOVQtNEVQQ2dya0ZPbWpLdDJnTmV1aHJUVFdmOTcxeGtDZUNQMmptQkhyY3g4M3B1ZTRJUjhkVm5iUjhFd29GVmRFVEZtMmE3ZGFTMmsyaDg0YUdlcGZCVHk1cHlsSV80MkpWSVdHb0pKYWpjV2xNLW5WWFFtS0hfNkpPSTM2MA?oc=5)
+
+---
+
+### [I Swear - È più forte di me, recensione: uno straordinario Robert Aramayo racconta la Tourette](https://news.google.com/rss/articles/CBMicEFVX3lxTE1DLVFVWDB2X3ZaMmtUbVFkZjg3VFBGQXgxSHBDQ2FScUpZdlBXZUNobHBVZnBXMGluTnJGc3o1cmZ1R0FSek5vTWZyYlVvVUJHVzU1N0dBaDNWMy12Ull2ZVRaQy0xZnQwR3IxazhpUlU?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Spettacolo.eu](https://news.google.com/rss/articles/CBMicEFVX3lxTE1DLVFVWDB2X3ZaMmtUbVFkZjg3VFBGQXgxSHBDQ2FScUpZdlBXZUNobHBVZnBXMGluTnJGc3o1cmZ1R0FSek5vTWZyYlVvVUJHVzU1N0dBaDNWMy12Ull2ZVRaQy0xZnQwR3IxazhpUlU?oc=5)
 
 ---
 

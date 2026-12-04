@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Adrenalina. 3 indicazioni previste."
 permalink: /news/adrenalina/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Notizie su Adrenalina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Adrenalina?">
-<strong>Adrenalina</strong> conta attualmente <strong>2 notizie</strong> e 3 indicazioni previste.
+<strong>Adrenalina</strong> conta attualmente <strong>3 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Questa pagina combina le indicazioni previste dall’IA per Adrenalina con le ul
 <p><a href="{{ '/drugs/adrenalina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (2)
+## Notizie correlate (3)
 
 ### [Bpco, Vultaggio (Aou Careggi): "Necessario individuare candidati alle nuove terapie" - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa24zaEtWV0tUMkpCcFVubHdYMlc5cGhXc0hzSUxYSnZDSnFNa05CTFlxY1JvZTczOVpxa2V4UDBxZUQzeE91SU84N0R5bTZLbWpsLTlpaXFnV0pHTFYyR1FHNGxmYm9aMkpIR3ZOTzNNUl85X3huNGxBWXpkM2QwTHBWZmJWZzRtWkVPZGE4ZDF5b2NZb1ZQMDh2cC1vZmd3ZUdxNUdVNnhfNGFSa3libERFRkM1N0R5Vm9CcVFiTnpUZ3hmX3pEOEhKSEN6bS00ZVBhQ0pLM19HQ2NPclJz0gHeAUFVX3lxTE80TWx6bmxLTW8yY1hjMG5NeW92ZTQ5bFNWbmpWaEVvMENWYVI4WG45ZHpfM2FseHZydjB1RUVLbDZQbTY5T0thbVBoNXBzbTFBS2d3Rkh4UUJoMkgxaDZmOXBYclljOUdlQ0lHZUJBcW5vXzZMM3NoblZpM3EtY1FmZVZDYVo2dmJxQ3BjWFNBWldaUE9HZFdobXlUV2V6blExQTc2Q2J0azdfVkFoOGxhUE5PTlZHcFlRSWYwUWdnRlZ1MTFyUmRtQVdzbnJaVFFWdVhfM21VV2R5c2tDZw?oc=5)
 
@@ -54,6 +54,16 @@ Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi3w
 <span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
 
 Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNNjJBcXQ5UXhXSV9jYzNPMWVNbE1mNm9LaEVhaGJsTTVSckdkQlBIcGJzaktZc2lna3N2c1RsaU04amtvU1ZtSGhINVRnR2x1LUp0R0xmdWE2SU5SNzlTWGJwTF9mcWVzcmxiS3dWVnpsU19pSUpCdWlnRlBtR2ltTEFWeldwSy11T1RrMXhJMzhmZ3lhMGpmakNiTGt2UklibHlWRWhxMm4yalF3dE82Tk5BWERNQmlaZEFhVlVpUGNpNWxq?oc=5)
+
+---
+
+### [Michelle Valentino, morta dopo aver mangiato la pizza. L'allergologo Gangemi: «L'adrenalina è l'unico strumento salvavita» - Il Mattino](https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmdoNlZ0by1LSmxDY1I3TVVZYjZlaWF5LXpWX21WTjNmYUV6WFlBaUZCQXhCQlBkNEY4WFk0VzBvOFdCd2JGb24xT2w4Tm5ZNXlHUGFCWTBLUGpZQkxvdnVwYUpGd3FkN2UxaGE5T3pLeXV2cWIwdU13d0l1emI0ZlZMSkJiQVFtQUQ2MWhSTkJsbjV2X0pmZ0JVMC1uSlB6VFNsMkZ3c21wT0I2OGU40gGqAUFVX3lxTFAzRWNmM1ZTQ0pmcFVnbmlHek54Rk51Q1hEaTJrOXN1dnhXUmpsUlVDYUplaEs4MEJ2RnBXbWpnYWk3WlhTQkNBUW42QVl2eUxsWG1qQXY4aUxzRmlleXQ2bHB0Nk5FNjQ5OWtQWk1mbG1yQW0zQlZ1TjRNR2ZoYmVHemRlTjVRY1J1Y01VaDU0ck12UVdWMFBWd2NGcGtVY1VIZlhlWC15VlBn?oc=5)
+
+2026-11-29 <span class="news-drug-tag">Adrenalina</span>
+
+<span class="news-basis">Collegamento: “adrenalina” → la notizia menziona questo farmaco</span>
+
+Fonte: [Il Mattino](https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmdoNlZ0by1LSmxDY1I3TVVZYjZlaWF5LXpWX21WTjNmYUV6WFlBaUZCQXhCQlBkNEY4WFk0VzBvOFdCd2JGb24xT2w4Tm5ZNXlHUGFCWTBLUGpZQkxvdnVwYUpGd3FkN2UxaGE5T3pLeXV2cWIwdU13d0l1emI0ZlZMSkJiQVFtQUQ2MWhSTkJsbjV2X0pmZ0JVMC1uSlB6VFNsMkZ3c21wT0I2OGU40gGqAUFVX3lxTFAzRWNmM1ZTQ0pmcFVnbmlHek54Rk51Q1hEaTJrOXN1dnhXUmpsUlVDYUplaEs4MEJ2RnBXbWpnYWk3WlhTQkNBUW42QVl2eUxsWG1qQXY4aUxzRmlleXQ2bHB0Nk5FNjQ5OWtQWk1mbG1yQW0zQlZ1TjRNR2ZoYmVHemRlTjVRY1J1Y01VaDU0ck12UVdWMFBWd2NGcGtVY1VIZlhlWC15VlBn?oc=5)
 
 ---
 

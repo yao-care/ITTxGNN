@@ -1,0 +1,62 @@
+---
+layout: default
+title: "Notizie su aneurisma cerebrale (brain aneurysm)"
+parent: Notizie sulla salute
+nav_exclude: true
+description: "Notizie sulla salute su aneurisma cerebrale (brain aneurysm). 3 notizie, 1 farmaci correlati."
+permalink: /news/brain-aneurysm/
+last_modified_at: 2026-12-04
+---
+
+# Notizie su aneurisma cerebrale (brain aneurysm)
+
+[← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quali notizie riguardano aneurisma cerebrale (brain aneurysm)?">
+<strong>aneurisma cerebrale (brain aneurysm)</strong> conta attualmente <strong>3 notizie</strong> e 1 farmaci correlati.
+</p>
+
+<div class="key-takeaway">
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «aneurisma cerebrale» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Farmaci con un'indicazione prevista correlata</strong>
+<p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/cyclosporine/' | relative_url }}">Cyclosporine</a></li>
+</ul>
+</div>
+
+## Notizie correlate (3)
+
+### [Penélope Cruz e il sospetto aneurisma cerebrale: «Ho continuato a recitare»](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmhvckZ5VGlmSkMtdU82N3ZZWm9aSUlNdXVvdkg0WU5vc1M3SDhZdUhkdUpoa1VCS3QyZUllR3VFV0JNZ2RXUkRnVGw3eFh2TnBfemlsNUotbERqUHM4M19HWHlXUTVrMnhKdmRMeFcwYXV1d3VxMExCdjhvbXdzRkRENklraTRpSEk5OWtiMnFZQ3p1MzJMS1Y1SUUzNlFl?oc=5)
+
+2026-12-02
+
+Fonte: [bigodino.it](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmhvckZ5VGlmSkMtdU82N3ZZWm9aSUlNdXVvdkg0WU5vc1M3SDhZdUhkdUpoa1VCS3QyZUllR3VFV0JNZ2RXUkRnVGw3eFh2TnBfemlsNUotbERqUHM4M19HWHlXUTVrMnhKdmRMeFcwYXV1d3VxMExCdjhvbXdzRkRENklraTRpSEk5OWtiMnFZQ3p1MzJMS1Y1SUUzNlFl?oc=5)
+
+---
+
+### [Penélope Cruz | Il medico mi ha detto che potevo avere un aneurisma cerebrale Ho continuato a recitare Una di quelle giornate che non dimenticherò mai - Zazoom Social News](https://news.google.com/rss/articles/CBMimwJBVV95cUxPYWFlQkVWakhZUlBEM1dOYy16eF9pWTBxVEZqNG93eFlnalFnSHZPOTZTazM5bTR0UmJveFVHVUR6VjgzQUZNeVdpOWFJMlZtX1d1N2M2WUkzM0s3TVRBY3J2ellpRkVzeV9pcmpFMWc3dlZhUm9RMVF2dnFxcl9uTHBDWlU4eVlQUmVHNWx1RjJJMXZnNUlXSS1fT004RlBVa2I2aU1YakpLSU95SEV0VFRWR1ZRNUJrazZKcXlUaTlOSGJjMmxWVC1FRG13WjdMUngtUzJWYXdHUVdWcVctLVZpLS0xMFRvbUZOeEJFaE41WUxlQnAwWmlwRGxDbl9DaE9PMExISGEwX2tZdzFwOUxmdXJwTXVaaThj?oc=5)
+
+2026-12-02
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMimwJBVV95cUxPYWFlQkVWakhZUlBEM1dOYy16eF9pWTBxVEZqNG93eFlnalFnSHZPOTZTazM5bTR0UmJveFVHVUR6VjgzQUZNeVdpOWFJMlZtX1d1N2M2WUkzM0s3TVRBY3J2ellpRkVzeV9pcmpFMWc3dlZhUm9RMVF2dnFxcl9uTHBDWlU4eVlQUmVHNWx1RjJJMXZnNUlXSS1fT004RlBVa2I2aU1YakpLSU95SEV0VFRWR1ZRNUJrazZKcXlUaTlOSGJjMmxWVC1FRG13WjdMUngtUzJWYXdHUVdWcVctLVZpLS0xMFRvbUZOeEJFaE41WUxlQnAwWmlwRGxDbl9DaE9PMExISGEwX2tZdzFwOUxmdXJwTXVaaThj?oc=5)
+
+---
+
+### [Penélope Cruz: «Mi hanno detto che potevo avere un aneurisma cerebrale mentre stavo per girare La Bola Negra. Quando dico che recitare salva, lo dico sul serio» - Vanity Fair Italia](https://news.google.com/rss/articles/CBMilAFBVV95cUxOOHNaVndmME92eDd1cUpMTEtoMWNsQ3BUcHZkZWl0SjVZQ3lIb09kTUM4T1BRZmNuSUkzVF9iREdGaEt1c2tHVUpOSGItLXBhRkh4d1NSQlVzLWR6dnNCUWlhZXVzNzZ6ZHFucUt1SEpJNVY4SDlURXo0bUxWZTVWYnpvaDF0WEJKbjltMHNxdURndnc2?oc=5)
+
+2026-12-02
+
+Fonte: [Vanity Fair Italia](https://news.google.com/rss/articles/CBMilAFBVV95cUxOOHNaVndmME92eDd1cUpMTEtoMWNsQ3BUcHZkZWl0SjVZQ3lIb09kTUM4T1BRZmNuSUkzVF9iREdGaEt1c2tHVUpOSGItLXBhRkh4d1NSQlVzLWR6dnNCUWlhZXVzNzZ6ZHFucUt1SEpJNVY4SDlURXo0bUxWZTVWYnpvaDF0WEJKbjltMHNxdURndnc2?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avvertenza</strong>: Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.
+</div>

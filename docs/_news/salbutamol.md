@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Salbutamol. 8 indicazioni previste."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Notizie su Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Salbutamol?">
-<strong>Salbutamol</strong> conta attualmente <strong>3 notizie</strong> e 8 indicazioni previste.
+<strong>Salbutamol</strong> conta attualmente <strong>7 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Questa pagina combina le indicazioni previste dall’IA per Salbutamol con le ul
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (3)
+## Notizie correlate (7)
+
+### [Allergie alimentari, Mirenda propone un bollino per i locali sicuri contro l'anafilassi](https://news.google.com/rss/articles/CBMilwFBVV95cUxOelNTYjRpSzYzbnVlUHRTcmt0OXZQaGwwcTZheXpZVURBaV9jaXdPNElET2V2b2pJQ1dpbTJuQ21CZXB4Y2Vsd04zR3JPMnk3SXE3UUFzbzZlLVJPRlJncE5OVVN1Vm8wdFk3YmlELWZiclV4c004Z0FVbmpKRlE1VFJzT0R4eXZwUFVDdkhYTDJyX3VRV1dR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">anafilassi</span>
+
+<span class="news-basis">Collegamento: “anafilassi” → indicazione prevista «anaphylaxis» (L5)</span>
+
+Fonte: [CataniaToday](https://news.google.com/rss/articles/CBMilwFBVV95cUxOelNTYjRpSzYzbnVlUHRTcmt0OXZQaGwwcTZheXpZVURBaV9jaXdPNElET2V2b2pJQ1dpbTJuQ21CZXB4Y2Vsd04zR3JPMnk3SXE3UUFzbzZlLVJPRlJncE5OVVN1Vm8wdFk3YmlELWZiclV4c004Z0FVbmpKRlE1VFJzT0R4eXZwUFVDdkhYTDJyX3VRV1dR?oc=5)
+
+---
+
+### [Anafilassi. Troppi giovani ne pagano le conseguenze](https://news.google.com/rss/articles/CBMiowFBVV95cUxQR191TGFrSnFyTGtmQUNvVlk4ejc4MTkzTG16NFh2S25nN0tlc3g3Y3EycmFzWVNxemJGa2RaalJZbEl1cmRnT2xPZjBUY0tMQXJicVpFcjhVQVMyZGVQdDJnN0RKTlRIUmZUNU5LdkJIbzFTOS03d1djTHBvQWtaQV8wTTRtM1R2cXh6SXpxSW1ScEtjOFVGQVNNclJ3c09SNkF3?oc=5)
+
+2026-12-01 <span class="news-indication-tag">anafilassi</span>
+
+<span class="news-basis">Collegamento: “anafilassi” → indicazione prevista «anaphylaxis» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiowFBVV95cUxQR191TGFrSnFyTGtmQUNvVlk4ejc4MTkzTG16NFh2S25nN0tlc3g3Y3EycmFzWVNxemJGa2RaalJZbEl1cmRnT2xPZjBUY0tMQXJicVpFcjhVQVMyZGVQdDJnN0RKTlRIUmZUNU5LdkJIbzFTOS03d1djTHBvQWtaQV8wTTRtM1R2cXh6SXpxSW1ScEtjOFVGQVNNclJ3c09SNkF3?oc=5)
+
+---
+
+### [Allergia al latte, il caso di Michelle Valentino: quali sono i sintomi e come riconoscere l'anafilassi - Corriere della Sera](https://news.google.com/rss/articles/CBMivAJBVV95cUxNdEFRUXUxRV9LYnM0UERmNWpuMWpaVnpRRUU2dDBBcWwyckpMaGJrNVRJd0NGNWZ6cGl5ZVNXZFo1ajhjZDBBbGtPWi1MWUF1SlpadEJRMUtMbEhpM0NmYjloeVlaa3FNREFkRk9jck9NQjc3dnVRTmNwVlVQS1lhc1kxTnY2U0tGbTV1U2FwOWNEOFZ3U1NYOGZDVDhlbklxa0hPeGl2RVdWRTMwcG9OaUwzTDdvSFE4TXh5X2dtWFVqUzU1MFhtSmF6dS13dXlGRVpoVU5WWU5LLXZCdVMxUVd4YlRKa1c3b194OFNKTFNnQ1B4X0FkVmpfdk9SMWZHNGFuTHFtVjd1eGNxYlhDMDNBb215RzVHQzczMi1zOWVzVTZiOW9nazItRmt6SXBTOVg5TVVqLWNxR1JS0gHCAkFVX3lxTE1mSGxwY0hKWS1oR2pfOG1WY2FHS1JhWjJSOGpaWjl5bFREZmMxOThNbUxuMnZ0Um1YT2J3Um8zVlFjOWN2OVlwZ0VreTRWTTJ4RWZBOGNRVk5odnVCLVFtS3RfTXk2S2NHUjVZTm8tRlV0LTNwcjdBbktaakFMWEEzbW55UE5zVVFQWnBBMmhrSW1Jbl9PWW1xTDVwdE82NUQ2a1VGZ201QnRSd3FJd092THZjRERxV3B0amRiYVRSenY5WU82Ti1OU0VlOVRrZk1QdUwwdW4tYlFHU093eWdObFYxVGFOY1VuQW83bG8xOTFhSlJMNURHUEhXZVBVNWI1RFFta1hDSVpGTXprZjB2T3Z0YnhzYVdCWXItZG1pMnJxSk8wQ1VqX3VZZGFNRVQxMGhzWUNNTVBLSTVOanFiWnc?oc=5)
+
+2026-11-30 <span class="news-indication-tag">anafilassi</span>
+
+<span class="news-basis">Collegamento: “anafilassi” → indicazione prevista «anaphylaxis» (L5)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMivAJBVV95cUxNdEFRUXUxRV9LYnM0UERmNWpuMWpaVnpRRUU2dDBBcWwyckpMaGJrNVRJd0NGNWZ6cGl5ZVNXZFo1ajhjZDBBbGtPWi1MWUF1SlpadEJRMUtMbEhpM0NmYjloeVlaa3FNREFkRk9jck9NQjc3dnVRTmNwVlVQS1lhc1kxTnY2U0tGbTV1U2FwOWNEOFZ3U1NYOGZDVDhlbklxa0hPeGl2RVdWRTMwcG9OaUwzTDdvSFE4TXh5X2dtWFVqUzU1MFhtSmF6dS13dXlGRVpoVU5WWU5LLXZCdVMxUVd4YlRKa1c3b194OFNKTFNnQ1B4X0FkVmpfdk9SMWZHNGFuTHFtVjd1eGNxYlhDMDNBb215RzVHQzczMi1zOWVzVTZiOW9nazItRmt6SXBTOVg5TVVqLWNxR1JS0gHCAkFVX3lxTE1mSGxwY0hKWS1oR2pfOG1WY2FHS1JhWjJSOGpaWjl5bFREZmMxOThNbUxuMnZ0Um1YT2J3Um8zVlFjOWN2OVlwZ0VreTRWTTJ4RWZBOGNRVk5odnVCLVFtS3RfTXk2S2NHUjVZTm8tRlV0LTNwcjdBbktaakFMWEEzbW55UE5zVVFQWnBBMmhrSW1Jbl9PWW1xTDVwdE82NUQ2a1VGZ201QnRSd3FJd092THZjRERxV3B0amRiYVRSenY5WU82Ti1OU0VlOVRrZk1QdUwwdW4tYlFHU093eWdObFYxVGFOY1VuQW83bG8xOTFhSlJMNURHUEhXZVBVNWI1RFFta1hDSVpGTXprZjB2T3Z0YnhzYVdCWXItZG1pMnJxSk8wQ1VqX3VZZGFNRVQxMGhzWUNNTVBLSTVOanFiWnc?oc=5)
+
+---
 
 ### [Michelle Valentino, morta a 14 anni dopo una pizza: l’ipotesi di una reazione anafilattica](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWFBPVXRqZG5sRTcyOEtCbUhGREo0NG1IdmxVUi1BMkpVMlI1OXBxMG1VTEgydjR6Z1RIOFBNUlNsSkpxbzZuZ2hCNHJrMHpnNFNPelBXMWc5azZpMGdkb1Z4eFRQMmFwWk41YjRWSTBaeFVQNXg1T1R6ck5aZEE3YWhvc0xTdS16WGZmb1VocFhYQmw2SHFvMnUxR0xSdVlFeWlEOEFwbFFscFpLT3VQekpRdjdDdHdUOXFuclVycmE0S0VfRnFoMlRFeFdndlV0eXd3bQ?oc=5)
 
@@ -49,6 +79,16 @@ Questa pagina combina le indicazioni previste dall’IA per Salbutamol con le ul
 <span class="news-basis">Collegamento: “reazione anafilattica” → indicazione prevista «anaphylaxis» (L5)</span>
 
 Fonte: [Civonline](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWFBPVXRqZG5sRTcyOEtCbUhGREo0NG1IdmxVUi1BMkpVMlI1OXBxMG1VTEgydjR6Z1RIOFBNUlNsSkpxbzZuZ2hCNHJrMHpnNFNPelBXMWc5azZpMGdkb1Z4eFRQMmFwWk41YjRWSTBaeFVQNXg1T1R6ck5aZEE3YWhvc0xTdS16WGZmb1VocFhYQmw2SHFvMnUxR0xSdVlFeWlEOEFwbFFscFpLT3VQekpRdjdDdHdUOXFuclVycmE0S0VfRnFoMlRFeFdndlV0eXd3bQ?oc=5)
+
+---
+
+### [Anafilassi, muore a 14 anni dopo la pizza: i segnali da riconoscere e il vademecum che può salvare la vita](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSXpRQzlZSVFYM1NEck51cmlabU41WFE1c1pWQjlBY05QWGlOanhPb3lXZE1IV3MtcHlsOWk3ZzkzR1g3aVhiRkpUZUpxemRpdWNUV2JzeGNKLVFKRkl6dmtXTlZ4WWlHSl9oU0RqNS1wNTZvd1lCMzZFT2dpaEpxeHJuYklVX29JR3hTcW5KRHRJWWJjQjBweW04cTNBMDdkamtXQVBub2NQNGlNZmZ2aHp4aVFWZmwxUURVak5ydFlyVEFzOXo0MmRfVHRfZV80T0VwWjdGSVQzWmpJLWZzM3B1NXNmV0pUMVk3LWFfYTJNMnR4LXJibFU3LVlsdUlTTGd2QnpkQQ?oc=5)
+
+2026-11-29 <span class="news-indication-tag">anafilassi</span>
+
+<span class="news-basis">Collegamento: “anafilassi” → indicazione prevista «anaphylaxis» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSXpRQzlZSVFYM1NEck51cmlabU41WFE1c1pWQjlBY05QWGlOanhPb3lXZE1IV3MtcHlsOWk3ZzkzR1g3aVhiRkpUZUpxemRpdWNUV2JzeGNKLVFKRkl6dmtXTlZ4WWlHSl9oU0RqNS1wNTZvd1lCMzZFT2dpaEpxeHJuYklVX29JR3hTcW5KRHRJWWJjQjBweW04cTNBMDdkamtXQVBub2NQNGlNZmZ2aHp4aVFWZmwxUURVak5ydFlyVEFzOXo0MmRfVHRfZV80T0VwWjdGSVQzWmpJLWZzM3B1NXNmV0pUMVk3LWFfYTJNMnR4LXJibFU3LVlsdUlTTGd2QnpkQQ?oc=5)
 
 ---
 
