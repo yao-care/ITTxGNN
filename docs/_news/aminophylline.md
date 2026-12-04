@@ -1,16 +1,190 @@
 ---
-layout: id_redirect
-permalink: /news/aminophylline/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Notizie su Aminophylline"
+parent: Notizie sulla salute
 nav_exclude: true
+description: "Notizie sulla salute relative a Aminophylline. 9 indicazioni previste."
+permalink: /news/aminophylline/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/aminophylline/">
-<meta http-equiv="refresh" content="0; url=/drugs/aminophylline/">
-<script>location="/drugs/aminophylline/"</script>
-<a href="/drugs/aminophylline/">/drugs/aminophylline/</a>
-</html>
+
+# Notizie su Aminophylline
+
+[← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quali notizie riguardano Aminophylline?">
+<strong>Aminophylline</strong> conta attualmente <strong>10 notizie</strong> e 9 indicazioni previste.
+</p>
+
+<div class="key-takeaway">
+Questa pagina combina le indicazioni previste dall’IA per Aminophylline con le ultime notizie sulla salute. Le indicazioni evidenziate in arancione sono state oggetto di notizie recenti.
+</div>
+
+<div class="drug-info-card">
+<strong>Informazioni sul farmaco</strong>
+<ul>
+<li><strong>Livello di evidenza</strong>: L4</li>
+<li><strong>Indicazioni previste (9)</strong>:<ul>
+<li>emicrania (migraine disorder)</li>
+<li>Emicrania con aura del tronco encefalico (migraine with brainstem aura)</li>
+<li>Atrofoderma vermicolare (atrophoderma vermiculata)</li>
+<li>ulerythema ophryogenesis</li>
+<li>Angina di Prinzmetal (Prinzmetal angina)</li>
+<li>Ipertensione polmonare (pulmonary hypertension)</li>
+<li>sciatic neuropathy</li>
+<li>ipertiroidismo (hyperthyroidism)</li>
+<li>kyphoscoliotic heart disease</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/aminophylline/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
+</div>
+
+## Notizie correlate (10)
+
+### [Falsi miti sull'emicrania: i 10 errori più comuni su farmaci e crisi - My Personal Trainer](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWlhXM2tkUlZTa0pPWlQ1WWR1VkNsRGRlU2pma1lzT0xmYno1OWRoVEhOUzVqRDFDUnI5a0M4YnVXT01FZ01QdW1TeVJtb3RTaEFkRGFPdkgzTUpkbjd1TlBOVjVOOV9lcVlJdVlXcW9aakFoeWNaN0xQMU9ISzNwaVZ3NV82N19QSG8yRHhCWG8zUXNZdVQyM002Mk1vbzY0ZGhTVHR1WnVpMWNnOFJoZFRGNUFDSG9uU0JrU3BwTWVJS0dMWnNTSHQxSmxhTlVjbG1UbEw1clJOZw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L4)</span>
+
+Fonte: [My Personal Trainer](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWlhXM2tkUlZTa0pPWlQ1WWR1VkNsRGRlU2pma1lzT0xmYno1OWRoVEhOUzVqRDFDUnI5a0M4YnVXT01FZ01QdW1TeVJtb3RTaEFkRGFPdkgzTUpkbjd1TlBOVjVOOV9lcVlJdVlXcW9aakFoeWNaN0xQMU9ISzNwaVZ3NV82N19QSG8yRHhCWG8zUXNZdVQyM002Mk1vbzY0ZGhTVHR1WnVpMWNnOFJoZFRGNUFDSG9uU0JrU3BwTWVJS0dMWnNTSHQxSmxhTlVjbG1UbEw1clJOZw?oc=5)
+
+---
+
+### [Experta sottolinea il ruolo essenziale dell’Infermieristica nella emicrania, con supporto tecnico ed emotivo al paziente](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNGhvbXhNLXRXZ3J1WjFuMlJLalEwcEdNZDBRWnZfRlY2cXBTeVJmMThRUDdXemVLWlpGSUc1eFZoOXB2eTN4V3N3eURnc0tSVm5HazNCdlBkS1pGQnJTY2w4ZjJzcHFjaG5leENUU0c0OC10c2xBbU5pYk1EczhkYXZmdzlkZDBOeXlXcGh5RW50bmdHYnlXdHY1VDNSNV8zVnBvRzFjTFIxSGFhOGE3QWhVRElCWHhGbzFZc0h4LUYzQTFVZ2xqLVU3UnFHRmdlRjVBb3RQbDhySEtDZ0xndWdXdl9WZjlOczFQODVZaVnSAfABQVVfeXFMTTRob214TS10V2dydVoxbjJSS2pRMHBHTWQwUVp2X0ZWNnFwU3lSZjE4UVA3V3plS1paRklHNXhWaDlwdnkzeFdzd3lEZ3NLUlZuR2szQnZQZEtaRkJyU2NsOGYyc3BxY2huZXhDVFNHNDgtdHNsQW1OaWJNRHM4ZGF2Znc5ZGQwTnl5V3BoeUVudG5nR2J5V3R2NVQzUjVfM1Zwb0cxY0xSMUhhYThhN0FoVURJQlh4Rm8xWXNIeC1GM0ExVWdsai1VN1JxR0ZnZUY1QW90UGw4ckhLQ2dMZ3VnV3ZfVmY5TnMxUDg1WWlZ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L4)</span>
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNGhvbXhNLXRXZ3J1WjFuMlJLalEwcEdNZDBRWnZfRlY2cXBTeVJmMThRUDdXemVLWlpGSUc1eFZoOXB2eTN4V3N3eURnc0tSVm5HazNCdlBkS1pGQnJTY2w4ZjJzcHFjaG5leENUU0c0OC10c2xBbU5pYk1EczhkYXZmdzlkZDBOeXlXcGh5RW50bmdHYnlXdHY1VDNSNV8zVnBvRzFjTFIxSGFhOGE3QWhVRElCWHhGbzFZc0h4LUYzQTFVZ2xqLVU3UnFHRmdlRjVBb3RQbDhySEtDZ0xndWdXdl9WZjlOczFQODVZaVnSAfABQVVfeXFMTTRob214TS10V2dydVoxbjJSS2pRMHBHTWQwUVp2X0ZWNnFwU3lSZjE4UVA3V3plS1paRklHNXhWaDlwdnkzeFdzd3lEZ3NLUlZuR2szQnZQZEtaRkJyU2NsOGYyc3BxY2huZXhDVFNHNDgtdHNsQW1OaWJNRHM4ZGF2Znc5ZGQwTnl5V3BoeUVudG5nR2J5V3R2NVQzUjVfM1Zwb0cxY0xSMUhhYThhN0FoVURJQlh4Rm8xWXNIeC1GM0ExVWdsai1VN1JxR0ZnZUY1QW90UGw4ckhLQ2dMZ3VnV3ZfVmY5TnMxUDg1WWlZ?oc=5)
+
+---
+
+### [Emicrania cronica, oltre un paziente su due usa troppo spesso i farmaci per le crisi](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHhOWnB4SGNJNGtFNzdsaE1tb2sySkROWDYyX3Y4STM1ZVg1Tkp1YnlsWWZjU1FrTkk0YklPa2hTZ1laUV9uUkh2LUpiWUV1WkhQLXM1SkZPZVFIalVXMXdmY0hQX0JBZmZKMVM2MWE3a003WEF0WHJ4ZldNbUc0cEJIWVJFc1gzanh3c0VkWTNiV2ttaUZMdjFFM2hxVTBZZzU3TWExZmFLdVU2UmU4OGZBa1FWcHM4QktzN2FUNA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L4)</span>
+
+Fonte: [Doctor33](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHhOWnB4SGNJNGtFNzdsaE1tb2sySkROWDYyX3Y4STM1ZVg1Tkp1YnlsWWZjU1FrTkk0YklPa2hTZ1laUV9uUkh2LUpiWUV1WkhQLXM1SkZPZVFIalVXMXdmY0hQX0JBZmZKMVM2MWE3a003WEF0WHJ4ZldNbUc0cEJIWVJFc1gzanh3c0VkWTNiV2ttaUZMdjFFM2hxVTBZZzU3TWExZmFLdVU2UmU4OGZBa1FWcHM4QktzN2FUNA?oc=5)
+
+---
+
+### ["Vestibular Migraine in the Lifespan – Emicrania vestibolare nell’arco della vita" - Auditorium dell’Ospedale Madonna delle Grazie - Matera](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX0FRdkhSQmZJNXhYdjR2YnR6RmV4T2Q2d2oycTJaeU9CQ2xFaUVrYnNFNWtoU2RRdXVJNDZHeHJHVGV2cDA3djZxRnVKejZzM1hDNFlHNFhiOWpTSTg3dmR5QzZnRnJBaFVrd0RscTdPVVB0bGVVeUg3WGtsdm91dDNrTGRrdUFWNWVvM20wenk5UDFWYUdfTmlwUmtrLUo4RzBVV3ptOElsT25ONGRHUUk1OTlIUmYydnh1N1RBVGZ4SWR3Q05NcHVaa3Y3c2twdU1LV1RQNUJjSVRCdkFRREMzbUprclFlam5hSXY1VmRPWWd6?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L4)</span>
+
+Fonte: [SassiLive](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX0FRdkhSQmZJNXhYdjR2YnR6RmV4T2Q2d2oycTJaeU9CQ2xFaUVrYnNFNWtoU2RRdXVJNDZHeHJHVGV2cDA3djZxRnVKejZzM1hDNFlHNFhiOWpTSTg3dmR5QzZnRnJBaFVrd0RscTdPVVB0bGVVeUg3WGtsdm91dDNrTGRrdUFWNWVvM20wenk5UDFWYUdfTmlwUmtrLUo4RzBVV3ptOElsT25ONGRHUUk1OTlIUmYydnh1N1RBVGZ4SWR3Q05NcHVaa3Y3c2twdU1LV1RQNUJjSVRCdkFRREMzbUprclFlam5hSXY1VmRPWWd6?oc=5)
+
+---
+
+### [Emicrania mestruale, un farmaco punta a prevenire gli attacchi - Tom's Hardware](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXUxU0lPc0VmX1ppamhSMm8tTkdHdmhubHN6anBneHVTWDRFdlZCS3NNUXdPd21oVG53QlppRTU3OVFKQU0yVlBtcmZ0dmdraTZ2TWxhRVg1anZMNnVfcnlDSGRwR1JGdDZDeHhZWUVKNGozb1EtMzZVclJOZDlGR1B5bndEcmRYYUZveXpXUWpNMnZSaWw4aVdMaHRJRUlEeFE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L4)</span>
+
+Fonte: [Tom's Hardware](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXUxU0lPc0VmX1ppamhSMm8tTkdHdmhubHN6anBneHVTWDRFdlZCS3NNUXdPd21oVG53QlppRTU3OVFKQU0yVlBtcmZ0dmdraTZ2TWxhRVg1anZMNnVfcnlDSGRwR1JGdDZDeHhZWUVKNGozb1EtMzZVclJOZDlGR1B5bndEcmRYYUZveXpXUWpNMnZSaWw4aVdMaHRJRUlEeFE?oc=5)
+
+---
+
+### [Ubrelvy di AbbVie centra tutti gli endpoint nello studio sull’emicrania mestruale - Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTFRYTVEyODRiY2VrWnFEa0VPRHdLRmNJWUNGMHRiWDhuaUVFb1dpZkdOUWlwV2NFcWhITm9lcFBrT1JUdExIN0RsQnRYelNIUVFCNi03dWItZjFpYUdEbktuT0g0UWNNUVRpRXFDZUVacEpMUk5YLXJBSlhEcVBST2ViaGlfZV9KbTVDMVBHalRPN2RIeTJKeEJmbnRJSzZJLWV2cDdiY2NaYUZOcE1jcGpmaEFQQlVrTExWTUxQZ0EzMzRCdVJRSzlvRXAzenV0WEE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L4)</span>
+
+Fonte: [Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTFRYTVEyODRiY2VrWnFEa0VPRHdLRmNJWUNGMHRiWDhuaUVFb1dpZkdOUWlwV2NFcWhITm9lcFBrT1JUdExIN0RsQnRYelNIUVFCNi03dWItZjFpYUdEbktuT0g0UWNNUVRpRXFDZUVacEpMUk5YLXJBSlhEcVBST2ViaGlfZV9KbTVDMVBHalRPN2RIeTJKeEJmbnRJSzZJLWV2cDdiY2NaYUZOcE1jcGpmaEFQQlVrTExWTUxQZ0EzMzRCdVJRSzlvRXAzenV0WEE?oc=5)
+
+---
+
+### [FARMACI ANTI-CGRP PER L’EMICRANIA, CRISI DIMEZZATE FINO A 7 PAZIENTI SU 10 - Sanità Oggi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE9FT0Ntc1M2LTNXZmpEOHVENjUwOVQtNEVQQ2dya0ZPbWpLdDJnTmV1aHJUVFdmOTcxeGtDZUNQMmptQkhyY3g4M3B1ZTRJUjhkVm5iUjhFd29GVmRFVEZtMmE3ZGFTMmsyaDg0YUdlcGZCVHk1cHlsSV80MkpWSVdHb0pKYWpjV2xNLW5WWFFtS0hfNkpPSTM2MA?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L4)</span>
+
+Fonte: [Sanità Oggi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE9FT0Ntc1M2LTNXZmpEOHVENjUwOVQtNEVQQ2dya0ZPbWpLdDJnTmV1aHJUVFdmOTcxeGtDZUNQMmptQkhyY3g4M3B1ZTRJUjhkVm5iUjhFd29GVmRFVEZtMmE3ZGFTMmsyaDg0YUdlcGZCVHk1cHlsSV80MkpWSVdHb0pKYWpjV2xNLW5WWFFtS0hfNkpPSTM2MA?oc=5)
+
+---
+
+### [Il medico di famiglia davanti all’emicrania: guardare oltre l’attacco - SISMED - Società Italiana Scienze Mediche](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbU5ENkVxLUtPSHh4cFRJZUgwU0dMUUNqU3RXSTJLQllxYnZ2bXNyMHJuT0c5Qy1QS210YlpIdFQ0dlR3MzctYjVKejdBVUs1VVNQTWI3U0hCa3pGRkd5aE85OThfNlYzNHl0aHFPU2lUX3phMEUzT3RyN2JlXzBHbHByQ0dndnI3ZFBGVWtRYnhzaG5xR2c4?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L4)</span>
+
+Fonte: [SISMED - Società Italiana Scienze Mediche](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbU5ENkVxLUtPSHh4cFRJZUgwU0dMUUNqU3RXSTJLQllxYnZ2bXNyMHJuT0c5Qy1QS210YlpIdFQ0dlR3MzctYjVKejdBVUs1VVNQTWI3U0hCa3pGRkd5aE85OThfNlYzNHl0aHFPU2lUX3phMEUzT3RyN2JlXzBHbHByQ0dndnI3ZFBGVWtRYnhzaG5xR2c4?oc=5)
+
+---
+
+### [Emicrania. Non posso mica prendere una pastiglia ogni volta che ho mal di testa](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
+
+2026-11-29 <span class="news-indication-tag">Emicrania</span> <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L4)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
+
+---
+
+### [Cannabis e emicrania: il presunto collegamento non regge alle correzioni statistiche - Hanf Magazin](https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ2dDSXpHc3N3WXpKdFJpVzN4ZVpLX3BTUGhGOEFwendNc0h3amdiZ0NXWEhOWFQycVJjdkdXQ2o5VnRxaVI2U1FKN3lMT2NmUmpCRGE0OXVPX3pudzRseE5hNnVDTHBHN1dKQ2Z2ME8tblRXNVc1eExsLUlQT2RwMXdB?oc=5)
+
+2026-11-28 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L4)</span>
+
+Fonte: [Hanf Magazin](https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ2dDSXpHc3N3WXpKdFJpVzN4ZVpLX3BTUGhGOEFwendNc0h3amdiZ0NXWEhOWFQycVJjdkdXQ2o5VnRxaVI2U1FKN3lMT2NmUmpCRGE0OXVPX3pudzRseE5hNnVDTHBHN1dKQ2Z2ME8tblRXNVc1eExsLUlQT2RwMXdB?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avvertenza</strong>: Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

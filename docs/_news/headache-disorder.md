@@ -1,0 +1,50 @@
+---
+layout: default
+title: "Notizie su mal di testa (headache disorder)"
+parent: Notizie sulla salute
+nav_exclude: true
+description: "Notizie sulla salute su mal di testa (headache disorder). 1 notizie, 5 farmaci correlati."
+permalink: /news/headache-disorder/
+last_modified_at: 2026-12-04
+---
+
+# Notizie su mal di testa (headache disorder)
+
+[← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quali notizie riguardano mal di testa (headache disorder)?">
+<strong>mal di testa (headache disorder)</strong> conta attualmente <strong>1 notizie</strong> e 5 farmaci correlati.
+</p>
+
+<div class="key-takeaway">
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «mal di testa» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Farmaci con un'indicazione prevista correlata</strong>
+<p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Etoricoxib</a></li>
+<li><a href="{{ '/drugs/indacaterol/' | relative_url }}">Indacaterol</a></li>
+<li><a href="{{ '/drugs/ketorolac/' | relative_url }}">Ketorolac</a></li>
+<li><a href="{{ '/drugs/methadone/' | relative_url }}">Methadone</a></li>
+<li><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Tenoxicam</a></li>
+</ul>
+</div>
+
+## Notizie correlate (1)
+
+### [Emicrania. Non posso mica prendere una pastiglia ogni volta che ho mal di testa](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
+
+2026-11-29
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avvertenza</strong>: Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.
+</div>

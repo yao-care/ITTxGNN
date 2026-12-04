@@ -1,0 +1,144 @@
+---
+layout: default
+title: "Notizie su Emicrania (migraine disorder)"
+parent: Notizie sulla salute
+nav_exclude: true
+description: "Notizie sulla salute su Emicrania (migraine disorder). 10 notizie, 21 farmaci correlati."
+permalink: /news/migraine-disorder/
+last_modified_at: 2026-12-04
+---
+
+# Notizie su Emicrania (migraine disorder)
+
+[← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quali notizie riguardano Emicrania (migraine disorder)?">
+<strong>Emicrania (migraine disorder)</strong> conta attualmente <strong>10 notizie</strong> e 21 farmaci correlati.
+</p>
+
+<div class="key-takeaway">
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Emicrania» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Farmaci con un'indicazione prevista correlata</strong>
+<p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/aminophylline/' | relative_url }}">Aminophylline</a></li>
+<li><a href="{{ '/drugs/apixaban/' | relative_url }}">Apixaban</a></li>
+<li><a href="{{ '/drugs/clonidine/' | relative_url }}">Clonidine</a></li>
+<li><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Clopidogrel</a></li>
+<li><a href="{{ '/drugs/doxazosina/' | relative_url }}">Doxazosina</a></li>
+<li><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Etoricoxib</a></li>
+<li><a href="{{ '/drugs/exemestane/' | relative_url }}">Exemestane</a></li>
+<li><a href="{{ '/drugs/fluticasone/' | relative_url }}">Fluticasone</a></li>
+<li><a href="{{ '/drugs/inclisiran/' | relative_url }}">Inclisiran</a></li>
+<li><a href="{{ '/drugs/lacosamide/' | relative_url }}">Lacosamide</a></li>
+<li><a href="{{ '/drugs/methylergometrine/' | relative_url }}">Methylergometrine</a></li>
+<li><a href="{{ '/drugs/morphine/' | relative_url }}">Morphine</a></li>
+<li><a href="{{ '/drugs/prasugrel/' | relative_url }}">Prasugrel</a></li>
+<li><a href="{{ '/drugs/pregabalin/' | relative_url }}">Pregabalin</a></li>
+<li><a href="{{ '/drugs/siponimod/' | relative_url }}">Siponimod</a></li>
+<li><a href="{{ '/drugs/tapentadol/' | relative_url }}">Tapentadol</a></li>
+<li><a href="{{ '/drugs/terazosin/' | relative_url }}">Terazosin</a></li>
+<li><a href="{{ '/drugs/tiapride/' | relative_url }}">Tiapride</a></li>
+<li><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Urofollitropin</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Farmaci la cui indicazione originale menziona questa malattia</strong>
+<p>Il testo dell'indicazione originale dei seguenti farmaci menziona questa malattia. Si tratta di un uso esistente, non di una previsione:</p>
+<ul>
+<li><a href="{{ '/drugs/galcanezumab/' | relative_url }}">Galcanezumab</a></li>
+</ul>
+</div>
+
+## Notizie correlate (10)
+
+### [Falsi miti sull'emicrania: i 10 errori più comuni su farmaci e crisi - My Personal Trainer](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWlhXM2tkUlZTa0pPWlQ1WWR1VkNsRGRlU2pma1lzT0xmYno1OWRoVEhOUzVqRDFDUnI5a0M4YnVXT01FZ01QdW1TeVJtb3RTaEFkRGFPdkgzTUpkbjd1TlBOVjVOOV9lcVlJdVlXcW9aakFoeWNaN0xQMU9ISzNwaVZ3NV82N19QSG8yRHhCWG8zUXNZdVQyM002Mk1vbzY0ZGhTVHR1WnVpMWNnOFJoZFRGNUFDSG9uU0JrU3BwTWVJS0dMWnNTSHQxSmxhTlVjbG1UbEw1clJOZw?oc=5)
+
+2026-12-03
+
+Fonte: [My Personal Trainer](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWlhXM2tkUlZTa0pPWlQ1WWR1VkNsRGRlU2pma1lzT0xmYno1OWRoVEhOUzVqRDFDUnI5a0M4YnVXT01FZ01QdW1TeVJtb3RTaEFkRGFPdkgzTUpkbjd1TlBOVjVOOV9lcVlJdVlXcW9aakFoeWNaN0xQMU9ISzNwaVZ3NV82N19QSG8yRHhCWG8zUXNZdVQyM002Mk1vbzY0ZGhTVHR1WnVpMWNnOFJoZFRGNUFDSG9uU0JrU3BwTWVJS0dMWnNTSHQxSmxhTlVjbG1UbEw1clJOZw?oc=5)
+
+---
+
+### [Experta sottolinea il ruolo essenziale dell’Infermieristica nella emicrania, con supporto tecnico ed emotivo al paziente](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNGhvbXhNLXRXZ3J1WjFuMlJLalEwcEdNZDBRWnZfRlY2cXBTeVJmMThRUDdXemVLWlpGSUc1eFZoOXB2eTN4V3N3eURnc0tSVm5HazNCdlBkS1pGQnJTY2w4ZjJzcHFjaG5leENUU0c0OC10c2xBbU5pYk1EczhkYXZmdzlkZDBOeXlXcGh5RW50bmdHYnlXdHY1VDNSNV8zVnBvRzFjTFIxSGFhOGE3QWhVRElCWHhGbzFZc0h4LUYzQTFVZ2xqLVU3UnFHRmdlRjVBb3RQbDhySEtDZ0xndWdXdl9WZjlOczFQODVZaVnSAfABQVVfeXFMTTRob214TS10V2dydVoxbjJSS2pRMHBHTWQwUVp2X0ZWNnFwU3lSZjE4UVA3V3plS1paRklHNXhWaDlwdnkzeFdzd3lEZ3NLUlZuR2szQnZQZEtaRkJyU2NsOGYyc3BxY2huZXhDVFNHNDgtdHNsQW1OaWJNRHM4ZGF2Znc5ZGQwTnl5V3BoeUVudG5nR2J5V3R2NVQzUjVfM1Zwb0cxY0xSMUhhYThhN0FoVURJQlh4Rm8xWXNIeC1GM0ExVWdsai1VN1JxR0ZnZUY1QW90UGw4ckhLQ2dMZ3VnV3ZfVmY5TnMxUDg1WWlZ?oc=5)
+
+2026-12-03
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNGhvbXhNLXRXZ3J1WjFuMlJLalEwcEdNZDBRWnZfRlY2cXBTeVJmMThRUDdXemVLWlpGSUc1eFZoOXB2eTN4V3N3eURnc0tSVm5HazNCdlBkS1pGQnJTY2w4ZjJzcHFjaG5leENUU0c0OC10c2xBbU5pYk1EczhkYXZmdzlkZDBOeXlXcGh5RW50bmdHYnlXdHY1VDNSNV8zVnBvRzFjTFIxSGFhOGE3QWhVRElCWHhGbzFZc0h4LUYzQTFVZ2xqLVU3UnFHRmdlRjVBb3RQbDhySEtDZ0xndWdXdl9WZjlOczFQODVZaVnSAfABQVVfeXFMTTRob214TS10V2dydVoxbjJSS2pRMHBHTWQwUVp2X0ZWNnFwU3lSZjE4UVA3V3plS1paRklHNXhWaDlwdnkzeFdzd3lEZ3NLUlZuR2szQnZQZEtaRkJyU2NsOGYyc3BxY2huZXhDVFNHNDgtdHNsQW1OaWJNRHM4ZGF2Znc5ZGQwTnl5V3BoeUVudG5nR2J5V3R2NVQzUjVfM1Zwb0cxY0xSMUhhYThhN0FoVURJQlh4Rm8xWXNIeC1GM0ExVWdsai1VN1JxR0ZnZUY1QW90UGw4ckhLQ2dMZ3VnV3ZfVmY5TnMxUDg1WWlZ?oc=5)
+
+---
+
+### [Emicrania cronica, oltre un paziente su due usa troppo spesso i farmaci per le crisi](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHhOWnB4SGNJNGtFNzdsaE1tb2sySkROWDYyX3Y4STM1ZVg1Tkp1YnlsWWZjU1FrTkk0YklPa2hTZ1laUV9uUkh2LUpiWUV1WkhQLXM1SkZPZVFIalVXMXdmY0hQX0JBZmZKMVM2MWE3a003WEF0WHJ4ZldNbUc0cEJIWVJFc1gzanh3c0VkWTNiV2ttaUZMdjFFM2hxVTBZZzU3TWExZmFLdVU2UmU4OGZBa1FWcHM4QktzN2FUNA?oc=5)
+
+2026-12-02
+
+Fonte: [Doctor33](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHhOWnB4SGNJNGtFNzdsaE1tb2sySkROWDYyX3Y4STM1ZVg1Tkp1YnlsWWZjU1FrTkk0YklPa2hTZ1laUV9uUkh2LUpiWUV1WkhQLXM1SkZPZVFIalVXMXdmY0hQX0JBZmZKMVM2MWE3a003WEF0WHJ4ZldNbUc0cEJIWVJFc1gzanh3c0VkWTNiV2ttaUZMdjFFM2hxVTBZZzU3TWExZmFLdVU2UmU4OGZBa1FWcHM4QktzN2FUNA?oc=5)
+
+---
+
+### ["Vestibular Migraine in the Lifespan – Emicrania vestibolare nell’arco della vita" - Auditorium dell’Ospedale Madonna delle Grazie - Matera](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX0FRdkhSQmZJNXhYdjR2YnR6RmV4T2Q2d2oycTJaeU9CQ2xFaUVrYnNFNWtoU2RRdXVJNDZHeHJHVGV2cDA3djZxRnVKejZzM1hDNFlHNFhiOWpTSTg3dmR5QzZnRnJBaFVrd0RscTdPVVB0bGVVeUg3WGtsdm91dDNrTGRrdUFWNWVvM20wenk5UDFWYUdfTmlwUmtrLUo4RzBVV3ptOElsT25ONGRHUUk1OTlIUmYydnh1N1RBVGZ4SWR3Q05NcHVaa3Y3c2twdU1LV1RQNUJjSVRCdkFRREMzbUprclFlam5hSXY1VmRPWWd6?oc=5)
+
+2026-12-02
+
+Fonte: [SassiLive](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX0FRdkhSQmZJNXhYdjR2YnR6RmV4T2Q2d2oycTJaeU9CQ2xFaUVrYnNFNWtoU2RRdXVJNDZHeHJHVGV2cDA3djZxRnVKejZzM1hDNFlHNFhiOWpTSTg3dmR5QzZnRnJBaFVrd0RscTdPVVB0bGVVeUg3WGtsdm91dDNrTGRrdUFWNWVvM20wenk5UDFWYUdfTmlwUmtrLUo4RzBVV3ptOElsT25ONGRHUUk1OTlIUmYydnh1N1RBVGZ4SWR3Q05NcHVaa3Y3c2twdU1LV1RQNUJjSVRCdkFRREMzbUprclFlam5hSXY1VmRPWWd6?oc=5)
+
+---
+
+### [Emicrania mestruale, un farmaco punta a prevenire gli attacchi - Tom's Hardware](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXUxU0lPc0VmX1ppamhSMm8tTkdHdmhubHN6anBneHVTWDRFdlZCS3NNUXdPd21oVG53QlppRTU3OVFKQU0yVlBtcmZ0dmdraTZ2TWxhRVg1anZMNnVfcnlDSGRwR1JGdDZDeHhZWUVKNGozb1EtMzZVclJOZDlGR1B5bndEcmRYYUZveXpXUWpNMnZSaWw4aVdMaHRJRUlEeFE?oc=5)
+
+2026-12-02
+
+Fonte: [Tom's Hardware](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXUxU0lPc0VmX1ppamhSMm8tTkdHdmhubHN6anBneHVTWDRFdlZCS3NNUXdPd21oVG53QlppRTU3OVFKQU0yVlBtcmZ0dmdraTZ2TWxhRVg1anZMNnVfcnlDSGRwR1JGdDZDeHhZWUVKNGozb1EtMzZVclJOZDlGR1B5bndEcmRYYUZveXpXUWpNMnZSaWw4aVdMaHRJRUlEeFE?oc=5)
+
+---
+
+### [Ubrelvy di AbbVie centra tutti gli endpoint nello studio sull’emicrania mestruale - Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTFRYTVEyODRiY2VrWnFEa0VPRHdLRmNJWUNGMHRiWDhuaUVFb1dpZkdOUWlwV2NFcWhITm9lcFBrT1JUdExIN0RsQnRYelNIUVFCNi03dWItZjFpYUdEbktuT0g0UWNNUVRpRXFDZUVacEpMUk5YLXJBSlhEcVBST2ViaGlfZV9KbTVDMVBHalRPN2RIeTJKeEJmbnRJSzZJLWV2cDdiY2NaYUZOcE1jcGpmaEFQQlVrTExWTUxQZ0EzMzRCdVJRSzlvRXAzenV0WEE?oc=5)
+
+2026-12-01
+
+Fonte: [Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTFRYTVEyODRiY2VrWnFEa0VPRHdLRmNJWUNGMHRiWDhuaUVFb1dpZkdOUWlwV2NFcWhITm9lcFBrT1JUdExIN0RsQnRYelNIUVFCNi03dWItZjFpYUdEbktuT0g0UWNNUVRpRXFDZUVacEpMUk5YLXJBSlhEcVBST2ViaGlfZV9KbTVDMVBHalRPN2RIeTJKeEJmbnRJSzZJLWV2cDdiY2NaYUZOcE1jcGpmaEFQQlVrTExWTUxQZ0EzMzRCdVJRSzlvRXAzenV0WEE?oc=5)
+
+---
+
+### [FARMACI ANTI-CGRP PER L’EMICRANIA, CRISI DIMEZZATE FINO A 7 PAZIENTI SU 10 - Sanità Oggi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE9FT0Ntc1M2LTNXZmpEOHVENjUwOVQtNEVQQ2dya0ZPbWpLdDJnTmV1aHJUVFdmOTcxeGtDZUNQMmptQkhyY3g4M3B1ZTRJUjhkVm5iUjhFd29GVmRFVEZtMmE3ZGFTMmsyaDg0YUdlcGZCVHk1cHlsSV80MkpWSVdHb0pKYWpjV2xNLW5WWFFtS0hfNkpPSTM2MA?oc=5)
+
+2026-12-01
+
+Fonte: [Sanità Oggi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE9FT0Ntc1M2LTNXZmpEOHVENjUwOVQtNEVQQ2dya0ZPbWpLdDJnTmV1aHJUVFdmOTcxeGtDZUNQMmptQkhyY3g4M3B1ZTRJUjhkVm5iUjhFd29GVmRFVEZtMmE3ZGFTMmsyaDg0YUdlcGZCVHk1cHlsSV80MkpWSVdHb0pKYWpjV2xNLW5WWFFtS0hfNkpPSTM2MA?oc=5)
+
+---
+
+### [Il medico di famiglia davanti all’emicrania: guardare oltre l’attacco - SISMED - Società Italiana Scienze Mediche](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbU5ENkVxLUtPSHh4cFRJZUgwU0dMUUNqU3RXSTJLQllxYnZ2bXNyMHJuT0c5Qy1QS210YlpIdFQ0dlR3MzctYjVKejdBVUs1VVNQTWI3U0hCa3pGRkd5aE85OThfNlYzNHl0aHFPU2lUX3phMEUzT3RyN2JlXzBHbHByQ0dndnI3ZFBGVWtRYnhzaG5xR2c4?oc=5)
+
+2026-11-30
+
+Fonte: [SISMED - Società Italiana Scienze Mediche](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbU5ENkVxLUtPSHh4cFRJZUgwU0dMUUNqU3RXSTJLQllxYnZ2bXNyMHJuT0c5Qy1QS210YlpIdFQ0dlR3MzctYjVKejdBVUs1VVNQTWI3U0hCa3pGRkd5aE85OThfNlYzNHl0aHFPU2lUX3phMEUzT3RyN2JlXzBHbHByQ0dndnI3ZFBGVWtRYnhzaG5xR2c4?oc=5)
+
+---
+
+### [Emicrania. Non posso mica prendere una pastiglia ogni volta che ho mal di testa](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
+
+2026-11-29
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
+
+---
+
+### [Cannabis e emicrania: il presunto collegamento non regge alle correzioni statistiche - Hanf Magazin](https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ2dDSXpHc3N3WXpKdFJpVzN4ZVpLX3BTUGhGOEFwendNc0h3amdiZ0NXWEhOWFQycVJjdkdXQ2o5VnRxaVI2U1FKN3lMT2NmUmpCRGE0OXVPX3pudzRseE5hNnVDTHBHN1dKQ2Z2ME8tblRXNVc1eExsLUlQT2RwMXdB?oc=5)
+
+2026-11-28
+
+Fonte: [Hanf Magazin](https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ2dDSXpHc3N3WXpKdFJpVzN4ZVpLX3BTUGhGOEFwendNc0h3amdiZ0NXWEhOWFQycVJjdkdXQ2o5VnRxaVI2U1FKN3lMT2NmUmpCRGE0OXVPX3pudzRseE5hNnVDTHBHN1dKQ2Z2ME8tblRXNVc1eExsLUlQT2RwMXdB?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avvertenza</strong>: Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.
+</div>

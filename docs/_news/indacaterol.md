@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Indacaterol. 10 indicazioni previste."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Notizie su Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Indacaterol?">
-<strong>Indacaterol</strong> conta attualmente <strong>3 notizie</strong> e 10 indicazioni previste.
+<strong>Indacaterol</strong> conta attualmente <strong>4 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Indacaterol con le u
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (3)
+## Notizie correlate (4)
 
 ### [Michelle Valentino, morta a 14 anni dopo una pizza: l’ipotesi di una reazione anafilattica](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWFBPVXRqZG5sRTcyOEtCbUhGREo0NG1IdmxVUi1BMkpVMlI1OXBxMG1VTEgydjR6Z1RIOFBNUlNsSkpxbzZuZ2hCNHJrMHpnNFNPelBXMWc5azZpMGdkb1Z4eFRQMmFwWk41YjRWSTBaeFVQNXg1T1R6ck5aZEE3YWhvc0xTdS16WGZmb1VocFhYQmw2SHFvMnUxR0xSdVlFeWlEOEFwbFFscFpLT3VQekpRdjdDdHdUOXFuclVycmE0S0VfRnFoMlRFeFdndlV0eXd3bQ?oc=5)
 
@@ -51,6 +51,16 @@ Questa pagina combina le indicazioni previste dall’IA per Indacaterol con le u
 <span class="news-basis">Collegamento: “reazione anafilattica” → indicazione prevista «anaphylaxis» (L5)</span>
 
 Fonte: [Civonline](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWFBPVXRqZG5sRTcyOEtCbUhGREo0NG1IdmxVUi1BMkpVMlI1OXBxMG1VTEgydjR6Z1RIOFBNUlNsSkpxbzZuZ2hCNHJrMHpnNFNPelBXMWc5azZpMGdkb1Z4eFRQMmFwWk41YjRWSTBaeFVQNXg1T1R6ck5aZEE3YWhvc0xTdS16WGZmb1VocFhYQmw2SHFvMnUxR0xSdVlFeWlEOEFwbFFscFpLT3VQekpRdjdDdHdUOXFuclVycmE0S0VfRnFoMlRFeFdndlV0eXd3bQ?oc=5)
+
+---
+
+### [Emicrania. Non posso mica prendere una pastiglia ogni volta che ho mal di testa](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
+
+2026-11-29 <span class="news-indication-tag">Emicrania</span> <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
 
 ---
 
