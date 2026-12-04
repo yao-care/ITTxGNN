@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Pimozide?">
-<strong>Pimozide</strong> conta attualmente <strong>6 notizie</strong> e 10 indicazioni previste.
+<strong>Pimozide</strong> conta attualmente <strong>7 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Pimozide con le ulti
 <p><a href="{{ '/drugs/pimozide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (6)
+## Notizie correlate (7)
 
 ### [Corso Ecm (3 crediti) Fad gratuito per infermieri: "L'insonnia cronica nelle fragilità complesse: un nuovo approccio terapeutico nel rispetto della fisiologia del sonno" - Nurse Times](https://news.google.com/rss/articles/CBMikwJBVV95cUxPOFJKay1HeTM5bTVSSTEzYU9vR1F1SDMxaUdkc1ZPUXcwbTE2VHVua3ZyVk9fcEtEWVJDbV8tN3F1RjUzTWJpaWRLOUJEY3FrYkpRQW1TM3k1ZVJxXzBYcWZmMlhKWGpRd0xsZ0NLTlBuTDF5dWJVRjREQ2FzNUttMk9TNW1BRHVHeVBjSmQ2cE1jczZFaWhVbnFCTV9iYjJEeEtqWk1tZFk3Y3BWcHJiVnRnWkI3V2tGOVZoQ0ZUVUZCbFdZZURvMGMzWDYwXzBRa3F3STIyS0t3UzFlX1ZnSkNaRkJoR0ZSeFlteWFPaUhjREpXZnBQd25mOEdEVlhwS0E4anhNYVJuVGdvdW16ekZhSQ?oc=5)
 
@@ -101,6 +101,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjRIS3B
 <span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
 
 Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMingFBVV95cUxQMzExT3Bub1NJSGJiYVhMUnVCcGlkUFY2NmQ4TndDS0xxdG5UT2JyMkpKMDJDQlFkaWNuSzMtZEZGR180aVZkQ2laX2JOLVFZbXpwN2lBaG93Q0VUSjBPcnpIVFRjbndkM0NvNUhYSy1NQTUwWXpBeEdVTlJqcW9oUElmMUZJdUl2Q2NUUDRpSEVqQ3JnalBFVm9yZk0yQQ?oc=5) · [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYWFoYmNvajVCVF9zZExrWko5bzFQcVFXdV9TUk5fR2lzU1hzSEd6RDFvdUhUeXlxTnUxOTlxODNEWWtxaDkyLVdJa2FmUFNRMGpZMXFnSW84NENtTDAwRGZsLWVNSWRzUFNQQUVLSzZwdndwY1U1ZjhEWUhrbFdJUTZIVGRmWlI2bG80?oc=5)
+
+---
+
+### [“Buongiorno benessere” del 28 novembre su Rai 1: insonnia, sincope e primo soccorso - La Notizia.net](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pM0xYdkg1Q2xPMUJQVWxGS1FtUFJFSkJBU3gzdGU5TTlMOUVPZERuUk5MSWd4WWJHdkx0NnFHbnpkQng1V25XNkdJRXFtLUxxdHYwUzRHaFVXdDdGNGRXOUVDVDBvMk02YVE5cWJ1ckFGalFaMGF1UjJn?oc=5)
+
+2026-11-28 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [La Notizia.net](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pM0xYdkg1Q2xPMUJQVWxGS1FtUFJFSkJBU3gzdGU5TTlMOUVPZERuUk5MSWd4WWJHdkx0NnFHbnpkQng1V25XNkdJRXFtLUxxdHYwUzRHaFVXdDdGNGRXOUVDVDBvMk02YVE5cWJ1ckFGalFaMGF1UjJn?oc=5)
 
 ---
 

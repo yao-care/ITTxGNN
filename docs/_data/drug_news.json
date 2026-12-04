@@ -1,4 +1,16 @@
 {
+  "/drugs/acyclovir/": [
+    {
+      "url": "/news/acyclovir/",
+      "title": "Notizie su Acyclovir",
+      "count": 1
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "Notizie su long covid (sequela of covid-19)",
+      "count": 1
+    }
+  ],
   "/drugs/adrenalina/": [
     {
       "url": "/news/adrenalina/",
@@ -86,6 +98,18 @@
       "url": "/news/tourette-syndrome/",
       "title": "Notizie su Tourette (tourette syndrome)",
       "count": 3
+    }
+  ],
+  "/drugs/baclofen/": [
+    {
+      "url": "/news/baclofen/",
+      "title": "Notizie su Baclofen",
+      "count": 2
+    },
+    {
+      "url": "/news/nicotine-dependence/",
+      "title": "Notizie su tabagismo (nicotine dependence)",
+      "count": 2
     }
   ],
   "/drugs/balsalazide/": [
@@ -212,12 +236,12 @@
     {
       "url": "/news/clonazepam/",
       "title": "Notizie su Clonazepam",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/clonidine/": [
@@ -253,12 +277,12 @@
     {
       "url": "/news/clothiapine/",
       "title": "Notizie su Clothiapine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/clozapina/": [
@@ -414,6 +438,11 @@
     {
       "url": "/news/famciclovir/",
       "title": "Notizie su Famciclovir",
+      "count": 2
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "Notizie su long covid (sequela of covid-19)",
       "count": 1
     },
     {
@@ -482,6 +511,18 @@
       "count": 4
     }
   ],
+  "/drugs/glucagon/": [
+    {
+      "url": "/news/glucagon/",
+      "title": "Notizie su Glucagon",
+      "count": 1
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Notizie su colon irritabile (irritable bowel syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/granisetron/": [
     {
       "url": "/news/granisetron/",
@@ -539,7 +580,7 @@
     {
       "url": "/news/lacosamide/",
       "title": "Notizie su Lacosamide",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/migraine-disorder/",
@@ -549,7 +590,7 @@
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -638,24 +679,24 @@
     {
       "url": "/news/midazolam/",
       "title": "Notizie su Midazolam",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/modafinil/": [
     {
       "url": "/news/modafinil/",
       "title": "Notizie su Modafinil",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/morphine/": [
@@ -739,24 +780,24 @@
     {
       "url": "/news/pimozide/",
       "title": "Notizie su Pimozide",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/pitolisant/": [
     {
       "url": "/news/pitolisant/",
       "title": "Notizie su Pitolisant",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/pramipexole/": [
@@ -953,12 +994,12 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Notizie su Solriamfetol",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
@@ -1105,12 +1146,12 @@
     {
       "url": "/news/valpromide/",
       "title": "Notizie su Valpromide",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/vancomycin/": [
@@ -1170,7 +1211,12 @@
     {
       "url": "/news/zonisamide/",
       "title": "Notizie su Zonisamide",
-      "count": 3
+      "count": 8
+    },
+    {
+      "url": "/news/fibromyalgia/",
+      "title": "Notizie su fibromialgia (fibromyalgia)",
+      "count": 5
     },
     {
       "url": "/news/tourette-syndrome/",

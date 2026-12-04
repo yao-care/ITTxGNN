@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Zonisamide?">
-<strong>Zonisamide</strong> conta attualmente <strong>3 notizie</strong> e 9 indicazioni previste.
+<strong>Zonisamide</strong> conta attualmente <strong>8 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,14 +34,34 @@ Questa pagina combina le indicazioni previste dall’IA per Zonisamide con le ul
 <li>Angina di Prinzmetal (Prinzmetal angina)</li>
 <li>methemoglobin reductase deficiency</li>
 <li>Disturbo bipolare affettivo maniacale (manic bipolar affective disorder)</li>
-<li>fibromyalgia</li>
+<li class="indication-matched">fibromyalgia<span class="indication-tag">📰 fibromialgia</span></li>
 <li>Congiuntivite (conjunctivitis)</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (3)
+## Notizie correlate (8)
+
+### ["Il dolore invisibile: riconoscere e comprendere la fibromialgia" - AGR Agenzia di Stampa](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZHlLM2tuS3dJN0kyOFF6dkNYV0pVc3M3emtHV3BmczdpV0pvNXBvSWp2LXFBUTBTcjlNMTRoZVRQZ29HLTYwcWxNX0VZSTktZ2l5aDE1V2FWTkhoRkEtNEk2MGRCY2tCbi16eURsM3hRMlpKYmpXazUtUVhpTVRhZjZxYjZSUEFvYkVFbUs0dkcxN0k2ckxydDhQWFRxdmZDVUE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [AGR Agenzia di Stampa](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZHlLM2tuS3dJN0kyOFF6dkNYV0pVc3M3emtHV3BmczdpV0pvNXBvSWp2LXFBUTBTcjlNMTRoZVRQZ29HLTYwcWxNX0VZSTktZ2l5aDE1V2FWTkhoRkEtNEk2MGRCY2tCbi16eURsM3hRMlpKYmpXazUtUVhpTVRhZjZxYjZSUEFvYkVFbUs0dkcxN0k2ckxydDhQWFRxdmZDVUE?oc=5)
+
+---
+
+### [Fibromialgia, a Catanzaro un congresso tra scienza e testimonianze per dare voce al dolore invisibile - Calabria News 24](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaGt3aGFMNFU0NjJEUzQtbHVJVVdFWXBndGNXWmplcDdNTXhrLWVpR2VRaGZrNlZtMUI1b1ZKZFhydlJpSW8zc1dmR0Q0S1EwaExCUmVlUC1DaWJ4QWVuWUJfVk9GbmpLZ2sxQ0ZXSTVyUWlxZHZtck1tV1BYai1DaWlXZWNJU0VhWTJRRGJVNGZjbU9iMWFHZXlURHF3OHRsVnFRS1oyR1c4QjlUNGVHc1I4bmZsNTN5QjJJ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Calabria News 24](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaGt3aGFMNFU0NjJEUzQtbHVJVVdFWXBndGNXWmplcDdNTXhrLWVpR2VRaGZrNlZtMUI1b1ZKZFhydlJpSW8zc1dmR0Q0S1EwaExCUmVlUC1DaWJ4QWVuWUJfVk9GbmpLZ2sxQ0ZXSTVyUWlxZHZtck1tV1BYai1DaWlXZWNJU0VhWTJRRGJVNGZjbU9iMWFHZXlURHF3OHRsVnFRS1oyR1c4QjlUNGVHc1I4bmZsNTN5QjJJ?oc=5)
+
+---
 
 ### [Le parole che John non voleva dire. La Tourette raccontata da I Swear - HuffPost Italia](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ01nUDVobVI2WnJNTFRGa3JNeldVM29IWFFUY0VXMUtUX3czajkzcjZidjZJNWxXM2JsM081bFhCaV9IZ19qaE51VlUxYV90QmFjeUptRmEzTzlpbjdNVDlOMnZwdEktMVZZSzNvdHBOT1hBNi1oM1F3ZWF1VDUyMmxmMWR3TXA0eUlQRzFFLVdfWnBYSlI0SDZiRFlob0lHS1lZeWg4RXZCU2pwbzg4djR5bmtVMklmcW4tYUhfSV90UjBzUXpFMWNPcVE?oc=5)
 
@@ -50,6 +70,16 @@ Questa pagina combina le indicazioni previste dall’IA per Zonisamide con le ul
 <span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
 
 Fonte: [HuffPost Italia](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ01nUDVobVI2WnJNTFRGa3JNeldVM29IWFFUY0VXMUtUX3czajkzcjZidjZJNWxXM2JsM081bFhCaV9IZ19qaE51VlUxYV90QmFjeUptRmEzTzlpbjdNVDlOMnZwdEktMVZZSzNvdHBOT1hBNi1oM1F3ZWF1VDUyMmxmMWR3TXA0eUlQRzFFLVdfWnBYSlI0SDZiRFlob0lHS1lZeWg4RXZCU2pwbzg4djR5bmtVMklmcW4tYUhfSV90UjBzUXpFMWNPcVE?oc=5)
+
+---
+
+### [Fibromialgia | A Catanzaro scienza e testimonianze danno voce al dolore invisibile - La Novità Online](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbXpRRXJ0eU5ZbHdoX1dfTXAtX3FyeGFqcjhYblJoamxWYU96d0E5RTQwOEs0aGZGVGtvQ2MwSXZCM0dCS2lIbXBCOUNWMUhuaXJyVmIweGQwRGxuSWtBWGc1c244cW9jbXctWl93ZEZsdnhHVzRxS2dxSThNdTBqU1RCSTlRTEVsVTZQc2RKUXhNSHNaalIyeWZRNXlDRFdaRnltd1ZFY09sdmM?oc=5)
+
+2026-12-03 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [La Novità Online](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbXpRRXJ0eU5ZbHdoX1dfTXAtX3FyeGFqcjhYblJoamxWYU96d0E5RTQwOEs0aGZGVGtvQ2MwSXZCM0dCS2lIbXBCOUNWMUhuaXJyVmIweGQwRGxuSWtBWGc1c244cW9jbXctWl93ZEZsdnhHVzRxS2dxSThNdTBqU1RCSTlRTEVsVTZQc2RKUXhNSHNaalIyeWZRNXlDRFdaRnltd1ZFY09sdmM?oc=5)
 
 ---
 
@@ -63,6 +93,16 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywJBVV95cUx
 
 ---
 
+### [Fibromialgia terza condizione dolorosa reumatologica più diffusa dopo lombalgia e artrosi](https://news.google.com/rss/articles/CBMitwFBVV95cUxOWmVhM1dSVWRJTGZvNjQzWnllVE5rRUcxYVpzWDlUY2lKSGctaVpDQVRFcWhNZmlwUG1OeEx6TVlqc2YxZTQxSnA3Um95NnFQbzQ3dWY0TFREcnhsTE0ydnV2NmpNSTFrQzZueWZhb0JzaVlPSEphN25UWXpLOHdxTGFPc1U1bDliM2JjV3V1ZnhFWUgtVVUyOXpZODJsRzVqbVc2NDB1UDlXMTFjaFJnZk1ZS1dJVnM?oc=5)
+
+2026-12-01 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [clicMedicina](https://news.google.com/rss/articles/CBMitwFBVV95cUxOWmVhM1dSVWRJTGZvNjQzWnllVE5rRUcxYVpzWDlUY2lKSGctaVpDQVRFcWhNZmlwUG1OeEx6TVlqc2YxZTQxSnA3Um95NnFQbzQ3dWY0TFREcnhsTE0ydnV2NmpNSTFrQzZueWZhb0JzaVlPSEphN25UWXpLOHdxTGFPc1U1bDliM2JjV3V1ZnhFWUgtVVUyOXpZODJsRzVqbVc2NDB1UDlXMTFjaFJnZk1ZS1dJVnM?oc=5)
+
+---
+
 ### [I Swear - È più forte di me, recensione: uno straordinario Robert Aramayo racconta la Tourette](https://news.google.com/rss/articles/CBMicEFVX3lxTE1DLVFVWDB2X3ZaMmtUbVFkZjg3VFBGQXgxSHBDQ2FScUpZdlBXZUNobHBVZnBXMGluTnJGc3o1cmZ1R0FSek5vTWZyYlVvVUJHVzU1N0dBaDNWMy12Ull2ZVRaQy0xZnQwR3IxazhpUlU?oc=5)
 
 2026-11-30 <span class="news-indication-tag">Tourette</span>
@@ -70,6 +110,16 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywJBVV95cUx
 <span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
 
 Fonte: [Spettacolo.eu](https://news.google.com/rss/articles/CBMicEFVX3lxTE1DLVFVWDB2X3ZaMmtUbVFkZjg3VFBGQXgxSHBDQ2FScUpZdlBXZUNobHBVZnBXMGluTnJGc3o1cmZ1R0FSek5vTWZyYlVvVUJHVzU1N0dBaDNWMy12Ull2ZVRaQy0xZnQwR3IxazhpUlU?oc=5)
+
+---
+
+### [Fibromialgia, scienza e testimonianze a confronto: a Catanzaro una giornata per dare voce al dolore invisibile - Calabria Diretta News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQXZUOERId3h4V1dobTRkOFlIaHlVRzlreWtOQ2I0MWNGLVlSLW5kcGFvNjFfeUhuamRxLWNtMHNlNzNuc1VFaEpxTDNGQ3h2LTJhVFJfb0U0M3ZzZnVRRjExUWI1TTctMWJiVVFpay1GYU1XX2V5b01WZVYyb3FFM2tMc2xEaEtob1JoZVFqSGl3aU1tSUROU2VTVjFXS2NBaWgzQlJGUFp6SldESGtRSldSNFh2TGRuM2V6VU0wVWFTRXo2dE54c0I3ZFg3MGZDUTlTV1VWdERQa3E4SHMzNTVUcGZtYVNoRnNrTQ?oc=5)
+
+2026-11-28 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Calabria Diretta News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQXZUOERId3h4V1dobTRkOFlIaHlVRzlreWtOQ2I0MWNGLVlSLW5kcGFvNjFfeUhuamRxLWNtMHNlNzNuc1VFaEpxTDNGQ3h2LTJhVFJfb0U0M3ZzZnVRRjExUWI1TTctMWJiVVFpay1GYU1XX2V5b01WZVYyb3FFM2tMc2xEaEtob1JoZVFqSGl3aU1tSUROU2VTVjFXS2NBaWgzQlJGUFp6SldESGtRSldSNFh2TGRuM2V6VU0wVWFTRXo2dE54c0I3ZFg3MGZDUTlTV1VWdERQa3E4SHMzNTVUcGZtYVNoRnNrTQ?oc=5)
 
 ---
 

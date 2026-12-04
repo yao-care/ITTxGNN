@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Lacosamide?">
-<strong>Lacosamide</strong> conta attualmente <strong>19 notizie</strong> e 10 indicazioni previste.
+<strong>Lacosamide</strong> conta attualmente <strong>20 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Lacosamide con le ul
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (19)
+## Notizie correlate (20)
 
 ### [Le parole che John non voleva dire. La Tourette raccontata da I Swear - HuffPost Italia](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ01nUDVobVI2WnJNTFRGa3JNeldVM29IWFFUY0VXMUtUX3czajkzcjZidjZJNWxXM2JsM081bFhCaV9IZ19qaE51VlUxYV90QmFjeUptRmEzTzlpbjdNVDlOMnZwdEktMVZZSzNvdHBOT1hBNi1oM1F3ZWF1VDUyMmxmMWR3TXA0eUlQRzFFLVdfWnBYSlI0SDZiRFlob0lHS1lZeWg4RXZCU2pwbzg4djR5bmtVMklmcW4tYUhfSV90UjBzUXpFMWNPcVE?oc=5)
 
@@ -231,6 +231,16 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [Hanf Magazin](https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ2dDSXpHc3N3WXpKdFJpVzN4ZVpLX3BTUGhGOEFwendNc0h3amdiZ0NXWEhOWFQycVJjdkdXQ2o5VnRxaVI2U1FKN3lMT2NmUmpCRGE0OXVPX3pudzRseE5hNnVDTHBHN1dKQ2Z2ME8tblRXNVc1eExsLUlQT2RwMXdB?oc=5)
+
+---
+
+### [“Buongiorno benessere” del 28 novembre su Rai 1: insonnia, sincope e primo soccorso - La Notizia.net](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pM0xYdkg1Q2xPMUJQVWxGS1FtUFJFSkJBU3gzdGU5TTlMOUVPZERuUk5MSWd4WWJHdkx0NnFHbnpkQng1V25XNkdJRXFtLUxxdHYwUzRHaFVXdDdGNGRXOUVDVDBvMk02YVE5cWJ1ckFGalFaMGF1UjJn?oc=5)
+
+2026-11-28 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [La Notizia.net](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pM0xYdkg1Q2xPMUJQVWxGS1FtUFJFSkJBU3gzdGU5TTlMOUVPZERuUk5MSWd4WWJHdkx0NnFHbnpkQng1V25XNkdJRXFtLUxxdHYwUzRHaFVXdDdGNGRXOUVDVDBvMk02YVE5cWJ1ckFGalFaMGF1UjJn?oc=5)
 
 ---
 
