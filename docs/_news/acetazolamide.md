@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/acetazolamide/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Notizie su Acetazolamide"
+parent: Notizie sulla salute
 nav_exclude: true
+description: "Notizie sulla salute relative a Acetazolamide. 10 indicazioni previste."
+permalink: /news/acetazolamide/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/acetazolamide/">
-<meta http-equiv="refresh" content="0; url=/drugs/acetazolamide/">
-<script>location="/drugs/acetazolamide/"</script>
-<a href="/drugs/acetazolamide/">/drugs/acetazolamide/</a>
-</html>
+
+# Notizie su Acetazolamide
+
+[← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quali notizie riguardano Acetazolamide?">
+<strong>Acetazolamide</strong> conta attualmente <strong>1 notizie</strong> e 10 indicazioni previste.
+</p>
+
+<div class="key-takeaway">
+Questa pagina combina le indicazioni previste dall’IA per Acetazolamide con le ultime notizie sulla salute. Le indicazioni evidenziate in arancione sono state oggetto di notizie recenti.
+</div>
+
+<div class="drug-info-card">
+<strong>Informazioni sul farmaco</strong>
+<ul>
+<li><strong>Livello di evidenza</strong>: L5</li>
+<li><strong>Indicazioni previste (10)</strong>:<ul>
+<li>ipertermia maligna da sforzo (exercise-induced malignant hyperthermia)</li>
+<li>hypertrophic cardiomyopathy</li>
+<li>congenital myopathy with excess of thin filaments</li>
+<li>hypertrophic cardiomyopathy due to intensive athletic training</li>
+<li>distal myopathy, Tateyama type</li>
+<li>cirrhotic cardiomyopathy</li>
+<li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 cardiomiopatie</span></li>
+<li>intestinal obstruction</li>
+<li>glycogen storage disease due to acid maltase deficiency, late-onset</li>
+<li>unclassified intestinal pseudoobstruction</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
+</div>
+
+## Notizie correlate (1)
+
+### [Attivo il nuovo Ambulatorio Cardiomiopatie dell'Ospedale Santo Spirito in Sassia - ASL Roma 1](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSDROWmFuUEpOeld3ekNQWkhkNThqRC1hTWw5aXY1cE1YOG91UHR3bHBDQzR6SUFsWW16ZjA2d3h6SEItWEItOGFGcmlUQ2dWa2hmTDBQdUFhTUhkaEdzT2hlLURjVVAzdHB5bVRaRFpQOVpqX1JyMDM1aVBCZWxwcmJSa0pjUllQbkNhRFplb1JxUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cardiomiopatie</span>
+
+<span class="news-basis">Collegamento: “cardiomiopatie” → indicazione prevista «cardiomyopathy» (L5)</span>
+
+Fonte: [ASL Roma 1](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSDROWmFuUEpOeld3ekNQWkhkNThqRC1hTWw5aXY1cE1YOG91UHR3bHBDQzR6SUFsWW16ZjA2d3h6SEItWEItOGFGcmlUQ2dWa2hmTDBQdUFhTUhkaEdzT2hlLURjVVAzdHB5bVRaRFpQOVpqX1JyMDM1aVBCZWxwcmJSa0pjUllQbkNhRFplb1JxUQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avvertenza</strong>: Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

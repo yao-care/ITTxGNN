@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cefprozil. 10 indicazioni previste."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Notizie su Cefprozil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cefprozil?">
-<strong>Cefprozil</strong> conta attualmente <strong>1 notizie</strong> e 10 indicazioni previste.
+<strong>Cefprozil</strong> conta attualmente <strong>2 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Cefprozil con le ult
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (2)
+
+### [Cistite al rientro: i sintomi da riconoscere, gli errori da evitare](https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3VHVU5UWXdLc191eks3cVFoOWlNcU8zMUJ5N3FTSTNnMzlLdm5VazY5QldxbmE0VGI2dWwtb01BdE5iNDJVWlhudnBrVXJyV09oZUZ1amtyZ3kwcURWSGhvb3Jma0ZhY0pUbnE2dnVZcEJoZlNaOWZIYl9FeGk5Z2xFdUdqMzRCdzk1OGgxcl9xZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cistite</span>
+
+<span class="news-basis">Collegamento: “cistite” → indicazione prevista «Infezione delle vie urinarie (urinary tract infection (disease))» (L1)</span>
+
+Fonte: [MetroToday](https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3VHVU5UWXdLc191eks3cVFoOWlNcU8zMUJ5N3FTSTNnMzlLdm5VazY5QldxbmE0VGI2dWwtb01BdE5iNDJVWlhudnBrVXJyV09oZUZ1amtyZ3kwcURWSGhvb3Jma0ZhY0pUbnE2dnVZcEJoZlNaOWZIYl9FeGk5Z2xFdUdqMzRCdzk1OGgxcl9xZw?oc=5)
+
+---
 
 ### [Grave polmonite, bimba di 2 anni trasferita d'urgenza al Gemelli di Roma](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Z9IB_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Zw?oc=5)
 

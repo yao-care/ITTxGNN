@@ -1,83 +1,824 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-04T22:10:20.220327+00:00",
-  "count": 57,
+  "fetched_at": "2026-12-05T03:48:50.228449+00:00",
+  "count": 62,
   "queries": [
-    "sindrome da encefalopatia posteriore reversibile",
-    "sindrome da iperviscosità policlonale",
-    "sindrome da microdelezione 16p11.2",
-    "sindrome da tachicardia posturale ortostatica",
-    "sindrome del dito blu",
-    "sindrome del legamento arcuato mediano",
-    "sindrome dell'arto rigido focale",
-    "sindrome dell'intestino irritabile",
-    "sindrome dell'uomo rigido",
-    "sindrome della bocca che brucia",
-    "sindrome della bocca urente",
-    "sindrome della persona rigida",
-    "sindrome dello stretto toracico neurogena",
-    "sindrome di Aarskog",
-    "sindrome di Ambras",
-    "sindrome di Cockett",
-    "sindrome di Dunbar",
-    "sindrome di Griscelli",
-    "sindrome di Kallmann",
-    "sindrome di Keppen-Lubinsky",
-    "sindrome di King-Denborough",
-    "sindrome di Kohlschütter-Tönz",
-    "sindrome di Lesch-Nyhan",
-    "sindrome di Malan",
-    "sindrome di May-Thurner",
-    "sindrome di Mills",
-    "sindrome di Ohdo",
-    "sindrome di Paget-Schroetter",
-    "sindrome di Pancoast",
-    "sindrome di Phelan-McDermid",
-    "sindrome di Potter",
-    "sindrome di Raynaud",
-    "sindrome di Refetoff",
-    "sindrome di Wildervanck",
-    "sindrome di Willis-Ekbom",
-    "sindrome emolitico uremica",
-    "sindrome epatopolmonare",
-    "sindrome epilettica correlata a infezione febbrile",
-    "sindrome faciodigitogenitale",
-    "sindrome fibromialgica",
-    "sindrome genitourinaria della menopausa",
-    "sindrome mielodisplastica",
-    "sindrome miofasciale",
-    "sindrome miofasciale dolorosa",
-    "sindrome nefrosica",
-    "sindrome post covid",
-    "sindrome progeria-bassa statura-nevi pigmentati",
-    "sindromi mielodisplastiche",
-    "sinusite cronica",
-    "spondilite",
-    "spondilite anchilopoietica",
-    "spondilite anchilosante",
-    "spondiloartrite",
-    "steatonecrosi mammaria",
-    "stenosi anale",
-    "stenosi anorettale",
-    "stenosi tracheale",
-    "stomatodinia",
-    "strofulo",
-    "tabagismo"
+    "carcinoma a cellule squamose",
+    "carcinoma del capezzolo",
+    "carcinoma ipofisario",
+    "carcinoma polmonare a cellule squamose",
+    "carcinoma polmonare a piccole cellule",
+    "carcinoma polmonare squamoso",
+    "carcinoma renale a cellule chiare",
+    "carcinoma spinocellulare",
+    "carcinoma squamocellulare",
+    "carcinoma squamoso del polmone",
+    "carcinoma squamoso della vulva",
+    "carcinoma vulvare",
+    "carcinoma vulvare squamoso",
+    "cardiomiopatia",
+    "cardiomiopatia aritmogena",
+    "cardiomiopatia aritmogena del ventricolo destro",
+    "cardiomiopatia chagasica",
+    "cardiomiopatia cirrotica",
+    "cardiomiopatia di Chagas",
+    "cardiomiopatia ipertrofica",
+    "cardiomiopatie",
+    "cardiopatia",
+    "cardiopatia ischemica",
+    "carenza di piruvato chinasi",
+    "carenza di vitamina D",
+    "carenza di vitamina D obsoleta",
+    "cefalea trigemino-autonomica",
+    "cefalee trigemino-autonomiche",
+    "cheratite neurotrofica",
+    "cheratite puntata",
+    "cheratocongiuntivite epidemica",
+    "cheratocongiuntivite primaverile",
+    "cheratocongiuntivite vernal",
+    "cheratopatia neurotrofica",
+    "cirrosi da epatite C",
+    "cisti del dotto tireoglosso",
+    "cisti dermoide",
+    "cisti idatidea",
+    "cisti odontogena",
+    "cisti tireoglossa",
+    "cistite",
+    "citomegalovirus",
+    "citopenia refrattaria dell'infanzia",
+    "colangite sclerosante",
+    "colon irritabile",
+    "colpo apoplettico",
+    "complesso di Carney",
+    "condroma",
+    "congiuntivite atopica",
+    "congiuntivite gigantopapillare",
+    "congiuntivite lignea",
+    "congiuntivite papillare",
+    "congiuntivite primaverile",
+    "conjunctivitis",
+    "contrattura di Dupuytren",
+    "cordoma del sacro",
+    "cordoma sacrale",
+    "cuore d'atleta",
+    "cuore polmonare acuto",
+    "cuore polmonare cronico"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "76d81441b89a",
-      "title": "Perde la vista con la pressione a 240 su 120. In dieci giorni la recupera del tutto - Mondosanità",
-      "published": "2026-12-02T00:00:00+00:00",
-      "summary": "Perde la vista con la pressione a 240 su 120. In dieci giorni la recupera del tutto&nbsp;&nbsp;Mondosanità",
+      "id": "b760dc13d6c1",
+      "title": "Nanobiotix ottiene lo status \"Fast Track\" per JNJ-1900 - MarketScreener Italia",
+      "published": "2026-12-03T05:45:24+00:00",
+      "summary": "Nanobiotix ottiene lo status \"Fast Track\" per JNJ-1900&nbsp;&nbsp;MarketScreener Italia",
+      "sources": [
+        {
+          "name": "MarketScreener Italia",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVmViTE9tcVh1c3R0eE1zWFlkT0xFZG8yVml3SFhGNmFfd3FKUE8tbzEwQVJOUmNNWXZtbWxKZUNCVTRCcFRqYjluY3gtbXR0ajVwRlZpZjFZRkU3RmRnQzJtMUNzaFFmLUppeDhQUDZWN0NpVFQ3MnV4d1pCUGRadXJ0TC01MGlzQ0FtaGZGSnozTXNDNFpZUjVOazU3cDhrSE9uZXBubzdadms?oc=5"
+        }
+      ],
+      "query": "carcinoma a cellule squamose"
+    },
+    {
+      "id": "1420bae8d6bb",
+      "title": "Regeneron alla Citi Annual Global Healthcare Conference 2026: liquidità e crescita - Investing.com",
+      "published": "2026-12-02T15:51:00+00:00",
+      "summary": "Regeneron alla Citi Annual Global Healthcare Conference 2026: liquidità e crescita&nbsp;&nbsp;Investing.com",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM1FqZWlXb0hwWTBUNTBpNTdPN1kzM3JUR3VScWdWbzFTbEpPZ09ObUhZaTAtbnlCbFVNM3E1NF9uVEo3Rm9qeUdheG9FcnVLcmRrNFVacmZjaDllNUlhb1B4QThrcy1qMUZPWC1mTmNmZjhIZHQxUWdwMW5Uc3VIY1VIblZPU2NMN1R1LU80NHdOMEZnNUlhYzlkN2h0TjNnUlMtbVNtbVg3eEFRNnMydE5yUVlDb1c0OUdKX1Y2QmNrYTRHZWRaRlMtM0dVaDlXVmc?oc=5"
+        }
+      ],
+      "query": "carcinoma a cellule squamose"
+    },
+    {
+      "id": "368fbccbb7b2",
+      "title": "Inovio alla conferenza Piper Sandler: il lancio del primo farmaco cambia le prospettive - Investing.com",
+      "published": "2026-12-01T19:32:00+00:00",
+      "summary": "Inovio alla conferenza Piper Sandler: il lancio del primo farmaco cambia le prospettive&nbsp;&nbsp;Investing.com",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVE9ZN3RuYmlTTFpxUF85clZDVTdMeEVJd2hSQThMaHJRbG5oZjlKRG1MTXdpUjVHQnNwWkJHNHQySkE2V0diY3Z4eFhVOGZMa0FhaktUMEVGeHhYaWtpRGZqcUhoX21jN0NFZXp3aERhNko2XzE5d3U4djlSM3RMMlp6a0RpNVdTcy1nMmNQVGY1dnE0TkE5Z0QxSjFabHFkSHJuNzJXYlNHMjdNcTlta2tvYmRLdkp2RlN3SGlXZmVHNzVmLTMteWJEQVdVX3UtV28xZ2dXSUM?oc=5"
+        }
+      ],
+      "query": "carcinoma a cellule squamose"
+    },
+    {
+      "id": "b00200c1b36d",
+      "title": "Nuove speranze per pazienti con tumore al polmone grazie a osimertinib e chemio - V-news.it",
+      "published": "2026-12-04T14:03:22+00:00",
+      "summary": "Nuove speranze per pazienti con tumore al polmone grazie a osimertinib e chemio&nbsp;&nbsp;V-news.it",
+      "sources": [
+        {
+          "name": "V-news.it",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVXdRRTNlQlFGVWlsaEVYQXplQWpOVFdqZUVKRnplejQ0QU5URndlVUJlaU04Qjc3cXpTQlY0WmE0NUpaRFBvQmRkNk9VeW9mU0dfbjVLUkZWakltbjhFYmtCYk5rT3ZpVU5kelNlWEJPTzItT3BXS3JVZ1JNT01USzdMS1BMT3FaQlU4NUJzSlRvUGZhZkUxcVVpckIwR19kaXctNw?oc=5"
+        }
+      ],
+      "query": "carcinoma polmonare a piccole cellule"
+    },
+    {
+      "id": "099a16d7a245",
+      "title": "Tumore polmone Egfr mutato, 'con osimertinib più chemio oltre 40% pazienti vivo a 5 anni' - La Gazzetta del Mezzogiorno",
+      "published": "2026-12-04T13:20:04+00:00",
+      "summary": "Tumore polmone Egfr mutato, 'con osimertinib più chemio oltre 40% pazienti vivo a 5 anni'&nbsp;&nbsp;La Gazzetta del Mezzogiorno",
+      "sources": [
+        {
+          "name": "La Gazzetta del Mezzogiorno",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPXzYtRE5hOE1tYmNRLTZMUndFTkxVM0JOT29yRTM0b0VxZHhRb19ldTAtVmp0aGFQVGpxYWQtMjJSUndzSkVHSkRscktOdXpxdXhZeGRKWndxZFZfdlVlSDI3Q2ZkZjYzT3JCLXhZQkhKQkJsbnlJZXNHeHNGM3N5c2ZGZENBNXY3MGJnX2ZjQkxTUHVya3oyOUwtajI3NWMwcENrOGZQeEtVSHF5aGRDbUR3c3VOMjA3ZVRmMmFQOUZqRXp2OHlUWmlDX3ozcnRXS05EYzE1VVlzZlRPVU5tdHpmaTV6eUXSAecBQVVfeXFMT182LUROYThNbWJjUS02TFJ3RU5MVTNCTk9vckUzNG9FcWR4UW9fZXUwLVZqdGhhUFRqcWFkLTIyUlJ3c0pFR0pEbHJLTnV6cXV4WXhkSlp3cWRWX3ZVZUgyN0NmZGY2M09yQi14WUJISkJCbG55SWVzR3hzRjNzeXNmRmRDQTV2NzBiZ19mY0JMU1B1cmt6MjlMLWoyNzVjMHBDazhmUHhLVUhxeWhkQ21Ed3N1TjIwN2VUZjJhUDlGakV6djh5VFppQ196M3J0V0tORGMxNVVZc2ZUT1VObXR6Zmk1enlF?oc=5"
+        }
+      ],
+      "query": "carcinoma polmonare a piccole cellule"
+    },
+    {
+      "id": "28babd2272be",
+      "title": "Tumori della gola da HPV, la saliva può rivelare la malattia: lo studio su 359 persone - Mondosanità",
+      "published": "2026-12-03T18:15:00+00:00",
+      "summary": "Tumori della gola da HPV, la saliva può rivelare la malattia: lo studio su 359 persone&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
           "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNXY4YUdxSzhGX2RERFBUamF5S2ZVcDNuWE5XU2dGaHBucjZPYm9MU0Y1MC1CZ0hyUUxZYlNDZEJJUXhuR3BBMVpvUFBkQ0JlSzRqUmstU3ZiRk5BSTV0UTBJS2ZSZUJQNFhjTlc2Y0d4RXlEbVFkNHZfUjQyNlhlS0Y0LUNMTzVvbHJOQzc4cloyNUlrc0Ftb0RKR3NMYVRwamhfZEZZcl9fU0diOE1abXVJS1IxLXJaZW1UMUU2STEtQmVGZWUyYUppbzBtQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYUJzVDVBMGo2RGRjTGNkRGE4WFh4eVBVbXVHaE1xR2pDaGp1MFI5UEFMX3pBX2E3dTI2Qk1YTW9vS2hQVzVlaHNwYXFWNkVoTGhldV85U3BZbXJfX214SWI1bjJjcUg3UEJObjlXNWRnaW1UZDBZU3lKUkZwaWR0TTZYOVZJN1Zpd1FLSmlXbmRTeHQ2NVBrams3Q0tYRHhNX3FCNjdzbm11ZVhTLTJrb0FteVB6MVdHdFpSSnhlSFB3dVpUQ2c2dXF6aUtxVy1aNkNGLS1jQ1VobnVj?oc=5"
         }
       ],
-      "query": "sindrome da encefalopatia posteriore reversibile"
+      "query": "carcinoma squamocellulare"
+    },
+    {
+      "id": "d6ba7ca07491",
+      "title": "Le azioni di Akeso volano ai massimi di quasi 7 settimane dopo dati positivi sul cancro al polmone - Investing.com - Quotazioni, Borsa, Economia e Finanza",
+      "published": "2026-12-01T02:21:00+00:00",
+      "summary": "Le azioni di Akeso volano ai massimi di quasi 7 settimane dopo dati positivi sul cancro al polmone&nbsp;&nbsp;Investing.com - Quotazioni, Borsa, Economia e Finanza",
+      "sources": [
+        {
+          "name": "Investing.com - Quotazioni, Borsa, Economia e Finanza",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSHBPYkRHNWlrMVByeS0xWTdrY3dGaW15NEV4YVBtYUZWV1dQcW1MYUdEcENNVy01Y3RZTWJRVEo1N1FsNjFOUUNYTlYtdkZIcjlnQjVFRlMwVjVmYTM5bU0xTGFJMjhHNmdfcEZCZHZtX0NOV29jZk5fSmhhZi03UWRIQVU5cy11V0o2WGFaemswT3UzU01MOEEyZ3VpTGtUeGEyREI1NmVwNnlSVUZfQUtmZ3lJRGNlQ1J2U0h6bHdqOG1zU1Z2UWxjTXA3ZGJlTHVRS0lORmVPTUVXdzVtTkpBeFNab0s4amc?oc=5"
+        }
+      ],
+      "query": "carcinoma squamocellulare"
+    },
+    {
+      "id": "92404138aab1",
+      "title": "Il buco dell'ozono torna gigantesco: nel 2026 è il settimo più grande mai osservato. Eppure c'è una buona notizia - Mondosanità",
+      "published": "2026-11-28T11:30:00+00:00",
+      "summary": "Il buco dell'ozono torna gigantesco: nel 2026 è il settimo più grande mai osservato. Eppure c'è una buona notizia&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcHVzYkVGbnpPWjRkQWc1blh6RkFVZlBCaTFIQ2lfWGdNeFh5WVlIM3BzNE1LQWJkRERseG9icXdSc2Nvck5pall2MUF3UmJPcEc2NEtaSHA4RlZYRXphMklUTnNXV0ZsZlhJZV9UenRfRGR5MWd1ejdVc04zUlZ1T19LU1pJcm1sUHI4blZUUVVPTlBqQjBPRUFSREdyNjlUN0FlYW1hcDZZeFFqaW8zbjhFYzEwamNlbWxWX21xY2M5MUZob3M5WkxDUTVQXy1NYUZueDBSbVZKRXcyNWx4aXh0eWdmQjE2Y1N4bXhZR2tmbC1XdUtEQWNudExJVVU?oc=5"
+        }
+      ],
+      "query": "carcinoma squamocellulare"
+    },
+    {
+      "id": "b960bcc2b890",
+      "title": "Alnylam alla conferenza sanitaria di Piper Sandler: crescita e pressioni 340B - Investing.com - Quotazioni, Borsa, Economia e Finanza",
+      "published": "2026-12-03T14:07:00+00:00",
+      "summary": "Alnylam alla conferenza sanitaria di Piper Sandler: crescita e pressioni 340B&nbsp;&nbsp;Investing.com - Quotazioni, Borsa, Economia e Finanza",
+      "sources": [
+        {
+          "name": "Investing.com - Quotazioni, Borsa, Economia e Finanza",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY1h2cnVtS3VyRWNpWlhmbG1IR183OVhNRVpyWmdXc3JYaUdIYjZVb0I1QnBIVmFlei1EX2NTaGxxTm1xblFRUEFqWHQyYUZQbGpaWTNYR1k3SFdWTzFPSDdCenE0MF9BMHlxMmtuWXhMZC1CSzNjZlppRk5HWG1zYUVHX25FamRybjZYaWtGWnJ5WnFxMlNqNFdXLVhYNlZOb2pWWFlZbjVEOUlYYXlTS2g2V2NKc3UwcVdobnZiTUJxWm0xVF94dVgwYw?oc=5"
+        }
+      ],
+      "query": "cardiomiopatia"
+    },
+    {
+      "id": "da94986db53d",
+      "title": "Jack Russell: carattere, malattie e come si educa - Non Sprecare",
+      "published": "2026-12-01T11:30:27+00:00",
+      "summary": "Jack Russell: carattere, malattie e come si educa&nbsp;&nbsp;Non Sprecare",
+      "sources": [
+        {
+          "name": "Non Sprecare",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmOTY0cVZsRThlN3hYdFdGSG5XbjNBNUNUeDhZbHotbTY4OUpFWEp0UGNzQ2FKUTYwWVdDdDlEUE5UOXBwOExmOVY4YW1WSk9FdDFCMV93cV9xMndTWjBCVDZzRlJENGI0eS1paFh3V0hyR053LXhOQw?oc=5"
+        }
+      ],
+      "query": "cardiomiopatia"
+    },
+    {
+      "id": "9267cdefe98e",
+      "title": "La mia cura del cuore può aiutare anche altre persone? - Mondosanità",
+      "published": "2026-11-30T10:00:00+00:00",
+      "summary": "La mia cura del cuore può aiutare anche altre persone?&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbGtPSkgtX1RqSXR1SGV6X1FCbWY0NGxMQVVmWGJTMDZQZ1dscFhtNy1haGs3VGpsVHhqUEk0SjdhemtGSWdSV3AteGk1cUtqWHc3YlhCb0lFUkc0ZDhMUDNTSUZsZUs1bHd5MzdXTDFSNUsxdGZFX0lyT0hNOXlhOUszNFZaWVlEcnhOa0VPVjNPVjl6YVN2aEhoNUlqaVJwME5jblRyaw?oc=5"
+        }
+      ],
+      "query": "cardiomiopatia"
+    },
+    {
+      "id": "68e15650c8ce",
+      "title": "Una diagnosi al cuore: devono controllarsi anche i miei figli? - Mondosanità",
+      "published": "2026-11-28T14:00:00+00:00",
+      "summary": "Una diagnosi al cuore: devono controllarsi anche i miei figli?&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUi12ak5xVUpCbGE3REYwdE84djA1c0UzSnowejJyTW5sQjZ3dnJ6UnduX2NTVUNlRHhSaGdKcFFySGhxakZpejQ4S0FhNGpKa0pxU0x2ZWxYVlBmSGt3elVYTk51bVNrd1RwaEFVUko5YmhpcllSbXpWZDNGdTJLTXphYkozdWY4bDNDNFRXdVRyWC12N1BOUkx5Q0lPdmFONVQ4bjFRMVJleWo4UGtwUg?oc=5"
+        }
+      ],
+      "query": "cardiomiopatia"
+    },
+    {
+      "id": "3bc12007f219",
+      "title": "Cytokinetics all’Evercore ISI HealthCONx: lancio in crescita e spinta sull’nHCM - Investing.com",
+      "published": "2026-11-30T20:32:00+00:00",
+      "summary": "Cytokinetics all’Evercore ISI HealthCONx: lancio in crescita e spinta sull’nHCM&nbsp;&nbsp;Investing.com",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMlVVTWxCQV9sa045LWhHbkZleVNUbEZyVmFodnRrOEZiaU54ZjQyRktiNzFxamFzRVE5bEdnWmdqZnRLXzRmZ0MzdFVkam9UQWs1UG5lcVFmaUdwWUVqMlhWTGRjME1MV3lMejNfQVA0d2JIZU5KaWl6UEx2UGdSOGFQYW1wYldjRzJmckV6WUtpNTItQkRhUXMtUThzOWQyNG03RWtSQ29CQ2xOQjZDYnFBWEd4VHgzVnlyZG4wNGFHaDB3ZHBod2Q0OA?oc=5"
+        }
+      ],
+      "query": "cardiomiopatia ipertrofica"
+    },
+    {
+      "id": "b8fcf0dfa36a",
+      "title": "Attivo il nuovo Ambulatorio Cardiomiopatie dell'Ospedale Santo Spirito in Sassia - ASL Roma 1",
+      "published": "2026-12-04T10:34:53+00:00",
+      "summary": "Attivo il nuovo Ambulatorio Cardiomiopatie dell'Ospedale Santo Spirito in Sassia&nbsp;&nbsp;ASL Roma 1",
+      "sources": [
+        {
+          "name": "ASL Roma 1",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSDROWmFuUEpOeld3ekNQWkhkNThqRC1hTWw5aXY1cE1YOG91UHR3bHBDQzR6SUFsWW16ZjA2d3h6SEItWEItOGFGcmlUQ2dWa2hmTDBQdUFhTUhkaEdzT2hlLURjVVAzdHB5bVRaRFpQOVpqX1JyMDM1aVBCZWxwcmJSa0pjUllQbkNhRFplb1JxUQ?oc=5"
+        }
+      ],
+      "query": "cardiomiopatie"
+    },
+    {
+      "id": "609e40c0159a",
+      "title": "Morte improvvisa in famiglia: quel campione può fare la differenza - Mondosanità",
+      "published": "2026-12-01T10:00:00+00:00",
+      "summary": "Morte improvvisa in famiglia: quel campione può fare la differenza&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdWNWNWtfY0FvR3RWc0laanBNaWhlSHhSYm5OSUNEd0tPQ0RfZmJuYWZCS0JLSFduQjVGZjVDaFhuVzNFMHIwdEhRYXo0R0dCbFdBUk5jV21pV0ptcUFYUkwzTHpLZVlXRzhLRlhIMDFYMzhXSG5ucUZMOW5IVXlsc1kzSXF4X3A3b2NWLWRjQzBKMG9fbnl1UkVFNnRwaHNiMmxHcjdPb1lpRHhzTnZmWFVGbmxmZDA?oc=5"
+        }
+      ],
+      "query": "cardiomiopatie"
+    },
+    {
+      "id": "85791b9569fc",
+      "title": "«Ma stava bene»: perché indagare una morte improvvisa - Mondosanità",
+      "published": "2026-11-29T14:00:00+00:00",
+      "summary": "«Ma stava bene»: perché indagare una morte improvvisa&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ3MwWWVSNmdIUExySXpPUjV0YkNrZFgzMnNmVmNJajJKV2VrZU1pWU5lNGVGSmd4N2VQUG9sMXlhYVhTVVp4R3IyZy13TXl0dFRVZjc0d1puVnlyS0lmU1JNSHdtRjA5YnN0a3VEeEVqcE1uQ0ZXWERJNm05cDZjeUNLUjFleV8tVzJSZ2pMaUtrdE9qTHRwX2Z6ZEt3OUZwVWxN?oc=5"
+        }
+      ],
+      "query": "cardiomiopatie"
+    },
+    {
+      "id": "2ddcbf05de44",
+      "title": "«Nostra figlia di 4 anni è cardiopatica, solo il dottor Oppido può salvarla: permettetegli di operarla». L'appello di una mamma - Leggo.it",
+      "published": "2026-12-04T04:00:05+00:00",
+      "summary": "«Nostra figlia di 4 anni è cardiopatica, solo il dottor Oppido può salvarla: permettetegli di operarla». L'appello di una mamma&nbsp;&nbsp;Leggo.it",
+      "sources": [
+        {
+          "name": "Leggo.it",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbnpXdEs0WE00SFBOZnBCbk1oeW9BV2VsaGVyVlRIS3JaeGZjdXBFb01UZ0lSS0VwLVRETEl4ckg2WWw4RW5ieURmX21HVVZfa2JvYzk4S0cxN2tCaE1Pd1hNT1Rsb1cxQjlEZjRMUXFQbnFOYTFrQ0JwSUZlblowX3oxVmhkR0tTRGJSVVNDaG9zRTJyTEFjUVNGbXRTQjg1eTZNRUFVY0VQR0dpZm9Vb25n0gGyAUFVX3lxTE1ueld0SzRYTTRIUE5mcEJuTWh5b0FXZWxoZXJWVEhLclp4ZmN1cEVvTVRnSVJLRXAtVERMSXhySDZZbDhFbmJ5RGZfbUdVVl9rYm9jOThLRzE3a0JoTU93WE1PVGxvVzFCOURmNExRcVBucU5hMWtDQnBJRmVuWjBfejFWaGRHS1NEYlJVU0Nob3NFMnJMQWNRU0ZtdFNCODV5Nk1FQVVjRVBHR2lmb1Vvbmc?oc=5"
+        }
+      ],
+      "query": "cardiopatia"
+    },
+    {
+      "id": "ceb1c5a46557",
+      "title": "Guido Oppido, appello dei genitori di Matilde per una deroga - Il Globo",
+      "published": "2026-12-04T02:15:52+00:00",
+      "summary": "Guido Oppido, appello dei genitori di Matilde per una deroga&nbsp;&nbsp;Il Globo",
+      "sources": [
+        {
+          "name": "Il Globo",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdjJZeFBwMmxUS3Nqc1VDX0QzeXdaTU9iNC1QRjlSYnAycmR1Rld1bEFxckxBS0ZaMUpFSVFmeEI2eTNBbk8zNkxueEFCOG1sdmVVOXBSaUhfR1h3SUpNU1BObGtpNkRTNW0tZ2tycDYxd2NxNnJNaEZneS1ILVg0dVFVa0M4WW5jWDMzcEZnTQ?oc=5"
+        }
+      ],
+      "query": "cardiopatia"
+    },
+    {
+      "id": "a533a4bcd374",
+      "title": "Napoli, due genitori al Monaldi: «Guido Oppido torni a operare: può salvare nostra figlia» - Il Mattino",
+      "published": "2026-12-03T23:15:04+00:00",
+      "summary": "Napoli, due genitori al Monaldi: «Guido Oppido torni a operare: può salvare nostra figlia»&nbsp;&nbsp;Il Mattino",
+      "sources": [
+        {
+          "name": "Il Mattino",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLTlicU5uemhEbmJDeGFZUC0wTGtlb1VhMmwtUktXaV9NQU9mdXhlZWF3UXJvWjdQZWpqa09jSGk2RW9JeVd5T2tTRGVBSGZfVk5SaXZ4aGU0U1ZxVy1mYjhHRlZHeFBWZEpBcEpqSkxSUWRBOUpBMG9RZWE2dk5SaWZORDJKODBWYzlvRWpqemo2X0wwU09GdHdPckUtX3VLaUFqdWJXT2xBOUR6T3IxbEJrRXg3SHNFdXZjRWpBOEd1bVBhcVRaa0c4cy1jaEprTzFiX9IBzwFBVV95cUxNa3FGSFpoTlJ3QmFjUUo5b0c0UExOLU5XcFFfNS12eGREdUVYb0hTRUE3QnVsSnpwU0xGYlBHSm44RnMtakhxdHdoelN4a3Vpd1dyYnAxS2lZZnppaDV3QV80LXllcFVUdWJ3eTdJLVR2NkNLelpUMXpWWDBUd2pUaE53aGh6RFFFQjRONlBGX045M3ZTcXFrLVZtYzNQOG5uOF9YQmhoTV85MmxpZkhKa3VqSXAzZXRWTklCanN5UFFzdlR5SnRKX0NEeUgxVnc?oc=5"
+        }
+      ],
+      "query": "cardiopatia"
+    },
+    {
+      "id": "27467d4bdb0c",
+      "title": "Cardiopatia gravissima, solo il medico di Domenico può operarla - il Fatto Vesuviano",
+      "published": "2026-12-03T13:00:00+00:00",
+      "summary": "Cardiopatia gravissima, solo il medico di Domenico può operarla&nbsp;&nbsp;il Fatto Vesuviano",
+      "sources": [
+        {
+          "name": "il Fatto Vesuviano",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUzRYaGJaLWhzcUg5TXpCWnRVVVpQNlByUXpIa1hpdGMwMUhPTHR3Q3hpR1pwMGVRaVdIUWFfVDJGYTZEaEVhWkhUU05lTHBkYkZ2MDdTTzZJSnRWLThsZzBaUldkWFdvQXZEUmNVdENMYzR3LXdFVnctREpZMG9QZTZITnhPcmZEZWM1M2VKWlFmTm1GSVc4S0hwNy04MkFPRTNtNg?oc=5"
+        }
+      ],
+      "query": "cardiopatia"
+    },
+    {
+      "id": "8da78974531f",
+      "title": "‘Oppido torni solo per operare i nostri figli’ appello genitori bimbi cardiopatici - Zazoom Social News",
+      "published": "2026-12-03T09:02:54+00:00",
+      "summary": "‘Oppido torni solo per operare i nostri figli’ appello genitori bimbi cardiopatici&nbsp;&nbsp;Zazoom Social News",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb1dlWDJlWU01b0toSklTVlE2d05OV0FwaE5aa1l3S0stRV9WRWdReVE3VzR4NGFNcTIxa0d1X0pRV0NwZWl2MkZCeS01OVUzUThrYzZSVUplUFU0ODFpdXBlR3BXTk9MdE9qODhySGVseERoUW1nS1hyY013SFVUQzR1U0xGdVF5eDJsWEdZSnIzbW9KbHU4SnEwODdTbTNWUWE5VUh1STBMOVl4Ylc0UHdOMjdPby1vSzBiZExEN3A?oc=5"
+        }
+      ],
+      "query": "cardiopatia"
+    },
+    {
+      "id": "c141a3741f46",
+      "title": "\"Oppido torni solo per operare Matilde\": appello genitori bimbi cardiopatici - Metropolisweb",
+      "published": "2026-12-03T08:58:32+00:00",
+      "summary": "\"Oppido torni solo per operare Matilde\": appello genitori bimbi cardiopatici&nbsp;&nbsp;Metropolisweb",
+      "sources": [
+        {
+          "name": "Metropolisweb",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbUtNVWl0WnBXYjRweF9lUjBaU1o4WUFRRXJJb1NZbWpXQVVDdWZENU1GUjN2c08yd1U0aFVTR0pGWU5QWWFXUWpDZENJWUpQOHJaUEpKclpBLXhfVFAxQTZvaURfaU1qclBHcllEaWwwOVE4NURzVnhxOTQzTndpcmlBZU5nV2lpS3hEbGkwZC03QTJnbWZmOUhZUktVei1MN01zMEJIOXZsX1k5WWVydEtFNlQ?oc=5"
+        }
+      ],
+      "query": "cardiopatia"
+    },
+    {
+      "id": "46947516c68c",
+      "title": "Freddo improvviso, cuore a rischio per infarti e ictus: sintomi, chi è più a rischio e come difendersi - Il Messaggero",
+      "published": "2026-12-01T19:17:54+00:00",
+      "summary": "Freddo improvviso, cuore a rischio per infarti e ictus: sintomi, chi è più a rischio e come difendersi&nbsp;&nbsp;Il Messaggero",
+      "sources": [
+        {
+          "name": "Il Messaggero",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbzVwWmV5TmtCZzB5NmQzc3pPYmtzWlBmSXROV1RFSmZDUWs2aHo1RU1iVmpzT01HTzNkSDNlOUhnQU9MUTlndzR1SEhBdlJVR1ZtMUlRbTlfT0xyX3BXV2RobE1fUkppQXhiRVNVUGhab0JfYlRfQVVIdnFGZjhMWkxJb3U3TU96ZU41TDItNi1WQ1o0eUdwaWJFdHZ0V1Bpa1pOVFhBRTZ4c0hLazdEakV3NWFSaTDSAbQBQVVfeXFMTVZQeF9ZTFg2RWxXVmN2UDB4angwWXNKTnhfN2RDZ3V0RTJjTjJLRE5ELXR6MDIySU9LaDh4T3c0SWY1NWdUQ1F6alNtUXZwZTRmcE1Ka2NNSWptWVZzMTB6RFpTUEhkbDdiYnhvNXVHa2tqaGduaHhnQ2dCVHFZZEFkOEptNEdTMTNLOTFPUk1mVURaTk5PUlp2YXlRV2YtU1owdkhHeFNWUVE2TV9MNjB3WDFz?oc=5"
+        }
+      ],
+      "query": "cardiopatia"
+    },
+    {
+      "id": "cc7fd88cc0d3",
+      "title": "Malattie cardiache e sonno lungo: lo studio osservazionale segnala un’associazione - WebMagazine24",
+      "published": "2026-11-30T15:00:05+00:00",
+      "summary": "Malattie cardiache e sonno lungo: lo studio osservazionale segnala un’associazione&nbsp;&nbsp;WebMagazine24",
+      "sources": [
+        {
+          "name": "WebMagazine24",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ0l0OS1FaGVlbWdZOXE5Nlk3RHlMV3RQblJrVTJ0eVFvSHVkS0VUV1JaTWNadHhzWVpjZzVtczhBZWhER201cTg5cHFGNG1QUUZqVlI2YXFGVlhtMlJBa0xYYk9UMkw0bHExZjM5X1FYc2NnTmJkVVIyWldMUE9GWWpqcDFpWXBQcFg4?oc=5"
+        }
+      ],
+      "query": "cardiopatia"
+    },
+    {
+      "id": "877aded14fd7",
+      "title": "Uno studio genetico della cardiopatia coronarica apre nuove prospettive - Corriere della Sera",
+      "published": "2026-11-30T08:20:27+00:00",
+      "summary": "Uno studio genetico della cardiopatia coronarica apre nuove prospettive&nbsp;&nbsp;Corriere della Sera",
+      "sources": [
+        {
+          "name": "Corriere della Sera",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOeGctcVN5dEJVV1pkTDNNZ0xnX2tHa3ViNGkzeTNXM1hYb2hzZ1lnZ0FCbjBEUEd0MUpKZ0FMdHphM0NCZzFKdVo5RTVZelRkalNDQ2otVnN4eWl0YzYzdjZGTEhMNDVKOElhcTBVaS1SaTdIZ21PdXFsbzVSSWxid0xCYjFxUS1NWHI2YjhKc2xhRmhubXFiZlNUR01RSkYtd3ZWTi1fRVl3X2ZuQ0JfR1hOQW1pdUwwWERjUERmeU9BY25jTFEyQzQtRlUyelFmM3BaTUVrTnR1aGRnZjVtOGVPU0pIanZKM1VkSy1xaXRDX19WMXVWNTl0UmJySW9wQkHSAYcCQVVfeXFMTUxoV2NTV25ZWm9Bb0Z1VllHQ2FNRWVFdDRfcHpWRlJlZDMwYkhoVHBfejVQX2Q1VmhxMHNaRmNScWplNnlqRndQNER3dVNHdlpKdEhKWGxWZnpUVF9TeVBhcTNITGVpOWxmb09tN0EyV2J4TVhqemNtSHdEaHhTOUZDUjJHVFVrV0ZnSEltM0gzaWd5Qk5pRjYwMVRXcmFGdktFb2ZKSXZDNXdXN2xnUDlDTXd4TzlUX3RTMURxQVE1c1h0RWs4NXE0LU5fdDFyRHM0UGc3OGlwY0U3YUk4MkVxZ25DTHVDZWhGOHg2T2NhRnoxZGFfbVhoQnF6eUpTQmlCVmIwaFU?oc=5"
+        }
+      ],
+      "query": "cardiopatia"
+    },
+    {
+      "id": "241481752e6c",
+      "title": "I pericoli della diagnosi tardiva delle cardiopatie congenite. - Vietnam.vn",
+      "published": "2026-11-30T03:08:34+00:00",
+      "summary": "I pericoli della diagnosi tardiva delle cardiopatie congenite.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00cXluV0JGdHJILThPSGNnSU54ZUdEa0llVjBlLVAzWWRqQUtFR1FZZUpRNGZHejZudGExWm9Ha1NGQ05PTk9OVVRPU0RaejViRU5sejJsdWxwN3k2V0w0YjhrbXhEaWZHcWpnREZJZ21Va3VPUkNsVE1Md0I?oc=5"
+        }
+      ],
+      "query": "cardiopatia"
+    },
+    {
+      "id": "7bfcd347c23a",
+      "title": "Stent e coronaropatia stabile: lo studio a 25 anni su JAMA - Dossier Salute",
+      "published": "2026-12-03T12:40:04+00:00",
+      "summary": "Stent e coronaropatia stabile: lo studio a 25 anni su JAMA&nbsp;&nbsp;Dossier Salute",
+      "sources": [
+        {
+          "name": "Dossier Salute",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdmU1SjRKUE5TM3hYU3FjU3NoUDlWOExZQ0xCTnVkSWlzME93ZzJpWnpQZ0pPSjVjSzhwVlJrTU1TMFFZZUV6NTNsamlabGNaNWZnZTR6LVpSdHU5Sk1JcFpxMUFYTmtKdzFYdnYzNmlzM0pzTk45RFdwX2NhZkxFQWxRSV8?oc=5"
+        }
+      ],
+      "query": "cardiopatia ischemica"
+    },
+    {
+      "id": "5e4e88d8fac6",
+      "title": "Polveri sottili, 222 mila morti premature nell’Ue nel 2024. Italia sopra la media - Alternativa Sostenibile",
+      "published": "2026-12-02T11:50:30+00:00",
+      "summary": "Polveri sottili, 222 mila morti premature nell’Ue nel 2024. Italia sopra la media&nbsp;&nbsp;Alternativa Sostenibile",
+      "sources": [
+        {
+          "name": "Alternativa Sostenibile",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ2JCd2hNLWJIVGR2a1I0elRkNFh2anhfd09pVWhSVGRJSzRoMGtLSUMxMEpsQnIzcjduVmNkNGp3RmpaQWQ5SHBYRHhBdVJOaDYzWkZLSkRSYXVhcFF0bW9TR2ozM082eEQ0d1c1NFBpME9PNC0xZTVvcGVpWTR1U25yVnVZdEZ5dVRhZFNmZk1qTW9WdzQ5VGdhNEJGdWZYWUJjOFMzNGFLWmN2TXprSGZmZUZCZ1IzamxQaFRPV2dwSk15MUpLTWFkVUxZeXM?oc=5"
+        }
+      ],
+      "query": "cardiopatia ischemica"
+    },
+    {
+      "id": "633f993bf3cd",
+      "title": "Hanoi è avvolta da polveri sottili PM2.5, particelle 30 volte più piccole di un capello umano, che penetrano in profondità nei polmoni e minacciano sia il cuore che il cervello. - Vietnam.vn",
+      "published": "2026-12-02T03:59:08+00:00",
+      "summary": "Hanoi è avvolta da polveri sottili PM2.5, particelle 30 volte più piccole di un capello umano, che penetrano in profondità nei polmoni e minacciano sia il cuore che il cervello.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUlhaMllvY0gybjJYeDNEZmpDTjZwSWpfdWkxOU1ISGpiaG8xOHFwM2NxeUFTTDAwY3N3bDhBSWswZVlfQmZkUk1aT3dReDJoazhrQTUzbGhvbUl0OWFoV3RzZktQN1BSalNnVmJTenRKMEthaEJOaGVTRzlnRDBzYVU0OXR3aWdLV1dKamktM3VOV1NZNmxoUG15VjVwdDAwTkNyeExhWTcyZDhQOHBHX2VSMEFGSDlxd3c?oc=5"
+        }
+      ],
+      "query": "cardiopatia ischemica"
+    },
+    {
+      "id": "74948ad91def",
+      "title": "Infarto, ictus e non solo: studio svela che costano 692 euro per ogni italiano - Il Sole 24 ORE",
+      "published": "2026-12-01T18:37:12+00:00",
+      "summary": "Infarto, ictus e non solo: studio svela che costano 692 euro per ogni italiano&nbsp;&nbsp;Il Sole 24 ORE",
+      "sources": [
+        {
+          "name": "Il Sole 24 ORE",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQzBENDQtQi1rTGNnU3VRY0QtN1NQblp0Y2FkVl9xZl9ieUZqdWgyTHpENUl1SUFIa1ZzdDFKX3BJc0ZjeXQ1YzF0d21tekM2ZlhPNU95eUpMRVZDV1lpbWxMYUM4Y3R6MWVnc2lVUVM3Y0xGY2J5N1RqeVZtSEc1WGFfMk9hVFhVUmYtVi1mdkRXM0pONGZYYnNZVXdpSFVfZG1HeWVzVWJ6QWVfTzRFdU03Yw?oc=5"
+        }
+      ],
+      "query": "cardiopatia ischemica"
+    },
+    {
+      "id": "9092a5891150",
+      "title": "Medico specialista in Medicina interna, Endocrinologia o Geriatria - Auxologico",
+      "published": "2026-12-01T11:50:47+00:00",
+      "summary": "Medico specialista in Medicina interna, Endocrinologia o Geriatria&nbsp;&nbsp;Auxologico",
+      "sources": [
+        {
+          "name": "Auxologico",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc2FGVVpRVWxGcTR1WVRnU3FwMWJWM3UyUzR0WGhNY1NCbTRNREQ5ZVE4MTNHbTU0QjY5V1hXRHZqS0ZaVnh1QlBfLXI0NkFUbFVLdVhkby05ODA2ZnY4alpCSGZJM2htSmNxVTRyVThuWE45V3NaVUZSeDVBV1pCTzE4XzR2aVBlT0x1T0lnaGV4SDVKbTdPTEVLdWdUSExKNTRLTTU0aFlkUW5Ld2hvQjNITk1PWnlGa3c?oc=5"
+        }
+      ],
+      "query": "cardiopatia ischemica"
+    },
+    {
+      "id": "5eb80af89402",
+      "title": "Patologie cardiovascolari, in Europa 160 miliardi di costi tra assistenza non retribuita e perdita di produttività - CardioInfo",
+      "published": "2026-12-01T08:48:55+00:00",
+      "summary": "Patologie cardiovascolari, in Europa 160 miliardi di costi tra assistenza non retribuita e perdita di produttività&nbsp;&nbsp;CardioInfo",
+      "sources": [
+        {
+          "name": "CardioInfo",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM2dPc2hnaG5MU3dSZlhnMzFLN1NFYURUS0UxOGcwcEpYLVBPbUx1NjhxeFdoOXhnQXlZTC0zNFBCTnAtalRzbG51bkF0aG96ckkzM05UeDd6YzZQNHRTX1hiMXlycE1oNFhUNzh0X3RIdHpqVFM0REduRmhsajZIWW9xbklITXdRdUlYQlg4ZHg4ZDJ2QmJZQzRzMlRfeVNxcjBKa1dJNUlTQ2lWTUtudzRtT0JvaUFMZU9xY2JzaW95dnFoMzJvT1BFeDlWY05hczJCM0czMG0?oc=5"
+        }
+      ],
+      "query": "cardiopatia ischemica"
+    },
+    {
+      "id": "966513520838",
+      "title": "Pressione, cinque punti in meno proteggono il cuore anche a basso rischio: quando vale la pena curarsi - Mondosanità",
+      "published": "2026-11-30T23:10:00+00:00",
+      "summary": "Pressione, cinque punti in meno proteggono il cuore anche a basso rischio: quando vale la pena curarsi&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYW9Ecm9zX2NUUkFEQU5NZ1g0NElvUXVWR0JfWDlTdUc5aUtwdkFBUHNIUGtVc0JoM2J1TEQzOXI3M1YxaS04bTdkVnFDbmhxSVVEWHFzNjJ2bWJEdm55NF9HdHd6cnJ4a1o4NnBfWk93ZFVWM3F3V3poYjF3aEVoRDduR05YR2UtWXVPdlF3R0pOXzY2dDRtTWRHT3dHNjNhUE1JanJsLW1kMkh1N0dlNUlfQVhSbTNvOG5La2dyQlo4QVRmQV9LYXBzMVpqcjZ0Mk53amQ1X0tvRDRsM0t0WF9SN0E1QQ?oc=5"
+        }
+      ],
+      "query": "cardiopatia ischemica"
+    },
+    {
+      "id": "bb62aff01754",
+      "title": "Infarto miocardico, addio ai cinque tipi: come funziona la nuova classificazione 2026 e cosa cambia per le donne - Sbircia la Notizia Magazine",
+      "published": "2026-11-30T11:56:00+00:00",
+      "summary": "Infarto miocardico, addio ai cinque tipi: come funziona la nuova classificazione 2026 e cosa cambia per le donne&nbsp;&nbsp;Sbircia la Notizia Magazine",
+      "sources": [
+        {
+          "name": "Sbircia la Notizia Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNWVJRWRKV01aVEVxdC10YTVxb2djZ3NiYUVEQUhmaUticERZWWlDWEYzVVQzOVN0Q3l4NVM3MVE4SEVDb0ZWUThRb3prZlBtcFhRd1o3WUJseE1EcXRqQTdxMlowSTB2VldpTVlrRmltV3JaYVByZnZ3Z1BJa1VWcVRid0RzUmllSUE?oc=5"
+        }
+      ],
+      "query": "cardiopatia ischemica"
+    },
+    {
+      "id": "af00e98555e2",
+      "title": "BPCO, è la terza causa di morte al mondo ma molti non sanno di averla: come riconoscerla e quali sono le nuove cure - Mondosanità",
+      "published": "2026-11-28T19:17:00+00:00",
+      "summary": "BPCO, è la terza causa di morte al mondo ma molti non sanno di averla: come riconoscerla e quali sono le nuove cure&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTC1VbzlKVTNZRGpMVVdTTzlBQ3BlR0hGSzlOQ0VCNDEzWlA2Q2pNazVLVlZrMkVFS1pLZmZWeXA2cXVtNno0SGZMT29UR3ZTdFlXa01CU2tNOVpCT3RHWG15Vk5XY2dDZTgtRU1fMWllV1p6VUhHeFBqT1VMNkN4dUdYLXVYMkFSc05Ra2RPU2o5Z1ZPeHZBUzlPcnAyem5CT0s3d2FLc3FnVjBtbnVHN1Zfb01KdDlRbUEySDNVeElGcFZ4WkV4YkdGOFotTGRKaUlGWlRRdkNWT25qNlRrRzEwYlJ2bzlodFVEZHRvc1JlNEFIOUZz?oc=5"
+        }
+      ],
+      "query": "cardiopatia ischemica"
+    },
+    {
+      "id": "14f4e173fadd",
+      "title": "Grazie al trapianto di cellule staminali, tre bambini affetti da talassemia hanno evitato le trasfusioni di sangue. - Vietnam.vn",
+      "published": "2026-12-01T11:33:09+00:00",
+      "summary": "Grazie al trapianto di cellule staminali, tre bambini affetti da talassemia hanno evitato le trasfusioni di sangue.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSk9DT2pBTVA5QmtMb0l3YzVlMHpzaUxRM3VEZ1VEamc2cEdGaWpOSllOVnhETTJKSFZORktyU2VWS2paR3dxT0sxTUlRelVBYTF1NVB6UXpWM1draVlIVVJzdm9Pem1YVktTNFA0WmZEcm91UWwyWk8td1VOaHdQUDVxSE43cWJHd0xxZG5FZElRZkdTVzRzLWltNkJjcGdoclNj?oc=5"
+        }
+      ],
+      "query": "carenza di piruvato chinasi"
+    },
+    {
+      "id": "0020ff39a36e",
+      "title": "Vitamina D e sonno, livelli bassi potrebbero disturbare il riposo: cosa ha scoperto uno studio - Blitz quotidiano",
+      "published": "2026-12-04T14:32:21+00:00",
+      "summary": "Vitamina D e sonno, livelli bassi potrebbero disturbare il riposo: cosa ha scoperto uno studio&nbsp;&nbsp;Blitz quotidiano",
+      "sources": [
+        {
+          "name": "Blitz quotidiano",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT0JiUzNLQTF6WF9HUURsblNZdkQ0T19ZbGFZQnVGd215UjdqTFpwX05ZSlhSSnB4Mzhva3E4UVhaQzBmdm0tWUhKYmVmakg4X3BXV1g3MGU1dk1ZM3VpZER5YXp1Q2lxMlhTWlVGaXpubDlla2xNNWRfeE9iM0JsTl9Ud2ozLTdRbmpMazlVWjJMVi1oNlItQVVnYVlpdmhHRXkxTk91UFNVV1Z6Q2xNUnZrQWU3cnFpV2I3VHhEZG92WjFTRF95V2tJdDBuT0UyMEZWYTc4TdIB3AFBVV95cUxQVjRORFRLNUVuYjBkOUhjV2FJZHFvdzBwRkozRVVyZ2VRX1NPZWZMWUlmdjdhZ09kR1FoZ2dUTnQ4bHMzeFlsWW9xaUYwSW9zMEt2WlJpbFZHV0Rla3VSWXQ5QThPeGg3VmZOQ1k5ZFc4MzFyV0l5dXJYV2JHam83dGhhS1pYNkNmQ0dNUkx2ZEdvWGVPV1BZUHZuOVhRMW15ZkswV2lfVXhqT0x4ajhFNklLa3NGQ3hSeW5sMjlwYS1HdVZrM2RkZnZXbnZjN0l5ZnFncTQyYlJ2UHc3?oc=5"
+        }
+      ],
+      "query": "carenza di vitamina D"
+    },
+    {
+      "id": "6545e9c2379d",
+      "title": "Antibiotico-resistenza in inverno: perché il problema si amplifica - Microbiologia Italia",
+      "published": "2026-12-04T05:40:00+00:00",
+      "summary": "Antibiotico-resistenza in inverno: perché il problema si amplifica&nbsp;&nbsp;Microbiologia Italia",
+      "sources": [
+        {
+          "name": "Microbiologia Italia",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYVEySmJxVUFrdTE2T1Z6VFpyNzNPLThOS3NtWHVxMVR2SXRNNFNxX1lEUHg4MHlvanhmbFh3akpnSG5Ic2hmUUhLSHJfSmNldkVpWnY2U1ZLS1VmdXoyREpvMnRaZ2FjdmtFV2Y5QTZFQ290YnNsQmVITVZldXB3SlpkS25yUF8yYXAwWmZBcGFaX0FGQnVIZUFpb2dJeXRWUVFWUkRyeGxsV0dm?oc=5"
+        }
+      ],
+      "query": "carenza di vitamina D"
+    },
+    {
+      "id": "1a7fecd3b0f9",
+      "title": "Dormire meglio grazie alla vitamina D: la scoperta che arriva dagli Stati Uniti - Mondosanità",
+      "published": "2026-12-01T19:00:00+00:00",
+      "summary": "Dormire meglio grazie alla vitamina D: la scoperta che arriva dagli Stati Uniti&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQUhsT053MlQtMmZ0T1VwUXlJdkdjdEFMVVBOaWtoLW9JVFh2MmRsYUZCN3pGalBiY2o2dG9rSy10eURfMW9YdHZUODhfVExvZ2I0VXZFeDR1aTZ3OWE5REdDRmh3TC1pa0tZdkNSbDdmRmRxZVhlLVU1WkpqMGRxRG9hdVR0M0JEb1ZTcUM5NExZMG9qSkM1bUxnTnlzZUlMaTdTelVhOVpzNmVOYmgwUmlOSWV6TjRaWGFTTENQdUNKQkxmd0VDeA?oc=5"
+        }
+      ],
+      "query": "carenza di vitamina D"
+    },
+    {
+      "id": "90a2cf584263",
+      "title": "7 segnali che potresti avere carenza di vitamina D (e cosa fare subito) - Studenti.it",
+      "published": "2026-11-30T11:30:00+00:00",
+      "summary": "7 segnali che potresti avere carenza di vitamina D (e cosa fare subito)&nbsp;&nbsp;Studenti.it",
+      "sources": [
+        {
+          "name": "Studenti.it",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aZ2tTNy14d0lTcTNfelR5RXczTzVRbVlNOFBZMDg5aDVRcVUwLV9tQjRYUFRFSzM2ZHM4UFRPalBjTTM1bGlCU210LXYxQk44R3pPVkFSUFJaaXhpY0pKd0xmd25KRUJQOFhnZkI1Ukd5YmFLckE?oc=5"
+        }
+      ],
+      "query": "carenza di vitamina D"
+    },
+    {
+      "id": "036ec236a109",
+      "title": "Vitamina D: per capire se manca, meglio misurarla in estate - Focus.it",
+      "published": "2026-11-29T11:59:00+00:00",
+      "summary": "Vitamina D: per capire se manca, meglio misurarla in estate&nbsp;&nbsp;Focus.it",
+      "sources": [
+        {
+          "name": "Focus.it",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVHYxRC1nT1JvNnU2TGVZY21wSlduYWhSWk1KbnlJaWVsRHpOMXIzUWFxYXpiTUJub2RQdmx4ZlBoRzJ3U1h1eFhXVlQtNUt6NGRZZGRYN3ZIdlRxLVpqNWVYZU9FQnB2b0pxUHF6ZEdwNkdxZ00xbUhyS1Z2QUlSdXhPcFFqVXZzV2x5ZHBXN3BxUUxDWHZmMQ?oc=5"
+        }
+      ],
+      "query": "carenza di vitamina D"
+    },
+    {
+      "id": "3949e5b9b4cb",
+      "title": "Per capire se il cervello invecchia precocemente bisogna controllare le ossa: la ricerca AI - Il Digitale",
+      "published": "2026-11-29T08:00:00+00:00",
+      "summary": "Per capire se il cervello invecchia precocemente bisogna controllare le ossa: la ricerca AI&nbsp;&nbsp;Il Digitale",
+      "sources": [
+        {
+          "name": "Il Digitale",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NSjFWNXRfRTJHUTVrMFRtanJpRDhBWkwtNlpFLXN6eUpSbzJxRWRncmJUSUhqM3kzYlpTU0FjcE5VYmRkZHBaYmx0bi1DZFBfSGN4OW9aV3RkRm5fVG1tNDBJNk1WcHVCak54TndCTWhWeWhfWHJrckpn0gF_QVVfeXFMTmlTUVRXT1JrS0p5YmRoS0d6eHJCbXFtNS1VdGZtM0ptSC1fU013X2d3QUxVTXY4alZqd2c1bkNiT1NKeDJqWi0tamh3RV95Q2VxVWhCRTZjSjZOOHhvZ1RRX3JaSV9Sb1ZJYUhCQlRWMW9YUTA2YVlGalpMMlRxVQ?oc=5"
+        }
+      ],
+      "query": "carenza di vitamina D"
+    },
+    {
+      "id": "718f89d3c321",
+      "title": "Grafico dei livelli di vitamina D: intervallo normale per età e rischio - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-11-28T08:00:00+00:00",
+      "summary": "Grafico dei livelli di vitamina D: intervallo normale per età e rischio&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRzI5QWlucHlKaXJIOVRNbVdCbXdYX3VsNkxjNUFtdFpVWVN2ckhQUEFvUTdYN0dkTElQS21Xc3hoc1lOTi1qSmVNZG5Sb0hmUmkxMDlHNk04ZzVlRVRhcHVxOEwycGloSE9mV2trajliQXBnOU94WEUtVjZkMVRQS0t3ZTA0d2p0cW44VWhYUEVDX0JHYkZ6Vm1XMDdnT0tzSVBORXln?oc=5"
+        }
+      ],
+      "query": "carenza di vitamina D"
+    },
+    {
+      "id": "4c64e42dfa33",
+      "title": "Costo dell’esame del sangue: stima dei prezzi e risparmio di denaro - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-11-28T08:00:00+00:00",
+      "summary": "Costo dell’esame del sangue: stima dei prezzi e risparmio di denaro&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb29SUVB5SlkxWnJKbkV0ZkNpZERKZXg5SUR1M3BGRGRZSFR6aUVSUGJZR0FZb21sN1EzQXp5b2xyYkZnMjRXTHFoRW45c0hwWGtSV3ByWEptUWFaN1V5LTRmclNrdlZKdTZVbjlRb0Z3ZDVWZ2NmbDZ6NUcxc1RIT0tBZ05XeWxsSFVtMFk3ZEZ1VHh2MXVvR3JpTDNhSmdjVUE?oc=5"
+        }
+      ],
+      "query": "carenza di vitamina D"
+    },
+    {
+      "id": "91cf379a00d3",
+      "title": "Cistite al rientro: i sintomi da riconoscere, gli errori da evitare - MetroToday",
+      "published": "2026-12-04T13:10:00+00:00",
+      "summary": "Cistite al rientro: i sintomi da riconoscere, gli errori da evitare&nbsp;&nbsp;MetroToday",
+      "sources": [
+        {
+          "name": "MetroToday",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3VHVU5UWXdLc191eks3cVFoOWlNcU8zMUJ5N3FTSTNnMzlLdm5VazY5QldxbmE0VGI2dWwtb01BdE5iNDJVWlhudnBrVXJyV09oZUZ1amtyZ3kwcURWSGhvb3Jma0ZhY0pUbnE2dnVZcEJoZlNaOWZIYl9FeGk5Z2xFdUdqMzRCdzk1OGgxcl9xZw?oc=5"
+        }
+      ],
+      "query": "cistite"
+    },
+    {
+      "id": "0885e942cc92",
+      "title": "Un medico avverte: queste cinque abitudini di dicembre causano infiammazione alla vescica - Free Press - Слободен печат",
+      "published": "2026-12-04T08:34:24+00:00",
+      "summary": "Un medico avverte: queste cinque abitudini di dicembre causano infiammazione alla vescica - Free Press&nbsp;&nbsp;Слободен печат",
+      "sources": [
+        {
+          "name": "Слободен печат",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONkR3MnlqNkRsa25LMktOa3p1Uy1YRG42RHBJV1lxVFBid1BHZzhQNVUtOWhtTF9LQUJKYmJOWktmUFE5bjc4ZVM4X2gzRUJnOUprMGZocjBsYWREcUVOemVLTzlSeVNVV2tmLTZZYkVPUnBCQTR0MFUtcEZFS2VieTdTRjdPYllTZ0R2TFpDRXdYaEZuWFJMWHlhbWNoR0F4V0FqSVBla3FmWTlTZDRudzVUVjM4cHBuUGFpQU01cTFTLTA?oc=5"
+        }
+      ],
+      "query": "cistite"
+    },
+    {
+      "id": "e8c2a955a18c",
+      "title": "È stata prestata assistenza medica d'emergenza a un membro dell'equipaggio mentre era impegnato in attività in mare. - Vietnam.vn",
+      "published": "2026-11-30T01:57:28+00:00",
+      "summary": "È stata prestata assistenza medica d'emergenza a un membro dell'equipaggio mentre era impegnato in attività in mare.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWm5fcGJRdC1WSVdlRTlZUllBc1JZY252R2RTNWVpWmN6RWFIZXhYd2ZhQ2ZxWEp1aDJBSDVKTGtuNF9rbkRJQkpETUZEZ2dsTmt4MTAxQTJQcVkxUDZtTFZuUnBWNlU4ek5xbFFlQzlKY01sTXNVUG5IYmhMdU81ZEM4VVpkU3pW?oc=5"
+        }
+      ],
+      "query": "cistite"
+    },
+    {
+      "id": "0b28a87bb19b",
+      "title": "Tempestivo intervento di soccorso a un marinaio che si era sentito male mentre lavorava in mare. - Vietnam.vn",
+      "published": "2026-11-29T12:50:02+00:00",
+      "summary": "Tempestivo intervento di soccorso a un marinaio che si era sentito male mentre lavorava in mare.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTm9Ha255bzNycnoyNEpGNkxmcFAybTFwU21xNzl3ODFXaDRSUW5sM0oxSzdVcWwzWW5zSWJWSzFxcXcwY3hjWHRaTzZpZGV4a3Y1NktJNzI4dnNmR3VBZF9iZXJFZjJJdzlKSy1iSEVEclJEVnBUc1NmaV9sMnpVWGJ3dVA2SXZtdnlNdi1oaw?oc=5"
+        }
+      ],
+      "query": "cistite"
+    },
+    {
+      "id": "91e323738a9e",
+      "title": "Infezioni in gravidanza: dal citomegalovirus alla malattia di Chagas, diagnosi precoce e screening per proteggere mamma e bambino - Corriere della Sera",
+      "published": "2026-12-04T16:22:00+00:00",
+      "summary": "Infezioni in gravidanza: dal citomegalovirus alla malattia di Chagas, diagnosi precoce e screening per proteggere mamma e bambino&nbsp;&nbsp;Corriere della Sera",
+      "sources": [
+        {
+          "name": "Corriere della Sera",
+          "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxORExiT0hjTGl5SjhqWnZSN2ZkaVBXaGhBaDMwLTJHRkJ4eTJnMlcwcVVNNUVfVkU0aDFqd2pmdUY5YWZyaEoxV3JoS1MtOFgyUUtpN3ljNXhCbnNOWlJMLU1rWnZFNHBlcnZ5Z3Z0SUNxZmg1eEZ5WnU3dVRrdjdzeXpSekFCdUFMQ2xfbUhHelBzbE5NUmhjVFdQLUpPelVaREhRbEdrQktqYVlTTTF6WWVsVHFOZEJNS3gtcm15NGhoeks3cHIyYmlkYXdlNVJOV09XTmpFVFVVZ3kzTV8tRnZrMUc0NmcxRlBYVklVRkJUSmdJdmlwQ2FOSklDd3Z1OEZyWUkzQWNQbGo5SzN3T2tyU2dqRFZOeFlCTUFUeGlsVUxSMEZIdExQTUg5Y01HOXoyVEpWb1pjNi1RM2Q5VzRHQng0dnJBZ1g4UVdoTndBaV9JelVJdnpma0RfSzTSAeQCQVVfeXFMUHFOUUxDX3kxLWdxOE1CVzZIVWlNRUpvUk5tVG5oWjhQVGJmbzBnUF9jb2d6dnptU2k0ZmxBSy1ULXRuS2JZczVMZ1R5bVJMNVpyYUtDdkhRa1o0RTI5dHJpT3lwMXZTbmI2M3pORDR1RkgwUGFVUldSZHRwQmNKZjRsLXdGUFd6WHlKYmdCRmNGRlV6OWg5RXlzUWNfWVJEaXoxR0VMUF9yc1BxUUJrdDdmLVM2SGtPb0pQSHBLMEFicnpDd0EyeE9GV0lFVmhQdGNFQzVYeW85MTRBQnduZDFiSVFqczdCRFZ2M0xpeTNReEstbEhTeDdXSXMxa2lZMHZuS1gyVnFlSW0xRGZidXllM0ZERWZCUHU3bGJ0Vl9kOC1PSDJSRnd6RDlLVjYtNXktRVhrOGhEUEg1WkxmZWdieEZ6M0VPS1VaclBQLUVxT1E1ak1ReWJPcWNwaWhmcjNkOGo?oc=5"
+        }
+      ],
+      "query": "citomegalovirus"
+    },
+    {
+      "id": "c1ab2c320415",
+      "title": "Loïc Meillard e il citomegalovirus: la stanchezza che frena il campione - Corriere del Ticino",
+      "published": "2026-12-04T15:00:00+00:00",
+      "summary": "Loïc Meillard e il citomegalovirus: la stanchezza che frena il campione&nbsp;&nbsp;Corriere del Ticino",
+      "sources": [
+        {
+          "name": "Corriere del Ticino",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOWJzYWhSSGhoNF9UTmFlM1JwdXdyYzlxQUc5MEo3amxSckktd1F2UkpNanFEeGJJRjVjQlVJdHNCWWdiUmdWNUJYYXV4UkJuOGpaczVQQ0FJU0VpLUdHeEwzMjVrMFRrTTYyN3FaMzM4Rk5KaEpha0RjUXJTVy1BMnlqMTdLN0g4NlNULVpXbktEblRoWkpCZkpKUGRDQjNsUkkwRU1tZmhzMTdwb2M4?oc=5"
+        }
+      ],
+      "query": "citomegalovirus"
+    },
+    {
+      "id": "47269faecb25",
+      "title": "Milioni di svizzeri sono affetti dal virus di Meillard - Ticinonline",
+      "published": "2026-12-03T22:09:26+00:00",
+      "summary": "Milioni di svizzeri sono affetti dal virus di Meillard&nbsp;&nbsp;Ticinonline",
+      "sources": [
+        {
+          "name": "Ticinonline",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdnIybS11NUpTZDFPMGpUR0s5Z19DaDR6Y045US1GdnZoOWhoaHV5ZEU5X09iX0RTeU5Tb01rekRpcE5DLUlONVVhcUhVVFRYQzR6UW5FeGpUZ1RfZnVOY0gtek1Fb0RaYi1fOVhtWHpqUHRxTHJGaDlsSUhmbE94cFpqUWU0cXJZWmNzNWV3RldmQQ?oc=5"
+        }
+      ],
+      "query": "citomegalovirus"
+    },
+    {
+      "id": "604575659b5b",
+      "title": "«Completamente esausto»: un virus frena Loïc Meillard - Ticinonline",
+      "published": "2026-12-02T19:46:00+00:00",
+      "summary": "«Completamente esausto»: un virus frena Loïc Meillard&nbsp;&nbsp;Ticinonline",
+      "sources": [
+        {
+          "name": "Ticinonline",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSWFraUdtZmZyTkQzZExFUksxOTFuTzZCZjhYZ3RjblpDSDBtdWpuWE42eXZ0NWFfem1oQ1ppUjZkazYzNEJwY1pzRHU3bzNlYzlNNElGWEpfWjRacWg3X3czTlFnSWhNTWstdHk1TFl1a2o1ZVI3OGFFS1VTeGVqa1Z2V2w?oc=5"
+        }
+      ],
+      "query": "citomegalovirus"
+    },
+    {
+      "id": "85fe3edfa66b",
+      "title": "Meillard, svelato il mistero dietro alle prestazioni di Gurgl e Copper: l'asso svizzero ha contratto il citomegalovirus - neveitalia.it",
+      "published": "2026-12-02T17:05:00+00:00",
+      "summary": "Meillard, svelato il mistero dietro alle prestazioni di Gurgl e Copper: l'asso svizzero ha contratto il citomegalovirus&nbsp;&nbsp;neveitalia.it",
+      "sources": [
+        {
+          "name": "neveitalia.it",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTG1ndUZIaU5UVHFyQ3RFQ0dkeEtKNWpWZU1tcjZSRy12d216LVEzMXYyZzR3WEk4Q1VLWmZCenBRcXB2Q0xxZ1Bsbk41a1ZoNzBWNTZRQk1iRkxpNEFMOWR3bkhab05FcXE2a0Vub2VPNUc3cFdmNTI0dnBYRV9Kc2dCa0VHVEtwcVVqcmFlTFliT0ROZGU4N1JURTRnbkJ2V3lDbXdRX2owazZVUHB1dTNMZ3RjRHI5S284VWJ1d2E1bW1HNGJ6MzVoMUNCcXAtcGlGRWkwcnhCVU1JSERmRWw0YVdCTHk4UXdadDZPS0NaSF9mM0pTc1kzQWZOc3JaZWFF?oc=5"
+        }
+      ],
+      "query": "citomegalovirus"
+    },
+    {
+      "id": "53af2307ca49",
+      "title": "Virus e sviluppo del cervello, scoperti due meccanismi che possono alterarlo e causare anomalie nei neonati - La Nazione",
+      "published": "2026-12-01T11:30:40+00:00",
+      "summary": "Virus e sviluppo del cervello, scoperti due meccanismi che possono alterarlo e causare anomalie nei neonati&nbsp;&nbsp;La Nazione",
+      "sources": [
+        {
+          "name": "La Nazione",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORE8zREpxWnZEUGZkU21WQ2R5d2dXaVNNdW5uc0ZNTG8yZy1RMHE5V3lUWm9EREJ5Y3o0S0JnWDV5LXNjWGpmandIRnZhNXJwbTU3cFo2cEE1bUpJamxyMEJGdTlKVllscWtObWVIaEJPdEdWX051VXBrVm83eGhvQUlBbFRKTWg2V1lJWnNWYmkyTU5JTjIzOUNGUjRKZW1mYVNaUkwzVVNnS2lpN1ktZWwzQk9JU2drdTdpSW10TWsxUTR6SWlLYi1tRGtIQzY2U2NnSEZablVEMV9sUlhFRG11N212NFNo?oc=5"
+        }
+      ],
+      "query": "citomegalovirus"
+    },
+    {
+      "id": "01d99068dd32",
+      "title": "Infezioni virali: individuati due meccanismi che possono danneggiare lo sviluppo del cervello - PisaToday",
+      "published": "2026-12-01T10:03:48+00:00",
+      "summary": "Infezioni virali: individuati due meccanismi che possono danneggiare lo sviluppo del cervello&nbsp;&nbsp;PisaToday",
+      "sources": [
+        {
+          "name": "PisaToday",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTlA3cFBnX1gzRUdndUlBMlhFbk1BNVp1SE9kWUZJNDdINEw4MjB1NkdmaDkweFJldm5pM2NHYjJQNUZNdXhFTkpLeDlySXdFSFpGUzdobkpDaDlneVZqTDliMzJLS1I2SV9vNHJuX2hOcmpWbDZqWWI4dGFYQzh1MUZUZm9rbnktcjlGNlBrYWNET1BCNGc4aVBn?oc=5"
+        }
+      ],
+      "query": "citomegalovirus"
+    },
+    {
+      "id": "41c74edef9c1",
+      "title": "Così i virus possono compromettere lo sviluppo del cervello: scoperti 2 meccanismi cellulari - MeteoWeb",
+      "published": "2026-12-01T09:38:00+00:00",
+      "summary": "Così i virus possono compromettere lo sviluppo del cervello: scoperti 2 meccanismi cellulari&nbsp;&nbsp;MeteoWeb",
+      "sources": [
+        {
+          "name": "MeteoWeb",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUUVYQ1RTN05GM0ZJM2YtWW1abHZfVDcyUFFQRHU5QS1Dbi1qM3pjYjlWd2VJcFFVTTB1ckVfMEtzcVR2Ym8ySmxVQU5YdHBqM2g4cFlxdUhWb3dtYXIxNXdkUTJnajZHQnYzT09KdHFJc1EtSmJ0SWlacEtnV3EzVElXTmQwTkJjbnh3bXFMSXNrTmFmV0h5aGlDSFFjeG9VWU4yZnhLU3k0QUNDOG1HZkFNbTFxSllUeUJYOEdlVUpwRnFqV3ZDUVdqOTUxMFlUZnpLRDhacmXSAdgBQVVfeXFMT1FFWENUUzdORjNGSTNmLVltWmx2X1Q3MlBRUER1OUEtQ24tajN6Y2I5VndlSXBRVU0wdXJFXzBLc3FUdmJvMkpsVUFOWHRwajNoOHBZcXVIVm93bWFyMTV3ZFEyZ2o2R0J2M09PSnRxSXNRLUpidElpWnBLZ1dxM1RJV05kME5CY254d21xTElza05hZldIeWhpQ0hRY3hvVVlOMmZ4S1N5NEFDQzhtR2ZBTW0xcUpZVHlCWDhHZVVKcEZxald2Q1FXajk1MTBZVGZ6S0Q4WnJl?oc=5"
+        }
+      ],
+      "query": "citomegalovirus"
+    },
+    {
+      "id": "464ec110e34b",
+      "title": "Malattie della retina, la svolta degli occhiali smart per chi non vede: leggono, descrivono immagini e aiutano a muoversi. A Firenze dal 2027 i primi test nei musei - CorriereQuotidiano.it",
+      "published": "2026-12-04T16:51:29+00:00",
+      "summary": "Malattie della retina, la svolta degli occhiali smart per chi non vede: leggono, descrivono immagini e aiutano a muoversi. A Firenze dal 2027 i primi test nei musei&nbsp;&nbsp;CorriereQuotidiano.it",
+      "sources": [
+        {
+          "name": "CorriereQuotidiano.it",
+          "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPMHBVRGExaUVkYThfdHg1UmQ0OGpCNXo3UmJXU0R2QWFSSlI0QU9MR0ktWkQxSlNzWVUwbmdONWdRbURyZldCbXRpYnZtbWhOc1RUWFBDcW5XTDNCWjh2WjlJWHVxMklHbU80RklmdURhZ05XeWQ1dkprZ19zeHg4M0UtTmJGdUpBZVR2QU9iV3lmdUNRNEdrUmtJZV83V2JMZGhDdk1ncmNtY09wem9CaEZXVk1PMkg2SmlrZnIzTkdfUlB0ekN2OFBRcDFvVnExcDBYR3dtd055M0ZhYXRIRk9wT09CSHUzZy15TTdsbVNLaC0xZTdOdTgyWF9FVEF6WV84NWg4VHBCR1FlWW85LWs4dDJJVWJwU2phRFpVd1FhV2pU0gGqAkFVX3lxTE1sR0pEb3RnTmhoUHlRUldTVjZ3Q0dSeW5xUFU3dldUbVFMd3pTdzJwV3d6YzVqbjNzM1daQ3FaWWZMUHg1X2l6RWJIZXhqT0FHOWRjNnlrNjhxdFhfM0VVTTg4UUxLdWhNaldvODVxMllxbnZWT3oyRWF1U3A1VFp5bzJmMVZuOUJzYUFHYWR3TUJ3X3oyVlpBRi1OUnNDMnFRalhEQTVYZ3NRTEwtUHpkeVRpUEZScTZDcUlVRllPZTZzOXVZLVNVelBNdVIwd2ZlS0NoNjlTS1JBMHdOeF84UFRfdU1vVjVYZ1NndFJYbS0xS0k3bTU2T0lfMUFjc2lQNHNmQm95UDYyN3RkYUlpcHliVDV1b21ndW9KUWFwLXdIa0QtQlAtdGc?oc=5"
+        }
+      ],
+      "query": "colangite sclerosante"
+    },
+    {
+      "id": "02169cc864ff",
+      "title": "Xiaodong Ge, MD, PhD - American Liver Foundation",
+      "published": "2026-12-03T03:23:06+00:00",
+      "summary": "Xiaodong Ge, MD, PhD&nbsp;&nbsp;American Liver Foundation",
+      "sources": [
+        {
+          "name": "American Liver Foundation",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOGNKdjJ3Vlltb2lZbUFpX2dfeFQ3MGE0Zjh4MnJnQjNzWGtaSzZiTzhuaWNNbkc1dmFyUTZscnpMaFYtRk5sVVNDT1drVE1LZDNfLWRqUUhLb2Rrb2xaOHVsc1BLdXl0a2E4bnRNVDc4amJrbWtYWDlkalRYdzFWVHc4NGNFaWg1cGFBZ1Z6ZnBNUURpaHpQWEhDTWxZOENVZjJyUGdSMzhBTUdta2pBVUViUTVTejBPNVhUaUg3dm5MS3MyaXZfTndTLWw?oc=5"
+        }
+      ],
+      "query": "colangite sclerosante"
     },
     {
       "id": "8a59941aaf10",
@@ -90,33 +831,33 @@
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa3dyVzNxZm9HNmlEakphd0hQVWQ2LXd6TkFYU050cHduWkU0bEVJVUxJZUlObmNLMF9vcFNhY2l5ZkpKSTNWRVN4Y0VWd2RHVkxQZkc2NGkxRjlNWlNEOFoySFJTY21xUjNMZWFkN0t6ckFpRDZQWFpQZEhMYVl3dnZ6bERhc05jOHZ5UVZrX3diQQ?oc=5"
         }
       ],
-      "query": "sindrome dell'intestino irritabile"
+      "query": "colon irritabile"
     },
     {
-      "id": "18198df61254",
-      "title": "Quel gonfiore continuo che non passa mai: i nuovi criteri di Roma V svelano i segreti della connessione tra cervello e intestino - My-personaltrainer",
-      "published": "2026-12-02T07:57:00+00:00",
-      "summary": "Quel gonfiore continuo che non passa mai: i nuovi criteri di Roma V svelano i segreti della connessione tra cervello e intestino&nbsp;&nbsp;My-personaltrainer",
+      "id": "4e327b6454df",
+      "title": "Fibermaxxing: cos’è il trend per fare il pieno di fibre e come iniziare secondo il nutrizionista - Cookist",
+      "published": "2026-12-04T08:00:59+00:00",
+      "summary": "Fibermaxxing: cos’è il trend per fare il pieno di fibre e come iniziare secondo il nutrizionista&nbsp;&nbsp;Cookist",
       "sources": [
         {
-          "name": "My-personaltrainer",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQM2l1VXk2c2JkMWlxNWtwU01oQ201V1JfOXZpbUlZZlhlNkFWNW9vM1VFcGFxT1NEOFZDSFBXSDZqRUlGOXFnQTVHUWxMSGV0b0pwaWxocWlac0UzcDJERWtkUEQ1cHVIektSZlBzUC1Mdlk3cEJINkhqalhURXE3RUV2djdvWXEtOURLWklKSklpWFZSU0pNeVF4S3RtemJIZV8zX2QtODgwSUU4YVoyNnVvRjJoU1Nwekt5ZjlEQVRnVGJtNGhVc2RZZ1FIdzdjbUtHOE80STMtMDZFdklsOTFJTl9JdS1pRGE0MWVKUFhaZWFFdEwwTS1YRS1uMzd3?oc=5"
+          "name": "Cookist",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNc2Uyb29pbHZkU185RDJTbUh0NnltMmM2ZGZVTjhpNjc1QUFleDZxYTY2U0JVUHFXNVF3R2pBbUxBNG9mT2oyU1dyemczVGcyS3hVVW5veFh1dl9rWm5pMkxyYW5Pd2JvcWVDX0lnZERHZzZTNXFQaWtqLUZfc3lmcHlB?oc=5"
         }
       ],
-      "query": "sindrome dell'intestino irritabile"
+      "query": "colon irritabile"
     },
     {
-      "id": "952ca2ad9151",
-      "title": "Premio Hospital Management Asia per un inizio di vita sano – 2015 - Apollo Hospitals",
-      "published": "2026-12-01T16:02:26+00:00",
-      "summary": "Premio Hospital Management Asia per un inizio di vita sano – 2015&nbsp;&nbsp;Apollo Hospitals",
+      "id": "1ba6d50b3ef9",
+      "title": "Caffè, tè e microbiota: cosa dicono gli studi sulle bevande calde - Microbiologia Italia",
+      "published": "2026-12-01T11:21:00+00:00",
+      "summary": "Caffè, tè e microbiota: cosa dicono gli studi sulle bevande calde&nbsp;&nbsp;Microbiologia Italia",
       "sources": [
         {
-          "name": "Apollo Hospitals",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fejUyYWRUMDlVUk5YbGJ4SGw4eTNxYWdMRDRpY0FQY213Mnc4V2I3ekp1dldqT0dIcGlVUWVZbmtULWpSNk8xT3hlUy1IWmdLMTd2MWJwUklTUQ?oc=5"
+          "name": "Microbiologia Italia",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLTRvTV9WNzY5d0FzVU9WZUdnV21IWi1jOGE0OWZlX0dvbUxMdDFuMlRrem1qcV9QLW5FN0FyejM0UzVhb3hKMmlQeHJfTnRaMllKZ3ZvMldHc1h3dlktWXlSSU1HMV9rVEswazRSZldBV0I5TEJid1A2ZFNUbEh4UjV1TQ?oc=5"
         }
       ],
-      "query": "sindrome dell'intestino irritabile"
+      "query": "colon irritabile"
     },
     {
       "id": "16ac20c630a3",
@@ -129,683 +870,7 @@
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX0wtelRpdU1FNUlRUDFlRnZHTlZaZUktVGJIazRMSWFjV2xBVzlsNHlnSWk4b3JSNUN3d0tKY0ZJeVhkR1JNallKOG4ydG5vT0cyaXlOdVlwSWhoRjdjc3dZa1pma1gtVktHdEJKdlZZdEwtY0tOaXFQWmxJQmhFcldjTENJZ3BQSTNBSUd3c0kxYUduODV3UVZSb1o5S1BNbl90TlJiT1B3c1dueUdycE12eHV6eC1jakZLV2FJamNUUzRI?oc=5"
         }
       ],
-      "query": "sindrome dell'intestino irritabile"
-    },
-    {
-      "id": "4c423a93ffaa",
-      "title": "Dalla ricerca alla pratica clinica, esperti a confronto sul futuro del microbiota - Il Friuli",
-      "published": "2026-11-28T16:36:21+00:00",
-      "summary": "Dalla ricerca alla pratica clinica, esperti a confronto sul futuro del microbiota&nbsp;&nbsp;Il Friuli",
-      "sources": [
-        {
-          "name": "Il Friuli",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTTJqTXlYMlU3dldRVU9FZ2ZtVEVyNTBEWVVCU3lSc0U3eFVua1RSdDZpRjVtTlZXT0ZtYmFjUzZRa2NDTGluLTVkLTI2d2VXSGZNNWZuX3pGNWhnZUdsajh4ZWIxQ1JLenZxQnQ4NjZnOHF0M2hjanBZUUdCbTFiN1RGQTJyWHEzUi1SUDRFWTdEbm44a1FBNXFSTkcyN3NENHFld1lnUGdoU3hjNFRpZW44bVlmWEl5Q09vTg?oc=5"
-        }
-      ],
-      "query": "sindrome dell'intestino irritabile"
-    },
-    {
-      "id": "ff610e97fb62",
-      "title": "La fisiopatologia della sindrome dell’intestino irritabile: la mappa aggiornata secondo Lancet Gastroenterology & Hepatology - Okmedicina",
-      "published": "2026-11-28T14:27:58+00:00",
-      "summary": "La fisiopatologia della sindrome dell’intestino irritabile: la mappa aggiornata secondo Lancet Gastroenterology & Hepatology&nbsp;&nbsp;Okmedicina",
-      "sources": [
-        {
-          "name": "Okmedicina",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcjJlaE16aXdVdEZ0Sm1UNzVwUzFlaV8zcnVJcE9sY3pjUUVrc0NmNHFweUJ4RktRdk9XLXFPSDllSFYzQmtvZVVUUHd4NWg0cmk4Qm51TGIwWHRuaFJqUUFQMWRFSlp2ZjV0VWd2WEZTU2N6YUJEejF4bS1yZ2FQemV0OHpMaEpXYl91c01BUVpKWGJtc2E0RFJZV25kcm96eXRQWE5nenJHNDRhMTlYNWg1bDdjMUFsWXp4Q3FmenZmUQ?oc=5"
-        }
-      ],
-      "query": "sindrome dell'intestino irritabile"
-    },
-    {
-      "id": "290e46714170",
-      "title": "Cannabidiolo, un potenziale analgesico in odontoiatria - DentalAcademy.it",
-      "published": "2026-12-03T10:03:22+00:00",
-      "summary": "Cannabidiolo, un potenziale analgesico in odontoiatria&nbsp;&nbsp;DentalAcademy.it",
-      "sources": [
-        {
-          "name": "DentalAcademy.it",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeWFzeElzXzl3VTNBSWtidlZQWUFSSm1xU1BhWW1SaVpMdHZnXzZKaDRFbFV6bVhzc3pqSWdWWERXSWt6c1VvRWpGQ0RGQ3dWQkw5azFRNE5VRzZKbzhUb25nR2xxRmZEWGo0bExrV2dGVmV0TTRtX3NORGJNWG13RktCcw?oc=5"
-        }
-      ],
-      "query": "sindrome della bocca urente"
-    },
-    {
-      "id": "a350747a3e15",
-      "title": "Il ritorno dell’influenza stagionale: cosa è cambiato negli ultimi anni - Microbiologia Italia",
-      "published": "2026-12-01T10:29:13+00:00",
-      "summary": "Il ritorno dell’influenza stagionale: cosa è cambiato negli ultimi anni&nbsp;&nbsp;Microbiologia Italia",
-      "sources": [
-        {
-          "name": "Microbiologia Italia",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWVJQbjVfNmFXWmwzUldRQXZycUs0Z1dtVjUtX0JGb1VSMTVhZkhzaE94OHFaWHdpclVIX0RObGd4Q2VoYzJFdVBnZnBYc0pIR0w3VFl4MjRTdDFhXzJad1hldDh0OGpUdjcyWWp1UTFrZ0FoZF94dUpqdXdkeVpDWnF4MF9GSjBtbm1pb3ZqVUZIbDBnZHRlbzhaS2ZpN2pKWjRsejhiaHdEVFFqUGw0dDNyZWF5ZGxG?oc=5"
-        }
-      ],
-      "query": "sindrome della bocca urente"
-    },
-    {
-      "id": "80447611b7ed",
-      "title": "Celine Dion ritorna a Londra nel 2027 | annunciati due concerti al BST Hyde Park - Zazoom Social News",
-      "published": "2026-12-04T15:00:00+00:00",
-      "summary": "Celine Dion ritorna a Londra nel 2027 | annunciati due concerti al BST Hyde Park&nbsp;&nbsp;Zazoom Social News",
-      "sources": [
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeWlKclVLNmZDNmpab3VQdzlKeG9UZ01yaDBLdzRsWmdOSDVObWZaU1Foc2M4V1BsUE1TeGN0ckFCZVQ4SGZBa2lCM3JvV2RxOXVzb1U2enpjZ1BBOEd3bEN6Wjdfa0NDXzBsbWR5eElxSEJEOWVvaVphejFUc0tMd1ZLR0g3VGl5UFAwaThYdXRHaU5jbEJEdlZkellaNUhiLWJ5STFxOFVUck51UjFxTWpiMklyTG02Q3dOLTdn?oc=5"
-        }
-      ],
-      "query": "sindrome della persona rigida"
-    },
-    {
-      "id": "30e3ca9c74c5",
-      "title": "Céline Dion sarà headliner per due concerti al British Summer Time a Londra - Corriere delle Alpi",
-      "published": "2026-12-04T14:31:01+00:00",
-      "summary": "Céline Dion sarà headliner per due concerti al British Summer Time a Londra&nbsp;&nbsp;Corriere delle Alpi",
-      "sources": [
-        {
-          "name": "Corriere delle Alpi",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNUpBUmo1UV93ZFdJQmVzazBfQnFpZnV4Sm9aeXN4S2U5N0d6MDlPZlZaTjJNT2lVQTR6X0twWV85RkxOMkRic0x4Y1RBcWtyYy12NkIwMkREQXA4T0xGSVMydGdpZ3BzbDRXVkI4dnpoeHp2Y3k0N0Jqd2ZLWU8yWGd4VENwVFJlLTl5dTZHMXZmZFBQR01Zc0xXNXN4TURsMHN0UEFvRkhaMmVya05mNXd2eEprUlQ0aW0w?oc=5"
-        }
-      ],
-      "query": "sindrome della persona rigida"
-    },
-    {
-      "id": "3ea04dd414cc",
-      "title": "Isa e la sindrome della persona rigida: \"Céline Dion, dimmi come hai fatto a guarire\" - Primocanale",
-      "published": "2026-12-04T05:37:51+00:00",
-      "summary": "Isa e la sindrome della persona rigida: \"Céline Dion, dimmi come hai fatto a guarire\"&nbsp;&nbsp;Primocanale",
-      "sources": [
-        {
-          "name": "Primocanale",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTi1HR1JjMXRlbDhLQU94SkR0MHp3WXlUU0h6ZWxOWUYwM1NLNy1TN0xlZ29rV2V2WURxQmpoR3MtbG00M05lNzdkaTJ1eXozVmt3Y3NOVkRHOFRoazNaNHpoYUNTYkVJR2FRTmV4MnhnQUdrVHpSRkdlTEdzaTdFdGY3YnpISmFDaGRPRjhYX2xCMENiVnJsNGZ6aVVUOGpTNTVjNk90amItNDF5RmlrTTB3SnFkeXZjdXEyLdIBwgFBVV95cUxNWEVqbGlNS3BiU0RNODB2Mmt1cEFHRHhyeFprT0VNY1JNWnlHZWhFcHgweVRQUnNxMzRzeGRXTWRoNnRrZFAtdHZUc2ZFbmpOc1JyWjQwcHhDU0hjYUtnam9FSVVESHFPQVNqcXhVLVVGd1pMVnVqUnVGR2hoN3UzVXA0QlRoX0xqTTNicTgtVXVkZ3ppb25GRWFlUFpYTERoVnllWnBBNkdSZU9UZXRBU0VuQU9iVmd5X2UweHBwTVVEZw?oc=5"
-        }
-      ],
-      "query": "sindrome della persona rigida"
-    },
-    {
-      "id": "5ff8aa250cb4",
-      "title": "Tartan total look: come Cecilia Rodríguez trasforma il pattern scozzese in un'intera strategia di stile - Roba da Donne",
-      "published": "2026-12-01T07:49:46+00:00",
-      "summary": "Tartan total look: come Cecilia Rodríguez trasforma il pattern scozzese in un'intera strategia di stile&nbsp;&nbsp;Roba da Donne",
-      "sources": [
-        {
-          "name": "Roba da Donne",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15TmRDT0FNVUplamNJbUptNmN0b05YMkIxYkdGM1FpNjdQUUplRFQ5MENaZ2VaS3RTd2VhalBrU19wMnhDTnlWX3dLRGJmRnRFemlpalMzaThqdGtYVDFndWNxaVVfcUQ4b2dvMVZnaHI2V2Jibi1FS2hn?oc=5"
-        }
-      ],
-      "query": "sindrome della persona rigida"
-    },
-    {
-      "id": "857de2fa6cdd",
-      "title": "Cardigan lunghi: il capo che sostituisce il cappotto leggero - Roba da Donne",
-      "published": "2026-11-30T17:49:46+00:00",
-      "summary": "Cardigan lunghi: il capo che sostituisce il cappotto leggero&nbsp;&nbsp;Roba da Donne",
-      "sources": [
-        {
-          "name": "Roba da Donne",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rbmhjUGVsWEJ1LVJUalRybGJqajRKV1lqc3NzT1JvTlVkRV9Dcl9YQ1ZWVGhjS3Vid1Joc2hFNjM3TWlFUjI1bTM3VDZ5TXRBcVNnNzI4VVN1cUlpRVFaa1QzQkZrOU5KblItcXpVb2RWUkhseWtBSWxZTQ?oc=5"
-        }
-      ],
-      "query": "sindrome della persona rigida"
-    },
-    {
-      "id": "3f535345b1fe",
-      "title": "Céline Dion ringrazia chi l’ha sostenuta | il ritorno sul palco dopo la sindrome della persona rigida - Zazoom Social News",
-      "published": "2026-11-29T20:29:02+00:00",
-      "summary": "Céline Dion ringrazia chi l’ha sostenuta | il ritorno sul palco dopo la sindrome della persona rigida&nbsp;&nbsp;Zazoom Social News",
-      "sources": [
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZFR5U25MV1c2Q0JPYVdzOFdsOXR0RkNzalhQQ2lpZ3pENW9TWTREclFZd2RmYk9GRVAwZ3RydVh4Z2UzYkQ1MldIYTgtTmFOcW9jaW5McmJkaUttVjFVTndkb2xKNzBOZ0lrN2hablYxYjdLaFBINEd2eEdpdWtXQWJKXzUzMU9laE9oVG5YM054TDlMSm1Ycl9JQzNJU2xKRXRfbm5obktTdVR3bTkzUEIyU1dGdmtiNTZYODlkNjZiTVVSQnRZVHZzUlk3ZVl0bHlIY3o0aDU?oc=5"
-        }
-      ],
-      "query": "sindrome della persona rigida"
-    },
-    {
-      "id": "9900c6a7e85f",
-      "title": "Céline Dion ringrazia chi l'ha sostenuta: il ritorno sul palco dopo la sindrome della persona rigida - Roba da Donne",
-      "published": "2026-11-29T20:14:46+00:00",
-      "summary": "Céline Dion ringrazia chi l'ha sostenuta: il ritorno sul palco dopo la sindrome della persona rigida&nbsp;&nbsp;Roba da Donne",
-      "sources": [
-        {
-          "name": "Roba da Donne",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWmxUSVE0NFliRnhJRlBzOHR2TEUwcVczZGkxazhuWWxFSGVQaTZib0RvQ2RyazRoNkVtSkpGUjJmM2JlanNid0RSV3Buelc2TkJid0swVHEySWE3M0NPRFJNMWRWdU41cGRBaTkzbzRzS0Z1RjdNa0oyb1FwdTBMelBtT1g?oc=5"
-        }
-      ],
-      "query": "sindrome della persona rigida"
-    },
-    {
-      "id": "58134abb1004",
-      "title": "L’amore Garrel-Trinca firmato Nanni Moretti, Travolta e l’omicidio di JFK, Pedro Pascal violoncellista, Buddy e tanto altro - Corriere della Sera",
-      "published": "2026-12-04T14:55:34+00:00",
-      "summary": "L’amore Garrel-Trinca firmato Nanni Moretti, Travolta e l’omicidio di JFK, Pedro Pascal violoncellista, Buddy e tanto altro&nbsp;&nbsp;Corriere della Sera",
-      "sources": [
-        {
-          "name": "Corriere della Sera",
-          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQekdrcjhzbjlnMl9Rd2o4Yml4S1FuYklhaHo5NTV4SllnMGk3N05uMWFhbHZhOVdfNEhEQk95bFlPcmpRSWd5UkRMNlIzNG52WWNaTzF3a1lMcm51UHFyNW9jNE5FM2tJVG1maVlaS2JQQ3NzLVNGcXlkSWloQm1xSHEyZ1hJekxYcHItWEJrNFBiU0xhWnhXbEtRLUhfblRRczNuMm8zR3Q3VHY2cHk3QWVLSTg3VGxMNy1zRnQydlhBV1VEVTloem5TMkx4dmtCWnliTjRMVmtLNmQtQVVvcUFTVU1JSzFXWEd2cGRjNHVfcU5iTlFfS3dueVRGSnJiNkFFN3JUM3lNbTlzVTZCQWwzcVBjS1pkTEpCMzhROHo0VEtubU5ha3BfaGltRVdIM0ozandMb1cwTTVUc0NjX3BRWVYtLUxt?oc=5"
-        }
-      ],
-      "query": "sindrome di Phelan-McDermid"
-    },
-    {
-      "id": "018ed672f058",
-      "title": "Wanted | i film che vedremo al cinema nel 2027 e il ritorno in sala di Frances Ha - Zazoom Social News",
-      "published": "2026-12-04T14:45:14+00:00",
-      "summary": "Wanted | i film che vedremo al cinema nel 2027 e il ritorno in sala di Frances Ha&nbsp;&nbsp;Zazoom Social News",
-      "sources": [
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ01DZDZXekIyZldTRThmaU5ySmxzblFxZlpaOXFVaWhKZVRlRmROaTRuZFMwN3JpTVRRM0lZLXljellPNWc3UnREa0tURTB1b3RSMF91UW9jVTZpa054ZHRTaTVMWlpnODN4OXBZd256WURVZjNubUNaazIwUGFnWmdLOWk3VWJsLWcydGN0bjdZODhVUzdjaXBMOWtKc1NhdlFBeWZPT0IyVnFiRVd2aTY5Vk04NzFYN2t5ZFUxQQ?oc=5"
-        }
-      ],
-      "query": "sindrome di Phelan-McDermid"
-    },
-    {
-      "id": "5f532b78a85f",
-      "title": "Camp4 Therapeutics alla conferenza Piper Sandler: pipeline e liquidità - Investing.com",
-      "published": "2026-12-02T19:33:00+00:00",
-      "summary": "Camp4 Therapeutics alla conferenza Piper Sandler: pipeline e liquidità&nbsp;&nbsp;Investing.com",
-      "sources": [
-        {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUE9jN2ZyZmY1R05MZWZQd1MwOHYzLXBZQ0pKNG94cEI0ODlPSW9NYkdyYms2ZHZTNGV4VDJBTjlxUldzeVpHZWdwY2xJbW5JSzc2REdyMXIxZVVsRVNEMXB5S2dUeWZBSGVxbzZ2eVlsN2lfWTB0RHQ4RTV1ZTh6aEFReHl5OGJBNkRoTTNDQTBqQ1FveEM1N1VLRDVmWG1qTVlLQjZPMXZtWGdkVWtvLXdMUUIxVjIzN1lHQ1hjbjZsZw?oc=5"
-        }
-      ],
-      "query": "sindrome di Phelan-McDermid"
-    },
-    {
-      "id": "3c44236effe0",
-      "title": "Lei che brilla nella battaglia, il film di Joséphine Japy arriva al cinema il 3 dicembre - DiariodelWeb.it",
-      "published": "2026-12-02T13:34:06+00:00",
-      "summary": "Lei che brilla nella battaglia, il film di Joséphine Japy arriva al cinema il 3 dicembre&nbsp;&nbsp;DiariodelWeb.it",
-      "sources": [
-        {
-          "name": "DiariodelWeb.it",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1oyZE5qMmJEVklHVUQ0anpieFNVRmNXZEV1T3lsV1ZMMTlpWmR5UHhIZk5NQWpFdkNxTTU3TTU0NGZIZ0Q1NktnTmd6b00zcU1iRlU2M3N4YnVtUTNNMlYyaXRTSHhqV0F5MkMySjRTV2RIYnFDaW16TzNPVnprT0E4WS1xR3FBVjJrNkFMRDNFeXJBZktXaUM0TEdnRFNmajlSTXN6UmRIQ0MwVTZXQTNVZ2dwSFh1T0tEcWhaM1JiVkE?oc=5"
-        }
-      ],
-      "query": "sindrome di Phelan-McDermid"
-    },
-    {
-      "id": "e60c2b4bcc63",
-      "title": "Lei che brilla nella battaglia, la recensione del film di Joséphine Japy - Cinemio.it - il cinema dal punto di vista dello spettatore",
-      "published": "2026-12-01T22:00:46+00:00",
-      "summary": "Lei che brilla nella battaglia, la recensione del film di Joséphine Japy&nbsp;&nbsp;Cinemio.it - il cinema dal punto di vista dello spettatore",
-      "sources": [
-        {
-          "name": "Cinemio.it - il cinema dal punto di vista dello spettatore",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaTNOSnVZaVN5MjJjMXlZVXdSRFZtY0VfLWQxV0FhUng2LW9TYXlTWUdrUHJYLXR0eTNuM0cxNG5HTWhySVZtSjg3UWtpeXU4VUdDSGtPazFndVQ2OF9QN2tYejdzMmFkeUQyVUdqa3pJV0pvVDVtZzFsaE9WdmtCZzMtZw?oc=5"
-        }
-      ],
-      "query": "sindrome di Phelan-McDermid"
-    },
-    {
-      "id": "e0711de86232",
-      "title": "“Lei che brilla nella battaglia”: perché è un film da non perdere - Avvenire",
-      "published": "2026-12-01T19:02:00+00:00",
-      "summary": "“Lei che brilla nella battaglia”: perché è un film da non perdere&nbsp;&nbsp;Avvenire",
-      "sources": [
-        {
-          "name": "Avvenire",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObGVJMkJLVGI1SGhtSk41ZTFESThGUnBQWmFjbE5yVkFTUUh6XzktcnhROTFFQzZpYnpKek1ybWJwRjJqLXg2RVMzSjM2RS12SERfTFpSTmhUQjhhR2k4RF9FaGFCUENvSFd1OGNycGJDaTNCMnhjdHgwTUxGcmRXNEJNMkd4RC1aTFc4c3laSUp0cFpCUkhrUTVEQlN0THlfa0l4VUszdDg?oc=5"
-        }
-      ],
-      "query": "sindrome di Phelan-McDermid"
-    },
-    {
-      "id": "461e724d3203",
-      "title": "“Buongiorno benessere” del 28 novembre su Rai 1: insonnia, sincope e primo soccorso - La Notizia.net",
-      "published": "2026-11-28T07:30:52+00:00",
-      "summary": "“Buongiorno benessere” del 28 novembre su Rai 1: insonnia, sincope e primo soccorso&nbsp;&nbsp;La Notizia.net",
-      "sources": [
-        {
-          "name": "La Notizia.net",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pM0xYdkg1Q2xPMUJQVWxGS1FtUFJFSkJBU3gzdGU5TTlMOUVPZERuUk5MSWd4WWJHdkx0NnFHbnpkQng1V25XNkdJRXFtLUxxdHYwUzRHaFVXdDdGNGRXOUVDVDBvMk02YVE5cWJ1ckFGalFaMGF1UjJn?oc=5"
-        }
-      ],
-      "query": "sindrome di Raynaud"
-    },
-    {
-      "id": "12fa38320851",
-      "title": "A Cogoleto il raduno delle Fiat 500: iniziativa benefica per il Trenino di Elia - Cronache Ponentine",
-      "published": "2026-12-04T08:45:57+00:00",
-      "summary": "A Cogoleto il raduno delle Fiat 500: iniziativa benefica per il Trenino di Elia&nbsp;&nbsp;Cronache Ponentine",
-      "sources": [
-        {
-          "name": "Cronache Ponentine",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMbDhvQ2FyVXpaNldqSzc4VDFVeW5DdC1IZnUyTWdfQUVMMUlqU3lYa2k5Yi1xbllGTlgyWVUtSGtvajUtNVdpZk1ESmpwVjlOZEtzam54OGZxQmZQU0Zad0NrcTgwNFVvVm5aSXJDcjFkWnBuOU8tU0dB?oc=5"
-        }
-      ],
-      "query": "sindrome emolitico uremica"
-    },
-    {
-      "id": "1f90251354c2",
-      "title": "Latte crudo e rischio batteri, a Sondrio un convegno sulla sicurezza dei prodotti caseari - valtellinanotizie.com",
-      "published": "2026-12-01T09:32:00+00:00",
-      "summary": "Latte crudo e rischio batteri, a Sondrio un convegno sulla sicurezza dei prodotti caseari&nbsp;&nbsp;valtellinanotizie.com",
-      "sources": [
-        {
-          "name": "valtellinanotizie.com",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeEhIdU0tM01JMnJVR2U1eXBER0VRQ0hLaHFtc3VkTlFOYjdpLUFLM1VuODJVd19DY1ZVcF9TalN4V2xXaXpGXzV5a0RQSHVIRTZiNnF6VlllYlVVNGdDRnFwY3Nya3Q2UjJEbl9vS0R0SWk2WllVWjNma3RxVV9nSURodXJiN2s0X1NnRVRnWnF3c2VlUnB3eVhuMGJ6a1ZzeTRKLU5keXZLVzA3X0V5OVNiYU1TblhFbU1qWmlhNlR6OEEwR0VHQ2h4cHJtTDJCR2Jv?oc=5"
-        }
-      ],
-      "query": "sindrome emolitico uremica"
-    },
-    {
-      "id": "5f527dc42abc",
-      "title": "#VOLONTARIATO. Sostieni le nostre associazioni! [Aggiornato al 01.12] - Policlinico di Milano",
-      "published": "2026-12-01T08:00:00+00:00",
-      "summary": "#VOLONTARIATO. Sostieni le nostre associazioni! [Aggiornato al 01.12]&nbsp;&nbsp;Policlinico di Milano",
-      "sources": [
-        {
-          "name": "Policlinico di Milano",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc3h3V1dLMkZ6SU44N1pRaDVQcHdsOG1pNGxxOElWY09vN2NGak90ajlfZllUa1diUjdmN19qSTh2b1BkdUNGM0VIVUR0MWJjbm9EMkdEcUhoUmpIWVVIS1NkcVBsVWlMZk9STlhVV2NHSXpqY1c1bHVYamNxSlBFZks3RHc2RGxVLUR6bUxZS1BSU1VOcU1QVHY5T3ZCaW9jZjY3ZmxHcHdaME13TUtnNE9ZXy0?oc=5"
-        }
-      ],
-      "query": "sindrome emolitico uremica"
-    },
-    {
-      "id": "ed0a6fe18d85",
-      "title": "\"Il dolore invisibile: riconoscere e comprendere la fibromialgia\" - AGR Agenzia di Stampa",
-      "published": "2026-12-03T20:27:00+00:00",
-      "summary": "\"Il dolore invisibile: riconoscere e comprendere la fibromialgia\"&nbsp;&nbsp;AGR Agenzia di Stampa",
-      "sources": [
-        {
-          "name": "AGR Agenzia di Stampa",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZHlLM2tuS3dJN0kyOFF6dkNYV0pVc3M3emtHV3BmczdpV0pvNXBvSWp2LXFBUTBTcjlNMTRoZVRQZ29HLTYwcWxNX0VZSTktZ2l5aDE1V2FWTkhoRkEtNEk2MGRCY2tCbi16eURsM3hRMlpKYmpXazUtUVhpTVRhZjZxYjZSUEFvYkVFbUs0dkcxN0k2ckxydDhQWFRxdmZDVUE?oc=5"
-        }
-      ],
-      "query": "sindrome fibromialgica"
-    },
-    {
-      "id": "abb4e6a51532",
-      "title": "Fibromialgia, a Catanzaro un congresso tra scienza e testimonianze per dare voce al dolore invisibile - Calabria News 24",
-      "published": "2026-12-03T19:03:00+00:00",
-      "summary": "Fibromialgia, a Catanzaro un congresso tra scienza e testimonianze per dare voce al dolore invisibile&nbsp;&nbsp;Calabria News 24",
-      "sources": [
-        {
-          "name": "Calabria News 24",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaGt3aGFMNFU0NjJEUzQtbHVJVVdFWXBndGNXWmplcDdNTXhrLWVpR2VRaGZrNlZtMUI1b1ZKZFhydlJpSW8zc1dmR0Q0S1EwaExCUmVlUC1DaWJ4QWVuWUJfVk9GbmpLZ2sxQ0ZXSTVyUWlxZHZtck1tV1BYai1DaWlXZWNJU0VhWTJRRGJVNGZjbU9iMWFHZXlURHF3OHRsVnFRS1oyR1c4QjlUNGVHc1I4bmZsNTN5QjJJ?oc=5"
-        }
-      ],
-      "query": "sindrome fibromialgica"
-    },
-    {
-      "id": "cc3bcb846213",
-      "title": "Fibromialgia | A Catanzaro scienza e testimonianze danno voce al dolore invisibile - La Novità Online",
-      "published": "2026-12-03T13:30:00+00:00",
-      "summary": "Fibromialgia | A Catanzaro scienza e testimonianze danno voce al dolore invisibile&nbsp;&nbsp;La Novità Online",
-      "sources": [
-        {
-          "name": "La Novità Online",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbXpRRXJ0eU5ZbHdoX1dfTXAtX3FyeGFqcjhYblJoamxWYU96d0E5RTQwOEs0aGZGVGtvQ2MwSXZCM0dCS2lIbXBCOUNWMUhuaXJyVmIweGQwRGxuSWtBWGc1c244cW9jbXctWl93ZEZsdnhHVzRxS2dxSThNdTBqU1RCSTlRTEVsVTZQc2RKUXhNSHNaalIyeWZRNXlDRFdaRnltd1ZFY09sdmM?oc=5"
-        }
-      ],
-      "query": "sindrome fibromialgica"
-    },
-    {
-      "id": "8b066d18625a",
-      "title": "Fibromialgia terza condizione dolorosa reumatologica più diffusa dopo lombalgia e artrosi - clicMedicina",
-      "published": "2026-12-01T10:44:15+00:00",
-      "summary": "Fibromialgia terza condizione dolorosa reumatologica più diffusa dopo lombalgia e artrosi&nbsp;&nbsp;clicMedicina",
-      "sources": [
-        {
-          "name": "clicMedicina",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWmVhM1dSVWRJTGZvNjQzWnllVE5rRUcxYVpzWDlUY2lKSGctaVpDQVRFcWhNZmlwUG1OeEx6TVlqc2YxZTQxSnA3Um95NnFQbzQ3dWY0TFREcnhsTE0ydnV2NmpNSTFrQzZueWZhb0JzaVlPSEphN25UWXpLOHdxTGFPc1U1bDliM2JjV3V1ZnhFWUgtVVUyOXpZODJsRzVqbVc2NDB1UDlXMTFjaFJnZk1ZS1dJVnM?oc=5"
-        }
-      ],
-      "query": "sindrome fibromialgica"
-    },
-    {
-      "id": "a87b3ae0fcc2",
-      "title": "Fibromialgia, scienza e testimonianze a confronto: a Catanzaro una giornata per dare voce al dolore invisibile - Calabria Diretta News",
-      "published": "2026-11-28T16:44:40+00:00",
-      "summary": "Fibromialgia, scienza e testimonianze a confronto: a Catanzaro una giornata per dare voce al dolore invisibile&nbsp;&nbsp;Calabria Diretta News",
-      "sources": [
-        {
-          "name": "Calabria Diretta News",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQXZUOERId3h4V1dobTRkOFlIaHlVRzlreWtOQ2I0MWNGLVlSLW5kcGFvNjFfeUhuamRxLWNtMHNlNzNuc1VFaEpxTDNGQ3h2LTJhVFJfb0U0M3ZzZnVRRjExUWI1TTctMWJiVVFpay1GYU1XX2V5b01WZVYyb3FFM2tMc2xEaEtob1JoZVFqSGl3aU1tSUROU2VTVjFXS2NBaWgzQlJGUFp6SldESGtRSldSNFh2TGRuM2V6VU0wVWFTRXo2dE54c0I3ZFg3MGZDUTlTV1VWdERQa3E4SHMzNTVUcGZtYVNoRnNrTQ?oc=5"
-        }
-      ],
-      "query": "sindrome fibromialgica"
-    },
-    {
-      "id": "9872365c94aa",
-      "title": "Secchezza intima e laser: la verità che non ti aspetti - The Wom Healthy",
-      "published": "2026-12-04T20:48:00+00:00",
-      "summary": "Secchezza intima e laser: la verità che non ti aspetti&nbsp;&nbsp;The Wom Healthy",
-      "sources": [
-        {
-          "name": "The Wom Healthy",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRlh4bmdOWVBfQUJncTd0UV9yaDNXZ1pIc2VyanNZQksyR2F6cHQ0ZGlEQ3NnMzNpNjJiRjdDN1FLcDlyNWFqTGY4el9xSWt3eDFHUzgydEFIUkdHc0lLb0hWMHRsUjNyM0d0bm90U0lFaEhmUmdvWFljMkY5R3RnMGk5WUZjZkJpS3NfYkRXZGNUcUtubDNEQmZBZ28xY3pYbHdv?oc=5"
-        }
-      ],
-      "query": "sindrome genitourinaria della menopausa"
-    },
-    {
-      "id": "290e587efefc",
-      "title": "Menopausa, il laser vaginale delude le aspettative: cosa rivela una revisione scientifica su 1.306 donne - Mondosanità",
-      "published": "2026-12-04T20:15:00+00:00",
-      "summary": "Menopausa, il laser vaginale delude le aspettative: cosa rivela una revisione scientifica su 1.306 donne&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQV2ZnMVcxVVRTMjlqOG9HaS1sb2Y1YzdsOE5kMDFwSkZXY0owZDhNVXZyZEc4Nmw3QVFSMmRyaU9xUERWWnlZQUFRNDVpWnJiTWFQckJwZVZ5VXZXcHVfZWdFbkU0RDdrTzJUbXIyb3RBQVllTVNTM1BGR0YzZHBQaDctYkpnYWxHaFltZXU1RWlwdWhsQXIzYzdWazZ6ZnpCVl96T1dQMXk4MDJXWHZrbG9rREgzY2gtQ3BYNnVieHFnOGMtYUhXb0VLNXJSWm5SNFBOc2RxUzF1VUVTekFlVTM2aGdIZ1VYSW4zM2lpTkRYanFL?oc=5"
-        }
-      ],
-      "query": "sindrome genitourinaria della menopausa"
-    },
-    {
-      "id": "fd84d78eb500",
-      "title": "Revisione Cochrane: i laser vaginali non alleviano i sintomi della menopausa - Euronews.com",
-      "published": "2026-12-04T05:57:39+00:00",
-      "summary": "Revisione Cochrane: i laser vaginali non alleviano i sintomi della menopausa&nbsp;&nbsp;Euronews.com",
-      "sources": [
-        {
-          "name": "Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdHlyb21sVHp2cHlFMFFfSXB2NkZKMjBQa2pjbTJZdlZlWHNMbG5peC1mQV9lUkFSTnFoelZlQ0Z3dkpBRzhteE5EVWQ0TFJIZjRBX2VxNUp0MVVGaXE5VHJhNWhjbWR5dEZuemQtZFhXalVQNnJTNG4xTHRzT3hNbVdMSnZ6NncwY0tXM1hlQTQ4VUkyb0NiaHJMbTR1elNJcl9ZRDFmeTNuVnZrMjVF?oc=5"
-        }
-      ],
-      "query": "sindrome genitourinaria della menopausa"
-    },
-    {
-      "id": "dde10f43a5ab",
-      "title": "Perimenopausa e menopausa, la ginecologa Ilaria Dellacasa: «Facciamoci furbe e giochiamo d'anticipo - Corriere dell'Economia",
-      "published": "2026-12-02T10:30:00+00:00",
-      "summary": "Perimenopausa e menopausa, la ginecologa Ilaria Dellacasa: «Facciamoci furbe e giochiamo d'anticipo&nbsp;&nbsp;Corriere dell'Economia",
-      "sources": [
-        {
-          "name": "Corriere dell'Economia",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONXFnOUlJelhzR0lPWDZDNElMb0ZXU2wtM0UybktKOFc2ZUJuZmRTRGcwWU12TENnLUw3TWZaWkMtUEtqOTNCVHZUZW9Oam01dlFsOUg5NzZGX1lTTkdBbUJxNVQ5SXNYNnNYc2tMQ1BITVR4VXZac3ItSjczdkN0b045Y2lTUmxqTFZETFBPQzJKbFJDUlpnWWhEdE9kYUN2RGdyU1d6OWhjWGlDUFMtc0RMbHJTRXpQRWpaQV9tVGM2cUE4V2ZiclpQVlpvR251OS1QYThWQ01fM3M?oc=5"
-        }
-      ],
-      "query": "sindrome genitourinaria della menopausa"
-    },
-    {
-      "id": "2d0b7d3e85c4",
-      "title": "HIV e cancro: cosa sapere su rischi e prevenzione - AIRC",
-      "published": "2026-12-02T10:40:59+00:00",
-      "summary": "HIV e cancro: cosa sapere su rischi e prevenzione&nbsp;&nbsp;AIRC",
-      "sources": [
-        {
-          "name": "AIRC",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjNmVBdUxjUjZwdEF5NkVkZnpFWDBsbHVGcVFTeG5UQmFXZTNjVVFoX3hoZTZtMVE5NlgyeTRHN2U0RFNYZnNyeGUteGNXXzFrMWl6TDdhODB6WHpjdXIwTTV3?oc=5"
-        }
-      ],
-      "query": "sindrome mielodisplastica"
-    },
-    {
-      "id": "569df8c8f5d6",
-      "title": "Asst Lariana, Lucia Del Vecchio è il nuovo primario di Nefrologia e Dialisi - CiaoComo",
-      "published": "2026-12-02T08:51:00+00:00",
-      "summary": "Asst Lariana, Lucia Del Vecchio è il nuovo primario di Nefrologia e Dialisi&nbsp;&nbsp;CiaoComo",
-      "sources": [
-        {
-          "name": "CiaoComo",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS05yNzhjdDZrQUZoVmZ5SnRYb0E3MzlCRll0TndoVzhXYmlqT1ZaRWJLLUhMM1JLSTN0cnEtbTZsR1BaWUFQYkhIRDhVaVM0eXBCOTgtWENOcEpTZkE4ZXJEa2JmWHBURkFMdlM4NUZVcnllVVA2bXcxbE5KR2hqT1BoVXM0Y1Z3NHZuYy1lanI4ZkpLUDNORXRMM2M4bEphNThHY0hZMEZUT0NrYk55SzlWQlo2cWFh?oc=5"
-        }
-      ],
-      "query": "sindrome nefrosica"
-    },
-    {
-      "id": "123b18ac27e8",
-      "title": "Nefrologia e Dialisi: la dottoressa Lucia Del Vecchio nominata primario - Valtellina News",
-      "published": "2026-12-01T17:36:11+00:00",
-      "summary": "Nefrologia e Dialisi: la dottoressa Lucia Del Vecchio nominata primario&nbsp;&nbsp;Valtellina News",
-      "sources": [
-        {
-          "name": "Valtellina News",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnVES1NPVGNrMjF5LVVLZ2ZiaUlzcHlhRjgtNUxoaWhtLVYtTmZkeG1XT3dBd1hFWUFoQjcwbHN0ZGlZdWh4SDlma3NZbnBHUGl5ZmhqWFFiMEFsanhrTzB0YzdkVjRKa0dQRmp3dEdtWkw5YUZkYlc5MG1MbFRMOFI2N0szX1BtZXNDODlEbXJSUjB2cVhHa1oyOHhXN1ZFa1UwNW5vWS12NUE?oc=5"
-        }
-      ],
-      "query": "sindrome nefrosica"
-    },
-    {
-      "id": "2a4c1e551abf",
-      "title": "Lucia Del Vecchio nominata primario di Nefrologia e Dialisi di Asst Lariana - QuiComo",
-      "published": "2026-12-01T16:42:55+00:00",
-      "summary": "Lucia Del Vecchio nominata primario di Nefrologia e Dialisi di Asst Lariana&nbsp;&nbsp;QuiComo",
-      "sources": [
-        {
-          "name": "QuiComo",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdWZqVFl2a3FYc0NHcEw3ZDR3aTMxdG91MXZhck1zS2lnVFV3Tm9Md2U4VS14V3V1MktrbXpXQnY4X3RBTkpKX1BUanhidHNVVWkyXzExYm9YaFU3MVFER3VGMnZrN3dQamJKWnRpVlY2UXYxUlhuM3pGRHNjaTZUa1MzdFJGWGgwRGN3NmFaSjR1TzJwQlMzXw?oc=5"
-        }
-      ],
-      "query": "sindrome nefrosica"
-    },
-    {
-      "id": "f6c48c47a66a",
-      "title": "Rafforzare la ricerca sul cervello per affrontare gli effetti della sindrome da long COVID - CORDIS",
-      "published": "2026-12-04T00:39:07+00:00",
-      "summary": "Rafforzare la ricerca sul cervello per affrontare gli effetti della sindrome da long COVID&nbsp;&nbsp;CORDIS",
-      "sources": [
-        {
-          "name": "CORDIS",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcENmMXRnclh1Tkp6TFVFUm9wZkdpVUdZZExiY2NPeHVXWWtTYWl5dHBoOVBYVDM3OWJoaGlMX1ZEWDhmQnhJak9DVnl2T1k4VW9YTmpIZjROMXVmZjl5X01rTTF3TkpyLVhBc0FTZXNPOXNkdHA2LTdDUWNkMkZHLVlDY2ZObVJwMXBnWmJBZnNqUnhhYmhxc3d5WEJkblEwSDMxTHg2Qk9tdnM2cWd6Vg?oc=5"
-        }
-      ],
-      "query": "sindrome post covid"
-    },
-    {
-      "id": "287b1f3384dd",
-      "title": "Molte persone, scambiando la tosse per sintomi post-Covid-19, scoprono di avere un tumore ai polmoni in seguito a una visita medica. - Vietnam.vn",
-      "published": "2026-12-03T03:49:26+00:00",
-      "summary": "Molte persone, scambiando la tosse per sintomi post-Covid-19, scoprono di avere un tumore ai polmoni in seguito a una visita medica.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNGpWczZsYVJIM25mRmotN0stVHZaYTdEdkNwQzlpU1oxQkVyRUkyaC1lVEp1T3IwamxyNG9GQzRqdDJfMzAxSzN5OUItRWI3MnhsNjVZR2Z2ZVFKX0NLWGI1bEFEZTRTSy1rYzlma19tek9oRmtlcW5tME41ZEpoc3VVQnJDeGxaNzZWSVJPRTY4YmNP?oc=5"
-        }
-      ],
-      "query": "sindrome post covid"
-    },
-    {
-      "id": "dc332f26568a",
-      "title": "Covid, adolescenti e invecchiamento: cosa rivela lo studio tedesco - https://www.lacapitalenews.it/",
-      "published": "2026-11-30T12:30:00+00:00",
-      "summary": "Covid, adolescenti e invecchiamento: cosa rivela lo studio tedesco&nbsp;&nbsp;https://www.lacapitalenews.it/",
-      "sources": [
-        {
-          "name": "https://www.lacapitalenews.it/",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNDZwY3NyenduZEhnazA4U05obEktaDltZDJfVUlQbmNhOTYtbkZKTGNyTV9MRUFodWVqQkRNbEJ1LU5NQjBDelFoU0gtQ01BRER0b1ZINjdqaElkd014enhoRDEyaUpKOUk2RWJUOEttb0Z1S1NpdC1wTHQ1MHdjdUVtUlRGLUNBWE1aTVdMTnVvc2d3RDZqbzVCbDd5eVk5?oc=5"
-        }
-      ],
-      "query": "sindrome post covid"
-    },
-    {
-      "id": "d5f3dae5b833",
-      "title": "Il Covid ha accelerato l'invecchiamento del Dna degli adolescenti - Sky TG24",
-      "published": "2026-11-30T09:41:18+00:00",
-      "summary": "Il Covid ha accelerato l'invecchiamento del Dna degli adolescenti&nbsp;&nbsp;Sky TG24",
-      "sources": [
-        {
-          "name": "Sky TG24",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaUlFZG9oV2NtVF90S09MeWJrdDlDM3BOTTR0MmdQX0pWOXpwd09ZR2dYeGc1VE1la2VpUndKa1ZlY2J0bU42a3FfeElJVTgwakxPZlgzRDhhT1lIazh2ZW13dTFVU01CeldxVFhkRy1KUkZRWHpqbGZtOThWWTlmNHcydFpEUVFJb291ejlySThkclUyZzVjeHBBSQ?oc=5"
-        }
-      ],
-      "query": "sindrome post covid"
-    },
-    {
-      "id": "b468813c30d4",
-      "title": "Perché durante la pandemia il Dna degli adolescenti è invecchiato più rapidamente - la Repubblica",
-      "published": "2026-11-29T09:12:09+00:00",
-      "summary": "Perché durante la pandemia il Dna degli adolescenti è invecchiato più rapidamente&nbsp;&nbsp;la Repubblica",
-      "sources": [
-        {
-          "name": "la Repubblica",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMHE0a28yNzNFX3lmZHFZSGgxZGtlUlAzZHBpaUdFUnlXMnc3UW42bjVfNkIwLVFXdHJKLWxDZVBIQzBmRjB4N1VtcS0tcmtpbm1STHYyeUl5dW5vWUpwMktwZTF4VFhQT3hOczc4M0hHMTdDMk9IR09RZU8xOHVqdkJrak1DQkpUczI2eU94NkNsTW11RHhnR2dvT2F1UGtrN0hCM2lXRTVrUUxQencyb0dEQXdiWnc3NjBleHZhTVo5MHRpNDQ2bTRDQnNmNjVvZGpQdVc5RkxUd3VzSjZrYg?oc=5"
-        }
-      ],
-      "query": "sindrome post covid"
-    },
-    {
-      "id": "6e6c8aadc6d3",
-      "title": "Quel legame inaspettato tra lo sviluppo del cervello e il sangue - The Wom Healthy",
-      "published": "2026-12-04T17:48:00+00:00",
-      "summary": "Quel legame inaspettato tra lo sviluppo del cervello e il sangue&nbsp;&nbsp;The Wom Healthy",
-      "sources": [
-        {
-          "name": "The Wom Healthy",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSGJxLWFxbTNDeU5xYVlOUjc2NEJQSGNyWWlEV3JhRktXMndiSVVyVzVkVHByX0dBZFdjM3BYT0NVRkl6eFp3UE90dS1Rc29GbGNtbzNHTDVRQzJ2cThmek9xckg4RC1lU1JkWGpOMkdmTGs5UVR2dUtDZEdKRkFXSHROd1RtVVUyR1cyRVdMb01JOVJXOHVRVkUtSkpjYXpaS0hfLW91clF1QWJEX3A3SXFBT2V4Wm5UYVd1UEtLeVJZZzNwUGc?oc=5"
-        }
-      ],
-      "query": "sindromi mielodisplastiche"
-    },
-    {
-      "id": "94a5cf503bce",
-      "title": "Iov, Giovanni Martinelli è il nuovo direttore scientifico: «Puntiamo sull'innovazione e sui giovani medici - Il Mattino di Padova",
-      "published": "2026-12-01T13:41:49+00:00",
-      "summary": "Iov, Giovanni Martinelli è il nuovo direttore scientifico: «Puntiamo sull'innovazione e sui giovani medici&nbsp;&nbsp;Il Mattino di Padova",
-      "sources": [
-        {
-          "name": "Il Mattino di Padova",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ2JXcHJuYUdsVDNhaldGUXVMOWxLSUZwNy1Rd3hmTDFsNEhKMkgyclhtSzRqcG9hSmZhQmNaLWNDUl9TYTJpS2phUW4wLWJ4VXdRWlI4ZGwyWW5qZm92cXpCcVZIdEU0Z2VST2trQWdrNjdHYml6TmVSVVhpMTFaZEZBU0xZOXJuU1BJTVh5R2FoSkV4SmdBRXlqTGlQZw?oc=5"
-        }
-      ],
-      "query": "sindromi mielodisplastiche"
-    },
-    {
-      "id": "271058014f18",
-      "title": "Giovanni Martinelli è il nuovo direttore scientifico dello Iov di Padova - TrevisoToday",
-      "published": "2026-12-01T11:48:39+00:00",
-      "summary": "Giovanni Martinelli è il nuovo direttore scientifico dello Iov di Padova&nbsp;&nbsp;TrevisoToday",
-      "sources": [
-        {
-          "name": "TrevisoToday",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbEQ2SFZFelV0R2sxUUF5RUZkTHJKWHFRSzdfcmlmR0tMSlBoRnppUlg1aFBhNnI2UXdvMUNZRVl6NUx2VFlJOXhhM2FoOTdQYm01U0JpLWpnOTlUUG9hWGlibzBzZ01wX3JVNmdnbmxlMENyTGhoQV83R2F4ZkNMb015ZjdiSUs4QTFESXNvdTdpV3dZZTF5TnRQT1ZkNXZpSWxMZTVxV2c?oc=5"
-        }
-      ],
-      "query": "sindromi mielodisplastiche"
-    },
-    {
-      "id": "2201f277d96e",
-      "title": "Giovanni Martinelli è il nuovo Direttore Scientifico dello IOV - TgPadova",
-      "published": "2026-12-01T02:29:00+00:00",
-      "summary": "Giovanni Martinelli è il nuovo Direttore Scientifico dello IOV&nbsp;&nbsp;TgPadova",
-      "sources": [
-        {
-          "name": "TgPadova",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMi1GUUdwSGZTN1NUWGhkRGE5VDRqNVpLdUxZUm0ycFVNTEZUZVRNWnZpMmdVZ3dfVHl4ZWZPTkFNT3didGVrcGRCRFZXeEJyVVFFbVVPSkhZMWttZm8zc2VwRE5PWEttOXI0NzZjakc3ZDZmaUJKVnJTZXNJWG1LdFdDcTZvMThmUTBwWU5YNDhJTk1tbkhqa05mVlpvRDg2Nm1CeE5IRnZUN1JWdDhTSm1yUQ?oc=5"
-        }
-      ],
-      "query": "sindromi mielodisplastiche"
-    },
-    {
-      "id": "43f61d30de74",
-      "title": "Inquinamento atmosferico: Hanoi subisce pressioni per controllare le emissioni. - Vietnam.vn",
-      "published": "2026-12-02T09:01:46+00:00",
-      "summary": "Inquinamento atmosferico: Hanoi subisce pressioni per controllare le emissioni.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWEtVbm1XTFNHSlF1QlNaY3hLeG5xeWw5ZW9KUS1oTFdZX1d3ZHdWVlVYZW9vTW9jN1owQzVfSXN6ZjNHNmFrSDl2Vi1lb0oxLUlLRm45YXBOSUxvc0hDYV9lR3dCN201WEdBMnMxaksxM3dGR21xb3FWN0J2T1FWQi1zX1hwaEFfMXVKdXB3?oc=5"
-        }
-      ],
-      "query": "sinusite cronica"
-    },
-    {
-      "id": "99242bcf10e6",
-      "title": "''Tante persone mi dicevano «Vai a lavorare!» e ora eccomi qua'', concluso il Sentiero Italia ''Jesus'' Terenziani è tornato a Brentonico: ''Nessun lavoro è motivo di vergogna'' - il Dolomiti",
-      "published": "2026-12-04T17:40:29+00:00",
-      "summary": "''Tante persone mi dicevano «Vai a lavorare!» e ora eccomi qua'', concluso il Sentiero Italia ''Jesus'' Terenziani è tornato a Brentonico: ''Nessun lavoro è motivo di vergogna''&nbsp;&nbsp;il Dolomiti",
-      "sources": [
-        {
-          "name": "il Dolomiti",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ1c5Q1M4WHhGNjdUQ25lcWltNWtxSHlYdWhsdDRNdVI0NlBEY3JscGFOeWVOTmNYQktKbTJjMEVpZUpaRWJRU01YZnBzTlU5MC1kV1hDZkJfU1RRMGp1eEFJb1BfSXFlRWpjY1Q0STIxTzJEZWlIbkVaRWtPWDhJUHN5REFiaWdQZ2JmTEFGblNXbDQ?oc=5"
-        }
-      ],
-      "query": "spondiloartrite"
-    },
-    {
-      "id": "10f049b7e289",
-      "title": "Prevenzione lotta ad alcol e tabagismo - Zazoom Social News",
-      "published": "2026-12-04T04:58:49+00:00",
-      "summary": "Prevenzione lotta ad alcol e tabagismo&nbsp;&nbsp;Zazoom Social News",
-      "sources": [
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQVpMVWxpMkZWNERIN3hVTmR6QWtZZjRUOUl2ZXJ5RWpRVC15RlZRY2hlemowRGpJSXRfQjI2UURGSEUySlZVU1lJWWZ2Q1B4VlNPblU3bnF1NGhLUGhBUklCNXFncGZab005SlZZX25iUTE5RThFeWhQak0zWGM5WkJVa21KcnMz?oc=5"
-        }
-      ],
-      "query": "tabagismo"
-    },
-    {
-      "id": "a0e21247e927",
-      "title": "Prevenzione, lotta ad alcol e tabagismo - Il Resto del Carlino",
-      "published": "2026-12-04T04:46:55+00:00",
-      "summary": "Prevenzione, lotta ad alcol e tabagismo&nbsp;&nbsp;Il Resto del Carlino",
-      "sources": [
-        {
-          "name": "Il Resto del Carlino",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlVRQmxma2ktdVM2TERsMUVhOWQ4bzlOX2tOYkhjYS1leHVrTTBPOW9POXRtMV91RXV4aDVLTEdhdWZtNWRHcHJhZ3d3UjZTTS1EX01wNkNTZzFEWk5KTWs5VVNEZElMdEhTTDBLRXRseFF5RHBWWnlTUzIyaUt3TGRNcC1QZkJKOEgwT1RB?oc=5"
-        }
-      ],
-      "query": "tabagismo"
-    },
-    {
-      "id": "648d11839faa",
-      "title": "Sigarette elettroniche in Spagna: stop agli aromi, solo tabacco - TecnoAndroid",
-      "published": "2026-12-02T09:30:00+00:00",
-      "summary": "Sigarette elettroniche in Spagna: stop agli aromi, solo tabacco&nbsp;&nbsp;TecnoAndroid",
-      "sources": [
-        {
-          "name": "TecnoAndroid",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObDNjeWN3Rlhsd0NBbE5DSVdzNC1rekljQWpUUmZyenZUUUFhdWhRQ3FHdkMxUDlGYklNMTl0M0lLTzRNZnRseU1lZFRaS3Z5d0NKb1RtUC1yNjVBNDl0V202aXQ2d2RsUkdmdmVPeUxUakh5djZEOEpwM2V4WU9IT0ZLV2REWVVoYWdTbUF1TzdUbEduQS0wUEI1SHNHa1VYaFBEU1pn?oc=5"
-        }
-      ],
-      "query": "tabagismo"
-    },
-    {
-      "id": "8b16abc19ff5",
-      "title": "Mónica García si rivendica alla guida della Sanità e assicura che non hanno fatto altro che lavorare - Demócrata",
-      "published": "2026-12-01T12:26:27+00:00",
-      "summary": "Mónica García si rivendica alla guida della Sanità e assicura che non hanno fatto altro che lavorare&nbsp;&nbsp;Demócrata",
-      "sources": [
-        {
-          "name": "Demócrata",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSDhTdlY1NWpsZlhJZDlqTDlETWc3eVNVRGtOdm1zTXZXRDJTRldKdms3eVJTeFJoZ3h0ai10R01LYUUxWFlGNnU3V2ZESlJ5R0JZQ0hZZXhKWU5wc2NvUEplajV3OUZaVUw2OE45S2xUa2NCUnNma0drRzh3ajl5SEZWNTdKYXFkSF9GNklvbkNnMXJiR0dZU3pVeTJ6MU5LOGZjUExUQU9IZnRjb3VhODNMNkUwenVpVXU3SmY4cVlnR1pjYVZkY3FLMy0ydFh6RnBLaUM5MNIB1wFBVV95cUxNSDhTdlY1NWpsZlhJZDlqTDlETWc3eVNVRGtOdm1zTXZXRDJTRldKdms3eVJTeFJoZ3h0ai10R01LYUUxWFlGNnU3V2ZESlJ5R0JZQ0hZZXhKWU5wc2NvUEplajV3OUZaVUw2OE45S2xUa2NCUnNma0drRzh3ajl5SEZWNTdKYXFkSF9GNklvbkNnMXJiR0dZU3pVeTJ6MU5LOGZjUExUQU9IZnRjb3VhODNMNkUwenVpVXU3SmY4cVlnR1pjYVZkY3FLMy0ydFh6RnBLaUM5MA?oc=5"
-        }
-      ],
-      "query": "tabagismo"
-    },
-    {
-      "id": "9d06ae3f5be8",
-      "title": "Asma, cinque informazioni già disponibili al medico possono aiutare a capire chi ha più bisogno di un controllo - Mondosanità",
-      "published": "2026-12-01T09:45:00+00:00",
-      "summary": "Asma, cinque informazioni già disponibili al medico possono aiutare a capire chi ha più bisogno di un controllo&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMEU1dk55d1J5bE1LNXpRbFV0X3FHZmU3V0g2aWF5ZF93TV9iQTRGMjNWSkF3NzFDQjhENUh1VXZLWnl3dkpKS2dOZzM2bHpibGg5T2JzOGZqZjRtLXhFWUk2RXFpdVkxY3g1Y29fWDlNTUlFM0gtczF4RElyZWVJN19oc3V4bkZmRGVRVTNGendla2tUbWpOSDRHZElyN25NU2RCWXk3ZnR4SjFCSG5ha0p5YXJwczY1ckdGcjhDcGZfZEhSSHhtVG5GRzFhTGhyQndzUVlmSThDLVc0eWZ6Y3czcEFMaFNlOWN1T3BKRmp2X2NPZ0UyVGFKMGlrWjg?oc=5"
-        }
-      ],
-      "query": "tabagismo"
-    },
-    {
-      "id": "c072d49b07fe",
-      "title": "Tabacco, altolà di Coldiretti all’Europa: \"Filiera in affanno con le nuove regole\" - La Nazione",
-      "published": "2026-12-01T04:21:19+00:00",
-      "summary": "Tabacco, altolà di Coldiretti all’Europa: \"Filiera in affanno con le nuove regole\"&nbsp;&nbsp;La Nazione",
-      "sources": [
-        {
-          "name": "La Nazione",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZzZGZ2tqQkhSR1FGWWNKbkdYYVhRRnB4VExjYW1Mel9QTWM4N0IwLTNocUZZZTBFaFhGVTNJY1Y1NGtRTlZMQmdOLUFtMkZPa3hubzI1NV9ZOVVfY0kyODZtdVJxODUxZk84OW5rMHpqYmRKMDZ4ZUU1Z0JiN2d6cXJCZ203MXVBd28zYkJFeTJOUQ?oc=5"
-        }
-      ],
-      "query": "tabagismo"
-    },
-    {
-      "id": "a22aa4792f2e",
-      "title": "SVAPOWORLD – Notizie internazionali dal 22 al 28 novembre - Sigmagazine",
-      "published": "2026-11-28T10:29:31+00:00",
-      "summary": "SVAPOWORLD – Notizie internazionali dal 22 al 28 novembre&nbsp;&nbsp;Sigmagazine",
-      "sources": [
-        {
-          "name": "Sigmagazine",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TWUlwV29vU3RndWlMWUdHTFl1Z1FscTVnY0hxS0x3QmJqLWFrUzdabUM2cVVYSTEybTdPMG9LcTdxVmFWMkJLSjNmeVdUUnZ5T21wMXM4UFFfWXpIY2JzRXFHbDVjdi00OUxvczhOaDk2eDlZ?oc=5"
-        }
-      ],
-      "query": "tabagismo"
+      "query": "colon irritabile"
     }
   ]
 }

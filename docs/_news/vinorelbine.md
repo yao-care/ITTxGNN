@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Vinorelbine. 8 indicazioni previste."
 permalink: /news/vinorelbine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Notizie su Vinorelbine
@@ -42,6 +42,16 @@ Questa pagina combina le indicazioni previste dall’IA per Vinorelbine con le u
 
 ## Notizie correlate (50)
 
+### [Tumore ovarico, 550mila euro per garantire il test FOLR1: l’appello di clinici e pazienti ai Ministeri della Salute e dell’Economia - Quotidiano Sanità](https://news.google.com/rss/articles/CBMiigJBVV95cUxPUWdEMUtJMmJOWmtYcW1VQTF0cE1nQ1pKMjM3Y0tGUDJwaWFJbERQQmF5TlZ0TjZ2elRKa1lIT25udFdmMU00VzFiWFlBb2drMWlhZnpnWTh6VGJ6NWRhM3l5Q09KU3hZMkN6d3BSSkZ1Z1c2NjBjdmRjTXJyZFFJVjNUNkd1Vm5HMGc1SWtGSE1QZ3d5blNnajZkM0d5S0NqbTZaSzRqbVFYcVJVSmZSS1Q2a2lDdm5LdlhsVjA0VHFkbWd1WFY3MGVGRHVTQmFadzAtM2lDZTlwbGV3bWw2OXdxOExySXB6UVlkN2gtSElFdFdFb0hXbUVaUzRQOHZscE0wWVRnSWw5UQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMiigJBVV95cUxPUWdEMUtJMmJOWmtYcW1VQTF0cE1nQ1pKMjM3Y0tGUDJwaWFJbERQQmF5TlZ0TjZ2elRKa1lIT25udFdmMU00VzFiWFlBb2drMWlhZnpnWTh6VGJ6NWRhM3l5Q09KU3hZMkN6d3BSSkZ1Z1c2NjBjdmRjTXJyZFFJVjNUNkd1Vm5HMGc1SWtGSE1QZ3d5blNnajZkM0d5S0NqbTZaSzRqbVFYcVJVSmZSS1Q2a2lDdm5LdlhsVjA0VHFkbWd1WFY3MGVGRHVTQmFadzAtM2lDZTlwbGV3bWw2OXdxOExySXB6UVlkN2gtSElFdFdFb0hXbUVaUzRQOHZscE0wWVRnSWw5UQ?oc=5)
+
+---
+
 ### [Arriva il farmaco gratis contro il tumore al pancreas](https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXF4Y1lCS09jQWVyYnpmaDRGRkpHT1dkS20yUG5ndDY0RkcyVFl2VjctX3cyQ2pPaXFRVG14NWNWVTFrb2ZNS2JNMEkzYk5UdDZ6X1dTN01kbjNNcnRlRmxIVFd6Q25GdVo1cjdmS1ZMNE5LNWpHUGZYcWtRZjducmNfdXJVVkJ5T0ZOLWpYa3IxaTJfcEpHX1FabnJTcmltNXBMdGFTRWZMWTNs?oc=5)
 
 2026-12-04 <span class="news-indication-tag">tumore</span>
@@ -62,6 +72,16 @@ Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVmhY
 
 ---
 
+### [Nuove speranze per pazienti con tumore al polmone grazie a osimertinib e chemio](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVXdRRTNlQlFGVWlsaEVYQXplQWpOVFdqZUVKRnplejQ0QU5URndlVUJlaU04Qjc3cXpTQlY0WmE0NUpaRFBvQmRkNk9VeW9mU0dfbjVLUkZWakltbjhFYmtCYk5rT3ZpVU5kelNlWEJPTzItT3BXS3JVZ1JNT01USzdMS1BMT3FaQlU4NUJzSlRvUGZhZkUxcVVpckIwR19kaXctNw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [V-news.it](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVXdRRTNlQlFGVWlsaEVYQXplQWpOVFdqZUVKRnplejQ0QU5URndlVUJlaU04Qjc3cXpTQlY0WmE0NUpaRFBvQmRkNk9VeW9mU0dfbjVLUkZWakltbjhFYmtCYk5rT3ZpVU5kelNlWEJPTzItT3BXS3JVZ1JNT01USzdMS1BMT3FaQlU4NUJzSlRvUGZhZkUxcVVpckIwR19kaXctNw?oc=5)
+
+---
+
 ### [Via libera al nuovo farmaco contro il tumore al pancreas. I malati: "Ora l'accesso sia rapido"](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOT0c5S2IyZEdMOGxnVnlBbU9IVUdma1ZMRXUyS0g4X0xTUU1VeWlXRjk3cXNMejEtY1hmQ2xDaGVhaW1PVzZWMHFMdDJRYzZ3OGRlbnEtSzVPZ1g5LUhTRGpETVhuSHM3bDZXU0lXM1BKTkE2dHhxX0JvNk5PY0hJT0treExHWXM5eE56MTZSZzUtVjlrQzhUMTFoVGxMWnJlejlCM3dMWmdJbGJmc25FZXRWcW1KLVpRVGphalY1ZEtleUJwX2oxLXNteExwNzY4Qmtma2RtaVJzYnZEYjdTWnBLUWVQZDRkN3dGQklB0gHzAUFVX3lxTE9rTFk1aFZmd2dVcEpXRXJHQnNzUUR3WXdJOExFSVFoMkFzMXhLSVdiSHlLUFdsRDFNVVBldnZLQ1AzY2dEUTZpWE5mRGt2Q1BWLWMybnlVSVlTSWdoekczaEFXeHJVMzU0NVhsaG1ZVDB6a19xa3FVM2VNZGxjYVpTVzBQeW1xQ0lLWThSNWtjcnk4QnpacVltZHhLQzBiYU5ISndTM0MxZ3haRHZHcTNsMG5YcEtfdGV3OTJsQ3k2YVdycU1yZGFIU1J3Q01SZDVuTmlmR2tTZXd5ZklTVjI2OEktclNnZDRoekJ3SVJ1aU03cw?oc=5)
 
 2026-12-04 <span class="news-indication-tag">tumore</span>
@@ -79,6 +99,16 @@ Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOT0c5S2IyZE
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTVZYMjlxVmw4YjA1MjY0ZFd5bTZnUFZhZGRBbTVENWZwYlZwekx0TFNwYnhiaXFlelJNS09LdnRUVE9uM3FwLXFOc3FNUUVacHpidm4xVXV5Z2U1QV9tOE14MDVoSzJmOHVMS3ViV19tYjJrbTVtS201OHpXWDNzRkhCVUwyekZQT0VPZzIyekh5RUZ1UXNQa0doRkxQeUJubGhkeHJnRy1ORm9Va0xyRzNXei1RQ1hBTkNFVUdULUtnUXB5WG1sTFJUdnlFNVU0WWwyZXFzSzhvTlFMalp4ME1GS0JfOENJNmR1MWlXT2Z2LW5tOHBfcS1xTGlxMkHSAYQCQVVfeXFMUGRHdlJhOGc4aFZRV2pjS1JVdmE2VVRRYVdKWWZ3OXAxdFdtS3BxMXJrTUtpTTBrWXRvWGdRNFhGcjF4S2swLWpkbmJFMnV6ZTB1WGRUclZoV19HUnNmcjhLWk9reFpvdU53cUp0MWhjemhHdG9FUGctdFc4Y2xZTmdaeG1HQTloZUZTVmFGSko1Rk9uODd4MnJkb1hKRUdXVDIyVTVwRVVIUVRnYXBhWXphQXVEM3BvUFcwNjJSTmd3TlBWVW9wdUZUVmJmMHd6a1hPRGdzVkd6anl1LTBoUmtkWkhwUHZiV095aG9rY3JVVVRRbXIxVlctVmpkMmxZdXpJWWY?oc=5)
+
+---
+
+### [Tumore polmone Egfr mutato, 'con osimertinib più chemio oltre 40% pazienti vivo a 5 anni' - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPXzYtRE5hOE1tYmNRLTZMUndFTkxVM0JOT29yRTM0b0VxZHhRb19ldTAtVmp0aGFQVGpxYWQtMjJSUndzSkVHSkRscktOdXpxdXhZeGRKWndxZFZfdlVlSDI3Q2ZkZjYzT3JCLXhZQkhKQkJsbnlJZXNHeHNGM3N5c2ZGZENBNXY3MGJnX2ZjQkxTUHVya3oyOUwtajI3NWMwcENrOGZQeEtVSHF5aGRDbUR3c3VOMjA3ZVRmMmFQOUZqRXp2OHlUWmlDX3ozcnRXS05EYzE1VVlzZlRPVU5tdHpmaTV6eUXSAecBQVVfeXFMT182LUROYThNbWJjUS02TFJ3RU5MVTNCTk9vckUzNG9FcWR4UW9fZXUwLVZqdGhhUFRqcWFkLTIyUlJ3c0pFR0pEbHJLTnV6cXV4WXhkSlp3cWRWX3ZVZUgyN0NmZGY2M09yQi14WUJISkJCbG55SWVzR3hzRjNzeXNmRmRDQTV2NzBiZ19mY0JMU1B1cmt6MjlMLWoyNzVjMHBDazhmUHhLVUhxeWhkQ21Ed3N1TjIwN2VUZjJhUDlGakV6djh5VFppQ196M3J0V0tORGMxNVVZc2ZUT1VObXR6Zmk1enlF?oc=5)
+
+2026-12-04 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPXzYtRE5hOE1tYmNRLTZMUndFTkxVM0JOT29yRTM0b0VxZHhRb19ldTAtVmp0aGFQVGpxYWQtMjJSUndzSkVHSkRscktOdXpxdXhZeGRKWndxZFZfdlVlSDI3Q2ZkZjYzT3JCLXhZQkhKQkJsbnlJZXNHeHNGM3N5c2ZGZENBNXY3MGJnX2ZjQkxTUHVya3oyOUwtajI3NWMwcENrOGZQeEtVSHF5aGRDbUR3c3VOMjA3ZVRmMmFQOUZqRXp2OHlUWmlDX3ozcnRXS05EYzE1VVlzZlRPVU5tdHpmaTV6eUXSAecBQVVfeXFMT182LUROYThNbWJjUS02TFJ3RU5MVTNCTk9vckUzNG9FcWR4UW9fZXUwLVZqdGhhUFRqcWFkLTIyUlJ3c0pFR0pEbHJLTnV6cXV4WXhkSlp3cWRWX3ZVZUgyN0NmZGY2M09yQi14WUJISkJCbG55SWVzR3hzRjNzeXNmRmRDQTV2NzBiZ19mY0JMU1B1cmt6MjlMLWoyNzVjMHBDazhmUHhLVUhxeWhkQ21Ed3N1TjIwN2VUZjJhUDlGakV6djh5VFppQ196M3J0V0tORGMxNVVZc2ZUT1VObXR6Zmk1enlF?oc=5)
 
 ---
 
@@ -132,16 +162,6 @@ Fonte: [BolognaToday](https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzdrS
 
 ---
 
-### [Tumore ovarico, 550mila euro per garantire il test FOLR1: l’appello di clinici e pazienti ai Ministeri della Salute e dell’Economia - Quotidiano Sanità](https://news.google.com/rss/articles/CBMiigJBVV95cUxPUWdEMUtJMmJOWmtYcW1VQTF0cE1nQ1pKMjM3Y0tGUDJwaWFJbERQQmF5TlZ0TjZ2elRKa1lIT25udFdmMU00VzFiWFlBb2drMWlhZnpnWTh6VGJ6NWRhM3l5Q09KU3hZMkN6d3BSSkZ1Z1c2NjBjdmRjTXJyZFFJVjNUNkd1Vm5HMGc1SWtGSE1QZ3d5blNnajZkM0d5S0NqbTZaSzRqbVFYcVJVSmZSS1Q2a2lDdm5LdlhsVjA0VHFkbWd1WFY3MGVGRHVTQmFadzAtM2lDZTlwbGV3bWw2OXdxOExySXB6UVlkN2gtSElFdFdFb0hXbUVaUzRQOHZscE0wWVRnSWw5UQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMiigJBVV95cUxPUWdEMUtJMmJOWmtYcW1VQTF0cE1nQ1pKMjM3Y0tGUDJwaWFJbERQQmF5TlZ0TjZ2elRKa1lIT25udFdmMU00VzFiWFlBb2drMWlhZnpnWTh6VGJ6NWRhM3l5Q09KU3hZMkN6d3BSSkZ1Z1c2NjBjdmRjTXJyZFFJVjNUNkd1Vm5HMGc1SWtGSE1QZ3d5blNnajZkM0d5S0NqbTZaSzRqbVFYcVJVSmZSS1Q2a2lDdm5LdlhsVjA0VHFkbWd1WFY3MGVGRHVTQmFadzAtM2lDZTlwbGV3bWw2OXdxOExySXB6UVlkN2gtSElFdFdFb0hXbUVaUzRQOHZscE0wWVRnSWw5UQ?oc=5)
-
----
-
 ### [Tumore al pancreas, il nuovo farmaco sarà gratuito da Nord a Sud - Corriere della Sera](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYVB5NmNIUF9yeHg3ZkszVFppX2ExeENRdXo4UHJaTGNDVzgxeTJBdWlRbmlLSlVJcGN4WVdlVzY0UlFHS1FGVmc0bkptUnB6SUxHUUFXeGpSdFF0VGJFMHFLMkJOLWdPeEFhaElfUVpSUjVBaFQ5bXVtZndEQlRINkJuM1g3T2NMdFpGcGpaSWo5R1NDS0xnU29Qa1RVS0ZtNFo1TkJ1VXVDdl9PQnJMRUVOUm9VTWM2WVpmdTNOeVdQUTJXSy1UWk5idGl4QldGRnZEYzJDT3pSMjVJWTZRVkpMdlNsN3hydkJwWVBVZVNmZ0VYSmluaW1JN0p4Z9IBgwJBVV95cUxNM2JmRUlnYmNld2dxZXB5UnUxbzdoZGJ5MG50Zl9nd0hWQTFHUWJhZENoWjkydEstX3ZEZWNFQUdKeTRSNVhOMjR3VE0zWkdIdFJscGNyQzBxbVVEdnlpc0RkZWdzT1hEYXZaZjNTRURQdmpsZ1FNNFFmSTRaSTIzQnl4bGpnakdudUkyY3FrT2RHV3dhb2tyX0pmWHhmdnN0bE8xX01fYjZwbDJlS2VRTzY4T0FSdXdFSW9TaHRTeExRNGJ4LThFd0xWZ0YyM1RwM0pkeGhSZUdJMW1SUlk3VlFRZHpkX1dxZms1dGJaUGFhc3FnRFE3NjRjTWtLdng3OG04?oc=5)
 
 2026-12-04 <span class="news-indication-tag">tumore</span>
@@ -152,13 +172,13 @@ Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMi_gFBVV95cU
 
 ---
 
-### [Tumore al pancreas, Aifa approva l’erogazione del farmaco Daraxonrasib - Stampa Reggiana](https://news.google.com/rss/articles/CBMirwFBVV95cUxPd0Q0TVFhUU50OFh6MGdHNE9kMjJGTkpHRkhxMnJDaTAwRHE0WkZZcll1N1BMSnNNTzYtaWN4ZnMtM2JhZms4Z21sZkNBaklDRFdlMjg5aHkzLUJ2V0JidnE1b0FwQm5NZzF1LVluYzdDc2ZHTVBfNWVjdWQzOXY2RThEYVlNZUdrM3BuQkxISV9HaWRKSVJPbGQ1d09CVDRjUmVEMUV0QXFacXk2ZHJr?oc=5)
+### [Tumore al pancreas, Aifa approva l'erogazione del farmaco daraxonrasib - Regione Emilia](https://news.google.com/rss/articles/CBMixAFBVV95cUxNT0V0MWpRTDZOdGVtVlNSdi1taXZmSUVvV2JPSkN0SGZBYjdxQ1NuZERLcTZxMVlpZ3VweldBbWkyVGN3Vko3NVpXRkFkWEkyN09VaXVxdmIzOUNIWTE3c1I3UmExdWk4NFdOdWhHV2w1X2RPTTRlV3FoUThBcTFfUjFJVlcwMXhEMmduSDJweWNBV0xRYlBXUWthYTNGdGJ3eVpGZjdxeHhBaFpIY3hQSVJwSmgzXzBmbE93N1h2YXM5clVr?oc=5)
 
 2026-12-04 <span class="news-indication-tag">tumore</span>
 
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
 
-Fonte: [Stampa Reggiana](https://news.google.com/rss/articles/CBMirwFBVV95cUxPd0Q0TVFhUU50OFh6MGdHNE9kMjJGTkpHRkhxMnJDaTAwRHE0WkZZcll1N1BMSnNNTzYtaWN4ZnMtM2JhZms4Z21sZkNBaklDRFdlMjg5aHkzLUJ2V0JidnE1b0FwQm5NZzF1LVluYzdDc2ZHTVBfNWVjdWQzOXY2RThEYVlNZUdrM3BuQkxISV9HaWRKSVJPbGQ1d09CVDRjUmVEMUV0QXFacXk2ZHJr?oc=5) · [Regione Emilia-Romagna](https://news.google.com/rss/articles/CBMixAFBVV95cUxNT0V0MWpRTDZOdGVtVlNSdi1taXZmSUVvV2JPSkN0SGZBYjdxQ1NuZERLcTZxMVlpZ3VweldBbWkyVGN3Vko3NVpXRkFkWEkyN09VaXVxdmIzOUNIWTE3c1I3UmExdWk4NFdOdWhHV2w1X2RPTTRlV3FoUThBcTFfUjFJVlcwMXhEMmduSDJweWNBV0xRYlBXUWthYTNGdGJ3eVpGZjdxeHhBaFpIY3hQSVJwSmgzXzBmbE93N1h2YXM5clVr?oc=5)
+Fonte: [Regione Emilia-Romagna](https://news.google.com/rss/articles/CBMixAFBVV95cUxNT0V0MWpRTDZOdGVtVlNSdi1taXZmSUVvV2JPSkN0SGZBYjdxQ1NuZERLcTZxMVlpZ3VweldBbWkyVGN3Vko3NVpXRkFkWEkyN09VaXVxdmIzOUNIWTE3c1I3UmExdWk4NFdOdWhHV2w1X2RPTTRlV3FoUThBcTFfUjFJVlcwMXhEMmduSDJweWNBV0xRYlBXUWthYTNGdGJ3eVpGZjdxeHhBaFpIY3hQSVJwSmgzXzBmbE93N1h2YXM5clVr?oc=5)
 
 ---
 
@@ -382,7 +402,7 @@ Fonte: [RaiNews](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLWNjb01RS0
 
 ---
 
-### [Tumore del pancreas, la svolta dopo la corsa delle Regioni: daraxonrasib ora sarà gratuito in tutta Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMWFkY1ZuTjRySVJmaUJ4aTRIZkhSMTVlNkp1bXpaNnUtVnZ3a1ZWQ1J3LTNCUmFDcXdqT3lXUTdJSmQ1em9zUURVS1JUNkl5SV9YLUFTSXMwZE9qdnBRbkZpM2tsLWhjWXdvcnhxLXFvaDFDQm5Fei1WcGh0SXMyeGxZSW9fQWdRRTgtT09NeVhNZHRsV0liYTBrakdHNXZlODZyUnQxbFkxaG5PQnhpcUhaR0xyblRFbWZkVlUtaXliSEJVNUF6YXc1bXdaWGxyUld2M3VZdmpRQS13SEFJbVdGSTVva3lqNEhB?oc=5)
+### [Tumore del pancreas, via libera dell'Aifa: daraxonrasib ora sarà gratuito in tutta Italia. La svolta dopo la corsa delle Regioni](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMWFkY1ZuTjRySVJmaUJ4aTRIZkhSMTVlNkp1bXpaNnUtVnZ3a1ZWQ1J3LTNCUmFDcXdqT3lXUTdJSmQ1em9zUURVS1JUNkl5SV9YLUFTSXMwZE9qdnBRbkZpM2tsLWhjWXdvcnhxLXFvaDFDQm5Fei1WcGh0SXMyeGxZSW9fQWdRRTgtT09NeVhNZHRsV0liYTBrakdHNXZlODZyUnQxbFkxaG5PQnhpcUhaR0xyblRFbWZkVlUtaXliSEJVNUF6YXc1bXdaWGxyUld2M3VZdmpRQS13SEFJbVdGSTVva3lqNEhB?oc=5)
 
 2026-12-03 <span class="news-indication-tag">tumore</span>
 
@@ -519,26 +539,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQNGpWczZ
 <span class="news-basis">Collegamento: “oncologia” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQR0hqNVAweG9MaW9YT2lyU01GTGJPTGxZRF9RaGlROWswMGFrVFNxQUVCUENxUUVBSXlZUmRqdzIxNmZvOXZKR21DYjRnTzJtTFhNVDNMZkJqQUJUSHFjcmVtLTNfYjBGM01RY1FwLUl4RWxncFRaUTFLZlpURGlJdk5tNm50bW84RFpFZF85aHYyMURmb3FoWEtndVJKQTYzd3JndF9kZnNqN1Jqd1huYmFzMFFQdVJ2TE9NX2FHRXhId2F2NHAxS1NqRGNSVTQ5Skw3TlRuZEMzRWZNWXFWckNiMEtXbzZjclRhYkJTSVNSLWhQUmRIbnh5Vy1uaFE?oc=5)
-
----
-
-### [HIV e cancro: cosa sapere su rischi e prevenzione](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjNmVBdUxjUjZwdEF5NkVkZnpFWDBsbHVGcVFTeG5UQmFXZTNjVVFoX3hoZTZtMVE5NlgyeTRHN2U0RFNYZnNyeGUteGNXXzFrMWl6TDdhODB6WHpjdXIwTTV3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [AIRC](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjNmVBdUxjUjZwdEF5NkVkZnpFWDBsbHVGcVFTeG5UQmFXZTNjVVFoX3hoZTZtMVE5NlgyeTRHN2U0RFNYZnNyeGUteGNXXzFrMWl6TDdhODB6WHpjdXIwTTV3?oc=5)
-
----
-
-### [Proposta di ampliare l'elenco dei farmaci rari per il trattamento di diversi tipi di cancro.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPX3ZlNk1xVE5VOVk5c0YwR20yMVJBX2VTTUpfdmFOWnYyTWVja21pWUdYbl9HQlhiWDhFTnpKTHFCcGt2c0hOZmxVZVBkODV3cWs3V00xZ2NsaHJQSEhPTlRmVGxZdXltNllYU2VEUkRDdEpBQ184a1VTQURRMzgxSk5tVHRfa1FrV1pUMDRaSjhaMmc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPX3ZlNk1xVE5VOVk5c0YwR20yMVJBX2VTTUpfdmFOWnYyTWVja21pWUdYbl9HQlhiWDhFTnpKTHFCcGt2c0hOZmxVZVBkODV3cWs3V00xZ2NsaHJQSEhPTlRmVGxZdXltNllYU2VEUkRDdEpBQ184a1VTQURRMzgxSk5tVHRfa1FrV1pUMDRaSjhaMmc?oc=5)
 
 ---
 

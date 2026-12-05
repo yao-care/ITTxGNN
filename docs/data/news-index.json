@@ -1,7 +1,57 @@
 {
-  "generated": "2026-12-04T22:11:28.497351+00:00",
-  "count": 163,
+  "generated": "2026-12-05T03:49:57.866453+00:00",
+  "count": 175,
   "news": [
+    {
+      "id": "abb4d5d1874c",
+      "title": "Tumore ovarico, 550mila euro per garantire il test FOLR1: l’appello di clinici e pazienti ai Ministeri della Salute e dell’Economia - Quotidiano Sanità",
+      "published": "2026-12-05T02:04:36+00:00",
+      "sources": [
+        {
+          "name": "Quotidiano Sanità",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPUWdEMUtJMmJOWmtYcW1VQTF0cE1nQ1pKMjM3Y0tGUDJwaWFJbERQQmF5TlZ0TjZ2elRKa1lIT25udFdmMU00VzFiWFlBb2drMWlhZnpnWTh6VGJ6NWRhM3l5Q09KU3hZMkN6d3BSSkZ1Z1c2NjBjdmRjTXJyZFFJVjNUNkd1Vm5HMGc1SWtGSE1QZ3d5blNnajZkM0d5S0NqbTZaSzRqbVFYcVJVSmZSS1Q2a2lDdm5LdlhsVjA0VHFkbWd1WFY3MGVGRHVTQmFadzAtM2lDZTlwbGV3bWw2OXdxOExySXB6UVlkN2gtSElFdFdFb0hXbUVaUzRQOHZscE0wWVRnSWw5UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "306f495d264f",
       "title": "Arriva il farmaco gratis contro il tumore al pancreas",
@@ -60,6 +110,56 @@
         {
           "name": "la Repubblica",
           "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVmhYanM4YWZQZV9lQVgtS0NiZHNRM0FlVTlmWTNSN3VNZGlVVW4zSXNBN01XRmZVekY3aVVXd2o3dkdiYzBBUjNPYnVpWklrMkZVNG5EN0tPXzJlYW9URjVURXBGaGlsYXZwQTdiTVRHUFlMSndxUm5tLWdsTHU5c081cnFnSkxjeGJEcmlNel8xSnZvM3lqSlgwenNRWUoyM0tPRkJsejFhSXJyYTFJZEttazR3cE1XcFB0MXk0eVUzTDU4dm5JQjJ4QlB5Ry1RdnQzUWxheGk1ekVHTFAwcmV2WDNXTWEwY3BJcUxVMFJUY1B4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b00200c1b36d",
+      "title": "Nuove speranze per pazienti con tumore al polmone grazie a osimertinib e chemio",
+      "published": "2026-12-04T14:03:22+00:00",
+      "sources": [
+        {
+          "name": "V-news.it",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVXdRRTNlQlFGVWlsaEVYQXplQWpOVFdqZUVKRnplejQ0QU5URndlVUJlaU04Qjc3cXpTQlY0WmE0NUpaRFBvQmRkNk9VeW9mU0dfbjVLUkZWakltbjhFYmtCYk5rT3ZpVU5kelNlWEJPTzItT3BXS3JVZ1JNT01USzdMS1BMT3FaQlU4NUJzSlRvUGZhZkUxcVVpckIwR19kaXctNw?oc=5"
         }
       ],
       "keywords": [
@@ -197,6 +297,86 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "099a16d7a245",
+      "title": "Tumore polmone Egfr mutato, 'con osimertinib più chemio oltre 40% pazienti vivo a 5 anni' - La Gazzetta del Mezzogiorno",
+      "published": "2026-12-04T13:20:04+00:00",
+      "sources": [
+        {
+          "name": "La Gazzetta del Mezzogiorno",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPXzYtRE5hOE1tYmNRLTZMUndFTkxVM0JOT29yRTM0b0VxZHhRb19ldTAtVmp0aGFQVGpxYWQtMjJSUndzSkVHSkRscktOdXpxdXhZeGRKWndxZFZfdlVlSDI3Q2ZkZjYzT3JCLXhZQkhKQkJsbnlJZXNHeHNGM3N5c2ZGZENBNXY3MGJnX2ZjQkxTUHVya3oyOUwtajI3NWMwcENrOGZQeEtVSHF5aGRDbUR3c3VOMjA3ZVRmMmFQOUZqRXp2OHlUWmlDX3ozcnRXS05EYzE1VVlzZlRPVU5tdHpmaTV6eUXSAecBQVVfeXFMT182LUROYThNbWJjUS02TFJ3RU5MVTNCTk9vckUzNG9FcWR4UW9fZXUwLVZqdGhhUFRqcWFkLTIyUlJ3c0pFR0pEbHJLTnV6cXV4WXhkSlp3cWRWX3ZVZUgyN0NmZGY2M09yQi14WUJISkJCbG55SWVzR3hzRjNzeXNmRmRDQTV2NzBiZ19mY0JMU1B1cmt6MjlMLWoyNzVjMHBDazhmUHhLVUhxeWhkQ21Ed3N1TjIwN2VUZjJhUDlGakV6djh5VFppQ196M3J0V0tORGMxNVVZc2ZUT1VObXR6Zmk1enlF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91cf379a00d3",
+      "title": "Cistite al rientro: i sintomi da riconoscere, gli errori da evitare",
+      "published": "2026-12-04T13:10:00+00:00",
+      "sources": [
+        {
+          "name": "MetroToday",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3VHVU5UWXdLc191eks3cVFoOWlNcU8zMUJ5N3FTSTNnMzlLdm5VazY5QldxbmE0VGI2dWwtb01BdE5iNDJVWlhudnBrVXJyV09oZUZ1amtyZ3kwcURWSGhvb3Jma0ZhY0pUbnE2dnVZcEJoZlNaOWZIYl9FeGk5Z2xFdUdqMzRCdzk1OGgxcl9xZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "cistite",
+          "related_drugs": [
+            {
+              "slug": "cefprozil",
+              "name": "Cefprozil",
+              "url": "/drugs/cefprozil/"
+            },
+            {
+              "slug": "oxacillin",
+              "name": "Oxacillin",
+              "url": "/drugs/oxacillin/"
             }
           ]
         }
@@ -378,6 +558,31 @@
       ]
     },
     {
+      "id": "b8fcf0dfa36a",
+      "title": "Attivo il nuovo Ambulatorio Cardiomiopatie dell'Ospedale Santo Spirito in Sassia - ASL Roma 1",
+      "published": "2026-12-04T10:34:53+00:00",
+      "sources": [
+        {
+          "name": "ASL Roma 1",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSDROWmFuUEpOeld3ekNQWkhkNThqRC1hTWw5aXY1cE1YOG91UHR3bHBDQzR6SUFsWW16ZjA2d3h6SEItWEItOGFGcmlUQ2dWa2hmTDBQdUFhTUhkaEdzT2hlLURjVVAzdHB5bVRaRFpQOVpqX1JyMDM1aVBCZWxwcmJSa0pjUllQbkNhRFplb1JxUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomiopatie",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "5e13d4fab766",
       "title": "Tumore al pancreas, Aifa dà il via libera a daraxonrasib: sarà a carico del Ssn - Fortune Italia",
       "published": "2026-12-03T11:25:26+00:00",
@@ -432,64 +637,10 @@
       ]
     },
     {
-      "id": "abb4d5d1874c",
-      "title": "Tumore ovarico, 550mila euro per garantire il test FOLR1: l’appello di clinici e pazienti ai Ministeri della Salute e dell’Economia - Quotidiano Sanità",
-      "published": "2026-12-04T08:21:47+00:00",
-      "sources": [
-        {
-          "name": "Quotidiano Sanità",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPUWdEMUtJMmJOWmtYcW1VQTF0cE1nQ1pKMjM3Y0tGUDJwaWFJbERQQmF5TlZ0TjZ2elRKa1lIT25udFdmMU00VzFiWFlBb2drMWlhZnpnWTh6VGJ6NWRhM3l5Q09KU3hZMkN6d3BSSkZ1Z1c2NjBjdmRjTXJyZFFJVjNUNkd1Vm5HMGc1SWtGSE1QZ3d5blNnajZkM0d5S0NqbTZaSzRqbVFYcVJVSmZSS1Q2a2lDdm5LdlhsVjA0VHFkbWd1WFY3MGVGRHVTQmFadzAtM2lDZTlwbGV3bWw2OXdxOExySXB6UVlkN2gtSElFdFdFb0hXbUVaUzRQOHZscE0wWVRnSWw5UQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "556eb7652fee",
-      "title": "Tumore al pancreas, Aifa approva l’erogazione del farmaco Daraxonrasib - Stampa Reggiana",
+      "id": "4ca6f1381573",
+      "title": "Tumore al pancreas, Aifa approva l'erogazione del farmaco daraxonrasib - Regione Emilia",
       "published": "2026-12-04T01:56:00+00:00",
       "sources": [
-        {
-          "name": "Stampa Reggiana",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd0Q0TVFhUU50OFh6MGdHNE9kMjJGTkpHRkhxMnJDaTAwRHE0WkZZcll1N1BMSnNNTzYtaWN4ZnMtM2JhZms4Z21sZkNBaklDRFdlMjg5aHkzLUJ2V0JidnE1b0FwQm5NZzF1LVluYzdDc2ZHTVBfNWVjdWQzOXY2RThEYVlNZUdrM3BuQkxISV9HaWRKSVJPbGQ1d09CVDRjUmVEMUV0QXFacXk2ZHJr?oc=5"
-        },
         {
           "name": "Regione Emilia-Romagna",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT0V0MWpRTDZOdGVtVlNSdi1taXZmSUVvV2JPSkN0SGZBYjdxQ1NuZERLcTZxMVlpZ3VweldBbWkyVGN3Vko3NVpXRkFkWEkyN09VaXVxdmIzOUNIWTE3c1I3UmExdWk4NFdOdWhHV2w1X2RPTTRlV3FoUThBcTFfUjFJVlcwMXhEMmduSDJweWNBV0xRYlBXUWthYTNGdGJ3eVpGZjdxeHhBaFpIY3hQSVJwSmgzXzBmbE93N1h2YXM5clVr?oc=5"
@@ -530,86 +681,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "10f049b7e289",
-      "title": "Prevenzione lotta ad alcol e tabagismo - Zazoom Social News",
-      "published": "2026-12-04T04:58:49+00:00",
-      "sources": [
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQVpMVWxpMkZWNERIN3hVTmR6QWtZZjRUOUl2ZXJ5RWpRVC15RlZRY2hlemowRGpJSXRfQjI2UURGSEUySlZVU1lJWWZ2Q1B4VlNPblU3bnF1NGhLUGhBUklCNXFncGZab005SlZZX25iUTE5RThFeWhQak0zWGM5WkJVa21KcnMz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "tabagismo",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a0e21247e927",
-      "title": "Prevenzione, lotta ad alcol e tabagismo - Il Resto del Carlino",
-      "published": "2026-12-04T04:46:55+00:00",
-      "sources": [
-        {
-          "name": "Il Resto del Carlino",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlVRQmxma2ktdVM2TERsMUVhOWQ4bzlOX2tOYkhjYS1leHVrTTBPOW9POXRtMV91RXV4aDVLTEdhdWZtNWRHcHJhZ3d3UjZTTS1EX01wNkNTZzFEWk5KTWs5VVNEZElMdEhTTDBLRXRseFF5RHBWWnlTUzIyaUt3TGRNcC1QZkJKOEgwT1RB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "tabagismo",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f6c48c47a66a",
-      "title": "Rafforzare la ricerca sul cervello per affrontare gli effetti della sindrome da long COVID",
-      "published": "2026-12-04T00:39:07+00:00",
-      "sources": [
-        {
-          "name": "CORDIS",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcENmMXRnclh1Tkp6TFVFUm9wZkdpVUdZZExiY2NPeHVXWWtTYWl5dHBoOVBYVDM3OWJoaGlMX1ZEWDhmQnhJak9DVnl2T1k4VW9YTmpIZjROMXVmZjl5X01rTTF3TkpyLVhBc0FTZXNPOXNkdHA2LTdDUWNkMkZHLVlDY2ZObVJwMXBnWmJBZnNqUnhhYmhxc3d5WEJkblEwSDMxTHg2Qk9tdnM2cWd6Vg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "long covid",
-          "related_drugs": [
-            {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
             }
           ]
         }
@@ -660,56 +731,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ed0a6fe18d85",
-      "title": "\"Il dolore invisibile: riconoscere e comprendere la fibromialgia\" - AGR Agenzia di Stampa",
-      "published": "2026-12-03T20:27:00+00:00",
-      "sources": [
-        {
-          "name": "AGR Agenzia di Stampa",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZHlLM2tuS3dJN0kyOFF6dkNYV0pVc3M3emtHV3BmczdpV0pvNXBvSWp2LXFBUTBTcjlNMTRoZVRQZ29HLTYwcWxNX0VZSTktZ2l5aDE1V2FWTkhoRkEtNEk2MGRCY2tCbi16eURsM3hRMlpKYmpXazUtUVhpTVRhZjZxYjZSUEFvYkVFbUs0dkcxN0k2ckxydDhQWFRxdmZDVUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "abb4e6a51532",
-      "title": "Fibromialgia, a Catanzaro un congresso tra scienza e testimonianze per dare voce al dolore invisibile - Calabria News 24",
-      "published": "2026-12-03T19:03:00+00:00",
-      "sources": [
-        {
-          "name": "Calabria News 24",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaGt3aGFMNFU0NjJEUzQtbHVJVVdFWXBndGNXWmplcDdNTXhrLWVpR2VRaGZrNlZtMUI1b1ZKZFhydlJpSW8zc1dmR0Q0S1EwaExCUmVlUC1DaWJ4QWVuWUJfVk9GbmpLZ2sxQ0ZXSTVyUWlxZHZtck1tV1BYai1DaWlXZWNJU0VhWTJRRGJVNGZjbU9iMWFHZXlURHF3OHRsVnFRS1oyR1c4QjlUNGVHc1I4bmZsNTN5QjJJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
             }
           ]
         }
@@ -966,25 +987,160 @@
       ]
     },
     {
-      "id": "cc3bcb846213",
-      "title": "Fibromialgia | A Catanzaro scienza e testimonianze danno voce al dolore invisibile - La Novità Online",
-      "published": "2026-12-03T13:30:00+00:00",
+      "id": "5059e935a09c",
+      "title": "Nuovo farmaco per il tumore al pancreas",
+      "published": "2026-12-03T13:19:00+00:00",
       "sources": [
         {
-          "name": "La Novità Online",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbXpRRXJ0eU5ZbHdoX1dfTXAtX3FyeGFqcjhYblJoamxWYU96d0E5RTQwOEs0aGZGVGtvQ2MwSXZCM0dCS2lIbXBCOUNWMUhuaXJyVmIweGQwRGxuSWtBWGc1c244cW9jbXctWl93ZEZsdnhHVzRxS2dxSThNdTBqU1RCSTlRTEVsVTZQc2RKUXhNSHNaalIyeWZRNXlDRFdaRnltd1ZFY09sdmM?oc=5"
+          "name": "RaiNews",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLWNjb01RS0Y0NDVJUlk0S2JSVHBtUTJOOU9Mbm5UR2g5V214Y3NwU3d3RnM1eG9MM1R1U3hSM1RjdzYyMFJNa0VpLW44dVk5TmcyczVqcVVVaFluWTlybXhvaUYtZVhJSm5WYlgyN3pINGd1OTJmVEtVR2Yxdkc1TlFnRURMcU1ESFdyQVlmVnBuR293cU1KRldFYi1iekRJZFlZTHZXdTBWUdIBrwFBVV95cUxNUU43Wjg2LW1SSXlGSnJFakxqNzYwcGcyOVJ4emVtS1MxR1Exc2F4LWZHSTA1WXB6eDVNZW9VNHZjSlRoQ0h3VVU1ekJ1T1pJNDlCUGQ5dnY4REFnY01DdVB4ckxlTGc3MzNVNnhfM084OXVtaGoteUgzbWZfbUVkWHRQcGxTc3EwNUlyNVkybThsWVVtR1kwYVNsaWdtSC1KMzcxXzYwc01XOENGWkdN?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
+          "name": "cancer",
+          "keyword": "tumore",
           "related_drugs": [
             {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a216d40c6cfc",
+      "title": "Tumore del pancreas, via libera dell'Aifa: daraxonrasib ora sarà gratuito in tutta Italia. La svolta dopo la corsa delle Regioni",
+      "published": "2026-12-03T13:07:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMWFkY1ZuTjRySVJmaUJ4aTRIZkhSMTVlNkp1bXpaNnUtVnZ3a1ZWQ1J3LTNCUmFDcXdqT3lXUTdJSmQ1em9zUURVS1JUNkl5SV9YLUFTSXMwZE9qdnBRbkZpM2tsLWhjWXdvcnhxLXFvaDFDQm5Fei1WcGh0SXMyeGxZSW9fQWdRRTgtT09NeVhNZHRsV0liYTBrakdHNXZlODZyUnQxbFkxaG5PQnhpcUhaR0xyblRFbWZkVlUtaXliSEJVNUF6YXc1bXdaWGxyUld2M3VZdmpRQS13SEFJbVdGSTVva3lqNEhB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "27467d4bdb0c",
+      "title": "Cardiopatia gravissima, solo il medico di Domenico può operarla - il Fatto Vesuviano",
+      "published": "2026-12-03T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "il Fatto Vesuviano",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUzRYaGJaLWhzcUg5TXpCWnRVVVpQNlByUXpIa1hpdGMwMUhPTHR3Q3hpR1pwMGVRaVdIUWFfVDJGYTZEaEVhWkhUU05lTHBkYkZ2MDdTTzZJSnRWLThsZzBaUldkWFdvQXZEUmNVdENMYzR3LXdFVnctREpZMG9QZTZITnhPcmZEZWM1M2VKWlFmTm1GSVc4S0hwNy04MkFPRTNtNg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "cardiopatia",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            },
+            {
+              "slug": "prulifloxacin",
+              "name": "Prulifloxacin",
+              "url": "/drugs/prulifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7bfcd347c23a",
+      "title": "Stent e coronaropatia stabile: lo studio a 25 anni su JAMA - Dossier Salute",
+      "published": "2026-12-03T12:40:04+00:00",
+      "sources": [
+        {
+          "name": "Dossier Salute",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdmU1SjRKUE5TM3hYU3FjU3NoUDlWOExZQ0xCTnVkSWlzME93ZzJpWnpQZ0pPSjVjSzhwVlJrTU1TMFFZZUV6NTNsamlabGNaNWZnZTR6LVpSdHU5Sk1JcFpxMUFYTmtKdzFYdnYzNmlzM0pzTk45RFdwX2NhZkxFQWxRSV8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "Coronaropatia",
+          "related_drugs": [
+            {
+              "slug": "ebastina",
+              "name": "Ebastina",
+              "url": "/drugs/ebastina/"
             }
           ]
         }
@@ -1260,106 +1416,6 @@
       ]
     },
     {
-      "id": "287b1f3384dd",
-      "title": "Molte persone, scambiando la tosse per sintomi post-Covid-19, scoprono di avere un tumore ai polmoni in seguito a una visita medica.",
-      "published": "2026-12-03T03:49:26+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNGpWczZsYVJIM25mRmotN0stVHZaYTdEdkNwQzlpU1oxQkVyRUkyaC1lVEp1T3IwamxyNG9GQzRqdDJfMzAxSzN5OUItRWI3MnhsNjVZR2Z2ZVFKX0NLWGI1bEFEZTRTSy1rYzlma19tek9oRmtlcW5tME41ZEpoc3VVQnJDeGxaNzZWSVJPRTY4YmNP?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2d0b7d3e85c4",
-      "title": "HIV e cancro: cosa sapere su rischi e prevenzione",
-      "published": "2026-12-02T10:40:59+00:00",
-      "sources": [
-        {
-          "name": "AIRC",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjNmVBdUxjUjZwdEF5NkVkZnpFWDBsbHVGcVFTeG5UQmFXZTNjVVFoX3hoZTZtMVE5NlgyeTRHN2U0RFNYZnNyeGUteGNXXzFrMWl6TDdhODB6WHpjdXIwTTV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancro",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "719997e53681",
       "title": "Tumore del pancreas, arriva un farmaco che quasi raddoppia la sopravvivenza. Ma l’Italia deve decidere come garantirlo a tutti",
       "published": "2026-12-02T07:42:49+00:00",
@@ -1429,6 +1485,66 @@
       ]
     },
     {
+      "id": "46947516c68c",
+      "title": "Freddo improvviso, cuore a rischio per infarti e ictus: sintomi, chi è più a rischio e come difendersi - Il Messaggero",
+      "published": "2026-12-01T19:17:54+00:00",
+      "sources": [
+        {
+          "name": "Il Messaggero",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbzVwWmV5TmtCZzB5NmQzc3pPYmtzWlBmSXROV1RFSmZDUWs2aHo1RU1iVmpzT01HTzNkSDNlOUhnQU9MUTlndzR1SEhBdlJVR1ZtMUlRbTlfT0xyX3BXV2RobE1fUkppQXhiRVNVUGhab0JfYlRfQVVIdnFGZjhMWkxJb3U3TU96ZU41TDItNi1WQ1o0eUdwaWJFdHZ0V1Bpa1pOVFhBRTZ4c0hLazdEakV3NWFSaTDSAbQBQVVfeXFMTVZQeF9ZTFg2RWxXVmN2UDB4angwWXNKTnhfN2RDZ3V0RTJjTjJLRE5ELXR6MDIySU9LaDh4T3c0SWY1NWdUQ1F6alNtUXZwZTRmcE1Ka2NNSWptWVZzMTB6RFpTUEhkbDdiYnhvNXVHa2tqaGduaHhnQ2dCVHFZZEFkOEptNEdTMTNLOTFPUk1mVURaTk5PUlp2YXlRV2YtU1owdkhHeFNWUVE2TV9MNjB3WDFz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "74948ad91def",
+      "title": "Infarto, ictus e non solo: studio svela che costano 692 euro per ogni italiano - Il Sole 24 ORE",
+      "published": "2026-12-01T18:37:12+00:00",
+      "sources": [
+        {
+          "name": "Il Sole 24 ORE",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQzBENDQtQi1rTGNnU3VRY0QtN1NQblp0Y2FkVl9xZl9ieUZqdWgyTHpENUl1SUFIa1ZzdDFKX3BJc0ZjeXQ1YzF0d21tekM2ZlhPNU95eUpMRVZDV1lpbWxMYUM4Y3R6MWVnc2lVUVM3Y0xGY2J5N1RqeVZtSEc1WGFfMk9hVFhVUmYtVi1mdkRXM0pONGZYYnNZVXdpSFVfZG1HeWVzVWJ6QWVfTzRFdU03Yw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "3441e6261595",
       "title": "Farmaci GLP-1 e tumore al seno: meno recidive, lo studio - Dossier Salute",
       "published": "2026-12-01T13:54:01+00:00",
@@ -1443,6 +1559,406 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d6ba7ca07491",
+      "title": "Le azioni di Akeso volano ai massimi di quasi 7 settimane dopo dati positivi sul cancro al polmone - Investing.com - Quotazioni, Borsa, Economia e Finanza",
+      "published": "2026-12-01T02:21:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com - Quotazioni, Borsa, Economia e Finanza",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSHBPYkRHNWlrMVByeS0xWTdrY3dGaW15NEV4YVBtYUZWV1dQcW1MYUdEcENNVy01Y3RZTWJRVEo1N1FsNjFOUUNYTlYtdkZIcjlnQjVFRlMwVjVmYTM5bU0xTGFJMjhHNmdfcEZCZHZtX0NOV29jZk5fSmhhZi03UWRIQVU5cy11V0o2WGFaemswT3UzU01MOEEyZ3VpTGtUeGEyREI1NmVwNnlSVUZfQUtmZ3lJRGNlQ1J2U0h6bHdqOG1zU1Z2UWxjTXA3ZGJlTHVRS0lORmVPTUVXdzVtTkpBeFNab0s4amc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancro",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc7fd88cc0d3",
+      "title": "Malattie cardiache e sonno lungo: lo studio osservazionale segnala un’associazione",
+      "published": "2026-11-30T15:00:05+00:00",
+      "sources": [
+        {
+          "name": "WebMagazine24",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ0l0OS1FaGVlbWdZOXE5Nlk3RHlMV3RQblJrVTJ0eVFvSHVkS0VUV1JaTWNadHhzWVpjZzVtczhBZWhER201cTg5cHFGNG1QUUZqVlI2YXFGVlhtMlJBa0xYYk9UMkw0bHExZjM5X1FYc2NnTmJkVVIyWldMUE9GWWpqcDFpWXBQcFg4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "malattie cardiache",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            },
+            {
+              "slug": "prulifloxacin",
+              "name": "Prulifloxacin",
+              "url": "/drugs/prulifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "877aded14fd7",
+      "title": "Uno studio genetico della cardiopatia coronarica apre nuove prospettive - Corriere della Sera",
+      "published": "2026-11-30T08:20:27+00:00",
+      "sources": [
+        {
+          "name": "Corriere della Sera",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOeGctcVN5dEJVV1pkTDNNZ0xnX2tHa3ViNGkzeTNXM1hYb2hzZ1lnZ0FCbjBEUEd0MUpKZ0FMdHphM0NCZzFKdVo5RTVZelRkalNDQ2otVnN4eWl0YzYzdjZGTEhMNDVKOElhcTBVaS1SaTdIZ21PdXFsbzVSSWxid0xCYjFxUS1NWHI2YjhKc2xhRmhubXFiZlNUR01RSkYtd3ZWTi1fRVl3X2ZuQ0JfR1hOQW1pdUwwWERjUERmeU9BY25jTFEyQzQtRlUyelFmM3BaTUVrTnR1aGRnZjVtOGVPU0pIanZKM1VkSy1xaXRDX19WMXVWNTl0UmJySW9wQkHSAYcCQVVfeXFMTUxoV2NTV25ZWm9Bb0Z1VllHQ2FNRWVFdDRfcHpWRlJlZDMwYkhoVHBfejVQX2Q1VmhxMHNaRmNScWplNnlqRndQNER3dVNHdlpKdEhKWGxWZnpUVF9TeVBhcTNITGVpOWxmb09tN0EyV2J4TVhqemNtSHdEaHhTOUZDUjJHVFVrV0ZnSEltM0gzaWd5Qk5pRjYwMVRXcmFGdktFb2ZKSXZDNXdXN2xnUDlDTXd4TzlUX3RTMURxQVE1c1h0RWs4NXE0LU5fdDFyRHM0UGc3OGlwY0U3YUk4MkVxZ25DTHVDZWhGOHg2T2NhRnoxZGFfbVhoQnF6eUpTQmlCVmIwaFU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "cardiopatia",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            },
+            {
+              "slug": "prulifloxacin",
+              "name": "Prulifloxacin",
+              "url": "/drugs/prulifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "af00e98555e2",
+      "title": "BPCO, è la terza causa di morte al mondo ma molti non sanno di averla: come riconoscerla e quali sono le nuove cure",
+      "published": "2026-11-28T19:17:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTC1VbzlKVTNZRGpMVVdTTzlBQ3BlR0hGSzlOQ0VCNDEzWlA2Q2pNazVLVlZrMkVFS1pLZmZWeXA2cXVtNno0SGZMT29UR3ZTdFlXa01CU2tNOVpCT3RHWG15Vk5XY2dDZTgtRU1fMWllV1p6VUhHeFBqT1VMNkN4dUdYLXVYMkFSc05Ra2RPU2o5Z1ZPeHZBUzlPcnAyem5CT0s3d2FLc3FnVjBtbnVHN1Zfb01KdDlRbUEySDNVeElGcFZ4WkV4YkdGOFotTGRKaUlGWlRRdkNWT25qNlRrRzEwYlJ2bzlodFVEZHRvc1JlNEFIOUZz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "BPCO",
+          "related_drugs": [
+            {
+              "slug": "adrenalina",
+              "name": "Adrenalina",
+              "url": "/drugs/adrenalina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10f049b7e289",
+      "title": "Prevenzione lotta ad alcol e tabagismo - Zazoom Social News",
+      "published": "2026-12-04T04:58:49+00:00",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQVpMVWxpMkZWNERIN3hVTmR6QWtZZjRUOUl2ZXJ5RWpRVC15RlZRY2hlemowRGpJSXRfQjI2UURGSEUySlZVU1lJWWZ2Q1B4VlNPblU3bnF1NGhLUGhBUklCNXFncGZab005SlZZX25iUTE5RThFeWhQak0zWGM5WkJVa21KcnMz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "tabagismo",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a0e21247e927",
+      "title": "Prevenzione, lotta ad alcol e tabagismo - Il Resto del Carlino",
+      "published": "2026-12-04T04:46:55+00:00",
+      "sources": [
+        {
+          "name": "Il Resto del Carlino",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlVRQmxma2ktdVM2TERsMUVhOWQ4bzlOX2tOYkhjYS1leHVrTTBPOW9POXRtMV91RXV4aDVLTEdhdWZtNWRHcHJhZ3d3UjZTTS1EX01wNkNTZzFEWk5KTWs5VVNEZElMdEhTTDBLRXRseFF5RHBWWnlTUzIyaUt3TGRNcC1QZkJKOEgwT1RB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "tabagismo",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f6c48c47a66a",
+      "title": "Rafforzare la ricerca sul cervello per affrontare gli effetti della sindrome da long COVID",
+      "published": "2026-12-04T00:39:07+00:00",
+      "sources": [
+        {
+          "name": "CORDIS",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcENmMXRnclh1Tkp6TFVFUm9wZkdpVUdZZExiY2NPeHVXWWtTYWl5dHBoOVBYVDM3OWJoaGlMX1ZEWDhmQnhJak9DVnl2T1k4VW9YTmpIZjROMXVmZjl5X01rTTF3TkpyLVhBc0FTZXNPOXNkdHA2LTdDUWNkMkZHLVlDY2ZObVJwMXBnWmJBZnNqUnhhYmhxc3d5WEJkblEwSDMxTHg2Qk9tdnM2cWd6Vg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long covid",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed0a6fe18d85",
+      "title": "\"Il dolore invisibile: riconoscere e comprendere la fibromialgia\" - AGR Agenzia di Stampa",
+      "published": "2026-12-03T20:27:00+00:00",
+      "sources": [
+        {
+          "name": "AGR Agenzia di Stampa",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZHlLM2tuS3dJN0kyOFF6dkNYV0pVc3M3emtHV3BmczdpV0pvNXBvSWp2LXFBUTBTcjlNMTRoZVRQZ29HLTYwcWxNX0VZSTktZ2l5aDE1V2FWTkhoRkEtNEk2MGRCY2tCbi16eURsM3hRMlpKYmpXazUtUVhpTVRhZjZxYjZSUEFvYkVFbUs0dkcxN0k2ckxydDhQWFRxdmZDVUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abb4e6a51532",
+      "title": "Fibromialgia, a Catanzaro un congresso tra scienza e testimonianze per dare voce al dolore invisibile - Calabria News 24",
+      "published": "2026-12-03T19:03:00+00:00",
+      "sources": [
+        {
+          "name": "Calabria News 24",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaGt3aGFMNFU0NjJEUzQtbHVJVVdFWXBndGNXWmplcDdNTXhrLWVpR2VRaGZrNlZtMUI1b1ZKZFhydlJpSW8zc1dmR0Q0S1EwaExCUmVlUC1DaWJ4QWVuWUJfVk9GbmpLZ2sxQ0ZXSTVyUWlxZHZtck1tV1BYai1DaWlXZWNJU0VhWTJRRGJVNGZjbU9iMWFHZXlURHF3OHRsVnFRS1oyR1c4QjlUNGVHc1I4bmZsNTN5QjJJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc3bcb846213",
+      "title": "Fibromialgia | A Catanzaro scienza e testimonianze danno voce al dolore invisibile - La Novità Online",
+      "published": "2026-12-03T13:30:00+00:00",
+      "sources": [
+        {
+          "name": "La Novità Online",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbXpRRXJ0eU5ZbHdoX1dfTXAtX3FyeGFqcjhYblJoamxWYU96d0E5RTQwOEs0aGZGVGtvQ2MwSXZCM0dCS2lIbXBCOUNWMUhuaXJyVmIweGQwRGxuSWtBWGc1c244cW9jbXctWl93ZEZsdnhHVzRxS2dxSThNdTBqU1RCSTlRTEVsVTZQc2RKUXhNSHNaalIyeWZRNXlDRFdaRnltd1ZFY09sdmM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "287b1f3384dd",
+      "title": "Molte persone, scambiando la tosse per sintomi post-Covid-19, scoprono di avere un tumore ai polmoni in seguito a una visita medica.",
+      "published": "2026-12-03T03:49:26+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNGpWczZsYVJIM25mRmotN0stVHZaYTdEdkNwQzlpU1oxQkVyRUkyaC1lVEp1T3IwamxyNG9GQzRqdDJfMzAxSzN5OUItRWI3MnhsNjVZR2Z2ZVFKX0NLWGI1bEFEZTRTSy1rYzlma19tek9oRmtlcW5tME41ZEpoc3VVQnJDeGxaNzZWSVJPRTY4YmNP?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2d0b7d3e85c4",
+      "title": "HIV e cancro: cosa sapere su rischi e prevenzione",
+      "published": "2026-12-02T10:40:59+00:00",
+      "sources": [
+        {
+          "name": "AIRC",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjNmVBdUxjUjZwdEF5NkVkZnpFWDBsbHVGcVFTeG5UQmFXZTNjVVFoX3hoZTZtMVE5NlgyeTRHN2U0RFNYZnNyeGUteGNXXzFrMWl6TDdhODB6WHpjdXIwTTV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancro",
           "related_drugs": [
             {
               "slug": "clobetasol",
@@ -2596,106 +3112,6 @@
         {
           "name": "iO Donna",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdWJQblF6blZSX1piakgwY2xMNHYtVDRPWFEyNDhPSUtUaXl2OGhVakJoOG1tZHk3cG5TRC0wYjlkZGZ3czlidFc3bk0xcklMSXJzeTNSa24zYlh1bDdCbGxVT05TejB5MG5NM21IQkVwTXpCSEFFQ1hCb3pFR2R6enBwOUlPMVY0RExJbFltd05VNVZISDVkRjUwbHRiWFNOa05wbmtvcy10YUdmc19J?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5059e935a09c",
-      "title": "Nuovo farmaco per il tumore al pancreas",
-      "published": "2026-12-03T13:19:00+00:00",
-      "sources": [
-        {
-          "name": "RaiNews",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLWNjb01RS0Y0NDVJUlk0S2JSVHBtUTJOOU9Mbm5UR2g5V214Y3NwU3d3RnM1eG9MM1R1U3hSM1RjdzYyMFJNa0VpLW44dVk5TmcyczVqcVVVaFluWTlybXhvaUYtZVhJSm5WYlgyN3pINGd1OTJmVEtVR2Yxdkc1TlFnRURMcU1ESFdyQVlmVnBuR293cU1KRldFYi1iekRJZFlZTHZXdTBWUdIBrwFBVV95cUxNUU43Wjg2LW1SSXlGSnJFakxqNzYwcGcyOVJ4emVtS1MxR1Exc2F4LWZHSTA1WXB6eDVNZW9VNHZjSlRoQ0h3VVU1ekJ1T1pJNDlCUGQ5dnY4REFnY01DdVB4ckxlTGc3MzNVNnhfM084OXVtaGoteUgzbWZfbUVkWHRQcGxTc3EwNUlyNVkybThsWVVtR1kwYVNsaWdtSC1KMzcxXzYwc01XOENGWkdN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6e69640b0234",
-      "title": "Tumore del pancreas, la svolta dopo la corsa delle Regioni: daraxonrasib ora sarà gratuito in tutta Italia",
-      "published": "2026-12-03T13:07:57+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMWFkY1ZuTjRySVJmaUJ4aTRIZkhSMTVlNkp1bXpaNnUtVnZ3a1ZWQ1J3LTNCUmFDcXdqT3lXUTdJSmQ1em9zUURVS1JUNkl5SV9YLUFTSXMwZE9qdnBRbkZpM2tsLWhjWXdvcnhxLXFvaDFDQm5Fei1WcGh0SXMyeGxZSW9fQWdRRTgtT09NeVhNZHRsV0liYTBrakdHNXZlODZyUnQxbFkxaG5PQnhpcUhaR0xyblRFbWZkVlUtaXliSEJVNUF6YXc1bXdaWGxyUld2M3VZdmpRQS13SEFJbVdGSTVva3lqNEhB?oc=5"
         }
       ],
       "keywords": [

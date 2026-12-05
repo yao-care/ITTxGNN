@@ -1,4 +1,16 @@
 {
+  "/drugs/acetazolamide/": [
+    {
+      "url": "/news/acetazolamide/",
+      "title": "Notizie su Acetazolamide",
+      "count": 1
+    },
+    {
+      "url": "/news/cardiomyopathy/",
+      "title": "Notizie su cardiomiopatie (cardiomyopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/acyclovir/": [
     {
       "url": "/news/acyclovir/",
@@ -15,12 +27,12 @@
     {
       "url": "/news/adrenalina/",
       "title": "Notizie su Adrenalina",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Notizie su BPCO (obstructive lung disease)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/amikacin/": [
@@ -212,6 +224,11 @@
     {
       "url": "/news/cefprozil/",
       "title": "Notizie su Cefprozil",
+      "count": 2
+    },
+    {
+      "url": "/news/urinary-tract-infection/",
+      "title": "Notizie su cistite (urinary tract infection)",
       "count": 1
     },
     {
@@ -357,16 +374,28 @@
       "count": 10
     }
   ],
+  "/drugs/doxofylline/": [
+    {
+      "url": "/news/doxofylline/",
+      "title": "Notizie su Doxofylline",
+      "count": 3
+    },
+    {
+      "url": "/news/heart-disease/",
+      "title": "Notizie su cardiopatia (heart disease)",
+      "count": 3
+    }
+  ],
   "/drugs/dronedarone/": [
     {
       "url": "/news/dronedarone/",
       "title": "Notizie su Dronedarone",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/stroke/",
       "title": "Notizie su ictus (stroke)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/dupilumab/": [
@@ -378,6 +407,18 @@
     {
       "url": "/news/dermatitis/",
       "title": "Notizie su dermatite (dermatitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/ebastina/": [
+    {
+      "url": "/news/ebastina/",
+      "title": "Notizie su Ebastina",
+      "count": 1
+    },
+    {
+      "url": "/news/coronary-artery-disease/",
+      "title": "Notizie su Coronaropatia (coronary artery disease)",
       "count": 1
     }
   ],
@@ -455,12 +496,12 @@
     {
       "url": "/news/flecainide/",
       "title": "Notizie su Flecainide",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/stroke/",
       "title": "Notizie su ictus (stroke)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/flucloxacillin/": [
@@ -740,6 +781,18 @@
       "count": 3
     }
   ],
+  "/drugs/niclosamide/": [
+    {
+      "url": "/news/niclosamide/",
+      "title": "Notizie su Niclosamide",
+      "count": 3
+    },
+    {
+      "url": "/news/heart-disease/",
+      "title": "Notizie su cardiopatia (heart disease)",
+      "count": 3
+    }
+  ],
   "/drugs/omalizumab/": [
     {
       "url": "/news/omalizumab/",
@@ -762,6 +815,18 @@
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
       "count": 7
+    }
+  ],
+  "/drugs/oxacillin/": [
+    {
+      "url": "/news/oxacillin/",
+      "title": "Notizie su Oxacillin",
+      "count": 1
+    },
+    {
+      "url": "/news/urinary-tract-infection/",
+      "title": "Notizie su cistite (urinary tract infection)",
+      "count": 1
     }
   ],
   "/drugs/pegfilgrastim/": [
@@ -856,6 +921,18 @@
       "url": "/news/follicular-lymphoma/",
       "title": "Notizie su Linfoma follicolare (follicular lymphoma)",
       "count": 1
+    }
+  ],
+  "/drugs/prulifloxacin/": [
+    {
+      "url": "/news/prulifloxacin/",
+      "title": "Notizie su Prulifloxacin",
+      "count": 3
+    },
+    {
+      "url": "/news/heart-disease/",
+      "title": "Notizie su cardiopatia (heart disease)",
+      "count": 3
     }
   ],
   "/drugs/rasagiline/": [

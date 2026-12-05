@@ -1,16 +1,121 @@
 ---
-layout: id_redirect
-permalink: /news/doxofylline/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Notizie su Doxofylline"
+parent: Notizie sulla salute
 nav_exclude: true
+description: "Notizie sulla salute relative a Doxofylline. 10 indicazioni previste."
+permalink: /news/doxofylline/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/doxofylline/">
-<meta http-equiv="refresh" content="0; url=/drugs/doxofylline/">
-<script>location="/drugs/doxofylline/"</script>
-<a href="/drugs/doxofylline/">/drugs/doxofylline/</a>
-</html>
+
+# Notizie su Doxofylline
+
+[← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quali notizie riguardano Doxofylline?">
+<strong>Doxofylline</strong> conta attualmente <strong>3 notizie</strong> e 10 indicazioni previste.
+</p>
+
+<div class="key-takeaway">
+Questa pagina combina le indicazioni previste dall’IA per Doxofylline con le ultime notizie sulla salute. Le indicazioni evidenziate in arancione sono state oggetto di notizie recenti.
+</div>
+
+<div class="drug-info-card">
+<strong>Informazioni sul farmaco</strong>
+<ul>
+<li><strong>Livello di evidenza</strong>: L5</li>
+<li><strong>Indicazioni previste (10)</strong>:<ul>
+<li>Sindrome di Pierre Robin associata ad anomalia cromosomica (Pierre Robin syndrome associated with a chromosomal anomaly)</li>
+<li>Laubry-Pezzi syndrome</li>
+<li>Jeune syndrome situs inversus</li>
+<li>genetic syndromic Pierre Robin syndrome</li>
+<li>orofacial clefting syndrome</li>
+<li>partial deletion of the long arm of chromosome 7</li>
+<li>disorder of fucoglycosan synthesis</li>
+<li>partial deletion of the long arm of chromosome 22</li>
+<li>Malattia cardiaca (heart disease)</li>
+<li>pulmonary valve disease</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/doxofylline/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
+</div>
+
+## Notizie correlate (3)
+
+### [Cardiopatia gravissima, solo il medico di Domenico può operarla - il Fatto Vesuviano](https://news.google.com/rss/articles/CBMipAFBVV95cUxNUzRYaGJaLWhzcUg5TXpCWnRVVVpQNlByUXpIa1hpdGMwMUhPTHR3Q3hpR1pwMGVRaVdIUWFfVDJGYTZEaEVhWkhUU05lTHBkYkZ2MDdTTzZJSnRWLThsZzBaUldkWFdvQXZEUmNVdENMYzR3LXdFVnctREpZMG9QZTZITnhPcmZEZWM1M2VKWlFmTm1GSVc4S0hwNy04MkFPRTNtNg?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cardiopatia</span>
+
+<span class="news-basis">Collegamento: “cardiopatia” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
+
+Fonte: [il Fatto Vesuviano](https://news.google.com/rss/articles/CBMipAFBVV95cUxNUzRYaGJaLWhzcUg5TXpCWnRVVVpQNlByUXpIa1hpdGMwMUhPTHR3Q3hpR1pwMGVRaVdIUWFfVDJGYTZEaEVhWkhUU05lTHBkYkZ2MDdTTzZJSnRWLThsZzBaUldkWFdvQXZEUmNVdENMYzR3LXdFVnctREpZMG9QZTZITnhPcmZEZWM1M2VKWlFmTm1GSVc4S0hwNy04MkFPRTNtNg?oc=5)
+
+---
+
+### [Malattie cardiache e sonno lungo: lo studio osservazionale segnala un’associazione](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ0l0OS1FaGVlbWdZOXE5Nlk3RHlMV3RQblJrVTJ0eVFvSHVkS0VUV1JaTWNadHhzWVpjZzVtczhBZWhER201cTg5cHFGNG1QUUZqVlI2YXFGVlhtMlJBa0xYYk9UMkw0bHExZjM5X1FYc2NnTmJkVVIyWldMUE9GWWpqcDFpWXBQcFg4?oc=5)
+
+2026-11-30 <span class="news-indication-tag">malattie cardiache</span>
+
+<span class="news-basis">Collegamento: “malattie cardiache” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
+
+Fonte: [WebMagazine24](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ0l0OS1FaGVlbWdZOXE5Nlk3RHlMV3RQblJrVTJ0eVFvSHVkS0VUV1JaTWNadHhzWVpjZzVtczhBZWhER201cTg5cHFGNG1QUUZqVlI2YXFGVlhtMlJBa0xYYk9UMkw0bHExZjM5X1FYc2NnTmJkVVIyWldMUE9GWWpqcDFpWXBQcFg4?oc=5)
+
+---
+
+### [Uno studio genetico della cardiopatia coronarica apre nuove prospettive - Corriere della Sera](https://news.google.com/rss/articles/CBMiggJBVV95cUxOeGctcVN5dEJVV1pkTDNNZ0xnX2tHa3ViNGkzeTNXM1hYb2hzZ1lnZ0FCbjBEUEd0MUpKZ0FMdHphM0NCZzFKdVo5RTVZelRkalNDQ2otVnN4eWl0YzYzdjZGTEhMNDVKOElhcTBVaS1SaTdIZ21PdXFsbzVSSWxid0xCYjFxUS1NWHI2YjhKc2xhRmhubXFiZlNUR01RSkYtd3ZWTi1fRVl3X2ZuQ0JfR1hOQW1pdUwwWERjUERmeU9BY25jTFEyQzQtRlUyelFmM3BaTUVrTnR1aGRnZjVtOGVPU0pIanZKM1VkSy1xaXRDX19WMXVWNTl0UmJySW9wQkHSAYcCQVVfeXFMTUxoV2NTV25ZWm9Bb0Z1VllHQ2FNRWVFdDRfcHpWRlJlZDMwYkhoVHBfejVQX2Q1VmhxMHNaRmNScWplNnlqRndQNER3dVNHdlpKdEhKWGxWZnpUVF9TeVBhcTNITGVpOWxmb09tN0EyV2J4TVhqemNtSHdEaHhTOUZDUjJHVFVrV0ZnSEltM0gzaWd5Qk5pRjYwMVRXcmFGdktFb2ZKSXZDNXdXN2xnUDlDTXd4TzlUX3RTMURxQVE1c1h0RWs4NXE0LU5fdDFyRHM0UGc3OGlwY0U3YUk4MkVxZ25DTHVDZWhGOHg2T2NhRnoxZGFfbVhoQnF6eUpTQmlCVmIwaFU?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cardiopatia</span>
+
+<span class="news-basis">Collegamento: “cardiopatia” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMiggJBVV95cUxOeGctcVN5dEJVV1pkTDNNZ0xnX2tHa3ViNGkzeTNXM1hYb2hzZ1lnZ0FCbjBEUEd0MUpKZ0FMdHphM0NCZzFKdVo5RTVZelRkalNDQ2otVnN4eWl0YzYzdjZGTEhMNDVKOElhcTBVaS1SaTdIZ21PdXFsbzVSSWxid0xCYjFxUS1NWHI2YjhKc2xhRmhubXFiZlNUR01RSkYtd3ZWTi1fRVl3X2ZuQ0JfR1hOQW1pdUwwWERjUERmeU9BY25jTFEyQzQtRlUyelFmM3BaTUVrTnR1aGRnZjVtOGVPU0pIanZKM1VkSy1xaXRDX19WMXVWNTl0UmJySW9wQkHSAYcCQVVfeXFMTUxoV2NTV25ZWm9Bb0Z1VllHQ2FNRWVFdDRfcHpWRlJlZDMwYkhoVHBfejVQX2Q1VmhxMHNaRmNScWplNnlqRndQNER3dVNHdlpKdEhKWGxWZnpUVF9TeVBhcTNITGVpOWxmb09tN0EyV2J4TVhqemNtSHdEaHhTOUZDUjJHVFVrV0ZnSEltM0gzaWd5Qk5pRjYwMVRXcmFGdktFb2ZKSXZDNXdXN2xnUDlDTXd4TzlUX3RTMURxQVE1c1h0RWs4NXE0LU5fdDFyRHM0UGc3OGlwY0U3YUk4MkVxZ25DTHVDZWhGOHg2T2NhRnoxZGFfbVhoQnF6eUpTQmlCVmIwaFU?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avvertenza</strong>: Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
