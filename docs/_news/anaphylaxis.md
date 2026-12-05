@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su anafilassi (anaphylaxis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su anafilassi (anaphylaxis). 7 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su anafilassi (anaphylaxis). 9 notizie, 2 farmaci correlati."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Notizie su anafilassi (anaphylaxis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano anafilassi (anaphylaxis)?">
-<strong>anafilassi (anaphylaxis)</strong> conta attualmente <strong>7 notizie</strong> e 2 farmaci correlati.
+<strong>anafilassi (anaphylaxis)</strong> conta attualmente <strong>9 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «anafilassi�
 </ul>
 </div>
 
-## Notizie correlate (7)
+## Notizie correlate (9)
 
 ### [Allergie alimentari, Mirenda propone un bollino per i locali sicuri contro l'anafilassi](https://news.google.com/rss/articles/CBMilwFBVV95cUxOelNTYjRpSzYzbnVlUHRTcmt0OXZQaGwwcTZheXpZVURBaV9jaXdPNElET2V2b2pJQ1dpbTJuQ21CZXB4Y2Vsd04zR3JPMnk3SXE3UUFzbzZlLVJPRlJncE5OVVN1Vm8wdFk3YmlELWZiclV4c004Z0FVbmpKRlE1VFJzT0R4eXZwUFVDdkhYTDJyX3VRV1dR?oc=5)
 
@@ -46,6 +46,14 @@ Fonte: [CataniaToday](https://news.google.com/rss/articles/CBMilwFBVV95cUxOelNTY
 2026-12-01
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiowFBVV95cUxQR191TGFrSnFyTGtmQUNvVlk4ejc4MTkzTG16NFh2S25nN0tlc3g3Y3EycmFzWVNxemJGa2RaalJZbEl1cmRnT2xPZjBUY0tMQXJicVpFcjhVQVMyZGVQdDJnN0RKTlRIUmZUNU5LdkJIbzFTOS03d1djTHBvQWtaQV8wTTRtM1R2cXh6SXpxSW1ScEtjOFVGQVNNclJ3c09SNkF3?oc=5)
+
+---
+
+### [Napoli: 14enne muore dopo pizza con amici, ipotesi shock anafilattico](https://news.google.com/rss/articles/CBMilAFBVV95cUxOT2hjWWZOdWYyYm42d2xkRVVWeTNzaDF6MWt4NFNESloxb21tQmVrUUFQUTVJMWc5QVBKMHdfaWtRVVg2dmhmTG9TU1U4emR0bUZXUE5CZWZNVzUxVnJfMTktanRyazZzb2F1c19HSjBjRjRiMGZLZU9tOGxMRlBvaDVNRkVXNDdSSEhNalRpYVQtaU8z?oc=5)
+
+2026-11-30
+
+Fonte: [Ore12](https://news.google.com/rss/articles/CBMilAFBVV95cUxOT2hjWWZOdWYyYm42d2xkRVVWeTNzaDF6MWt4NFNESloxb21tQmVrUUFQUTVJMWc5QVBKMHdfaWtRVVg2dmhmTG9TU1U4emR0bUZXUE5CZWZNVzUxVnJfMTktanRyazZzb2F1c19HSjBjRjRiMGZLZU9tOGxMRlBvaDVNRkVXNDdSSEhNalRpYVQtaU8z?oc=5)
 
 ---
 
@@ -70,6 +78,14 @@ Fonte: [Civonline](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWFBPVXRq
 2026-11-29
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSXpRQzlZSVFYM1NEck51cmlabU41WFE1c1pWQjlBY05QWGlOanhPb3lXZE1IV3MtcHlsOWk3ZzkzR1g3aVhiRkpUZUpxemRpdWNUV2JzeGNKLVFKRkl6dmtXTlZ4WWlHSl9oU0RqNS1wNTZvd1lCMzZFT2dpaEpxeHJuYklVX29JR3hTcW5KRHRJWWJjQjBweW04cTNBMDdkamtXQVBub2NQNGlNZmZ2aHp4aVFWZmwxUURVak5ydFlyVEFzOXo0MmRfVHRfZV80T0VwWjdGSVQzWmpJLWZzM3B1NXNmV0pUMVk3LWFfYTJNMnR4LXJibFU3LVlsdUlTTGd2QnpkQQ?oc=5)
+
+---
+
+### [Michelle morta a 14 anni, la ricostruzione: la pizza con le amiche, lo shock anafilattico, la dose di adrenalina e la corsa (disperata)... - Il Messaggero](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUhYaFZTb2ViMkt4NWplVXlvUnA2aERHU01sZ2F4dXpGay1CMVp6Z0E4WmdoeXR5WUcwQUg4LVcyUmE4ZWRDRFJacWdmYXNFQWIxWDBmMXlEMkhpSUlRLW9yVnVZMXBfem1mWnhiM2ZWdmN1TmZXUnQ3Qm53NDlxVHJNMlRMdmw1R1l3TmpIakNhZHhZRzQ5b0hIeUFZTnRlTkp6SlctYUN1NXpEZ2fSAbMBQVVfeXFMUDZ6V0t2eUJaT2hKM2wwbG9rSlVwOTFKUEVmLXh3eV9CU2FjOWVWT0RZeE1uQTk0NlFLc2ttUlpjbXFqb2JyMm1oUzJ6OGFFSW5kMnhMR01qX3NscjhBc2hVS1lsVkllMjN1Sm1UQ050MnhZNUNNNm5TLXF4RWhGandUYjV1d3ZhRUNPcm12Ylk0anAtRG94MFlPMWFLZEtTc3M0XzU4UXUtTGtvWXBXSU9WS3M?oc=5)
+
+2026-11-29
+
+Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUhYaFZTb2ViMkt4NWplVXlvUnA2aERHU01sZ2F4dXpGay1CMVp6Z0E4WmdoeXR5WUcwQUg4LVcyUmE4ZWRDRFJacWdmYXNFQWIxWDBmMXlEMkhpSUlRLW9yVnVZMXBfem1mWnhiM2ZWdmN1TmZXUnQ3Qm53NDlxVHJNMlRMdmw1R1l3TmpIakNhZHhZRzQ5b0hIeUFZTnRlTkp6SlctYUN1NXpEZ2fSAbMBQVVfeXFMUDZ6V0t2eUJaT2hKM2wwbG9rSlVwOTFKUEVmLXh3eV9CU2FjOWVWT0RZeE1uQTk0NlFLc2ttUlpjbXFqb2JyMm1oUzJ6OGFFSW5kMnhMR01qX3NscjhBc2hVS1lsVkllMjN1Sm1UQ050MnhZNUNNNm5TLXF4RWhGandUYjV1d3ZhRUNPcm12Ylk0anAtRG94MFlPMWFLZEtTc3M0XzU4UXUtTGtvWXBXSU9WS3M?oc=5)
 
 ---
 

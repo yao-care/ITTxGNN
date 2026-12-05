@@ -173,6 +173,14 @@ Fonte: [Regione Emilia-Romagna](https://news.google.com/rss/articles/CBMixAFBVV9
 
 ---
 
+### [Durante un ricovero ospedaliero per mal di schiena, a un ventunenne è stato inaspettatamente diagnosticato un raro tumore all'intestino tenue.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRk9MaGtrZk50SW9INUdncldjd201VXU2a09sYU96US03VHZKRG5hNk5WNzhTeWU2ajM2cnlhZHdRYXdZQ202SjZRb19PdW8xcTVwRVdfbGJTUWNneWVSUUZodUtvT2VzLXlLQ0duTG9VV2h4NVB1aUM5bjFBSWxHUW5kT0RqaFJwZktrbGc2b19RdU03Ykgtek5vRGNCcV8tLW5RdTFjX1A0amFnaDdXTVZaRW51aGhT?oc=5)
+
+2026-12-04
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRk9MaGtrZk50SW9INUdncldjd201VXU2a09sYU96US03VHZKRG5hNk5WNzhTeWU2ajM2cnlhZHdRYXdZQ202SjZRb19PdW8xcTVwRVdfbGJTUWNneWVSUUZodUtvT2VzLXlLQ0duTG9VV2h4NVB1aUM5bjFBSWxHUW5kT0RqaFJwZktrbGc2b19RdU03Ykgtek5vRGNCcV8tLW5RdTFjX1A0amFnaDdXTVZaRW51aGhT?oc=5)
+
+---
+
 ### [Tumore al pancreas, da oggi il farmaco è gratuito: ecco per chi e come funziona - Il Messaggero](https://news.google.com/rss/articles/CBMilgFBVV95cUxNbHZGcnU0akx1TmFtNEdjNmFmMHNla1d3R3hYNmFBMHFWXzRyS3lCSmJqRVNpdzVHSmpPNUpiZktnVHlmV3JtTGx1YV9rbnZJalV1WUplOWJTRll4encwSkEzTVZ0bDFkTXROc1IxdGJjTmZaSEY3OXZQVmVYQzNpdENtLXhkRi1IUW9vWUZOdjFaS2ZNX3fSAZMBQVVfeXFMT3VCLVN6TEhBbUR0QWprQVNjeEp1cmprYTU2S1JKdVFrNVFpMmU5T2JOcEx1V3YyR1RwRU0zQ3VEdU1JXzRaRi1SZWJlenh3OFJfSEVQcjlXUDZSNktSZWx6OUZ3ZEFGWlQzb3lVWE1OTUlGNXdsVjNzcW1kbzVacjM0UHNZR1ZHejQxZDk4YlhUejU4?oc=5)
 
 2026-12-03
@@ -293,6 +301,14 @@ Fonte: [Euronews.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSUt2U
 
 ---
 
+### [Daraxonrasib per il tumore del pancreas: accesso a carico del SSN con la legge 648/1996](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZTWhEc0ZIdll4WXdRU09ad1RGamRRODZmUEhINy1hRjFJUHBCblVHQ1lkbzA3b2VJSWF6eHN2TE1DTHE2dTZQeWwtaUZWeWRyZEhPYkxRS1RrRXFrVmVZVWl1azkyVVE?oc=5)
+
+2026-12-03
+
+Fonte: [TrendSanità](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZTWhEc0ZIdll4WXdRU09ad1RGamRRODZmUEhINy1hRjFJUHBCblVHQ1lkbzA3b2VJSWF6eHN2TE1DTHE2dTZQeWwtaUZWeWRyZEhPYkxRS1RrRXFrVmVZVWl1azkyVVE?oc=5)
+
+---
+
 ### [Farmaco per il tumore al pancreas: via libera dall'Aifa per il Daraxonrasib - Corriere della Sera](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUnFWSXBNVWROaDZJQTFVaEQxMmRnT2cwS1dleVZNckZTbk9KV3pJUVJxMlByVFNvOVNvckxUZUpNZVBCZWprY3lKWGIxMjBtdl9ybXNYYzM3M2lFU2RFMXJMYTNaV0w3amdyOEtDbDhtRmhWR21FT3NSTGFjcDFzb1hzdkVwbHpFSndISC1zVy1SeVV5UmV1NFB0TFlfOG90bmtlRWRrQi13R2stVGhMMVJZSnRWeVQ0MVY4SUlTbkpEUEpmcndxNnl2aHZxbG1PSTRsTFBWNWViZy1YOVlkTDZpT21obzBQdUHSAe8BQVVfeXFMTWtXNE5Bb3FDT3BqZVBUV05UMTNseDR1OGJMS0JMbjlFTXNIOXFKMnU5ZVo1a1g0ZUtKR21LVDR0SkNKVlJnZmJqdVo1VmRTcnNFWEZsenUzbFg0VWVPQjJjNkxZUzE1WDFHZ3RkTE1ZWE9fSXBiWUpyTnBLSnpsalBpeUNlbjVuQkhEVmJPMDNkbkVIV01udENhcjRVVTNGZjhGYTl5cTNmTTFBbmlTOWxYU2V4RDlnNW1EOXd5YmlhZnp5NzgxV1hHY0txSmxFSHF2dmgyRlQ2RG1xMG9qMG54N29OOFdmWm5kRWI5UVk?oc=5)
 
 2026-12-03
@@ -333,11 +349,11 @@ Fonte: [La Provincia Unica Tv](https://news.google.com/rss/articles/CBMi5wFBVV95
 
 ---
 
-### [Tumore al pancreas, via libera dell'AIFA al daraxonrasib a carico del SSN: che cosa cambia per i pazienti - iO Donna](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdWJQblF6blZSX1piakgwY2xMNHYtVDRPWFEyNDhPSUtUaXl2OGhVakJoOG1tZHk3cG5TRC0wYjlkZGZ3czlidFc3bk0xcklMSXJzeTNSa24zYlh1bDdCbGxVT05TejB5MG5NM21IQkVwTXpCSEFFQ1hCb3pFR2R6enBwOUlPMVY0RExJbFltd05VNVZISDVkRjUwbHRiWFNOa05wbmtvcy10YUdmc19J?oc=5)
+### [Tumore al pancreas, via libera AIFA a daraxonrasib a carico del SSN: cosa cambia per i pazienti - My Personal Trainer](https://news.google.com/rss/articles/CBMijwFBVV95cUxPbTl3NGZuYXl5SmRzdlpuNW8xb0VrcFVHQ3EwZEtJX2VyYUlqNFBacmZVNmVuZWFqSlhYVFEzSUxCaDdidHNXUEV6ZDZ3ZWpublZxMmUyeFhxdndaQVROSFl4UUxpdjJ1N2J5bHU1d1ZQTlUzY09nUVdKS185WDIzY0FnbXNvczZUWVhNTTZ6OA?oc=5)
 
 2026-12-03
 
-Fonte: [iO Donna](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdWJQblF6blZSX1piakgwY2xMNHYtVDRPWFEyNDhPSUtUaXl2OGhVakJoOG1tZHk3cG5TRC0wYjlkZGZ3czlidFc3bk0xcklMSXJzeTNSa24zYlh1bDdCbGxVT05TejB5MG5NM21IQkVwTXpCSEFFQ1hCb3pFR2R6enBwOUlPMVY0RExJbFltd05VNVZISDVkRjUwbHRiWFNOa05wbmtvcy10YUdmc19J?oc=5)
+Fonte: [My Personal Trainer](https://news.google.com/rss/articles/CBMijwFBVV95cUxPbTl3NGZuYXl5SmRzdlpuNW8xb0VrcFVHQ3EwZEtJX2VyYUlqNFBacmZVNmVuZWFqSlhYVFEzSUxCaDdidHNXUEV6ZDZ3ZWpublZxMmUyeFhxdndaQVROSFl4UUxpdjJ1N2J5bHU1d1ZQTlUzY09nUVdKS185WDIzY0FnbXNvczZUWVhNTTZ6OA?oc=5) · [iO Donna](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdWJQblF6blZSX1piakgwY2xMNHYtVDRPWFEyNDhPSUtUaXl2OGhVakJoOG1tZHk3cG5TRC0wYjlkZGZ3czlidFc3bk0xcklMSXJzeTNSa24zYlh1bDdCbGxVT05TejB5MG5NM21IQkVwTXpCSEFFQ1hCb3pFR2R6enBwOUlPMVY0RExJbFltd05VNVZISDVkRjUwbHRiWFNOa05wbmtvcy10YUdmc19J?oc=5)
 
 ---
 
@@ -418,22 +434,6 @@ Fonte: [OK Salute e Benessere](https://news.google.com/rss/articles/CBMiygFBVV95
 2026-12-03
 
 Fonte: [Notizie Geopolitiche](https://news.google.com/rss/articles/CBMizwFBVV95cUxNaVBrX1BKOEFOWFhLZnNQd1VZSDMwWmVmZ0xELTVjV3hpcXNuajVLZW04NzRQQWxhdWF1N1I1SzhyQ1VLQ185M005dW9WQVVuWUk1Mi12LUJOUG1VNXBpeUduZjg1VXpxVVpCS1E5eFM3MFdXbVhKc0FqSERKbWpmZEJrV0hDNE54ZkpRWnVNRnFYVnIyTWNoQUFPajBIemtsN0FWblNDUFlUTk1HaG1Rd2tEeXRTNTIyZ3FlQjJvaEdCXzU1NnFoMmh1SjhxT2s?oc=5)
-
----
-
-### [Aifa trova l’accordo sul farmaco contro il tumore al pancreas: sarà a carico del Ssn](https://news.google.com/rss/articles/CBMitAFBVV95cUxOU2NwQV9YMUw2Z2daNnhCOGttSU9YYTlxUEM1Y3FOSVVTS3NfZVNNUS1DM3daTXBMVGlZcGM0X3EzbGdmRnc0UTJaRmhRT2VMbzRxZ094cFVCVXZrLUNROTk1Yy03bDBLRGFUMkZLT3pHcnFsVWU4V29hZ2cycDFCQVg4NzItRm92U0RHWEcxNTFnMW9NSS0zMkNDd1BOcEV6YzJNT1dxanFzd0owRnJlRWozTWE?oc=5)
-
-2026-12-03
-
-Fonte: [Domani](https://news.google.com/rss/articles/CBMitAFBVV95cUxOU2NwQV9YMUw2Z2daNnhCOGttSU9YYTlxUEM1Y3FOSVVTS3NfZVNNUS1DM3daTXBMVGlZcGM0X3EzbGdmRnc0UTJaRmhRT2VMbzRxZ094cFVCVXZrLUNROTk1Yy03bDBLRGFUMkZLT3pHcnFsVWU4V29hZ2cycDFCQVg4NzItRm92U0RHWEcxNTFnMW9NSS0zMkNDd1BOcEV6YzJNT1dxanFzd0owRnJlRWozTWE?oc=5)
-
----
-
-### [Daraxonrasib e tumore del pancreas: cosa sappiamo davvero - Scienza in rete](https://news.google.com/rss/articles/CBMidkFVX3lxTE5VVDhXLS1lbDNUUmVxMjZqUTIwY0R5d2o5UzFDdkZsbmpIa3JTZDlsRzlNcXlZQ09XWlpCOXJEUjdCRTROVlBtZy1UeFo1b2pJOVMxeHJrZUF6MGNaNTVRQkxIQlJwZG9nSnpPeEw4b1dCUWxMNkE?oc=5)
-
-2026-12-03
-
-Fonte: [Scienza in rete](https://news.google.com/rss/articles/CBMidkFVX3lxTE5VVDhXLS1lbDNUUmVxMjZqUTIwY0R5d2o5UzFDdkZsbmpIa3JTZDlsRzlNcXlZQ09XWlpCOXJEUjdCRTROVlBtZy1UeFo1b2pJOVMxeHJrZUF6MGNaNTVRQkxIQlJwZG9nSnpPeEw4b1dCUWxMNkE?oc=5)
 
 ---
 

@@ -1,27 +1,27 @@
 {
-  "generated": "2026-12-05T13:45:13.810243+00:00",
-  "count": 204,
+  "generated": "2026-12-05T22:01:10.037400+00:00",
+  "count": 216,
   "news": [
     {
-      "id": "432f84386dd5",
-      "title": "Ace Combat 6: Fires of Liberation",
-      "published": "2026-12-05T11:17:17+00:00",
+      "id": "fdc0926111b0",
+      "title": "Bpco, oppioidi e farmaci per il dolore neuropatico",
+      "published": "2026-12-05T13:08:19+00:00",
       "sources": [
         {
-          "name": "iCrewPlay.com",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TWm1kak53M2lVdGpMRzVVQl9FQ3o1bFFQNFBJbVJYeVU3eWZrS3g1S2RLR0w0R0ozYXk5S0tkcXNaVVZnUlZlV1NNbXV5RWMxc19pSHZKNTI1VTdubzVOSzRHc1FnU2Q3UUgtVjZjVjJYNVpq?oc=5"
+          "name": "Farmacista33",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQzd2YkhRdUdTUXZqLS1PWWZDZ29XTnZrWEV5a0twR0ItVnBtb2RIQTd1VEpKMEd3czc3UmVUSDJ5MkVNWEhZOGtkVXhFLUJPT0VYMS1WU1RPNGxpa0lCTlNFLVR6YkhFMzd3QVlZeTVtckx0T2wzR21Ha2h0UVJJLUZhYUFxeWk1ZnpWSC1WSHNDWXlBS0RvOEF6dHRYaWFnR2w5X3VjeHZYWkV2aHRySTc0V2ZUQ1FrX2lDaG5iTXM2eXRORXFxbzhVRkk4S25tZ0RnaHBFRk9pblNxancwXzRBN001cUVuZmVzUHZSblZGYUlka3I1bkFB?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
+          "name": "obstructive lung disease",
+          "keyword": "BPCO",
           "related_drugs": [
             {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
+              "slug": "adrenalina",
+              "name": "Adrenalina",
+              "url": "/drugs/adrenalina/"
             }
           ]
         }
@@ -78,165 +78,70 @@
       ]
     },
     {
-      "id": "c11a9d5756e1",
-      "title": "Brazil: ash from the Amazon fires transformed into a mural - la Repubblica",
-      "published": "2026-12-05T10:31:00+00:00",
+      "id": "7ec9f5069120",
+      "title": "L’emorragia e il coma: Wendy Martinez Zaminato muore a 48 anni stroncata dalla polmonite - Il Gazzettino",
+      "published": "2026-12-05T06:53:16+00:00",
       "sources": [
         {
-          "name": "la Repubblica",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRDhWdU8tbzlhOVM1eU1Sbm1oMjh2RE9lcnhYeEllVmRDYzF6TGxqV2dIV1pYVTM2TXlBNFpZdUdHM3EwZkN2Tzg3TWtqTFNlRng2QkVWenpWdGtrZFJPakw1SjRwMnYyNEVCOHU5UkFPb0RiLXhvaXYyOXA2WmY4aG9ZT2RDSVlTSERlT3hTaFlvUmxHM2QwbWZWU2duZU9pV1RITWZGaTh4eTlxTkhBRTY1RUhnT1J6SDlUTGdiUnJVcmVicElrRWNzUDc?oc=5"
+          "name": "Il Gazzettino",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQanl0QmJrRE9kU3lJWnJwN1hSWlF0Z2xVRjNnZEdMTzZiWDNUc1FYYUh1UlBlbG95aldaS19ZeWtjQkxFSklOc0tEQ1FDRU1SVGdnTDRESkUwSFZwcHlvN1oyN093MklZdFBOTlRFMnFCRHpLY0Zvcnp4OTkyd1ZxajU4bExGbjVrWXBMdkFScDg5NUE5SDYwQzU4WmZsVEZmZ0E2cDBzcEd1cUVVYmlBN9IBrAFBVV95cUxQQnBUSlA0bm11RGdHOVh2ZGJ4SlVueFlRVGNDTXNnbElMbGc4RUc4Nm5fU1FMYzlZODkwVmQ2VC03RkFzV2xlbndYT0Z0T2xoMlpYa2xyaWVtZVVLNXBNRG53Zk01THhzbmhCWlBmNlRCVFlRb1MyQXR4UnByNzY2TlRIYTVmcE1LczRwMDNFX1dYOHdKTkF0ajV5TXpGMDBKZXNDOVd2Q0NMZ2dj?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
+          "name": "pneumonia",
+          "keyword": "polmonite",
           "related_drugs": [
             {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
+              "slug": "cefprozil",
+              "name": "Cefprozil",
+              "url": "/drugs/cefprozil/"
             }
           ]
         }
       ]
     },
     {
-      "id": "8bad93d04ffe",
-      "title": "Pnrr, ecco come il Recovery Plan trascina l’economia italiana - Milano Finanza",
-      "published": "2026-12-05T09:00:00+00:00",
+      "id": "603517621a05",
+      "title": "I medici sconsigliano di sottovalutare il mal di testa persistente.",
+      "published": "2026-12-05T05:39:23+00:00",
       "sources": [
         {
-          "name": "Milano Finanza",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSUhMQ3pITElaSmIxZjNmYWFYYlRJdzA2d2wyX2FSWE1IRXJvNHlpRjNRUm0zcGZFSi1Oa2NrejFyQkNURFozQzZzMUFMMnZ3TkVIQ0xQNWdYai1NOFlZSkVYRTgtd2xoYVJhSkNKRW95eUM3SnBRb2htMHBqVGVVMmR0OXBOcEltaDZ2dkJlLWZqb0VjU0NwLWVFdHpYQ0lSaTdPSTNTNVpGeEVmSkRuemZnOA?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdm5uc3N5N0hqbHBjQlU4NDlsVTY0VkY0c2IwVHlVV0FaaWdITkRCQ1ZYd2xXTUNBenNhYzMtOXBHZzdMTWlZX09JdFdQY0Q5ZDJoZVdLbUFfemhWT3RvOExpZUdiRWdnX1l4ZmNjSEpFamlERlBkalFjSXNCaFo5b2dGaWtVU0FZUnpyanVXbWVTdw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
+          "name": "headache disorder",
+          "keyword": "mal di testa",
           "related_drugs": [
             {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
             },
             {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
             },
             {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
             },
             {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
             },
             {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c8e03f921515",
-      "title": "Non solo il nuovo farmaco: per il tumore al pancreas cambia il percorso di cure - Il Resto del Carlino",
-      "published": "2026-12-05T04:03:32+00:00",
-      "sources": [
-        {
-          "name": "Il Resto del Carlino",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWk4b3RYSzNsMHpuUlljUTVyRWNvU2MxWld3dFo0eFNHczVDd1N2Ykh6UC1YVGZjZk9UY1lnakhqOWhvSERIRDB0Qng3M1U0UDcyRWR3Tkp5dGt3VXRQaFlmNk9TZnRVUzFNYlJxYTU4cDdyc0EzeDNqck5HUDFIRzQ0ODQ2WWN0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2bdc14660dfa",
-      "title": "Comunicazione del presidente di NUBURU agli azionisti: disponibilità delle previsioni sul fatturato 2027 e del business plan per il settore Difesa e Sicurezza prima dell'assemblea annuale fissata per il 29 dicembre",
-      "published": "2026-12-05T02:40:00+00:00",
-      "sources": [
-        {
-          "name": "01net",
-          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNUHVJUWF0TU93M203MG5UMFpxQzBBY09WSVNSbjlvcTBPNW9oLWlpeE9aUDNfMDNtVGVLb2xwUXNJOVoxV1BpaVFQMXBON0ZLSldhLXl6aU9UXzZZSWJXSWt1dnB6OXkzTC16ZWdpdFRHdllyemxGemZudENUNUxjTTNJSmtZSTAtNXNaRG5ROGlOMzFTd0lEaHZ0Z2pMNTQ3dXdTYkZUbmNuMXhJdXlZb0pxRTRiWHljQWYyNWpyX3JFSTNKNFNtb3lOX1pDMGFnN2tuZXRZaUw1RlNJZXd5RnROdWdMczY3RmNFRjh2OWd4X2toSGtsREJidFZtMXQ2NUN6NURwa0RBbUtUdFE0cW55dFZlYjdfM3I5VHV6Q3FOTEx4N0hvemxqYXdtdmc3WDdVelU2SW4wTkhidXpIZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
             }
           ]
         }
@@ -293,171 +198,6 @@
       ]
     },
     {
-      "id": "7279a1f5ebc8",
-      "title": "TeraWulf Sinks 13% on $5 Billion Anthropic Bond Plan: CFO Says Lease Is “Backstopped by Google”",
-      "published": "2026-12-05T01:41:15+00:00",
-      "sources": [
-        {
-          "name": "TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa3RNdkk3djNRZ2JtUnRlS1p4dXk4MExqWXpwQmpucXNGdmwzMkdRVEttZ2ZqdkI2Y0Nxbl9kVk5sS3NFRjlaUm1LUnBBbThtRTlkYWVmb0pJU1ItZUFxY19zUmdPV1Z0ay1Ccl9QT1BfNUhwYnFnTEpTdWZBanlBRzJJNHJXaWRpQ3JwUU1leGZfekVjM3huNWlxYmpSS1Rpa0Rhc1RER2JYTWVxRmQ0eHVVT0ZpdThMNE80?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "30bdecdfadaf",
-      "title": "Florence Pugh Fires Back at Video Claiming She Used Plastic Surgery to Change Her Face: ‘Disturbing’ How ‘People Can’t Tell the Difference Between Aging and Surgery’",
-      "published": "2026-12-04T16:30:39+00:00",
-      "sources": [
-        {
-          "name": "IMDb",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jTER0Z2ltaXAtVkJIb0RyZVowRHVHaUNhQTJUQnFKN3pLbnV2TjB0ZGlFU1NqV19JYnJNM2xCMGI1SmNzUTY2VllKbFZKR3BLOUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "355123c8606b",
-      "title": "Tumore vescica, Maiorano: tempestività test cruciali - Il Domani d'Italia",
-      "published": "2026-12-04T16:12:08+00:00",
-      "sources": [
-        {
-          "name": "Il Domani d'Italia",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONFNPOVZ4RDFfQy1tRFN4aGNxTEhjbFVRNUFQdGpGb1E4d0FKRTFpTjRFdUVhNkk3aXMzUkQ0dWtzeGdiZl95S3Ric2ZZZ2tHNTUwSTY0Vkc0Y3dPb0tjREtMN2FhWW1SbmlLNFhQN3pOLXRsbTd4TmlnenRUb3p1a3Bpeks?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "538d749f7efa",
-      "title": "Escape Plan - Fuga dall'inferno (2013)",
-      "published": "2026-12-04T16:11:29+00:00",
-      "sources": [
-        {
-          "name": "IMDb",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUjlfMG5xb0RSczRSQ2xlS3FNbG05Y3NqSmtKdEgtdWxGamdJMUlwTjZ5YnZtWV9zTTkzUVFjMy1QbDBNcVlnNFc4ODF6TG5QTEVjcThrMXR1aGdYWDNEZGlfaS1faS10eERyRzhVcW1wMy1aaExuV1o5VTFyOS1zMlBmY2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "306f495d264f",
       "title": "Arriva il farmaco gratis contro il tumore al pancreas",
       "published": "2026-12-04T15:53:00+00:00",
@@ -502,151 +242,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "006031fa800f",
-      "title": "BuzzFeed TV Is Coming: Here’s Byron Allen’s Plan to Reinvent Struggling Company as Free Streaming Platform",
-      "published": "2026-12-04T14:20:34+00:00",
-      "sources": [
-        {
-          "name": "IMDb",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LUTVnZWI2UHp6MDczdTBpVnAyYzRleFJzOXduU2ptTHpETmF2NVVWRWZUVXNRRmtmSHhDOXlJbzdJUXlUWUZvTU9GNDY5d3RWTG5iMjIzNmQ2VnI4TGV6V1BrSVhkQXBWTVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ca7337aff8f6",
-      "title": "[RISERVA FFAA] Concorso 1 posto Istr. Amm. Contabile Area Istituzionale… (scad. 10/01/2027)",
-      "published": "2026-12-04T14:03:11+00:00",
-      "sources": [
-        {
-          "name": "GrNet.it",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQlVHenR0N1BDMUd5dU5EYlZTRXNodWJaMFBvY05ZZ0g2YjkyVlpVY21KRFpNaXlSWEJudF9BajFqbzNqd2VLdU1tMm1jOHZ3MFRiM0gtU1ItWmIyYkdfa1ZWWERMMGlSbUxQZkxnQ290cUoyWWlLQ1J1cnpuTGt2cHRnVGJEQ05LazJsVGMxZ3RiYnhXMEN0T2F5dUVUY0dHRUMyaDkwcHg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "SCAD",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "67049c8291f6",
-      "title": "[GDF] Concorso 1640 posti Finanzieri (scad. 02/01/2027)",
-      "published": "2026-12-04T14:03:10+00:00",
-      "sources": [
-        {
-          "name": "www.grnet.it",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qSmwwWG81Z0dRdE90WGtsenRfSXJjc2pCWGZia1NqSURhX1Fsd2RnNGt3c2dMS0N4Y0dQMFV1Vm1ZZmplb2dpbzFoUkhWbjBNVUJGNmtBSGlNTVdsdDM3anFJUG5SMEZtbHFGYXdKRkxNRTRXZVZRT3h1ZDg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "SCAD",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "585f51956743",
-      "title": "[RISERVA FFAA] Concorso 1 posto Coll. Tecnico Professionale Settore… (scad. 02/01/2027)",
-      "published": "2026-12-04T14:03:09+00:00",
-      "sources": [
-        {
-          "name": "GrNet.it",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZHBuejNwTjZfVmVWazRDLWxVVzJTX2h2QkxSc1hfM1c3SXVJZ1plMURWS0dWMTV6SWdIVERpaXYwSkpxcU5yclc0MVhvMFNIWnktTEQ3T3lWaUEyVXpEdWoyWFd0NFlZaWZ2RGdyTFl1dGFPSTBMaUVoOTY5dVZQMjJ1c3pwS0g5Q2N0QUpiMmtQTksxN2ZCenNla2NSelFBdndmZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "SCAD",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e130e58872da",
-      "title": "[RISERVA FFAA] Concorso 1 posto AGENTE DI POLIZIA LOCALE – Area degli Istruttori (scad. 03/01/2027)",
-      "published": "2026-12-04T14:03:06+00:00",
-      "sources": [
-        {
-          "name": "www.grnet.it",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPay1ZMU9iSVVBT3lRekpqenpEY3VlQjdwRVF1cWdfRHVyaXd2WjQwY1l4SlpNeUdvSGdTcTZ5RlJ0MDdVOXFqYlFScXNfMFVrbE5hTmEtYTdqTEFEZ0gwTjBSUzZ6MV8xdVhMZmhnd2pMaDFnUzNBaGhJOVNUYVFwaHpxY092LTNlV2ZtZFZxUTJ3OEZPbzhJeGVCNnlhTnFMNzhSeldpVG1aRWRnQlVWaTNGVkg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "SCAD",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
             }
           ]
         }
@@ -753,35 +348,6 @@
       ]
     },
     {
-      "id": "9360c3380d5b",
-      "title": "[RISERVA FFAA] Concorso 1 posto Istr. Amm. — Comune di Trivignano Udinese (scad. 04/12/2026)",
-      "published": "2026-12-04T04:27:32+00:00",
-      "sources": [
-        {
-          "name": "GrNet.it",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUVo5NmZ6SjdDZ2FTME9qYUZwQ2dBSXpnQTVXdEV2bWJtVWVMUzJJRzRCY2NMWGp1eFd3dHA1QTFlaTVCald1TTZXQ3NYd2JRTVdZa2dWYWtOWk9NYTQ0amZ3OVJHeUpkM0s0Ql9iQWxONHZ2d1c3VDBuNGtQSzNTLUV0MWFmRExmQU94NmdTZV8tSEFwY2tkT3RYaWU5bTlUYk9VYnBmLWI?oc=5"
-        },
-        {
-          "name": "GrNet.it",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZU1BVklTOVZYdEo1Nkc2RVY2VzZJYjZxYS1RX2phUEZtbktqdkRmUEEyZTVfa2REdW5ERDJtbTFBaTdOOXB2YWFOUjlGQ0Z1VUFQNmVGQzJBOHdTcU5DaVB3N1BBUlJhUUdETEtPUmRDTk9KVk5QOEJORm54V1hra3N0T0tPM2pJeTMwMHV4U3FGNjAxVHJPWTg4RVAwQkh5WTNSbmNn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "SCAD",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6f2068079e5b",
       "title": "Tumore al pancreas, farmaco raddoppia la sopravvivenza. In Italia sarà gratis",
       "published": "2026-12-04T11:39:24+00:00",
@@ -832,239 +398,25 @@
       ]
     },
     {
-      "id": "97b3fd168161",
-      "title": "Piemonte, contributi a startup innovative per business plan e progetti energetici",
-      "published": "2026-12-04T11:23:41+00:00",
+      "id": "271c05d3d536",
+      "title": "Bpco, il ruolo degli eosinofili nella scelta della terapia e nella prevenzione delle riacutizzazioni",
+      "published": "2026-12-04T08:55:00+00:00",
       "sources": [
         {
-          "name": "QualEnergia.it",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcnhCT0ZWdU9ud0VQdlpHSzRvSFRzbDUxeXFoLXUtUUx4c3V1Tndac3d5M25JNGtMdU9kWnFWMGdiV2hIM3cxTVRBbjVOdUhVSGp4ZklydFV5aGJIbjVVUEZzVEZGY2Q4dkZMWXQ0bGpaeFllZkF1NFhkMlpfeFlYMjBxQlFMUFFEUG5LTmpaa2JyUzdyZDlsajFwUk5scW1ZQWlDejhDNlBHcHlNUTIteFZYSE1JMkha?oc=5"
+          "name": "Doctor33",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcVhQRlZ0eXJGc0U1SlRhSE5HV2lJajk3NjNQWG0yQ0ZVVUVUVG1UZHVFa2dCMUZtczJwdmVGV3dHUVBxUEVZYzg3MExIaU9namNHYVBMRW9VSUJ3US1vRzBxMU5Za2pIak90Q0hXckVWVnVkTUNmOC1VUEFIUFptUmNvaUZMS3NHTE5ObDZJdkpnVmZFZzQ2MUx2ZkwxOVI5UGhtN3B2TlNYVVJlV3k4NXRxMlZWbVBySDFxTlZTRTNFdkpZTGh2MU5GV0ZjdFFtRWJkNw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
+          "name": "obstructive lung disease",
+          "keyword": "BPCO",
           "related_drugs": [
             {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fc61c431d1f1",
-      "title": "UNI Commerce Global Union, la Conferenza mondiale di Bangkok approva all’unanimità l’Action Plan 2026-2030",
-      "published": "2026-12-04T10:49:19+00:00",
-      "sources": [
-        {
-          "name": "Fisascat",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XTUJuQk9uSlJTTzVaRlZBVzBBYjNhbFdLMDVwNldJYTNXNzNfc295dnkzeGdRMWV4OFpac1cySUctR0xqazlXUUVWeHc3QmRpd2llYlhJeko?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e08a0207b874",
-      "title": "Business plan con IA",
-      "published": "2026-12-04T09:37:19+00:00",
-      "sources": [
-        {
-          "name": "remio",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LekNSQXBodXk5QjJ0QUhpYlhYM3lnZzJsaEd0NUprQmRHV2F2dVFOSjFSVHFCZHo1UnBfeF9nYVBkd19qYXRSTXNHdlFvaGZ1cWI4NHl1TFhqbUxvT1JwRlc4SQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a0ab579f4794",
-      "title": "Non bisogna abbassare la guardia riguardo alla lebbra, nonostante il numero di nuovi casi sia diminuito drasticamente.",
-      "published": "2026-12-04T06:10:14+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUzhEQk9ZMHZzSUFkUjY0MHltR0lWLU9yb253N0JYZmVfWUdFRUxUUHVsWEQ4V0lxdDZtQmtOTjB2bTFqUm9yQ2RhZDVPMjl5MFR1clhnZHdrOFdHSmhZN2dRUWFqemEwT0pRZDB6dGRTeTFaOTNyUE8zVmpuTWxGenRNbjdHZVJBanc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "Lebbra",
-          "related_drugs": [
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "flucloxacillin",
-              "name": "Flucloxacillin",
-              "url": "/drugs/flucloxacillin/"
-            },
-            {
-              "slug": "lonafarnib",
-              "name": "Lonafarnib",
-              "url": "/drugs/lonafarnib/"
-            },
-            {
-              "slug": "lumacaftor",
-              "name": "Lumacaftor",
-              "url": "/drugs/lumacaftor/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
-            },
-            {
-              "slug": "tezacaftor",
-              "name": "Tezacaftor",
-              "url": "/drugs/tezacaftor/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "afd97e2a8c53",
-      "title": "Aggiornamento sulle notizie sanitarie del 4 dicembre: il peso del diabete è in aumento, la prevenzione precoce è fondamentale.",
-      "published": "2026-12-04T05:00:01+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX3ZjVFRpejl6SWlPekRJYzJES2RBUTZLQlZTNGV0R25Jd0xhOEYwR1hwSlY3Qy1tY2pxcjNrMkRLdW55T05WS3diMWpubnhucFdwUTR3WEplOW1ZdGRCLVpCbzR1ZlZ5YzFnVUtrNVd2VTBPbHR4NTZKTHZBdFdUandGWnp4NWlMamRpajVIVW80Y1hrSkZscGdyLXR4SWx4em5NUzhKWkM2NXJx?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "52e35200a3a8",
-      "title": "[RISERVA FFAA] Concorso 1 posto Agente di Polizia Locale (scad. 04/12/2026)",
-      "published": "2026-12-04T02:32:19+00:00",
-      "sources": [
-        {
-          "name": "GrNet.it",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFlGdDI4UlpFNk4yelVrbUNDdTRfRDVDWFVqNEpOREJuVUdZbk9uMld0U05ySlRlVTNnbVFaVEc1VUN4c2tEbDkybDhtaFdEY2U1LUx6NHdLMjVfdGNHQnV2UEwwSzZyYzZ4clB6bU9fRENqYkZmVThFb2lBWGdpZWZtcUE5b0dzS3RQdWE2QkRiNVZmNkRv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "SCAD",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
+              "slug": "adrenalina",
+              "name": "Adrenalina",
+              "url": "/drugs/adrenalina/"
             }
           ]
         }
@@ -1121,45 +473,50 @@
       ]
     },
     {
-      "id": "203dd200ad30",
-      "title": "Nvidia and Partners Plan Over 200,000 GPUs in Israel by 2030. That’s Good News for Nebius",
-      "published": "2026-12-04T01:18:45+00:00",
+      "id": "76deac7631ae",
+      "title": "Durante un ricovero ospedaliero per mal di schiena, a un ventunenne è stato inaspettatamente diagnosticato un raro tumore all'intestino tenue.",
+      "published": "2026-12-04T01:38:29+00:00",
       "sources": [
         {
-          "name": "TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzdzTUpLZEFqaDBoZkVmV2tSS1JWQkZ4a25GVHNaV2JmaHlYSlQxMFZweEtITlBSTUtfVHAtaHRLRG1oY3ZHcTdXdERSMkxMQmJOXzdFaHR0VVJ3aGtibzhxOTYxMDB5SVhxV2tSOFhjeEpocTdESENxYnlsVXNaem1fYmlpMmJlbWxGOEpJbHI1Y2EwdW0xVE9nZlNLbVZDQ25uR3Nyb0lmWUhoQ2J0X2JBbUU4dw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRk9MaGtrZk50SW9INUdncldjd201VXU2a09sYU96US03VHZKRG5hNk5WNzhTeWU2ajM2cnlhZHdRYXdZQ202SjZRb19PdW8xcTVwRVdfbGJTUWNneWVSUUZodUtvT2VzLXlLQ0duTG9VV2h4NVB1aUM5bjFBSWxHUW5kT0RqaFJwZktrbGc2b19RdU03Ykgtek5vRGNCcV8tLW5RdTFjX1A0amFnaDdXTVZaRW51aGhT?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
+          "name": "cancer",
+          "keyword": "tumore",
           "related_drugs": [
             {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
             },
             {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
             },
             {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
             },
             {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
             },
             {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -1216,45 +573,54 @@
       ]
     },
     {
-      "id": "4e255a446537",
-      "title": "YouTube TV Raises Base Plan Price by $7 to $89.99 per Month",
-      "published": "2026-12-03T17:49:48+00:00",
+      "id": "6804dc0332c3",
+      "title": "Tumore al pancreas, via libera AIFA a daraxonrasib a carico del SSN: cosa cambia per i pazienti - My Personal Trainer",
+      "published": "2026-12-03T13:24:39+00:00",
       "sources": [
         {
-          "name": "IMDb",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qLTlzOHZQUDJ3NENjTy1IWTM2WDBHem41X3ZnRENod2RDU0VBOGlBS3VDQnpPM3RpRmMxT1hQOXpsUzdIX0ltRFQybHlSN3hJUzhNbVB3R2QwdnJnOXZaVlJaOERqdnJXTlE?oc=5"
+          "name": "My Personal Trainer",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbTl3NGZuYXl5SmRzdlpuNW8xb0VrcFVHQ3EwZEtJX2VyYUlqNFBacmZVNmVuZWFqSlhYVFEzSUxCaDdidHNXUEV6ZDZ3ZWpublZxMmUyeFhxdndaQVROSFl4UUxpdjJ1N2J5bHU1d1ZQTlUzY09nUVdKS185WDIzY0FnbXNvczZUWVhNTTZ6OA?oc=5"
+        },
+        {
+          "name": "iO Donna",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdWJQblF6blZSX1piakgwY2xMNHYtVDRPWFEyNDhPSUtUaXl2OGhVakJoOG1tZHk3cG5TRC0wYjlkZGZ3czlidFc3bk0xcklMSXJzeTNSa24zYlh1bDdCbGxVT05TejB5MG5NM21IQkVwTXpCSEFFQ1hCb3pFR2R6enBwOUlPMVY0RExJbFltd05VNVZISDVkRjUwbHRiWFNOa05wbmtvcy10YUdmc19J?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
+          "name": "cancer",
+          "keyword": "tumore",
           "related_drugs": [
             {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
             },
             {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
             },
             {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
             },
             {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
             },
             {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -1361,65 +727,50 @@
       ]
     },
     {
-      "id": "9059d7ae2570",
-      "title": "Corso Ecm (3 crediti) Fad gratuito per infermieri: \"L'insonnia cronica nelle fragilità complesse: un nuovo approccio terapeutico nel rispetto della fisiologia del sonno\" - Nurse Times",
-      "published": "2026-12-03T15:01:11+00:00",
+      "id": "0296cbebe279",
+      "title": "Daraxonrasib per il tumore del pancreas: accesso a carico del SSN con la legge 648/1996",
+      "published": "2026-12-03T15:00:00+00:00",
       "sources": [
         {
-          "name": "Nurse Times",
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPOFJKay1HeTM5bTVSSTEzYU9vR1F1SDMxaUdkc1ZPUXcwbTE2VHVua3ZyVk9fcEtEWVJDbV8tN3F1RjUzTWJpaWRLOUJEY3FrYkpRQW1TM3k1ZVJxXzBYcWZmMlhKWGpRd0xsZ0NLTlBuTDF5dWJVRjREQ2FzNUttMk9TNW1BRHVHeVBjSmQ2cE1jczZFaWhVbnFCTV9iYjJEeEtqWk1tZFk3Y3BWcHJiVnRnWkI3V2tGOVZoQ0ZUVUZCbFdZZURvMGMzWDYwXzBRa3F3STIyS0t3UzFlX1ZnSkNaRkJoR0ZSeFlteWFPaUhjREpXZnBQd25mOEdEVlhwS0E4anhNYVJuVGdvdW16ekZhSQ?oc=5"
+          "name": "TrendSanità",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZTWhEc0ZIdll4WXdRU09ad1RGamRRODZmUEhINy1hRjFJUHBCblVHQ1lkbzA3b2VJSWF6eHN2TE1DTHE2dTZQeWwtaUZWeWRyZEhPYkxRS1RrRXFrVmVZVWl1azkyVVE?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "insomnia",
-          "keyword": "Insonnia",
+          "name": "cancer",
+          "keyword": "tumore",
           "related_drugs": [
             {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
             },
             {
-              "slug": "clothiapine",
-              "name": "Clothiapine",
-              "url": "/drugs/clothiapine/"
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
             },
             {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
             },
             {
-              "slug": "midazolam",
-              "name": "Midazolam",
-              "url": "/drugs/midazolam/"
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
             },
             {
-              "slug": "modafinil",
-              "name": "Modafinil",
-              "url": "/drugs/modafinil/"
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
             },
             {
-              "slug": "pimozide",
-              "name": "Pimozide",
-              "url": "/drugs/pimozide/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            },
-            {
-              "slug": "valpromide",
-              "name": "Valpromide",
-              "url": "/drugs/valpromide/"
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -1576,13 +927,32 @@
       ]
     },
     {
-      "id": "b98f5b428fed",
-      "title": "Tumore al pancreas, via libera dell'AIFA al daraxonrasib a carico del SSN: che cosa cambia per i pazienti - iO Donna",
-      "published": "2026-12-03T13:24:39+00:00",
+      "id": "b3e81ca28f0f",
+      "title": "Diabete di tipo 2: nell’assistenza siamo pronti a metà - la Repubblica",
+      "published": "2026-12-03T13:55:54+00:00",
       "sources": [
         {
-          "name": "iO Donna",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdWJQblF6blZSX1piakgwY2xMNHYtVDRPWFEyNDhPSUtUaXl2OGhVakJoOG1tZHk3cG5TRC0wYjlkZGZ3czlidFc3bk0xcklMSXJzeTNSa24zYlh1bDdCbGxVT05TejB5MG5NM21IQkVwTXpCSEFFQ1hCb3pFR2R6enBwOUlPMVY0RExJbFltd05VNVZISDVkRjUwbHRiWFNOa05wbmtvcy10YUdmc19J?oc=5"
+          "name": "la Repubblica",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzhjblNnX0puZVFyRWgtdzlfVnlfeGhHQXozNnNLTXBFaVE1T2p4enptZFBkWEQ2THRIQ1lndW8zcDFfcXhjOVlvVDd3bFFjX242T0xxSjJoTzY5TzNmZDJ4cFl4NUU2RF9BRENvMU1MV3ZTV2Q5LXNQSXV6YW9zTW1hMHdMdGc3eWNiQWFQX3A3dGlDdFBEdFJxcnQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5059e935a09c",
+      "title": "Nuovo farmaco per il tumore al pancreas",
+      "published": "2026-12-03T13:19:00+00:00",
+      "sources": [
+        {
+          "name": "RaiNews",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLWNjb01RS0Y0NDVJUlk0S2JSVHBtUTJOOU9Mbm5UR2g5V214Y3NwU3d3RnM1eG9MM1R1U3hSM1RjdzYyMFJNa0VpLW44dVk5TmcyczVqcVVVaFluWTlybXhvaUYtZVhJSm5WYlgyN3pINGd1OTJmVEtVR2Yxdkc1TlFnRURMcU1ESFdyQVlmVnBuR293cU1KRldFYi1iekRJZFlZTHZXdTBWUdIBrwFBVV95cUxNUU43Wjg2LW1SSXlGSnJFakxqNzYwcGcyOVJ4emVtS1MxR1Exc2F4LWZHSTA1WXB6eDVNZW9VNHZjSlRoQ0h3VVU1ekJ1T1pJNDlCUGQ5dnY4REFnY01DdVB4ckxlTGc3MzNVNnhfM084OXVtaGoteUgzbWZfbUVkWHRQcGxTc3EwNUlyNVkybThsWVVtR1kwYVNsaWdtSC1KMzcxXzYwc01XOENGWkdN?oc=5"
         }
       ],
       "keywords": [
@@ -1970,6 +1340,1220 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de99b4834bd7",
+      "title": "Pancreatite acuta: un farmaco a RNA riduce del 78% il rischio di nuovi attacchi - Italian Medical News",
+      "published": "2026-12-03T07:32:06+00:00",
+      "sources": [
+        {
+          "name": "Italian Medical News",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWHNjdm54aklRTU1XZlB2cDJJSklwcWhteDhRa1BBWHZ0RVRxcThBODI1VDlfVjZmRFRZTEdON2hwQURnMW1PN0hMdXlLUUVJN0tTWWhDc1BTd29DUDhBNWVJVUZUUmdpeURxVGl0Y1YzQTF4NlJFaXlSVkN6Rm5lbmFSdTFfYkxnX2VmcHBfUERId0FfZUVwUm1jTUxTczViVEFEZlJnODJfeW5lYXUxQm94a2NwRjRIYjJJ0gHDAUFVX3lxTE43QWd0TkxOeVU2OU1URllXdmpTNXA5VXBEX2tjYVgwVFFOaloyaW1WOG9HRi1TY2lpRmxXam1vUEJ0dGVQUWVnNmdUODNkbmJQY1VvRzU3NXB2M1dlUVV6Rk5BUTQ2VXY4WjVTSWEybU9fNTdiLVNqMWdtMjhpTW5VdUNHa3NHdV9MbXV5RFF4QnltWk9pWklDaFhrYXpsdzJadnlCNmdpZTNXbHotZHF3dEZMdi1waGxHYTBkeXZScVVDNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatite acuta",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "719997e53681",
+      "title": "Tumore del pancreas, arriva un farmaco che quasi raddoppia la sopravvivenza. Ma l’Italia deve decidere come garantirlo a tutti",
+      "published": "2026-12-02T07:42:49+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPY3ByMkQxVGJzdVphd0EtODlqT0pyQzVJVTI5eS1pXzdKbVNhWmU1WS12cWo0N1FoRU9OSE9hSDhLM3h0V0hEMEV3cDBDRVBRUGt0c01jbHdRc0UybHgxaGRvTlZoejd3QTNNNFF6c3FWM3V0VE5kX0k4SFB0OVA2X3RSTF9hNVlteWlZZkhzb0k3SkdyQ3p1RU5INlBjVXZ2cnN2dXJBRUsyRk1YQmE4SVNVX0ZLbXluM2dVWTBLc245akJHQlJ0RDYtaDVmY3ZlMTczZ3FzNjJjUVdkYVlzQXBzNmtxc1N0OGE5UEw3aDFwb1dRRWxpS2I0V1czTm1XQ2JvTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c94749d2ca0",
+      "title": "Farmaci per diabete e obesità: dopo un anno migliora la qualità degli spermatozoi, cosa rivela lo studio",
+      "published": "2026-12-02T07:30:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e334eaadf751",
+      "title": "Tumore al pancreas e daraxonrasib gratis in alcune Regioni: perché è un problema e cosa fa davvero il farmaco - My Personal Trainer",
+      "published": "2026-12-01T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "My Personal Trainer",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbnBwQ2FTM3pEeDB5c2dIcVNqQ3JDVGJhMDhzWXFxOUUzWE9CeTNkWnVHeUgxQWVhaWJ4Ni1jTkZjMWFib2VIdXdSUFI2dlVIZFdBWXlqcVktWFotWnliNHZfN1lQUzhmWnZMYzdaeGlZRVhmWDdOY3BCSVBPUVczWldxOFpKNzhTYjN6dkZ0ZjhqOVA0bkdES0ZRaFpUS1B3YWpqbG5tUVgxUjJWZ1B3ZGsyOEN1S1pUTFV3dGZlak5saUkyRkd5M2txbUE0S0k3S0VjcmxXR3NDSldJanJGcjVhTTJmc0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d9ddf91d9c19",
+      "title": "Napoli: 14enne muore dopo pizza con amici, ipotesi shock anafilattico",
+      "published": "2026-11-30T15:09:09+00:00",
+      "sources": [
+        {
+          "name": "Ore12",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT2hjWWZOdWYyYm42d2xkRVVWeTNzaDF6MWt4NFNESloxb21tQmVrUUFQUTVJMWc5QVBKMHdfaWtRVVg2dmhmTG9TU1U4emR0bUZXUE5CZWZNVzUxVnJfMTktanRyazZzb2F1c19HSjBjRjRiMGZLZU9tOGxMRlBvaDVNRkVXNDdSSEhNalRpYVQtaU8z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "shock anafilattico",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6b90a8e4835b",
+      "title": "Tumore al pancreas: perché oggi la diagnosi precoce può cambiare tutto e dà grandi speranze - My Personal Trainer",
+      "published": "2026-11-30T09:25:00+00:00",
+      "sources": [
+        {
+          "name": "My Personal Trainer",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmxsbW95N0FhaDdjUjVZajdOT21UTGcwcEduS2lKLW9BelBGUExGRFdieGlUNmY4NnM1enRLNWlLbGQxU0ZxR3dDVlZLSmsyQ3JPQzNnVWkwcHFXdE9yQjhMazNJZWhHRnFJYUVIQWJFMDJQeXdaRVpDWlFHQnRKMFRvbHR6V1BEbnhiT2FwTktjVGct?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a305ad049a12",
+      "title": "Michelle morta a 14 anni, la ricostruzione: la pizza con le amiche, lo shock anafilattico, la dose di adrenalina e la corsa (disperata)... - Il Messaggero",
+      "published": "2026-11-29T16:00:24+00:00",
+      "sources": [
+        {
+          "name": "Il Messaggero",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUhYaFZTb2ViMkt4NWplVXlvUnA2aERHU01sZ2F4dXpGay1CMVp6Z0E4WmdoeXR5WUcwQUg4LVcyUmE4ZWRDRFJacWdmYXNFQWIxWDBmMXlEMkhpSUlRLW9yVnVZMXBfem1mWnhiM2ZWdmN1TmZXUnQ3Qm53NDlxVHJNMlRMdmw1R1l3TmpIakNhZHhZRzQ5b0hIeUFZTnRlTkp6SlctYUN1NXpEZ2fSAbMBQVVfeXFMUDZ6V0t2eUJaT2hKM2wwbG9rSlVwOTFKUEVmLXh3eV9CU2FjOWVWT0RZeE1uQTk0NlFLc2ttUlpjbXFqb2JyMm1oUzJ6OGFFSW5kMnhMR01qX3NscjhBc2hVS1lsVkllMjN1Sm1UQ050MnhZNUNNNm5TLXF4RWhGandUYjV1d3ZhRUNPcm12Ylk0anAtRG94MFlPMWFLZEtTc3M0XzU4UXUtTGtvWXBXSU9WS3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "adrenalina",
+          "name": "Adrenalina",
+          "slug": "adrenalina",
+          "url": "/drugs/adrenalina/"
+        },
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "shock anafilattico",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ace927798891",
+      "title": "Michelle Valentino, come è morta a 14 anni mangiando la pizza. L'allergologo: «Shock anafilattico, ecco cosa fare in questi casi»",
+      "published": "2026-11-29T12:29:29+00:00",
+      "sources": [
+        {
+          "name": "Leggo.it",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTGdPM0lIOTBtSTAwMHpPckZzWjMxVEdPY3gxNEs4czVQaGU4ZUo1QXd1Z3NiYzE1R1RUS3h5TDltMGsweUxnWm9YYjlvS3BFRDd4cFZvOEVmdFQwMDFGdlI2aDNuTnNjOXc3X2VGU3ZJdHNJa2ZlRTZTVmducFhxQ2kyR0NYSTl3Mk94SUJ1a3JHSnN5RFlrWFNwSWJZTmE4V2c3M0E0c0VYWG5kSjYxVjNoVmdDdmoxZVhTMGtB0gGgAUFVX3lxTE1tMjlfMkJtZWR5dHNNU0VMMmd3dllNVVdpa2Q5c3BJRHlfUHR6bVJVN2JiUzdvOXF3eW04MGpFeUVmQl9XZFlyQjBOdkNvSUE4T2NNSGF3RVM2UWw2OGZxUTdiUXA1WC02cURrNmFkZ3ZhcGQwVzdpQlNsMGtNdTBzS3NqT2VjcDBYZHM3S3JLS2VZSWpBVEZJUG9CY19lMTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "shock anafilattico",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "432f84386dd5",
+      "title": "Ace Combat 6: Fires of Liberation",
+      "published": "2026-12-05T11:17:17+00:00",
+      "sources": [
+        {
+          "name": "iCrewPlay.com",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TWm1kak53M2lVdGpMRzVVQl9FQ3o1bFFQNFBJbVJYeVU3eWZrS3g1S2RLR0w0R0ozYXk5S0tkcXNaVVZnUlZlV1NNbXV5RWMxc19pSHZKNTI1VTdubzVOSzRHc1FnU2Q3UUgtVjZjVjJYNVpq?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c11a9d5756e1",
+      "title": "Brazil: ash from the Amazon fires transformed into a mural - la Repubblica",
+      "published": "2026-12-05T10:31:00+00:00",
+      "sources": [
+        {
+          "name": "la Repubblica",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRDhWdU8tbzlhOVM1eU1Sbm1oMjh2RE9lcnhYeEllVmRDYzF6TGxqV2dIV1pYVTM2TXlBNFpZdUdHM3EwZkN2Tzg3TWtqTFNlRng2QkVWenpWdGtrZFJPakw1SjRwMnYyNEVCOHU5UkFPb0RiLXhvaXYyOXA2WmY4aG9ZT2RDSVlTSERlT3hTaFlvUmxHM2QwbWZWU2duZU9pV1RITWZGaTh4eTlxTkhBRTY1RUhnT1J6SDlUTGdiUnJVcmVicElrRWNzUDc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8bad93d04ffe",
+      "title": "Pnrr, ecco come il Recovery Plan trascina l’economia italiana - Milano Finanza",
+      "published": "2026-12-05T09:00:00+00:00",
+      "sources": [
+        {
+          "name": "Milano Finanza",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSUhMQ3pITElaSmIxZjNmYWFYYlRJdzA2d2wyX2FSWE1IRXJvNHlpRjNRUm0zcGZFSi1Oa2NrejFyQkNURFozQzZzMUFMMnZ3TkVIQ0xQNWdYai1NOFlZSkVYRTgtd2xoYVJhSkNKRW95eUM3SnBRb2htMHBqVGVVMmR0OXBOcEltaDZ2dkJlLWZqb0VjU0NwLWVFdHpYQ0lSaTdPSTNTNVpGeEVmSkRuemZnOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c8e03f921515",
+      "title": "Non solo il nuovo farmaco: per il tumore al pancreas cambia il percorso di cure - Il Resto del Carlino",
+      "published": "2026-12-05T04:03:32+00:00",
+      "sources": [
+        {
+          "name": "Il Resto del Carlino",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWk4b3RYSzNsMHpuUlljUTVyRWNvU2MxWld3dFo0eFNHczVDd1N2Ykh6UC1YVGZjZk9UY1lnakhqOWhvSERIRDB0Qng3M1U0UDcyRWR3Tkp5dGt3VXRQaFlmNk9TZnRVUzFNYlJxYTU4cDdyc0EzeDNqck5HUDFIRzQ0ODQ2WWN0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2bdc14660dfa",
+      "title": "Comunicazione del presidente di NUBURU agli azionisti: disponibilità delle previsioni sul fatturato 2027 e del business plan per il settore Difesa e Sicurezza prima dell'assemblea annuale fissata per il 29 dicembre",
+      "published": "2026-12-05T02:40:00+00:00",
+      "sources": [
+        {
+          "name": "01net",
+          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNUHVJUWF0TU93M203MG5UMFpxQzBBY09WSVNSbjlvcTBPNW9oLWlpeE9aUDNfMDNtVGVLb2xwUXNJOVoxV1BpaVFQMXBON0ZLSldhLXl6aU9UXzZZSWJXSWt1dnB6OXkzTC16ZWdpdFRHdllyemxGemZudENUNUxjTTNJSmtZSTAtNXNaRG5ROGlOMzFTd0lEaHZ0Z2pMNTQ3dXdTYkZUbmNuMXhJdXlZb0pxRTRiWHljQWYyNWpyX3JFSTNKNFNtb3lOX1pDMGFnN2tuZXRZaUw1RlNJZXd5RnROdWdMczY3RmNFRjh2OWd4X2toSGtsREJidFZtMXQ2NUN6NURwa0RBbUtUdFE0cW55dFZlYjdfM3I5VHV6Q3FOTEx4N0hvemxqYXdtdmc3WDdVelU2SW4wTkhidXpIZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7279a1f5ebc8",
+      "title": "TeraWulf Sinks 13% on $5 Billion Anthropic Bond Plan: CFO Says Lease Is “Backstopped by Google”",
+      "published": "2026-12-05T01:41:15+00:00",
+      "sources": [
+        {
+          "name": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa3RNdkk3djNRZ2JtUnRlS1p4dXk4MExqWXpwQmpucXNGdmwzMkdRVEttZ2ZqdkI2Y0Nxbl9kVk5sS3NFRjlaUm1LUnBBbThtRTlkYWVmb0pJU1ItZUFxY19zUmdPV1Z0ay1Ccl9QT1BfNUhwYnFnTEpTdWZBanlBRzJJNHJXaWRpQ3JwUU1leGZfekVjM3huNWlxYmpSS1Rpa0Rhc1RER2JYTWVxRmQ0eHVVT0ZpdThMNE80?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "30bdecdfadaf",
+      "title": "Florence Pugh Fires Back at Video Claiming She Used Plastic Surgery to Change Her Face: ‘Disturbing’ How ‘People Can’t Tell the Difference Between Aging and Surgery’",
+      "published": "2026-12-04T16:30:39+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jTER0Z2ltaXAtVkJIb0RyZVowRHVHaUNhQTJUQnFKN3pLbnV2TjB0ZGlFU1NqV19JYnJNM2xCMGI1SmNzUTY2VllKbFZKR3BLOUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "355123c8606b",
+      "title": "Tumore vescica, Maiorano: tempestività test cruciali - Il Domani d'Italia",
+      "published": "2026-12-04T16:12:08+00:00",
+      "sources": [
+        {
+          "name": "Il Domani d'Italia",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONFNPOVZ4RDFfQy1tRFN4aGNxTEhjbFVRNUFQdGpGb1E4d0FKRTFpTjRFdUVhNkk3aXMzUkQ0dWtzeGdiZl95S3Ric2ZZZ2tHNTUwSTY0Vkc0Y3dPb0tjREtMN2FhWW1SbmlLNFhQN3pOLXRsbTd4TmlnenRUb3p1a3Bpeks?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "538d749f7efa",
+      "title": "Escape Plan - Fuga dall'inferno (2013)",
+      "published": "2026-12-04T16:11:29+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUjlfMG5xb0RSczRSQ2xlS3FNbG05Y3NqSmtKdEgtdWxGamdJMUlwTjZ5YnZtWV9zTTkzUVFjMy1QbDBNcVlnNFc4ODF6TG5QTEVjcThrMXR1aGdYWDNEZGlfaS1faS10eERyRzhVcW1wMy1aaExuV1o5VTFyOS1zMlBmY2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "006031fa800f",
+      "title": "BuzzFeed TV Is Coming: Here’s Byron Allen’s Plan to Reinvent Struggling Company as Free Streaming Platform",
+      "published": "2026-12-04T14:20:34+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LUTVnZWI2UHp6MDczdTBpVnAyYzRleFJzOXduU2ptTHpETmF2NVVWRWZUVXNRRmtmSHhDOXlJbzdJUXlUWUZvTU9GNDY5d3RWTG5iMjIzNmQ2VnI4TGV6V1BrSVhkQXBWTVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ca7337aff8f6",
+      "title": "[RISERVA FFAA] Concorso 1 posto Istr. Amm. Contabile Area Istituzionale… (scad. 10/01/2027)",
+      "published": "2026-12-04T14:03:11+00:00",
+      "sources": [
+        {
+          "name": "GrNet.it",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQlVHenR0N1BDMUd5dU5EYlZTRXNodWJaMFBvY05ZZ0g2YjkyVlpVY21KRFpNaXlSWEJudF9BajFqbzNqd2VLdU1tMm1jOHZ3MFRiM0gtU1ItWmIyYkdfa1ZWWERMMGlSbUxQZkxnQ290cUoyWWlLQ1J1cnpuTGt2cHRnVGJEQ05LazJsVGMxZ3RiYnhXMEN0T2F5dUVUY0dHRUMyaDkwcHg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "67049c8291f6",
+      "title": "[GDF] Concorso 1640 posti Finanzieri (scad. 02/01/2027)",
+      "published": "2026-12-04T14:03:10+00:00",
+      "sources": [
+        {
+          "name": "www.grnet.it",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qSmwwWG81Z0dRdE90WGtsenRfSXJjc2pCWGZia1NqSURhX1Fsd2RnNGt3c2dMS0N4Y0dQMFV1Vm1ZZmplb2dpbzFoUkhWbjBNVUJGNmtBSGlNTVdsdDM3anFJUG5SMEZtbHFGYXdKRkxNRTRXZVZRT3h1ZDg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "585f51956743",
+      "title": "[RISERVA FFAA] Concorso 1 posto Coll. Tecnico Professionale Settore… (scad. 02/01/2027)",
+      "published": "2026-12-04T14:03:09+00:00",
+      "sources": [
+        {
+          "name": "GrNet.it",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZHBuejNwTjZfVmVWazRDLWxVVzJTX2h2QkxSc1hfM1c3SXVJZ1plMURWS0dWMTV6SWdIVERpaXYwSkpxcU5yclc0MVhvMFNIWnktTEQ3T3lWaUEyVXpEdWoyWFd0NFlZaWZ2RGdyTFl1dGFPSTBMaUVoOTY5dVZQMjJ1c3pwS0g5Q2N0QUpiMmtQTksxN2ZCenNla2NSelFBdndmZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e130e58872da",
+      "title": "[RISERVA FFAA] Concorso 1 posto AGENTE DI POLIZIA LOCALE – Area degli Istruttori (scad. 03/01/2027)",
+      "published": "2026-12-04T14:03:06+00:00",
+      "sources": [
+        {
+          "name": "www.grnet.it",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPay1ZMU9iSVVBT3lRekpqenpEY3VlQjdwRVF1cWdfRHVyaXd2WjQwY1l4SlpNeUdvSGdTcTZ5RlJ0MDdVOXFqYlFScXNfMFVrbE5hTmEtYTdqTEFEZ0gwTjBSUzZ6MV8xdVhMZmhnd2pMaDFnUzNBaGhJOVNUYVFwaHpxY092LTNlV2ZtZFZxUTJ3OEZPbzhJeGVCNnlhTnFMNzhSeldpVG1aRWRnQlVWaTNGVkg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9360c3380d5b",
+      "title": "[RISERVA FFAA] Concorso 1 posto Istr. Amm. — Comune di Trivignano Udinese (scad. 04/12/2026)",
+      "published": "2026-12-04T04:27:32+00:00",
+      "sources": [
+        {
+          "name": "GrNet.it",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUVo5NmZ6SjdDZ2FTME9qYUZwQ2dBSXpnQTVXdEV2bWJtVWVMUzJJRzRCY2NMWGp1eFd3dHA1QTFlaTVCald1TTZXQ3NYd2JRTVdZa2dWYWtOWk9NYTQ0amZ3OVJHeUpkM0s0Ql9iQWxONHZ2d1c3VDBuNGtQSzNTLUV0MWFmRExmQU94NmdTZV8tSEFwY2tkT3RYaWU5bTlUYk9VYnBmLWI?oc=5"
+        },
+        {
+          "name": "GrNet.it",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZU1BVklTOVZYdEo1Nkc2RVY2VzZJYjZxYS1RX2phUEZtbktqdkRmUEEyZTVfa2REdW5ERDJtbTFBaTdOOXB2YWFOUjlGQ0Z1VUFQNmVGQzJBOHdTcU5DaVB3N1BBUlJhUUdETEtPUmRDTk9KVk5QOEJORm54V1hra3N0T0tPM2pJeTMwMHV4U3FGNjAxVHJPWTg4RVAwQkh5WTNSbmNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "97b3fd168161",
+      "title": "Piemonte, contributi a startup innovative per business plan e progetti energetici",
+      "published": "2026-12-04T11:23:41+00:00",
+      "sources": [
+        {
+          "name": "QualEnergia.it",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcnhCT0ZWdU9ud0VQdlpHSzRvSFRzbDUxeXFoLXUtUUx4c3V1Tndac3d5M25JNGtMdU9kWnFWMGdiV2hIM3cxTVRBbjVOdUhVSGp4ZklydFV5aGJIbjVVUEZzVEZGY2Q4dkZMWXQ0bGpaeFllZkF1NFhkMlpfeFlYMjBxQlFMUFFEUG5LTmpaa2JyUzdyZDlsajFwUk5scW1ZQWlDejhDNlBHcHlNUTIteFZYSE1JMkha?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc61c431d1f1",
+      "title": "UNI Commerce Global Union, la Conferenza mondiale di Bangkok approva all’unanimità l’Action Plan 2026-2030",
+      "published": "2026-12-04T10:49:19+00:00",
+      "sources": [
+        {
+          "name": "Fisascat",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XTUJuQk9uSlJTTzVaRlZBVzBBYjNhbFdLMDVwNldJYTNXNzNfc295dnkzeGdRMWV4OFpac1cySUctR0xqazlXUUVWeHc3QmRpd2llYlhJeko?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e08a0207b874",
+      "title": "Business plan con IA",
+      "published": "2026-12-04T09:37:19+00:00",
+      "sources": [
+        {
+          "name": "remio",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LekNSQXBodXk5QjJ0QUhpYlhYM3lnZzJsaEd0NUprQmRHV2F2dVFOSjFSVHFCZHo1UnBfeF9nYVBkd19qYXRSTXNHdlFvaGZ1cWI4NHl1TFhqbUxvT1JwRlc4SQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a0ab579f4794",
+      "title": "Non bisogna abbassare la guardia riguardo alla lebbra, nonostante il numero di nuovi casi sia diminuito drasticamente.",
+      "published": "2026-12-04T06:10:14+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUzhEQk9ZMHZzSUFkUjY0MHltR0lWLU9yb253N0JYZmVfWUdFRUxUUHVsWEQ4V0lxdDZtQmtOTjB2bTFqUm9yQ2RhZDVPMjl5MFR1clhnZHdrOFdHSmhZN2dRUWFqemEwT0pRZDB6dGRTeTFaOTNyUE8zVmpuTWxGenRNbjdHZVJBanc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lebbra",
+          "related_drugs": [
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "lonafarnib",
+              "name": "Lonafarnib",
+              "url": "/drugs/lonafarnib/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "afd97e2a8c53",
+      "title": "Aggiornamento sulle notizie sanitarie del 4 dicembre: il peso del diabete è in aumento, la prevenzione precoce è fondamentale.",
+      "published": "2026-12-04T05:00:01+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX3ZjVFRpejl6SWlPekRJYzJES2RBUTZLQlZTNGV0R25Jd0xhOEYwR1hwSlY3Qy1tY2pxcjNrMkRLdW55T05WS3diMWpubnhucFdwUTR3WEplOW1ZdGRCLVpCbzR1ZlZ5YzFnVUtrNVd2VTBPbHR4NTZKTHZBdFdUandGWnp4NWlMamRpajVIVW80Y1hrSkZscGdyLXR4SWx4em5NUzhKWkM2NXJx?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "52e35200a3a8",
+      "title": "[RISERVA FFAA] Concorso 1 posto Agente di Polizia Locale (scad. 04/12/2026)",
+      "published": "2026-12-04T02:32:19+00:00",
+      "sources": [
+        {
+          "name": "GrNet.it",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFlGdDI4UlpFNk4yelVrbUNDdTRfRDVDWFVqNEpOREJuVUdZbk9uMld0U05ySlRlVTNnbVFaVEc1VUN4c2tEbDkybDhtaFdEY2U1LUx6NHdLMjVfdGNHQnV2UEwwSzZyYzZ4clB6bU9fRENqYkZmVThFb2lBWGdpZWZtcUE5b0dzS3RQdWE2QkRiNVZmNkRv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "203dd200ad30",
+      "title": "Nvidia and Partners Plan Over 200,000 GPUs in Israel by 2030. That’s Good News for Nebius",
+      "published": "2026-12-04T01:18:45+00:00",
+      "sources": [
+        {
+          "name": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzdzTUpLZEFqaDBoZkVmV2tSS1JWQkZ4a25GVHNaV2JmaHlYSlQxMFZweEtITlBSTUtfVHAtaHRLRG1oY3ZHcTdXdERSMkxMQmJOXzdFaHR0VVJ3aGtibzhxOTYxMDB5SVhxV2tSOFhjeEpocTdESENxYnlsVXNaem1fYmlpMmJlbWxGOEpJbHI1Y2EwdW0xVE9nZlNLbVZDQ25uR3Nyb0lmWUhoQ2J0X2JBbUU4dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4e255a446537",
+      "title": "YouTube TV Raises Base Plan Price by $7 to $89.99 per Month",
+      "published": "2026-12-03T17:49:48+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qLTlzOHZQUDJ3NENjTy1IWTM2WDBHem41X3ZnRENod2RDU0VBOGlBS3VDQnpPM3RpRmMxT1hQOXpsUzdIX0ltRFQybHlSN3hJUzhNbVB3R2QwdnJnOXZaVlJaOERqdnJXTlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9059d7ae2570",
+      "title": "Corso Ecm (3 crediti) Fad gratuito per infermieri: \"L'insonnia cronica nelle fragilità complesse: un nuovo approccio terapeutico nel rispetto della fisiologia del sonno\" - Nurse Times",
+      "published": "2026-12-03T15:01:11+00:00",
+      "sources": [
+        {
+          "name": "Nurse Times",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPOFJKay1HeTM5bTVSSTEzYU9vR1F1SDMxaUdkc1ZPUXcwbTE2VHVua3ZyVk9fcEtEWVJDbV8tN3F1RjUzTWJpaWRLOUJEY3FrYkpRQW1TM3k1ZVJxXzBYcWZmMlhKWGpRd0xsZ0NLTlBuTDF5dWJVRjREQ2FzNUttMk9TNW1BRHVHeVBjSmQ2cE1jczZFaWhVbnFCTV9iYjJEeEtqWk1tZFk3Y3BWcHJiVnRnWkI3V2tGOVZoQ0ZUVUZCbFdZZURvMGMzWDYwXzBRa3F3STIyS0t3UzFlX1ZnSkNaRkJoR0ZSeFlteWFPaUhjREpXZnBQd25mOEdEVlhwS0E4anhNYVJuVGdvdW16ekZhSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Insonnia",
+          "related_drugs": [
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "clothiapine",
+              "name": "Clothiapine",
+              "url": "/drugs/clothiapine/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "midazolam",
+              "name": "Midazolam",
+              "url": "/drugs/midazolam/"
+            },
+            {
+              "slug": "modafinil",
+              "name": "Modafinil",
+              "url": "/drugs/modafinil/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            },
+            {
+              "slug": "valpromide",
+              "name": "Valpromide",
+              "url": "/drugs/valpromide/"
             }
           ]
         }
@@ -2470,75 +3054,6 @@
               "url": "/drugs/siponimod/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "719997e53681",
-      "title": "Tumore del pancreas, arriva un farmaco che quasi raddoppia la sopravvivenza. Ma l’Italia deve decidere come garantirlo a tutti",
-      "published": "2026-12-02T07:42:49+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPY3ByMkQxVGJzdVphd0EtODlqT0pyQzVJVTI5eS1pXzdKbVNhWmU1WS12cWo0N1FoRU9OSE9hSDhLM3h0V0hEMEV3cDBDRVBRUGt0c01jbHdRc0UybHgxaGRvTlZoejd3QTNNNFF6c3FWM3V0VE5kX0k4SFB0OVA2X3RSTF9hNVlteWlZZkhzb0k3SkdyQ3p1RU5INlBjVXZ2cnN2dXJBRUsyRk1YQmE4SVNVX0ZLbXluM2dVWTBLc245akJHQlJ0RDYtaDVmY3ZlMTczZ3FzNjJjUVdkYVlzQXBzNmtxc1N0OGE5UEw3aDFwb1dRRWxpS2I0V1czTm1XQ2JvTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9c94749d2ca0",
-      "title": "Farmaci per diabete e obesità: dopo un anno migliora la qualità degli spermatozoi, cosa rivela lo studio",
-      "published": "2026-12-02T07:30:00+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
         }
       ]
     },
@@ -3458,56 +3973,6 @@
               "slug": "acetazolamide",
               "name": "Acetazolamide",
               "url": "/drugs/acetazolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5059e935a09c",
-      "title": "Nuovo farmaco per il tumore al pancreas",
-      "published": "2026-12-03T13:19:00+00:00",
-      "sources": [
-        {
-          "name": "RaiNews",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLWNjb01RS0Y0NDVJUlk0S2JSVHBtUTJOOU9Mbm5UR2g5V214Y3NwU3d3RnM1eG9MM1R1U3hSM1RjdzYyMFJNa0VpLW44dVk5TmcyczVqcVVVaFluWTlybXhvaUYtZVhJSm5WYlgyN3pINGd1OTJmVEtVR2Yxdkc1TlFnRURMcU1ESFdyQVlmVnBuR293cU1KRldFYi1iekRJZFlZTHZXdTBWUdIBrwFBVV95cUxNUU43Wjg2LW1SSXlGSnJFakxqNzYwcGcyOVJ4emVtS1MxR1Exc2F4LWZHSTA1WXB6eDVNZW9VNHZjSlRoQ0h3VVU1ekJ1T1pJNDlCUGQ5dnY4REFnY01DdVB4ckxlTGc3MzNVNnhfM084OXVtaGoteUgzbWZfbUVkWHRQcGxTc3EwNUlyNVkybThsWVVtR1kwYVNsaWdtSC1KMzcxXzYwc01XOENGWkdN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -8856,36 +9321,6 @@
               "slug": "vancomycin",
               "name": "Vancomycin",
               "url": "/drugs/vancomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ace927798891",
-      "title": "Michelle Valentino, come è morta a 14 anni mangiando la pizza. L'allergologo: «Shock anafilattico, ecco cosa fare in questi casi»",
-      "published": "2026-11-29T12:29:29+00:00",
-      "sources": [
-        {
-          "name": "Leggo.it",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTGdPM0lIOTBtSTAwMHpPckZzWjMxVEdPY3gxNEs4czVQaGU4ZUo1QXd1Z3NiYzE1R1RUS3h5TDltMGsweUxnWm9YYjlvS3BFRDd4cFZvOEVmdFQwMDFGdlI2aDNuTnNjOXc3X2VGU3ZJdHNJa2ZlRTZTVmducFhxQ2kyR0NYSTl3Mk94SUJ1a3JHSnN5RFlrWFNwSWJZTmE4V2c3M0E0c0VYWG5kSjYxVjNoVmdDdmoxZVhTMGtB0gGgAUFVX3lxTE1tMjlfMkJtZWR5dHNNU0VMMmd3dllNVVdpa2Q5c3BJRHlfUHR6bVJVN2JiUzdvOXF3eW04MGpFeUVmQl9XZFlyQjBOdkNvSUE4T2NNSGF3RVM2UWw2OGZxUTdiUXA1WC02cURrNmFkZ3ZhcGQwVzdpQlNsMGtNdTBzS3NqT2VjcDBYZHM3S3JLS2VZSWpBVEZJUG9CY19lMTg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "shock anafilattico",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }

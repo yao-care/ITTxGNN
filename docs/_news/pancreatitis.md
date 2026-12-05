@@ -1,0 +1,46 @@
+---
+layout: default
+title: "Notizie su pancreatite acuta (pancreatitis)"
+parent: Notizie sulla salute
+nav_exclude: true
+description: "Notizie sulla salute su pancreatite acuta (pancreatitis). 1 notizie, 1 farmaci correlati."
+permalink: /news/pancreatitis/
+last_modified_at: 2026-12-05
+---
+
+# Notizie su pancreatite acuta (pancreatitis)
+
+[← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quali notizie riguardano pancreatite acuta (pancreatitis)?">
+<strong>pancreatite acuta (pancreatitis)</strong> conta attualmente <strong>1 notizie</strong> e 1 farmaci correlati.
+</p>
+
+<div class="key-takeaway">
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «pancreatite acuta» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Farmaci con un'indicazione prevista correlata</strong>
+<p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/lanadelumab/' | relative_url }}">Lanadelumab</a></li>
+</ul>
+</div>
+
+## Notizie correlate (1)
+
+### [Pancreatite acuta: un farmaco a RNA riduce del 78% il rischio di nuovi attacchi - Italian Medical News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWHNjdm54aklRTU1XZlB2cDJJSklwcWhteDhRa1BBWHZ0RVRxcThBODI1VDlfVjZmRFRZTEdON2hwQURnMW1PN0hMdXlLUUVJN0tTWWhDc1BTd29DUDhBNWVJVUZUUmdpeURxVGl0Y1YzQTF4NlJFaXlSVkN6Rm5lbmFSdTFfYkxnX2VmcHBfUERId0FfZUVwUm1jTUxTczViVEFEZlJnODJfeW5lYXUxQm94a2NwRjRIYjJJ0gHDAUFVX3lxTE43QWd0TkxOeVU2OU1URllXdmpTNXA5VXBEX2tjYVgwVFFOaloyaW1WOG9HRi1TY2lpRmxXam1vUEJ0dGVQUWVnNmdUODNkbmJQY1VvRzU3NXB2M1dlUVV6Rk5BUTQ2VXY4WjVTSWEybU9fNTdiLVNqMWdtMjhpTW5VdUNHa3NHdV9MbXV5RFF4QnltWk9pWklDaFhrYXpsdzJadnlCNmdpZTNXbHotZHF3dEZMdi1waGxHYTBkeXZScVVDNA?oc=5)
+
+2026-12-03
+
+Fonte: [Italian Medical News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWHNjdm54aklRTU1XZlB2cDJJSklwcWhteDhRa1BBWHZ0RVRxcThBODI1VDlfVjZmRFRZTEdON2hwQURnMW1PN0hMdXlLUUVJN0tTWWhDc1BTd29DUDhBNWVJVUZUUmdpeURxVGl0Y1YzQTF4NlJFaXlSVkN6Rm5lbmFSdTFfYkxnX2VmcHBfUERId0FfZUVwUm1jTUxTczViVEFEZlJnODJfeW5lYXUxQm94a2NwRjRIYjJJ0gHDAUFVX3lxTE43QWd0TkxOeVU2OU1URllXdmpTNXA5VXBEX2tjYVgwVFFOaloyaW1WOG9HRi1TY2lpRmxXam1vUEJ0dGVQUWVnNmdUODNkbmJQY1VvRzU3NXB2M1dlUVV6Rk5BUTQ2VXY4WjVTSWEybU9fNTdiLVNqMWdtMjhpTW5VdUNHa3NHdV9MbXV5RFF4QnltWk9pWklDaFhrYXpsdzJadnlCNmdpZTNXbHotZHF3dEZMdi1waGxHYTBkeXZScVVDNA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avvertenza</strong>: Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.
+</div>

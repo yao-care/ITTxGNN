@@ -27,12 +27,12 @@
     {
       "url": "/news/adrenalina/",
       "title": "Notizie su Adrenalina",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Notizie su BPCO (obstructive lung disease)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/amikacin/": [
@@ -222,28 +222,28 @@
     {
       "url": "/news/cefazolin/",
       "title": "Notizie su Cefazolin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/pneumonia/",
       "title": "Notizie su polmonite (pneumonia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cefprozil/": [
     {
       "url": "/news/cefprozil/",
       "title": "Notizie su Cefprozil",
+      "count": 3
+    },
+    {
+      "url": "/news/pneumonia/",
+      "title": "Notizie su polmonite (pneumonia)",
       "count": 2
     },
     {
       "url": "/news/urinary-tract-infection/",
       "title": "Notizie su cistite (urinary tract infection)",
-      "count": 1
-    },
-    {
-      "url": "/news/pneumonia/",
-      "title": "Notizie su polmonite (pneumonia)",
       "count": 1
     }
   ],
@@ -460,7 +460,7 @@
     {
       "url": "/news/etoricoxib/",
       "title": "Notizie su Etoricoxib",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/migraine-disorder/",
@@ -475,7 +475,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Notizie su mal di testa (headache disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/everolimus/": [
@@ -571,12 +571,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Notizie su Glimepiride",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/glucagon/": [
@@ -619,29 +619,29 @@
     {
       "url": "/news/indacaterol/",
       "title": "Notizie su Indacaterol",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Notizie su anafilassi (anaphylaxis)",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Notizie su mal di testa (headache disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ketorolac/": [
     {
       "url": "/news/ketorolac/",
       "title": "Notizie su Ketorolac",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Notizie su mal di testa (headache disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/lacosamide/": [
@@ -664,6 +664,18 @@
       "url": "/news/tourette-syndrome/",
       "title": "Notizie su Tourette (tourette syndrome)",
       "count": 3
+    }
+  ],
+  "/drugs/lanadelumab/": [
+    {
+      "url": "/news/lanadelumab/",
+      "title": "Notizie su Lanadelumab",
+      "count": 1
+    },
+    {
+      "url": "/news/pancreatitis/",
+      "title": "Notizie su pancreatite acuta (pancreatitis)",
+      "count": 1
     }
   ],
   "/drugs/lipegfilgrastim/": [
@@ -718,7 +730,7 @@
     {
       "url": "/news/methadone/",
       "title": "Notizie su Methadone",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -728,7 +740,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Notizie su mal di testa (headache disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/methylergometrine/": [
@@ -793,12 +805,12 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Notizie su Moxifloxacin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/pneumonia/",
       "title": "Notizie su polmonite (pneumonia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/moxonidine/": [
@@ -1077,12 +1089,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Notizie su Salbutamol",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Notizie su anafilassi (anaphylaxis)",
-      "count": 7
+      "count": 9
     }
   ],
   "/drugs/selegiline/": [
@@ -1159,7 +1171,7 @@
     {
       "url": "/news/tenoxicam/",
       "title": "Notizie su Tenoxicam",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/alopecia/",
@@ -1169,7 +1181,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Notizie su mal di testa (headache disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/terazosin/": [
@@ -1311,12 +1323,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Notizie su Vildagliptin",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/vinorelbine/": [

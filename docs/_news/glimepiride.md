@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Glimepiride?">
-<strong>Glimepiride</strong> conta attualmente <strong>5 notizie</strong> e 9 indicazioni previste.
+<strong>Glimepiride</strong> conta attualmente <strong>6 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Glimepiride con le u
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (6)
 
 ### [Aggiornamento sulle notizie sanitarie del 4 dicembre: il peso del diabete è in aumento, la prevenzione precoce è fondamentale.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQX3ZjVFRpejl6SWlPekRJYzJES2RBUTZLQlZTNGV0R25Jd0xhOEYwR1hwSlY3Qy1tY2pxcjNrMkRLdW55T05WS3diMWpubnhucFdwUTR3WEplOW1ZdGRCLVpCbzR1ZlZ5YzFnVUtrNVd2VTBPbHR4NTZKTHZBdFdUandGWnp4NWlMamRpajVIVW80Y1hrSkZscGdyLXR4SWx4em5NUzhKWkM2NXJx?oc=5)
 
@@ -50,6 +50,16 @@ Questa pagina combina le indicazioni previste dall’IA per Glimepiride con le u
 <span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQX3ZjVFRpejl6SWlPekRJYzJES2RBUTZLQlZTNGV0R25Jd0xhOEYwR1hwSlY3Qy1tY2pxcjNrMkRLdW55T05WS3diMWpubnhucFdwUTR3WEplOW1ZdGRCLVpCbzR1ZlZ5YzFnVUtrNVd2VTBPbHR4NTZKTHZBdFdUandGWnp4NWlMamRpajVIVW80Y1hrSkZscGdyLXR4SWx4em5NUzhKWkM2NXJx?oc=5)
+
+---
+
+### [Diabete di tipo 2: nell’assistenza siamo pronti a metà - la Repubblica](https://news.google.com/rss/articles/CBMinAFBVV95cUxORzhjblNnX0puZVFyRWgtdzlfVnlfeGhHQXozNnNLTXBFaVE1T2p4enptZFBkWEQ2THRIQ1lndW8zcDFfcXhjOVlvVDd3bFFjX242T0xxSjJoTzY5TzNmZDJ4cFl4NUU2RF9BRENvMU1MV3ZTV2Q5LXNQSXV6YW9zTW1hMHdMdGc3eWNiQWFQX3A3dGlDdFBEdFJxcnQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMinAFBVV95cUxORzhjblNnX0puZVFyRWgtdzlfVnlfeGhHQXozNnNLTXBFaVE1T2p4enptZFBkWEQ2THRIQ1lndW8zcDFfcXhjOVlvVDd3bFFjX242T0xxSjJoTzY5TzNmZDJ4cFl4NUU2RF9BRENvMU1MV3ZTV2Q5LXNQSXV6YW9zTW1hMHdMdGc3eWNiQWFQX3A3dGlDdFBEdFJxcnQ?oc=5)
 
 ---
 

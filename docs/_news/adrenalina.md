@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Adrenalina?">
-<strong>Adrenalina</strong> conta attualmente <strong>4 notizie</strong> e 3 indicazioni previste.
+<strong>Adrenalina</strong> conta attualmente <strong>7 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ Questa pagina combina le indicazioni previste dall’IA per Adrenalina con le ul
 <p><a href="{{ '/drugs/adrenalina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (4)
+## Notizie correlate (7)
+
+### [Bpco, oppioidi e farmaci per il dolore neuropatico](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQzd2YkhRdUdTUXZqLS1PWWZDZ29XTnZrWEV5a0twR0ItVnBtb2RIQTd1VEpKMEd3czc3UmVUSDJ5MkVNWEhZOGtkVXhFLUJPT0VYMS1WU1RPNGxpa0lCTlNFLVR6YkhFMzd3QVlZeTVtckx0T2wzR21Ha2h0UVJJLUZhYUFxeWk1ZnpWSC1WSHNDWXlBS0RvOEF6dHRYaWFnR2w5X3VjeHZYWkV2aHRySTc0V2ZUQ1FrX2lDaG5iTXM2eXRORXFxbzhVRkk4S25tZ0RnaHBFRk9pblNxancwXzRBN001cUVuZmVzUHZSblZGYUlka3I1bkFB?oc=5)
+
+2026-12-05 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [Farmacista33](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQzd2YkhRdUdTUXZqLS1PWWZDZ29XTnZrWEV5a0twR0ItVnBtb2RIQTd1VEpKMEd3czc3UmVUSDJ5MkVNWEhZOGtkVXhFLUJPT0VYMS1WU1RPNGxpa0lCTlNFLVR6YkhFMzd3QVlZeTVtckx0T2wzR21Ha2h0UVJJLUZhYUFxeWk1ZnpWSC1WSHNDWXlBS0RvOEF6dHRYaWFnR2w5X3VjeHZYWkV2aHRySTc0V2ZUQ1FrX2lDaG5iTXM2eXRORXFxbzhVRkk4S25tZ0RnaHBFRk9pblNxancwXzRBN001cUVuZmVzUHZSblZGYUlka3I1bkFB?oc=5)
+
+---
+
+### [Bpco, il ruolo degli eosinofili nella scelta della terapia e nella prevenzione delle riacutizzazioni](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcVhQRlZ0eXJGc0U1SlRhSE5HV2lJajk3NjNQWG0yQ0ZVVUVUVG1UZHVFa2dCMUZtczJwdmVGV3dHUVBxUEVZYzg3MExIaU9namNHYVBMRW9VSUJ3US1vRzBxMU5Za2pIak90Q0hXckVWVnVkTUNmOC1VUEFIUFptUmNvaUZMS3NHTE5ObDZJdkpnVmZFZzQ2MUx2ZkwxOVI5UGhtN3B2TlNYVVJlV3k4NXRxMlZWbVBySDFxTlZTRTNFdkpZTGh2MU5GV0ZjdFFtRWJkNw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [Doctor33](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcVhQRlZ0eXJGc0U1SlRhSE5HV2lJajk3NjNQWG0yQ0ZVVUVUVG1UZHVFa2dCMUZtczJwdmVGV3dHUVBxUEVZYzg3MExIaU9namNHYVBMRW9VSUJ3US1vRzBxMU5Za2pIak90Q0hXckVWVnVkTUNmOC1VUEFIUFptUmNvaUZMS3NHTE5ObDZJdkpnVmZFZzQ2MUx2ZkwxOVI5UGhtN3B2TlNYVVJlV3k4NXRxMlZWbVBySDFxTlZTRTNFdkpZTGh2MU5GV0ZjdFFtRWJkNw?oc=5)
+
+---
 
 ### [Bpco, Vultaggio (Aou Careggi): "Necessario individuare candidati alle nuove terapie" - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa24zaEtWV0tUMkpCcFVubHdYMlc5cGhXc0hzSUxYSnZDSnFNa05CTFlxY1JvZTczOVpxa2V4UDBxZUQzeE91SU84N0R5bTZLbWpsLTlpaXFnV0pHTFYyR1FHNGxmYm9aMkpIR3ZOTzNNUl85X3huNGxBWXpkM2QwTHBWZmJWZzRtWkVPZGE4ZDF5b2NZb1ZQMDh2cC1vZmd3ZUdxNUdVNnhfNGFSa3libERFRkM1N0R5Vm9CcVFiTnpUZ3hmX3pEOEhKSEN6bS00ZVBhQ0pLM19HQ2NPclJz0gHeAUFVX3lxTE80TWx6bmxLTW8yY1hjMG5NeW92ZTQ5bFNWbmpWaEVvMENWYVI4WG45ZHpfM2FseHZydjB1RUVLbDZQbTY5T0thbVBoNXBzbTFBS2d3Rkh4UUJoMkgxaDZmOXBYclljOUdlQ0lHZUJBcW5vXzZMM3NoblZpM3EtY1FmZVZDYVo2dmJxQ3BjWFNBWldaUE9HZFdobXlUV2V6blExQTc2Q2J0azdfVkFoOGxhUE5PTlZHcFlRSWYwUWdnRlZ1MTFyUmRtQVdzbnJaVFFWdVhfM21VV2R5c2tDZw?oc=5)
 
@@ -64,6 +84,16 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMixAFBVV95cUx
 <span class="news-basis">Collegamento: “adrenalina” → la notizia menziona questo farmaco</span>
 
 Fonte: [Il Mattino](https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmdoNlZ0by1LSmxDY1I3TVVZYjZlaWF5LXpWX21WTjNmYUV6WFlBaUZCQXhCQlBkNEY4WFk0VzBvOFdCd2JGb24xT2w4Tm5ZNXlHUGFCWTBLUGpZQkxvdnVwYUpGd3FkN2UxaGE5T3pLeXV2cWIwdU13d0l1emI0ZlZMSkJiQVFtQUQ2MWhSTkJsbjV2X0pmZ0JVMC1uSlB6VFNsMkZ3c21wT0I2OGU40gGqAUFVX3lxTFAzRWNmM1ZTQ0pmcFVnbmlHek54Rk51Q1hEaTJrOXN1dnhXUmpsUlVDYUplaEs4MEJ2RnBXbWpnYWk3WlhTQkNBUW42QVl2eUxsWG1qQXY4aUxzRmlleXQ2bHB0Nk5FNjQ5OWtQWk1mbG1yQW0zQlZ1TjRNR2ZoYmVHemRlTjVRY1J1Y01VaDU0ck12UVdWMFBWd2NGcGtVY1VIZlhlWC15VlBn?oc=5)
+
+---
+
+### [Michelle morta a 14 anni, la ricostruzione: la pizza con le amiche, lo shock anafilattico, la dose di adrenalina e la corsa (disperata)... - Il Messaggero](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUhYaFZTb2ViMkt4NWplVXlvUnA2aERHU01sZ2F4dXpGay1CMVp6Z0E4WmdoeXR5WUcwQUg4LVcyUmE4ZWRDRFJacWdmYXNFQWIxWDBmMXlEMkhpSUlRLW9yVnVZMXBfem1mWnhiM2ZWdmN1TmZXUnQ3Qm53NDlxVHJNMlRMdmw1R1l3TmpIakNhZHhZRzQ5b0hIeUFZTnRlTkp6SlctYUN1NXpEZ2fSAbMBQVVfeXFMUDZ6V0t2eUJaT2hKM2wwbG9rSlVwOTFKUEVmLXh3eV9CU2FjOWVWT0RZeE1uQTk0NlFLc2ttUlpjbXFqb2JyMm1oUzJ6OGFFSW5kMnhMR01qX3NscjhBc2hVS1lsVkllMjN1Sm1UQ050MnhZNUNNNm5TLXF4RWhGandUYjV1d3ZhRUNPcm12Ylk0anAtRG94MFlPMWFLZEtTc3M0XzU4UXUtTGtvWXBXSU9WS3M?oc=5)
+
+2026-11-29 <span class="news-drug-tag">Adrenalina</span> <span class="news-indication-tag">shock anafilattico</span>
+
+<span class="news-basis">Collegamento: “adrenalina” → la notizia menziona questo farmaco</span>
+
+Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUhYaFZTb2ViMkt4NWplVXlvUnA2aERHU01sZ2F4dXpGay1CMVp6Z0E4WmdoeXR5WUcwQUg4LVcyUmE4ZWRDRFJacWdmYXNFQWIxWDBmMXlEMkhpSUlRLW9yVnVZMXBfem1mWnhiM2ZWdmN1TmZXUnQ3Qm53NDlxVHJNMlRMdmw1R1l3TmpIakNhZHhZRzQ5b0hIeUFZTnRlTkp6SlctYUN1NXpEZ2fSAbMBQVVfeXFMUDZ6V0t2eUJaT2hKM2wwbG9rSlVwOTFKUEVmLXh3eV9CU2FjOWVWT0RZeE1uQTk0NlFLc2ttUlpjbXFqb2JyMm1oUzJ6OGFFSW5kMnhMR01qX3NscjhBc2hVS1lsVkllMjN1Sm1UQ050MnhZNUNNNm5TLXF4RWhGandUYjV1d3ZhRUNPcm12Ylk0anAtRG94MFlPMWFLZEtTc3M0XzU4UXUtTGtvWXBXSU9WS3M?oc=5)
 
 ---
 

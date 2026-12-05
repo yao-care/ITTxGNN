@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cefprozil?">
-<strong>Cefprozil</strong> conta attualmente <strong>2 notizie</strong> e 10 indicazioni previste.
+<strong>Cefprozil</strong> conta attualmente <strong>3 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Cefprozil con le ult
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (2)
+## Notizie correlate (3)
+
+### [L’emorragia e il coma: Wendy Martinez Zaminato muore a 48 anni stroncata dalla polmonite - Il Gazzettino](https://news.google.com/rss/articles/CBMisAFBVV95cUxQanl0QmJrRE9kU3lJWnJwN1hSWlF0Z2xVRjNnZEdMTzZiWDNUc1FYYUh1UlBlbG95aldaS19ZeWtjQkxFSklOc0tEQ1FDRU1SVGdnTDRESkUwSFZwcHlvN1oyN093MklZdFBOTlRFMnFCRHpLY0Zvcnp4OTkyd1ZxajU4bExGbjVrWXBMdkFScDg5NUE5SDYwQzU4WmZsVEZmZ0E2cDBzcEd1cUVVYmlBN9IBrAFBVV95cUxQQnBUSlA0bm11RGdHOVh2ZGJ4SlVueFlRVGNDTXNnbElMbGc4RUc4Nm5fU1FMYzlZODkwVmQ2VC03RkFzV2xlbndYT0Z0T2xoMlpYa2xyaWVtZVVLNXBNRG53Zk01THhzbmhCWlBmNlRCVFlRb1MyQXR4UnByNzY2TlRIYTVmcE1LczRwMDNFX1dYOHdKTkF0ajV5TXpGMDBKZXNDOVd2Q0NMZ2dj?oc=5)
+
+2026-12-05 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione prevista «polmonite (pneumonia)» (L5)</span>
+
+Fonte: [Il Gazzettino](https://news.google.com/rss/articles/CBMisAFBVV95cUxQanl0QmJrRE9kU3lJWnJwN1hSWlF0Z2xVRjNnZEdMTzZiWDNUc1FYYUh1UlBlbG95aldaS19ZeWtjQkxFSklOc0tEQ1FDRU1SVGdnTDRESkUwSFZwcHlvN1oyN093MklZdFBOTlRFMnFCRHpLY0Zvcnp4OTkyd1ZxajU4bExGbjVrWXBMdkFScDg5NUE5SDYwQzU4WmZsVEZmZ0E2cDBzcEd1cUVVYmlBN9IBrAFBVV95cUxQQnBUSlA0bm11RGdHOVh2ZGJ4SlVueFlRVGNDTXNnbElMbGc4RUc4Nm5fU1FMYzlZODkwVmQ2VC03RkFzV2xlbndYT0Z0T2xoMlpYa2xyaWVtZVVLNXBNRG53Zk01THhzbmhCWlBmNlRCVFlRb1MyQXR4UnByNzY2TlRIYTVmcE1LczRwMDNFX1dYOHdKTkF0ajV5TXpGMDBKZXNDOVd2Q0NMZ2dj?oc=5)
+
+---
 
 ### [Cistite al rientro: i sintomi da riconoscere, gli errori da evitare](https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3VHVU5UWXdLc191eks3cVFoOWlNcU8zMUJ5N3FTSTNnMzlLdm5VazY5QldxbmE0VGI2dWwtb01BdE5iNDJVWlhudnBrVXJyV09oZUZ1amtyZ3kwcURWSGhvb3Jma0ZhY0pUbnE2dnVZcEJoZlNaOWZIYl9FeGk5Z2xFdUdqMzRCdzk1OGgxcl9xZw?oc=5)
 

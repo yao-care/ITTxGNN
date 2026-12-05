@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cefazolin. 8 indicazioni previste."
 permalink: /news/cefazolin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Notizie su Cefazolin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cefazolin?">
-<strong>Cefazolin</strong> conta attualmente <strong>1 notizie</strong> e 8 indicazioni previste.
+<strong>Cefazolin</strong> conta attualmente <strong>2 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Questa pagina combina le indicazioni previste dall’IA per Cefazolin con le ult
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (2)
+
+### [L’emorragia e il coma: Wendy Martinez Zaminato muore a 48 anni stroncata dalla polmonite - Il Gazzettino](https://news.google.com/rss/articles/CBMisAFBVV95cUxQanl0QmJrRE9kU3lJWnJwN1hSWlF0Z2xVRjNnZEdMTzZiWDNUc1FYYUh1UlBlbG95aldaS19ZeWtjQkxFSklOc0tEQ1FDRU1SVGdnTDRESkUwSFZwcHlvN1oyN093MklZdFBOTlRFMnFCRHpLY0Zvcnp4OTkyd1ZxajU4bExGbjVrWXBMdkFScDg5NUE5SDYwQzU4WmZsVEZmZ0E2cDBzcEd1cUVVYmlBN9IBrAFBVV95cUxQQnBUSlA0bm11RGdHOVh2ZGJ4SlVueFlRVGNDTXNnbElMbGc4RUc4Nm5fU1FMYzlZODkwVmQ2VC03RkFzV2xlbndYT0Z0T2xoMlpYa2xyaWVtZVVLNXBNRG53Zk01THhzbmhCWlBmNlRCVFlRb1MyQXR4UnByNzY2TlRIYTVmcE1LczRwMDNFX1dYOHdKTkF0ajV5TXpGMDBKZXNDOVd2Q0NMZ2dj?oc=5)
+
+2026-12-05 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Il Gazzettino](https://news.google.com/rss/articles/CBMisAFBVV95cUxQanl0QmJrRE9kU3lJWnJwN1hSWlF0Z2xVRjNnZEdMTzZiWDNUc1FYYUh1UlBlbG95aldaS19ZeWtjQkxFSklOc0tEQ1FDRU1SVGdnTDRESkUwSFZwcHlvN1oyN093MklZdFBOTlRFMnFCRHpLY0Zvcnp4OTkyd1ZxajU4bExGbjVrWXBMdkFScDg5NUE5SDYwQzU4WmZsVEZmZ0E2cDBzcEd1cUVVYmlBN9IBrAFBVV95cUxQQnBUSlA0bm11RGdHOVh2ZGJ4SlVueFlRVGNDTXNnbElMbGc4RUc4Nm5fU1FMYzlZODkwVmQ2VC03RkFzV2xlbndYT0Z0T2xoMlpYa2xyaWVtZVVLNXBNRG53Zk01THhzbmhCWlBmNlRCVFlRb1MyQXR4UnByNzY2TlRIYTVmcE1LczRwMDNFX1dYOHdKTkF0ajV5TXpGMDBKZXNDOVd2Q0NMZ2dj?oc=5)
+
+---
 
 ### [Grave polmonite, bimba di 2 anni trasferita d'urgenza al Gemelli di Roma](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Z9IB_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Zw?oc=5)
 
