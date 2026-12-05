@@ -42,6 +42,26 @@ Questa pagina combina le indicazioni previste dall’IA per Everolimus con le ul
 
 ## Notizie correlate (50)
 
+### [SALUTE: via libera dell'Aifa a nuovo farmaco per cura del tumore al pancreas](https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTd0Ykx0MnkySndrcmlmLWlRUnpqSVJrQUhPVEFqZ3ZVR244Z2paZTdXb3NzaTVYOVZNaFhqZi01N3lVWUpwUG1felhhTXd6MnNZWkRMMmxkVWhBbzlaWTh3Yzd4cmhTQU4xRFBSVzVITmxkUW8xMXZjU2RCQ05sc3dmb1B0WFlaT3E3VXk3MWJlUjNIRGN6R1ZXSXB6VE80eUVPVUZIZ2ZCa2FEWHVCaHRQUE9uSEhjc0hsYlczYlQ5NTNPdjBv?oc=5)
+
+2026-12-05 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [L'Azione](https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTd0Ykx0MnkySndrcmlmLWlRUnpqSVJrQUhPVEFqZ3ZVR244Z2paZTdXb3NzaTVYOVZNaFhqZi01N3lVWUpwUG1felhhTXd6MnNZWkRMMmxkVWhBbzlaWTh3Yzd4cmhTQU4xRFBSVzVITmxkUW8xMXZjU2RCQ05sc3dmb1B0WFlaT3E3VXk3MWJlUjNIRGN6R1ZXSXB6VE80eUVPVUZIZ2ZCa2FEWHVCaHRQUE9uSEhjc0hsYlczYlQ5NTNPdjBv?oc=5)
+
+---
+
+### [Non solo il nuovo farmaco: per il tumore al pancreas cambia il percorso di cure - Il Resto del Carlino](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWk4b3RYSzNsMHpuUlljUTVyRWNvU2MxWld3dFo0eFNHczVDd1N2Ykh6UC1YVGZjZk9UY1lnakhqOWhvSERIRDB0Qng3M1U0UDcyRWR3Tkp5dGt3VXRQaFlmNk9TZnRVUzFNYlJxYTU4cDdyc0EzeDNqck5HUDFIRzQ0ODQ2WWN0?oc=5)
+
+2026-12-05 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Il Resto del Carlino](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWk4b3RYSzNsMHpuUlljUTVyRWNvU2MxWld3dFo0eFNHczVDd1N2Ykh6UC1YVGZjZk9UY1lnakhqOWhvSERIRDB0Qng3M1U0UDcyRWR3Tkp5dGt3VXRQaFlmNk9TZnRVUzFNYlJxYTU4cDdyc0EzeDNqck5HUDFIRzQ0ODQ2WWN0?oc=5)
+
+---
+
 ### [Tumore ovarico, 550mila euro per garantire il test FOLR1: l’appello di clinici e pazienti ai Ministeri della Salute e dell’Economia - Quotidiano Sanità](https://news.google.com/rss/articles/CBMiigJBVV95cUxPUWdEMUtJMmJOWmtYcW1VQTF0cE1nQ1pKMjM3Y0tGUDJwaWFJbERQQmF5TlZ0TjZ2elRKa1lIT25udFdmMU00VzFiWFlBb2drMWlhZnpnWTh6VGJ6NWRhM3l5Q09KU3hZMkN6d3BSSkZ1Z1c2NjBjdmRjTXJyZFFJVjNUNkd1Vm5HMGc1SWtGSE1QZ3d5blNnajZkM0d5S0NqbTZaSzRqbVFYcVJVSmZSS1Q2a2lDdm5LdlhsVjA0VHFkbWd1WFY3MGVGRHVTQmFadzAtM2lDZTlwbGV3bWw2OXdxOExySXB6UVlkN2gtSElFdFdFb0hXbUVaUzRQOHZscE0wWVRnSWw5UQ?oc=5)
 
 2026-12-05 <span class="news-indication-tag">tumore</span>
@@ -49,6 +69,16 @@ Questa pagina combina le indicazioni previste dall’IA per Everolimus con le ul
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
 
 Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMiigJBVV95cUxPUWdEMUtJMmJOWmtYcW1VQTF0cE1nQ1pKMjM3Y0tGUDJwaWFJbERQQmF5TlZ0TjZ2elRKa1lIT25udFdmMU00VzFiWFlBb2drMWlhZnpnWTh6VGJ6NWRhM3l5Q09KU3hZMkN6d3BSSkZ1Z1c2NjBjdmRjTXJyZFFJVjNUNkd1Vm5HMGc1SWtGSE1QZ3d5blNnajZkM0d5S0NqbTZaSzRqbVFYcVJVSmZSS1Q2a2lDdm5LdlhsVjA0VHFkbWd1WFY3MGVGRHVTQmFadzAtM2lDZTlwbGV3bWw2OXdxOExySXB6UVlkN2gtSElFdFdFb0hXbUVaUzRQOHZscE0wWVRnSWw5UQ?oc=5)
+
+---
+
+### [Tumore vescica, Maiorano: tempestività test cruciali - Il Domani d'Italia](https://news.google.com/rss/articles/CBMihAFBVV95cUxONFNPOVZ4RDFfQy1tRFN4aGNxTEhjbFVRNUFQdGpGb1E4d0FKRTFpTjRFdUVhNkk3aXMzUkQ0dWtzeGdiZl95S3Ric2ZZZ2tHNTUwSTY0Vkc0Y3dPb0tjREtMN2FhWW1SbmlLNFhQN3pOLXRsbTd4TmlnenRUb3p1a3Bpeks?oc=5)
+
+2026-12-04 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Il Domani d'Italia](https://news.google.com/rss/articles/CBMihAFBVV95cUxONFNPOVZ4RDFfQy1tRFN4aGNxTEhjbFVRNUFQdGpGb1E4d0FKRTFpTjRFdUVhNkk3aXMzUkQ0dWtzeGdiZl95S3Ric2ZZZ2tHNTUwSTY0Vkc0Y3dPb0tjREtMN2FhWW1SbmlLNFhQN3pOLXRsbTd4TmlnenRUb3p1a3Bpeks?oc=5)
 
 ---
 
@@ -462,13 +492,13 @@ Fonte: [L'Espresso](https://news.google.com/rss/articles/CBMikAFBVV95cUxOcE5vVWZ
 
 ---
 
-### [Tumore al pancreas, Aifa dà il via libera a daraxonrasib: sarà a carico del Ssn - Fortune Italia](https://news.google.com/rss/articles/CBMitwFBVV95cUxOeV9CQUg1TUVzNklha3BzTEc2alZ0SkJKdDBhdVZKdEM3elFMUlY3eXBjVHplN2xScHBjakViSHFLb0JuQ295REw1UGFOa0xoSFBZQllVd3gtUXRWanB1dERHeUZVQVl2NWIweXIzaTVTTlhRRVVGZGRNNVc1Nmh0UTBsNGxJSWxNUTVpN2hIaEpnb21KSHI4Ung5VVZRcUxHR19jMnFIVDJyVEtnTU5IbFMwX21ySDg?oc=5)
+### [Tumore al pancreas, l'Aifa dà il via libera al farmaco daraxonrasib a carico del Ssn - Sky TG24](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGFlVEVKdnczTDE3bWpydmxiV0hNYWlEMzVsamNneVN3Z3AtLUlPa1hYcXRXckdPVVhtaXNSSWtudnZnNWZDZTF2UnhtaktFU2NnVjN3WU5Ib25jR2JfUEJoZEd5V1pIejJuV3dmUDk2UXdiVGdYLU1YSURCOXpWUFhnOXBLVmk0cThXejVyaXZQZkVLRUE?oc=5)
 
 2026-12-03 <span class="news-indication-tag">tumore</span>
 
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
 
-Fonte: [Fortune Italia](https://news.google.com/rss/articles/CBMitwFBVV95cUxOeV9CQUg1TUVzNklha3BzTEc2alZ0SkJKdDBhdVZKdEM3elFMUlY3eXBjVHplN2xScHBjakViSHFLb0JuQ295REw1UGFOa0xoSFBZQllVd3gtUXRWanB1dERHeUZVQVl2NWIweXIzaTVTTlhRRVVGZGRNNVc1Nmh0UTBsNGxJSWxNUTVpN2hIaEpnb21KSHI4Ung5VVZRcUxHR19jMnFIVDJyVEtnTU5IbFMwX21ySDg?oc=5) · [Sky TG24](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGFlVEVKdnczTDE3bWpydmxiV0hNYWlEMzVsamNneVN3Z3AtLUlPa1hYcXRXckdPVVhtaXNSSWtudnZnNWZDZTF2UnhtaktFU2NnVjN3WU5Ib25jR2JfUEJoZEd5V1pIejJuV3dmUDk2UXdiVGdYLU1YSURCOXpWUFhnOXBLVmk0cThXejVyaXZQZkVLRUE?oc=5)
+Fonte: [Sky TG24](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGFlVEVKdnczTDE3bWpydmxiV0hNYWlEMzVsamNneVN3Z3AtLUlPa1hYcXRXckdPVVhtaXNSSWtudnZnNWZDZTF2UnhtaktFU2NnVjN3WU5Ib25jR2JfUEJoZEd5V1pIejJuV3dmUDk2UXdiVGdYLU1YSURCOXpWUFhnOXBLVmk0cThXejVyaXZQZkVLRUE?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Fonte: [Domani](https://news.google.com/rss/articles/CBMitAFBVV95cUxOU2NwQV9YMUw
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
 
 Fonte: [Scienza in rete](https://news.google.com/rss/articles/CBMidkFVX3lxTE5VVDhXLS1lbDNUUmVxMjZqUTIwY0R5d2o5UzFDdkZsbmpIa3JTZDlsRzlNcXlZQ09XWlpCOXJEUjdCRTROVlBtZy1UeFo1b2pJOVMxeHJrZUF6MGNaNTVRQkxIQlJwZG9nSnpPeEw4b1dCUWxMNkE?oc=5)
-
----
-
-### [Aifa chiude l’accordo: da domani il farmaco per il tumore al pancreas arriva in ospedale - la Repubblica](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNU3RGQkJiQi1hWlk3MXdXS0xWMndHd19Tb3hUWmZrRU5YcW5QaDNKNU9GMDhjcndpM29ESzl6VzBGLXl5N3gta1NTdng2UnJ1anNJdWFINkxHaF9pc1FiVC1oaW1TV1A3eDF0eGlvYzBfRWRlcV9ZOVlrdDA0eE8tdW5ZelZGaE4tdUExdXlta0EtYVJ5WEtmdzljYnN3UndHX043d1NOYkdHcnBKQjlpRmxkM2FnclFzYjNacGRVOHB6ZWFKajJfM1BCLVNCLTdCOWhocFRSRXNMU3NMUl9Xbg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNU3RGQkJiQi1hWlk3MXdXS0xWMndHd19Tb3hUWmZrRU5YcW5QaDNKNU9GMDhjcndpM29ESzl6VzBGLXl5N3gta1NTdng2UnJ1anNJdWFINkxHaF9pc1FiVC1oaW1TV1A3eDF0eGlvYzBfRWRlcV9ZOVlrdDA0eE8tdW5ZelZGaE4tdUExdXlta0EtYVJ5WEtmdzljYnN3UndHX043d1NOYkdHcnBKQjlpRmxkM2FnclFzYjNacGRVOHB6ZWFKajJfM1BCLVNCLTdCOWhocFRSRXNMU3NMUl9Xbg?oc=5)
-
----
-
-### [Molte persone, scambiando la tosse per sintomi post-Covid-19, scoprono di avere un tumore ai polmoni in seguito a una visita medica.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQNGpWczZsYVJIM25mRmotN0stVHZaYTdEdkNwQzlpU1oxQkVyRUkyaC1lVEp1T3IwamxyNG9GQzRqdDJfMzAxSzN5OUItRWI3MnhsNjVZR2Z2ZVFKX0NLWGI1bEFEZTRTSy1rYzlma19tek9oRmtlcW5tME41ZEpoc3VVQnJDeGxaNzZWSVJPRTY4YmNP?oc=5)
-
-2026-12-03 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQNGpWczZsYVJIM25mRmotN0stVHZaYTdEdkNwQzlpU1oxQkVyRUkyaC1lVEp1T3IwamxyNG9GQzRqdDJfMzAxSzN5OUItRWI3MnhsNjVZR2Z2ZVFKX0NLWGI1bEFEZTRTSy1rYzlma19tek9oRmtlcW5tME41ZEpoc3VVQnJDeGxaNzZWSVJPRTY4YmNP?oc=5)
-
----
-
-### [Farmaci oncologici, il valore dell'innovazione tra efficacia e sostenibilità al Policy & Practice Forum di Quotidiano Oncologia - Quotidiano Sanità](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQR0hqNVAweG9MaW9YT2lyU01GTGJPTGxZRF9RaGlROWswMGFrVFNxQUVCUENxUUVBSXlZUmRqdzIxNmZvOXZKR21DYjRnTzJtTFhNVDNMZkJqQUJUSHFjcmVtLTNfYjBGM01RY1FwLUl4RWxncFRaUTFLZlpURGlJdk5tNm50bW84RFpFZF85aHYyMURmb3FoWEtndVJKQTYzd3JndF9kZnNqN1Jqd1huYmFzMFFQdVJ2TE9NX2FHRXhId2F2NHAxS1NqRGNSVTQ5Skw3TlRuZEMzRWZNWXFWckNiMEtXbzZjclRhYkJTSVNSLWhQUmRIbnh5Vy1uaFE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">oncologia</span>
-
-<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQR0hqNVAweG9MaW9YT2lyU01GTGJPTGxZRF9RaGlROWswMGFrVFNxQUVCUENxUUVBSXlZUmRqdzIxNmZvOXZKR21DYjRnTzJtTFhNVDNMZkJqQUJUSHFjcmVtLTNfYjBGM01RY1FwLUl4RWxncFRaUTFLZlpURGlJdk5tNm50bW84RFpFZF85aHYyMURmb3FoWEtndVJKQTYzd3JndF9kZnNqN1Jqd1huYmFzMFFQdVJ2TE9NX2FHRXhId2F2NHAxS1NqRGNSVTQ5Skw3TlRuZEMzRWZNWXFWckNiMEtXbzZjclRhYkJTSVNSLWhQUmRIbnh5Vy1uaFE?oc=5)
 
 ---
 

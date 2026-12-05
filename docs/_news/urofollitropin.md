@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Urofollitropin. 9 indicazioni previste."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Notizie su Urofollitropin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Urofollitropin?">
-<strong>Urofollitropin</strong> conta attualmente <strong>14 notizie</strong> e 9 indicazioni previste.
+<strong>Urofollitropin</strong> conta attualmente <strong>15 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Urofollitropin con l
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (14)
+## Notizie correlate (15)
 
 ### [Falsi miti sull'emicrania: i 10 errori più comuni su farmaci e crisi - My Personal Trainer](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWlhXM2tkUlZTa0pPWlQ1WWR1VkNsRGRlU2pma1lzT0xmYno1OWRoVEhOUzVqRDFDUnI5a0M4YnVXT01FZ01QdW1TeVJtb3RTaEFkRGFPdkgzTUpkbjd1TlBOVjVOOV9lcVlJdVlXcW9aakFoeWNaN0xQMU9ISzNwaVZ3NV82N19QSG8yRHhCWG8zUXNZdVQyM002Mk1vbzY0ZGhTVHR1WnVpMWNnOFJoZFRGNUFDSG9uU0JrU3BwTWVJS0dMWnNTSHQxSmxhTlVjbG1UbEw1clJOZw?oc=5)
 
@@ -150,6 +150,16 @@ Fonte: [FinanceFeeds](https://news.google.com/rss/articles/CBMikgFBVV95cUxPamdBa
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
+
+---
+
+### [L’exploit di Pots Money IBS prosciuga 5,71 milioni di dollari in USDT sulla BNB Chain](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMzZmNC0tUUE4Q25QY0t1YmpEbS1Qekl6RU9OTzhqLXotMVJmTHBuSVBvclg1ODJ6S1BtRVNDeklkd053akN6dWhweEFqeTBTYklQRGJTXzlZa2hjUjlMR1JUVG90azl2NXVNbXYxWERDWVphX2pGdUNwVzJrd2lRM19Ja1pPZE81d3c?oc=5)
+
+2026-11-29 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Collegamento: “POTS” → indicazione prevista «postural orthostatic tachycardia syndrome» (L5)</span>
+
+Fonte: [TradingView](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMzZmNC0tUUE4Q25QY0t1YmpEbS1Qekl6RU9OTzhqLXotMVJmTHBuSVBvclg1ODJ6S1BtRVNDeklkd053akN6dWhweEFqeTBTYklQRGJTXzlZa2hjUjlMR1JUVG90azl2NXVNbXYxWERDWVphX2pGdUNwVzJrd2lRM19Ja1pPZE81d3c?oc=5)
 
 ---
 

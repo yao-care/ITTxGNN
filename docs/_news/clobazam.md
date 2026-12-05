@@ -1,16 +1,121 @@
 ---
-layout: id_redirect
-permalink: /news/clobazam/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Notizie su Clobazam"
+parent: Notizie sulla salute
 nav_exclude: true
+description: "Notizie sulla salute relative a Clobazam. 10 indicazioni previste."
+permalink: /news/clobazam/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/clobazam/">
-<meta http-equiv="refresh" content="0; url=/drugs/clobazam/">
-<script>location="/drugs/clobazam/"</script>
-<a href="/drugs/clobazam/">/drugs/clobazam/</a>
-</html>
+
+# Notizie su Clobazam
+
+[← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quali notizie riguardano Clobazam?">
+<strong>Clobazam</strong> conta attualmente <strong>3 notizie</strong> e 10 indicazioni previste.
+</p>
+
+<div class="key-takeaway">
+Questa pagina combina le indicazioni previste dall’IA per Clobazam con le ultime notizie sulla salute. Le indicazioni evidenziate in arancione sono state oggetto di notizie recenti.
+</div>
+
+<div class="drug-info-card">
+<strong>Informazioni sul farmaco</strong>
+<ul>
+<li><strong>Livello di evidenza</strong>: L5</li>
+<li><strong>Indicazioni previste (10)</strong>:<ul>
+<li>sindrome epilettica correlata a infezione febbrile (febrile infection-related epilepsy syndrome)</li>
+<li>perioral myoclonia with absences</li>
+<li>cryptogenic late-onset epileptic spasms</li>
+<li>atypical childhood epilepsy with centrotemporal spikes</li>
+<li>photosensitive occipital lobe epilepsy</li>
+<li>childhood onset epileptic encephalopathy</li>
+<li>benign occipital epilepsy</li>
+<li>early-onset epileptic encephalopathy and intellectual disability due to GRIN2A mutation</li>
+<li>Sindrome delle gambe senza riposo (restless legs syndrome)</li>
+<li>polymicrogyria with optic nerve hypoplasia</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/clobazam/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
+</div>
+
+## Notizie correlate (3)
+
+### [Ace Combat 6: Fires of Liberation](https://news.google.com/rss/articles/CBMidEFVX3lxTE1TWm1kak53M2lVdGpMRzVVQl9FQ3o1bFFQNFBJbVJYeVU3eWZrS3g1S2RLR0w0R0ozYXk5S0tkcXNaVVZnUlZlV1NNbXV5RWMxc19pSHZKNTI1VTdubzVOSzRHc1FnU2Q3UUgtVjZjVjJYNVpq?oc=5)
+
+2026-12-05 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Collegamento: “FIRES” → indicazione prevista «sindrome epilettica correlata a infezione febbrile (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fonte: [iCrewPlay.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE1TWm1kak53M2lVdGpMRzVVQl9FQ3o1bFFQNFBJbVJYeVU3eWZrS3g1S2RLR0w0R0ozYXk5S0tkcXNaVVZnUlZlV1NNbXV5RWMxc19pSHZKNTI1VTdubzVOSzRHc1FnU2Q3UUgtVjZjVjJYNVpq?oc=5)
+
+---
+
+### [Brazil: ash from the Amazon fires transformed into a mural - la Repubblica](https://news.google.com/rss/articles/CBMizAFBVV95cUxNRDhWdU8tbzlhOVM1eU1Sbm1oMjh2RE9lcnhYeEllVmRDYzF6TGxqV2dIV1pYVTM2TXlBNFpZdUdHM3EwZkN2Tzg3TWtqTFNlRng2QkVWenpWdGtrZFJPakw1SjRwMnYyNEVCOHU5UkFPb0RiLXhvaXYyOXA2WmY4aG9ZT2RDSVlTSERlT3hTaFlvUmxHM2QwbWZWU2duZU9pV1RITWZGaTh4eTlxTkhBRTY1RUhnT1J6SDlUTGdiUnJVcmVicElrRWNzUDc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Collegamento: “FIRES” → indicazione prevista «sindrome epilettica correlata a infezione febbrile (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMizAFBVV95cUxNRDhWdU8tbzlhOVM1eU1Sbm1oMjh2RE9lcnhYeEllVmRDYzF6TGxqV2dIV1pYVTM2TXlBNFpZdUdHM3EwZkN2Tzg3TWtqTFNlRng2QkVWenpWdGtrZFJPakw1SjRwMnYyNEVCOHU5UkFPb0RiLXhvaXYyOXA2WmY4aG9ZT2RDSVlTSERlT3hTaFlvUmxHM2QwbWZWU2duZU9pV1RITWZGaTh4eTlxTkhBRTY1RUhnT1J6SDlUTGdiUnJVcmVicElrRWNzUDc?oc=5)
+
+---
+
+### [Florence Pugh Fires Back at Video Claiming She Used Plastic Surgery to Change Her Face: ‘Disturbing’ How ‘People Can’t Tell the Difference Between Aging and Surgery’](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jTER0Z2ltaXAtVkJIb0RyZVowRHVHaUNhQTJUQnFKN3pLbnV2TjB0ZGlFU1NqV19JYnJNM2xCMGI1SmNzUTY2VllKbFZKR3BLOUE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Collegamento: “FIRES” → indicazione prevista «sindrome epilettica correlata a infezione febbrile (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fonte: [IMDb](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jTER0Z2ltaXAtVkJIb0RyZVowRHVHaUNhQTJUQnFKN3pLbnV2TjB0ZGlFU1NqV19JYnJNM2xCMGI1SmNzUTY2VllKbFZKR3BLOUE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avvertenza</strong>: Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

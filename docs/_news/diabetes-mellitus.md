@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su diabete (diabetes mellitus)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su diabete (diabetes mellitus). 4 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su diabete (diabetes mellitus). 5 notizie, 2 farmaci correlati."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Notizie su diabete (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano diabete (diabetes mellitus)?">
-<strong>diabete (diabetes mellitus)</strong> conta attualmente <strong>4 notizie</strong> e 2 farmaci correlati.
+<strong>diabete (diabetes mellitus)</strong> conta attualmente <strong>5 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «diabete» e
 </ul>
 </div>
 
-## Notizie correlate (4)
+## Notizie correlate (5)
+
+### [Aggiornamento sulle notizie sanitarie del 4 dicembre: il peso del diabete è in aumento, la prevenzione precoce è fondamentale.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQX3ZjVFRpejl6SWlPekRJYzJES2RBUTZLQlZTNGV0R25Jd0xhOEYwR1hwSlY3Qy1tY2pxcjNrMkRLdW55T05WS3diMWpubnhucFdwUTR3WEplOW1ZdGRCLVpCbzR1ZlZ5YzFnVUtrNVd2VTBPbHR4NTZKTHZBdFdUandGWnp4NWlMamRpajVIVW80Y1hrSkZscGdyLXR4SWx4em5NUzhKWkM2NXJx?oc=5)
+
+2026-12-04
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQX3ZjVFRpejl6SWlPekRJYzJES2RBUTZLQlZTNGV0R25Jd0xhOEYwR1hwSlY3Qy1tY2pxcjNrMkRLdW55T05WS3diMWpubnhucFdwUTR3WEplOW1ZdGRCLVpCbzR1ZlZ5YzFnVUtrNVd2VTBPbHR4NTZKTHZBdFdUandGWnp4NWlMamRpajVIVW80Y1hrSkZscGdyLXR4SWx4em5NUzhKWkM2NXJx?oc=5)
+
+---
 
 ### [Diabete. Il Registro nazionale è in dirittura d’arrivo. Dai farmaci alle tecnologie, dal monitoraggio delle complicanze alla qualità delle cure. Ecco cosa cambia per pazienti e medici - Quotidiano Sanità](https://news.google.com/rss/articles/CBMi0gJBVV95cUxONzh2M2Etd0tXSnI4OHJfSjg2czdOdTltR2JEMjkwY09IUHRGOVlCOGtFNjh0eUY4Wmh3Tl80eHhZMzlvMWtXWDlNMTMxT2dnaXRqWGZWeEZ5WG5WQ0FoUWl2S1BTeFh6QjdDa21sQy1TeXRodHA1a1E1WjhZakFzZ05xMDI0aFRRZU1MWUZCdmdQN19nMU91SWswazQ5RWVxZS1MMWN4LU9mUVVZWTRSVGRLSlM0QmxfMmgzeThJYk9zNWhxdktyWjhzMXpMYXpidkM3SS1UbnU2QWszNEQyN3pDVHNGbHUyVzRLbTAxT3o3bmtFVFpVQmFnRHd2RHZPR0lCakpqV183QjFHbDQ3ZmxrOU5LSm5lZVBZb0Vrd2o5dkRZT2p6dkRmRExnYm0xWGRyRzJpRDVYVTFqN01USWFQZmY2YWtjVjIxdTB3VW56Zw?oc=5)
 

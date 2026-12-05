@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Lacosamide. 10 indicazioni previste."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Notizie su Lacosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Lacosamide?">
-<strong>Lacosamide</strong> conta attualmente <strong>20 notizie</strong> e 10 indicazioni previste.
+<strong>Lacosamide</strong> conta attualmente <strong>21 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Lacosamide con le ul
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (20)
+## Notizie correlate (21)
 
 ### [Le parole che John non voleva dire. La Tourette raccontata da I Swear - HuffPost Italia](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ01nUDVobVI2WnJNTFRGa3JNeldVM29IWFFUY0VXMUtUX3czajkzcjZidjZJNWxXM2JsM081bFhCaV9IZ19qaE51VlUxYV90QmFjeUptRmEzTzlpbjdNVDlOMnZwdEktMVZZSzNvdHBOT1hBNi1oM1F3ZWF1VDUyMmxmMWR3TXA0eUlQRzFFLVdfWnBYSlI0SDZiRFlob0lHS1lZeWg4RXZCU2pwbzg4djR5bmtVMklmcW4tYUhfSV90UjBzUXpFMWNPcVE?oc=5)
 
@@ -100,7 +100,7 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywJBVV95cUx
 
 <span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
 
-Fonte: [ANSA](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYzNOSVEzdC1mQUZ1ZGFiOHdqdjlHbEJZb2hoY0dWSFZvN0pWc0ZJN0hCcGRsZlBoQU5jSWdrV0dVX0pHcDlYY2JaSC1IRFhoNkpPdFBDaC02WnlKWDFiS1UzbkZ2dWRqWDFHZUtycEJyRi1QYS1FelZBUGZJZnJ6TVJqWmRzYXhPa09CTXI5ckwwd2MwbVVPMGhyX3V2S3lXdG9aeWx0UjBjT0hKcUlmbEhWSjF5QWNDOHVDekNMZTNoU0JmQ2xTcVVQUGNqbldjM19JaHZhOGJmSmhnY25qajI2VzhYQ1p4aEtMWjdTTlN3eXJTQkVN?oc=5)
+Fonte: [ANSA](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYzNOSVEzdC1mQUZ1ZGFiOHdqdjlHbEJZb2hoY0dWSFZvN0pWc0ZJN0hCcGRsZlBoQU5jSWdrV0dVX0pHcDlYY2JaSC1IRFhoNkpPdFBDaC02WnlKWDFiS1UzbkZ2dWRqWDFHZUtycEJyRi1QYS1FelZBUGZJZnJ6TVJqWmRzYXhPa09CTXI5ckwwd2MwbVVPMGhyX3V2S3lXdG9aeWx0UjBjT0hKcUlmbEhWSjF5QWNDOHVDekNMZTNoU0JmQ2xTcVVQUGNqbldjM19JaHZhOGJmSmhnY25qajI2VzhYQ1p4aEtMWjdTTlN3eXJTQkVN?oc=5) · [ANSA](https://news.google.com/rss/articles/CBMilAJBVV95cUxNRXo4czd6WlM0ajlZeUVHczNqN2FIQ3BrR3NDWEtyczFwNlJHWlNvRTA1VnQ4OE9IRGpzQXhMMW9LRXJ0T19IbWFaNzRKcDNPVHlmZktYWGtoRUd3bUNTdXpVU2lDN1N5ZFZPLW9uUDRCdDJ1dmVvWEdlUHhvS3I2empObWxtR3RpZ3MteHI0cXl0NTlvMmx1MWZTQ0JKYTVWWk1XZEd1U2ZvaExJTnR0SEttb2syWnFnLURqOU51TGk1MlJ2cllQMmw2WjhFbVBpNmJCVTJ2SzZQcHZTSFdoc1JwMExvT2Y3dGgxNGQyRFVlZ1RQRGV1U2s1LU85bEowbHVJRHdYSDdMVnlPNTNxaXhyQnE?oc=5)
 
 ---
 
@@ -161,6 +161,16 @@ Fonte: [ANSA](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGR3UGdtMnVfM
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [Sanità Oggi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE9FT0Ntc1M2LTNXZmpEOHVENjUwOVQtNEVQQ2dya0ZPbWpLdDJnTmV1aHJUVFdmOTcxeGtDZUNQMmptQkhyY3g4M3B1ZTRJUjhkVm5iUjhFd29GVmRFVEZtMmE3ZGFTMmsyaDg0YUdlcGZCVHk1cHlsSV80MkpWSVdHb0pKYWpjV2xNLW5WWFFtS0hfNkpPSTM2MA?oc=5)
+
+---
+
+### [Dal riposo negato all’equilibrio quotidiano: l’impatto dell’insonnia cronica sulla salute - In Terris](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlgtd0JITExuX3FLZjBKSzRrN0t5djJUWFA5c3BMSEVTbzdBVlBJNWFZajV1aGVqNXBUZTR0ZkEzUC1uNmZ4OUM0cEtjcDBFV21GTzhveVNDSHdocVJnYXRvV3h1QkgwTEFmNVVJRVhqMWpzanJmV19ZbDJBZlphb3B0cmh4NEpjODlBdWtfYzVUNDJEb1YyQ284cG9WQTR5bkhXbFNITEo4cHk0YUtwcjJhTlFJaTRWVG1rRQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [In Terris](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlgtd0JITExuX3FLZjBKSzRrN0t5djJUWFA5c3BMSEVTbzdBVlBJNWFZajV1aGVqNXBUZTR0ZkEzUC1uNmZ4OUM0cEtjcDBFV21GTzhveVNDSHdocVJnYXRvV3h1QkgwTEFmNVVJRVhqMWpzanJmV19ZbDJBZlphb3B0cmh4NEpjODlBdWtfYzVUNDJEb1YyQ284cG9WQTR5bkhXbFNITEo4cHk0YUtwcjJhTlFJaTRWVG1rRQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Safinamide. 3 indicazioni previste."
 permalink: /news/safinamide/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Notizie su Safinamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Safinamide?">
-<strong>Safinamide</strong> conta attualmente <strong>11 notizie</strong> e 3 indicazioni previste.
+<strong>Safinamide</strong> conta attualmente <strong>18 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,77 @@ Questa pagina combina le indicazioni previste dall’IA per Safinamide con le ul
 <p><a href="{{ '/drugs/safinamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (11)
+## Notizie correlate (18)
+
+### [Pnrr, ecco come il Recovery Plan trascina l’economia italiana - Milano Finanza](https://news.google.com/rss/articles/CBMiswFBVV95cUxPSUhMQ3pITElaSmIxZjNmYWFYYlRJdzA2d2wyX2FSWE1IRXJvNHlpRjNRUm0zcGZFSi1Oa2NrejFyQkNURFozQzZzMUFMMnZ3TkVIQ0xQNWdYai1NOFlZSkVYRTgtd2xoYVJhSkNKRW95eUM3SnBRb2htMHBqVGVVMmR0OXBOcEltaDZ2dkJlLWZqb0VjU0NwLWVFdHpYQ0lSaTdPSTNTNVpGeEVmSkRuemZnOA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [Milano Finanza](https://news.google.com/rss/articles/CBMiswFBVV95cUxPSUhMQ3pITElaSmIxZjNmYWFYYlRJdzA2d2wyX2FSWE1IRXJvNHlpRjNRUm0zcGZFSi1Oa2NrejFyQkNURFozQzZzMUFMMnZ3TkVIQ0xQNWdYai1NOFlZSkVYRTgtd2xoYVJhSkNKRW95eUM3SnBRb2htMHBqVGVVMmR0OXBOcEltaDZ2dkJlLWZqb0VjU0NwLWVFdHpYQ0lSaTdPSTNTNVpGeEVmSkRuemZnOA?oc=5)
+
+---
+
+### [Comunicazione del presidente di NUBURU agli azionisti: disponibilità delle previsioni sul fatturato 2027 e del business plan per il settore Difesa e Sicurezza prima dell'assemblea annuale fissata per il 29 dicembre](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNUHVJUWF0TU93M203MG5UMFpxQzBBY09WSVNSbjlvcTBPNW9oLWlpeE9aUDNfMDNtVGVLb2xwUXNJOVoxV1BpaVFQMXBON0ZLSldhLXl6aU9UXzZZSWJXSWt1dnB6OXkzTC16ZWdpdFRHdllyemxGemZudENUNUxjTTNJSmtZSTAtNXNaRG5ROGlOMzFTd0lEaHZ0Z2pMNTQ3dXdTYkZUbmNuMXhJdXlZb0pxRTRiWHljQWYyNWpyX3JFSTNKNFNtb3lOX1pDMGFnN2tuZXRZaUw1RlNJZXd5RnROdWdMczY3RmNFRjh2OWd4X2toSGtsREJidFZtMXQ2NUN6NURwa0RBbUtUdFE0cW55dFZlYjdfM3I5VHV6Q3FOTEx4N0hvemxqYXdtdmc3WDdVelU2SW4wTkhidXpIZw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [01net](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNUHVJUWF0TU93M203MG5UMFpxQzBBY09WSVNSbjlvcTBPNW9oLWlpeE9aUDNfMDNtVGVLb2xwUXNJOVoxV1BpaVFQMXBON0ZLSldhLXl6aU9UXzZZSWJXSWt1dnB6OXkzTC16ZWdpdFRHdllyemxGemZudENUNUxjTTNJSmtZSTAtNXNaRG5ROGlOMzFTd0lEaHZ0Z2pMNTQ3dXdTYkZUbmNuMXhJdXlZb0pxRTRiWHljQWYyNWpyX3JFSTNKNFNtb3lOX1pDMGFnN2tuZXRZaUw1RlNJZXd5RnROdWdMczY3RmNFRjh2OWd4X2toSGtsREJidFZtMXQ2NUN6NURwa0RBbUtUdFE0cW55dFZlYjdfM3I5VHV6Q3FOTEx4N0hvemxqYXdtdmc3WDdVelU2SW4wTkhidXpIZw?oc=5)
+
+---
+
+### [TeraWulf Sinks 13% on $5 Billion Anthropic Bond Plan: CFO Says Lease Is “Backstopped by Google”](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa3RNdkk3djNRZ2JtUnRlS1p4dXk4MExqWXpwQmpucXNGdmwzMkdRVEttZ2ZqdkI2Y0Nxbl9kVk5sS3NFRjlaUm1LUnBBbThtRTlkYWVmb0pJU1ItZUFxY19zUmdPV1Z0ay1Ccl9QT1BfNUhwYnFnTEpTdWZBanlBRzJJNHJXaWRpQ3JwUU1leGZfekVjM3huNWlxYmpSS1Rpa0Rhc1RER2JYTWVxRmQ0eHVVT0ZpdThMNE80?oc=5)
+
+2026-12-05 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa3RNdkk3djNRZ2JtUnRlS1p4dXk4MExqWXpwQmpucXNGdmwzMkdRVEttZ2ZqdkI2Y0Nxbl9kVk5sS3NFRjlaUm1LUnBBbThtRTlkYWVmb0pJU1ItZUFxY19zUmdPV1Z0ay1Ccl9QT1BfNUhwYnFnTEpTdWZBanlBRzJJNHJXaWRpQ3JwUU1leGZfekVjM3huNWlxYmpSS1Rpa0Rhc1RER2JYTWVxRmQ0eHVVT0ZpdThMNE80?oc=5)
+
+---
+
+### [Escape Plan - Fuga dall'inferno (2013)](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUjlfMG5xb0RSczRSQ2xlS3FNbG05Y3NqSmtKdEgtdWxGamdJMUlwTjZ5YnZtWV9zTTkzUVFjMy1QbDBNcVlnNFc4ODF6TG5QTEVjcThrMXR1aGdYWDNEZGlfaS1faS10eERyRzhVcW1wMy1aaExuV1o5VTFyOS1zMlBmY2c?oc=5)
+
+2026-12-04 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [IMDb](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUjlfMG5xb0RSczRSQ2xlS3FNbG05Y3NqSmtKdEgtdWxGamdJMUlwTjZ5YnZtWV9zTTkzUVFjMy1QbDBNcVlnNFc4ODF6TG5QTEVjcThrMXR1aGdYWDNEZGlfaS1faS10eERyRzhVcW1wMy1aaExuV1o5VTFyOS1zMlBmY2c?oc=5)
+
+---
+
+### [BuzzFeed TV Is Coming: Here’s Byron Allen’s Plan to Reinvent Struggling Company as Free Streaming Platform](https://news.google.com/rss/articles/CBMiakFVX3lxTE1LUTVnZWI2UHp6MDczdTBpVnAyYzRleFJzOXduU2ptTHpETmF2NVVWRWZUVXNRRmtmSHhDOXlJbzdJUXlUWUZvTU9GNDY5d3RWTG5iMjIzNmQ2VnI4TGV6V1BrSVhkQXBWTVE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE1LUTVnZWI2UHp6MDczdTBpVnAyYzRleFJzOXduU2ptTHpETmF2NVVWRWZUVXNRRmtmSHhDOXlJbzdJUXlUWUZvTU9GNDY5d3RWTG5iMjIzNmQ2VnI4TGV6V1BrSVhkQXBWTVE?oc=5)
+
+---
+
+### [Piemonte, contributi a startup innovative per business plan e progetti energetici](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcnhCT0ZWdU9ud0VQdlpHSzRvSFRzbDUxeXFoLXUtUUx4c3V1Tndac3d5M25JNGtMdU9kWnFWMGdiV2hIM3cxTVRBbjVOdUhVSGp4ZklydFV5aGJIbjVVUEZzVEZGY2Q4dkZMWXQ0bGpaeFllZkF1NFhkMlpfeFlYMjBxQlFMUFFEUG5LTmpaa2JyUzdyZDlsajFwUk5scW1ZQWlDejhDNlBHcHlNUTIteFZYSE1JMkha?oc=5)
+
+2026-12-04 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [QualEnergia.it](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcnhCT0ZWdU9ud0VQdlpHSzRvSFRzbDUxeXFoLXUtUUx4c3V1Tndac3d5M25JNGtMdU9kWnFWMGdiV2hIM3cxTVRBbjVOdUhVSGp4ZklydFV5aGJIbjVVUEZzVEZGY2Q4dkZMWXQ0bGpaeFllZkF1NFhkMlpfeFlYMjBxQlFMUFFEUG5LTmpaa2JyUzdyZDlsajFwUk5scW1ZQWlDejhDNlBHcHlNUTIteFZYSE1JMkha?oc=5)
+
+---
+
+### [UNI Commerce Global Union, la Conferenza mondiale di Bangkok approva all’unanimità l’Action Plan 2026-2030](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XTUJuQk9uSlJTTzVaRlZBVzBBYjNhbFdLMDVwNldJYTNXNzNfc295dnkzeGdRMWV4OFpac1cySUctR0xqazlXUUVWeHc3QmRpd2llYlhJeko?oc=5)
+
+2026-12-04 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [Fisascat](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XTUJuQk9uSlJTTzVaRlZBVzBBYjNhbFdLMDVwNldJYTNXNzNfc295dnkzeGdRMWV4OFpac1cySUctR0xqazlXUUVWeHc3QmRpd2llYlhJeko?oc=5)
+
+---
 
 ### [Business plan con IA](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LekNSQXBodXk5QjJ0QUhpYlhYM3lnZzJsaEd0NUprQmRHV2F2dVFOSjFSVHFCZHo1UnBfeF9nYVBkd19qYXRSTXNHdlFvaGZ1cWI4NHl1TFhqbUxvT1JwRlc4SQ?oc=5)
 

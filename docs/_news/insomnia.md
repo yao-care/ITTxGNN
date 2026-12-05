@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Insonnia (insomnia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Insonnia (insomnia). 7 notizie, 9 farmaci correlati."
+description: "Notizie sulla salute su Insonnia (insomnia). 8 notizie, 9 farmaci correlati."
 permalink: /news/insomnia/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Notizie su Insonnia (insomnia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Insonnia (insomnia)?">
-<strong>Insonnia (insomnia)</strong> conta attualmente <strong>7 notizie</strong> e 9 farmaci correlati.
+<strong>Insonnia (insomnia)</strong> conta attualmente <strong>8 notizie</strong> e 9 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Insonnia» 
 </ul>
 </div>
 
-## Notizie correlate (7)
+## Notizie correlate (8)
 
 ### [Corso Ecm (3 crediti) Fad gratuito per infermieri: "L'insonnia cronica nelle fragilità complesse: un nuovo approccio terapeutico nel rispetto della fisiologia del sonno" - Nurse Times](https://news.google.com/rss/articles/CBMikwJBVV95cUxPOFJKay1HeTM5bTVSSTEzYU9vR1F1SDMxaUdkc1ZPUXcwbTE2VHVua3ZyVk9fcEtEWVJDbV8tN3F1RjUzTWJpaWRLOUJEY3FrYkpRQW1TM3k1ZVJxXzBYcWZmMlhKWGpRd0xsZ0NLTlBuTDF5dWJVRjREQ2FzNUttMk9TNW1BRHVHeVBjSmQ2cE1jczZFaWhVbnFCTV9iYjJEeEtqWk1tZFk3Y3BWcHJiVnRnWkI3V2tGOVZoQ0ZUVUZCbFdZZURvMGMzWDYwXzBRa3F3STIyS0t3UzFlX1ZnSkNaRkJoR0ZSeFlteWFPaUhjREpXZnBQd25mOEdEVlhwS0E4anhNYVJuVGdvdW16ekZhSQ?oc=5)
 
@@ -52,7 +52,7 @@ Fonte: [Nurse Times](https://news.google.com/rss/articles/CBMikwJBVV95cUxPOFJKay
 
 2026-12-02
 
-Fonte: [ANSA](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYzNOSVEzdC1mQUZ1ZGFiOHdqdjlHbEJZb2hoY0dWSFZvN0pWc0ZJN0hCcGRsZlBoQU5jSWdrV0dVX0pHcDlYY2JaSC1IRFhoNkpPdFBDaC02WnlKWDFiS1UzbkZ2dWRqWDFHZUtycEJyRi1QYS1FelZBUGZJZnJ6TVJqWmRzYXhPa09CTXI5ckwwd2MwbVVPMGhyX3V2S3lXdG9aeWx0UjBjT0hKcUlmbEhWSjF5QWNDOHVDekNMZTNoU0JmQ2xTcVVQUGNqbldjM19JaHZhOGJmSmhnY25qajI2VzhYQ1p4aEtMWjdTTlN3eXJTQkVN?oc=5)
+Fonte: [ANSA](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYzNOSVEzdC1mQUZ1ZGFiOHdqdjlHbEJZb2hoY0dWSFZvN0pWc0ZJN0hCcGRsZlBoQU5jSWdrV0dVX0pHcDlYY2JaSC1IRFhoNkpPdFBDaC02WnlKWDFiS1UzbkZ2dWRqWDFHZUtycEJyRi1QYS1FelZBUGZJZnJ6TVJqWmRzYXhPa09CTXI5ckwwd2MwbVVPMGhyX3V2S3lXdG9aeWx0UjBjT0hKcUlmbEhWSjF5QWNDOHVDekNMZTNoU0JmQ2xTcVVQUGNqbldjM19JaHZhOGJmSmhnY25qajI2VzhYQ1p4aEtMWjdTTlN3eXJTQkVN?oc=5) · [ANSA](https://news.google.com/rss/articles/CBMilAJBVV95cUxNRXo4czd6WlM0ajlZeUVHczNqN2FIQ3BrR3NDWEtyczFwNlJHWlNvRTA1VnQ4OE9IRGpzQXhMMW9LRXJ0T19IbWFaNzRKcDNPVHlmZktYWGtoRUd3bUNTdXpVU2lDN1N5ZFZPLW9uUDRCdDJ1dmVvWEdlUHhvS3I2empObWxtR3RpZ3MteHI0cXl0NTlvMmx1MWZTQ0JKYTVWWk1XZEd1U2ZvaExJTnR0SEttb2syWnFnLURqOU51TGk1MlJ2cllQMmw2WjhFbVBpNmJCVTJ2SzZQcHZTSFdoc1JwMExvT2Y3dGgxNGQyRFVlZ1RQRGV1U2s1LU85bEowbHVJRHdYSDdMVnlPNTNxaXhyQnE?oc=5)
 
 ---
 
@@ -61,6 +61,14 @@ Fonte: [ANSA](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYzNOSVEzdC1mQ
 2026-12-01
 
 Fonte: [ANSA](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGR3UGdtMnVfMzhnSnBxSXZwZm5aMlk1WERsWGxvZ2trS0xXaVVNekJNQTBaZ19kVXhYYm03YWJqcW9hbnhZOXU4Z1ZDQ3pXNWlpaTNiT0VEQlFZV0dkdUxCM2FjaGZqMXlXeXF3UHVuejVJeGNiYm5kcGtSRGhLUHY3YnIwME56MEItRjRxY3p1Nm9CU3Nhel9OVzEtVDc4QkZvZWVFZTZhTjZ3b0paeGNXNWdfOVFiTUt1WnY4NmIxZjZHQlFOTFZpdzUzTFA4emNMMjdNVG5uRDBUemk3MFdpOXo5TWY4dk9VNGpB?oc=5)
+
+---
+
+### [Dal riposo negato all’equilibrio quotidiano: l’impatto dell’insonnia cronica sulla salute - In Terris](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlgtd0JITExuX3FLZjBKSzRrN0t5djJUWFA5c3BMSEVTbzdBVlBJNWFZajV1aGVqNXBUZTR0ZkEzUC1uNmZ4OUM0cEtjcDBFV21GTzhveVNDSHdocVJnYXRvV3h1QkgwTEFmNVVJRVhqMWpzanJmV19ZbDJBZlphb3B0cmh4NEpjODlBdWtfYzVUNDJEb1YyQ284cG9WQTR5bkhXbFNITEo4cHk0YUtwcjJhTlFJaTRWVG1rRQ?oc=5)
+
+2026-12-01
+
+Fonte: [In Terris](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlgtd0JITExuX3FLZjBKSzRrN0t5djJUWFA5c3BMSEVTbzdBVlBJNWFZajV1aGVqNXBUZTR0ZkEzUC1uNmZ4OUM0cEtjcDBFV21GTzhveVNDSHdocVJnYXRvV3h1QkgwTEFmNVVJRVhqMWpzanJmV19ZbDJBZlphb3B0cmh4NEpjODlBdWtfYzVUNDJEb1YyQ284cG9WQTR5bkhXbFNITEo4cHk0YUtwcjJhTlFJaTRWVG1rRQ?oc=5)
 
 ---
 

@@ -1,0 +1,62 @@
+---
+layout: default
+title: "Notizie su FIRES (febrile infection-related epilepsy syndrome)"
+parent: Notizie sulla salute
+nav_exclude: true
+description: "Notizie sulla salute su FIRES (febrile infection-related epilepsy syndrome). 3 notizie, 1 farmaci correlati."
+permalink: /news/febrile-infection-related-epilepsy-syndrome/
+last_modified_at: 2026-12-05
+---
+
+# Notizie su FIRES (febrile infection-related epilepsy syndrome)
+
+[← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quali notizie riguardano FIRES (febrile infection-related epilepsy syndrome)?">
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> conta attualmente <strong>3 notizie</strong> e 1 farmaci correlati.
+</p>
+
+<div class="key-takeaway">
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «FIRES» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Farmaci con un'indicazione prevista correlata</strong>
+<p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/clobazam/' | relative_url }}">Clobazam</a></li>
+</ul>
+</div>
+
+## Notizie correlate (3)
+
+### [Ace Combat 6: Fires of Liberation](https://news.google.com/rss/articles/CBMidEFVX3lxTE1TWm1kak53M2lVdGpMRzVVQl9FQ3o1bFFQNFBJbVJYeVU3eWZrS3g1S2RLR0w0R0ozYXk5S0tkcXNaVVZnUlZlV1NNbXV5RWMxc19pSHZKNTI1VTdubzVOSzRHc1FnU2Q3UUgtVjZjVjJYNVpq?oc=5)
+
+2026-12-05
+
+Fonte: [iCrewPlay.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE1TWm1kak53M2lVdGpMRzVVQl9FQ3o1bFFQNFBJbVJYeVU3eWZrS3g1S2RLR0w0R0ozYXk5S0tkcXNaVVZnUlZlV1NNbXV5RWMxc19pSHZKNTI1VTdubzVOSzRHc1FnU2Q3UUgtVjZjVjJYNVpq?oc=5)
+
+---
+
+### [Brazil: ash from the Amazon fires transformed into a mural - la Repubblica](https://news.google.com/rss/articles/CBMizAFBVV95cUxNRDhWdU8tbzlhOVM1eU1Sbm1oMjh2RE9lcnhYeEllVmRDYzF6TGxqV2dIV1pYVTM2TXlBNFpZdUdHM3EwZkN2Tzg3TWtqTFNlRng2QkVWenpWdGtrZFJPakw1SjRwMnYyNEVCOHU5UkFPb0RiLXhvaXYyOXA2WmY4aG9ZT2RDSVlTSERlT3hTaFlvUmxHM2QwbWZWU2duZU9pV1RITWZGaTh4eTlxTkhBRTY1RUhnT1J6SDlUTGdiUnJVcmVicElrRWNzUDc?oc=5)
+
+2026-12-05
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMizAFBVV95cUxNRDhWdU8tbzlhOVM1eU1Sbm1oMjh2RE9lcnhYeEllVmRDYzF6TGxqV2dIV1pYVTM2TXlBNFpZdUdHM3EwZkN2Tzg3TWtqTFNlRng2QkVWenpWdGtrZFJPakw1SjRwMnYyNEVCOHU5UkFPb0RiLXhvaXYyOXA2WmY4aG9ZT2RDSVlTSERlT3hTaFlvUmxHM2QwbWZWU2duZU9pV1RITWZGaTh4eTlxTkhBRTY1RUhnT1J6SDlUTGdiUnJVcmVicElrRWNzUDc?oc=5)
+
+---
+
+### [Florence Pugh Fires Back at Video Claiming She Used Plastic Surgery to Change Her Face: ‘Disturbing’ How ‘People Can’t Tell the Difference Between Aging and Surgery’](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jTER0Z2ltaXAtVkJIb0RyZVowRHVHaUNhQTJUQnFKN3pLbnV2TjB0ZGlFU1NqV19JYnJNM2xCMGI1SmNzUTY2VllKbFZKR3BLOUE?oc=5)
+
+2026-12-04
+
+Fonte: [IMDb](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jTER0Z2ltaXAtVkJIb0RyZVowRHVHaUNhQTJUQnFKN3pLbnV2TjB0ZGlFU1NqV19JYnJNM2xCMGI1SmNzUTY2VllKbFZKR3BLOUE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avvertenza</strong>: Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.
+</div>
