@@ -468,24 +468,24 @@
     {
       "url": "/news/doxofylline/",
       "title": "Notizie su Doxofylline",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Notizie su malattie cardiache (heart disease)",
-      "count": 4
+      "title": "Notizie su malattie cardiovascolari (heart disease)",
+      "count": 7
     }
   ],
   "/drugs/dronedarone/": [
     {
       "url": "/news/dronedarone/",
       "title": "Notizie su Dronedarone",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/stroke/",
       "title": "Notizie su ictus (stroke)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/dupilumab/": [
@@ -522,6 +522,18 @@
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Notizie su PLAN (pla2g6-associated neurodegeneration)",
       "count": 18
+    }
+  ],
+  "/drugs/ethambutol/": [
+    {
+      "url": "/news/ethambutol/",
+      "title": "Notizie su Ethambutol",
+      "count": 9
+    },
+    {
+      "url": "/news/meningococcal-infection/",
+      "title": "Notizie su meningite meningococcica (meningococcal infection)",
+      "count": 9
     }
   ],
   "/drugs/etoricoxib/": [
@@ -591,12 +603,12 @@
     {
       "url": "/news/flecainide/",
       "title": "Notizie su Flecainide",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/stroke/",
       "title": "Notizie su ictus (stroke)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/flucloxacillin/": [
@@ -909,12 +921,12 @@
     {
       "url": "/news/niclosamide/",
       "title": "Notizie su Niclosamide",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Notizie su malattie cardiache (heart disease)",
-      "count": 4
+      "title": "Notizie su malattie cardiovascolari (heart disease)",
+      "count": 7
     }
   ],
   "/drugs/nortriptyline/": [
@@ -1083,12 +1095,12 @@
     {
       "url": "/news/prulifloxacin/",
       "title": "Notizie su Prulifloxacin",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Notizie su malattie cardiache (heart disease)",
-      "count": 4
+      "title": "Notizie su malattie cardiovascolari (heart disease)",
+      "count": 7
     }
   ],
   "/drugs/rasagiline/": [

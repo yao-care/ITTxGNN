@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su malattie cardiache (heart disease)"
+title: "Notizie su malattie cardiovascolari (heart disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su malattie cardiache (heart disease). 4 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su malattie cardiovascolari (heart disease). 7 notizie, 3 farmaci correlati."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-06
 ---
 
-# Notizie su malattie cardiache (heart disease)
+# Notizie su malattie cardiovascolari (heart disease)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano malattie cardiache (heart disease)?">
-<strong>malattie cardiache (heart disease)</strong> conta attualmente <strong>4 notizie</strong> e 3 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano malattie cardiovascolari (heart disease)?">
+<strong>malattie cardiovascolari (heart disease)</strong> conta attualmente <strong>7 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «malattie cardiache» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «malattie cardiovascolari» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,13 +32,37 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «malattie ca
 </ul>
 </div>
 
-## Notizie correlate (4)
+## Notizie correlate (7)
+
+### [Prevenzione malattie cardiovascolari. Anche al “Ruggi” un’opera della Mostra Diffusa “Da Quore a Cuore”. - 105 Tv](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGItT2h5SmRvZGNMNzk4N0FQdHRiX29uVXNsMVltX3k5c2ZvU1NvakRqSW1pYU43d3V5WDNWb3F2bWprWURDM2RtNGowbVlDVE1kQV9udHZXUnZwRk5Hc1FhZkdoOW5KQW56RzViUFJqMVBpY05qVXJ2aThLeU9PR0JYUkZTbkdXX0hmUlZkNlRzSEVHYmtfZzBVTHRLZDQ3TTBwM0pCU1FDQmpDTUlyMVRtVVEwenRZMlRN?oc=5)
+
+2026-12-05
+
+Fonte: [105 Tv](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGItT2h5SmRvZGNMNzk4N0FQdHRiX29uVXNsMVltX3k5c2ZvU1NvakRqSW1pYU43d3V5WDNWb3F2bWprWURDM2RtNGowbVlDVE1kQV9udHZXUnZwRk5Hc1FhZkdoOW5KQW56RzViUFJqMVBpY05qVXJ2aThLeU9PR0JYUkZTbkdXX0hmUlZkNlRzSEVHYmtfZzBVTHRLZDQ3TTBwM0pCU1FDQmpDTUlyMVRtVVEwenRZMlRN?oc=5)
+
+---
 
 ### [Screening gratuito per le malattie cardiache nei bambini a Nghe An.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNkhvNGpMcF9qWXNzZy1KNzAxTjY2dmRObHVnQTRUQmdIUEtFMEtkeWQyYmRoblFIeHUzaEZBd0JPZDlTYUJ0RlJ0UlF3Z0E0NVo0d3BrTExSS1A2NEx6b0lENi1kZG4zMmFQZFk1dUlud1dyeGtkWE8zVGxDTF9KU2xDWHF6QzA?oc=5)
 
 2026-12-05
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNkhvNGpMcF9qWXNzZy1KNzAxTjY2dmRObHVnQTRUQmdIUEtFMEtkeWQyYmRoblFIeHUzaEZBd0JPZDlTYUJ0RlJ0UlF3Z0E0NVo0d3BrTExSS1A2NEx6b0lENi1kZG4zMmFQZFk1dUlud1dyeGtkWE8zVGxDTF9KU2xDWHF6QzA?oc=5)
+
+---
+
+### [Malattie cardiache, renali e metaboliche: perché è necessario gestirle simultaneamente?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQnN2dW9rTllSaGtTRUVZSEktUWxZX2JWS3ZxdDhwZkdlSjhZamoxb1NvZFh1aXJfWnpVX0FDNmpCc1pBclBoNGhJYzVTVlpYUWt5LWVJZXQzeW1MU2FfZkI4WDhxZ25XTldET0FJR0hrWkFxdFFNNHlOeHYwNlFpaGZWcXo3WGdyUWln?oc=5)
+
+2026-12-05
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQnN2dW9rTllSaGtTRUVZSEktUWxZX2JWS3ZxdDhwZkdlSjhZamoxb1NvZFh1aXJfWnpVX0FDNmpCc1pBclBoNGhJYzVTVlpYUWt5LWVJZXQzeW1MU2FfZkI4WDhxZ25XTldET0FJR0hrWkFxdFFNNHlOeHYwNlFpaGZWcXo3WGdyUWln?oc=5)
+
+---
+
+### [Cerimonia di apertura del programma gratuito di screening per le malattie cardiache nei bambini a Nghe An.](https://news.google.com/rss/articles/CBMipAFBVV95cUxOM1lfV0NGVFFlNFhrclY2SklLbWc1TnJiZzlLYnVCMW5JaFVsQ2RFY09NM0IySW5mZFhqcEJaMG9EZXRwS1Y3OEJfUUdIM1Z5RmdaQjhSSlNla001Ylo4M3VuQUcxckpjWjZ4YTNORTlwUWZOUmdsRmRMUVpvbjRodGJDcHRiM19NWnMxeHlWbUFKNVB1Qng3dEZnbHVjX3BMNFRSTA?oc=5)
+
+2026-12-05
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOM1lfV0NGVFFlNFhrclY2SklLbWc1TnJiZzlLYnVCMW5JaFVsQ2RFY09NM0IySW5mZFhqcEJaMG9EZXRwS1Y3OEJfUUdIM1Z5RmdaQjhSSlNla001Ylo4M3VuQUcxckpjWjZ4YTNORTlwUWZOUmdsRmRMUVpvbjRodGJDcHRiM19NWnMxeHlWbUFKNVB1Qng3dEZnbHVjX3BMNFRSTA?oc=5)
 
 ---
 

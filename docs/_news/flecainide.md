@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Flecainide. 9 indicazioni previste."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Notizie su Flecainide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Flecainide?">
-<strong>Flecainide</strong> conta attualmente <strong>3 notizie</strong> e 9 indicazioni previste.
+<strong>Flecainide</strong> conta attualmente <strong>4 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Flecainide con le ul
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (3)
+## Notizie correlate (4)
+
+### [L'ansia aumenta il rischio di ictus del 71%: i pazienti cardiopatici non devono sottovalutare il problema.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOY3N6bFZpTHpzc2ZoR3hIZ29XcnViTlE2YlVfZTYtaWpnUnJRbmJvV09rQkJtcEwwMTJBemkyenJqb0pnSGVhRXBfSTEtN1kxMUlocnc2OWMxak5pM0pBRnBoNHh3UXRkOEVmeURwc0NMUmcxNXp4UnJUWVg1R2VackVoclVjQ1JGT1ZRemxncWE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOY3N6bFZpTHpzc2ZoR3hIZ29XcnViTlE2YlVfZTYtaWpnUnJRbmJvV09rQkJtcEwwMTJBemkyenJqb0pnSGVhRXBfSTEtN1kxMUlocnc2OWMxak5pM0pBRnBoNHh3UXRkOEVmeURwc0NMUmcxNXp4UnJUWVg1R2VackVoclVjQ1JGT1ZRemxncWE?oc=5)
+
+---
 
 ### [Freddo improvviso, cuore a rischio per infarti e ictus: sintomi, chi è più a rischio e come difendersi - Il Messaggero](https://news.google.com/rss/articles/CBMitwFBVV95cUxQbzVwWmV5TmtCZzB5NmQzc3pPYmtzWlBmSXROV1RFSmZDUWs2aHo1RU1iVmpzT01HTzNkSDNlOUhnQU9MUTlndzR1SEhBdlJVR1ZtMUlRbTlfT0xyX3BXV2RobE1fUkppQXhiRVNVUGhab0JfYlRfQVVIdnFGZjhMWkxJb3U3TU96ZU41TDItNi1WQ1o0eUdwaWJFdHZ0V1Bpa1pOVFhBRTZ4c0hLazdEakV3NWFSaTDSAbQBQVVfeXFMTVZQeF9ZTFg2RWxXVmN2UDB4angwWXNKTnhfN2RDZ3V0RTJjTjJLRE5ELXR6MDIySU9LaDh4T3c0SWY1NWdUQ1F6alNtUXZwZTRmcE1Ka2NNSWptWVZzMTB6RFpTUEhkbDdiYnhvNXVHa2tqaGduaHhnQ2dCVHFZZEFkOEptNEdTMTNLOTFPUk1mVURaTk5PUlp2YXlRV2YtU1owdkhHeFNWUVE2TV9MNjB3WDFz?oc=5)
 

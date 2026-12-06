@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Doxofylline?">
-<strong>Doxofylline</strong> conta attualmente <strong>4 notizie</strong> e 10 indicazioni previste.
+<strong>Doxofylline</strong> conta attualmente <strong>7 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Doxofylline con le u
 <p><a href="{{ '/drugs/doxofylline/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (4)
+## Notizie correlate (7)
+
+### [Prevenzione malattie cardiovascolari. Anche al “Ruggi” un’opera della Mostra Diffusa “Da Quore a Cuore”. - 105 Tv](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGItT2h5SmRvZGNMNzk4N0FQdHRiX29uVXNsMVltX3k5c2ZvU1NvakRqSW1pYU43d3V5WDNWb3F2bWprWURDM2RtNGowbVlDVE1kQV9udHZXUnZwRk5Hc1FhZkdoOW5KQW56RzViUFJqMVBpY05qVXJ2aThLeU9PR0JYUkZTbkdXX0hmUlZkNlRzSEVHYmtfZzBVTHRLZDQ3TTBwM0pCU1FDQmpDTUlyMVRtVVEwenRZMlRN?oc=5)
+
+2026-12-05 <span class="news-indication-tag">malattie cardiovascolari</span>
+
+<span class="news-basis">Collegamento: “malattie cardiovascolari” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
+
+Fonte: [105 Tv](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGItT2h5SmRvZGNMNzk4N0FQdHRiX29uVXNsMVltX3k5c2ZvU1NvakRqSW1pYU43d3V5WDNWb3F2bWprWURDM2RtNGowbVlDVE1kQV9udHZXUnZwRk5Hc1FhZkdoOW5KQW56RzViUFJqMVBpY05qVXJ2aThLeU9PR0JYUkZTbkdXX0hmUlZkNlRzSEVHYmtfZzBVTHRLZDQ3TTBwM0pCU1FDQmpDTUlyMVRtVVEwenRZMlRN?oc=5)
+
+---
 
 ### [Screening gratuito per le malattie cardiache nei bambini a Nghe An.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNkhvNGpMcF9qWXNzZy1KNzAxTjY2dmRObHVnQTRUQmdIUEtFMEtkeWQyYmRoblFIeHUzaEZBd0JPZDlTYUJ0RlJ0UlF3Z0E0NVo0d3BrTExSS1A2NEx6b0lENi1kZG4zMmFQZFk1dUlud1dyeGtkWE8zVGxDTF9KU2xDWHF6QzA?oc=5)
 
@@ -51,6 +61,26 @@ Questa pagina combina le indicazioni previste dall’IA per Doxofylline con le u
 <span class="news-basis">Collegamento: “malattie cardiache” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNkhvNGpMcF9qWXNzZy1KNzAxTjY2dmRObHVnQTRUQmdIUEtFMEtkeWQyYmRoblFIeHUzaEZBd0JPZDlTYUJ0RlJ0UlF3Z0E0NVo0d3BrTExSS1A2NEx6b0lENi1kZG4zMmFQZFk1dUlud1dyeGtkWE8zVGxDTF9KU2xDWHF6QzA?oc=5)
+
+---
+
+### [Malattie cardiache, renali e metaboliche: perché è necessario gestirle simultaneamente?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQnN2dW9rTllSaGtTRUVZSEktUWxZX2JWS3ZxdDhwZkdlSjhZamoxb1NvZFh1aXJfWnpVX0FDNmpCc1pBclBoNGhJYzVTVlpYUWt5LWVJZXQzeW1MU2FfZkI4WDhxZ25XTldET0FJR0hrWkFxdFFNNHlOeHYwNlFpaGZWcXo3WGdyUWln?oc=5)
+
+2026-12-05 <span class="news-indication-tag">malattie cardiache</span>
+
+<span class="news-basis">Collegamento: “malattie cardiache” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQnN2dW9rTllSaGtTRUVZSEktUWxZX2JWS3ZxdDhwZkdlSjhZamoxb1NvZFh1aXJfWnpVX0FDNmpCc1pBclBoNGhJYzVTVlpYUWt5LWVJZXQzeW1MU2FfZkI4WDhxZ25XTldET0FJR0hrWkFxdFFNNHlOeHYwNlFpaGZWcXo3WGdyUWln?oc=5)
+
+---
+
+### [Cerimonia di apertura del programma gratuito di screening per le malattie cardiache nei bambini a Nghe An.](https://news.google.com/rss/articles/CBMipAFBVV95cUxOM1lfV0NGVFFlNFhrclY2SklLbWc1TnJiZzlLYnVCMW5JaFVsQ2RFY09NM0IySW5mZFhqcEJaMG9EZXRwS1Y3OEJfUUdIM1Z5RmdaQjhSSlNla001Ylo4M3VuQUcxckpjWjZ4YTNORTlwUWZOUmdsRmRMUVpvbjRodGJDcHRiM19NWnMxeHlWbUFKNVB1Qng3dEZnbHVjX3BMNFRSTA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">malattie cardiache</span>
+
+<span class="news-basis">Collegamento: “malattie cardiache” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOM1lfV0NGVFFlNFhrclY2SklLbWc1TnJiZzlLYnVCMW5JaFVsQ2RFY09NM0IySW5mZFhqcEJaMG9EZXRwS1Y3OEJfUUdIM1Z5RmdaQjhSSlNla001Ylo4M3VuQUcxckpjWjZ4YTNORTlwUWZOUmdsRmRMUVpvbjRodGJDcHRiM19NWnMxeHlWbUFKNVB1Qng3dEZnbHVjX3BMNFRSTA?oc=5)
 
 ---
 
