@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su varicella (chickenpox)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su varicella (chickenpox). 1 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su varicella (chickenpox). 3 notizie, 1 farmaci correlati."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Notizie su varicella (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano varicella (chickenpox)?">
-<strong>varicella (chickenpox)</strong> conta attualmente <strong>1 notizie</strong> e 1 farmaci correlati.
+<strong>varicella (chickenpox)</strong> conta attualmente <strong>3 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «varicella»
 </ul>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (3)
+
+### [A 39 anni il virus della varicella gli sta distruggendo la retina](https://news.google.com/rss/articles/CBMitwFBVV95cUxPN2dSbUdWd3hRRTdQeElvamk1VkRyVWtZWF9ldGIzcDBYYWFCYURhdkJPT0hjaEh6V0VhQllwWFZUcE9RcWV3LTNfSURjQW11dkVUbEJsdTRSX3pQSk1mTm0tY2Jzd1JNRUlLUHNDRzNmdkgtUGk5NEFlUlhZOVNMNkh4amkxNzF5WHFTdVY2bWE5WUtLLUtFV2xrejJNRTVSYkRIYkdNTVhmNTk3b0R4SDlpallrbzg?oc=5)
+
+2026-12-04
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMitwFBVV95cUxPN2dSbUdWd3hRRTdQeElvamk1VkRyVWtZWF9ldGIzcDBYYWFCYURhdkJPT0hjaEh6V0VhQllwWFZUcE9RcWV3LTNfSURjQW11dkVUbEJsdTRSX3pQSk1mTm0tY2Jzd1JNRUlLUHNDRzNmdkgtUGk5NEFlUlhZOVNMNkh4amkxNzF5WHFTdVY2bWE5WUtLLUtFV2xrejJNRTVSYkRIYkdNTVhmNTk3b0R4SDlpallrbzg?oc=5)
+
+---
+
+### [Varicella negli adulti: non sottovalutate il rischio di gravi complicazioni.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWFwRjR4eUQtSjhMazQyZHRCRVhBYjFHUjV3UjVfa0dFWmF5aERDV3BXcERxenVqRkpqTGdHVzA0MV9WbkxRRDY5VmlrNW8zQjltanF1ckR4WUIySDc3UWRkWTFvYnZQTVlwSXlNYWJiWGwzQzdMVTRqcnFFU1BMVGxDYS0wa2dFT0FwWFE0ZFRsR28?oc=5)
+
+2026-12-03
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWFwRjR4eUQtSjhMazQyZHRCRVhBYjFHUjV3UjVfa0dFWmF5aERDV3BXcERxenVqRkpqTGdHVzA0MV9WbkxRRDY5VmlrNW8zQjltanF1ckR4WUIySDc3UWRkWTFvYnZQTVlwSXlNYWJiWGwzQzdMVTRqcnFFU1BMVGxDYS0wa2dFT0FwWFE0ZFRsR28?oc=5)
+
+---
 
 ### [Perché la varicella tende a diventare più grave negli adulti?](https://news.google.com/rss/articles/CBMie0FVX3lxTFA4d0Y4bk96aXdMSzZucGlSblZEalNxN0xEaGRaaUx3c1ZsNjlGOFBnYWdJSjBPTjNoWGRpeUZKRXQ4bDk0LWtmdEtvN2NYQS1VdkhuSkN3ODdWeE9HMDZ5YTBLWTVPNG9VOURCdzVMWHFWcGR6OXdnUWFnSQ?oc=5)
 

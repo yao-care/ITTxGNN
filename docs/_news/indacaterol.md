@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Indacaterol. 10 indicazioni previste."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Notizie su Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Indacaterol?">
-<strong>Indacaterol</strong> conta attualmente <strong>11 notizie</strong> e 10 indicazioni previste.
+<strong>Indacaterol</strong> conta attualmente <strong>12 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Indacaterol con le u
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (11)
+## Notizie correlate (12)
 
 ### [I medici sconsigliano di sottovalutare il mal di testa persistente.](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdm5uc3N5N0hqbHBjQlU4NDlsVTY0VkY0c2IwVHlVV0FaaWdITkRCQ1ZYd2xXTUNBenNhYzMtOXBHZzdMTWlZX09JdFdQY0Q5ZDJoZVdLbUFfemhWT3RvOExpZUdiRWdnX1l4ZmNjSEpFamlERlBkalFjSXNCaFo5b2dGaWtVU0FZUnpyanVXbWVTdw?oc=5)
 
@@ -61,6 +61,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdm5uc3N
 <span class="news-basis">Collegamento: “anafilassi” → indicazione prevista «anaphylaxis» (L5)</span>
 
 Fonte: [CataniaToday](https://news.google.com/rss/articles/CBMilwFBVV95cUxOelNTYjRpSzYzbnVlUHRTcmt0OXZQaGwwcTZheXpZVURBaV9jaXdPNElET2V2b2pJQ1dpbTJuQ21CZXB4Y2Vsd04zR3JPMnk3SXE3UUFzbzZlLVJPRlJncE5OVVN1Vm8wdFk3YmlELWZiclV4c004Z0FVbmpKRlE1VFJzT0R4eXZwUFVDdkhYTDJyX3VRV1dR?oc=5)
+
+---
+
+### [Un uomo di 58 anni, che soffriva di mal di testa e vista offuscata, ha scoperto di avere un tumore ipofisario di 3 cm.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcEVYUl90QzMwNU5qQ1JIckMzSFVkZXB6UHlRZElBWjBka19fRXNTck5MdnN6bUUyUlFhakpQTzhzQkdIX09wZDJaMzNLM3ZzN0JEcnZCYUl6NGtPTVp4Ty1qdFJUdS1oQUROcTZ2d0p3ODlFZHJZcGZyZ2ZhY1ZWTjM3SjBuenJ4U0t4ME40M1hSdw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">tumore ipofisario</span> <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcEVYUl90QzMwNU5qQ1JIckMzSFVkZXB6UHlRZElBWjBka19fRXNTck5MdnN6bUUyUlFhakpQTzhzQkdIX09wZDJaMzNLM3ZzN0JEcnZCYUl6NGtPTVp4Ty1qdFJUdS1oQUROcTZ2d0p3ODlFZHJZcGZyZ2ZhY1ZWTjM3SjBuenJ4U0t4ME40M1hSdw?oc=5)
 
 ---
 

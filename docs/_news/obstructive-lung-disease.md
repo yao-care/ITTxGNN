@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su BPCO (obstructive lung disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su BPCO (obstructive lung disease). 5 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su BPCO (obstructive lung disease). 11 notizie, 1 farmaci correlati."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Notizie su BPCO (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano BPCO (obstructive lung disease)?">
-<strong>BPCO (obstructive lung disease)</strong> conta attualmente <strong>5 notizie</strong> e 1 farmaci correlati.
+<strong>BPCO (obstructive lung disease)</strong> conta attualmente <strong>11 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «BPCO» ed e
 </ul>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (11)
 
 ### [Bpco, oppioidi e farmaci per il dolore neuropatico](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQzd2YkhRdUdTUXZqLS1PWWZDZ29XTnZrWEV5a0twR0ItVnBtb2RIQTd1VEpKMEd3czc3UmVUSDJ5MkVNWEhZOGtkVXhFLUJPT0VYMS1WU1RPNGxpa0lCTlNFLVR6YkhFMzd3QVlZeTVtckx0T2wzR21Ha2h0UVJJLUZhYUFxeWk1ZnpWSC1WSHNDWXlBS0RvOEF6dHRYaWFnR2w5X3VjeHZYWkV2aHRySTc0V2ZUQ1FrX2lDaG5iTXM2eXRORXFxbzhVRkk4S25tZ0RnaHBFRk9pblNxancwXzRBN001cUVuZmVzUHZSblZGYUlka3I1bkFB?oc=5)
 
@@ -45,6 +45,54 @@ Fonte: [Farmacista33](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQzd2Y
 2026-12-04
 
 Fonte: [Doctor33](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcVhQRlZ0eXJGc0U1SlRhSE5HV2lJajk3NjNQWG0yQ0ZVVUVUVG1UZHVFa2dCMUZtczJwdmVGV3dHUVBxUEVZYzg3MExIaU9namNHYVBMRW9VSUJ3US1vRzBxMU5Za2pIak90Q0hXckVWVnVkTUNmOC1VUEFIUFptUmNvaUZMS3NHTE5ObDZJdkpnVmZFZzQ2MUx2ZkwxOVI5UGhtN3B2TlNYVVJlV3k4NXRxMlZWbVBySDFxTlZTRTNFdkpZTGh2MU5GV0ZjdFFtRWJkNw?oc=5)
+
+---
+
+### [BPCO. “Ecco come la Medicina di Precisione può restituire il respiro e la quotidianità”](https://news.google.com/rss/articles/CBMisgFBVV95cUxNSVFIOHhKTE5lUjBJTEk3MGdWWjFxWVpHWlNlNFl2TFNuZGpzVUk5VEpGbHdoSHJjWkhHdjEwaGE2UjFVRW1jclU5UjhIczZDWjBKYlR1bnhsdVJqRy1Ta0ZNOThKczhkRnZFMTFjajlVRUFZOGoycWRFSmc5b3NIdGpnX3JVOXhNR1g5SHp3VEx2OGNSaEc2U2d5dXRIeDZBekgxd0JqTU0xV3NRb3ByTk5R0gG3AUFVX3lxTE1KN3hmZWUzUkRpelZfVFRXMTJMaXVTeHpfWU9RQkNpWWhzeHlpaUZKUUQyd0FFWFR2NE1BT25nUFJER3pQOGVSWHU1YXI5VjI4OU1QeGpIdWlBSDZPTEtaTlRKZmhLT2U2Q2VLdnRLc2pQU1NZWHRUMHFsWE5Wc0UydW9OSG9Ia3lBaFlzcEhJYWJPc3ZvOW9aUjJRT0xVUEJacGtIeXVrTjUxdFhRcDY2TzNaT3FkSQ?oc=5)
+
+2026-12-03
+
+Fonte: [clicMedicina](https://news.google.com/rss/articles/CBMisgFBVV95cUxNSVFIOHhKTE5lUjBJTEk3MGdWWjFxWVpHWlNlNFl2TFNuZGpzVUk5VEpGbHdoSHJjWkhHdjEwaGE2UjFVRW1jclU5UjhIczZDWjBKYlR1bnhsdVJqRy1Ta0ZNOThKczhkRnZFMTFjajlVRUFZOGoycWRFSmc5b3NIdGpnX3JVOXhNR1g5SHp3VEx2OGNSaEc2U2d5dXRIeDZBekgxd0JqTU0xV3NRb3ByTk5R0gG3AUFVX3lxTE1KN3hmZWUzUkRpelZfVFRXMTJMaXVTeHpfWU9RQkNpWWhzeHlpaUZKUUQyd0FFWFR2NE1BT25nUFJER3pQOGVSWHU1YXI5VjI4OU1QeGpIdWlBSDZPTEtaTlRKZmhLT2U2Q2VLdnRLc2pQU1NZWHRUMHFsWE5Wc0UydW9OSG9Ia3lBaFlzcEhJYWJPc3ZvOW9aUjJRT0xVUEJacGtIeXVrTjUxdFhRcDY2TzNaT3FkSQ?oc=5)
+
+---
+
+### [BPCO eosinofila, mepolizumab riduce le riacutizzazioni - Medico e paziente](https://news.google.com/rss/articles/CBMijwFBVV95cUxPT09ZT0xJTENLdk5LT3hDMWdmWVVtbldpQkQxaEJQbjJObnZNWHZpcWs4d0tJWFdXY1J3U2JhWVktVUN2T0hQbEVZWUg5Yl9ob0FvUGtzeER5LVVxREpuUWlTd0F1M21ucVZfdC1Qbl9Nazl5Vzk2VEVTTGYyeXZ4Z1QwbWhneU02TTBvWXp4aw?oc=5)
+
+2026-12-03
+
+Fonte: [Medico e paziente](https://news.google.com/rss/articles/CBMijwFBVV95cUxPT09ZT0xJTENLdk5LT3hDMWdmWVVtbldpQkQxaEJQbjJObnZNWHZpcWs4d0tJWFdXY1J3U2JhWVktVUN2T0hQbEVZWUg5Yl9ob0FvUGtzeER5LVVxREpuUWlTd0F1M21ucVZfdC1Qbl9Nazl5Vzk2VEVTTGYyeXZ4Z1QwbWhneU02TTBvWXp4aw?oc=5)
+
+---
+
+### [Medicina di precisione: l’importanza della caratterizzazione del paziente nel Bpco](https://news.google.com/rss/articles/CBMipgFBVV95cUxOX1R0MzNnR1haYTFWLU5VMGx2M2t4U3FmV3h6bWF5bFgtbzlWWnJMTnhYV1dVV2NaMFh2RzdmQ1M2U1VFSEhCdi01alBfaFF3RVNMOE5jaTVkc2k3bGxxdVE4U3ZjVEZvQ1pHTGRSZldPWGZUQ3JrR2dBcHZPN3k3NlNmVUhVaEpsbld5aUlyZ0RvaFozSEg3QWU4VExGcFBtWVJEUjVB?oc=5)
+
+2026-12-03
+
+Fonte: [V-news.it](https://news.google.com/rss/articles/CBMipgFBVV95cUxOX1R0MzNnR1haYTFWLU5VMGx2M2t4U3FmV3h6bWF5bFgtbzlWWnJMTnhYV1dVV2NaMFh2RzdmQ1M2U1VFSEhCdi01alBfaFF3RVNMOE5jaTVkc2k3bGxxdVE4U3ZjVEZvQ1pHTGRSZldPWGZUQ3JrR2dBcHZPN3k3NlNmVUhVaEpsbld5aUlyZ0RvaFozSEg3QWU4VExGcFBtWVJEUjVB?oc=5)
+
+---
+
+### [Bpco, la giusta terapia personalizzata cambia la vita del paziente](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV0pZb2swbzl3ZS1VYkdsVGlIUl9ZSG4wdWZ1NnhCd2MzQWFVR0FhV0VHLVlnbVNOR1RkQU10UDZ0WWxfVDVYOVU2R1ZtaWFLSFJQX2tfaGVxV0lvR20zNHI1a3IxbW1HZFB0MXdkczlyZEFIWFVxeFB6WXV6dEd0ZGFPSWlmYUVzaEt0TDJBb3Nwc1dxVzYyc2ZKRG9yZlFaNzhmNlFWaWlCamdCY0dVMlQ2VmNsQVozTFpkOHFlZVBvVV81eTE5bV90RGRYWHZVc18xanFQLUhSNlllbmQ1WTZ1X1dySjN6RmZGYl9lTTlKU2M?oc=5)
+
+2026-12-03
+
+Fonte: [Padova24Ore](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV0pZb2swbzl3ZS1VYkdsVGlIUl9ZSG4wdWZ1NnhCd2MzQWFVR0FhV0VHLVlnbVNOR1RkQU10UDZ0WWxfVDVYOVU2R1ZtaWFLSFJQX2tfaGVxV0lvR20zNHI1a3IxbW1HZFB0MXdkczlyZEFIWFVxeFB6WXV6dEd0ZGFPSWlmYUVzaEt0TDJBb3Nwc1dxVzYyc2ZKRG9yZlFaNzhmNlFWaWlCamdCY0dVMlQ2VmNsQVozTFpkOHFlZVBvVV81eTE5bV90RGRYWHZVc18xanFQLUhSNlllbmQ1WTZ1X1dySjN6RmZGYl9lTTlKU2M?oc=5)
+
+---
+
+### [Salute Bpco | De Grazia Gsk Italia medicina di precisione esprime suo potenziale se caratterizziamo pazienti - Zazoom Social News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZVhubmRFN3hNcWxwM0tsbmpWRmV4LVhoTDk4Vnd3dm1jdnpmdS1wZkdsNkNvUXhYNUVydEdYSzd4RmpPT1drVU95a2xybTFPUFgxTGRyaHRPX1laUXhFcWhyT0pzUU44SGc3XzBzbzFfUzJ3Q3c0bUdhMmNHRXZ6WHZzajFKSWxQRHkyZFRoZG95enA3MDczNkR2Z1Vvb1NyZGw3WnFWNzVqWHN1YWd6ZE1zUFl3Nk9BMVV1NUdxZ1pkZG5JWGNETzd3Y3RHSWdicktCVEN3dUc5MGlRXzBBUUQyQQ?oc=5)
+
+2026-12-03
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZVhubmRFN3hNcWxwM0tsbmpWRmV4LVhoTDk4Vnd3dm1jdnpmdS1wZkdsNkNvUXhYNUVydEdYSzd4RmpPT1drVU95a2xybTFPUFgxTGRyaHRPX1laUXhFcWhyT0pzUU44SGc3XzBzbzFfUzJ3Q3c0bUdhMmNHRXZ6WHZzajFKSWxQRHkyZFRoZG95enA3MDczNkR2Z1Vvb1NyZGw3WnFWNzVqWHN1YWd6ZE1zUFl3Nk9BMVV1NUdxZ1pkZG5JWGNETzd3Y3RHSWdicktCVEN3dUc5MGlRXzBBUUQyQQ?oc=5)
+
+---
+
+### [Salute verso la medicina di precisione in Bpco | riacutizzazioni ridotte con anticorpo monoclonale - Zazoom Social News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcjI3cmlQVm5VLUdjWUtaamc3QUp5QU1GSHBKZzF3ZzhQd2xRUFpjLVpyN1dNZ19Ic3hSUTFtTjdON0d1SlA3SHNkUXZZaWU0Q3QwbkpyQXFnb1FCZTQ4OUhSWDVRblJJZ3VkRC13QXFaSkU3d2xVemtUbHlxOWZNR2JRc192SGY0eldqTVFCdkJNRHF0S0hpWjFWaG5BOEYzYVRFdVNtczZySGh0SWNEWVZvdDZad01mQ0xPR3liLTFlYjVJLUpxOFdBLURrQlBzeUpPdDln?oc=5)
+
+2026-12-03
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcjI3cmlQVm5VLUdjWUtaamc3QUp5QU1GSHBKZzF3ZzhQd2xRUFpjLVpyN1dNZ19Ic3hSUTFtTjdON0d1SlA3SHNkUXZZaWU0Q3QwbkpyQXFnb1FCZTQ4OUhSWDVRblJJZ3VkRC13QXFaSkU3d2xVemtUbHlxOWZNR2JRc192SGY0eldqTVFCdkJNRHF0S0hpWjFWaG5BOEYzYVRFdVNtczZySGh0SWNEWVZvdDZad01mQ0xPR3liLTFlYjVJLUpxOFdBLURrQlBzeUpPdDln?oc=5) · [Adnkronos](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRDA4OTRJS0owcjYtdFJEN25PY1F2UFd2eU14Q1hBZUFlOVJ6UWVYaThlSkFHLUxPQnZfb0dlTVpaYkNzbnQtdGI5cTBJUnNaTXl1MWhmcWF1RVc3Q1pSZklON1hwbnNaOG96VTlIYVctczQybkx4Ulp6SmZ2bEppLXhqU09ob2xYM1lHNkg3M0N2aDhLWFhCdHpEUmxvNF9rZVBDVG1SbjRueW45VlZCWXFOOUE3Y2dtTFUtVnRtX3N1aVcwb0Z3YmZVWTRVRVJIWGw0OTMxOV8yQlBWdm9hMzFrcnpKZlE?oc=5)
 
 ---
 

@@ -1,0 +1,110 @@
+---
+layout: default
+title: "Notizie su tumori del sangue (hematopoietic and lymphoid system neoplasm)"
+parent: Notizie sulla salute
+nav_exclude: true
+description: "Notizie sulla salute su tumori del sangue (hematopoietic and lymphoid system neoplasm). 9 notizie, 1 farmaci correlati."
+permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
+last_modified_at: 2026-12-06
+---
+
+# Notizie su tumori del sangue (hematopoietic and lymphoid system neoplasm)
+
+[← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quali notizie riguardano tumori del sangue (hematopoietic and lymphoid system neoplasm)?">
+<strong>tumori del sangue (hematopoietic and lymphoid system neoplasm)</strong> conta attualmente <strong>9 notizie</strong> e 1 farmaci correlati.
+</p>
+
+<div class="key-takeaway">
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tumori del sangue» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Farmaci con un'indicazione prevista correlata</strong>
+<p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Moxifloxacin</a></li>
+</ul>
+</div>
+
+## Notizie correlate (9)
+
+### [Ricerca e cura dei tumori del sangue, gli studenti scendono in piazza con l’Ail - La Nuova Sardegna](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSlVUb2Z2S2lzYWZOcFd0TmtuTGUzRno2LVpfR3h5Zy1lQUUwYjJBUm9za1JHZGhkNkt2Q1hsdE14RmVfNUNZYXlpckttYkQycXhmUndZYWcyczdCNUhMeFFRVzR0ZnRYNVpHREtYVmYzbjFSdFNaWVZTV20tRWJNZE9JYWVsejVGSkEzb0RDNERnY1VadVFacTBYTzBSZlQ3R3VHZ194cXptTmVIaUphYlRtWnNaUTlkVWhaUl9fZnkxQUlieGk1ZHgyMTZidw?oc=5)
+
+2026-12-05
+
+Fonte: [La Nuova Sardegna](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSlVUb2Z2S2lzYWZOcFd0TmtuTGUzRno2LVpfR3h5Zy1lQUUwYjJBUm9za1JHZGhkNkt2Q1hsdE14RmVfNUNZYXlpckttYkQycXhmUndZYWcyczdCNUhMeFFRVzR0ZnRYNVpHREtYVmYzbjFSdFNaWVZTV20tRWJNZE9JYWVsejVGSkEzb0RDNERnY1VadVFacTBYTzBSZlQ3R3VHZ194cXptTmVIaUphYlRtWnNaUTlkVWhaUl9fZnkxQUlieGk1ZHgyMTZidw?oc=5)
+
+---
+
+### [Stelle di Natale AIL | dal 4 all’8 dicembre torna il fiore della solidarietà contro i tumori del sangue - Zazoom Social News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWGhkN3ZxYWJxZ3J3Z1VtQllFck1sZlNQV0dLcDlzd3ZCczJpNTlSVG56N2pKc20tN3FEanFzZVJCYzd6WVl0eE9ueDR6bEhIemtXaGZsQmM2UUJMeVN3dUVDOWJya1FNNzdCSlkzZzc5U0o5RDNldElxZGNvdzh1T01vdDVHZjdvRjBIelVXMkxkZGpndVJncURiYmxmYWFSeHVKd05MRXdjTWdOV3RFZGhFUmNpVkJ3RHBMaW93VUNwd2kwOWQ4UjZFRGhHRWhTODdMX1lQT3RGWFk?oc=5)
+
+2026-12-04
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWGhkN3ZxYWJxZ3J3Z1VtQllFck1sZlNQV0dLcDlzd3ZCczJpNTlSVG56N2pKc20tN3FEanFzZVJCYzd6WVl0eE9ueDR6bEhIemtXaGZsQmM2UUJMeVN3dUVDOWJya1FNNzdCSlkzZzc5U0o5RDNldElxZGNvdzh1T01vdDVHZjdvRjBIelVXMkxkZGpndVJncURiYmxmYWFSeHVKd05MRXdjTWdOV3RFZGhFUmNpVkJ3RHBMaW93VUNwd2kwOWQ4UjZFRGhHRWhTODdMX1lQT3RGWFk?oc=5)
+
+---
+
+### [Tumori del sangue: tornano nelle piazze italiane le Stelle di Natale Ail - la Repubblica](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbURZdWhXOUllaGlZZUd3aURZcWxmcmEyZm1NaDBTa1hnT1M3VEszcjFFVjJZdjM0LTNDblF0aEFHLW41elBzUnpOMkVVSEt6dDl3U1NJMHVCQ005ZzRuVnNoWmdvR1RCSlNzYVBNSE1qdHFrZThneEVTZmVGWk8teUhiOU92N1c2TURtaTVyajVpUUZnTW04YUZCS211NS1rT3U4RGE2blJqQzc1S25Ma3IyX0pJMEc1a0lna0VtelQ4QVBPTEtQUA?oc=5)
+
+2026-12-03
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbURZdWhXOUllaGlZZUd3aURZcWxmcmEyZm1NaDBTa1hnT1M3VEszcjFFVjJZdjM0LTNDblF0aEFHLW41elBzUnpOMkVVSEt6dDl3U1NJMHVCQ005ZzRuVnNoWmdvR1RCSlNzYVBNSE1qdHFrZThneEVTZmVGWk8teUhiOU92N1c2TURtaTVyajVpUUZnTW04YUZCS211NS1rT3U4RGE2blJqQzc1S25Ma3IyX0pJMEc1a0lna0VtelQ4QVBPTEtQUA?oc=5)
+
+---
+
+### [RAINEWS * SALUTE: «STELLE DI NATALE AIL: DAL 4 ALL’8 DICEMBRE TORNA LA SOLIDARIETÀ CONTRO I TUMORI DEL SANGUE - agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOEl2aTdaYkNWZjRrekNOYWZGak0wdENWSEV0dXRoSDRVYXF2NFBjSGIzeWtFRkRib1F5eDNnZlk2NE9mY25pRWZuWXczSmRiX1Q1T3lnZkczaEgxd2UwUV9MZzAtTy1MZ0lHYlVCMlhqZE9wTlA3V0FhbjFkU3JNUEZGMHI5b2VVQ2tzY1FZSWtHWWExTVVaR0FQcFdCc2tXZUY4d3NqbjEycnJINnN1ZkktWDFpRTRNX3BEejVUOFZpWTJOUFBDZGJ5UFNyQ2ZSblltbUVTWWpLQ3JRQkl6WnJNS0FfdDQ1V0c5ZERHRWg?oc=5)
+
+2026-12-03
+
+Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOEl2aTdaYkNWZjRrekNOYWZGak0wdENWSEV0dXRoSDRVYXF2NFBjSGIzeWtFRkRib1F5eDNnZlk2NE9mY25pRWZuWXczSmRiX1Q1T3lnZkczaEgxd2UwUV9MZzAtTy1MZ0lHYlVCMlhqZE9wTlA3V0FhbjFkU3JNUEZGMHI5b2VVQ2tzY1FZSWtHWWExTVVaR0FQcFdCc2tXZUY4d3NqbjEycnJINnN1ZkktWDFpRTRNX3BEejVUOFZpWTJOUFBDZGJ5UFNyQ2ZSblltbUVTWWpLQ3JRQkl6WnJNS0FfdDQ1V0c5ZERHRWg?oc=5)
+
+---
+
+### [Stelle di Natale AIL | dal 4 all’8 dicembre torna la solidarietà contro i tumori del sangue - Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHZ4UFhUdzhreE5GUmhoMk1mVVFlX1lwbEpDaFM0ck13UUF1cTN2VGI3TWNoY3NERnY3RlNCcXJ2SzhDQ3FyT3Z1R0htOVprUFd3c19fcGlZZDYySUV4R0dZdUZMZmdvYVJaczJyUWJVbFBPbXl0aDhwOTJ2ZmtuN25RZ2xGeWp5ZTZlTnBCLXNSQmpBZDdDSHh6X1RxQmlodlFCWDg1TFpGVS1ibG9OMkRXVU9HcTk5QU9uSHduakpSamkwc090aG50QQ?oc=5)
+
+2026-12-03
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHZ4UFhUdzhreE5GUmhoMk1mVVFlX1lwbEpDaFM0ck13UUF1cTN2VGI3TWNoY3NERnY3RlNCcXJ2SzhDQ3FyT3Z1R0htOVprUFd3c19fcGlZZDYySUV4R0dZdUZMZmdvYVJaczJyUWJVbFBPbXl0aDhwOTJ2ZmtuN25RZ2xGeWp5ZTZlTnBCLXNSQmpBZDdDSHh6X1RxQmlodlFCWDg1TFpGVS1ibG9OMkRXVU9HcTk5QU9uSHduakpSamkwc090aG50QQ?oc=5) · [RaiNews](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOU28xZ0lmVW9EZGEzODNiLTFJZFJQVWFhM3p6NDloZWVFMGtqeGdLeTktMFFrN09kczZWckVpLWc0T25FZE81cUlLSWhqTFA1N2YxNnI2MS1fMDVEYVoxR2gwSFZNazNjcEsxUzBzTDVlNS1ldkZ4VzZNS19SZmpCeUVGa1MwVjhLUmlodVdMNVQ4OHFrbUVlZWRucktCc1JzOW1INlp4TFBQd2pvTVBXZ1ZWUFpuZnpCMDlZLWQzNXBEU2ZkdTRRelVOLUpYSVVFb0VqZmxuX3NGTS1BNVZDZExWUjZlWExERFJXMXhZdW8yVXlPcEJwVFhwdUdIdk3SAYQCQVVfeXFMUHNkek56RU1WMmM3cTZyUmk3Rk1XdkhncHhJZXo1NkswUHhpcTlfNVJtWjk3WERyZ2hjQ0RERFNvMjlxaWxLcWhTaXJFVV9pRVgxcWpqVmtuVEdVXzlaNGFwdkxvZGxneVB3N1FOdldJUHBQdWhmQWJZMk1jZzZXM21XZlhCSUpFLVlkOVRIRWZSWUxfY1ZsaHhXTG1Ja1hJRDllRlRuOUJzMWZwN2t1aElTWUt1RldYSHhNY3U3RlNVVTB1SVJQUENBLWtDSEE1ZG5rLTQ1UEtJRUE3Qkw3VEpmbVN6MzQtenBHdU1EejFJZ2dPQ1ZReXd5dlhiUHBsLThGSzc?oc=5)
+
+---
+
+### [Stelle di Natale AIL, nove banchetti nel Comasco per sostenere la lotta ai tumori del sangue](https://news.google.com/rss/articles/CBMizwFBVV95cUxQcDNqNlFBX1VKSE45cUFCLTk3Q05XX0Y1VnpBVkw0RWZ2V2ZEU2hxSkg4czNiWldXNF85cTNxMV9iX3h4TVBDMnY0UG1UbmxHUk8zUjRqdER1WHpjeERVZTl0b01USnR5N2llcDBMdGtHRG9DX1poR28tZTNSaEJtYTZLbjlMZ3FSbHZJY21uektFc1c0ZUJ3Q29XSG9YeHRHM3ZxNnFPR2hmTVh5MVBYWkl4VmtMaXlheHVrNUlHS3Z1d21Yd2Z4LVNpTEk2dk0?oc=5)
+
+2026-12-03
+
+Fonte: [CiaoComo](https://news.google.com/rss/articles/CBMizwFBVV95cUxQcDNqNlFBX1VKSE45cUFCLTk3Q05XX0Y1VnpBVkw0RWZ2V2ZEU2hxSkg4czNiWldXNF85cTNxMV9iX3h4TVBDMnY0UG1UbmxHUk8zUjRqdER1WHpjeERVZTl0b01USnR5N2llcDBMdGtHRG9DX1poR28tZTNSaEJtYTZLbjlMZ3FSbHZJY21uektFc1c0ZUJ3Q29XSG9YeHRHM3ZxNnFPR2hmTVh5MVBYWkl4VmtMaXlheHVrNUlHS3Z1d21Yd2Z4LVNpTEk2dk0?oc=5)
+
+---
+
+### [Rodello, la musica dei Mistral per la ricerca sui tumori del sangue: il concerto per l'Ail](https://news.google.com/rss/articles/CBMivAFBVV95cUxPTDNJOTNYRmtVNGdvVzQ1bzNNaVVkbVlCaWRTWGJYQ2x6VWFHWFd0MGRHdGJCeHhfdEZjV280MVZDVUhYZ1lIc01abkhPLWFDWDIzXzQxTHRZY1hOY0RUQ1pGUHNaZTBtTktwV0JISW1aUmItUnl1MzItNEs2X3k1V196WHpjRzZ2TExCMlZhaXk0eHZCSVFnN3c2MlRiVnF5QVlXa0dfa0Z2TG1pVWp1cUpyQmpWaFFJajB6cg?oc=5)
+
+2026-12-02
+
+Fonte: [Cuneocronaca.it](https://news.google.com/rss/articles/CBMivAFBVV95cUxPTDNJOTNYRmtVNGdvVzQ1bzNNaVVkbVlCaWRTWGJYQ2x6VWFHWFd0MGRHdGJCeHhfdEZjV280MVZDVUhYZ1lIc01abkhPLWFDWDIzXzQxTHRZY1hOY0RUQ1pGUHNaZTBtTktwV0JISW1aUmItUnl1MzItNEs2X3k1V196WHpjRzZ2TExCMlZhaXk0eHZCSVFnN3c2MlRiVnF5QVlXa0dfa0Z2TG1pVWp1cUpyQmpWaFFJajB6cg?oc=5)
+
+---
+
+### [Tumori del sangue, vivere vicino a siti contaminati può aumentare il rischio nei giovani adulti - Sanità Informazione](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNldxQzRQSVkxa3BrbDFMWVJia2pDdHg0MEJ2bzdWSkRfOU1GZHAyYmlpaUZDVlNwWkNtNU1MMmJhVkFDb0VwcXdsMXdKOWpQdEhzbV94WFFRUkxiek1BUlVnTVZGYXZIZnc4ZUljaTg0SmJpMDB3T3lRMlNqU2ttNXR5ek5vai02SmhCeV9rbDZKbmhNbGFqRjIxRVlMc0t6LUc5bkdLTFhFcXVKZkdUUWVZODBsUzJUbVFCaFVVVFVPVnVjaklieQ?oc=5)
+
+2026-12-02
+
+Fonte: [Sanità Informazione](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNldxQzRQSVkxa3BrbDFMWVJia2pDdHg0MEJ2bzdWSkRfOU1GZHAyYmlpaUZDVlNwWkNtNU1MMmJhVkFDb0VwcXdsMXdKOWpQdEhzbV94WFFRUkxiek1BUlVnTVZGYXZIZnc4ZUljaTg0SmJpMDB3T3lRMlNqU2ttNXR5ek5vai02SmhCeV9rbDZKbmhNbGFqRjIxRVlMc0t6LUc5bkdLTFhFcXVKZkdUUWVZODBsUzJUbVFCaFVVVFVPVnVjaklieQ?oc=5)
+
+---
+
+### [Le Stelle di Natale AIL tornano ad Asti: tre giorni per sostenere la ricerca sui tumori del sangue - La voce di Asti](https://news.google.com/rss/articles/CBMilwJBVV95cUxOWG5OX3V5VGNrdHVYbHdqdFY3eUpIeGYwcVhsOFlyejl1cUN6dXN5VkdRNVhpV29ERFVhTld1aVNoaURYcmFnRy1Qbi05ejIyZDZLYXdSYi1nQkFpdWloeHk4cDhXYUh4OHFVSm9QdkFfd2lQVnFDZzBseXFmeUdsTWNJUFJYZjl6Rk9rVUM3TnMtd2tuUnc0eGdIOHJFcTdKUE9pTWcxeHNPX0g4d1V3MW5PYzJwRktjbFpDWlcxM2wtdktUWl9aUDAzR2ZDNTljVkpIeld3eGtxZmJleTFWZ21NaTNTaHVJaC1YbUpFMWU0bGxfbFdkRHp3M3Z1VmFlQVdQNGgzbDVmc2RpWXE1alRaY0xYR03SAYoCQVVfeXFMT2RMaGh3dE1BUVJaRDdqMlh3TkcxendFelA0Zm1pV2hEOXNfbGRrNVAzNzhWZmIwWFA4RzZNbnlSRmpJODNjZjIwd1RGTVo1NFBUVzFPY0ZJdlJ1TlZnYkhWV0hjMDRSLXJqT1g3OWZjdEQzRTl2UmI5b0w1b0VpVHM0UnJjaHgyS0pTZ2NvVThBTHc3U2NXcFY4OVYza3ZZaWlidllRUldRdXljX1lEdU9GTV84b3BxZTZ0S3ZmRk16WWZEeURESUhMUEZ2dWhGQmtTUjIxMnZZRWthUkl0U2h3QTVyZWhPcVIyZG1KdXFFX2ZzdXFMZHNVUDBrSnpTR2drNDlhMlBYN0E?oc=5)
+
+2026-12-02
+
+Fonte: [La voce di Asti](https://news.google.com/rss/articles/CBMilwJBVV95cUxOWG5OX3V5VGNrdHVYbHdqdFY3eUpIeGYwcVhsOFlyejl1cUN6dXN5VkdRNVhpV29ERFVhTld1aVNoaURYcmFnRy1Qbi05ejIyZDZLYXdSYi1nQkFpdWloeHk4cDhXYUh4OHFVSm9QdkFfd2lQVnFDZzBseXFmeUdsTWNJUFJYZjl6Rk9rVUM3TnMtd2tuUnc0eGdIOHJFcTdKUE9pTWcxeHNPX0g4d1V3MW5PYzJwRktjbFpDWlcxM2wtdktUWl9aUDAzR2ZDNTljVkpIeld3eGtxZmJleTFWZ21NaTNTaHVJaC1YbUpFMWU0bGxfbFdkRHp3M3Z1VmFlQVdQNGgzbDVmc2RpWXE1alRaY0xYR03SAYoCQVVfeXFMT2RMaGh3dE1BUVJaRDdqMlh3TkcxendFelA0Zm1pV2hEOXNfbGRrNVAzNzhWZmIwWFA4RzZNbnlSRmpJODNjZjIwd1RGTVo1NFBUVzFPY0ZJdlJ1TlZnYkhWV0hjMDRSLXJqT1g3OWZjdEQzRTl2UmI5b0w1b0VpVHM0UnJjaHgyS0pTZ2NvVThBTHc3U2NXcFY4OVYza3ZZaWlidllRUldRdXljX1lEdU9GTV84b3BxZTZ0S3ZmRk16WWZEeURESUhMUEZ2dWhGQmtTUjIxMnZZRWthUkl0U2h3QTVyZWhPcVIyZG1KdXFFX2ZzdXFMZHNVUDBrSnpTR2drNDlhMlBYN0E?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avvertenza</strong>: Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.
+</div>

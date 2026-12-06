@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Famciclovir. 9 indicazioni previste."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Notizie su Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Famciclovir?">
-<strong>Famciclovir</strong> conta attualmente <strong>2 notizie</strong> e 9 indicazioni previste.
+<strong>Famciclovir</strong> conta attualmente <strong>4 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Famciclovir con le u
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (2)
+## Notizie correlate (4)
 
 ### [Rafforzare la ricerca sul cervello per affrontare gli effetti della sindrome da long COVID](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcENmMXRnclh1Tkp6TFVFUm9wZkdpVUdZZExiY2NPeHVXWWtTYWl5dHBoOVBYVDM3OWJoaGlMX1ZEWDhmQnhJak9DVnl2T1k4VW9YTmpIZjROMXVmZjl5X01rTTF3TkpyLVhBc0FTZXNPOXNkdHA2LTdDUWNkMkZHLVlDY2ZObVJwMXBnWmJBZnNqUnhhYmhxc3d5WEJkblEwSDMxTHg2Qk9tdnM2cWd6Vg?oc=5)
 
@@ -50,6 +50,26 @@ Questa pagina combina le indicazioni previste dall’IA per Famciclovir con le u
 <span class="news-basis">Collegamento: “long covid” → indicazione prevista «sequela of COVID-19» (L5)</span>
 
 Fonte: [CORDIS](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcENmMXRnclh1Tkp6TFVFUm9wZkdpVUdZZExiY2NPeHVXWWtTYWl5dHBoOVBYVDM3OWJoaGlMX1ZEWDhmQnhJak9DVnl2T1k4VW9YTmpIZjROMXVmZjl5X01rTTF3TkpyLVhBc0FTZXNPOXNkdHA2LTdDUWNkMkZHLVlDY2ZObVJwMXBnWmJBZnNqUnhhYmhxc3d5WEJkblEwSDMxTHg2Qk9tdnM2cWd6Vg?oc=5)
+
+---
+
+### [A 39 anni il virus della varicella gli sta distruggendo la retina](https://news.google.com/rss/articles/CBMitwFBVV95cUxPN2dSbUdWd3hRRTdQeElvamk1VkRyVWtZWF9ldGIzcDBYYWFCYURhdkJPT0hjaEh6V0VhQllwWFZUcE9RcWV3LTNfSURjQW11dkVUbEJsdTRSX3pQSk1mTm0tY2Jzd1JNRUlLUHNDRzNmdkgtUGk5NEFlUlhZOVNMNkh4amkxNzF5WHFTdVY2bWE5WUtLLUtFV2xrejJNRTVSYkRIYkdNTVhmNTk3b0R4SDlpallrbzg?oc=5)
+
+2026-12-04 <span class="news-indication-tag">varicella</span>
+
+<span class="news-basis">Collegamento: “varicella” → indicazione prevista «chickenpox» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMitwFBVV95cUxPN2dSbUdWd3hRRTdQeElvamk1VkRyVWtZWF9ldGIzcDBYYWFCYURhdkJPT0hjaEh6V0VhQllwWFZUcE9RcWV3LTNfSURjQW11dkVUbEJsdTRSX3pQSk1mTm0tY2Jzd1JNRUlLUHNDRzNmdkgtUGk5NEFlUlhZOVNMNkh4amkxNzF5WHFTdVY2bWE5WUtLLUtFV2xrejJNRTVSYkRIYkdNTVhmNTk3b0R4SDlpallrbzg?oc=5)
+
+---
+
+### [Varicella negli adulti: non sottovalutate il rischio di gravi complicazioni.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWFwRjR4eUQtSjhMazQyZHRCRVhBYjFHUjV3UjVfa0dFWmF5aERDV3BXcERxenVqRkpqTGdHVzA0MV9WbkxRRDY5VmlrNW8zQjltanF1ckR4WUIySDc3UWRkWTFvYnZQTVlwSXlNYWJiWGwzQzdMVTRqcnFFU1BMVGxDYS0wa2dFT0FwWFE0ZFRsR28?oc=5)
+
+2026-12-03 <span class="news-indication-tag">varicella</span>
+
+<span class="news-basis">Collegamento: “varicella” → indicazione prevista «chickenpox» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWFwRjR4eUQtSjhMazQyZHRCRVhBYjFHUjV3UjVfa0dFWmF5aERDV3BXcERxenVqRkpqTGdHVzA0MV9WbkxRRDY5VmlrNW8zQjltanF1ckR4WUIySDc3UWRkWTFvYnZQTVlwSXlNYWJiWGwzQzdMVTRqcnFFU1BMVGxDYS0wa2dFT0FwWFE0ZFRsR28?oc=5)
 
 ---
 
