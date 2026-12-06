@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su cardiomiopatie (cardiomyopathy)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su cardiomiopatie (cardiomyopathy). 1 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su cardiomiopatie (cardiomyopathy). 2 notizie, 1 farmaci correlati."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Notizie su cardiomiopatie (cardiomyopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano cardiomiopatie (cardiomyopathy)?">
-<strong>cardiomiopatie (cardiomyopathy)</strong> conta attualmente <strong>1 notizie</strong> e 1 farmaci correlati.
+<strong>cardiomiopatie (cardiomyopathy)</strong> conta attualmente <strong>2 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiomiopa
 </ul>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (2)
+
+### [Cardiomiopatie, Tiberio: «L’innovazione terapeutica non basta, le cure devono diventare un diritto realmente esigibile](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUFJCb2l4bEN0eWtrU3M0eFpJU2FOejQ5MFBYb2Y2ZW1KVGlmRENNcVJiWEYxR2JWT21xZU5SY09hX29KUU9lVkJ4M3RVeXp1bUZOd09xLWJkRVRKaGZtcjZxWGI1aU01WnlIVTdiNEQwX2FBYmRfYlFSd2Fzbi1pMGVyS2hGSXI1cjFPX1NvUkdpYklocDJERllJVHhJOGxSY1VwWmN2TFFBWXFsSUItNzJqc2FlVTJvRHptNzBRZTdfMW1oaVZLNWxfVEhhQ2laTlNsUW1tZUFDaVBNUzJEYjU3VlBYUWlSSG4xVmlaN1hRc3oxMjJF?oc=5)
+
+2026-12-05
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUFJCb2l4bEN0eWtrU3M0eFpJU2FOejQ5MFBYb2Y2ZW1KVGlmRENNcVJiWEYxR2JWT21xZU5SY09hX29KUU9lVkJ4M3RVeXp1bUZOd09xLWJkRVRKaGZtcjZxWGI1aU01WnlIVTdiNEQwX2FBYmRfYlFSd2Fzbi1pMGVyS2hGSXI1cjFPX1NvUkdpYklocDJERllJVHhJOGxSY1VwWmN2TFFBWXFsSUItNzJqc2FlVTJvRHptNzBRZTdfMW1oaVZLNWxfVEhhQ2laTlNsUW1tZUFDaVBNUzJEYjU3VlBYUWlSSG4xVmlaN1hRc3oxMjJF?oc=5)
+
+---
 
 ### [Attivo il nuovo Ambulatorio Cardiomiopatie dell'Ospedale Santo Spirito in Sassia - ASL Roma 1](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSDROWmFuUEpOeld3ekNQWkhkNThqRC1hTWw5aXY1cE1YOG91UHR3bHBDQzR6SUFsWW16ZjA2d3h6SEItWEItOGFGcmlUQ2dWa2hmTDBQdUFhTUhkaEdzT2hlLURjVVAzdHB5bVRaRFpQOVpqX1JyMDM1aVBCZWxwcmJSa0pjUllQbkNhRFplb1JxUQ?oc=5)
 

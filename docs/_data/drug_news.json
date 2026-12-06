@@ -3,12 +3,12 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Notizie su Acetazolamide",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cardiomyopathy/",
       "title": "Notizie su cardiomiopatie (cardiomyopathy)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/acyclovir/": [
@@ -222,24 +222,24 @@
     {
       "url": "/news/cefazolin/",
       "title": "Notizie su Cefazolin",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/pneumonia/",
-      "title": "Notizie su polmonite (pneumonia)",
-      "count": 2
+      "title": "Notizie su broncopolmonite (pneumonia)",
+      "count": 5
     }
   ],
   "/drugs/cefprozil/": [
     {
       "url": "/news/cefprozil/",
       "title": "Notizie su Cefprozil",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/pneumonia/",
-      "title": "Notizie su polmonite (pneumonia)",
-      "count": 2
+      "title": "Notizie su broncopolmonite (pneumonia)",
+      "count": 5
     },
     {
       "url": "/news/urinary-tract-infection/",
@@ -267,7 +267,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     }
   ],
@@ -336,6 +336,18 @@
       "count": 3
     }
   ],
+  "/drugs/cortisone/": [
+    {
+      "url": "/news/cortisone/",
+      "title": "Notizie su Cortisone",
+      "count": 10
+    },
+    {
+      "url": "/news/candidiasis/",
+      "title": "Notizie su candida (candidiasis)",
+      "count": 10
+    }
+  ],
   "/drugs/cyclosporine/": [
     {
       "url": "/news/cyclosporine/",
@@ -400,12 +412,12 @@
     {
       "url": "/news/doxofylline/",
       "title": "Notizie su Doxofylline",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Notizie su cardiopatia (heart disease)",
-      "count": 3
+      "title": "Notizie su malattie cardiache (heart disease)",
+      "count": 4
     }
   ],
   "/drugs/dronedarone/": [
@@ -486,7 +498,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     }
   ],
@@ -722,7 +734,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     }
   ],
@@ -805,12 +817,12 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Notizie su Moxifloxacin",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/pneumonia/",
-      "title": "Notizie su polmonite (pneumonia)",
-      "count": 2
+      "title": "Notizie su broncopolmonite (pneumonia)",
+      "count": 5
     }
   ],
   "/drugs/moxonidine/": [
@@ -829,12 +841,12 @@
     {
       "url": "/news/niclosamide/",
       "title": "Notizie su Niclosamide",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Notizie su cardiopatia (heart disease)",
-      "count": 3
+      "title": "Notizie su malattie cardiache (heart disease)",
+      "count": 4
     }
   ],
   "/drugs/omalizumab/": [
@@ -963,7 +975,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     },
     {
@@ -976,12 +988,12 @@
     {
       "url": "/news/prulifloxacin/",
       "title": "Notizie su Prulifloxacin",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Notizie su cardiopatia (heart disease)",
-      "count": 3
+      "title": "Notizie su malattie cardiache (heart disease)",
+      "count": 4
     }
   ],
   "/drugs/rasagiline/": [
@@ -1004,7 +1016,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     }
   ],
@@ -1018,6 +1030,18 @@
       "url": "/news/leprosy/",
       "title": "Notizie su Lebbra (leprosy)",
       "count": 2
+    }
+  ],
+  "/drugs/rifaximin/": [
+    {
+      "url": "/news/rifaximin/",
+      "title": "Notizie su Rifaximin",
+      "count": 10
+    },
+    {
+      "url": "/news/candidiasis/",
+      "title": "Notizie su candida (candidiasis)",
+      "count": 10
     }
   ],
   "/drugs/rivaroxaban/": [
@@ -1339,7 +1363,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     }
   ],

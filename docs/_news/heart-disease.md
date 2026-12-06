@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su cardiopatia (heart disease)"
+title: "Notizie su malattie cardiache (heart disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su cardiopatia (heart disease). 3 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su malattie cardiache (heart disease). 4 notizie, 3 farmaci correlati."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
-# Notizie su cardiopatia (heart disease)
+# Notizie su malattie cardiache (heart disease)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano cardiopatia (heart disease)?">
-<strong>cardiopatia (heart disease)</strong> conta attualmente <strong>3 notizie</strong> e 3 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano malattie cardiache (heart disease)?">
+<strong>malattie cardiache (heart disease)</strong> conta attualmente <strong>4 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiopatia» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «malattie cardiache» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiopatia
 </ul>
 </div>
 
-## Notizie correlate (3)
+## Notizie correlate (4)
+
+### [Screening gratuito per le malattie cardiache nei bambini a Nghe An.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNkhvNGpMcF9qWXNzZy1KNzAxTjY2dmRObHVnQTRUQmdIUEtFMEtkeWQyYmRoblFIeHUzaEZBd0JPZDlTYUJ0RlJ0UlF3Z0E0NVo0d3BrTExSS1A2NEx6b0lENi1kZG4zMmFQZFk1dUlud1dyeGtkWE8zVGxDTF9KU2xDWHF6QzA?oc=5)
+
+2026-12-05
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNkhvNGpMcF9qWXNzZy1KNzAxTjY2dmRObHVnQTRUQmdIUEtFMEtkeWQyYmRoblFIeHUzaEZBd0JPZDlTYUJ0RlJ0UlF3Z0E0NVo0d3BrTExSS1A2NEx6b0lENi1kZG4zMmFQZFk1dUlud1dyeGtkWE8zVGxDTF9KU2xDWHF6QzA?oc=5)
+
+---
 
 ### [Cardiopatia gravissima, solo il medico di Domenico può operarla - il Fatto Vesuviano](https://news.google.com/rss/articles/CBMipAFBVV95cUxNUzRYaGJaLWhzcUg5TXpCWnRVVVpQNlByUXpIa1hpdGMwMUhPTHR3Q3hpR1pwMGVRaVdIUWFfVDJGYTZEaEVhWkhUU05lTHBkYkZ2MDdTTzZJSnRWLThsZzBaUldkWFdvQXZEUmNVdENMYzR3LXdFVnctREpZMG9QZTZITnhPcmZEZWM1M2VKWlFmTm1GSVc4S0hwNy04MkFPRTNtNg?oc=5)
 
