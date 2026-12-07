@@ -5,7 +5,7 @@ parent: Solo previsione del modello (L5)
 nav_order: 457
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "valproic acid"
 predicted_indications: ["trigeminal nerve neoplasm", "trigeminal neuralgia"]
 description: "Valproic Acid: nuova indicazione prevista, Neoplasma del nervo trigemino (trigeminal nerve neoplasm) (livello di evidenza L5). In Italia, confezioni AIFA: almeno 20"
@@ -50,7 +50,7 @@ L'acido valproico è un farmaco antiepilettico e stabilizzatore dell'umore, usat
 | Nuova indicazione prevista | Neoplasma del nervo trigemino (trigeminal nerve neoplasm) |
 | Punteggio di predizione TxGNN | 0.9997 |
 | Livello di evidenza | L5 |
-| Stato di mercato in Italia | In commercio (autorizzazioni valide: almeno 20) |
+| Stato di mercato in Italia | In commercio (autorizzazioni valide: almeno 19) |
 | Numero di autorizzazioni | almeno 20 |
 | Decisione raccomandata | Hold |
 
@@ -109,13 +109,14 @@ Il farmaco è commercializzato (numero e stato aggiornati delle autorizzazioni n
 | 022483186 | DEPAKIN\*orale grat 30 bust 500 mg rilascio modificato | SANOFI Srl | Autorizzata |
 | 043718055 | DEPAKIN CHRONO\*30 cpr 300 mg rilascio prolungato | MEDIFARM Srl | Autorizzata |
 | 043718042 | DEPAKIN CHRONO\*30 cpr 500 mg rilascio prolungato | MEDIFARM Srl | Autorizzata |
-| 040965028 | DEPAKIN CHRONO\*30 cpr 300 mg rilascio prolungato | PROGRAMMI SANIT.INTEGRATI Srl | Autorizzata |
 | 022483224 | DEPAKIN\*orale grat 30 bust 1.000 mg rilascio modificato | SANOFI Srl | Autorizzata |
 | 022483200 | DEPAKIN\*orale grat 30 bust 750 mg rilascio modificato | SANOFI Srl | Autorizzata |
 | 046716027 | SODIO VALPROATO\*30 cpr 300 mg rilascio prolungato | AUROBINDO PHARMA ITALIA Srl | Autorizzata |
 | 043250024 | DEPAKIN CHRONO\*30 cpr 500 mg rilascio prolungato flacone | FARMA 1000 Srl | Autorizzata |
+| 040965028 | DEPAKIN CHRONO\*30 cpr 300 mg rilascio prolungato | PROGRAMMI SANIT.INTEGRATI Srl | Non più autorizzata |
 
 Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrativo; confezioni autorizzate per prime.
+«Non più autorizzata»: la confezione non figura più nell'elenco AIFA delle confezioni autorizzate.
 I dati contengono solo una parte delle autorizzazioni; l'elenco può essere incompleto.
 
 <!-- licenses:end -->

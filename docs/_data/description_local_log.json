@@ -1122,9 +1122,9 @@
       "date": "2026-11-19"
     },
     "salbutamol": {
-      "tail": "In Italia, confezioni AIFA: 18 (autorizzate: 17)",
+      "tail": "In Italia, confezioni AIFA: 18 (autorizzate: 16)",
       "original": "Indicazione originale: Non riportata nei dati locali",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "salmeterol": {
       "tail": "In Italia, confezioni AIFA: almeno 20",
@@ -3188,6 +3188,13 @@
       "date": "2026-11-30",
       "from": "\"Dienogest: nuova indicazione prevista, Amenorrea (amenorrhea (disease)) (livello di evidenza L5). In Italia, confezioni AIFA: 14 (autorizzate: 14)\"",
       "to": "\"Dienogest: nuova indicazione prevista, Amenorrea (amenorrhea (disease)) (livello di evidenza L5). In Italia, confezioni AIFA: 14 (autorizzate: 13)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/salbutamol.md",
+      "date": "2026-12-07",
+      "from": "\"Salbutamol: nuova indicazione prevista, Congiuntivite papillare (papillary conjunctivitis) (livello di evidenza L5). In Italia, confezioni AIFA: 18 (autorizzate: 17)\"",
+      "to": "\"Salbutamol: nuova indicazione prevista, Congiuntivite papillare (papillary conjunctivitis) (livello di evidenza L5). In Italia, confezioni AIFA: 18 (autorizzate: 16)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

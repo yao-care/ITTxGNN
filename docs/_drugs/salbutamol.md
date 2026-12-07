@@ -5,10 +5,10 @@ parent: Solo previsione del modello (L5)
 nav_order: 397
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "salbutamol"
 predicted_indications: ["papillary conjunctivitis", "nasal cavity disease", "pharyngitis", "acute laryngopharyngitis", "anaphylaxis", "common cold", "atopic conjunctivitis", "anorectal stricture"]
-description: "Salbutamol: nuova indicazione prevista, Congiuntivite papillare (papillary conjunctivitis) (livello di evidenza L5). In Italia, confezioni AIFA: 18 (autorizzate: 17)"
+description: "Salbutamol: nuova indicazione prevista, Congiuntivite papillare (papillary conjunctivitis) (livello di evidenza L5). In Italia, confezioni AIFA: 18 (autorizzate: 16)"
 ---
 
 # Salbutamol
@@ -48,8 +48,8 @@ Il salbutamolo è un broncodilatatore agonista beta-2 adrenergico, usato per le 
 | Nuova indicazione prevista | Congiuntivite papillare (papillary conjunctivitis) |
 | Punteggio di previsione TxGNN | 1.0000 |
 | Livello di evidenza | L5 |
-| Stato di mercato in Italia | In commercio (autorizzazioni valide: 17 su 18) |
-| Numero di autorizzazioni | 18 (valide: 17) |
+| Stato di mercato in Italia | In commercio (autorizzazioni valide: 16 su 18) |
+| Numero di autorizzazioni | 18 (valide: 16) |
 | Decisione raccomandata | Hold |
 
 ## Perché questa previsione potrebbe essere ragionevole?
@@ -81,7 +81,6 @@ Il salbutamolo risulta commercializzato in Italia; accanto alle autorizzazioni v
 | Numero di autorizzazione | Nome del prodotto | Titolare | Stato |
 |------|------|------|------|
 | 022984052 | VENTOLIN\*sosp inal 200 erog 100 mcg | GLAXOSMITHKLINE SpA | Autorizzata |
-| 022991158 | BRONCOVALEAS\*sosp inal 200 erog 100 mcg | NEOPHARMED GENTILI SpA | Autorizzata |
 | 022991057 | BRONCOVALEAS\*soluz nebul 15 ml 0,5% | NEOPHARMED GENTILI SpA | Autorizzata |
 | 044646014 | BUTAPRAL\*soluz nebul 30 monodosi 2,5 ml 0,5 mg + 2,5 mg | GENETIC SpA | Autorizzata |
 | 023440062 | CLENIL COMPOSITUM\*sosp inal 200 erog jet 250 mcg + 100 mcg | PROMEDICA Srl | Autorizzata |
@@ -97,6 +96,7 @@ Il salbutamolo risulta commercializzato in Italia; accanto alle autorizzazioni v
 | 039524018 | INASAL\*nebul soluz 15 ml 375 mg/100 ml + 75 mg/100 ml | KONPHARMA Srl | Autorizzata |
 | 039523016 | SALBUTAMOLO IPRATROPIO BROMURO\*nebul soluz 15 ml 3,75 mg/ml + 0,75 mg/ml | EG SpA | Autorizzata |
 | 039303019 | SOSARIA\*nebul soluz 15 ml 3,75 mg/ml + 0,75 mg/ml | LANOVA FARMACEUTICI Srl | Autorizzata |
+| 022991158 | BRONCOVALEAS\*sosp inal 200 erog 100 mcg | NEOPHARMED GENTILI SpA | Non più autorizzata |
 | 039221015 | SALBUTAMOLO\*sosp inal 200 erog 100 mcg | SANDOZ SpA | Non più autorizzata |
 
 Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrativo; confezioni autorizzate per prime.

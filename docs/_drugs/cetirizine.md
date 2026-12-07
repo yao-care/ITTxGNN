@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Cetirizine"
 predicted_indications: ["nasal cavity disease", "rosacea conjunctivitis", "recalcitrant atopic dermatitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Cetirizine: nuova indicazione prevista, Malattia della cavità nasale (nasal cavity disease) (livello di evidenza L5). In Italia, confezioni AIFA: almeno 20"
 ---
 
@@ -48,7 +48,7 @@ La cetirizina è un antistaminico che agisce sul recettore H1 dell'istamina. Il 
 | Nuova indicazione prevista | Malattia della cavità nasale (nasal cavity disease) |
 | Punteggio di predizione TxGNN | 0,9977 |
 | Livello di evidenza | L5 |
-| Stato di mercato in Italia | In commercio (autorizzazioni valide: almeno 19) |
+| Stato di mercato in Italia | In commercio (autorizzazioni valide: almeno 18) |
 | Numero di autorizzazioni | almeno 20 |
 | Decisione raccomandata | Hold (sospendere) |
 
@@ -91,7 +91,6 @@ Al momento non risultano sperimentazioni cliniche correlate registrate.
 | 043629043 | ZIRTEC\*20 cpr rivestite 10 mg | GEKOFAR Srl | Autorizzata |
 | 037736016 | CERCHIO\*20 cpr div 10 mg | NEOPHARMED GENTILI SpA | Autorizzata |
 | 042955029 | ZIRTEC\*20 cpr rivestite 10 mg | GMM FARMA Srl | Autorizzata |
-| 043707025 | ZIRTEC\*20 cpr rivestite 10 mg | GENERAL PHARMA SOLUTIONS SpA | Autorizzata |
 | 042955031 | ZIRTEC\*orale gtt 20 ml 10 mg/ml flacone | GMM FARMA Srl | Autorizzata |
 | 037895024 | SOTRIZOL\*20 cpr rivestite 10 mg | DYMALIFE PHARMACEUTICAL Srl | Autorizzata |
 | 043824010 | ZIRTEC\*20 cpr rivestite 10 mg | NEW PHARMASHOP Srl | Autorizzata |
@@ -99,6 +98,7 @@ Al momento non risultano sperimentazioni cliniche correlate registrate.
 | 038619019 | CETIRIZINA\*orale gtt 20 ml 10 mg/ml flacone | MYLAN SpA | Autorizzata |
 | 037895036 | SOTRIZOL\*orale gtt 20 ml 10 mg/ml flacone | DYMALIFE PHARMACEUTICAL Srl | Autorizzata |
 | 027329010 | FORMISTIN\*20 cpr rivestite 10 mg | IST.LUSOFARMACO D'ITALIA SpA | Autorizzata |
+| 043707025 | ZIRTEC\*20 cpr rivestite 10 mg | GENERAL PHARMA SOLUTIONS SpA | Non più autorizzata |
 | 043015015 | ZIRTEC\*20 cpr rivestite 10 mg | FARMAVOX Srl | Non più autorizzata |
 
 Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrativo; confezioni autorizzate per prime.

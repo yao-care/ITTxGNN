@@ -792,17 +792,6 @@
     "x": 0
    },
    {
-    "t": "Clavulanic Acid",
-    "u": "/drugs/clavulanic-acid/",
-    "l": "L5",
-    "i": "Uretrite da Ureaplasma",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto della banca dati ChEMBL",
-    "x": 0
-   },
-   {
     "t": "Deferasirox",
     "u": "/drugs/deferasirox/",
     "l": "L5",
@@ -932,17 +921,6 @@
     "lv": 20,
     "r": 2,
     "rs": "Rimosso: «Inoltre tutte le autorizzazioni italiane sono cancellate»",
-    "x": 0
-   },
-   {
-    "t": "Ibuprofen",
-    "u": "/drugs/ibuprofen/",
-    "l": "L5",
-    "i": "tipo Hunter-Thompson",
-    "lt": 0,
-    "lv": 20,
-    "r": 4,
-    "rs": "Rimosso: «dato che non vi sono autorizzazioni valide»",
     "x": 0
    },
    {
@@ -1276,17 +1254,6 @@
     "x": 0
    },
    {
-    "t": "Valproic Acid",
-    "u": "/drugs/valproic-acid/",
-    "l": "L5",
-    "i": "Neoplasma del nervo trigemino",
-    "lt": 0,
-    "lv": 20,
-    "r": 4,
-    "rs": "„- Verifica dello stato regolatorio attuale in Italia, dato che il farmaco è commercializza…“ → „- Verifica…",
-    "x": 0
-   },
-   {
     "t": "Amoxicillin",
     "u": "/drugs/amoxicillin/",
     "l": "L5",
@@ -1331,17 +1298,6 @@
     "x": 0
    },
    {
-    "t": "Cetirizine",
-    "u": "/drugs/cetirizine/",
-    "l": "L5",
-    "i": "Malattia della cavità nasale",
-    "lt": 0,
-    "lv": 19,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Clarithromycin",
     "u": "/drugs/clarithromycin/",
     "l": "L5",
@@ -1350,6 +1306,17 @@
     "lv": 19,
     "r": 0,
     "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Clavulanic Acid",
+    "u": "/drugs/clavulanic-acid/",
+    "l": "L5",
+    "i": "Uretrite da Ureaplasma",
+    "lt": 0,
+    "lv": 19,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto della banca dati ChEMBL",
     "x": 0
    },
    {
@@ -1474,6 +1441,17 @@
     "x": 0
    },
    {
+    "t": "Valproic Acid",
+    "u": "/drugs/valproic-acid/",
+    "l": "L5",
+    "i": "Neoplasma del nervo trigemino",
+    "lt": 0,
+    "lv": 19,
+    "r": 4,
+    "rs": "„- Verifica dello stato regolatorio attuale in Italia, dato che il farmaco è commercializza…“ → „- Verifica…",
+    "x": 0
+   },
+   {
     "t": "Acyclovir",
     "u": "/drugs/acyclovir/",
     "l": "L5",
@@ -1507,6 +1485,17 @@
     "x": 0
    },
    {
+    "t": "Cetirizine",
+    "u": "/drugs/cetirizine/",
+    "l": "L5",
+    "i": "Malattia della cavità nasale",
+    "lt": 0,
+    "lv": 18,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Doxazosina",
     "u": "/drugs/doxazosina/",
     "l": "L5",
@@ -1537,6 +1526,17 @@
     "lv": 18,
     "r": 1,
     "rs": "«tutte le 20 autorizzazioni risultano valide» → 18 valide su 20",
+    "x": 0
+   },
+   {
+    "t": "Ibuprofen",
+    "u": "/drugs/ibuprofen/",
+    "l": "L5",
+    "i": "tipo Hunter-Thompson",
+    "lt": 0,
+    "lv": 18,
+    "r": 4,
+    "rs": "Rimosso: «dato che non vi sono autorizzazioni valide»",
     "x": 0
    },
    {
@@ -1650,17 +1650,6 @@
     "x": 0
    },
    {
-    "t": "Salbutamol",
-    "u": "/drugs/salbutamol/",
-    "l": "L5",
-    "i": "Congiuntivite papillare",
-    "lt": 18,
-    "lv": 17,
-    "r": 2,
-    "rs": "«18 autorizzazioni valide» → 17 valide su 18",
-    "x": 0
-   },
-   {
     "t": "Alfuzosin",
     "u": "/drugs/alfuzosin/",
     "l": "L5",
@@ -1724,6 +1713,17 @@
     "lv": 16,
     "r": 3,
     "rs": "Rimosso: «dato che non esistono autorizzazioni valide in Italia»",
+    "x": 0
+   },
+   {
+    "t": "Salbutamol",
+    "u": "/drugs/salbutamol/",
+    "l": "L5",
+    "i": "Congiuntivite papillare",
+    "lt": 18,
+    "lv": 16,
+    "r": 2,
+    "rs": "«18 autorizzazioni valide» → 17 valide su 18",
     "x": 0
    },
    {

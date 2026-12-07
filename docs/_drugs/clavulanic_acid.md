@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "clavulanic acid"
 predicted_indications: ["Ureaplasma urethritis", "gonococcal urethritis", "uterine inflammatory disease", "xanthogranulomatous pyelonephritis", "urogenital tuberculosis", "celiac trunk compression syndrome", "abdominal ectopic pregnancy", "abdominal cystic lymphangioma", "lymph node palisaded myofibroblastoma", "disease of uterine broad ligament"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Clavulanic Acid: nuova indicazione prevista, Uretrite da Ureaplasma (Ureaplasma urethritis) (livello di evidenza L5). In Italia, confezioni AIFA: almeno 20"
 ---
 
@@ -48,7 +48,7 @@ L'acido clavulanico è un inibitore delle beta-lattamasi, utilizzato in associaz
 | Nuova indicazione prevista | Uretrite da Ureaplasma (Ureaplasma urethritis) |
 | Punteggio di previsione TxGNN | 0,9993 |
 | Livello di evidenza | L5 |
-| Stato di mercato in Italia | In commercio (autorizzazioni valide: almeno 20) |
+| Stato di mercato in Italia | In commercio (autorizzazioni valide: almeno 19) |
 | Numero di autorizzazioni | almeno 20 |
 | Decisione raccomandata | Hold |
 
@@ -96,13 +96,14 @@ I dati locali mostrano 20 autorizzazioni registrate per prodotti a base di amoxi
 | 026089464 | AUGMENTIN\*orale sosp polv 400 mg/5 ml + 57 mg/5 ml 1 flacone 35 ml frutti misti | GLAXOSMITHKLINE SpA | Autorizzata |
 | 037747033 | STEMOX\*12 cpr rivestite 875 mg + 125 mg | STEWART ITALIA Srl | Autorizzata |
 | 048462055 | AMOXICILLINA E ACIDO CLAVULANICO\*orale sosp grat 70 ml 400 mg/5 ml + 57 mg/5 ml con bicch… | ZENTIVA ITALIA Srl | Autorizzata |
-| 038291086 | AUGMENTIN\*12 cpr rivestite 875 mg + 125 mg | PROGRAMMI SANIT.INTEGRATI Srl | Autorizzata |
 | 045173059 | AMOCLA\*orale sosp 140 ml 400 mg/5 ml + 57 mg/5 ml | I.B.N. SAVIO Srl | Autorizzata |
 | 036801013 | ANIVAL\*12 cpr rivestite 875 mg + 125 mg | DYMALIFE PHARMACEUTICAL Srl | Autorizzata |
 | 037335015 | KLAVUX\*12 bust 875 mg + 125 mg | LANOVA FARMACEUTICI Srl | Autorizzata |
 | 036896025 | KRUXADE\*12 cpr rivestite 875 mg + 125 mg | EBERLIFE FARMACEUTICI SpA | Autorizzata |
+| 038291086 | AUGMENTIN\*12 cpr rivestite 875 mg + 125 mg | PROGRAMMI SANIT.INTEGRATI Srl | Non più autorizzata |
 
 Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrativo; confezioni autorizzate per prime.
+«Non più autorizzata»: la confezione non figura più nell'elenco AIFA delle confezioni autorizzate.
 I dati contengono solo una parte delle autorizzazioni; l'elenco può essere incompleto.
 
 <!-- licenses:end -->

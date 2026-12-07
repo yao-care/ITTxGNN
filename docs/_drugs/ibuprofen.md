@@ -5,7 +5,7 @@ parent: Solo previsione del modello (L5)
 nav_order: 230
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "ibuprofen"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "brachydactyly-syndactyly syndrome", "pseudoachondroplasia", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
 description: "Ibuprofen: nuova indicazione prevista, Displasia acromesomelica, tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) (livello di evidenza L5). Indicazione originale: Non riportata ne…"
@@ -51,7 +51,7 @@ Il modello TxGNN prevede che possa essere efficace per la **displasia acromesome
 | Nuova indicazione prevista | Displasia acromesomelica, tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) |
 | Punteggio di predizione TxGNN | 0.9974 |
 | Livello di evidenza | L5 |
-| Stato di mercato in Italia | In commercio (autorizzazioni valide: almeno 20) |
+| Stato di mercato in Italia | In commercio (autorizzazioni valide: almeno 18) |
 | Numero di autorizzazioni | almeno 20 |
 | Decisione raccomandata | Hold |
 
@@ -104,7 +104,6 @@ Il testo delle indicazioni approvate e la forma farmaceutica non sono disponibil
 
 | Numero di autorizzazione | Nome del prodotto | Titolare | Stato |
 |------|------|------|------|
-| 039693066 | BRUFEN\*30 cpr rivestite 600 mg | PROGRAMMI SANIT.INTEGRATI Srl | Autorizzata |
 | 022593103 | BRUFEN\*orale grat 30 bust 600 mg | VIATRIS ITALIA Srl | Autorizzata |
 | 043890045 | BRUFEN\*30 cpr rivestite 600 mg | NEW PHARMASHOP Srl | Autorizzata |
 | 042859064 | BRUFEN\*30 cpr rivestite 600 mg | GMM FARMA Srl | Autorizzata |
@@ -123,9 +122,11 @@ Il testo delle indicazioni approvate e la forma farmaceutica non sono disponibil
 | 043526019 | IBUPROFENE\*30 cpr rivestite 600 mg | FG Srl | Autorizzata |
 | 049980028 | IBUPROFENE\*30 cpr rivestite 600 mg | TOWA PHARMACEUTICAL SpA | Autorizzata |
 | 022593115 | BRUFEN\*20 cpr rivestite 800 mg rilascio prolungato | VIATRIS ITALIA Srl | Autorizzata |
-| 039693041 | BRUFEN\*30 cpr rivestite 600 mg | PROGRAMMI SANIT.INTEGRATI Srl | Autorizzata |
+| 039693066 | BRUFEN\*30 cpr rivestite 600 mg | PROGRAMMI SANIT.INTEGRATI Srl | Non più autorizzata |
+| 039693041 | BRUFEN\*30 cpr rivestite 600 mg | PROGRAMMI SANIT.INTEGRATI Srl | Non più autorizzata |
 
 Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrativo; confezioni autorizzate per prime.
+«Non più autorizzata»: la confezione non figura più nell'elenco AIFA delle confezioni autorizzate.
 I dati contengono solo una parte delle autorizzazioni; l'elenco può essere incompleto.
 
 <!-- licenses:end -->
