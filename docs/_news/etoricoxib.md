@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Etoricoxib?">
-<strong>Etoricoxib</strong> conta attualmente <strong>20 notizie</strong> e 9 indicazioni previste.
+<strong>Etoricoxib</strong> conta attualmente <strong>25 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Questa pagina combina le indicazioni previste dall’IA per Etoricoxib con le ul
 <p><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (20)
+## Notizie correlate (25)
+
+### [Mal di testa durante le feste: perché può comparire proprio quando ci rilassiamo](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVBja0t1Y29EN2NvYkNaaTd0WVFLYXRabWdwZjB6eGN3NjM1T1hSZUZqYmY5aUFsX1ZuSGJIWUgzWFJ2N3FMU1pzbnVmTE81SWJveUZDY3JUSXFPWFRyaHF6TWZObXRybmRlM1M2eEtsNk9lSEVDLWJhTzdrNnNNb1JVdS1FaEJMWTczdzZsV2k3QXlvZGgzQ3JfWlJNNjNhb3pabHBVam9XMHhWdTNuQXBvSnBPYTBuWlRrckZoUFIyNnpXUGc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVBja0t1Y29EN2NvYkNaaTd0WVFLYXRabWdwZjB6eGN3NjM1T1hSZUZqYmY5aUFsX1ZuSGJIWUgzWFJ2N3FMU1pzbnVmTE81SWJveUZDY3JUSXFPWFRyaHF6TWZObXRybmRlM1M2eEtsNk9lSEVDLWJhTzdrNnNNb1JVdS1FaEJMWTczdzZsV2k3QXlvZGgzQ3JfWlJNNjNhb3pabHBVam9XMHhWdTNuQXBvSnBPYTBuWlRrckZoUFIyNnpXUGc?oc=5)
+
+---
+
+### [Emicrania, dai triptani agli anti-CGRP](https://news.google.com/rss/articles/CBMidEFVX3lxTE5aNXJyQXFjWlY5bkRoUGR5bXF1MHFtdXhOTkhVeG5iZ25BODN1UWlJN014a2pfWTVpWm1IU2xOcmMyWU0yX2RuNFpXUGN3cy1LYmpwN1c5UEtxZXV0ZFEyd3VvY3RqaWNaX1dCRjRmZEp4eWlo?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [TuttoSanità](https://news.google.com/rss/articles/CBMidEFVX3lxTE5aNXJyQXFjWlY5bkRoUGR5bXF1MHFtdXhOTkhVeG5iZ25BODN1UWlJN014a2pfWTVpWm1IU2xOcmMyWU0yX2RuNFpXUGN3cy1LYmpwN1c5UEtxZXV0ZFEyd3VvY3RqaWNaX1dCRjRmZEp4eWlo?oc=5)
+
+---
+
+### ["Vestibular Migraine in the Lifespan – Emicrania vestibolare nell’arco della vita" - Auditorium dell’Ospedale Madonna delle Grazie - Matera](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX0FRdkhSQmZJNXhYdjR2YnR6RmV4T2Q2d2oycTJaeU9CQ2xFaUVrYnNFNWtoU2RRdXVJNDZHeHJHVGV2cDA3djZxRnVKejZzM1hDNFlHNFhiOWpTSTg3dmR5QzZnRnJBaFVrd0RscTdPVVB0bGVVeUg3WGtsdm91dDNrTGRrdUFWNWVvM20wenk5UDFWYUdfTmlwUmtrLUo4RzBVV3ptOElsT25ONGRHUUk1OTlIUmYydnh1N1RBVGZ4SWR3Q05NcHVaa3Y3c2twdU1LV1RQNUJjSVRCdkFRREMzbUprclFlam5hSXY1VmRPWWd6?oc=5)
+
+2026-12-05 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [SassiLive](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX0FRdkhSQmZJNXhYdjR2YnR6RmV4T2Q2d2oycTJaeU9CQ2xFaUVrYnNFNWtoU2RRdXVJNDZHeHJHVGV2cDA3djZxRnVKejZzM1hDNFlHNFhiOWpTSTg3dmR5QzZnRnJBaFVrd0RscTdPVVB0bGVVeUg3WGtsdm91dDNrTGRrdUFWNWVvM20wenk5UDFWYUdfTmlwUmtrLUo4RzBVV3ptOElsT25ONGRHUUk1OTlIUmYydnh1N1RBVGZ4SWR3Q05NcHVaa3Y3c2twdU1LV1RQNUJjSVRCdkFRREMzbUprclFlam5hSXY1VmRPWWd6?oc=5)
+
+---
 
 ### [Ipertensione polmonare, le possibilità di cura in Calabria – VIDEO - Corriere della Calabria](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNWF1MUUwZjh0LXhaQVpmUGt4RUVSdlhsd3B3ZV9mcktpMjB5UzZjRVpHVmk4bkVMeFVfSm15WEt4QzNiZjJOb0pEZ0xGc0pETU1HejVpTjVYMWZTNjhoSjNIaDN0UW84ZnVraS04aVpNLUtCbFJDdmlvNjRFUzc4NGhuWmlsV2RKZlpTWEJFaC1aTzRKc2lLa3pTTkc5YW55ejR2YktVc0lmekVPZDUyNENR?oc=5)
 
@@ -50,6 +80,26 @@ Questa pagina combina le indicazioni previste dall’IA per Etoricoxib con le ul
 <span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
 
 Fonte: [Corriere della Calabria](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNWF1MUUwZjh0LXhaQVpmUGt4RUVSdlhsd3B3ZV9mcktpMjB5UzZjRVpHVmk4bkVMeFVfSm15WEt4QzNiZjJOb0pEZ0xGc0pETU1HejVpTjVYMWZTNjhoSjNIaDN0UW84ZnVraS04aVpNLUtCbFJDdmlvNjRFUzc4NGhuWmlsV2RKZlpTWEJFaC1aTzRKc2lLa3pTTkc5YW55ejR2YktVc0lmekVPZDUyNENR?oc=5)
+
+---
+
+### [Il biofeedback tramite app riduce i giorni di emicrania, secondo una sperimentazione norvegese - Notizie e Statistiche](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmkxUmJWLWZWRWtLNXc3bVBuNV9TcHVVOU9uU0N5b2E2N25ZN1Zib2kwZTVOVGZxaGc5TTl3MzAxQ0xhbDhlZVpEUklqWVZkLXpZbTZfWG1CRzE5S1p6OUJaeUxkeGpQNUJycnlTTXEtakhEZjRlNUV1TU5zRDFrWGFZczdDVEZXa0Y4Q1Z0am54eEdZWWU3TGhVR3czUm5RU3pJ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [IndexBox](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmkxUmJWLWZWRWtLNXc3bVBuNV9TcHVVOU9uU0N5b2E2N25ZN1Zib2kwZTVOVGZxaGc5TTl3MzAxQ0xhbDhlZVpEUklqWVZkLXpZbTZfWG1CRzE5S1p6OUJaeUxkeGpQNUJycnlTTXEtakhEZjRlNUV1TU5zRDFrWGFZczdDVEZXa0Y4Q1Z0am54eEdZWWU3TGhVR3czUm5RU3pJ?oc=5)
+
+---
+
+### [Allenamento via smartphone riduce gli attacchi di emicrania, studio norvegese](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMDBRUmpxOEJIZHFqNGxyOU9WMnh5dHNFMzFLOGo3TEVQRFZCYnFfQkE5dXZrN2lfdW16OWd4MVJGS0E3NXJwMzVZYjFtb0xGUHlZQmI0alB4cVJzaDdXQnNrMno0U0R6Y0ZOY0xKN1FVU21UcjdKUmdGR1BiWnN5UkJ5Y3dodHFWV0tyMVAzczdMWUlEeWhHVjVXOGZacDlOQU03N1FrZ0tIalkzZ1pncg?oc=5)
+
+2026-12-05 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [Euronews.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMDBRUmpxOEJIZHFqNGxyOU9WMnh5dHNFMzFLOGo3TEVQRFZCYnFfQkE5dXZrN2lfdW16OWd4MVJGS0E3NXJwMzVZYjFtb0xGUHlZQmI0alB4cVJzaDdXQnNrMno0U0R6Y0ZOY0xKN1FVU21UcjdKUmdGR1BiWnN5UkJ5Y3dodHFWV0tyMVAzczdMWUlEeWhHVjVXOGZacDlOQU03N1FrZ0tIalkzZ1pncg?oc=5)
 
 ---
 
@@ -80,6 +130,16 @@ Fonte: [My Personal Trainer](https://news.google.com/rss/articles/CBMi2gFBVV95cU
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [Demócrata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNGhvbXhNLXRXZ3J1WjFuMlJLalEwcEdNZDBRWnZfRlY2cXBTeVJmMThRUDdXemVLWlpGSUc1eFZoOXB2eTN4V3N3eURnc0tSVm5HazNCdlBkS1pGQnJTY2w4ZjJzcHFjaG5leENUU0c0OC10c2xBbU5pYk1EczhkYXZmdzlkZDBOeXlXcGh5RW50bmdHYnlXdHY1VDNSNV8zVnBvRzFjTFIxSGFhOGE3QWhVRElCWHhGbzFZc0h4LUYzQTFVZ2xqLVU3UnFHRmdlRjVBb3RQbDhySEtDZ0xndWdXdl9WZjlOczFQODVZaVnSAfABQVVfeXFMTTRob214TS10V2dydVoxbjJSS2pRMHBHTWQwUVp2X0ZWNnFwU3lSZjE4UVA3V3plS1paRklHNXhWaDlwdnkzeFdzd3lEZ3NLUlZuR2szQnZQZEtaRkJyU2NsOGYyc3BxY2huZXhDVFNHNDgtdHNsQW1OaWJNRHM4ZGF2Znc5ZGQwTnl5V3BoeUVudG5nR2J5V3R2NVQzUjVfM1Zwb0cxY0xSMUhhYThhN0FoVURJQlh4Rm8xWXNIeC1GM0ExVWdsai1VN1JxR0ZnZUY1QW90UGw4ckhLQ2dMZ3VnV3ZfVmY5TnMxUDg1WWlZ?oc=5)
+
+---
+
+### [Cereno Scientific ottiene l'autorizzazione dall'Argentina per lo studio di fase 2b sull'ipertensione polmonare - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMlJPYnVDUzlkVzhCV0lxeFllWmFiQ0tYekJ4dDlwNVh2X2lLbDRaRnROQ0JZaFJnVFdhZHQ5SXlFY3VibEZ3ZFB4aGI1TnhZZm85NTJKMGF4VU9UZDhjUFJLVkNYNUJLeFVmd2xDQTNpX1M0YUwwblc2a0JaUGd5MXVqZjNaVFpETm82VGVFazVkVmNCd2ozWDlSLVF1S3ozYmxmWEZ5aHdkRGsyaG1VQXFrWUtneE15bjFwOUItWGFCRXlGRnlJMUY3VHpCTWJoY1ZlcWw1U21kdC1tanF1aEZDbTF3OGU1NEpV?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
+
+<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMlJPYnVDUzlkVzhCV0lxeFllWmFiQ0tYekJ4dDlwNVh2X2lLbDRaRnROQ0JZaFJnVFdhZHQ5SXlFY3VibEZ3ZFB4aGI1TnhZZm85NTJKMGF4VU9UZDhjUFJLVkNYNUJLeFVmd2xDQTNpX1M0YUwwblc2a0JaUGd5MXVqZjNaVFpETm82VGVFazVkVmNCd2ozWDlSLVF1S3ozYmxmWEZ5aHdkRGsyaG1VQXFrWUtneE15bjFwOUItWGFCRXlGRnlJMUY3VHpCTWJoY1ZlcWw1U21kdC1tanF1aEZDbTF3OGU1NEpV?oc=5)
 
 ---
 
@@ -120,16 +180,6 @@ Fonte: [Doctor33](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHhOWnB4S
 <span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
 
 Fonte: [Padova24Ore](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZlVrRElYdkQ5VXlsMFJZVHZYc05hRVRVTU5WVVEzMW1OcUNVTUFlMk4yTHBRNXdjREtqMG0xRmRuZlkyU1Q2TWRiZWVTcGthNE9INlVmd2pQMnpldDkwQlVRZjBaRjVqLUdMdlNjUFFGOUs3WGVlMHN6Um5EZzdBZno2bEd1MGQ0MWdMNHpaOHFfc2RmVTRSMURGRWRMaW5zNlk5U1pVUW41UkpGX2lIaFpKUTlhTjltOHdTUWxCbVZJZXVOVzJDZXY0WGxZUTZPdE1aMzlValZaQWpWU0FTcVB6UnppOXgwWXRfVjZhMFJ0RVp4NkdqeHdPNUcxSFg3Z1dlNjRoa0Mtdm5RMGVRZG1SZzVyQQ?oc=5)
-
----
-
-### ["Vestibular Migraine in the Lifespan – Emicrania vestibolare nell’arco della vita" - Auditorium dell’Ospedale Madonna delle Grazie - Matera](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX0FRdkhSQmZJNXhYdjR2YnR6RmV4T2Q2d2oycTJaeU9CQ2xFaUVrYnNFNWtoU2RRdXVJNDZHeHJHVGV2cDA3djZxRnVKejZzM1hDNFlHNFhiOWpTSTg3dmR5QzZnRnJBaFVrd0RscTdPVVB0bGVVeUg3WGtsdm91dDNrTGRrdUFWNWVvM20wenk5UDFWYUdfTmlwUmtrLUo4RzBVV3ptOElsT25ONGRHUUk1OTlIUmYydnh1N1RBVGZ4SWR3Q05NcHVaa3Y3c2twdU1LV1RQNUJjSVRCdkFRREMzbUprclFlam5hSXY1VmRPWWd6?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
-
-Fonte: [SassiLive](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX0FRdkhSQmZJNXhYdjR2YnR6RmV4T2Q2d2oycTJaeU9CQ2xFaUVrYnNFNWtoU2RRdXVJNDZHeHJHVGV2cDA3djZxRnVKejZzM1hDNFlHNFhiOWpTSTg3dmR5QzZnRnJBaFVrd0RscTdPVVB0bGVVeUg3WGtsdm91dDNrTGRrdUFWNWVvM20wenk5UDFWYUdfTmlwUmtrLUo4RzBVV3ptOElsT25ONGRHUUk1OTlIUmYydnh1N1RBVGZ4SWR3Q05NcHVaa3Y3c2twdU1LV1RQNUJjSVRCdkFRREMzbUprclFlam5hSXY1VmRPWWd6?oc=5)
 
 ---
 

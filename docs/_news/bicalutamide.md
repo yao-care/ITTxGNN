@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Bicalutamide?">
-<strong>Bicalutamide</strong> conta attualmente <strong>10 notizie</strong> e 10 indicazioni previste.
+<strong>Bicalutamide</strong> conta attualmente <strong>11 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Bicalutamide con le 
 <p><a href="{{ '/drugs/bicalutamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (10)
+## Notizie correlate (11)
 
 ### [Ipertensione polmonare, le possibilità di cura in Calabria – VIDEO - Corriere della Calabria](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNWF1MUUwZjh0LXhaQVpmUGt4RUVSdlhsd3B3ZV9mcktpMjB5UzZjRVpHVmk4bkVMeFVfSm15WEt4QzNiZjJOb0pEZ0xGc0pETU1HejVpTjVYMWZTNjhoSjNIaDN0UW84ZnVraS04aVpNLUtCbFJDdmlvNjRFUzc4NGhuWmlsV2RKZlpTWEJFaC1aTzRKc2lLa3pTTkc5YW55ejR2YktVc0lmekVPZDUyNENR?oc=5)
 
@@ -71,6 +71,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOUzhEQk9
 <span class="news-basis">Collegamento: “Lebbra” → indicazione prevista «lebbra (leprosy)» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjlUcVU1cnVSa1VDMmtjRkJ1ZDl2ekxFdkZlbU9BREVWU0djb0stMEVtRnBfSjJNdlQxeWM2YTZkRU5uekhFU2ZGaDlhX2ZUYlJSVkVKcWdRYmNTd3dnOXktRlZET09WVUIxWDdfTXJDRWlxX2dfSGtBZlUxNDZMNnNxeG96eU0?oc=5)
+
+---
+
+### [Cereno Scientific ottiene l'autorizzazione dall'Argentina per lo studio di fase 2b sull'ipertensione polmonare - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMlJPYnVDUzlkVzhCV0lxeFllWmFiQ0tYekJ4dDlwNVh2X2lLbDRaRnROQ0JZaFJnVFdhZHQ5SXlFY3VibEZ3ZFB4aGI1TnhZZm85NTJKMGF4VU9UZDhjUFJLVkNYNUJLeFVmd2xDQTNpX1M0YUwwblc2a0JaUGd5MXVqZjNaVFpETm82VGVFazVkVmNCd2ozWDlSLVF1S3ozYmxmWEZ5aHdkRGsyaG1VQXFrWUtneE15bjFwOUItWGFCRXlGRnlJMUY3VHpCTWJoY1ZlcWw1U21kdC1tanF1aEZDbTF3OGU1NEpV?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
+
+<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMlJPYnVDUzlkVzhCV0lxeFllWmFiQ0tYekJ4dDlwNVh2X2lLbDRaRnROQ0JZaFJnVFdhZHQ5SXlFY3VibEZ3ZFB4aGI1TnhZZm85NTJKMGF4VU9UZDhjUFJLVkNYNUJLeFVmd2xDQTNpX1M0YUwwblc2a0JaUGd5MXVqZjNaVFpETm82VGVFazVkVmNCd2ozWDlSLVF1S3ozYmxmWEZ5aHdkRGsyaG1VQXFrWUtneE15bjFwOUItWGFCRXlGRnlJMUY3VHpCTWJoY1ZlcWw1U21kdC1tanF1aEZDbTF3OGU1NEpV?oc=5)
 
 ---
 

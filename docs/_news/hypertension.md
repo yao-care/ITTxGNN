@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su ipertensione (hypertension)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su ipertensione (hypertension). 9 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su ipertensione (hypertension). 10 notizie, 1 farmaci correlati."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-07
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano ipertensione (hypertension)?">
-<strong>ipertensione (hypertension)</strong> conta attualmente <strong>9 notizie</strong> e 1 farmaci correlati.
+<strong>ipertensione (hypertension)</strong> conta attualmente <strong>10 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ipertension
 </ul>
 </div>
 
-## Notizie correlate (9)
+## Notizie correlate (10)
 
 ### [Ipertensione polmonare, le possibilità di cura in Calabria – VIDEO - Corriere della Calabria](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNWF1MUUwZjh0LXhaQVpmUGt4RUVSdlhsd3B3ZV9mcktpMjB5UzZjRVpHVmk4bkVMeFVfSm15WEt4QzNiZjJOb0pEZ0xGc0pETU1HejVpTjVYMWZTNjhoSjNIaDN0UW84ZnVraS04aVpNLUtCbFJDdmlvNjRFUzc4NGhuWmlsV2RKZlpTWEJFaC1aTzRKc2lLa3pTTkc5YW55ejR2YktVc0lmekVPZDUyNENR?oc=5)
 
@@ -45,6 +45,14 @@ Fonte: [Corriere della Calabria](https://news.google.com/rss/articles/CBMisgFBVV
 2026-12-05
 
 Fonte: [www.trcarpegna.net](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM1V2M25rSXdnM1JpODRBNDU4c0ZaNFJYa2s5V0E0RHYtajhxYzh1QmMteV9BLUJWTjB2d2pJbWxUUzJvd04xV2FidFh1MVItRlpWS0lZb1FjUHZWUlZYZUhIMWpITmJ3RllNYm01RHZNc2V0WktFaG1sX21aRDM0Sm0zSzl3amtPeERLUnI5UHlCWFk1RXlHbm9CUjN1R2dQa0FKWXFveWtYc01NQ3RxQS1iYW9sVTFDLXg1M3IxZzU?oc=5)
+
+---
+
+### [Cereno Scientific ottiene l'autorizzazione dall'Argentina per lo studio di fase 2b sull'ipertensione polmonare - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMlJPYnVDUzlkVzhCV0lxeFllWmFiQ0tYekJ4dDlwNVh2X2lLbDRaRnROQ0JZaFJnVFdhZHQ5SXlFY3VibEZ3ZFB4aGI1TnhZZm85NTJKMGF4VU9UZDhjUFJLVkNYNUJLeFVmd2xDQTNpX1M0YUwwblc2a0JaUGd5MXVqZjNaVFpETm82VGVFazVkVmNCd2ozWDlSLVF1S3ozYmxmWEZ5aHdkRGsyaG1VQXFrWUtneE15bjFwOUItWGFCRXlGRnlJMUY3VHpCTWJoY1ZlcWw1U21kdC1tanF1aEZDbTF3OGU1NEpV?oc=5)
+
+2026-12-03
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMlJPYnVDUzlkVzhCV0lxeFllWmFiQ0tYekJ4dDlwNVh2X2lLbDRaRnROQ0JZaFJnVFdhZHQ5SXlFY3VibEZ3ZFB4aGI1TnhZZm85NTJKMGF4VU9UZDhjUFJLVkNYNUJLeFVmd2xDQTNpX1M0YUwwblc2a0JaUGd5MXVqZjNaVFpETm82VGVFazVkVmNCd2ozWDlSLVF1S3ozYmxmWEZ5aHdkRGsyaG1VQXFrWUtneE15bjFwOUItWGFCRXlGRnlJMUY3VHpCTWJoY1ZlcWw1U21kdC1tanF1aEZDbTF3OGU1NEpV?oc=5)
 
 ---
 

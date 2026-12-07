@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su mal di testa (headache disorder)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su mal di testa (headache disorder). 3 notizie, 5 farmaci correlati."
+description: "Notizie sulla salute su mal di testa (headache disorder). 4 notizie, 5 farmaci correlati."
 permalink: /news/headache-disorder/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Notizie su mal di testa (headache disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano mal di testa (headache disorder)?">
-<strong>mal di testa (headache disorder)</strong> conta attualmente <strong>3 notizie</strong> e 5 farmaci correlati.
+<strong>mal di testa (headache disorder)</strong> conta attualmente <strong>4 notizie</strong> e 5 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «mal di test
 </ul>
 </div>
 
-## Notizie correlate (3)
+## Notizie correlate (4)
+
+### [Mal di testa durante le feste: perché può comparire proprio quando ci rilassiamo](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVBja0t1Y29EN2NvYkNaaTd0WVFLYXRabWdwZjB6eGN3NjM1T1hSZUZqYmY5aUFsX1ZuSGJIWUgzWFJ2N3FMU1pzbnVmTE81SWJveUZDY3JUSXFPWFRyaHF6TWZObXRybmRlM1M2eEtsNk9lSEVDLWJhTzdrNnNNb1JVdS1FaEJMWTczdzZsV2k3QXlvZGgzQ3JfWlJNNjNhb3pabHBVam9XMHhWdTNuQXBvSnBPYTBuWlRrckZoUFIyNnpXUGc?oc=5)
+
+2026-12-07
+
+Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVBja0t1Y29EN2NvYkNaaTd0WVFLYXRabWdwZjB6eGN3NjM1T1hSZUZqYmY5aUFsX1ZuSGJIWUgzWFJ2N3FMU1pzbnVmTE81SWJveUZDY3JUSXFPWFRyaHF6TWZObXRybmRlM1M2eEtsNk9lSEVDLWJhTzdrNnNNb1JVdS1FaEJMWTczdzZsV2k3QXlvZGgzQ3JfWlJNNjNhb3pabHBVam9XMHhWdTNuQXBvSnBPYTBuWlRrckZoUFIyNnpXUGc?oc=5)
+
+---
 
 ### [I medici sconsigliano di sottovalutare il mal di testa persistente.](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdm5uc3N5N0hqbHBjQlU4NDlsVTY0VkY0c2IwVHlVV0FaaWdITkRCQ1ZYd2xXTUNBenNhYzMtOXBHZzdMTWlZX09JdFdQY0Q5ZDJoZVdLbUFfemhWT3RvOExpZUdiRWdnX1l4ZmNjSEpFamlERlBkalFjSXNCaFo5b2dGaWtVU0FZUnpyanVXbWVTdw?oc=5)
 

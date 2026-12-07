@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su Insonnia (insomnia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Insonnia (insomnia). 10 notizie, 9 farmaci correlati."
+description: "Notizie sulla salute su Insonnia (insomnia). 12 notizie, 9 farmaci correlati."
 permalink: /news/insomnia/
 last_modified_at: 2026-12-07
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Insonnia (insomnia)?">
-<strong>Insonnia (insomnia)</strong> conta attualmente <strong>10 notizie</strong> e 9 farmaci correlati.
+<strong>Insonnia (insomnia)</strong> conta attualmente <strong>12 notizie</strong> e 9 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Insonnia» 
 </ul>
 </div>
 
-## Notizie correlate (10)
+## Notizie correlate (12)
+
+### [Ansia e insonnia, dallo zafferano all’ashwagandha: quali rimedi naturali funzionano davvero secondo la scienza?](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZHRXSTFxLWdrRVV1ejFodEtVU3BSQV9tYlZRZVFCR05jcWxDbGJrV0o4X1ZOMXNGc2J2RGRLVjc4czJBRDNORzFGOFJCNjdTWEllWG5aaWp3QU1yX182Xy01WTlaOS1CT283ejNrTTNxLXMwODRHMWJ1bENjWmZxN3JMVTNxdktzWUlaSmg5SFNFZDhqbUl6SzVpUUlNRmxLNWczSmh2c0JuVmRTd2VUZnVjNnNiLTlZWExhaGRXZkVXVlREczROWjRnLWliNE1nbkZnTXJNQ0wxMk9ibGVWWkg3dENqQVg5eno3RWFicEp1Mi11QzE2TGVXNA?oc=5)
+
+2026-12-06
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZHRXSTFxLWdrRVV1ejFodEtVU3BSQV9tYlZRZVFCR05jcWxDbGJrV0o4X1ZOMXNGc2J2RGRLVjc4czJBRDNORzFGOFJCNjdTWEllWG5aaWp3QU1yX182Xy01WTlaOS1CT283ejNrTTNxLXMwODRHMWJ1bENjWmZxN3JMVTNxdktzWUlaSmg5SFNFZDhqbUl6SzVpUUlNRmxLNWczSmh2c0JuVmRTd2VUZnVjNnNiLTlZWExhaGRXZkVXVlREczROWjRnLWliNE1nbkZnTXJNQ0wxMk9ibGVWWkg3dENqQVg5eno3RWFicEp1Mi11QzE2TGVXNA?oc=5)
+
+---
+
+### [Insonnia, il rischio di depressione raddoppia: perché le donne devono fare più attenzione](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSGtXQWNYZWNsVDJWUW5WYnBJdnVick1ScFpwSjgtY1U5UURIRmZ3NmJrZjlsRlU3WDdKRFM1Z0FaSUFqamdPX3E3WUJIajE3N3BCakI5MjB6RzZybUZXekRGTHNyMm5TN1QxQXFSRzhYWTFBaUpGUFBxN081TjlrWmd2TnUzOGVkR1Uwaks2dktidXdPeEFRVGtMYWtKSUdWdU9OdkY2Rmt6TDhQZTNFUm1ZS1NIWEJFS0NzUVpzVnFDWDJtVGxhV0NFcUdCWWJ6UUJ6RA?oc=5)
+
+2026-12-05
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSGtXQWNYZWNsVDJWUW5WYnBJdnVick1ScFpwSjgtY1U5UURIRmZ3NmJrZjlsRlU3WDdKRFM1Z0FaSUFqamdPX3E3WUJIajE3N3BCakI5MjB6RzZybUZXekRGTHNyMm5TN1QxQXFSRzhYWTFBaUpGUFBxN081TjlrWmd2TnUzOGVkR1Uwaks2dktidXdPeEFRVGtMYWtKSUdWdU9OdkY2Rmt6TDhQZTNFUm1ZS1NIWEJFS0NzUVpzVnFDWDJtVGxhV0NFcUdCWWJ6UUJ6RA?oc=5)
+
+---
 
 ### [Corso Ecm (3 crediti) Fad gratuito per infermieri: "L'insonnia cronica nelle fragilità complesse: un nuovo approccio terapeutico nel rispetto della fisiologia del sonno" - Nurse Times](https://news.google.com/rss/articles/CBMikwJBVV95cUxPOFJKay1HeTM5bTVSSTEzYU9vR1F1SDMxaUdkc1ZPUXcwbTE2VHVua3ZyVk9fcEtEWVJDbV8tN3F1RjUzTWJpaWRLOUJEY3FrYkpRQW1TM3k1ZVJxXzBYcWZmMlhKWGpRd0xsZ0NLTlBuTDF5dWJVRjREQ2FzNUttMk9TNW1BRHVHeVBjSmQ2cE1jczZFaWhVbnFCTV9iYjJEeEtqWk1tZFk3Y3BWcHJiVnRnWkI3V2tGOVZoQ0ZUVUZCbFdZZURvMGMzWDYwXzBRa3F3STIyS0t3UzFlX1ZnSkNaRkJoR0ZSeFlteWFPaUhjREpXZnBQd25mOEdEVlhwS0E4anhNYVJuVGdvdW16ekZhSQ?oc=5)
 
@@ -60,7 +76,7 @@ Fonte: [ANSA](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcTJ5bmxaWXg1V
 
 2026-12-02
 
-Fonte: [ANSA](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYzNOSVEzdC1mQUZ1ZGFiOHdqdjlHbEJZb2hoY0dWSFZvN0pWc0ZJN0hCcGRsZlBoQU5jSWdrV0dVX0pHcDlYY2JaSC1IRFhoNkpPdFBDaC02WnlKWDFiS1UzbkZ2dWRqWDFHZUtycEJyRi1QYS1FelZBUGZJZnJ6TVJqWmRzYXhPa09CTXI5ckwwd2MwbVVPMGhyX3V2S3lXdG9aeWx0UjBjT0hKcUlmbEhWSjF5QWNDOHVDekNMZTNoU0JmQ2xTcVVQUGNqbldjM19JaHZhOGJmSmhnY25qajI2VzhYQ1p4aEtMWjdTTlN3eXJTQkVN?oc=5) · [ANSA](https://news.google.com/rss/articles/CBMilAJBVV95cUxNRXo4czd6WlM0ajlZeUVHczNqN2FIQ3BrR3NDWEtyczFwNlJHWlNvRTA1VnQ4OE9IRGpzQXhMMW9LRXJ0T19IbWFaNzRKcDNPVHlmZktYWGtoRUd3bUNTdXpVU2lDN1N5ZFZPLW9uUDRCdDJ1dmVvWEdlUHhvS3I2empObWxtR3RpZ3MteHI0cXl0NTlvMmx1MWZTQ0JKYTVWWk1XZEd1U2ZvaExJTnR0SEttb2syWnFnLURqOU51TGk1MlJ2cllQMmw2WjhFbVBpNmJCVTJ2SzZQcHZTSFdoc1JwMExvT2Y3dGgxNGQyRFVlZ1RQRGV1U2s1LU85bEowbHVJRHdYSDdMVnlPNTNxaXhyQnE?oc=5)
+Fonte: [ANSA](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYzNOSVEzdC1mQUZ1ZGFiOHdqdjlHbEJZb2hoY0dWSFZvN0pWc0ZJN0hCcGRsZlBoQU5jSWdrV0dVX0pHcDlYY2JaSC1IRFhoNkpPdFBDaC02WnlKWDFiS1UzbkZ2dWRqWDFHZUtycEJyRi1QYS1FelZBUGZJZnJ6TVJqWmRzYXhPa09CTXI5ckwwd2MwbVVPMGhyX3V2S3lXdG9aeWx0UjBjT0hKcUlmbEhWSjF5QWNDOHVDekNMZTNoU0JmQ2xTcVVQUGNqbldjM19JaHZhOGJmSmhnY25qajI2VzhYQ1p4aEtMWjdTTlN3eXJTQkVN?oc=5)
 
 ---
 

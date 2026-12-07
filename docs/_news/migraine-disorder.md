@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Emicrania (migraine disorder)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Emicrania (migraine disorder). 10 notizie, 21 farmaci correlati."
+description: "Notizie sulla salute su Emicrania (migraine disorder). 13 notizie, 21 farmaci correlati."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # Notizie su Emicrania (migraine disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Emicrania (migraine disorder)?">
-<strong>Emicrania (migraine disorder)</strong> conta attualmente <strong>10 notizie</strong> e 21 farmaci correlati.
+<strong>Emicrania (migraine disorder)</strong> conta attualmente <strong>13 notizie</strong> e 21 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -56,7 +56,39 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Emicrania»
 </ul>
 </div>
 
-## Notizie correlate (10)
+## Notizie correlate (13)
+
+### [Emicrania, dai triptani agli anti-CGRP](https://news.google.com/rss/articles/CBMidEFVX3lxTE5aNXJyQXFjWlY5bkRoUGR5bXF1MHFtdXhOTkhVeG5iZ25BODN1UWlJN014a2pfWTVpWm1IU2xOcmMyWU0yX2RuNFpXUGN3cy1LYmpwN1c5UEtxZXV0ZFEyd3VvY3RqaWNaX1dCRjRmZEp4eWlo?oc=5)
+
+2026-12-06
+
+Fonte: [TuttoSanità](https://news.google.com/rss/articles/CBMidEFVX3lxTE5aNXJyQXFjWlY5bkRoUGR5bXF1MHFtdXhOTkhVeG5iZ25BODN1UWlJN014a2pfWTVpWm1IU2xOcmMyWU0yX2RuNFpXUGN3cy1LYmpwN1c5UEtxZXV0ZFEyd3VvY3RqaWNaX1dCRjRmZEp4eWlo?oc=5)
+
+---
+
+### ["Vestibular Migraine in the Lifespan – Emicrania vestibolare nell’arco della vita" - Auditorium dell’Ospedale Madonna delle Grazie - Matera](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX0FRdkhSQmZJNXhYdjR2YnR6RmV4T2Q2d2oycTJaeU9CQ2xFaUVrYnNFNWtoU2RRdXVJNDZHeHJHVGV2cDA3djZxRnVKejZzM1hDNFlHNFhiOWpTSTg3dmR5QzZnRnJBaFVrd0RscTdPVVB0bGVVeUg3WGtsdm91dDNrTGRrdUFWNWVvM20wenk5UDFWYUdfTmlwUmtrLUo4RzBVV3ptOElsT25ONGRHUUk1OTlIUmYydnh1N1RBVGZ4SWR3Q05NcHVaa3Y3c2twdU1LV1RQNUJjSVRCdkFRREMzbUprclFlam5hSXY1VmRPWWd6?oc=5)
+
+2026-12-05
+
+Fonte: [SassiLive](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX0FRdkhSQmZJNXhYdjR2YnR6RmV4T2Q2d2oycTJaeU9CQ2xFaUVrYnNFNWtoU2RRdXVJNDZHeHJHVGV2cDA3djZxRnVKejZzM1hDNFlHNFhiOWpTSTg3dmR5QzZnRnJBaFVrd0RscTdPVVB0bGVVeUg3WGtsdm91dDNrTGRrdUFWNWVvM20wenk5UDFWYUdfTmlwUmtrLUo4RzBVV3ptOElsT25ONGRHUUk1OTlIUmYydnh1N1RBVGZ4SWR3Q05NcHVaa3Y3c2twdU1LV1RQNUJjSVRCdkFRREMzbUprclFlam5hSXY1VmRPWWd6?oc=5)
+
+---
+
+### [Il biofeedback tramite app riduce i giorni di emicrania, secondo una sperimentazione norvegese - Notizie e Statistiche](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmkxUmJWLWZWRWtLNXc3bVBuNV9TcHVVOU9uU0N5b2E2N25ZN1Zib2kwZTVOVGZxaGc5TTl3MzAxQ0xhbDhlZVpEUklqWVZkLXpZbTZfWG1CRzE5S1p6OUJaeUxkeGpQNUJycnlTTXEtakhEZjRlNUV1TU5zRDFrWGFZczdDVEZXa0Y4Q1Z0am54eEdZWWU3TGhVR3czUm5RU3pJ?oc=5)
+
+2026-12-05
+
+Fonte: [IndexBox](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmkxUmJWLWZWRWtLNXc3bVBuNV9TcHVVOU9uU0N5b2E2N25ZN1Zib2kwZTVOVGZxaGc5TTl3MzAxQ0xhbDhlZVpEUklqWVZkLXpZbTZfWG1CRzE5S1p6OUJaeUxkeGpQNUJycnlTTXEtakhEZjRlNUV1TU5zRDFrWGFZczdDVEZXa0Y4Q1Z0am54eEdZWWU3TGhVR3czUm5RU3pJ?oc=5)
+
+---
+
+### [Allenamento via smartphone riduce gli attacchi di emicrania, studio norvegese](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMDBRUmpxOEJIZHFqNGxyOU9WMnh5dHNFMzFLOGo3TEVQRFZCYnFfQkE5dXZrN2lfdW16OWd4MVJGS0E3NXJwMzVZYjFtb0xGUHlZQmI0alB4cVJzaDdXQnNrMno0U0R6Y0ZOY0xKN1FVU21UcjdKUmdGR1BiWnN5UkJ5Y3dodHFWV0tyMVAzczdMWUlEeWhHVjVXOGZacDlOQU03N1FrZ0tIalkzZ1pncg?oc=5)
+
+2026-12-05
+
+Fonte: [Euronews.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMDBRUmpxOEJIZHFqNGxyOU9WMnh5dHNFMzFLOGo3TEVQRFZCYnFfQkE5dXZrN2lfdW16OWd4MVJGS0E3NXJwMzVZYjFtb0xGUHlZQmI0alB4cVJzaDdXQnNrMno0U0R6Y0ZOY0xKN1FVU21UcjdKUmdGR1BiWnN5UkJ5Y3dodHFWV0tyMVAzczdMWUlEeWhHVjVXOGZacDlOQU03N1FrZ0tIalkzZ1pncg?oc=5)
+
+---
 
 ### [Falsi miti sull'emicrania: i 10 errori più comuni su farmaci e crisi - My Personal Trainer](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWlhXM2tkUlZTa0pPWlQ1WWR1VkNsRGRlU2pma1lzT0xmYno1OWRoVEhOUzVqRDFDUnI5a0M4YnVXT01FZ01QdW1TeVJtb3RTaEFkRGFPdkgzTUpkbjd1TlBOVjVOOV9lcVlJdVlXcW9aakFoeWNaN0xQMU9ISzNwaVZ3NV82N19QSG8yRHhCWG8zUXNZdVQyM002Mk1vbzY0ZGhTVHR1WnVpMWNnOFJoZFRGNUFDSG9uU0JrU3BwTWVJS0dMWnNTSHQxSmxhTlVjbG1UbEw1clJOZw?oc=5)
 
@@ -79,14 +111,6 @@ Fonte: [Demócrata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNGhvbXh
 2026-12-02
 
 Fonte: [Doctor33](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHhOWnB4SGNJNGtFNzdsaE1tb2sySkROWDYyX3Y4STM1ZVg1Tkp1YnlsWWZjU1FrTkk0YklPa2hTZ1laUV9uUkh2LUpiWUV1WkhQLXM1SkZPZVFIalVXMXdmY0hQX0JBZmZKMVM2MWE3a003WEF0WHJ4ZldNbUc0cEJIWVJFc1gzanh3c0VkWTNiV2ttaUZMdjFFM2hxVTBZZzU3TWExZmFLdVU2UmU4OGZBa1FWcHM4QktzN2FUNA?oc=5)
-
----
-
-### ["Vestibular Migraine in the Lifespan – Emicrania vestibolare nell’arco della vita" - Auditorium dell’Ospedale Madonna delle Grazie - Matera](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX0FRdkhSQmZJNXhYdjR2YnR6RmV4T2Q2d2oycTJaeU9CQ2xFaUVrYnNFNWtoU2RRdXVJNDZHeHJHVGV2cDA3djZxRnVKejZzM1hDNFlHNFhiOWpTSTg3dmR5QzZnRnJBaFVrd0RscTdPVVB0bGVVeUg3WGtsdm91dDNrTGRrdUFWNWVvM20wenk5UDFWYUdfTmlwUmtrLUo4RzBVV3ptOElsT25ONGRHUUk1OTlIUmYydnh1N1RBVGZ4SWR3Q05NcHVaa3Y3c2twdU1LV1RQNUJjSVRCdkFRREMzbUprclFlam5hSXY1VmRPWWd6?oc=5)
-
-2026-12-02
-
-Fonte: [SassiLive](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX0FRdkhSQmZJNXhYdjR2YnR6RmV4T2Q2d2oycTJaeU9CQ2xFaUVrYnNFNWtoU2RRdXVJNDZHeHJHVGV2cDA3djZxRnVKejZzM1hDNFlHNFhiOWpTSTg3dmR5QzZnRnJBaFVrd0RscTdPVVB0bGVVeUg3WGtsdm91dDNrTGRrdUFWNWVvM20wenk5UDFWYUdfTmlwUmtrLUo4RzBVV3ptOElsT25ONGRHUUk1OTlIUmYydnh1N1RBVGZ4SWR3Q05NcHVaa3Y3c2twdU1LV1RQNUJjSVRCdkFRREMzbUprclFlam5hSXY1VmRPWWd6?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Procarbazine. 5 indicazioni previste."
 permalink: /news/procarbazine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Notizie su Procarbazine
@@ -38,6 +38,26 @@ Questa pagina combina le indicazioni previste dall’IA per Procarbazine con le 
 </div>
 
 ## Notizie correlate (50)
+
+### [Tumore al pancreas e daraxonrasib, cosa dice la farmacologa bresciana - Giornale di Brescia](https://news.google.com/rss/articles/CBMitwFBVV95cUxObUVFUmFwLWRwVWNvMHRkQmpDci01QlQweHV1QjRfNnRyUllXeDlybEJxSXRjTmVlSjVRQ25sTV9UdmRlODU3ci1jODRHQlYtcFlDY2lFUENXSWxVcDFjX0ZzREFCUXB4VEJmNl9USUo4Q3ZFWHpWeG43WUpBQURTeUs2YXlTNGduMnRiS1d0ME9PWVpFZ3l0UWpBbjFnRFhMVlNFbW1zQlJNODlxelRCd3NNeU11ZW8?oc=5)
+
+2026-12-07 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Giornale di Brescia](https://news.google.com/rss/articles/CBMitwFBVV95cUxObUVFUmFwLWRwVWNvMHRkQmpDci01QlQweHV1QjRfNnRyUllXeDlybEJxSXRjTmVlSjVRQ25sTV9UdmRlODU3ci1jODRHQlYtcFlDY2lFUENXSWxVcDFjX0ZzREFCUXB4VEJmNl9USUo4Q3ZFWHpWeG43WUpBQURTeUs2YXlTNGduMnRiS1d0ME9PWVpFZ3l0UWpBbjFnRFhMVlNFbW1zQlJNODlxelRCd3NNeU11ZW8?oc=5)
+
+---
+
+### [Tumore del pancreas, oltre i dubbi di Garattini: quanto a lungo può funzionare il daraxonrasib?](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMHNERWZhWEZ1MjhWbko2c3VUcGw2WTNBMHJsRGxROWMxaU1ZQjZKR0JxYV8wakZ3T1RFTzBHYi1RSHlXenFCb0lxS29oNGNYX1RwWGg0dzA4VmNHYXhzWnNucmdqQ3pPMDQ4UzRjTEJUcmljbVRrQXJjUkxjUGdMV3FlbnBzdnJBNmpGXy1wVWg1VU1MandleWNIOUNkb0hrd014V243X29ianp0Y29ZUHE0Q0NYSUJXVWpNNmlwcWNOWk5tSk9Xdm5OMUxsNGxxRkVhd2hfWVc4ZDA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMHNERWZhWEZ1MjhWbko2c3VUcGw2WTNBMHJsRGxROWMxaU1ZQjZKR0JxYV8wakZ3T1RFTzBHYi1RSHlXenFCb0lxS29oNGNYX1RwWGg0dzA4VmNHYXhzWnNucmdqQ3pPMDQ4UzRjTEJUcmljbVRrQXJjUkxjUGdMV3FlbnBzdnJBNmpGXy1wVWg1VU1MandleWNIOUNkb0hrd014V243X29ianp0Y29ZUHE0Q0NYSUJXVWpNNmlwcWNOWk5tSk9Xdm5OMUxsNGxxRkVhd2hfWVc4ZDA?oc=5)
+
+---
 
 ### [Health, test genomici nel tumore del seno e neurofibromatosi di Tipo 1 - Sky TG24](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbGdCS2FWN0t0QUJFSnd5OEdCaDJkZzFmN3BXSmVwYTk5MlVkQ3hEeS03ekh0WEF2NUI1YmJwTzVxY0hGa2J3RnJhQlZBVnhtd0JmNlEwcXg5R0w0ZmdzcUhCYUNiY1RqdnlqNE45NXpqUHJrdVBlTnBqUGhUSzdndHI3SWloU3Q5ZDFuLVREWkw1VlpIeWFrcHFLaDdFMERCeGZQbUdnbkdxQQ?oc=5)
 
@@ -196,16 +216,6 @@ Fonte: [TVS tvsvizzera.it](https://news.google.com/rss/articles/CBMi5wFBVV95cUxN
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
 
 Fonte: [Il Resto del Carlino](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWk4b3RYSzNsMHpuUlljUTVyRWNvU2MxWld3dFo0eFNHczVDd1N2Ykh6UC1YVGZjZk9UY1lnakhqOWhvSERIRDB0Qng3M1U0UDcyRWR3Tkp5dGt3VXRQaFlmNk9TZnRVUzFNYlJxYTU4cDdyc0EzeDNqck5HUDFIRzQ0ODQ2WWN0?oc=5)
-
----
-
-### [Tumore ovarico, 550mila euro per garantire il test FOLR1: l’appello di clinici e pazienti ai Ministeri della Salute e dell’Economia - Quotidiano Sanità](https://news.google.com/rss/articles/CBMiigJBVV95cUxPUWdEMUtJMmJOWmtYcW1VQTF0cE1nQ1pKMjM3Y0tGUDJwaWFJbERQQmF5TlZ0TjZ2elRKa1lIT25udFdmMU00VzFiWFlBb2drMWlhZnpnWTh6VGJ6NWRhM3l5Q09KU3hZMkN6d3BSSkZ1Z1c2NjBjdmRjTXJyZFFJVjNUNkd1Vm5HMGc1SWtGSE1QZ3d5blNnajZkM0d5S0NqbTZaSzRqbVFYcVJVSmZSS1Q2a2lDdm5LdlhsVjA0VHFkbWd1WFY3MGVGRHVTQmFadzAtM2lDZTlwbGV3bWw2OXdxOExySXB6UVlkN2gtSElFdFdFb0hXbUVaUzRQOHZscE0wWVRnSWw5UQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMiigJBVV95cUxPUWdEMUtJMmJOWmtYcW1VQTF0cE1nQ1pKMjM3Y0tGUDJwaWFJbERQQmF5TlZ0TjZ2elRKa1lIT25udFdmMU00VzFiWFlBb2drMWlhZnpnWTh6VGJ6NWRhM3l5Q09KU3hZMkN6d3BSSkZ1Z1c2NjBjdmRjTXJyZFFJVjNUNkd1Vm5HMGc1SWtGSE1QZ3d5blNnajZkM0d5S0NqbTZaSzRqbVFYcVJVSmZSS1Q2a2lDdm5LdlhsVjA0VHFkbWd1WFY3MGVGRHVTQmFadzAtM2lDZTlwbGV3bWw2OXdxOExySXB6UVlkN2gtSElFdFdFb0hXbUVaUzRQOHZscE0wWVRnSWw5UQ?oc=5)
 
 ---
 
@@ -369,6 +379,16 @@ Fonte: [Alto Adige](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWnBTWFV
 
 ---
 
+### [Tumore al pancreas, il nuovo farmaco sarà gratuito da Nord a Sud - Corriere della Sera](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYVB5NmNIUF9yeHg3ZkszVFppX2ExeENRdXo4UHJaTGNDVzgxeTJBdWlRbmlLSlVJcGN4WVdlVzY0UlFHS1FGVmc0bkptUnB6SUxHUUFXeGpSdFF0VGJFMHFLMkJOLWdPeEFhaElfUVpSUjVBaFQ5bXVtZndEQlRINkJuM1g3T2NMdFpGcGpaSWo5R1NDS0xnU29Qa1RVS0ZtNFo1TkJ1VXVDdl9PQnJMRUVOUm9VTWM2WVpmdTNOeVdQUTJXSy1UWk5idGl4QldGRnZEYzJDT3pSMjVJWTZRVkpMdlNsN3hydkJwWVBVZVNmZ0VYSmluaW1JN0p4Z9IBgwJBVV95cUxNM2JmRUlnYmNld2dxZXB5UnUxbzdoZGJ5MG50Zl9nd0hWQTFHUWJhZENoWjkydEstX3ZEZWNFQUdKeTRSNVhOMjR3VE0zWkdIdFJscGNyQzBxbVVEdnlpc0RkZWdzT1hEYXZaZjNTRURQdmpsZ1FNNFFmSTRaSTIzQnl4bGpnakdudUkyY3FrT2RHV3dhb2tyX0pmWHhmdnN0bE8xX01fYjZwbDJlS2VRTzY4T0FSdXdFSW9TaHRTeExRNGJ4LThFd0xWZ0YyM1RwM0pkeGhSZUdJMW1SUlk3VlFRZHpkX1dxZms1dGJaUGFhc3FnRFE3NjRjTWtLdng3OG04?oc=5)
+
+2026-12-04 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYVB5NmNIUF9yeHg3ZkszVFppX2ExeENRdXo4UHJaTGNDVzgxeTJBdWlRbmlLSlVJcGN4WVdlVzY0UlFHS1FGVmc0bkptUnB6SUxHUUFXeGpSdFF0VGJFMHFLMkJOLWdPeEFhaElfUVpSUjVBaFQ5bXVtZndEQlRINkJuM1g3T2NMdFpGcGpaSWo5R1NDS0xnU29Qa1RVS0ZtNFo1TkJ1VXVDdl9PQnJMRUVOUm9VTWM2WVpmdTNOeVdQUTJXSy1UWk5idGl4QldGRnZEYzJDT3pSMjVJWTZRVkpMdlNsN3hydkJwWVBVZVNmZ0VYSmluaW1JN0p4Z9IBgwJBVV95cUxNM2JmRUlnYmNld2dxZXB5UnUxbzdoZGJ5MG50Zl9nd0hWQTFHUWJhZENoWjkydEstX3ZEZWNFQUdKeTRSNVhOMjR3VE0zWkdIdFJscGNyQzBxbVVEdnlpc0RkZWdzT1hEYXZaZjNTRURQdmpsZ1FNNFFmSTRaSTIzQnl4bGpnakdudUkyY3FrT2RHV3dhb2tyX0pmWHhmdnN0bE8xX01fYjZwbDJlS2VRTzY4T0FSdXdFSW9TaHRTeExRNGJ4LThFd0xWZ0YyM1RwM0pkeGhSZUdJMW1SUlk3VlFRZHpkX1dxZms1dGJaUGFhc3FnRFE3NjRjTWtLdng3OG04?oc=5)
+
+---
+
 ### [Aifa approva il daraxonrasib per il tumore al pancreas: farmaco gratuito per i pazienti](https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzdrSjVxQnRVazI1dVk1TER0UTQ3LXZIR0ZhdThuZTBFblV0UEtIZ1ZNSVpkSEMzTTllYVNnOW5vUXdLQWFqbnZNd0szbHdoc3RQQlhaWFE1bjZSSll4Wm9BOHRrbkRZU1M0QkZPZ1dDZTY5d2RJdUZnX0c2RXhzQ3ZLanF6d1p1NkE?oc=5)
 
 2026-12-04 <span class="news-indication-tag">tumore</span>
@@ -389,13 +409,13 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNXNiM
 
 ---
 
-### [Tumore al pancreas, il nuovo farmaco sarà gratuito da Nord a Sud - Corriere della Sera](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYVB5NmNIUF9yeHg3ZkszVFppX2ExeENRdXo4UHJaTGNDVzgxeTJBdWlRbmlLSlVJcGN4WVdlVzY0UlFHS1FGVmc0bkptUnB6SUxHUUFXeGpSdFF0VGJFMHFLMkJOLWdPeEFhaElfUVpSUjVBaFQ5bXVtZndEQlRINkJuM1g3T2NMdFpGcGpaSWo5R1NDS0xnU29Qa1RVS0ZtNFo1TkJ1VXVDdl9PQnJMRUVOUm9VTWM2WVpmdTNOeVdQUTJXSy1UWk5idGl4QldGRnZEYzJDT3pSMjVJWTZRVkpMdlNsN3hydkJwWVBVZVNmZ0VYSmluaW1JN0p4Z9IBgwJBVV95cUxNM2JmRUlnYmNld2dxZXB5UnUxbzdoZGJ5MG50Zl9nd0hWQTFHUWJhZENoWjkydEstX3ZEZWNFQUdKeTRSNVhOMjR3VE0zWkdIdFJscGNyQzBxbVVEdnlpc0RkZWdzT1hEYXZaZjNTRURQdmpsZ1FNNFFmSTRaSTIzQnl4bGpnakdudUkyY3FrT2RHV3dhb2tyX0pmWHhmdnN0bE8xX01fYjZwbDJlS2VRTzY4T0FSdXdFSW9TaHRTeExRNGJ4LThFd0xWZ0YyM1RwM0pkeGhSZUdJMW1SUlk3VlFRZHpkX1dxZms1dGJaUGFhc3FnRFE3NjRjTWtLdng3OG04?oc=5)
+### [Tumore ovarico, 550mila euro per garantire il test FOLR1: l’appello di clinici e pazienti ai Ministeri della Salute e dell’Economia - Quotidiano Sanità](https://news.google.com/rss/articles/CBMiigJBVV95cUxPUWdEMUtJMmJOWmtYcW1VQTF0cE1nQ1pKMjM3Y0tGUDJwaWFJbERQQmF5TlZ0TjZ2elRKa1lIT25udFdmMU00VzFiWFlBb2drMWlhZnpnWTh6VGJ6NWRhM3l5Q09KU3hZMkN6d3BSSkZ1Z1c2NjBjdmRjTXJyZFFJVjNUNkd1Vm5HMGc1SWtGSE1QZ3d5blNnajZkM0d5S0NqbTZaSzRqbVFYcVJVSmZSS1Q2a2lDdm5LdlhsVjA0VHFkbWd1WFY3MGVGRHVTQmFadzAtM2lDZTlwbGV3bWw2OXdxOExySXB6UVlkN2gtSElFdFdFb0hXbUVaUzRQOHZscE0wWVRnSWw5UQ?oc=5)
 
 2026-12-04 <span class="news-indication-tag">tumore</span>
 
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
 
-Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYVB5NmNIUF9yeHg3ZkszVFppX2ExeENRdXo4UHJaTGNDVzgxeTJBdWlRbmlLSlVJcGN4WVdlVzY0UlFHS1FGVmc0bkptUnB6SUxHUUFXeGpSdFF0VGJFMHFLMkJOLWdPeEFhaElfUVpSUjVBaFQ5bXVtZndEQlRINkJuM1g3T2NMdFpGcGpaSWo5R1NDS0xnU29Qa1RVS0ZtNFo1TkJ1VXVDdl9PQnJMRUVOUm9VTWM2WVpmdTNOeVdQUTJXSy1UWk5idGl4QldGRnZEYzJDT3pSMjVJWTZRVkpMdlNsN3hydkJwWVBVZVNmZ0VYSmluaW1JN0p4Z9IBgwJBVV95cUxNM2JmRUlnYmNld2dxZXB5UnUxbzdoZGJ5MG50Zl9nd0hWQTFHUWJhZENoWjkydEstX3ZEZWNFQUdKeTRSNVhOMjR3VE0zWkdIdFJscGNyQzBxbVVEdnlpc0RkZWdzT1hEYXZaZjNTRURQdmpsZ1FNNFFmSTRaSTIzQnl4bGpnakdudUkyY3FrT2RHV3dhb2tyX0pmWHhmdnN0bE8xX01fYjZwbDJlS2VRTzY4T0FSdXdFSW9TaHRTeExRNGJ4LThFd0xWZ0YyM1RwM0pkeGhSZUdJMW1SUlk3VlFRZHpkX1dxZms1dGJaUGFhc3FnRFE3NjRjTWtLdng3OG04?oc=5)
+Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMiigJBVV95cUxPUWdEMUtJMmJOWmtYcW1VQTF0cE1nQ1pKMjM3Y0tGUDJwaWFJbERQQmF5TlZ0TjZ2elRKa1lIT25udFdmMU00VzFiWFlBb2drMWlhZnpnWTh6VGJ6NWRhM3l5Q09KU3hZMkN6d3BSSkZ1Z1c2NjBjdmRjTXJyZFFJVjNUNkd1Vm5HMGc1SWtGSE1QZ3d5blNnajZkM0d5S0NqbTZaSzRqbVFYcVJVSmZSS1Q2a2lDdm5LdlhsVjA0VHFkbWd1WFY3MGVGRHVTQmFadzAtM2lDZTlwbGV3bWw2OXdxOExySXB6UVlkN2gtSElFdFdFb0hXbUVaUzRQOHZscE0wWVRnSWw5UQ?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT1ZkN2IxQU
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
 
 Fonte: [Sky TG24](https://news.google.com/rss/articles/CBMilgFBVV95cUxNM05jbjUyRFI1Nk5ISDVKa1YzSzBXcTg1V1NkZ29Sa2ZGZW1fVmxRUEVSb2x4Mzc5X1BSX0FLSWRPX01BQjZYNV9BX0RZc0Vpc2ZxQzZqS1NEbjVCVUFjSFpFQzBtZll6Nlk0ODdhaXNYbkNpemVERHlMNWE4ekRZV2w1a1hzQURfZ3hhblRTME1YNlQwb0E?oc=5)
-
----
-
-### [Sanità, via libera di Aifa al farmaco contro il tumore al pancreas a carico del sistema sanitario](https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2Ntd3JqT0VxZlo2bkw4dDNoWlRNZ0pkWlhHQUJscEY3WmVCSHlOV0Z4bG52MElGMXp4Zmd2UmZoa1NPQnNaUG1TMURqbkhmN3F2SGNGVVVneVpGTjc5ZHpJQ21CM0M3Z1kxS0NzS0k4LXFrck1mOG00WE5TbUdhRE1rdU1qMkhvOGl0d0ljcHktdThtN2xkNlB2X2MycmFq?oc=5)
-
-2026-12-03 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [PerugiaToday](https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2Ntd3JqT0VxZlo2bkw4dDNoWlRNZ0pkWlhHQUJscEY3WmVCSHlOV0Z4bG52MElGMXp4Zmd2UmZoa1NPQnNaUG1TMURqbkhmN3F2SGNGVVVneVpGTjc5ZHpJQ21CM0M3Z1kxS0NzS0k4LXFrck1mOG00WE5TbUdhRE1rdU1qMkhvOGl0d0ljcHktdThtN2xkNlB2X2MycmFq?oc=5)
-
----
-
-### [Il farmaco contro il tumore del pancreas nel prontuario del SSN](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbncxemRaZ1hVd0p1Ui1ZSXFMR212aUFPYk1aZzliNHhGR2w0TnAxY0dBQ2xVVGpweWtiZGZQdTRuanlnY1pxTVhJT2Y4LWQ5R0h2cy1EbXZtUGQxeURZbGFzbmVIaDVRd2JaemF0N0QzeW5XQzdGaEhvdi1KbjJIdFNOQ256Z05hNm9nX21yS3hDc0M5dnJwS0s3ejR2RHk2TnZqMmZMbXpPd28wc05DcFNDSXI5TW9BQ2YtaDd3Y3ZtM3BseVI1QkREbGlJblFPR2lYNUlfRThyR0ZKNzVtalUzMGNUYldMZDBnSUVtblJSQdIB9wFBVV95cUxNbWFlYTRQcFR1ak5vUjFYam9FMkN3QU0wUDlpNUdEaVBrY3NDeE0xVXIwQWNKb3Z2TElRaVpBUUNhR3gxN250R1pQeXRWcGZiN09PWEpfV1dyZHNvVFRCUXBpMzNnV3RPMGRHN1pldGFZQnd2a3BRaHBlM0VoUHEwc1Z3VGw1dEozeTJPMER5RllVSUpHU1pLQXNUanU4Tmg2TjlsU1M5eml5MWNnWlhVX2dBOEMzUHhVX2luUE9rcFZlNWFPd09hVkFKR0k2RHBRQl9qdGxvelYyMThJSWhGR3pKbHJsMkxjR1N3SWtFNS1NV21LNFNr?oc=5)
-
-2026-12-03 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbncxemRaZ1hVd0p1Ui1ZSXFMR212aUFPYk1aZzliNHhGR2w0TnAxY0dBQ2xVVGpweWtiZGZQdTRuanlnY1pxTVhJT2Y4LWQ5R0h2cy1EbXZtUGQxeURZbGFzbmVIaDVRd2JaemF0N0QzeW5XQzdGaEhvdi1KbjJIdFNOQ256Z05hNm9nX21yS3hDc0M5dnJwS0s3ejR2RHk2TnZqMmZMbXpPd28wc05DcFNDSXI5TW9BQ2YtaDd3Y3ZtM3BseVI1QkREbGlJblFPR2lYNUlfRThyR0ZKNzVtalUzMGNUYldMZDBnSUVtblJSQdIB9wFBVV95cUxNbWFlYTRQcFR1ak5vUjFYam9FMkN3QU0wUDlpNUdEaVBrY3NDeE0xVXIwQWNKb3Z2TElRaVpBUUNhR3gxN250R1pQeXRWcGZiN09PWEpfV1dyZHNvVFRCUXBpMzNnV3RPMGRHN1pldGFZQnd2a3BRaHBlM0VoUHEwc1Z3VGw1dEozeTJPMER5RllVSUpHU1pLQXNUanU4Tmg2TjlsU1M5eml5MWNnWlhVX2dBOEMzUHhVX2luUE9rcFZlNWFPd09hVkFKR0k2RHBRQl9qdGxvelYyMThJSWhGR3pKbHJsMkxjR1N3SWtFNS1NV21LNFNr?oc=5)
 
 ---
 
