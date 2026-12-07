@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Travoprost. 10 indicazioni previste."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Notizie su Travoprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Travoprost?">
-<strong>Travoprost</strong> conta attualmente <strong>15 notizie</strong> e 10 indicazioni previste.
+<strong>Travoprost</strong> conta attualmente <strong>17 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Questa pagina combina le indicazioni previste dall’IA per Travoprost con le ul
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (15)
+## Notizie correlate (17)
+
+### [[RISERVA FFAA] Concorso 3 posti cuoco — EnEA (scad. 04/01/2027)](https://news.google.com/rss/articles/CBMihAFBVV95cUxOblJWTDJwdnRZQlZlSEoxMHdWUXVXNTZJQlBWOHM5N1lvejVXZk9ncmU5dmE0NjRvVUx4X2tRa0NNRDJyNVhtaTFSQTlrZjY1YU9wVGk0NHpOMEw5Y2R0NU5XMVpEVzlJRDJaQ1FfQy1BcF9mTDNjRnpERklqNnN0MWRmYW4?oc=5)
+
+2026-12-05 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Collegamento: “SCAD” → indicazione prevista «idiopathic spontaneous coronary artery dissection» (L5)</span>
+
+Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMihAFBVV95cUxOblJWTDJwdnRZQlZlSEoxMHdWUXVXNTZJQlBWOHM5N1lvejVXZk9ncmU5dmE0NjRvVUx4X2tRa0NNRDJyNVhtaTFSQTlrZjY1YU9wVGk0NHpOMEw5Y2R0NU5XMVpEVzlJRDJaQ1FfQy1BcF9mTDNjRnpERklqNnN0MWRmYW4?oc=5)
+
+---
+
+### [[RISERVA FFAA] Concorso 5 posti Tecnologo — Universita' degli Studi di Palermo (scad. 19/12/2026)](https://news.google.com/rss/articles/CBMisAFBVV95cUxPUTBOMWF1NklZdHZzZS03Y2tkaE9MZUp4RnhSR0tvOFJNb2xSb2FWa2d2STdNUHZmb1R0TV9sZ05Kb1FiWHRDSmV2T2phZUtXVkdkNkJHd0g1MGR3QXpOeElublZscElVQXhsOW1YLWh1Skx5V3R3aEY5VUtDSXhnTEp1ZmFlUzQtY3RmakhqN2JfQjVRRHlZek5OUFVzcU9hQ2xjSTFOb01JYV9QWGpxRA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Collegamento: “SCAD” → indicazione prevista «idiopathic spontaneous coronary artery dissection» (L5)</span>
+
+Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMisAFBVV95cUxPUTBOMWF1NklZdHZzZS03Y2tkaE9MZUp4RnhSR0tvOFJNb2xSb2FWa2d2STdNUHZmb1R0TV9sZ05Kb1FiWHRDSmV2T2phZUtXVkdkNkJHd0g1MGR3QXpOeElublZscElVQXhsOW1YLWh1Skx5V3R3aEY5VUtDSXhnTEp1ZmFlUzQtY3RmakhqN2JfQjVRRHlZek5OUFVzcU9hQ2xjSTFOb01JYV9QWGpxRA?oc=5)
+
+---
 
 ### [[RISERVA FFAA] Concorso 1 posto Istr. Amm. Contabile Area Istituzionale… (scad. 10/01/2027)](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQlVHenR0N1BDMUd5dU5EYlZTRXNodWJaMFBvY05ZZ0g2YjkyVlpVY21KRFpNaXlSWEJudF9BajFqbzNqd2VLdU1tMm1jOHZ3MFRiM0gtU1ItWmIyYkdfa1ZWWERMMGlSbUxQZkxnQ290cUoyWWlLQ1J1cnpuTGt2cHRnVGJEQ05LazJsVGMxZ3RiYnhXMEN0T2F5dUVUY0dHRUMyaDkwcHg?oc=5)
 

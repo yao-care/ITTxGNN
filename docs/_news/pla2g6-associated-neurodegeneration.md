@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su PLAN (pla2g6-associated neurodegeneration)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su PLAN (pla2g6-associated neurodegeneration). 18 notizie, 5 farmaci correlati."
+description: "Notizie sulla salute su PLAN (pla2g6-associated neurodegeneration). 24 notizie, 5 farmaci correlati."
 permalink: /news/pla2g6-associated-neurodegeneration/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Notizie su PLAN (pla2g6-associated neurodegeneration)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano PLAN (pla2g6-associated neurodegeneration)?">
-<strong>PLAN (pla2g6-associated neurodegeneration)</strong> conta attualmente <strong>18 notizie</strong> e 5 farmaci correlati.
+<strong>PLAN (pla2g6-associated neurodegeneration)</strong> conta attualmente <strong>24 notizie</strong> e 5 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,55 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «PLAN» ed e
 </ul>
 </div>
 
-## Notizie correlate (18)
+## Notizie correlate (24)
+
+### [Avengers: Doomsday: Chris Hemsworth Says There's "A Plan" For Thor/Deadpool Scene; First Clip Released In HD](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YQVZ6cHFJRXpaY1Uwd1RmdE1PQ05kYkZRMjVlU2RxUzd1dXlJbndqSWpGNU85STlCQ0NzWXBWY3pCbHRHSkpNNUx4cjFHNVhQQlU2dk4tMmJpaDBpYnR2MVluSm8?oc=5)
+
+2026-12-06
+
+Fonte: [IMDb](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YQVZ6cHFJRXpaY1Uwd1RmdE1PQ05kYkZRMjVlU2RxUzd1dXlJbndqSWpGNU85STlCQ0NzWXBWY3pCbHRHSkpNNUx4cjFHNVhQQlU2dk4tMmJpaDBpYnR2MVluSm8?oc=5)
+
+---
+
+### [“Vita nova” per l’ex Cariplo di Cagliari. Il progetto in finale per The Plan Award - Sardegna Notizie 24](https://news.google.com/rss/articles/CBMirAFBVV95cUxOajM2c0cwS25GYzc2LUFsMlpMNmNDa3UwZ3k3QjFIVER0S2xKQUE1M3R2M2ZUUHVmWERGWUtCYi1YWElKMDFoSDJRYjVoX0hXTnBWeWJYWklTOG1xekdfdXlxYlhaN3pkcGw5dnZTRHE0Z29HQXBvN0lFOUE3eHY0XzM1R19PZ3lSbU1SbXZhVWRKQXAzcVE4ZWRoaVJ1d3ZzOWM3NHRobHNGWnVX?oc=5)
+
+2026-12-06
+
+Fonte: [Sardegna Notizie 24](https://news.google.com/rss/articles/CBMirAFBVV95cUxOajM2c0cwS25GYzc2LUFsMlpMNmNDa3UwZ3k3QjFIVER0S2xKQUE1M3R2M2ZUUHVmWERGWUtCYi1YWElKMDFoSDJRYjVoX0hXTnBWeWJYWklTOG1xekdfdXlxYlhaN3pkcGw5dnZTRHE0Z29HQXBvN0lFOUE3eHY0XzM1R19PZ3lSbU1SbXZhVWRKQXAzcVE4ZWRoaVJ1d3ZzOWM3NHRobHNGWnVX?oc=5)
+
+---
+
+### [Il debutto di Mutina Editions da Plan C Framework - d la Repubblica](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWNtWnpnanMxUzFqUHJGd0RpcTh3UUVDWkphcV9qRXA1d2JELXJjNnlIZk80dG9HUkxiZkxXV0R2azQxNWhuU3M4VjV2UFFDckZ0c2YzLUxMQ0w2cUt5UF9sWW0xbXFOX3MyYzkySjlDanZWTTlQbGk4RlBCV0NnTXVpTjAzc2tJcHpzcW1GU0YwSjdXaU00YkFCVVdIRUYwQkE?oc=5)
+
+2026-12-06
+
+Fonte: [d la Repubblica](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWNtWnpnanMxUzFqUHJGd0RpcTh3UUVDWkphcV9qRXA1d2JELXJjNnlIZk80dG9HUkxiZkxXV0R2azQxNWhuU3M4VjV2UFFDckZ0c2YzLUxMQ0w2cUt5UF9sWW0xbXFOX3MyYzkySjlDanZWTTlQbGk4RlBCV0NnTXVpTjAzc2tJcHpzcW1GU0YwSjdXaU00YkFCVVdIRUYwQkE?oc=5)
+
+---
+
+### [Marshall Plan Collection - Academy of Motion Picture Arts and Sciences](https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzFHbFpLQ1pvT3VxWENWeGlDOXpQZFlvYTNjeUJaeTFMNDRCUklPakZZdHY2ejcteDlDXzZNaURteEhNM25JZENpQS13a3Q5UWFEZnUxV2c3b3NndXc1Rmw1MktDNkxOcm1UdFdYbDJkNkFLdDJSOFNqNEZwd1A5ZA?oc=5)
+
+2026-12-05
+
+Fonte: [Academy of Motion Picture Arts and Sciences](https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzFHbFpLQ1pvT3VxWENWeGlDOXpQZFlvYTNjeUJaeTFMNDRCUklPakZZdHY2ejcteDlDXzZNaURteEhNM25JZENpQS13a3Q5UWFEZnUxV2c3b3NndXc1Rmw1MktDNkxOcm1UdFdYbDJkNkFLdDJSOFNqNEZwd1A5ZA?oc=5)
+
+---
+
+### [Cagliari, il progetto di riconversione dell'ex Cariplo finalista ai The Plan Awards: ecco che cosa prevede](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOekIyWWFYNHlsZ2I4dGQzZlRrMGtBS29BZGtCRDNoNDR4ZFBzQVB3dGRNOUNteTJnSGJHWDJlWUJ5XzNvb1lhamNmck0xTEtQLXkteXBUd0dQb1FsUWp1ZlY3OGdPb0ZQQmFLR1BsbEhoMmZtX0ZDRVNDdGFfSm0xaGNDa2F6SFkyUjAyd1JnSFBoQmo4ZFNiNVRmOGVuS18yY2s2LXYxcHUwZDJkZHMxS2MzZkg4c1BYS3Y3cy1yNFY1SzF0OXF4cGU3N2xtMDN4dlN2Xzdxdw?oc=5)
+
+2026-12-05
+
+Fonte: [Sardiniapost.it](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOekIyWWFYNHlsZ2I4dGQzZlRrMGtBS29BZGtCRDNoNDR4ZFBzQVB3dGRNOUNteTJnSGJHWDJlWUJ5XzNvb1lhamNmck0xTEtQLXkteXBUd0dQb1FsUWp1ZlY3OGdPb0ZQQmFLR1BsbEhoMmZtX0ZDRVNDdGFfSm0xaGNDa2F6SFkyUjAyd1JnSFBoQmo4ZFNiNVRmOGVuS18yY2s2LXYxcHUwZDJkZHMxS2MzZkg4c1BYS3Y3cy1yNFY1SzF0OXF4cGU3N2xtMDN4dlN2Xzdxdw?oc=5)
+
+---
+
+### [Slam Dunk Festival 2027: la line up completa del festival con Simple Plan, The Interrupters](https://news.google.com/rss/articles/CBMizwFBVV95cUxOXzRzZFd3TG13ei1EOHZuSGQwT1hMbExsNUE4cmxfdXN5TGtwZEN2enVLWGRMRkFzeWFYdW1EVi1taXhmdldoa0E1N0JBdVMtV2p3ZjRJQUUxZXVqdE1KUXpZQVV4QUJIbGt5U2FNWkxjM3RabE1lYXJJY2RXemhwLWpCX1prZkRPV2ZMaXVRMzItSmpLQkwxOURLY3RqY2E3Rk5ITXBYaHl3OExzV0tpc05QYzNzZzFVaXdLck9LUm43NHVjQ3dfR1NCemFuQnM?oc=5)
+
+2026-12-05
+
+Fonte: [Music-News.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxOXzRzZFd3TG13ei1EOHZuSGQwT1hMbExsNUE4cmxfdXN5TGtwZEN2enVLWGRMRkFzeWFYdW1EVi1taXhmdldoa0E1N0JBdVMtV2p3ZjRJQUUxZXVqdE1KUXpZQVV4QUJIbGt5U2FNWkxjM3RabE1lYXJJY2RXemhwLWpCX1prZkRPV2ZMaXVRMzItSmpLQkwxOURLY3RqY2E3Rk5ITXBYaHl3OExzV0tpc05QYzNzZzFVaXdLck9LUm43NHVjQ3dfR1NCemFuQnM?oc=5)
+
+---
 
 ### [Pnrr, ecco come il Recovery Plan trascina l’economia italiana - Milano Finanza](https://news.google.com/rss/articles/CBMiswFBVV95cUxPSUhMQ3pITElaSmIxZjNmYWFYYlRJdzA2d2wyX2FSWE1IRXJvNHlpRjNRUm0zcGZFSi1Oa2NrejFyQkNURFozQzZzMUFMMnZ3TkVIQ0xQNWdYai1NOFlZSkVYRTgtd2xoYVJhSkNKRW95eUM3SnBRb2htMHBqVGVVMmR0OXBOcEltaDZ2dkJlLWZqb0VjU0NwLWVFdHpYQ0lSaTdPSTNTNVpGeEVmSkRuemZnOA?oc=5)
 

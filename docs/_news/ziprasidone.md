@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Ziprasidone. 9 indicazioni previste."
 permalink: /news/ziprasidone/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # Notizie su Ziprasidone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Ziprasidone?">
-<strong>Ziprasidone</strong> conta attualmente <strong>3 notizie</strong> e 9 indicazioni previste.
+<strong>Ziprasidone</strong> conta attualmente <strong>6 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Questa pagina combina le indicazioni previste dall’IA per Ziprasidone con le u
 <p><a href="{{ '/drugs/ziprasidone/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (3)
+## Notizie correlate (6)
+
+### [Sindrome di Tourette: un film riporta sotto i riflettori un disturbo trascurato - Donna Moderna](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlpNcDA1MURjSzFJcmVfMmtBa3JkNlNvNzZvdHFGb3RHbUpPZFF1WXR5dXRBaVBJZmp5VXhkSXBBZjJmQUJyTVVQYWdtaXhaZlV5VWFxVnZrNGplQzRNblpRUlR2TmRDNHU0Q1V0Qk5wd045clNBNlRQM1lwVzZzQkxfVGJjcFpXeFJFQ1haVVI5cGJWUnJwVXNCc3NmRmNmRldhSFpwdHh4VEtFeG1fQkRqTS1RUEMwWm0xc2M1aWpQZw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Sindrome di Tourette</span>
+
+<span class="news-basis">Collegamento: “Sindrome di Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Donna Moderna](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlpNcDA1MURjSzFJcmVfMmtBa3JkNlNvNzZvdHFGb3RHbUpPZFF1WXR5dXRBaVBJZmp5VXhkSXBBZjJmQUJyTVVQYWdtaXhaZlV5VWFxVnZrNGplQzRNblpRUlR2TmRDNHU0Q1V0Qk5wd045clNBNlRQM1lwVzZzQkxfVGJjcFpXeFJFQ1haVVI5cGJWUnJwVXNCc3NmRmNmRldhSFpwdHh4VEtFeG1fQkRqTS1RUEMwWm0xc2M1aWpQZw?oc=5)
+
+---
+
+### [John Davidson, storia vera: chi è l'uomo con la sindrome di Tourette che ha ispirato il film I Swear](https://news.google.com/rss/articles/CBMizAFBVV95cUxNand2dXc0OXk4UDc3bTZMQjFKd1d0Ym5ZS19ISS1ORTZFU29NVDRQVENqZ3pRa2lOSlJBVDBxQ3pnNE1HbzVCMWpfRzJ6c3ZfeS1EQ09WOGlKay1NSEVIb3BCeDI1MFIzbzF3QzlQSWhtNDRITmY1RTlPSWNLcGNxOURkNmhuSjNmclFDNVdzaWw5VmlJbGlfNzNpY3hLSGZEejN1ZE5EeTQ4OEhvVUwwWEljTTgxbjZPZm85cjMzUV9qeHh6dzBGaVB1Y2E?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Spettegolando](https://news.google.com/rss/articles/CBMizAFBVV95cUxNand2dXc0OXk4UDc3bTZMQjFKd1d0Ym5ZS19ISS1ORTZFU29NVDRQVENqZ3pRa2lOSlJBVDBxQ3pnNE1HbzVCMWpfRzJ6c3ZfeS1EQ09WOGlKay1NSEVIb3BCeDI1MFIzbzF3QzlQSWhtNDRITmY1RTlPSWNLcGNxOURkNmhuSjNmclFDNVdzaWw5VmlJbGlfNzNpY3hLSGZEejN1ZE5EeTQ4OEhvVUwwWEljTTgxbjZPZm85cjMzUV9qeHh6dzBGaVB1Y2E?oc=5)
+
+---
+
+### [I Swear, il film sulla sindrome di Tourette: Robert Aramayo parla dell'incontro con John Davidson - FRAMED Magazine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd1NYWE16MXZKdmZnT05kckZmeDJxN3UwbWpMcEtRdDRFTjRvMUFOSGpnRHQyd1d4M29zUHBWWkpfQ2ZuNmc4MG5Ld2NFUy1OR1hfUnhZZV8zOVdPc1ZzVWVtUnNQZjU2U3FGWi1TeHpTdFRQRWdzaVJ6RGtmOUhQRURBMWdBRGtTeklGMFJ2YVFCUUtCRUFPMnptWHBibEV3VUpVZE9zSElXLVVNaHJ6WGhqQURGTEJFVjFEUWdpRVBfVnM?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [FRAMED Magazine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd1NYWE16MXZKdmZnT05kckZmeDJxN3UwbWpMcEtRdDRFTjRvMUFOSGpnRHQyd1d4M29zUHBWWkpfQ2ZuNmc4MG5Ld2NFUy1OR1hfUnhZZV8zOVdPc1ZzVWVtUnNQZjU2U3FGWi1TeHpTdFRQRWdzaVJ6RGtmOUhQRURBMWdBRGtTeklGMFJ2YVFCUUtCRUFPMnptWHBibEV3VUpVZE9zSElXLVVNaHJ6WGhqQURGTEJFVjFEUWdpRVBfVnM?oc=5)
+
+---
 
 ### [Le parole che John non voleva dire. La Tourette raccontata da I Swear - HuffPost Italia](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ01nUDVobVI2WnJNTFRGa3JNeldVM29IWFFUY0VXMUtUX3czajkzcjZidjZJNWxXM2JsM081bFhCaV9IZ19qaE51VlUxYV90QmFjeUptRmEzTzlpbjdNVDlOMnZwdEktMVZZSzNvdHBOT1hBNi1oM1F3ZWF1VDUyMmxmMWR3TXA0eUlQRzFFLVdfWnBYSlI0SDZiRFlob0lHS1lZeWg4RXZCU2pwbzg4djR5bmtVMklmcW4tYUhfSV90UjBzUXpFMWNPcVE?oc=5)
 

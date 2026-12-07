@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clothiapine. 1 indicazioni previste."
 permalink: /news/clothiapine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Notizie su Clothiapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Clothiapine?">
-<strong>Clothiapine</strong> conta attualmente <strong>8 notizie</strong> e 1 indicazioni previste.
+<strong>Clothiapine</strong> conta attualmente <strong>10 notizie</strong> e 1 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Questa pagina combina le indicazioni previste dall’IA per Clothiapine con le u
 <p><a href="{{ '/drugs/clothiapine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (8)
+## Notizie correlate (10)
 
 ### [Corso Ecm (3 crediti) Fad gratuito per infermieri: "L'insonnia cronica nelle fragilità complesse: un nuovo approccio terapeutico nel rispetto della fisiologia del sonno" - Nurse Times](https://news.google.com/rss/articles/CBMikwJBVV95cUxPOFJKay1HeTM5bTVSSTEzYU9vR1F1SDMxaUdkc1ZPUXcwbTE2VHVua3ZyVk9fcEtEWVJDbV8tN3F1RjUzTWJpaWRLOUJEY3FrYkpRQW1TM3k1ZVJxXzBYcWZmMlhKWGpRd0xsZ0NLTlBuTDF5dWJVRjREQ2FzNUttMk9TNW1BRHVHeVBjSmQ2cE1jczZFaWhVbnFCTV9iYjJEeEtqWk1tZFk3Y3BWcHJiVnRnWkI3V2tGOVZoQ0ZUVUZCbFdZZURvMGMzWDYwXzBRa3F3STIyS0t3UzFlX1ZnSkNaRkJoR0ZSeFlteWFPaUhjREpXZnBQd25mOEdEVlhwS0E4anhNYVJuVGdvdW16ekZhSQ?oc=5)
 
@@ -42,6 +42,16 @@ Questa pagina combina le indicazioni previste dall’IA per Clothiapine con le u
 <span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
 
 Fonte: [Nurse Times](https://news.google.com/rss/articles/CBMikwJBVV95cUxPOFJKay1HeTM5bTVSSTEzYU9vR1F1SDMxaUdkc1ZPUXcwbTE2VHVua3ZyVk9fcEtEWVJDbV8tN3F1RjUzTWJpaWRLOUJEY3FrYkpRQW1TM3k1ZVJxXzBYcWZmMlhKWGpRd0xsZ0NLTlBuTDF5dWJVRjREQ2FzNUttMk9TNW1BRHVHeVBjSmQ2cE1jczZFaWhVbnFCTV9iYjJEeEtqWk1tZFk3Y3BWcHJiVnRnWkI3V2tGOVZoQ0ZUVUZCbFdZZURvMGMzWDYwXzBRa3F3STIyS0t3UzFlX1ZnSkNaRkJoR0ZSeFlteWFPaUhjREpXZnBQd25mOEdEVlhwS0E4anhNYVJuVGdvdW16ekZhSQ?oc=5)
+
+---
+
+### [Insonnia, un ddl per riconoscerla e inserirla nel Piano cronicità](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcTJ5bmxaWXg1VzAwY0hPUlNrZGFXNDJaVWJ0RXFUbmEzUDg4RHpzQzZwT0RZRWNZdkd4YjJ0TmU2UUFYSUhuQWQxZThjdW5mTGdwb3pCUXlNN2xSTkIzcUxIM2E5NV9KZVFTeVVjOUVOelBraWJjS2hLYUxnRGtObnAyMWE1UzJ6ZkdseDJ2aWdZa0tUeVFzUFFiMWZuQUt4bDZfWTV3THdSZEdxNC1iaHQyUXdkaXdGaGtGQWJSSDFPdG1RajUyaDc0RmlXcnJLblRLTUlnRUdRUHZIbm5icmMxVnV1RENXbllMamdUZ0tZWkt3SzczMWItWFc?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [ANSA](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcTJ5bmxaWXg1VzAwY0hPUlNrZGFXNDJaVWJ0RXFUbmEzUDg4RHpzQzZwT0RZRWNZdkd4YjJ0TmU2UUFYSUhuQWQxZThjdW5mTGdwb3pCUXlNN2xSTkIzcUxIM2E5NV9KZVFTeVVjOUVOelBraWJjS2hLYUxnRGtObnAyMWE1UzJ6ZkdseDJ2aWdZa0tUeVFzUFFiMWZuQUt4bDZfWTV3THdSZEdxNC1iaHQyUXdkaXdGaGtGQWJSSDFPdG1RajUyaDc0RmlXcnJLblRLTUlnRUdRUHZIbm5icmMxVnV1RENXbllMamdUZ0tZWkt3SzczMWItWFc?oc=5)
 
 ---
 
@@ -72,6 +82,16 @@ Fonte: [ANSA](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGR3UGdtMnVfM
 <span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
 
 Fonte: [In Terris](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlgtd0JITExuX3FLZjBKSzRrN0t5djJUWFA5c3BMSEVTbzdBVlBJNWFZajV1aGVqNXBUZTR0ZkEzUC1uNmZ4OUM0cEtjcDBFV21GTzhveVNDSHdocVJnYXRvV3h1QkgwTEFmNVVJRVhqMWpzanJmV19ZbDJBZlphb3B0cmh4NEpjODlBdWtfYzVUNDJEb1YyQ284cG9WQTR5bkhXbFNITEo4cHk0YUtwcjJhTlFJaTRWVG1rRQ?oc=5)
+
+---
+
+### [L'insonnia è una malattia, pesa sulla salute e sull'economia](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTHpLN0JBMnBWM1JvVE9iLUl5anZqSHNmWnJHNzdjdXNPN2wydVlwdUdUa2syX0hCcWNJYjZGbUxYal96ZzFJanV1emNOVTdqUVJMYlRFSnpPMHhNZnFYalo5SUQ4SUVSY04zbmVocDZSNGpGZjdReXNVcUJyVUlwQkt3bzNQeWR4ZHIyZnZZY1hJTWNfSWhfRGcxd21rRV91LWNfcG45cDlUQ19lOThKX3oyazFyWVc1YUp3amRqN3ctSlZZRllObVlObHBHU0NjX2NyNFpZNmxKMmVYdkJvVjVuNm5QeXNyZ3hyQ3NiX2xsNGpMZXNNWl9oM0Vhd9IBgwJBVV95cUxNR29RXy1XWFJCZTREOFg3WlJaRjNfaEtPSG8wbGNLdDZTeTFkczgwVk00bmkwb0VyM2YzSVRsZjFuUDgwOEJGY245aEVtNzJVSFpFRHpTT203TmRFQ3Rxem96b3RfY040SUNxSWJQYUt1ZG0zdEE2c0RDazFka2ZVRHptZm9Pemk5QS0talpTOEI0NFdINEdkeFdLWTBIdGhaRmNJa2s2c0EtdnZaLVVqVmlvb0lYZkVCUDQ1TFRaRUZQbWRvcDg5RHYyQ1phNUFoajVQSzJWSXRYU2piTk0xYXc1bWpXa24zYWFabW5nVUU3eWVPb3lVTlNTRDVXOGw3VF9n?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [ANSA](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTHpLN0JBMnBWM1JvVE9iLUl5anZqSHNmWnJHNzdjdXNPN2wydVlwdUdUa2syX0hCcWNJYjZGbUxYal96ZzFJanV1emNOVTdqUVJMYlRFSnpPMHhNZnFYalo5SUQ4SUVSY04zbmVocDZSNGpGZjdReXNVcUJyVUlwQkt3bzNQeWR4ZHIyZnZZY1hJTWNfSWhfRGcxd21rRV91LWNfcG45cDlUQ19lOThKX3oyazFyWVc1YUp3amRqN3ctSlZZRllObVlObHBHU0NjX2NyNFpZNmxKMmVYdkJvVjVuNm5QeXNyZ3hyQ3NiX2xsNGpMZXNNWl9oM0Vhd9IBgwJBVV95cUxNR29RXy1XWFJCZTREOFg3WlJaRjNfaEtPSG8wbGNLdDZTeTFkczgwVk00bmkwb0VyM2YzSVRsZjFuUDgwOEJGY245aEVtNzJVSFpFRHpTT203TmRFQ3Rxem96b3RfY040SUNxSWJQYUt1ZG0zdEE2c0RDazFka2ZVRHptZm9Pemk5QS0talpTOEI0NFdINEdkeFdLWTBIdGhaRmNJa2s2c0EtdnZaLVVqVmlvb0lYZkVCUDQ1TFRaRUZQbWRvcDg5RHYyQ1phNUFoajVQSzJWSXRYU2piTk0xYXc1bWpXa24zYWFabW5nVUU3eWVPb3lVTlNTRDVXOGw3VF9n?oc=5)
 
 ---
 

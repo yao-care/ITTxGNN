@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Prasugrel. 9 indicazioni previste."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Notizie su Prasugrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Prasugrel?">
-<strong>Prasugrel</strong> conta attualmente <strong>19 notizie</strong> e 9 indicazioni previste.
+<strong>Prasugrel</strong> conta attualmente <strong>20 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Prasugrel con le ult
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (19)
+## Notizie correlate (20)
+
+### [Ipertensione polmonare, le possibilità di cura in Calabria – VIDEO - Corriere della Calabria](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNWF1MUUwZjh0LXhaQVpmUGt4RUVSdlhsd3B3ZV9mcktpMjB5UzZjRVpHVmk4bkVMeFVfSm15WEt4QzNiZjJOb0pEZ0xGc0pETU1HejVpTjVYMWZTNjhoSjNIaDN0UW84ZnVraS04aVpNLUtCbFJDdmlvNjRFUzc4NGhuWmlsV2RKZlpTWEJFaC1aTzRKc2lLa3pTTkc5YW55ejR2YktVc0lmekVPZDUyNENR?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
+
+<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
+
+Fonte: [Corriere della Calabria](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNWF1MUUwZjh0LXhaQVpmUGt4RUVSdlhsd3B3ZV9mcktpMjB5UzZjRVpHVmk4bkVMeFVfSm15WEt4QzNiZjJOb0pEZ0xGc0pETU1HejVpTjVYMWZTNjhoSjNIaDN0UW84ZnVraS04aVpNLUtCbFJDdmlvNjRFUzc4NGhuWmlsV2RKZlpTWEJFaC1aTzRKc2lLa3pTTkc5YW55ejR2YktVc0lmekVPZDUyNENR?oc=5)
+
+---
 
 ### [Non bisogna abbassare la guardia riguardo alla lebbra, nonostante il numero di nuovi casi sia diminuito drasticamente.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOUzhEQk9ZMHZzSUFkUjY0MHltR0lWLU9yb253N0JYZmVfWUdFRUxUUHVsWEQ4V0lxdDZtQmtOTjB2bTFqUm9yQ2RhZDVPMjl5MFR1clhnZHdrOFdHSmhZN2dRUWFqemEwT0pRZDB6dGRTeTFaOTNyUE8zVmpuTWxGenRNbjdHZVJBanc?oc=5)
 
@@ -173,13 +183,13 @@ Fonte: [LO_SPECIALE »](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1I
 
 ---
 
-### [‘Aria di Vita’ a Napoli la campagna Msd sull' ipertensione polmonare diventa musica - Zazoom Social News](https://news.google.com/rss/articles/CBMivwFBVV95cUxPR1BLNjRpNldfNEVNcnhOdmpXc3RZZGhzUWFxNkJiQnNPN1hDTGd4Q3NzenlXZXBDZGtaejFfcFNRUmJtbHppOE1aVjdrMFNjSm8yYjg3YnhFUDhzV1N1LUhvSjV0WFIzZkxZVVkzQ0dhYjZFbnoyb284WVlYaVd4bXRpX0tWUlRFd25WQ0pjU1N5RWM3RmVyaThwZ1Rja09RTW5zanJHdWtlUFN2NHF6OFdtYUlVa1VCdE5SOXFSWQ?oc=5)
+### [‘Aria di Vita’, a Napoli la campagna Msd sull’ipertensione polmonare diventa musica - Quotidiano di Foggia](https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3NQeXpablF5Yi1KVGhRcmVKWXd1ejdMUjNBem9Ma1lwQ0l4Yld2cU9raGgxNHR3a29GVjUwWmh3dDdTekp1UktiOXkyWWNzOW12eDJVUEhFU2w3cGMyZjhaX2F1R0N3eVoyaVdoZE9vS0NCbTZ5TFpPSTBTcUJmMzYwWEVyNlZLWUIzWHJFQTJTdHZtU2I0Mzh4dDRJUXZ0Ukwxc2ExVDExUzdVcVdN?oc=5)
 
 2026-11-30 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
 
 <span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
 
-Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMivwFBVV95cUxPR1BLNjRpNldfNEVNcnhOdmpXc3RZZGhzUWFxNkJiQnNPN1hDTGd4Q3NzenlXZXBDZGtaejFfcFNRUmJtbHppOE1aVjdrMFNjSm8yYjg3YnhFUDhzV1N1LUhvSjV0WFIzZkxZVVkzQ0dhYjZFbnoyb284WVlYaVd4bXRpX0tWUlRFd25WQ0pjU1N5RWM3RmVyaThwZ1Rja09RTW5zanJHdWtlUFN2NHF6OFdtYUlVa1VCdE5SOXFSWQ?oc=5) · [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMivgFBVV95cUxNSXBWcWtrUkpNUTZ0X3FrYm1lZFVSZTZ0alNaN1FDSXJ1MW9wYkFYdko5alpyX0t3V1Zjblg4VnRFMnRFRk9uWWRXMU80MkJOYkR0NW5DUTJNM3VUekN1a0tpME1aSXVOWTBoVDdPV3NzRW1YTmZhWTQ5cHk3VzZGTC1PcVczY1ZlUENsNmxWOUlESWg4VldBcWNmUE1RNTY0dC1VMXBpdk1uejVldF85cXN4WnZRc1FVMTdSQ0xR?oc=5)
+Fonte: [Quotidiano di Foggia](https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3NQeXpablF5Yi1KVGhRcmVKWXd1ejdMUjNBem9Ma1lwQ0l4Yld2cU9raGgxNHR3a29GVjUwWmh3dDdTekp1UktiOXkyWWNzOW12eDJVUEhFU2w3cGMyZjhaX2F1R0N3eVoyaVdoZE9vS0NCbTZ5TFpPSTBTcUJmMzYwWEVyNlZLWUIzWHJFQTJTdHZtU2I0Mzh4dDRJUXZ0Ukwxc2ExVDExUzdVcVdN?oc=5) · [Zazoom Social News](https://news.google.com/rss/articles/CBMivwFBVV95cUxPR1BLNjRpNldfNEVNcnhOdmpXc3RZZGhzUWFxNkJiQnNPN1hDTGd4Q3NzenlXZXBDZGtaejFfcFNRUmJtbHppOE1aVjdrMFNjSm8yYjg3YnhFUDhzV1N1LUhvSjV0WFIzZkxZVVkzQ0dhYjZFbnoyb284WVlYaVd4bXRpX0tWUlRFd25WQ0pjU1N5RWM3RmVyaThwZ1Rja09RTW5zanJHdWtlUFN2NHF6OFdtYUlVa1VCdE5SOXFSWQ?oc=5)
 
 ---
 
@@ -193,13 +203,13 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi3gFBVV95cUx
 
 ---
 
-### [Ipertensione polmonare maestro Melozzi ' Aria di vita un brano che parte dal respiro' - Zazoom Social News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV1hBOUtrSGtlWFpxSlJMMVJ1LW9aYjF5eWhsS29NUkFaMXFzZDluamdBQkNWX2FQZWVaRGN2ckhyNi1wZmc2cC1pYnlQemJRNFJac2prMVlTUEcxQklSaG1LQ3VfNzcta1dlaWJRVXlQSV9rUG1GWkRiUVI1NEl1blh3RWI3cXNwbDNjRTMxNEpEN0l0REVubTY1ZXlNTUtZNC1rTm85VVNjZWVVVVVwbjhVbWZWMl9LN3B6TlVZcnpCTTQ?oc=5)
+### [Ipertensione polmonare, maestro Melozzi ‘Aria di vita un brano che parte dal respiro’ - vetrina tv](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcEJudGl3NlpiRVVtb0RmNW5GeXdtQzNacEZtNHowTG1GZ3YzZ0cxNkhpNjdXQ0VCcXpyZTBSQzFfckZDZEt0QXRCLTZFX29DaVA3bUIxQ3doWjBabUZDelo0M1dOd2U5OHFqdk9DcWxnUlpZVS1MVkFfYURycW9nZGYtdEJvZ2R1ZXIweUZpdUFfOFJsdkdVSVRKOUtrOHMwcUpVWmFKaVQ4UjRO?oc=5)
 
 2026-11-30 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
 
 <span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
 
-Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV1hBOUtrSGtlWFpxSlJMMVJ1LW9aYjF5eWhsS29NUkFaMXFzZDluamdBQkNWX2FQZWVaRGN2ckhyNi1wZmc2cC1pYnlQemJRNFJac2prMVlTUEcxQklSaG1LQ3VfNzcta1dlaWJRVXlQSV9rUG1GWkRiUVI1NEl1blh3RWI3cXNwbDNjRTMxNEpEN0l0REVubTY1ZXlNTUtZNC1rTm85VVNjZWVVVVVwbjhVbWZWMl9LN3B6TlVZcnpCTTQ?oc=5) · [Il Resto del Carlino](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLXRzN0hjMllBcWVqS0tVeW1ZQ0NCSU5XY3BweTgyNWNDbmNNdmJPbHRJcEo1R0liV1luYWdkRTNZcVBsOVpDNzhGaE5kQjdkMHFZRjI4cEpmY3NFd2xFS2pCWVE1SVVUeTJHcmdhQzhqb3VHZkZBenJmV2dCNHRSWGVtOHJlWFdzWS1OVHlxd2t5Zk9odDBPcUYzbnR0VEkwTGdpRFFIeWpsUTI5Wkh2OUxVTzBNRldhcjdnckxVWkpBcGtuTWJrOTlCbWNXMGZf?oc=5)
+Fonte: [vetrina tv](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcEJudGl3NlpiRVVtb0RmNW5GeXdtQzNacEZtNHowTG1GZ3YzZ0cxNkhpNjdXQ0VCcXpyZTBSQzFfckZDZEt0QXRCLTZFX29DaVA3bUIxQ3doWjBabUZDelo0M1dOd2U5OHFqdk9DcWxnUlpZVS1MVkFfYURycW9nZGYtdEJvZ2R1ZXIweUZpdUFfOFJsdkdVSVRKOUtrOHMwcUpVWmFKaVQ4UjRO?oc=5) · [Il Resto del Carlino](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLXRzN0hjMllBcWVqS0tVeW1ZQ0NCSU5XY3BweTgyNWNDbmNNdmJPbHRJcEo1R0liV1luYWdkRTNZcVBsOVpDNzhGaE5kQjdkMHFZRjI4cEpmY3NFd2xFS2pCWVE1SVVUeTJHcmdhQzhqb3VHZkZBenJmV2dCNHRSWGVtOHJlWFdzWS1OVHlxd2t5Zk9odDBPcUYzbnR0VEkwTGdpRFFIeWpsUTI5Wkh2OUxVTzBNRldhcjdnckxVWkpBcGtuTWJrOTlCbWNXMGZf?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su SCAD (idiopathic spontaneous coronary artery dissection)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su SCAD (idiopathic spontaneous coronary artery dissection). 15 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su SCAD (idiopathic spontaneous coronary artery dissection). 17 notizie, 1 farmaci correlati."
 permalink: /news/idiopathic-spontaneous-coronary-artery-dissection/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Notizie su SCAD (idiopathic spontaneous coronary artery dissection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano SCAD (idiopathic spontaneous coronary artery dissection)?">
-<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> conta attualmente <strong>15 notizie</strong> e 1 farmaci correlati.
+<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> conta attualmente <strong>17 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «SCAD» ed e
 </ul>
 </div>
 
-## Notizie correlate (15)
+## Notizie correlate (17)
+
+### [[RISERVA FFAA] Concorso 3 posti cuoco — EnEA (scad. 04/01/2027)](https://news.google.com/rss/articles/CBMihAFBVV95cUxOblJWTDJwdnRZQlZlSEoxMHdWUXVXNTZJQlBWOHM5N1lvejVXZk9ncmU5dmE0NjRvVUx4X2tRa0NNRDJyNVhtaTFSQTlrZjY1YU9wVGk0NHpOMEw5Y2R0NU5XMVpEVzlJRDJaQ1FfQy1BcF9mTDNjRnpERklqNnN0MWRmYW4?oc=5)
+
+2026-12-05
+
+Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMihAFBVV95cUxOblJWTDJwdnRZQlZlSEoxMHdWUXVXNTZJQlBWOHM5N1lvejVXZk9ncmU5dmE0NjRvVUx4X2tRa0NNRDJyNVhtaTFSQTlrZjY1YU9wVGk0NHpOMEw5Y2R0NU5XMVpEVzlJRDJaQ1FfQy1BcF9mTDNjRnpERklqNnN0MWRmYW4?oc=5)
+
+---
+
+### [[RISERVA FFAA] Concorso 5 posti Tecnologo — Universita' degli Studi di Palermo (scad. 19/12/2026)](https://news.google.com/rss/articles/CBMisAFBVV95cUxPUTBOMWF1NklZdHZzZS03Y2tkaE9MZUp4RnhSR0tvOFJNb2xSb2FWa2d2STdNUHZmb1R0TV9sZ05Kb1FiWHRDSmV2T2phZUtXVkdkNkJHd0g1MGR3QXpOeElublZscElVQXhsOW1YLWh1Skx5V3R3aEY5VUtDSXhnTEp1ZmFlUzQtY3RmakhqN2JfQjVRRHlZek5OUFVzcU9hQ2xjSTFOb01JYV9QWGpxRA?oc=5)
+
+2026-12-05
+
+Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMisAFBVV95cUxPUTBOMWF1NklZdHZzZS03Y2tkaE9MZUp4RnhSR0tvOFJNb2xSb2FWa2d2STdNUHZmb1R0TV9sZ05Kb1FiWHRDSmV2T2phZUtXVkdkNkJHd0g1MGR3QXpOeElublZscElVQXhsOW1YLWh1Skx5V3R3aEY5VUtDSXhnTEp1ZmFlUzQtY3RmakhqN2JfQjVRRHlZek5OUFVzcU9hQ2xjSTFOb01JYV9QWGpxRA?oc=5)
+
+---
 
 ### [[RISERVA FFAA] Concorso 1 posto Istr. Amm. Contabile Area Istituzionale… (scad. 10/01/2027)](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQlVHenR0N1BDMUd5dU5EYlZTRXNodWJaMFBvY05ZZ0g2YjkyVlpVY21KRFpNaXlSWEJudF9BajFqbzNqd2VLdU1tMm1jOHZ3MFRiM0gtU1ItWmIyYkdfa1ZWWERMMGlSbUxQZkxnQ290cUoyWWlLQ1J1cnpuTGt2cHRnVGJEQ05LazJsVGMxZ3RiYnhXMEN0T2F5dUVUY0dHRUMyaDkwcHg?oc=5)
 

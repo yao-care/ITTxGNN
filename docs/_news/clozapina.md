@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clozapina. 9 indicazioni previste."
 permalink: /news/clozapina/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Notizie su Clozapina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Clozapina?">
-<strong>Clozapina</strong> conta attualmente <strong>8 notizie</strong> e 9 indicazioni previste.
+<strong>Clozapina</strong> conta attualmente <strong>11 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Questa pagina combina le indicazioni previste dall’IA per Clozapina con le ult
 <p><a href="{{ '/drugs/clozapina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (8)
+## Notizie correlate (11)
+
+### [Sindrome di Tourette: un film riporta sotto i riflettori un disturbo trascurato - Donna Moderna](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlpNcDA1MURjSzFJcmVfMmtBa3JkNlNvNzZvdHFGb3RHbUpPZFF1WXR5dXRBaVBJZmp5VXhkSXBBZjJmQUJyTVVQYWdtaXhaZlV5VWFxVnZrNGplQzRNblpRUlR2TmRDNHU0Q1V0Qk5wd045clNBNlRQM1lwVzZzQkxfVGJjcFpXeFJFQ1haVVI5cGJWUnJwVXNCc3NmRmNmRldhSFpwdHh4VEtFeG1fQkRqTS1RUEMwWm0xc2M1aWpQZw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Sindrome di Tourette</span>
+
+<span class="news-basis">Collegamento: “Sindrome di Tourette” → indicazione prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [Donna Moderna](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlpNcDA1MURjSzFJcmVfMmtBa3JkNlNvNzZvdHFGb3RHbUpPZFF1WXR5dXRBaVBJZmp5VXhkSXBBZjJmQUJyTVVQYWdtaXhaZlV5VWFxVnZrNGplQzRNblpRUlR2TmRDNHU0Q1V0Qk5wd045clNBNlRQM1lwVzZzQkxfVGJjcFpXeFJFQ1haVVI5cGJWUnJwVXNCc3NmRmNmRldhSFpwdHh4VEtFeG1fQkRqTS1RUEMwWm0xc2M1aWpQZw?oc=5)
+
+---
+
+### [John Davidson, storia vera: chi è l'uomo con la sindrome di Tourette che ha ispirato il film I Swear](https://news.google.com/rss/articles/CBMizAFBVV95cUxNand2dXc0OXk4UDc3bTZMQjFKd1d0Ym5ZS19ISS1ORTZFU29NVDRQVENqZ3pRa2lOSlJBVDBxQ3pnNE1HbzVCMWpfRzJ6c3ZfeS1EQ09WOGlKay1NSEVIb3BCeDI1MFIzbzF3QzlQSWhtNDRITmY1RTlPSWNLcGNxOURkNmhuSjNmclFDNVdzaWw5VmlJbGlfNzNpY3hLSGZEejN1ZE5EeTQ4OEhvVUwwWEljTTgxbjZPZm85cjMzUV9qeHh6dzBGaVB1Y2E?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [Spettegolando](https://news.google.com/rss/articles/CBMizAFBVV95cUxNand2dXc0OXk4UDc3bTZMQjFKd1d0Ym5ZS19ISS1ORTZFU29NVDRQVENqZ3pRa2lOSlJBVDBxQ3pnNE1HbzVCMWpfRzJ6c3ZfeS1EQ09WOGlKay1NSEVIb3BCeDI1MFIzbzF3QzlQSWhtNDRITmY1RTlPSWNLcGNxOURkNmhuSjNmclFDNVdzaWw5VmlJbGlfNzNpY3hLSGZEejN1ZE5EeTQ4OEhvVUwwWEljTTgxbjZPZm85cjMzUV9qeHh6dzBGaVB1Y2E?oc=5)
+
+---
 
 ### [Ostetricia, psicoterapia e doposcuola per ragazzi con Dsa e Adhd: i servizi dell'associazione per le famiglie](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMThPLWt0OEQxNl9TLUFCbmkyYk5Dc0RTRGUxOVc4aVNoT1BqS0stS19GckZFVmNjR05zd3Zfb2V6UXhsNHlvX3lhQnhoclU3Z3hzSUhTaVVkaEVlbFVua01hay1zUy1CWmdzTTdfQjZONDBEUUlDUjNRUXVrUlFIQldCWEhtNkNDcnhSQ1JuenI5WlZYdHFFRjAwLXBQVjU5Sm9YNEZ3?oc=5)
 
@@ -50,6 +70,16 @@ Questa pagina combina le indicazioni previste dall’IA per Clozapina con le ult
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fonte: [ForlìToday](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMThPLWt0OEQxNl9TLUFCbmkyYk5Dc0RTRGUxOVc4aVNoT1BqS0stS19GckZFVmNjR05zd3Zfb2V6UXhsNHlvX3lhQnhoclU3Z3hzSUhTaVVkaEVlbFVua01hay1zUy1CWmdzTTdfQjZONDBEUUlDUjNRUXVrUlFIQldCWEhtNkNDcnhSQ1JuenI5WlZYdHFFRjAwLXBQVjU5Sm9YNEZ3?oc=5)
+
+---
+
+### [I Swear, il film sulla sindrome di Tourette: Robert Aramayo parla dell'incontro con John Davidson - FRAMED Magazine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd1NYWE16MXZKdmZnT05kckZmeDJxN3UwbWpMcEtRdDRFTjRvMUFOSGpnRHQyd1d4M29zUHBWWkpfQ2ZuNmc4MG5Ld2NFUy1OR1hfUnhZZV8zOVdPc1ZzVWVtUnNQZjU2U3FGWi1TeHpTdFRQRWdzaVJ6RGtmOUhQRURBMWdBRGtTeklGMFJ2YVFCUUtCRUFPMnptWHBibEV3VUpVZE9zSElXLVVNaHJ6WGhqQURGTEJFVjFEUWdpRVBfVnM?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [FRAMED Magazine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd1NYWE16MXZKdmZnT05kckZmeDJxN3UwbWpMcEtRdDRFTjRvMUFOSGpnRHQyd1d4M29zUHBWWkpfQ2ZuNmc4MG5Ld2NFUy1OR1hfUnhZZV8zOVdPc1ZzVWVtUnNQZjU2U3FGWi1TeHpTdFRQRWdzaVJ6RGtmOUhQRURBMWdBRGtTeklGMFJ2YVFCUUtCRUFPMnptWHBibEV3VUpVZE9zSElXLVVNaHJ6WGhqQURGTEJFVjFEUWdpRVBfVnM?oc=5)
 
 ---
 

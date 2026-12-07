@@ -1,18 +1,8 @@
 {
-  "fetched_at": "2026-12-06T20:56:35.180592+00:00",
+  "fetched_at": "2026-12-07T02:52:41.769456+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
-    {
-      "id": "d5a234fd873c",
-      "title": "Farmaci antidiabete, lo studio del San Camillo: funzionano anche per trattare il fegato grasso - Il Messaggero",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT1dqLXVybGZDWEhiZkxvVlR1ZDFqY083enBNR0hjWTdmSWZrNmktdFRaM1pfSzh4Tl9aN0NXVmJNQVRNaHhSLTNzQmMzSVZsa0ZKT0dlUmsteGtaemhyVzhoRTY3cDJBUV9VLXU5SzJDVW9hcW1uM3RxQ1dkUHRUbWo4ak01eEFlSm5pQWpOMVJpdlR0cnBNUzBTRnp6NjMwN3p3dVdzdzdBWkh4VFVTeGU0RVZDakFvUkxKYW5uX2lqdmRCbWYzSnAzaWFyZHhtaXBfdDZFTmdyZk9hMzFVZFNfRdIB3AFBVV95cUxNRFpaWDNCODVGNjlvNUJfYzNsLVlWSkt1NzlHMXNsbGxiSlBmbGVyYldESV9VdFpTNXFKck1tZFlnUllXdmxiaTFDVG13ZjhLNEttT1RqLXRMY0Q0U1ZmNkNTSFBTRFlIOWRmUkJGWlBRdWw5YU04MU54c2k4X1RlbmV0d1o4VGNaeXNXZk5HVEp3NzRPVkEzd1hvZlhIVjNjTXlRcFctQXY3cG9BbEdtbXk2dkR5OE1ocnFlTEVMTEdaMnRoOWVKamJJNS1lZGJnbnZpbjhHM0FHdm96?oc=5",
-      "published": "2026-12-05T15:01:02+00:00",
-      "source": {
-        "name": "Il Messaggero",
-        "url": "https://www.ilmessaggero.it"
-      }
-    },
     {
       "id": "5a1f7bfb4267",
       "title": "Farmaci per dimagrire, perché così tante persone smettono di prenderli? La lezione americana per l’Italia - Mondosanità",
@@ -24,10 +14,10 @@
       }
     },
     {
-      "id": "d90dd345a103",
+      "id": "534345882a4d",
       "title": "La Salute Vien Mangiando - I farmaci sono sempre più innovativi e mirati - La Gazzetta del Mezzogiorno",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQR05tOXdYU1ZBZ0dKNzZndTcwWVdicXRsYVByT2w1cWpnQWRVSEgzdWpnS2NfdTFVSldOTGJnNW9ZdURPZ012dHZrd2loVm1hRWMzWXZGZXNRSTltaUFHMmhsd0NvSk1ZUXpjcVVkT1JMSElHRHQ5V2hrdWI4WkxMUV9fMVZWUEY1TVlaRDBXQllsTXRNQ2VRWFJucjFONkRlZTQ2S25JOGluUXpWWGxOSHBCamdJY0dZaDE3UEt2NHdmbzF0NTE1WjhXVGw5TVU2RHFDRl93?oc=5",
-      "published": "2026-12-06T13:15:44+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObXBkQ2dkZFMyVXgyR0I0LUpZVEh4aXpGLWFsQmIyandJWkNQMmw2UnFNVmR0S0pjQ0prR095WENiYWY2bXItNnBxYTVqbWVROWdjWVE1R2ZKbU5mb1BOMTJ2VEFyR3d0ZEw2UWJDR1owNTVaeHl3QzBzLWJrS0FTUFBJSkprTkVHNmI5S1VmdU9FN1FJVkxDcmowSlZCTGx6VTNzT1BHcG5mMkRUVnVad2tYT3BLdGFIUEd0TzJNNE5TUmxwTXhXa1JTRmpfNzNvU1lhVWVn?oc=5",
+      "published": "2026-12-06T21:15:55+00:00",
       "source": {
         "name": "La Gazzetta del Mezzogiorno",
         "url": "https://www.lagazzettadelmezzogiorno.it"
@@ -44,6 +34,16 @@
       }
     },
     {
+      "id": "d5a234fd873c",
+      "title": "Farmaci antidiabete, lo studio del San Camillo: funzionano anche per trattare il fegato grasso - Il Messaggero",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT1dqLXVybGZDWEhiZkxvVlR1ZDFqY083enBNR0hjWTdmSWZrNmktdFRaM1pfSzh4Tl9aN0NXVmJNQVRNaHhSLTNzQmMzSVZsa0ZKT0dlUmsteGtaemhyVzhoRTY3cDJBUV9VLXU5SzJDVW9hcW1uM3RxQ1dkUHRUbWo4ak01eEFlSm5pQWpOMVJpdlR0cnBNUzBTRnp6NjMwN3p3dVdzdzdBWkh4VFVTeGU0RVZDakFvUkxKYW5uX2lqdmRCbWYzSnAzaWFyZHhtaXBfdDZFTmdyZk9hMzFVZFNfRdIB3AFBVV95cUxNRFpaWDNCODVGNjlvNUJfYzNsLVlWSkt1NzlHMXNsbGxiSlBmbGVyYldESV9VdFpTNXFKck1tZFlnUllXdmxiaTFDVG13ZjhLNEttT1RqLXRMY0Q0U1ZmNkNTSFBTRFlIOWRmUkJGWlBRdWw5YU04MU54c2k4X1RlbmV0d1o4VGNaeXNXZk5HVEp3NzRPVkEzd1hvZlhIVjNjTXlRcFctQXY3cG9BbEdtbXk2dkR5OE1ocnFlTEVMTEdaMnRoOWVKamJJNS1lZGJnbnZpbjhHM0FHdm96?oc=5",
+      "published": "2026-12-05T15:01:02+00:00",
+      "source": {
+        "name": "Il Messaggero",
+        "url": "https://www.ilmessaggero.it"
+      }
+    },
+    {
       "id": "ac85d9553b47",
       "title": "La salute a tavola e i nuovi farmaci contro l’obesità, la riflessione di Cirfood. VIDEO - Reggionline",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSU51RGIzRzZuU21ZeDNid3dpV2w0V24xc2FnS2cwVW13bERTdVNTT3ZNdVRvRnhQQVN1NEw1N2pna1h5TDhXaU8xYWpWT21kaXlwMXgzV1FLZ1ZuSkxicDdMMjF1U2tHZExuQURFM3dWNVdpdm9fTGgwSjlXVE5WYzdSTzR4NzYzMjVGX2hhUWdaYjlDOWVMamRwSUpYUQ?oc=5",
@@ -51,16 +51,6 @@
       "source": {
         "name": "Reggionline",
         "url": "https://www.reggionline.com"
-      }
-    },
-    {
-      "id": "13965dd5d409",
-      "title": "Daraxonrasib e tumore del pancreas: cosa sappiamo davvero - Scienza in rete",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VVDhXLS1lbDNUUmVxMjZqUTIwY0R5d2o5UzFDdkZsbmpIa3JTZDlsRzlNcXlZQ09XWlpCOXJEUjdCRTROVlBtZy1UeFo1b2pJOVMxeHJrZUF6MGNaNTVRQkxIQlJwZG9nSnpPeEw4b1dCUWxMNkE?oc=5",
-      "published": "2026-12-03T11:00:00+00:00",
-      "source": {
-        "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it"
       }
     },
     {
@@ -74,6 +64,16 @@
       }
     },
     {
+      "id": "4ca6f1381573",
+      "title": "Tumore al pancreas, Aifa approva l'erogazione del farmaco daraxonrasib - Regione Emilia-Romagna",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT0V0MWpRTDZOdGVtVlNSdi1taXZmSUVvV2JPSkN0SGZBYjdxQ1NuZERLcTZxMVlpZ3VweldBbWkyVGN3Vko3NVpXRkFkWEkyN09VaXVxdmIzOUNIWTE3c1I3UmExdWk4NFdOdWhHV2w1X2RPTTRlV3FoUThBcTFfUjFJVlcwMXhEMmduSDJweWNBV0xRYlBXUWthYTNGdGJ3eVpGZjdxeHhBaFpIY3hQSVJwSmgzXzBmbE93N1h2YXM5clVr?oc=5",
+      "published": "2026-12-04T01:56:00+00:00",
+      "source": {
+        "name": "Regione Emilia-Romagna",
+        "url": "https://salute.regione.emilia-romagna.it"
+      }
+    },
+    {
       "id": "70fd7897e40f",
       "title": "Farmaci Glp-1 obesità: perché l’appropriatezza della prescrizione fa la differenza - Microbiologia Italia",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvcEVTdElVaThYTWJIc2JGM1VTRW9yQjhpM3dxWVRwdHhuVXoxUTlFVEg1SVowSmc4cURYWUtnbWMteW9uVW9ZNmVuZERhdHVPRjZ0S0lOTUplNWpDN180WFpicF9uUmxZb2RrUDZKVlRnSDJzdGRr?oc=5",
@@ -84,30 +84,30 @@
       }
     },
     {
-      "id": "11159e4398fb",
-      "title": "Farmaco per il tumore al pancreas: via libera dall'Aifa per il Daraxonrasib - Corriere della Sera",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUnFWSXBNVWROaDZJQTFVaEQxMmRnT2cwS1dleVZNckZTbk9KV3pJUVJxMlByVFNvOVNvckxUZUpNZVBCZWprY3lKWGIxMjBtdl9ybXNYYzM3M2lFU2RFMXJMYTNaV0w3amdyOEtDbDhtRmhWR21FT3NSTGFjcDFzb1hzdkVwbHpFSndISC1zVy1SeVV5UmV1NFB0TFlfOG90bmtlRWRrQi13R2stVGhMMVJZSnRWeVQ0MVY4SUlTbkpEUEpmcndxNnl2aHZxbG1PSTRsTFBWNWViZy1YOVlkTDZpT21obzBQdUHSAe8BQVVfeXFMTWtXNE5Bb3FDT3BqZVBUV05UMTNseDR1OGJMS0JMbjlFTXNIOXFKMnU5ZVo1a1g0ZUtKR21LVDR0SkNKVlJnZmJqdVo1VmRTcnNFWEZsenUzbFg0VWVPQjJjNkxZUzE1WDFHZ3RkTE1ZWE9fSXBiWUpyTnBLSnpsalBpeUNlbjVuQkhEVmJPMDNkbkVIV01udENhcjRVVTNGZjhGYTl5cTNmTTFBbmlTOWxYU2V4RDlnNW1EOXd5YmlhZnp5NzgxV1hHY0txSmxFSHF2dmgyRlQ2RG1xMG9qMG54N29OOFdmWm5kRWI5UVk?oc=5",
-      "published": "2026-12-03T14:27:13+00:00",
+      "id": "b770ab063723",
+      "title": "Stati Generali della Prevenzione, screening e ruolo dei farmacisti - Farmacista33",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZE02WUh2b3VVRE5tdGpFTEVDSG5JbjZqb3hub3h5em12c0RFZEI2S0Z3UGZRczR2eTRDZm1EMzZNRmttSlMwckc3RFpQMTM1SDgzWWxudTRUYjlST3pLVm1XVFNKYUdTYWh6MWVXYXdxX1RfTktqekVGUGh3dFppbkdGdUxfeFlWY3puazJCM3ZfZklTTHBxYTF6WWFiVHR3RkpUWTF2Q290aXRBQjN4VFEzX3lWUUYxcmZvX2lfWjItR0VoaUNlSi1TSGdJYjVhZExGZ1JYS2RDR1F6Zlk4U3M2MTE3aFBmdTBV?oc=5",
+      "published": "2026-12-04T00:00:00+00:00",
       "source": {
-        "name": "Corriere della Sera",
-        "url": "https://www.corriere.it"
+        "name": "Farmacista33",
+        "url": "https://www.farmacista33.it"
       }
     },
     {
-      "id": "5059e935a09c",
-      "title": "Nuovo farmaco per il tumore al pancreas - RaiNews",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLWNjb01RS0Y0NDVJUlk0S2JSVHBtUTJOOU9Mbm5UR2g5V214Y3NwU3d3RnM1eG9MM1R1U3hSM1RjdzYyMFJNa0VpLW44dVk5TmcyczVqcVVVaFluWTlybXhvaUYtZVhJSm5WYlgyN3pINGd1OTJmVEtVR2Yxdkc1TlFnRURMcU1ESFdyQVlmVnBuR293cU1KRldFYi1iekRJZFlZTHZXdTBWUdIBrwFBVV95cUxNUU43Wjg2LW1SSXlGSnJFakxqNzYwcGcyOVJ4emVtS1MxR1Exc2F4LWZHSTA1WXB6eDVNZW9VNHZjSlRoQ0h3VVU1ekJ1T1pJNDlCUGQ5dnY4REFnY01DdVB4ckxlTGc3MzNVNnhfM084OXVtaGoteUgzbWZfbUVkWHRQcGxTc3EwNUlyNVkybThsWVVtR1kwYVNsaWdtSC1KMzcxXzYwc01XOENGWkdN?oc=5",
-      "published": "2026-12-03T13:19:00+00:00",
+      "id": "4086b7ccc966",
+      "title": "Farmaci per l'obesità, dal piatto di Harvard al pranzo fuori casa: la sfida per i ristoranti - Italia a Tavola",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNERkTFVHcGdXck1WVjJTaFlQWTl5OW5GSHlvQ1dhandmLWZFRDNQX1hCOTBUYWo3NEYyaXNYVUZWcERJQ1pYNldZeWV6STlMT0l3RW40cHBmN2xUai1YRkN4VTFFZllVY0haZDNfb01JaENFM0pfRzVFNWowVlBvQ1VLOXNJcVA1ZmJOZEhCRlI2eEhWTzNudEtHRTg2ZGRTVHk2Nzlld1lqTVljOUJYb3BRYlBoTERXTFNGaGM3eE5GSFNBN1hFNnZzY1BWa1lib2xIMkkyM3M3M1RTUFZrNTBicU1INWM?oc=5",
+      "published": "2026-12-04T10:13:02+00:00",
       "source": {
-        "name": "RaiNews",
-        "url": "https://www.rainews.it"
+        "name": "Italia a Tavola",
+        "url": "https://www.italiaatavola.net"
       }
     },
     {
       "id": "147d1b6b2a4e",
       "title": "Farmaci. L’Europa cambia le regole: penalizzazioni per chi non garantisce le forniture, generici più veloci, nuovi incentivi alla ricerca e foglietto illustrativo digitale. Tutte le novità della riforma - Quotidiano Sanità",
       "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQSWdNWjZMbjJfc0lGcVUwOEc3YkdNbVZON0g1dEVVbS1Qd0xoS3AxT0p5NkJyaUFQSzJhR1JockNZWk9iZU1XdXJuaTJxNjVYM0MxVDVENWs1X2J5MklhcmtjMXVGWDNEbkYxM205bFRiTXZZYUlfeVF1SkNHTFo5TGVPTjVVOVVwdTdDMi11VlBwUXd6TU01U1Bvc1I3X0ZydTRfaDdQcVNHamFOVHVaOTBMYkZvZlJqOEVUeG5nWjhJd2ViWGJXeUh6T1dqWXlyTnJURl8wRVdXdEdUWjNBX0h5RThiUHUwMHA2YnUxZThrOUpoWlFPWC1lMEpvdlV5Z3FDT0pSMi1BSlMwX2prMGVvemprSGl0UjdQUHRZcUFfNV9Iby1ERDQyRUJvbW5vRXltUXY0dGI1RmFMUWZubDJnRmdaakVBT0ZrSURFcjloUkFIQlNPWA?oc=5",
-      "published": "2026-12-06T18:57:51+00:00",
+      "published": "2026-12-06T21:58:19+00:00",
       "source": {
         "name": "Quotidiano Sanità",
         "url": "https://www.quotidianosanita.it"
@@ -134,26 +134,6 @@
       }
     },
     {
-      "id": "4ca6f1381573",
-      "title": "Tumore al pancreas, Aifa approva l'erogazione del farmaco daraxonrasib - Regione Emilia-Romagna",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT0V0MWpRTDZOdGVtVlNSdi1taXZmSUVvV2JPSkN0SGZBYjdxQ1NuZERLcTZxMVlpZ3VweldBbWkyVGN3Vko3NVpXRkFkWEkyN09VaXVxdmIzOUNIWTE3c1I3UmExdWk4NFdOdWhHV2w1X2RPTTRlV3FoUThBcTFfUjFJVlcwMXhEMmduSDJweWNBV0xRYlBXUWthYTNGdGJ3eVpGZjdxeHhBaFpIY3hQSVJwSmgzXzBmbE93N1h2YXM5clVr?oc=5",
-      "published": "2026-12-04T01:56:00+00:00",
-      "source": {
-        "name": "Regione Emilia-Romagna",
-        "url": "https://salute.regione.emilia-romagna.it"
-      }
-    },
-    {
-      "id": "c32c6a3cf179",
-      "title": "Farmaci. Questo adesso me lo devo pagare io - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN2ZhRWl0NTFCcU5LNXFVeUNmNFp1U2t6dnV6TVRpQ0tNVnpmdWgxTU5FbjNEaTQwQ2tjcjFBZF9pME5JWDZDdTNvT3MwUVhwWWZrbE5XSjJYQV81V1VqZ3kzeTY1NUZ6MFhVQU9nNzV5NmxqSVJzVzlWSkZPdTlpQjV6R3FIMWwzRTFKM1BfSzVBT0VwV3pDMA?oc=5",
-      "published": "2026-12-04T17:00:00+00:00",
-      "source": {
-        "name": "Mondosanità",
-        "url": "https://www.mondosanita.it"
-      }
-    },
-    {
       "id": "c35c14f84783",
       "title": "Omega-3 in fascia C dal 2027: cosa cambia per chi li assume - Dossier Salute",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Cd3JRLTAyWlZ3SUFmdVdsU1JwX1RUeFdDb1dqY0c2bTNSZ0Q2WmF6R2IzNVhEaEUtcGxhd2xOR2g1MmJmQ3UwOTNZN3lJb3Y4UWpMRUFiTm5uZVJieTR4anBYUzJDUmdZSXAtWTZoNVVqMWFla3ZF?oc=5",
@@ -174,6 +154,16 @@
       }
     },
     {
+      "id": "5059e935a09c",
+      "title": "Nuovo farmaco per il tumore al pancreas - RaiNews",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLWNjb01RS0Y0NDVJUlk0S2JSVHBtUTJOOU9Mbm5UR2g5V214Y3NwU3d3RnM1eG9MM1R1U3hSM1RjdzYyMFJNa0VpLW44dVk5TmcyczVqcVVVaFluWTlybXhvaUYtZVhJSm5WYlgyN3pINGd1OTJmVEtVR2Yxdkc1TlFnRURMcU1ESFdyQVlmVnBuR293cU1KRldFYi1iekRJZFlZTHZXdTBWUdIBrwFBVV95cUxNUU43Wjg2LW1SSXlGSnJFakxqNzYwcGcyOVJ4emVtS1MxR1Exc2F4LWZHSTA1WXB6eDVNZW9VNHZjSlRoQ0h3VVU1ekJ1T1pJNDlCUGQ5dnY4REFnY01DdVB4ckxlTGc3MzNVNnhfM084OXVtaGoteUgzbWZfbUVkWHRQcGxTc3EwNUlyNVkybThsWVVtR1kwYVNsaWdtSC1KMzcxXzYwc01XOENGWkdN?oc=5",
+      "published": "2026-12-03T13:19:00+00:00",
+      "source": {
+        "name": "RaiNews",
+        "url": "https://www.rainews.it"
+      }
+    },
+    {
       "id": "e8b295331c3f",
       "title": "Daraxonrasib, via libera dell’Aifa a inserimento nell’elenco dei farmaci a carico del Ssn - RIFday",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb1M1VjdZYktndG8yTXRfSU1lQmxYYU5tdk5FVFJ0TlZvYUM4N2paOVRuWnlObmhLUUlBYWI4MHpyejNwZGhNOXVOMWF2VGZkU3YwemZDMWZYNVgzdFdvZDR3ckRXOTVtR2M3S3dkM25kRUNVYXI2WFlRdWllWkx0RFFsSzdwUW1wWUxhQWhOLVptOTRXem1FX3gwcHplak9vLXBtVlNwVzJCYWV3X3JLeDV4Y2tDMUROaWxMNA?oc=5",
@@ -181,6 +171,26 @@
       "source": {
         "name": "RIFday",
         "url": "https://www.rifday.it"
+      }
+    },
+    {
+      "id": "13965dd5d409",
+      "title": "Daraxonrasib e tumore del pancreas: cosa sappiamo davvero - Scienza in rete",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VVDhXLS1lbDNUUmVxMjZqUTIwY0R5d2o5UzFDdkZsbmpIa3JTZDlsRzlNcXlZQ09XWlpCOXJEUjdCRTROVlBtZy1UeFo1b2pJOVMxeHJrZUF6MGNaNTVRQkxIQlJwZG9nSnpPeEw4b1dCUWxMNkE?oc=5",
+      "published": "2026-12-03T11:00:00+00:00",
+      "source": {
+        "name": "Scienza in rete",
+        "url": "https://www.scienzainrete.it"
+      }
+    },
+    {
+      "id": "c32c6a3cf179",
+      "title": "Farmaci. Questo adesso me lo devo pagare io - Mondosanità",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN2ZhRWl0NTFCcU5LNXFVeUNmNFp1U2t6dnV6TVRpQ0tNVnpmdWgxTU5FbjNEaTQwQ2tjcjFBZF9pME5JWDZDdTNvT3MwUVhwWWZrbE5XSjJYQV81V1VqZ3kzeTY1NUZ6MFhVQU9nNzV5NmxqSVJzVzlWSkZPdTlpQjV6R3FIMWwzRTFKM1BfSzVBT0VwV3pDMA?oc=5",
+      "published": "2026-12-04T17:00:00+00:00",
+      "source": {
+        "name": "Mondosanità",
+        "url": "https://www.mondosanita.it"
       }
     },
     {
@@ -234,16 +244,6 @@
       }
     },
     {
-      "id": "5ebabea323eb",
-      "title": "Resistenza agli antibiotici, le tracce sul fondo di fiumi e laghi - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnJMREN4NVhnN3RwWUp5bnNZS0xUZTAtcnNQcGlBVXdMdUtfTDdibEw0eWQ1cm9oWHhFWk9rQk5XVW1vMTRITndybVJRX3lTZW50UVJFQ2lYZWlaU09rVHh6YnV4OXNfVlkwZGs5N0FlaVV2dGhVdDhzaW9rRkk0NVFtTmpndGotZXFrLWZmVFpaM1V6eDNVaEdrbmR1dVY1V0JEc2NkSnIxZUVXZU1GbXgyS3hOQi1sLXl4QmxnVHhJRW91SXdsWXplbWNpdw?oc=5",
-      "published": "2026-12-06T10:16:01+00:00",
-      "source": {
-        "name": "Mondosanità",
-        "url": "https://www.mondosanita.it"
-      }
-    },
-    {
       "id": "d00796fd4eef",
       "title": "Curarsi diventa un lusso, mezzo milione di persone chiede aiuto - Mondosanità",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVS1sbEZsVHJtTjdneVlGSjdwbkhxc0E5QklxVVVlT0FRN09ETWdVU29rSWt6OEk3QXJvc0ZOMUE2OEhZQV8taWZRVV9xZ2hMRXJwbHVINE1JY0IxTGdMSlQxVWtsMTYxb0hFcnhBNTh1b0d5LVFXa2hVbUhEVFM5cmJyWHRWdlpEblEyZzZ6LXV5VHlIb1FmdjFBS1NoTFpyREVuZHFhOG1lVm5rbmw5RWh1QQ?oc=5",
@@ -264,33 +264,13 @@
       }
     },
     {
-      "id": "e599abfa4889",
-      "title": "Menopausa, per le vampate Aifa approva la rimborsabilità per un farmaco non ormonale - la Repubblica",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2pBeWcwWnRsazJmUXdYeE9YQzJLaTNrTkJONEJ5dWoweUtydl8xbmZXNmpTN1N6ZVNLU1Y2WU9nM2Vzdld6enJYS0NvT2JwZHBsZU5makxHTXFBdFY0WmZ6Z0RUVV9idUE5WDhJM2pubFg4WUQ0aHpwVTkwWV9lcV91SE9UelFRRklBdDRqSGJEUU14Z0szalozaEZTeU00SVpQY2pB?oc=5",
-      "published": "2026-12-03T15:45:50+00:00",
+      "id": "418de51185bf",
+      "title": "Farmaci innovativi, 441 giorni per arrivare ai pazienti: dalle associazioni il Manifesto per un accesso equo - Sanità Informazione",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOempNeWFnSFNtMHp3SnFrLWhIMkJYSEUzc3NXVW5qeVZMOS1Yd2U1RUxYZnlrSGFmWHlnRmtla0VXdk1PdDlUSE5ncWJyZmtOTHdJeVFaUDREV0VPNVFtOUE2ODhmVG93ZzNSMERLY25xMGMxTkJVd3RsVWJzUU9vM3hhdUtqOF9jQzAxQjhxSW5uYVphVlVyX0tvNDZPZWpiQ1A2Z09kUVdDNXBoNDVRdGhPeGtxSzJzcjRyRE9jcjRrNTZ2ZlpKcmZ3Zk9BeDNjWkVOeWtHLXk?oc=5",
+      "published": "2026-12-03T15:06:00+00:00",
       "source": {
-        "name": "la Repubblica",
-        "url": "https://www.repubblica.it"
-      }
-    },
-    {
-      "id": "0296cbebe279",
-      "title": "Daraxonrasib per il tumore del pancreas: accesso a carico del SSN con la legge 648/1996 - TrendSanità",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZTWhEc0ZIdll4WXdRU09ad1RGamRRODZmUEhINy1hRjFJUHBCblVHQ1lkbzA3b2VJSWF6eHN2TE1DTHE2dTZQeWwtaUZWeWRyZEhPYkxRS1RrRXFrVmVZVWl1azkyVVE?oc=5",
-      "published": "2026-12-03T15:00:00+00:00",
-      "source": {
-        "name": "TrendSanità",
-        "url": "https://trendsanita.it"
-      }
-    },
-    {
-      "id": "80a10d59b24f",
-      "title": "Passare dal pantoprazolo agli antiacidi: come gestire la transizione - My Personal Trainer",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeGJ5dmlUSkJubHNsMlFQY2lvbmc5bzlWVVhDS2IzaE1QRmQ1bTBDallSN1hXekxpZVFTX2tDYlQxeXVNeVZXLTdxOUNUTnNKTWtDTlozbUo4X2thek9EdGZHa2RVUUxtbWF4SlFwUVpWdG5uSTA4N0ZZb2RyanNlcXN4ZURTQVZ1eC1oUUZLYl9ydVNRLU5waE1kdlo3WklkX1VZMzNrNkotUTFheFo1cmUxTmpTZUltZ29EbWpR?oc=5",
-      "published": "2026-12-06T14:51:00+00:00",
-      "source": {
-        "name": "My Personal Trainer",
-        "url": "https://www.my-personaltrainer.it"
+        "name": "Sanità Informazione",
+        "url": "https://www.sanitainformazione.it"
       }
     },
     {
@@ -301,6 +281,46 @@
       "source": {
         "name": "Corriere della Sera",
         "url": "https://www.corriere.it"
+      }
+    },
+    {
+      "id": "78649c8db960",
+      "title": "Giornata mondiale contro l'AIDS: farmaci, lenacapavir e vaccini HIV - Focus.it",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMnM1bVVwTld3Z1M2clhEbW1tMGdwekhxQkZSSV93WHQ3RnU3VnVjWG9DbEZsLVpaLU40dDdFQm9faW1lRnhEUDFZbjcwTXhJU1FDbngwQk5OOFlDMGJZSmtkRVE3X3JCamNMc3JLRzZ6Sy1iN1J0Um1PeXpQdmx2WlppdTNXRzMteWdKUC02dW1obXJv?oc=5",
+      "published": "2026-12-01T09:35:00+00:00",
+      "source": {
+        "name": "Focus.it",
+        "url": "https://www.focus.it"
+      }
+    },
+    {
+      "id": "d596b891df7a",
+      "title": "Schillaci: La prevenzione è il farmaco più potente - Panorama della Sanità",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGNuamQ2SjY1ekVJRldldVhaXzQ0UmE2cDA4TlQzT2NaOEFybmZRZ3JZbEo0cjVBZTk5cjVLeUJPTVdMaHdwRmI3dlpUbkxDcHJha3Exc0I4ZDhBRFdYMDFlRlA4TC1oRjU5YzFIVzJUVWM3dDNZZGx5SEFvNnNPeVpsTl9TQ3VwNU5UU1Qzaw?oc=5",
+      "published": "2026-12-04T08:00:00+00:00",
+      "source": {
+        "name": "Panorama della Sanità",
+        "url": "https://panoramadellasanita.it"
+      }
+    },
+    {
+      "id": "5ebabea323eb",
+      "title": "Resistenza agli antibiotici, le tracce sul fondo di fiumi e laghi - Mondosanità",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnJMREN4NVhnN3RwWUp5bnNZS0xUZTAtcnNQcGlBVXdMdUtfTDdibEw0eWQ1cm9oWHhFWk9rQk5XVW1vMTRITndybVJRX3lTZW50UVJFQ2lYZWlaU09rVHh6YnV4OXNfVlkwZGs5N0FlaVV2dGhVdDhzaW9rRkk0NVFtTmpndGotZXFrLWZmVFpaM1V6eDNVaEdrbmR1dVY1V0JEc2NkSnIxZUVXZU1GbXgyS3hOQi1sLXl4QmxnVHhJRW91SXdsWXplbWNpdw?oc=5",
+      "published": "2026-12-06T10:16:01+00:00",
+      "source": {
+        "name": "Mondosanità",
+        "url": "https://www.mondosanita.it"
+      }
+    },
+    {
+      "id": "0296cbebe279",
+      "title": "Daraxonrasib per il tumore del pancreas: accesso a carico del SSN con la legge 648/1996 - TrendSanità",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZTWhEc0ZIdll4WXdRU09ad1RGamRRODZmUEhINy1hRjFJUHBCblVHQ1lkbzA3b2VJSWF6eHN2TE1DTHE2dTZQeWwtaUZWeWRyZEhPYkxRS1RrRXFrVmVZVWl1azkyVVE?oc=5",
+      "published": "2026-12-03T15:00:00+00:00",
+      "source": {
+        "name": "TrendSanità",
+        "url": "https://trendsanita.it"
       }
     },
     {
@@ -324,13 +344,23 @@
       }
     },
     {
-      "id": "fe2479108b49",
-      "title": "L'Aifa dà il via libera alla distribuzione del farmaco per il tumore al pancreas a carico del Sistema sanitario nazionale - L'Espresso",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcE5vVWZEUWs0eC1JWk11aFA5dFY2Xy1LdVR6VFBfTzBuNWpKQ21jYUQ2WmdGYWhneko4YmtaYnRMeVZ6WUVkVWh5blN0X1YtTXZjR1owd3JlMHlXNENoQU9PMmZFMkh4aXJ5Ui03aDVaQXFWTldHY2pwakJUSzl0ZzhFTHlyM3R1WUlRcngzVDE?oc=5",
-      "published": "2026-12-03T11:47:47+00:00",
+      "id": "11159e4398fb",
+      "title": "Farmaco per il tumore al pancreas: via libera dall'Aifa per il Daraxonrasib - Corriere della Sera",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUnFWSXBNVWROaDZJQTFVaEQxMmRnT2cwS1dleVZNckZTbk9KV3pJUVJxMlByVFNvOVNvckxUZUpNZVBCZWprY3lKWGIxMjBtdl9ybXNYYzM3M2lFU2RFMXJMYTNaV0w3amdyOEtDbDhtRmhWR21FT3NSTGFjcDFzb1hzdkVwbHpFSndISC1zVy1SeVV5UmV1NFB0TFlfOG90bmtlRWRrQi13R2stVGhMMVJZSnRWeVQ0MVY4SUlTbkpEUEpmcndxNnl2aHZxbG1PSTRsTFBWNWViZy1YOVlkTDZpT21obzBQdUHSAe8BQVVfeXFMTWtXNE5Bb3FDT3BqZVBUV05UMTNseDR1OGJMS0JMbjlFTXNIOXFKMnU5ZVo1a1g0ZUtKR21LVDR0SkNKVlJnZmJqdVo1VmRTcnNFWEZsenUzbFg0VWVPQjJjNkxZUzE1WDFHZ3RkTE1ZWE9fSXBiWUpyTnBLSnpsalBpeUNlbjVuQkhEVmJPMDNkbkVIV01udENhcjRVVTNGZjhGYTl5cTNmTTFBbmlTOWxYU2V4RDlnNW1EOXd5YmlhZnp5NzgxV1hHY0txSmxFSHF2dmgyRlQ2RG1xMG9qMG54N29OOFdmWm5kRWI5UVk?oc=5",
+      "published": "2026-12-03T14:27:13+00:00",
       "source": {
-        "name": "L'Espresso",
-        "url": "https://lespresso.it"
+        "name": "Corriere della Sera",
+        "url": "https://www.corriere.it"
+      }
+    },
+    {
+      "id": "80a10d59b24f",
+      "title": "Passare dal pantoprazolo agli antiacidi: come gestire la transizione - My Personal Trainer",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeGJ5dmlUSkJubHNsMlFQY2lvbmc5bzlWVVhDS2IzaE1QRmQ1bTBDallSN1hXekxpZVFTX2tDYlQxeXVNeVZXLTdxOUNUTnNKTWtDTlozbUo4X2thek9EdGZHa2RVUUxtbWF4SlFwUVpWdG5uSTA4N0ZZb2RyanNlcXN4ZURTQVZ1eC1oUUZLYl9ydVNRLU5waE1kdlo3WklkX1VZMzNrNkotUTFheFo1cmUxTmpTZUltZ29EbWpR?oc=5",
+      "published": "2026-12-06T14:51:00+00:00",
+      "source": {
+        "name": "My Personal Trainer",
+        "url": "https://www.my-personaltrainer.it"
       }
     },
     {
@@ -344,6 +374,16 @@
       }
     },
     {
+      "id": "a7f56a2f6630",
+      "title": "La battaglia di Cristina nel segno della solidarietà: \"Tra qualche giorno potrò iniziare la terapia\" - FoggiaToday - cronaca e notizie da Foggia",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWW5Wd1lWYXZna2Q3RUhBa3F4dXFBMzFLNndrd2VEQ2VyVmc3YXJ5a3VodnZSc2tzM1hQeWFjLUt2V3d5bmVwS1NmVWZsSXZ1a0ZmRm94MEpUT0Vxa3VneUdCdTdCVTZ3YnBKaks5OGJxUW9HSi1LSmFqUmJSa0lVV2JPVVZqZVZNa2c1V1J5TTA?oc=5",
+      "published": "2026-12-06T20:58:00+00:00",
+      "source": {
+        "name": "FoggiaToday - cronaca e notizie da Foggia",
+        "url": "https://www.foggiatoday.it"
+      }
+    },
+    {
       "id": "aba428cd1a9b",
       "title": "Medicinali stupefacenti e psicotropi: pubblicate le FAQ del Ministero della Salute sul D.M. 15 settembre 2026 - fnovi",
       "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Qd2RzdDdENGxyellRMlZEY3VRV2ROX3V0Z09qV0dfbmtmWjZaNllRQUlYV1NHX052WER0Y2trYjc?oc=5",
@@ -354,43 +394,13 @@
       }
     },
     {
-      "id": "95c008f2e63e",
-      "title": "Farmaci, l’Italia cambia le regole: anche i medicinali più costosi dovranno dimostrare quanto valgono - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTGdmY01KZjg5N3BMdU5mSnNmZldyci0wcHJWNzJBTXpwdlBXYUhaNE5jUUFuaWRHYUpEUjdQeTd4WEwxTDA4ajQ2M1M4MXlTaHZGN1hwR0MwZUkySVozczUwU0dIM21EZ29oUUhoTk5uNG9yeUptZ0QzUmliM1Y2aVNMMGRaeXJxSFk4N2pnUXpXUWEtMDFNNExCYkktZXFvY1psaHZYQjd0c2hUOF9HNlgtLWV5eFk3cXVmTEhmaldHU1RNMFExRk13X2pSOENkRlVhb0FjZmJMZmljdURzTXhfNA?oc=5",
-      "published": "2026-11-30T20:01:00+00:00",
+      "id": "fe2479108b49",
+      "title": "L'Aifa dà il via libera alla distribuzione del farmaco per il tumore al pancreas a carico del Sistema sanitario nazionale - L'Espresso",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcE5vVWZEUWs0eC1JWk11aFA5dFY2Xy1LdVR6VFBfTzBuNWpKQ21jYUQ2WmdGYWhneko4YmtaYnRMeVZ6WUVkVWh5blN0X1YtTXZjR1owd3JlMHlXNENoQU9PMmZFMkh4aXJ5Ui03aDVaQXFWTldHY2pwakJUSzl0ZzhFTHlyM3R1WUlRcngzVDE?oc=5",
+      "published": "2026-12-03T11:47:47+00:00",
       "source": {
-        "name": "Mondosanità",
-        "url": "https://www.mondosanita.it"
-      }
-    },
-    {
-      "id": "bba476124281",
-      "title": "Patente. Fnomceo: \"No agli automatismi su disabilità e farmaci\", più spazio a mmg per le certificazioni - Quotidiano Sanità",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObEt2SXF3ZmY2T3o3NWJ6Umh5R2JDREQ0anI1WVBnOURkUVU0bExWcTNMdVdhRm9KUXF2N09MYkViQUJ1bGsyMEZpWFk4ODRQTUxGM0xqeUlycEgzVm5PeXVwV0FoSkswcUI5T0pVRUd3WFNKT1E0X0RaWjdaTVFRTG1WOGxlZUFOTDFGWVlJR0JsZUlOSXFxTXZ6YVN2b3RHdXRZUkMtRTBtM3V1dGJEaWY2akVhbmZkVjR1Z3dkcGg2eTg3UkZ3MlB4ZU1CQmc0T3ZWN3JxQQ?oc=5",
-      "published": "2026-12-02T14:57:44+00:00",
-      "source": {
-        "name": "Quotidiano Sanità",
-        "url": "https://www.quotidianosanita.it"
-      }
-    },
-    {
-      "id": "662395424988",
-      "title": "SALUTE: via libera dell'Aifa a nuovo farmaco per cura del tumore al pancreas - L'Azione",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTd0Ykx0MnkySndrcmlmLWlRUnpqSVJrQUhPVEFqZ3ZVR244Z2paZTdXb3NzaTVYOVZNaFhqZi01N3lVWUpwUG1felhhTXd6MnNZWkRMMmxkVWhBbzlaWTh3Yzd4cmhTQU4xRFBSVzVITmxkUW8xMXZjU2RCQ05sc3dmb1B0WFlaT3E3VXk3MWJlUjNIRGN6R1ZXSXB6VE80eUVPVUZIZ2ZCa2FEWHVCaHRQUE9uSEhjc0hsYlczYlQ5NTNPdjBv?oc=5",
-      "published": "2026-12-05T11:00:00+00:00",
-      "source": {
-        "name": "L'Azione",
-        "url": "https://www.lazione.it"
-      }
-    },
-    {
-      "id": "b770ab063723",
-      "title": "Stati Generali della Prevenzione, screening e ruolo dei farmacisti - Farmacista33",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZE02WUh2b3VVRE5tdGpFTEVDSG5JbjZqb3hub3h5em12c0RFZEI2S0Z3UGZRczR2eTRDZm1EMzZNRmttSlMwckc3RFpQMTM1SDgzWWxudTRUYjlST3pLVm1XVFNKYUdTYWh6MWVXYXdxX1RfTktqekVGUGh3dFppbkdGdUxfeFlWY3puazJCM3ZfZklTTHBxYTF6WWFiVHR3RkpUWTF2Q290aXRBQjN4VFEzX3lWUUYxcmZvX2lfWjItR0VoaUNlSi1TSGdJYjVhZExGZ1JYS2RDR1F6Zlk4U3M2MTE3aFBmdTBV?oc=5",
-      "published": "2026-12-04T00:00:00+00:00",
-      "source": {
-        "name": "Farmacista33",
-        "url": "https://www.farmacista33.it"
+        "name": "L'Espresso",
+        "url": "https://lespresso.it"
       }
     },
     {
@@ -404,6 +414,56 @@
       }
     },
     {
+      "id": "662395424988",
+      "title": "SALUTE: via libera dell'Aifa a nuovo farmaco per cura del tumore al pancreas - L'Azione",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTd0Ykx0MnkySndrcmlmLWlRUnpqSVJrQUhPVEFqZ3ZVR244Z2paZTdXb3NzaTVYOVZNaFhqZi01N3lVWUpwUG1felhhTXd6MnNZWkRMMmxkVWhBbzlaWTh3Yzd4cmhTQU4xRFBSVzVITmxkUW8xMXZjU2RCQ05sc3dmb1B0WFlaT3E3VXk3MWJlUjNIRGN6R1ZXSXB6VE80eUVPVUZIZ2ZCa2FEWHVCaHRQUE9uSEhjc0hsYlczYlQ5NTNPdjBv?oc=5",
+      "published": "2026-12-05T11:00:00+00:00",
+      "source": {
+        "name": "L'Azione",
+        "url": "https://www.lazione.it"
+      }
+    },
+    {
+      "id": "9992dd575dd8",
+      "title": "Basilicata, sempre più persone rinunciano a curarsi: visite saltate e farmaci costosi - La Nuova del Sud",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTzRHNzJGUnVHNzRXcW0tcjB5QkpHYS1IREI1akxDU0ROclRzZDRaVk1ZY2xINjl1OElwUk1wUDJuODdXMVRFcW1HNEpZTy1nZTFqUkxJUkhGdExaWmpROEFhZDBzUmZIcVFkaFB0WVRmdG11ZXhDeTBWNFh4R1J5Z3YtRGFzNnB5Q0RNc2ZiQ0lWVHhlRlFQdkJtUUItcTZVR2p1UUpxQ1JkTEpKMmw1NGJZUWtJbVZmNkd0LV9oYnpEVWpyN3JmeA?oc=5",
+      "published": "2026-12-04T11:57:00+00:00",
+      "source": {
+        "name": "La Nuova del Sud",
+        "url": "https://www.lanuova.net"
+      }
+    },
+    {
+      "id": "bba476124281",
+      "title": "Patente. Fnomceo: \"No agli automatismi su disabilità e farmaci\", più spazio a mmg per le certificazioni - Quotidiano Sanità",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObEt2SXF3ZmY2T3o3NWJ6Umh5R2JDREQ0anI1WVBnOURkUVU0bExWcTNMdVdhRm9KUXF2N09MYkViQUJ1bGsyMEZpWFk4ODRQTUxGM0xqeUlycEgzVm5PeXVwV0FoSkswcUI5T0pVRUd3WFNKT1E0X0RaWjdaTVFRTG1WOGxlZUFOTDFGWVlJR0JsZUlOSXFxTXZ6YVN2b3RHdXRZUkMtRTBtM3V1dGJEaWY2akVhbmZkVjR1Z3dkcGg2eTg3UkZ3MlB4ZU1CQmc0T3ZWN3JxQQ?oc=5",
+      "published": "2026-12-02T14:57:44+00:00",
+      "source": {
+        "name": "Quotidiano Sanità",
+        "url": "https://www.quotidianosanita.it"
+      }
+    },
+    {
+      "id": "0247d24b6ebe",
+      "title": "Parlamento europeo approva riforma Ue dei farmaci: cosa cambia - Euronews.com",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNlhoTFNkNUQwRmdqZXA4SDhNd05iWlRqSUhBbE4xcFJROGphTl8zWk5yanFRMC1PRzZ5T0txcWFIdG9Zd1B0QjBQb3pKejNaYVJ0a2tWMEN1TGNLd2NEN3pkTklYYk55ZURWODhSNnNSYmRtUFhsbERma1Y1N2xpMGctVC01enRpVnZqQUVpbHhsV25xMDllNUIxUko?oc=5",
+      "published": "2026-11-25T08:00:00+00:00",
+      "source": {
+        "name": "Euronews.com",
+        "url": "https://it.euronews.com"
+      }
+    },
+    {
+      "id": "ae489ad1ed69",
+      "title": "Antibiotici, antidepressivi e antidolorifici finiscono nei fiumi: cosa succede quando si mescolano? - Mondosanità",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPU2ZhdHVJWFRBdU5ZZ2xOS3FvNWNERmdKSXVYdldFWUpyWGRzTWZwNjVaNlFsU1Roa205cTBuMmM5SDBMLUNHdnRtTUNzeV9jaU11WTc2eFVPeG0waFlhMmtMdy1fc3NnY2ZCbFpNTXJqbm1HalhEbHdRbDBQa242Y3ZKRDE1NUs3aGtKck5oem9QUGpaYW0zeFFBMkUxQ3JFeHZvTXM5b2NIdkY1LUhsQnZLRy1kUnBpTmVEeGdURVlQREVFaF9IZUVNMXhsZnAyUkZvRTNKRjVCb2I0OTl4UTRjSzdfWGhxQ2F0Nw?oc=5",
+      "published": "2026-12-03T09:01:00+00:00",
+      "source": {
+        "name": "Mondosanità",
+        "url": "https://www.mondosanita.it"
+      }
+    },
+    {
       "id": "719997e53681",
       "title": "Tumore del pancreas, arriva un farmaco che quasi raddoppia la sopravvivenza. Ma l’Italia deve decidere come garantirlo a tutti - Mondosanità",
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPY3ByMkQxVGJzdVphd0EtODlqT0pyQzVJVTI5eS1pXzdKbVNhWmU1WS12cWo0N1FoRU9OSE9hSDhLM3h0V0hEMEV3cDBDRVBRUGt0c01jbHdRc0UybHgxaGRvTlZoejd3QTNNNFF6c3FWM3V0VE5kX0k4SFB0OVA2X3RSTF9hNVlteWlZZkhzb0k3SkdyQ3p1RU5INlBjVXZ2cnN2dXJBRUsyRk1YQmE4SVNVX0ZLbXluM2dVWTBLc245akJHQlJ0RDYtaDVmY3ZlMTczZ3FzNjJjUVdkYVlzQXBzNmtxc1N0OGE5UEw3aDFwb1dRRWxpS2I0V1czTm1XQ2JvTQ?oc=5",
@@ -414,20 +474,10 @@
       }
     },
     {
-      "id": "8de4e24b36b1",
-      "title": "Falsi miti sull'emicrania: i 10 errori più comuni su farmaci e crisi - My Personal Trainer",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWlhXM2tkUlZTa0pPWlQ1WWR1VkNsRGRlU2pma1lzT0xmYno1OWRoVEhOUzVqRDFDUnI5a0M4YnVXT01FZ01QdW1TeVJtb3RTaEFkRGFPdkgzTUpkbjd1TlBOVjVOOV9lcVlJdVlXcW9aakFoeWNaN0xQMU9ISzNwaVZ3NV82N19QSG8yRHhCWG8zUXNZdVQyM002Mk1vbzY0ZGhTVHR1WnVpMWNnOFJoZFRGNUFDSG9uU0JrU3BwTWVJS0dMWnNTSHQxSmxhTlVjbG1UbEw1clJOZw?oc=5",
-      "published": "2026-12-03T12:05:00+00:00",
-      "source": {
-        "name": "My Personal Trainer",
-        "url": "https://www.my-personaltrainer.it"
-      }
-    },
-    {
-      "id": "ae489ad1ed69",
-      "title": "Antibiotici, antidepressivi e antidolorifici finiscono nei fiumi: cosa succede quando si mescolano? - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPU2ZhdHVJWFRBdU5ZZ2xOS3FvNWNERmdKSXVYdldFWUpyWGRzTWZwNjVaNlFsU1Roa205cTBuMmM5SDBMLUNHdnRtTUNzeV9jaU11WTc2eFVPeG0waFlhMmtMdy1fc3NnY2ZCbFpNTXJqbm1HalhEbHdRbDBQa242Y3ZKRDE1NUs3aGtKck5oem9QUGpaYW0zeFFBMkUxQ3JFeHZvTXM5b2NIdkY1LUhsQnZLRy1kUnBpTmVEeGdURVlQREVFaF9IZUVNMXhsZnAyUkZvRTNKRjVCb2I0OTl4UTRjSzdfWGhxQ2F0Nw?oc=5",
-      "published": "2026-12-03T09:01:00+00:00",
+      "id": "95c008f2e63e",
+      "title": "Farmaci, l’Italia cambia le regole: anche i medicinali più costosi dovranno dimostrare quanto valgono - Mondosanità",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTGdmY01KZjg5N3BMdU5mSnNmZldyci0wcHJWNzJBTXpwdlBXYUhaNE5jUUFuaWRHYUpEUjdQeTd4WEwxTDA4ajQ2M1M4MXlTaHZGN1hwR0MwZUkySVozczUwU0dIM21EZ29oUUhoTk5uNG9yeUptZ0QzUmliM1Y2aVNMMGRaeXJxSFk4N2pnUXpXUWEtMDFNNExCYkktZXFvY1psaHZYQjd0c2hUOF9HNlgtLWV5eFk3cXVmTEhmaldHU1RNMFExRk13X2pSOENkRlVhb0FjZmJMZmljdURzTXhfNA?oc=5",
+      "published": "2026-11-30T20:01:00+00:00",
       "source": {
         "name": "Mondosanità",
         "url": "https://www.mondosanita.it"
@@ -444,43 +494,13 @@
       }
     },
     {
-      "id": "0247d24b6ebe",
-      "title": "Parlamento europeo approva riforma Ue dei farmaci: cosa cambia - Euronews.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNlhoTFNkNUQwRmdqZXA4SDhNd05iWlRqSUhBbE4xcFJROGphTl8zWk5yanFRMC1PRzZ5T0txcWFIdG9Zd1B0QjBQb3pKejNaYVJ0a2tWMEN1TGNLd2NEN3pkTklYYk55ZURWODhSNnNSYmRtUFhsbERma1Y1N2xpMGctVC01enRpVnZqQUVpbHhsV25xMDllNUIxUko?oc=5",
-      "published": "2026-11-25T08:00:00+00:00",
+      "id": "17c7383f0265",
+      "title": "Salute: farmaci accessibili in Italia, le 4 richieste di Egualia e la risposta di Gemmato - Il Sole 24 ORE",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNXN6QWk2MmlvLXEyNXA4VFJpQjByLTFjZm95dkpJU1NkdWFXMU5IdGNmS1lzaElGNGFkbUdYeE8xRHpCZWFSamlkNzlIWmhQdkEzVVhwckZmR1p1OHpxUDNFbENrVFgxSFh0M1RVT1I3VUE3b0dhc0hWdjZOb2x1bGVsSmc1cmlRQjZWdlptSHQtZHNacEY3VFlzOUFoQ2ZFejkxQ2R5NkZ3UnNlSzZCQ0dvV0w3ZWo3bEs5cG5ua09xLW9wQnc?oc=5",
+      "published": "2026-09-29T07:00:00+00:00",
       "source": {
-        "name": "Euronews.com",
-        "url": "https://it.euronews.com"
-      }
-    },
-    {
-      "id": "9992dd575dd8",
-      "title": "Basilicata, sempre più persone rinunciano a curarsi: visite saltate e farmaci costosi - La Nuova del Sud",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTzRHNzJGUnVHNzRXcW0tcjB5QkpHYS1IREI1akxDU0ROclRzZDRaVk1ZY2xINjl1OElwUk1wUDJuODdXMVRFcW1HNEpZTy1nZTFqUkxJUkhGdExaWmpROEFhZDBzUmZIcVFkaFB0WVRmdG11ZXhDeTBWNFh4R1J5Z3YtRGFzNnB5Q0RNc2ZiQ0lWVHhlRlFQdkJtUUItcTZVR2p1UUpxQ1JkTEpKMmw1NGJZUWtJbVZmNkd0LV9oYnpEVWpyN3JmeA?oc=5",
-      "published": "2026-12-04T11:57:00+00:00",
-      "source": {
-        "name": "La Nuova del Sud",
-        "url": "https://www.lanuova.net"
-      }
-    },
-    {
-      "id": "d9b549c6ddf6",
-      "title": "Emergenze sanitarie, l’Ue prepara cinque piani per vaccini, test e farmaci - Panorama della Sanità",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWdLSlRhSG15S3JmZ0RRYXowckRXUDNzTDR2MUFaV3dPU3JkemZVaHdlUGZUYUxNWnNfQmFQUDZnQW8zQTVwSFdueG9ZYnZneE5GSTJzQkJrU0M3ZnN5UnlUME1sSEk1bjdRWFY3cjd4dXVGdVFtNWhEVlp6M1prTkZWcHcyVUxxYXgzbzNPeDF4dXBWWXBsdDRoV0JONV94OUxVSzNnZzF1ekJw?oc=5",
-      "published": "2026-12-04T06:53:39+00:00",
-      "source": {
-        "name": "Panorama della Sanità",
-        "url": "https://panoramadellasanita.it"
-      }
-    },
-    {
-      "id": "cc6a34d56b83",
-      "title": "Mobilità e Well-Ageing: la nuova frontiera della salute funzionale in farmacia - Il Farmacista Online",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOenVnWWtKWTZab1h1dnNaN1JOOXRGN2Z6UUNpaVdJaENaWVRnT0Q1WnhSUHlyQWQxdXRxeHViaDRSY0FrbUEteVVObll6LUx0WjlWUmthdXllOHV6MldSN2pVTG1NVUlRc2gwOUpGWldTMDlMdGhhQ0VPR3ZmdHJUSHNVOWZKZWJYTE9v?oc=5",
-      "published": "2026-11-20T08:00:00+00:00",
-      "source": {
-        "name": "Il Farmacista Online",
-        "url": "https://www.ilfarmacistaonline.it"
+        "name": "Il Sole 24 ORE",
+        "url": "https://stream24.ilsole24ore.com"
       }
     },
     {
@@ -494,13 +514,23 @@
       }
     },
     {
-      "id": "4086b7ccc966",
-      "title": "Farmaci per l'obesità, dal piatto di Harvard al pranzo fuori casa: la sfida per i ristoranti - Italia a Tavola",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNERkTFVHcGdXck1WVjJTaFlQWTl5OW5GSHlvQ1dhandmLWZFRDNQX1hCOTBUYWo3NEYyaXNYVUZWcERJQ1pYNldZeWV6STlMT0l3RW40cHBmN2xUai1YRkN4VTFFZllVY0haZDNfb01JaENFM0pfRzVFNWowVlBvQ1VLOXNJcVA1ZmJOZEhCRlI2eEhWTzNudEtHRTg2ZGRTVHk2Nzlld1lqTVljOUJYb3BRYlBoTERXTFNGaGM3eE5GSFNBN1hFNnZzY1BWa1lib2xIMkkyM3M3M1RTUFZrNTBicU1INWM?oc=5",
-      "published": "2026-12-04T10:13:02+00:00",
+      "id": "cc6a34d56b83",
+      "title": "Mobilità e Well-Ageing: la nuova frontiera della salute funzionale in farmacia - Il Farmacista Online",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOenVnWWtKWTZab1h1dnNaN1JOOXRGN2Z6UUNpaVdJaENaWVRnT0Q1WnhSUHlyQWQxdXRxeHViaDRSY0FrbUEteVVObll6LUx0WjlWUmthdXllOHV6MldSN2pVTG1NVUlRc2gwOUpGWldTMDlMdGhhQ0VPR3ZmdHJUSHNVOWZKZWJYTE9v?oc=5",
+      "published": "2026-11-20T08:00:00+00:00",
       "source": {
-        "name": "Italia a Tavola",
-        "url": "https://www.italiaatavola.net"
+        "name": "Il Farmacista Online",
+        "url": "https://www.ilfarmacistaonline.it"
+      }
+    },
+    {
+      "id": "bec970a26df6",
+      "title": "Farmaco per il tumore al pancreas, Calcinaro: \"Pronti per recepirlo nelle Marche\" - RaiNews",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTVZYMjlxVmw4YjA1MjY0ZFd5bTZnUFZhZGRBbTVENWZwYlZwekx0TFNwYnhiaXFlelJNS09LdnRUVE9uM3FwLXFOc3FNUUVacHpidm4xVXV5Z2U1QV9tOE14MDVoSzJmOHVMS3ViV19tYjJrbTVtS201OHpXWDNzRkhCVUwyekZQT0VPZzIyekh5RUZ1UXNQa0doRkxQeUJubGhkeHJnRy1ORm9Va0xyRzNXei1RQ1hBTkNFVUdULUtnUXB5WG1sTFJUdnlFNVU0WWwyZXFzSzhvTlFMalp4ME1GS0JfOENJNmR1MWlXT2Z2LW5tOHBfcS1xTGlxMkHSAYQCQVVfeXFMUGRHdlJhOGc4aFZRV2pjS1JVdmE2VVRRYVdKWWZ3OXAxdFdtS3BxMXJrTUtpTTBrWXRvWGdRNFhGcjF4S2swLWpkbmJFMnV6ZTB1WGRUclZoV19HUnNmcjhLWk9reFpvdU53cUp0MWhjemhHdG9FUGctdFc4Y2xZTmdaeG1HQTloZUZTVmFGSko1Rk9uODd4MnJkb1hKRUdXVDIyVTVwRVVIUVRnYXBhWXphQXVEM3BvUFcwNjJSTmd3TlBWVW9wdUZUVmJmMHd6a1hPRGdzVkd6anl1LTBoUmtkWkhwUHZiV095aG9rY3JVVVRRbXIxVlctVmpkMmxZdXpJWWY?oc=5",
+      "published": "2026-12-04T13:21:00+00:00",
+      "source": {
+        "name": "RaiNews",
+        "url": "https://www.rainews.it"
       }
     },
     {
@@ -524,16 +554,6 @@
       }
     },
     {
-      "id": "bec970a26df6",
-      "title": "Farmaco per il tumore al pancreas, Calcinaro: \"Pronti per recepirlo nelle Marche\" - RaiNews",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTVZYMjlxVmw4YjA1MjY0ZFd5bTZnUFZhZGRBbTVENWZwYlZwekx0TFNwYnhiaXFlelJNS09LdnRUVE9uM3FwLXFOc3FNUUVacHpidm4xVXV5Z2U1QV9tOE14MDVoSzJmOHVMS3ViV19tYjJrbTVtS201OHpXWDNzRkhCVUwyekZQT0VPZzIyekh5RUZ1UXNQa0doRkxQeUJubGhkeHJnRy1ORm9Va0xyRzNXei1RQ1hBTkNFVUdULUtnUXB5WG1sTFJUdnlFNVU0WWwyZXFzSzhvTlFMalp4ME1GS0JfOENJNmR1MWlXT2Z2LW5tOHBfcS1xTGlxMkHSAYQCQVVfeXFMUGRHdlJhOGc4aFZRV2pjS1JVdmE2VVRRYVdKWWZ3OXAxdFdtS3BxMXJrTUtpTTBrWXRvWGdRNFhGcjF4S2swLWpkbmJFMnV6ZTB1WGRUclZoV19HUnNmcjhLWk9reFpvdU53cUp0MWhjemhHdG9FUGctdFc4Y2xZTmdaeG1HQTloZUZTVmFGSko1Rk9uODd4MnJkb1hKRUdXVDIyVTVwRVVIUVRnYXBhWXphQXVEM3BvUFcwNjJSTmd3TlBWVW9wdUZUVmJmMHd6a1hPRGdzVkd6anl1LTBoUmtkWkhwUHZiV095aG9rY3JVVVRRbXIxVlctVmpkMmxZdXpJWWY?oc=5",
-      "published": "2026-12-04T13:21:00+00:00",
-      "source": {
-        "name": "RaiNews",
-        "url": "https://www.rainews.it"
-      }
-    },
-    {
       "id": "2be2f49f5648",
       "title": "Farmaci e salute femminile: il grande vuoto che l’Europa vuole colmare - Mondosanità",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONkxXTklnc3NGVERhWm03LUoyM04zdHBGU1ZiQVRKeGY0QUo1Vzd5Sm5zWkdob3lDOUlLRmd5VEhEY1FQNW1vZFpwWEQyZUpVRXlZMmJRSTJPOU0tNEtSRjkyZWJSaWFzcGUxbVVVZVNQcTVfMVN5eUdtX0tueU40WUo5MEZKdzE2ODZ0RXdUTkw2Y0Q3OVhDQktXbVBYYjBwTUV5UXVGNGNjejZqTm9pRlRTR2J1VkdsQS13VzdGODNsOFU3VXc?oc=5",
@@ -541,146 +561,6 @@
       "source": {
         "name": "Mondosanità",
         "url": "https://www.mondosanita.it"
-      }
-    },
-    {
-      "id": "709a181745ac",
-      "title": "Tumore al pancreas, daraxonrasib a carico del Ssn: l’intervista al professor Reni su benefici e limiti - OK Salute e Benessere",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSXlITDI3LXYzelJFdWREZVA3LVNEYUYwNzZScXFrTExIZGtjenkyQmtzUnRQeFJzVkl5eXhfVFR1b3Jad2RmcGN2WlpNRlp3Z1I3ZXlYOHdBLTNTMEJKTGRrWU8zbkljNl9uYzNtUXNSUmVDNnZtREkwd0ZlMkhaY0s0TmFTNmtDQnFlSzhHLS1oLXVZT0lidVk5YnZrMVZNT1g4NUlXTlJGVHZfeXlUdjVRSEtDaDloMmtiTXBWSmdHcG1zaXM0S3JB?oc=5",
-      "published": "2026-12-03T11:24:03+00:00",
-      "source": {
-        "name": "OK Salute e Benessere",
-        "url": "https://www.ok-salute.it"
-      }
-    },
-    {
-      "id": "3bffd18111bf",
-      "title": "Tumori resistenti ai farmaci: il ruolo del butirrato - Scienza in rete",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rdTFZM0dKZmFaRzZBYXlyWnI2b1lqLWtGeUt4UGJ5bHdIVUJHQzU5WGhFcFBSMEo1eFRlVXJDb2U2Ymk0V0FaU3RZUnlCVmUzQkpsWXNFa3pReUl5NzlmRC1RWmRNX3B1Mm1yTlBGeXdHakZVeDg1NjhmNHhaQWc?oc=5",
-      "published": "2026-11-20T08:00:00+00:00",
-      "source": {
-        "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it"
-      }
-    },
-    {
-      "id": "6827395567bf",
-      "title": "Tumore al pancreas, il nuovo farmaco può raddoppiare la sopravvivenza dei pazienti metastatici - RaiNews",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcm9iT1BDakI2anpfVmJ6Y0lnZTlEOXNJbS16YVlxdFJjX0UyR1BCVnFVdWFfVnY3RG1EOHh3MU56TGdfV25tTFFjbUp2NXlWcVNzOHlSLTNEbk9uVE10bzJzNkQwbXVyRVA0LWo1WlBpbU9yWDU3Z1lCeFJ2V1lfcWJiRHcxVzV2RmFYYzB6RkZldS1lVFVhWTh6czd4VHZBbVRmU3VFOHJ1S2VYaEN5YTJtMWJyQTg1TjFRbHRBaGtEZzJEUTU5OEpFaVVuZFhjYmxfNE9nMi1uMmRl0gHiAUFVX3lxTE03enhRdDBRRzBUR2hjNGJpNWl2OTRWUUdLZ2psU2ZFM1VmbjIzWjI0Z0NEYzF3cFZlN0I2TzhHNlZtVkNjcW9CRzFZMGtDalViNldia3dYRWVVYXlyVjFaTk9sSk41QmpjOFU3dzJodm9kWmRMQkxLX1dDdnpKS2ROeE1TZWIxOVMyenFJaERBMjdOYi1Fa1NyMTU3bHJWT0JUeEdQWVp1QWh6V3Z5YkI2djRsZDA1WEhvcVA1Y2JyaENiUEp2c2R2MTJWMTBNUUs1LVlDQzVNMG9xZERxZlYzWEE?oc=5",
-      "published": "2026-12-04T12:44:00+00:00",
-      "source": {
-        "name": "RaiNews",
-        "url": "https://www.rainews.it"
-      }
-    },
-    {
-      "id": "74de5bd8e985",
-      "title": "La campagna AIFA per l’uso consapevole degli antibiotici in collaborazione con il Ministero della Salute - Agenzia Italiana del Farmaco",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUWVQVDhNaEZQOXZGTXEtRGpJbm52Y2JjUXdNcVdIRHJ3NmdyODVPV3VPNmdqMklpcm5TSUc1VV8tb0JUcVZoQ2J3Y0JtZEZvRWtZQ1M2LTdpVEgzaWx0WEI0MC1yT3g1TG1xQW9aRlZtaGMtZEVXajlQQTB3aEMteDhXY2FORmd2ZHJLU3QyODBBZk5xd0F1cmpBS1puS3Z1RTZXbmRUX0VoN2Rnei00?oc=5",
-      "published": "2026-11-18T08:56:34+00:00",
-      "source": {
-        "name": "Agenzia Italiana del Farmaco",
-        "url": "https://www.aifa.gov.it"
-      }
-    },
-    {
-      "id": "56cb1f3c8ae6",
-      "title": "Farmaci per dimagrire, al Cirfood District un confronto sulle trasformazioni del rapporto con il cibo - Stampa Reggiana",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYWFZVWxnTnU1bDA2b3R2WXJ2cjduZGlQR1VZWWxzRGpfcFJSYldnZ0F6VHFLMDFtQ1NWT0pqdFZ4UEJpdG55WHphY2xlWHl4WnZZTDRHRXh1bzJxdmMtcVRJREhXc2ZSeU5nWG9Id2oxR3RRQWtkTGg1WU85Vi1weU1POVJrNFgxU1JSbzBuS0FvbjFUbkY1VUFPaEZwNXE5eUZEdk1zYVZ3anp5UVBjWi1IcW5DNGF4NEg5ZFlCajRVRUdxVHotRk5xNDk0cmhzVG82cmpDM2VTUQ?oc=5",
-      "published": "2026-12-04T10:12:33+00:00",
-      "source": {
-        "name": "Stampa Reggiana",
-        "url": "https://www.stampareggiana.it"
-      }
-    },
-    {
-      "id": "d596b891df7a",
-      "title": "Schillaci: La prevenzione è il farmaco più potente - Panorama della Sanità",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGNuamQ2SjY1ekVJRldldVhaXzQ0UmE2cDA4TlQzT2NaOEFybmZRZ3JZbEo0cjVBZTk5cjVLeUJPTVdMaHdwRmI3dlpUbkxDcHJha3Exc0I4ZDhBRFdYMDFlRlA4TC1oRjU5YzFIVzJUVWM3dDNZZGx5SEFvNnNPeVpsTl9TQ3VwNU5UU1Qzaw?oc=5",
-      "published": "2026-12-04T08:00:00+00:00",
-      "source": {
-        "name": "Panorama della Sanità",
-        "url": "https://panoramadellasanita.it"
-      }
-    },
-    {
-      "id": "754750f37f9b",
-      "title": "Accesso precoce ai farmaci: una norma che non serve ai pazienti e pesa sul Ssn - Senti Chi Parla",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNVBoSWI4anIzZmYzS2ZScmtMYkZPTXg5cWJxbzJPUC1Rc1RfZ05mRER4VmRvTlJVaUJxaXo4V0h5QXNWRXg3ZFdsOERKdlhaZ0t1TFE4UEpOMDMzbk50RFBJcVJqODFwYVB3UXNoVlYzOGZOR01pa1V6Nm1ES0ItMm00UHpnOXJ3bTF3Y1VGWTlvQkd0a1ZhanVnNU5YMGVkNFVoZnVfX0pMSDQ4aGlFUjJRX1dYZGY1Vjc3UGg1enMydw?oc=5",
-      "published": "2026-11-25T14:22:04+00:00",
-      "source": {
-        "name": "Senti Chi Parla",
-        "url": "https://careonline.it"
-      }
-    },
-    {
-      "id": "3864771abb37",
-      "title": "Wegovy e Mounjaro gratuiti in Lombardia? Chi ha diritto ai farmaci per l'obesità - www.altroconsumo.it",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdF94U0czWFJkYzh1YnM5QlNOMHlhUnhXMUdFRk5WSjN2WjVFMVg2YlVfSWdiWVNsbDF6Y0xuLTVvZU1jdkdVWEtuOWhnMU5aaU81UFh0U3JLa0lIQ3hKN2QtaWJXb3A3QXd0T0VPY3J0TlhoVDFwZERHS0J0TGxkT3dyRFAtVmRv?oc=5",
-      "published": "2026-12-01T14:24:00+00:00",
-      "source": {
-        "name": "www.altroconsumo.it",
-        "url": "https://www.altroconsumo.it"
-      }
-    },
-    {
-      "id": "17c7383f0265",
-      "title": "Salute: farmaci accessibili in Italia, le 4 richieste di Egualia e la risposta di Gemmato - Il Sole 24 ORE",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNXN6QWk2MmlvLXEyNXA4VFJpQjByLTFjZm95dkpJU1NkdWFXMU5IdGNmS1lzaElGNGFkbUdYeE8xRHpCZWFSamlkNzlIWmhQdkEzVVhwckZmR1p1OHpxUDNFbENrVFgxSFh0M1RVT1I3VUE3b0dhc0hWdjZOb2x1bGVsSmc1cmlRQjZWdlptSHQtZHNacEY3VFlzOUFoQ2ZFejkxQ2R5NkZ3UnNlSzZCQ0dvV0w3ZWo3bEs5cG5ua09xLW9wQnc?oc=5",
-      "published": "2026-09-29T07:00:00+00:00",
-      "source": {
-        "name": "Il Sole 24 ORE",
-        "url": "https://stream24.ilsole24ore.com"
-      }
-    },
-    {
-      "id": "aefe8ce78da2",
-      "title": "Centro per il controllo dei farmaci: la Regione lo istituisce al San Matteo - La Provincia Pavese",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNejc3OHNSV2lNNFUtUTdmVUtha21RSmRSSkFicG91b3NMUzk0OUI3cFlYdjBCVVVRTG9oa2FsTnNrY2F4MkI0c3F4NUZ3bTlCVHhVWVZBNS00MnZ1V3V0X0dELTJPTi0yVjg4RWsxcUlfU3RDSS03bVd3OGJ6cUE1a1lsS25NMk4tcTRZWV90U09WcENUY0tfT2ZMYmlRcmZLa1h0aHJfRTUyLXUtYzFWQmRwd1VhQTlUV2ZwZkJUZER2QUpFaWN5VW5R?oc=5",
-      "published": "2026-12-05T17:10:12+00:00",
-      "source": {
-        "name": "La Provincia Pavese",
-        "url": "https://www.laprovinciapavese.it"
-      }
-    },
-    {
-      "id": "7e64a2f77029",
-      "title": "Vita in diretta 2026/27 - Boom farmaci per dimagrire, interviene il Ministero della Salute - 26/11/2026 - Video - RaiPlay",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOU2RsVGJtZ2tSYjhTQUZYZGQwOFdGd1F5bGpqeGhaSnY1WEdONXdNYzJpUGUzRkplanJuSWVpRzd0ZUxSeUJSS3JKV2FJNWtPeXhWMmp4akVRVld2LUpDRHlZN1A3MHV0Um9PaDdzdDdrUE1tYWU5WGxwU0VuYVZNLTZoUVNpNjE1VTFSZ2xuS1FUWjNDMTMtRlFFbUtlSlRWWW1jZkM0RUFUOVlDTk5qQmZfaE5HWHNyaGxqME1EX0hGdDhwOHVpZV9QcmJKMUMyNHl0MnRiV0lnMVhaUnFUQkZpWHNSN1YyaHBBUUY0S0VMb0ZiQ1BGM3RsWV9KZw?oc=5",
-      "published": "2026-11-26T18:40:32+00:00",
-      "source": {
-        "name": "RaiPlay",
-        "url": "https://www.raiplay.it"
-      }
-    },
-    {
-      "id": "f295141e6751",
-      "title": "Farmaci, Viterbo 41esima in Italia per terapie croniche e 51esima per antidepressivi - ViterboToday",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV3VnZmkzX2cxdHhEV3ZkNWx0YmpId1BBYlVvV0ZadlNZQ3R2R243LVJ5YnZVb2JNUWxBNlY1X1FwbTVVMXphdVB5YWs5M19sWFpKODNLV2FTNFlVSkJQemRZeUhwcjdtUm9jZDdOeVVxUElwZlNxQVJMSXJmZkhIV0htUXQ0TUkteVNhNXR3endvSXRieDV2YjgxVQ?oc=5",
-      "published": "2026-12-05T06:52:00+00:00",
-      "source": {
-        "name": "ViterboToday",
-        "url": "https://www.viterbotoday.it"
-      }
-    },
-    {
-      "id": "42b4db490084",
-      "title": "Farmaci e dispositivi medici. La Gran Bretagna prova a colmare il divario nella ricerca sulla salute delle donne - Quotidiano Sanità",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMkVSS1RhR2NXRTJBQzFYejNIaFVVS1NsT2NoOEk3VDJTMmR1LUVNVHNBZWVydWNuZ2QtZld4Tl8wbGR2Mml4Mnk5NTJ4ZmxCdmhwWVZ2NjNaZVZTZ3QzaHdfQ1Q1dTNObGN2RWVHcWY5U0l3ZHFZaWxvd0lmZ3czTjFQZlA2c2lxWDBPc0tCcDE1WW5aMklMV2pPbktJcG5BOENUazBzSFpuQVJiVndtbHVNZi1BWUw1NXIzdXhsdGhXVmVrVmNUTy1XbTdSdkRDTGNXRGN5ZW14WUhQVF9EdjZXSFVseF9sRE1fWnMxOA?oc=5",
-      "published": "2026-11-18T08:00:00+00:00",
-      "source": {
-        "name": "Quotidiano Sanità",
-        "url": "https://www.quotidianosanita.it"
-      }
-    },
-    {
-      "id": "c18d9c7c3794",
-      "title": "Farmaci e salute delle donne, l’Ema prepara una roadmap per colmare i gap nella ricerca - Quotidiano Sanità",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSUMxN1E5ZENYOGUyUDRsZGsxdmk0VW1wT1FyeTZ0ZGdDZ0NuQXRTakFSY09KMlRNVTdYQjY2QWhYYVVFQnRjSUptbnRaSmRQalpsaXhnVFlXakdsaUdfMFh5S2xMTkoxaUlsMEJ3STV2V05LWmxsQ3VlemlnY1RzQU0xcjhGTVZIRVJXUGp4OE8teGs4N1lMVUFRVHZmXzZhNEh5b2pZcEswczFXNVBEOGhMb3lCeHZ0emhzeGJveXRXcUwyb3hoS05pTk0?oc=5",
-      "published": "2026-09-30T07:00:00+00:00",
-      "source": {
-        "name": "Quotidiano Sanità",
-        "url": "https://www.quotidianosanita.it"
       }
     },
     {
@@ -694,13 +574,153 @@
       }
     },
     {
-      "id": "c3c8691afe62",
-      "title": "Obesità: la nuova sperimentazione lombarda sui farmaci e il percorso di Serenis Nutrizione - Diabete.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX3F0c2l6c1NxZ0dXbUk3ZkFYb1BmUnBEMUd4X3l1a2U3dU4xcVd2U0p5d3BVRFl0a0tDUl9hdDkzUW1IWWRLb0JlVkJBMklNUHh3V3loakNVMl9iZWdPdTJxb1pVdmVOeVZZcjl4ZHhkYkpSOWR4bXpKcmRiRjVvakx3ZHFNOVNkWUZHdjFoWWgyb2ZL?oc=5",
-      "published": "2026-12-02T09:10:04+00:00",
+      "id": "8f9c5f761241",
+      "title": "Salute orale degli anziani: cosa può verificare il farmacista nella revisione dei farmaci in politerapia - Farmacista33",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZTlLNGlyNWJ5Q1Zya2hvaGlGdVRWSnN6NDIzVmFINEk1RE5BOUtCaFdvNnBVSDhhbHNrRFpOY2VDN0xjaE8tcHdSMG5JN2tHVDlid18wOVdITzhES1JLTkRDeEFtRHRuaE53S1ZjanpuaHJwZHJORzdMNndXTVN1VDVLdm82S2dqV0k0U3M0N0NOYnZqeFdna1Z4akREdkpldS1uNVU2VGR3UVRnWUV4X2xKRkRmZ1ZydV94X2NZN011SVpqWDBjd1BPM1dKWmlHeGVvd2RkOUpVbHpuc2VCRFh4OERFb0M5ajlYSFdPRGdxSmRVdTNvZ3N2U3ZGWFU?oc=5",
+      "published": "2026-09-21T07:00:00+00:00",
       "source": {
-        "name": "Diabete.com",
-        "url": "https://www.diabete.com"
+        "name": "Farmacista33",
+        "url": "https://www.farmacista33.it"
+      }
+    },
+    {
+      "id": "6827395567bf",
+      "title": "Tumore al pancreas, il nuovo farmaco può raddoppiare la sopravvivenza dei pazienti metastatici - RaiNews",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcm9iT1BDakI2anpfVmJ6Y0lnZTlEOXNJbS16YVlxdFJjX0UyR1BCVnFVdWFfVnY3RG1EOHh3MU56TGdfV25tTFFjbUp2NXlWcVNzOHlSLTNEbk9uVE10bzJzNkQwbXVyRVA0LWo1WlBpbU9yWDU3Z1lCeFJ2V1lfcWJiRHcxVzV2RmFYYzB6RkZldS1lVFVhWTh6czd4VHZBbVRmU3VFOHJ1S2VYaEN5YTJtMWJyQTg1TjFRbHRBaGtEZzJEUTU5OEpFaVVuZFhjYmxfNE9nMi1uMmRl0gHiAUFVX3lxTE03enhRdDBRRzBUR2hjNGJpNWl2OTRWUUdLZ2psU2ZFM1VmbjIzWjI0Z0NEYzF3cFZlN0I2TzhHNlZtVkNjcW9CRzFZMGtDalViNldia3dYRWVVYXlyVjFaTk9sSk41QmpjOFU3dzJodm9kWmRMQkxLX1dDdnpKS2ROeE1TZWIxOVMyenFJaERBMjdOYi1Fa1NyMTU3bHJWT0JUeEdQWVp1QWh6V3Z5YkI2djRsZDA1WEhvcVA1Y2JyaENiUEp2c2R2MTJWMTBNUUs1LVlDQzVNMG9xZERxZlYzWEE?oc=5",
+      "published": "2026-12-04T12:44:00+00:00",
+      "source": {
+        "name": "RaiNews",
+        "url": "https://www.rainews.it"
+      }
+    },
+    {
+      "id": "3bffd18111bf",
+      "title": "Tumori resistenti ai farmaci: il ruolo del butirrato - Scienza in rete",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rdTFZM0dKZmFaRzZBYXlyWnI2b1lqLWtGeUt4UGJ5bHdIVUJHQzU5WGhFcFBSMEo1eFRlVXJDb2U2Ymk0V0FaU3RZUnlCVmUzQkpsWXNFa3pReUl5NzlmRC1RWmRNX3B1Mm1yTlBGeXdHakZVeDg1NjhmNHhaQWc?oc=5",
+      "published": "2026-11-20T08:00:00+00:00",
+      "source": {
+        "name": "Scienza in rete",
+        "url": "https://www.scienzainrete.it"
+      }
+    },
+    {
+      "id": "709a181745ac",
+      "title": "Tumore al pancreas, daraxonrasib a carico del Ssn: l’intervista al professor Reni su benefici e limiti - OK Salute e Benessere",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSXlITDI3LXYzelJFdWREZVA3LVNEYUYwNzZScXFrTExIZGtjenkyQmtzUnRQeFJzVkl5eXhfVFR1b3Jad2RmcGN2WlpNRlp3Z1I3ZXlYOHdBLTNTMEJKTGRrWU8zbkljNl9uYzNtUXNSUmVDNnZtREkwd0ZlMkhaY0s0TmFTNmtDQnFlSzhHLS1oLXVZT0lidVk5YnZrMVZNT1g4NUlXTlJGVHZfeXlUdjVRSEtDaDloMmtiTXBWSmdHcG1zaXM0S3JB?oc=5",
+      "published": "2026-12-03T11:24:03+00:00",
+      "source": {
+        "name": "OK Salute e Benessere",
+        "url": "https://www.ok-salute.it"
+      }
+    },
+    {
+      "id": "74de5bd8e985",
+      "title": "La campagna AIFA per l’uso consapevole degli antibiotici in collaborazione con il Ministero della Salute - Agenzia Italiana del Farmaco",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUWVQVDhNaEZQOXZGTXEtRGpJbm52Y2JjUXdNcVdIRHJ3NmdyODVPV3VPNmdqMklpcm5TSUc1VV8tb0JUcVZoQ2J3Y0JtZEZvRWtZQ1M2LTdpVEgzaWx0WEI0MC1yT3g1TG1xQW9aRlZtaGMtZEVXajlQQTB3aEMteDhXY2FORmd2ZHJLU3QyODBBZk5xd0F1cmpBS1puS3Z1RTZXbmRUX0VoN2Rnei00?oc=5",
+      "published": "2026-11-18T08:56:34+00:00",
+      "source": {
+        "name": "Agenzia Italiana del Farmaco",
+        "url": "https://www.aifa.gov.it"
+      }
+    },
+    {
+      "id": "dca6793d71eb",
+      "title": "Aifa chiude l’accordo: da domani il farmaco per il tumore al pancreas arriva in ospedale - la Repubblica",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNU3RGQkJiQi1hWlk3MXdXS0xWMndHd19Tb3hUWmZrRU5YcW5QaDNKNU9GMDhjcndpM29ESzl6VzBGLXl5N3gta1NTdng2UnJ1anNJdWFINkxHaF9pc1FiVC1oaW1TV1A3eDF0eGlvYzBfRWRlcV9ZOVlrdDA0eE8tdW5ZelZGaE4tdUExdXlta0EtYVJ5WEtmdzljYnN3UndHX043d1NOYkdHcnBKQjlpRmxkM2FnclFzYjNacGRVOHB6ZWFKajJfM1BCLVNCLTdCOWhocFRSRXNMU3NMUl9Xbg?oc=5",
+      "published": "2026-12-03T10:50:24+00:00",
+      "source": {
+        "name": "la Repubblica",
+        "url": "https://www.repubblica.it"
+      }
+    },
+    {
+      "id": "56cb1f3c8ae6",
+      "title": "Farmaci per dimagrire, al Cirfood District un confronto sulle trasformazioni del rapporto con il cibo - Stampa Reggiana",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYWFZVWxnTnU1bDA2b3R2WXJ2cjduZGlQR1VZWWxzRGpfcFJSYldnZ0F6VHFLMDFtQ1NWT0pqdFZ4UEJpdG55WHphY2xlWHl4WnZZTDRHRXh1bzJxdmMtcVRJREhXc2ZSeU5nWG9Id2oxR3RRQWtkTGg1WU85Vi1weU1POVJrNFgxU1JSbzBuS0FvbjFUbkY1VUFPaEZwNXE5eUZEdk1zYVZ3anp5UVBjWi1IcW5DNGF4NEg5ZFlCajRVRUdxVHotRk5xNDk0cmhzVG82cmpDM2VTUQ?oc=5",
+      "published": "2026-12-04T10:12:33+00:00",
+      "source": {
+        "name": "Stampa Reggiana",
+        "url": "https://www.stampareggiana.it"
+      }
+    },
+    {
+      "id": "754750f37f9b",
+      "title": "Accesso precoce ai farmaci: una norma che non serve ai pazienti e pesa sul Ssn - Senti Chi Parla",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNVBoSWI4anIzZmYzS2ZScmtMYkZPTXg5cWJxbzJPUC1Rc1RfZ05mRER4VmRvTlJVaUJxaXo4V0h5QXNWRXg3ZFdsOERKdlhaZ0t1TFE4UEpOMDMzbk50RFBJcVJqODFwYVB3UXNoVlYzOGZOR01pa1V6Nm1ES0ItMm00UHpnOXJ3bTF3Y1VGWTlvQkd0a1ZhanVnNU5YMGVkNFVoZnVfX0pMSDQ4aGlFUjJRX1dYZGY1Vjc3UGg1enMydw?oc=5",
+      "published": "2026-11-25T14:22:04+00:00",
+      "source": {
+        "name": "Senti Chi Parla",
+        "url": "https://careonline.it"
+      }
+    },
+    {
+      "id": "7e64a2f77029",
+      "title": "Vita in diretta 2026/27 - Boom farmaci per dimagrire, interviene il Ministero della Salute - 26/11/2026 - Video - RaiPlay",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOU2RsVGJtZ2tSYjhTQUZYZGQwOFdGd1F5bGpqeGhaSnY1WEdONXdNYzJpUGUzRkplanJuSWVpRzd0ZUxSeUJSS3JKV2FJNWtPeXhWMmp4akVRVld2LUpDRHlZN1A3MHV0Um9PaDdzdDdrUE1tYWU5WGxwU0VuYVZNLTZoUVNpNjE1VTFSZ2xuS1FUWjNDMTMtRlFFbUtlSlRWWW1jZkM0RUFUOVlDTk5qQmZfaE5HWHNyaGxqME1EX0hGdDhwOHVpZV9QcmJKMUMyNHl0MnRiV0lnMVhaUnFUQkZpWHNSN1YyaHBBUUY0S0VMb0ZiQ1BGM3RsWV9KZw?oc=5",
+      "published": "2026-11-26T18:40:32+00:00",
+      "source": {
+        "name": "RaiPlay",
+        "url": "https://www.raiplay.it"
+      }
+    },
+    {
+      "id": "7d25796f80c2",
+      "title": "Farmaci anti-obesità, boom di acquisti privati: +85,7% in un anno. L'allarme sui rischi - Il Sole 24 ORE",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX052ZEFUcFhhRWpacVQyUFRheks2OGIwNUNSSDZGaUxER2lyYkdGVmEyTVB4WEtjY0pXc2tBbExuODE0VFJBVTd3SXg4cFU4ZkJub0dMTVNhQ0ZTVEZXX3I3VjRhbFUxSWJsYV9QeXdNU0Y5UEVGV19BbUxSQmowdmlhdHE1UTRrV0tBSy1xZE5td1ZLdDdlRGpVbkR4ZWl3OEVwczVjeFoyaXpJTXB1ckdrVU9pakZiSVE?oc=5",
+      "published": "2026-11-13T08:00:00+00:00",
+      "source": {
+        "name": "Il Sole 24 ORE",
+        "url": "https://www.ilsole24ore.com"
+      }
+    },
+    {
+      "id": "3864771abb37",
+      "title": "Wegovy e Mounjaro gratuiti in Lombardia? Chi ha diritto ai farmaci per l'obesità - www.altroconsumo.it",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdF94U0czWFJkYzh1YnM5QlNOMHlhUnhXMUdFRk5WSjN2WjVFMVg2YlVfSWdiWVNsbDF6Y0xuLTVvZU1jdkdVWEtuOWhnMU5aaU81UFh0U3JLa0lIQ3hKN2QtaWJXb3A3QXd0T0VPY3J0TlhoVDFwZERHS0J0TGxkT3dyRFAtVmRv?oc=5",
+      "published": "2026-12-01T14:24:00+00:00",
+      "source": {
+        "name": "www.altroconsumo.it",
+        "url": "https://www.altroconsumo.it"
+      }
+    },
+    {
+      "id": "aefe8ce78da2",
+      "title": "Centro per il controllo dei farmaci: la Regione lo istituisce al San Matteo - La Provincia Pavese",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNejc3OHNSV2lNNFUtUTdmVUtha21RSmRSSkFicG91b3NMUzk0OUI3cFlYdjBCVVVRTG9oa2FsTnNrY2F4MkI0c3F4NUZ3bTlCVHhVWVZBNS00MnZ1V3V0X0dELTJPTi0yVjg4RWsxcUlfU3RDSS03bVd3OGJ6cUE1a1lsS25NMk4tcTRZWV90U09WcENUY0tfT2ZMYmlRcmZLa1h0aHJfRTUyLXUtYzFWQmRwd1VhQTlUV2ZwZkJUZER2QUpFaWN5VW5R?oc=5",
+      "published": "2026-12-05T17:10:12+00:00",
+      "source": {
+        "name": "La Provincia Pavese",
+        "url": "https://www.laprovinciapavese.it"
+      }
+    },
+    {
+      "id": "c18d9c7c3794",
+      "title": "Farmaci e salute delle donne, l’Ema prepara una roadmap per colmare i gap nella ricerca - Quotidiano Sanità",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSUMxN1E5ZENYOGUyUDRsZGsxdmk0VW1wT1FyeTZ0ZGdDZ0NuQXRTakFSY09KMlRNVTdYQjY2QWhYYVVFQnRjSUptbnRaSmRQalpsaXhnVFlXakdsaUdfMFh5S2xMTkoxaUlsMEJ3STV2V05LWmxsQ3VlemlnY1RzQU0xcjhGTVZIRVJXUGp4OE8teGs4N1lMVUFRVHZmXzZhNEh5b2pZcEswczFXNVBEOGhMb3lCeHZ0emhzeGJveXRXcUwyb3hoS05pTk0?oc=5",
+      "published": "2026-09-30T07:00:00+00:00",
+      "source": {
+        "name": "Quotidiano Sanità",
+        "url": "https://www.quotidianosanita.it"
+      }
+    },
+    {
+      "id": "61316a6bdaf7",
+      "title": "Farmaci, Conforti (EpaC), 'l’innovazione è tale solo quando è di tutti' - Adnkronos",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN2M5MVpzY3Ewd0dFeFJTeV9sd213Z3RLaVNmallqYVZWR2FkVWZOOTFhb1lkenpSbmpnbTBOZnBEVVdoVVZSNVZQcW13TkZhWG8zUUMxR2hxTHRvMWduUjRTTkRfTG40NWdPYV9TVXVweFpCUU1zOU83Tnl1dTEtaWRKb2ptdGVCZWxuY3ZERVdXb0c2Y2ZQMFBQVU5NaDh3RXBBTjdVXzJra2lrdXlNUUwxcUJSRFdMSzJfTA?oc=5",
+      "published": "2026-12-04T09:00:21+00:00",
+      "source": {
+        "name": "Adnkronos",
+        "url": "https://www.adnkronos.com"
+      }
+    },
+    {
+      "id": "42b4db490084",
+      "title": "Farmaci e dispositivi medici. La Gran Bretagna prova a colmare il divario nella ricerca sulla salute delle donne - Quotidiano Sanità",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMkVSS1RhR2NXRTJBQzFYejNIaFVVS1NsT2NoOEk3VDJTMmR1LUVNVHNBZWVydWNuZ2QtZld4Tl8wbGR2Mml4Mnk5NTJ4ZmxCdmhwWVZ2NjNaZVZTZ3QzaHdfQ1Q1dTNObGN2RWVHcWY5U0l3ZHFZaWxvd0lmZ3czTjFQZlA2c2lxWDBPc0tCcDE1WW5aMklMV2pPbktJcG5BOENUazBzSFpuQVJiVndtbHVNZi1BWUw1NXIzdXhsdGhXVmVrVmNUTy1XbTdSdkRDTGNXRGN5ZW14WUhQVF9EdjZXSFVseF9sRE1fWnMxOA?oc=5",
+      "published": "2026-11-18T10:04:10+00:00",
+      "source": {
+        "name": "Quotidiano Sanità",
+        "url": "https://www.quotidianosanita.it"
       }
     },
     {
@@ -714,10 +734,10 @@
       }
     },
     {
-      "id": "8f9c5f761241",
-      "title": "Salute orale degli anziani: cosa può verificare il farmacista nella revisione dei farmaci in politerapia - Farmacista33",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZTlLNGlyNWJ5Q1Zya2hvaGlGdVRWSnN6NDIzVmFINEk1RE5BOUtCaFdvNnBVSDhhbHNrRFpOY2VDN0xjaE8tcHdSMG5JN2tHVDlid18wOVdITzhES1JLTkRDeEFtRHRuaE53S1ZjanpuaHJwZHJORzdMNndXTVN1VDVLdm82S2dqV0k0U3M0N0NOYnZqeFdna1Z4akREdkpldS1uNVU2VGR3UVRnWUV4X2xKRkRmZ1ZydV94X2NZN011SVpqWDBjd1BPM1dKWmlHeGVvd2RkOUpVbHpuc2VCRFh4OERFb0M5ajlYSFdPRGdxSmRVdTNvZ3N2U3ZGWFU?oc=5",
-      "published": "2026-09-21T07:00:00+00:00",
+      "id": "afc8e6b84ee8",
+      "title": "Caregiver familiari, la campagna di Federfarma in farmacia - Farmacista33",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZTNrMGxiM25pS0RVa0RwWi1VUmxKeGIxdnprbmhvR183R0hVWGdlUndBMkh5Q1lzMndRM05zdVNqRjNiTnlqcXRzUURRS3A2UlNQREozbHVUTWJERTBScU9ZVXZvVHNXTWZWQ3R5Vmd6NDZJcWExSG5kb25YVmRmYV8wMngwTnVSdFhNVGloUHZVZ1h0UHRBaW9CVUtUTEh2ekhZNzRJcFItU2wzcFFyR0YydHVac1NGNnJKQ0hybk4zTER3RGZCTDlLRF9MamdHbnc?oc=5",
+      "published": "2026-12-03T00:00:00+00:00",
       "source": {
         "name": "Farmacista33",
         "url": "https://www.farmacista33.it"
@@ -734,46 +754,6 @@
       }
     },
     {
-      "id": "7f5339323d8f",
-      "title": "Farmaci, il valore dell'innovazione: le 6 priorità del Manifesto del Patient Innovation Forum - La Gazzetta del Mezzogiorno",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQ1l6cXY0dVVqdXh1a3dnNC1vVHBUVUJPTDREc3ZydFRhNGRqbUxybVpiNzNEcGZoQVBDcUNGZ2xwNmFrZkxLMlduSFM5Y0xmdnlRVU5QQUctb2I2UXhCa2pXYy1wOHVMeTR1RVVDNlY4SlhuR0JjcTRwZkJicXVJQWMyRmMzcUN0aG4yUXl4SGtCRXhvSDRZMHFpMEpBcUdjcjdBbVl3Mmh6WGtKVG9ZcDNGZHRBT0otUi1IZVRiZk4xQVJfaDdzU3dCVlpIZExvUkRhbDV1QUlkajQtRncxak0wZmxPM181QnU1ZUFRQjY?oc=5",
-      "published": "2026-12-03T15:50:05+00:00",
-      "source": {
-        "name": "La Gazzetta del Mezzogiorno",
-        "url": "https://www.lagazzettadelmezzogiorno.it"
-      }
-    },
-    {
-      "id": "dca6793d71eb",
-      "title": "Aifa chiude l’accordo: da domani il farmaco per il tumore al pancreas arriva in ospedale - la Repubblica",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNU3RGQkJiQi1hWlk3MXdXS0xWMndHd19Tb3hUWmZrRU5YcW5QaDNKNU9GMDhjcndpM29ESzl6VzBGLXl5N3gta1NTdng2UnJ1anNJdWFINkxHaF9pc1FiVC1oaW1TV1A3eDF0eGlvYzBfRWRlcV9ZOVlrdDA0eE8tdW5ZelZGaE4tdUExdXlta0EtYVJ5WEtmdzljYnN3UndHX043d1NOYkdHcnBKQjlpRmxkM2FnclFzYjNacGRVOHB6ZWFKajJfM1BCLVNCLTdCOWhocFRSRXNMU3NMUl9Xbg?oc=5",
-      "published": "2026-12-03T10:50:24+00:00",
-      "source": {
-        "name": "la Repubblica",
-        "url": "https://www.repubblica.it"
-      }
-    },
-    {
-      "id": "7d25796f80c2",
-      "title": "Farmaci anti-obesità, boom di acquisti privati: +85,7% in un anno. L'allarme sui rischi - Il Sole 24 ORE",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX052ZEFUcFhhRWpacVQyUFRheks2OGIwNUNSSDZGaUxER2lyYkdGVmEyTVB4WEtjY0pXc2tBbExuODE0VFJBVTd3SXg4cFU4ZkJub0dMTVNhQ0ZTVEZXX3I3VjRhbFUxSWJsYV9QeXdNU0Y5UEVGV19BbUxSQmowdmlhdHE1UTRrV0tBSy1xZE5td1ZLdDdlRGpVbkR4ZWl3OEVwczVjeFoyaXpJTXB1ckdrVU9pakZiSVE?oc=5",
-      "published": "2026-11-13T08:00:00+00:00",
-      "source": {
-        "name": "Il Sole 24 ORE",
-        "url": "https://www.ilsole24ore.com"
-      }
-    },
-    {
-      "id": "de6234e71d31",
-      "title": "Farmaci, Murelli (Lega): \"Cittadini ai tavoli, innovazione sia equa e accessibile\" - La Gazzetta del Mezzogiorno",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN0x3cF80eHVTcUhCZ0s2RkJ5NGw0UkQydEVqR0J3X0RxSGhZZHJhRDFfNk5vM3dqcG0tTld2RkowYkM5UFBuTFNVU1JiYjlBY192T2ktMUFpVUxZMXdyWm4teU1hVkFfZVVrUVltQVZhamVtb0VGbVNIOE9mak05YldxZ1NzSVhua0NMZkc2RXN3aXBPNXAxUzl0YTctcS1IVUEzc253emlzS1lyWlhBOF9KU25DWFJUWTZPeUtCdV9PeVo4T2dvYVhYM0RrM2RKczcxby15SGw1Y2_SAdoBQVVfeXFMTkNWRTE2a3g4MUVZVTFNb1N3X3FySEVtZjVmT3BIOFJ4VnJuMVJLV1VjWllWRnVNZE9ocTZSZHcxZUQxNXJYMkpQNG5MTGMwRDhGZTJlMjRhN3g0Q0FzS2l6UzkxcHVXMVUzU3NMRzdIUUFWQTNEWnQ4cXE1dU9uVTFUSVZmbVlKNWJyR0N6TTJScEhIQzVkbnJ6TVFnTGswQ2c4dmFvUEotZjBtNVZXYmIwMDNHdGtUWnppMHVCUVhNZG5rLW5vY3pBc3BaMVVha204aEtBV19KZlE?oc=5",
-      "published": "2026-12-03T15:50:05+00:00",
-      "source": {
-        "name": "La Gazzetta del Mezzogiorno",
-        "url": "https://www.lagazzettadelmezzogiorno.it"
-      }
-    },
-    {
       "id": "29ad0a4c5e71",
       "title": "Farmaci contro l’obesità: costano troppo o fanno risparmiare? La risposta arriva dagli Stati Uniti - Mondosanità",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbkRUcmtqWmlRSmxNOHdHeEp4U2VHdy1kSjlTeFhVTExjY0JuZkRTdXFkd0xRbFp6cDFiOUEyZjFITDhvcWVGeWJJckxGTzd2UzZLR1QxQ2ZMYnBkVzdyZndZR2xhRE5FRGxta3Y5T3hRcnN1STZsR2w2ZWM4dWJnMUlxcE82bF9talNERWFYYjRSSzlrU3RPTERYOWlKM1dBMHNNUHVPM1lweWgwZkhBamFEWFRJSzZ5cm02c1pQVEJXbGFSSWVXRVpKWkJEVTY3Mzd4dVNScXVRUHQwajNR?oc=5",
@@ -781,26 +761,6 @@
       "source": {
         "name": "Mondosanità",
         "url": "https://www.mondosanita.it"
-      }
-    },
-    {
-      "id": "7cf68c651104",
-      "title": "Farmaci, Vitale (Cittadinanzattiva): \"Accesso a innovazione sia equo, tempestivo e appropriato\" - La Gazzetta del Mezzogiorno",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQM3o5N01WT3ZRLTc1dGk5THJhakV5S1NIcGhCRElTRFhjZ0I2c0Q3el8zaGdKQjJEM0Q3Q1BNRk1BMngwZmJHYTU3LVBGTVZwQnJud0ZZQkRST2t0ZGoyY0JJWlNobXFRUDJ0VjVRcEdhYWxnX01pNHVUcWY3OW9Vb2RaZjk2WGtpem9JajM2WmIwUlRtaURaRDFVOXdGRmUteGthelBtX1dISC12LXhubnJiVVBjQll1T2RZczVIMTBaWUU0NFZlak1NRThwNHZmbEpwSFJRMUFnQm9XS1ptSDllRW01dUxXeWFHOdIB6wFBVV95cUxQVUl1ODJFUnUxUHNqNkNoU1hkQ3hvQlNpYVJpcHY3TlRsa0s2WEJPbFhMOFVvYkhYZUNuT3lsbXBIaTBUUnR5bHVyWnBraFgwU1hNcGUyWXlRM3NzNnRkdzhUcWhaN2FlUFJKck45Q0JWb3JsSzhEX29jakxzYUZGMmtjYjg5TWYtVTN4UnJ4aTVUN09rdkNMbjlzc1JJWjVxblZxMXNBWTVUVFdESUphR2RtbW96MTd4NV9wLVQxT0YwbExTUTlPYWotRFRJd3UzalFNMlMtWkNRd0tPQ0dDSDdtSXp5Qzk5VWNN?oc=5",
-      "published": "2026-12-03T16:20:03+00:00",
-      "source": {
-        "name": "La Gazzetta del Mezzogiorno",
-        "url": "https://www.lagazzettadelmezzogiorno.it"
-      }
-    },
-    {
-      "id": "0cba880e6972",
-      "title": "Federfarma e Cittadinanzattiva, campagna di sostegno ai caregiver familiari nelle farmacie - RIFday",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORVQ2Tkpkd3V2aWxlbHVteVlWTVlxV0YxY3lFSFhDQm5hRVJ3UHVrMWJZZ0FoekhBUmlCVmJ1alp1SnBld2N3UnhwZnhzLWdHZ2lrSnNvS3Blc1JoWTBPN2UwRjM1SVlYbUtxOVZCX1hsYXJjS0d4cld3SEFUZ3JYWTl5ZmYwUWV4SW94azBTZEcxVVVGdXk2YWJzT3FFaXA2QkoyOGhncXh3SC1raXp1aDN1UHFXRmZnRXZ6YTZOeGo?oc=5",
-      "published": "2026-12-03T20:01:44+00:00",
-      "source": {
-        "name": "RIFday",
-        "url": "https://www.rifday.it"
       }
     },
     {
@@ -814,83 +774,23 @@
       }
     },
     {
-      "id": "54bd29d76ed4",
-      "title": "Farmaci off-label, cosa sono e quando un medico può prescriverli per usi diversi da quelli autorizzati - OK Salute e Benessere",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObmJMX1NQbVZpQTI3cjUxSG9ONUkzMG5aWkI0VzFJLWpGdGxxNnJWb01hRjU5Q1FTMldlOGVCSEdHMC04S2xMbTh3WnN5NzV4dlBfMW1uN0xGVkJQU2lDV3RfdEdSS19rOGVsNUZ2YmZzVTFqSDhMbVZ1ZUNjUTN4SUFMdFFGem96V3REUXZVMWJ0aDU0SGwzV0xKWExrWV81bUFBTkgtRzB3eUh1TUktZWNUeE02N01KMl96dVVEWDNrcHFrTkd2RHFuaS0?oc=5",
-      "published": "2026-11-10T08:00:00+00:00",
+      "id": "dfa06ab2a9d6",
+      "title": "Tumore al pancreas: chi potrà accedere, come fare e quando sarà disponibile daraxonrasib - la Repubblica",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT0VMM2p2VGU1RDZKeXVWaFpyUk93Y0RXRWo3V2hxZE5DTmJWcWpJNWxaTnljc3QzQXgtNXJLbWxCNlpNTGNuejhnNk12RVJjSGlPdDZIOG9QOVYzdHdCYWFrRGlpWWtiV3JKNmMtSHk5eUZ0aklIdFo3MEswdnBhR3hwaUlVcVFBcWJxUzhKZTJRbFFIY1BnZ2h3RmpCSW1IUVQtTmx3anVjalNNMFZiWWxMNmpKaU5aVFozUVVRbjhwWkI2Z21fN1J6WDZ0bFRyY2dzS3BLS085LXRWZldwNGFVNTFWUk5hSERrYmFKTHhPN1FJZkE?oc=5",
+      "published": "2026-12-04T10:44:00+00:00",
       "source": {
-        "name": "OK Salute e Benessere",
-        "url": "https://www.ok-salute.it"
+        "name": "la Repubblica",
+        "url": "https://www.repubblica.it"
       }
     },
     {
-      "id": "4f917d18eb74",
-      "title": "Tumore del pancreas, sì di Aifa al Daraxonrasib. Bertolaso: «Una concreta opportunità in più ai pazienti - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPY09PRC12WDk0Y2FWTmRyS3hYVnRvZThWUEYwV2xKR1FKTW9JbDViXzk2c01WVURVbUZkY0hoRlBDQVFUNHUtTGRuRnljSV85VGYtWlBDeGxvX3JTckJxbjBEZ2ZpSGlHeWFwX1ExNHFzVVc5a1M4RUZfTlVSNmZvUDF3bkRIajkwcGY5d3VOSXVEbGpIUlhTWjB0RUd5bUxma1dWVnZLcHBfd2lOWm52R04wbU9qR1puUlNTbHNFTlRuMldldVA0VHBuZ3hZQ0JoRXhMdzFHSmZsQWN3OTRaZkF1ZXBXZw?oc=5",
-      "published": "2026-12-03T14:16:00+00:00",
+      "id": "02e0819dc3ca",
+      "title": "Caregiver familiari, il sostegno della farmacia - socialfarma",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ3JuSnZoNUpkUlhNNGRJSXdPSTdwVzBkYks5OFUwREwxQkRxTDE1Rkk5cFI4RGdrVy1RSE0xQmZkNkhFZE5JQXJON2dyd3l2MFpSY19jTEttU2I5ODBTb0xJSmdUSmRsNm8zR2dPTm1rYlU3ZE9BRkJhc3NJRS1LZWpXQkNEVmdQRlpnNWdMLVRuc2oteVBDaUJiaGxORVRrUmMtbE1pS2NaLVFKU3diR09EX3RIWVF6WENmSXliVF80VHFmZXRTbGp1SzIxQWs?oc=5",
+      "published": "2026-12-03T10:17:21+00:00",
       "source": {
-        "name": "Mondosanità",
-        "url": "https://www.mondosanita.it"
-      }
-    },
-    {
-      "id": "da5deaf15f8d",
-      "title": "Semaglutide e salute mentale: un’associazione da approfondire - Fondazione Veronesi",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYVJpR0lYeFV6ZVQxWngzZkJ5TzJOSDE5TlhBVTZ5MmxtSW1jakh4N0wxRmxhdTl4ZG5VNFRRYVY3TFZIRldpSDh2R285VlRncFNQbHo4SzlKalBxTE51NTQ2U1NESW1qZHREOVlTNS1nU1dzTFBTdFVGWC1xRkhDODZqUDRMUDdWWFZHWi12cTNTTDFZLTdtZkhkd3JlQlBSbUVmalpOT2l3ZmJiS2VrWGV4aGdVUQ?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "source": {
-        "name": "Fondazione Veronesi",
-        "url": "https://www.fondazioneveronesi.it"
-      }
-    },
-    {
-      "id": "ef7860ffdcf9",
-      "title": "Studio dell'Irst svela i meccanismi della resistenza ai farmaci nel mieloma multiplo: premiata la ricercatrice Sarah Tassinari - ForlìToday",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPN01vUFYzR044WmhWelNiRFpaMVZoWlNmVDJNb3lwNHJsaEpsSWVRVkxJYmVRMTd4b0ZZTlZ5dmVtSnV1MDFtUjMzNTZvcHEwRS11cExSUUo4dXRxQnRxR1FmY19hOVE0bkZveDRQdmhhc2hwQnRJTGFON1J4LWVwR0NTdkloeUoxX0ZXNG9WMWtQZmdPV1ZRLS0ySVYxZG1aaHhKLUQ5cWN2M1huNTQ0VjBheGtZSWJXdDN1dUZKVlRqcGNpbVdzbk1sc2k4Z0J1a1dSRW9IOUd5VksyNVo4d0dWbEZqQ3FSQXdwT2NRR2UwYWRoUFh3?oc=5",
-      "published": "2026-12-04T11:24:58+00:00",
-      "source": {
-        "name": "ForlìToday",
-        "url": "https://www.forlitoday.it"
-      }
-    },
-    {
-      "id": "afc8e6b84ee8",
-      "title": "Caregiver familiari, la campagna di Federfarma in farmacia - Farmacista33",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZTNrMGxiM25pS0RVa0RwWi1VUmxKeGIxdnprbmhvR183R0hVWGdlUndBMkh5Q1lzMndRM05zdVNqRjNiTnlqcXRzUURRS3A2UlNQREozbHVUTWJERTBScU9ZVXZvVHNXTWZWQ3R5Vmd6NDZJcWExSG5kb25YVmRmYV8wMngwTnVSdFhNVGloUHZVZ1h0UHRBaW9CVUtUTEh2ekhZNzRJcFItU2wzcFFyR0YydHVac1NGNnJKQ0hybk4zTER3RGZCTDlLRF9MamdHbnc?oc=5",
-      "published": "2026-12-03T00:00:00+00:00",
-      "source": {
-        "name": "Farmacista33",
-        "url": "https://www.farmacista33.it"
-      }
-    },
-    {
-      "id": "22cca9bf1df0",
-      "title": "Farmaci e salute delle donne: la roadmap dell’EMA per una ricerca clinica più inclusiva e rappresentativa - INNLIFES",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tdnNaVVdIQUFXTl8xR3dDdHRKUjZabmUzVVU3X1ZxczhmWGZ5MGNYNDZ6c3RCSHc0VzdPcFNmZWVhUWtfZ2c4dy1WU3BJV2hoX0ZGTEh2Ti10UU1fakxENW5YLWlkZkQzVzhXdnhHSjRtcktz?oc=5",
-      "published": "2026-09-30T13:22:48+00:00",
-      "source": {
-        "name": "INNLIFES",
-        "url": "https://www.innlifes.com"
-      }
-    },
-    {
-      "id": "8bd13d165712",
-      "title": "Farmaci, Tonolo (Anmar): \"Regioni attivino tavoli per valutare impatto su qualità di vita\" - La Gazzetta del Mezzogiorno",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeDJScGZ1ZHpxaGUzc0JpajEzYkE3MzVGcmJCR0c1SlExMEFFUmJJRllZcDk3TFlfOGhoWERVVWFqenJ1WDlmVXFCMHFUTW9VMUFQeTdYc002d3FSVUViLWVneXh1c0ljVnh4S0FfZURkdkhUczhhU1Y4Z0ZodHRWUEhvQldRSEhIX19MZUpyZmJJdkc1dE9NOE1MR3ZwQ0RhTzJKQmxzdTdQckRyTmM3S2Y4NVVWS2huc3JMdXpoVUNwUDJZSjBYN1FxWnI5VEh0QTRDVEtaX0JSNWdUUlJzWXJaamxXVVk?oc=5",
-      "published": "2026-12-03T15:50:04+00:00",
-      "source": {
-        "name": "La Gazzetta del Mezzogiorno",
-        "url": "https://www.lagazzettadelmezzogiorno.it"
-      }
-    },
-    {
-      "id": "4d21a4f96192",
-      "title": "Farmaci, via libera al \"deblistering\": in farmacia arrivano le dosi personalizzate. Il decreto in GU - Quotidiano Sanità",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR2JUQlFhZlV4RGZ6VmxwX1FSYVotaFJkc1ZyV1ZtN3Npd2I5Q0lUc2x4QlMxcF9OUjJiWXl3eE04U1NmZ3NlUHZiNDZ3TVpZblhXdmNvS25oZGJWdDdzTmhFdGl2aXgzWlMzZFlyOHU4TVgzWXlpZGRLY3ZoRFNRQk9QazhUTTk5TDZ1TXhtb0d3ZmNUVjJSNnJMc0NNYl95UTZPV3Vlc0J3UmJJNGJyZTJ5a3AwQnpNVVJuTGJoNmdCOWJyTGRqNDQwWTJYei1Keks4dUhZQWZTY3FnZ1k0WnlXZw?oc=5",
-      "published": "2026-10-15T07:00:00+00:00",
-      "source": {
-        "name": "Quotidiano Sanità",
-        "url": "https://www.quotidianosanita.it"
+        "name": "socialfarma",
+        "url": "https://www.socialfarma.it"
       }
     },
     {
@@ -904,6 +804,76 @@
       }
     },
     {
+      "id": "54bd29d76ed4",
+      "title": "Farmaci off-label, cosa sono e quando un medico può prescriverli per usi diversi da quelli autorizzati - OK Salute e Benessere",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObmJMX1NQbVZpQTI3cjUxSG9ONUkzMG5aWkI0VzFJLWpGdGxxNnJWb01hRjU5Q1FTMldlOGVCSEdHMC04S2xMbTh3WnN5NzV4dlBfMW1uN0xGVkJQU2lDV3RfdEdSS19rOGVsNUZ2YmZzVTFqSDhMbVZ1ZUNjUTN4SUFMdFFGem96V3REUXZVMWJ0aDU0SGwzV0xKWExrWV81bUFBTkgtRzB3eUh1TUktZWNUeE02N01KMl96dVVEWDNrcHFrTkd2RHFuaS0?oc=5",
+      "published": "2026-11-10T08:00:00+00:00",
+      "source": {
+        "name": "OK Salute e Benessere",
+        "url": "https://www.ok-salute.it"
+      }
+    },
+    {
+      "id": "da5deaf15f8d",
+      "title": "Semaglutide e salute mentale: un’associazione da approfondire - Fondazione Veronesi",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYVJpR0lYeFV6ZVQxWngzZkJ5TzJOSDE5TlhBVTZ5MmxtSW1jakh4N0wxRmxhdTl4ZG5VNFRRYVY3TFZIRldpSDh2R285VlRncFNQbHo4SzlKalBxTE51NTQ2U1NESW1qZHREOVlTNS1nU1dzTFBTdFVGWC1xRkhDODZqUDRMUDdWWFZHWi12cTNTTDFZLTdtZkhkd3JlQlBSbUVmalpOT2l3ZmJiS2VrWGV4aGdVUQ?oc=5",
+      "published": "2026-11-17T08:00:00+00:00",
+      "source": {
+        "name": "Fondazione Veronesi",
+        "url": "https://www.fondazioneveronesi.it"
+      }
+    },
+    {
+      "id": "22cca9bf1df0",
+      "title": "Farmaci e salute delle donne: la roadmap dell’EMA per una ricerca clinica più inclusiva e rappresentativa - INNLIFES",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tdnNaVVdIQUFXTl8xR3dDdHRKUjZabmUzVVU3X1ZxczhmWGZ5MGNYNDZ6c3RCSHc0VzdPcFNmZWVhUWtfZ2c4dy1WU3BJV2hoX0ZGTEh2Ti10UU1fakxENW5YLWlkZkQzVzhXdnhHSjRtcktz?oc=5",
+      "published": "2026-09-30T13:22:48+00:00",
+      "source": {
+        "name": "INNLIFES",
+        "url": "https://www.innlifes.com"
+      }
+    },
+    {
+      "id": "4f917d18eb74",
+      "title": "Tumore del pancreas, sì di Aifa al Daraxonrasib. Bertolaso: «Una concreta opportunità in più ai pazienti - Mondosanità",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPY09PRC12WDk0Y2FWTmRyS3hYVnRvZThWUEYwV2xKR1FKTW9JbDViXzk2c01WVURVbUZkY0hoRlBDQVFUNHUtTGRuRnljSV85VGYtWlBDeGxvX3JTckJxbjBEZ2ZpSGlHeWFwX1ExNHFzVVc5a1M4RUZfTlVSNmZvUDF3bkRIajkwcGY5d3VOSXVEbGpIUlhTWjB0RUd5bUxma1dWVnZLcHBfd2lOWm52R04wbU9qR1puUlNTbHNFTlRuMldldVA0VHBuZ3hZQ0JoRXhMdzFHSmZsQWN3OTRaZkF1ZXBXZw?oc=5",
+      "published": "2026-12-03T14:16:00+00:00",
+      "source": {
+        "name": "Mondosanità",
+        "url": "https://www.mondosanita.it"
+      }
+    },
+    {
+      "id": "205e2fa367ab",
+      "title": "Infarto, con le statine la placca è meno pericolosa (anche se il colesterolo non scende) - la Repubblica",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQLXo5RGNUaUlWYlhfUWEyaUhMSW8yTFIyN3hud05zWm1CVTgzZFdiQzlUNzJaai12dVMtQ1hHT2t5UFVpTVFTNUdkZmFpalBSN1c4MGZSRDNNOTFIOFNlWWFLV0JyNlZvNWgxUVVqYl9QWm55QmJ3X2VBRHBmdG85dmR4WmxGX3JLWlQzbk1YTWQ3RkMyWHRzUXM1Z2pES0EyNUZQUlFmam50NUNiWG9lT1NORndxRFJkOUtsb3NiSGo1di1Nak83YllpT2hTVjQ3bjVPVDJjMzhncEUtLUZHRHJHOGl2ODFwOFMyOTY5WlhqcjhaT1ZnNnotUXlhQQ?oc=5",
+      "published": "2026-12-05T05:00:00+00:00",
+      "source": {
+        "name": "la Repubblica",
+        "url": "https://www.repubblica.it"
+      }
+    },
+    {
+      "id": "ef7860ffdcf9",
+      "title": "Studio dell'Irst svela i meccanismi della resistenza ai farmaci nel mieloma multiplo: premiata la ricercatrice Sarah Tassinari - ForlìToday",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPN01vUFYzR044WmhWelNiRFpaMVZoWlNmVDJNb3lwNHJsaEpsSWVRVkxJYmVRMTd4b0ZZTlZ5dmVtSnV1MDFtUjMzNTZvcHEwRS11cExSUUo4dXRxQnRxR1FmY19hOVE0bkZveDRQdmhhc2hwQnRJTGFON1J4LWVwR0NTdkloeUoxX0ZXNG9WMWtQZmdPV1ZRLS0ySVYxZG1aaHhKLUQ5cWN2M1huNTQ0VjBheGtZSWJXdDN1dUZKVlRqcGNpbVdzbk1sc2k4Z0J1a1dSRW9IOUd5VksyNVo4d0dWbEZqQ3FSQXdwT2NRR2UwYWRoUFh3?oc=5",
+      "published": "2026-12-04T11:24:58+00:00",
+      "source": {
+        "name": "ForlìToday",
+        "url": "https://www.forlitoday.it"
+      }
+    },
+    {
+      "id": "4d21a4f96192",
+      "title": "Farmaci, via libera al \"deblistering\": in farmacia arrivano le dosi personalizzate. Il decreto in GU - Quotidiano Sanità",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR2JUQlFhZlV4RGZ6VmxwX1FSYVotaFJkc1ZyV1ZtN3Npd2I5Q0lUc2x4QlMxcF9OUjJiWXl3eE04U1NmZ3NlUHZiNDZ3TVpZblhXdmNvS25oZGJWdDdzTmhFdGl2aXgzWlMzZFlyOHU4TVgzWXlpZGRLY3ZoRFNRQk9QazhUTTk5TDZ1TXhtb0d3ZmNUVjJSNnJMc0NNYl95UTZPV3Vlc0J3UmJJNGJyZTJ5a3AwQnpNVVJuTGJoNmdCOWJyTGRqNDQwWTJYei1Keks4dUhZQWZTY3FnZ1k0WnlXZw?oc=5",
+      "published": "2026-10-15T07:00:00+00:00",
+      "source": {
+        "name": "Quotidiano Sanità",
+        "url": "https://www.quotidianosanita.it"
+      }
+    },
+    {
       "id": "6f2068079e5b",
       "title": "Tumore al pancreas, farmaco raddoppia la sopravvivenza. In Italia sarà gratis - Metropolitano.it",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMUdiYUJwdEpSaE41ejhZb3hld3BMcGJMQUtjZll1NDZxT214U2k5S05RbEpiRW03ZVMzNEN3Q1lIdHVtbkJZWVg2UzlqTVJKZHFIS3VEUGhfREJHTXF3VEJFeHFVdmVTY3hHOGVsM0xMMVBWTXV5Rkc3ZmY2LUdWR0F3bnJ0bmlhd1prSXNrLXNBWGVWSE1WUW5KN2RTR2RLemdkOVRlTTU?oc=5",
@@ -914,23 +884,13 @@
       }
     },
     {
-      "id": "3fdcfbf83d66",
-      "title": "Tumore del pancreas: daraxonrasib gratuito in tutta Italia. La svolta dopo la corsa delle Regioni. - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMWFkY1ZuTjRySVJmaUJ4aTRIZkhSMTVlNkp1bXpaNnUtVnZ3a1ZWQ1J3LTNCUmFDcXdqT3lXUTdJSmQ1em9zUURVS1JUNkl5SV9YLUFTSXMwZE9qdnBRbkZpM2tsLWhjWXdvcnhxLXFvaDFDQm5Fei1WcGh0SXMyeGxZSW9fQWdRRTgtT09NeVhNZHRsV0liYTBrakdHNXZlODZyUnQxbFkxaG5PQnhpcUhaR0xyblRFbWZkVlUtaXliSEJVNUF6YXc1bXdaWGxyUld2M3VZdmpRQS13SEFJbVdGSTVva3lqNEhB?oc=5",
-      "published": "2026-12-03T13:07:00+00:00",
+      "id": "bed5f8e58c82",
+      "title": "Farmaci per dimagrire, come cambia il rapporto col cibo - L'Unione Sarda",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY0hEMm05X0o5Wi1DZnB0S25lVzROYzE0ZzNtS1JnQ0FDNlc0MTMyZ2JLdVloVVpXVlVoOURIY1JUVHNKR3Bma0dQSXo4djhjaUZ6LXhlR0dKUGZGS0pYYlpYY0RzR1FiTUlXemRVMklxVENSR3p5LWMyRDR4Z1lPQXBHVTQxQ0hXMGc4dFJ4QXloVjJlTHJfWDY4dFlBVzMyYmlR0gGrAUFVX3lxTE5OZ0FHVmpodHVURWNxNFdEOFoxV0JCcnh6S3ZrTHFpYnF3MlpMY092MEU1WGpxaUoyN0RKNWZ1cDJ4OUZRejFyejJ1b0h0OGk0MmF0QVNxTG1ndkhzb0xkVDk1ZFZuTVo3bTYtV1RWTEJ4LTJwaC1HRjNWcXJUU3BEVlFvTk9uTUtZLTJrT29BanhHOEhEZlFrRUNmNWVvbnhMazBPdngwcGhvUQ?oc=5",
+      "published": "2026-12-04T17:02:01+00:00",
       "source": {
-        "name": "Mondosanità",
-        "url": "https://www.mondosanita.it"
-      }
-    },
-    {
-      "id": "e9bb75af6795",
-      "title": "Farmaci, Celano (Apmarr): \"Indicatori utili a monitorare anche effetto qualità di vita\" - La Gazzetta del Mezzogiorno",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMEV0YWc4aVRCa2ZPUkRGSXVuNlNESmR3Y2xBS25aWUhEZnRhZmN1YzJ0am1QMmJaVk5RbmVqQ01YUFFJRG1NZ2loX0JpNl9NOERGUm40YVBiZHdhNTZUMEZFLVVwbG9XUUdDTjVMdXNNWFFFVDJsLW5LUFp1Nl94SXBvaTh3SDJ6cWl5dzZBZDVKbmMtMlJvQlh1RWp6aWhkand3cHJUQVFNa0VHdXFIczJadDRjd2FEa1RDUlM0V3dDSHpsRVBialBFellLbWl3Z0VKRXlOTXl0RDI0aDU3T0Z4MA?oc=5",
-      "published": "2026-12-03T15:50:06+00:00",
-      "source": {
-        "name": "La Gazzetta del Mezzogiorno",
-        "url": "https://www.lagazzettadelmezzogiorno.it"
+        "name": "L'Unione Sarda",
+        "url": "https://www.unionesarda.it"
       }
     },
     {
@@ -944,13 +904,33 @@
       }
     },
     {
-      "id": "dfa06ab2a9d6",
-      "title": "Tumore al pancreas: chi potrà accedere, come fare e quando sarà disponibile daraxonrasib - la Repubblica",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT0VMM2p2VGU1RDZKeXVWaFpyUk93Y0RXRWo3V2hxZE5DTmJWcWpJNWxaTnljc3QzQXgtNXJLbWxCNlpNTGNuejhnNk12RVJjSGlPdDZIOG9QOVYzdHdCYWFrRGlpWWtiV3JKNmMtSHk5eUZ0aklIdFo3MEswdnBhR3hwaUlVcVFBcWJxUzhKZTJRbFFIY1BnZ2h3RmpCSW1IUVQtTmx3anVjalNNMFZiWWxMNmpKaU5aVFozUVVRbjhwWkI2Z21fN1J6WDZ0bFRyY2dzS3BLS085LXRWZldwNGFVNTFWUk5hSERrYmFKTHhPN1FJZkE?oc=5",
-      "published": "2026-12-04T10:44:00+00:00",
+      "id": "3fdcfbf83d66",
+      "title": "Tumore del pancreas: daraxonrasib gratuito in tutta Italia. La svolta dopo la corsa delle Regioni. - Mondosanità",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMWFkY1ZuTjRySVJmaUJ4aTRIZkhSMTVlNkp1bXpaNnUtVnZ3a1ZWQ1J3LTNCUmFDcXdqT3lXUTdJSmQ1em9zUURVS1JUNkl5SV9YLUFTSXMwZE9qdnBRbkZpM2tsLWhjWXdvcnhxLXFvaDFDQm5Fei1WcGh0SXMyeGxZSW9fQWdRRTgtT09NeVhNZHRsV0liYTBrakdHNXZlODZyUnQxbFkxaG5PQnhpcUhaR0xyblRFbWZkVlUtaXliSEJVNUF6YXc1bXdaWGxyUld2M3VZdmpRQS13SEFJbVdGSTVva3lqNEhB?oc=5",
+      "published": "2026-12-03T13:07:00+00:00",
       "source": {
-        "name": "la Repubblica",
-        "url": "https://www.repubblica.it"
+        "name": "Mondosanità",
+        "url": "https://www.mondosanita.it"
+      }
+    },
+    {
+      "id": "306f495d264f",
+      "title": "Arriva il farmaco gratis contro il tumore al pancreas - VDnews",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXF4Y1lCS09jQWVyYnpmaDRGRkpHT1dkS20yUG5ndDY0RkcyVFl2VjctX3cyQ2pPaXFRVG14NWNWVTFrb2ZNS2JNMEkzYk5UdDZ6X1dTN01kbjNNcnRlRmxIVFd6Q25GdVo1cjdmS1ZMNE5LNWpHUGZYcWtRZjducmNfdXJVVkJ5T0ZOLWpYa3IxaTJfcEpHX1FabnJTcmltNXBMdGFTRWZMWTNs?oc=5",
+      "published": "2026-12-04T15:53:00+00:00",
+      "source": {
+        "name": "VDnews",
+        "url": "https://www.vdnews.it"
+      }
+    },
+    {
+      "id": "b42a12eeeaf7",
+      "title": "Aifa approva il daraxonrasib per il tumore al pancreas: farmaco gratuito per i pazienti - BolognaToday",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzdrSjVxQnRVazI1dVk1TER0UTQ3LXZIR0ZhdThuZTBFblV0UEtIZ1ZNSVpkSEMzTTllYVNnOW5vUXdLQWFqbnZNd0szbHdoc3RQQlhaWFE1bjZSSll4Wm9BOHRrbkRZU1M0QkZPZ1dDZTY5d2RJdUZnX0c2RXhzQ3ZLanF6d1p1NkE?oc=5",
+      "published": "2026-12-04T08:45:00+00:00",
+      "source": {
+        "name": "BolognaToday",
+        "url": "https://www.bolognatoday.it"
       }
     },
     {
@@ -974,13 +954,13 @@
       }
     },
     {
-      "id": "306f495d264f",
-      "title": "Arriva il farmaco gratis contro il tumore al pancreas - VDnews",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXF4Y1lCS09jQWVyYnpmaDRGRkpHT1dkS20yUG5ndDY0RkcyVFl2VjctX3cyQ2pPaXFRVG14NWNWVTFrb2ZNS2JNMEkzYk5UdDZ6X1dTN01kbjNNcnRlRmxIVFd6Q25GdVo1cjdmS1ZMNE5LNWpHUGZYcWtRZjducmNfdXJVVkJ5T0ZOLWpYa3IxaTJfcEpHX1FabnJTcmltNXBMdGFTRWZMWTNs?oc=5",
-      "published": "2026-12-04T15:53:00+00:00",
+      "id": "258b1afd5a11",
+      "title": "Dalla farmacia al sistema salute: il contributo di 30 anni di Teva Italia all’accesso alle cure - Il Farmacista Online",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbUNMSzJ5MHB0UkNRUTM3RnZGTEl0ejdzZ1pJRUtXQmo3Q1NJdkhTaDRBRjJvZ3JILW1hSUdkZ1JKcFRMMTFQVU4waTY5SG5MWFpGbkNxV055UmIwTnlZeUFoa3V1NW9teXhQRFktTE0wTkJtMVU3NGRQUEhzN2NyTzVSc0NwY2MzU2Fv?oc=5",
+      "published": "2026-10-05T07:00:00+00:00",
       "source": {
-        "name": "VDnews",
-        "url": "https://www.vdnews.it"
+        "name": "Il Farmacista Online",
+        "url": "https://www.ilfarmacistaonline.it"
       }
     },
     {
@@ -994,13 +974,33 @@
       }
     },
     {
-      "id": "258b1afd5a11",
-      "title": "Dalla farmacia al sistema salute: il contributo di 30 anni di Teva Italia all’accesso alle cure - Il Farmacista Online",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbUNMSzJ5MHB0UkNRUTM3RnZGTEl0ejdzZ1pJRUtXQmo3Q1NJdkhTaDRBRjJvZ3JILW1hSUdkZ1JKcFRMMTFQVU4waTY5SG5MWFpGbkNxV055UmIwTnlZeUFoa3V1NW9teXhQRFktTE0wTkJtMVU3NGRQUEhzN2NyTzVSc0NwY2MzU2Fv?oc=5",
-      "published": "2026-10-05T07:00:00+00:00",
+      "id": "ef0dd391f8d0",
+      "title": "Costa (ministero Salute), superare prontuari regionali per farmaci malattie rare - ANSA",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbHRDN0s5cERqNnhLQ0l4WXZ5RGF4d0wzUkM2enRJcU5TeTdqNW1pSFJiX3NROG5SaXlFcWlqVjR3dndUTEZydVFLXy02VXhjVFcyNzhtVDN2ajc3SkFiZ2cxZ2dEcFVLZFVrcks5bl92alFrelBMdElmdzl5V1hLTEhHQUZxVmpzRDZLR2NuN3FkMFdGcFJ2Rk05ckpLVW5wQ0ZmelJ5d1lCb1BBVEFCNlV4clgtckxlUGY2dGsxM0x5M2JuU3FHeHoyaUF2QTg3N05RUzg5RURQODFZN2lKbEJNNzhnQko1Y1RJMS1VNkxxd2JCZXhLS3c3cXZnSlZSaFFkaExobUs1Q0lmb1NESHA2b2tGekdXQjVPZzUxRTZEQQ?oc=5",
+      "published": "2026-11-11T08:00:00+00:00",
       "source": {
-        "name": "Il Farmacista Online",
-        "url": "https://www.ilfarmacistaonline.it"
+        "name": "ANSA",
+        "url": "https://www.ansa.it"
+      }
+    },
+    {
+      "id": "be9ea61dbff4",
+      "title": "Farmaci essenziali. Ministero Salute: \"La disponibilità è sicurezza nazionale. Cina e India coprono oltre l'80% degli antibiotici\" - Quotidiano Sanità",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOV195UjhLeWJLck1EdDhsa2xRNDFZWkV1REtNV3cyd1R4a0pmMzFxYlNqcTR3ZDFKc05OZ24yd3VDdkhkbzhjaGxjM1lZSWp6TkxpamFJdXZrOUNBYUI2Mmo5bHB5aGlEalE1LUtsT1V0WVBGTFpEakVyQ2JxMS1sTzBlSUliTF8zOFhYOFNHNWVRc2JFcDFuaHkyRDZSbVlmTnc3MENUVG5TajV1TWlZZXg4YXVMZnlWanZlLWx5UnBHekNWNHI5TlBhc2Z0VnJVU2FvcDVaZHVHQS02NkRtTjlObkhteXNFb1dSSWt3VGp3eGFFZjFtSWxUMzBEajg?oc=5",
+      "published": "2026-07-29T07:00:00+00:00",
+      "source": {
+        "name": "Quotidiano Sanità",
+        "url": "https://www.quotidianosanita.it"
+      }
+    },
+    {
+      "id": "31b11b1a3ff7",
+      "title": "A \"Basta la Salute\" i nuovi farmaci per la cura dell'obesità - Rai.it",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNN01rN1FoLVlYanU2QlZma1RiX2tldVp2MFlEN0xtTGVRVGdaSHdmUXJta3BvT1Y3aG1RSGQyeWdXRUxsVGp6bEFKc1hka013LUhOQ3V6RklNaUpfY18xODZqTU9SWnowdk1BNmY5c0Z4VkNZUmFMcmRsZlk4dXhidDVyNkFsZlFUU3JvTk92WXViekpFcDVRdVlmMVppM3F0ZWVaSU56SDd0ZHlfWTc4TmJBY2Y4RjVJQlE1TmJDUDRZNThmc1U5QVpHdXVleUJBUVF5RHFrTVpNV18wRnZaZ0VaRFhOZi1GZHpvOXdIWU1WTGhxRG45Y0t1ZU5ZZTloTVhCazFUcnVWcG5MdzJTa2t3NDlyWmF5STc2U21DYWQ?oc=5",
+      "published": "2026-05-20T07:00:00+00:00",
+      "source": {
+        "name": "Rai.it",
+        "url": "https://www.rai.it"
       }
     }
   ]
