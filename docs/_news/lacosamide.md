@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Lacosamide?">
-<strong>Lacosamide</strong> conta attualmente <strong>34 notizie</strong> e 10 indicazioni previste.
+<strong>Lacosamide</strong> conta attualmente <strong>35 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Lacosamide con le ul
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (34)
+## Notizie correlate (35)
 
 ### [H. Lundbeck A/S delinea il percorso verso un portafoglio per l'emicrania da 2,3 Mrd USD e porta bocunebart allo sviluppo globale di Fase III - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUWlPR0FTMFkxclZoTVY4REdlU040anItWEpyS1kyVVFKWUd0TGcwMHlQcHBpWFRWTTZNRWk4T2VlWFdLNFl3dEt4SmJ2TkZUYXRPZUR3bVVScDlLdTVGTnpiNHJnMFd4bUpJUXdEbWs2NmZRdGdaNUFQbkd4eXJsbk15eEhpdHNQMEQtVURDekppaDF2eDI2TmpFYmFSZDhKOW9DYWhQcVQwTXROc0dmUGRHODlMcDV6aU16cWhxeThfSnVZZjYwd2ltVGZmNTdnZW5LWmFhNGFsUWJmdUNIVTFudWhYQVRGOVE?oc=5)
 
@@ -251,6 +251,16 @@ Fonte: [Doctor33](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHhOWnB4S
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [Tom's Hardware](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXUxU0lPc0VmX1ppamhSMm8tTkdHdmhubHN6anBneHVTWDRFdlZCS3NNUXdPd21oVG53QlppRTU3OVFKQU0yVlBtcmZ0dmdraTZ2TWxhRVg1anZMNnVfcnlDSGRwR1JGdDZDeHhZWUVKNGozb1EtMzZVclJOZDlGR1B5bndEcmRYYUZveXpXUWpNMnZSaWw4aVdMaHRJRUlEeFE?oc=5)
+
+---
+
+### [L'insonnia è una malattia, pesa sulla salute e sull'economia](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWHB6dTRJQzdoTGRiaW9vUlBoeF8wdEFJaTJoeThFWDA4ZjQ4enJVX1FSTU1DSXpEQUFEX3dvT3ZwY2RnRlcyS28yQkR4aXM3MFFranRQMDdjS1gxMi03bmpXSkp6N1dxaXRhWlBjSWl5RFJQWS1NaXpHb3REaEhMdVpvN0NLQ21LM3ctUkkwcFdHWlh6TGxHeXEzeXRTQ1FiUG9ld21ob1BTUmRpay1HaFkzaTdLR0UyZEhyTzIybTY3NEg5d3c4eS1ZQ0NMbXY2bGxBclh6WXRhQmQzNW1wXzg0dXJHNTR5RlpYMGs4NG11RUk?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [ANSA](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWHB6dTRJQzdoTGRiaW9vUlBoeF8wdEFJaTJoeThFWDA4ZjQ4enJVX1FSTU1DSXpEQUFEX3dvT3ZwY2RnRlcyS28yQkR4aXM3MFFranRQMDdjS1gxMi03bmpXSkp6N1dxaXRhWlBjSWl5RFJQWS1NaXpHb3REaEhMdVpvN0NLQ21LM3ctUkkwcFdHWlh6TGxHeXEzeXRTQ1FiUG9ld21ob1BTUmRpay1HaFkzaTdLR0UyZEhyTzIybTY3NEg5d3c4eS1ZQ0NMbXY2bGxBclh6WXRhQmQzNW1wXzg0dXJHNTR5RlpYMGs4NG11RUk?oc=5)
 
 ---
 

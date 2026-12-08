@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Biperiden?">
-<strong>Biperiden</strong> conta attualmente <strong>40 notizie</strong> e 10 indicazioni previste.
+<strong>Biperiden</strong> conta attualmente <strong>44 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Biperiden con le ult
 <p><a href="{{ '/drugs/biperiden/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (40)
+## Notizie correlate (44)
+
+### [Anthropic’s Usage Caps Are “Literally a Cell Phone Data Plan.” Is It Becoming the Verizon of AI?](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUHB2T3dpc01FX09sYW91UGYxMExjQnlJUnNhdFV5ekwyTVQ4RUYwUFMwR0RBVnU1UmtvcG1BdlowVkNTQzhKaXRwdjhHYUdPeDJCYWdnTjllSGVBWXp5SFBTWUdrZk5qS19vRXRkM3UzYXFmV3gwbWNNci01Nld3dWNsLWNwelIwejJscjVrQzBoUE9SQnNUWE9qdm9JT3JUUm9VeGxJbzRsLUdHUi1HSEhqM1ZLRmpQdlBkVTl3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUHB2T3dpc01FX09sYW91UGYxMExjQnlJUnNhdFV5ekwyTVQ4RUYwUFMwR0RBVnU1UmtvcG1BdlowVkNTQzhKaXRwdjhHYUdPeDJCYWdnTjllSGVBWXp5SFBTWUdrZk5qS19vRXRkM3UzYXFmV3gwbWNNci01Nld3dWNsLWNwelIwejJscjVrQzBoUE9SQnNUWE9qdm9JT3JUUm9VeGxJbzRsLUdHUi1HSEhqM1ZLRmpQdlBkVTl3?oc=5)
+
+---
 
 ### [Dalla diagnosi di Adhd alle scene: Francesca Falchi porta a teatro la sua storia](https://news.google.com/rss/articles/CBMipwFBVV95cUxQd3RNLThvUldUZFFLMWw4bUo2bHZnZmVHVWZSTXExTDRKLVZJZDZDOFdCOFRxNjdGVXAzUmc4cFFEQ2tpQWRma242NGVBX2ptdTQyQndUR0gzOWM1QXFLS1VBUzdtTk81OGZBNVR3Z29XUU9iNmtCc3BQSERFVVVraDBYSEJscXQ5Z2l1TkpVaWJjcTNkbTBfZTFPY2tsOVBkNTBTZG00Yw?oc=5)
 
@@ -51,6 +61,36 @@ Questa pagina combina le indicazioni previste dall’IA per Biperiden con le ult
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [CagliariToday](https://news.google.com/rss/articles/CBMipwFBVV95cUxQd3RNLThvUldUZFFLMWw4bUo2bHZnZmVHVWZSTXExTDRKLVZJZDZDOFdCOFRxNjdGVXAzUmc4cFFEQ2tpQWRma242NGVBX2ptdTQyQndUR0gzOWM1QXFLS1VBUzdtTk81OGZBNVR3Z29XUU9iNmtCc3BQSERFVVVraDBYSEJscXQ5Z2l1TkpVaWJjcTNkbTBfZTFPY2tsOVBkNTBTZG00Yw?oc=5)
+
+---
+
+### [PARLAMENTO EUROPEO * : «PRESS RELEASE - MEPS RESHAPE COMMISSION PLAN FOR EU CARBON MARKET AFTER 2030 - agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaWVJVnRTUnlCU19Pc0tTbmRUOUpiRkhvQ2s4blFNRk9felBhREdQZ1o4N0JnSXhyUHI5bExyUzlGOVRldG9XaVc3R08ySDkyM1pnUWktSGIyUlJycUJyaHlhZXJWbVczY1ltLUpuV3VsRzF6dVNGWlBhVUE4RmlkT0I2YUdXZFNHeXVCdGZPaFk3OFlEN0hieE1kMXhLNHp4d2hjbUpMUFBtNGdrQ3dFODRMQzcyeEFqem5fcW9KU2hHa0Q4SUFhVlNZcThxcVZZZmg0TFhYRGZWVkdpSWtfWWNEYw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaWVJVnRTUnlCU19Pc0tTbmRUOUpiRkhvQ2s4blFNRk9felBhREdQZ1o4N0JnSXhyUHI5bExyUzlGOVRldG9XaVc3R08ySDkyM1pnUWktSGIyUlJycUJyaHlhZXJWbVczY1ltLUpuV3VsRzF6dVNGWlBhVUE4RmlkT0I2YUdXZFNHeXVCdGZPaFk3OFlEN0hieE1kMXhLNHp4d2hjbUpMUFBtNGdrQ3dFODRMQzcyeEFqem5fcW9KU2hHa0Q4SUFhVlNZcThxcVZZZmg0TFhYRGZWVkdpSWtfWWNEYw?oc=5)
+
+---
+
+### [Previsioni Meteo Plan Checrouit Oggi - Fino a 15 Giorni](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HT1lRR0ROSFE5cmMyeHYtRXZLemROVnlDN1BFdV9aX0dJSXJOdnRuRTh5dGw0bVdEdXdpd2x3cHJhZG5QeVlBcFlqSEswSVdrd0VtVGJxTQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [3BMeteo](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HT1lRR0ROSFE5cmMyeHYtRXZLemROVnlDN1BFdV9aX0dJSXJOdnRuRTh5dGw0bVdEdXdpd2x3cHJhZG5QeVlBcFlqSEswSVdrd0VtVGJxTQ?oc=5)
+
+---
+
+### [Foto Meteo: plan du bruil](https://news.google.com/rss/articles/CBMidEFVX3lxTFBuR0lnS010QTVsRnQ3aHEwcTUtLWdwSHZrNDNhanFxaDE4cF9CbG43SktHRFFLZF9wRWhONXBWUlNQak9fbWhMQTBEWHZiZG9PT0tnYVdYcHNUb1A0clpWcHRwNXExcUpITDdMRjJDcEFLMGNM?oc=5)
+
+2026-12-08 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [3BMeteo](https://news.google.com/rss/articles/CBMidEFVX3lxTFBuR0lnS010QTVsRnQ3aHEwcTUtLWdwSHZrNDNhanFxaDE4cF9CbG43SktHRFFLZF9wRWhONXBWUlNQak9fbWhMQTBEWHZiZG9PT0tnYVdYcHNUb1A0clpWcHRwNXExcUpITDdMRjJDcEFLMGNM?oc=5)
 
 ---
 
@@ -71,6 +111,16 @@ Fonte: [tmgm.com](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbmszckVhZ
 <span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fonte: [IMDb](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zLW1CQ2Q2RkhjelRhS05adFI3dnFJX1ZvRE95R0Z3SFR4czFIQlR3MndBODNIWS1uaVJqbU80T0NxZUV3Q3ROMW5kSEFTX1NzSS1ONURSSi10ZEdBWDNfbmlKc1I?oc=5)
+
+---
+
+### [‘The White Lotus’ Six-Season Plan Revealed, Ending with a Possible All-Star Season!](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrQ0lGRzVOZzZ2cEtlMFdlbldNc3Q1QnRIZnYyZUZCdnZNa3lyQlp3ZlRTUEJENnhjYUpxX2U0QWd5cUlxYVQzWUxKbnQ5eEpqUHVETmpWWW5BdFhNUXhnLWg5RzVldw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [IMDb](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrQ0lGRzVOZzZ2cEtlMFdlbldNc3Q1QnRIZnYyZUZCdnZNa3lyQlp3ZlRTUEJENnhjYUpxX2U0QWd5cUlxYVQzWUxKbnQ5eEpqUHVETmpWWW5BdFhNUXhnLWg5RzVldw?oc=5)
 
 ---
 
@@ -311,16 +361,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSTZPTVN
 <span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fonte: [remio](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LekNSQXBodXk5QjJ0QUhpYlhYM3lnZzJsaEd0NUprQmRHV2F2dVFOSjFSVHFCZHo1UnBfeF9nYVBkd19qYXRSTXNHdlFvaGZ1cWI4NHl1TFhqbUxvT1JwRlc4SQ?oc=5)
-
----
-
-### [Previsioni Meteo Plan Checrouit Oggi - Fino a 15 Giorni](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HT1lRR0ROSFE5cmMyeHYtRXZLemROVnlDN1BFdV9aX0dJSXJOdnRuRTh5dGw0bVdEdXdpd2x3cHJhZG5QeVlBcFlqSEswSVdrd0VtVGJxTQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [3BMeteo](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HT1lRR0ROSFE5cmMyeHYtRXZLemROVnlDN1BFdV9aX0dJSXJOdnRuRTh5dGw0bVdEdXdpd2x3cHJhZG5QeVlBcFlqSEswSVdrd0VtVGJxTQ?oc=5)
 
 ---
 

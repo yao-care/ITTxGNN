@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clonazepam. 3 indicazioni previste."
 permalink: /news/clonazepam/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Notizie su Clonazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Clonazepam?">
-<strong>Clonazepam</strong> conta attualmente <strong>12 notizie</strong> e 3 indicazioni previste.
+<strong>Clonazepam</strong> conta attualmente <strong>13 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Questa pagina combina le indicazioni previste dall’IA per Clonazepam con le ul
 <p><a href="{{ '/drugs/clonazepam/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (12)
+## Notizie correlate (13)
 
 ### [Ansia e insonnia, dallo zafferano all’ashwagandha: quali rimedi naturali funzionano davvero secondo la scienza?](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZHRXSTFxLWdrRVV1ejFodEtVU3BSQV9tYlZRZVFCR05jcWxDbGJrV0o4X1ZOMXNGc2J2RGRLVjc4czJBRDNORzFGOFJCNjdTWEllWG5aaWp3QU1yX182Xy01WTlaOS1CT283ejNrTTNxLXMwODRHMWJ1bENjWmZxN3JMVTNxdktzWUlaSmg5SFNFZDhqbUl6SzVpUUlNRmxLNWczSmh2c0JuVmRTd2VUZnVjNnNiLTlZWExhaGRXZkVXVlREczROWjRnLWliNE1nbkZnTXJNQ0wxMk9ibGVWWkg3dENqQVg5eno3RWFicEp1Mi11QzE2TGVXNA?oc=5)
 
@@ -84,6 +84,16 @@ Fonte: [ANSA](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcTJ5bmxaWXg1V
 <span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
 
 Fonte: [ANSA](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYzNOSVEzdC1mQUZ1ZGFiOHdqdjlHbEJZb2hoY0dWSFZvN0pWc0ZJN0hCcGRsZlBoQU5jSWdrV0dVX0pHcDlYY2JaSC1IRFhoNkpPdFBDaC02WnlKWDFiS1UzbkZ2dWRqWDFHZUtycEJyRi1QYS1FelZBUGZJZnJ6TVJqWmRzYXhPa09CTXI5ckwwd2MwbVVPMGhyX3V2S3lXdG9aeWx0UjBjT0hKcUlmbEhWSjF5QWNDOHVDekNMZTNoU0JmQ2xTcVVQUGNqbldjM19JaHZhOGJmSmhnY25qajI2VzhYQ1p4aEtMWjdTTlN3eXJTQkVN?oc=5)
+
+---
+
+### [L'insonnia è una malattia, pesa sulla salute e sull'economia](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWHB6dTRJQzdoTGRiaW9vUlBoeF8wdEFJaTJoeThFWDA4ZjQ4enJVX1FSTU1DSXpEQUFEX3dvT3ZwY2RnRlcyS28yQkR4aXM3MFFranRQMDdjS1gxMi03bmpXSkp6N1dxaXRhWlBjSWl5RFJQWS1NaXpHb3REaEhMdVpvN0NLQ21LM3ctUkkwcFdHWlh6TGxHeXEzeXRTQ1FiUG9ld21ob1BTUmRpay1HaFkzaTdLR0UyZEhyTzIybTY3NEg5d3c4eS1ZQ0NMbXY2bGxBclh6WXRhQmQzNW1wXzg0dXJHNTR5RlpYMGs4NG11RUk?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [ANSA](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWHB6dTRJQzdoTGRiaW9vUlBoeF8wdEFJaTJoeThFWDA4ZjQ4enJVX1FSTU1DSXpEQUFEX3dvT3ZwY2RnRlcyS28yQkR4aXM3MFFranRQMDdjS1gxMi03bmpXSkp6N1dxaXRhWlBjSWl5RFJQWS1NaXpHb3REaEhMdVpvN0NLQ21LM3ctUkkwcFdHWlh6TGxHeXEzeXRTQ1FiUG9ld21ob1BTUmRpay1HaFkzaTdLR0UyZEhyTzIybTY3NEg5d3c4eS1ZQ0NMbXY2bGxBclh6WXRhQmQzNW1wXzg0dXJHNTR5RlpYMGs4NG11RUk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Vildagliptin. 9 indicazioni previste."
 permalink: /news/vildagliptin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Notizie su Vildagliptin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Vildagliptin?">
-<strong>Vildagliptin</strong> conta attualmente <strong>6 notizie</strong> e 9 indicazioni previste.
+<strong>Vildagliptin</strong> conta attualmente <strong>7 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Vildagliptin con le 
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (6)
+## Notizie correlate (7)
+
+### [Farmaco per diabete e peso: chi lo usa ha meno infarti e infezioni gravi - The Wom Healthy](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWYtN1JBS09ZbVBTTU9MQ1Q3RXhHZUcwZDU5MmpPOU14d1hXYWRTUmJEY2xIdXJBdURDS0Q5OFl5MmZzZ05QblJCN0drUU5vN1kyQ2VjekQzYzNnZDBRWGFLUFloTm91VW5WLVRjS0g5QzI1ZlB1ZkhRMzl6cGdmS3dmemZzb1pkeWIwVmtNS2ZxaHVwQWV0MEVuY0VBU0dtbGY0?oc=5)
+
+2026-12-07 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [The Wom Healthy](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWYtN1JBS09ZbVBTTU9MQ1Q3RXhHZUcwZDU5MmpPOU14d1hXYWRTUmJEY2xIdXJBdURDS0Q5OFl5MmZzZ05QblJCN0drUU5vN1kyQ2VjekQzYzNnZDBRWGFLUFloTm91VW5WLVRjS0g5QzI1ZlB1ZkhRMzl6cGdmS3dmemZzb1pkeWIwVmtNS2ZxaHVwQWV0MEVuY0VBU0dtbGY0?oc=5)
+
+---
 
 ### [Aggiornamento sulle notizie sanitarie del 4 dicembre: il peso del diabete è in aumento, la prevenzione precoce è fondamentale.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQX3ZjVFRpejl6SWlPekRJYzJES2RBUTZLQlZTNGV0R25Jd0xhOEYwR1hwSlY3Qy1tY2pxcjNrMkRLdW55T05WS3diMWpubnhucFdwUTR3WEplOW1ZdGRCLVpCbzR1ZlZ5YzFnVUtrNVd2VTBPbHR4NTZKTHZBdFdUandGWnp4NWlMamRpajVIVW80Y1hrSkZscGdyLXR4SWx4em5NUzhKWkM2NXJx?oc=5)
 
