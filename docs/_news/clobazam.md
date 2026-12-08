@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clobazam. 10 indicazioni previste."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Notizie su Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Clobazam?">
-<strong>Clobazam</strong> conta attualmente <strong>3 notizie</strong> e 10 indicazioni previste.
+<strong>Clobazam</strong> conta attualmente <strong>5 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Questa pagina combina le indicazioni previste dall’IA per Clobazam con le ulti
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (3)
+## Notizie correlate (5)
+
+### [Ruby Rose Fires Back at Report That Katy Perry Sexual Misconduct Investigation Is Closed](https://news.google.com/rss/articles/CBMiakFVX3lxTE5yRzVhc3FRYzY2WmtaTlhjM29yTnpCaElLWWdfeUJaMmFwcHNfMlNiNXZCM1dSY1BUZm9JOEl1U1lrT09ycUg2alVGOFlJQ2ZBSzYtcXE1VmFxU2lsRUsxOE5HMm5zTTJSNlE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Collegamento: “FIRES” → indicazione prevista «sindrome epilettica correlata a infezione febbrile (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fonte: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE5yRzVhc3FRYzY2WmtaTlhjM29yTnpCaElLWWdfeUJaMmFwcHNfMlNiNXZCM1dSY1BUZm9JOEl1U1lrT09ycUg2alVGOFlJQ2ZBSzYtcXE1VmFxU2lsRUsxOE5HMm5zTTJSNlE?oc=5)
+
+---
+
+### [SpaceX Static-Fires Starship 43 and Readies a Super Heavy for Florida. A Second Starship Site Means More Flights](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSmgtUTJaRGdJNktETkFOcFBULUlCWWdzOEVZb0RBbFF6Ym9adEJ0aUtlZk5hTC1yWmRWZXVMVFNoVll6cHB2VUVRY2Itb3FGSkFJT3VSMDQ4YU00NTR3WGY5V1h4QjJteDVJbGF6akNjclhRSmd2WnFBWlUxREdtcW1nQUhxVnpLT2FpVkRjaEhJeDFYSmxtRW1YdFlSWlpDUU12RDhkcTl2cnBiS09OMndpSnZ1VnBGcW1SbXM1R2tNVkw1dWNmcXpxUm1tdTBzTXNueGNIWQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Collegamento: “FIRES” → indicazione prevista «sindrome epilettica correlata a infezione febbrile (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSmgtUTJaRGdJNktETkFOcFBULUlCWWdzOEVZb0RBbFF6Ym9adEJ0aUtlZk5hTC1yWmRWZXVMVFNoVll6cHB2VUVRY2Itb3FGSkFJT3VSMDQ4YU00NTR3WGY5V1h4QjJteDVJbGF6akNjclhRSmd2WnFBWlUxREdtcW1nQUhxVnpLT2FpVkRjaEhJeDFYSmxtRW1YdFlSWlpDUU12RDhkcTl2cnBiS09OMndpSnZ1VnBGcW1SbXM1R2tNVkw1dWNmcXpxUm1tdTBzTXNueGNIWQ?oc=5)
+
+---
 
 ### [Ace Combat 6: Fires of Liberation](https://news.google.com/rss/articles/CBMidEFVX3lxTE1TWm1kak53M2lVdGpMRzVVQl9FQ3o1bFFQNFBJbVJYeVU3eWZrS3g1S2RLR0w0R0ozYXk5S0tkcXNaVVZnUlZlV1NNbXV5RWMxc19pSHZKNTI1VTdubzVOSzRHc1FnU2Q3UUgtVjZjVjJYNVpq?oc=5)
 

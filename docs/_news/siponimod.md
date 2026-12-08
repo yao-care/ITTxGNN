@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Siponimod. 7 indicazioni previste."
 permalink: /news/siponimod/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Notizie su Siponimod
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Siponimod?">
-<strong>Siponimod</strong> conta attualmente <strong>22 notizie</strong> e 7 indicazioni previste.
+<strong>Siponimod</strong> conta attualmente <strong>24 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Questa pagina combina le indicazioni previste dall’IA per Siponimod con le ult
 <p><a href="{{ '/drugs/siponimod/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (22)
+## Notizie correlate (24)
+
+### [H. Lundbeck A/S delinea il percorso verso un portafoglio per l'emicrania da 2,3 Mrd USD e porta bocunebart allo sviluppo globale di Fase III - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUWlPR0FTMFkxclZoTVY4REdlU040anItWEpyS1kyVVFKWUd0TGcwMHlQcHBpWFRWTTZNRWk4T2VlWFdLNFl3dEt4SmJ2TkZUYXRPZUR3bVVScDlLdTVGTnpiNHJnMFd4bUpJUXdEbWs2NmZRdGdaNUFQbkd4eXJsbk15eEhpdHNQMEQtVURDekppaDF2eDI2TmpFYmFSZDhKOW9DYWhQcVQwTXROc0dmUGRHODlMcDV6aU16cWhxeThfSnVZZjYwd2ltVGZmNTdnZW5LWmFhNGFsUWJmdUNIVTFudWhYQVRGOVE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUWlPR0FTMFkxclZoTVY4REdlU040anItWEpyS1kyVVFKWUd0TGcwMHlQcHBpWFRWTTZNRWk4T2VlWFdLNFl3dEt4SmJ2TkZUYXRPZUR3bVVScDlLdTVGTnpiNHJnMFd4bUpJUXdEbWs2NmZRdGdaNUFQbkd4eXJsbk15eEhpdHNQMEQtVURDekppaDF2eDI2TmpFYmFSZDhKOW9DYWhQcVQwTXROc0dmUGRHODlMcDV6aU16cWhxeThfSnVZZjYwd2ltVGZmNTdnZW5LWmFhNGFsUWJmdUNIVTFudWhYQVRGOVE?oc=5)
+
+---
+
+### [Lundbeck punta a 2,3 Mrd USD di vendite nel settore dell'emicrania entro il 2036 - MarketScreener Italia](https://news.google.com/rss/articles/CBMi0AFBVV95cUxONWFHMW5LQ0VBVGd1MVV4cW01V0VSWThrLWh1UV9zYnYtR1RmOEVHb1g3MEV1V0dHYmJENEo5RjdsemxJTVVFMGlZLTl5UlVxTXBGeWdfdnhUR2tsblFiQ0dqNXF3R19fek9FXzlPcnJGNXpwMDhFeUhKRWN0dWFneWREbWZTb3ZiQjlpdnljdDZYNUQyZ3FLdG14YXZ4U1ExSzAzcjlmc0Y1c2tVV3NYbVFLb2xFSnFvS3lvbmRIaVFSd0VNOHVnMkNLcG1MRGtW?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi0AFBVV95cUxONWFHMW5LQ0VBVGd1MVV4cW01V0VSWThrLWh1UV9zYnYtR1RmOEVHb1g3MEV1V0dHYmJENEo5RjdsemxJTVVFMGlZLTl5UlVxTXBGeWdfdnhUR2tsblFiQ0dqNXF3R19fek9FXzlPcnJGNXpwMDhFeUhKRWN0dWFneWREbWZTb3ZiQjlpdnljdDZYNUQyZ3FLdG14YXZ4U1ExSzAzcjlmc0Y1c2tVV3NYbVFLb2xFSnFvS3lvbmRIaVFSd0VNOHVnMkNLcG1MRGtW?oc=5)
+
+---
 
 ### [Emicrania, dai triptani agli anti-CGRP](https://news.google.com/rss/articles/CBMidEFVX3lxTE5aNXJyQXFjWlY5bkRoUGR5bXF1MHFtdXhOTkhVeG5iZ25BODN1UWlJN014a2pfWTVpWm1IU2xOcmMyWU0yX2RuNFpXUGN3cy1LYmpwN1c5UEtxZXV0ZFEyd3VvY3RqaWNaX1dCRjRmZEp4eWlo?oc=5)
 

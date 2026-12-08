@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Lacosamide. 10 indicazioni previste."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Notizie su Lacosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Lacosamide?">
-<strong>Lacosamide</strong> conta attualmente <strong>31 notizie</strong> e 10 indicazioni previste.
+<strong>Lacosamide</strong> conta attualmente <strong>33 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Questa pagina combina le indicazioni previste dall’IA per Lacosamide con le ul
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (31)
+## Notizie correlate (33)
+
+### [H. Lundbeck A/S delinea il percorso verso un portafoglio per l'emicrania da 2,3 Mrd USD e porta bocunebart allo sviluppo globale di Fase III - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUWlPR0FTMFkxclZoTVY4REdlU040anItWEpyS1kyVVFKWUd0TGcwMHlQcHBpWFRWTTZNRWk4T2VlWFdLNFl3dEt4SmJ2TkZUYXRPZUR3bVVScDlLdTVGTnpiNHJnMFd4bUpJUXdEbWs2NmZRdGdaNUFQbkd4eXJsbk15eEhpdHNQMEQtVURDekppaDF2eDI2TmpFYmFSZDhKOW9DYWhQcVQwTXROc0dmUGRHODlMcDV6aU16cWhxeThfSnVZZjYwd2ltVGZmNTdnZW5LWmFhNGFsUWJmdUNIVTFudWhYQVRGOVE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUWlPR0FTMFkxclZoTVY4REdlU040anItWEpyS1kyVVFKWUd0TGcwMHlQcHBpWFRWTTZNRWk4T2VlWFdLNFl3dEt4SmJ2TkZUYXRPZUR3bVVScDlLdTVGTnpiNHJnMFd4bUpJUXdEbWs2NmZRdGdaNUFQbkd4eXJsbk15eEhpdHNQMEQtVURDekppaDF2eDI2TmpFYmFSZDhKOW9DYWhQcVQwTXROc0dmUGRHODlMcDV6aU16cWhxeThfSnVZZjYwd2ltVGZmNTdnZW5LWmFhNGFsUWJmdUNIVTFudWhYQVRGOVE?oc=5)
+
+---
+
+### [Lundbeck punta a 2,3 Mrd USD di vendite nel settore dell'emicrania entro il 2036 - MarketScreener Italia](https://news.google.com/rss/articles/CBMi0AFBVV95cUxONWFHMW5LQ0VBVGd1MVV4cW01V0VSWThrLWh1UV9zYnYtR1RmOEVHb1g3MEV1V0dHYmJENEo5RjdsemxJTVVFMGlZLTl5UlVxTXBGeWdfdnhUR2tsblFiQ0dqNXF3R19fek9FXzlPcnJGNXpwMDhFeUhKRWN0dWFneWREbWZTb3ZiQjlpdnljdDZYNUQyZ3FLdG14YXZ4U1ExSzAzcjlmc0Y1c2tVV3NYbVFLb2xFSnFvS3lvbmRIaVFSd0VNOHVnMkNLcG1MRGtW?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi0AFBVV95cUxONWFHMW5LQ0VBVGd1MVV4cW01V0VSWThrLWh1UV9zYnYtR1RmOEVHb1g3MEV1V0dHYmJENEo5RjdsemxJTVVFMGlZLTl5UlVxTXBGeWdfdnhUR2tsblFiQ0dqNXF3R19fek9FXzlPcnJGNXpwMDhFeUhKRWN0dWFneWREbWZTb3ZiQjlpdnljdDZYNUQyZ3FLdG14YXZ4U1ExSzAzcjlmc0Y1c2tVV3NYbVFLb2xFSnFvS3lvbmRIaVFSd0VNOHVnMkNLcG1MRGtW?oc=5)
+
+---
 
 ### [Sindrome di Tourette: un film riporta sotto i riflettori un disturbo trascurato - Donna Moderna](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlpNcDA1MURjSzFJcmVfMmtBa3JkNlNvNzZvdHFGb3RHbUpPZFF1WXR5dXRBaVBJZmp5VXhkSXBBZjJmQUJyTVVQYWdtaXhaZlV5VWFxVnZrNGplQzRNblpRUlR2TmRDNHU0Q1V0Qk5wd045clNBNlRQM1lwVzZzQkxfVGJjcFpXeFJFQ1haVVI5cGJWUnJwVXNCc3NmRmNmRldhSFpwdHh4VEtFeG1fQkRqTS1RUEMwWm0xc2M1aWpQZw?oc=5)
 
