@@ -1,1084 +1,980 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-08T03:47:30.754626+00:00",
-  "count": 78,
+  "fetched_at": "2026-12-08T13:40:07.629031+00:00",
+  "count": 70,
   "queries": [
-    "PLAN",
-    "POTS",
-    "PRES",
-    "Phelan-McDermid",
-    "Pneumocistosi",
-    "Polimicrogiria parieto-occipitale parasagittale bilaterale",
-    "Poliposi a cappuccio",
-    "Pompe a esordio tardivo",
-    "Rabdomiosarcoma embrionale parameningeo",
-    "Reflusso duodeno-gastrico",
-    "Retinopatia diabetica non proliferante grave",
-    "SCAD",
-    "Sarcoma di Ewing",
-    "Sclerodermia diffusa",
-    "Sindrome brachidattilia-sindattilia",
-    "Sindrome brachiolmia-amelogenesi imperfetta",
-    "Sindrome da dolore miofasciale",
-    "Sindrome da microdelezione prossimale 16p11.2",
-    "Sindrome dell'occhio secco",
-    "Sindrome della cauda equina",
-    "Sindrome della persona rigida classica",
-    "Sindrome delle gambe senza riposo",
-    "Sindrome di Ohdo e varianti",
-    "Sindrome di Tourette",
-    "Spondilopatia infiammatoria",
-    "Tay-Sachs",
-    "Tourette",
-    "Tricotillomania",
-    "Trombocitosi reattiva",
-    "Ulcera duodenale",
-    "Verruca volgare",
-    "Vulvovaginite",
-    "accidente cerebrovascolare",
-    "acne cheloidea",
-    "acne vulgaris",
-    "acrocordone",
-    "acrodermatite cronica atrofica",
-    "acrodisostosi",
-    "adenocarcinoma mucinoso del colon",
-    "adenoma surrenalico",
-    "adenosi mammaria",
-    "agenesia pancreatica",
-    "agenesia renale",
-    "agenesia renale bilaterale",
-    "agorafobia",
-    "alopecia androgenetica",
-    "amartoma polmonare",
-    "amiotrofia monomelica",
-    "anafilassi",
-    "analbuminemia congenita",
-    "aneurisma cerebrale",
-    "aneurisma del setto interventricolare",
-    "aneurisma intracranico",
-    "angina variante",
-    "angina vasospastica",
-    "angiodisplasia",
-    "angiodisplasia gastrica",
-    "angiomixoma",
-    "aplasia renale",
-    "area celsi"
+    "teratoma cistico",
+    "testotossicosi",
+    "tetraparesi spastica",
+    "tic cronici",
+    "tic transitori",
+    "tifo",
+    "tigna del corpo",
+    "torcicollo parossistico benigno",
+    "torcicollo parossistico benigno dell'infanzia",
+    "tremore ortostatico",
+    "tremore ortostatico primario",
+    "tricuspid valve prolapse",
+    "tromboastenia di Glanzmann",
+    "trombocitopenia",
+    "trombocitopenia da distruzione immunitaria",
+    "tromboembolismo venoso",
+    "trombofilia",
+    "trombofilia ereditaria",
+    "tubercolosi addominale",
+    "tubercolosi genitourinaria",
+    "tubercolosi urogenitale",
+    "tumore",
+    "tumore benigno del polmone",
+    "tumore del nervo trigemino",
+    "tumore del polmone a piccole cellule",
+    "tumore dell'ipofisi",
+    "tumore della vulva",
+    "tumore delle ghiandole salivari maggiori",
+    "tumore di Brenner",
+    "tumore di Pancoast",
+    "tumore ipofisario",
+    "tumore retroperitoneale",
+    "tumori del sangue",
+    "ulcera esofagea",
+    "ulcera peptica",
+    "ulcera peptica perforata",
+    "ulcera perforata",
+    "ulcera vulvare",
+    "ulcere vulvari",
+    "uretrite da Ureaplasma",
+    "uretrite gonococcica",
+    "vaginite atrofica",
+    "valvulopatia mitralica",
+    "valvulopatia polmonare",
+    "varicella",
+    "varici",
+    "varici esofagee sanguinanti",
+    "vasculite reumatoide",
+    "vene varicose",
+    "verruche",
+    "vulvite",
+    "xanthomatosis",
+    "ADHD",
+    "ADHD disattento",
+    "AIDS del gatto",
+    "AIDS felina",
+    "Acidosi tubulare renale",
+    "Adenoma villoso del cieco",
+    "Amenorrea",
+    "Angina di Prinzmetal"
   ],
-  "failed": 0,
+  "failed": 2,
   "news": [
     {
-      "id": "38ab51e81dba",
-      "title": "Iran's Araghchi: A fair and equitable plan is on the table, it is time for a decision - tmgm.com",
-      "published": "2026-12-07T23:42:41+00:00",
-      "summary": "Iran's Araghchi: A fair and equitable plan is on the table, it is time for a decision&nbsp;&nbsp;tmgm.com",
+      "id": "7088b83ddf6f",
+      "title": "Santadi, addio alla 22enne Denise Nonnis: “Sei stata la forma più pura di Amore” - Casteddu On line",
+      "published": "2026-12-07T14:44:37+00:00",
+      "summary": "Santadi, addio alla 22enne Denise Nonnis: “Sei stata la forma più pura di Amore”&nbsp;&nbsp;Casteddu On line",
       "sources": [
         {
-          "name": "tmgm.com",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbmszckVhZ2NIM0dxS19Pc0NzRTIzWFJsejVITVN5RkFyUWlvdmdTUlBROVBpcktjdE5zMHIwVk5rM1ljbzdCWGNoMFRkZlJ2UDViN2IwTTlDOW1lVFRtMjJIVXRLN3RqcXJhdUF1LVk0NGU3WlEyUUlZN3I0SF9Tb0FvdDFyY3lvWkhpNXBxLVFxdFBiMHZyRzViQng1b0VWdUllNXFKa25DRzBNOE4xLVhZbmtKdHFlemNHSnB4MndfTjZPWVQ2UDIwRkJmLVlGbWdvbHdLUkpONlVZbl83Z3Nn?oc=5"
+          "name": "Casteddu On line",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUUlIdzJrYUppWXlJTE9KbllibEdLWXZvQWNKWWFwR1hmcHpaSDNkWHZ1WWQxYVp2UTlXRzV2UTBLR0lnTFJQWkY5RTlGMFp5YUZsTXdmS0plR3A3cndRcF9TN2NuVTczM1pZS29Tb0FDV3E2eXZWdEdndHNOeXo0Nkk2aDRDSzlWTnVOWTh0c01sWmJ2LW5OSGt2T1Y5MXEyc0I1Qm80Si1xN2c?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "tetraparesi spastica"
     },
     {
-      "id": "6df693d97293",
-      "title": "Ranking 2026: los 6 SUV-B eléctricos con precio final más competitivo tras ayudas por debajo de 30.000 euros - Highmotor",
-      "published": "2026-12-07T19:20:58+00:00",
-      "summary": "Ranking 2026: los 6 SUV-B eléctricos con precio final más competitivo tras ayudas por debajo de 30.000 euros&nbsp;&nbsp;Highmotor",
+      "id": "a3cd3d65064f",
+      "title": "Toscana suicida, l'Asl approva il marchingegno per uccidersi - La Nuova Bussola Quotidiana",
+      "published": "2026-12-06T23:13:26+00:00",
+      "summary": "Toscana suicida, l'Asl approva il marchingegno per uccidersi&nbsp;&nbsp;La Nuova Bussola Quotidiana",
       "sources": [
         {
-          "name": "Highmotor",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcFhoaG5sYzJkRXdmQUd0ZUhCOWRsckdZVDkwSmVCVFFFbGswOHdLVVlNZURiVUJ3M2E4bWNrRnRCWV85cWI4RjhYdWlBOWliRzR2c1pLczUtRDJPUUM1TkFrSFdaZ19uUzE0QlZDX3E0U1JucGRVNnFVXzVTcTBHUHd3QXBPWFZtTU8wcElyLVRhdndWd3RyaGJoMEFXSXRmaThWd0pJODV4SS1uTTBwOEZLS3ZEZkJZUkZ1aG1iMmFpN053SUZ1UUdJNkVVQ3VHdHdVRXRIRUxicTVxRVE?oc=5"
+          "name": "La Nuova Bussola Quotidiana",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbGROa1hkdkcwdDRzMXZlTWxsXzZfRmpwZ1IwVWVlc295dW55STZzZjVjU01JSlVvVTZUWVZaaFZxTmFXZWtTdnNXWEIybjlRSmlJWUFkOVFiTGI5aGJ2LTN5NmRiUE55cHk4RDhHSGpQdzM2OVh4dXpMNWxWdmRpWTRCWWFDYXdvT2c?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "tetraparesi spastica"
     },
     {
-      "id": "19a5ff4570f6",
-      "title": "Harry Potter Season 2 & Beyond’s Release Plan On HBO Max Clarified By Showrunner - IMDb",
-      "published": "2026-12-07T18:30:43+00:00",
-      "summary": "Harry Potter Season 2 & Beyond’s Release Plan On HBO Max Clarified By Showrunner&nbsp;&nbsp;IMDb",
+      "id": "1cb3e8c54b3b",
+      "title": "Giornata internazionale delle persone con disabilità, Tomasiello: “Sogno un mondo inclusivo” - Radio Pride",
+      "published": "2026-12-03T17:20:58+00:00",
+      "summary": "Giornata internazionale delle persone con disabilità, Tomasiello: “Sogno un mondo inclusivo”&nbsp;&nbsp;Radio Pride",
       "sources": [
         {
-          "name": "IMDb",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zLW1CQ2Q2RkhjelRhS05adFI3dnFJX1ZvRE95R0Z3SFR4czFIQlR3MndBODNIWS1uaVJqbU80T0NxZUV3Q3ROMW5kSEFTX1NzSS1ONURSSi10ZEdBWDNfbmlKc1I?oc=5"
+          "name": "Radio Pride",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdVJodXRzbWJaYlZXTGZ5eWZzTHluZ0k3TEdBR21FUEc5dDRUc0M1V1F6V3VxWDRxN01TZW1TMTZaNlpzRmI0OGp1dFF0QnhEc0FpQW42SXV2OWY0MGxJT3ZsblU1WkVsX1o4UWxHb1JNb2U4UFdCdU9tNU5pWUlMRE5oRURzbHF4ekhIVmVuZ3hxb29HVllzd08zbmJUNTRxZkFVQl9IaE9zZG10WWxCTFphaks0NEdY?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "tetraparesi spastica"
     },
     {
-      "id": "4aee7465a364",
-      "title": "Plan de Corones, a lezione di sicurezza sugli sci coi Carabinieri - https://www.tv33.it/",
-      "published": "2026-12-07T17:40:57+00:00",
-      "summary": "Plan de Corones, a lezione di sicurezza sugli sci coi Carabinieri&nbsp;&nbsp;https://www.tv33.it/",
+      "id": "b9023a48c0bc",
+      "title": "Disabilità, basta stereotipi: «Strano ma vero», lo spot che sfida i pregiudizi arriva in TV e al cinema - Il Messaggero",
+      "published": "2026-12-02T10:06:46+00:00",
+      "summary": "Disabilità, basta stereotipi: «Strano ma vero», lo spot che sfida i pregiudizi arriva in TV e al cinema&nbsp;&nbsp;Il Messaggero",
       "sources": [
         {
-          "name": "https://www.tv33.it/",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGVKU21WZEE2bG5sREE1RlhZZFczR1VBcVc0WkhVVzY3NC04bzRUXzV5RHhqcVBoSW1NWnNtYVExR2d1RWF2b0pPb0FoQWRhUVBfM0RnMlB5ZGdHRURxeEVrNXFvVmdzRHdVdFFPRE44NFVtUXlua254dlRvX2lVZUNFdXAtSlhFb0drZmd5UF9rRTQ?oc=5"
+          "name": "Il Messaggero",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUW9DZEh2MUNLakp2QWV5bUlsT0hsNERnaFh6ZEFaWDIxVGpGUEFuUmxpWHc1MzVQRjhsYWxoVXV0blVVR29oX2ZZZmUydzQ1RjNrN1dmakxRTVdfQi1LMGRTS2FtX2x3UWJNak4way1xbEJQRk1IODdEM0xuU29iQU9ZbGZEWm95b1ZCRmJ1SkEzM3huOVpJX1JBcktyMWvSAZsBQVVfeXFMTm1WTndMTTlxd19zLXRqX2s3Z3VCY2RTNmlyb3dRTmZweUF1TWVSOGlibEZKR0s1cXRUa1pzQ2RxOXJaZUZzYUY0X2VkWGc2WmhrdjF2MXZtZkNHX21vV2JrZmRRMDQ0VTE2aXU2clBYbWxJUFlDSmlwbGowSy1mQ1NTQjR6OE01Q3lCRTVBNUZKYmlVT3pGOHV5Rm8?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "tetraparesi spastica"
     },
     {
-      "id": "5deccf1b5376",
-      "title": "‘The White Lotus’ Six-Season Plan Revealed, Ending with a Possible All-Star Season! - IMDb",
-      "published": "2026-12-07T17:05:07+00:00",
-      "summary": "‘The White Lotus’ Six-Season Plan Revealed, Ending with a Possible All-Star Season!&nbsp;&nbsp;IMDb",
+      "id": "8afb2a1dceb6",
+      "title": "\"Showreel\" approda in TV e al cinema con \"Strano ma vero\". Firma YAM112003 - Touchpoint News",
+      "published": "2026-12-01T17:01:05+00:00",
+      "summary": "\"Showreel\" approda in TV e al cinema con \"Strano ma vero\". Firma YAM112003&nbsp;&nbsp;Touchpoint News",
       "sources": [
         {
-          "name": "IMDb",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CMUNkeHFVaXNidWFmTlF3XzBTUVhJTlhEdkZCQkxyVDNPX2tJNi04MkRSajJyUTBvQTZOa3VlT2ZkSVc0c0ptbnlaSHRaMmw5TWRCb25MSzlyMlliX1hiamxGcGpjazg2REE?oc=5"
+          "name": "Touchpoint News",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KS0E4M2RIcXVWc3BHMnhlTFpFeUR3LTI2bFJhRkdnYjIxakhPUS1iU0NIWC1fZTZlMkFycEFkT2IzYXBYaW1uZHNybVFxQkdMMGVqREhIeThmUQ?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "tetraparesi spastica"
     },
     {
-      "id": "f8215a3df42b",
-      "title": "Plan d'acziun cunter criminalitad organisada - Radiotelevisiun Svizra Rumantscha (RTR)",
-      "published": "2026-12-07T14:01:39+00:00",
-      "summary": "Plan d'acziun cunter criminalitad organisada&nbsp;&nbsp;Radiotelevisiun Svizra Rumantscha (RTR)",
+      "id": "254b1c835263",
+      "title": "Serie C, gli squalificati per il prossimo turno - Tifo Brescia",
+      "published": "2026-12-08T13:15:00+00:00",
+      "summary": "Serie C, gli squalificati per il prossimo turno&nbsp;&nbsp;Tifo Brescia",
       "sources": [
         {
-          "name": "Radiotelevisiun Svizra Rumantscha (RTR)",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDlWSHgzWEZoNm1ReHBxWW5DQWdhS3p1Mi0xNmV4eFdLMlRaRGhITmpPREFfck9jcWFmSFZRZTQ4WHdQempTT1JsbGZSVGpkXzdYOVhMOXkzMnFjaXA0U25zMlZhdDMyYmVkaVFZMm1DX01xQVQ5Sks5aXJPOUJTOHVBRll0cVpIOENzMmUzUFV1R01IR3FEYlQ2RjE3Q2locDBvM296OA?oc=5"
+          "name": "Tifo Brescia",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQlpXd2ZCcGRCNzBnMkRaME00MkZyZ29NZWdsaTAwa3BTM1ltTTdodnJvS2RnVTJtWFh4b3d5cm5QcVV2SFNYb1QyVTdyYzcyRGRXX2dGNU1ZYzVCS2J1cVprdjBUUXl4T1M5RC1fOTkzRXh0ZkFSaVlxNUVRREFxejNWdjI3MlFXbHlSYzFB?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "tifo"
     },
     {
-      "id": "24513caa007f",
-      "title": "“Bad Plan”: Dave Ramsey Criticizes 59-Year-Old’s Social Security Claiming Strategy for a Simple Reason - TIKR.com",
-      "published": "2026-12-07T11:05:34+00:00",
-      "summary": "“Bad Plan”: Dave Ramsey Criticizes 59-Year-Old’s Social Security Claiming Strategy for a Simple Reason&nbsp;&nbsp;TIKR.com",
+      "id": "5cbb1a14e2fa",
+      "title": "Tutti contro Chivu? Cassano lo difende: \"La partita di Frosinone l’ha cambiata lui\" - Io Tifo Inter",
+      "published": "2026-12-08T11:12:10+00:00",
+      "summary": "Tutti contro Chivu? Cassano lo difende: \"La partita di Frosinone l’ha cambiata lui\"&nbsp;&nbsp;Io Tifo Inter",
       "sources": [
         {
-          "name": "TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS3VQbmZvVEFLM2NGZ1hxSVBzNXFyQnp1UlpLNWpkbmlzZk1LMTNycTEydEVxSllxTEYtR3ZWanphUXNiUWgwN2VYak5Eb2g3cXY5N1oxMHprbG5VTWlVQmF3RnlkeEJESS10QmdmNm5oWUxZYzlUTFNLM2lxY01jcDFNZUN2bDNUaGxDUGFpbTkyaWl2eTl4Vm1DVWdIcEtpd25qU2lQdjVuVkpwVTFMM21pMmRWUEIwU1JKbDYyV1A4c1pEbHc?oc=5"
+          "name": "Io Tifo Inter",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHVXUER3QVU2aUhKbUVZYjF3bUVKOENpSmM0Sl9lS1hXbVROb216WWkzQmJ2dDBkcWlXenl1ZFd6ODdSNHpCaVdTbkYyT29CUHRucWxQNVBtQ0RsQXljSy1LS2pFcWxzelVqeUd3cmNKTE5MaWthZldIdXV2Rk5hYlFUVGtybXZXMUNCT1J1a0kxREhHbVlQWFplRGVmU251aEp0RE5ucG5lN3RUQ1NlZ2p4NA?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "tifo"
     },
     {
-      "id": "1993c388d63e",
-      "title": "Ex Cariplo a Bonaria, il progetto \"Vita Nova\" in finale ai The Plan Awards 2026. Tutti i dettagli: nuova terrazza e piazza verde - CagliariToday",
-      "published": "2026-12-07T08:23:17+00:00",
-      "summary": "Ex Cariplo a Bonaria, il progetto \"Vita Nova\" in finale ai The Plan Awards 2026. Tutti i dettagli: nuova terrazza e piazza verde&nbsp;&nbsp;CagliariToday",
+      "id": "e0c21cbd4206",
+      "title": "Inter, a gennaio serve un centrale pronto subito: la mossa di Marotta per Chivu - Io Tifo Inter",
+      "published": "2026-12-08T11:12:10+00:00",
+      "summary": "Inter, a gennaio serve un centrale pronto subito: la mossa di Marotta per Chivu&nbsp;&nbsp;Io Tifo Inter",
       "sources": [
         {
-          "name": "CagliariToday",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOem8zN0tnVHlpMk5pOFc1S244eEw3OFhWMXNaSWxFMjE1R050Wl9TazFwNloxSVpSbC1GbXl0c0w0ZVNhdnAxd0ZRd09IUWpPbWhRazFFTUN6dTJENmZlczVPXzl5RnJKRmdtZHRZdy1NNGhyRU1sbmdEUzEyMjZyc28wUFhhcHYyOENmWnI2V0N3TzI4VzFwajBKR3FpSWtSV21F?oc=5"
+          "name": "Io Tifo Inter",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3B4dUNZc0J0RXdqeURLb3A2UktuV0RYc3paTXU4SzJ1N1licjF2RXN0VDUwejYwYjhkOWQ1Q2xFcmVfRGJzQkFKTEZxOG1Va0x3aXY1YVI1UnkyRTBwNFVwclM5ZzkycWNfTFB2ZVZkeDQ3OF9SdE1RLWtZZXdzOVdZZTVKRGhxUWNjYmRGN191bmh1cUdXU2pNdlN2a0kxY1FDbm05YTU?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "tifo"
     },
     {
-      "id": "6d9d223f15c8",
-      "title": "‘B&b’ Early Week Spoilers Nov 9-13: Katie Drops Marriage Bombshell, Bill Begs for Mercy & Steffy’s Plan Blows Up! - IMDb",
-      "published": "2026-12-07T04:03:36+00:00",
-      "summary": "‘B&amp;b’ Early Week Spoilers Nov 9-13: Katie Drops Marriage Bombshell, Bill Begs for Mercy & Steffy’s Plan Blows Up!&nbsp;&nbsp;IMDb",
+      "id": "f76e6c473ce0",
+      "title": "Giro del mondo in solitaria in bici con il tifo di Eros Ramazzotti: “Bravo, dì pure che siamo amici” - la Repubblica",
+      "published": "2026-12-08T10:49:12+00:00",
+      "summary": "Giro del mondo in solitaria in bici con il tifo di Eros Ramazzotti: “Bravo, dì pure che siamo amici”&nbsp;&nbsp;la Repubblica",
       "sources": [
         {
-          "name": "IMDb",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oMnFfbTBQSXMyXzNlR2dqMjk3cVlfWWgzeTBNUExXY0pRUGp2WERsVnY1bUVKZ3V1NlljMF9BR3hBS2RLNFRELXVxU3FsbW5VT0ZqbVA4b205eHBBQndRbVlnUTI?oc=5"
+          "name": "la Repubblica",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONy1XZEdfT1EtaHVSRGpKMGlfSzdEZWNwY3dGRGUyV19CMTFUWjlGTzg5aG9iSTJMR0RqaDJNck1JN1BBTDFacjdWeUN1elNlRENrTm13czJxVmlkb1ZkQ0tNb1RuQ2JpVXh0aTFmVEtWOGR5dkd5czh1RFhfYTgyMHVldEVwTkczVm1hQ1NycUVqcHVzWjNfd2FnWXVEUl9wekdOVXo3S1JjUXh6c3Z0eEhn?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "tifo"
     },
     {
-      "id": "6e3ca0be053e",
-      "title": "Tuyen Quang crea un ambiente digitale sicuro per le comunità di minoranze etniche. - Vietnam.vn",
-      "published": "2026-12-07T03:21:01+00:00",
-      "summary": "Tuyen Quang crea un ambiente digitale sicuro per le comunità di minoranze etniche.&nbsp;&nbsp;Vietnam.vn",
+      "id": "1c485462280a",
+      "title": "Petrone: \"Cosenza, un ottimo pari contro una squadra forte\" - Tifo Cosenza",
+      "published": "2026-12-08T10:43:00+00:00",
+      "summary": "Petrone: \"Cosenza, un ottimo pari contro una squadra forte\"&nbsp;&nbsp;Tifo Cosenza",
+      "sources": [
+        {
+          "name": "Tifo Cosenza",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFllQkdCR0R0RFpCSlFDbDBDYmhKSUVUUTl1Q2N1UTJuYmpNZThTRkJpVUd5RzdWQ2RxNTNoVE1oUzhCSEJ3alJQVGVIUk5SUmNGOUYtZTFsQW5Ga3h0c2ZLMDNGMHVLV3hELTdlRkdfM0Y0dHRFX2xIcHJuNTg3WEhLeTVOVVNlYzdHbDdVNE1KcTRtQjE1MjZ3?oc=5"
+        }
+      ],
+      "query": "tifo"
+    },
+    {
+      "id": "3ad4d6b5d7b9",
+      "title": "Cosenza, Coppitelli eguaglia Alvini con 7 risultati utili consecutivi - Tifo Cosenza",
+      "published": "2026-12-08T10:26:00+00:00",
+      "summary": "Cosenza, Coppitelli eguaglia Alvini con 7 risultati utili consecutivi&nbsp;&nbsp;Tifo Cosenza",
+      "sources": [
+        {
+          "name": "Tifo Cosenza",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM2RKcTF6TWFiRmljeXF0cFRfLTBYVEFVdjRpZmpuU19QWlNDSWZuS0MwWmtHbUVzNV9YR1p5Slk3bEF0MkZzNk5ST0pqV05rblhrMGNfbVNBd1puaEd4N1djb3NKa01PaXF6YU9Ob1ZIRFdKOTdqYlJSTUFYb0t1bVl0R1gxRWNPQU43dHR0MTNXWnpkT3ZOYllISkx3WmNOTW5HWldkWmxTZE0?oc=5"
+        }
+      ],
+      "query": "tifo"
+    },
+    {
+      "id": "f9d5d0c4ee1e",
+      "title": "Chiesa in corsa per il Consiglio federale: i lettori tra tifo, tattica e la “maledizione” di essere ticinese - Ticinonline",
+      "published": "2026-12-08T07:00:00+00:00",
+      "summary": "Chiesa in corsa per il Consiglio federale: i lettori tra tifo, tattica e la “maledizione” di essere ticinese&nbsp;&nbsp;Ticinonline",
+      "sources": [
+        {
+          "name": "Ticinonline",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX3A5MWxWQzg1cjRIRHJwQXJILVJSTHJuc040b3RKbGtDaEVHUU5QOTB4NURZZVAwQjA3MTctblQzZERfRjl4R2hsQlBacy1uZnlQYzlGQmZjT1l6VXVDb0ZfRkJ0NXRpTnJCRkNoeUJsNGFsUkpHWGpuNzRlVEUyNEhSenVmV3JtaHJ3U2tsT0JpZ2R5dHBuWXRrMGtKdnRzTzF3Y0ZQMXRsdUpiamc?oc=5"
+        }
+      ],
+      "query": "tifo"
+    },
+    {
+      "id": "bf33a83fb4f2",
+      "title": "La partita del tifo (Entella) - PianetaEmpoli",
+      "published": "2026-12-08T07:00:00+00:00",
+      "summary": "La partita del tifo (Entella)&nbsp;&nbsp;PianetaEmpoli",
+      "sources": [
+        {
+          "name": "PianetaEmpoli",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QZW1nMHVLaGpFd3Z6T2s5RVdVeXJ2bDRybmxRckFNS3R4a3duNFgyeGloaUY2cTZzanB1ak1kdy1GVm9ydW4wTU8zcVBhNG5JVXJpNVhJYVZsMnlzVG9XV1hIbno0dF9iVWcw?oc=5"
+        }
+      ],
+      "query": "tifo"
+    },
+    {
+      "id": "7fa0994f3c54",
+      "title": "Samp-Modena, in campo e sulle gradinate D'Angelo cerca entusiasmo: \"Spinti da tifo incredibile\" - Il Secolo XIX",
+      "published": "2026-12-08T04:00:00+00:00",
+      "summary": "Samp-Modena, in campo e sulle gradinate D'Angelo cerca entusiasmo: \"Spinti da tifo incredibile\"&nbsp;&nbsp;Il Secolo XIX",
+      "sources": [
+        {
+          "name": "Il Secolo XIX",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc29TWDRGM2pyRzJ4ektENDVqVGlkV3ZSTVdRUTJUb0RiYjBCM3ZmRTRFUmFHUVJtY1Rod3BlQ2ZzZGtveEg2dTZ2UzV4aGdXN1djSUh5R0Q5bF9udE15LUhuaTFQUExIbnNJR3RUcFM1R1gwbkdQUlVXWXBiMlVYRDZkSVpNU0xXY1YtaQ?oc=5"
+        }
+      ],
+      "query": "tifo"
+    },
+    {
+      "id": "6d7aecf48d67",
+      "title": "La crisi spacca-Napoli, e sul futuro di Allegri sulla panchina azzurra il tifo si divide: «Brugge ultima spiaggia» - Il Mattino",
+      "published": "2026-12-08T00:05:03+00:00",
+      "summary": "La crisi spacca-Napoli, e sul futuro di Allegri sulla panchina azzurra il tifo si divide: «Brugge ultima spiaggia»&nbsp;&nbsp;Il Mattino",
+      "sources": [
+        {
+          "name": "Il Mattino",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbUlKMTl3UXJaaXRIRWNDTjVKRmxXOGY1SjVId25kNU5RT09SaE1NcFl1SXhNcU9kcDFhR2dJcVhHYVJDRUtfTTY4dloyRUlUZWViU3lUWTBFQW5pQk9KZjdaRkw3X3FER2VYdFdUM01JcHdPOENGZzR2OVJpQzQxT2tZZTd4N29DWHNnTzQtcVpHY21JUEhVYUI3T2ZyU3V3NEJkZVhUeGV4SVVEN3Q3STRoZnFDYXpnWXFINERjZ0JGSlNNdmxtWGoxa1p0OThMNk9DbFlyMzZPanlzeXgzTGtqbS1qZUFvdXJfMXVYblNxSTNQQXlJ0gHvAUFVX3lxTE5FeTZINFFLODNjbXNhM2NBdWpMaVI5cEJVeGYtWWxxa3gtT1BHR0tELXZiR2Z1b2NiaDVXLWtncHpXVmhlbWk0SEZBb0dKYzFhWElNcVU0Y21TZ084eno3aGFENWl0blY0ZVVtVDhHMThxSzU0cDRQd3RTS1d5UEhrNE1KY090MzF2ZXdjaGlEYV8tZnBUWm9PV1lWSnVxQWtwS0d1X2hsMUh5aTFoaXd1TFVHeXEtNy1TcGR5YlJiaUx6S2Z4dlJSQ3N2UkpXZ2hLNHBqRGRpdnVPLTEtN21LRDQ4Y1JKTTdmUnJWcmRN?oc=5"
+        }
+      ],
+      "query": "tifo"
+    },
+    {
+      "id": "97845211b897",
+      "title": "Video:One Health (Una sola salute): malattie zoonotiche-Manuali MSD Edizione Professionisti - MSD Manuals",
+      "published": "2026-12-03T12:10:09+00:00",
+      "summary": "Video:One Health (Una sola salute): malattie zoonotiche-Manuali MSD Edizione Professionisti&nbsp;&nbsp;MSD Manuals",
+      "sources": [
+        {
+          "name": "MSD Manuals",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWVNVQldmeEg0elFqdVQ3T21rcjNjMEotX0REZTFPVWNkLUVieFFKM3ZselhkajFKZUlBV1phWmJWUjBxSWtsZVdvTDF4VS1FM3NHOE92NWZZdUpiQ05JWGswNy1Mam55Nl9XNVJfTkIwRVZuQW9Kb2loTzk2ZXR4ZjluSkFwZlE4QUtBczVVb2RELTQxdl9kZEVGMXFaVzNiSUVmdjZ5ZWloM3lrNG0yTHNXYXkyRXN4M0ladmtqTzRDZWVE?oc=5"
+        }
+      ],
+      "query": "tigna del corpo"
+    },
+    {
+      "id": "24e1685484f2",
+      "title": "Virus delle zecche, l’allarme degli scienziati: si diffonde in Thailandia e Vietnam. Sintomi, rischi e prevenzione - Gazzetta del Sud",
+      "published": "2026-12-07T17:29:12+00:00",
+      "summary": "Virus delle zecche, l’allarme degli scienziati: si diffonde in Thailandia e Vietnam. Sintomi, rischi e prevenzione&nbsp;&nbsp;Gazzetta del Sud",
+      "sources": [
+        {
+          "name": "Gazzetta del Sud",
+          "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNMkRjRU9JbUJyNG45YkRIT0JlYWNfYmk0Y2ttMC1FWVpxN19kRHRKcG02U3AxZzNWVkNOR0JnUUNNQTNLWENnVjB4TGhwUW9uT3M0NThsT3dyS2lnVi00QXdMRkJveVFCTlNvT3RCeGZVT1pRN1JYRlY0dzFaVE8xa0lmNk9vUHUtUm5zZUVad3BLVi02dDBPVDZzVkdkOEpvd3NGcWU3QkdjWVFvdjZzWDdUbjI0cGdGRy0xNjg0aW1IeEczZlpvUEl4TGpMbFgxaElZdzJlTE45MXJqT05lWnpwV3hoZ3Q0UlpWdy1RT09CdzBRQzNkUng2NlRHbkhBTEFuMHhNdnpVd2NIdkdUVWRvWWhWSzFVRmtiX3NBNUVadmdxVlE?oc=5"
+        }
+      ],
+      "query": "trombocitopenia"
+    },
+    {
+      "id": "e29718086158",
+      "title": "Virus zecche in Asia mortalità fino al 36% | i sintomi sono generici non esistono ancora un vaccino e le cure - Zazoom Social News",
+      "published": "2026-12-07T10:58:21+00:00",
+      "summary": "Virus zecche in Asia mortalità fino al 36% | i sintomi sono generici non esistono ancora un vaccino e le cure&nbsp;&nbsp;Zazoom Social News",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR0w0V1AxcW9WMFB5dGhSN3lkQ1dnME92WklncG1fSzkxX1M0RUk2S1Q0b2lqYkdYaFVYekNXV2ROSXdWNnllM05zNjh1WW1kSmdkS1gtdS0taUZZTUg4cWhQZm5oMFQ2MkptSFBjNF8zM25ZeVM4RjBGdnk4ZTRDSUpVOTR3X0w4SlVCRFQ3WXZHekltRnZPdWFKSmROSzVsWnl1SVB4TEdHLU1ZMmlkVDhDM2t1YmFqT3hBREJOLU52SGJpWFFma3k3dkNrRXlMeEJYSFVzbG9OdnlacGNONEFXRQ?oc=5"
+        }
+      ],
+      "query": "trombocitopenia"
+    },
+    {
+      "id": "199c418a5d0d",
+      "title": "Allerta a Singapore per un virus delle zecche in espansione in Asia: tasso di letalità compreso tra il 5% e il 30% - Il Mattino",
+      "published": "2026-12-06T17:15:13+00:00",
+      "summary": "Allerta a Singapore per un virus delle zecche in espansione in Asia: tasso di letalità compreso tra il 5% e il 30%&nbsp;&nbsp;Il Mattino",
+      "sources": [
+        {
+          "name": "Il Mattino",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWng4a2w3NDFSMDRiUnhvY2stZlJ0MTBvb0RSTlVDUGhmMzAtS29uTmVjYnF0T1BTWDJZWjBVRjBqRW92bjFXTm43OUd4ODdlT1M1NUYxa2dfOWJaMGh0dDVvbjFKOWlLUVVvWlduUThscDM3Y0U1cTB3alZqTmdVLVByaHdBUDVZQ2h3T0dEZlhST3NMMElMeC03VmNRcHR6TkhFeGt3a09LVURFZ2pN0gGvAUFVX3lxTFBaeDhrbDc0MVIwNGJSeG9jay1mUnQxMG9vRFJOVUNQaGYzMC1Lb25OZWNicXRPUFNYMllaMFVGMGpFb3ZuMVdObjc5R3g4N2VPUzU1RjFrZ185YlowaHR0NW9uMUo5aUtRVW9aV25ROGxwMzdjRTVxMHdqVmpOZ1UtUHJod0FQNVlDaHdPR0RmWFJPc0wwSUx4LTdWY1FwdHpOSEV4a3drT0tVREVnak0?oc=5"
+        }
+      ],
+      "query": "trombocitopenia"
+    },
+    {
+      "id": "66b4157e39fc",
+      "title": "Nuovo virus delle zecche scoperto in Cina, allerta in Asia verso mete turistiche: cosa è l'Altnv e quali sono i sintomi - Il Gazzettino",
+      "published": "2026-12-06T16:50:53+00:00",
+      "summary": "Nuovo virus delle zecche scoperto in Cina, allerta in Asia verso mete turistiche: cosa è l'Altnv e quali sono i sintomi&nbsp;&nbsp;Il Gazzettino",
+      "sources": [
+        {
+          "name": "Il Gazzettino",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWVR1R2tQaHRjdEpwQkQzZVhGNVgwYlZqdlExeERrWjFLd2F4elRtTjBndU14NWZKeUVZZEJ2MUhSbVdLVG1tVUtfWlZMRmg1SzAtY0l0RHV4Q2o5Xy14M1B6SkFMSzZXMThldlF5MWZjakpReXJCbWxJR2ttTTA3ZlkyLXU5aldzdVhPOThnUGFfYjgwemx2U1NB?oc=5"
+        }
+      ],
+      "query": "trombocitopenia"
+    },
+    {
+      "id": "7469a58b84d0",
+      "title": "Virus trasmesso dalle zecche si diffonde in Asia, allarme a Singapore e in altre zone frequentate dai turisti - Virgilio",
+      "published": "2026-12-06T16:38:00+00:00",
+      "summary": "Virus trasmesso dalle zecche si diffonde in Asia, allarme a Singapore e in altre zone frequentate dai turisti&nbsp;&nbsp;Virgilio",
+      "sources": [
+        {
+          "name": "Virgilio",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSXlxYWlPdDhHNm45UFhmeEhXQ2dYSWljeUE1TFVfMUFPVjcwUXJrRVpxWVhUM1oxSWR2YkxKckxmYkNDVjFmVjJNQ3NkZC1wdWVTd0tNZV9kZUxKWkE2MjJTOHI2c2xmTDhsU3NVdjJJUDdJanktOG9MZ0JWUXFwWFNjVDZYZWI1bjFDUkl6M2tGN3IzWXFTMW45eUNodEtxcHRwQXFmS1dpUmtPYUhMbUtCX09hUVU4RW82VnVISXJFejFWanhLT1I1M0JIZUdmOG9jTDNzRl9ZbVpydk0zeVBn0gHnAUFVX3lxTE93UWlEclBkdF83TnlxNFFxWGN4YUpzMG9Va3V3bUp0TTYzMURHQmZabkFJdmFsd3BWYWM4YkdhcV8ySzZDVHdSZUlid1hoTmJvUklhVnpjUVlGZ05uaUE0cHVJbF9kWGhLWXVlZk9faVVmc2hDVUFJazk1TGJWb3lXbTVybnBJa2ZQNEd5MGh3WmUzS01zMmJzN3Ita2U1YWpESVR0QklTSmZmUWR2dklqRFpybkFGd1JEVE44eEhjRHN1VVoxSnZkc3RsbXhoeENXbTFDV1dXb3NLN3RrazNYNTc5WjJIOA?oc=5"
+        }
+      ],
+      "query": "trombocitopenia"
+    },
+    {
+      "id": "82562c98d642",
+      "title": "Grave malattia trasmessa da virus delle zecche in espansione | cosa c'è da sapere per chi va in Asia - Zazoom Social News",
+      "published": "2026-12-06T16:22:13+00:00",
+      "summary": "Grave malattia trasmessa da virus delle zecche in espansione | cosa c'è da sapere per chi va in Asia&nbsp;&nbsp;Zazoom Social News",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbk82bXZhckZVV3FyMS1oR3NEc1BzSDZLM3h4ZXczR2l2OUFiUy1IOS1pRV9Ib2pQTnJFNlM0OVBBSXl2ZHVrcmNCNUxQQ3Ftd2VVZFc2NmlBUUJNbkE4b1hQTm9jRnIxTGdlRFhyd25PdjVLdFRQZ3FhdGZMLUIwN2tpejQyb29qWkdqTjc4eUtKcGNuVzJqMnR6MHpzNjFtdkpyaWFrUVFIeldiRmJ0ZVJSSWwyWnZVWWJ2X3c0UGpnZm9keG5QMXlDbm1ybUQweTBBcEdLNA?oc=5"
+        }
+      ],
+      "query": "trombocitopenia"
+    },
+    {
+      "id": "166afa6f4fac",
+      "title": "Grave malattia trasmessa da virus delle zecche in espansione: cosa c'è da sapere per chi va in Asia - Fanpage",
+      "published": "2026-12-06T15:22:13+00:00",
+      "summary": "Grave malattia trasmessa da virus delle zecche in espansione: cosa c'è da sapere per chi va in Asia&nbsp;&nbsp;Fanpage",
+      "sources": [
+        {
+          "name": "Fanpage",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNjFJVkE5ZThWMDdYMlFzSGNUOEhCc243TnR5NmpucnpuMVFzMFQyQ3FQcWl3SGtaaFFqS0pYWlZiZzBoUmo0NXJHRGFETnM0b1N2VVljeGZUVnlpNTZZTF9lWTZwd2ExaFk3cTlGNU5kaXB0VUtSS3JiV2VacUkyenpTWG4yUUtmTVBfWjBnMnJrRGE0dGJmckJWZkFHdURsMWVPZGdVNnZBTFFGUndfM3FuOUZJaHNhQUJtUkFTd19LMl82SUExaVh1dG1sdWY3Q3lMWFJzREw?oc=5"
+        }
+      ],
+      "query": "trombocitopenia"
+    },
+    {
+      "id": "a97d14425f14",
+      "title": "Virus trasmesso dalle zecche, allerta in Asia: 'Si sta espandendo' - Sky TG24",
+      "published": "2026-12-06T12:22:49+00:00",
+      "summary": "Virus trasmesso dalle zecche, allerta in Asia: 'Si sta espandendo'&nbsp;&nbsp;Sky TG24",
+      "sources": [
+        {
+          "name": "Sky TG24",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSHJJdFcxTGtFdDZKN09Yc01PQzdJcDZpSUlrQi1EOTFhM2ZvWGdXejl0NngyOG5tUHhCZmpyZV9uMmxfd1RNTWNPbGljU1ROR1JhYzNRT1RoNWpkNTlmX0pHbng2ZXJ1dnVwUjRMd1NfX0pYYVkxMm9PR2pRZDZ6UGVJa2F6dw?oc=5"
+        }
+      ],
+      "query": "trombocitopenia"
+    },
+    {
+      "id": "225192177f04",
+      "title": "L'abitudine di stare seduti per 10 ore al giorno fa sì che i lavoratori d'ufficio soffrano di malattie comuni tra gli anziani. - Vietnam.vn",
+      "published": "2026-12-07T03:47:03+00:00",
+      "summary": "L'abitudine di stare seduti per 10 ore al giorno fa sì che i lavoratori d'ufficio soffrano di malattie comuni tra gli anziani.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQekpwTTFkSzNYaVE0YnRicGZfdTJxazVycnp5TXdGS2N0RXVqTEpyb1RaYjFPZldzU2MtczIxMGRuM0x0MENkdEx3akluZ21wVlpSRTZMQnJSOWRScVFTdjlIWU1teWpCVllQLWRQazZPRnlHeXc0bzVGT091UjhHckgzbU9FaThzVUFlNXcyVEtQSmJlQ3c?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeWJmQlN4M3RkcW8xNE41UEREbTV0ZXhQcGRPc3JNdTZENENYek9VcUxCNHV2NGFORGE5bW9LMUJBYmJqWWRaeGtsRHZiZUpCZlFIbkpPa3g2RUJGZlF2VVJqWFhTMWxFbFItUW5aMV9VRHVObGEtSWw1TDBFcUgzeE9OZlZ3WkpsWW9xM1JSTWU0YTl6WnpwOU9KRXJCMWJDaHg2amIwbDBNbjNfZC1xckd4Zw?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "tromboembolismo venoso"
     },
     {
-      "id": "5c9a1804aff8",
-      "title": "Abete (pres.LND): \"Venerdì il direttivo della Lega Nazionale Dilettanti per scegliere tra Malagò e Galliani\" - Tutto Reggina",
-      "published": "2026-12-07T20:00:00+00:00",
-      "summary": "Abete (pres.LND): \"Venerdì il direttivo della Lega Nazionale Dilettanti per scegliere tra Malagò e Galliani\"&nbsp;&nbsp;Tutto Reggina",
-      "sources": [
-        {
-          "name": "Tutto Reggina",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSldhZU5nTlhNSXlvODZJWVpzWVhuZG5qd0JnUnJUa2NnZ3JyTXYwTzY2c1pxbGZ5ZnBwd2IybjNKQ0k5aDZUVDdMRlRDdFJCeGJzUlFRWW5IakpUcW1kTHk4bGlGT2hJd1hhdzJQb0c3MGprbVdGeEFObUVFTUNjOUdWSHpWNEJGcEJaX19iaUJQZG1vcXQ2RF9NMVZjblVzZFJfYmZMdTBvbUpiYU9ZZWx4MVA5OXhPd09FZy1vWVNuUmYzZnpnUllwenowenZu?oc=5"
-        }
-      ],
-      "query": "PRES"
-    },
-    {
-      "id": "85ad2a9e8769",
-      "title": "Film in Streaming in uscita questa settimana: Bad Day, Savage House e le novità dal 7 dicembre - ComingSoon.it",
-      "published": "2026-12-07T16:20:00+00:00",
-      "summary": "Film in Streaming in uscita questa settimana: Bad Day, Savage House e le novità dal 7 dicembre&nbsp;&nbsp;ComingSoon.it",
-      "sources": [
-        {
-          "name": "ComingSoon.it",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSG1VR2FZZnY0NUdEeFJYY1ExSjZ4WTRJV1dfcnhCenFpbXlMemFKdkJQMDYzdnl2blZyMkNEX00zXy1XZ2UyQ3ZPdXBldjhDbGlQRFlqaHNDLXl1bVZvNjY2elBYOTdWMWtkNUVaWTA4XzRFM250OTdfSnprNWFhMnZHRUNZZlRaTmNMY09POTNXOV8xRFBhVnVFNTI1WFJCZkZTbFVxeGZOLUoxYnV2ZmM4VTFOSTRP?oc=5"
-        }
-      ],
-      "query": "PRES"
-    },
-    {
-      "id": "3bc7ca868be7",
-      "title": "Allegri: \"Futuro? Non decido io. Non ho parlato con il pres\" - Sky Sport",
-      "published": "2026-12-07T15:00:13+00:00",
-      "summary": "Allegri: \"Futuro? Non decido io. Non ho parlato con il pres\"&nbsp;&nbsp;Sky Sport",
-      "sources": [
-        {
-          "name": "Sky Sport",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa09LQ3d0LUZPOEhiWXQzamFaLTlLTllna3A4MmNhWWs1UmFsYlZLellkbWVkNnFOWHZtWDlsVzkxZnlPZWRnTV9qZGlFSWRuamxPMWVGWTVHaWhsc2JUSjV6Tm1hVkZJeUU2MnYwcEx4ZjBHTnRtUkR1ZXFscjFzaHRlMFVTOG1LbGZpeVk4UUZ3QXc3cE40YXlydE8tN1dmSTR1eHdZbFRrUHlYbFBQVUtsYV9UTHlrSGc?oc=5"
-        }
-      ],
-      "query": "PRES"
-    },
-    {
-      "id": "47f892b2d669",
-      "title": "Hexe: Il regno delle streghe era un altro film fino a pochi mesi fa? - ComingSoon.it",
-      "published": "2026-12-07T12:09:00+00:00",
-      "summary": "Hexe: Il regno delle streghe era un altro film fino a pochi mesi fa?&nbsp;&nbsp;ComingSoon.it",
-      "sources": [
-        {
-          "name": "ComingSoon.it",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFJ0SExFNGRPV0dZalpSdEl3M3VLNDlKR09vc0k2aWZGWGlDUEZ1ekluOEZ2bUxCS1pFY2Q4azctOHoyQ0xwVm44Umw5cjNCNnRqTktlcFU5WFB3OFFmTVFpYk02R0hFX2I4YXZPXzRMaFNDTktnWXZlMEVXaW9fVmoxWGItWXR6M1U4cS1uSTdlS0tmMmVpdmlHZU1vZmIwSmxmanlMOGEzMWd2N0RQdExjTQ?oc=5"
-        }
-      ],
-      "query": "PRES"
-    },
-    {
-      "id": "24b923e323b8",
-      "title": "10.000 a.C., Il Trailer Ufficiale Italiano del Film di Roland Emmerich - Film (2008) - ComingSoon.it",
-      "published": "2026-12-07T10:19:00+00:00",
-      "summary": "10.000 a.C., Il Trailer Ufficiale Italiano del Film di Roland Emmerich - Film (2008)&nbsp;&nbsp;ComingSoon.it",
-      "sources": [
-        {
-          "name": "ComingSoon.it",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vTUpQS3l4dGFqZFMzZWFFcksxYmd5YW4xVkhLajk5TTdiQUh6c3N1QWQwc1ZGS1lTSzJqVl9IX0hqR3FFUGZOc21xTGFDUXJHeTRMdDFPWUdHamV5U0daUXhSNXZfM3FZbzlWa3BuVQ?oc=5"
-        }
-      ],
-      "query": "PRES"
-    },
-    {
-      "id": "ae0c82b1abbc",
-      "title": "Avengers: Doomsday, La nostra video intervista ai fratelli Joe e Anthony Russo, registi del Film - HD - Film (2026) - ComingSoon.it",
-      "published": "2026-12-07T09:16:00+00:00",
-      "summary": "Avengers: Doomsday, La nostra video intervista ai fratelli Joe e Anthony Russo, registi del Film - HD - Film (2026)&nbsp;&nbsp;ComingSoon.it",
-      "sources": [
-        {
-          "name": "ComingSoon.it",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5emdvRl92RTE3WDI1TWNpYk95TDRaVFRGdlhFdVhIb09FRHU1bkZCQzhXNVBMb1JDZDZPcTNYSFRlZHo2d1Q2WVB1RGJNRzQ5TllUcHhuSExSN3I4OHNFaGowRlFUb05Zcy1iTWUwejhCVVF4YXpKRDhzVQ?oc=5"
-        }
-      ],
-      "query": "PRES"
-    },
-    {
-      "id": "83ccb1af5be6",
-      "title": "I migliori film in streaming di Amanda Seyfried, \"altra\" Elizabeth Holmes in You Can See Everything. - ComingSoon.it",
-      "published": "2026-12-07T07:00:00+00:00",
-      "summary": "I migliori film in streaming di Amanda Seyfried, \"altra\" Elizabeth Holmes in You Can See Everything.&nbsp;&nbsp;ComingSoon.it",
-      "sources": [
-        {
-          "name": "ComingSoon.it",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbzZGN1o2MjlPVkRWQnJMMFBPRTIweGEwSDgtQ3NuOWVoTFV1S2RhQk9FWFRDNFI5RkN6SU1RWnFlWDZVTHRPWDRWWlBVcUtoUkk2LTh0ZURudkpxNXlGX29OMjdTTDFWaVRrU2pkVUdsTXQtcVJyQ0JneldNQjZMUlBQemUxSGNnbkREa2k4ZTlEVF9FcTRZRGZ2VEFMcDY2ZjFqUFBzNllnV3NxcGx6ZG4ydkZxckhHbzhmbA?oc=5"
-        }
-      ],
-      "query": "PRES"
-    },
-    {
-      "id": "de3545a92f23",
-      "title": "Grande Fratello Vip, Marina La Rosa su Veronica Peparini: \"Ci sono rimasta male, si è fatta un film\" - ComingSoon.it",
-      "published": "2026-12-06T20:00:00+00:00",
-      "summary": "Grande Fratello Vip, Marina La Rosa su Veronica Peparini: \"Ci sono rimasta male, si è fatta un film\"&nbsp;&nbsp;ComingSoon.it",
-      "sources": [
-        {
-          "name": "ComingSoon.it",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUnFFYzVzWXVZNndQSnlJdWl2T1habFh5akMwNWlPWmprWHBhMlNwVU1DdXpXZXJOaDdTd3hCTWhXUXRIMHE1bjJCaUZobjFQdXJXRHFBb19ZR255R2YyZUFQZmZqTTVSZ3pSeUlyNmdfcHBzckU0Q2cyYnJIb09UNnJqM1plbFh5S3lxcTVEeU14M19OQ1ZGS2huSlVwM0REV3N1Wko5S2pQd0cyTW9vS1ZPMHNPdw?oc=5"
-        }
-      ],
-      "query": "PRES"
-    },
-    {
-      "id": "63ab192546d4",
-      "title": "Sir Perugia Verona 3-1. pres Gino Sirci, coach Lorenzetti e Luca Loreti post gara - TifoGrifo.com",
-      "published": "2026-12-06T19:22:49+00:00",
-      "summary": "Sir Perugia Verona 3-1. pres Gino Sirci, coach Lorenzetti e Luca Loreti post gara&nbsp;&nbsp;TifoGrifo.com",
-      "sources": [
-        {
-          "name": "TifoGrifo.com",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTWRNdUFPTi1rWlJUbVZZS1lhLVNEdTFhNmpJZmZfVDYxQW5TdjREd0FxNVZZQ2htUTBtMjJHREpqNkVaM0xqMWRVRVpoSkJvd184NGZ1RzFjbXBMX3JTTDBZLVdNaGRlVDJJQ3p4cW1fall6Y1VmMHZ3a0hnbEhMNWhURUtsX01ERTFMazRZWHk5RzEycU0wY1BaVFZTNy00MkVFZkpaVlVySk1rX1hUUVNpbw?oc=5"
-        }
-      ],
-      "query": "PRES"
-    },
-    {
-      "id": "af4a26c7b952",
-      "title": "Training Day: Denzel Washington improvvisò la scena cult e Tobey Maguire quasi soffiò il ruolo a Ethan Hawke - ComingSoon.it",
-      "published": "2026-12-06T17:39:00+00:00",
-      "summary": "Training Day: Denzel Washington improvvisò la scena cult e Tobey Maguire quasi soffiò il ruolo a Ethan Hawke&nbsp;&nbsp;ComingSoon.it",
-      "sources": [
-        {
-          "name": "ComingSoon.it",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSUFWRXpQT0FuM0pRYmxpaWFCQVJHVktnUTZhOTlZclVBUG9hOVhpYWtTakdRV0ZTcTB2ZXAxTU9wVHZCVlI4SERaa2hjME44SURYZTIwNkdocGxZSFk2bmE5cEdvcVBhdVJCWGFjYkgycHVUQl9lRUluOUxUQk5oTElRbWhmekZPUFh6Y1lTMnhWM3ZDTENVajZKbjk3c2ZFSXl5SVdCWWh2d2tkVENMbGh0WWFnd2ZVRkE?oc=5"
-        }
-      ],
-      "query": "PRES"
-    },
-    {
-      "id": "e60c2b4bcc63",
-      "title": "Lei che brilla nella battaglia, la recensione del film di Joséphine Japy - Cinemio.it - il cinema dal punto di vista dello spettatore",
-      "published": "2026-12-03T08:00:00+00:00",
-      "summary": "Lei che brilla nella battaglia, la recensione del film di Joséphine Japy&nbsp;&nbsp;Cinemio.it - il cinema dal punto di vista dello spettatore",
-      "sources": [
-        {
-          "name": "Cinemio.it - il cinema dal punto di vista dello spettatore",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaTNOSnVZaVN5MjJjMXlZVXdSRFZtY0VfLWQxV0FhUng2LW9TYXlTWUdrUHJYLXR0eTNuM0cxNG5HTWhySVZtSjg3UWtpeXU4VUdDSGtPazFndVQ2OF9QN2tYejdzMmFkeUQyVUdqa3pJV0pvVDVtZzFsaE9WdmtCZzMtZw?oc=5"
-        }
-      ],
-      "query": "Phelan-McDermid"
-    },
-    {
-      "id": "e0711de86232",
-      "title": "“Lei che brilla nella battaglia”: perché è un film da non perdere - Avvenire",
-      "published": "2026-12-01T19:02:00+00:00",
-      "summary": "“Lei che brilla nella battaglia”: perché è un film da non perdere&nbsp;&nbsp;Avvenire",
-      "sources": [
-        {
-          "name": "Avvenire",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObGVJMkJLVGI1SGhtSk41ZTFESThGUnBQWmFjbE5yVkFTUUh6XzktcnhROTFFQzZpYnpKek1ybWJwRjJqLXg2RVMzSjM2RS12SERfTFpSTmhUQjhhR2k4RF9FaGFCUENvSFd1OGNycGJDaTNCMnhjdHgwTUxGcmRXNEJNMkd4RC1aTFc4c3laSUp0cFpCUkhrUTVEQlN0THlfa0l4VUszdDg?oc=5"
-        }
-      ],
-      "query": "Phelan-McDermid"
-    },
-    {
-      "id": "002cf1c15cb0",
-      "title": "Lei che brilla nella battaglia - MYmovies",
-      "published": "2026-12-01T08:00:00+00:00",
-      "summary": "Lei che brilla nella battaglia&nbsp;&nbsp;MYmovies",
-      "sources": [
-        {
-          "name": "MYmovies",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04RGtXaEFWMEFmX3JmMGVsT01GTGNFSkp5TDNYS0NxcjN0aGtuV0c1Umg1QXc4RFhGT0pjSGNQVUZhcFM2WXNkZFFwSHJpTEQzSXIwWmVXcDF3UVFYNUV5ZlhMNUJjWmphdHZkamtHYzFVQ0E?oc=5"
-        }
-      ],
-      "query": "Phelan-McDermid"
-    },
-    {
-      "id": "3d6679d53fd5",
-      "title": "Dopo l’intervento all’aorta non recupera le forze. A 41 anni scopre una malattia genetica - Mondosanità",
-      "published": "2026-12-07T00:00:00+00:00",
-      "summary": "Dopo l’intervento all’aorta non recupera le forze. A 41 anni scopre una malattia genetica&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQjhMbnctSXNHa2Vvd256QXBmamJHQnZiLVJ5OGZWa0hKU1pwY2lOLXk5ZUwxekpLSm5uRW1jNnVaMS0ySkxWZDdNWmgzYl9oY2lsTUhuTGpyZ1pzUXlWNjF2M24xQzRJaFR1N2xLUU5obHNVR25USEJxNVU2Uy1fallRb2U5RzF4Z2RDVV91bVNmLUJ6QkZLYVprNlREdjg2ckFzVDVDYW5yVWlETUFqcUFURkFIWURjVmgtd1J0NVJYaFFlUFlQam1wYzN6UVZtVWZz?oc=5"
-        }
-      ],
-      "query": "Pompe a esordio tardivo"
-    },
-    {
-      "id": "fb0329af2e8c",
-      "title": "[RISERVA FFAA] Concorso 3 posti cuoco — EnEA (scad. 04/01/2027) - GrNet.it",
-      "published": "2026-12-05T14:02:58+00:00",
-      "summary": "[RISERVA FFAA] Concorso 3 posti cuoco — EnEA (scad. 04/01/2027)&nbsp;&nbsp;GrNet.it",
-      "sources": [
-        {
-          "name": "GrNet.it",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOblJWTDJwdnRZQlZlSEoxMHdWUXVXNTZJQlBWOHM5N1lvejVXZk9ncmU5dmE0NjRvVUx4X2tRa0NNRDJyNVhtaTFSQTlrZjY1YU9wVGk0NHpOMEw5Y2R0NU5XMVpEVzlJRDJaQ1FfQy1BcF9mTDNjRnpERklqNnN0MWRmYW4?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "797320826320",
-      "title": "[RISERVA FFAA] Concorso 5 posti Tecnologo — Universita' degli Studi di Palermo (scad. 19/12/2026) - GrNet.it",
-      "published": "2026-12-05T14:02:57+00:00",
-      "summary": "[RISERVA FFAA] Concorso 5 posti Tecnologo — Universita' degli Studi di Palermo (scad. 19/12/2026)&nbsp;&nbsp;GrNet.it",
-      "sources": [
-        {
-          "name": "GrNet.it",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUTBOMWF1NklZdHZzZS03Y2tkaE9MZUp4RnhSR0tvOFJNb2xSb2FWa2d2STdNUHZmb1R0TV9sZ05Kb1FiWHRDSmV2T2phZUtXVkdkNkJHd0g1MGR3QXpOeElublZscElVQXhsOW1YLWh1Skx5V3R3aEY5VUtDSXhnTEp1ZmFlUzQtY3RmakhqN2JfQjVRRHlZek5OUFVzcU9hQ2xjSTFOb01JYV9QWGpxRA?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "ca7337aff8f6",
-      "title": "[RISERVA FFAA] Concorso 1 posto Istr. Amm. Contabile Area Istituzionale… (scad. 10/01/2027) - GrNet.it",
-      "published": "2026-12-04T14:03:11+00:00",
-      "summary": "[RISERVA FFAA] Concorso 1 posto Istr. Amm. Contabile Area Istituzionale… (scad. 10/01/2027)&nbsp;&nbsp;GrNet.it",
-      "sources": [
-        {
-          "name": "GrNet.it",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQlVHenR0N1BDMUd5dU5EYlZTRXNodWJaMFBvY05ZZ0g2YjkyVlpVY21KRFpNaXlSWEJudF9BajFqbzNqd2VLdU1tMm1jOHZ3MFRiM0gtU1ItWmIyYkdfa1ZWWERMMGlSbUxQZkxnQ290cUoyWWlLQ1J1cnpuTGt2cHRnVGJEQ05LazJsVGMxZ3RiYnhXMEN0T2F5dUVUY0dHRUMyaDkwcHg?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "67049c8291f6",
-      "title": "[GDF] Concorso 1640 posti Finanzieri (scad. 02/01/2027) - www.grnet.it",
-      "published": "2026-12-04T14:03:10+00:00",
-      "summary": "[GDF] Concorso 1640 posti Finanzieri (scad. 02/01/2027)&nbsp;&nbsp;www.grnet.it",
-      "sources": [
-        {
-          "name": "www.grnet.it",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qSmwwWG81Z0dRdE90WGtsenRfSXJjc2pCWGZia1NqSURhX1Fsd2RnNGt3c2dMS0N4Y0dQMFV1Vm1ZZmplb2dpbzFoUkhWbjBNVUJGNmtBSGlNTVdsdDM3anFJUG5SMEZtbHFGYXdKRkxNRTRXZVZRT3h1ZDg?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "585f51956743",
-      "title": "[RISERVA FFAA] Concorso 1 posto Coll. Tecnico Professionale Settore… (scad. 02/01/2027) - GrNet.it",
-      "published": "2026-12-04T14:03:09+00:00",
-      "summary": "[RISERVA FFAA] Concorso 1 posto Coll. Tecnico Professionale Settore… (scad. 02/01/2027)&nbsp;&nbsp;GrNet.it",
-      "sources": [
-        {
-          "name": "GrNet.it",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZHBuejNwTjZfVmVWazRDLWxVVzJTX2h2QkxSc1hfM1c3SXVJZ1plMURWS0dWMTV6SWdIVERpaXYwSkpxcU5yclc0MVhvMFNIWnktTEQ3T3lWaUEyVXpEdWoyWFd0NFlZaWZ2RGdyTFl1dGFPSTBMaUVoOTY5dVZQMjJ1c3pwS0g5Q2N0QUpiMmtQTksxN2ZCenNla2NSelFBdndmZw?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "e130e58872da",
-      "title": "[RISERVA FFAA] Concorso 1 posto AGENTE DI POLIZIA LOCALE – Area degli Istruttori (scad. 03/01/2027) - www.grnet.it",
-      "published": "2026-12-04T14:03:06+00:00",
-      "summary": "[RISERVA FFAA] Concorso 1 posto AGENTE DI POLIZIA LOCALE – Area degli Istruttori (scad. 03/01/2027)&nbsp;&nbsp;www.grnet.it",
-      "sources": [
-        {
-          "name": "www.grnet.it",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPay1ZMU9iSVVBT3lRekpqenpEY3VlQjdwRVF1cWdfRHVyaXd2WjQwY1l4SlpNeUdvSGdTcTZ5RlJ0MDdVOXFqYlFScXNfMFVrbE5hTmEtYTdqTEFEZ0gwTjBSUzZ6MV8xdVhMZmhnd2pMaDFnUzNBaGhJOVNUYVFwaHpxY092LTNlV2ZtZFZxUTJ3OEZPbzhJeGVCNnlhTnFMNzhSeldpVG1aRWRnQlVWaTNGVkg?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "9360c3380d5b",
-      "title": "[RISERVA FFAA] Concorso 1 posto Istr. Amm. — Comune di Trivignano Udinese (scad. 04/12/2026) - GrNet.it",
-      "published": "2026-12-04T11:58:42+00:00",
-      "summary": "[RISERVA FFAA] Concorso 1 posto Istr. Amm. — Comune di Trivignano Udinese (scad. 04/12/2026)&nbsp;&nbsp;GrNet.it",
-      "sources": [
-        {
-          "name": "GrNet.it",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUVo5NmZ6SjdDZ2FTME9qYUZwQ2dBSXpnQTVXdEV2bWJtVWVMUzJJRzRCY2NMWGp1eFd3dHA1QTFlaTVCald1TTZXQ3NYd2JRTVdZa2dWYWtOWk9NYTQ0amZ3OVJHeUpkM0s0Ql9iQWxONHZ2d1c3VDBuNGtQSzNTLUV0MWFmRExmQU94NmdTZV8tSEFwY2tkT3RYaWU5bTlUYk9VYnBmLWI?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "6d8f30d3028c",
-      "title": "[RISERVA FFAA] Concorso 2 posti Istr. Amm. — Comune di Torri del Benaco (scad. 03/12/2026) - GrNet.it",
-      "published": "2026-12-04T04:27:32+00:00",
-      "summary": "[RISERVA FFAA] Concorso 2 posti Istr. Amm. — Comune di Torri del Benaco (scad. 03/12/2026)&nbsp;&nbsp;GrNet.it",
-      "sources": [
-        {
-          "name": "GrNet.it",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZU1BVklTOVZYdEo1Nkc2RVY2VzZJYjZxYS1RX2phUEZtbktqdkRmUEEyZTVfa2REdW5ERDJtbTFBaTdOOXB2YWFOUjlGQ0Z1VUFQNmVGQzJBOHdTcU5DaVB3N1BBUlJhUUdETEtPUmRDTk9KVk5QOEJORm54V1hra3N0T0tPM2pJeTMwMHV4U3FGNjAxVHJPWTg4RVAwQkh5WTNSbmNn?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "52e35200a3a8",
-      "title": "[RISERVA FFAA] Concorso 1 posto Agente di Polizia Locale (scad. 04/12/2026) - GrNet.it",
-      "published": "2026-12-04T02:32:19+00:00",
-      "summary": "[RISERVA FFAA] Concorso 1 posto Agente di Polizia Locale (scad. 04/12/2026)&nbsp;&nbsp;GrNet.it",
-      "sources": [
-        {
-          "name": "GrNet.it",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFlGdDI4UlpFNk4yelVrbUNDdTRfRDVDWFVqNEpOREJuVUdZbk9uMld0U05ySlRlVTNnbVFaVEc1VUN4c2tEbDkybDhtaFdEY2U1LUx6NHdLMjVfdGNHQnV2UEwwSzZyYzZ4clB6bU9fRENqYkZmVThFb2lBWGdpZWZtcUE5b0dzS3RQdWE2QkRiNVZmNkRv?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "d9f7625e4ebc",
-      "title": "[RISERVA FFAA] Concorso 1 posto Coll. Tecnico E.R. di IV livello professionale (scad. 02/12/2026) - GrNet.it",
-      "published": "2026-12-03T05:45:47+00:00",
-      "summary": "[RISERVA FFAA] Concorso 1 posto Coll. Tecnico E.R. di IV livello professionale (scad. 02/12/2026)&nbsp;&nbsp;GrNet.it",
-      "sources": [
-        {
-          "name": "GrNet.it",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWUk5YlB0NDVjTjRxMUVBdFE2WGk0d0tfSzJEVm85N0VfbGRGR3NtWjhUM2lGMWVuVWpuSEhBWWRUa0dMUDAtdWNENE5xY1dVNXVJelRLZ2ZHel90ekNkMXZSVGRiLUJCYkQ5MVl5RTJERnIyZ1ctSmdrX3ZXc19ZWThGbG9ySHByWXpJWjlvTURHMUQ0SmRFa0prVDJqdWE5RXBfRFU3VnlzcEd3dGRjYXhR?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "88d95a6c1451",
-      "title": "I tumori ossei nei bambini e negli adolescenti e cosa cambia nella ricerca - RomaToday",
-      "published": "2026-12-05T08:38:00+00:00",
-      "summary": "I tumori ossei nei bambini e negli adolescenti e cosa cambia nella ricerca&nbsp;&nbsp;RomaToday",
-      "sources": [
-        {
-          "name": "RomaToday",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMnpwWVlkOS14Wmc2Z0tlWV9RTFI4SjdrYmFfRlBtVExlbGpzdzA5NUxuRDRnd2t0a2ZJS2tLRVdMNnVqMXdCXzRTNnVsZ1kzdDc4cHcwTWg5TlJxQkUxaXBPZDYyU1JKaG42UkNzM0t1ODNqZU5IQng1SExVRzZGWFNPUy1kMzdQMUxLYS1n?oc=5"
-        }
-      ],
-      "query": "Sarcoma di Ewing"
-    },
-    {
-      "id": "75d827db92c8",
-      "title": "Bambino Gesù: nuove prospettive per alcuni tumori ossei pediatrici - Libero",
-      "published": "2026-12-04T18:22:25+00:00",
-      "summary": "Bambino Gesù: nuove prospettive per alcuni tumori ossei pediatrici&nbsp;&nbsp;Libero",
-      "sources": [
-        {
-          "name": "Libero",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX3A3b1NlYWV5a2VHREpTeUQycmRhM3Q1WFBubnVaODlZUVFwYnZJaVBZTGhTR1UwdkZBOTVvZUNNMWVDTkpOQlhvcmdkSl9kM1lPNWdCWWNrWEEzRk9DY0xsM25EbEtXM2lKZ2FkWWNRUmplMGp5N3VYcklFTFZRLUhvc1AtMFNmRE9DTEduOEZWekhfZExCNW5PQjNSUWZaaHdEODd1MHVqUQ?oc=5"
-        }
-      ],
-      "query": "Sarcoma di Ewing"
-    },
-    {
-      "id": "912e69491fb2",
-      "title": "Bambino Gesù: nuove prospettive per alcuni tumori ossei pediatrici - L'Unione Sarda",
-      "published": "2026-12-04T17:52:01+00:00",
-      "summary": "Bambino Gesù: nuove prospettive per alcuni tumori ossei pediatrici&nbsp;&nbsp;L'Unione Sarda",
-      "sources": [
-        {
-          "name": "L'Unione Sarda",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN0JZaURhTVlRdmxXY3FMNElDS29zYUY1NXB2aUZBXzBrY2d5NkUyVE1DNE5ER1ZMTFMxb1dvRTdVLWNnNnJhUlBSLXFHZm9UU2FQTXhoZm1IVlRIQk0td1JlTERqUENOT2QtRmFpclFRbFBwR2puX3lqRV9vbUxfQXBfVUdUbDZuTjRDNVRpMjNmYUlWc2phU2E3MU45M0ItS0VIb1NHOGtLSTNMeVVBaTBn0gG6AUFVX3lxTE5ELU5tb2pDY2k1blZIY1dNVDVZYU9EMlkweW1sVFhjWUlXc3RzRVFQRHkyX1ZsckkzSXRKdl9oWGdidGFlalRPRlduMnpkQVYzVjNkN1QySE5DWFB2MV9Ld09mWUx0U1plN3hNLU5RcDN1RmkxUzhJaWdjUGVPN1BGRXVmb0FaQ2kyY2dEcXdCbGNLSFY0MzN6NldxNXZ2VmNFLU90THRxV0UtM2ZhQlBPeUVJQlFtYVMwdw?oc=5"
-        }
-      ],
-      "query": "Sarcoma di Ewing"
-    },
-    {
-      "id": "fe28347eb934",
-      "title": "Car-T contro i sarcomi pediatrici: risultati promettenti nello studio preclinico del Bambino Gesù - AboutPharma",
-      "published": "2026-12-04T14:18:53+00:00",
-      "summary": "Car-T contro i sarcomi pediatrici: risultati promettenti nello studio preclinico del Bambino Gesù&nbsp;&nbsp;AboutPharma",
-      "sources": [
-        {
-          "name": "AboutPharma",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcHJfUC1pVjIyVVJpLUlDbVItUmlVMkM2YkxSalk0bmdRTDVFZzdVS1FhTDV4eTN3R1dENlZwd1U0Y2hkOWVSZ0lxRVNLNmtZRHdsWUZYRkJtVWUwelVzblBBSUI5MzloUWdFX0FLLXVyelFoRGVlS1ZRZC1IbU41R1hPbTRZQlhMTzZKQVFQR1VpNUtuS2tGRTMyRjE4S2lDenZoRXE4RlJuVWs0N1NJUnNwV0Z1Tkp1bDRBekpVQkdmVWpTaFJhZjJLVHNSampDRWNUMTk2M2Q?oc=5"
-        }
-      ],
-      "query": "Sarcoma di Ewing"
-    },
-    {
-      "id": "b82e15e5de56",
-      "title": "Nuove prospettive di cura per due tumori ossei dell’età pediatrica dal Bambino Gesù - Radio Roma Capitale",
-      "published": "2026-12-04T11:28:00+00:00",
-      "summary": "Nuove prospettive di cura per due tumori ossei dell’età pediatrica dal Bambino Gesù&nbsp;&nbsp;Radio Roma Capitale",
-      "sources": [
-        {
-          "name": "Radio Roma Capitale",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTVNjUzNjSWtYVnpkSnhDbnU0SUxXWmN5MDJXdTRpWkZMTVFIR3EtRXEwRWxtaUtoRUtUYWZXdE5HMjQ2TF9qaW13ZW5jOG0zeDcwOS1SUElNckhIUkVTbDNQR3R3SGkwclpKOE9KanN4RmRTUG9LSlYtS3ZJRURmdXByRmFRQWx1RHV0dG16dnpnTkxxTVh1Tno0Vlh5aDdCN0xCRkhpTjhJTEVVNkF4TTZad2szdHJucjhra2FZSjcxcG8?oc=5"
-        }
-      ],
-      "query": "Sarcoma di Ewing"
-    },
-    {
-      "id": "9aec72f5c59b",
-      "title": "Tumori pediatrici nuove Car-T contro osteosarcoma e sarcoma di Ewing - Zazoom Social News",
-      "published": "2026-12-04T10:45:09+00:00",
-      "summary": "Tumori pediatrici nuove Car-T contro osteosarcoma e sarcoma di Ewing&nbsp;&nbsp;Zazoom Social News",
-      "sources": [
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPblIteU1NN3h6N0t6TXJJYUNJYUJYNFNGRXcxNFBhakJoOFBfcHN6ZkpUVlRMaVhmYnFmbnBXRW9GeVU2R08waXFoYkZCSmtGdTlKOXhrcDExR0w3U3BVWTZIUk1ESzBBc2otLXBqWE4tUi0yTGpzMGg3aVdVbHFXNDExb2VtQnp0aEw0X3U4TU5na0pWdWJLbnN5ZXZpWlBadkZ6Xy1aOGxQT0t3ZTZUNQ?oc=5"
-        }
-      ],
-      "query": "Sarcoma di Ewing"
-    },
-    {
-      "id": "de21950ab2bf",
-      "title": "Tumori pediatrici, nuove Car-T contro osteosarcoma e sarcoma di Ewing - LaPresse",
-      "published": "2026-12-04T10:25:17+00:00",
-      "summary": "Tumori pediatrici, nuove Car-T contro osteosarcoma e sarcoma di Ewing&nbsp;&nbsp;LaPresse",
-      "sources": [
-        {
-          "name": "LaPresse",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYlE0SHBCVW5fSnlBQ1lsMnRXY2xqZnd4cnRDYWFzYTZkNmhmeXpOVk5sTF9sNWNzUE1JTk9uNEhZaVo3SGp0anN0RjRuY1lOWl9sYTVGZmNFcE04c2ltenVuaWw3dGhIcVZvaGY5cGdPYnlZQ0lONTFtTGdzVWU4WnZPajZ2YXhVbG1tb2FDUGo0MW9TSF93eTI3bjJGa2FPRlJvSGRxX0tRMkw2cUdqdHJBS1UxdW5hLXhB?oc=5"
-        }
-      ],
-      "query": "Sarcoma di Ewing"
-    },
-    {
-      "id": "aaa150dabe06",
-      "title": "Tumori ossei pediatrici, osteosarcoma e sarcoma di Ewing: come le CAR-T colpiscono HER2 - Sanità Informazione",
-      "published": "2026-12-04T10:00:00+00:00",
-      "summary": "Tumori ossei pediatrici, osteosarcoma e sarcoma di Ewing: come le CAR-T colpiscono HER2&nbsp;&nbsp;Sanità Informazione",
-      "sources": [
-        {
-          "name": "Sanità Informazione",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ1Q0b3M3Q0xlZVQ0dGFwbFhVQ1haRTdsTXlZMFVDbVFSZU9uQ2tZbGVGc1M2ZF93aW1qZ0hMZGRURThXa1hfbDZ2dkhoT0FadnhRc2dNODhLdW8zczFnUjFFQlpxa2hjc0NJMy0xNVU3cmE1QnZWV1p4cXJhVUM3Y2g3OHpVZnNUU2o0RnVOMHJLaHlTREprQ1p3aFNhTDc1WHNSeG1fc01iWHdhMlBrMm1rdHMwZw?oc=5"
-        }
-      ],
-      "query": "Sarcoma di Ewing"
-    },
-    {
-      "id": "b50b5ed9a42c",
-      "title": "Tumori ossei nei bambini, nuova speranza dalle CAR-T: al Bambino Gesù risultati straordinari contro osteosarcoma e sarcoma di Ewing - MeteoWeb",
-      "published": "2026-12-04T09:59:04+00:00",
-      "summary": "Tumori ossei nei bambini, nuova speranza dalle CAR-T: al Bambino Gesù risultati straordinari contro osteosarcoma e sarcoma di Ewing&nbsp;&nbsp;MeteoWeb",
-      "sources": [
-        {
-          "name": "MeteoWeb",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORzVUVUdWazV0Ml9MaEdpNHVYTjlfNzI1NHBZdVkybVdiSnVJeFdQWUlSd1cwRjMxR0lTODZhTkVNazlUU1laYkYzTkc3UXRLTlB6amdyMkpMUUNuRk9EbTI2RWVUSThxckVhZndBenl3eDR1OWFEYXFFQThfNEVncHdtd3NzZ3Vmd1NoVTU1eGpETE0zdVhtbWsyNHNrUzJtbUNLd1BLU05jZzRCajJNS1hpeUVUWHlhSl81ZjNWeXFMR1ZmdnhUaHVkYU5PblFvNFkxRE1MUDZHV3JvUW4xekFiblFuX3FNbGw3ZU1VaDQwTXh0c2NqSWJpbXdCTjhURnc00gGLAkFVX3lxTE9iZFZud2ZpMEVRX1d5aW4tUTE4UUVKUE5KTFNRUGVhbnJvRmVYbjRfaDFXV3BFLVo0MExqUzN0SHMzSlVmQl9vSVdsNnFsZ3dGNUwyUFpjcFl2U01HRy00dUNFdzRTejJhcjVMYlJyNzN0cHRXaDNMUEtXNFk5Smx0UjQwdDhyaXVjUUlrei10TDh5WHR2OWVIcDR1di1rZ2tFZlQ3VWhuamc1eVd2UjV4X2dtTVk5aUZlYUlUSW5IOVhyR21OYkg0ZS1QX0JvZkFSUVpTUkV5bXctVXZGd29UMmY2Yl8yZjkzSUctMnh5d0VZQXJxVS1CZnNkeG0xb0FRSy1JcXJzbzV5WQ?oc=5"
-        }
-      ],
-      "query": "Sarcoma di Ewing"
-    },
-    {
-      "id": "38af2a03b39c",
-      "title": "CAR-T anti-HER2 al Bambino Gesù di Roma: regressione di osteosarcoma e sarcoma di Ewing in modelli preclinici (Video) - La Cronaca di Roma",
-      "published": "2026-12-04T09:35:00+00:00",
-      "summary": "CAR-T anti-HER2 al Bambino Gesù di Roma: regressione di osteosarcoma e sarcoma di Ewing in modelli preclinici (Video)&nbsp;&nbsp;La Cronaca di Roma",
-      "sources": [
-        {
-          "name": "La Cronaca di Roma",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNFdMbmF5dTVRT25WWlU2dVpaQjBSaFAyN1NmeU5hTlZVZE9vNDJhYmxnRFBSd2tLWEY2cmw5ZUFTOTFYY04zcVJ6Si0zTTBvOGRGWjZsNVZoaDN4Q0dHMy1rd1lkVmFpOGVlQ2stZ1MzdDlEaEd4ZGY1NFlhcmdTU0ZjN2ZFd1I3Q3pkYTVEUVNFLWxkWi0zOWJNV0U5TTdtYndRZjRud1VwYTVva2xGWVRScmtQOGFaNTJaNHNjekpfcjdnYlB4Z3owS1VHakU0alBvR3RETFBOanNUYmtaTFJlWVVSVlAz?oc=5"
-        }
-      ],
-      "query": "Sarcoma di Ewing"
-    },
-    {
-      "id": "db9ec62663e3",
-      "title": "Ernia del disco, quando operare e quando no: il neurochirurgo dell'Asst Lariana spiega tutto - QuiComo",
-      "published": "2026-12-07T11:37:13+00:00",
-      "summary": "Ernia del disco, quando operare e quando no: il neurochirurgo dell'Asst Lariana spiega tutto&nbsp;&nbsp;QuiComo",
-      "sources": [
-        {
-          "name": "QuiComo",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM1EycnQ4dUZybTItbEI1MzlUcThFOUpOOWdVLVdzbjJKcllJZ3dKeVNDY3VKQWpkQ0tXdndRVG9NN21HUm84d2piaVZDWkV1blFSdzN2bXBpSl8tTGFRS28yY2ZUZXEtVXhPT0lRSkhlZnZjY1pUTXRnb215UkdTSXZ5Y3hCZnc2QlpUZ3k0WUNZLW8?oc=5"
-        }
-      ],
-      "query": "Sindrome della cauda equina"
-    },
-    {
-      "id": "2ccc669fe890",
-      "title": "L'epifisi e la melatonina: perché il sonno peggiora con l'aumentare dell'età - Mondosanità",
-      "published": "2026-12-04T02:10:29+00:00",
-      "summary": "L'epifisi e la melatonina: perché il sonno peggiora con l'aumentare dell'età&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWktOc1FzZk1veFVyRk5mLWpOWVp4OFpHN29raFg1QmhETXphU00yRjE3c0JpWkhWN2pJV0QwRDgwTEpldnVXT0Z4OVVZQ0VJVDJZa0NpWWFtbDZ5QjhOMGYyWk03VHl1MW9hMzlqSjZkRnZOM3h0UDI1Uno3N0ExXzlMYzd6cWpLRzVUejFDMzV2T3VLQUY2d24wSjcwVWJ2dFZJUG9aeUVqMlRJaWQyei1vb21GZmNQLWg5Y3E5U0xqNGJU?oc=5"
-        }
-      ],
-      "query": "Sindrome delle gambe senza riposo"
-    },
-    {
-      "id": "6c8817973ce1",
-      "title": "Insonnia, un ddl per riconoscerla e inserirla nel Piano cronicità - ANSA",
-      "published": "2026-12-02T17:19:00+00:00",
-      "summary": "Insonnia, un ddl per riconoscerla e inserirla nel Piano cronicità&nbsp;&nbsp;ANSA",
-      "sources": [
-        {
-          "name": "ANSA",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYzNOSVEzdC1mQUZ1ZGFiOHdqdjlHbEJZb2hoY0dWSFZvN0pWc0ZJN0hCcGRsZlBoQU5jSWdrV0dVX0pHcDlYY2JaSC1IRFhoNkpPdFBDaC02WnlKWDFiS1UzbkZ2dWRqWDFHZUtycEJyRi1QYS1FelZBUGZJZnJ6TVJqWmRzYXhPa09CTXI5ckwwd2MwbVVPMGhyX3V2S3lXdG9aeWx0UjBjT0hKcUlmbEhWSjF5QWNDOHVDekNMZTNoU0JmQ2xTcVVQUGNqbldjM19JaHZhOGJmSmhnY25qajI2VzhYQ1p4aEtMWjdTTlN3eXJTQkVN?oc=5"
-        }
-      ],
-      "query": "Sindrome delle gambe senza riposo"
-    },
-    {
-      "id": "929b7eb1eb99",
-      "title": "L'insonnia è una malattia, pesa sulla salute e sull'economia - ANSA",
-      "published": "2026-12-01T09:51:00+00:00",
-      "summary": "L'insonnia è una malattia, pesa sulla salute e sull'economia&nbsp;&nbsp;ANSA",
-      "sources": [
-        {
-          "name": "ANSA",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTHpLN0JBMnBWM1JvVE9iLUl5anZqSHNmWnJHNzdjdXNPN2wydVlwdUdUa2syX0hCcWNJYjZGbUxYal96ZzFJanV1emNOVTdqUVJMYlRFSnpPMHhNZnFYalo5SUQ4SUVSY04zbmVocDZSNGpGZjdReXNVcUJyVUlwQkt3bzNQeWR4ZHIyZnZZY1hJTWNfSWhfRGcxd21rRV91LWNfcG45cDlUQ19lOThKX3oyazFyWVc1YUp3amRqN3ctSlZZRllObVlObHBHU0NjX2NyNFpZNmxKMmVYdkJvVjVuNm5QeXNyZ3hyQ3NiX2xsNGpMZXNNWl9oM0Vhd9IBgwJBVV95cUxNR29RXy1XWFJCZTREOFg3WlJaRjNfaEtPSG8wbGNLdDZTeTFkczgwVk00bmkwb0VyM2YzSVRsZjFuUDgwOEJGY245aEVtNzJVSFpFRHpTT203TmRFQ3Rxem96b3RfY040SUNxSWJQYUt1ZG0zdEE2c0RDazFka2ZVRHptZm9Pemk5QS0talpTOEI0NFdINEdkeFdLWTBIdGhaRmNJa2s2c0EtdnZaLVVqVmlvb0lYZkVCUDQ1TFRaRUZQbWRvcDg5RHYyQ1phNUFoajVQSzJWSXRYU2piTk0xYXc1bWpXa24zYWFabW5nVUU3eWVPb3lVTlNTRDVXOGw3VF9n?oc=5"
-        }
-      ],
-      "query": "Sindrome delle gambe senza riposo"
-    },
-    {
-      "id": "b3486730a94a",
-      "title": "I Swear – È più forte di me di Kirk Jones (2025) - Close-up - Storie della visione",
-      "published": "2026-12-07T23:32:47+00:00",
-      "summary": "I Swear – È più forte di me di Kirk Jones (2025)&nbsp;&nbsp;Close-up - Storie della visione",
-      "sources": [
-        {
-          "name": "Close-up - Storie della visione",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wLTBNU2RSVnJGdEZ6MFVibjU4Vk9rSlFqaWNmS3FuOGJCWTNCR2dieVVFSXVJYVpoeVV5alpLRGgycjZkNlBPdGtlQ2JUR0tkNFItaXp4amgydFUyWmFNa1lUSC1mTTJVXzdOTVFJOXFneUkxalE?oc=5"
-        }
-      ],
-      "query": "Sindrome di Tourette"
-    },
-    {
-      "id": "e0bb62dccd82",
-      "title": "I Swear arriva in Italia: Robert Aramayo interpreta l’attivista John Davidson - Sbircia la Notizia Magazine",
-      "published": "2026-12-07T09:47:00+00:00",
-      "summary": "I Swear arriva in Italia: Robert Aramayo interpreta l’attivista John Davidson&nbsp;&nbsp;Sbircia la Notizia Magazine",
-      "sources": [
-        {
-          "name": "Sbircia la Notizia Magazine",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MVW9wMkJqNE9rX09XYmMtNVIydEE4OUdKV3gzd1VCeDFHcnBtN1FyX0JJMm5STWMzS0RuOGJfUXVxbE5Jc3hWbHVLbUwzTF9kcFJTWWF5X0FvQTRmdGgxaDVGbEVZOFkwTm9oMTVHc2pkaVI4?oc=5"
-        }
-      ],
-      "query": "Sindrome di Tourette"
-    },
-    {
-      "id": "2cdd2f282354",
-      "title": "Sindrome di Tourette: un film riporta sotto i riflettori un disturbo trascurato - Donna Moderna",
-      "published": "2026-12-06T19:04:10+00:00",
-      "summary": "Sindrome di Tourette: un film riporta sotto i riflettori un disturbo trascurato&nbsp;&nbsp;Donna Moderna",
-      "sources": [
-        {
-          "name": "Donna Moderna",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlpNcDA1MURjSzFJcmVfMmtBa3JkNlNvNzZvdHFGb3RHbUpPZFF1WXR5dXRBaVBJZmp5VXhkSXBBZjJmQUJyTVVQYWdtaXhaZlV5VWFxVnZrNGplQzRNblpRUlR2TmRDNHU0Q1V0Qk5wd045clNBNlRQM1lwVzZzQkxfVGJjcFpXeFJFQ1haVVI5cGJWUnJwVXNCc3NmRmNmRldhSFpwdHh4VEtFeG1fQkRqTS1RUEMwWm0xc2M1aWpQZw?oc=5"
-        }
-      ],
-      "query": "Sindrome di Tourette"
-    },
-    {
-      "id": "bddc1d8ee5a8",
-      "title": "John Davidson, storia vera: chi è l'uomo con la sindrome di Tourette che ha ispirato il film I Swear - Spettegolando",
-      "published": "2026-12-06T14:33:53+00:00",
-      "summary": "John Davidson, storia vera: chi è l'uomo con la sindrome di Tourette che ha ispirato il film I Swear&nbsp;&nbsp;Spettegolando",
-      "sources": [
-        {
-          "name": "Spettegolando",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNand2dXc0OXk4UDc3bTZMQjFKd1d0Ym5ZS19ISS1ORTZFU29NVDRQVENqZ3pRa2lOSlJBVDBxQ3pnNE1HbzVCMWpfRzJ6c3ZfeS1EQ09WOGlKay1NSEVIb3BCeDI1MFIzbzF3QzlQSWhtNDRITmY1RTlPSWNLcGNxOURkNmhuSjNmclFDNVdzaWw5VmlJbGlfNzNpY3hLSGZEejN1ZE5EeTQ4OEhvVUwwWEljTTgxbjZPZm85cjMzUV9qeHh6dzBGaVB1Y2E?oc=5"
-        }
-      ],
-      "query": "Sindrome di Tourette"
-    },
-    {
-      "id": "374d5c36a150",
-      "title": "Sindrome di Tourette al cinema: il film che insegna a non giudicare di fretta - Studenti.it",
-      "published": "2026-12-06T13:48:08+00:00",
-      "summary": "Sindrome di Tourette al cinema: il film che insegna a non giudicare di fretta&nbsp;&nbsp;Studenti.it",
-      "sources": [
-        {
-          "name": "Studenti.it",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMUlNNUl2SGpTUURiTE02U0h2Z1YyZTdCaXZVX2t0STBjdG1tNFVYM0c5RDBheTlvV1NoOGE4MENjcHIyYml5UUtkSnhDWjBWeHZvRF9Cb01UUEFjUkhLWDQ2RUVtMURmVDZwek5wZXNJcy05NFRTdUxfNWZMQWphV2plc0ItVmtfR29ReHhyZnFqa3ZNX1RLWGhremxtWTV5cWo5US1WNEI?oc=5"
-        }
-      ],
-      "query": "Sindrome di Tourette"
-    },
-    {
-      "id": "03063a0d7906",
-      "title": "Da Robert Aramayo in 'I Swear' tante parolacce da Oscar - Il Mattino di Padova",
-      "published": "2026-12-06T13:38:53+00:00",
-      "summary": "Da Robert Aramayo in 'I Swear' tante parolacce da Oscar&nbsp;&nbsp;Il Mattino di Padova",
-      "sources": [
-        {
-          "name": "Il Mattino di Padova",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVU9ScHRSVGwzVmJCa20yTE1SRjZiNHl2YVpzbE1CZHVzeXRyd09XR3VJTG84MUowaUtqTTZlbGEyS1gyOGk5ZENBVF9nWmFQV1p4RHVsaFQ5bWZ0VGdKMkFJcFE5bW5aUlcwZmxralc4UVlPWDV3TXBQTHgyTnJFbkdkaXdxcnd3V2xncS0tOUxlRkJFNjFsTlBRNU05Zjg?oc=5"
-        }
-      ],
-      "query": "Sindrome di Tourette"
-    },
-    {
-      "id": "554cbd5a6a63",
-      "title": "I Swear – È più forte di me: trama, cast e storia vera del film con Robert Aramayo - Spettegolando",
-      "published": "2026-12-06T13:16:04+00:00",
-      "summary": "I Swear – È più forte di me: trama, cast e storia vera del film con Robert Aramayo&nbsp;&nbsp;Spettegolando",
-      "sources": [
-        {
-          "name": "Spettegolando",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObV9NckpwUklOWWE0dzJ0T21ROHJIMHZkTnVvcVlFRThCZDU4a0hHTHQzZGxSRG9DdENPcmhDa2UyNDBIVFllNUcwNTAtWFg0MWdVbmN1a2lUT05YMmIweEk4ZU5lLUxZY3NfVzlxNnlmSEZvN09pbVZwTGZvc1huLVdrUExBQ3J4Y0ZBVWFacDljUWRfakZrV2VESzVPLWRFck5BYlY4Yk5vYUN1YWxoWG1n?oc=5"
-        }
-      ],
-      "query": "Sindrome di Tourette"
-    },
-    {
-      "id": "6bfcd036e022",
-      "title": "I Swear recensione | la bravura di Robert Aramayo per un ottimo film sul valore dell' ascolto - Zazoom Social News",
-      "published": "2026-12-05T07:27:22+00:00",
-      "summary": "I Swear recensione | la bravura di Robert Aramayo per un ottimo film sul valore dell' ascolto&nbsp;&nbsp;Zazoom Social News",
-      "sources": [
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWHIyRFBqV1FvSlNlZVg5X0xvM1BpaEFoUXdYTExHQldtZDFOb191cnZadVd2NnFpX1NGUWtKbnlnNk5MMmVkMmJqbDhVSXp3SmxFWUxFYWhWX2M5Y04tOExmRHVTX2RScl8zUkNnMHYwMHFkZWpxUW5vUEt3WnVlcmJCSl9XSTNHcURsZ2RfX1dGT0dRYlJLUV9VcHd2ZWJVSlpkTDlsZFpmNTUwRkx3QTUwdU91bkNNU2JUWHdmNS1CUFpHdElDSnhlUzI?oc=5"
-        }
-      ],
-      "query": "Sindrome di Tourette"
-    },
-    {
-      "id": "ecbe0a43e1b7",
-      "title": "I Swear, il film sulla sindrome di Tourette: Robert Aramayo parla dell'incontro con John Davidson - FRAMED Magazine",
-      "published": "2026-12-04T16:28:05+00:00",
-      "summary": "I Swear, il film sulla sindrome di Tourette: Robert Aramayo parla dell'incontro con John Davidson&nbsp;&nbsp;FRAMED Magazine",
-      "sources": [
-        {
-          "name": "FRAMED Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd1NYWE16MXZKdmZnT05kckZmeDJxN3UwbWpMcEtRdDRFTjRvMUFOSGpnRHQyd1d4M29zUHBWWkpfQ2ZuNmc4MG5Ld2NFUy1OR1hfUnhZZV8zOVdPc1ZzVWVtUnNQZjU2U3FGWi1TeHpTdFRQRWdzaVJ6RGtmOUhQRURBMWdBRGtTeklGMFJ2YVFCUUtCRUFPMnptWHBibEV3VUpVZE9zSElXLVVNaHJ6WGhqQURGTEJFVjFEUWdpRVBfVnM?oc=5"
-        }
-      ],
-      "query": "Sindrome di Tourette"
-    },
-    {
-      "id": "ed3387b0937e",
-      "title": "Le parole che John non voleva dire. La Tourette raccontata da I Swear - HuffPost Italia",
-      "published": "2026-12-03T16:30:00+00:00",
-      "summary": "Le parole che John non voleva dire. La Tourette raccontata da I Swear&nbsp;&nbsp;HuffPost Italia",
-      "sources": [
-        {
-          "name": "HuffPost Italia",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ01nUDVobVI2WnJNTFRGa3JNeldVM29IWFFUY0VXMUtUX3czajkzcjZidjZJNWxXM2JsM081bFhCaV9IZ19qaE51VlUxYV90QmFjeUptRmEzTzlpbjdNVDlOMnZwdEktMVZZSzNvdHBOT1hBNi1oM1F3ZWF1VDUyMmxmMWR3TXA0eUlQRzFFLVdfWnBYSlI0SDZiRFlob0lHS1lZeWg4RXZCU2pwbzg4djR5bmtVMklmcW4tYUhfSV90UjBzUXpFMWNPcVE?oc=5"
-        }
-      ],
-      "query": "Sindrome di Tourette"
-    },
-    {
-      "id": "1a526e73fbbc",
-      "title": "Sorrento, “I Swear – È più forte di me”: il film che insegna a guardare oltre le apparenze e a comprendere gli altri - Positanonews",
-      "published": "2026-12-03T12:16:00+00:00",
-      "summary": "Sorrento, “I Swear – È più forte di me”: il film che insegna a guardare oltre le apparenze e a comprendere gli altri&nbsp;&nbsp;Positanonews",
-      "sources": [
-        {
-          "name": "Positanonews",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWk5ENFVmcHJydFdhbDBSLTBHVkJ1MHcwZVkyVWRCdVhJbElDVE1iT3JMOVJvaUFDMXlfZGNCcFdXUWpXUExCNTVKbW42anoySkl2NWRFTGhqcUVlMFduRVplZmxEcXhGVWUzV20tNkdPWUZjQUMtSVVlRnhCWXZrRDluX1RPX0NsRjVFbE5MNkcyRFFOUUgtR1d0Qm9pU1VQVGVEVlk3S3RRbG9qdW41T3pYT3A3SlhZaHg3d2R3V0stdGlKaEYxdGRXb2UyS2VYMlhmM1RNT25ZajFQNTZCVl9pbVkzUHdCRUlJ?oc=5"
-        }
-      ],
-      "query": "Tourette"
-    },
-    {
-      "id": "99811658f714",
-      "title": "Capelli elettrici in inverno quando togli il cappello: come un semplice foglio di carta stagnola in tasca elimina la carica in 5 secondi - My-personaltrainer",
-      "published": "2026-12-04T09:43:00+00:00",
-      "summary": "Capelli elettrici in inverno quando togli il cappello: come un semplice foglio di carta stagnola in tasca elimina la carica in 5 secondi&nbsp;&nbsp;My-personaltrainer",
-      "sources": [
-        {
-          "name": "My-personaltrainer",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQWDIxZ0RQRHhITXNlSFBGUl9jeWRUZGNOTFdEQjVOc1hzT1ZnTjF5TWxTeXFMNWJ5a3FLb0U4QV9Sd193NnhqRThIcE5wTEpKQmdoTW9KSks0TkJudHNzN3p5MU1aazFjUUtHMHd4MlhuLTdqazV4VFJpQmNSbkhqUEEyMGtZU2JFelRUdEtLaF94Uk9HcnAtcjZaUGFaZUh2MFB3LTk4YU1KcnhyRG92Y2JMMDliWTNkOGFzSDlZS3lsUDFxVHFmOHRoaVZwTFhoWlp6dGlKQkhxNVVpakM3UjRVX0dkSkItZ3dTMUNQdUEySnBLVVVmTER3NjVfZUlFYnBVVTYzakU5NEk?oc=5"
-        }
-      ],
-      "query": "alopecia androgenetica"
-    },
-    {
-      "id": "4803b64a3f05",
-      "title": "La melatonina è l'ingrediente inaspettato con cui trattare il diradamento dei capelli - Harper's BAZAAR",
-      "published": "2026-12-02T11:40:24+00:00",
-      "summary": "La melatonina è l'ingrediente inaspettato con cui trattare il diradamento dei capelli&nbsp;&nbsp;Harper's BAZAAR",
-      "sources": [
-        {
-          "name": "Harper's BAZAAR",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT1A5eEtKLXREVTZEZjUxSG1EQkMzeU1aS1B2ejdscUg3NmNhX1d3Q1F5NjBRdkI5dkxkcldZMWd2cE5pcFZDMGxUaDVGNTMyWjNqNE1OOTA4NWVZYS1QS0ttUWZZVnpnSEdxWU1OcndyOEk5UExmLXZ4bVpYQkoxVDgzSVVYWDdnLTRkYV9XMmJ5YVpjSC00Q0Y5Z0NvQmRia2RibzNlZHlzUjRz?oc=5"
-        }
-      ],
-      "query": "alopecia androgenetica"
-    },
-    {
-      "id": "5bb0e070f0bb",
-      "title": "IL MEDICO DERMATOLOGO FRANCESCO TASSONE: ORGOGLIO DI CAULONIA E DELLA CALABRIA - Telemia",
-      "published": "2026-12-02T08:00:00+00:00",
-      "summary": "IL MEDICO DERMATOLOGO FRANCESCO TASSONE: ORGOGLIO DI CAULONIA E DELLA CALABRIA&nbsp;&nbsp;Telemia",
-      "sources": [
-        {
-          "name": "Telemia",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb25RTk5xelRFNjVqQ24yQ2liNlFVRjNVRmRvQ2dubmVVWDloQU9kS0RQVzY0ZGRNd0NRaWJQNDBYbTRnNWt2VXZZS3g1VUZDTk5pdm9BR3ktUC1NcTFzeENVcldmUFFtV1pERHdwTUExLXJCNWlZTXMzaFNXbDR6Z0VPeXZMdDVxUTBCV1hlOEx3UEJDWThtSEVsMHpiWWwyLWdv?oc=5"
-        }
-      ],
-      "query": "alopecia androgenetica"
-    },
-    {
-      "id": "41202cb8391b",
-      "title": "Pettine bioelettronico Detangle: topi di nuovo pelosi in un mese - TecnoAndroid",
-      "published": "2026-12-02T05:30:00+00:00",
-      "summary": "Pettine bioelettronico Detangle: topi di nuovo pelosi in un mese&nbsp;&nbsp;TecnoAndroid",
-      "sources": [
-        {
-          "name": "TecnoAndroid",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbWpEOFBJQzBrSllUZFB2QUVVbmF4bmg1elBPUjFmRnhGZVF4QXFwY3ZXZUdEdS04LU9hTzZxX041ZjVrRERfNmFZMDQ1M2dPVjNKWWxIa0lPYVkxN245cTlnNkI3UlY2aEwyTWwxZ2xhR21nbUxWZ3lCR3lOWHhZM2gtQXhQU0lGaDg2dG8yUWxLc1NNQ3hralppWHo0VlUwQWVsV0sydWo?oc=5"
-        }
-      ],
-      "query": "alopecia androgenetica"
-    },
-    {
-      "id": "e41459b41f0d",
-      "title": "Addio calvizie? Il pettine bioelettronico che rigenera i follicoli in un mese promette magie - Everyeye Tech",
-      "published": "2026-12-01T04:22:00+00:00",
-      "summary": "Addio calvizie? Il pettine bioelettronico che rigenera i follicoli in un mese promette magie&nbsp;&nbsp;Everyeye Tech",
-      "sources": [
-        {
-          "name": "Everyeye Tech",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT1pDWkowTDJxRnZOOENhT19CSUQtcFkxb3dHQ0VyUFBnZVhtdkZLdTVwY2dNOXJ2OTlUbU9wa0FOMlozU2lpaWFSRzlSNlZmRURZUThGbC1RWm14Tm9OU0tWWHdSMWNWeENVU3lCMzlPd1JWOWJhRGg1bkNVanhKejBVTXVZNGs5cThqMm1FUk9PVjEyVUdPRW5qZ0VkaFdRZXF6cjhtQkxOanZYVnNaYnU3Ym11dFlneWxNWjNB?oc=5"
-        }
-      ],
-      "query": "alopecia androgenetica"
-    },
-    {
-      "id": "3742cb653524",
-      "title": "Anafilassi, sei su dieci si sentono impreparati all’emergenza - MetroToday",
-      "published": "2026-12-07T14:25:00+00:00",
-      "summary": "Anafilassi, sei su dieci si sentono impreparati all’emergenza&nbsp;&nbsp;MetroToday",
-      "sources": [
-        {
-          "name": "MetroToday",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWs5MmhXMU9lT2haamNiR19fdU5MRmN3QzQ5WFktczFmNTdvRks0NWtNMVgxcmxmaVg0cWlEZUZ0RmZ6RkpFVmpiLWd0SmZUcTNEdFQwbUtOVEJqNi1KSV96NUlYVVhoQnpWeVZ6d2t2ZTFWNmZtUnd1UkxseEZBQlhKbXdXdF9tY3c?oc=5"
-        }
-      ],
-      "query": "anafilassi"
-    },
-    {
-      "id": "66954518c100",
-      "title": "Allergie e intolleranze alimentari: differenze, sintomi e terapie - RaiNews",
-      "published": "2026-12-07T10:56:33+00:00",
-      "summary": "Allergie e intolleranze alimentari: differenze, sintomi e terapie&nbsp;&nbsp;RaiNews",
+      "id": "88639553742e",
+      "title": "Nuovo farmaco per il tumore al pancreas, Berardi: \"Nelle Marche un centinaio i pazienti interessati\" - RaiNews",
+      "published": "2026-12-08T11:18:00+00:00",
+      "summary": "Nuovo farmaco per il tumore al pancreas, Berardi: \"Nelle Marche un centinaio i pazienti interessati\"&nbsp;&nbsp;RaiNews",
       "sources": [
         {
           "name": "RaiNews",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaHdKaER6NDI5SmpyaUlHenhrUFRVNTBjZ3puSWtqS25xSlhZYmk0VUdfZ0RVR0VYUUpQYk92WXFTM2F0ZVFrTF9NeDFSNlFlX1U3dEljdXF5Sm5mWUI5NHU2d19ZVGdGVExCelhDOWdTMFF0czcyVU5BOV9LMmxQQ2lodGVOU3VqcDd3eHZvTmt2X1VGS2xmMkJWWS1oN3N1SDNzb25lSGoxRVBDVjN4X2s4cm1YeXZjX0pwQ0drN3M5Um9WRklpbnI1S0pyZFhDUVlLVWY0QThJcDhnMFJpajBmem83ekt3ZGVlUE5rd9IB7wFBVV95cUxNaHdKaER6NDI5SmpyaUlHenhrUFRVNTBjZ3puSWtqS25xSlhZYmk0VUdfZ0RVR0VYUUpQYk92WXFTM2F0ZVFrTF9NeDFSNlFlX1U3dEljdXF5Sm5mWUI5NHU2d19ZVGdGVExCelhDOWdTMFF0czcyVU5BOV9LMmxQQ2lodGVOU3VqcDd3eHZvTmt2X1VGS2xmMkJWWS1oN3N1SDNzb25lSGoxRVBDVjN4X2s4cm1YeXZjX0pwQ0drN3M5Um9WRklpbnI1S0pyZFhDUVlLVWY0QThJcDhnMFJpajBmem83ekt3ZGVlUE5rdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQTE9zbkRwY1FqRkZ6WkNWNko1eWdlb3BmOGVVM3owclV5UXkzUGg5U1hxUkdabERyYjM2RWlYcDBBLVlKT1hzYTNGcTRLSklUWFhYamFIbDI1bUtXYmlYOXkwckh4ZWdpMXpnX2UzWVY2Vzd4c1FKWkNxLUhVZ01CMk56X3dPaXNuSVNRalZ3Y0lkOXBfRXpzcmdrbkMwclZsS3dTdzFOc3E2MnFpdUM4azdnX3JlMmhtM2VLZ0hTNXgtRHNvUFFiYjM2YnFZc3NDRVhMXy11RGYwcWdtMU4tRnNmXzc3SndMVmpmbE9ubWNoOTNqTVltbnRBc2hjaTI4cHBqRVpsTU5EQUROSXg1b3lIUlhOXzNIOWFhWmlR0gGeAkFVX3lxTFBMT3NuRHBjUWpGRnpaQ1Y2SjV5Z2VvcGY4ZVUzejByVXlReTNQaDlTWHFSR1psRHJiMzZFaVhwMEEtWUpPWHNhM0ZxNEtKSVRYWFhqYUhsMjVtS1diaVg5eTBySHhlZ2kxemdfZTNZVjZXN3hzUUpaQ3EtSFVnTUIyTnpfd09pc25JU1FqVndjSWQ5cF9FenNyZ2tuQzByVmxLd1N3MU5zcTYycWl1QzhrN2dfcmUyaG0zZUtnSFM1eC1Ec29QUWJiMzZicVlzc0NFWExfLXVEZjBxZ20xTi1Gc2ZfNzdKd0xWamZsT25tY2g5M2pNWW1udEFzaGNpMjhwcGpFWmxNTkRBRE5JeDVveUhSWE5fM0g5YWFaaVE?oc=5"
         }
       ],
-      "query": "anafilassi"
+      "query": "tumore"
     },
     {
-      "id": "eb5aec0f4b1a",
-      "title": "Intolleranza al lattosio e allergia alle proteine del latte: facciamo chiarezza - young.it",
-      "published": "2026-12-04T17:01:16+00:00",
-      "summary": "Intolleranza al lattosio e allergia alle proteine del latte: facciamo chiarezza&nbsp;&nbsp;young.it",
+      "id": "6b6c3414403a",
+      "title": "Tumore alla prostata, i dati Eurostat: Italia seconda in Europa per gli interventi “a cielo aperto” - Mondosanità",
+      "published": "2026-12-08T11:00:00+00:00",
+      "summary": "Tumore alla prostata, i dati Eurostat: Italia seconda in Europa per gli interventi “a cielo aperto”&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
-          "name": "young.it",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX1kzN0N6WDZRYzNWQ21Lck9pd1g2WERuZXZwRWRkeVNMcmZDbUxxa09PU05odFFhLVdVZFN3ZGF4WkUwV0ZIenM3UUNsNUdiYnM3eWNPVjJhWlpLUF9VZFBEOXRUSlI0ZmdiX1lFNmpXMmJkN0FlZlR2VUt2VEkza2FyX1pNTjFMUzVzdzVmRWJTZDlJeDBidA?oc=5"
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTkE0Z2lRTy1memswemVlMTduSmVJM0F1Nk1QRVg3Um5LWXJTd1VjSVdXZzJRYXZOOVhDMTc1LXA1aVRyMk5pLW95UGFIeGdaRTRiMUg2enNUM3doRjdBTDVxS3dUeUxQYkczZFFmNFpidkNPTW9UZkhOZmdWeXdOTTFJYWsxYkpoa0pubmZlRUhibC1BS0pKa3J3dGZ2dm1jb20wV1JmbHZaalByWDEzTThXVHpPR2lFRzZXeEE3cTVxWS1xSkJobHZkR2VJT3BYYVZaSmVUWW9FcXlFM21B?oc=5"
         }
       ],
-      "query": "anafilassi"
+      "query": "tumore"
     },
     {
-      "id": "0bb0af7b2084",
-      "title": "Mangia un panino con la carne e muore durante la notte: il sospetto di una pericolosa allergia provocata dalle zecche - TViWeb",
-      "published": "2026-12-04T09:20:00+00:00",
-      "summary": "Mangia un panino con la carne e muore durante la notte: il sospetto di una pericolosa allergia provocata dalle zecche&nbsp;&nbsp;TViWeb",
+      "id": "f6e334536bac",
+      "title": "Un alimento sano che mangiamo a colazione potrebbe ridurre il rischio di tumore al colon: cosa dice la ricerca - Mondosanità",
+      "published": "2026-12-08T10:30:00+00:00",
+      "summary": "Un alimento sano che mangiamo a colazione potrebbe ridurre il rischio di tumore al colon: cosa dice la ricerca&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
-          "name": "TViWeb",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTjY4em5BMVVKRmctaHZHVk9aNWxYU2xXa1JXVlpaNloxcERoY0V3YmtydFBwZFd0NWU2cFpfNHA5SUptRl8tSWFjOFIwZWxwejF0M2t6cFRXOHAtY0ZaNmE0cUNzdXNEbldUU0tmbzRibERqVnpDTnkxVER2RUtyMk9Da2NfZng3U0NMY3dNYnplSDk5ZG1sREhaQWhTVS15TzZuTFFlaXVyUjk0NnNGYm8zTm11RUNsU19tZnczUGdTUURlOUxXYXFNWEZMWi1KLUlEVHd3?oc=5"
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUURNUUN6dURqaEZ6TF9FTmtVS3RZelJtbTlBLUtRUXZ5enkwU2tmZVpWVmlTQW1JTF85RXF5MFh1YVAzRThPTXB1OHozeVhhOTc3MXZNOXgydWNKZDk2NjBjYUs5NzBtTDRjQVBBNWg1M3luZ2NERC1kVlo1V1BGbkc3ckk2a0Z2U0oyeVo0NmsyRkpTSHZrTXN1Ymd2SEQwS0JnSjdZRVo2cndEUVdIMjFuM2F5N19aMXhHX210aU9uU19ockdKX3BIUWRHcFdVSzNwVy0wUkZyRVNDMUdiRmJoeHNzSE5EMUlMS19lbG5Ydw?oc=5"
         }
       ],
-      "query": "anafilassi"
+      "query": "tumore"
     },
     {
-      "id": "00b0c32abed3",
-      "title": "Allergia al latte e intolleranza al lattosio non sono la stessa cosa: l'errore che può costare la vita - greenMe",
-      "published": "2026-12-01T16:02:47+00:00",
-      "summary": "Allergia al latte e intolleranza al lattosio non sono la stessa cosa: l'errore che può costare la vita&nbsp;&nbsp;greenMe",
+      "id": "47e5d5ec6dcc",
+      "title": "\"Fate presto!\", l'appello dei pazienti con tumore al pancreas - RaiNews",
+      "published": "2026-12-08T08:27:00+00:00",
+      "summary": "\"Fate presto!\", l'appello dei pazienti con tumore al pancreas&nbsp;&nbsp;RaiNews",
       "sources": [
         {
-          "name": "greenMe",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYkVPOERvRFc5YTdCdF96Mjl5dUswcVRYNDF6SHJBRHVOMHBfN09odUJOVGhQNEtkZUI0VHg5dzV3T1lfU3lEXzZrR0R6bkQwTkotcnVCdTRjSWV2OGdpNWNLMWJDU25qYWpqbHoydmt6bEJmb3RFd2lUSklwNWZFQ2JoUDlMX2JMdFNDMDRYNG45Y0luVlBJTUdkRDFQMXU3d3dTVHItWHBRUGowQ05kZENZQ0pQQ0tJR05feEFIaHN4N2pLTC1JbWEtTXlJWHpuc2o2eFhoanJOejJHWHhUalp6X1M3TmR0aEE?oc=5"
+          "name": "RaiNews",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOajBwRWFRQ2N0SGtYWEd6RmdreG9zZjEzbFNYOE1UWFpnVmJEOWppZ2tlV2tvN09SUmpHbFBaalc2c1FsUGgyV3QwTEhNOHhTYmlQbHFsV2VuSHJPTnpCeC1WOVJpZXliQjVtTW5EQnhuc2RwZm15X3FmRjFFREZqQmNFaEZ2NmFlSjhxaHY4N2VsMWpoWEVqWWhScXc1bmRJdDMxS2hTTkxZRnVxUlMzU2RBLXVkMFdtQTZOWXlwOG40VVN5M20zS3lpUklNVS1DUUttMWlMN2l4U193T1Fj0gHkAUFVX3lxTFA5ZEE5Ri1xSkZsZVpybEZGSXV4LWNaMDAxVzN2bzlKTF92SzN6dXNFSmxqMEptajd3WW84RDVsQ3dBTzg1aFVvSDZFbm1xSmVla3hBWFZvZEpEWngtZVJNMDVrLUhzYnJNa0RmUWlHSDd5emhHODItU25oY3hLU2FXX19Fb3R6NlJxN083WThrTDNnREdkU1N3QXJEcXZSckxlZlBRd2R0TFJnU29IVFFvcFJ5Wm5IUGl1V2ViTmRjSDZ5OWZxSU5DSnNGaGs1YW1KZDg4cENqLW1YLUVvZnZidGVZWQ?oc=5"
         }
       ],
-      "query": "anafilassi"
+      "query": "tumore"
     },
     {
-      "id": "2d1e72839702",
-      "title": "Cos'è l'allergia alle proteine del latte? Non c'entra con l'intolleranza al lattosio - Biomedical CuE",
-      "published": "2026-12-01T08:50:00+00:00",
-      "summary": "Cos'è l'allergia alle proteine del latte? Non c'entra con l'intolleranza al lattosio&nbsp;&nbsp;Biomedical CuE",
+      "id": "53d482d9e9d4",
+      "title": "Studio su quasi 60.000 persone: tumore del colon più frequente con geni e abitudini sfavorevoli - The Wom Healthy",
+      "published": "2026-12-08T08:00:00+00:00",
+      "summary": "Studio su quasi 60.000 persone: tumore del colon più frequente con geni e abitudini sfavorevoli&nbsp;&nbsp;The Wom Healthy",
       "sources": [
         {
-          "name": "Biomedical CuE",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRURUTjVnQ2RTY0hVMkhxSGV1bU1iNFJMbjcySmVWSmFsUjVIZzlENk8yaFNueVJVdTJ6dlJvdXo3dWZrTXNmb3dHZS1JQjN3OGpOM1gtb1M1NnpPNE1qWHZEb19QN1czRlhIdVZyUmJ1NHVzb1hnamZlQXl2YVNhOUtUcV9lNkFhS2YydGhHNC05VVRoaDJIM2tXMjdqcFFPUWZXMTk4d0NxMlFldFE?oc=5"
+          "name": "The Wom Healthy",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS1F0eTFjdGhrWWNaU3duR1IxaXFfMVFhVXp3aFZVcGp3VlhUYXhFMVNxTHRxME1SSDVyMlVTVzN6VExTQ0EtaDRkWV9iVHh4SnVkT0hQOHBPWnY1VFlyUzRIc1k0ZzJFSHBXY2FyZDM4Si1jTi11Y2NJejZzWVJqNWIzSTJyaUtybGVEbWVtYUJ1TF9MR2N5UThwQTlrbDBMV2J1VTF0Vkw2N041?oc=5"
         }
       ],
-      "query": "anafilassi"
+      "query": "tumore"
     },
     {
-      "id": "d436bc8cb30f",
-      "title": "I medici dell'ospedale Bach Mai mettono in guardia contro i pericolosi sintomi del mal di testa. - Vietnam.vn",
-      "published": "2026-12-07T12:37:43+00:00",
-      "summary": "I medici dell'ospedale Bach Mai mettono in guardia contro i pericolosi sintomi del mal di testa.&nbsp;&nbsp;Vietnam.vn",
+      "id": "51bba9857ed6",
+      "title": "Tumore del colon-retto, una traccia di RNA nelle vescicole del sangue distingue i casi dai controlli sani - Mondosanità",
+      "published": "2026-12-08T07:17:01+00:00",
+      "summary": "Tumore del colon-retto, una traccia di RNA nelle vescicole del sangue distingue i casi dai controlli sani&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPb0MzOW5aR2dBTzdnUHlKdFBhQ2VMelpzR0hucy1QWW9MRHJUY3dSdk5ZR184M2dWNVJHNHlJZV93dDdtU0JrWEh2RFJYcW5tZ1ZzX1VLX19xMzRXRHJpdnBpdEFmM1VjWTFsd3J2VVB3WDNnSG5jWnpZR0dFWG5DTnZZTXJrQ1ZEWThzMHlOb28wdWZvMU1HdkxoSV9EaGJ1VWVNZWRNOWNUNEM4ZlZ5a0Fuek11R05GR1Z4V0k1cl91VEE1ZWNCTC12a0swVWR5dkdlVzZVUzRBOE9NOTg2a1pIUm5wSGNyZHdadTBFeGszOFY3Mlo4?oc=5"
+        }
+      ],
+      "query": "tumore"
+    },
+    {
+      "id": "e5c45592183c",
+      "title": "Tumore al seno, a Novara uno studio su una nuova terapia dopo l’intervento: a chi si rivolge e cosa sappiamo - Mondosanità",
+      "published": "2026-12-08T06:00:00+00:00",
+      "summary": "Tumore al seno, a Novara uno studio su una nuova terapia dopo l’intervento: a chi si rivolge e cosa sappiamo&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcU5mTGRNRVpLX2JNcV9jNk4ySFZLUzVCNUF2dW1KVDFNdGF0RFR6R1VjQm9ySlJTYzhBVGh6LVloUVY1OTB0R0lWc1pqeERmTDRWSV94S2VrTkExTVEyVVV6SkVwOVB1UmVhRFRkMnVpRmdNT2t6MzZ4cUhGNFZnV1BRV3JscjRGLXFfNFpqOW02alI1ZXpVSFZIR1FtMzlkZ0pMWVhjWE5fcTFmWG9KMGt3SDdOR3M1RTM0Qk8zR3NuS3hiY2o4cjBsRTA2NENSU1JMSUVlRnV1aFZqRExxS1dtdm5lNzJpVVpYMQ?oc=5"
+        }
+      ],
+      "query": "tumore"
+    },
+    {
+      "id": "0d84e865b227",
+      "title": "Busy Philipps, il tumore al cervello scoperto per caso a 47 anni: la risonanza che oggi le restituisce il sorriso - Mondosanità",
+      "published": "2026-12-08T04:23:48+00:00",
+      "summary": "Busy Philipps, il tumore al cervello scoperto per caso a 47 anni: la risonanza che oggi le restituisce il sorriso&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNS2ExU1l4eTIxZzVEaGljWGg5NF9RTjMxbUY1TTFVWW52am5EUE5oNHJ0UVFkS0s1QXJmdkpDNGRQS1VEdVBlTVZuamdac3hZUWZEcFFCVUVnM3dUWVZLdHhhcll6Q1BHMWlvZUM0eXBUc1MzdjhaNVNkZUdZWGlGbWZxS3NqMUwtYVdMbHJJX2xlc1BRZTlPZWloWGNNZXVPTk5zcXNMaXB2eHM5b0g1WmpMTzJIR3I1ZmFraGNPc25JNWZhdTkyNGpIMURBNHZoeVhnT3M2U0NwNWpEUTZGZ2tfb1Nrb24waGxiYk8xY2RnVkxqcEVwY1hUcldFUmc?oc=5"
+        }
+      ],
+      "query": "tumore"
+    },
+    {
+      "id": "12b48f62c47e",
+      "title": "Fibre e tumore al fegato, nel sangue una «firma» molecolare associata a una minore probabilità di sviluppare il cancro - Mondosanità",
+      "published": "2026-12-08T03:00:00+00:00",
+      "summary": "Fibre e tumore al fegato, nel sangue una «firma» molecolare associata a una minore probabilità di sviluppare il cancro&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQOE1kV2hDSzR2TEZRVHdhUVpBbWhlTTZiWFphNHE0UVhlSVM1LXJjWnh0bTR4Um5oTktBMWNwSFdnQ2VVenBVSTFyYldmRWVOdDVoWkctc0ZHZUg5U1JWMlBPRGpDUWJrYkpMVndoZXpIQTJ0T25zazJFZjR0WFl3ckNrMEZVZFpaY0NjTzFzNzZZWm1ZZm9JcDlGclUwX0pSeVM2OU5zamlpX2FfVXYyazdHMl9ESWRrQkd6OG0tOEk1MGlRNzBlZkhyc3BKZ29LSExrYUp2dWxjZHkwSVBuRUtUZHF5SjVXQU5PLTktcjlWdTdGRVd5aGhrWnhGYTBqU01GRWRR?oc=5"
+        }
+      ],
+      "query": "tumore"
+    },
+    {
+      "id": "683701c208db",
+      "title": "Tumore del pancreas, l’Asp di Enna invia subito l’ordine per il nuovo farmaco daraxonrasib - StartNews",
+      "published": "2026-12-07T15:48:50+00:00",
+      "summary": "Tumore del pancreas, l’Asp di Enna invia subito l’ordine per il nuovo farmaco daraxonrasib&nbsp;&nbsp;StartNews",
+      "sources": [
+        {
+          "name": "StartNews",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVXRoY0NHcGZ4a1FKTW40d2tmSUFuZEJNQUhNbnpLR3R5Y0g0bFRseUdHa01iOWk0S1NEQ3lKQmx5YXl1MjVRVUJTeHJ5YU1nb0JsN1RWeFpwXzhsc0ZkQnR2eVRyNDMwN01aSjZwa2g1NTNibTZKa1l1anBYb05qMi1nRGtHT2toam9HS2FNWXJEXzhndUhlZXotN0g0OUhBOWZGbHQwbk9wSjJCMHFlYl9xRzhTd2xxUmRUczZrWGpCclE?oc=5"
+        }
+      ],
+      "query": "tumore"
+    },
+    {
+      "id": "702316aa8503",
+      "title": "Dipingere sull'acqua dopo un tumore, il vissuto di un'esperienza - Mondosanità",
+      "published": "2026-12-02T08:25:00+00:00",
+      "summary": "Dipingere sull'acqua dopo un tumore, il vissuto di un'esperienza&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM09acnZXOTJ4WUtDU1NEcXI3V1FMc2hrX0g2dTRrOTA0SW95OHBuVVF0cnRuSlU5UEgwYnREaE5DSjd3WjlLLTFfSWRSRTI0ZlhIdmg2VEx6MjlXaXpDSXRHOEpIRk4zdEgyOGxxSGJTcXdMUnhfRUxEQUNfZzRIeTNnaEJVTXVXV0FCbzVVcGNncmdDdGdkQy10azk2OU0yT3pwdjMzZ0NOSVpNaTdNdEVseXJSMlNOWGczUXFZalA?oc=5"
+        }
+      ],
+      "query": "tumore ipofisario"
+    },
+    {
+      "id": "77ff0fba11de",
+      "title": "Cibo ultra-processato: effetti su muscoli e salute - Unica Radio",
+      "published": "2026-12-06T15:20:08+00:00",
+      "summary": "Cibo ultra-processato: effetti su muscoli e salute&nbsp;&nbsp;Unica Radio",
+      "sources": [
+        {
+          "name": "Unica Radio",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUWRoM2J5LVBTTFJHTUR2dlV6WEJSdzM2R3dhRjV1Uzc5OGhxc1I2aEk0djRxbmxqQzU4VlNDaFNfU2wySDJZd1RqNG5wOUd4djRFSkt5dDhDQ3dQNTdxQWp4TkNVSVVON2JhVWxTRXlCVEEyTGt4N000eDI3YkFnLVdDSUhHSktjYVhPMG9CdDNrcmIyczBz0gGXAUFVX3lxTE9RZGgzYnktUFNMUkdNRHZ2VXpYQlJ3MzZHd2FGNXVTNzk4aHFzUjZoSTR2NHFubGpDNThWU0NoU19TbDJIMll3VGo0bnA5R3h2NEVKS3l0OENDd1A1N3FBanhOQ1VJVU43YmFVbFNFeUJUQTJMa3g3TTR4MjdiQWctV0NJSEdKS2NhWE8wb0J0M2tyYjJzMHM?oc=5"
+        }
+      ],
+      "query": "tumori del sangue"
+    },
+    {
+      "id": "48093e9323ed",
+      "title": "Tumori del sangue: l'importanza della ricerca - RaiNews",
+      "published": "2026-12-06T15:06:00+00:00",
+      "summary": "Tumori del sangue: l'importanza della ricerca&nbsp;&nbsp;RaiNews",
+      "sources": [
+        {
+          "name": "RaiNews",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcjN5d0pWY29CWDFBODJJQm5GT0N0ZkowVndyamxIbEhPYXY5aklFdHRDUEFFMXBSZDNCZzE0M1VKSXZ6TmNJZmhhRnotVU02U01QTlY5Q1VQZFg1NE0xMVdwcFZ2aFVBVWZGSDZBWXI5aTNLeWhvZ2RQaFZQQnFPVDBOUmx5VHh5X25ZMXBOWi1JZHhaRnFxRXRLQWZkOTI4UDhwTGFScWdNUHFldkJhTHd0YlZSSHFGMHIxRzkzTWZ4TXcwYURnd2U0aEUyZ9IB0wFBVV95cUxOdUFHeFhuTVJyN19oYUJKdXFLZzYzX0lwLWZ6THBCWjFBM3N4ZVNVMHBieUZnQnFJNWJqZWFFLXhYUzZuTlhoWTRqN1Q2YVBqN3QwV2UtbUNlWngwOEdoUFlfNTZTZDdqWjZHeXRQLWkzU05YMmRmRmhITFFMWEhIWnJjZkJFYmRjSGVMMTRyc1loVkNWbUo2ZVVZR09NMHRhaGN0bWNvQUg4OG9xNm90cUlLdE0xOUNKcDczYWNJZTYyUjhaZ1VBd2NBYjJFX2laRjhv?oc=5"
+        }
+      ],
+      "query": "tumori del sangue"
+    },
+    {
+      "id": "3637dd87ed2b",
+      "title": "A Pinerolo: in via Chiappero trovi le stelle di Natale per sostenere la ricerca sui tumori del sangue - Come&Dove",
+      "published": "2026-12-06T14:30:12+00:00",
+      "summary": "A Pinerolo: in via Chiappero trovi le stelle di Natale per sostenere la ricerca sui tumori del sangue&nbsp;&nbsp;Come&amp;Dove",
+      "sources": [
+        {
+          "name": "Come&Dove",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQUM1WlJidWVwNTU4MnRITDg2b3JuMVdkNHp0MURWODQ4YlEyLUN1bWFfQ2NRcFlYREJNTUs4NWdLUXRudXBSc3NHVWhaQ0k5X3prQ0ZEYVZKWnNBbU96R1pNaU94VS00UUpFUU9MVTJfOTVMeDVLcjBnQzVwTV9hM3Z0dHNkZjJuQ1gtV2RmTDkzakFOOXN5VFVKU1JxbWRaejI1dzRTNXZJcklrbnZfc2JYOXlBUQ?oc=5"
+        }
+      ],
+      "query": "tumori del sangue"
+    },
+    {
+      "id": "07b0ba80c8a2",
+      "title": "Stelle di Natale AIL: dal 4 all’8 dicembre torna la solidarietà contro i tumori del sangue - RaiNews",
+      "published": "2026-12-06T11:18:00+00:00",
+      "summary": "Stelle di Natale AIL: dal 4 all’8 dicembre torna la solidarietà contro i tumori del sangue&nbsp;&nbsp;RaiNews",
+      "sources": [
+        {
+          "name": "RaiNews",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOU28xZ0lmVW9EZGEzODNiLTFJZFJQVWFhM3p6NDloZWVFMGtqeGdLeTktMFFrN09kczZWckVpLWc0T25FZE81cUlLSWhqTFA1N2YxNnI2MS1fMDVEYVoxR2gwSFZNazNjcEsxUzBzTDVlNS1ldkZ4VzZNS19SZmpCeUVGa1MwVjhLUmlodVdMNVQ4OHFrbUVlZWRucktCc1JzOW1INlp4TFBQd2pvTVBXZ1ZWUFpuZnpCMDlZLWQzNXBEU2ZkdTRRelVOLUpYSVVFb0VqZmxuX3NGTS1BNVZDZExWUjZlWExERFJXMXhZdW8yVXlPcEJwVFhwdUdIdk3SAYQCQVVfeXFMUHNkek56RU1WMmM3cTZyUmk3Rk1XdkhncHhJZXo1NkswUHhpcTlfNVJtWjk3WERyZ2hjQ0RERFNvMjlxaWxLcWhTaXJFVV9pRVgxcWpqVmtuVEdVXzlaNGFwdkxvZGxneVB3N1FOdldJUHBQdWhmQWJZMk1jZzZXM21XZlhCSUpFLVlkOVRIRWZSWUxfY1ZsaHhXTG1Ja1hJRDllRlRuOUJzMWZwN2t1aElTWUt1RldYSHhNY3U3RlNVVTB1SVJQUENBLWtDSEE1ZG5rLTQ1UEtJRUE3Qkw3VEpmbVN6MzQtenBHdU1EejFJZ2dPQ1ZReXd5dlhiUHBsLThGSzc?oc=5"
+        }
+      ],
+      "query": "tumori del sangue"
+    },
+    {
+      "id": "88fca4535df4",
+      "title": "Stelle di Natale AIL | dal 4 all’8 dicembre torna il fiore della solidarietà contro i tumori del sangue - Zazoom Social News",
+      "published": "2026-12-04T13:35:11+00:00",
+      "summary": "Stelle di Natale AIL | dal 4 all’8 dicembre torna il fiore della solidarietà contro i tumori del sangue&nbsp;&nbsp;Zazoom Social News",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWGhkN3ZxYWJxZ3J3Z1VtQllFck1sZlNQV0dLcDlzd3ZCczJpNTlSVG56N2pKc20tN3FEanFzZVJCYzd6WVl0eE9ueDR6bEhIemtXaGZsQmM2UUJMeVN3dUVDOWJya1FNNzdCSlkzZzc5U0o5RDNldElxZGNvdzh1T01vdDVHZjdvRjBIelVXMkxkZGpndVJncURiYmxmYWFSeHVKd05MRXdjTWdOV3RFZGhFUmNpVkJ3RHBMaW93VUNwd2kwOWQ4UjZFRGhHRWhTODdMX1lQT3RGWFk?oc=5"
+        }
+      ],
+      "query": "tumori del sangue"
+    },
+    {
+      "id": "904bd34d4b05",
+      "title": "Tumori del sangue: tornano nelle piazze italiane le Stelle di Natale Ail - la Repubblica",
+      "published": "2026-12-03T16:32:49+00:00",
+      "summary": "Tumori del sangue: tornano nelle piazze italiane le Stelle di Natale Ail&nbsp;&nbsp;la Repubblica",
+      "sources": [
+        {
+          "name": "la Repubblica",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbURZdWhXOUllaGlZZUd3aURZcWxmcmEyZm1NaDBTa1hnT1M3VEszcjFFVjJZdjM0LTNDblF0aEFHLW41elBzUnpOMkVVSEt6dDl3U1NJMHVCQ005ZzRuVnNoWmdvR1RCSlNzYVBNSE1qdHFrZThneEVTZmVGWk8teUhiOU92N1c2TURtaTVyajVpUUZnTW04YUZCS211NS1rT3U4RGE2blJqQzc1S25Ma3IyX0pJMEc1a0lna0VtelQ4QVBPTEtQUA?oc=5"
+        }
+      ],
+      "query": "tumori del sangue"
+    },
+    {
+      "id": "bc12cf398f59",
+      "title": "RAINEWS * SALUTE: «STELLE DI NATALE AIL: DAL 4 ALL’8 DICEMBRE TORNA LA SOLIDARIETÀ CONTRO I TUMORI DEL SANGUE - agenzia giornalistica opinione",
+      "published": "2026-12-03T10:00:22+00:00",
+      "summary": "RAINEWS * SALUTE: «STELLE DI NATALE AIL: DAL 4 ALL’8 DICEMBRE TORNA LA SOLIDARIETÀ CONTRO I TUMORI DEL SANGUE&nbsp;&nbsp;agenzia giornalistica opinione",
+      "sources": [
+        {
+          "name": "agenzia giornalistica opinione",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOEl2aTdaYkNWZjRrekNOYWZGak0wdENWSEV0dXRoSDRVYXF2NFBjSGIzeWtFRkRib1F5eDNnZlk2NE9mY25pRWZuWXczSmRiX1Q1T3lnZkczaEgxd2UwUV9MZzAtTy1MZ0lHYlVCMlhqZE9wTlA3V0FhbjFkU3JNUEZGMHI5b2VVQ2tzY1FZSWtHWWExTVVaR0FQcFdCc2tXZUY4d3NqbjEycnJINnN1ZkktWDFpRTRNX3BEejVUOFZpWTJOUFBDZGJ5UFNyQ2ZSblltbUVTWWpLQ3JRQkl6WnJNS0FfdDQ1V0c5ZERHRWg?oc=5"
+        }
+      ],
+      "query": "tumori del sangue"
+    },
+    {
+      "id": "e5252d2f937c",
+      "title": "Stelle di Natale AIL | dal 4 all’8 dicembre torna la solidarietà contro i tumori del sangue - Zazoom Social News",
+      "published": "2026-12-03T09:54:49+00:00",
+      "summary": "Stelle di Natale AIL | dal 4 all’8 dicembre torna la solidarietà contro i tumori del sangue&nbsp;&nbsp;Zazoom Social News",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHZ4UFhUdzhreE5GUmhoMk1mVVFlX1lwbEpDaFM0ck13UUF1cTN2VGI3TWNoY3NERnY3RlNCcXJ2SzhDQ3FyT3Z1R0htOVprUFd3c19fcGlZZDYySUV4R0dZdUZMZmdvYVJaczJyUWJVbFBPbXl0aDhwOTJ2ZmtuN25RZ2xGeWp5ZTZlTnBCLXNSQmpBZDdDSHh6X1RxQmlodlFCWDg1TFpGVS1ibG9OMkRXVU9HcTk5QU9uSHduakpSamkwc090aG50QQ?oc=5"
+        }
+      ],
+      "query": "tumori del sangue"
+    },
+    {
+      "id": "20feadb0e4fb",
+      "title": "Stelle di Natale AIL, nove banchetti nel Comasco per sostenere la lotta ai tumori del sangue - CiaoComo",
+      "published": "2026-12-03T09:00:00+00:00",
+      "summary": "Stelle di Natale AIL, nove banchetti nel Comasco per sostenere la lotta ai tumori del sangue&nbsp;&nbsp;CiaoComo",
+      "sources": [
+        {
+          "name": "CiaoComo",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcDNqNlFBX1VKSE45cUFCLTk3Q05XX0Y1VnpBVkw0RWZ2V2ZEU2hxSkg4czNiWldXNF85cTNxMV9iX3h4TVBDMnY0UG1UbmxHUk8zUjRqdER1WHpjeERVZTl0b01USnR5N2llcDBMdGtHRG9DX1poR28tZTNSaEJtYTZLbjlMZ3FSbHZJY21uektFc1c0ZUJ3Q29XSG9YeHRHM3ZxNnFPR2hmTVh5MVBYWkl4VmtMaXlheHVrNUlHS3Z1d21Yd2Z4LVNpTEk2dk0?oc=5"
+        }
+      ],
+      "query": "tumori del sangue"
+    },
+    {
+      "id": "36d2724d5bb0",
+      "title": "Rodello, la musica dei Mistral per la ricerca sui tumori del sangue: il concerto per l'Ail - Cuneocronaca.it",
+      "published": "2026-12-02T10:06:49+00:00",
+      "summary": "Rodello, la musica dei Mistral per la ricerca sui tumori del sangue: il concerto per l'Ail&nbsp;&nbsp;Cuneocronaca.it",
+      "sources": [
+        {
+          "name": "Cuneocronaca.it",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTDNJOTNYRmtVNGdvVzQ1bzNNaVVkbVlCaWRTWGJYQ2x6VWFHWFd0MGRHdGJCeHhfdEZjV280MVZDVUhYZ1lIc01abkhPLWFDWDIzXzQxTHRZY1hOY0RUQ1pGUHNaZTBtTktwV0JISW1aUmItUnl1MzItNEs2X3k1V196WHpjRzZ2TExCMlZhaXk0eHZCSVFnN3c2MlRiVnF5QVlXa0dfa0Z2TG1pVWp1cUpyQmpWaFFJajB6cg?oc=5"
+        }
+      ],
+      "query": "tumori del sangue"
+    },
+    {
+      "id": "9872365c94aa",
+      "title": "Secchezza intima e laser: la verità che non ti aspetti - The Wom Healthy",
+      "published": "2026-12-04T20:55:41+00:00",
+      "summary": "Secchezza intima e laser: la verità che non ti aspetti&nbsp;&nbsp;The Wom Healthy",
+      "sources": [
+        {
+          "name": "The Wom Healthy",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRlh4bmdOWVBfQUJncTd0UV9yaDNXZ1pIc2VyanNZQksyR2F6cHQ0ZGlEQ3NnMzNpNjJiRjdDN1FLcDlyNWFqTGY4el9xSWt3eDFHUzgydEFIUkdHc0lLb0hWMHRsUjNyM0d0bm90U0lFaEhmUmdvWFljMkY5R3RnMGk5WUZjZkJpS3NfYkRXZGNUcUtubDNEQmZBZ28xY3pYbHdv?oc=5"
+        }
+      ],
+      "query": "vaginite atrofica"
+    },
+    {
+      "id": "d58e699f2b21",
+      "title": "Dall’IA un aiuto per curare il bipolarismo - Zazoom Social News",
+      "published": "2026-12-04T06:19:15+00:00",
+      "summary": "Dall’IA un aiuto per curare il bipolarismo&nbsp;&nbsp;Zazoom Social News",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNclZlUWN2SlhlTUpHNkxWczNuOERLdjNtaV96V21PSFJuQm1IMjZobHlNVXVfM2FEMXFyUGI5VmdlN0xLMEtLVkZsUGxKOXRQLW1wQm5KV0w1alZESUJobUh0ZURNYjhHbF9GS2lCU2dqYlFVX3l4OEFJb0RaM1F6dnFZOHdhbU8zYXhReA?oc=5"
+        }
+      ],
+      "query": "valvulopatia mitralica"
+    },
+    {
+      "id": "9d7234907e11",
+      "title": "La Florida avanza nell'eliminazione di quattro requisiti di vaccinazione infantile: quali vaccini continuerebbero a essere obbligatori? - CiberCuba",
+      "published": "2026-12-07T20:47:02+00:00",
+      "summary": "La Florida avanza nell'eliminazione di quattro requisiti di vaccinazione infantile: quali vaccini continuerebbero a essere obbligatori?&nbsp;&nbsp;CiberCuba",
+      "sources": [
+        {
+          "name": "CiberCuba",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX3dIZTZmMTZPT0Z5MmdmbElXbTJxa1MyU1JFX1FneGpYc2lwNXg4Sk1RSWpvN0pBVktzcldoR1EwWjBhczFWWnNSdklGTjE0YlJwWGdRcGVtVVV2RjdNX0FVWnIyVW1lN01DcHRQM1RYdjVJemcyUHJRUXR1WENoZlNqckNlVEhiQ2VvSXZMcDh1N0IxcTYwal80YnZuRjFUWXdEZnZNTUVabEtUZnMwZGhmZEFWalQ0?oc=5"
+        }
+      ],
+      "query": "varicella"
+    },
+    {
+      "id": "5390cb0ae857",
+      "title": "Fuoco di Sant'Antonio senza bolle: quali sono i sintomi atipici e interni a cui prestare attenzione - My-personaltrainer",
+      "published": "2026-12-06T14:16:00+00:00",
+      "summary": "Fuoco di Sant'Antonio senza bolle: quali sono i sintomi atipici e interni a cui prestare attenzione&nbsp;&nbsp;My-personaltrainer",
+      "sources": [
+        {
+          "name": "My-personaltrainer",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVUpJY0lfQTh6UWp4cmpRMnJsdlBLTW9aS1MzVVlKQkU3UTN0NTRuU2tNWkRlN1ppM0ZyVU5neXpzQUluX3gyLXNjakhpanUtZ3phYXFBS05nTVV1dEE5QTdoSGtnTmNOeS1xTlhGdDd3bTZIdDMtQ1JGZ1ZQVTJFNzlJSFJTSnNBM0tTQWVteTVrT3l2azFYN0hLVURNZw?oc=5"
+        }
+      ],
+      "query": "varicella"
+    },
+    {
+      "id": "c689c1cafe1b",
+      "title": "Vaccino herpes zoster per anziani: tutto quello che devi assolutamente sapere - The Wom Healthy",
+      "published": "2026-12-06T12:20:41+00:00",
+      "summary": "Vaccino herpes zoster per anziani: tutto quello che devi assolutamente sapere&nbsp;&nbsp;The Wom Healthy",
+      "sources": [
+        {
+          "name": "The Wom Healthy",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONE91YVhJeXJkSnlZWFlmMjdnRXNfZGJaSUxpYm9ISUhYMUl6Smppb0tkd0R1S01YTUpISko4ZzM5dGNMZmxVTzVySzBmSzZqSkVVeThxaW1fcUk5Q0stbDFtNEROWTdjTkU4eC1xSVpZTmJ0aGtLWGVGUG51RmNyVUkydGptcEd4dDNLbUlzOWt6VlJGb2xVRlFRRFo0NG9zbm5MSnJhWlk5QQ?oc=5"
+        }
+      ],
+      "query": "varicella"
+    },
+    {
+      "id": "a7c00aeb8deb",
+      "title": "Fuoco di Sant’Antonio, il vaccino c’è ma lo fanno in pochi: i medici di famiglia scendono in campo - LatinaNews",
+      "published": "2026-12-05T17:04:00+00:00",
+      "summary": "Fuoco di Sant’Antonio, il vaccino c’è ma lo fanno in pochi: i medici di famiglia scendono in campo&nbsp;&nbsp;LatinaNews",
+      "sources": [
+        {
+          "name": "LatinaNews",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONFBMdUhyMG9YTG9NYXRsZm10Z0xycWtpV09USEZfX1hIOHRDWTFnTjBzYWxfNE02SV9JbTZ1UDB0Wkt0TUFaWWhrZktXWUlQckFxQVBoSU1UUlBjVGhub2FQRC14ZkZ6cmZqeGRBX0RhenBtbml0M1BKZzBqeGdLWDNZYTc1dXQ2VHZXZE1HNkZUeG1EV2w2MVdNaWRQcXdsdnlteFZDZ00ydFlrazhQclRhVDVOTmI4elNrV2hn0gHGAUFVX3lxTE05bkVtcUo1SUUzMHZ4WHUtWG5jMExRVWZlQ2V1NnVPY0hadmhIY3pRN1VXS1I2dVhqejZiTC0taUpmdWV5QmV3OTF2aEhCMnJwUXlibzRRcWE5WWRncDllaTZmSTUxVmtlbzhqeW1LMXFOSUZkNVRiS21qaEl3ZVBQWkFIWGxBMEc0WUZDM3JVUU9CS0NKMTJ4bThLenNBVjc4ZmlrWUI4VXZBRTVqVkxndng0NXdrVllzdkpZTzlJMVAyXy1Mdw?oc=5"
+        }
+      ],
+      "query": "varicella"
+    },
+    {
+      "id": "e11ea5c9931c",
+      "title": "Perché il Fuoco di Sant’Antonio sta colpendo le donne Millennial - Marie Claire",
+      "published": "2026-12-04T16:07:16+00:00",
+      "summary": "Perché il Fuoco di Sant’Antonio sta colpendo le donne Millennial&nbsp;&nbsp;Marie Claire",
+      "sources": [
+        {
+          "name": "Marie Claire",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVzlybTQ5VGxxUFVoME5rY0dzc3lybjdSY1ZqMGFYZXhyaHhEWW9oSjdhMUlQRjFIR3FoWkdwX3Vfc0NmOGRsVzJ2c1UzQURtdUd5Q2RjT3pYV0dMdFFJaDd3bEhkZFpNQzRmVVFmVVB3VVpZNGJ5eWN6bmU3MXJGemlyTzh3aXM3Ync?oc=5"
+        }
+      ],
+      "query": "varicella"
+    },
+    {
+      "id": "542692db7508",
+      "title": "Fuoco di Sant'Antonio dopo i 50 anni: quanto protegge davvero il vaccino dal dolore cronico e come i medici di Roma rilanciano la prevenzione - My-personaltrainer",
+      "published": "2026-12-04T07:55:00+00:00",
+      "summary": "Fuoco di Sant'Antonio dopo i 50 anni: quanto protegge davvero il vaccino dal dolore cronico e come i medici di Roma rilanciano la prevenzione&nbsp;&nbsp;My-personaltrainer",
+      "sources": [
+        {
+          "name": "My-personaltrainer",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNZTd6bnZIbVpWTHkzV01NdzlkdUpHSW1rWk1EMUZ4UDcxZzY3TUV5TVlXdVhUTG95NDdldHlJUkVZU3dhQ195Z3BLNEd4dUM4dzhtWEpnZkppcmY0RVBqWHBqcmtsOXFWb3NZcVI1UTdSOFFMSVg2dUhDMjFNd0tuWlZUa1RXMk1icjkzUTV1U2xkMGFSOVh5T2R3bmhNUjNnT1laQzFral81c2ZSUmFQUEFldzZNSHJFX1h0QmhZNGtrZ2JMMnFiVlhfLWxVQ1ZYeWk2WUhMRmxTdjdoNjNYTHhTSzd3SGtDZGxnR0hYRHlqelgyRFpoUUFvNWtfLXFBemtsV1Ezdzd1c0RHNVNjVFZR?oc=5"
+        }
+      ],
+      "query": "varicella"
+    },
+    {
+      "id": "94e4ecb787a0",
+      "title": "A 39 anni il virus della varicella gli sta distruggendo la retina - Mondosanità",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": "A 39 anni il virus della varicella gli sta distruggendo la retina&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN2dSbUdWd3hRRTdQeElvamk1VkRyVWtZWF9ldGIzcDBYYWFCYURhdkJPT0hjaEh6V0VhQllwWFZUcE9RcWV3LTNfSURjQW11dkVUbEJsdTRSX3pQSk1mTm0tY2Jzd1JNRUlLUHNDRzNmdkgtUGk5NEFlUlhZOVNMNkh4amkxNzF5WHFTdVY2bWE5WUtLLUtFV2xrejJNRTVSYkRIYkdNTVhmNTk3b0R4SDlpallrbzg?oc=5"
+        }
+      ],
+      "query": "varicella"
+    },
+    {
+      "id": "41fd449bf118",
+      "title": "Varicella negli adulti: non sottovalutate il rischio di gravi complicazioni. - Vietnam.vn",
+      "published": "2026-12-03T15:26:56+00:00",
+      "summary": "Varicella negli adulti: non sottovalutate il rischio di gravi complicazioni.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSTZqS3FsTHQydXNKV3JkZzF4SUVpT2xqd2pwQ1hia0drcmhrNGtCSDRSenN0Zmt0ekFHMlVjUm9STXZJRk01eFBLWFFvckFwNUpMMGJrdzZCU0pIN1BuZUdYYWFlRzlUQjZVZmFtYzExSjloWjlGSUNZNFotQjBNc2J2ZlV5NkpjVlFjblNBLUs?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWFwRjR4eUQtSjhMazQyZHRCRVhBYjFHUjV3UjVfa0dFWmF5aERDV3BXcERxenVqRkpqTGdHVzA0MV9WbkxRRDY5VmlrNW8zQjltanF1ckR4WUIySDc3UWRkWTFvYnZQTVlwSXlNYWJiWGwzQzdMVTRqcnFFU1BMVGxDYS0wa2dFT0FwWFE0ZFRsR28?oc=5"
         }
       ],
-      "query": "aneurisma cerebrale"
+      "query": "varicella"
     },
     {
-      "id": "3ba7c0286f31",
-      "title": "Monica Alberti, madre di Giulia e Silvia Provvedi: come sta oggi dopo l’aneurisma e la riabilitazione - IlSussidiario.net",
-      "published": "2026-12-05T14:30:43+00:00",
-      "summary": "Monica Alberti, madre di Giulia e Silvia Provvedi: come sta oggi dopo l’aneurisma e la riabilitazione&nbsp;&nbsp;IlSussidiario.net",
+      "id": "1147b6ab5d9f",
+      "title": "Difficoltà a camminare, disfunzione urinaria: rilevata una pericolosa patologia vascolare del midollo spinale. - Vietnam.vn",
+      "published": "2026-12-03T12:30:31+00:00",
+      "summary": "Difficoltà a camminare, disfunzione urinaria: rilevata una pericolosa patologia vascolare del midollo spinale.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "IlSussidiario.net",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZkhiSnVXSDdBQVVPYWluRlJxcVlBVUJpX0x2dWg2QjFjTmNqSzVDYUdoZF9EZmVoRnVZWHpTekdIeEZCbXpaazd6Y1M3cGx0ekNLOF80TVUtMktLc2NhT1ZTNnpsaTJwS3FOZlRnNXFIOWNYV0RWMVpxYkNBNVlpbHNGZGFzVVlfbmlKX25Vd2JNUTd1dXo3Z09LZjJ5ZEh2a3hxdnNyMHA1NnN4cWFrQnpfejYxVFlMMkVJaFlBb0NabzhobHk3SHJwTXU0QWxvYzM5Xy1raEFuUdIB3wFBVV95cUxOcVhlakpyWms1b29vblBIbWpEbVlHNExFd1U0TlE0YnctT2lVMTRsLWNPcGlkTEJZTHk5RHA3M1RhM3RBRjZtSnJIdHJuZFJyek1ESW1zREJtQXp3UzhZUXREWkloOWxneEtrZm9fOURiSlNkQ3hBMklqZ2xtTHRmVl81ZDE4UXNXYnlSeVRtRzlmeTNKTzU1UTlCVmpqY0hWZ0xRWTR0amZubVlfd3M4YWRwb1d2MVpyMFBNT0ZiUG9VUHJoMHJUT2NyQktRVEQtc2hTenZXSHZsVEFmbzlr?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3F1Y2pLT2N0NTNJdFhyRG13Vmg5S1h1VTRwQlZWMDRrT1h3YjIwZG9yaURuR3lDVU5WajJYYmdHS29KRkZ3WHJjdm1tNGhaR0xqRmRoRl9HZzhVcHpIbnhZV3N5dkY5VGFmVEhrUVdKdG1EVkZtYzlfSXU5S3BqdThQb0k0c1RvRjAtQXNGNEE5V01LNEJPUmZmZUFOcjNRaWdpcmpn?oc=5"
         }
       ],
-      "query": "aneurisma cerebrale"
+      "query": "varicella"
     },
     {
-      "id": "8487a3e79bb3",
-      "title": "La comunicazione ai tempi del cancro - Sardegna e Libertà •",
-      "published": "2026-12-04T04:15:50+00:00",
-      "summary": "La comunicazione ai tempi del cancro&nbsp;&nbsp;Sardegna e Libertà •",
+      "id": "18ef99df647e",
+      "title": "Salus tv n° 48 del 2 dicembre 2026 - Adnkronos",
+      "published": "2026-12-03T11:05:36+00:00",
+      "summary": "Salus tv n° 48 del 2 dicembre 2026&nbsp;&nbsp;Adnkronos",
       "sources": [
         {
-          "name": "Sardegna e Libertà •",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Gb3VmLTJUR2VnSDBfV3BUc1dIX0V2RWZfOG9fWEFCSzdINllIUXRMbFF0dkFmbmFEWVJsMnh5ZXFNY3BRV3VyZG1BcDVhMmdDLXA4R2lqTGhEVklkdGtrTU52SE9vV01RcGtSbTU4RDQ4MDVpWnROaA?oc=5"
+          "name": "Adnkronos",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb3hjM3VYNFF1cm1jR1NhNXhBcExpZHdzZG96NHJoQV9Od2JWcXRoWXI1Yjk3X2N6M3VLSHlDZXYwS01vdTlra2pxalEzbzZzU1R0cWt4YjA5NzN1U1BGU1ZTOXd3Mno1emkyZ3JnVGM5U24zWkZZb1o5VmVhY0dRZUYxX0R2ZXJyOUJnalB1aWJrdEk?oc=5"
         }
       ],
-      "query": "aneurisma cerebrale"
+      "query": "vene varicose"
     },
     {
-      "id": "6e64f1ab2128",
-      "title": "Penélope Cruz | Il medico mi ha detto che potevo avere un aneurisma cerebrale Ho continuato a recitare Una di quelle giornate che non dimenticherò mai - Zazoom Social News",
-      "published": "2026-12-02T15:46:42+00:00",
-      "summary": "Penélope Cruz | Il medico mi ha detto che potevo avere un aneurisma cerebrale Ho continuato a recitare Una di quelle giornate che non dimenticherò mai&nbsp;&nbsp;Zazoom Social News",
+      "id": "5bcbdbffa4e1",
+      "title": "Dalla leggenda di Poinsettia ai giorni nostri: la stella di Natale tra storia, scienza e cura domestica - TeatroNaturale.it",
+      "published": "2026-12-04T13:32:00+00:00",
+      "summary": "Dalla leggenda di Poinsettia ai giorni nostri: la stella di Natale tra storia, scienza e cura domestica&nbsp;&nbsp;TeatroNaturale.it",
       "sources": [
         {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPYWFlQkVWakhZUlBEM1dOYy16eF9pWTBxVEZqNG93eFlnalFnSHZPOTZTazM5bTR0UmJveFVHVUR6VjgzQUZNeVdpOWFJMlZtX1d1N2M2WUkzM0s3TVRBY3J2ellpRkVzeV9pcmpFMWc3dlZhUm9RMVF2dnFxcl9uTHBDWlU4eVlQUmVHNWx1RjJJMXZnNUlXSS1fT004RlBVa2I2aU1YakpLSU95SEV0VFRWR1ZRNUJrazZKcXlUaTlOSGJjMmxWVC1FRG13WjdMUngtUzJWYXdHUVdWcVctLVZpLS0xMFRvbUZOeEJFaE41WUxlQnAwWmlwRGxDbl9DaE9PMExISGEwX2tZdzFwOUxmdXJwTXVaaThj?oc=5"
+          "name": "TeatroNaturale.it",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNXRRSGZJQ1NnSm1WYk9tbHVocXl2WnpsWWtza19nSldUdEx1MDRxNk1VcnBkLUlrOWpldzc1QnBhOHp2OWJ6VUduclM2M2RzTXFlX3Njc3FuUnZkeXJycmJld0tmeWt6RS1wa29WdFZENUJUNk1ZSTlBZFJOZTZhNHV1UmJSckVLcndhR3VsdVkyYXU2ODM0emdDaE5SWEpjcXhucldDTnRpSHBMdDVwbEhScU1SQ2VNY0d0N2VsMnJqUXJwVjJ3cHFtOHlRS1RZVXhqWGxJejFPa2NORXZQNHVQRC1IYklJUWVxQXBUZUdnc2tqdVBLOGpXWHpHRVlEbEJOTzhB?oc=5"
         }
       ],
-      "query": "aneurisma cerebrale"
+      "query": "verruche"
     },
     {
-      "id": "447d6268c897",
-      "title": "Penélope Cruz: «Mi hanno detto che potevo avere un aneurisma cerebrale mentre stavo per girare La Bola Negra. Quando dico che recitare salva, lo dico sul serio» - Vanity Fair Italia",
-      "published": "2026-12-02T15:27:36+00:00",
-      "summary": "Penélope Cruz: «Mi hanno detto che potevo avere un aneurisma cerebrale mentre stavo per girare La Bola Negra. Quando dico che recitare salva, lo dico sul serio»&nbsp;&nbsp;Vanity Fair Italia",
+      "id": "f0fa5f4985cc",
+      "title": "Sindrome WHIM. Dalla neutropenia alle manifestazioni da HPV, riconoscere i segnali per ridurre il ritardo diagnostico - Sanità Informazione",
+      "published": "2026-12-04T10:20:00+00:00",
+      "summary": "Sindrome WHIM. Dalla neutropenia alle manifestazioni da HPV, riconoscere i segnali per ridurre il ritardo diagnostico&nbsp;&nbsp;Sanità Informazione",
       "sources": [
         {
-          "name": "Vanity Fair Italia",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOHNaVndmME92eDd1cUpMTEtoMWNsQ3BUcHZkZWl0SjVZQ3lIb09kTUM4T1BRZmNuSUkzVF9iREdGaEt1c2tHVUpOSGItLXBhRkh4d1NSQlVzLWR6dnNCUWlhZXVzNzZ6ZHFucUt1SEpJNVY4SDlURXo0bUxWZTVWYnpvaDF0WEJKbjltMHNxdURndnc2?oc=5"
+          "name": "Sanità Informazione",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMEpWbGRVR3BXcjFjMkxJN2RYSnlMTzVYQVRiZE1SeFpGcEtlbi1jNV9TbWhlZFM2ZFR5NDhhZWtiN2Q2U1VEaVdmLTQ0c1BlU0l2Ymljay1iVHFka2Y4VWJCTHBPTHFlNHFoM3M5dmRNdlB4cTZmQVJjZkRyVnZHRnhrZkRYbkJHbUVKb1JxLWJTOGVEd1g1UmUwVDQ0RkhCckdadHZoekxfdlpxQjJTNDV6cjVMSW1ZRHBFM0JEbmFmZFA2ME15Q0ZyY2ltaDh5czNtWTU5Skx4Q3NhOUNkSzNDc2E?oc=5"
         }
       ],
-      "query": "aneurisma cerebrale"
+      "query": "verruche"
     },
     {
-      "id": "982701c3f0d4",
-      "title": "E se un giorno potessimo parlare con i nostri gatti? Il sogno dell’intelligenza artificiale e la bellezza di non capirsi - Zazoom Social News",
-      "published": "2026-12-02T08:31:36+00:00",
-      "summary": "E se un giorno potessimo parlare con i nostri gatti? Il sogno dell’intelligenza artificiale e la bellezza di non capirsi&nbsp;&nbsp;Zazoom Social News",
+      "id": "ce828e2e9969",
+      "title": "Dalla diagnosi di Adhd alle scene: Francesca Falchi porta a teatro la sua storia - CagliariToday",
+      "published": "2026-12-08T11:32:48+00:00",
+      "summary": "Dalla diagnosi di Adhd alle scene: Francesca Falchi porta a teatro la sua storia&nbsp;&nbsp;CagliariToday",
       "sources": [
         {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeFFkNVA3cG93N1JEZWdSZWl2WmY1WnNfZUl0dFRUeDJlZkNKUmNDOTVlb2I5dGtqakxTVTFzdmxPQU5aTkNEZTBONi1uTmlrTHZadDBsM0tjVEhVM2dxNUU1bEhaV3FJNTlnZU1sdUplQ3ZEVE9PRWVOVUlmQlczTTBxa2pOdUlIM2tnZnNIZzRKVXdEZFN6M0hqUzl4T1dqclh6NUlrLXFxRHhPUjlYUzhNS1BNZ1hqenhuQTM4X0Q2LXV4NzBmQ2Mzd01XeHB5ejNIX1RrcFRnNERkaGJJby1YQ09IQWlwODV6TTNkZGNYa2c?oc=5"
+          "name": "CagliariToday",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd3RNLThvUldUZFFLMWw4bUo2bHZnZmVHVWZSTXExTDRKLVZJZDZDOFdCOFRxNjdGVXAzUmc4cFFEQ2tpQWRma242NGVBX2ptdTQyQndUR0gzOWM1QXFLS1VBUzdtTk81OGZBNVR3Z29XUU9iNmtCc3BQSERFVVVraDBYSEJscXQ5Z2l1TkpVaWJjcTNkbTBfZTFPY2tsOVBkNTBTZG00Yw?oc=5"
         }
       ],
-      "query": "aneurisma cerebrale"
+      "query": "ADHD"
     },
     {
-      "id": "45dab6e8652f",
-      "title": "“E la mamma dove la metto?”. Il libro di Cristina Mariani e la domanda che il DDL caregiver non può ignorare - StrettoWeb",
-      "published": "2026-12-01T17:55:00+00:00",
-      "summary": "“E la mamma dove la metto?”. Il libro di Cristina Mariani e la domanda che il DDL caregiver non può ignorare&nbsp;&nbsp;StrettoWeb",
+      "id": "22c651b692f6",
+      "title": "“Donna AD H(alta) D(igeribilità)”: il monologo sulla neurodivergenza al femminile firmato da Francesca Falchi - L'Unione Sarda",
+      "published": "2026-12-07T20:12:32+00:00",
+      "summary": "“Donna AD H(alta) D(igeribilità)”: il monologo sulla neurodivergenza al femminile firmato da Francesca Falchi&nbsp;&nbsp;L'Unione Sarda",
       "sources": [
         {
-          "name": "StrettoWeb",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcVFVWWN2VndSaTVDc2VMZHZDMmpYbVU1TVM1cWlfMUgxM3lyNUFWX1o3M3hUMzNEako4a2EtaG5mSk1XN1JxWWdUQXJjOVgwUTNsOHhJeEx1NVpXVFpBZ20xZ3BBVGNsblhCODNwYmkyd21mazFmTld1bzFPVy00X0VjLS0wdXBtTmlGemZHb2hrdzNxci1zRk5xejBVTTVkVnJRNzBRcU91NWZRdVNZRWsyMGhIQW13X0ZnSkV2eGNqMTZIdWtuSkhIZ2ZjdTY1ekhOd0hmY3BLeGxJQUFPeld30gHnAUFVX3lxTE5YaVBFX2RLU25rallrRU9oRTFnbEdQbDR2Z2FzMlBhS0pLVDVXcEdIV0ZjRU9DMlZDM2RNZXVRY00xSXNOQ2tXbHlfZFVlY21KUndxZk9MeXlWTGF2R25UTU9hUlV6clB0d1BrUWFOMlNTYl9ud0pMRjd2WmdaZkFGbTJHVDd1QkpYR01JRkVvZ0xiRlcwQ1owalk2VUU0VjI5TWlGZG1pZURzSVRna3B0djkxMU1hSEJNTHBPQUVNaWYxOTk4eUZ5TG4zUkFPcms4dldMa0hvbExWR1l6cGQxMlFOYmludw?oc=5"
+          "name": "L'Unione Sarda",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSVlqNHpvRWhQS1NCWmxYYjJQV3ZMUTRRdkVoTGN6dXV3ZEUtbkg3RTk1bzRoc3haYWdTM1kzNFdiZU5LVF9xbXJadFpMX3FvNHdLcFNuVWpXTzI0QmNYYnBzbFZUWER1eFl0Q1JOTFI1X28xT3FvM2tTY0ZkOGtZNkJhVzZJT0FxM3dZM19ySmU1b2xKakZCSVNmX2o3c2NNQlIyeVJkSVRiUVJJbnZUM2lFUTJ1Y2dIdm5JY0dad2JSM2xQWlBIaTJkakVTU3lmMlE1c2NEcmlRUE1tNXpMdTZXWVhGZFRjNm5J0gHrAUFVX3lxTE9JWWo0em9FaFBLU0JabFhiMlBXdkxRNFF2RWhMY3p1dXdkRS1uSDdFOTVvNGhzeFphZ1MzWTM0V2JlTktUX3Ftclp0WkxfcW80d0twU25ValdPMjRCY1hicHNsVlRYRHV4WXRDUk5MUjVfbzFPcW8za1NjRmQ4a1k2QmFXNklPQXEzd1kzX3JKZTVvbEpqRkJJU2ZfajdzY01CUjJ5UmRJVGJRUkludlQzaUVRMnVjZ0h2bkljR1p3YlIzbFBaUEhpMmRqRVNTeWYyUTVzY0RyaVFQTW01ekx1NldZWEZkVGM2bkk?oc=5"
         }
       ],
-      "query": "aneurisma cerebrale"
+      "query": "ADHD"
     },
     {
-      "id": "56bc9f3a2873",
-      "title": "Per Penélope Cruz il dramma prima del ciak: «Mi diagnosticarono un aneurisma, ma era un errore» - blue News",
-      "published": "2026-12-01T10:00:00+00:00",
-      "summary": "Per Penélope Cruz il dramma prima del ciak: «Mi diagnosticarono un aneurisma, ma era un errore»&nbsp;&nbsp;blue News",
+      "id": "dc827ee74190",
+      "title": "Due figli persi per suicidio, «ma vi dico che si deve continuare a vivere» [VIDEO] - La Nuova Provincia",
+      "published": "2026-12-07T11:26:14+00:00",
+      "summary": "Due figli persi per suicidio, «ma vi dico che si deve continuare a vivere» [VIDEO]&nbsp;&nbsp;La Nuova Provincia",
       "sources": [
         {
-          "name": "blue News",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ1kxUk56eXZlcHY5MmdWVDZWc3pPQ2JsQ2txMDdiUHl6bXJlbjQ4amstbGNGTWJXWmc4Y0dXZkFtS0ZyRDBSXzdySmlNdmFHR0pZRDJ6b1ZZRVYzSFVXZHppSF9tMllONWFwWTU3dUY0RGpHbFkyMVRqS3JuNno0clM1Qnk1TzBjVDFSdWhzLXFiWmhPUkpLLVJHX0Fyc0RWYTNUbGo1d0p2d3BTenoxdlJ5dS1iTHJJWkVVcWtFa1gyS2JaX3Z2STFHdzNfaGpOWjQ0YWZ1QWo2dWNZ?oc=5"
+          "name": "La Nuova Provincia",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdzh0QnkzUEtZbGNlZzNoSDZiV1RKSTMyUEhRYjl4MzBzRm5RQnhRVFdWdkdCOTdQMUJVVklfUHpvUEl4emNZTUYtV1BRVDVyeThOeU85THM2SzlPOWItX1hLQ3liQlUzQzF5NktoU1BwMUNaTnVIZjNMNnpzZlMyMW16X1BMWGhKX1JYT2E2b3hnWGVyU2VaSG5jMGpxeW9pSTBUZXRjNDNRU1J3NGZoaTU5WGxmT1luREw4MW8wV3JEeERfdV9iaGtwQ1dWNW5udlE?oc=5"
         }
       ],
-      "query": "aneurisma cerebrale"
+      "query": "ADHD"
+    },
+    {
+      "id": "c14c80938a6b",
+      "title": "Farmaci da evitare, quattro nuove bocciature di Prescrire: due sono per l’ADHD - il Salvagente",
+      "published": "2026-12-07T07:00:07+00:00",
+      "summary": "Farmaci da evitare, quattro nuove bocciature di Prescrire: due sono per l’ADHD&nbsp;&nbsp;il Salvagente",
+      "sources": [
+        {
+          "name": "il Salvagente",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQamV2U25HcjJJOFMtSGhnODdhWGFUaVdLTzdldGJRbVlZODlRcjZ4ZUc2UHNoUi1mdzdCUzF3eW03MVg0MlBnQzdaTk0wa1hlYzlaczg5QUlwbXVXX1pfVUlKQnZQS2xLaVNRTmJreEhFVkt4X3FzUkNpMnB4ZDNjVU5sbFQwRzdJUjZDam5SejluZTBvaEdScHlFc1VxYjBuUXZCZXo4aTRrRFI2T0NmMw?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "a4dd9cdc3af7",
+      "title": "“Scoprire di essere autistica e ADHD in età adulta mi ha aiutata a dare valore alla mia diversità” - d la Repubblica",
+      "published": "2026-12-06T23:00:00+00:00",
+      "summary": "“Scoprire di essere autistica e ADHD in età adulta mi ha aiutata a dare valore alla mia diversità”&nbsp;&nbsp;d la Repubblica",
+      "sources": [
+        {
+          "name": "d la Repubblica",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVTNGaDB2R0dYMl9GR1dGZkw4RGxtTl8tLWN3aWZlOWZMdEt6eHZ4VXZFMEhQVVFUZG83R2hxOTNHdXFxOTVGRWw0Z2xHMzZqc1dGem1EZVdRdjc5ZHExWlJxRms5dHdNalE5cFV3N3MwT19vSEU4MEdLQjY1ZTBHcVJfUXpKTl9laGJ2NW5od2VSb3dMb0t3ZjVJQ2tVMm45WWJzT0NtVnl5UlVYVDl5NFNJZVFFVGp4OTdvbFhOT280VmVaWnc?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "40a3e728df97",
+      "title": "Ostetricia, psicoterapia e doposcuola per ragazzi con Dsa e Adhd: i servizi dell'associazione per le famiglie - ForlìToday",
+      "published": "2026-12-06T06:56:00+00:00",
+      "summary": "Ostetricia, psicoterapia e doposcuola per ragazzi con Dsa e Adhd: i servizi dell'associazione per le famiglie&nbsp;&nbsp;ForlìToday",
+      "sources": [
+        {
+          "name": "ForlìToday",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMThPLWt0OEQxNl9TLUFCbmkyYk5Dc0RTRGUxOVc4aVNoT1BqS0stS19GckZFVmNjR05zd3Zfb2V6UXhsNHlvX3lhQnhoclU3Z3hzSUhTaVVkaEVlbFVua01hay1zUy1CWmdzTTdfQjZONDBEUUlDUjNRUXVrUlFIQldCWEhtNkNDcnhSQ1JuenI5WlZYdHFFRjAwLXBQVjU5Sm9YNEZ3?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "9b99853f8aba",
+      "title": "Lo spettacolo natalizio dello Unity Choir racconta la neurodivergenza in musica - Quotidiano Piemontese",
+      "published": "2026-12-04T13:33:34+00:00",
+      "summary": "Lo spettacolo natalizio dello Unity Choir racconta la neurodivergenza in musica&nbsp;&nbsp;Quotidiano Piemontese",
+      "sources": [
+        {
+          "name": "Quotidiano Piemontese",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc2pmT3N6M0lFM0FDMTZlWDkybkRSZllhb2hFN3RqdWwtNDhCWDE2Sm9VOUl2R1FPRHRCckttZXN5UjFxSUdrclBOTllURXpSUl90LXhyMEpzZ2hOZWZzUGFEb0pqZlNfbF93M1BrMzdaS1VXM1lnLTMycEJhaUZJRGhUVTcyMU53SjNlb1E3dE03bXpRbFhJaEVNdkVJb0wtMmEtTFp1NkZ1d1p4SEpyYldlb24?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "f13e21108455",
+      "title": "Variazione di percorso bus in Gravina - Ferrovie Appulo Lucane",
+      "published": "2026-12-04T10:35:58+00:00",
+      "summary": "Variazione di percorso bus in Gravina&nbsp;&nbsp;Ferrovie Appulo Lucane",
+      "sources": [
+        {
+          "name": "Ferrovie Appulo Lucane",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSUFXakJXUGdTX0lyNXNJcUpnX3R3ZXhwazZyc2RCN2k4c1hjLTQtYTJzQW80cC1Idl9ncHB1T3RGcVVHX1VFVWdrT3I2RVVrbHJvQnhVcEVkTTVGYXVSNG5tZVlrVHZEd0I3eVVOdWhKdS1Sbzl4WmFCeUg0LXFtUWFkUUlrZndzeVBZaURGdTdyMUZiYXF6ZlJyd1gzLVg5aTN0bUplcw?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "cb7aee291622",
+      "title": "Gli studenti contribuiscono a rendere più accessibili ai giovani le informazioni sull'ADHD. - Vietnam.vn",
+      "published": "2026-12-04T10:03:19+00:00",
+      "summary": "Gli studenti contribuiscono a rendere più accessibili ai giovani le informazioni sull'ADHD.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSTZPTVNsUmFMRklNTThOdVJLRThqQkZzVHJUaGxYWkJJREM2REU1MF9uM2hDYlpia1VGSTI1ckFja0FDT2dac1RkQVVKUk9keGthWE00dlA2ako2SDhwLWhaUGhmaWNXX3NMU0FUOFpOLVBrdW1KUnhldW9Yb2ZhRQ?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "d6e8914c105a",
+      "title": "Ospedali di Bologna ai raggi X: chi eccelle, in quali aree e chi deve migliorare - BolognaToday",
+      "published": "2026-12-04T08:22:00+00:00",
+      "summary": "Ospedali di Bologna ai raggi X: chi eccelle, in quali aree e chi deve migliorare&nbsp;&nbsp;BolognaToday",
+      "sources": [
+        {
+          "name": "BolognaToday",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYVJyQVhsSFU5MkkxeV9Wa3lzS2ZURFlRa0NiMVR5dVdDbUEzdEJPdWIxeG1LaXBPV01odnFRa2g2S1BZdktjTjNrZTFXVHhzSHBJVzUtLWhISmhpemZqX052d3YzQ0pTQkVGZnZjRzhaSzloYUNNSmFMZkt5SEluUzFzRHhZR3llZ2RLSDhnUzRVX2Vwd0VZM3JMS1o2ZkVtU3RZRg?oc=5"
+        }
+      ],
+      "query": "ADHD"
     }
   ]
 }

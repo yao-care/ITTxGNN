@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Biperiden?">
-<strong>Biperiden</strong> conta attualmente <strong>37 notizie</strong> e 10 indicazioni previste.
+<strong>Biperiden</strong> conta attualmente <strong>40 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Biperiden con le ult
 <p><a href="{{ '/drugs/biperiden/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (37)
+## Notizie correlate (40)
+
+### [Dalla diagnosi di Adhd alle scene: Francesca Falchi porta a teatro la sua storia](https://news.google.com/rss/articles/CBMipwFBVV95cUxQd3RNLThvUldUZFFLMWw4bUo2bHZnZmVHVWZSTXExTDRKLVZJZDZDOFdCOFRxNjdGVXAzUmc4cFFEQ2tpQWRma242NGVBX2ptdTQyQndUR0gzOWM1QXFLS1VBUzdtTk81OGZBNVR3Z29XUU9iNmtCc3BQSERFVVVraDBYSEJscXQ5Z2l1TkpVaWJjcTNkbTBfZTFPY2tsOVBkNTBTZG00Yw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [CagliariToday](https://news.google.com/rss/articles/CBMipwFBVV95cUxQd3RNLThvUldUZFFLMWw4bUo2bHZnZmVHVWZSTXExTDRKLVZJZDZDOFdCOFRxNjdGVXAzUmc4cFFEQ2tpQWRma242NGVBX2ptdTQyQndUR0gzOWM1QXFLS1VBUzdtTk81OGZBNVR3Z29XUU9iNmtCc3BQSERFVVVraDBYSEJscXQ5Z2l1TkpVaWJjcTNkbTBfZTFPY2tsOVBkNTBTZG00Yw?oc=5)
+
+---
 
 ### [Iran's Araghchi: A fair and equitable plan is on the table, it is time for a decision](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbmszckVhZ2NIM0dxS19Pc0NzRTIzWFJsejVITVN5RkFyUWlvdmdTUlBROVBpcktjdE5zMHIwVk5rM1ljbzdCWGNoMFRkZlJ2UDViN2IwTTlDOW1lVFRtMjJIVXRLN3RqcXJhdUF1LVk0NGU3WlEyUUlZN3I0SF9Tb0FvdDFyY3lvWkhpNXBxLVFxdFBiMHZyRzViQng1b0VWdUllNXFKa25DRzBNOE4xLVhZbmtKdHFlemNHSnB4MndfTjZPWVQ2UDIwRkJmLVlGbWdvbHdLUkpONlVZbl83Z3Nn?oc=5)
 
@@ -114,6 +124,16 @@ Fonte: [CagliariToday](https://news.google.com/rss/articles/CBMiowFBVV95cUxOem8z
 
 ---
 
+### [Farmaci da evitare, quattro nuove bocciature di Prescrire: due sono per l’ADHD - il Salvagente](https://news.google.com/rss/articles/CBMisAFBVV95cUxQamV2U25HcjJJOFMtSGhnODdhWGFUaVdLTzdldGJRbVlZODlRcjZ4ZUc2UHNoUi1mdzdCUzF3eW03MVg0MlBnQzdaTk0wa1hlYzlaczg5QUlwbXVXX1pfVUlKQnZQS2xLaVNRTmJreEhFVkt4X3FzUkNpMnB4ZDNjVU5sbFQwRzdJUjZDam5SejluZTBvaEdScHlFc1VxYjBuUXZCZXo4aTRrRFI2T0NmMw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [il Salvagente](https://news.google.com/rss/articles/CBMisAFBVV95cUxQamV2U25HcjJJOFMtSGhnODdhWGFUaVdLTzdldGJRbVlZODlRcjZ4ZUc2UHNoUi1mdzdCUzF3eW03MVg0MlBnQzdaTk0wa1hlYzlaczg5QUlwbXVXX1pfVUlKQnZQS2xLaVNRTmJreEhFVkt4X3FzUkNpMnB4ZDNjVU5sbFQwRzdJUjZDam5SejluZTBvaEdScHlFc1VxYjBuUXZCZXo4aTRrRFI2T0NmMw?oc=5)
+
+---
+
 ### [‘B&b’ Early Week Spoilers Nov 9-13: Katie Drops Marriage Bombshell, Bill Begs for Mercy & Steffy’s Plan Blows Up!](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oMnFfbTBQSXMyXzNlR2dqMjk3cVlfWWgzeTBNUExXY0pRUGp2WERsVnY1bUVKZ3V1NlljMF9BR3hBS2RLNFRELXVxU3FsbW5VT0ZqbVA4b205eHBBQndRbVlnUTI?oc=5)
 
 2026-12-07 <span class="news-indication-tag">PLAN</span>
@@ -121,6 +141,16 @@ Fonte: [CagliariToday](https://news.google.com/rss/articles/CBMiowFBVV95cUxOem8z
 <span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fonte: [IMDb](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oMnFfbTBQSXMyXzNlR2dqMjk3cVlfWWgzeTBNUExXY0pRUGp2WERsVnY1bUVKZ3V1NlljMF9BR3hBS2RLNFRELXVxU3FsbW5VT0ZqbVA4b205eHBBQndRbVlnUTI?oc=5)
+
+---
+
+### [“Scoprire di essere autistica e ADHD in età adulta mi ha aiutata a dare valore alla mia diversità” - d la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxPVTNGaDB2R0dYMl9GR1dGZkw4RGxtTl8tLWN3aWZlOWZMdEt6eHZ4VXZFMEhQVVFUZG83R2hxOTNHdXFxOTVGRWw0Z2xHMzZqc1dGem1EZVdRdjc5ZHExWlJxRms5dHdNalE5cFV3N3MwT19vSEU4MEdLQjY1ZTBHcVJfUXpKTl9laGJ2NW5od2VSb3dMb0t3ZjVJQ2tVMm45WWJzT0NtVnl5UlVYVDl5NFNJZVFFVGp4OTdvbFhOT280VmVaWnc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [d la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxPVTNGaDB2R0dYMl9GR1dGZkw4RGxtTl8tLWN3aWZlOWZMdEt6eHZ4VXZFMEhQVVFUZG83R2hxOTNHdXFxOTVGRWw0Z2xHMzZqc1dGem1EZVdRdjc5ZHExWlJxRms5dHdNalE5cFV3N3MwT19vSEU4MEdLQjY1ZTBHcVJfUXpKTl9laGJ2NW5od2VSb3dMb0t3ZjVJQ2tVMm45WWJzT0NtVnl5UlVYVDl5NFNJZVFFVGp4OTdvbFhOT280VmVaWnc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Pitolisant. 3 indicazioni previste."
 permalink: /news/pitolisant/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Notizie su Pitolisant
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Pitolisant?">
-<strong>Pitolisant</strong> conta attualmente <strong>17 notizie</strong> e 3 indicazioni previste.
+<strong>Pitolisant</strong> conta attualmente <strong>20 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ Questa pagina combina le indicazioni previste dall’IA per Pitolisant con le ul
 <p><a href="{{ '/drugs/pitolisant/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (17)
+## Notizie correlate (20)
+
+### [Dalla diagnosi di Adhd alle scene: Francesca Falchi porta a teatro la sua storia](https://news.google.com/rss/articles/CBMipwFBVV95cUxQd3RNLThvUldUZFFLMWw4bUo2bHZnZmVHVWZSTXExTDRKLVZJZDZDOFdCOFRxNjdGVXAzUmc4cFFEQ2tpQWRma242NGVBX2ptdTQyQndUR0gzOWM1QXFLS1VBUzdtTk81OGZBNVR3Z29XUU9iNmtCc3BQSERFVVVraDBYSEJscXQ5Z2l1TkpVaWJjcTNkbTBfZTFPY2tsOVBkNTBTZG00Yw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [CagliariToday](https://news.google.com/rss/articles/CBMipwFBVV95cUxQd3RNLThvUldUZFFLMWw4bUo2bHZnZmVHVWZSTXExTDRKLVZJZDZDOFdCOFRxNjdGVXAzUmc4cFFEQ2tpQWRma242NGVBX2ptdTQyQndUR0gzOWM1QXFLS1VBUzdtTk81OGZBNVR3Z29XUU9iNmtCc3BQSERFVVVraDBYSEJscXQ5Z2l1TkpVaWJjcTNkbTBfZTFPY2tsOVBkNTBTZG00Yw?oc=5)
+
+---
+
+### [Farmaci da evitare, quattro nuove bocciature di Prescrire: due sono per l’ADHD - il Salvagente](https://news.google.com/rss/articles/CBMisAFBVV95cUxQamV2U25HcjJJOFMtSGhnODdhWGFUaVdLTzdldGJRbVlZODlRcjZ4ZUc2UHNoUi1mdzdCUzF3eW03MVg0MlBnQzdaTk0wa1hlYzlaczg5QUlwbXVXX1pfVUlKQnZQS2xLaVNRTmJreEhFVkt4X3FzUkNpMnB4ZDNjVU5sbFQwRzdJUjZDam5SejluZTBvaEdScHlFc1VxYjBuUXZCZXo4aTRrRFI2T0NmMw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [il Salvagente](https://news.google.com/rss/articles/CBMisAFBVV95cUxQamV2U25HcjJJOFMtSGhnODdhWGFUaVdLTzdldGJRbVlZODlRcjZ4ZUc2UHNoUi1mdzdCUzF3eW03MVg0MlBnQzdaTk0wa1hlYzlaczg5QUlwbXVXX1pfVUlKQnZQS2xLaVNRTmJreEhFVkt4X3FzUkNpMnB4ZDNjVU5sbFQwRzdJUjZDam5SejluZTBvaEdScHlFc1VxYjBuUXZCZXo4aTRrRFI2T0NmMw?oc=5)
+
+---
+
+### [“Scoprire di essere autistica e ADHD in età adulta mi ha aiutata a dare valore alla mia diversità” - d la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxPVTNGaDB2R0dYMl9GR1dGZkw4RGxtTl8tLWN3aWZlOWZMdEt6eHZ4VXZFMEhQVVFUZG83R2hxOTNHdXFxOTVGRWw0Z2xHMzZqc1dGem1EZVdRdjc5ZHExWlJxRms5dHdNalE5cFV3N3MwT19vSEU4MEdLQjY1ZTBHcVJfUXpKTl9laGJ2NW5od2VSb3dMb0t3ZjVJQ2tVMm45WWJzT0NtVnl5UlVYVDl5NFNJZVFFVGp4OTdvbFhOT280VmVaWnc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [d la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxPVTNGaDB2R0dYMl9GR1dGZkw4RGxtTl8tLWN3aWZlOWZMdEt6eHZ4VXZFMEhQVVFUZG83R2hxOTNHdXFxOTVGRWw0Z2xHMzZqc1dGem1EZVdRdjc5ZHExWlJxRms5dHdNalE5cFV3N3MwT19vSEU4MEdLQjY1ZTBHcVJfUXpKTl9laGJ2NW5od2VSb3dMb0t3ZjVJQ2tVMm45WWJzT0NtVnl5UlVYVDl5NFNJZVFFVGp4OTdvbFhOT280VmVaWnc?oc=5)
+
+---
 
 ### [Ansia e insonnia, dallo zafferano all’ashwagandha: quali rimedi naturali funzionano davvero secondo la scienza?](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZHRXSTFxLWdrRVV1ejFodEtVU3BSQV9tYlZRZVFCR05jcWxDbGJrV0o4X1ZOMXNGc2J2RGRLVjc4czJBRDNORzFGOFJCNjdTWEllWG5aaWp3QU1yX182Xy01WTlaOS1CT283ejNrTTNxLXMwODRHMWJ1bENjWmZxN3JMVTNxdktzWUlaSmg5SFNFZDhqbUl6SzVpUUlNRmxLNWczSmh2c0JuVmRTd2VUZnVjNnNiLTlZWExhaGRXZkVXVlREczROWjRnLWliNE1nbkZnTXJNQ0wxMk9ibGVWWkg3dENqQVg5eno3RWFicEp1Mi11QzE2TGVXNA?oc=5)
 

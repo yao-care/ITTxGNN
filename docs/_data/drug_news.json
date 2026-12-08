@@ -39,12 +39,12 @@
     {
       "url": "/news/amikacin/",
       "title": "Notizie su Amikacin",
-      "count": 19
+      "count": 29
     },
     {
       "url": "/news/typhoid-fever/",
       "title": "Notizie su tifo (typhoid fever)",
-      "count": 11
+      "count": 21
     },
     {
       "url": "/news/salmonellosis/",
@@ -121,12 +121,12 @@
     {
       "url": "/news/baclofen/",
       "title": "Notizie su Baclofen",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/nicotine-dependence/",
@@ -191,7 +191,7 @@
     {
       "url": "/news/biperiden/",
       "title": "Notizie su Biperiden",
-      "count": 37
+      "count": 40
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
@@ -201,7 +201,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/bosentan/": [
@@ -232,12 +232,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Notizie su Bupropion",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/cabergoline/": [
@@ -309,12 +309,12 @@
     {
       "url": "/news/clomipramine/",
       "title": "Notizie su Clomipramine",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/clonazepam/": [
@@ -374,17 +374,17 @@
     {
       "url": "/news/clozapina/",
       "title": "Notizie su Clozapina",
-      "count": 12
+      "count": 15
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
+      "count": 8
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Notizie su Sindrome di Tourette (tourette syndrome)",
       "count": 7
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 5
     }
   ],
   "/drugs/cortisone/": [
@@ -427,17 +427,17 @@
     {
       "url": "/news/disopyramide/",
       "title": "Notizie su Disopyramide",
-      "count": 12
+      "count": 15
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
+      "count": 8
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Notizie su Sindrome di Tourette (tourette syndrome)",
       "count": 7
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 5
     }
   ],
   "/drugs/dorzolamide/": [
@@ -892,12 +892,12 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Notizie su Moxifloxacin",
-      "count": 14
+      "count": 17
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "Notizie su tumori del sangue (hematopoietic and lymphoid system neoplasm)",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/pneumonia/",
@@ -933,12 +933,12 @@
     {
       "url": "/news/nortriptyline/",
       "title": "Notizie su Nortriptyline",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/omalizumab/": [
@@ -993,7 +993,7 @@
     {
       "url": "/news/pimozide/",
       "title": "Notizie su Pimozide",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/insomnia/",
@@ -1003,14 +1003,14 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/pitolisant/": [
     {
       "url": "/news/pitolisant/",
       "title": "Notizie su Pitolisant",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/insomnia/",
@@ -1020,24 +1020,24 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/pramipexole/": [
     {
       "url": "/news/pramipexole/",
       "title": "Notizie su Pramipexole",
-      "count": 12
+      "count": 15
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
+      "count": 8
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
       "count": 7
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 5
     }
   ],
   "/drugs/prasugrel/": [
@@ -1179,34 +1179,34 @@
     {
       "url": "/news/ropinirole/",
       "title": "Notizie su Ropinirole",
-      "count": 12
+      "count": 15
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
+      "count": 8
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
       "count": 7
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 5
     }
   ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Notizie su Rotigotine",
-      "count": 12
+      "count": 15
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
+      "count": 8
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
       "count": 7
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 5
     }
   ],
   "/drugs/roxithromycin/": [
@@ -1283,7 +1283,7 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Notizie su Solriamfetol",
-      "count": 22
+      "count": 25
     },
     {
       "url": "/news/insomnia/",
@@ -1293,7 +1293,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
@@ -1476,12 +1476,12 @@
     {
       "url": "/news/vancomycin/",
       "title": "Notizie su Vancomycin",
-      "count": 19
+      "count": 29
     },
     {
       "url": "/news/typhoid-fever/",
       "title": "Notizie su tifo (typhoid fever)",
-      "count": 11
+      "count": 21
     },
     {
       "url": "/news/salmonellosis/",

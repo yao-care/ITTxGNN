@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Moxifloxacin. 9 indicazioni previste."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Notizie su Moxifloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Moxifloxacin?">
-<strong>Moxifloxacin</strong> conta attualmente <strong>14 notizie</strong> e 9 indicazioni previste.
+<strong>Moxifloxacin</strong> conta attualmente <strong>17 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Questa pagina combina le indicazioni previste dall’IA per Moxifloxacin con le 
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (14)
+## Notizie correlate (17)
+
+### [Tumori del sangue: l'importanza della ricerca](https://news.google.com/rss/articles/CBMizgFBVV95cUxOcjN5d0pWY29CWDFBODJJQm5GT0N0ZkowVndyamxIbEhPYXY5aklFdHRDUEFFMXBSZDNCZzE0M1VKSXZ6TmNJZmhhRnotVU02U01QTlY5Q1VQZFg1NE0xMVdwcFZ2aFVBVWZGSDZBWXI5aTNLeWhvZ2RQaFZQQnFPVDBOUmx5VHh5X25ZMXBOWi1JZHhaRnFxRXRLQWZkOTI4UDhwTGFScWdNUHFldkJhTHd0YlZSSHFGMHIxRzkzTWZ4TXcwYURnd2U0aEUyZ9IB0wFBVV95cUxOdUFHeFhuTVJyN19oYUJKdXFLZzYzX0lwLWZ6THBCWjFBM3N4ZVNVMHBieUZnQnFJNWJqZWFFLXhYUzZuTlhoWTRqN1Q2YVBqN3QwV2UtbUNlWngwOEdoUFlfNTZTZDdqWjZHeXRQLWkzU05YMmRmRmhITFFMWEhIWnJjZkJFYmRjSGVMMTRyc1loVkNWbUo2ZVVZR09NMHRhaGN0bWNvQUg4OG9xNm90cUlLdE0xOUNKcDczYWNJZTYyUjhaZ1VBd2NBYjJFX2laRjhv?oc=5)
+
+2026-12-06 <span class="news-indication-tag">tumori del sangue</span>
+
+<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fonte: [RaiNews](https://news.google.com/rss/articles/CBMizgFBVV95cUxOcjN5d0pWY29CWDFBODJJQm5GT0N0ZkowVndyamxIbEhPYXY5aklFdHRDUEFFMXBSZDNCZzE0M1VKSXZ6TmNJZmhhRnotVU02U01QTlY5Q1VQZFg1NE0xMVdwcFZ2aFVBVWZGSDZBWXI5aTNLeWhvZ2RQaFZQQnFPVDBOUmx5VHh5X25ZMXBOWi1JZHhaRnFxRXRLQWZkOTI4UDhwTGFScWdNUHFldkJhTHd0YlZSSHFGMHIxRzkzTWZ4TXcwYURnd2U0aEUyZ9IB0wFBVV95cUxOdUFHeFhuTVJyN19oYUJKdXFLZzYzX0lwLWZ6THBCWjFBM3N4ZVNVMHBieUZnQnFJNWJqZWFFLXhYUzZuTlhoWTRqN1Q2YVBqN3QwV2UtbUNlWngwOEdoUFlfNTZTZDdqWjZHeXRQLWkzU05YMmRmRmhITFFMWEhIWnJjZkJFYmRjSGVMMTRyc1loVkNWbUo2ZVVZR09NMHRhaGN0bWNvQUg4OG9xNm90cUlLdE0xOUNKcDczYWNJZTYyUjhaZ1VBd2NBYjJFX2laRjhv?oc=5)
+
+---
+
+### [A Pinerolo: in via Chiappero trovi le stelle di Natale per sostenere la ricerca sui tumori del sangue](https://news.google.com/rss/articles/CBMitgFBVV95cUxNQUM1WlJidWVwNTU4MnRITDg2b3JuMVdkNHp0MURWODQ4YlEyLUN1bWFfQ2NRcFlYREJNTUs4NWdLUXRudXBSc3NHVWhaQ0k5X3prQ0ZEYVZKWnNBbU96R1pNaU94VS00UUpFUU9MVTJfOTVMeDVLcjBnQzVwTV9hM3Z0dHNkZjJuQ1gtV2RmTDkzakFOOXN5VFVKU1JxbWRaejI1dzRTNXZJcklrbnZfc2JYOXlBUQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">tumori del sangue</span>
+
+<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fonte: [Come&Dove](https://news.google.com/rss/articles/CBMitgFBVV95cUxNQUM1WlJidWVwNTU4MnRITDg2b3JuMVdkNHp0MURWODQ4YlEyLUN1bWFfQ2NRcFlYREJNTUs4NWdLUXRudXBSc3NHVWhaQ0k5X3prQ0ZEYVZKWnNBbU96R1pNaU94VS00UUpFUU9MVTJfOTVMeDVLcjBnQzVwTV9hM3Z0dHNkZjJuQ1gtV2RmTDkzakFOOXN5VFVKU1JxbWRaejI1dzRTNXZJcklrbnZfc2JYOXlBUQ?oc=5)
+
+---
+
+### [Stelle di Natale AIL: dal 4 all’8 dicembre torna la solidarietà contro i tumori del sangue](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOU28xZ0lmVW9EZGEzODNiLTFJZFJQVWFhM3p6NDloZWVFMGtqeGdLeTktMFFrN09kczZWckVpLWc0T25FZE81cUlLSWhqTFA1N2YxNnI2MS1fMDVEYVoxR2gwSFZNazNjcEsxUzBzTDVlNS1ldkZ4VzZNS19SZmpCeUVGa1MwVjhLUmlodVdMNVQ4OHFrbUVlZWRucktCc1JzOW1INlp4TFBQd2pvTVBXZ1ZWUFpuZnpCMDlZLWQzNXBEU2ZkdTRRelVOLUpYSVVFb0VqZmxuX3NGTS1BNVZDZExWUjZlWExERFJXMXhZdW8yVXlPcEJwVFhwdUdIdk3SAYQCQVVfeXFMUHNkek56RU1WMmM3cTZyUmk3Rk1XdkhncHhJZXo1NkswUHhpcTlfNVJtWjk3WERyZ2hjQ0RERFNvMjlxaWxLcWhTaXJFVV9pRVgxcWpqVmtuVEdVXzlaNGFwdkxvZGxneVB3N1FOdldJUHBQdWhmQWJZMk1jZzZXM21XZlhCSUpFLVlkOVRIRWZSWUxfY1ZsaHhXTG1Ja1hJRDllRlRuOUJzMWZwN2t1aElTWUt1RldYSHhNY3U3RlNVVTB1SVJQUENBLWtDSEE1ZG5rLTQ1UEtJRUE3Qkw3VEpmbVN6MzQtenBHdU1EejFJZ2dPQ1ZReXd5dlhiUHBsLThGSzc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">tumori del sangue</span>
+
+<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOU28xZ0lmVW9EZGEzODNiLTFJZFJQVWFhM3p6NDloZWVFMGtqeGdLeTktMFFrN09kczZWckVpLWc0T25FZE81cUlLSWhqTFA1N2YxNnI2MS1fMDVEYVoxR2gwSFZNazNjcEsxUzBzTDVlNS1ldkZ4VzZNS19SZmpCeUVGa1MwVjhLUmlodVdMNVQ4OHFrbUVlZWRucktCc1JzOW1INlp4TFBQd2pvTVBXZ1ZWUFpuZnpCMDlZLWQzNXBEU2ZkdTRRelVOLUpYSVVFb0VqZmxuX3NGTS1BNVZDZExWUjZlWExERFJXMXhZdW8yVXlPcEJwVFhwdUdIdk3SAYQCQVVfeXFMUHNkek56RU1WMmM3cTZyUmk3Rk1XdkhncHhJZXo1NkswUHhpcTlfNVJtWjk3WERyZ2hjQ0RERFNvMjlxaWxLcWhTaXJFVV9pRVgxcWpqVmtuVEdVXzlaNGFwdkxvZGxneVB3N1FOdldJUHBQdWhmQWJZMk1jZzZXM21XZlhCSUpFLVlkOVRIRWZSWUxfY1ZsaHhXTG1Ja1hJRDllRlRuOUJzMWZwN2t1aElTWUt1RldYSHhNY3U3RlNVVTB1SVJQUENBLWtDSEE1ZG5rLTQ1UEtJRUE3Qkw3VEpmbVN6MzQtenBHdU1EejFJZ2dPQ1ZReXd5dlhiUHBsLThGSzc?oc=5)
+
+---
 
 ### [Ballando con le Stelle, Ornella Muti si ritira definitivamente: la broncopolmonite e il parere dei medici dietro il suo addio - Wonder Channel](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQWp3S2FiMExEWUVqejRYamZibzdSODJNaWxFNnFuVHJ0R1FrOHNNaFFDUjFaN2dIa1hqQ2F6amxNS3phUmY2NWFYbndDTUtTU0dKQ0JnSVBtc242VXpiZFNpaHZLaHNwRnVwOVV5UE84YXN4UVlzXzNINlhfdlZpV0VHN0xiWWtpMG5qUVJoYkF5YTFGSVlYYjRzTFVlZ3lBby1mWm1LdU9nYXJORWxBdnVtMGp3dEtIU25hd2JaVngwMlNOaWl2TkxJYi1Hci1KWkZnUXlLN2c4c3hLU0VmQjNnSXQ0WTA5?oc=5)
 
@@ -119,7 +149,7 @@ Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBM
 
 <span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
 
-Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHZ4UFhUdzhreE5GUmhoMk1mVVFlX1lwbEpDaFM0ck13UUF1cTN2VGI3TWNoY3NERnY3RlNCcXJ2SzhDQ3FyT3Z1R0htOVprUFd3c19fcGlZZDYySUV4R0dZdUZMZmdvYVJaczJyUWJVbFBPbXl0aDhwOTJ2ZmtuN25RZ2xGeWp5ZTZlTnBCLXNSQmpBZDdDSHh6X1RxQmlodlFCWDg1TFpGVS1ibG9OMkRXVU9HcTk5QU9uSHduakpSamkwc090aG50QQ?oc=5) · [RaiNews](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOU28xZ0lmVW9EZGEzODNiLTFJZFJQVWFhM3p6NDloZWVFMGtqeGdLeTktMFFrN09kczZWckVpLWc0T25FZE81cUlLSWhqTFA1N2YxNnI2MS1fMDVEYVoxR2gwSFZNazNjcEsxUzBzTDVlNS1ldkZ4VzZNS19SZmpCeUVGa1MwVjhLUmlodVdMNVQ4OHFrbUVlZWRucktCc1JzOW1INlp4TFBQd2pvTVBXZ1ZWUFpuZnpCMDlZLWQzNXBEU2ZkdTRRelVOLUpYSVVFb0VqZmxuX3NGTS1BNVZDZExWUjZlWExERFJXMXhZdW8yVXlPcEJwVFhwdUdIdk3SAYQCQVVfeXFMUHNkek56RU1WMmM3cTZyUmk3Rk1XdkhncHhJZXo1NkswUHhpcTlfNVJtWjk3WERyZ2hjQ0RERFNvMjlxaWxLcWhTaXJFVV9pRVgxcWpqVmtuVEdVXzlaNGFwdkxvZGxneVB3N1FOdldJUHBQdWhmQWJZMk1jZzZXM21XZlhCSUpFLVlkOVRIRWZSWUxfY1ZsaHhXTG1Ja1hJRDllRlRuOUJzMWZwN2t1aElTWUt1RldYSHhNY3U3RlNVVTB1SVJQUENBLWtDSEE1ZG5rLTQ1UEtJRUE3Qkw3VEpmbVN6MzQtenBHdU1EejFJZ2dPQ1ZReXd5dlhiUHBsLThGSzc?oc=5)
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHZ4UFhUdzhreE5GUmhoMk1mVVFlX1lwbEpDaFM0ck13UUF1cTN2VGI3TWNoY3NERnY3RlNCcXJ2SzhDQ3FyT3Z1R0htOVprUFd3c19fcGlZZDYySUV4R0dZdUZMZmdvYVJaczJyUWJVbFBPbXl0aDhwOTJ2ZmtuN25RZ2xGeWp5ZTZlTnBCLXNSQmpBZDdDSHh6X1RxQmlodlFCWDg1TFpGVS1ibG9OMkRXVU9HcTk5QU9uSHduakpSamkwc090aG50QQ?oc=5)
 
 ---
 
