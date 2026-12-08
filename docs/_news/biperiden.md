@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Biperiden. 10 indicazioni previste."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Notizie su Biperiden
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Biperiden?">
-<strong>Biperiden</strong> conta attualmente <strong>31 notizie</strong> e 10 indicazioni previste.
+<strong>Biperiden</strong> conta attualmente <strong>37 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Questa pagina combina le indicazioni previste dall’IA per Biperiden con le ult
 <p><a href="{{ '/drugs/biperiden/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (31)
+## Notizie correlate (37)
+
+### [Iran's Araghchi: A fair and equitable plan is on the table, it is time for a decision](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbmszckVhZ2NIM0dxS19Pc0NzRTIzWFJsejVITVN5RkFyUWlvdmdTUlBROVBpcktjdE5zMHIwVk5rM1ljbzdCWGNoMFRkZlJ2UDViN2IwTTlDOW1lVFRtMjJIVXRLN3RqcXJhdUF1LVk0NGU3WlEyUUlZN3I0SF9Tb0FvdDFyY3lvWkhpNXBxLVFxdFBiMHZyRzViQng1b0VWdUllNXFKa25DRzBNOE4xLVhZbmtKdHFlemNHSnB4MndfTjZPWVQ2UDIwRkJmLVlGbWdvbHdLUkpONlVZbl83Z3Nn?oc=5)
+
+2026-12-07 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [tmgm.com](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbmszckVhZ2NIM0dxS19Pc0NzRTIzWFJsejVITVN5RkFyUWlvdmdTUlBROVBpcktjdE5zMHIwVk5rM1ljbzdCWGNoMFRkZlJ2UDViN2IwTTlDOW1lVFRtMjJIVXRLN3RqcXJhdUF1LVk0NGU3WlEyUUlZN3I0SF9Tb0FvdDFyY3lvWkhpNXBxLVFxdFBiMHZyRzViQng1b0VWdUllNXFKa25DRzBNOE4xLVhZbmtKdHFlemNHSnB4MndfTjZPWVQ2UDIwRkJmLVlGbWdvbHdLUkpONlVZbl83Z3Nn?oc=5)
+
+---
+
+### [Harry Potter Season 2 & Beyond’s Release Plan On HBO Max Clarified By Showrunner](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zLW1CQ2Q2RkhjelRhS05adFI3dnFJX1ZvRE95R0Z3SFR4czFIQlR3MndBODNIWS1uaVJqbU80T0NxZUV3Q3ROMW5kSEFTX1NzSS1ONURSSi10ZEdBWDNfbmlKc1I?oc=5)
+
+2026-12-07 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [IMDb](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zLW1CQ2Q2RkhjelRhS05adFI3dnFJX1ZvRE95R0Z3SFR4czFIQlR3MndBODNIWS1uaVJqbU80T0NxZUV3Q3ROMW5kSEFTX1NzSS1ONURSSi10ZEdBWDNfbmlKc1I?oc=5)
+
+---
+
+### [Plan de Corones, a lezione di sicurezza sugli sci coi Carabinieri](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGVKU21WZEE2bG5sREE1RlhZZFczR1VBcVc0WkhVVzY3NC04bzRUXzV5RHhqcVBoSW1NWnNtYVExR2d1RWF2b0pPb0FoQWRhUVBfM0RnMlB5ZGdHRURxeEVrNXFvVmdzRHdVdFFPRE44NFVtUXlua254dlRvX2lVZUNFdXAtSlhFb0drZmd5UF9rRTQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [https://www.tv33.it/](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGVKU21WZEE2bG5sREE1RlhZZFczR1VBcVc0WkhVVzY3NC04bzRUXzV5RHhqcVBoSW1NWnNtYVExR2d1RWF2b0pPb0FoQWRhUVBfM0RnMlB5ZGdHRURxeEVrNXFvVmdzRHdVdFFPRE44NFVtUXlua254dlRvX2lVZUNFdXAtSlhFb0drZmd5UF9rRTQ?oc=5)
+
+---
+
+### [‘The White Lotus’ Six-Season Plan Revealed, Ending with a Possible All-Star Season!](https://news.google.com/rss/articles/CBMiakFVX3lxTE1CMUNkeHFVaXNidWFmTlF3XzBTUVhJTlhEdkZCQkxyVDNPX2tJNi04MkRSajJyUTBvQTZOa3VlT2ZkSVc0c0ptbnlaSHRaMmw5TWRCb25MSzlyMlliX1hiamxGcGpjazg2REE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE1CMUNkeHFVaXNidWFmTlF3XzBTUVhJTlhEdkZCQkxyVDNPX2tJNi04MkRSajJyUTBvQTZOa3VlT2ZkSVc0c0ptbnlaSHRaMmw5TWRCb25MSzlyMlliX1hiamxGcGpjazg2REE?oc=5)
+
+---
+
+### [Plan d'acziun cunter criminalitad organisada - Radiotelevisiun Svizra Rumantscha (RTR)](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDlWSHgzWEZoNm1ReHBxWW5DQWdhS3p1Mi0xNmV4eFdLMlRaRGhITmpPREFfck9jcWFmSFZRZTQ4WHdQempTT1JsbGZSVGpkXzdYOVhMOXkzMnFjaXA0U25zMlZhdDMyYmVkaVFZMm1DX01xQVQ5Sks5aXJPOUJTOHVBRll0cVpIOENzMmUzUFV1R01IR3FEYlQ2RjE3Q2locDBvM296OA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [Radiotelevisiun Svizra Rumantscha (RTR)](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDlWSHgzWEZoNm1ReHBxWW5DQWdhS3p1Mi0xNmV4eFdLMlRaRGhITmpPREFfck9jcWFmSFZRZTQ4WHdQempTT1JsbGZSVGpkXzdYOVhMOXkzMnFjaXA0U25zMlZhdDMyYmVkaVFZMm1DX01xQVQ5Sks5aXJPOUJTOHVBRll0cVpIOENzMmUzUFV1R01IR3FEYlQ2RjE3Q2locDBvM296OA?oc=5)
+
+---
 
 ### [“Bad Plan”: Dave Ramsey Criticizes 59-Year-Old’s Social Security Claiming Strategy for a Simple Reason](https://news.google.com/rss/articles/CBMixgFBVV95cUxQS3VQbmZvVEFLM2NGZ1hxSVBzNXFyQnp1UlpLNWpkbmlzZk1LMTNycTEydEVxSllxTEYtR3ZWanphUXNiUWgwN2VYak5Eb2g3cXY5N1oxMHprbG5VTWlVQmF3RnlkeEJESS10QmdmNm5oWUxZYzlUTFNLM2lxY01jcDFNZUN2bDNUaGxDUGFpbTkyaWl2eTl4Vm1DVWdIcEtpd25qU2lQdjVuVkpwVTFMM21pMmRWUEIwU1JKbDYyV1A4c1pEbHc?oc=5)
 
@@ -61,6 +111,16 @@ Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxQS3VQbmZvV
 <span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fonte: [CagliariToday](https://news.google.com/rss/articles/CBMiowFBVV95cUxOem8zN0tnVHlpMk5pOFc1S244eEw3OFhWMXNaSWxFMjE1R050Wl9TazFwNloxSVpSbC1GbXl0c0w0ZVNhdnAxd0ZRd09IUWpPbWhRazFFTUN6dTJENmZlczVPXzl5RnJKRmdtZHRZdy1NNGhyRU1sbmdEUzEyMjZyc28wUFhhcHYyOENmWnI2V0N3TzI4VzFwajBKR3FpSWtSV21F?oc=5)
+
+---
+
+### [‘B&b’ Early Week Spoilers Nov 9-13: Katie Drops Marriage Bombshell, Bill Begs for Mercy & Steffy’s Plan Blows Up!](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oMnFfbTBQSXMyXzNlR2dqMjk3cVlfWWgzeTBNUExXY0pRUGp2WERsVnY1bUVKZ3V1NlljMF9BR3hBS2RLNFRELXVxU3FsbW5VT0ZqbVA4b205eHBBQndRbVlnUTI?oc=5)
+
+2026-12-07 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [IMDb](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oMnFfbTBQSXMyXzNlR2dqMjk3cVlfWWgzeTBNUExXY0pRUGp2WERsVnY1bUVKZ3V1NlljMF9BR3hBS2RLNFRELXVxU3FsbW5VT0ZqbVA4b205eHBBQndRbVlnUTI?oc=5)
 
 ---
 

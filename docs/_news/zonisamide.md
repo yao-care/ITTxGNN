@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Zonisamide. 9 indicazioni previste."
 permalink: /news/zonisamide/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Notizie su Zonisamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Zonisamide?">
-<strong>Zonisamide</strong> conta attualmente <strong>11 notizie</strong> e 9 indicazioni previste.
+<strong>Zonisamide</strong> conta attualmente <strong>12 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Zonisamide con le ul
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (11)
+## Notizie correlate (12)
 
 ### [Sindrome di Tourette: un film riporta sotto i riflettori un disturbo trascurato - Donna Moderna](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlpNcDA1MURjSzFJcmVfMmtBa3JkNlNvNzZvdHFGb3RHbUpPZFF1WXR5dXRBaVBJZmp5VXhkSXBBZjJmQUJyTVVQYWdtaXhaZlV5VWFxVnZrNGplQzRNblpRUlR2TmRDNHU0Q1V0Qk5wd045clNBNlRQM1lwVzZzQkxfVGJjcFpXeFJFQ1haVVI5cGJWUnJwVXNCc3NmRmNmRldhSFpwdHh4VEtFeG1fQkRqTS1RUEMwWm0xc2M1aWpQZw?oc=5)
 
@@ -60,6 +60,16 @@ Fonte: [Donna Moderna](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlpN
 <span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
 
 Fonte: [Spettegolando](https://news.google.com/rss/articles/CBMizAFBVV95cUxNand2dXc0OXk4UDc3bTZMQjFKd1d0Ym5ZS19ISS1ORTZFU29NVDRQVENqZ3pRa2lOSlJBVDBxQ3pnNE1HbzVCMWpfRzJ6c3ZfeS1EQ09WOGlKay1NSEVIb3BCeDI1MFIzbzF3QzlQSWhtNDRITmY1RTlPSWNLcGNxOURkNmhuSjNmclFDNVdzaWw5VmlJbGlfNzNpY3hLSGZEejN1ZE5EeTQ4OEhvVUwwWEljTTgxbjZPZm85cjMzUV9qeHh6dzBGaVB1Y2E?oc=5)
+
+---
+
+### [Sindrome di Tourette al cinema: il film che insegna a non giudicare di fretta](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMUlNNUl2SGpTUURiTE02U0h2Z1YyZTdCaXZVX2t0STBjdG1tNFVYM0c5RDBheTlvV1NoOGE4MENjcHIyYml5UUtkSnhDWjBWeHZvRF9Cb01UUEFjUkhLWDQ2RUVtMURmVDZwek5wZXNJcy05NFRTdUxfNWZMQWphV2plc0ItVmtfR29ReHhyZnFqa3ZNX1RLWGhremxtWTV5cWo5US1WNEI?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Sindrome di Tourette</span>
+
+<span class="news-basis">Collegamento: “Sindrome di Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Studenti.it](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMUlNNUl2SGpTUURiTE02U0h2Z1YyZTdCaXZVX2t0STBjdG1tNFVYM0c5RDBheTlvV1NoOGE4MENjcHIyYml5UUtkSnhDWjBWeHZvRF9Cb01UUEFjUkhLWDQ2RUVtMURmVDZwek5wZXNJcy05NFRTdUxfNWZMQWphV2plc0ItVmtfR29ReHhyZnFqa3ZNX1RLWGhremxtWTV5cWo5US1WNEI?oc=5)
 
 ---
 

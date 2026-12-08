@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Salbutamol. 8 indicazioni previste."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Notizie su Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Salbutamol?">
-<strong>Salbutamol</strong> conta attualmente <strong>9 notizie</strong> e 8 indicazioni previste.
+<strong>Salbutamol</strong> conta attualmente <strong>10 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Questa pagina combina le indicazioni previste dall’IA per Salbutamol con le ul
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (9)
+## Notizie correlate (10)
+
+### [Anafilassi, sei su dieci si sentono impreparati all’emergenza](https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWs5MmhXMU9lT2haamNiR19fdU5MRmN3QzQ5WFktczFmNTdvRks0NWtNMVgxcmxmaVg0cWlEZUZ0RmZ6RkpFVmpiLWd0SmZUcTNEdFQwbUtOVEJqNi1KSV96NUlYVVhoQnpWeVZ6d2t2ZTFWNmZtUnd1UkxseEZBQlhKbXdXdF9tY3c?oc=5)
+
+2026-12-07 <span class="news-indication-tag">anafilassi</span>
+
+<span class="news-basis">Collegamento: “anafilassi” → indicazione prevista «anaphylaxis» (L5)</span>
+
+Fonte: [MetroToday](https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWs5MmhXMU9lT2haamNiR19fdU5MRmN3QzQ5WFktczFmNTdvRks0NWtNMVgxcmxmaVg0cWlEZUZ0RmZ6RkpFVmpiLWd0SmZUcTNEdFQwbUtOVEJqNi1KSV96NUlYVVhoQnpWeVZ6d2t2ZTFWNmZtUnd1UkxseEZBQlhKbXdXdF9tY3c?oc=5)
+
+---
 
 ### [Allergie alimentari, Mirenda propone un bollino per i locali sicuri contro l'anafilassi](https://news.google.com/rss/articles/CBMilwFBVV95cUxOelNTYjRpSzYzbnVlUHRTcmt0OXZQaGwwcTZheXpZVURBaV9jaXdPNElET2V2b2pJQ1dpbTJuQ21CZXB4Y2Vsd04zR3JPMnk3SXE3UUFzbzZlLVJPRlJncE5OVVN1Vm8wdFk3YmlELWZiclV4c004Z0FVbmpKRlE1VFJzT0R4eXZwUFVDdkhYTDJyX3VRV1dR?oc=5)
 

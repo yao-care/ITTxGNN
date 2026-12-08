@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Etoricoxib?">
-<strong>Etoricoxib</strong> conta attualmente <strong>27 notizie</strong> e 9 indicazioni previste.
+<strong>Etoricoxib</strong> conta attualmente <strong>28 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Etoricoxib con le ul
 <p><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (27)
+## Notizie correlate (28)
 
 ### [H. Lundbeck A/S delinea il percorso verso un portafoglio per l'emicrania da 2,3 Mrd USD e porta bocunebart allo sviluppo globale di Fase III - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUWlPR0FTMFkxclZoTVY4REdlU040anItWEpyS1kyVVFKWUd0TGcwMHlQcHBpWFRWTTZNRWk4T2VlWFdLNFl3dEt4SmJ2TkZUYXRPZUR3bVVScDlLdTVGTnpiNHJnMFd4bUpJUXdEbWs2NmZRdGdaNUFQbkd4eXJsbk15eEhpdHNQMEQtVURDekppaDF2eDI2TmpFYmFSZDhKOW9DYWhQcVQwTXROc0dmUGRHODlMcDV6aU16cWhxeThfSnVZZjYwd2ltVGZmNTdnZW5LWmFhNGFsUWJmdUNIVTFudWhYQVRGOVE?oc=5)
 
@@ -60,6 +60,16 @@ Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi0AFBVV95cUxONWFHMW5LQ0VBVGd1MVV4cW01V0VSWThrLWh1UV9zYnYtR1RmOEVHb1g3MEV1V0dHYmJENEo5RjdsemxJTVVFMGlZLTl5UlVxTXBGeWdfdnhUR2tsblFiQ0dqNXF3R19fek9FXzlPcnJGNXpwMDhFeUhKRWN0dWFneWREbWZTb3ZiQjlpdnljdDZYNUQyZ3FLdG14YXZ4U1ExSzAzcjlmc0Y1c2tVV3NYbVFLb2xFSnFvS3lvbmRIaVFSd0VNOHVnMkNLcG1MRGtW?oc=5)
+
+---
+
+### [I medici dell'ospedale Bach Mai mettono in guardia contro i pericolosi sintomi del mal di testa.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQSTZqS3FsTHQydXNKV3JkZzF4SUVpT2xqd2pwQ1hia0drcmhrNGtCSDRSenN0Zmt0ekFHMlVjUm9STXZJRk01eFBLWFFvckFwNUpMMGJrdzZCU0pIN1BuZUdYYWFlRzlUQjZVZmFtYzExSjloWjlGSUNZNFotQjBNc2J2ZlV5NkpjVlFjblNBLUs?oc=5)
+
+2026-12-07 <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQSTZqS3FsTHQydXNKV3JkZzF4SUVpT2xqd2pwQ1hia0drcmhrNGtCSDRSenN0Zmt0ekFHMlVjUm9STXZJRk01eFBLWFFvckFwNUpMMGJrdzZCU0pIN1BuZUdYYWFlRzlUQjZVZmFtYzExSjloWjlGSUNZNFotQjBNc2J2ZlV5NkpjVlFjblNBLUs?oc=5)
 
 ---
 

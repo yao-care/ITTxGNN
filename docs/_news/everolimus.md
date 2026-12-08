@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Everolimus. 8 indicazioni previste."
 permalink: /news/everolimus/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Notizie su Everolimus
@@ -422,6 +422,16 @@ Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMiigJBVV95cUx
 
 ---
 
+### [La comunicazione ai tempi del cancro - Sardegna e Libertà •](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Gb3VmLTJUR2VnSDBfV3BUc1dIX0V2RWZfOG9fWEFCSzdINllIUXRMbFF0dkFmbmFEWVJsMnh5ZXFNY3BRV3VyZG1BcDVhMmdDLXA4R2lqTGhEVklkdGtrTU52SE9vV01RcGtSbTU4RDQ4MDVpWnROaA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Sardegna e Libertà •](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Gb3VmLTJUR2VnSDBfV3BUc1dIX0V2RWZfOG9fWEFCSzdINllIUXRMbFF0dkFmbmFEWVJsMnh5ZXFNY3BRV3VyZG1BcDVhMmdDLXA4R2lqTGhEVklkdGtrTU52SE9vV01RcGtSbTU4RDQ4MDVpWnROaA?oc=5)
+
+---
+
 ### [Tumore al pancreas, Aifa approva l'erogazione del farmaco daraxonrasib - Regione Emilia](https://news.google.com/rss/articles/CBMixAFBVV95cUxNT0V0MWpRTDZOdGVtVlNSdi1taXZmSUVvV2JPSkN0SGZBYjdxQ1NuZERLcTZxMVlpZ3VweldBbWkyVGN3Vko3NVpXRkFkWEkyN09VaXVxdmIzOUNIWTE3c1I3UmExdWk4NFdOdWhHV2w1X2RPTTRlV3FoUThBcTFfUjFJVlcwMXhEMmduSDJweWNBV0xRYlBXUWthYTNGdGJ3eVpGZjdxeHhBaFpIY3hQSVJwSmgzXzBmbE93N1h2YXM5clVr?oc=5)
 
 2026-12-04 <span class="news-indication-tag">tumore</span>
@@ -529,16 +539,6 @@ Fonte: [Radio RTL 102.5](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdV
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
 
 Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT1ZkN2IxQUZtU29PZmJGcXY5QnA5UG1fRVZuZkVNZS1xU2djRkhSWUZYZ3EwQjNIVWNyZ2MzYy02eDBhUHpTN1BwbXA3WDhNYm55UjdWS3lOQVYteV90VVJxemNuNUVrUXM1RU9nTDNwZDg4NE5FdE9JdHNxTk5oQ0djaXlwYXZVQnZHUnA3T2xhX3g5dkd0Yk1LMzdOTmJNTnNmSGlGakFzOHowMzl6bWN0d3FPMTJPSEJFZHYwck1ZRzVGWjZMSmZsTWZHWTF2NHpwcXRoWlVIX0ZuT09HdU5fRdIB6AFBVV95cUxOQkY0alc1MVlpTzEwMHUyLWkzb3gyUkVKVlpmRHJNeWNWUWRhRC0tVFpUa1l1RkplUUptdFpxRjJTQVdNSzlsdjVPVGp0UFRSZkxkS1JWd1VqbWEtOENHYzV2cmNwTWw3OGdsNTcyY3hGVTR1V0JUWkZna2k5M09KV09MZjF2dEgza3hISmo5YXdjSDVLMjIyRTNlTU5tUE5jX2t0WG5pZjhQcnhQWERUYmVoME10V3c5YV9hb1lQMDRKR184aXRpVS1QZ0gtYi04aF9pNWtlenFkTjhQbkk2ME9jWjFWZDdk?oc=5)
-
----
-
-### [Tumore pancreas, ok Aifa al rimborso del daraxonrasib: come funziona - Sky TG24](https://news.google.com/rss/articles/CBMilgFBVV95cUxNM05jbjUyRFI1Nk5ISDVKa1YzSzBXcTg1V1NkZ29Sa2ZGZW1fVmxRUEVSb2x4Mzc5X1BSX0FLSWRPX01BQjZYNV9BX0RZc0Vpc2ZxQzZqS1NEbjVCVUFjSFpFQzBtZll6Nlk0ODdhaXNYbkNpemVERHlMNWE4ekRZV2w1a1hzQURfZ3hhblRTME1YNlQwb0E?oc=5)
-
-2026-12-03 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Sky TG24](https://news.google.com/rss/articles/CBMilgFBVV95cUxNM05jbjUyRFI1Nk5ISDVKa1YzSzBXcTg1V1NkZ29Sa2ZGZW1fVmxRUEVSb2x4Mzc5X1BSX0FLSWRPX01BQjZYNV9BX0RZc0Vpc2ZxQzZqS1NEbjVCVUFjSFpFQzBtZll6Nlk0ODdhaXNYbkNpemVERHlMNWE4ekRZV2w1a1hzQURfZ3hhblRTME1YNlQwb0E?oc=5)
 
 ---
 

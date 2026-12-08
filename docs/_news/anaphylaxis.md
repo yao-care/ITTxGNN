@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su anafilassi (anaphylaxis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su anafilassi (anaphylaxis). 9 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su anafilassi (anaphylaxis). 10 notizie, 2 farmaci correlati."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Notizie su anafilassi (anaphylaxis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano anafilassi (anaphylaxis)?">
-<strong>anafilassi (anaphylaxis)</strong> conta attualmente <strong>9 notizie</strong> e 2 farmaci correlati.
+<strong>anafilassi (anaphylaxis)</strong> conta attualmente <strong>10 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «anafilassi�
 </ul>
 </div>
 
-## Notizie correlate (9)
+## Notizie correlate (10)
+
+### [Anafilassi, sei su dieci si sentono impreparati all’emergenza](https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWs5MmhXMU9lT2haamNiR19fdU5MRmN3QzQ5WFktczFmNTdvRks0NWtNMVgxcmxmaVg0cWlEZUZ0RmZ6RkpFVmpiLWd0SmZUcTNEdFQwbUtOVEJqNi1KSV96NUlYVVhoQnpWeVZ6d2t2ZTFWNmZtUnd1UkxseEZBQlhKbXdXdF9tY3c?oc=5)
+
+2026-12-07
+
+Fonte: [MetroToday](https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWs5MmhXMU9lT2haamNiR19fdU5MRmN3QzQ5WFktczFmNTdvRks0NWtNMVgxcmxmaVg0cWlEZUZ0RmZ6RkpFVmpiLWd0SmZUcTNEdFQwbUtOVEJqNi1KSV96NUlYVVhoQnpWeVZ6d2t2ZTFWNmZtUnd1UkxseEZBQlhKbXdXdF9tY3c?oc=5)
+
+---
 
 ### [Allergie alimentari, Mirenda propone un bollino per i locali sicuri contro l'anafilassi](https://news.google.com/rss/articles/CBMilwFBVV95cUxOelNTYjRpSzYzbnVlUHRTcmt0OXZQaGwwcTZheXpZVURBaV9jaXdPNElET2V2b2pJQ1dpbTJuQ21CZXB4Y2Vsd04zR3JPMnk3SXE3UUFzbzZlLVJPRlJncE5OVVN1Vm8wdFk3YmlELWZiclV4c004Z0FVbmpKRlE1VFJzT0R4eXZwUFVDdkhYTDJyX3VRV1dR?oc=5)
 
