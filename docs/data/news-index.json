@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T15:28:18.110883+00:00",
+  "generated": "2026-12-09T15:30:30.510238+00:00",
   "count": 425,
   "news": [
     {
@@ -2144,6 +2144,25 @@
       ]
     },
     {
+      "id": "61b1633b9c7e",
+      "title": "A Napoli la musica accende i riflettori sull’ipertensione arteriosa polmonare",
+      "published": "2026-12-05T15:29:42+00:00",
+      "sources": [
+        {
+          "name": "www.trcarpegna.net",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM1V2M25rSXdnM1JpODRBNDU4c0ZaNFJYa2s5V0E0RHYtajhxYzh1QmMteV9BLUJWTjB2d2pJbWxUUzJvd04xV2FidFh1MVItRlpWS0lZb1FjUHZWUlZYZUhIMWpITmJ3RllNYm01RHZNc2V0WktFaG1sX21aRDM0Sm0zSzl3amtPeERLUnI5UHlCWFk1RXlHbm9CUjN1R2dQa0FKWXFveWtYc01NQ3RxQS1iYW9sVTFDLXg1M3IxZzU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "ipertensione",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
       "id": "fb0329af2e8c",
       "title": "[RISERVA FFAA] Concorso 3 posti cuoco — EnEA (scad. 04/01/2027)",
       "published": "2026-12-05T14:02:58+00:00",
@@ -2284,56 +2303,6 @@
               "slug": "clobazam",
               "name": "Clobazam",
               "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "662395424988",
-      "title": "SALUTE: via libera dell'Aifa a nuovo farmaco per cura del tumore al pancreas",
-      "published": "2026-12-05T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "L'Azione",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTd0Ykx0MnkySndrcmlmLWlRUnpqSVJrQUhPVEFqZ3ZVR244Z2paZTdXb3NzaTVYOVZNaFhqZi01N3lVWUpwUG1felhhTXd6MnNZWkRMMmxkVWhBbzlaWTh3Yzd4cmhTQU4xRFBSVzVITmxkUW8xMXZjU2RCQ05sc3dmb1B0WFlaT3E3VXk3MWJlUjNIRGN6R1ZXSXB6VE80eUVPVUZIZ2ZCa2FEWHVCaHRQUE9uSEhjc0hsYlczYlQ5NTNPdjBv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -2913,6 +2882,56 @@
           "name": "hypertension",
           "keyword": "pressione alta",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "662395424988",
+      "title": "SALUTE: via libera dell'Aifa a nuovo farmaco per cura del tumore al pancreas",
+      "published": "2026-12-05T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "L'Azione",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTd0Ykx0MnkySndrcmlmLWlRUnpqSVJrQUhPVEFqZ3ZVR244Z2paZTdXb3NzaTVYOVZNaFhqZi01N3lVWUpwUG1felhhTXd6MnNZWkRMMmxkVWhBbzlaWTh3Yzd4cmhTQU4xRFBSVzVITmxkUW8xMXZjU2RCQ05sc3dmb1B0WFlaT3E3VXk3MWJlUjNIRGN6R1ZXSXB6VE80eUVPVUZIZ2ZCa2FEWHVCaHRQUE9uSEhjc0hsYlczYlQ5NTNPdjBv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
         }
       ]
     },
@@ -8033,25 +8052,6 @@
               "url": "/drugs/urofollitropin/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "61b1633b9c7e",
-      "title": "A Napoli la musica accende i riflettori sull’ipertensione arteriosa polmonare",
-      "published": "2026-12-05T15:29:42+00:00",
-      "sources": [
-        {
-          "name": "www.trcarpegna.net",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM1V2M25rSXdnM1JpODRBNDU4c0ZaNFJYa2s5V0E0RHYtajhxYzh1QmMteV9BLUJWTjB2d2pJbWxUUzJvd04xV2FidFh1MVItRlpWS0lZb1FjUHZWUlZYZUhIMWpITmJ3RllNYm01RHZNc2V0WktFaG1sX21aRDM0Sm0zSzl3amtPeERLUnI5UHlCWFk1RXlHbm9CUjN1R2dQa0FKWXFveWtYc01NQ3RxQS1iYW9sVTFDLXg1M3IxZzU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "ipertensione",
-          "related_drugs": []
         }
       ]
     },

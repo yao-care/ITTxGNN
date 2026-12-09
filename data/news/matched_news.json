@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-09T15:28:17.965751+00:00",
-  "total_count": 544,
+  "last_updated": "2026-12-09T15:30:30.371110+00:00",
+  "total_count": 542,
   "matched_count": 425,
   "news": [
     {
@@ -735,6 +735,19 @@
       "matched_keywords": []
     },
     {
+      "id": "ce3f27bcaec9",
+      "title": "Il Trailer Ufficiale del Film di Chris Columbus, con Macaulay Culkin, Joe Pesci, Daniel Stern e Catherine O'Hara",
+      "published": "2026-12-08T11:18:00+00:00",
+      "summary": "Il Trailer Ufficiale del Film di Chris Columbus, con Macaulay Culkin, Joe Pesci, Daniel Stern e Catherine O'Hara&nbsp;&nbsp;ComingSoon.it",
+      "sources": [
+        {
+          "name": "ComingSoon.it",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3NjRFh6bU5NTFRYd3pUWnhfSFlXWHB6V3NxRzVqcnR3UmJPNUt4bnEzWm9fNjRlTks2ZGxBQmduV1JwWHVSakRaRkdPbGVQeVY3d291aU9iTUN3LTZiUHlZZjlVLWVXOWZzRFRNNUZJWV9fY2hFSkEtSTJxMkFTd0Y4MTZJTFZQbVNRQlRqbllxNU40dERLeDBOU2NwXzVTMFJWenZHbWxVZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "365acce93ebe",
       "title": "Alessandro aveva le arterie del cuore collegate al contrario: il trapianto gli ha salvato la vita - La Stampa",
       "published": "2026-12-08T11:05:00+00:00",
@@ -743,19 +756,6 @@
         {
           "name": "La Stampa",
           "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQlU2MkxTNlZZOGhsN0hsZE1JYndidmVrZjRsZFN4ZkVNSGxBOEpMcEp3b1hJUDVKWXdJbzBKZ0F0RFNlM1pOdTdlLU10eGdsOFVhRlY1bDlwMXh1QUpZUjBKU3FDcjVfYno4ZjVyQnd6RjltR1d0WkI2Q1NKakRtZXRRd2NTbjFYSXNUOFdqdk82blk4d2dCV2M5TGhDaTdBaXBCOFhaWk0tRmtBQmQxcmczWHVjTW82M0RlWk9zbFYtdXpVbWR2ZEQ1cFc1S1owbWZrRFlKMlFKcU5ud0hKbHhkaXJ4Mm51?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d46b9269eddb",
-      "title": "Vent'enne salvato alle Molinette grazie a un trapianto di cuore e polmoni",
-      "published": "2026-12-08T10:06:00+00:00",
-      "summary": "Vent'enne salvato alle Molinette grazie a un trapianto di cuore e polmoni&nbsp;&nbsp;RaiNews",
-      "sources": [
-        {
-          "name": "RaiNews",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUDhrZmp2Ym9lQ3lrM2VXaWZUbGNtYWhEWmdwSWt3bWJTV1JNczF5blBRekpsNXBhaDFoWEZMWFBGeUVkdENwVEVYTlZSMmMzQTRFZEdsemQ2NVJDaEwxMG9MNDRGVkRWd2tKendneC1NZnZseGxXM2FQRTNyRnRuemo0b3cxWnAtTl96Ny13cGVYamxiSVliXzJJQ00zMEJnNXBWMWpiMWctbndPQjZlRVRROVcydEcxN25HQzVqZlo3WHYtM3BiMGVKSFZ1eWd0R21SZDkzNUdtelkxUmtTQjVNQ1BBQ1VFYzJCbjl6Uk1PeFRqUkZlWmlXbzJtc1p10gGAAkFVX3lxTFBQOGtmanZib2VDeWszZVdpZlRsY21haERaZ3BJa3dtYlNXUk1zMXluUFF6Smw1cGFoMWhYRkxYUEZ5RWR0Q3BURVhOVlIyYzNBNEVkR2x6ZDY1UkNoTDEwb0w0NEZWRFZ3a0p6d2d4LU1mdmx4bFczYVBFM3JGdG56ajRvdzFacC1OX3o3LXdwZVhqbGJJWWJfMklDTTMwQmc1cFYxamIxZy1ud09CNmVFVFE5VzJ0RzE3bkdDNWpmWjdYdi0zcGIwZUpIVnV5Z3RHbVJkOTM1R216WTFSa1NCNU1DUEFDVUVjMkJuOXpSTU94VGpSRmVaaVdvMm1zWnU?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1086,19 +1086,6 @@
         {
           "name": "Mondosanità",
           "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc0dkSXJlSlVwQTZoYnNBZUdjeVhGS0FDLTlZdWJkeWI4RXFlQXNCVTJiUjJndmF2RTQzS0llS0lFUW5tWDhHUzlfTEJZeG85ZHBNc3pRd0xlYzVZTU1ucko0dmhfSHM5ZGtfa2lRTWVwRlVWRmdDN3pVMmJCODh2Z2RCSkY4ME9HWXhDalFYZGpFQjFzU1VfbUUzUWUyQlpyQ090cGVqVzFNZ0FMTnpBV3BYLUlfV2Y1LWVpMVdaSDNGbDFCX3VUaXpCd1BVa3NJZjlfNkQ3SU9fUFEtMFE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5c9a1804aff8",
-      "title": "Abete (pres.LND): \"Venerdì il direttivo della Lega Nazionale Dilettanti per scegliere tra Malagò e Galliani\" - Tutto Reggina",
-      "published": "2026-12-07T20:00:00+00:00",
-      "summary": "Abete (pres.LND): \"Venerdì il direttivo della Lega Nazionale Dilettanti per scegliere tra Malagò e Galliani\"&nbsp;&nbsp;Tutto Reggina",
-      "sources": [
-        {
-          "name": "Tutto Reggina",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSldhZU5nTlhNSXlvODZJWVpzWVhuZG5qd0JnUnJUa2NnZ3JyTXYwTzY2c1pxbGZ5ZnBwd2IybjNKQ0k5aDZUVDdMRlRDdFJCeGJzUlFRWW5IakpUcW1kTHk4bGlGT2hJd1hhdzJQb0c3MGprbVdGeEFObUVFTUNjOUdWSHpWNEJGcEJaX19iaUJQZG1vcXQ2RF9NMVZjblVzZFJfYmZMdTBvbUpiYU9ZZWx4MVA5OXhPd09FZy1vWVNuUmYzZnpnUllwenowenZu?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1630,6 +1617,25 @@
       "matched_keywords": []
     },
     {
+      "id": "61b1633b9c7e",
+      "title": "A Napoli la musica accende i riflettori sull’ipertensione arteriosa polmonare",
+      "published": "2026-12-05T15:29:42+00:00",
+      "summary": "A Napoli la musica accende i riflettori sull’ipertensione arteriosa polmonare&nbsp;&nbsp;www.trcarpegna.net",
+      "sources": [
+        {
+          "name": "www.trcarpegna.net",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM1V2M25rSXdnM1JpODRBNDU4c0ZaNFJYa2s5V0E0RHYtajhxYzh1QmMteV9BLUJWTjB2d2pJbWxUUzJvd04xV2FidFh1MVItRlpWS0lZb1FjUHZWUlZYZUhIMWpITmJ3RllNYm01RHZNc2V0WktFaG1sX21aRDM0Sm0zSzl3amtPeERLUnI5UHlCWFk1RXlHbm9CUjN1R2dQa0FKWXFveWtYc01NQ3RxQS1iYW9sVTFDLXg1M3IxZzU?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "ipertensione"
+        }
+      ]
+    },
+    {
       "id": "fb0329af2e8c",
       "title": "[RISERVA FFAA] Concorso 3 posti cuoco — EnEA (scad. 04/01/2027)",
       "published": "2026-12-05T14:02:58+00:00",
@@ -1748,25 +1754,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "662395424988",
-      "title": "SALUTE: via libera dell'Aifa a nuovo farmaco per cura del tumore al pancreas",
-      "published": "2026-12-05T11:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "L'Azione",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTd0Ykx0MnkySndrcmlmLWlRUnpqSVJrQUhPVEFqZ3ZVR244Z2paZTdXb3NzaTVYOVZNaFhqZi01N3lVWUpwUG1felhhTXd6MnNZWkRMMmxkVWhBbzlaWTh3Yzd4cmhTQU4xRFBSVzVITmxkUW8xMXZjU2RCQ05sc3dmb1B0WFlaT3E3VXk3MWJlUjNIRGN6R1ZXSXB6VE80eUVPVUZIZ2ZCa2FEWHVCaHRQUE9uSEhjc0hsYlczYlQ5NTNPdjBv?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore"
-        }
-      ]
     },
     {
       "id": "c11a9d5756e1",
@@ -1971,19 +1958,6 @@
           "keyword": "SCAD"
         }
       ]
-    },
-    {
-      "id": "152063279e55",
-      "title": "Fichi secchi a Natale, quella patina bianca è muffa o zucchero? Cosa sapere sulle aflatossine",
-      "published": "2026-12-04T11:16:00+00:00",
-      "summary": "Fichi secchi a Natale, quella patina bianca è muffa o zucchero? Cosa sapere sulle aflatossine&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZXFKQ2QxeWt0MjBiRWpIZ2d3OXpUazFKcEpTRG1hbkw3UHFabHdKb044UmtoYXRUNmkya19vVFhPY2tDUDJILVlOR3R0bXRBVTNtQzlqOHRLN1c1cVVCTnhUbVZYVzA3WlpDZkd2UE5WRXJkWkt0NTNYM3JiUGRNazQ4VXRPaVY1TGlhc1JBcnBTN1NtQmZQWVpiQ1lGVV9vUjRkYWp1Ri11MWJBdE9kdGp5dXBTbkl0SDc5ZGpHUU1pQV9kckl5TkhfWmZtZ1pUM18tazlzeVRYdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "abb4d5d1874c",
@@ -2286,14 +2260,14 @@
       ]
     },
     {
-      "id": "31f881b87381",
-      "title": "Alzheimer, nuovi farmaci puntano alla proteina tau: cosa sappiamo - Qui Salute Magazine",
-      "published": "2026-11-29T08:00:00+00:00",
+      "id": "3864771abb37",
+      "title": "Wegovy e Mounjaro gratuiti in Lombardia? Chi ha diritto ai farmaci per l'obesità",
+      "published": "2026-12-01T08:00:00+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "Qui Salute Magazine",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CdUFJSzNGM2hlb1NPZEQtOUF1REd0V3hxei1QOWNtLTM4Zm55T3lMNE5TeHNNdndadjdlbm1wR2Q5b3lJR09fNmlwSURhZWhObU4zUGFRM1QxcjV1NmVDZEhYdGZfLUVyOGFrTVpMT2JMdw?oc=5"
+          "name": "www.altroconsumo.it",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdF94U0czWFJkYzh1YnM5QlNOMHlhUnhXMUdFRk5WSjN2WjVFMVg2YlVfSWdiWVNsbDF6Y0xuLTVvZU1jdkdVWEtuOWhnMU5aaU81UFh0U3JLa0lIQ3hKN2QtaWJXb3A3QXd0T0VPY3J0TlhoVDFwZERHS0J0TGxkT3dyRFAtVmRv?oc=5"
         }
       ],
       "matched_keywords": []
@@ -2647,6 +2621,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "662395424988",
+      "title": "SALUTE: via libera dell'Aifa a nuovo farmaco per cura del tumore al pancreas",
+      "published": "2026-12-05T11:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "L'Azione",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTd0Ykx0MnkySndrcmlmLWlRUnpqSVJrQUhPVEFqZ3ZVR244Z2paZTdXb3NzaTVYOVZNaFhqZi01N3lVWUpwUG1felhhTXd6MnNZWkRMMmxkVWhBbzlaWTh3Yzd4cmhTQU4xRFBSVzVITmxkUW8xMXZjU2RCQ05sc3dmb1B0WFlaT3E3VXk3MWJlUjNIRGN6R1ZXSXB6VE80eUVPVUZIZ2ZCa2FEWHVCaHRQUE9uSEhjc0hsYlczYlQ5NTNPdjBv?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore"
+        }
+      ]
     },
     {
       "id": "808fd84b55c5",
@@ -4769,25 +4762,6 @@
           "type": "indication",
           "name": "migraine disorder",
           "keyword": "Emicrania"
-        }
-      ]
-    },
-    {
-      "id": "61b1633b9c7e",
-      "title": "A Napoli la musica accende i riflettori sull’ipertensione arteriosa polmonare",
-      "published": "2026-12-05T15:29:42+00:00",
-      "summary": "A Napoli la musica accende i riflettori sull’ipertensione arteriosa polmonare&nbsp;&nbsp;www.trcarpegna.net",
-      "sources": [
-        {
-          "name": "www.trcarpegna.net",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM1V2M25rSXdnM1JpODRBNDU4c0ZaNFJYa2s5V0E0RHYtajhxYzh1QmMteV9BLUJWTjB2d2pJbWxUUzJvd04xV2FidFh1MVItRlpWS0lZb1FjUHZWUlZYZUhIMWpITmJ3RllNYm01RHZNc2V0WktFaG1sX21aRDM0Sm0zSzl3amtPeERLUnI5UHlCWFk1RXlHbm9CUjN1R2dQa0FKWXFveWtYc01NQ3RxQS1iYW9sVTFDLXg1M3IxZzU?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "ipertensione"
         }
       ]
     },
