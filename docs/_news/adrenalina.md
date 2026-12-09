@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Adrenalina. 3 indicazioni previste."
 permalink: /news/adrenalina/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Notizie su Adrenalina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Adrenalina?">
-<strong>Adrenalina</strong> conta attualmente <strong>13 notizie</strong> e 3 indicazioni previste.
+<strong>Adrenalina</strong> conta attualmente <strong>16 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,15 +35,45 @@ Questa pagina combina le indicazioni previste dall’IA per Adrenalina con le ul
 <p><a href="{{ '/drugs/adrenalina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (13)
+## Notizie correlate (16)
 
 ### [Bpco, oppioidi e farmaci per il dolore neuropatico](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQzd2YkhRdUdTUXZqLS1PWWZDZ29XTnZrWEV5a0twR0ItVnBtb2RIQTd1VEpKMEd3czc3UmVUSDJ5MkVNWEhZOGtkVXhFLUJPT0VYMS1WU1RPNGxpa0lCTlNFLVR6YkhFMzd3QVlZeTVtckx0T2wzR21Ha2h0UVJJLUZhYUFxeWk1ZnpWSC1WSHNDWXlBS0RvOEF6dHRYaWFnR2w5X3VjeHZYWkV2aHRySTc0V2ZUQ1FrX2lDaG5iTXM2eXRORXFxbzhVRkk4S25tZ0RnaHBFRk9pblNxancwXzRBN001cUVuZmVzUHZSblZGYUlka3I1bkFB?oc=5)
 
-2026-12-05 <span class="news-indication-tag">BPCO</span>
+2026-12-08 <span class="news-indication-tag">BPCO</span>
 
 <span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
 
 Fonte: [Farmacista33](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQzd2YkhRdUdTUXZqLS1PWWZDZ29XTnZrWEV5a0twR0ItVnBtb2RIQTd1VEpKMEd3czc3UmVUSDJ5MkVNWEhZOGtkVXhFLUJPT0VYMS1WU1RPNGxpa0lCTlNFLVR6YkhFMzd3QVlZeTVtckx0T2wzR21Ha2h0UVJJLUZhYUFxeWk1ZnpWSC1WSHNDWXlBS0RvOEF6dHRYaWFnR2w5X3VjeHZYWkV2aHRySTc0V2ZUQ1FrX2lDaG5iTXM2eXRORXFxbzhVRkk4S25tZ0RnaHBFRk9pblNxancwXzRBN001cUVuZmVzUHZSblZGYUlka3I1bkFB?oc=5)
+
+---
+
+### [Medicina di precisione: la giusta terapia cambia la vita dei pazienti con Bpco - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGdqZExLblFraTNEdnpIeHhUN3NZRlBoRU5PZGU2c3ZOcGZGUDNkNXc1MkxWMUxETnFmQm1aSzRhdHhCd2tqSUlOVTVKYTV1blRsbUJSeWdUR1NXQTBJQ3pVQmlwbndiMWo0aXdnZ0M4WEV0aEMzOVNicjZTdURRbHB3d202cmZDNEdQNmpLdGlzSWo3UnlTS1E4UXdYWjM2UTFR?oc=5)
+
+2026-12-07 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGdqZExLblFraTNEdnpIeHhUN3NZRlBoRU5PZGU2c3ZOcGZGUDNkNXc1MkxWMUxETnFmQm1aSzRhdHhCd2tqSUlOVTVKYTV1blRsbUJSeWdUR1NXQTBJQ3pVQmlwbndiMWo0aXdnZ0M4WEV0aEMzOVNicjZTdURRbHB3d202cmZDNEdQNmpLdGlzSWo3UnlTS1E4UXdYWjM2UTFR?oc=5)
+
+---
+
+### [CNAS lancia la guida per i pazienti affetti da BPCO: quali visite, trattamenti e servizi medici sono rimborsati](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmZkSkpNN2p0VmZMMDV2M2xoeVhvSHhTa0tSRzFWbmxzZFVDdnJrM1l1UlJyM2l4cUpxRDBTNEo2bngza2tOZzFxakRhSFFCVUJ6NF9EMVpfXzNNcUNxSXZNeGVrWXVKd2pta0ZPV3AxTVdpZXV3cHBELTgtWXNlUkhiZ3JMZWltMzZTS0E3cWZVZHo2UnNxdE9BTUtQUmlMdHdKcHF4eHY5TDN2eTdqa3VIbw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [Informat.ro](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmZkSkpNN2p0VmZMMDV2M2xoeVhvSHhTa0tSRzFWbmxzZFVDdnJrM1l1UlJyM2l4cUpxRDBTNEo2bngza2tOZzFxakRhSFFCVUJ6NF9EMVpfXzNNcUNxSXZNeGVrWXVKd2pta0ZPV3AxTVdpZXV3cHBELTgtWXNlUkhiZ3JMZWltMzZTS0E3cWZVZHo2UnNxdE9BTUtQUmlMdHdKcHF4eHY5TDN2eTdqa3VIbw?oc=5)
+
+---
+
+### [BPCO dalla diagnosi alla cura personalizzata | così la ricerca punta a terapie più mirate - Zazoom Social News](https://news.google.com/rss/articles/CBMiygFBVV95cUxPdURDRWZEN3h5R0pIZEgyUGdyWTN4T3JROVJPdEh6V3Q0M19oa2l6eVZFUWdZU1RqMEVBeXZRWmpuNGlmWGtoRnFqWU5GcVkxbnl3bW5WZlg5Snk0TTZicUNmcXg4b0VVYjY1TFNMWUh0QWsxN182aUd1aERDb0pfY292SnNlVlR1aC1TUERqVVpDNGNPdTl4VG1PYWF6ODBlcndrOHkzTFRqa1J5SEFiSkh6VkU4cnNZRE9RZ2d1bVN1UlIzeFN1OVhn?oc=5)
+
+2026-12-07 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiygFBVV95cUxPdURDRWZEN3h5R0pIZEgyUGdyWTN4T3JROVJPdEh6V3Q0M19oa2l6eVZFUWdZU1RqMEVBeXZRWmpuNGlmWGtoRnFqWU5GcVkxbnl3bW5WZlg5Snk0TTZicUNmcXg4b0VVYjY1TFNMWUh0QWsxN182aUd1aERDb0pfY292SnNlVlR1aC1TUERqVVpDNGNPdTl4VG1PYWF6ODBlcndrOHkzTFRqa1J5SEFiSkh6VkU4cnNZRE9RZ2d1bVN1UlIzeFN1OVhn?oc=5) · [QuiFinanza](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUHhIR3lxUFdCenhEMV82elZEMVZadURjQmlxVWRmS0c3dFVRNlc1T0NwQTgxS2E1c2tnOWk2UkpYMkNZcTZOOHh1RTE0bGQ4NHNhbjVpemE2N2hUbWRJVjNaVlh0MVRUUDhlblNtSDBqdi1UdHlfaUNycTg5QS1XX2JEUGVCWkFSNWNqTGF0c0V1OU9HMHVla3FkMjRsYmFK0gGmAUFVX3lxTFBoUThvSDViMUJhdVlNVE9mT0lSU0NiYVVIRU5JX1RRRllQdFlnY3Q4ZnBJQk9LNHVpTGZBOGIyOExiTFZuUkRLeThBNDFyRmpnbXVpWjJKd0t6cUhEb3poTkl0OUJjTnQtYkFHdW8yalhXS0FTZ0F0ajY2bUdPWjQ2a3pSQmJZSC1LMVRVOTlEdDJhblN0UG1LZ2s5WUo4ajU3dTVVNXc?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su FIRES (febrile infection-related epilepsy syndrome)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su FIRES (febrile infection-related epilepsy syndrome). 5 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su FIRES (febrile infection-related epilepsy syndrome). 6 notizie, 1 farmaci correlati."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Notizie su FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> conta attualmente <strong>5 notizie</strong> e 1 farmaci correlati.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> conta attualmente <strong>6 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «FIRES» ed 
 </ul>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (6)
+
+### [Pitchside Angle: José Castillo fires Chivas into Apertura 2026 final](https://news.google.com/rss/articles/CBMirgFBVV95cUxQbDlRRHBicTZBS0c2cUpTeS1xN3pOUnlGUV9zZUN0emZkb0I5V3BIMDBqcS15bmZmVWs1aHFscFFJZ29XczVrRWNOYVY2cHNYUGN0UTB0endKaTJ1SEJUeVVKajhmVDhVcXdRM09WSWUxSVhyS0V3OVRpMmZzVzdiTG1EVTlwMjhWR3pxSTlzQl96MHZUcTJvOFY5YURGUmxEcXJfMHhCVDdES2JlT3c?oc=5)
+
+2026-12-08
+
+Fonte: [OneFootball](https://news.google.com/rss/articles/CBMirgFBVV95cUxQbDlRRHBicTZBS0c2cUpTeS1xN3pOUnlGUV9zZUN0emZkb0I5V3BIMDBqcS15bmZmVWs1aHFscFFJZ29XczVrRWNOYVY2cHNYUGN0UTB0endKaTJ1SEJUeVVKajhmVDhVcXdRM09WSWUxSVhyS0V3OVRpMmZzVzdiTG1EVTlwMjhWR3pxSTlzQl96MHZUcTJvOFY5YURGUmxEcXJfMHhCVDdES2JlT3c?oc=5)
+
+---
 
 ### [Ruby Rose Fires Back at Report That Katy Perry Sexual Misconduct Investigation Is Closed](https://news.google.com/rss/articles/CBMiakFVX3lxTE5yRzVhc3FRYzY2WmtaTlhjM29yTnpCaElLWWdfeUJaMmFwcHNfMlNiNXZCM1dSY1BUZm9JOEl1U1lrT09ycUg2alVGOFlJQ2ZBSzYtcXE1VmFxU2lsRUsxOE5HMm5zTTJSNlE?oc=5)
 

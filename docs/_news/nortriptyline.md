@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Nortriptyline. 2 indicazioni previste."
 permalink: /news/nortriptyline/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Notizie su Nortriptyline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Nortriptyline?">
-<strong>Nortriptyline</strong> conta attualmente <strong>8 notizie</strong> e 2 indicazioni previste.
+<strong>Nortriptyline</strong> conta attualmente <strong>10 notizie</strong> e 2 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Questa pagina combina le indicazioni previste dall’IA per Nortriptyline con le
 <p><a href="{{ '/drugs/nortriptyline/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (8)
+## Notizie correlate (10)
+
+### [ADHD a scuola, la denuncia di un genitore reggino: "I nostri figli non sono indisciplinati, hanno bisogno di essere compresi"](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNemZMSGMtcUFjM0NBY0IyejFXZzJ6dUVLZDVWRVlucWpXNzR6all3ZmtsdG1LTndGZmJoM0IyTW1fd2VIeTFla18zWGhpb3hsajdjUEtHS25KdTJzNDY3dngybUE0WjVFd0h5WTRfV3J3THFjU2lyTHZDY0Y5b2UyVzRvdUNvYWhnUlhISGpIT3UtWmlhaVF1cUlGRmJKMlNGVTFLdE9CazBnRUxWSUhWRFp2WFJMd1hoQWZ3bGdpMjBNMnhYNXFkaVhfWjFydFYzSVJHYlJCakVnVWdQQVdoU0t0a1ZYVTVXV2JaNWw1YzA0MHZBS25KcnotZkNpQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fonte: [ReggioTV](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNemZMSGMtcUFjM0NBY0IyejFXZzJ6dUVLZDVWRVlucWpXNzR6all3ZmtsdG1LTndGZmJoM0IyTW1fd2VIeTFla18zWGhpb3hsajdjUEtHS25KdTJzNDY3dngybUE0WjVFd0h5WTRfV3J3THFjU2lyTHZDY0Y5b2UyVzRvdUNvYWhnUlhISGpIT3UtWmlhaVF1cUlGRmJKMlNGVTFLdE9CazBnRUxWSUhWRFp2WFJMd1hoQWZ3bGdpMjBNMnhYNXFkaVhfWjFydFYzSVJHYlJCakVnVWdQQVdoU0t0a1ZYVTVXV2JaNWw1YzA0MHZBS25KcnotZkNpQQ?oc=5)
+
+---
 
 ### [Dalla diagnosi di Adhd alle scene: Francesca Falchi porta a teatro la sua storia](https://news.google.com/rss/articles/CBMipwFBVV95cUxQd3RNLThvUldUZFFLMWw4bUo2bHZnZmVHVWZSTXExTDRKLVZJZDZDOFdCOFRxNjdGVXAzUmc4cFFEQ2tpQWRma242NGVBX2ptdTQyQndUR0gzOWM1QXFLS1VBUzdtTk81OGZBNVR3Z29XUU9iNmtCc3BQSERFVVVraDBYSEJscXQ5Z2l1TkpVaWJjcTNkbTBfZTFPY2tsOVBkNTBTZG00Yw?oc=5)
 
@@ -43,6 +53,16 @@ Questa pagina combina le indicazioni previste dall’IA per Nortriptyline con le
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L2)</span>
 
 Fonte: [CagliariToday](https://news.google.com/rss/articles/CBMipwFBVV95cUxQd3RNLThvUldUZFFLMWw4bUo2bHZnZmVHVWZSTXExTDRKLVZJZDZDOFdCOFRxNjdGVXAzUmc4cFFEQ2tpQWRma242NGVBX2ptdTQyQndUR0gzOWM1QXFLS1VBUzdtTk81OGZBNVR3Z29XUU9iNmtCc3BQSERFVVVraDBYSEJscXQ5Z2l1TkpVaWJjcTNkbTBfZTFPY2tsOVBkNTBTZG00Yw?oc=5)
+
+---
+
+### [Weekly Recap: Convertible-note pricing and ADHD products' 36% share](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcXRwSDl0UFUyaHZzUXRFSkRRZGpMQlAyTENVcDZMMUVncWZ0eERIUm5CbURVLVZtSWFKSldMeHB4VHBaTlFjYU5ILUJxdC1fcFp1X0QxbmJINnZVdWxKbzJiZW9hUWdtQ2ZUVWJwYXBKNV9TajZvam81UWNpeVhCVXhJUmlqRmR6ekJSMXJneUxOaU5tWVc3MS1vam5fN1hHeUNtUV9LczVKSDFjemJUSTFQX0FRTGFpOVJoak4zdzVQenc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fonte: [TradingView](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcXRwSDl0UFUyaHZzUXRFSkRRZGpMQlAyTENVcDZMMUVncWZ0eERIUm5CbURVLVZtSWFKSldMeHB4VHBaTlFjYU5ILUJxdC1fcFp1X0QxbmJINnZVdWxKbzJiZW9hUWdtQ2ZUVWJwYXBKNV9TajZvam81UWNpeVhCVXhJUmlqRmR6ekJSMXJneUxOaU5tWVc3MS1vam5fN1hHeUNtUV9LczVKSDFjemJUSTFQX0FRTGFpOVJoak4zdzVQenc?oc=5)
 
 ---
 

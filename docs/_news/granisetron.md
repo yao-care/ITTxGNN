@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Granisetron. 10 indicazioni previste."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Notizie su Granisetron
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Granisetron?">
-<strong>Granisetron</strong> conta attualmente <strong>7 notizie</strong> e 10 indicazioni previste.
+<strong>Granisetron</strong> conta attualmente <strong>14 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Questa pagina combina le indicazioni previste dall’IA per Granisetron con le u
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (7)
+## Notizie correlate (14)
+
+### [La tosse che non passa dopo influenza e bronchite anche quando l’infezione è finita? Un disturbo che può durare settimane](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUHNrajByekRNVDYxYi1pRFZDVm53dFZLT1lYZlBzU044MldyNlpGSlplaDczTTFmWHJrZ3BtNmtxT1M0N0RtdExOVEp2VFB0SGQ3MjNNenIxVEhhYlhnczJpNVJPVWhKa29ZVVdudkMzbW5aS0JLYk9LcTQtTFNfcG53b0VYdUl6a3JQTTdaaEhJMFZtZlBteDkxXzA3Wk10S29jbTIyY2gtbXdBX3ZZbWFhXzNCX0xLM2pSekhTa1JPNTc3SlhEWmlYaTdXYVludEZfSEpUTEh6eTlxSVVWMGlXQV92d2toYTFLbw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUHNrajByekRNVDYxYi1pRFZDVm53dFZLT1lYZlBzU044MldyNlpGSlplaDczTTFmWHJrZ3BtNmtxT1M0N0RtdExOVEp2VFB0SGQ3MjNNenIxVEhhYlhnczJpNVJPVWhKa29ZVVdudkMzbW5aS0JLYk9LcTQtTFNfcG53b0VYdUl6a3JQTTdaaEhJMFZtZlBteDkxXzA3Wk10S29jbTIyY2gtbXdBX3ZZbWFhXzNCX0xLM2pSekhTa1JPNTc3SlhEWmlYaTdXYVludEZfSEpUTEh6eTlxSVVWMGlXQV92d2toYTFLbw?oc=5)
+
+---
+
+### [Ancona: Gelo al PalaPrometeo: Brignano finisce con bronchite e febbre a 38, lo sfogo di Flora Canto - Vivere Marche](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZHp2ckZPNEJ6ejhtZXVzbk9DNmg1SlZjaEVLTU5YUXc2QWVpbmhJQXgwX2VGUFp3OC1pV3lFM2tDUnZkNHp2bDZweFp2bVhOam9NdFU0dnhOWGw0ZzJOaXgzREFibTBYaUdJMXVPYnUzWnl0NnpLaVVqY3JNODBBTDcxc2J2TkJKVXJGVlM3R2Yxbm4tTUgyZFJZaUl4U2pfby1LTWs5ZDcxcVhxSDdLMEktRlU5RGVnX0tjOHV4YWFBeElKWnlINF9CZmE1aXlzb3hhU2l2cHZaRE0?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Vivere Marche](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZHp2ckZPNEJ6ejhtZXVzbk9DNmg1SlZjaEVLTU5YUXc2QWVpbmhJQXgwX2VGUFp3OC1pV3lFM2tDUnZkNHp2bDZweFp2bVhOam9NdFU0dnhOWGw0ZzJOaXgzREFibTBYaUdJMXVPYnUzWnl0NnpLaVVqY3JNODBBTDcxc2J2TkJKVXJGVlM3R2Yxbm4tTUgyZFJZaUl4U2pfby1LTWs5ZDcxcVhxSDdLMEktRlU5RGVnX0tjOHV4YWFBeElKWnlINF9CZmE1aXlzb3hhU2l2cHZaRE0?oc=5)
+
+---
+
+### [Brignano febbre e bronchite dopo lo spettacolo al freddo di Ancona L?ira della moglie Flora Canto | Complimenti al Palas - Zazoom Social News](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVXBNcDR5VW5RRDZtSzZmZkVRQmtrdG44ai1jWF9KU3NMaWlzLTAwMXZ0Z0RyNnJ4QXVQTXFQX3BSOWJJZjVjeVNvMExHTEFGeWF2SHJVblM0amhFcmdMQjdzNmVHM29ZcmUtc3ZMT3J2SW5iQ2JLVEw4X0R5dmc3bVNjSTIyYzhmejB0UDI2eThmWXNLWTFwTF9sMVpFWE1mTTZ2TE1wSkMwLWQ1eTZ1aDdLUDJSTEo2UTlmVXVkLUVOdXpoX2JWampRSVRWMzh2TG9FVWlkX1NqdTlEWWtBZm9CUEdOWThJOGp6anRudWowZw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVXBNcDR5VW5RRDZtSzZmZkVRQmtrdG44ai1jWF9KU3NMaWlzLTAwMXZ0Z0RyNnJ4QXVQTXFQX3BSOWJJZjVjeVNvMExHTEFGeWF2SHJVblM0amhFcmdMQjdzNmVHM29ZcmUtc3ZMT3J2SW5iQ2JLVEw4X0R5dmc3bVNjSTIyYzhmejB0UDI2eThmWXNLWTFwTF9sMVpFWE1mTTZ2TE1wSkMwLWQ1eTZ1aDdLUDJSTEo2UTlmVXVkLUVOdXpoX2JWampRSVRWMzh2TG9FVWlkX1NqdTlEWWtBZm9CUEdOWThJOGp6anRudWowZw?oc=5) · [Corriere Adriatico](https://news.google.com/rss/articles/CBMiygFBVV95cUxNNWlIRThMVjZTb2xmRmFGd09SVHVSZ1RCZXNxRkV3a0pDWlBNaWR1VnZyVGFFWHlVRWo1cnI3ZG9jaW0xV2MtZ2JqeGlCWC15UEh0QnM5WnREZ0o1QVBqeDczelQzQnVsTWJ6ZXhsa2ZoU0JlU3BtZDR5ZlFNZUc1cmJrcTRfcWp6SFlQM3dvOWtfQnhWV043Z3BubDVPdnJLYTdlMF9za21qR1Q4ZGYwQTNpMXk0djBwRFd2eEhBOVZkYWdkRllpS3pR0gHPAUFVX3lxTFBJTWRLWHZPNXhZdnVpdnNUOVllNE04alBOc3Iwa3FwM1VETG9lWERFSmJ5TVlncENPVEtMdkR6Z01NcGNzUDlJUmV5dklYMHRGODZtbEFBeV8talJxMF9fakN2c3hLUno3UTZRMjZNbS1fS0tVcDNlYTZYNlpZd2hpeWExb2VUTFZreXVjZ3k4bXpvQzlFV2xOQWtMdUFxbzhZRWxtRW0xeWxEamF5RDhmVWx2NWI4WF8ya2xwQnd4Z2lBYi1Od1BtOEZEVjhxYw?oc=5)
+
+---
+
+### [PalaPrometeo al freddo per lo show di Brignano, la moglie Flora Canto: "Enrico si è preso una bronchite"](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbmVpbWJ6RG5Qdjl6dlVUaTdGNFVMbE9OM0JoelA3b3pkOTAteWlCc3lpeVNtZVNfdXNvVHRtRjlCYzQwTUxHSnBkLUEtckotY05idEowN2l0em1HZV9reWcxQk9QUE1YSk8xdURGcnZXN2x4WmtRdk9uaDA3VmJHY29JdVJiMG1WTlctQndtSFM2cHNtTlJ5dWEwUmJiamNiTm82WlV2WE9XQQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [AnconaToday](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbmVpbWJ6RG5Qdjl6dlVUaTdGNFVMbE9OM0JoelA3b3pkOTAteWlCc3lpeVNtZVNfdXNvVHRtRjlCYzQwTUxHSnBkLUEtckotY05idEowN2l0em1HZV9reWcxQk9QUE1YSk8xdURGcnZXN2x4WmtRdk9uaDA3VmJHY29JdVJiMG1WTlctQndtSFM2cHNtTlJ5dWEwUmJiamNiTm82WlV2WE9XQQ?oc=5)
+
+---
 
 ### [Sindrome di Tourette: un film riporta sotto i riflettori un disturbo trascurato - Donna Moderna](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlpNcDA1MURjSzFJcmVfMmtBa3JkNlNvNzZvdHFGb3RHbUpPZFF1WXR5dXRBaVBJZmp5VXhkSXBBZjJmQUJyTVVQYWdtaXhaZlV5VWFxVnZrNGplQzRNblpRUlR2TmRDNHU0Q1V0Qk5wd045clNBNlRQM1lwVzZzQkxfVGJjcFpXeFJFQ1haVVI5cGJWUnJwVXNCc3NmRmNmRldhSFpwdHh4VEtFeG1fQkRqTS1RUEMwWm0xc2M1aWpQZw?oc=5)
 
@@ -54,6 +94,16 @@ Fonte: [Donna Moderna](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlpN
 
 ---
 
+### [Brignano e lo spettacolo al freddo al PalaPrometeo di Ancona. Flora Canto: «Si è preso una bronchite e 38 di febbre» - Il Mattino](https://news.google.com/rss/articles/CBMivAFBVV95cUxQNmZEcE11NHpUam1EY3k3ekJJNWlxSWU2TFJndTFZR1ZjQ3FYdDNBRnVzQ1hJeklKWGFmZXEtaVdJcWZlSUZtNDBMdndzNEcxN2RHdnBaZElEcGR3Nm9XTUp5TGFMNFJFZWd6M1lKMGNLRHVrckFsUUZvYzN6ZmFpTUVyb0F0NjVGYnVyaTZiZWVlZHFqa0djYWE3ZlVHYUpBWndkaFFjUVpoTjlVSkxNM256aEtBaXlCTlhDddIBuAFBVV95cUxPeVlncll2Znp2dzJKUEZub3ZCZThZeXA2X183NGdxeldqMl9sVWg4LWxUUS1Ibmh1RVBudUpxQzIyZEx2TGYtYzlWVmdiZVhDT2JxcVJWRmt0b2NRMnhfdVdqMWE4X0x6WUhvNmE0YTZnZVRvQ0lwTmdDVERici1kYlB3azg0YkZkWXVKUDN3TFZ6bXdEOUgzZzhhRkRWdEdCMEFJbmljNHpRSFFUQ0hIbjJTRUFYN0tT?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Il Mattino](https://news.google.com/rss/articles/CBMivAFBVV95cUxQNmZEcE11NHpUam1EY3k3ekJJNWlxSWU2TFJndTFZR1ZjQ3FYdDNBRnVzQ1hJeklKWGFmZXEtaVdJcWZlSUZtNDBMdndzNEcxN2RHdnBaZElEcGR3Nm9XTUp5TGFMNFJFZWd6M1lKMGNLRHVrckFsUUZvYzN6ZmFpTUVyb0F0NjVGYnVyaTZiZWVlZHFqa0djYWE3ZlVHYUpBWndkaFFjUVpoTjlVSkxNM256aEtBaXlCTlhDddIBuAFBVV95cUxPeVlncll2Znp2dzJKUEZub3ZCZThZeXA2X183NGdxeldqMl9sVWg4LWxUUS1Ibmh1RVBudUpxQzIyZEx2TGYtYzlWVmdiZVhDT2JxcVJWRmt0b2NRMnhfdVdqMWE4X0x6WUhvNmE0YTZnZVRvQ0lwTmdDVERici1kYlB3azg0YkZkWXVKUDN3TFZ6bXdEOUgzZzhhRkRWdEdCMEFJbmljNHpRSFFUQ0hIbjJTRUFYN0tT?oc=5)
+
+---
+
 ### [John Davidson, storia vera: chi è l'uomo con la sindrome di Tourette che ha ispirato il film I Swear](https://news.google.com/rss/articles/CBMizAFBVV95cUxNand2dXc0OXk4UDc3bTZMQjFKd1d0Ym5ZS19ISS1ORTZFU29NVDRQVENqZ3pRa2lOSlJBVDBxQ3pnNE1HbzVCMWpfRzJ6c3ZfeS1EQ09WOGlKay1NSEVIb3BCeDI1MFIzbzF3QzlQSWhtNDRITmY1RTlPSWNLcGNxOURkNmhuSjNmclFDNVdzaWw5VmlJbGlfNzNpY3hLSGZEejN1ZE5EeTQ4OEhvVUwwWEljTTgxbjZPZm85cjMzUV9qeHh6dzBGaVB1Y2E?oc=5)
 
 2026-12-06 <span class="news-indication-tag">Tourette</span>
@@ -61,6 +111,16 @@ Fonte: [Donna Moderna](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlpN
 <span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
 
 Fonte: [Spettegolando](https://news.google.com/rss/articles/CBMizAFBVV95cUxNand2dXc0OXk4UDc3bTZMQjFKd1d0Ym5ZS19ISS1ORTZFU29NVDRQVENqZ3pRa2lOSlJBVDBxQ3pnNE1HbzVCMWpfRzJ6c3ZfeS1EQ09WOGlKay1NSEVIb3BCeDI1MFIzbzF3QzlQSWhtNDRITmY1RTlPSWNLcGNxOURkNmhuSjNmclFDNVdzaWw5VmlJbGlfNzNpY3hLSGZEejN1ZE5EeTQ4OEhvVUwwWEljTTgxbjZPZm85cjMzUV9qeHh6dzBGaVB1Y2E?oc=5)
+
+---
+
+### [Brignano “gelato” al PalaPrometeo, Flora Canto: «Enrico si è preso una bronchite e 38 di febbre, il freddo lo hanno patito tutti» - Il Messaggero](https://news.google.com/rss/articles/CBMivAFBVV95cUxPODdxWmFZT0M3TDMwRFQ4ZTduSGtBczN0V2ZZN1FsT1c3em1BMWM2SFhtcEd1MWI0UEhWTG0xMHBjTlRWMGxNSmRTWnlPblJkSWItcWd3M1NpVjkxdW9qU0ZKWE42aHZsYW9ubXB5eUs0cUdNRTdVZktRaTJBc0tlTGtsVkFzODVXWTlaT3lleTY5WUliMlc0NEs0a3JNbm1FS1VXMHU2ekNUc2dNWXdNaVJPM2FjWjJLWFljUNIBwgFBVV95cUxNTXRxQm05WFBqelFIMGI2S1lKVlZUTnhZUnBuM1RzanhhbTlYTlpOMGh2eVNhQWJ0Umtrak9ab3ptWWxicE14TmdOSVdiaXM4MmFLOEtJYXdrb0Fuck5oOFVsMnk4RnNsc2xLWVA0c09TN0JCYVVqSTJtRU1ERFVSb0o1UWZaZDFyLW5XOHlpU1ZEWE8wckRhbTBLY3A1ZEZDMmtsbUJoY25OYXZiWFJ1WVFYbWk1Ym1tUWhSSTlwaVh0dw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMivAFBVV95cUxPODdxWmFZT0M3TDMwRFQ4ZTduSGtBczN0V2ZZN1FsT1c3em1BMWM2SFhtcEd1MWI0UEhWTG0xMHBjTlRWMGxNSmRTWnlPblJkSWItcWd3M1NpVjkxdW9qU0ZKWE42aHZsYW9ubXB5eUs0cUdNRTdVZktRaTJBc0tlTGtsVkFzODVXWTlaT3lleTY5WUliMlc0NEs0a3JNbm1FS1VXMHU2ekNUc2dNWXdNaVJPM2FjWjJLWFljUNIBwgFBVV95cUxNTXRxQm05WFBqelFIMGI2S1lKVlZUTnhZUnBuM1RzanhhbTlYTlpOMGh2eVNhQWJ0Umtrak9ab3ptWWxicE14TmdOSVdiaXM4MmFLOEtJYXdrb0Fuck5oOFVsMnk4RnNsc2xLWVA0c09TN0JCYVVqSTJtRU1ERFVSb0o1UWZaZDFyLW5XOHlpU1ZEWE8wckRhbTBLY3A1ZEZDMmtsbUJoY25OYXZiWFJ1WVFYbWk1Ym1tUWhSSTlwaVh0dw?oc=5)
 
 ---
 
@@ -101,6 +161,16 @@ Fonte: [HuffPost Italia](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ0
 <span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
 
 Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywJBVV95cUxQY0dpY3JyOUdTcklTOFF5NUJDWW41YkFTZEdKX2h0NGVwV3NCS2duWko0bWF4aFNoQWhiaTBNM2NuUWlEYkdvSDFKU1FkdjY1ZklmM3kxSmtmZ2JjMjRQNTJFRkxJN1JyQW9rcFZzVXB0QUxPbHNDSTc5U0h3OG5MYXlnRUVHdkIybm54N2ZwVm85M25zdW42SG9HbkNybnR3ajd6QXZ0aGtsdWxfN2VnVjlPOTE1bTAtZmVMR3l5eFllY2dTN1BXRDU0Z0lxTmZzOEgzbl9RQWtrNC16QjZKUGM1VGlnRnVrUXA1TGE4VHVzVDJyOWZWWUU5ZWZZUENxVS15UlBnNDI3eFlmQ1hiTWRaVTAwdERlUk5EV0VvZjE4TzZuYU91RVd4cHNhc1ZVaVkteGdhUW1OeXo5VUxUSnNvVGlka1dxUm9V?oc=5) · [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMi4gJBVV95cUxNLUtoSnhaeWhCX2VqUnZaYko1VWd1V0xPemdsQ004MWFIWmxJZjZQNDR5NzJka2t1dFhDYzRnTFVnU1M3WWQyV1RNNHRiSjdhTzUwSFpuUGo1eFJBVUZSbmREcmstTTgxOE1OMDBkZHZoYmw3ZWlfam9HWEgzcW1ZVXpESE5ZU0NvVnNxTVpDRHJGT0J6dWNlUVZYSTkxRlBvcVhCYjhjd25fUy1mTEhyeWZXSzVMdUFGLTZlV2tyeEMweXFqTW02WFNTeHAtVVNTUU03cmpOYWs0YVpiemNoell2Q3hRWmJ2MndxQm0zMlVmTUR1a1gtQk51Z3I2Szlka3NMSjhQX1ZBSTRvN2sybG4zUEZLcThlNzJnYzRNVnlxcXVIWmlHVXJOYnlqUmFXT2xMWWtCRE1pck1xS3dXcElsY2JEZ0VLVVVmVHFJOFdMeUE0elBpck1yemV6MHN1Umc?oc=5)
+
+---
+
+### [Fa causa ad Avventure nel mondo per il viaggio da incubo in India | febbre bronchite acuta e occhiali rubati Ma il giudice la condanna a pagare 7 mila euro di spese - Zazoom Social News](https://news.google.com/rss/articles/CBMirgJBVV95cUxOZEUyU29QRmc2d1JTR3B4SjdOMWJzLS0zdlppVXBqZ2RTc0Z5MlJDY1AtcVV5dnJsczBDdTBpdGRpbVJjdXRIZzdBbzYxZXY3WGxiUWVyX1U1T0x1ZjB4a0tvRGI0c09yVnRlMURpNTV2dVRyRGo4bHVTbExsYnJWb0VSNGlrMkR5YVAwZEE2RnZpUW9YRmJJTHVsX2toZFg2QWphYWdIQ0xwTG1hb0NFWEdPd2dTUU1fTU9JWTRmYlNfMmxobFRuRG9MZ1NkUXRoeU8xZFNBelZJWVJFYWZUZkJ4Q1RwelB0TEFZREIxbEE3Z2YtWFFiaFNqY0FxNV9kYU1oUVNnZW1KQ21Sck1Daml6b3VrSUZIa09ocWFSOG5ucmF1YnlENTcyakt2Zw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMirgJBVV95cUxOZEUyU29QRmc2d1JTR3B4SjdOMWJzLS0zdlppVXBqZ2RTc0Z5MlJDY1AtcVV5dnJsczBDdTBpdGRpbVJjdXRIZzdBbzYxZXY3WGxiUWVyX1U1T0x1ZjB4a0tvRGI0c09yVnRlMURpNTV2dVRyRGo4bHVTbExsYnJWb0VSNGlrMkR5YVAwZEE2RnZpUW9YRmJJTHVsX2toZFg2QWphYWdIQ0xwTG1hb0NFWEdPd2dTUU1fTU9JWTRmYlNfMmxobFRuRG9MZ1NkUXRoeU8xZFNBelZJWVJFYWZUZkJ4Q1RwelB0TEFZREIxbEE3Z2YtWFFiaFNqY0FxNV9kYU1oUVNnZW1KQ21Sck1Daml6b3VrSUZIa09ocWFSOG5ucmF1YnlENTcyakt2Zw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Methylergometrine. 10 indicazioni previste."
 permalink: /news/methylergometrine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Notizie su Methylergometrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Methylergometrine?">
-<strong>Methylergometrine</strong> conta attualmente <strong>24 notizie</strong> e 10 indicazioni previste.
+<strong>Methylergometrine</strong> conta attualmente <strong>29 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Questa pagina combina le indicazioni previste dall’IA per Methylergometrine co
 <p><a href="{{ '/drugs/methylergometrine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (24)
+## Notizie correlate (29)
+
+### [Ipsen: Dysport raggiunge gli endpoint primari nell'emicrania nello studio di Fase III BEOND - MarketScreener Italia](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTXJ3aVNsVVZPV04wMDdNUHl4RFZtRjRyNVF3dUxUSE5Xc2IwMkE1S0d6aWFFX3lCVjVHVnl1aFdRYTdQRlZzWlAxdUpIbUkyM05pemlIVS1JZ28zOHViVnVTekRwMXJtaUZWWUxYRWh6X1hxcFkxcDBRNy1iMFRzeUpTVlRsTXNOeXJTak00a0tsdmhGMHlSS29xLVY1VHN0VlhidVBjc0taUmN6Vmx2N2E4aWxMZUVyXzhBLUJwd3lpZXVYWDhid19ia0FFVEVUX25kY3VNUTlRSXlDQUE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTXJ3aVNsVVZPV04wMDdNUHl4RFZtRjRyNVF3dUxUSE5Xc2IwMkE1S0d6aWFFX3lCVjVHVnl1aFdRYTdQRlZzWlAxdUpIbUkyM05pemlIVS1JZ28zOHViVnVTekRwMXJtaUZWWUxYRWh6X1hxcFkxcDBRNy1iMFRzeUpTVlRsTXNOeXJTak00a0tsdmhGMHlSS29xLVY1VHN0VlhidVBjc0taUmN6Vmx2N2E4aWxMZUVyXzhBLUJwd3lpZXVYWDhid19ia0FFVEVUX25kY3VNUTlRSXlDQUE?oc=5)
+
+---
+
+### [Gli analisti restano prudenti su Ipsen dopo i dati sul trattamento preventivo dell'emicrania - MarketScreener Italia](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPR3VBblZOUEs3T2pZTW9rVFhyWVQxR3gwd0dZdVk5OF80SzQzRFpFaXZmTVMyVGNZenZ3TkstT0xESUhhcng4RDZYMFdTVnJhRWNwaGZIQm0yNHV0T2JXYThkQVYxZjl1RjEwemFRV1c4Z0pvUGo3bENSNTcxaWlkeXVMSFAyenhxTGNESGYxcjdBYXFBSVVFd2NnRFlyVTcwUVZWOTBJT3oyV2x2cTNxOTRDVGVKR1RFcFIwT0VwVUlxckdiUjZ0RlpFdk5BVDRiaEVEOTY0NDZwSFFGOEEwNw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPR3VBblZOUEs3T2pZTW9rVFhyWVQxR3gwd0dZdVk5OF80SzQzRFpFaXZmTVMyVGNZenZ3TkstT0xESUhhcng4RDZYMFdTVnJhRWNwaGZIQm0yNHV0T2JXYThkQVYxZjl1RjEwemFRV1c4Z0pvUGo3bENSNTcxaWlkeXVMSFAyenhxTGNESGYxcjdBYXFBSVVFd2NnRFlyVTcwUVZWOTBJT3oyV2x2cTNxOTRDVGVKR1RFcFIwT0VwVUlxckdiUjZ0RlpFdk5BVDRiaEVEOTY0NDZwSFFGOEEwNw?oc=5)
+
+---
+
+### [AbbVie pubblica risultati completi positivi di fase 3 per Aquipta nella prevenzione dell'emicrania mestruale - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNlJZam40QmFqOVZCMzlfUU1Wd0hiS2VsVmNhRmQtQ2Z3b2JJWHkyV3g1TFlIVm9yb29WaWVYNlVxQTMwQXdPYzdUVjhaMXhYZmEzN0hlNWc5Y1k2a2lyWDdUbDMxcGJZaEZQajhGX0oySXdrSG8tRnk2UFFsamg2WGVoN0xYMDdMWGdvdDNDc1ZmX09GZm9oMlJsdTJzMElrUzNhaHRfN1NvcHUwMmxSb3FSUmVjZC1jSks3N0F1cTBnZVFNVG5CVnZLMjFQNW5UUjNHR3doaG5pcFpJakFodlJad2lsVU9oOFhB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNlJZam40QmFqOVZCMzlfUU1Wd0hiS2VsVmNhRmQtQ2Z3b2JJWHkyV3g1TFlIVm9yb29WaWVYNlVxQTMwQXdPYzdUVjhaMXhYZmEzN0hlNWc5Y1k2a2lyWDdUbDMxcGJZaEZQajhGX0oySXdrSG8tRnk2UFFsamg2WGVoN0xYMDdMWGdvdDNDc1ZmX09GZm9oMlJsdTJzMElrUzNhaHRfN1NvcHUwMmxSb3FSUmVjZC1jSks3N0F1cTBnZVFNVG5CVnZLMjFQNW5UUjNHR3doaG5pcFpJakFodlJad2lsVU9oOFhB?oc=5)
+
+---
+
+### [Dati positivi sull'efficacia di Ipsen nell'emicrania - MarketScreener Italia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ3htci1qWWVpN01UWEhpV0xpaEVxSXFQLWJFSjNYVTBXVW9zNU1ocXk3dnRFc1h0U0hNdC1IZWhxVkdBbEp4NWQxZ1BCUlhLbHhjMnZ1QTU4RER3emZEczdSUmhnU1IzWHlzek5WcDdlbnhtRHlYeVB6d2pTcV9weEdOZ2F5UHE4REtuM3hCck56TmRVZlFMWHlvMDk5cDNwbVBuMmVsT0FXYTg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ3htci1qWWVpN01UWEhpV0xpaEVxSXFQLWJFSjNYVTBXVW9zNU1ocXk3dnRFc1h0U0hNdC1IZWhxVkdBbEp4NWQxZ1BCUlhLbHhjMnZ1QTU4RER3emZEczdSUmhnU1IzWHlzek5WcDdlbnhtRHlYeVB6d2pTcV9weEdOZ2F5UHE4REtuM3hCck56TmRVZlFMWHlvMDk5cDNwbVBuMmVsT0FXYTg?oc=5)
+
+---
+
+### [H. Lundbeck punta a vendite massime per 2,3 Mrd USD nel portafoglio contro l'emicrania entro il 2036 - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWjB4LXZPdFZjVVgxdFFjS1Z1ZVhMbmx4ZlJmT216UTlzTEpDTEMwWGo3VzZMTHl2QmdpU2o3b2doY0REOW9XNGRGZm92SHp0bktmVEVkUTBuZU1XcGtLTUxYX05QTFFjRlBoRElTMElrdW01YUYzcFlRVTlXenVQcDl0eUFBNkp3R09CT2VrNndOcER0QzUxVHNHZ1o3c2VFMDZDUmp5Y0RFMmF4UmxQTnlIaFBmSS1MOVhpVkQtckE3WkdSWHVqZGZ5NVo3VjJLeUt3TzFTc0Z1V0phd0JBR1pHcGxWNUFlT0E?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWjB4LXZPdFZjVVgxdFFjS1Z1ZVhMbmx4ZlJmT216UTlzTEpDTEMwWGo3VzZMTHl2QmdpU2o3b2doY0REOW9XNGRGZm92SHp0bktmVEVkUTBuZU1XcGtLTUxYX05QTFFjRlBoRElTMElrdW01YUYzcFlRVTlXenVQcDl0eUFBNkp3R09CT2VrNndOcER0QzUxVHNHZ1o3c2VFMDZDUmp5Y0RFMmF4UmxQTnlIaFBmSS1MOVhpVkQtckE3WkdSWHVqZGZ5NVo3VjJLeUt3TzFTc0Z1V0phd0JBR1pHcGxWNUFlT0E?oc=5)
+
+---
 
 ### [H. Lundbeck A/S delinea il percorso verso un portafoglio per l'emicrania da 2,3 Mrd USD e porta bocunebart allo sviluppo globale di Fase III - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUWlPR0FTMFkxclZoTVY4REdlU040anItWEpyS1kyVVFKWUd0TGcwMHlQcHBpWFRWTTZNRWk4T2VlWFdLNFl3dEt4SmJ2TkZUYXRPZUR3bVVScDlLdTVGTnpiNHJnMFd4bUpJUXdEbWs2NmZRdGdaNUFQbkd4eXJsbk15eEhpdHNQMEQtVURDekppaDF2eDI2TmpFYmFSZDhKOW9DYWhQcVQwTXROc0dmUGRHODlMcDV6aU16cWhxeThfSnVZZjYwd2ltVGZmNTdnZW5LWmFhNGFsUWJmdUNIVTFudWhYQVRGOVE?oc=5)
 

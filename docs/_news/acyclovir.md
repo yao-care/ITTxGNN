@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Acyclovir. 10 indicazioni previste."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # Notizie su Acyclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Acyclovir?">
-<strong>Acyclovir</strong> conta attualmente <strong>1 notizie</strong> e 10 indicazioni previste.
+<strong>Acyclovir</strong> conta attualmente <strong>2 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Acyclovir con le ult
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (2)
+
+### [Liquidi per la rimozione delle verruche al 2035: premiumizzazione ed e-commerce alimentano la crescita - Notizie e Statistiche](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTDNzLUpxVWZmVVlGTkVzbXlWR3g5NE5xRkJMTjB5TEY3WDdJdjNwYjVGTkh4dFVDVFBUYl9BVkh6bFhpRDBRMnI0MWtEaFJGM0stbGJEbTJIZFU4UGRZc2lBQmRmSUtRZTRUR1dxWXhJU2w4M080ZVBpdUNwMlBiOTlaRnRRRmQzZjV4aWxHS1F6NXRyelZiLXdGUEJOa1dYb0JNOWsxbWszUUJWd0FZY2h2Y2diWFgxcUZSUno3dmVKQ0E?oc=5)
+
+2026-12-08 <span class="news-indication-tag">verruche</span>
+
+<span class="news-basis">Collegamento: “verruche” → indicazione prevista «Verruca volgare (common wart)» (L5)</span>
+
+Fonte: [IndexBox](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTDNzLUpxVWZmVVlGTkVzbXlWR3g5NE5xRkJMTjB5TEY3WDdJdjNwYjVGTkh4dFVDVFBUYl9BVkh6bFhpRDBRMnI0MWtEaFJGM0stbGJEbTJIZFU4UGRZc2lBQmRmSUtRZTRUR1dxWXhJU2w4M080ZVBpdUNwMlBiOTlaRnRRRmQzZjV4aWxHS1F6NXRyelZiLXdGUEJOa1dYb0JNOWsxbWszUUJWd0FZY2h2Y2diWFgxcUZSUno3dmVKQ0E?oc=5)
+
+---
 
 ### [Rafforzare la ricerca sul cervello per affrontare gli effetti della sindrome da long COVID](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcENmMXRnclh1Tkp6TFVFUm9wZkdpVUdZZExiY2NPeHVXWWtTYWl5dHBoOVBYVDM3OWJoaGlMX1ZEWDhmQnhJak9DVnl2T1k4VW9YTmpIZjROMXVmZjl5X01rTTF3TkpyLVhBc0FTZXNPOXNkdHA2LTdDUWNkMkZHLVlDY2ZObVJwMXBnWmJBZnNqUnhhYmhxc3d5WEJkblEwSDMxTHg2Qk9tdnM2cWd6Vg?oc=5)
 

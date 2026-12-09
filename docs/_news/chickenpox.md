@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su varicella (chickenpox)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su varicella (chickenpox). 3 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su varicella (chickenpox). 4 notizie, 1 farmaci correlati."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Notizie su varicella (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano varicella (chickenpox)?">
-<strong>varicella (chickenpox)</strong> conta attualmente <strong>3 notizie</strong> e 1 farmaci correlati.
+<strong>varicella (chickenpox)</strong> conta attualmente <strong>4 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «varicella»
 </ul>
 </div>
 
-## Notizie correlate (3)
+## Notizie correlate (4)
+
+### [Varicella negli adulti: non bisogna sottovalutare il problema.](https://news.google.com/rss/articles/CBMic0FVX3lxTE41WmRLV2ZwNzlBRk95d3NJQ0ItRjhIcjV0OHhHNXh4a3QwYzR4U1F4R01IMkJvaEZtM19QZ0FyVGJWaTloX0w4UXpUaWVQOXBUcVFhQ1RHRzMyeU91aG5XZVVmU3Zyb3lHanMyWGxWNXkzaGs?oc=5)
+
+2026-12-09
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE41WmRLV2ZwNzlBRk95d3NJQ0ItRjhIcjV0OHhHNXh4a3QwYzR4U1F4R01IMkJvaEZtM19QZ0FyVGJWaTloX0w4UXpUaWVQOXBUcVFhQ1RHRzMyeU91aG5XZVVmU3Zyb3lHanMyWGxWNXkzaGs?oc=5)
+
+---
 
 ### [A 39 anni il virus della varicella gli sta distruggendo la retina](https://news.google.com/rss/articles/CBMitwFBVV95cUxPN2dSbUdWd3hRRTdQeElvamk1VkRyVWtZWF9ldGIzcDBYYWFCYURhdkJPT0hjaEh6V0VhQllwWFZUcE9RcWV3LTNfSURjQW11dkVUbEJsdTRSX3pQSk1mTm0tY2Jzd1JNRUlLUHNDRzNmdkgtUGk5NEFlUlhZOVNMNkh4amkxNzF5WHFTdVY2bWE5WUtLLUtFV2xrejJNRTVSYkRIYkdNTVhmNTk3b0R4SDlpallrbzg?oc=5)
 

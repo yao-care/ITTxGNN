@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Biperiden. 10 indicazioni previste."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Notizie su Biperiden
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Biperiden?">
-<strong>Biperiden</strong> conta attualmente <strong>44 notizie</strong> e 10 indicazioni previste.
+<strong>Biperiden</strong> conta attualmente <strong>46 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Biperiden con le ult
 <p><a href="{{ '/drugs/biperiden/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (44)
+## Notizie correlate (46)
 
 ### [Anthropic’s Usage Caps Are “Literally a Cell Phone Data Plan.” Is It Becoming the Verizon of AI?](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUHB2T3dpc01FX09sYW91UGYxMExjQnlJUnNhdFV5ekwyTVQ4RUYwUFMwR0RBVnU1UmtvcG1BdlowVkNTQzhKaXRwdjhHYUdPeDJCYWdnTjllSGVBWXp5SFBTWUdrZk5qS19vRXRkM3UzYXFmV3gwbWNNci01Nld3dWNsLWNwelIwejJscjVrQzBoUE9SQnNUWE9qdm9JT3JUUm9VeGxJbzRsLUdHUi1HSEhqM1ZLRmpQdlBkVTl3?oc=5)
 
@@ -51,6 +51,16 @@ Questa pagina combina le indicazioni previste dall’IA per Biperiden con le ult
 <span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUHB2T3dpc01FX09sYW91UGYxMExjQnlJUnNhdFV5ekwyTVQ4RUYwUFMwR0RBVnU1UmtvcG1BdlowVkNTQzhKaXRwdjhHYUdPeDJCYWdnTjllSGVBWXp5SFBTWUdrZk5qS19vRXRkM3UzYXFmV3gwbWNNci01Nld3dWNsLWNwelIwejJscjVrQzBoUE9SQnNUWE9qdm9JT3JUUm9VeGxJbzRsLUdHUi1HSEhqM1ZLRmpQdlBkVTl3?oc=5)
+
+---
+
+### [ADHD a scuola, la denuncia di un genitore reggino: "I nostri figli non sono indisciplinati, hanno bisogno di essere compresi"](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNemZMSGMtcUFjM0NBY0IyejFXZzJ6dUVLZDVWRVlucWpXNzR6all3ZmtsdG1LTndGZmJoM0IyTW1fd2VIeTFla18zWGhpb3hsajdjUEtHS25KdTJzNDY3dngybUE0WjVFd0h5WTRfV3J3THFjU2lyTHZDY0Y5b2UyVzRvdUNvYWhnUlhISGpIT3UtWmlhaVF1cUlGRmJKMlNGVTFLdE9CazBnRUxWSUhWRFp2WFJMd1hoQWZ3bGdpMjBNMnhYNXFkaVhfWjFydFYzSVJHYlJCakVnVWdQQVdoU0t0a1ZYVTVXV2JaNWw1YzA0MHZBS25KcnotZkNpQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [ReggioTV](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNemZMSGMtcUFjM0NBY0IyejFXZzJ6dUVLZDVWRVlucWpXNzR6all3ZmtsdG1LTndGZmJoM0IyTW1fd2VIeTFla18zWGhpb3hsajdjUEtHS25KdTJzNDY3dngybUE0WjVFd0h5WTRfV3J3THFjU2lyTHZDY0Y5b2UyVzRvdUNvYWhnUlhISGpIT3UtWmlhaVF1cUlGRmJKMlNGVTFLdE9CazBnRUxWSUhWRFp2WFJMd1hoQWZ3bGdpMjBNMnhYNXFkaVhfWjFydFYzSVJHYlJCakVnVWdQQVdoU0t0a1ZYVTVXV2JaNWw1YzA0MHZBS25KcnotZkNpQQ?oc=5)
 
 ---
 
@@ -161,6 +171,16 @@ Fonte: [Radiotelevisiun Svizra Rumantscha (RTR)](https://news.google.com/rss/art
 <span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxQS3VQbmZvVEFLM2NGZ1hxSVBzNXFyQnp1UlpLNWpkbmlzZk1LMTNycTEydEVxSllxTEYtR3ZWanphUXNiUWgwN2VYak5Eb2g3cXY5N1oxMHprbG5VTWlVQmF3RnlkeEJESS10QmdmNm5oWUxZYzlUTFNLM2lxY01jcDFNZUN2bDNUaGxDUGFpbTkyaWl2eTl4Vm1DVWdIcEtpd25qU2lQdjVuVkpwVTFMM21pMmRWUEIwU1JKbDYyV1A4c1pEbHc?oc=5)
+
+---
+
+### [Weekly Recap: Convertible-note pricing and ADHD products' 36% share](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcXRwSDl0UFUyaHZzUXRFSkRRZGpMQlAyTENVcDZMMUVncWZ0eERIUm5CbURVLVZtSWFKSldMeHB4VHBaTlFjYU5ILUJxdC1fcFp1X0QxbmJINnZVdWxKbzJiZW9hUWdtQ2ZUVWJwYXBKNV9TajZvam81UWNpeVhCVXhJUmlqRmR6ekJSMXJneUxOaU5tWVc3MS1vam5fN1hHeUNtUV9LczVKSDFjemJUSTFQX0FRTGFpOVJoak4zdzVQenc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [TradingView](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcXRwSDl0UFUyaHZzUXRFSkRRZGpMQlAyTENVcDZMMUVncWZ0eERIUm5CbURVLVZtSWFKSldMeHB4VHBaTlFjYU5ILUJxdC1fcFp1X0QxbmJINnZVdWxKbzJiZW9hUWdtQ2ZUVWJwYXBKNV9TajZvam81UWNpeVhCVXhJUmlqRmR6ekJSMXJneUxOaU5tWVc3MS1vam5fN1hHeUNtUV9LczVKSDFjemJUSTFQX0FRTGFpOVJoak4zdzVQenc?oc=5)
 
 ---
 

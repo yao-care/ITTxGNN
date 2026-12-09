@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Indacaterol?">
-<strong>Indacaterol</strong> conta attualmente <strong>17 notizie</strong> e 10 indicazioni previste.
+<strong>Indacaterol</strong> conta attualmente <strong>18 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Indacaterol con le u
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (17)
+## Notizie correlate (18)
 
 ### [Wurstel ritirati dai supermercati, rischio shock anafilattico: ecco quali sono le marche coinvolte - Il Messaggero](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcEhnQUN0OHdJQ2NkRjFGVmk3aUdPQ05GT3hGak9nRUN2RmlkN05QOE9ScHpNcnZpRFpvcGJsMDV3TkIyNDZQem0wVnFXRGNtcmo4a0Rad3VaWXRnR1hnbXBWVHVMaExlRGt5UmJKa0l0bHJqRmhuYjlmMS1XOXpIVFZLbjl4M0Y2QlFoSmFselZ3c03SAZgBQVVfeXFMTzNHcGZnS0N4WTAtelptTThybzFGQ1NURDg0c1Q5eExRaFU3QVFickpfTFBKUWp0Tno3Tkg1MVA1Vl80M3ROVmVLVHlNQ0Q2bm5KaWF0VDZSV0lCZWJfYmgxZEg2R0tzNVJubkhaME8xS0ZNRGdRYnJvTHdXWDlaQkVRRXpVSUQ5R0FhREQwdHU2SU93Q0xueWM?oc=5)
 
@@ -81,6 +81,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQSTZqS3F
 <span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
 
 Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVBja0t1Y29EN2NvYkNaaTd0WVFLYXRabWdwZjB6eGN3NjM1T1hSZUZqYmY5aUFsX1ZuSGJIWUgzWFJ2N3FMU1pzbnVmTE81SWJveUZDY3JUSXFPWFRyaHF6TWZObXRybmRlM1M2eEtsNk9lSEVDLWJhTzdrNnNNb1JVdS1FaEJMWTczdzZsV2k3QXlvZGgzQ3JfWlJNNjNhb3pabHBVam9XMHhWdTNuQXBvSnBPYTBuWlRrckZoUFIyNnpXUGc?oc=5)
+
+---
+
+### [Mal di testa in montagna: quando dobbiamo preoccuparci?](https://news.google.com/rss/articles/CBMijgFBVV95cUxNYWsxNm1HcEJMVUk0T2w0RzNJM09hTndCZDVTSWgwVUx5aDZJaTd3ajVNbm1OeXVkSmVWZWNCRVY3eHN5SG9PaFZxX2xuSFB1eWlSVk9uSWJoWjIxU2FQbS1fWl9DMHdKak80Y3VQWDVOaTZEZFBzVTVSMmlOWWNici1nVXU2QXJlUm1ydEV3?oc=5)
+
+2026-12-07 <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Montagna.TV](https://news.google.com/rss/articles/CBMijgFBVV95cUxNYWsxNm1HcEJMVUk0T2w0RzNJM09hTndCZDVTSWgwVUx5aDZJaTd3ajVNbm1OeXVkSmVWZWNCRVY3eHN5SG9PaFZxX2xuSFB1eWlSVk9uSWJoWjIxU2FQbS1fWl9DMHdKak80Y3VQWDVOaTZEZFBzVTVSMmlOWWNici1nVXU2QXJlUm1ydEV3?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su mal di testa (headache disorder)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su mal di testa (headache disorder). 5 notizie, 5 farmaci correlati."
+description: "Notizie sulla salute su mal di testa (headache disorder). 6 notizie, 5 farmaci correlati."
 permalink: /news/headache-disorder/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Notizie su mal di testa (headache disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano mal di testa (headache disorder)?">
-<strong>mal di testa (headache disorder)</strong> conta attualmente <strong>5 notizie</strong> e 5 farmaci correlati.
+<strong>mal di testa (headache disorder)</strong> conta attualmente <strong>6 notizie</strong> e 5 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «mal di test
 </ul>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (6)
 
 ### [I medici dell'ospedale Bach Mai mettono in guardia contro i pericolosi sintomi del mal di testa.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQSTZqS3FsTHQydXNKV3JkZzF4SUVpT2xqd2pwQ1hia0drcmhrNGtCSDRSenN0Zmt0ekFHMlVjUm9STXZJRk01eFBLWFFvckFwNUpMMGJrdzZCU0pIN1BuZUdYYWFlRzlUQjZVZmFtYzExSjloWjlGSUNZNFotQjBNc2J2ZlV5NkpjVlFjblNBLUs?oc=5)
 
@@ -49,6 +49,14 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQSTZqS3F
 2026-12-07
 
 Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVBja0t1Y29EN2NvYkNaaTd0WVFLYXRabWdwZjB6eGN3NjM1T1hSZUZqYmY5aUFsX1ZuSGJIWUgzWFJ2N3FMU1pzbnVmTE81SWJveUZDY3JUSXFPWFRyaHF6TWZObXRybmRlM1M2eEtsNk9lSEVDLWJhTzdrNnNNb1JVdS1FaEJMWTczdzZsV2k3QXlvZGgzQ3JfWlJNNjNhb3pabHBVam9XMHhWdTNuQXBvSnBPYTBuWlRrckZoUFIyNnpXUGc?oc=5)
+
+---
+
+### [Mal di testa in montagna: quando dobbiamo preoccuparci?](https://news.google.com/rss/articles/CBMijgFBVV95cUxNYWsxNm1HcEJMVUk0T2w0RzNJM09hTndCZDVTSWgwVUx5aDZJaTd3ajVNbm1OeXVkSmVWZWNCRVY3eHN5SG9PaFZxX2xuSFB1eWlSVk9uSWJoWjIxU2FQbS1fWl9DMHdKak80Y3VQWDVOaTZEZFBzVTVSMmlOWWNici1nVXU2QXJlUm1ydEV3?oc=5)
+
+2026-12-07
+
+Fonte: [Montagna.TV](https://news.google.com/rss/articles/CBMijgFBVV95cUxNYWsxNm1HcEJMVUk0T2w0RzNJM09hTndCZDVTSWgwVUx5aDZJaTd3ajVNbm1OeXVkSmVWZWNCRVY3eHN5SG9PaFZxX2xuSFB1eWlSVk9uSWJoWjIxU2FQbS1fWl9DMHdKak80Y3VQWDVOaTZEZFBzVTVSMmlOWWNici1nVXU2QXJlUm1ydEV3?oc=5)
 
 ---
 

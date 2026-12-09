@@ -1,16 +1,156 @@
 ---
-layout: id_redirect
-permalink: /news/ciclesonide/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Notizie su Ciclesonide"
+parent: Notizie sulla salute
 nav_exclude: true
+description: "Notizie sulla salute relative a Ciclesonide. 5 indicazioni previste."
+permalink: /news/ciclesonide/
+last_modified_at: 2026-12-09
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/ciclesonide/">
-<meta http-equiv="refresh" content="0; url=/drugs/ciclesonide/">
-<script>location="/drugs/ciclesonide/"</script>
-<a href="/drugs/ciclesonide/">/drugs/ciclesonide/</a>
-</html>
+
+# Notizie su Ciclesonide
+
+[← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quali notizie riguardano Ciclesonide?">
+<strong>Ciclesonide</strong> conta attualmente <strong>7 notizie</strong> e 5 indicazioni previste.
+</p>
+
+<div class="key-takeaway">
+Questa pagina combina le indicazioni previste dall’IA per Ciclesonide con le ultime notizie sulla salute. Le indicazioni evidenziate in arancione sono state oggetto di notizie recenti.
+</div>
+
+<div class="drug-info-card">
+<strong>Informazioni sul farmaco</strong>
+<ul>
+<li><strong>Livello di evidenza</strong>: L5</li>
+<li><strong>Indicazioni previste (5)</strong>:<ul>
+<li>eczema atopico (atopic eczema)</li>
+<li>2-hydroxyethyl methacrylate sensitization</li>
+<li>dermatitis, atopic</li>
+<li>Bronchite (bronchitis)</li>
+<li>contact dermatitis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/ciclesonide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
+</div>
+
+## Notizie correlate (7)
+
+### [La tosse che non passa dopo influenza e bronchite anche quando l’infezione è finita? Un disturbo che può durare settimane](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUHNrajByekRNVDYxYi1pRFZDVm53dFZLT1lYZlBzU044MldyNlpGSlplaDczTTFmWHJrZ3BtNmtxT1M0N0RtdExOVEp2VFB0SGQ3MjNNenIxVEhhYlhnczJpNVJPVWhKa29ZVVdudkMzbW5aS0JLYk9LcTQtTFNfcG53b0VYdUl6a3JQTTdaaEhJMFZtZlBteDkxXzA3Wk10S29jbTIyY2gtbXdBX3ZZbWFhXzNCX0xLM2pSekhTa1JPNTc3SlhEWmlYaTdXYVludEZfSEpUTEh6eTlxSVVWMGlXQV92d2toYTFLbw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUHNrajByekRNVDYxYi1pRFZDVm53dFZLT1lYZlBzU044MldyNlpGSlplaDczTTFmWHJrZ3BtNmtxT1M0N0RtdExOVEp2VFB0SGQ3MjNNenIxVEhhYlhnczJpNVJPVWhKa29ZVVdudkMzbW5aS0JLYk9LcTQtTFNfcG53b0VYdUl6a3JQTTdaaEhJMFZtZlBteDkxXzA3Wk10S29jbTIyY2gtbXdBX3ZZbWFhXzNCX0xLM2pSekhTa1JPNTc3SlhEWmlYaTdXYVludEZfSEpUTEh6eTlxSVVWMGlXQV92d2toYTFLbw?oc=5)
+
+---
+
+### [Ancona: Gelo al PalaPrometeo: Brignano finisce con bronchite e febbre a 38, lo sfogo di Flora Canto - Vivere Marche](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZHp2ckZPNEJ6ejhtZXVzbk9DNmg1SlZjaEVLTU5YUXc2QWVpbmhJQXgwX2VGUFp3OC1pV3lFM2tDUnZkNHp2bDZweFp2bVhOam9NdFU0dnhOWGw0ZzJOaXgzREFibTBYaUdJMXVPYnUzWnl0NnpLaVVqY3JNODBBTDcxc2J2TkJKVXJGVlM3R2Yxbm4tTUgyZFJZaUl4U2pfby1LTWs5ZDcxcVhxSDdLMEktRlU5RGVnX0tjOHV4YWFBeElKWnlINF9CZmE1aXlzb3hhU2l2cHZaRE0?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Vivere Marche](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZHp2ckZPNEJ6ejhtZXVzbk9DNmg1SlZjaEVLTU5YUXc2QWVpbmhJQXgwX2VGUFp3OC1pV3lFM2tDUnZkNHp2bDZweFp2bVhOam9NdFU0dnhOWGw0ZzJOaXgzREFibTBYaUdJMXVPYnUzWnl0NnpLaVVqY3JNODBBTDcxc2J2TkJKVXJGVlM3R2Yxbm4tTUgyZFJZaUl4U2pfby1LTWs5ZDcxcVhxSDdLMEktRlU5RGVnX0tjOHV4YWFBeElKWnlINF9CZmE1aXlzb3hhU2l2cHZaRE0?oc=5)
+
+---
+
+### [Brignano febbre e bronchite dopo lo spettacolo al freddo di Ancona L?ira della moglie Flora Canto | Complimenti al Palas - Zazoom Social News](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVXBNcDR5VW5RRDZtSzZmZkVRQmtrdG44ai1jWF9KU3NMaWlzLTAwMXZ0Z0RyNnJ4QXVQTXFQX3BSOWJJZjVjeVNvMExHTEFGeWF2SHJVblM0amhFcmdMQjdzNmVHM29ZcmUtc3ZMT3J2SW5iQ2JLVEw4X0R5dmc3bVNjSTIyYzhmejB0UDI2eThmWXNLWTFwTF9sMVpFWE1mTTZ2TE1wSkMwLWQ1eTZ1aDdLUDJSTEo2UTlmVXVkLUVOdXpoX2JWampRSVRWMzh2TG9FVWlkX1NqdTlEWWtBZm9CUEdOWThJOGp6anRudWowZw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVXBNcDR5VW5RRDZtSzZmZkVRQmtrdG44ai1jWF9KU3NMaWlzLTAwMXZ0Z0RyNnJ4QXVQTXFQX3BSOWJJZjVjeVNvMExHTEFGeWF2SHJVblM0amhFcmdMQjdzNmVHM29ZcmUtc3ZMT3J2SW5iQ2JLVEw4X0R5dmc3bVNjSTIyYzhmejB0UDI2eThmWXNLWTFwTF9sMVpFWE1mTTZ2TE1wSkMwLWQ1eTZ1aDdLUDJSTEo2UTlmVXVkLUVOdXpoX2JWampRSVRWMzh2TG9FVWlkX1NqdTlEWWtBZm9CUEdOWThJOGp6anRudWowZw?oc=5) · [Corriere Adriatico](https://news.google.com/rss/articles/CBMiygFBVV95cUxNNWlIRThMVjZTb2xmRmFGd09SVHVSZ1RCZXNxRkV3a0pDWlBNaWR1VnZyVGFFWHlVRWo1cnI3ZG9jaW0xV2MtZ2JqeGlCWC15UEh0QnM5WnREZ0o1QVBqeDczelQzQnVsTWJ6ZXhsa2ZoU0JlU3BtZDR5ZlFNZUc1cmJrcTRfcWp6SFlQM3dvOWtfQnhWV043Z3BubDVPdnJLYTdlMF9za21qR1Q4ZGYwQTNpMXk0djBwRFd2eEhBOVZkYWdkRllpS3pR0gHPAUFVX3lxTFBJTWRLWHZPNXhZdnVpdnNUOVllNE04alBOc3Iwa3FwM1VETG9lWERFSmJ5TVlncENPVEtMdkR6Z01NcGNzUDlJUmV5dklYMHRGODZtbEFBeV8talJxMF9fakN2c3hLUno3UTZRMjZNbS1fS0tVcDNlYTZYNlpZd2hpeWExb2VUTFZreXVjZ3k4bXpvQzlFV2xOQWtMdUFxbzhZRWxtRW0xeWxEamF5RDhmVWx2NWI4WF8ya2xwQnd4Z2lBYi1Od1BtOEZEVjhxYw?oc=5)
+
+---
+
+### [PalaPrometeo al freddo per lo show di Brignano, la moglie Flora Canto: "Enrico si è preso una bronchite"](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbmVpbWJ6RG5Qdjl6dlVUaTdGNFVMbE9OM0JoelA3b3pkOTAteWlCc3lpeVNtZVNfdXNvVHRtRjlCYzQwTUxHSnBkLUEtckotY05idEowN2l0em1HZV9reWcxQk9QUE1YSk8xdURGcnZXN2x4WmtRdk9uaDA3VmJHY29JdVJiMG1WTlctQndtSFM2cHNtTlJ5dWEwUmJiamNiTm82WlV2WE9XQQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [AnconaToday](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbmVpbWJ6RG5Qdjl6dlVUaTdGNFVMbE9OM0JoelA3b3pkOTAteWlCc3lpeVNtZVNfdXNvVHRtRjlCYzQwTUxHSnBkLUEtckotY05idEowN2l0em1HZV9reWcxQk9QUE1YSk8xdURGcnZXN2x4WmtRdk9uaDA3VmJHY29JdVJiMG1WTlctQndtSFM2cHNtTlJ5dWEwUmJiamNiTm82WlV2WE9XQQ?oc=5)
+
+---
+
+### [Brignano e lo spettacolo al freddo al PalaPrometeo di Ancona. Flora Canto: «Si è preso una bronchite e 38 di febbre» - Il Mattino](https://news.google.com/rss/articles/CBMivAFBVV95cUxQNmZEcE11NHpUam1EY3k3ekJJNWlxSWU2TFJndTFZR1ZjQ3FYdDNBRnVzQ1hJeklKWGFmZXEtaVdJcWZlSUZtNDBMdndzNEcxN2RHdnBaZElEcGR3Nm9XTUp5TGFMNFJFZWd6M1lKMGNLRHVrckFsUUZvYzN6ZmFpTUVyb0F0NjVGYnVyaTZiZWVlZHFqa0djYWE3ZlVHYUpBWndkaFFjUVpoTjlVSkxNM256aEtBaXlCTlhDddIBuAFBVV95cUxPeVlncll2Znp2dzJKUEZub3ZCZThZeXA2X183NGdxeldqMl9sVWg4LWxUUS1Ibmh1RVBudUpxQzIyZEx2TGYtYzlWVmdiZVhDT2JxcVJWRmt0b2NRMnhfdVdqMWE4X0x6WUhvNmE0YTZnZVRvQ0lwTmdDVERici1kYlB3azg0YkZkWXVKUDN3TFZ6bXdEOUgzZzhhRkRWdEdCMEFJbmljNHpRSFFUQ0hIbjJTRUFYN0tT?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Il Mattino](https://news.google.com/rss/articles/CBMivAFBVV95cUxQNmZEcE11NHpUam1EY3k3ekJJNWlxSWU2TFJndTFZR1ZjQ3FYdDNBRnVzQ1hJeklKWGFmZXEtaVdJcWZlSUZtNDBMdndzNEcxN2RHdnBaZElEcGR3Nm9XTUp5TGFMNFJFZWd6M1lKMGNLRHVrckFsUUZvYzN6ZmFpTUVyb0F0NjVGYnVyaTZiZWVlZHFqa0djYWE3ZlVHYUpBWndkaFFjUVpoTjlVSkxNM256aEtBaXlCTlhDddIBuAFBVV95cUxPeVlncll2Znp2dzJKUEZub3ZCZThZeXA2X183NGdxeldqMl9sVWg4LWxUUS1Ibmh1RVBudUpxQzIyZEx2TGYtYzlWVmdiZVhDT2JxcVJWRmt0b2NRMnhfdVdqMWE4X0x6WUhvNmE0YTZnZVRvQ0lwTmdDVERici1kYlB3azg0YkZkWXVKUDN3TFZ6bXdEOUgzZzhhRkRWdEdCMEFJbmljNHpRSFFUQ0hIbjJTRUFYN0tT?oc=5)
+
+---
+
+### [Brignano “gelato” al PalaPrometeo, Flora Canto: «Enrico si è preso una bronchite e 38 di febbre, il freddo lo hanno patito tutti» - Il Messaggero](https://news.google.com/rss/articles/CBMivAFBVV95cUxPODdxWmFZT0M3TDMwRFQ4ZTduSGtBczN0V2ZZN1FsT1c3em1BMWM2SFhtcEd1MWI0UEhWTG0xMHBjTlRWMGxNSmRTWnlPblJkSWItcWd3M1NpVjkxdW9qU0ZKWE42aHZsYW9ubXB5eUs0cUdNRTdVZktRaTJBc0tlTGtsVkFzODVXWTlaT3lleTY5WUliMlc0NEs0a3JNbm1FS1VXMHU2ekNUc2dNWXdNaVJPM2FjWjJLWFljUNIBwgFBVV95cUxNTXRxQm05WFBqelFIMGI2S1lKVlZUTnhZUnBuM1RzanhhbTlYTlpOMGh2eVNhQWJ0Umtrak9ab3ptWWxicE14TmdOSVdiaXM4MmFLOEtJYXdrb0Fuck5oOFVsMnk4RnNsc2xLWVA0c09TN0JCYVVqSTJtRU1ERFVSb0o1UWZaZDFyLW5XOHlpU1ZEWE8wckRhbTBLY3A1ZEZDMmtsbUJoY25OYXZiWFJ1WVFYbWk1Ym1tUWhSSTlwaVh0dw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMivAFBVV95cUxPODdxWmFZT0M3TDMwRFQ4ZTduSGtBczN0V2ZZN1FsT1c3em1BMWM2SFhtcEd1MWI0UEhWTG0xMHBjTlRWMGxNSmRTWnlPblJkSWItcWd3M1NpVjkxdW9qU0ZKWE42aHZsYW9ubXB5eUs0cUdNRTdVZktRaTJBc0tlTGtsVkFzODVXWTlaT3lleTY5WUliMlc0NEs0a3JNbm1FS1VXMHU2ekNUc2dNWXdNaVJPM2FjWjJLWFljUNIBwgFBVV95cUxNTXRxQm05WFBqelFIMGI2S1lKVlZUTnhZUnBuM1RzanhhbTlYTlpOMGh2eVNhQWJ0Umtrak9ab3ptWWxicE14TmdOSVdiaXM4MmFLOEtJYXdrb0Fuck5oOFVsMnk4RnNsc2xLWVA0c09TN0JCYVVqSTJtRU1ERFVSb0o1UWZaZDFyLW5XOHlpU1ZEWE8wckRhbTBLY3A1ZEZDMmtsbUJoY25OYXZiWFJ1WVFYbWk1Ym1tUWhSSTlwaVh0dw?oc=5)
+
+---
+
+### [Fa causa ad Avventure nel mondo per il viaggio da incubo in India | febbre bronchite acuta e occhiali rubati Ma il giudice la condanna a pagare 7 mila euro di spese - Zazoom Social News](https://news.google.com/rss/articles/CBMirgJBVV95cUxOZEUyU29QRmc2d1JTR3B4SjdOMWJzLS0zdlppVXBqZ2RTc0Z5MlJDY1AtcVV5dnJsczBDdTBpdGRpbVJjdXRIZzdBbzYxZXY3WGxiUWVyX1U1T0x1ZjB4a0tvRGI0c09yVnRlMURpNTV2dVRyRGo4bHVTbExsYnJWb0VSNGlrMkR5YVAwZEE2RnZpUW9YRmJJTHVsX2toZFg2QWphYWdIQ0xwTG1hb0NFWEdPd2dTUU1fTU9JWTRmYlNfMmxobFRuRG9MZ1NkUXRoeU8xZFNBelZJWVJFYWZUZkJ4Q1RwelB0TEFZREIxbEE3Z2YtWFFiaFNqY0FxNV9kYU1oUVNnZW1KQ21Sck1Daml6b3VrSUZIa09ocWFSOG5ucmF1YnlENTcyakt2Zw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMirgJBVV95cUxOZEUyU29QRmc2d1JTR3B4SjdOMWJzLS0zdlppVXBqZ2RTc0Z5MlJDY1AtcVV5dnJsczBDdTBpdGRpbVJjdXRIZzdBbzYxZXY3WGxiUWVyX1U1T0x1ZjB4a0tvRGI0c09yVnRlMURpNTV2dVRyRGo4bHVTbExsYnJWb0VSNGlrMkR5YVAwZEE2RnZpUW9YRmJJTHVsX2toZFg2QWphYWdIQ0xwTG1hb0NFWEdPd2dTUU1fTU9JWTRmYlNfMmxobFRuRG9MZ1NkUXRoeU8xZFNBelZJWVJFYWZUZkJ4Q1RwelB0TEFZREIxbEE3Z2YtWFFiaFNqY0FxNV9kYU1oUVNnZW1KQ21Sck1Daml6b3VrSUZIa09ocWFSOG5ucmF1YnlENTcyakt2Zw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avvertenza</strong>: Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

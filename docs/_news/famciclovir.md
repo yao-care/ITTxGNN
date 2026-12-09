@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Famciclovir. 9 indicazioni previste."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Notizie su Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Famciclovir?">
-<strong>Famciclovir</strong> conta attualmente <strong>4 notizie</strong> e 9 indicazioni previste.
+<strong>Famciclovir</strong> conta attualmente <strong>5 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Famciclovir con le u
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (4)
+## Notizie correlate (5)
+
+### [Varicella negli adulti: non bisogna sottovalutare il problema.](https://news.google.com/rss/articles/CBMic0FVX3lxTE41WmRLV2ZwNzlBRk95d3NJQ0ItRjhIcjV0OHhHNXh4a3QwYzR4U1F4R01IMkJvaEZtM19QZ0FyVGJWaTloX0w4UXpUaWVQOXBUcVFhQ1RHRzMyeU91aG5XZVVmU3Zyb3lHanMyWGxWNXkzaGs?oc=5)
+
+2026-12-09 <span class="news-indication-tag">varicella</span>
+
+<span class="news-basis">Collegamento: “varicella” → indicazione prevista «chickenpox» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE41WmRLV2ZwNzlBRk95d3NJQ0ItRjhIcjV0OHhHNXh4a3QwYzR4U1F4R01IMkJvaEZtM19QZ0FyVGJWaTloX0w4UXpUaWVQOXBUcVFhQ1RHRzMyeU91aG5XZVVmU3Zyb3lHanMyWGxWNXkzaGs?oc=5)
+
+---
 
 ### [Rafforzare la ricerca sul cervello per affrontare gli effetti della sindrome da long COVID](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcENmMXRnclh1Tkp6TFVFUm9wZkdpVUdZZExiY2NPeHVXWWtTYWl5dHBoOVBYVDM3OWJoaGlMX1ZEWDhmQnhJak9DVnl2T1k4VW9YTmpIZjROMXVmZjl5X01rTTF3TkpyLVhBc0FTZXNPOXNkdHA2LTdDUWNkMkZHLVlDY2ZObVJwMXBnWmJBZnNqUnhhYmhxc3d5WEJkblEwSDMxTHg2Qk9tdnM2cWd6Vg?oc=5)
 

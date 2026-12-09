@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clobazam. 10 indicazioni previste."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Notizie su Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Clobazam?">
-<strong>Clobazam</strong> conta attualmente <strong>5 notizie</strong> e 10 indicazioni previste.
+<strong>Clobazam</strong> conta attualmente <strong>6 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Clobazam con le ulti
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (6)
+
+### [Pitchside Angle: José Castillo fires Chivas into Apertura 2026 final](https://news.google.com/rss/articles/CBMirgFBVV95cUxQbDlRRHBicTZBS0c2cUpTeS1xN3pOUnlGUV9zZUN0emZkb0I5V3BIMDBqcS15bmZmVWs1aHFscFFJZ29XczVrRWNOYVY2cHNYUGN0UTB0endKaTJ1SEJUeVVKajhmVDhVcXdRM09WSWUxSVhyS0V3OVRpMmZzVzdiTG1EVTlwMjhWR3pxSTlzQl96MHZUcTJvOFY5YURGUmxEcXJfMHhCVDdES2JlT3c?oc=5)
+
+2026-12-08 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Collegamento: “FIRES” → indicazione prevista «sindrome epilettica correlata a infezione febbrile (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fonte: [OneFootball](https://news.google.com/rss/articles/CBMirgFBVV95cUxQbDlRRHBicTZBS0c2cUpTeS1xN3pOUnlGUV9zZUN0emZkb0I5V3BIMDBqcS15bmZmVWs1aHFscFFJZ29XczVrRWNOYVY2cHNYUGN0UTB0endKaTJ1SEJUeVVKajhmVDhVcXdRM09WSWUxSVhyS0V3OVRpMmZzVzdiTG1EVTlwMjhWR3pxSTlzQl96MHZUcTJvOFY5YURGUmxEcXJfMHhCVDdES2JlT3c?oc=5)
+
+---
 
 ### [Ruby Rose Fires Back at Report That Katy Perry Sexual Misconduct Investigation Is Closed](https://news.google.com/rss/articles/CBMiakFVX3lxTE5yRzVhc3FRYzY2WmtaTlhjM29yTnpCaElLWWdfeUJaMmFwcHNfMlNiNXZCM1dSY1BUZm9JOEl1U1lrT09ycUg2alVGOFlJQ2ZBSzYtcXE1VmFxU2lsRUsxOE5HMm5zTTJSNlE?oc=5)
 
