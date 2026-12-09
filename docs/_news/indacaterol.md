@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Indacaterol. 10 indicazioni previste."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Notizie su Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Indacaterol?">
-<strong>Indacaterol</strong> conta attualmente <strong>15 notizie</strong> e 10 indicazioni previste.
+<strong>Indacaterol</strong> conta attualmente <strong>17 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Indacaterol con le u
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (15)
+## Notizie correlate (17)
+
+### [Wurstel ritirati dai supermercati, rischio shock anafilattico: ecco quali sono le marche coinvolte - Il Messaggero](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcEhnQUN0OHdJQ2NkRjFGVmk3aUdPQ05GT3hGak9nRUN2RmlkN05QOE9ScHpNcnZpRFpvcGJsMDV3TkIyNDZQem0wVnFXRGNtcmo4a0Rad3VaWXRnR1hnbXBWVHVMaExlRGt5UmJKa0l0bHJqRmhuYjlmMS1XOXpIVFZLbjl4M0Y2QlFoSmFselZ3c03SAZgBQVVfeXFMTzNHcGZnS0N4WTAtelptTThybzFGQ1NURDg0c1Q5eExRaFU3QVFickpfTFBKUWp0Tno3Tkg1MVA1Vl80M3ROVmVLVHlNQ0Q2bm5KaWF0VDZSV0lCZWJfYmgxZEg2R0tzNVJubkhaME8xS0ZNRGdRYnJvTHdXWDlaQkVRRXpVSUQ5R0FhREQwdHU2SU93Q0xueWM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">shock anafilattico</span>
+
+<span class="news-basis">Collegamento: “shock anafilattico” → indicazione prevista «anaphylaxis» (L5)</span>
+
+Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcEhnQUN0OHdJQ2NkRjFGVmk3aUdPQ05GT3hGak9nRUN2RmlkN05QOE9ScHpNcnZpRFpvcGJsMDV3TkIyNDZQem0wVnFXRGNtcmo4a0Rad3VaWXRnR1hnbXBWVHVMaExlRGt5UmJKa0l0bHJqRmhuYjlmMS1XOXpIVFZLbjl4M0Y2QlFoSmFselZ3c03SAZgBQVVfeXFMTzNHcGZnS0N4WTAtelptTThybzFGQ1NURDg0c1Q5eExRaFU3QVFickpfTFBKUWp0Tno3Tkg1MVA1Vl80M3ROVmVLVHlNQ0Q2bm5KaWF0VDZSV0lCZWJfYmgxZEg2R0tzNVJubkhaME8xS0ZNRGdRYnJvTHdXWDlaQkVRRXpVSUQ5R0FhREQwdHU2SU93Q0xueWM?oc=5)
+
+---
 
 ### [Anafilassi, sei su dieci si sentono impreparati all’emergenza](https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWs5MmhXMU9lT2haamNiR19fdU5MRmN3QzQ5WFktczFmNTdvRks0NWtNMVgxcmxmaVg0cWlEZUZ0RmZ6RkpFVmpiLWd0SmZUcTNEdFQwbUtOVEJqNi1KSV96NUlYVVhoQnpWeVZ6d2t2ZTFWNmZtUnd1UkxseEZBQlhKbXdXdF9tY3c?oc=5)
 
@@ -81,6 +91,16 @@ Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVBja0
 <span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdm5uc3N5N0hqbHBjQlU4NDlsVTY0VkY0c2IwVHlVV0FaaWdITkRCQ1ZYd2xXTUNBenNhYzMtOXBHZzdMTWlZX09JdFdQY0Q5ZDJoZVdLbUFfemhWT3RvOExpZUdiRWdnX1l4ZmNjSEpFamlERlBkalFjSXNCaFo5b2dGaWtVU0FZUnpyanVXbWVTdw?oc=5)
+
+---
+
+### [Crotone - Ragazzo in shock anafilattico, la corsa in ospedale bloccata per la partita](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ1o5a2d5R0xiTWdDNGdYOGlNdXM0c3NUOGFSNTk5R2lQa18yTWhZQXh5T1BXckxiMmFzQXMwYVFINWJ2WHlaZkY5WTlZaHZ2UURCODhRMmFmSVg2UWZFZVc4c3FHMjVXa3Zoc090a0c0cER4cngzYk9aZmlDbk1SZDBFWl9Vc3VVZ0RkcDMtSkpXWmFWaV9Cb3RtQjR1dnhHNjJZTHd5VnVLU2c?oc=5)
+
+2026-12-04 <span class="news-indication-tag">shock anafilattico</span>
+
+<span class="news-basis">Collegamento: “shock anafilattico” → indicazione prevista «anaphylaxis» (L5)</span>
+
+Fonte: [CrotoneOk](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ1o5a2d5R0xiTWdDNGdYOGlNdXM0c3NUOGFSNTk5R2lQa18yTWhZQXh5T1BXckxiMmFzQXMwYVFINWJ2WHlaZkY5WTlZaHZ2UURCODhRMmFmSVg2UWZFZVc4c3FHMjVXa3Zoc090a0c0cER4cngzYk9aZmlDbk1SZDBFWl9Vc3VVZ0RkcDMtSkpXWmFWaV9Cb3RtQjR1dnhHNjJZTHd5VnVLU2c?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su fibromialgia (fibromyalgia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su fibromialgia (fibromyalgia). 5 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su fibromialgia (fibromyalgia). 7 notizie, 1 farmaci correlati."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # Notizie su fibromialgia (fibromyalgia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano fibromialgia (fibromyalgia)?">
-<strong>fibromialgia (fibromyalgia)</strong> conta attualmente <strong>5 notizie</strong> e 1 farmaci correlati.
+<strong>fibromialgia (fibromyalgia)</strong> conta attualmente <strong>7 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «fibromialgi
 </ul>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (7)
+
+### [Fibromialgia e dolore invisibile: a Catanzaro il fronte comune tra clinica, riabilitazione e tutele istituzionali - Calabria Diretta News](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVmJneC1wS19weGQzRW8wVDhpdV8wb1hDRUhSN3h3MDhHMDZCN0ZXa1Z5X3Q3Zk9KTkN1SXpGUnVXTTlfNmNpaFdzQTJONUdiYlhLZkYxLTY2RHNORWkzU3dzb2xNT3VCMlhLVFBqcUZNNFpnVnJiM0xUTlR3UDlYejkyNEpXZVhWc2Q0RkttOFgwU29ZNGtEQ2JrV2ZyY3ZBTWZHektoR0FrNUxHOGxGVXJoaHd5SzZXSkkzOHVFd1ZDdGl1WHN3QmJacWFGVVN0QjV2QU1nLXhLWXQtbHNxQ1lQMGhhMHFpcjA5bThOZHg?oc=5)
+
+2026-12-06
+
+Fonte: [Calabria Diretta News](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVmJneC1wS19weGQzRW8wVDhpdV8wb1hDRUhSN3h3MDhHMDZCN0ZXa1Z5X3Q3Zk9KTkN1SXpGUnVXTTlfNmNpaFdzQTJONUdiYlhLZkYxLTY2RHNORWkzU3dzb2xNT3VCMlhLVFBqcUZNNFpnVnJiM0xUTlR3UDlYejkyNEpXZVhWc2Q0RkttOFgwU29ZNGtEQ2JrV2ZyY3ZBTWZHektoR0FrNUxHOGxGVXJoaHd5SzZXSkkzOHVFd1ZDdGl1WHN3QmJacWFGVVN0QjV2QU1nLXhLWXQtbHNxQ1lQMGhhMHFpcjA5bThOZHg?oc=5)
+
+---
+
+### [Fibromialgia, dare voce al dolore invisibile - AGR Agenzia di Stampa](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWVVfTk1hRk96VXR1MkI4R212aWt6SlVwNGo1WFY3SXc1NnhXWkR3ZzdpZWN2NmdUMFpBaWJfRXl6Z3ZxTHZGblBtZFF3MFlmWW1ZTHJRSkpjRnFYd010MjFfb25HMk5HUzUxRF9BakdDVEpvZjM4UVlUV0hzdnpYYjhCOU9EREt0?oc=5)
+
+2026-12-05
+
+Fonte: [AGR Agenzia di Stampa](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWVVfTk1hRk96VXR1MkI4R212aWt6SlVwNGo1WFY3SXc1NnhXWkR3ZzdpZWN2NmdUMFpBaWJfRXl6Z3ZxTHZGblBtZFF3MFlmWW1ZTHJRSkpjRnFYd010MjFfb25HMk5HUzUxRF9BakdDVEpvZjM4UVlUV0hzdnpYYjhCOU9EREt0?oc=5)
+
+---
 
 ### ["Il dolore invisibile: riconoscere e comprendere la fibromialgia" - AGR Agenzia di Stampa](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZHlLM2tuS3dJN0kyOFF6dkNYV0pVc3M3emtHV3BmczdpV0pvNXBvSWp2LXFBUTBTcjlNMTRoZVRQZ29HLTYwcWxNX0VZSTktZ2l5aDE1V2FWTkhoRkEtNEk2MGRCY2tCbi16eURsM3hRMlpKYmpXazUtUVhpTVRhZjZxYjZSUEFvYkVFbUs0dkcxN0k2ckxydDhQWFRxdmZDVUE?oc=5)
 

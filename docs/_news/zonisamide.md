@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Zonisamide. 9 indicazioni previste."
 permalink: /news/zonisamide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Notizie su Zonisamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Zonisamide?">
-<strong>Zonisamide</strong> conta attualmente <strong>12 notizie</strong> e 9 indicazioni previste.
+<strong>Zonisamide</strong> conta attualmente <strong>14 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Zonisamide con le ul
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (12)
+## Notizie correlate (14)
 
 ### [Sindrome di Tourette: un film riporta sotto i riflettori un disturbo trascurato - Donna Moderna](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlpNcDA1MURjSzFJcmVfMmtBa3JkNlNvNzZvdHFGb3RHbUpPZFF1WXR5dXRBaVBJZmp5VXhkSXBBZjJmQUJyTVVQYWdtaXhaZlV5VWFxVnZrNGplQzRNblpRUlR2TmRDNHU0Q1V0Qk5wd045clNBNlRQM1lwVzZzQkxfVGJjcFpXeFJFQ1haVVI5cGJWUnJwVXNCc3NmRmNmRldhSFpwdHh4VEtFeG1fQkRqTS1RUEMwWm0xc2M1aWpQZw?oc=5)
 
@@ -70,6 +70,26 @@ Fonte: [Spettegolando](https://news.google.com/rss/articles/CBMizAFBVV95cUxNand2
 <span class="news-basis">Collegamento: “Sindrome di Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
 
 Fonte: [Studenti.it](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMUlNNUl2SGpTUURiTE02U0h2Z1YyZTdCaXZVX2t0STBjdG1tNFVYM0c5RDBheTlvV1NoOGE4MENjcHIyYml5UUtkSnhDWjBWeHZvRF9Cb01UUEFjUkhLWDQ2RUVtMURmVDZwek5wZXNJcy05NFRTdUxfNWZMQWphV2plc0ItVmtfR29ReHhyZnFqa3ZNX1RLWGhremxtWTV5cWo5US1WNEI?oc=5)
+
+---
+
+### [Fibromialgia e dolore invisibile: a Catanzaro il fronte comune tra clinica, riabilitazione e tutele istituzionali - Calabria Diretta News](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVmJneC1wS19weGQzRW8wVDhpdV8wb1hDRUhSN3h3MDhHMDZCN0ZXa1Z5X3Q3Zk9KTkN1SXpGUnVXTTlfNmNpaFdzQTJONUdiYlhLZkYxLTY2RHNORWkzU3dzb2xNT3VCMlhLVFBqcUZNNFpnVnJiM0xUTlR3UDlYejkyNEpXZVhWc2Q0RkttOFgwU29ZNGtEQ2JrV2ZyY3ZBTWZHektoR0FrNUxHOGxGVXJoaHd5SzZXSkkzOHVFd1ZDdGl1WHN3QmJacWFGVVN0QjV2QU1nLXhLWXQtbHNxQ1lQMGhhMHFpcjA5bThOZHg?oc=5)
+
+2026-12-06 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Calabria Diretta News](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVmJneC1wS19weGQzRW8wVDhpdV8wb1hDRUhSN3h3MDhHMDZCN0ZXa1Z5X3Q3Zk9KTkN1SXpGUnVXTTlfNmNpaFdzQTJONUdiYlhLZkYxLTY2RHNORWkzU3dzb2xNT3VCMlhLVFBqcUZNNFpnVnJiM0xUTlR3UDlYejkyNEpXZVhWc2Q0RkttOFgwU29ZNGtEQ2JrV2ZyY3ZBTWZHektoR0FrNUxHOGxGVXJoaHd5SzZXSkkzOHVFd1ZDdGl1WHN3QmJacWFGVVN0QjV2QU1nLXhLWXQtbHNxQ1lQMGhhMHFpcjA5bThOZHg?oc=5)
+
+---
+
+### [Fibromialgia, dare voce al dolore invisibile - AGR Agenzia di Stampa](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWVVfTk1hRk96VXR1MkI4R212aWt6SlVwNGo1WFY3SXc1NnhXWkR3ZzdpZWN2NmdUMFpBaWJfRXl6Z3ZxTHZGblBtZFF3MFlmWW1ZTHJRSkpjRnFYd010MjFfb25HMk5HUzUxRF9BakdDVEpvZjM4UVlUV0hzdnpYYjhCOU9EREt0?oc=5)
+
+2026-12-05 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [AGR Agenzia di Stampa](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWVVfTk1hRk96VXR1MkI4R212aWt6SlVwNGo1WFY3SXc1NnhXWkR3ZzdpZWN2NmdUMFpBaWJfRXl6Z3ZxTHZGblBtZFF3MFlmWW1ZTHJRSkpjRnFYd010MjFfb25HMk5HUzUxRF9BakdDVEpvZjM4UVlUV0hzdnpYYjhCOU9EREt0?oc=5)
 
 ---
 

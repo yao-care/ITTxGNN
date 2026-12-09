@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su anafilassi (anaphylaxis)"
+title: "Notizie su shock anafilattico (anaphylaxis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su anafilassi (anaphylaxis). 10 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su shock anafilattico (anaphylaxis). 12 notizie, 2 farmaci correlati."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
-# Notizie su anafilassi (anaphylaxis)
+# Notizie su shock anafilattico (anaphylaxis)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano anafilassi (anaphylaxis)?">
-<strong>anafilassi (anaphylaxis)</strong> conta attualmente <strong>10 notizie</strong> e 2 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano shock anafilattico (anaphylaxis)?">
+<strong>shock anafilattico (anaphylaxis)</strong> conta attualmente <strong>12 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «anafilassi» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «shock anafilattico» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,13 +31,29 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «anafilassi�
 </ul>
 </div>
 
-## Notizie correlate (10)
+## Notizie correlate (12)
+
+### [Wurstel ritirati dai supermercati, rischio shock anafilattico: ecco quali sono le marche coinvolte - Il Messaggero](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcEhnQUN0OHdJQ2NkRjFGVmk3aUdPQ05GT3hGak9nRUN2RmlkN05QOE9ScHpNcnZpRFpvcGJsMDV3TkIyNDZQem0wVnFXRGNtcmo4a0Rad3VaWXRnR1hnbXBWVHVMaExlRGt5UmJKa0l0bHJqRmhuYjlmMS1XOXpIVFZLbjl4M0Y2QlFoSmFselZ3c03SAZgBQVVfeXFMTzNHcGZnS0N4WTAtelptTThybzFGQ1NURDg0c1Q5eExRaFU3QVFickpfTFBKUWp0Tno3Tkg1MVA1Vl80M3ROVmVLVHlNQ0Q2bm5KaWF0VDZSV0lCZWJfYmgxZEg2R0tzNVJubkhaME8xS0ZNRGdRYnJvTHdXWDlaQkVRRXpVSUQ5R0FhREQwdHU2SU93Q0xueWM?oc=5)
+
+2026-12-07
+
+Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcEhnQUN0OHdJQ2NkRjFGVmk3aUdPQ05GT3hGak9nRUN2RmlkN05QOE9ScHpNcnZpRFpvcGJsMDV3TkIyNDZQem0wVnFXRGNtcmo4a0Rad3VaWXRnR1hnbXBWVHVMaExlRGt5UmJKa0l0bHJqRmhuYjlmMS1XOXpIVFZLbjl4M0Y2QlFoSmFselZ3c03SAZgBQVVfeXFMTzNHcGZnS0N4WTAtelptTThybzFGQ1NURDg0c1Q5eExRaFU3QVFickpfTFBKUWp0Tno3Tkg1MVA1Vl80M3ROVmVLVHlNQ0Q2bm5KaWF0VDZSV0lCZWJfYmgxZEg2R0tzNVJubkhaME8xS0ZNRGdRYnJvTHdXWDlaQkVRRXpVSUQ5R0FhREQwdHU2SU93Q0xueWM?oc=5)
+
+---
 
 ### [Anafilassi, sei su dieci si sentono impreparati all’emergenza](https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWs5MmhXMU9lT2haamNiR19fdU5MRmN3QzQ5WFktczFmNTdvRks0NWtNMVgxcmxmaVg0cWlEZUZ0RmZ6RkpFVmpiLWd0SmZUcTNEdFQwbUtOVEJqNi1KSV96NUlYVVhoQnpWeVZ6d2t2ZTFWNmZtUnd1UkxseEZBQlhKbXdXdF9tY3c?oc=5)
 
 2026-12-07
 
 Fonte: [MetroToday](https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWs5MmhXMU9lT2haamNiR19fdU5MRmN3QzQ5WFktczFmNTdvRks0NWtNMVgxcmxmaVg0cWlEZUZ0RmZ6RkpFVmpiLWd0SmZUcTNEdFQwbUtOVEJqNi1KSV96NUlYVVhoQnpWeVZ6d2t2ZTFWNmZtUnd1UkxseEZBQlhKbXdXdF9tY3c?oc=5)
+
+---
+
+### [Crotone - Ragazzo in shock anafilattico, la corsa in ospedale bloccata per la partita](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ1o5a2d5R0xiTWdDNGdYOGlNdXM0c3NUOGFSNTk5R2lQa18yTWhZQXh5T1BXckxiMmFzQXMwYVFINWJ2WHlaZkY5WTlZaHZ2UURCODhRMmFmSVg2UWZFZVc4c3FHMjVXa3Zoc090a0c0cER4cngzYk9aZmlDbk1SZDBFWl9Vc3VVZ0RkcDMtSkpXWmFWaV9Cb3RtQjR1dnhHNjJZTHd5VnVLU2c?oc=5)
+
+2026-12-04
+
+Fonte: [CrotoneOk](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ1o5a2d5R0xiTWdDNGdYOGlNdXM0c3NUOGFSNTk5R2lQa18yTWhZQXh5T1BXckxiMmFzQXMwYVFINWJ2WHlaZkY5WTlZaHZ2UURCODhRMmFmSVg2UWZFZVc4c3FHMjVXa3Zoc090a0c0cER4cngzYk9aZmlDbk1SZDBFWl9Vc3VVZ0RkcDMtSkpXWmFWaV9Cb3RtQjR1dnhHNjJZTHd5VnVLU2c?oc=5)
 
 ---
 

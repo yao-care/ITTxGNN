@@ -301,7 +301,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     }
   ],
@@ -566,7 +566,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     }
   ],
@@ -699,12 +699,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Notizie su Indacaterol",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Notizie su anafilassi (anaphylaxis)",
-      "count": 10
+      "title": "Notizie su shock anafilattico (anaphylaxis)",
+      "count": 12
     },
     {
       "url": "/news/headache-disorder/",
@@ -809,7 +809,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     }
   ],
@@ -1082,7 +1082,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     },
     {
@@ -1135,7 +1135,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     }
   ],
@@ -1242,12 +1242,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Notizie su Salbutamol",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Notizie su anafilassi (anaphylaxis)",
-      "count": 10
+      "title": "Notizie su shock anafilattico (anaphylaxis)",
+      "count": 12
     }
   ],
   "/drugs/selegiline/": [
@@ -1509,7 +1509,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     }
   ],
@@ -1529,17 +1529,17 @@
     {
       "url": "/news/zonisamide/",
       "title": "Notizie su Zonisamide",
-      "count": 12
+      "count": 14
+    },
+    {
+      "url": "/news/fibromyalgia/",
+      "title": "Notizie su fibromialgia (fibromyalgia)",
+      "count": 7
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Notizie su Sindrome di Tourette (tourette syndrome)",
       "count": 7
-    },
-    {
-      "url": "/news/fibromyalgia/",
-      "title": "Notizie su fibromialgia (fibromyalgia)",
-      "count": 5
     }
   ]
 }
