@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Atomoxetine. 10 indicazioni previste."
 permalink: /news/atomoxetine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Notizie su Atomoxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Atomoxetine?">
-<strong>Atomoxetine</strong> conta attualmente <strong>7 notizie</strong> e 10 indicazioni previste.
+<strong>Atomoxetine</strong> conta attualmente <strong>8 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Atomoxetine con le u
 <p><a href="{{ '/drugs/atomoxetine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (7)
+## Notizie correlate (8)
+
+### [Robert Aramayo, protagonista di 'I Swear': "La sindrome di Tourette non significa soltanto dire parolacce. Dobbiamo imparare a capire chi è diverso da noi"](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUxCSFMzNUY1SWhlS2wwWTBvVDNtZWZNUHpneGsxaXRQQjE3MHM2ay1ZaU84Q3gzV1JpLXlNaWEzQTJIeFJUcTc1Rmx2WGxSM2hULU5wOTJzV3RqNzFrRzdsOV9MajFzTVdOQ2dCWU94dDA2YkFDVmNsSHFpSUpqSUtWYUZCb2dBVmtMNGpSZllEbzI0ZmfSAZYBQVVfeXFMTkk2U2FSY20tUTV5ZzdlT01hTktPbVVQSkFTSE1sTGpPRWFlUlVua3BOQS0ydzFoeGhtelBYVWxnTTB3X0dOTUM1Mko5TlF1QjJReGJQM2JXdmVCNzc5dF9EQl90Mk13TElHaTZWUHVfRzYxNmtzTVZGekhrMkhLQ1Q0ZjUyVjExV0VLbDBycFJ5aDN5cW9n?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUxCSFMzNUY1SWhlS2wwWTBvVDNtZWZNUHpneGsxaXRQQjE3MHM2ay1ZaU84Q3gzV1JpLXlNaWEzQTJIeFJUcTc1Rmx2WGxSM2hULU5wOTJzV3RqNzFrRzdsOV9MajFzTVdOQ2dCWU94dDA2YkFDVmNsSHFpSUpqSUtWYUZCb2dBVmtMNGpSZllEbzI0ZmfSAZYBQVVfeXFMTkk2U2FSY20tUTV5ZzdlT01hTktPbVVQSkFTSE1sTGpPRWFlUlVua3BOQS0ydzFoeGhtelBYVWxnTTB3X0dOTUM1Mko5TlF1QjJReGJQM2JXdmVCNzc5dF9EQl90Mk13TElHaTZWUHVfRzYxNmtzTVZGekhrMkhLQ1Q0ZjUyVjExV0VLbDBycFJ5aDN5cW9n?oc=5)
+
+---
 
 ### [Sindrome di Tourette: un film riporta sotto i riflettori un disturbo trascurato - Donna Moderna](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlpNcDA1MURjSzFJcmVfMmtBa3JkNlNvNzZvdHFGb3RHbUpPZFF1WXR5dXRBaVBJZmp5VXhkSXBBZjJmQUJyTVVQYWdtaXhaZlV5VWFxVnZrNGplQzRNblpRUlR2TmRDNHU0Q1V0Qk5wd045clNBNlRQM1lwVzZzQkxfVGJjcFpXeFJFQ1haVVI5cGJWUnJwVXNCc3NmRmNmRldhSFpwdHh4VEtFeG1fQkRqTS1RUEMwWm0xc2M1aWpQZw?oc=5)
 

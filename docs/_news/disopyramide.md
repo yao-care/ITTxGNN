@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Disopyramide?">
-<strong>Disopyramide</strong> conta attualmente <strong>17 notizie</strong> e 10 indicazioni previste.
+<strong>Disopyramide</strong> conta attualmente <strong>18 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Disopyramide con le 
 <p><a href="{{ '/drugs/disopyramide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (17)
+## Notizie correlate (18)
+
+### [Robert Aramayo, protagonista di 'I Swear': "La sindrome di Tourette non significa soltanto dire parolacce. Dobbiamo imparare a capire chi è diverso da noi"](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUxCSFMzNUY1SWhlS2wwWTBvVDNtZWZNUHpneGsxaXRQQjE3MHM2ay1ZaU84Q3gzV1JpLXlNaWEzQTJIeFJUcTc1Rmx2WGxSM2hULU5wOTJzV3RqNzFrRzdsOV9MajFzTVdOQ2dCWU94dDA2YkFDVmNsSHFpSUpqSUtWYUZCb2dBVmtMNGpSZllEbzI0ZmfSAZYBQVVfeXFMTkk2U2FSY20tUTV5ZzdlT01hTktPbVVQSkFTSE1sTGpPRWFlUlVua3BOQS0ydzFoeGhtelBYVWxnTTB3X0dOTUM1Mko5TlF1QjJReGJQM2JXdmVCNzc5dF9EQl90Mk13TElHaTZWUHVfRzYxNmtzTVZGekhrMkhLQ1Q0ZjUyVjExV0VLbDBycFJ5aDN5cW9n?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUxCSFMzNUY1SWhlS2wwWTBvVDNtZWZNUHpneGsxaXRQQjE3MHM2ay1ZaU84Q3gzV1JpLXlNaWEzQTJIeFJUcTc1Rmx2WGxSM2hULU5wOTJzV3RqNzFrRzdsOV9MajFzTVdOQ2dCWU94dDA2YkFDVmNsSHFpSUpqSUtWYUZCb2dBVmtMNGpSZllEbzI0ZmfSAZYBQVVfeXFMTkk2U2FSY20tUTV5ZzdlT01hTktPbVVQSkFTSE1sTGpPRWFlUlVua3BOQS0ydzFoeGhtelBYVWxnTTB3X0dOTUM1Mko5TlF1QjJReGJQM2JXdmVCNzc5dF9EQl90Mk13TElHaTZWUHVfRzYxNmtzTVZGekhrMkhLQ1Q0ZjUyVjExV0VLbDBycFJ5aDN5cW9n?oc=5)
+
+---
 
 ### [ADHD a scuola, la denuncia di un genitore reggino: "I nostri figli non sono indisciplinati, hanno bisogno di essere compresi"](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNemZMSGMtcUFjM0NBY0IyejFXZzJ6dUVLZDVWRVlucWpXNzR6all3ZmtsdG1LTndGZmJoM0IyTW1fd2VIeTFla18zWGhpb3hsajdjUEtHS25KdTJzNDY3dngybUE0WjVFd0h5WTRfV3J3THFjU2lyTHZDY0Y5b2UyVzRvdUNvYWhnUlhISGpIT3UtWmlhaVF1cUlGRmJKMlNGVTFLdE9CazBnRUxWSUhWRFp2WFJMd1hoQWZ3bGdpMjBNMnhYNXFkaVhfWjFydFYzSVJHYlJCakVnVWdQQVdoU0t0a1ZYVTVXV2JaNWw1YzA0MHZBS25KcnotZkNpQQ?oc=5)
 

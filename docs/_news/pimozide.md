@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Pimozide?">
-<strong>Pimozide</strong> conta attualmente <strong>23 notizie</strong> e 10 indicazioni previste.
+<strong>Pimozide</strong> conta attualmente <strong>25 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Pimozide con le ulti
 <p><a href="{{ '/drugs/pimozide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (23)
+## Notizie correlate (25)
+
+### [Pressioni e minacce quotidiane | Bancari con ansia e insonnia - Zazoom Social News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaHMzM2NzX2w5SzgtOXhVX3NhVHR3b3VkMU5SUHVLb1k2TEt0cTlyOGxmVW0xWlE4SW5jbTV2b0FRQkVJRGJKM3BQa1ZWamo0Y19ZSXF0aHJDb3ZxdmhpZ3EySGIycGdzaTVIeFM1RGtBRWJ3Z1RFREhzdGdLTkFlc1I2aVM1VlNkWlZSSkN0MU5vbzd1aXJLUDc4Y2FsVWFCdGR4cA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaHMzM2NzX2w5SzgtOXhVX3NhVHR3b3VkMU5SUHVLb1k2TEt0cTlyOGxmVW0xWlE4SW5jbTV2b0FRQkVJRGJKM3BQa1ZWamo0Y19ZSXF0aHJDb3ZxdmhpZ3EySGIycGdzaTVIeFM1RGtBRWJ3Z1RFREhzdGdLTkFlc1I2aVM1VlNkWlZSSkN0MU5vbzd1aXJLUDc4Y2FsVWFCdGR4cA?oc=5) · [Il Giorno](https://news.google.com/rss/articles/CBMijAFBVV95cUxPOHpaNnBXay1QZVdtN3k3VUprY3lmOVFXdm0tVHBKZnpSLWZleHp4WXNvR3ZIV1NOcWdxZWxNMnYteEJ0bmFCbXJjMWhYR2haNmY3eEM3a3J1dU82Qm5LQURUU29yNF9iY2dhTTc0dC1xbmU3cDc0V2Q0czdiWUpEdzNiTFF0Q2VBU3RpeA?oc=5)
+
+---
 
 ### [ADHD a scuola, la denuncia di un genitore reggino: "I nostri figli non sono indisciplinati, hanno bisogno di essere compresi"](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNemZMSGMtcUFjM0NBY0IyejFXZzJ6dUVLZDVWRVlucWpXNzR6all3ZmtsdG1LTndGZmJoM0IyTW1fd2VIeTFla18zWGhpb3hsajdjUEtHS25KdTJzNDY3dngybUE0WjVFd0h5WTRfV3J3THFjU2lyTHZDY0Y5b2UyVzRvdUNvYWhnUlhISGpIT3UtWmlhaVF1cUlGRmJKMlNGVTFLdE9CazBnRUxWSUhWRFp2WFJMd1hoQWZ3bGdpMjBNMnhYNXFkaVhfWjFydFYzSVJHYlJCakVnVWdQQVdoU0t0a1ZYVTVXV2JaNWw1YzA0MHZBS25KcnotZkNpQQ?oc=5)
 
@@ -61,6 +71,16 @@ Fonte: [ReggioTV](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNemZMSGMtc
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [CagliariToday](https://news.google.com/rss/articles/CBMipwFBVV95cUxQd3RNLThvUldUZFFLMWw4bUo2bHZnZmVHVWZSTXExTDRKLVZJZDZDOFdCOFRxNjdGVXAzUmc4cFFEQ2tpQWRma242NGVBX2ptdTQyQndUR0gzOWM1QXFLS1VBUzdtTk81OGZBNVR3Z29XUU9iNmtCc3BQSERFVVVraDBYSEJscXQ5Z2l1TkpVaWJjcTNkbTBfZTFPY2tsOVBkNTBTZG00Yw?oc=5)
+
+---
+
+### [The Middle-Insonnia ad Orson City su Italia 1 - Quotidiano Nazionale](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMU4xb3pDV0xCMTdYMkZ2UndXS2M4XzVRX2tpRmp6SWdXTW1KcW55cW9SUlk1YjNFQWlsTm1YVWhWSTNsYktnUDBNeWU1ZjZPbXVTQVJac18zQjYySzAxcUNsLTZnUzNZS0FrY0RpcG05cTc5b0xWRnYyNVpDNXctQ3p6bFh6eW1pajRUWUJtMS1peTFwbnJpemVB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMU4xb3pDV0xCMTdYMkZ2UndXS2M4XzVRX2tpRmp6SWdXTW1KcW55cW9SUlk1YjNFQWlsTm1YVWhWSTNsYktnUDBNeWU1ZjZPbXVTQVJac18zQjYySzAxcUNsLTZnUzNZS0FrY0RpcG05cTc5b0xWRnYyNVpDNXctQ3p6bFh6eW1pajRUWUJtMS1peTFwbnJpemVB?oc=5)
 
 ---
 

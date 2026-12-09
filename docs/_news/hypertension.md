@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su ipertensione (hypertension)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su ipertensione (hypertension). 11 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su ipertensione (hypertension). 12 notizie, 1 farmaci correlati."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Notizie su ipertensione (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano ipertensione (hypertension)?">
-<strong>ipertensione (hypertension)</strong> conta attualmente <strong>11 notizie</strong> e 1 farmaci correlati.
+<strong>ipertensione (hypertension)</strong> conta attualmente <strong>12 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ipertension
 </ul>
 </div>
 
-## Notizie correlate (11)
+## Notizie correlate (12)
+
+### [Ipertensione arteriosa polmonare il cardiologo | Non considerate normale una mancanza di fiato inspiegabile - Zazoom Social News](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdGJOUTRNZXVGVndQV2Rqak1jTlNZd21zSi00M19xVDJrZS1heDdDQjVDRUk4TndmTGdvcUFQR3p0ZTNYdnA0SFhYTV9rYWVyeFhNT3NkY0lFR0d6OHpLaURLWGM3V1dxZnVsLVJxQmkxT2lHLVR2ZV9tZW5WRDBmMEtma0lSZjJGU3JONnI4a0Vka2gzOHdMU0hnbG5KbjJGOHp4aG5JVnFQa1N6UWhlTzFrRXA0bGo1ZGxFejFCbVF0eTZTTXRWSGNGUlhZRkRWNXNBMGJwWEdsUmZXTEQxQXNR?oc=5)
+
+2026-12-08
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdGJOUTRNZXVGVndQV2Rqak1jTlNZd21zSi00M19xVDJrZS1heDdDQjVDRUk4TndmTGdvcUFQR3p0ZTNYdnA0SFhYTV9rYWVyeFhNT3NkY0lFR0d6OHpLaURLWGM3V1dxZnVsLVJxQmkxT2lHLVR2ZV9tZW5WRDBmMEtma0lSZjJGU3JONnI4a0Vka2gzOHdMU0hnbG5KbjJGOHp4aG5JVnFQa1N6UWhlTzFrRXA0bGo1ZGxFejFCbVF0eTZTTXRWSGNGUlhZRkRWNXNBMGJwWEdsUmZXTEQxQXNR?oc=5) · [Vanity Fair Italia](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS19tMUdSeHR2bHdYdmVpMUlXN0EwVy1TR1dJTlhfV3h2ZDU2X2pzQkR6cHlZT2R3MGlvZGotWTh2REdiZ3loT0FNY29GamlXbHg3R0liNnB1MDBMNVN2UlkyQWRYZHhqMGFhdXV4aE5WZjc2Y1pNS2Y5MGpNeWpXTjhXTURhRTM0bHloclFZRzAzc19Id09hQzJtWlRuNUFLclVmai15YnlKcWs0VGhlU041ZldYNHl4VG9kSjloVDFwU1labmpVSnlsVFFYVkJhRjBwUFp3?oc=5)
+
+---
 
 ### [Ipertensione polmonare, le possibilità di cura in Calabria – VIDEO - Corriere della Calabria](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNWF1MUUwZjh0LXhaQVpmUGt4RUVSdlhsd3B3ZV9mcktpMjB5UzZjRVpHVmk4bkVMeFVfSm15WEt4QzNiZjJOb0pEZ0xGc0pETU1HejVpTjVYMWZTNjhoSjNIaDN0UW84ZnVraS04aVpNLUtCbFJDdmlvNjRFUzc4NGhuWmlsV2RKZlpTWEJFaC1aTzRKc2lLa3pTTkc5YW55ejR2YktVc0lmekVPZDUyNENR?oc=5)
 

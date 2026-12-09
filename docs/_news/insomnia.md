@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Insonnia (insomnia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Insonnia (insomnia). 13 notizie, 9 farmaci correlati."
+description: "Notizie sulla salute su Insonnia (insomnia). 15 notizie, 9 farmaci correlati."
 permalink: /news/insomnia/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Notizie su Insonnia (insomnia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Insonnia (insomnia)?">
-<strong>Insonnia (insomnia)</strong> conta attualmente <strong>13 notizie</strong> e 9 farmaci correlati.
+<strong>Insonnia (insomnia)</strong> conta attualmente <strong>15 notizie</strong> e 9 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Insonnia» 
 </ul>
 </div>
 
-## Notizie correlate (13)
+## Notizie correlate (15)
+
+### [Pressioni e minacce quotidiane | Bancari con ansia e insonnia - Zazoom Social News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaHMzM2NzX2w5SzgtOXhVX3NhVHR3b3VkMU5SUHVLb1k2TEt0cTlyOGxmVW0xWlE4SW5jbTV2b0FRQkVJRGJKM3BQa1ZWamo0Y19ZSXF0aHJDb3ZxdmhpZ3EySGIycGdzaTVIeFM1RGtBRWJ3Z1RFREhzdGdLTkFlc1I2aVM1VlNkWlZSSkN0MU5vbzd1aXJLUDc4Y2FsVWFCdGR4cA?oc=5)
+
+2026-12-09
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaHMzM2NzX2w5SzgtOXhVX3NhVHR3b3VkMU5SUHVLb1k2TEt0cTlyOGxmVW0xWlE4SW5jbTV2b0FRQkVJRGJKM3BQa1ZWamo0Y19ZSXF0aHJDb3ZxdmhpZ3EySGIycGdzaTVIeFM1RGtBRWJ3Z1RFREhzdGdLTkFlc1I2aVM1VlNkWlZSSkN0MU5vbzd1aXJLUDc4Y2FsVWFCdGR4cA?oc=5) · [Il Giorno](https://news.google.com/rss/articles/CBMijAFBVV95cUxPOHpaNnBXay1QZVdtN3k3VUprY3lmOVFXdm0tVHBKZnpSLWZleHp4WXNvR3ZIV1NOcWdxZWxNMnYteEJ0bmFCbXJjMWhYR2haNmY3eEM3a3J1dU82Qm5LQURUU29yNF9iY2dhTTc0dC1xbmU3cDc0V2Q0czdiWUpEdzNiTFF0Q2VBU3RpeA?oc=5)
+
+---
+
+### [The Middle-Insonnia ad Orson City su Italia 1 - Quotidiano Nazionale](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMU4xb3pDV0xCMTdYMkZ2UndXS2M4XzVRX2tpRmp6SWdXTW1KcW55cW9SUlk1YjNFQWlsTm1YVWhWSTNsYktnUDBNeWU1ZjZPbXVTQVJac18zQjYySzAxcUNsLTZnUzNZS0FrY0RpcG05cTc5b0xWRnYyNVpDNXctQ3p6bFh6eW1pajRUWUJtMS1peTFwbnJpemVB?oc=5)
+
+2026-12-08
+
+Fonte: [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMU4xb3pDV0xCMTdYMkZ2UndXS2M4XzVRX2tpRmp6SWdXTW1KcW55cW9SUlk1YjNFQWlsTm1YVWhWSTNsYktnUDBNeWU1ZjZPbXVTQVJac18zQjYySzAxcUNsLTZnUzNZS0FrY0RpcG05cTc5b0xWRnYyNVpDNXctQ3p6bFh6eW1pajRUWUJtMS1peTFwbnJpemVB?oc=5)
+
+---
 
 ### [Ansia e insonnia, dallo zafferano all’ashwagandha: quali rimedi naturali funzionano davvero secondo la scienza?](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZHRXSTFxLWdrRVV1ejFodEtVU3BSQV9tYlZRZVFCR05jcWxDbGJrV0o4X1ZOMXNGc2J2RGRLVjc4czJBRDNORzFGOFJCNjdTWEllWG5aaWp3QU1yX182Xy01WTlaOS1CT283ejNrTTNxLXMwODRHMWJ1bENjWmZxN3JMVTNxdktzWUlaSmg5SFNFZDhqbUl6SzVpUUlNRmxLNWczSmh2c0JuVmRTd2VUZnVjNnNiLTlZWExhaGRXZkVXVlREczROWjRnLWliNE1nbkZnTXJNQ0wxMk9ibGVWWkg3dENqQVg5eno3RWFicEp1Mi11QzE2TGVXNA?oc=5)
 

@@ -114,12 +114,12 @@
     {
       "url": "/news/atomoxetine/",
       "title": "Notizie su Atomoxetine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "Notizie su Sindrome di Tourette (tourette syndrome)",
-      "count": 7
+      "title": "Notizie su Tourette (tourette syndrome)",
+      "count": 8
     }
   ],
   "/drugs/baclofen/": [
@@ -196,12 +196,12 @@
     {
       "url": "/news/biperiden/",
       "title": "Notizie su Biperiden",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Notizie su PLAN (pla2g6-associated neurodegeneration)",
-      "count": 36
+      "count": 44
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -335,7 +335,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su cancro (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     }
   ],
@@ -355,19 +355,19 @@
     {
       "url": "/news/clonazepam/",
       "title": "Notizie su Clonazepam",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/clonidine/": [
     {
       "url": "/news/clonidine/",
       "title": "Notizie su Clonidine",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/migraine-disorder/",
@@ -376,8 +376,8 @@
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "Notizie su Sindrome di Tourette (tourette syndrome)",
-      "count": 7
+      "title": "Notizie su Tourette (tourette syndrome)",
+      "count": 8
     }
   ],
   "/drugs/clopidogrel/": [
@@ -396,19 +396,19 @@
     {
       "url": "/news/clothiapine/",
       "title": "Notizie su Clothiapine",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/clozapina/": [
     {
       "url": "/news/clozapina/",
       "title": "Notizie su Clozapina",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -417,8 +417,8 @@
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "Notizie su Sindrome di Tourette (tourette syndrome)",
-      "count": 7
+      "title": "Notizie su Tourette (tourette syndrome)",
+      "count": 8
     }
   ],
   "/drugs/cortisone/": [
@@ -461,7 +461,7 @@
     {
       "url": "/news/disopyramide/",
       "title": "Notizie su Disopyramide",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -470,8 +470,8 @@
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "Notizie su Sindrome di Tourette (tourette syndrome)",
-      "count": 7
+      "title": "Notizie su Tourette (tourette syndrome)",
+      "count": 8
     }
   ],
   "/drugs/dorzolamide/": [
@@ -567,12 +567,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Notizie su Entacapone",
-      "count": 36
+      "count": 44
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Notizie su PLAN (pla2g6-associated neurodegeneration)",
-      "count": 36
+      "count": 44
     }
   ],
   "/drugs/ethambutol/": [
@@ -617,7 +617,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su cancro (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     }
   ],
@@ -750,16 +750,16 @@
     {
       "url": "/news/granisetron/",
       "title": "Notizie su Granisetron",
-      "count": 14
+      "count": 15
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Notizie su Tourette (tourette syndrome)",
+      "count": 8
     },
     {
       "url": "/news/bronchitis/",
       "title": "Notizie su Bronchite (bronchitis)",
-      "count": 7
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Notizie su Sindrome di Tourette (tourette syndrome)",
       "count": 7
     }
   ],
@@ -820,7 +820,7 @@
     {
       "url": "/news/lacosamide/",
       "title": "Notizie su Lacosamide",
-      "count": 40
+      "count": 43
     },
     {
       "url": "/news/migraine-disorder/",
@@ -830,12 +830,12 @@
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "Notizie su Sindrome di Tourette (tourette syndrome)",
-      "count": 7
+      "title": "Notizie su Tourette (tourette syndrome)",
+      "count": 8
     }
   ],
   "/drugs/lanadelumab/": [
@@ -901,7 +901,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su cancro (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     }
   ],
@@ -909,12 +909,12 @@
     {
       "url": "/news/methadone/",
       "title": "Notizie su Methadone",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "Notizie su Sindrome di Tourette (tourette syndrome)",
-      "count": 7
+      "title": "Notizie su Tourette (tourette syndrome)",
+      "count": 8
     },
     {
       "url": "/news/headache-disorder/",
@@ -943,24 +943,24 @@
     {
       "url": "/news/midazolam/",
       "title": "Notizie su Midazolam",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/modafinil/": [
     {
       "url": "/news/modafinil/",
       "title": "Notizie su Modafinil",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/montelukast/": [
@@ -979,7 +979,7 @@
     {
       "url": "/news/morphine/",
       "title": "Notizie su Morphine",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/migraine-disorder/",
@@ -988,8 +988,8 @@
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "Notizie su Sindrome di Tourette (tourette syndrome)",
-      "count": 7
+      "title": "Notizie su Tourette (tourette syndrome)",
+      "count": 8
     }
   ],
   "/drugs/moxifloxacin/": [
@@ -1114,12 +1114,12 @@
     {
       "url": "/news/pimozide/",
       "title": "Notizie su Pimozide",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1131,12 +1131,12 @@
     {
       "url": "/news/pitolisant/",
       "title": "Notizie su Pitolisant",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1203,7 +1203,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su cancro (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     },
     {
@@ -1228,12 +1228,12 @@
     {
       "url": "/news/rasagiline/",
       "title": "Notizie su Rasagiline",
-      "count": 36
+      "count": 44
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Notizie su PLAN (pla2g6-associated neurodegeneration)",
-      "count": 36
+      "count": 44
     }
   ],
   "/drugs/reboxetine/": [
@@ -1256,7 +1256,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su cancro (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     }
   ],
@@ -1351,12 +1351,12 @@
     {
       "url": "/news/safinamide/",
       "title": "Notizie su Safinamide",
-      "count": 36
+      "count": 44
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Notizie su PLAN (pla2g6-associated neurodegeneration)",
-      "count": 36
+      "count": 44
     }
   ],
   "/drugs/salbutamol/": [
@@ -1416,12 +1416,12 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Notizie su Solriamfetol",
-      "count": 28
+      "count": 30
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1520,24 +1520,24 @@
     {
       "url": "/news/tolcapone/",
       "title": "Notizie su Tolcapone",
-      "count": 36
+      "count": 44
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Notizie su PLAN (pla2g6-associated neurodegeneration)",
-      "count": 36
+      "count": 44
     }
   ],
   "/drugs/travoprost/": [
     {
       "url": "/news/travoprost/",
       "title": "Notizie su Travoprost",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
       "title": "Notizie su SCAD (idiopathic spontaneous coronary artery dissection)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/trazodone/": [
@@ -1585,24 +1585,24 @@
     {
       "url": "/news/valpromide/",
       "title": "Notizie su Valpromide",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/valsartan/": [
     {
       "url": "/news/valsartan/",
       "title": "Notizie su Valsartan",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hypertension/",
       "title": "Notizie su ipertensione (hypertension)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/vancomycin/": [
@@ -1654,7 +1654,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su cancro (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     }
   ],
@@ -1674,24 +1674,24 @@
     {
       "url": "/news/ziprasidone/",
       "title": "Notizie su Ziprasidone",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "Notizie su Sindrome di Tourette (tourette syndrome)",
-      "count": 7
+      "title": "Notizie su Tourette (tourette syndrome)",
+      "count": 8
     }
   ],
   "/drugs/zonisamide/": [
     {
       "url": "/news/zonisamide/",
       "title": "Notizie su Zonisamide",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "Notizie su Sindrome di Tourette (tourette syndrome)",
-      "count": 7
+      "title": "Notizie su Tourette (tourette syndrome)",
+      "count": 8
     },
     {
       "url": "/news/fibromyalgia/",

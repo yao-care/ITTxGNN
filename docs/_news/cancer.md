@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su cancro (cancer)"
+title: "Notizie su tumore (cancer)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su cancro (cancer). 50 notizie, 6 farmaci correlati."
+description: "Notizie sulla salute su tumore (cancer). 50 notizie, 6 farmaci correlati."
 permalink: /news/cancer/
 last_modified_at: 2026-12-09
 ---
 
-# Notizie su cancro (cancer)
+# Notizie su tumore (cancer)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano cancro (cancer)?">
-<strong>cancro (cancer)</strong> conta attualmente <strong>50 notizie</strong> e 6 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano tumore (cancer)?">
+<strong>tumore (cancer)</strong> conta attualmente <strong>50 notizie</strong> e 6 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cancro» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tumore» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -36,6 +36,14 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cancro» ed
 </div>
 
 ## Notizie correlate (50)
+
+### [Melanoma: regressione del tumore grazie ad una nuova combinazione di farmaci, nel 70% dei pazienti - Corriere della Sera](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOS3dwQUdjZkJfeTJ6SzMxX3BrNEhLRWlTRFVvbWtYaV8zUHUzaXoxMXNEajZjVXNWSnAxeWJZMXIwQUN4QVRvbTI4c0R4YlktUGljMmJLYXg3SjkyaHBuYlZkRTNKeUxCNmxJb3B3QUFsY2N5emQ2eFZ3YzdGTDJSdmh1dWxCZFBFcTU1cXFpZ0VLeFZLQmZCaEJJTUgzTWhtaHFuMllFUHYxMzE5amNIeHpKa1FXZENRNjY2NjB6YVVRbWNqSXpyNjRjTEc1NlJHV2Q0SjNYeE1rd2NPdGhrMU45Si1jd0hZakpEckpBcEZpQ2FjQTNDVnlBa0F0MXBKRzJIQU4zaWstVkw3LXo4NW9MMGI0S3poWlY0cWNwY0c3OXN4YlEzb9IBrgJBVV95cUxOUTc5TVVYUzZWdHpZWXFXQUFVRnVEZUo3d2NoOXZHSjFWU3BCNGlTeWFuTGhrd3dmYUZVb3lJeVhWdzJ4S0RTUFJGd1c0R2VQbjB2Q0hHd2FEMVBOYUJlRDJkYnVvN2N1OXJMV2FMSmNSWVk2Vk45WjhSVXRzYlBlVkpGUVlxN3MybElfNF9nVm1saDR3cDJXeDllcVIyeEs2SVR6c2FabE5kLXJwVF9PN0lKOV84WFc0UE1sc2d5eGpqRDJrcHRhVTh0bzEzeTdVVFprdjlZellOcFBEY1I2OFVNc0ptUWtVQUE2OC1QdDFjU2llbFhTTl9EYnZUcWhSelBMb19YbWREZHJOaUZQckw4ZE94WThzeHN3NFdwTGxoMWU3VmhTVUFNMzU5QQ?oc=5)
+
+2026-12-09
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOS3dwQUdjZkJfeTJ6SzMxX3BrNEhLRWlTRFVvbWtYaV8zUHUzaXoxMXNEajZjVXNWSnAxeWJZMXIwQUN4QVRvbTI4c0R4YlktUGljMmJLYXg3SjkyaHBuYlZkRTNKeUxCNmxJb3B3QUFsY2N5emQ2eFZ3YzdGTDJSdmh1dWxCZFBFcTU1cXFpZ0VLeFZLQmZCaEJJTUgzTWhtaHFuMllFUHYxMzE5amNIeHpKa1FXZENRNjY2NjB6YVVRbWNqSXpyNjRjTEc1NlJHV2Q0SjNYeE1rd2NPdGhrMU45Si1jd0hZakpEckpBcEZpQ2FjQTNDVnlBa0F0MXBKRzJIQU4zaWstVkw3LXo4NW9MMGI0S3poWlY0cWNwY0c3OXN4YlEzb9IBrgJBVV95cUxOUTc5TVVYUzZWdHpZWXFXQUFVRnVEZUo3d2NoOXZHSjFWU3BCNGlTeWFuTGhrd3dmYUZVb3lJeVhWdzJ4S0RTUFJGd1c0R2VQbjB2Q0hHd2FEMVBOYUJlRDJkYnVvN2N1OXJMV2FMSmNSWVk2Vk45WjhSVXRzYlBlVkpGUVlxN3MybElfNF9nVm1saDR3cDJXeDllcVIyeEs2SVR6c2FabE5kLXJwVF9PN0lKOV84WFc0UE1sc2d5eGpqRDJrcHRhVTh0bzEzeTdVVFprdjlZellOcFBEY1I2OFVNc0ptUWtVQUE2OC1QdDFjU2llbFhTTl9EYnZUcWhSelBMb19YbWREZHJOaUZQckw4ZE94WThzeHN3NFdwTGxoMWU3VmhTVUFNMzU5QQ?oc=5)
+
+---
 
 ### [La Russia amplia l'elenco dei trattamenti contro il cancro.](https://news.google.com/rss/articles/CBMieEFVX3lxTE5fYnlobDRVa0thOHhWdUZXLTYtT2EzaWdmNm1fUVI2cUVCX0NadmphWjA1YW5KVndVOFpfYXRIclpkQlRzYU1YRTlzU3dTVzZ6WTdYLU5WWVpLaTRQR1pvOUZrY0s5bmhTWHBvam5DYTQxQjJ3di1wTA?oc=5)
 
@@ -426,14 +434,6 @@ Fonte: [ForlìToday](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUh0R3
 2026-12-04
 
 Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT0VMM2p2VGU1RDZKeXVWaFpyUk93Y0RXRWo3V2hxZE5DTmJWcWpJNWxaTnljc3QzQXgtNXJLbWxCNlpNTGNuejhnNk12RVJjSGlPdDZIOG9QOVYzdHdCYWFrRGlpWWtiV3JKNmMtSHk5eUZ0aklIdFo3MEswdnBhR3hwaUlVcVFBcWJxUzhKZTJRbFFIY1BnZ2h3RmpCSW1IUVQtTmx3anVjalNNMFZiWWxMNmpKaU5aVFozUVVRbjhwWkI2Z21fN1J6WDZ0bFRyY2dzS3BLS085LXRWZldwNGFVNTFWUk5hSERrYmFKTHhPN1FJZkE?oc=5)
-
----
-
-### [Tumore polmone, in casi mirati mix farmaco e chemio riduce rischio morte del 28% - Alto Adige](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWnBTWFVFSDJ1U040NVFWMlhwcGtlM1RHN3VtbjFrdzRtLU5uOS1nLUU5Tzh3cWhkTXJ4TnltV1BYbUp3d2hfM3BNYmM2bUhYS1JCOUxJMlhPTU9NNU4tWllxbG93NFJNTHU2WXhXTDlkbE8xbFFweFR1Z2FQNzEwUXBYLS11ekxkaFRtM1ZDdnQyNVVwNFFVUHJxWUsxQWpqRW45d1o2YkJDekdQZGVhLXBNQmF0VlZmZzdiTUNjQ2JGSlZPbHk2STNGVQ?oc=5)
-
-2026-12-04
-
-Fonte: [Alto Adige](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWnBTWFVFSDJ1U040NVFWMlhwcGtlM1RHN3VtbjFrdzRtLU5uOS1nLUU5Tzh3cWhkTXJ4TnltV1BYbUp3d2hfM3BNYmM2bUhYS1JCOUxJMlhPTU9NNU4tWllxbG93NFJNTHU2WXhXTDlkbE8xbFFweFR1Z2FQNzEwUXBYLS11ekxkaFRtM1ZDdnQyNVVwNFFVUHJxWUsxQWpqRW45d1o2YkJDekdQZGVhLXBNQmF0VlZmZzdiTUNjQ2JGSlZPbHk2STNGVQ?oc=5)
 
 ---
 
