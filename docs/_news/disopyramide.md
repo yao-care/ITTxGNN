@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Disopyramide. 10 indicazioni previste."
 permalink: /news/disopyramide/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Notizie su Disopyramide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Disopyramide?">
-<strong>Disopyramide</strong> conta attualmente <strong>18 notizie</strong> e 10 indicazioni previste.
+<strong>Disopyramide</strong> conta attualmente <strong>19 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Disopyramide con le 
 <p><a href="{{ '/drugs/disopyramide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (18)
+## Notizie correlate (19)
+
+### [ADHD, la grande revisione su JAMA: in 2 casi su 3 continua da adulti - Dossier Salute](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRHl3Qml3TXdKOWxrcmZRdk1hWlFKVjNReHFEWTVVcmtnb2JKaEdaTFRPS3FGLVBCbjJZWG5GZER5S1VwdUxKREV6MVpNVWpwVkFiY2xQclFZaHY4alVaMEh3Z09pcDdHVkJ0OVN1eEw2SW0wRE42dlUzWXBoY2s?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Dossier Salute](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRHl3Qml3TXdKOWxrcmZRdk1hWlFKVjNReHFEWTVVcmtnb2JKaEdaTFRPS3FGLVBCbjJZWG5GZER5S1VwdUxKREV6MVpNVWpwVkFiY2xQclFZaHY4alVaMEh3Z09pcDdHVkJ0OVN1eEw2SW0wRE42dlUzWXBoY2s?oc=5)
+
+---
 
 ### [Robert Aramayo, protagonista di 'I Swear': "La sindrome di Tourette non significa soltanto dire parolacce. Dobbiamo imparare a capire chi è diverso da noi"](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUxCSFMzNUY1SWhlS2wwWTBvVDNtZWZNUHpneGsxaXRQQjE3MHM2ay1ZaU84Q3gzV1JpLXlNaWEzQTJIeFJUcTc1Rmx2WGxSM2hULU5wOTJzV3RqNzFrRzdsOV9MajFzTVdOQ2dCWU94dDA2YkFDVmNsSHFpSUpqSUtWYUZCb2dBVmtMNGpSZllEbzI0ZmfSAZYBQVVfeXFMTkk2U2FSY20tUTV5ZzdlT01hTktPbVVQSkFTSE1sTGpPRWFlUlVua3BOQS0ydzFoeGhtelBYVWxnTTB3X0dOTUM1Mko5TlF1QjJReGJQM2JXdmVCNzc5dF9EQl90Mk13TElHaTZWUHVfRzYxNmtzTVZGekhrMkhLQ1Q0ZjUyVjExV0VLbDBycFJ5aDN5cW9n?oc=5)
 

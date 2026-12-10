@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Oxacillin. 4 indicazioni previste."
 permalink: /news/oxacillin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # Notizie su Oxacillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Oxacillin?">
-<strong>Oxacillin</strong> conta attualmente <strong>1 notizie</strong> e 4 indicazioni previste.
+<strong>Oxacillin</strong> conta attualmente <strong>2 notizie</strong> e 4 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Questa pagina combina le indicazioni previste dall’IA per Oxacillin con le ult
 <p><a href="{{ '/drugs/oxacillin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (2)
+
+### [Artrite settica, il caso di Samantha De Grenet: perché un ginocchio gonfio e dolorante può nascondere un'infezione pericolosa - Vanity Fair Italia](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMzBycUhHTEJrOUFYT29GRzg2Q1htclBZdUd6YkNRR1ZLNzZVOUV0WFJzdEFpYVU2NzgtU1JRV2w1Q0hSQ2VZaGdSTkhwaUhhajJsVDVaZUlJQ3Y5RVJJMkVKT0dlRmYxR2xuaEJwTThUNXZaRW1KX2x0RXJSOUltOVVnRWNCNF9sRzRrYkgxbzdPSWxvQm9id0ktd1EwTXdpWko4Y2Q0N1Z6a0xYVmFNWTB4aXZfLXozbDUyR3BjRW9sQVlXZVBaa0FqckVReUM2UjE2eHB2Z0wzTFdJeE5uU1JxUU5ZM21MbWRRNg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">artrite settica</span>
+
+<span class="news-basis">Collegamento: “artrite settica” → indicazione prevista «Artrite batterica (bacterial arthritis)» (L5)</span>
+
+Fonte: [Vanity Fair Italia](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMzBycUhHTEJrOUFYT29GRzg2Q1htclBZdUd6YkNRR1ZLNzZVOUV0WFJzdEFpYVU2NzgtU1JRV2w1Q0hSQ2VZaGdSTkhwaUhhajJsVDVaZUlJQ3Y5RVJJMkVKT0dlRmYxR2xuaEJwTThUNXZaRW1KX2x0RXJSOUltOVVnRWNCNF9sRzRrYkgxbzdPSWxvQm9id0ktd1EwTXdpWko4Y2Q0N1Z6a0xYVmFNWTB4aXZfLXozbDUyR3BjRW9sQVlXZVBaa0FqckVReUM2UjE2eHB2Z0wzTFdJeE5uU1JxUU5ZM21MbWRRNg?oc=5)
+
+---
 
 ### [Cistite al rientro: i sintomi da riconoscere, gli errori da evitare](https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3VHVU5UWXdLc191eks3cVFoOWlNcU8zMUJ5N3FTSTNnMzlLdm5VazY5QldxbmE0VGI2dWwtb01BdE5iNDJVWlhudnBrVXJyV09oZUZ1amtyZ3kwcURWSGhvb3Jma0ZhY0pUbnE2dnVZcEJoZlNaOWZIYl9FeGk5Z2xFdUdqMzRCdzk1OGgxcl9xZw?oc=5)
 

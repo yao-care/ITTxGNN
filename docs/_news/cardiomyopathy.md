@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su cardiomiopatie (cardiomyopathy)"
+title: "Notizie su cardiomiopatia (cardiomyopathy)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su cardiomiopatie (cardiomyopathy). 2 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su cardiomiopatia (cardiomyopathy). 3 notizie, 1 farmaci correlati."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
-# Notizie su cardiomiopatie (cardiomyopathy)
+# Notizie su cardiomiopatia (cardiomyopathy)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano cardiomiopatie (cardiomyopathy)?">
-<strong>cardiomiopatie (cardiomyopathy)</strong> conta attualmente <strong>2 notizie</strong> e 1 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano cardiomiopatia (cardiomyopathy)?">
+<strong>cardiomiopatia (cardiomyopathy)</strong> conta attualmente <strong>3 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiomiopatie» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiomiopatia» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiomiopa
 </ul>
 </div>
 
-## Notizie correlate (2)
+## Notizie correlate (3)
+
+### [Le variazioni del battito sintomo della cardiomiopatia - Federazione Nazionale degli Ordini dei Biologi](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWWhPcVpvdG1qZzc2TU1DSWxnWWdrdWxOdU9XU1ZsdExjQ3dTbVhpa3ZFQ1E3aGp0WEFiTkZiWEowOG9FaURndUdIby1TRFAwSjJYTnU2eGdrRURxWDBfUWI1RnBVbmg2V3g1S1Q1NDRhaWRhdW40R00wakdYTy1uaUV2TTFfYnN4QWsyLWM0bw?oc=5)
+
+2026-12-07
+
+Fonte: [Federazione Nazionale degli Ordini dei Biologi](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWWhPcVpvdG1qZzc2TU1DSWxnWWdrdWxOdU9XU1ZsdExjQ3dTbVhpa3ZFQ1E3aGp0WEFiTkZiWEowOG9FaURndUdIby1TRFAwSjJYTnU2eGdrRURxWDBfUWI1RnBVbmg2V3g1S1Q1NDRhaWRhdW40R00wakdYTy1uaUV2TTFfYnN4QWsyLWM0bw?oc=5)
+
+---
 
 ### [Cardiomiopatie, Tiberio: «L’innovazione terapeutica non basta, le cure devono diventare un diritto realmente esigibile](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUFJCb2l4bEN0eWtrU3M0eFpJU2FOejQ5MFBYb2Y2ZW1KVGlmRENNcVJiWEYxR2JWT21xZU5SY09hX29KUU9lVkJ4M3RVeXp1bUZOd09xLWJkRVRKaGZtcjZxWGI1aU01WnlIVTdiNEQwX2FBYmRfYlFSd2Fzbi1pMGVyS2hGSXI1cjFPX1NvUkdpYklocDJERllJVHhJOGxSY1VwWmN2TFFBWXFsSUItNzJqc2FlVTJvRHptNzBRZTdfMW1oaVZLNWxfVEhhQ2laTlNsUW1tZUFDaVBNUzJEYjU3VlBYUWlSSG4xVmlaN1hRc3oxMjJF?oc=5)
 

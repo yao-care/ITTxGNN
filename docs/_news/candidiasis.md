@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su candida (candidiasis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su candida (candidiasis). 10 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su candida (candidiasis). 18 notizie, 2 farmaci correlati."
 permalink: /news/candidiasis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Notizie su candida (candidiasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano candida (candidiasis)?">
-<strong>candida (candidiasis)</strong> conta attualmente <strong>10 notizie</strong> e 2 farmaci correlati.
+<strong>candida (candidiasis)</strong> conta attualmente <strong>18 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,71 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «candida» e
 </ul>
 </div>
 
-## Notizie correlate (10)
+## Notizie correlate (18)
+
+### [Luci sul futuro, si candida Milano - Corriere della Sera](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR2ZSX0J2bThZQTBwTWg1N0pPOHNQZTBrTG5sYnUwQ0FZeE1jbHZ0RjZnX04tSy1xUnJKaDNoaEdlYl9UbjNaVDFjVUNNb0xIYjl1dnF0OE1vYk5YQkhDRmU1NVBWb2FtMng2dElUZFYwY0dNV2s2blY4Ukw5R2poM2ZDQTZHV3NoVG1sLXY0c0hfZVNCckJOUUlsMGdOMVBrcEdFa1h2akFXRUFXaXdaNXVLeDJSUklhbWFvZFlESDJRQdIBxwFBVV95cUxOc2tpY2puS25yUGxKUFUxbk50TzJuMG5HYjA2WUtBTWI1UGtjN29KVUNuV1RxMGZsdVBJSW53X3VVcjR2OVFxMG9XTWdXcDZDMk82U0loTUoyYjRobmc5X2tiLXpCNFoybktWaTE0TVZHTHRTMDQ3QXUwU2l4VTRQbFRiOEY1RjY5MnhPWkg5M2U5ZkZLVnI3ZUJzXzZqU3c5a0ZORDh0NlNPSVJFT1N6dmZNT1BnNFNiRU9ScG54UGFYRExyelNz?oc=5)
+
+2026-12-09
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR2ZSX0J2bThZQTBwTWg1N0pPOHNQZTBrTG5sYnUwQ0FZeE1jbHZ0RjZnX04tSy1xUnJKaDNoaEdlYl9UbjNaVDFjVUNNb0xIYjl1dnF0OE1vYk5YQkhDRmU1NVBWb2FtMng2dElUZFYwY0dNV2s2blY4Ukw5R2poM2ZDQTZHV3NoVG1sLXY0c0hfZVNCckJOUUlsMGdOMVBrcEdFa1h2akFXRUFXaXdaNXVLeDJSUklhbWFvZFlESDJRQdIBxwFBVV95cUxOc2tpY2puS25yUGxKUFUxbk50TzJuMG5HYjA2WUtBTWI1UGtjN29KVUNuV1RxMGZsdVBJSW53X3VVcjR2OVFxMG9XTWdXcDZDMk82U0loTUoyYjRobmc5X2tiLXpCNFoybktWaTE0TVZHTHRTMDQ3QXUwU2l4VTRQbFRiOEY1RjY5MnhPWkg5M2U5ZkZLVnI3ZUJzXzZqU3c5a0ZORDh0NlNPSVJFT1N6dmZNT1BnNFNiRU9ScG54UGFYRExyelNz?oc=5)
+
+---
+
+### [Pompei si candida al riconoscimento “Comune Plastic Free 2027” - Made in Pompei](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWVM0WU91RWpmU041bS1jWjNaQkxfVmhnS0w3VVhFYmNYOFpJRzVhNDJ6Sm1QU3g5THpuajFweTZ2RERsVUNRc1hMeGhCMVpqVjY1OFl2UmNIYTUxX2dIUnc3cUtzV3llZ3ljNS1XZ21FdFFSZ1M3eGlURmxvdU53N0JOeG5CX3BzVWJ1T2lndHc4eEd0QjVZN0ZlTnhSdGFjZlE?oc=5)
+
+2026-12-09
+
+Fonte: [Made in Pompei](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWVM0WU91RWpmU041bS1jWjNaQkxfVmhnS0w3VVhFYmNYOFpJRzVhNDJ6Sm1QU3g5THpuajFweTZ2RERsVUNRc1hMeGhCMVpqVjY1OFl2UmNIYTUxX2dIUnc3cUtzV3llZ3ljNS1XZ21FdFFSZ1M3eGlURmxvdU53N0JOeG5CX3BzVWJ1T2lndHc4eEd0QjVZN0ZlTnhSdGFjZlE?oc=5)
+
+---
+
+### [Serbia, il movimento studentesco candida Jugoslav Gašić a primo ministro - Notizie Geopolitiche](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeXRNYmJvSU9ibXdDM2Nqb3JzZGRvNmkzS0hiQTRMZm1hR2N5eEtmOW5iWnV5dFgxckc5RFlnV3lUVmdhYWUzY1A1c3NVYmpHYVdWSENuZVdHWFNPdUxvSGVYWDVmZXU1WlBaVmRVN0VFSVhwNGRabnZ5V1poejhyYm9id3o1NVdoRk9VTGs5djJodVh5aU9aNnBKYkpXd2F0YVQ1NEdQaG5vR3VB?oc=5)
+
+2026-12-09
+
+Fonte: [Notizie Geopolitiche](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeXRNYmJvSU9ibXdDM2Nqb3JzZGRvNmkzS0hiQTRMZm1hR2N5eEtmOW5iWnV5dFgxckc5RFlnV3lUVmdhYWUzY1A1c3NVYmpHYVdWSENuZVdHWFNPdUxvSGVYWDVmZXU1WlBaVmRVN0VFSVhwNGRabnZ5V1poejhyYm9id3o1NVdoRk9VTGs5djJodVh5aU9aNnBKYkpXd2F0YVQ1NEdQaG5vR3VB?oc=5)
+
+---
+
+### [Ocasio-Cortez si candida al Senato: è una rinuncia alla Casa Bianca? - Sky TG24](https://news.google.com/rss/articles/CBMigwFBVV95cUxPRHNRdTMtMVl1NG1ZcEsyU2UtTGF1a1d0V3lveTk2aEtrUHE0STJxUHExWUhGRTAzT01wMnJxNDNxbmUwUGU0b1oyVC1HQXZEeWhNMDdjY1hmSnZhLXNJeFpLS2kyTHR1OHlZdDl2azNnYmdtZWxYZV9GTDNJQ3YyX1Vpaw?oc=5)
+
+2026-12-09
+
+Fonte: [Sky TG24](https://news.google.com/rss/articles/CBMigwFBVV95cUxPRHNRdTMtMVl1NG1ZcEsyU2UtTGF1a1d0V3lveTk2aEtrUHE0STJxUHExWUhGRTAzT01wMnJxNDNxbmUwUGU0b1oyVC1HQXZEeWhNMDdjY1hmSnZhLXNJeFpLS2kyTHR1OHlZdDl2azNnYmdtZWxYZV9GTDNJQ3YyX1Vpaw?oc=5)
+
+---
+
+### [Thiago Silva si prende la licenza UEFA A e si candida come futuro allenatore del Milan: "Quando sarà, l'obiettivo è allenare tutte le squadre in cui ho giocato"](https://news.google.com/rss/articles/CBMiugJBVV95cUxOYjkwdzhBc0R1dkVfWE9mOFdXTnJ0c2hsTG5NZVBWTHVsZlpHbmE0a2dTZlAzSTNlakFrZU95Z2xIcjlQa0prNVRuUjV4b2RMX2hBNU5CWFNsdXI3cGU2VllVQkZ0U01HMnNHM3BGMkl1MDdBYllPcDVVV21KdWhFVEJkMzVWMXg5UlBuUTVERHhUQTBHYVA1Y3drdjhaa3hjZFVVU2Y0MzlvMkxja1ZqLWxSS1pBXzZkUHJYajB1eU0wMjJWNW01WFlHSU54MjgtNi1qNm4xMnhRS0VsTm5JQk01ZHNJTTd0bDlQQmZ3VDJ1dVRReFNlOF8xbU4zdVo4Ni1iNGlHYUpTMFh3ODluMThQM3o5dG1HM21MdWo0RmFCd0U3UzJ6Z0xNVkpNNW9yNGR1WkxMVXJkQQ?oc=5)
+
+2026-12-09
+
+Fonte: [Calciomercato](https://news.google.com/rss/articles/CBMiugJBVV95cUxOYjkwdzhBc0R1dkVfWE9mOFdXTnJ0c2hsTG5NZVBWTHVsZlpHbmE0a2dTZlAzSTNlakFrZU95Z2xIcjlQa0prNVRuUjV4b2RMX2hBNU5CWFNsdXI3cGU2VllVQkZ0U01HMnNHM3BGMkl1MDdBYllPcDVVV21KdWhFVEJkMzVWMXg5UlBuUTVERHhUQTBHYVA1Y3drdjhaa3hjZFVVU2Y0MzlvMkxja1ZqLWxSS1pBXzZkUHJYajB1eU0wMjJWNW01WFlHSU54MjgtNi1qNm4xMnhRS0VsTm5JQk01ZHNJTTd0bDlQQmZ3VDJ1dVRReFNlOF8xbU4zdVo4Ni1iNGlHYUpTMFh3ODluMThQM3o5dG1HM21MdWo0RmFCd0U3UzJ6Z0xNVkpNNW9yNGR1WkxMVXJkQQ?oc=5)
+
+---
+
+### [Derby, Pisilli si candida e la formula potrebbe essere quella anti-PSG](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY2VyVUNvSlVKUmdhN2J5WThYZ01IanBpZHdZS0syaG15S00wQ29ZOGhhQW1MdEhlSVZ0RVNFNkUyVno1dDlUdW9ZNElMRk9oTmNQbTdJelNmRFhjdkF2ZXo2alRkWERDLWctLUNNRDQtS3lTRHZCVGYwQkRxZnRid292US1Sd3c1V3ZTUzd0ZUd5Ykg5bFVybnU2MmFGcHQ4Z1NVaHU3VG5Vdw?oc=5)
+
+2026-12-09
+
+Fonte: [Retesport](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY2VyVUNvSlVKUmdhN2J5WThYZ01IanBpZHdZS0syaG15S00wQ29ZOGhhQW1MdEhlSVZ0RVNFNkUyVno1dDlUdW9ZNElMRk9oTmNQbTdJelNmRFhjdkF2ZXo2alRkWERDLWctLUNNRDQtS3lTRHZCVGYwQkRxZnRid292US1Sd3c1V3ZTUzd0ZUd5Ykg5bFVybnU2MmFGcHQ4Z1NVaHU3VG5Vdw?oc=5)
+
+---
+
+### [Lanciano, Gaetano Di Corinto si candida alle Primarie del Centrosinistra con il progetto civico «Visione Lanciano»](https://news.google.com/rss/articles/CBMikgJBVV95cUxQaklhVFRyU2Vrb3dHeEhqOUNyd3VRd1BpN0xab0RscVJDbU9KYmdibkllY1pNaFRhOUVfMElibE1kdGI2WWNiaEZLR0V6X19yTF9xdjZ0Z0czMmFiVVNxakhNTDNwYmMyTE9WLVM3UGtGSW5XSEllOFNrTFRCOXlyaFhhaUZiWXFmTUpDRkdyRzZkcnVkX3RQNGJ3MTgwbUJnNWJZOEhwNXRDcGhHcFhLZ2pLam4yeUVvMm5oYXJiakNqS1Q0a1MxQ3dlSFE0bGE4YURpaHhLc19kOC1HOEJFc2NCXzhSU1ZpR183bzV4c1lzeTQwOUFyQ3c1c3UtYnN3OVpRUllmVHRzUG5FYnQ5bTFR?oc=5)
+
+2026-12-09
+
+Fonte: [Abruzzoinvideo](https://news.google.com/rss/articles/CBMikgJBVV95cUxQaklhVFRyU2Vrb3dHeEhqOUNyd3VRd1BpN0xab0RscVJDbU9KYmdibkllY1pNaFRhOUVfMElibE1kdGI2WWNiaEZLR0V6X19yTF9xdjZ0Z0czMmFiVVNxakhNTDNwYmMyTE9WLVM3UGtGSW5XSEllOFNrTFRCOXlyaFhhaUZiWXFmTUpDRkdyRzZkcnVkX3RQNGJ3MTgwbUJnNWJZOEhwNXRDcGhHcFhLZ2pLam4yeUVvMm5oYXJiakNqS1Q0a1MxQ3dlSFE0bGE4YURpaHhLc19kOC1HOEJFc2NCXzhSU1ZpR183bzV4c1lzeTQwOUFyQ3c1c3UtYnN3OVpRUllmVHRzUG5FYnQ5bTFR?oc=5) · [Abruzzo24ore](https://news.google.com/rss/articles/CBMiygFBVV95cUxQVWt2TENEX3BLM2liQWF3M2E1TzU5WVJNNVdoR1NIYmp6N3FTc2k4Uy1rVmJSR2gwWlRVUk1EajBtVDV3eUJ6STd5dHNQX0czUkdSSnJ3eVI5ZUhMSlYtRkIxU1hlUjBLYUdYek96QmRUY052S0wzOWVqM19zbnUyV2tSVmE5eVFPY0VubmNNdmluTlRnX3NveVRFQktTQXhlZ3p0Rk0wNWhQMmhjc0taSFpsTDVJYjN4bEJvYjFLV0UxMUxFNllnUXB3?oc=5) · [VastoWeb.com](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZHVlNG1xXzdvNEcwOUZ0SDhqMDd3R2hqNXc5YVM2MklPcGhWLUFYYUxjYUV0RzZBTEprczA0VkJXb2hJWExyQUVNLXk3UV9RNnZwZ2hVS0haeVNGRnQ5RVBtOXR0RFh5aktwQjJoM3RMaFVkblo5VTNpaXp4LWREbTBYWm5INk9naklFMGJWUjRKUDNxYmdXeW0wQ3JsYmJNWFA2SWRIN05HRG5VRTRpSUdTc0FXa0RRRG9iT3BsT2FneDB5UF9SRW10N1JBSl93dTZQWjlUTllTdVB6Wlln?oc=5)
+
+---
+
+### [Le Pen, Mélenchon e l’outsider Lisnard: chi si candida alle presidenziali francesi - Policy Maker](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWWtZQXE0VU1oY2p2cVdENlB1bDhhektic3Z4c2FTZzZtbnh2S3YxQ0NuSXFrcjFucmx3ZjBZUkdfa0g2VGdPeUdsNDlvNE94VFpoWlo0Z1RkTTFjY1ltWDBZZ0FzbWZxUkl3dVVyTjl2ZXhoN0JZYjJVd21RZXg4VmxmdHB4OVp6UHE5bnpTS0U4UFNnbTk3Umd4S3lVYXpfQkNDX2RoTlc4bkdybENrN19VNnh6YmM1VXZnNmRkSQ?oc=5)
+
+2026-12-09
+
+Fonte: [Policy Maker](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWWtZQXE0VU1oY2p2cVdENlB1bDhhektic3Z4c2FTZzZtbnh2S3YxQ0NuSXFrcjFucmx3ZjBZUkdfa0g2VGdPeUdsNDlvNE94VFpoWlo0Z1RkTTFjY1ltWDBZZ0FzbWZxUkl3dVVyTjl2ZXhoN0JZYjJVd21RZXg4VmxmdHB4OVp6UHE5bnpTS0U4UFNnbTk3Umd4S3lVYXpfQkNDX2RoTlc4bkdybENrN19VNnh6YmM1VXZnNmRkSQ?oc=5)
+
+---
 
 ### [Emma Marrone sarà al Festival di Sanremo 2027: torna in gara e si candida alla vittoria finale - Quotidiano Nazionale](https://news.google.com/rss/articles/CBMizgFBVV95cUxPS3lUWmduc2stVV95VFlTTGREZTlSZU55T1JWVjBNa3JIV3Nya3VNclVYRHZuY2Z3dEM0UTM5LXlJcUNGc1d4OGt1RlZZcXV1UGhGWDZNRG5pSmlrOVp6bkFNRmNlenAyR256LTZSMEUwRUlhZnhhLXIwb1BtbVd1Nzg3X3BMakVWU0llZHFIOEE4QTIxNVUtWlNPY05uMFFEZEZYWE1DM1hFWHRQamFXQVY2T0YtLWVJbHFReUEzVWFYZk5TWGRXdWZ2UTNNQQ?oc=5)
 

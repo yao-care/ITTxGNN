@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Moxifloxacin. 9 indicazioni previste."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Notizie su Moxifloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Moxifloxacin?">
-<strong>Moxifloxacin</strong> conta attualmente <strong>17 notizie</strong> e 9 indicazioni previste.
+<strong>Moxifloxacin</strong> conta attualmente <strong>19 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Moxifloxacin con le 
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (17)
+## Notizie correlate (19)
+
+### [Ornella Muti rompe il silenzio: Costole rotte e broncopolmonite, perché ho detto basta? - Everyeye Serie TV](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObXVpR1N2ZFBVRGdRb0xRQ1ppcmJrRHAtM3NaYllHbl9GMHRoTVpVUERVLVV2TXVzVDQ4S0ZDZzNkV2UyRk1ua2sweDVpaE92eVlZcndYOFExYnNXM0p1WXBUcGZsRlI0NENHM2k0NlgxSEhGeTVmM0UzU3hLMmpkVFpMWi1mYm1iN1ZELUkyUWFNaHFma3ZBT214eWItZW9mTEw2TzNhM04xMVVfUElPWTR1MzQ3Y2dN?oc=5)
+
+2026-12-07 <span class="news-indication-tag">broncopolmonite</span>
+
+<span class="news-basis">Collegamento: “broncopolmonite” → indicazione originale</span>
+
+Fonte: [Everyeye Serie TV](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObXVpR1N2ZFBVRGdRb0xRQ1ppcmJrRHAtM3NaYllHbl9GMHRoTVpVUERVLVV2TXVzVDQ4S0ZDZzNkV2UyRk1ua2sweDVpaE92eVlZcndYOFExYnNXM0p1WXBUcGZsRlI0NENHM2k0NlgxSEhGeTVmM0UzU3hLMmpkVFpMWi1mYm1iN1ZELUkyUWFNaHFma3ZBT214eWItZW9mTEw2TzNhM04xMVVfUElPWTR1MzQ3Y2dN?oc=5)
+
+---
 
 ### [Tumori del sangue: l'importanza della ricerca](https://news.google.com/rss/articles/CBMizgFBVV95cUxOcjN5d0pWY29CWDFBODJJQm5GT0N0ZkowVndyamxIbEhPYXY5aklFdHRDUEFFMXBSZDNCZzE0M1VKSXZ6TmNJZmhhRnotVU02U01QTlY5Q1VQZFg1NE0xMVdwcFZ2aFVBVWZGSDZBWXI5aTNLeWhvZ2RQaFZQQnFPVDBOUmx5VHh5X25ZMXBOWi1JZHhaRnFxRXRLQWZkOTI4UDhwTGFScWdNUHFldkJhTHd0YlZSSHFGMHIxRzkzTWZ4TXcwYURnd2U0aEUyZ9IB0wFBVV95cUxOdUFHeFhuTVJyN19oYUJKdXFLZzYzX0lwLWZ6THBCWjFBM3N4ZVNVMHBieUZnQnFJNWJqZWFFLXhYUzZuTlhoWTRqN1Q2YVBqN3QwV2UtbUNlWngwOEdoUFlfNTZTZDdqWjZHeXRQLWkzU05YMmRmRmhITFFMWEhIWnJjZkJFYmRjSGVMMTRyc1loVkNWbUo2ZVVZR09NMHRhaGN0bWNvQUg4OG9xNm90cUlLdE0xOUNKcDczYWNJZTYyUjhaZ1VBd2NBYjJFX2laRjhv?oc=5)
 
@@ -60,6 +70,16 @@ Fonte: [RaiNews](https://news.google.com/rss/articles/CBMizgFBVV95cUxOcjN5d0pWY2
 <span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
 
 Fonte: [Come&Dove](https://news.google.com/rss/articles/CBMitgFBVV95cUxNQUM1WlJidWVwNTU4MnRITDg2b3JuMVdkNHp0MURWODQ4YlEyLUN1bWFfQ2NRcFlYREJNTUs4NWdLUXRudXBSc3NHVWhaQ0k5X3prQ0ZEYVZKWnNBbU96R1pNaU94VS00UUpFUU9MVTJfOTVMeDVLcjBnQzVwTV9hM3Z0dHNkZjJuQ1gtV2RmTDkzakFOOXN5VFVKU1JxbWRaejI1dzRTNXZJcklrbnZfc2JYOXlBUQ?oc=5)
+
+---
+
+### [Ornella Muti a Domenica In | Costole rotte e broncopolmonite a Ballando ho sentito accanimento - Zazoom Social News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQnp3NUZicVdSanZYbVpDU2RFN2dfaFRqNEhBNGhGdE12TGlXdmVRbXZIdVl2dUxlNTFacmxYYXFUajlCUW1LcXhOazE5ZWFiUG5FWDJtNFBCN0ZiSFYxLVpxMlVqdVFxcllpMXNUUjJiMVV3Skk1OUlwTEp3ZjFXaTU0XzQyS09BWG1lV2ktZl9PU1J0dEFDUmgweFdIU0JQT0JVa2JKb1FHOGlUeUJzbmpoZ3BwU0Q4OHpnV3VRNFdJdzZia3JHU0kzS2Q1SW94?oc=5)
+
+2026-12-06 <span class="news-indication-tag">broncopolmonite</span>
+
+<span class="news-basis">Collegamento: “broncopolmonite” → indicazione originale</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQnp3NUZicVdSanZYbVpDU2RFN2dfaFRqNEhBNGhGdE12TGlXdmVRbXZIdVl2dUxlNTFacmxYYXFUajlCUW1LcXhOazE5ZWFiUG5FWDJtNFBCN0ZiSFYxLVpxMlVqdVFxcllpMXNUUjJiMVV3Skk1OUlwTEp3ZjFXaTU0XzQyS09BWG1lV2ktZl9PU1J0dEFDUmgweFdIU0JQT0JVa2JKb1FHOGlUeUJzbmpoZ3BwU0Q4OHpnV3VRNFdJdzZia3JHU0kzS2Q1SW94?oc=5) · [Tutto.TV](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNnJTcVVuN2k1WmNjTk0xNGFQR1hlZWtfa25oYnU0V0ctZXJCZDkxMWgyWnNXSnhVTnVlekpNQ1d6dEZoVEk2RUxnUHdiekVlbkFuN1M3NjZmUnhUMFk4Z05aVFRkVTlqVF9lRVhKa1F4Mlg4QlZqT0NsMGx4YlVRMzByQmtRWFJjOG9RUm1naW4?oc=5)
 
 ---
 

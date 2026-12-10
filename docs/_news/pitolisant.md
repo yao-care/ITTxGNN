@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Pitolisant. 3 indicazioni previste."
 permalink: /news/pitolisant/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Notizie su Pitolisant
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Pitolisant?">
-<strong>Pitolisant</strong> conta attualmente <strong>25 notizie</strong> e 3 indicazioni previste.
+<strong>Pitolisant</strong> conta attualmente <strong>26 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Questa pagina combina le indicazioni previste dall’IA per Pitolisant con le ul
 <p><a href="{{ '/drugs/pitolisant/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (25)
+## Notizie correlate (26)
+
+### [ADHD, la grande revisione su JAMA: in 2 casi su 3 continua da adulti - Dossier Salute](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRHl3Qml3TXdKOWxrcmZRdk1hWlFKVjNReHFEWTVVcmtnb2JKaEdaTFRPS3FGLVBCbjJZWG5GZER5S1VwdUxKREV6MVpNVWpwVkFiY2xQclFZaHY4alVaMEh3Z09pcDdHVkJ0OVN1eEw2SW0wRE42dlUzWXBoY2s?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Dossier Salute](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRHl3Qml3TXdKOWxrcmZRdk1hWlFKVjNReHFEWTVVcmtnb2JKaEdaTFRPS3FGLVBCbjJZWG5GZER5S1VwdUxKREV6MVpNVWpwVkFiY2xQclFZaHY4alVaMEh3Z09pcDdHVkJ0OVN1eEw2SW0wRE42dlUzWXBoY2s?oc=5)
+
+---
 
 ### [Pressioni e minacce quotidiane | Bancari con ansia e insonnia - Zazoom Social News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaHMzM2NzX2w5SzgtOXhVX3NhVHR3b3VkMU5SUHVLb1k2TEt0cTlyOGxmVW0xWlE4SW5jbTV2b0FRQkVJRGJKM3BQa1ZWamo0Y19ZSXF0aHJDb3ZxdmhpZ3EySGIycGdzaTVIeFM1RGtBRWJ3Z1RFREhzdGdLTkFlc1I2aVM1VlNkWlZSSkN0MU5vbzd1aXJLUDc4Y2FsVWFCdGR4cA?oc=5)
 

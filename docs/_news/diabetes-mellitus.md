@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su diabete (diabetes mellitus)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su diabete (diabetes mellitus). 7 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su diabete (diabetes mellitus). 8 notizie, 2 farmaci correlati."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Notizie su diabete (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano diabete (diabetes mellitus)?">
-<strong>diabete (diabetes mellitus)</strong> conta attualmente <strong>7 notizie</strong> e 2 farmaci correlati.
+<strong>diabete (diabetes mellitus)</strong> conta attualmente <strong>8 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «diabete» e
 </ul>
 </div>
 
-## Notizie correlate (7)
+## Notizie correlate (8)
+
+### [Dosaggio metformina (09/12/2026) | Forum Diabete | Il Medico Risponde - Corriere della Sera](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdVVlVDNKdmpGMWtZMG1jcWVTbDZ0NzVDZTUtTW5YaHQ3cXpXSFRqR05YbWZ0eU4yeldzOVZNVTR0VTFpeG1hZmtzbzkwaUhrNEIwanlpSWJSd3RuMHByMzBpbWpJQm9ZVk52bFF5RTFsVmhXa1RkWElxNzZlSjNMVVg5Y1NIZ214eUc4RjM3cnhMZGM?oc=5)
+
+2026-12-09
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdVVlVDNKdmpGMWtZMG1jcWVTbDZ0NzVDZTUtTW5YaHQ3cXpXSFRqR05YbWZ0eU4yeldzOVZNVTR0VTFpeG1hZmtzbzkwaUhrNEIwanlpSWJSd3RuMHByMzBpbWpJQm9ZVk52bFF5RTFsVmhXa1RkWElxNzZlSjNMVVg5Y1NIZ214eUc4RjM3cnhMZGM?oc=5)
+
+---
 
 ### [Farmaco per diabete e peso: chi lo usa ha meno infarti e infezioni gravi - The Wom Healthy](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWYtN1JBS09ZbVBTTU9MQ1Q3RXhHZUcwZDU5MmpPOU14d1hXYWRTUmJEY2xIdXJBdURDS0Q5OFl5MmZzZ05QblJCN0drUU5vN1kyQ2VjekQzYzNnZDBRWGFLUFloTm91VW5WLVRjS0g5QzI1ZlB1ZkhRMzl6cGdmS3dmemZzb1pkeWIwVmtNS2ZxaHVwQWV0MEVuY0VBU0dtbGY0?oc=5)
 

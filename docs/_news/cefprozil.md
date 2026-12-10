@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cefprozil. 10 indicazioni previste."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Notizie su Cefprozil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cefprozil?">
-<strong>Cefprozil</strong> conta attualmente <strong>6 notizie</strong> e 10 indicazioni previste.
+<strong>Cefprozil</strong> conta attualmente <strong>8 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Questa pagina combina le indicazioni previste dall’IA per Cefprozil con le ult
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (6)
+## Notizie correlate (8)
+
+### [Ornella Muti rompe il silenzio: Costole rotte e broncopolmonite, perché ho detto basta? - Everyeye Serie TV](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObXVpR1N2ZFBVRGdRb0xRQ1ppcmJrRHAtM3NaYllHbl9GMHRoTVpVUERVLVV2TXVzVDQ4S0ZDZzNkV2UyRk1ua2sweDVpaE92eVlZcndYOFExYnNXM0p1WXBUcGZsRlI0NENHM2k0NlgxSEhGeTVmM0UzU3hLMmpkVFpMWi1mYm1iN1ZELUkyUWFNaHFma3ZBT214eWItZW9mTEw2TzNhM04xMVVfUElPWTR1MzQ3Y2dN?oc=5)
+
+2026-12-07 <span class="news-indication-tag">broncopolmonite</span>
+
+<span class="news-basis">Collegamento: “broncopolmonite” → indicazione prevista «polmonite (pneumonia)» (L5)</span>
+
+Fonte: [Everyeye Serie TV](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObXVpR1N2ZFBVRGdRb0xRQ1ppcmJrRHAtM3NaYllHbl9GMHRoTVpVUERVLVV2TXVzVDQ4S0ZDZzNkV2UyRk1ua2sweDVpaE92eVlZcndYOFExYnNXM0p1WXBUcGZsRlI0NENHM2k0NlgxSEhGeTVmM0UzU3hLMmpkVFpMWi1mYm1iN1ZELUkyUWFNaHFma3ZBT214eWItZW9mTEw2TzNhM04xMVVfUElPWTR1MzQ3Y2dN?oc=5)
+
+---
+
+### [Ornella Muti a Domenica In | Costole rotte e broncopolmonite a Ballando ho sentito accanimento - Zazoom Social News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQnp3NUZicVdSanZYbVpDU2RFN2dfaFRqNEhBNGhGdE12TGlXdmVRbXZIdVl2dUxlNTFacmxYYXFUajlCUW1LcXhOazE5ZWFiUG5FWDJtNFBCN0ZiSFYxLVpxMlVqdVFxcllpMXNUUjJiMVV3Skk1OUlwTEp3ZjFXaTU0XzQyS09BWG1lV2ktZl9PU1J0dEFDUmgweFdIU0JQT0JVa2JKb1FHOGlUeUJzbmpoZ3BwU0Q4OHpnV3VRNFdJdzZia3JHU0kzS2Q1SW94?oc=5)
+
+2026-12-06 <span class="news-indication-tag">broncopolmonite</span>
+
+<span class="news-basis">Collegamento: “broncopolmonite” → indicazione prevista «polmonite (pneumonia)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQnp3NUZicVdSanZYbVpDU2RFN2dfaFRqNEhBNGhGdE12TGlXdmVRbXZIdVl2dUxlNTFacmxYYXFUajlCUW1LcXhOazE5ZWFiUG5FWDJtNFBCN0ZiSFYxLVpxMlVqdVFxcllpMXNUUjJiMVV3Skk1OUlwTEp3ZjFXaTU0XzQyS09BWG1lV2ktZl9PU1J0dEFDUmgweFdIU0JQT0JVa2JKb1FHOGlUeUJzbmpoZ3BwU0Q4OHpnV3VRNFdJdzZia3JHU0kzS2Q1SW94?oc=5) · [Tutto.TV](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNnJTcVVuN2k1WmNjTk0xNGFQR1hlZWtfa25oYnU0V0ctZXJCZDkxMWgyWnNXSnhVTnVlekpNQ1d6dEZoVEk2RUxnUHdiekVlbkFuN1M3NjZmUnhUMFk4Z05aVFRkVTlqVF9lRVhKa1F4Mlg4QlZqT0NsMGx4YlVRMzByQmtRWFJjOG9RUm1naW4?oc=5)
+
+---
 
 ### [Ballando con le Stelle, Ornella Muti si ritira definitivamente: la broncopolmonite e il parere dei medici dietro il suo addio - Wonder Channel](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQWp3S2FiMExEWUVqejRYamZibzdSODJNaWxFNnFuVHJ0R1FrOHNNaFFDUjFaN2dIa1hqQ2F6amxNS3phUmY2NWFYbndDTUtTU0dKQ0JnSVBtc242VXpiZFNpaHZLaHNwRnVwOVV5UE84YXN4UVlzXzNINlhfdlZpV0VHN0xiWWtpMG5qUVJoYkF5YTFGSVlYYjRzTFVlZ3lBby1mWm1LdU9nYXJORWxBdnVtMGp3dEtIU25hd2JaVngwMlNOaWl2TkxJYi1Hci1KWkZnUXlLN2c4c3hLU0VmQjNnSXQ0WTA5?oc=5)
 

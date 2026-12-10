@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Acetazolamide. 10 indicazioni previste."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Notizie su Acetazolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Acetazolamide?">
-<strong>Acetazolamide</strong> conta attualmente <strong>2 notizie</strong> e 10 indicazioni previste.
+<strong>Acetazolamide</strong> conta attualmente <strong>3 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Acetazolamide con le
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (2)
+## Notizie correlate (3)
+
+### [Le variazioni del battito sintomo della cardiomiopatia - Federazione Nazionale degli Ordini dei Biologi](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWWhPcVpvdG1qZzc2TU1DSWxnWWdrdWxOdU9XU1ZsdExjQ3dTbVhpa3ZFQ1E3aGp0WEFiTkZiWEowOG9FaURndUdIby1TRFAwSjJYTnU2eGdrRURxWDBfUWI1RnBVbmg2V3g1S1Q1NDRhaWRhdW40R00wakdYTy1uaUV2TTFfYnN4QWsyLWM0bw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cardiomiopatia</span>
+
+<span class="news-basis">Collegamento: “cardiomiopatia” → indicazione prevista «cardiomyopathy» (L5)</span>
+
+Fonte: [Federazione Nazionale degli Ordini dei Biologi](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWWhPcVpvdG1qZzc2TU1DSWxnWWdrdWxOdU9XU1ZsdExjQ3dTbVhpa3ZFQ1E3aGp0WEFiTkZiWEowOG9FaURndUdIby1TRFAwSjJYTnU2eGdrRURxWDBfUWI1RnBVbmg2V3g1S1Q1NDRhaWRhdW40R00wakdYTy1uaUV2TTFfYnN4QWsyLWM0bw?oc=5)
+
+---
 
 ### [Cardiomiopatie, Tiberio: «L’innovazione terapeutica non basta, le cure devono diventare un diritto realmente esigibile](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUFJCb2l4bEN0eWtrU3M0eFpJU2FOejQ5MFBYb2Y2ZW1KVGlmRENNcVJiWEYxR2JWT21xZU5SY09hX29KUU9lVkJ4M3RVeXp1bUZOd09xLWJkRVRKaGZtcjZxWGI1aU01WnlIVTdiNEQwX2FBYmRfYlFSd2Fzbi1pMGVyS2hGSXI1cjFPX1NvUkdpYklocDJERllJVHhJOGxSY1VwWmN2TFFBWXFsSUItNzJqc2FlVTJvRHptNzBRZTdfMW1oaVZLNWxfVEhhQ2laTlNsUW1tZUFDaVBNUzJEYjU3VlBYUWlSSG4xVmlaN1hRc3oxMjJF?oc=5)
 

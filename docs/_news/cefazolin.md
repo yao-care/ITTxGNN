@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cefazolin. 8 indicazioni previste."
 permalink: /news/cefazolin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Notizie su Cefazolin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cefazolin?">
-<strong>Cefazolin</strong> conta attualmente <strong>12 notizie</strong> e 8 indicazioni previste.
+<strong>Cefazolin</strong> conta attualmente <strong>14 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Questa pagina combina le indicazioni previste dall’IA per Cefazolin con le ult
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (12)
+## Notizie correlate (14)
+
+### [Ornella Muti rompe il silenzio: Costole rotte e broncopolmonite, perché ho detto basta? - Everyeye Serie TV](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObXVpR1N2ZFBVRGdRb0xRQ1ppcmJrRHAtM3NaYllHbl9GMHRoTVpVUERVLVV2TXVzVDQ4S0ZDZzNkV2UyRk1ua2sweDVpaE92eVlZcndYOFExYnNXM0p1WXBUcGZsRlI0NENHM2k0NlgxSEhGeTVmM0UzU3hLMmpkVFpMWi1mYm1iN1ZELUkyUWFNaHFma3ZBT214eWItZW9mTEw2TzNhM04xMVVfUElPWTR1MzQ3Y2dN?oc=5)
+
+2026-12-07 <span class="news-indication-tag">broncopolmonite</span>
+
+<span class="news-basis">Collegamento: “broncopolmonite” → indicazione originale</span>
+
+Fonte: [Everyeye Serie TV](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObXVpR1N2ZFBVRGdRb0xRQ1ppcmJrRHAtM3NaYllHbl9GMHRoTVpVUERVLVV2TXVzVDQ4S0ZDZzNkV2UyRk1ua2sweDVpaE92eVlZcndYOFExYnNXM0p1WXBUcGZsRlI0NENHM2k0NlgxSEhGeTVmM0UzU3hLMmpkVFpMWi1mYm1iN1ZELUkyUWFNaHFma3ZBT214eWItZW9mTEw2TzNhM04xMVVfUElPWTR1MzQ3Y2dN?oc=5)
+
+---
 
 ### [La tosse che non passa dopo influenza e bronchite anche quando l’infezione è finita? Un disturbo che può durare settimane](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUHNrajByekRNVDYxYi1pRFZDVm53dFZLT1lYZlBzU044MldyNlpGSlplaDczTTFmWHJrZ3BtNmtxT1M0N0RtdExOVEp2VFB0SGQ3MjNNenIxVEhhYlhnczJpNVJPVWhKa29ZVVdudkMzbW5aS0JLYk9LcTQtTFNfcG53b0VYdUl6a3JQTTdaaEhJMFZtZlBteDkxXzA3Wk10S29jbTIyY2gtbXdBX3ZZbWFhXzNCX0xLM2pSekhTa1JPNTc3SlhEWmlYaTdXYVludEZfSEpUTEh6eTlxSVVWMGlXQV92d2toYTFLbw?oc=5)
 
@@ -89,6 +99,16 @@ Fonte: [AnconaToday](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbmVpbW
 <span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
 
 Fonte: [Il Mattino](https://news.google.com/rss/articles/CBMivAFBVV95cUxQNmZEcE11NHpUam1EY3k3ekJJNWlxSWU2TFJndTFZR1ZjQ3FYdDNBRnVzQ1hJeklKWGFmZXEtaVdJcWZlSUZtNDBMdndzNEcxN2RHdnBaZElEcGR3Nm9XTUp5TGFMNFJFZWd6M1lKMGNLRHVrckFsUUZvYzN6ZmFpTUVyb0F0NjVGYnVyaTZiZWVlZHFqa0djYWE3ZlVHYUpBWndkaFFjUVpoTjlVSkxNM256aEtBaXlCTlhDddIBuAFBVV95cUxPeVlncll2Znp2dzJKUEZub3ZCZThZeXA2X183NGdxeldqMl9sVWg4LWxUUS1Ibmh1RVBudUpxQzIyZEx2TGYtYzlWVmdiZVhDT2JxcVJWRmt0b2NRMnhfdVdqMWE4X0x6WUhvNmE0YTZnZVRvQ0lwTmdDVERici1kYlB3azg0YkZkWXVKUDN3TFZ6bXdEOUgzZzhhRkRWdEdCMEFJbmljNHpRSFFUQ0hIbjJTRUFYN0tT?oc=5)
+
+---
+
+### [Ornella Muti a Domenica In | Costole rotte e broncopolmonite a Ballando ho sentito accanimento - Zazoom Social News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQnp3NUZicVdSanZYbVpDU2RFN2dfaFRqNEhBNGhGdE12TGlXdmVRbXZIdVl2dUxlNTFacmxYYXFUajlCUW1LcXhOazE5ZWFiUG5FWDJtNFBCN0ZiSFYxLVpxMlVqdVFxcllpMXNUUjJiMVV3Skk1OUlwTEp3ZjFXaTU0XzQyS09BWG1lV2ktZl9PU1J0dEFDUmgweFdIU0JQT0JVa2JKb1FHOGlUeUJzbmpoZ3BwU0Q4OHpnV3VRNFdJdzZia3JHU0kzS2Q1SW94?oc=5)
+
+2026-12-06 <span class="news-indication-tag">broncopolmonite</span>
+
+<span class="news-basis">Collegamento: “broncopolmonite” → indicazione originale</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQnp3NUZicVdSanZYbVpDU2RFN2dfaFRqNEhBNGhGdE12TGlXdmVRbXZIdVl2dUxlNTFacmxYYXFUajlCUW1LcXhOazE5ZWFiUG5FWDJtNFBCN0ZiSFYxLVpxMlVqdVFxcllpMXNUUjJiMVV3Skk1OUlwTEp3ZjFXaTU0XzQyS09BWG1lV2ktZl9PU1J0dEFDUmgweFdIU0JQT0JVa2JKb1FHOGlUeUJzbmpoZ3BwU0Q4OHpnV3VRNFdJdzZia3JHU0kzS2Q1SW94?oc=5) · [Tutto.TV](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNnJTcVVuN2k1WmNjTk0xNGFQR1hlZWtfa25oYnU0V0ctZXJCZDkxMWgyWnNXSnhVTnVlekpNQ1d6dEZoVEk2RUxnUHdiekVlbkFuN1M3NjZmUnhUMFk4Z05aVFRkVTlqVF9lRVhKa1F4Mlg4QlZqT0NsMGx4YlVRMzByQmtRWFJjOG9RUm1naW4?oc=5)
 
 ---
 
