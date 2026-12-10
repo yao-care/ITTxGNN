@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-10T23:29:45.640083+00:00",
-  "total_count": 602,
-  "matched_count": 484,
+  "last_updated": "2026-12-10T23:33:52.864865+00:00",
+  "total_count": 601,
+  "matched_count": 485,
   "news": [
+    {
+      "id": "870cb6b86c8d",
+      "title": "Cinquant’anni dal primo trapianto di midollo osseo su un paziente leucemico in Italia - Press Molise Lazio",
+      "published": "2026-12-10T23:25:59+00:00",
+      "summary": "Cinquant’anni dal primo trapianto di midollo osseo su un paziente leucemico in Italia&nbsp;&nbsp;Press Molise Lazio",
+      "sources": [
+        {
+          "name": "Press Molise Lazio",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLVM1aGdzUWVneG1aaTQ0ODZlOHJWcTRsN2NmcC1nQUVhSVF5VUlfMndyZTlDRl9rVTNBOEM0Um9TTkYySmRNN2F0SXlDNFdXX2syWGtaMkpndHhJWGJhTFBOWHZzTjByRWFtMk1qVkhIOEpGSnYxS3RiMDU3aFlLWERPOE0wTDg0RXdaM1NtVUZVMVFCTjU4SWNpWXJFRHIzM2d4Y0tHdEMwQkx1WTl0UXRiMU9xTEtBemlzVTJYRTRhQlRGSXc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "908f31344eac",
       "title": "Tumore al seno: dalla prevenzione alla cura, l'importanza di un percorso unico e integrato",
@@ -280,17 +293,23 @@
       "matched_keywords": []
     },
     {
-      "id": "db3de5c547bf",
-      "title": "Cinquant’anni fa, a Pescara, il primo trapianto di midollo su un paziente leucemico - NUOVO Cityrumors Abruzzo",
-      "published": "2026-12-10T16:10:27+00:00",
-      "summary": "Cinquant’anni fa, a Pescara, il primo trapianto di midollo su un paziente leucemico&nbsp;&nbsp;NUOVO Cityrumors Abruzzo",
+      "id": "33a420dc0835",
+      "title": "Tumore ovarico, a Candiolo la tecnica che riduce del 30% il rischio di mortalità - Torino Cronaca",
+      "published": "2026-12-10T16:30:00+00:00",
+      "summary": "Tumore ovarico, a Candiolo la tecnica che riduce del 30% il rischio di mortalità&nbsp;&nbsp;Torino Cronaca",
       "sources": [
         {
-          "name": "NUOVO Cityrumors Abruzzo",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZjRobWFsRUZGZTBBWDBKa1F1MEdLQ3U3TWp3dzlqOWtmcnU0LWVrWnJFTG9jalJwZ2RvWHR3Tk9VZ01BNERtZUVqWm1GSlQ1WHVYN283MjNWLXVhMDJfTnlaSDJsRGwzSEtyY3o4REp4b2pfTW9ocG1YZDcwR2NRMWp2dFVOYktYN1dKbjlwdGVOR0NXb1J0TWp5WWV3N2lvUktj?oc=5"
+          "name": "Torino Cronaca",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbERsd09BLXpNZEdQVC1Za1M2Rk9EQmJ4VlhPUUQ3NlNVZGozUGJrc0VyNFgzM2tTX0VtZ2ozeDM3TFJqTHk5OGI5NXBZc0N5RE1lZkdYVVFwTExVa1AwNVVIVTFHWHRwQXk5UTF1MWZKN3c0STBNTm9KTmpsd18yN0xqR3JSY2h2aWJFNHg1bEFoc0hPa0tQcUZtNDk1S2djaUplWUR1VjFQbTliWk5FQXdCdVhtSDB4YXNucFhOM2hEU0FyQlIxdS02WQ?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore"
+        }
+      ]
     },
     {
       "id": "2de8b6172a6c",
@@ -385,16 +404,12 @@
     {
       "id": "79036e41ecf8",
       "title": "Cancro al polmone Egfr mutato, oncologo Gridelli: \"Da studio Flaura due nuovi standard di cura\" - La Gazzetta del Mezzogiorno",
-      "published": "2026-12-10T13:27:00+00:00",
+      "published": "2026-12-10T13:50:02+00:00",
       "summary": "Cancro al polmone Egfr mutato, oncologo Gridelli: \"Da studio Flaura due nuovi standard di cura\"&nbsp;&nbsp;La Gazzetta del Mezzogiorno",
       "sources": [
         {
           "name": "La Gazzetta del Mezzogiorno",
           "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeTFFU0tLNTdzSHpHdzNJVEtpLWtZUllPdDFqQ1dkSWcxc2k5cmJ6UXVJcm1TR2NGTTV6Vm5ON2JNbThhT1pua2x1T0M1ODRlcS1NallHODlMUW9YZ2swc1NzM3FmLXI3REVtdFliQ21LWkRxOWNzVXNrbWdpSGlVcHdCQ3RNTkY2UlRFWmYxUEFROFNZRTdPSW5uRjBkM3lYUENRajhpc2JlOGdUa1NVN2VRNEhSWEx2TmJsOUhtUS12U2RTQm5KQ1FMSzNrNzFmOGdFOVRRS00tdUFQWFIzNGVzQ1NMT3pUT0VWaXJtMNIB7wFBVV95cUxPeTFFU0tLNTdzSHpHdzNJVEtpLWtZUllPdDFqQ1dkSWcxc2k5cmJ6UXVJcm1TR2NGTTV6Vm5ON2JNbThhT1pua2x1T0M1ODRlcS1NallHODlMUW9YZ2swc1NzM3FmLXI3REVtdFliQ21LWkRxOWNzVXNrbWdpSGlVcHdCQ3RNTkY2UlRFWmYxUEFROFNZRTdPSW5uRjBkM3lYUENRajhpc2JlOGdUa1NVN2VRNEhSWEx2TmJsOUhtUS12U2RTQm5KQ1FMSzNrNzFmOGdFOVRRS00tdUFQWFIzNGVzQ1NMT3pUT0VWaXJtMA?oc=5"
-        },
-        {
-          "name": "Adnkronos",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdkV0NC1Ic2stVlpSUndYdUwyN21Cdllyb1hjYTFBZDBldElsVXY5YVh3NU1SVnBWN0FVdjc0YVBBeHFPTkU5cmx2Q3RwVTlNaU8wM2Y0SFlnN0h5Z2JHc2ZCSmR5blEzWnNGYUV2TlVLVGhLT05XeVVzMUJ6Y1pNeDJ2V1hoX2s2QUZxWFZWclp2WFVicjN6UXRVQkN3a3l6Wm1lYXByVUkzRVRIWkstUDRYNk9STHkwRVE5TXJ3NzJaVnRlY05YQlRRTWhpSGI1VmwwV2JiQVRXSTRDR3U2QXVn?oc=5"
         }
       ],
       "matched_keywords": [
@@ -662,19 +677,6 @@
       "matched_keywords": []
     },
     {
-      "id": "217aa90e53bc",
-      "title": "Estendere il percorso di fornitura di assistenza sanitaria alla popolazione.",
-      "published": "2026-12-10T06:57:25+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZVFhwSnJYRmRrVUcwZHhkMERtcm5RcUh0X3ItWXhvUTE2Y21icjV5OHJ4YU53Zl9ybW81M3FheUdIQU40dmtwUi1ocDZhdHU2eHhXR3pqMkNiVFpUSnhSdXJpdkM1N2NqQ19WbFFNQXFsT0syd0VlSGFsdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "e3c0171fd6e7",
       "title": "Tumori rari, la ricerca pensa a loro: in arrivo nuve terapie - Il Messaggero",
       "published": "2026-12-10T05:40:51+00:00",
@@ -754,6 +756,19 @@
         {
           "name": "il Tacco di Bacco",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KVVNidkpBa1c3clFNVTBfcm84SjZENWJ2WG50S09EM3dZYnF5c0ttOE05dHg0YXUyTEkzOUxaTmtVRE4wVXVqbjNKM1Q1Zl9VUXFnU0VTZE1XX0F1aHFvZ3dNWQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "60134666739d",
+      "title": "Roma, siglata intesa tra Ordine dei Farmacisti e Nado Italia per la prevenzione del doping",
+      "published": "2026-12-09T19:32:03+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "RIFday",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY3NBeTV0b2MwNWVUa3BUNlhVZGZvS3hycTJ2SkhKMGFJZi05VWUtV0RubUVWYXdGNjN1bUhuaWRvaE51MHpHeWFSLWxkNl8wbmZVeFdpWnNKc2FtQk9HODItakxabmRjLTc1S1hHek9TbjBnYS1NdmJGQUVtMTBvYTAxbmJlNlBNemZPYUFnRzV3R1RQekJCVmdFdjNyOWJ1S2pFbzFQb2YyT284ejVGRFprZ3psSk83WHBUWHQ4NkM?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1464,38 +1479,6 @@
       "matched_keywords": []
     },
     {
-      "id": "bd9572ef8b5c",
-      "title": "«Con più Tatiana Irmici questo mondo sarebbe migliore. Grazie per avere incrociato il nostro cammino»",
-      "published": "2026-12-07T07:36:00+00:00",
-      "summary": "«Con più Tatiana Irmici questo mondo sarebbe migliore. Grazie per avere incrociato il nostro cammino»&nbsp;&nbsp;VareseNoi",
-      "sources": [
-        {
-          "name": "VareseNoi",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVE0tWjFZRllEU0dSVlZMdlh1Rnlia1pWRDhUQi1yQi1tR05oTFJFLWpWdDhlTzNCZ3NNdnkxUktSeFFUNUxfOHdQdVlrLVFTa1NqejRLdWpzUlctT0pqY3QzYmxvZFl1ZElUcmV3UG02VmF3WHpwSV8zR3Y4TEtkYTNOU2JWZ3hqZk10Q3ZSZXdRX0RzWE9NUURNbTdXd2VKMDNTejJlQkJFQ2ZjS05iS2lDS0FyOEMxclVQUjl5YkptRkQ2cGxrb1MtQnpsbkZNTU5QQlBmdlMyU1UyRVBjcExWT1hyZXoxQWlYYjlucU4xN3ZIZDAyeUdhRdIB-wFBVV95cUxQVE0tWjFZRllEU0dSVlZMdlh1Rnlia1pWRDhUQi1yQi1tR05oTFJFLWpWdDhlTzNCZ3NNdnkxUktSeFFUNUxfOHdQdVlrLVFTa1NqejRLdWpzUlctT0pqY3QzYmxvZFl1ZElUcmV3UG02VmF3WHpwSV8zR3Y4TEtkYTNOU2JWZ3hqZk10Q3ZSZXdRX0RzWE9NUURNbTdXd2VKMDNTejJlQkJFQ2ZjS05iS2lDS0FyOEMxclVQUjl5YkptRkQ2cGxrb1MtQnpsbkZNTU5QQlBmdlMyU1UyRVBjcExWT1hyZXoxQWlYYjlucU4xN3ZIZDAyeUdhRQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e1e591945059",
-      "title": "Una veterana statunitense affetta da cancro afferma che il Canada le ha offerto l'eutanasia prima di vederla da un oncologo",
-      "published": "2026-12-07T04:51:00+00:00",
-      "summary": "Una veterana statunitense affetta da cancro afferma che il Canada le ha offerto l'eutanasia prima di vederla da un oncologo&nbsp;&nbsp;infovaticana",
-      "sources": [
-        {
-          "name": "infovaticana",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNWxJNTEzWkNnenVINzhMc3ZURDREd3JyUGdjdEJ4bW90Y3RzQTliaEp6TXEyQjNsNGZkV1lXUFkzNTBrT09oT0lkWXljRDZDOENmRU8zcUIweDV6d1Z2XzRYVzM1Y3pGcm93MmFST2pueWNnWTdvcWVWajlDSndFX2JxbHRzSHh5d000XzZuanBZTzQwSGk3a1hjWElrZXg2UndCS3VNSmIzZFpwSmJLV3I5TF9GaGtRZTZyUjVsY2VUbjIzMDJxNHNneXJnOTFFaTVMVUoyM0V3S1I0Z0dmdTNTM0hUeG5EbHkxcS1uajRndkJ0dE1uQkstQWI?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancro"
-        }
-      ]
-    },
-    {
       "id": "1461d5be7a43",
       "title": "Una donna di 38 anni ha il sangue bianco latte: il mistero che si cela dietro a questo fenomeno continua a sorprendere molti.",
       "published": "2026-12-06T21:48:14+00:00",
@@ -1589,19 +1572,6 @@
           "keyword": "polmonite"
         }
       ]
-    },
-    {
-      "id": "03c2a5ce8389",
-      "title": "Brasile, Jair Bolsonaro dimesso dopo 15 giorni di ricovero in ospedale",
-      "published": "2026-12-05T23:33:00+00:00",
-      "summary": "Brasile, Jair Bolsonaro dimesso dopo 15 giorni di ricovero in ospedale&nbsp;&nbsp;ANSA",
-      "sources": [
-        {
-          "name": "ANSA",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOT1FEaFVmVGFlTkNTUkctMWVjTnd4bElnMlJONEUxX09Sc1NjSlBvc2tWaXE5WU15aE95LUdhR0h6TFNQYm5SUDBEOGxHN2J3aExSYjhxNGg2TExMbXpnMDZpb2JQcXdkVmRMZUcwMnNlVnN2Rk9wNWh3WVQyNXBEcFNvT2ZkNUhRZDhtUDNsOEtQZmxyd3g3ckhVTlI2YXJxLUsxTlQtTmQxNFhwOXNPNnVUNnBxVXdxcjFFX3cwcXdhb29ZZFBBMVM1YTBfSmpRMWN6VTMwVnFEQkI2eDE0UmJMMFNlRUx5Q3ZUWXg4LWVYc09ERUU3bE82YjdXTnNhdHRKMWJn0gGLAkFVX3lxTFBTcUJKNE5zcWgycjVkejViQTNpMFJPaGIzWHNibzlzZDkxeGVvc1pVSUpzaThCbG1tNkVBQXo2c1ViT2s2TjN5a3RvUkpLOVFFTWpTS3ZOOGoya1F1R2JxNnFfdnJ2WEkxQl9kY1RsT1JIMUtwNmFZUEdKOG1FSTdLck9EVmFZMzV4WWtmRExGNDdCSkZyRGhfUUVfZFNzcTZvemdhaFhOeDVVcHQ1bE5wMGpzVFdOMUxndnVsSlM2V2ljcjNvU1o5X1lkTzBhM0toTGVTb0xfc2I4SzN5Znh0UlBNUzBPTDBPVnRsVlBubUJXZGRub2l2aTZhQmFLRElOLTFJNExJcm1WOA?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "5a1f7bfb4267",
@@ -2085,19 +2055,6 @@
       ]
     },
     {
-      "id": "42b4db490084",
-      "title": "Farmaci e dispositivi medici. La Gran Bretagna prova a colmare il divario nella ricerca sulla salute delle donne - Quotidiano Sanità",
-      "published": "2026-11-18T10:04:10+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Quotidiano Sanità",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMkVSS1RhR2NXRTJBQzFYejNIaFVVS1NsT2NoOEk3VDJTMmR1LUVNVHNBZWVydWNuZ2QtZld4Tl8wbGR2Mml4Mnk5NTJ4ZmxCdmhwWVZ2NjNaZVZTZ3QzaHdfQ1Q1dTNObGN2RWVHcWY5U0l3ZHFZaWxvd0lmZ3czTjFQZlA2c2lxWDBPc0tCcDE1WW5aMklMV2pPbktJcG5BOENUazBzSFpuQVJiVndtbHVNZi1BWUw1NXIzdXhsdGhXVmVrVmNUTy1XbTdSdkRDTGNXRGN5ZW14WUhQVF9EdjZXSFVseF9sRE1fWnMxOA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "74de5bd8e985",
       "title": "La campagna AIFA per l’uso consapevole degli antibiotici in collaborazione con il Ministero della Salute - Agenzia Italiana del Farmaco",
       "published": "2026-11-18T08:56:34+00:00",
@@ -2106,6 +2063,19 @@
         {
           "name": "Agenzia Italiana del Farmaco",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUWVQVDhNaEZQOXZGTXEtRGpJbm52Y2JjUXdNcVdIRHJ3NmdyODVPV3VPNmdqMklpcm5TSUc1VV8tb0JUcVZoQ2J3Y0JtZEZvRWtZQ1M2LTdpVEgzaWx0WEI0MC1yT3g1TG1xQW9aRlZtaGMtZEVXajlQQTB3aEMteDhXY2FORmd2ZHJLU3QyODBBZk5xd0F1cmpBS1puS3Z1RTZXbmRUX0VoN2Rnei00?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "42b4db490084",
+      "title": "Farmaci e dispositivi medici. La Gran Bretagna prova a colmare il divario nella ricerca sulla salute delle donne - Quotidiano Sanità",
+      "published": "2026-11-18T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Quotidiano Sanità",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMkVSS1RhR2NXRTJBQzFYejNIaFVVS1NsT2NoOEk3VDJTMmR1LUVNVHNBZWVydWNuZ2QtZld4Tl8wbGR2Mml4Mnk5NTJ4ZmxCdmhwWVZ2NjNaZVZTZ3QzaHdfQ1Q1dTNObGN2RWVHcWY5U0l3ZHFZaWxvd0lmZ3czTjFQZlA2c2lxWDBPc0tCcDE1WW5aMklMV2pPbktJcG5BOENUazBzSFpuQVJiVndtbHVNZi1BWUw1NXIzdXhsdGhXVmVrVmNUTy1XbTdSdkRDTGNXRGN5ZW14WUhQVF9EdjZXSFVseF9sRE1fWnMxOA?oc=5"
         }
       ],
       "matched_keywords": []
@@ -2195,19 +2165,6 @@
       ]
     },
     {
-      "id": "4a5aead7d9ba",
-      "title": "Alzheimer, a Chieti arriva un nuovo farmaco: cosa sappiamo della malattia che cancella la memoria",
-      "published": "2026-11-14T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd0tTQXpLWjRvRDhYMXNmcGFmdTNKXzNTY1M2MFRENTE1bmJqNEN3SVZMSlVacmN1VkpMbUVFSWJCQkthVUhUNjk1Ukd5dHVaSmU0WlhGLVdhcnMzRkI4YVNJd3ktMTFTMTlIWGNxUWM5VnQyZ0NxeENyREdQamt0MFo4YnZsMm9PSEV4Q01VandVUGNILS1ocEVxWHFSR1NQaENHaEs5cXhTVG4yQnNaVHk0dUd0MC1uTEJCUktIa1FXQUNHdk5UUUw4X2U2N0ZlVWZjR2g1aFNmMmlReDFn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "6a7835bd38e3",
       "title": "Farmaci antiobesità: è boom di consumi privati e senza controllo medico. AME: \"Il dimagrimento fai-da-te può mettere a rischio la salute\" - Quotidiano Sanità",
       "published": "2026-11-13T08:00:00+00:00",
@@ -2219,6 +2176,38 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "ef0dd391f8d0",
+      "title": "Costa (ministero Salute), superare prontuari regionali per farmaci malattie rare",
+      "published": "2026-11-11T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "ANSA",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbHRDN0s5cERqNnhLQ0l4WXZ5RGF4d0wzUkM2enRJcU5TeTdqNW1pSFJiX3NROG5SaXlFcWlqVjR3dndUTEZydVFLXy02VXhjVFcyNzhtVDN2ajc3SkFiZ2cxZ2dEcFVLZFVrcks5bl92alFrelBMdElmdzl5V1hLTEhHQUZxVmpzRDZLR2NuN3FkMFdGcFJ2Rk05ckpLVW5wQ0ZmelJ5d1lCb1BBVEFCNlV4clgtckxlUGY2dGsxM0x5M2JuU3FHeHoyaUF2QTg3N05RUzg5RURQODFZN2lKbEJNNzhnQko1Y1RJMS1VNkxxd2JCZXhLS3c3cXZnSlZSaFFkaExobUs1Q0lmb1NESHA2b2tGekdXQjVPZzUxRTZEQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e1e591945059",
+      "title": "Una veterana statunitense affetta da cancro afferma che il Canada le ha offerto l'eutanasia prima di vederla da un oncologo",
+      "published": "2026-12-07T04:51:00+00:00",
+      "summary": "Una veterana statunitense affetta da cancro afferma che il Canada le ha offerto l'eutanasia prima di vederla da un oncologo&nbsp;&nbsp;infovaticana",
+      "sources": [
+        {
+          "name": "infovaticana",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNWxJNTEzWkNnenVINzhMc3ZURDREd3JyUGdjdEJ4bW90Y3RzQTliaEp6TXEyQjNsNGZkV1lXUFkzNTBrT09oT0lkWXljRDZDOENmRU8zcUIweDV6d1Z2XzRYVzM1Y3pGcm93MmFST2pueWNnWTdvcWVWajlDSndFX2JxbHRzSHh5d000XzZuanBZTzQwSGk3a1hjWElrZXg2UndCS3VNSmIzZFpwSmJLV3I5TF9GaGtRZTZyUjVsY2VUbjIzMDJxNHNneXJnOTFFaTVMVUoyM0V3S1I0Z0dmdTNTM0hUeG5EbHkxcS1uajRndkJ0dE1uQkstQWI?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancro"
+        }
+      ]
     },
     {
       "id": "71ef30128f31",

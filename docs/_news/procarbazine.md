@@ -89,6 +89,16 @@ Fonte: [Amoreaquattrozampe.it](https://news.google.com/rss/articles/CBMi2gFBVV95
 
 ---
 
+### [Tumore ovarico, a Candiolo la tecnica che riduce del 30% il rischio di mortalità - Torino Cronaca](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbERsd09BLXpNZEdQVC1Za1M2Rk9EQmJ4VlhPUUQ3NlNVZGozUGJrc0VyNFgzM2tTX0VtZ2ozeDM3TFJqTHk5OGI5NXBZc0N5RE1lZkdYVVFwTExVa1AwNVVIVTFHWHRwQXk5UTF1MWZKN3c0STBNTm9KTmpsd18yN0xqR3JSY2h2aWJFNHg1bEFoc0hPa0tQcUZtNDk1S2djaUplWUR1VjFQbTliWk5FQXdCdVhtSDB4YXNucFhOM2hEU0FyQlIxdS02WQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Torino Cronaca](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbERsd09BLXpNZEdQVC1Za1M2Rk9EQmJ4VlhPUUQ3NlNVZGozUGJrc0VyNFgzM2tTX0VtZ2ozeDM3TFJqTHk5OGI5NXBZc0N5RE1lZkdYVVFwTExVa1AwNVVIVTFHWHRwQXk5UTF1MWZKN3c0STBNTm9KTmpsd18yN0xqR3JSY2h2aWJFNHg1bEFoc0hPa0tQcUZtNDk1S2djaUplWUR1VjFQbTliWk5FQXdCdVhtSDB4YXNucFhOM2hEU0FyQlIxdS02WQ?oc=5)
+
+---
+
 ### [Tumore al seno, scoperta la “doppia vita” del gene NF1 - la Repubblica](https://news.google.com/rss/articles/CBMixwFBVV95cUxPUDhzaVp3V3RCZmREOTVDRklzY3pudUJBc2pPcHhBNUFwUXVLdkhhYks1OXN6dklnRm1MT1l5Qno5dEJqTzhrOVNMWjhWNWVuSzZ6cS1SdHJ0UVA3cFR0M0MtSjFpLU9zeEtkZTdZa1lwTFdsdHZiYU1tNHZoN1BiWF84azZIdENWVXE0U0ppaXF0S0ZKNVpuMDNqelNua0JGZW5zQ2NVNjMtekJveUc0dU42LS1jWlozelJIS25KV0dELUVzM3FR?oc=5)
 
 2026-12-10 <span class="news-indication-tag">tumore</span>
@@ -115,7 +125,7 @@ Fonte: [Leccenews24](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnhBcE
 
 <span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
 
-Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeTFFU0tLNTdzSHpHdzNJVEtpLWtZUllPdDFqQ1dkSWcxc2k5cmJ6UXVJcm1TR2NGTTV6Vm5ON2JNbThhT1pua2x1T0M1ODRlcS1NallHODlMUW9YZ2swc1NzM3FmLXI3REVtdFliQ21LWkRxOWNzVXNrbWdpSGlVcHdCQ3RNTkY2UlRFWmYxUEFROFNZRTdPSW5uRjBkM3lYUENRajhpc2JlOGdUa1NVN2VRNEhSWEx2TmJsOUhtUS12U2RTQm5KQ1FMSzNrNzFmOGdFOVRRS00tdUFQWFIzNGVzQ1NMT3pUT0VWaXJtMNIB7wFBVV95cUxPeTFFU0tLNTdzSHpHdzNJVEtpLWtZUllPdDFqQ1dkSWcxc2k5cmJ6UXVJcm1TR2NGTTV6Vm5ON2JNbThhT1pua2x1T0M1ODRlcS1NallHODlMUW9YZ2swc1NzM3FmLXI3REVtdFliQ21LWkRxOWNzVXNrbWdpSGlVcHdCQ3RNTkY2UlRFWmYxUEFROFNZRTdPSW5uRjBkM3lYUENRajhpc2JlOGdUa1NVN2VRNEhSWEx2TmJsOUhtUS12U2RTQm5KQ1FMSzNrNzFmOGdFOVRRS00tdUFQWFIzNGVzQ1NMT3pUT0VWaXJtMA?oc=5) · [Adnkronos](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdkV0NC1Ic2stVlpSUndYdUwyN21Cdllyb1hjYTFBZDBldElsVXY5YVh3NU1SVnBWN0FVdjc0YVBBeHFPTkU5cmx2Q3RwVTlNaU8wM2Y0SFlnN0h5Z2JHc2ZCSmR5blEzWnNGYUV2TlVLVGhLT05XeVVzMUJ6Y1pNeDJ2V1hoX2s2QUZxWFZWclp2WFVicjN6UXRVQkN3a3l6Wm1lYXByVUkzRVRIWkstUDRYNk9STHkwRVE5TXJ3NzJaVnRlY05YQlRRTWhpSGI1VmwwV2JiQVRXSTRDR3U2QXVn?oc=5)
+Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeTFFU0tLNTdzSHpHdzNJVEtpLWtZUllPdDFqQ1dkSWcxc2k5cmJ6UXVJcm1TR2NGTTV6Vm5ON2JNbThhT1pua2x1T0M1ODRlcS1NallHODlMUW9YZ2swc1NzM3FmLXI3REVtdFliQ21LWkRxOWNzVXNrbWdpSGlVcHdCQ3RNTkY2UlRFWmYxUEFROFNZRTdPSW5uRjBkM3lYUENRajhpc2JlOGdUa1NVN2VRNEhSWEx2TmJsOUhtUS12U2RTQm5KQ1FMSzNrNzFmOGdFOVRRS00tdUFQWFIzNGVzQ1NMT3pUT0VWaXJtMNIB7wFBVV95cUxPeTFFU0tLNTdzSHpHdzNJVEtpLWtZUllPdDFqQ1dkSWcxc2k5cmJ6UXVJcm1TR2NGTTV6Vm5ON2JNbThhT1pua2x1T0M1ODRlcS1NallHODlMUW9YZ2swc1NzM3FmLXI3REVtdFliQ21LWkRxOWNzVXNrbWdpSGlVcHdCQ3RNTkY2UlRFWmYxUEFROFNZRTdPSW5uRjBkM3lYUENRajhpc2JlOGdUa1NVN2VRNEhSWEx2TmJsOUhtUS12U2RTQm5KQ1FMSzNrNzFmOGdFOVRRS00tdUFQWFIzNGVzQ1NMT3pUT0VWaXJtMA?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Fonte: [Giornale di Brescia](https://news.google.com/rss/articles/CBMitwFBVV95cU
 <span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLTZyckRTZnc3M3FrU3BIRkVMRXhJUFVkdklUd2Z1Y09mRnVrenBIdFlQZlR0dzE1Wjd6RTVrQnFrOW9wMDFyMzFJRDZaWTJXTDN4a1VhbkJWWl81TXR3c0tCMTFNNnFyTVNZOXQxa1dzVEpPMHk1SFFjb0FoOHAxcFBRY3BRa1F4N01nUXVhbFBGUWVk?oc=5)
-
----
-
-### [Una veterana statunitense affetta da cancro afferma che il Canada le ha offerto l'eutanasia prima di vederla da un oncologo](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNWxJNTEzWkNnenVINzhMc3ZURDREd3JyUGdjdEJ4bW90Y3RzQTliaEp6TXEyQjNsNGZkV1lXUFkzNTBrT09oT0lkWXljRDZDOENmRU8zcUIweDV6d1Z2XzRYVzM1Y3pGcm93MmFST2pueWNnWTdvcWVWajlDSndFX2JxbHRzSHh5d000XzZuanBZTzQwSGk3a1hjWElrZXg2UndCS3VNSmIzZFpwSmJLV3I5TF9GaGtRZTZyUjVsY2VUbjIzMDJxNHNneXJnOTFFaTVMVUoyM0V3S1I0Z0dmdTNTM0hUeG5EbHkxcS1uajRndkJ0dE1uQkstQWI?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [infovaticana](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNWxJNTEzWkNnenVINzhMc3ZURDREd3JyUGdjdEJ4bW90Y3RzQTliaEp6TXEyQjNsNGZkV1lXUFkzNTBrT09oT0lkWXljRDZDOENmRU8zcUIweDV6d1Z2XzRYVzM1Y3pGcm93MmFST2pueWNnWTdvcWVWajlDSndFX2JxbHRzSHh5d000XzZuanBZTzQwSGk3a1hjWElrZXg2UndCS3VNSmIzZFpwSmJLV3I5TF9GaGtRZTZyUjVsY2VUbjIzMDJxNHNneXJnOTFFaTVMVUoyM0V3S1I0Z0dmdTNTM0hUeG5EbHkxcS1uajRndkJ0dE1uQkstQWI?oc=5)
 
 ---
 

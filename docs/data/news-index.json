@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T23:29:45.785397+00:00",
-  "count": 484,
+  "generated": "2026-12-10T23:33:53.028684+00:00",
+  "count": 485,
   "news": [
     {
       "id": "908f31344eac",
@@ -291,6 +291,56 @@
       ]
     },
     {
+      "id": "33a420dc0835",
+      "title": "Tumore ovarico, a Candiolo la tecnica che riduce del 30% il rischio di mortalità - Torino Cronaca",
+      "published": "2026-12-10T16:30:00+00:00",
+      "sources": [
+        {
+          "name": "Torino Cronaca",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbERsd09BLXpNZEdQVC1Za1M2Rk9EQmJ4VlhPUUQ3NlNVZGozUGJrc0VyNFgzM2tTX0VtZ2ozeDM3TFJqTHk5OGI5NXBZc0N5RE1lZkdYVVFwTExVa1AwNVVIVTFHWHRwQXk5UTF1MWZKN3c0STBNTm9KTmpsd18yN0xqR3JSY2h2aWJFNHg1bEFoc0hPa0tQcUZtNDk1S2djaUplWUR1VjFQbTliWk5FQXdCdVhtSDB4YXNucFhOM2hEU0FyQlIxdS02WQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "bad1e3eeabe1",
       "title": "Tumore al seno, scoperta la “doppia vita” del gene NF1 - la Repubblica",
       "published": "2026-12-10T14:54:36+00:00",
@@ -393,15 +443,11 @@
     {
       "id": "79036e41ecf8",
       "title": "Cancro al polmone Egfr mutato, oncologo Gridelli: \"Da studio Flaura due nuovi standard di cura\" - La Gazzetta del Mezzogiorno",
-      "published": "2026-12-10T13:27:00+00:00",
+      "published": "2026-12-10T13:50:02+00:00",
       "sources": [
         {
           "name": "La Gazzetta del Mezzogiorno",
           "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeTFFU0tLNTdzSHpHdzNJVEtpLWtZUllPdDFqQ1dkSWcxc2k5cmJ6UXVJcm1TR2NGTTV6Vm5ON2JNbThhT1pua2x1T0M1ODRlcS1NallHODlMUW9YZ2swc1NzM3FmLXI3REVtdFliQ21LWkRxOWNzVXNrbWdpSGlVcHdCQ3RNTkY2UlRFWmYxUEFROFNZRTdPSW5uRjBkM3lYUENRajhpc2JlOGdUa1NVN2VRNEhSWEx2TmJsOUhtUS12U2RTQm5KQ1FMSzNrNzFmOGdFOVRRS00tdUFQWFIzNGVzQ1NMT3pUT0VWaXJtMNIB7wFBVV95cUxPeTFFU0tLNTdzSHpHdzNJVEtpLWtZUllPdDFqQ1dkSWcxc2k5cmJ6UXVJcm1TR2NGTTV6Vm5ON2JNbThhT1pua2x1T0M1ODRlcS1NallHODlMUW9YZ2swc1NzM3FmLXI3REVtdFliQ21LWkRxOWNzVXNrbWdpSGlVcHdCQ3RNTkY2UlRFWmYxUEFROFNZRTdPSW5uRjBkM3lYUENRajhpc2JlOGdUa1NVN2VRNEhSWEx2TmJsOUhtUS12U2RTQm5KQ1FMSzNrNzFmOGdFOVRRS00tdUFQWFIzNGVzQ1NMT3pUT0VWaXJtMA?oc=5"
-        },
-        {
-          "name": "Adnkronos",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdkV0NC1Ic2stVlpSUndYdUwyN21Cdllyb1hjYTFBZDBldElsVXY5YVh3NU1SVnBWN0FVdjc0YVBBeHFPTkU5cmx2Q3RwVTlNaU8wM2Y0SFlnN0h5Z2JHc2ZCSmR5blEzWnNGYUV2TlVLVGhLT05XeVVzMUJ6Y1pNeDJ2V1hoX2s2QUZxWFZWclp2WFVicjN6UXRVQkN3a3l6Wm1lYXByVUkzRVRIWkstUDRYNk9STHkwRVE5TXJ3NzJaVnRlY05YQlRRTWhpSGI1VmwwV2JiQVRXSTRDR3U2QXVn?oc=5"
         }
       ],
       "keywords": [
@@ -1057,56 +1103,6 @@
       ]
     },
     {
-      "id": "e1e591945059",
-      "title": "Una veterana statunitense affetta da cancro afferma che il Canada le ha offerto l'eutanasia prima di vederla da un oncologo",
-      "published": "2026-12-07T04:51:00+00:00",
-      "sources": [
-        {
-          "name": "infovaticana",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNWxJNTEzWkNnenVINzhMc3ZURDREd3JyUGdjdEJ4bW90Y3RzQTliaEp6TXEyQjNsNGZkV1lXUFkzNTBrT09oT0lkWXljRDZDOENmRU8zcUIweDV6d1Z2XzRYVzM1Y3pGcm93MmFST2pueWNnWTdvcWVWajlDSndFX2JxbHRzSHh5d000XzZuanBZTzQwSGk3a1hjWElrZXg2UndCS3VNSmIzZFpwSmJLV3I5TF9GaGtRZTZyUjVsY2VUbjIzMDJxNHNneXJnOTFFaTVMVUoyM0V3S1I0Z0dmdTNTM0hUeG5EbHkxcS1uajRndkJ0dE1uQkstQWI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancro",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "93364242bb44",
       "title": "Tumore del pancreas, l’intelligenza artificiale può scorgerlo nelle TAC fino a tre anni prima",
       "published": "2026-12-06T20:24:43+00:00",
@@ -1547,6 +1543,56 @@
           "name": "hypertension",
           "keyword": "pressione alta",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e1e591945059",
+      "title": "Una veterana statunitense affetta da cancro afferma che il Canada le ha offerto l'eutanasia prima di vederla da un oncologo",
+      "published": "2026-12-07T04:51:00+00:00",
+      "sources": [
+        {
+          "name": "infovaticana",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNWxJNTEzWkNnenVINzhMc3ZURDREd3JyUGdjdEJ4bW90Y3RzQTliaEp6TXEyQjNsNGZkV1lXUFkzNTBrT09oT0lkWXljRDZDOENmRU8zcUIweDV6d1Z2XzRYVzM1Y3pGcm93MmFST2pueWNnWTdvcWVWajlDSndFX2JxbHRzSHh5d000XzZuanBZTzQwSGk3a1hjWElrZXg2UndCS3VNSmIzZFpwSmJLV3I5TF9GaGtRZTZyUjVsY2VUbjIzMDJxNHNneXJnOTFFaTVMVUoyM0V3S1I0Z0dmdTNTM0hUeG5EbHkxcS1uajRndkJ0dE1uQkstQWI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancro",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
         }
       ]
     },
