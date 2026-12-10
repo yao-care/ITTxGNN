@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cefazolin?">
-<strong>Cefazolin</strong> conta attualmente <strong>14 notizie</strong> e 8 indicazioni previste.
+<strong>Cefazolin</strong> conta attualmente <strong>15 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Questa pagina combina le indicazioni previste dall’IA per Cefazolin con le ult
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (14)
+## Notizie correlate (15)
 
 ### [Ornella Muti rompe il silenzio: Costole rotte e broncopolmonite, perché ho detto basta? - Everyeye Serie TV](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObXVpR1N2ZFBVRGdRb0xRQ1ppcmJrRHAtM3NaYllHbl9GMHRoTVpVUERVLVV2TXVzVDQ4S0ZDZzNkV2UyRk1ua2sweDVpaE92eVlZcndYOFExYnNXM0p1WXBUcGZsRlI0NENHM2k0NlgxSEhGeTVmM0UzU3hLMmpkVFpMWi1mYm1iN1ZELUkyUWFNaHFma3ZBT214eWItZW9mTEw2TzNhM04xMVVfUElPWTR1MzQ3Y2dN?oc=5)
 
@@ -119,6 +119,16 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi0AFBVV95cUx
 <span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
 
 Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMivAFBVV95cUxPODdxWmFZT0M3TDMwRFQ4ZTduSGtBczN0V2ZZN1FsT1c3em1BMWM2SFhtcEd1MWI0UEhWTG0xMHBjTlRWMGxNSmRTWnlPblJkSWItcWd3M1NpVjkxdW9qU0ZKWE42aHZsYW9ubXB5eUs0cUdNRTdVZktRaTJBc0tlTGtsVkFzODVXWTlaT3lleTY5WUliMlc0NEs0a3JNbm1FS1VXMHU2ekNUc2dNWXdNaVJPM2FjWjJLWFljUNIBwgFBVV95cUxNTXRxQm05WFBqelFIMGI2S1lKVlZUTnhZUnBuM1RzanhhbTlYTlpOMGh2eVNhQWJ0Umtrak9ab3ptWWxicE14TmdOSVdiaXM4MmFLOEtJYXdrb0Fuck5oOFVsMnk4RnNsc2xLWVA0c09TN0JCYVVqSTJtRU1ERFVSb0o1UWZaZDFyLW5XOHlpU1ZEWE8wckRhbTBLY3A1ZEZDMmtsbUJoY25OYXZiWFJ1WVFYbWk1Ym1tUWhSSTlwaVh0dw?oc=5)
+
+---
+
+### [Bolsonaro lascia l’ospedale dopo 16 giorni di ricovero per ostruzione intestinale e polmonite](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMU40Sm5xR1RSaHZTMGZMMDRCeGdoQnFaTnBKQkJrOTlqdmRaanhzVkMxOFlYRjZOU1p5NE9EVVg5Q2lQeUtvTFZ5NHZSbjBRa085SWVtV0puTUh2RXY1eTEwdXpNV1V2ODAtTk5MNUdjdGdsYm02S3lDQjV1OXItX1RzQzUyUUlQaWJWZTJ2clM5cXprd0hKYkF2ZUZiM0NEVTBrZDVFV3lIXzFIaXFmd0NFYmZMU05ZRHdGY0gwSi00akF2VkxfWnRhdE9mMk5SRXRz0gHYAUFVX3lxTE96MHNha0hLb081SGwyYUhJTVZJcTFHS1FUd0I3VEFaQU1oUy1RSVhRSk83UjgzSllPdl9FbXY1d1NCMi1LaWt4TXBjY01Ka2g4ZXoxYzRUYk8xQWpVOVJRRXZwamdqTk0wS09UVkNVUFV4Sl9WYnVZNC1YaDlqMkZ3ZW5BZ2F5c0ZWNDhKV2xGZnM1OWkzVFZaOEZRYWJLRUJCTUVCWTdTaG5Edkd2blh6bUZyV2pqSVZ5aGNKVWlxMHduVjhNSjVXaGNFSm1GeG9rUXpDRTRPSw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ostruzione intestinale</span> <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMU40Sm5xR1RSaHZTMGZMMDRCeGdoQnFaTnBKQkJrOTlqdmRaanhzVkMxOFlYRjZOU1p5NE9EVVg5Q2lQeUtvTFZ5NHZSbjBRa085SWVtV0puTUh2RXY1eTEwdXpNV1V2ODAtTk5MNUdjdGdsYm02S3lDQjV1OXItX1RzQzUyUUlQaWJWZTJ2clM5cXprd0hKYkF2ZUZiM0NEVTBrZDVFV3lIXzFIaXFmd0NFYmZMU05ZRHdGY0gwSi00akF2VkxfWnRhdE9mMk5SRXRz0gHYAUFVX3lxTE96MHNha0hLb081SGwyYUhJTVZJcTFHS1FUd0I3VEFaQU1oUy1RSVhRSk83UjgzSllPdl9FbXY1d1NCMi1LaWt4TXBjY01Ka2g4ZXoxYzRUYk8xQWpVOVJRRXZwamdqTk0wS09UVkNVUFV4Sl9WYnVZNC1YaDlqMkZ3ZW5BZ2F5c0ZWNDhKV2xGZnM1OWkzVFZaOEZRYWJLRUJCTUVCWTdTaG5Edkd2blh6bUZyV2pqSVZ5aGNKVWlxMHduVjhNSjVXaGNFSm1GeG9rUXpDRTRPSw?oc=5)
 
 ---
 

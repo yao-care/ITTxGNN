@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cabergoline. 4 indicazioni previste."
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Notizie su Cabergoline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cabergoline?">
-<strong>Cabergoline</strong> conta attualmente <strong>1 notizie</strong> e 4 indicazioni previste.
+<strong>Cabergoline</strong> conta attualmente <strong>2 notizie</strong> e 4 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,23 @@ Questa pagina combina le indicazioni previste dall’IA per Cabergoline con le u
 <li>sindrome progeria-bassa statura-nevi pigmentati (progeria-short stature-pigmented nevi syndrome)</li>
 <li class="indication-matched">pituitary cancer<span class="indication-tag">📰 tumore ipofisario</span></li>
 <li>cerebral palsy, spastic quadriplegic</li>
-<li>glaucoma</li>
+<li class="indication-matched">glaucoma<span class="indication-tag">📰 glaucoma</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (2)
+
+### [Glaucoma: un test sulla saliva può stimare il rischio genetico?](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQkNKVXhVNnNmMERiUEhhTGdkZGFEWTZZdkRzdGtIM1JtMDhvRFFxcE5JOGl1MDB6QWxtQkdMbWNYbkF6VkZaMTUwejdfeG5SV3RqT1E0aTNlc2xZVlJFNmIxMl9ZY3YySUZlS01xZWNnZ0hFVFdTR3FBVG9qOGZ1a1lRMkZZeU1sOUFPeEM0TU9OSUdGOC1uU0dDVmw1OFVETXhZ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Collegamento: “glaucoma” → indicazione prevista «glaucoma» (L5)</span>
+
+Fonte: [Medicitalia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQkNKVXhVNnNmMERiUEhhTGdkZGFEWTZZdkRzdGtIM1JtMDhvRFFxcE5JOGl1MDB6QWxtQkdMbWNYbkF6VkZaMTUwejdfeG5SV3RqT1E0aTNlc2xZVlJFNmIxMl9ZY3YySUZlS01xZWNnZ0hFVFdTR3FBVG9qOGZ1a1lRMkZZeU1sOUFPeEM0TU9OSUdGOC1uU0dDVmw1OFVETXhZ?oc=5)
+
+---
 
 ### [Un uomo di 58 anni, che soffriva di mal di testa e vista offuscata, ha scoperto di avere un tumore ipofisario di 3 cm.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcEVYUl90QzMwNU5qQ1JIckMzSFVkZXB6UHlRZElBWjBka19fRXNTck5MdnN6bUUyUlFhakpQTzhzQkdIX09wZDJaMzNLM3ZzN0JEcnZCYUl6NGtPTVp4Ty1qdFJUdS1oQUROcTZ2d0p3ODlFZHJZcGZyZ2ZhY1ZWTjM3SjBuenJ4U0t4ME40M1hSdw?oc=5)
 

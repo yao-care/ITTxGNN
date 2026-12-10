@@ -3,12 +3,17 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Notizie su Acetazolamide",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/cardiomyopathy/",
       "title": "Notizie su cardiomiopatia (cardiomyopathy)",
       "count": 3
+    },
+    {
+      "url": "/news/intestinal-obstruction/",
+      "title": "Notizie su ostruzione intestinale (intestinal obstruction)",
+      "count": 1
     }
   ],
   "/drugs/acitretin/": [
@@ -285,6 +290,11 @@
     {
       "url": "/news/cabergoline/",
       "title": "Notizie su Cabergoline",
+      "count": 2
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Notizie su glaucoma",
       "count": 1
     },
     {
@@ -293,16 +303,28 @@
       "count": 1
     }
   ],
+  "/drugs/calcipotriol/": [
+    {
+      "url": "/news/calcipotriol/",
+      "title": "Notizie su Calcipotriol",
+      "count": 1
+    },
+    {
+      "url": "/news/vulvar-neoplasm/",
+      "title": "Notizie su tumore della vulva (vulvar neoplasm)",
+      "count": 1
+    }
+  ],
   "/drugs/cefazolin/": [
     {
       "url": "/news/cefazolin/",
       "title": "Notizie su Cefazolin",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/pneumonia/",
       "title": "Notizie su broncopolmonite (pneumonia)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/bronchitis/",
@@ -314,12 +336,12 @@
     {
       "url": "/news/cefprozil/",
       "title": "Notizie su Cefprozil",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/pneumonia/",
       "title": "Notizie su broncopolmonite (pneumonia)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/urinary-tract-infection/",
@@ -359,7 +381,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su cancro (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     }
   ],
@@ -534,6 +556,18 @@
       "count": 7
     }
   ],
+  "/drugs/doxycycline/": [
+    {
+      "url": "/news/doxycycline/",
+      "title": "Notizie su Doxycycline",
+      "count": 1
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "Notizie su orecchio del nuotatore (otitis externa)",
+      "count": 1
+    }
+  ],
   "/drugs/dronedarone/": [
     {
       "url": "/news/dronedarone/",
@@ -641,7 +675,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su cancro (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     }
   ],
@@ -683,6 +717,18 @@
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
+      "count": 1
+    }
+  ],
+  "/drugs/felbamate/": [
+    {
+      "url": "/news/felbamate/",
+      "title": "Notizie su Felbamate",
+      "count": 1
+    },
+    {
+      "url": "/news/trigeminal-neuralgia/",
+      "title": "Notizie su nevralgia del trigemino (trigeminal neuralgia)",
       "count": 1
     }
   ],
@@ -762,12 +808,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Notizie su Glimepiride",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/glucagon/": [
@@ -886,6 +932,18 @@
       "count": 8
     }
   ],
+  "/drugs/lamotrigine/": [
+    {
+      "url": "/news/lamotrigine/",
+      "title": "Notizie su Lamotrigine",
+      "count": 1
+    },
+    {
+      "url": "/news/trigeminal-neuralgia/",
+      "title": "Notizie su nevralgia del trigemino (trigeminal neuralgia)",
+      "count": 1
+    }
+  ],
   "/drugs/lanadelumab/": [
     {
       "url": "/news/lanadelumab/",
@@ -973,7 +1031,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su cancro (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     }
   ],
@@ -1009,6 +1067,18 @@
       "url": "/news/pulmonary-hypertension/",
       "title": "Notizie su Ipertensione polmonare (pulmonary hypertension)",
       "count": 9
+    }
+  ],
+  "/drugs/mianserin/": [
+    {
+      "url": "/news/mianserin/",
+      "title": "Notizie su Mianserin",
+      "count": 1
+    },
+    {
+      "url": "/news/neurotic-disorder/",
+      "title": "Notizie su nevrosi (neurotic disorder)",
+      "count": 1
     }
   ],
   "/drugs/miconazole/": [
@@ -1080,7 +1150,7 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Notizie su Moxifloxacin",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
@@ -1090,7 +1160,7 @@
     {
       "url": "/news/pneumonia/",
       "title": "Notizie su broncopolmonite (pneumonia)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/moxonidine/": [
@@ -1185,6 +1255,30 @@
       "url": "/news/diabetic-retinopathy/",
       "title": "Notizie su retinopatia diabetica (diabetic retinopathy)",
       "count": 4
+    }
+  ],
+  "/drugs/phenobarbital/": [
+    {
+      "url": "/news/phenobarbital/",
+      "title": "Notizie su Phenobarbital",
+      "count": 1
+    },
+    {
+      "url": "/news/trigeminal-neuralgia/",
+      "title": "Notizie su nevralgia del trigemino (trigeminal neuralgia)",
+      "count": 1
+    }
+  ],
+  "/drugs/phenytoin/": [
+    {
+      "url": "/news/phenytoin/",
+      "title": "Notizie su Phenytoin",
+      "count": 1
+    },
+    {
+      "url": "/news/trigeminal-neuralgia/",
+      "title": "Notizie su nevralgia del trigemino (trigeminal neuralgia)",
+      "count": 1
     }
   ],
   "/drugs/pibrentasvir/": [
@@ -1284,6 +1378,18 @@
       "count": 20
     }
   ],
+  "/drugs/primidone/": [
+    {
+      "url": "/news/primidone/",
+      "title": "Notizie su Primidone",
+      "count": 1
+    },
+    {
+      "url": "/news/trigeminal-neuralgia/",
+      "title": "Notizie su nevralgia del trigemino (trigeminal neuralgia)",
+      "count": 1
+    }
+  ],
   "/drugs/procarbazine/": [
     {
       "url": "/news/procarbazine/",
@@ -1292,7 +1398,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su cancro (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     },
     {
@@ -1329,6 +1435,11 @@
     {
       "url": "/news/reboxetine/",
       "title": "Notizie su Reboxetine",
+      "count": 2
+    },
+    {
+      "url": "/news/neurotic-disorder/",
+      "title": "Notizie su nevrosi (neurotic disorder)",
       "count": 1
     },
     {
@@ -1345,7 +1456,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su cancro (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     }
   ],
@@ -1397,6 +1508,18 @@
       "count": 2
     }
   ],
+  "/drugs/rivastigmine/": [
+    {
+      "url": "/news/rivastigmine/",
+      "title": "Notizie su Rivastigmine",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Notizie su glaucoma",
+      "count": 1
+    }
+  ],
   "/drugs/ropinirole/": [
     {
       "url": "/news/ropinirole/",
@@ -1429,6 +1552,18 @@
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
       "count": 7
+    }
+  ],
+  "/drugs/roxadustat/": [
+    {
+      "url": "/news/roxadustat/",
+      "title": "Notizie su Roxadustat",
+      "count": 1
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "Notizie su occhio secco (dry eye syndrome)",
+      "count": 1
     }
   ],
   "/drugs/roxithromycin/": [
@@ -1629,6 +1764,18 @@
       "count": 20
     }
   ],
+  "/drugs/tobramycin/": [
+    {
+      "url": "/news/tobramycin/",
+      "title": "Notizie su Tobramycin",
+      "count": 1
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "Notizie su orecchio del nuotatore (otitis externa)",
+      "count": 1
+    }
+  ],
   "/drugs/tolcapone/": [
     {
       "url": "/news/tolcapone/",
@@ -1710,12 +1857,12 @@
     {
       "url": "/news/valsartan/",
       "title": "Notizie su Valsartan",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/hypertension/",
       "title": "Notizie su ipertensione (hypertension)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/vancomycin/": [
@@ -1751,12 +1898,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Notizie su Vildagliptin",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/vinorelbine/": [
@@ -1767,8 +1914,20 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su cancro (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
+    }
+  ],
+  "/drugs/vortioxetine/": [
+    {
+      "url": "/news/vortioxetine/",
+      "title": "Notizie su Vortioxetine",
+      "count": 1
+    },
+    {
+      "url": "/news/neurotic-disorder/",
+      "title": "Notizie su nevrosi (neurotic disorder)",
+      "count": 1
     }
   ],
   "/drugs/voxilaprevir/": [

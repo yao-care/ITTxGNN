@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Vildagliptin?">
-<strong>Vildagliptin</strong> conta attualmente <strong>8 notizie</strong> e 9 indicazioni previste.
+<strong>Vildagliptin</strong> conta attualmente <strong>9 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Vildagliptin con le 
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (8)
+## Notizie correlate (9)
 
 ### [Dosaggio metformina (09/12/2026) | Forum Diabete | Il Medico Risponde - Corriere della Sera](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdVVlVDNKdmpGMWtZMG1jcWVTbDZ0NzVDZTUtTW5YaHQ3cXpXSFRqR05YbWZ0eU4yeldzOVZNVTR0VTFpeG1hZmtzbzkwaUhrNEIwanlpSWJSd3RuMHByMzBpbWpJQm9ZVk52bFF5RTFsVmhXa1RkWElxNzZlSjNMVVg5Y1NIZ214eUc4RjM3cnhMZGM?oc=5)
 
@@ -60,6 +60,16 @@ Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMikwFBVV95cU
 <span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
 
 Fonte: [The Wom Healthy](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWYtN1JBS09ZbVBTTU9MQ1Q3RXhHZUcwZDU5MmpPOU14d1hXYWRTUmJEY2xIdXJBdURDS0Q5OFl5MmZzZ05QblJCN0drUU5vN1kyQ2VjekQzYzNnZDBRWGFLUFloTm91VW5WLVRjS0g5QzI1ZlB1ZkhRMzl6cGdmS3dmemZzb1pkeWIwVmtNS2ZxaHVwQWV0MEVuY0VBU0dtbGY0?oc=5)
+
+---
+
+### [Diabete, come proteggere reni e cuore attraverso la prevenzione](https://news.google.com/rss/articles/CBMiswFBVV95cUxOXzBnbWduOHVUanVCME9EUkEyV3NfbnlQMmpBNzc0YTlNa2lCZEJ2bmgwcnZ6NnVVT2xLNTZnenhLQmlwT21TV0VRZ1p5aGhMTmY0dXl4Rks4VTU4RHUtaUtSSUlrQjdKcHRkblJkLXdfaUhlNDRVTWo1X21fM3pXWXVXV2c0Q0E5emRhc3hjNkx3MXpNZ2trRlh4aG9iWTlzNk1Cb1hENzloM0ZVUGltY0hncw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiswFBVV95cUxOXzBnbWduOHVUanVCME9EUkEyV3NfbnlQMmpBNzc0YTlNa2lCZEJ2bmgwcnZ6NnVVT2xLNTZnenhLQmlwT21TV0VRZ1p5aGhMTmY0dXl4Rks4VTU4RHUtaUtSSUlrQjdKcHRkblJkLXdfaUhlNDRVTWo1X21fM3pXWXVXV2c0Q0E5emRhc3hjNkx3MXpNZ2trRlh4aG9iWTlzNk1Cb1hENzloM0ZVUGltY0hncw?oc=5)
 
 ---
 

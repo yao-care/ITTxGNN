@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Reboxetine. 7 indicazioni previste."
 permalink: /news/reboxetine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Notizie su Reboxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Reboxetine?">
-<strong>Reboxetine</strong> conta attualmente <strong>1 notizie</strong> e 7 indicazioni previste.
+<strong>Reboxetine</strong> conta attualmente <strong>2 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Questa pagina combina le indicazioni previste dall’IA per Reboxetine con le ul
 <li>agoraphobia</li>
 <li>Sindrome di Ohdo e varianti (Ohdo syndrome and variants)</li>
 <li>blepharophimosis - intellectual disability syndrome, Ohdo type</li>
-<li>neurotic disorder</li>
+<li class="indication-matched">neurotic disorder<span class="indication-tag">📰 nevrosi</span></li>
 <li>Keppen-Lubinsky syndrome</li>
 <li>ligneous conjunctivitis</li>
 </ul></li>
@@ -39,7 +39,17 @@ Questa pagina combina le indicazioni previste dall’IA per Reboxetine con le ul
 <p><a href="{{ '/drugs/reboxetine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (2)
+
+### [Opinione - Le nevrosi del ciclista - BDC Mag](https://news.google.com/rss/articles/CBMigAFBVV95cUxPYklqTnNINmtrd2Iyck54OTFHNS1iTDl6TW5KOTlXTVNJcHlfTExCOTRrOElPMlBVcGlXR0FIQzVMUDRsYWxJWEhkbkVER19FYnJJTkc5T2ZOaklUNm1MNjJadkwya25aYTM2UVNZY3h3TmdaNHMyNUJwa01RVkZYbA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">nevrosi</span>
+
+<span class="news-basis">Collegamento: “nevrosi” → indicazione prevista «neurotic disorder» (L5)</span>
+
+Fonte: [BDC Mag](https://news.google.com/rss/articles/CBMigAFBVV95cUxPYklqTnNINmtrd2Iyck54OTFHNS1iTDl6TW5KOTlXTVNJcHlfTExCOTRrOElPMlBVcGlXR0FIQzVMUDRsYWxJWEhkbkVER19FYnJJTkc5T2ZOaklUNm1MNjJadkwya25aYTM2UVNZY3h3TmdaNHMyNUJwa01RVkZYbA?oc=5)
+
+---
 
 ### [Insonnia, il rischio di depressione raddoppia: perché le donne devono fare più attenzione](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSGtXQWNYZWNsVDJWUW5WYnBJdnVick1ScFpwSjgtY1U5UURIRmZ3NmJrZjlsRlU3WDdKRFM1Z0FaSUFqamdPX3E3WUJIajE3N3BCakI5MjB6RzZybUZXekRGTHNyMm5TN1QxQXFSRzhYWTFBaUpGUFBxN081TjlrWmd2TnUzOGVkR1Uwaks2dktidXdPeEFRVGtMYWtKSUdWdU9OdkY2Rmt6TDhQZTNFUm1ZS1NIWEJFS0NzUVpzVnFDWDJtVGxhV0NFcUdCWWJ6UUJ6RA?oc=5)
 

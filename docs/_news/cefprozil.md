@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cefprozil?">
-<strong>Cefprozil</strong> conta attualmente <strong>8 notizie</strong> e 10 indicazioni previste.
+<strong>Cefprozil</strong> conta attualmente <strong>9 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Cefprozil con le ult
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (8)
+## Notizie correlate (9)
 
 ### [Ornella Muti rompe il silenzio: Costole rotte e broncopolmonite, perché ho detto basta? - Everyeye Serie TV](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObXVpR1N2ZFBVRGdRb0xRQ1ppcmJrRHAtM3NaYllHbl9GMHRoTVpVUERVLVV2TXVzVDQ4S0ZDZzNkV2UyRk1ua2sweDVpaE92eVlZcndYOFExYnNXM0p1WXBUcGZsRlI0NENHM2k0NlgxSEhGeTVmM0UzU3hLMmpkVFpMWi1mYm1iN1ZELUkyUWFNaHFma3ZBT214eWItZW9mTEw2TzNhM04xMVVfUElPWTR1MzQ3Y2dN?oc=5)
 
@@ -61,6 +61,16 @@ Fonte: [Everyeye Serie TV](https://news.google.com/rss/articles/CBMiuAFBVV95cUxO
 <span class="news-basis">Collegamento: “broncopolmonite” → indicazione prevista «polmonite (pneumonia)» (L5)</span>
 
 Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQnp3NUZicVdSanZYbVpDU2RFN2dfaFRqNEhBNGhGdE12TGlXdmVRbXZIdVl2dUxlNTFacmxYYXFUajlCUW1LcXhOazE5ZWFiUG5FWDJtNFBCN0ZiSFYxLVpxMlVqdVFxcllpMXNUUjJiMVV3Skk1OUlwTEp3ZjFXaTU0XzQyS09BWG1lV2ktZl9PU1J0dEFDUmgweFdIU0JQT0JVa2JKb1FHOGlUeUJzbmpoZ3BwU0Q4OHpnV3VRNFdJdzZia3JHU0kzS2Q1SW94?oc=5) · [Tutto.TV](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNnJTcVVuN2k1WmNjTk0xNGFQR1hlZWtfa25oYnU0V0ctZXJCZDkxMWgyWnNXSnhVTnVlekpNQ1d6dEZoVEk2RUxnUHdiekVlbkFuN1M3NjZmUnhUMFk4Z05aVFRkVTlqVF9lRVhKa1F4Mlg4QlZqT0NsMGx4YlVRMzByQmtRWFJjOG9RUm1naW4?oc=5)
+
+---
+
+### [Bolsonaro lascia l’ospedale dopo 16 giorni di ricovero per ostruzione intestinale e polmonite](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMU40Sm5xR1RSaHZTMGZMMDRCeGdoQnFaTnBKQkJrOTlqdmRaanhzVkMxOFlYRjZOU1p5NE9EVVg5Q2lQeUtvTFZ5NHZSbjBRa085SWVtV0puTUh2RXY1eTEwdXpNV1V2ODAtTk5MNUdjdGdsYm02S3lDQjV1OXItX1RzQzUyUUlQaWJWZTJ2clM5cXprd0hKYkF2ZUZiM0NEVTBrZDVFV3lIXzFIaXFmd0NFYmZMU05ZRHdGY0gwSi00akF2VkxfWnRhdE9mMk5SRXRz0gHYAUFVX3lxTE96MHNha0hLb081SGwyYUhJTVZJcTFHS1FUd0I3VEFaQU1oUy1RSVhRSk83UjgzSllPdl9FbXY1d1NCMi1LaWt4TXBjY01Ka2g4ZXoxYzRUYk8xQWpVOVJRRXZwamdqTk0wS09UVkNVUFV4Sl9WYnVZNC1YaDlqMkZ3ZW5BZ2F5c0ZWNDhKV2xGZnM1OWkzVFZaOEZRYWJLRUJCTUVCWTdTaG5Edkd2blh6bUZyV2pqSVZ5aGNKVWlxMHduVjhNSjVXaGNFSm1GeG9rUXpDRTRPSw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ostruzione intestinale</span> <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione prevista «polmonite (pneumonia)» (L5)</span>
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMU40Sm5xR1RSaHZTMGZMMDRCeGdoQnFaTnBKQkJrOTlqdmRaanhzVkMxOFlYRjZOU1p5NE9EVVg5Q2lQeUtvTFZ5NHZSbjBRa085SWVtV0puTUh2RXY1eTEwdXpNV1V2ODAtTk5MNUdjdGdsYm02S3lDQjV1OXItX1RzQzUyUUlQaWJWZTJ2clM5cXprd0hKYkF2ZUZiM0NEVTBrZDVFV3lIXzFIaXFmd0NFYmZMU05ZRHdGY0gwSi00akF2VkxfWnRhdE9mMk5SRXRz0gHYAUFVX3lxTE96MHNha0hLb081SGwyYUhJTVZJcTFHS1FUd0I3VEFaQU1oUy1RSVhRSk83UjgzSllPdl9FbXY1d1NCMi1LaWt4TXBjY01Ka2g4ZXoxYzRUYk8xQWpVOVJRRXZwamdqTk0wS09UVkNVUFV4Sl9WYnVZNC1YaDlqMkZ3ZW5BZ2F5c0ZWNDhKV2xGZnM1OWkzVFZaOEZRYWJLRUJCTUVCWTdTaG5Edkd2blh6bUZyV2pqSVZ5aGNKVWlxMHduVjhNSjVXaGNFSm1GeG9rUXpDRTRPSw?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Moxifloxacin?">
-<strong>Moxifloxacin</strong> conta attualmente <strong>19 notizie</strong> e 9 indicazioni previste.
+<strong>Moxifloxacin</strong> conta attualmente <strong>20 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Moxifloxacin con le 
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (19)
+## Notizie correlate (20)
 
 ### [Ornella Muti rompe il silenzio: Costole rotte e broncopolmonite, perché ho detto basta? - Everyeye Serie TV](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObXVpR1N2ZFBVRGdRb0xRQ1ppcmJrRHAtM3NaYllHbl9GMHRoTVpVUERVLVV2TXVzVDQ4S0ZDZzNkV2UyRk1ua2sweDVpaE92eVlZcndYOFExYnNXM0p1WXBUcGZsRlI0NENHM2k0NlgxSEhGeTVmM0UzU3hLMmpkVFpMWi1mYm1iN1ZELUkyUWFNaHFma3ZBT214eWItZW9mTEw2TzNhM04xMVVfUElPWTR1MzQ3Y2dN?oc=5)
 
@@ -90,6 +90,16 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi0AFBVV95cUx
 <span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
 
 Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOU28xZ0lmVW9EZGEzODNiLTFJZFJQVWFhM3p6NDloZWVFMGtqeGdLeTktMFFrN09kczZWckVpLWc0T25FZE81cUlLSWhqTFA1N2YxNnI2MS1fMDVEYVoxR2gwSFZNazNjcEsxUzBzTDVlNS1ldkZ4VzZNS19SZmpCeUVGa1MwVjhLUmlodVdMNVQ4OHFrbUVlZWRucktCc1JzOW1INlp4TFBQd2pvTVBXZ1ZWUFpuZnpCMDlZLWQzNXBEU2ZkdTRRelVOLUpYSVVFb0VqZmxuX3NGTS1BNVZDZExWUjZlWExERFJXMXhZdW8yVXlPcEJwVFhwdUdIdk3SAYQCQVVfeXFMUHNkek56RU1WMmM3cTZyUmk3Rk1XdkhncHhJZXo1NkswUHhpcTlfNVJtWjk3WERyZ2hjQ0RERFNvMjlxaWxLcWhTaXJFVV9pRVgxcWpqVmtuVEdVXzlaNGFwdkxvZGxneVB3N1FOdldJUHBQdWhmQWJZMk1jZzZXM21XZlhCSUpFLVlkOVRIRWZSWUxfY1ZsaHhXTG1Ja1hJRDllRlRuOUJzMWZwN2t1aElTWUt1RldYSHhNY3U3RlNVVTB1SVJQUENBLWtDSEE1ZG5rLTQ1UEtJRUE3Qkw3VEpmbVN6MzQtenBHdU1EejFJZ2dPQ1ZReXd5dlhiUHBsLThGSzc?oc=5)
+
+---
+
+### [Bolsonaro lascia l’ospedale dopo 16 giorni di ricovero per ostruzione intestinale e polmonite](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMU40Sm5xR1RSaHZTMGZMMDRCeGdoQnFaTnBKQkJrOTlqdmRaanhzVkMxOFlYRjZOU1p5NE9EVVg5Q2lQeUtvTFZ5NHZSbjBRa085SWVtV0puTUh2RXY1eTEwdXpNV1V2ODAtTk5MNUdjdGdsYm02S3lDQjV1OXItX1RzQzUyUUlQaWJWZTJ2clM5cXprd0hKYkF2ZUZiM0NEVTBrZDVFV3lIXzFIaXFmd0NFYmZMU05ZRHdGY0gwSi00akF2VkxfWnRhdE9mMk5SRXRz0gHYAUFVX3lxTE96MHNha0hLb081SGwyYUhJTVZJcTFHS1FUd0I3VEFaQU1oUy1RSVhRSk83UjgzSllPdl9FbXY1d1NCMi1LaWt4TXBjY01Ka2g4ZXoxYzRUYk8xQWpVOVJRRXZwamdqTk0wS09UVkNVUFV4Sl9WYnVZNC1YaDlqMkZ3ZW5BZ2F5c0ZWNDhKV2xGZnM1OWkzVFZaOEZRYWJLRUJCTUVCWTdTaG5Edkd2blh6bUZyV2pqSVZ5aGNKVWlxMHduVjhNSjVXaGNFSm1GeG9rUXpDRTRPSw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ostruzione intestinale</span> <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMU40Sm5xR1RSaHZTMGZMMDRCeGdoQnFaTnBKQkJrOTlqdmRaanhzVkMxOFlYRjZOU1p5NE9EVVg5Q2lQeUtvTFZ5NHZSbjBRa085SWVtV0puTUh2RXY1eTEwdXpNV1V2ODAtTk5MNUdjdGdsYm02S3lDQjV1OXItX1RzQzUyUUlQaWJWZTJ2clM5cXprd0hKYkF2ZUZiM0NEVTBrZDVFV3lIXzFIaXFmd0NFYmZMU05ZRHdGY0gwSi00akF2VkxfWnRhdE9mMk5SRXRz0gHYAUFVX3lxTE96MHNha0hLb081SGwyYUhJTVZJcTFHS1FUd0I3VEFaQU1oUy1RSVhRSk83UjgzSllPdl9FbXY1d1NCMi1LaWt4TXBjY01Ka2g4ZXoxYzRUYk8xQWpVOVJRRXZwamdqTk0wS09UVkNVUFV4Sl9WYnVZNC1YaDlqMkZ3ZW5BZ2F5c0ZWNDhKV2xGZnM1OWkzVFZaOEZRYWJLRUJCTUVCWTdTaG5Edkd2blh6bUZyV2pqSVZ5aGNKVWlxMHduVjhNSjVXaGNFSm1GeG9rUXpDRTRPSw?oc=5)
 
 ---
 

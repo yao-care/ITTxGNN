@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Acetazolamide?">
-<strong>Acetazolamide</strong> conta attualmente <strong>3 notizie</strong> e 10 indicazioni previste.
+<strong>Acetazolamide</strong> conta attualmente <strong>4 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Questa pagina combina le indicazioni previste dall’IA per Acetazolamide con le
 <li>distal myopathy, Tateyama type</li>
 <li>cirrhotic cardiomyopathy</li>
 <li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 cardiomiopatie</span></li>
-<li>intestinal obstruction</li>
+<li class="indication-matched">intestinal obstruction<span class="indication-tag">📰 ostruzione intestinale</span></li>
 <li>glycogen storage disease due to acid maltase deficiency, late-onset</li>
 <li>unclassified intestinal pseudoobstruction</li>
 </ul></li>
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Acetazolamide con le
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (3)
+## Notizie correlate (4)
 
 ### [Le variazioni del battito sintomo della cardiomiopatia - Federazione Nazionale degli Ordini dei Biologi](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWWhPcVpvdG1qZzc2TU1DSWxnWWdrdWxOdU9XU1ZsdExjQ3dTbVhpa3ZFQ1E3aGp0WEFiTkZiWEowOG9FaURndUdIby1TRFAwSjJYTnU2eGdrRURxWDBfUWI1RnBVbmg2V3g1S1Q1NDRhaWRhdW40R00wakdYTy1uaUV2TTFfYnN4QWsyLWM0bw?oc=5)
 
@@ -51,6 +51,16 @@ Questa pagina combina le indicazioni previste dall’IA per Acetazolamide con le
 <span class="news-basis">Collegamento: “cardiomiopatia” → indicazione prevista «cardiomyopathy» (L5)</span>
 
 Fonte: [Federazione Nazionale degli Ordini dei Biologi](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWWhPcVpvdG1qZzc2TU1DSWxnWWdrdWxOdU9XU1ZsdExjQ3dTbVhpa3ZFQ1E3aGp0WEFiTkZiWEowOG9FaURndUdIby1TRFAwSjJYTnU2eGdrRURxWDBfUWI1RnBVbmg2V3g1S1Q1NDRhaWRhdW40R00wakdYTy1uaUV2TTFfYnN4QWsyLWM0bw?oc=5)
+
+---
+
+### [Bolsonaro lascia l’ospedale dopo 16 giorni di ricovero per ostruzione intestinale e polmonite](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMU40Sm5xR1RSaHZTMGZMMDRCeGdoQnFaTnBKQkJrOTlqdmRaanhzVkMxOFlYRjZOU1p5NE9EVVg5Q2lQeUtvTFZ5NHZSbjBRa085SWVtV0puTUh2RXY1eTEwdXpNV1V2ODAtTk5MNUdjdGdsYm02S3lDQjV1OXItX1RzQzUyUUlQaWJWZTJ2clM5cXprd0hKYkF2ZUZiM0NEVTBrZDVFV3lIXzFIaXFmd0NFYmZMU05ZRHdGY0gwSi00akF2VkxfWnRhdE9mMk5SRXRz0gHYAUFVX3lxTE96MHNha0hLb081SGwyYUhJTVZJcTFHS1FUd0I3VEFaQU1oUy1RSVhRSk83UjgzSllPdl9FbXY1d1NCMi1LaWt4TXBjY01Ka2g4ZXoxYzRUYk8xQWpVOVJRRXZwamdqTk0wS09UVkNVUFV4Sl9WYnVZNC1YaDlqMkZ3ZW5BZ2F5c0ZWNDhKV2xGZnM1OWkzVFZaOEZRYWJLRUJCTUVCWTdTaG5Edkd2blh6bUZyV2pqSVZ5aGNKVWlxMHduVjhNSjVXaGNFSm1GeG9rUXpDRTRPSw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ostruzione intestinale</span> <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “ostruzione intestinale” → indicazione prevista «intestinal obstruction» (L5)</span>
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMU40Sm5xR1RSaHZTMGZMMDRCeGdoQnFaTnBKQkJrOTlqdmRaanhzVkMxOFlYRjZOU1p5NE9EVVg5Q2lQeUtvTFZ5NHZSbjBRa085SWVtV0puTUh2RXY1eTEwdXpNV1V2ODAtTk5MNUdjdGdsYm02S3lDQjV1OXItX1RzQzUyUUlQaWJWZTJ2clM5cXprd0hKYkF2ZUZiM0NEVTBrZDVFV3lIXzFIaXFmd0NFYmZMU05ZRHdGY0gwSi00akF2VkxfWnRhdE9mMk5SRXRz0gHYAUFVX3lxTE96MHNha0hLb081SGwyYUhJTVZJcTFHS1FUd0I3VEFaQU1oUy1RSVhRSk83UjgzSllPdl9FbXY1d1NCMi1LaWt4TXBjY01Ka2g4ZXoxYzRUYk8xQWpVOVJRRXZwamdqTk0wS09UVkNVUFV4Sl9WYnVZNC1YaDlqMkZ3ZW5BZ2F5c0ZWNDhKV2xGZnM1OWkzVFZaOEZRYWJLRUJCTUVCWTdTaG5Edkd2blh6bUZyV2pqSVZ5aGNKVWlxMHduVjhNSjVXaGNFSm1GeG9rUXpDRTRPSw?oc=5)
 
 ---
 

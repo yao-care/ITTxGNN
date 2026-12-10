@@ -1,16 +1,92 @@
 ---
-layout: id_redirect
-permalink: /news/rivastigmine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Notizie su Rivastigmine"
+parent: Notizie sulla salute
 nav_exclude: true
+description: "Notizie sulla salute relative a Rivastigmine. 1 indicazioni previste."
+permalink: /news/rivastigmine/
+last_modified_at: 2026-12-10
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/rivastigmine/">
-<meta http-equiv="refresh" content="0; url=/drugs/rivastigmine/">
-<script>location="/drugs/rivastigmine/"</script>
-<a href="/drugs/rivastigmine/">/drugs/rivastigmine/</a>
-</html>
+
+# Notizie su Rivastigmine
+
+[← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Quali notizie riguardano Rivastigmine?">
+<strong>Rivastigmine</strong> conta attualmente <strong>1 notizie</strong> e 1 indicazioni previste.
+</p>
+
+<div class="key-takeaway">
+Questa pagina combina le indicazioni previste dall’IA per Rivastigmine con le ultime notizie sulla salute. Le indicazioni evidenziate in arancione sono state oggetto di notizie recenti.
+</div>
+
+<div class="drug-info-card">
+<strong>Informazioni sul farmaco</strong>
+<ul>
+<li><strong>Livello di evidenza</strong>: L5</li>
+<li><strong>Indicazioni previste (1)</strong>:<ul>
+<li class="indication-matched">glaucoma<span class="indication-tag">📰 glaucoma</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
+</div>
+
+## Notizie correlate (1)
+
+### [Glaucoma: un test sulla saliva può stimare il rischio genetico?](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQkNKVXhVNnNmMERiUEhhTGdkZGFEWTZZdkRzdGtIM1JtMDhvRFFxcE5JOGl1MDB6QWxtQkdMbWNYbkF6VkZaMTUwejdfeG5SV3RqT1E0aTNlc2xZVlJFNmIxMl9ZY3YySUZlS01xZWNnZ0hFVFdTR3FBVG9qOGZ1a1lRMkZZeU1sOUFPeEM0TU9OSUdGOC1uU0dDVmw1OFVETXhZ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Collegamento: “glaucoma” → indicazione prevista «glaucoma» (L5)</span>
+
+Fonte: [Medicitalia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQkNKVXhVNnNmMERiUEhhTGdkZGFEWTZZdkRzdGtIM1JtMDhvRFFxcE5JOGl1MDB6QWxtQkdMbWNYbkF6VkZaMTUwejdfeG5SV3RqT1E0aTNlc2xZVlJFNmIxMl9ZY3YySUZlS01xZWNnZ0hFVFdTR3FBVG9qOGZ1a1lRMkZZeU1sOUFPeEM0TU9OSUdGOC1uU0dDVmw1OFVETXhZ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Avvertenza</strong>: Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

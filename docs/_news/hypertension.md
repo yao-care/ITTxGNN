@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su ipertensione (hypertension)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su ipertensione (hypertension). 12 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su ipertensione (hypertension). 14 notizie, 1 farmaci correlati."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Notizie su ipertensione (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano ipertensione (hypertension)?">
-<strong>ipertensione (hypertension)</strong> conta attualmente <strong>12 notizie</strong> e 1 farmaci correlati.
+<strong>ipertensione (hypertension)</strong> conta attualmente <strong>14 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ipertension
 </ul>
 </div>
 
-## Notizie correlate (12)
+## Notizie correlate (14)
+
+### [Farmaci per l’ipertensione: mattina o sera, qual è il momento migliore secondo la scienza? - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc2pyaGV0WF94dWRMN3B1clpPYzNyUlpJNlc1clBRcy1jVnlIWFBfb0luNUFmZ3Z1Rjc1NXk0X1VDTWQyQl9kN3dlNTI2VnBhQXR6aWlDeXdEc3RFNTBDNjhXeUtBSEVpMmp2ZVJvN3dLV1NVU2pKdHVzbmFpQXFzbUZidUNtLUN5U25LMnlPeUVoX0Zva2UtdWgtZkxtaFlYSHZKbUtOSGs2aTNCODhEZjNVMk05VFBZZ2VLNklGS1pUUUhVcE9tOFlZOTlaUWx2?oc=5)
+
+2026-12-10
+
+Fonte: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc2pyaGV0WF94dWRMN3B1clpPYzNyUlpJNlc1clBRcy1jVnlIWFBfb0luNUFmZ3Z1Rjc1NXk0X1VDTWQyQl9kN3dlNTI2VnBhQXR6aWlDeXdEc3RFNTBDNjhXeUtBSEVpMmp2ZVJvN3dLV1NVU2pKdHVzbmFpQXFzbUZidUNtLUN5U25LMnlPeUVoX0Zva2UtdWgtZkxtaFlYSHZKbUtOSGs2aTNCODhEZjNVMk05VFBZZ2VLNklGS1pUUUhVcE9tOFlZOTlaUWx2?oc=5)
+
+---
+
+### [Per coloro che sono stati recentemente curati per l'ipertensione, gli esperti raccomandano di iniziare questa dieta.](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmdSc25uT2c4RjU4N3BXOEJTNGpCckQzaW5ZYUUtVWlZcHBkd21wSUJxdTRGRmRLZTViQW1TTjdVUmFDMnZ0T3dNZkJXYldqbi1OQXRwTl82enYzeU5zVy1aUGQtS0VnenlhRjdmVHdvU1lPNFl3RUNwTWtZbWtjRENQeTNfMk9hT1JGd0hCdFk0c09HTWxiNGZEZUE?oc=5)
+
+2026-12-10
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmdSc25uT2c4RjU4N3BXOEJTNGpCckQzaW5ZYUUtVWlZcHBkd21wSUJxdTRGRmRLZTViQW1TTjdVUmFDMnZ0T3dNZkJXYldqbi1OQXRwTl82enYzeU5zVy1aUGQtS0VnenlhRjdmVHdvU1lPNFl3RUNwTWtZbWtjRENQeTNfMk9hT1JGd0hCdFk0c09HTWxiNGZEZUE?oc=5)
+
+---
 
 ### [Ipertensione arteriosa polmonare il cardiologo | Non considerate normale una mancanza di fiato inspiegabile - Zazoom Social News](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdGJOUTRNZXVGVndQV2Rqak1jTlNZd21zSi00M19xVDJrZS1heDdDQjVDRUk4TndmTGdvcUFQR3p0ZTNYdnA0SFhYTV9rYWVyeFhNT3NkY0lFR0d6OHpLaURLWGM3V1dxZnVsLVJxQmkxT2lHLVR2ZV9tZW5WRDBmMEtma0lSZjJGU3JONnI4a0Vka2gzOHdMU0hnbG5KbjJGOHp4aG5JVnFQa1N6UWhlTzFrRXA0bGo1ZGxFejFCbVF0eTZTTXRWSGNGUlhZRkRWNXNBMGJwWEdsUmZXTEQxQXNR?oc=5)
 
