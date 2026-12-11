@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Vildagliptin. 9 indicazioni previste."
 permalink: /news/vildagliptin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Notizie su Vildagliptin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Vildagliptin?">
-<strong>Vildagliptin</strong> conta attualmente <strong>9 notizie</strong> e 9 indicazioni previste.
+<strong>Vildagliptin</strong> conta attualmente <strong>11 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Questa pagina combina le indicazioni previste dall’IA per Vildagliptin con le 
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (9)
+## Notizie correlate (11)
+
+### [Novo Nordisk punta sul Regno Unito e investe oltre 200 mln di sterline per la ricerca su obesità e diabete - Fortune Italia](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYW9OR3V3MC1ZMHUzWTdMaURaQlJPeFhoUHYwdWtJSzUwQXZYUkhsVUN3OTZoanItbzdmQWFXdnBzcVdYSmNwc2x2VVRkRW5vNWlpNU9vOEVFNmVPZnp2c0ZxZmo4WmtCQml3eE03Tjc2MG9NRkRzZnFRQXZRWmxMT1BhYnZ5SVpsNTNEQ3pQR1A5dTRUTVJsTk5ZMVNIUFJ5dHFzNEUwV2Z3YVJVNUJCb3JPVzlmLTZIQnJfa1p0N2RiQzJUbzBTcjNDWnNyRnhFcDB1UV9HZG50TEJndWc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Fortune Italia](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYW9OR3V3MC1ZMHUzWTdMaURaQlJPeFhoUHYwdWtJSzUwQXZYUkhsVUN3OTZoanItbzdmQWFXdnBzcVdYSmNwc2x2VVRkRW5vNWlpNU9vOEVFNmVPZnp2c0ZxZmo4WmtCQml3eE03Tjc2MG9NRkRzZnFRQXZRWmxMT1BhYnZ5SVpsNTNEQ3pQR1A5dTRUTVJsTk5ZMVNIUFJ5dHFzNEUwV2Z3YVJVNUJCb3JPVzlmLTZIQnJfa1p0N2RiQzJUbzBTcjNDWnNyRnhFcDB1UV9HZG50TEJndWc?oc=5)
+
+---
+
+### [Diabete, quanto pesa sulle casse dello Stato e perché servono cure più efficaci](https://news.google.com/rss/articles/CBMidEFVX3lxTE1CYnI0dlYxTkoxRndGRGJKOHZPeV9Hel9XQXFNY241NGJsMWppVHFDeVFvWVg4Tm4yWGlSekZuUUQzUXNnQWZ2X2FMNXNfQWV3SF9iblZqRXZBUW9EWnNBLTFiSEV0LUtkbVptRzY0NFN2eHRn0gF6QVVfeXFMTnljV3EyQXlHUkt0QW5KRmc0Z3hxdDc0RE1xMEVNSTVUYUNtaHVOQ0lfbkZXVVNHQ2pTeHhlN2hqT2R3aFROeHpqOGhYeXFjS1dBOUZVUVcycWxIQ2NKd1ppQkxwcFRnVVlNLTg1MXBWc3dxRU9jWEJNYlE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [QuiFinanza](https://news.google.com/rss/articles/CBMidEFVX3lxTE1CYnI0dlYxTkoxRndGRGJKOHZPeV9Hel9XQXFNY241NGJsMWppVHFDeVFvWVg4Tm4yWGlSekZuUUQzUXNnQWZ2X2FMNXNfQWV3SF9iblZqRXZBUW9EWnNBLTFiSEV0LUtkbVptRzY0NFN2eHRn0gF6QVVfeXFMTnljV3EyQXlHUkt0QW5KRmc0Z3hxdDc0RE1xMEVNSTVUYUNtaHVOQ0lfbkZXVVNHQ2pTeHhlN2hqT2R3aFROeHpqOGhYeXFjS1dBOUZVUVcycWxIQ2NKd1ppQkxwcFRnVVlNLTg1MXBWc3dxRU9jWEJNYlE?oc=5)
+
+---
 
 ### [Dosaggio metformina (09/12/2026) | Forum Diabete | Il Medico Risponde - Corriere della Sera](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdVVlVDNKdmpGMWtZMG1jcWVTbDZ0NzVDZTUtTW5YaHQ3cXpXSFRqR05YbWZ0eU4yeldzOVZNVTR0VTFpeG1hZmtzbzkwaUhrNEIwanlpSWJSd3RuMHByMzBpbWpJQm9ZVk52bFF5RTFsVmhXa1RkWElxNzZlSjNMVVg5Y1NIZ214eUc4RjM3cnhMZGM?oc=5)
 

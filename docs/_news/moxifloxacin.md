@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Moxifloxacin. 9 indicazioni previste."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Notizie su Moxifloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Moxifloxacin?">
-<strong>Moxifloxacin</strong> conta attualmente <strong>20 notizie</strong> e 9 indicazioni previste.
+<strong>Moxifloxacin</strong> conta attualmente <strong>22 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Questa pagina combina le indicazioni previste dall’IA per Moxifloxacin con le 
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (20)
+## Notizie correlate (22)
+
+### [Ho vinto una scommessa con il sindaco di Mosca ingurgitando 23 shot di vodka Poi sono finito a rotolarmi nudo nella neve facendo sesso con David Mi è costato una polmonite con tre mesi di ricovero | così Guillermo Mariotto - Zazoom Social News](https://news.google.com/rss/articles/CBMizwJBVV95cUxQSVZEMzVXUi1PbFo3QWV5RTNVLXdjZG5iSFk5cl9tOXhhTVBsTEIxWXVxTDhqN3RwdElYRUVsek9Ob0Ntd2Z4Yzc4aHJ1R0lMb25uQWlsNjF2SmpqTlZwbWhCb242Z1k4Yno3NkpoZDAwOEdPYk1vdVE2UGFZNmZyRVdzdk92VEF5NXpYSEZMcTMxQlBVODhrSUFTZnc4S19rQVo1T0pWaXhKSWR1emxiZV9CMlVJQWE0M2pkeVNjR2RTaHB2OFZQU25SN25mUGh4QnhSOWpMZjQ1N1c1c2x2amFOWmh3blZGdnY4Q1QtTmktUnFTeGluMlFUTFBNbzdfWjM1V0hUcHE3N3Z2ZVNma2dhTGw5STNwampkNkRmTTRQMlU5d3VlbmFBNUlaZzIwb0g3MmZScTZLWHlPRmJtQzF6RXUwa3k0bHB1aVFuZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMizwJBVV95cUxQSVZEMzVXUi1PbFo3QWV5RTNVLXdjZG5iSFk5cl9tOXhhTVBsTEIxWXVxTDhqN3RwdElYRUVsek9Ob0Ntd2Z4Yzc4aHJ1R0lMb25uQWlsNjF2SmpqTlZwbWhCb242Z1k4Yno3NkpoZDAwOEdPYk1vdVE2UGFZNmZyRVdzdk92VEF5NXpYSEZMcTMxQlBVODhrSUFTZnc4S19rQVo1T0pWaXhKSWR1emxiZV9CMlVJQWE0M2pkeVNjR2RTaHB2OFZQU25SN25mUGh4QnhSOWpMZjQ1N1c1c2x2amFOWmh3blZGdnY4Q1QtTmktUnFTeGluMlFUTFBNbzdfWjM1V0hUcHE3N3Z2ZVNma2dhTGw5STNwampkNkRmTTRQMlU5d3VlbmFBNUlaZzIwb0g3MmZScTZLWHlPRmJtQzF6RXUwa3k0bHB1aVFuZw?oc=5)
+
+---
+
+### [Sintomi da polmonite, 91enne viene dimessa con gli esami di un’altra paziente](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSzVINEdYbXRadnZ6aEZwbjk0RG4tbFhLOFY3VFF6eHN3YTNmU1Q4Z3NBZlVONmM4VU9RZlJPMURCRi1SQWRLanFZMTZIb3hUZFcyM2FleFZWdnY3dEt5QXlycEdfeFpXTGZUVWVSWjk1Y0g3WThjQkNwOS11NXo5NFAxZDNJUF81MGplVjFUSHJ3aGM4aU50XzR4YWFYaTdncGhvUWp0S0RvZVFqZFY1ZnJ6SzVtZHpN?oc=5)
+
+2026-12-11 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [LeccePrima](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSzVINEdYbXRadnZ6aEZwbjk0RG4tbFhLOFY3VFF6eHN3YTNmU1Q4Z3NBZlVONmM4VU9RZlJPMURCRi1SQWRLanFZMTZIb3hUZFcyM2FleFZWdnY3dEt5QXlycEdfeFpXTGZUVWVSWjk1Y0g3WThjQkNwOS11NXo5NFAxZDNJUF81MGplVjFUSHJ3aGM4aU50XzR4YWFYaTdncGhvUWp0S0RvZVFqZFY1ZnJ6SzVtZHpN?oc=5)
+
+---
 
 ### [Ornella Muti rompe il silenzio: Costole rotte e broncopolmonite, perché ho detto basta? - Everyeye Serie TV](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObXVpR1N2ZFBVRGdRb0xRQ1ppcmJrRHAtM3NaYllHbl9GMHRoTVpVUERVLVV2TXVzVDQ4S0ZDZzNkV2UyRk1ua2sweDVpaE92eVlZcndYOFExYnNXM0p1WXBUcGZsRlI0NENHM2k0NlgxSEhGeTVmM0UzU3hLMmpkVFpMWi1mYm1iN1ZELUkyUWFNaHFma3ZBT214eWItZW9mTEw2TzNhM04xMVVfUElPWTR1MzQ3Y2dN?oc=5)
 

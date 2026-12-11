@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Mercaptopurine. 8 indicazioni previste."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Notizie su Mercaptopurine
@@ -41,6 +41,16 @@ Questa pagina combina le indicazioni previste dall’IA per Mercaptopurine con l
 </div>
 
 ## Notizie correlate (50)
+
+### [Tumore al pancreas, l'assessore del Piemonte: "60 milioni all'anno per il farmaco Daraxonrasib, la salute viene prima del bilancio" - La Fedeltà](https://news.google.com/rss/articles/CBMiigJBVV95cUxNR1J4N2kweE1JZFA2SWRqUmRKNXdsdWxNQ0VFWVVQNkVyb29EQU41Mml6WmR4anZiVTd5XzZsU2hYY0Y2MlFUQmdsLTAyYmFsanJKeEhCNkVYZ2JaV0lnMmdoa21aMC1iN29LTzlfdEhjeUFBblpnM3kwdThId2w2RTZaLVpCX0Nyam9MNWZCRVh1dUtJaUtjNWNkSGtlZGZRcm1fdk5vR3dhbG8yTFVrQzdhMEc0TkpmZ01acl91RW9vcm9vSnpQZ2FFdmxuT0hYUGhjbGljaWRzVEkzdmR2RjNZWDV1UHpFOEtZRG93Q1B1NFZlR01lWFBuNnhMOWEyZE9TQllqbnFTdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [La Fedeltà](https://news.google.com/rss/articles/CBMiigJBVV95cUxNR1J4N2kweE1JZFA2SWRqUmRKNXdsdWxNQ0VFWVVQNkVyb29EQU41Mml6WmR4anZiVTd5XzZsU2hYY0Y2MlFUQmdsLTAyYmFsanJKeEhCNkVYZ2JaV0lnMmdoa21aMC1iN29LTzlfdEhjeUFBblpnM3kwdThId2w2RTZaLVpCX0Nyam9MNWZCRVh1dUtJaUtjNWNkSGtlZGZRcm1fdk5vR3dhbG8yTFVrQzdhMEc0TkpmZ01acl91RW9vcm9vSnpQZ2FFdmxuT0hYUGhjbGljaWRzVEkzdmR2RjNZWDV1UHpFOEtZRG93Q1B1NFZlR01lWFBuNnhMOWEyZE9TQllqbnFTdw?oc=5)
+
+---
 
 ### [Tumore al seno: dalla prevenzione alla cura, l'importanza di un percorso unico e integrato](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGpNeVo4enRzcS0ta0I4TG56Mkl5Y2Q5VVZTaWk5UzZVQS1mRUNoMmhDRGZBY1ppWnljYUM2dHhfc1lTajUyQlpyRU96Qi1uNFV3MGh2MkNha083NVVTUjV0dXhmZGdPMEtXQVNpZ1VZQXNxUGxBYkVhdVgxOHVfTFhNdjU5SnMw?oc=5)
 
@@ -529,16 +539,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWmxrT2M
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
 
 Fonte: [Giornale di Brescia](https://news.google.com/rss/articles/CBMitwFBVV95cUxObUVFUmFwLWRwVWNvMHRkQmpDci01QlQweHV1QjRfNnRyUllXeDlybEJxSXRjTmVlSjVRQ25sTV9UdmRlODU3ci1jODRHQlYtcFlDY2lFUENXSWxVcDFjX0ZzREFCUXB4VEJmNl9USUo4Q3ZFWHpWeG43WUpBQURTeUs2YXlTNGduMnRiS1d0ME9PWVpFZ3l0UWpBbjFnRFhMVlNFbW1zQlJNODlxelRCd3NNeU11ZW8?oc=5)
-
----
-
-### [Un giovane di Hanoi scopre di avere un cancro a causa di una macchia rosso-violacea sul dito.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLTZyckRTZnc3M3FrU3BIRkVMRXhJUFVkdklUd2Z1Y09mRnVrenBIdFlQZlR0dzE1Wjd6RTVrQnFrOW9wMDFyMzFJRDZaWTJXTDN4a1VhbkJWWl81TXR3c0tCMTFNNnFyTVNZOXQxa1dzVEpPMHk1SFFjb0FoOHAxcFBRY3BRa1F4N01nUXVhbFBGUWVk?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLTZyckRTZnc3M3FrU3BIRkVMRXhJUFVkdklUd2Z1Y09mRnVrenBIdFlQZlR0dzE1Wjd6RTVrQnFrOW9wMDFyMzFJRDZaWTJXTDN4a1VhbkJWWl81TXR3c0tCMTFNNnFyTVNZOXQxa1dzVEpPMHk1SFFjb0FoOHAxcFBRY3BRa1F4N01nUXVhbFBGUWVk?oc=5)
 
 ---
 

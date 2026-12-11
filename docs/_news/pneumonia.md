@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su broncopolmonite (pneumonia)"
+title: "Notizie su polmonite (pneumonia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su broncopolmonite (pneumonia). 8 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su polmonite (pneumonia). 10 notizie, 3 farmaci correlati."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
-# Notizie su broncopolmonite (pneumonia)
+# Notizie su polmonite (pneumonia)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano broncopolmonite (pneumonia)?">
-<strong>broncopolmonite (pneumonia)</strong> conta attualmente <strong>8 notizie</strong> e 3 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano polmonite (pneumonia)?">
+<strong>polmonite (pneumonia)</strong> conta attualmente <strong>10 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «broncopolmonite» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «polmonite» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «broncopolmo
 </ul>
 </div>
 
-## Notizie correlate (8)
+## Notizie correlate (10)
+
+### [Ho vinto una scommessa con il sindaco di Mosca ingurgitando 23 shot di vodka Poi sono finito a rotolarmi nudo nella neve facendo sesso con David Mi è costato una polmonite con tre mesi di ricovero | così Guillermo Mariotto - Zazoom Social News](https://news.google.com/rss/articles/CBMizwJBVV95cUxQSVZEMzVXUi1PbFo3QWV5RTNVLXdjZG5iSFk5cl9tOXhhTVBsTEIxWXVxTDhqN3RwdElYRUVsek9Ob0Ntd2Z4Yzc4aHJ1R0lMb25uQWlsNjF2SmpqTlZwbWhCb242Z1k4Yno3NkpoZDAwOEdPYk1vdVE2UGFZNmZyRVdzdk92VEF5NXpYSEZMcTMxQlBVODhrSUFTZnc4S19rQVo1T0pWaXhKSWR1emxiZV9CMlVJQWE0M2pkeVNjR2RTaHB2OFZQU25SN25mUGh4QnhSOWpMZjQ1N1c1c2x2amFOWmh3blZGdnY4Q1QtTmktUnFTeGluMlFUTFBNbzdfWjM1V0hUcHE3N3Z2ZVNma2dhTGw5STNwampkNkRmTTRQMlU5d3VlbmFBNUlaZzIwb0g3MmZScTZLWHlPRmJtQzF6RXUwa3k0bHB1aVFuZw?oc=5)
+
+2026-12-11
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMizwJBVV95cUxQSVZEMzVXUi1PbFo3QWV5RTNVLXdjZG5iSFk5cl9tOXhhTVBsTEIxWXVxTDhqN3RwdElYRUVsek9Ob0Ntd2Z4Yzc4aHJ1R0lMb25uQWlsNjF2SmpqTlZwbWhCb242Z1k4Yno3NkpoZDAwOEdPYk1vdVE2UGFZNmZyRVdzdk92VEF5NXpYSEZMcTMxQlBVODhrSUFTZnc4S19rQVo1T0pWaXhKSWR1emxiZV9CMlVJQWE0M2pkeVNjR2RTaHB2OFZQU25SN25mUGh4QnhSOWpMZjQ1N1c1c2x2amFOWmh3blZGdnY4Q1QtTmktUnFTeGluMlFUTFBNbzdfWjM1V0hUcHE3N3Z2ZVNma2dhTGw5STNwampkNkRmTTRQMlU5d3VlbmFBNUlaZzIwb0g3MmZScTZLWHlPRmJtQzF6RXUwa3k0bHB1aVFuZw?oc=5)
+
+---
+
+### [Sintomi da polmonite, 91enne viene dimessa con gli esami di un’altra paziente](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSzVINEdYbXRadnZ6aEZwbjk0RG4tbFhLOFY3VFF6eHN3YTNmU1Q4Z3NBZlVONmM4VU9RZlJPMURCRi1SQWRLanFZMTZIb3hUZFcyM2FleFZWdnY3dEt5QXlycEdfeFpXTGZUVWVSWjk1Y0g3WThjQkNwOS11NXo5NFAxZDNJUF81MGplVjFUSHJ3aGM4aU50XzR4YWFYaTdncGhvUWp0S0RvZVFqZFY1ZnJ6SzVtZHpN?oc=5)
+
+2026-12-11
+
+Fonte: [LeccePrima](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSzVINEdYbXRadnZ6aEZwbjk0RG4tbFhLOFY3VFF6eHN3YTNmU1Q4Z3NBZlVONmM4VU9RZlJPMURCRi1SQWRLanFZMTZIb3hUZFcyM2FleFZWdnY3dEt5QXlycEdfeFpXTGZUVWVSWjk1Y0g3WThjQkNwOS11NXo5NFAxZDNJUF81MGplVjFUSHJ3aGM4aU50XzR4YWFYaTdncGhvUWp0S0RvZVFqZFY1ZnJ6SzVtZHpN?oc=5)
+
+---
 
 ### [Ornella Muti rompe il silenzio: Costole rotte e broncopolmonite, perché ho detto basta? - Everyeye Serie TV](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObXVpR1N2ZFBVRGdRb0xRQ1ppcmJrRHAtM3NaYllHbl9GMHRoTVpVUERVLVV2TXVzVDQ4S0ZDZzNkV2UyRk1ua2sweDVpaE92eVlZcndYOFExYnNXM0p1WXBUcGZsRlI0NENHM2k0NlgxSEhGeTVmM0UzU3hLMmpkVFpMWi1mYm1iN1ZELUkyUWFNaHFma3ZBT214eWItZW9mTEw2TzNhM04xMVVfUElPWTR1MzQ3Y2dN?oc=5)
 
