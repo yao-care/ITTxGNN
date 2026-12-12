@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Terazosin. 10 indicazioni previste."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Notizie su Terazosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Terazosin?">
-<strong>Terazosin</strong> conta attualmente <strong>23 notizie</strong> e 10 indicazioni previste.
+<strong>Terazosin</strong> conta attualmente <strong>24 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Terazosin con le ult
 <p><a href="{{ '/drugs/terazosin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (23)
+## Notizie correlate (24)
 
 ### [Ipsen: Dysport raggiunge gli endpoint primari nell'emicrania nello studio di Fase III BEOND - MarketScreener Italia](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTXJ3aVNsVVZPV04wMDdNUHl4RFZtRjRyNVF3dUxUSE5Xc2IwMkE1S0d6aWFFX3lCVjVHVnl1aFdRYTdQRlZzWlAxdUpIbUkyM05pemlIVS1JZ28zOHViVnVTekRwMXJtaUZWWUxYRWh6X1hxcFkxcDBRNy1iMFRzeUpTVlRsTXNOeXJTak00a0tsdmhGMHlSS29xLVY1VHN0VlhidVBjc0taUmN6Vmx2N2E4aWxMZUVyXzhBLUJwd3lpZXVYWDhid19ia0FFVEVUX25kY3VNUTlRSXlDQUE?oc=5)
 
@@ -61,6 +61,16 @@ Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi3gFBVV95
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L4)</span>
 
 Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPR3VBblZOUEs3T2pZTW9rVFhyWVQxR3gwd0dZdVk5OF80SzQzRFpFaXZmTVMyVGNZenZ3TkstT0xESUhhcng4RDZYMFdTVnJhRWNwaGZIQm0yNHV0T2JXYThkQVYxZjl1RjEwemFRV1c4Z0pvUGo3bENSNTcxaWlkeXVMSFAyenhxTGNESGYxcjdBYXFBSVVFd2NnRFlyVTcwUVZWOTBJT3oyV2x2cTNxOTRDVGVKR1RFcFIwT0VwVUlxckdiUjZ0RlpFdk5BVDRiaEVEOTY0NDZwSFFGOEEwNw?oc=5)
+
+---
+
+### [CALVIZIE E RICRESCITA DEI CAPELLI, LE STORIE DEI PAZIENTI](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRzVHQ29wMjZqMmN0OERqYVhkSXQybmh2MDQ5dHk1OWsyQkc3NGVxX21Fc3ZFTDB3Ny1GSEc5dUtLQjREVU9oQlQ0bTZFWXJsNFNYVzBxaVppMkduOFViOV9Nb1d1MEJhb09OdnZvZVFaWGJpcnVkSXdIN0ozMVlLS3dnejQ2V1NTSkhSczZHeHhtV2dnMUE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">calvizie</span>
+
+<span class="news-basis">Collegamento: “calvizie” → indicazione prevista «alopecia» (L5)</span>
+
+Fonte: [Telecolor](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRzVHQ29wMjZqMmN0OERqYVhkSXQybmh2MDQ5dHk1OWsyQkc3NGVxX21Fc3ZFTDB3Ny1GSEc5dUtLQjREVU9oQlQ0bTZFWXJsNFNYVzBxaVppMkduOFViOV9Nb1d1MEJhb09OdnZvZVFaWGJpcnVkSXdIN0ozMVlLS3dnejQ2V1NTSkhSczZHeHhtV2dnMUE?oc=5)
 
 ---
 

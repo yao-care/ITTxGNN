@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Procarbazine. 5 indicazioni previste."
 permalink: /news/procarbazine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Notizie su Procarbazine
@@ -39,6 +39,156 @@ Questa pagina combina le indicazioni previste dall’IA per Procarbazine con le 
 
 ## Notizie correlate (50)
 
+### [Carcinoma polmonare. Amivantamab è rimborsato - Quotidiano Nazionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMldVY0NtcER2ZXZkdFJBbnRaZEJtNW1QMDV3RmJmZ0d6dXRNOE94eGZZMy1XTkViRExRN2o1LXd1ZFY5VlAwUllfSTVCMUVNTlhhUkUzYjF0dHZGWGJNNUR5TGpJajBDWjhjckVBdm5GZWhacVR3Zko0ZFNEZGlmOWI2S3ZveFdnUVprVmcxbVJGTzBvYUow?oc=5)
+
+2026-12-12 <span class="news-indication-tag">carcinoma</span>
+
+<span class="news-basis">Collegamento: “carcinoma” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMldVY0NtcER2ZXZkdFJBbnRaZEJtNW1QMDV3RmJmZ0d6dXRNOE94eGZZMy1XTkViRExRN2o1LXd1ZFY5VlAwUllfSTVCMUVNTlhhUkUzYjF0dHZGWGJNNUR5TGpJajBDWjhjckVBdm5GZWhacVR3Zko0ZFNEZGlmOWI2S3ZveFdnUVprVmcxbVJGTzBvYUow?oc=5)
+
+---
+
+### [Tumore del colon retto localmente avanzato, ottimi risultati con dostarlimab - Corriere Nazionale](https://news.google.com/rss/articles/CBMivAFBVV95cUxPOC0zcmZkV0FaOTh2M3ZwUjdJTmdZM3ZWUE0tY1F1S3ZtejloRkhoc1Q5WDNUOWtyZ1RRR3pPeFVKQ1lJdTBRZm5UWWpqYzI0R3Nyb0dXOVhXZEMtQjJOR2c1SzlMY3RWUHZfb25qbEJfaDh2c3VKUDJKTnM0ODRUaUpVdHFmdUl6SnlPdm5keWp4enk2WG5fSnh2ZVlxNmVmTm42b0lJX0JrbFFLQzJ1UlljV2pXUnl4UFVTTQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Corriere Nazionale](https://news.google.com/rss/articles/CBMivAFBVV95cUxPOC0zcmZkV0FaOTh2M3ZwUjdJTmdZM3ZWUE0tY1F1S3ZtejloRkhoc1Q5WDNUOWtyZ1RRR3pPeFVKQ1lJdTBRZm5UWWpqYzI0R3Nyb0dXOVhXZEMtQjJOR2c1SzlMY3RWUHZfb25qbEJfaDh2c3VKUDJKTnM0ODRUaUpVdHFmdUl6SnlPdm5keWp4enk2WG5fSnh2ZVlxNmVmTm42b0lJX0JrbFFLQzJ1UlljV2pXUnl4UFVTTQ?oc=5)
+
+---
+
+### [Oroscopo Cancro Paolo Fox di oggi: le previsioni del 12 dicembre - Corriere della Sera](https://news.google.com/rss/articles/CBMieEFVX3lxTE5JWG5MODRPVXlQU1BkSWVBVzlaYm44bmZWYjVyVTlVWUhfTzJiSkI3S1lHYVpRY3hreTlIQ3RhNG5zQkJXaHNrdUxQb0QyUXhfaHFPdU42WHRwd3ZqZllwT3lEZXJEdy1wOTNTcUNDZGMyT0JTUlBDRA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMieEFVX3lxTE5JWG5MODRPVXlQU1BkSWVBVzlaYm44bmZWYjVyVTlVWUhfTzJiSkI3S1lHYVpRY3hreTlIQ3RhNG5zQkJXaHNrdUxQb0QyUXhfaHFPdU42WHRwd3ZqZllwT3lEZXJEdy1wOTNTcUNDZGMyT0JTUlBDRA?oc=5)
+
+---
+
+### [Oroscopo Cancro di domani: previsioni del giorno 13/12/2026](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ta3lsdnVFaGlLLTRVWVc3a3VpSTl6Z3NVVnI4OEdyMnR4cTZWNXlNNGFMR2NrRGlGa3h2Y0xhbTlrYWdjUzlKRkxZRE1GTzExV29IVk14LWdjNTVqVGV4Q254UV9Jdw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [www.amica.it](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ta3lsdnVFaGlLLTRVWVc3a3VpSTl6Z3NVVnI4OEdyMnR4cTZWNXlNNGFMR2NrRGlGa3h2Y0xhbTlrYWdjUzlKRkxZRE1GTzExV29IVk14LWdjNTVqVGV4Q254UV9Jdw?oc=5)
+
+---
+
+### [Oroscopo Cancro oggi, 11 Dicembre 2026: le previsioni del giorno](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DNHl0X1ozM3oxWUJrNUYwNHZMRV9ZbWdOTUpYZnJkZjgwX28wMUtaQ1FndXJfcGZqYnExWlM2ZVFPb0hZWEpUTjFJZUdqbWs?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [MetroToday](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DNHl0X1ozM3oxWUJrNUYwNHZMRV9ZbWdOTUpYZnJkZjgwX28wMUtaQ1FndXJfcGZqYnExWlM2ZVFPb0hZWEpUTjFJZUdqbWs?oc=5)
+
+---
+
+### [Scoprire un nuovo approccio nella cura del cancro.](https://news.google.com/rss/articles/CBMigwFBVV95cUxOc04xcU1vdzY4bDAzQmN1LTFTQXhwa0xkTEpmTGtSRWFEX0hmVEVOdnVYZWpPNFRhcHhrZ3pmS080anFtTktNRkpIWUNITUNxeTg1X2x6THBKM2toXzRDVm5uaXdrYWFQdmR4bVI5c0Z4aDBINVBtY2pmS0NHMU14LU1rZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxOc04xcU1vdzY4bDAzQmN1LTFTQXhwa0xkTEpmTGtSRWFEX0hmVEVOdnVYZWpPNFRhcHhrZ3pmS080anFtTktNRkpIWUNITUNxeTg1X2x6THBKM2toXzRDVm5uaXdrYWFQdmR4bVI5c0Z4aDBINVBtY2pmS0NHMU14LU1rZw?oc=5)
+
+---
+
+### [Oroscopo di Oggi Cancro: le previsioni del giorno](https://news.google.com/rss/articles/CBMiWEFVX3lxTE13aENQRFRmTmc2U1FsYXFPdWVqTnJ3aFZmelBXWHAxVDhfU3hHc3lhdjFQNGNVZFVTLUl6SzlBTFpuUGJkYTJ1ZlJWcVBIRWVrS1B6ZnlfV3Q?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Virgilio](https://news.google.com/rss/articles/CBMiWEFVX3lxTE13aENQRFRmTmc2U1FsYXFPdWVqTnJ3aFZmelBXWHAxVDhfU3hHc3lhdjFQNGNVZFVTLUl6SzlBTFpuUGJkYTJ1ZlJWcVBIRWVrS1B6ZnlfV3Q?oc=5)
+
+---
+
+### [Perù: a rischio i progressi nella lotta contro il cancro - Pressenza - International Press Agency](https://news.google.com/rss/articles/CBMimAFBVV95cUxPb1Babk81LXdSbHlaZVFDX0djVU1ZX05US2preU4taUl3V3dWYThaa1RsZmJZM0Y2UEhudWhjQVY2RGZQLWJWWkdYWTFVMWhkQWlkOG5lN3prN1ZLejF2eHBZcDUwXzZJZGhqWlFHM2lTSjlkWk95cllzVDNTWWs2LXBnN3VySlRsTnVJdUlEVnAtZEZwaEMxSg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Pressenza - International Press Agency](https://news.google.com/rss/articles/CBMimAFBVV95cUxPb1Babk81LXdSbHlaZVFDX0djVU1ZX05US2preU4taUl3V3dWYThaa1RsZmJZM0Y2UEhudWhjQVY2RGZQLWJWWkdYWTFVMWhkQWlkOG5lN3prN1ZLejF2eHBZcDUwXzZJZGhqWlFHM2lTSjlkWk95cllzVDNTWWs2LXBnN3VySlRsTnVJdUlEVnAtZEZwaEMxSg?oc=5)
+
+---
+
+### [Nuovo farmaco Cemiplimab riduce del 37% il rischio di morte nel carcinoma](https://news.google.com/rss/articles/CBMimwFBVV95cUxOU09hZXJZOFViTFFMYkY5MTU0OFQ1M25KNVd3LVJhUFFZS1JYSG5GVkZQZ1pBYVFNakZiTGFnRjVkNkNuR1lKVVV4MWtRNEFhZWdTa0lQbTVVbnBWa2JnS3g1TVNXUi1xLVFuRFVDNHpDNXY5VmtudGdaVXFvS1RiY0lWOS1XWHZJMkViTUQ5OF9oV2pSUkN0UHc2aw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">carcinoma</span>
+
+<span class="news-basis">Collegamento: “carcinoma” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [V-news.it](https://news.google.com/rss/articles/CBMimwFBVV95cUxOU09hZXJZOFViTFFMYkY5MTU0OFQ1M25KNVd3LVJhUFFZS1JYSG5GVkZQZ1pBYVFNakZiTGFnRjVkNkNuR1lKVVV4MWtRNEFhZWdTa0lQbTVVbnBWa2JnS3g1TVNXUi1xLVFuRFVDNHpDNXY5VmtudGdaVXFvS1RiY0lWOS1XWHZJMkViTUQ5OF9oV2pSUkN0UHc2aw?oc=5)
+
+---
+
+### [Oroscopo del giorno CANCRO](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlbnAzazZpcFROY2FCMVotVmFUdGhZaXNtVW5Tb05vVU9BWmI0NWtVcl9OQWdfZjdwblVxRzFyOU1SMXk4b09PZ0swMlRiNGgtS0dtYUF3ZXZtRzM0eHhaN3pRY3gycVVyNGJNWUZtc3A?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Virgilio](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlbnAzazZpcFROY2FCMVotVmFUdGhZaXNtVW5Tb05vVU9BWmI0NWtVcl9OQWdfZjdwblVxRzFyOU1SMXk4b09PZ0swMlRiNGgtS0dtYUF3ZXZtRzM0eHhaN3pRY3gycVVyNGJNWUZtc3A?oc=5)
+
+---
+
+### [Carcinoma squamocellulare, Queirolo (Ieo): "Cemiplimab riduce del 37% il rischio di morte" - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNR0Vhb3ctVktSaUQ5QmdXQmxGeS1FR0ZCX1pmX3BNZlVfcmRoaTNDMXlWbzNkdl9BYzZsNmQyODYyanVOVXNHNk9tQnptd2NsQnlsNkJsRU9BNmZXYk1RQ2RoWkZOTU90b2lzWk9tODZ1TVh3bGszZ2wzaVlROURqa0l1STJyRjRVbWtFRUdnY3pWV3QtcnkyeWFSUWs5T0xveDJGMVY4NWZQTFF3MjlMOUNCUWdBOUFYeG5tNS04dVI0c1ZLZEo2Tk1ycW95elFBVjFDQ0h6NzJ1RzRvZEZLUDQ3ZlfSAeQBQVVfeXFMTUdFYW93LVZLUmlEOUJnV0JsRnktRUdGQl9aZl9wTWZVX3JkaGkzQzF5Vm8zZHZfQWM2bDZkMjg2Mmp1TlVzRzZPbUJ6bXdjbEJ5bDZCbEVPQTZmV2JNUUNkaFpGTk1PdG9pc1pPbTg2dU1Yd2xrM2dsM2lZUTlEamtJdUkyckY0VW1rRUVHZ2N6Vld0LXJ5MnlhUlFrOU9Mb3gyRjFWODVmUExRdzI5TDlDQlFnQTlBWHhubTUtOHVSNHNWS2RKNk5NcnFveXpRQVYxQ0NIejcydUc0b2RGS1A0N2ZX?oc=5)
+
+2026-12-11 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">carcinoma squamocellulare</span>
+
+<span class="news-basis">Collegamento: “carcinoma” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNR0Vhb3ctVktSaUQ5QmdXQmxGeS1FR0ZCX1pmX3BNZlVfcmRoaTNDMXlWbzNkdl9BYzZsNmQyODYyanVOVXNHNk9tQnptd2NsQnlsNkJsRU9BNmZXYk1RQ2RoWkZOTU90b2lzWk9tODZ1TVh3bGszZ2wzaVlROURqa0l1STJyRjRVbWtFRUdnY3pWV3QtcnkyeWFSUWs5T0xveDJGMVY4NWZQTFF3MjlMOUNCUWdBOUFYeG5tNS04dVI0c1ZLZEo2Tk1ycW95elFBVjFDQ0h6NzJ1RzRvZEZLUDQ3ZlfSAeQBQVVfeXFMTUdFYW93LVZLUmlEOUJnV0JsRnktRUdGQl9aZl9wTWZVX3JkaGkzQzF5Vm8zZHZfQWM2bDZkMjg2Mmp1TlVzRzZPbUJ6bXdjbEJ5bDZCbEVPQTZmV2JNUUNkaFpGTk1PdG9pc1pPbTg2dU1Yd2xrM2dsM2lZUTlEamtJdUkyckY0VW1rRUVHZ2N6Vld0LXJ5MnlhUlFrOU9Mb3gyRjFWODVmUExRdzI5TDlDQlFnQTlBWHhubTUtOHVSNHNWS2RKNk5NcnFveXpRQVYxQ0NIejcydUc0b2RGS1A0N2ZX?oc=5) · [Esperia Tv](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQ3VFUXprRXRtZ2dBd0w3RERGdWJGRWQ4N0MxM21WN3RSLWhXUExtXy1lY0s2TFNGNFE3MzRGcVVoMUdlZkFqOHZiRGhaWUVHeDlCSkpTSVRZVmU3RUc4cDM3R0xxVEkzSm0zQjZmYWc2ZHEyNy1qSkJmRUIzU3BINENIUEFWNFl2TFo2dGNKWFNRWHh1XzFOQXNHdXFBZ2pNaEpzX2ZLZmJMYjlGZ2ZVeDduZFo0dVNPWnBpeEYwbFhtbkpzQ2hESWc5WjFWR1pkMERqSGF3S1dPRGtNanl1UmdIb2NJNThuU0E?oc=5)
+
+---
+
+### [CIBERESP avanza in profili individuali di rischio di cancro con studi metabolomici](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVHJ1cTB0MkVWVjJTRmVzT0NKMmVJM29GVXp2OHpER2dmZnBrNEVLMDFiZWNIT2hfTHp2cW5pWVFlbE5TRTY1YnUzY05tYmp1OEFJQVMzMm9ESlp1VmNlcDk5aUhrM2ZOZjJ4a0JfWHdnc0dxN3FNZzhQUVJkTWd5eTMzOXBJY0dQNXR0SkdnVV9xS0NzU29qZ3VHLThMQVBMUzBnS2VzalVaNVhfQnV4c0ZaVWNEZ0M2SHfSAb8BQVVfeXFMUFExQ1AtNWVab2lLNmQtU3dMdnNaa25pa2lhTnpCbEhlWTZXekM3NU5wV3NMclk4cXBuQ24zQm1SN01QejhHUmtVa3AtYnBRMXNvQVVnUVQzQ19DT0JGbHJMVlRidVdKOUFha0N4MEcxd2R4Y0I3ZUhSaDNzODk5RXJObGR6TmprdWRCT1hnejZMbk9fQzZvWTEtQTJrTVdrdHhnd3dZcmc3Skh0UDVGUThXRVhSNzRRTXl3a3JwZFU?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVHJ1cTB0MkVWVjJTRmVzT0NKMmVJM29GVXp2OHpER2dmZnBrNEVLMDFiZWNIT2hfTHp2cW5pWVFlbE5TRTY1YnUzY05tYmp1OEFJQVMzMm9ESlp1VmNlcDk5aUhrM2ZOZjJ4a0JfWHdnc0dxN3FNZzhQUVJkTWd5eTMzOXBJY0dQNXR0SkdnVV9xS0NzU29qZ3VHLThMQVBMUzBnS2VzalVaNVhfQnV4c0ZaVWNEZ0M2SHfSAb8BQVVfeXFMUFExQ1AtNWVab2lLNmQtU3dMdnNaa25pa2lhTnpCbEhlWTZXekM3NU5wV3NMclk4cXBuQ24zQm1SN01QejhHUmtVa3AtYnBRMXNvQVVnUVQzQ19DT0JGbHJMVlRidVdKOUFha0N4MEcxd2R4Y0I3ZUhSaDNzODk5RXJObGR6TmprdWRCT1hnejZMbk9fQzZvWTEtQTJrTVdrdHhnd3dZcmc3Skh0UDVGUThXRVhSNzRRTXl3a3JwZFU?oc=5)
+
+---
+
+### [L'oroscopo di sabato 12 dicembre: Cancro costruttivo, Vergine voglia di fare, Pesci sentimentale - Il Messaggero](https://news.google.com/rss/articles/CBMihwFBVV95cUxQSmFhdkp5T2RNcDR3SDJ3b2FmRnVvaV85MUVOQmNDM2dwVjdFUkRqOEdiN2ltbTBxSzMyZmhaQlFNZG5Sbmd6U3haejhTSnhZSXlGQ2xnVWxZS2JoTlRxTUtXcjJkMzczOEFJd2psLVlMX1FPVUg3MnRSMW1EYnJVV3V3Yi1UNm_SAYwBQVVfeXFMTlZranVDamdzX0VfUzQ5U096VHFFQS1KbERTMGt0MUFFMEhQb2pVSEZOcmI4YlBsYmd0QzFzOFg5SFdSSndCTEFaNHpJcVpBNDcweGFhYVFCWmdWV1hNN3ZPSld1enZCQmVwX3NJSVd4T3JSSG5HNEI4MmxuMG9rcUlKc2dZai1xVGE4cHo?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMihwFBVV95cUxQSmFhdkp5T2RNcDR3SDJ3b2FmRnVvaV85MUVOQmNDM2dwVjdFUkRqOEdiN2ltbTBxSzMyZmhaQlFNZG5Sbmd6U3haejhTSnhZSXlGQ2xnVWxZS2JoTlRxTUtXcjJkMzczOEFJd2psLVlMX1FPVUg3MnRSMW1EYnJVV3V3Yi1UNm_SAYwBQVVfeXFMTlZranVDamdzX0VfUzQ5U096VHFFQS1KbERTMGt0MUFFMEhQb2pVSEZOcmI4YlBsYmd0QzFzOFg5SFdSSndCTEFaNHpJcVpBNDcweGFhYVFCWmdWV1hNN3ZPSld1enZCQmVwX3NJSVd4T3JSSG5HNEI4MmxuMG9rcUlKc2dZai1xVGE4cHo?oc=5) · [Il Messaggero](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ0VYcGExNVZwODlqZGR4cFRVX3JyS3prOUpMNDBxS3c1dWpzbF9vd1pOY05DT3NqNmRMaHp1WlFDZ2tlank5cTdCaUN3b1NNWTdsamxNUUk5S2FtZ0l5UTBKaEsyYkhCMG5SY29sRDhlTnNBSnpXRVpnQ09VYy1CLXhwRUFPc3FRbjAzRmgyLUpkSElsQkNEenAxX0FxSnFhbWtldV9SQUM0VHR2UzhEb9IBtgFBVV95cUxOV0lCTmFpMkQzZ1NkZ2hibWNRejVNQ2lIZ1oxWlNpM2JCRFhYMHAtVlZhbVNuQTQybnBvdFNtZ29WaW9FLVc2M2hGNnVlZzVSLVNxN0dQWHJlVFZWbXdIVU5kV0RRTUhISFFVSExKU1FLeWdsUzB6SjNKaXJxdy1NbXNvRzJLWmc2T0VfM0RXYUhmVXdwYkpNZUt6SVZiTzBxMzRxdUZMS05vcUtZMFAtZ3N4Z1BSdw?oc=5)
+
+---
+
+### [Immunoterapia adiuvante: Bossi conferma i benefici contro il carcinoma squamocellulare](https://news.google.com/rss/articles/CBMirAFBVV95cUxNZEZFY3JZOTFERzZ0SWlWSWJreXp2Y2hSTGh5emNMNDQzcjZaN0NMdHJ3dHJ6dElQNm14UGJUWXNfaEtiekplWnQtRVlHT3B0NGx1OWxyMU5SeUlYYmg0TUVORl9rdzF6WVRvenh1cUkxSU5KX0NqblNSdTZXTWd5cFNST2YtNm1MNllPQlRGaC1PVkJZSW13TFJtLUVtZ0ZubHI3dFkyUXNYeW1x?oc=5)
+
+2026-12-11 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">carcinoma squamocellulare</span>
+
+<span class="news-basis">Collegamento: “carcinoma” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [V-news.it](https://news.google.com/rss/articles/CBMirAFBVV95cUxNZEZFY3JZOTFERzZ0SWlWSWJreXp2Y2hSTGh5emNMNDQzcjZaN0NMdHJ3dHJ6dElQNm14UGJUWXNfaEtiekplWnQtRVlHT3B0NGx1OWxyMU5SeUlYYmg0TUVORl9rdzF6WVRvenh1cUkxSU5KX0NqblNSdTZXTWd5cFNST2YtNm1MNllPQlRGaC1PVkJZSW13TFJtLUVtZ0ZubHI3dFkyUXNYeW1x?oc=5)
+
+---
+
+### [Carcinoma squamocellulare cutaneo Bossi Humanitas | Confermato beneficio immunoterapia adiuvante - Zazoom Social News](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPejc4X3Nmc3ZZcVRxMXdVb2g0ZFdBbDV1bFc3WjU0S2drMnFCalpGYkNmSEpOcWxobTVGRU12RjJFVUp1UkgzQmtiVjk1aXNYelB4RTdQdmgxS1FjWTNXR1VNWVRyYTZDQkVlOFNxQk9zSU5RbGtOVndDRXpwNnhjUlpqN3BRSzE1Ml9XekVOdkZtOEd2SmxZQjl6Rlpoa0RhMURwbE1wV3JqWEVOZWUybXR1SXd0T0FzZENVVmVEUEE4eDExb1V1aEhZdnFQOVQ3U3pR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">carcinoma squamocellulare</span>
+
+<span class="news-basis">Collegamento: “carcinoma” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPejc4X3Nmc3ZZcVRxMXdVb2g0ZFdBbDV1bFc3WjU0S2drMnFCalpGYkNmSEpOcWxobTVGRU12RjJFVUp1UkgzQmtiVjk1aXNYelB4RTdQdmgxS1FjWTNXR1VNWVRyYTZDQkVlOFNxQk9zSU5RbGtOVndDRXpwNnhjUlpqN3BRSzE1Ml9XekVOdkZtOEd2SmxZQjl6Rlpoa0RhMURwbE1wV3JqWEVOZWUybXR1SXd0T0FzZENVVmVEUEE4eDExb1V1aEhZdnFQOVQ3U3pR?oc=5) · [Esperia Tv](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVWZ0dFZNdjJpSm00SkU2X0VsZUQ2MTRfeXpHSGFfaktHbmVEV2tXazBSR0hqaTdZWmU3XzZSSzNGdWlYY3pZVDhJX2oyanpQWmhIMWw3Ukg2N29ablZlcVMxN0x6WjJBNjBBTEU4Z3Z1TndlM3Vnenl4cGcyM05IVk9fb2FnNEF6ekNxQUhpaTJoNWRzZS0zMjFIeFd6Yl9XRDZleHBrQWZDT0VvSFNDd1JZZ3F0dFJmUzdSb2FoRzJZQlVsTzVzeEtfOEhjZ0hkUFZ0R1Vfcm9tLXJnTXBua2hqRk9Fb1R4Q3JxM2Y3MzZISmhuT001LQ?oc=5) · [Adnkronos](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZVZUQVlyc3k3dVhzaXZRSVFkNDhTYjZIak1aZHpINUJ2Ynk2cmhETG9xU0pNM0FOY0dDYnM3WWoxMF9tbUQ1dTE5U3F5c0ZvT1NfZmNFT3YwYmxsM0ZwaWh4QWJGczhtWWRjbzh1enRsTmlQOGRIWkZ0MGxUbFFic01hMkdhX2NmQXJ6cm9SWE9FdGN5T0JyYnIxamRfVklEWlAtemNiNFdsa09nc0psSmFhMjFjc0M0cGRmeHNzaTd4NndxSkV3QWF2Z0NNelpuYWFuVTdQWXo3YXJoQWZXNHJXQWI?oc=5)
+
+---
+
 ### [Tumore al pancreas, l'assessore del Piemonte: "60 milioni all'anno per il farmaco Daraxonrasib, la salute viene prima del bilancio" - La Fedeltà](https://news.google.com/rss/articles/CBMiigJBVV95cUxNR1J4N2kweE1JZFA2SWRqUmRKNXdsdWxNQ0VFWVVQNkVyb29EQU41Mml6WmR4anZiVTd5XzZsU2hYY0Y2MlFUQmdsLTAyYmFsanJKeEhCNkVYZ2JaV0lnMmdoa21aMC1iN29LTzlfdEhjeUFBblpnM3kwdThId2w2RTZaLVpCX0Nyam9MNWZCRVh1dUtJaUtjNWNkSGtlZGZRcm1fdk5vR3dhbG8yTFVrQzdhMEc0TkpmZ01acl91RW9vcm9vSnpQZ2FFdmxuT0hYUGhjbGljaWRzVEkzdmR2RjNZWDV1UHpFOEtZRG93Q1B1NFZlR01lWFBuNnhMOWEyZE9TQllqbnFTdw?oc=5)
 
 2026-12-11 <span class="news-indication-tag">tumore</span>
@@ -46,6 +196,26 @@ Questa pagina combina le indicazioni previste dall’IA per Procarbazine con le 
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
 
 Fonte: [La Fedeltà](https://news.google.com/rss/articles/CBMiigJBVV95cUxNR1J4N2kweE1JZFA2SWRqUmRKNXdsdWxNQ0VFWVVQNkVyb29EQU41Mml6WmR4anZiVTd5XzZsU2hYY0Y2MlFUQmdsLTAyYmFsanJKeEhCNkVYZ2JaV0lnMmdoa21aMC1iN29LTzlfdEhjeUFBblpnM3kwdThId2w2RTZaLVpCX0Nyam9MNWZCRVh1dUtJaUtjNWNkSGtlZGZRcm1fdk5vR3dhbG8yTFVrQzdhMEc0TkpmZ01acl91RW9vcm9vSnpQZ2FFdmxuT0hYUGhjbGljaWRzVEkzdmR2RjNZWDV1UHpFOEtZRG93Q1B1NFZlR01lWFBuNnhMOWEyZE9TQllqbnFTdw?oc=5)
+
+---
+
+### [Tumore ovarico, test FOLR1 gratuito: la proposta in legge di bilancio attende il via libera](https://news.google.com/rss/articles/CBMitAFBVV95cUxQczE4ZVpPdlBGVTZ2VF9maFF0b1pKNjMxQmczRW54YmVRUF83QzRPdkQ1M1RzOWR0XzFaT2xuc1NOOENvbjZIZm5kRlBxVVE0RTdDVEZscWVLdGNwdHQ5WVRWZzd1R25lUGNobVQ4LXNhQ1lKM0V3WHZPLVI1aURtUjBKZDdtYml5XzlXMERzeEFUQTNKMUFYU09vYkxHQWZ6YnpocGVwZUpGTk5HWVNfQ2c3X3M?oc=5)
+
+2026-12-11 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [HealthDesk](https://news.google.com/rss/articles/CBMitAFBVV95cUxQczE4ZVpPdlBGVTZ2VF9maFF0b1pKNjMxQmczRW54YmVRUF83QzRPdkQ1M1RzOWR0XzFaT2xuc1NOOENvbjZIZm5kRlBxVVE0RTdDVEZscWVLdGNwdHQ5WVRWZzd1R25lUGNobVQ4LXNhQ1lKM0V3WHZPLVI1aURtUjBKZDdtYml5XzlXMERzeEFUQTNKMUFYU09vYkxHQWZ6YnpocGVwZUpGTk5HWVNfQ2c3X3M?oc=5)
+
+---
+
+### [Tumore del polmone, ivonescimab meglio di pembrolizumab in prima linea - Corriere Nazionale](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWmFiQ01tWmFxUy1YRENkNXV0YnpZd1YzZnZoTkZFbVpGTFEtY01pc1gtalpmbHNVQm93MkV1TUlEQXZKWVVJajJ5cTI3eWRfWC1hZWtxT2lkUi1la0szczZDSUtnSWV4SXd0X2E5cWx2MEhXTU9DVFdYNlFKODVsTzRJWEM1a2s0Y1hKaFRjUGhaOV9OQ0VxSzhVLUdoc1pLazNWMWJDU2RZME9XWm5idXVQUGc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Corriere Nazionale](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWmFiQ01tWmFxUy1YRENkNXV0YnpZd1YzZnZoTkZFbVpGTFEtY01pc1gtalpmbHNVQm93MkV1TUlEQXZKWVVJajJ5cTI3eWRfWC1hZWtxT2lkUi1la0szczZDSUtnSWV4SXd0X2E5cWx2MEhXTU9DVFdYNlFKODVsTzRJWEM1a2s0Y1hKaFRjUGhaOV9OQ0VxSzhVLUdoc1pLazNWMWJDU2RZME9XWm5idXVQUGc?oc=5)
 
 ---
 
@@ -109,6 +279,16 @@ Fonte: [Torino Cronaca](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbER
 
 ---
 
+### [Alpha Tau Medical alla conferenza Sidoti: più fronti aperti nella lotta al cancro - Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWGFRZE5xSW0tN2lWNnJYN0ctWDFLU1VfQkViRURPYnNGZVpRU0gtZW9GbnNTR0N4Qm00Q0I3akxnMk5mb1JETzZHbmN1WHVzb0p2OUJNb0VyeWEwbnFTUmpYS04zZ2g1SXBJd0g3TTBLRWJLX09LWWc4d2JCY3VjNm5QZjFmTTltUGkyNkNVT3Z1eEh6TGlWV3d5Z3RuLUphdlZZMDNhRnpRaXREUVpoWUI5eDN1anpfZjBLZmV0bHdlNUlweURSTjI1UG5nX3dT?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWGFRZE5xSW0tN2lWNnJYN0ctWDFLU1VfQkViRURPYnNGZVpRU0gtZW9GbnNTR0N4Qm00Q0I3akxnMk5mb1JETzZHbmN1WHVzb0p2OUJNb0VyeWEwbnFTUmpYS04zZ2g1SXBJd0g3TTBLRWJLX09LWWc4d2JCY3VjNm5QZjFmTTltUGkyNkNVT3Z1eEh6TGlWV3d5Z3RuLUphdlZZMDNhRnpRaXREUVpoWUI5eDN1anpfZjBLZmV0bHdlNUlweURSTjI1UG5nX3dT?oc=5)
+
+---
+
 ### [Tumore al seno, scoperta la “doppia vita” del gene NF1 - la Repubblica](https://news.google.com/rss/articles/CBMixwFBVV95cUxPUDhzaVp3V3RCZmREOTVDRklzY3pudUJBc2pPcHhBNUFwUXVLdkhhYks1OXN6dklnRm1MT1l5Qno5dEJqTzhrOVNMWjhWNWVuSzZ6cS1SdHJ0UVA3cFR0M0MtSjFpLU9zeEtkZTdZa1lwTFdsdHZiYU1tNHZoN1BiWF84azZIdENWVXE0U0ppaXF0S0ZKNVpuMDNqelNua0JGZW5zQ2NVNjMtekJveUc0dU42LS1jWlozelJIS25KV0dELUVzM3FR?oc=5)
 
 2026-12-10 <span class="news-indication-tag">tumore</span>
@@ -149,6 +329,16 @@ Fonte: [insalutenews.it](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOV
 
 ---
 
+### [Carcinoma squamocellulare cutaneo, nuovi dati a lungo termine per cemiplimab adiuvante](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSFR2VHpnMlVLaVlROTVtQzJVa1FCd0EwZF85ZWtfaC11Qy16S3VRYkE1N0g3eF9TZ0UwR0NxNExGTzJmeEg2cVg5akptM3pzOGlaNGdJT1Z6RS1QZmR0cDJGd1BFZENEb2VwdGVwNlVOOEZmZHBvOHlxbUF5Tjk3T0cwY2dySENyX05aX0dha3VKVVQwWlMyUEstckRpY29KYXUxbWJPWEp5Q2VnTHVmMDZmWUZPWGdneUJGRTdvX09Pdw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">carcinoma squamocellulare</span>
+
+<span class="news-basis">Collegamento: “carcinoma” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Doctor33](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSFR2VHpnMlVLaVlROTVtQzJVa1FCd0EwZF85ZWtfaC11Qy16S3VRYkE1N0g3eF9TZ0UwR0NxNExGTzJmeEg2cVg5akptM3pzOGlaNGdJT1Z6RS1QZmR0cDJGd1BFZENEb2VwdGVwNlVOOEZmZHBvOHlxbUF5Tjk3T0cwY2dySENyX05aX0dha3VKVVQwWlMyUEstckRpY29KYXUxbWJPWEp5Q2VnTHVmMDZmWUZPWGdneUJGRTdvX09Pdw?oc=5)
+
+---
+
 ### [Tumore del cranio, al Neuromed una nuova applicazione dell’elettrochemioterapia](https://news.google.com/rss/articles/CBMivgFBVV95cUxORGoyTEY4SEM2OFJaSjdob2plRFZrQmhUU3Z0QU14T2dDeUhaVE80V3UtZVJPTHgyenM3aFdRWWRUX0psTU9Yc0pRb0lQOWRhcmFBOWIwZDNJTUZScWQxeEdyYjJJc2RGdF9hWTFHZTk3ODJkX2MxRG1qM0RkNVNsMVY3WHQ1MmtjWlF3YmNUZENNbzFEWnJVNTBLdmR4LWRGRjA4U2tibXB2aU9VQ1JhajM4U1JQTEtodGYtZExR0gHGAUFVX3lxTE41T2JJTmxTLTZUWk1ock1fanpCV2VTT0ZQcEZma2V4OVdyNjA0MjhvYVA2b19ZN0xOZmFmdEJ6alZoejFsSmM1Y0xzbU1CVmtqSjZtMmFPMGZVOUxLS3lpY0w4S0wwWDVaOUFoeWhGOVdUdTU5YkxmMUJQWTNiZzEwVDlIdDBFWHpJOG80ZG5sWEhBVjBIaDI4cUdoMGNoN2lUN084OUFELVBVZVI5dGdkYjlHbkd6WGZLYUxUSU1pbm41emc3Zw?oc=5)
 
 2026-12-10 <span class="news-indication-tag">tumore</span>
@@ -166,6 +356,16 @@ Fonte: [MeteoWeb](https://news.google.com/rss/articles/CBMivgFBVV95cUxORGoyTEY4S
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
 
 Fonte: [La Stampa](https://news.google.com/rss/articles/CBMixwFBVV95cUxOd2FtYVJBZTAwZFkzZkdCVy1HTWplcnY2Q2hKdEh1SGZTV1VoYWhnYUo5VWJvcGk3VUtZeHdYRkNvR21wa0NHWGk2UDkyd0xZVE1ZbVFnajg1WTh1bjdhcWdlRXo0bUE1ampQemd5X1h1dnUxR3NXdUdKbkpmTmRONE5wNjVzMVpWOExUX3lGS0dnaFFzZmZSWl9YNWJscHZGaGd2dXBURFk1X0ZiSjBJemVJSXBsUDhXXzVHUnUyVWY0THlQS3dF?oc=5)
+
+---
+
+### [Tumore del collo dell’utero, arriva un nuovo farmaco. Ma la vera sfida resta evitare la malattia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVG1NdXZBdjJJLW01eEdWbEJXSUUwQWRTY2ZrQ01UcGZZeW45NFlJUDRGM01KMWVMb2J1UEtyNjlmTmlWVWtPYjBYbUNZOW5iMjBpTGpvc1BQM2t2SzdZdUR6YXBhUjd3a3NsTnA5UWJNVTgxQ2RZVndUcFRvaV9hcGxoYUZMd0NFc1lwTFF1emJPY25WZEVDWVRJbUtZWldiQUo2anEyVDAzVGVieHMwSE9rRHktcmhzUnlLVTdNTFg5YXRPOURpQ3VXM1lJQWd4RkpWeW15SHc1emZQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVG1NdXZBdjJJLW01eEdWbEJXSUUwQWRTY2ZrQ01UcGZZeW45NFlJUDRGM01KMWVMb2J1UEtyNjlmTmlWVWtPYjBYbUNZOW5iMjBpTGpvc1BQM2t2SzdZdUR6YXBhUjd3a3NsTnA5UWJNVTgxQ2RZVndUcFRvaV9hcGxoYUZMd0NFc1lwTFF1emJPY25WZEVDWVRJbUtZWldiQUo2anEyVDAzVGVieHMwSE9rRHktcmhzUnlLVTdNTFg5YXRPOURpQ3VXM1lJQWd4RkpWeW15SHc1emZQ?oc=5)
 
 ---
 
@@ -246,16 +446,6 @@ Fonte: [Demócrata](https://news.google.com/rss/articles/CBMiywFBVV95cUxOS3hUOTB
 <span class="news-basis">Collegamento: “carcinoma” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
 
 Fonte: [RTTR](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeGc0dG1KY05Idm1KRjdGWUEtVWFxU0JnTFVIcVNzZl9ZaGNDQk1YS2FmYVdWX3FhS1ZINGNWbkNrcGIwOXh4MEhLTXZPT0h1bmN3cERWUDlWQldJSVdWRW54Q1lRbmUyXzlqckFHMnpjWVhDMElJV1V6Mll6YXQwbHRyRjFLOHpkWXRtU014d2VQZjlCZjZHVXZWM2lYUU4yWWJzY2gxcXNTeEhsTnJJOEpwVmFpVHltZE55bU82T21pSEdWN1ZNMVlGbnZKNWZv?oc=5)
-
----
-
-### [Oroscopo Cancro oggi, 9 Dicembre 2026: le previsioni del giorno](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DNHl0X1ozM3oxWUJrNUYwNHZMRV9ZbWdOTUpYZnJkZjgwX28wMUtaQ1FndXJfcGZqYnExWlM2ZVFPb0hZWEpUTjFJZUdqbWs?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [MetroToday](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DNHl0X1ozM3oxWUJrNUYwNHZMRV9ZbWdOTUpYZnJkZjgwX28wMUtaQ1FndXJfcGZqYnExWlM2ZVFPb0hZWEpUTjFJZUdqbWs?oc=5)
 
 ---
 
@@ -346,196 +536,6 @@ Fonte: [ControCopertina](https://news.google.com/rss/articles/CBMie0FVX3lxTFBxMG
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
 
 Fonte: [Leggo.it](https://news.google.com/rss/articles/CBMirgFBVV95cUxOLTdtTEZZcktiWnkyNzlyd1pzdTRnYVl5MS1OT2ZreVp3N1M2SXhkZFpfSk5uUGxfb2ZGWEY2LVM5QThPZS1DYV94M3MwRnJTLTBxZWtValhMSlN4bnp6N1RYYmZsZ2t6ZUd3V1JxZUdiM3ZoUXExZlhfZTJPR3NoS1lWQktaYjhDZFBoX1JWOHQ4ZTBZV0dPZkJTb01MOEpLdjdjc0NVMGJxTlV6b2fSAZYBQVVfeXFMUHRVU0hHQ3R4eDF2YjAxaWtOczBIdG5IOWpzVFNfQzBMazZVN0xIUWdiS3AySDM3X3dBYlduWXRhaS0zMDJmUnRVbjdoNUwzSEJlUlZNeFZ1U3p1RUJiLVYxNHRWTVhNNUZtNnpNdV9iTWFPMXFCWGx4X1pVWENSWjFnUFhGMkJhRnpyQ2FkWjVOSl9wZmN3?oc=5)
-
----
-
-### [«Gonfiore e crampi dopo i pasti: a 21 anni la diagnosi di tumore al colon al quarto stadio, dopo anni di sintomi sottovalutati» - Il Mattino](https://news.google.com/rss/articles/CBMipAFBVV95cUxQU2FONEstTl80a0pNUDkzYkhjZEFuRlZqN2RHMVZLVEJmVGRaaWdOdldvZUZJUjU3aVF3M1pycXp2Q2FXcmRMV0NEWmNYRm0wbmNIWk45VXZ0c1VsbV9GYnRnSFVha000MlJOYjFaUVdRU1EtVkNCTGdLRTF3eXdBQXBVYk9NeDZhWDVqcnI2S0xpN2NXLWtWNkx1T3RJOWI5NlR5edIBnwFBVV95cUxPemNnU1dVYm9XYVB3bjl1ZUFLdVduTURoR1UwRVFiQXZpd080ZFB6ckNiZ0RMam1PWFVFRTZCUWEzTVFzSHhNZjFQVjZEa1JBS0dVUGZpazM5Q3ZCYkFlYzNYdFA2TUxMRGF0Q2VrQkxUdV9kX1AtcU5UU0VUY1Fnc20tbXp2dEhLYmI0VDRpWl9pS3hZcUpaRnFNSmpIWnc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [Il Mattino](https://news.google.com/rss/articles/CBMipAFBVV95cUxQU2FONEstTl80a0pNUDkzYkhjZEFuRlZqN2RHMVZLVEJmVGRaaWdOdldvZUZJUjU3aVF3M1pycXp2Q2FXcmRMV0NEWmNYRm0wbmNIWk45VXZ0c1VsbV9GYnRnSFVha000MlJOYjFaUVdRU1EtVkNCTGdLRTF3eXdBQXBVYk9NeDZhWDVqcnI2S0xpN2NXLWtWNkx1T3RJOWI5NlR5edIBnwFBVV95cUxPemNnU1dVYm9XYVB3bjl1ZUFLdVduTURoR1UwRVFiQXZpd080ZFB6ckNiZ0RMam1PWFVFRTZCUWEzTVFzSHhNZjFQVjZEa1JBS0dVUGZpazM5Q3ZCYkFlYzNYdFA2TUxMRGF0Q2VrQkxUdV9kX1AtcU5UU0VUY1Fnc20tbXp2dEhLYmI0VDRpWl9pS3hZcUpaRnFNSmpIWnc?oc=5)
-
----
-
-### [I trent’anni dell’Associazione senese contro il carcinoma colorettale - Gazzetta di Siena](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRC0zX3pPT0Q5bklvaEJPQWwtbnM4cXdyQmpLcUpQV2ZEOENBdUV2a3NwRXlkbE1POWlXdEd2SWJYQ1I3bFQ2X2dmZlN1dE00cS1kUVpjRXJwb1QybDV6R21XWmZpNFVQaXktdWszTkxsTERFQmFFdHI0Z1lRMzVrOTNMYjBQLVNpS1BJT2d5QzR5MVpXX3RkRURZR245aXA4VTVRVS02SWswTVhDazVsbThWbEc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Collegamento: “carcinoma” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [Gazzetta di Siena](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRC0zX3pPT0Q5bklvaEJPQWwtbnM4cXdyQmpLcUpQV2ZEOENBdUV2a3NwRXlkbE1POWlXdEd2SWJYQ1I3bFQ2X2dmZlN1dE00cS1kUVpjRXJwb1QybDV6R21XWmZpNFVQaXktdWszTkxsTERFQmFFdHI0Z1lRMzVrOTNMYjBQLVNpS1BJT2d5QzR5MVpXX3RkRURZR245aXA4VTVRVS02SWswTVhDazVsbThWbEc?oc=5)
-
----
-
-### [«A 21 anni mi hanno diagnosticato un tumore incurabile al colon al quarto stadio. Non si è mai troppo giovani per questa malattia». Il... - Il Messaggero](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUGwzODBmQlc4eUtXVnVRTzE0SXd2Nm5VVFlJT2hOUnBweHFjcWRGN2J4a21zRUZSX29aQnJKeGM5TGtab21Za2t1MGotM2hJaE9rZ1Yza2o1ZVExYkxUdzd5OE1JOXVXdzFmbDljUFN2QWExdjRzc3M3bWJTUWw2Y29LZUwzaE90WlV5cWlBOHI0YmJEWkhWa1FzbE84cFV6SHFfT1pPZnBzc0li0gGoAUFVX3lxTFBrdFVtRXNIS0tOV0JXcUhieG1qVFlCVlp2SGtQSWt6dUhHZVF2aTdPU0NiT0FRLUl0VFNJdEFxNVFDYmpNRG9QTzljbm1DcjJtcHJpeks2ZnJNY25BZGUxVWdqYWlpdVJoa0NyOTlfWHJtWDlfOFFybmhOX0oySHpzXy1fYnVYbEgzaFNGbm5aZlU5NW8zcTJIWWNLUmVLaXUwTHNFZzg3YQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUGwzODBmQlc4eUtXVnVRTzE0SXd2Nm5VVFlJT2hOUnBweHFjcWRGN2J4a21zRUZSX29aQnJKeGM5TGtab21Za2t1MGotM2hJaE9rZ1Yza2o1ZVExYkxUdzd5OE1JOXVXdzFmbDljUFN2QWExdjRzc3M3bWJTUWw2Y29LZUwzaE90WlV5cWlBOHI0YmJEWkhWa1FzbE84cFV6SHFfT1pPZnBzc0li0gGoAUFVX3lxTFBrdFVtRXNIS0tOV0JXcUhieG1qVFlCVlp2SGtQSWt6dUhHZVF2aTdPU0NiT0FRLUl0VFNJdEFxNVFDYmpNRG9QTzljbm1DcjJtcHJpeks2ZnJNY25BZGUxVWdqYWlpdVJoa0NyOTlfWHJtWDlfOFFybmhOX0oySHpzXy1fYnVYbEgzaFNGbm5aZlU5NW8zcTJIWWNLUmVLaXUwTHNFZzg3YQ?oc=5)
-
----
-
-### [Nuovo farmaco per il tumore al pancreas, Berardi: "Nelle Marche un centinaio i pazienti interessati"](https://news.google.com/rss/articles/CBMimAJBVV95cUxQVE5BUm01Zkt6QnpaZkVDRG9OdTR4ZmZxa0wzNExxb1R3QkxwSDZvOVQzZS1tVFg4cmZqNGZuX3l5TFRKMldja1VLa1pGMFFKaW5RZnBzQ215YzhVTkNTWkVNU3BOMERxMzl4RTVOZU9YendMRERabkROaFRwN3JSS3hTZm1ld1ROMWR4MXlLNkpvQ2thWHZSbk4tbUFPbnlVV1pTZEJlUVVRUGpaMGV2QTVQbUlFWTRjWDk4NmdMVE5UblJidl9kcVEyVVNaVmNCWk4yOC1nYWx1N1hheFVteTJveDBmYWxrZWw1RzM4WGdzUFhpS203bGpVOFZENVc2TWRhT2dMYVlVTDR0V0FtSkhXSVZjWXhV0gGeAkFVX3lxTFBMT3NuRHBjUWpGRnpaQ1Y2SjV5Z2VvcGY4ZVUzejByVXlReTNQaDlTWHFSR1psRHJiMzZFaVhwMEEtWUpPWHNhM0ZxNEtKSVRYWFhqYUhsMjVtS1diaVg5eTBySHhlZ2kxemdfZTNZVjZXN3hzUUpaQ3EtSFVnTUIyTnpfd09pc25JU1FqVndjSWQ5cF9FenNyZ2tuQzByVmxLd1N3MU5zcTYycWl1QzhrN2dfcmUyaG0zZUtnSFM1eC1Ec29QUWJiMzZicVlzc0NFWExfLXVEZjBxZ20xTi1Gc2ZfNzdKd0xWamZsT25tY2g5M2pNWW1udEFzaGNpMjhwcGpFWmxNTkRBRE5JeDVveUhSWE5fM0g5YWFaaVE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [RaiNews](https://news.google.com/rss/articles/CBMimAJBVV95cUxQVE5BUm01Zkt6QnpaZkVDRG9OdTR4ZmZxa0wzNExxb1R3QkxwSDZvOVQzZS1tVFg4cmZqNGZuX3l5TFRKMldja1VLa1pGMFFKaW5RZnBzQ215YzhVTkNTWkVNU3BOMERxMzl4RTVOZU9YendMRERabkROaFRwN3JSS3hTZm1ld1ROMWR4MXlLNkpvQ2thWHZSbk4tbUFPbnlVV1pTZEJlUVVRUGpaMGV2QTVQbUlFWTRjWDk4NmdMVE5UblJidl9kcVEyVVNaVmNCWk4yOC1nYWx1N1hheFVteTJveDBmYWxrZWw1RzM4WGdzUFhpS203bGpVOFZENVc2TWRhT2dMYVlVTDR0V0FtSkhXSVZjWXhV0gGeAkFVX3lxTFBMT3NuRHBjUWpGRnpaQ1Y2SjV5Z2VvcGY4ZVUzejByVXlReTNQaDlTWHFSR1psRHJiMzZFaVhwMEEtWUpPWHNhM0ZxNEtKSVRYWFhqYUhsMjVtS1diaVg5eTBySHhlZ2kxemdfZTNZVjZXN3hzUUpaQ3EtSFVnTUIyTnpfd09pc25JU1FqVndjSWQ5cF9FenNyZ2tuQzByVmxLd1N3MU5zcTYycWl1QzhrN2dfcmUyaG0zZUtnSFM1eC1Ec29QUWJiMzZicVlzc0NFWExfLXVEZjBxZ20xTi1Gc2ZfNzdKd0xWamZsT25tY2g5M2pNWW1udEFzaGNpMjhwcGpFWmxNTkRBRE5JeDVveUhSWE5fM0g5YWFaaVE?oc=5)
-
----
-
-### [Tumore alla prostata, i dati Eurostat: Italia seconda in Europa per gli interventi “a cielo aperto”](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTkE0Z2lRTy1memswemVlMTduSmVJM0F1Nk1QRVg3Um5LWXJTd1VjSVdXZzJRYXZOOVhDMTc1LXA1aVRyMk5pLW95UGFIeGdaRTRiMUg2enNUM3doRjdBTDVxS3dUeUxQYkczZFFmNFpidkNPTW9UZkhOZmdWeXdOTTFJYWsxYkpoa0pubmZlRUhibC1BS0pKa3J3dGZ2dm1jb20wV1JmbHZaalByWDEzTThXVHpPR2lFRzZXeEE3cTVxWS1xSkJobHZkR2VJT3BYYVZaSmVUWW9FcXlFM21B?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTkE0Z2lRTy1memswemVlMTduSmVJM0F1Nk1QRVg3Um5LWXJTd1VjSVdXZzJRYXZOOVhDMTc1LXA1aVRyMk5pLW95UGFIeGdaRTRiMUg2enNUM3doRjdBTDVxS3dUeUxQYkczZFFmNFpidkNPTW9UZkhOZmdWeXdOTTFJYWsxYkpoa0pubmZlRUhibC1BS0pKa3J3dGZ2dm1jb20wV1JmbHZaalByWDEzTThXVHpPR2lFRzZXeEE3cTVxWS1xSkJobHZkR2VJT3BYYVZaSmVUWW9FcXlFM21B?oc=5)
-
----
-
-### [Associazione senese contro il carcinoma colorettale, bilancio di trent'anni di attività: 250mila euro per la prevenzione e la ricerca - Siena News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQZDFiazFvc2ZSQmtOdnFBSktaTGpoVkl3Zy02aklCNzc1UnVycjY2YzYwLW5fS3h5NnNLVGR6M3BKc3lBYklSNmphS2w4SHdwTS1FZHdPR0FIcTkzbjVsRWpNNDRPd2RJV3NvNjlPR1YwM2FfVUNJVVI2VUlneS1ua1pIMENMYXdURG1nZVJlRTdHTkV4S0JfbEVoUUZtSWRPeUE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Collegamento: “carcinoma” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [Siena News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQZDFiazFvc2ZSQmtOdnFBSktaTGpoVkl3Zy02aklCNzc1UnVycjY2YzYwLW5fS3h5NnNLVGR6M3BKc3lBYklSNmphS2w4SHdwTS1FZHdPR0FIcTkzbjVsRWpNNDRPd2RJV3NvNjlPR1YwM2FfVUNJVVI2VUlneS1ua1pIMENMYXdURG1nZVJlRTdHTkV4S0JfbEVoUUZtSWRPeUE?oc=5)
-
----
-
-### [Un alimento sano che mangiamo a colazione potrebbe ridurre il rischio di tumore al colon: cosa dice la ricerca](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUURNUUN6dURqaEZ6TF9FTmtVS3RZelJtbTlBLUtRUXZ5enkwU2tmZVpWVmlTQW1JTF85RXF5MFh1YVAzRThPTXB1OHozeVhhOTc3MXZNOXgydWNKZDk2NjBjYUs5NzBtTDRjQVBBNWg1M3luZ2NERC1kVlo1V1BGbkc3ckk2a0Z2U0oyeVo0NmsyRkpTSHZrTXN1Ymd2SEQwS0JnSjdZRVo2cndEUVdIMjFuM2F5N19aMXhHX210aU9uU19ockdKX3BIUWRHcFdVSzNwVy0wUkZyRVNDMUdiRmJoeHNzSE5EMUlMS19lbG5Ydw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUURNUUN6dURqaEZ6TF9FTmtVS3RZelJtbTlBLUtRUXZ5enkwU2tmZVpWVmlTQW1JTF85RXF5MFh1YVAzRThPTXB1OHozeVhhOTc3MXZNOXgydWNKZDk2NjBjYUs5NzBtTDRjQVBBNWg1M3luZ2NERC1kVlo1V1BGbkc3ckk2a0Z2U0oyeVo0NmsyRkpTSHZrTXN1Ymd2SEQwS0JnSjdZRVo2cndEUVdIMjFuM2F5N19aMXhHX210aU9uU19ockdKX3BIUWRHcFdVSzNwVy0wUkZyRVNDMUdiRmJoeHNzSE5EMUlMS19lbG5Ydw?oc=5)
-
----
-
-### [Attenzione al rischio di cancro della pelle derivante da piccoli lividi alla base delle unghie.](https://news.google.com/rss/articles/CBMiggFBVV95cUxOMlQzd3luWVhuN0dSZUNjSkhWM2phdFlCb1JudHlYUFU3SzJvZGFydVp5aTZGU3AzTnVKbERJbmFGQXQ4N3hxcWtfVy1US29MRkV0LWlMOXZjT1ZfVkxTa3ZKRDVaYUh4cklEcjVjcktMT1A3b3d4S2lLV1NHbG44eTdR?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxOMlQzd3luWVhuN0dSZUNjSkhWM2phdFlCb1JudHlYUFU3SzJvZGFydVp5aTZGU3AzTnVKbERJbmFGQXQ4N3hxcWtfVy1US29MRkV0LWlMOXZjT1ZfVkxTa3ZKRDVaYUh4cklEcjVjcktMT1A3b3d4S2lLV1NHbG44eTdR?oc=5)
-
----
-
-### ["Fate presto!", l'appello dei pazienti con tumore al pancreas](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOajBwRWFRQ2N0SGtYWEd6RmdreG9zZjEzbFNYOE1UWFpnVmJEOWppZ2tlV2tvN09SUmpHbFBaalc2c1FsUGgyV3QwTEhNOHhTYmlQbHFsV2VuSHJPTnpCeC1WOVJpZXliQjVtTW5EQnhuc2RwZm15X3FmRjFFREZqQmNFaEZ2NmFlSjhxaHY4N2VsMWpoWEVqWWhScXc1bmRJdDMxS2hTTkxZRnVxUlMzU2RBLXVkMFdtQTZOWXlwOG40VVN5M20zS3lpUklNVS1DUUttMWlMN2l4U193T1Fj0gHkAUFVX3lxTFA5ZEE5Ri1xSkZsZVpybEZGSXV4LWNaMDAxVzN2bzlKTF92SzN6dXNFSmxqMEptajd3WW84RDVsQ3dBTzg1aFVvSDZFbm1xSmVla3hBWFZvZEpEWngtZVJNMDVrLUhzYnJNa0RmUWlHSDd5emhHODItU25oY3hLU2FXX19Fb3R6NlJxN083WThrTDNnREdkU1N3QXJEcXZSckxlZlBRd2R0TFJnU29IVFFvcFJ5Wm5IUGl1V2ViTmRjSDZ5OWZxSU5DSnNGaGs1YW1KZDg4cENqLW1YLUVvZnZidGVZWQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOajBwRWFRQ2N0SGtYWEd6RmdreG9zZjEzbFNYOE1UWFpnVmJEOWppZ2tlV2tvN09SUmpHbFBaalc2c1FsUGgyV3QwTEhNOHhTYmlQbHFsV2VuSHJPTnpCeC1WOVJpZXliQjVtTW5EQnhuc2RwZm15X3FmRjFFREZqQmNFaEZ2NmFlSjhxaHY4N2VsMWpoWEVqWWhScXc1bmRJdDMxS2hTTkxZRnVxUlMzU2RBLXVkMFdtQTZOWXlwOG40VVN5M20zS3lpUklNVS1DUUttMWlMN2l4U193T1Fj0gHkAUFVX3lxTFA5ZEE5Ri1xSkZsZVpybEZGSXV4LWNaMDAxVzN2bzlKTF92SzN6dXNFSmxqMEptajd3WW84RDVsQ3dBTzg1aFVvSDZFbm1xSmVla3hBWFZvZEpEWngtZVJNMDVrLUhzYnJNa0RmUWlHSDd5emhHODItU25oY3hLU2FXX19Fb3R6NlJxN083WThrTDNnREdkU1N3QXJEcXZSckxlZlBRd2R0TFJnU29IVFFvcFJ5Wm5IUGl1V2ViTmRjSDZ5OWZxSU5DSnNGaGs1YW1KZDg4cENqLW1YLUVvZnZidGVZWQ?oc=5)
-
----
-
-### [Studio su quasi 60.000 persone: tumore del colon più frequente con geni e abitudini sfavorevoli - The Wom Healthy](https://news.google.com/rss/articles/CBMirAFBVV95cUxNS1F0eTFjdGhrWWNaU3duR1IxaXFfMVFhVXp3aFZVcGp3VlhUYXhFMVNxTHRxME1SSDVyMlVTVzN6VExTQ0EtaDRkWV9iVHh4SnVkT0hQOHBPWnY1VFlyUzRIc1k0ZzJFSHBXY2FyZDM4Si1jTi11Y2NJejZzWVJqNWIzSTJyaUtybGVEbWVtYUJ1TF9MR2N5UThwQTlrbDBMV2J1VTF0Vkw2N041?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [The Wom Healthy](https://news.google.com/rss/articles/CBMirAFBVV95cUxNS1F0eTFjdGhrWWNaU3duR1IxaXFfMVFhVXp3aFZVcGp3VlhUYXhFMVNxTHRxME1SSDVyMlVTVzN6VExTQ0EtaDRkWV9iVHh4SnVkT0hQOHBPWnY1VFlyUzRIc1k0ZzJFSHBXY2FyZDM4Si1jTi11Y2NJejZzWVJqNWIzSTJyaUtybGVEbWVtYUJ1TF9MR2N5UThwQTlrbDBMV2J1VTF0Vkw2N041?oc=5)
-
----
-
-### [Tumore del colon-retto, una traccia di RNA nelle vescicole del sangue distingue i casi dai controlli sani](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPb0MzOW5aR2dBTzdnUHlKdFBhQ2VMelpzR0hucy1QWW9MRHJUY3dSdk5ZR184M2dWNVJHNHlJZV93dDdtU0JrWEh2RFJYcW5tZ1ZzX1VLX19xMzRXRHJpdnBpdEFmM1VjWTFsd3J2VVB3WDNnSG5jWnpZR0dFWG5DTnZZTXJrQ1ZEWThzMHlOb28wdWZvMU1HdkxoSV9EaGJ1VWVNZWRNOWNUNEM4ZlZ5a0Fuek11R05GR1Z4V0k1cl91VEE1ZWNCTC12a0swVWR5dkdlVzZVUzRBOE9NOTg2a1pIUm5wSGNyZHdadTBFeGszOFY3Mlo4?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPb0MzOW5aR2dBTzdnUHlKdFBhQ2VMelpzR0hucy1QWW9MRHJUY3dSdk5ZR184M2dWNVJHNHlJZV93dDdtU0JrWEh2RFJYcW5tZ1ZzX1VLX19xMzRXRHJpdnBpdEFmM1VjWTFsd3J2VVB3WDNnSG5jWnpZR0dFWG5DTnZZTXJrQ1ZEWThzMHlOb28wdWZvMU1HdkxoSV9EaGJ1VWVNZWRNOWNUNEM4ZlZ5a0Fuek11R05GR1Z4V0k1cl91VEE1ZWNCTC12a0swVWR5dkdlVzZVUzRBOE9NOTg2a1pIUm5wSGNyZHdadTBFeGszOFY3Mlo4?oc=5)
-
----
-
-### [Tumore al seno, a Novara uno studio su una nuova terapia dopo l’intervento: a chi si rivolge e cosa sappiamo](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcU5mTGRNRVpLX2JNcV9jNk4ySFZLUzVCNUF2dW1KVDFNdGF0RFR6R1VjQm9ySlJTYzhBVGh6LVloUVY1OTB0R0lWc1pqeERmTDRWSV94S2VrTkExTVEyVVV6SkVwOVB1UmVhRFRkMnVpRmdNT2t6MzZ4cUhGNFZnV1BRV3JscjRGLXFfNFpqOW02alI1ZXpVSFZIR1FtMzlkZ0pMWVhjWE5fcTFmWG9KMGt3SDdOR3M1RTM0Qk8zR3NuS3hiY2o4cjBsRTA2NENSU1JMSUVlRnV1aFZqRExxS1dtdm5lNzJpVVpYMQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcU5mTGRNRVpLX2JNcV9jNk4ySFZLUzVCNUF2dW1KVDFNdGF0RFR6R1VjQm9ySlJTYzhBVGh6LVloUVY1OTB0R0lWc1pqeERmTDRWSV94S2VrTkExTVEyVVV6SkVwOVB1UmVhRFRkMnVpRmdNT2t6MzZ4cUhGNFZnV1BRV3JscjRGLXFfNFpqOW02alI1ZXpVSFZIR1FtMzlkZ0pMWVhjWE5fcTFmWG9KMGt3SDdOR3M1RTM0Qk8zR3NuS3hiY2o4cjBsRTA2NENSU1JMSUVlRnV1aFZqRExxS1dtdm5lNzJpVVpYMQ?oc=5)
-
----
-
-### [Cancro della pelle rilevato da una lesione indolore e non pruriginosa sul dito.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXplTkp6a1hYcHpXdTBjYjNyUl9nd1B5Wko2ZjdkZmhGUEpqSlNvemU0RnNwRHNTRTRjVDdZVFlldnd2UXBjemo0TVFwNTJIMnEydHRpZmZnSTE4NEt5SE1ldzVzV012S0k1LTVHYkFaYWI3S0c4Z1BNLTZIM2FJY1kwb3Z6aUt1XzlrU19tcjJzTHVIUC1n?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXplTkp6a1hYcHpXdTBjYjNyUl9nd1B5Wko2ZjdkZmhGUEpqSlNvemU0RnNwRHNTRTRjVDdZVFlldnd2UXBjemo0TVFwNTJIMnEydHRpZmZnSTE4NEt5SE1ldzVzV012S0k1LTVHYkFaYWI3S0c4Z1BNLTZIM2FJY1kwb3Z6aUt1XzlrU19tcjJzTHVIUC1n?oc=5)
-
----
-
-### [I farmaci GLP-1 potrebbero migliorare l'esito del tumore al seno in alcune pazienti - Italia Informa](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0al9nWmtBOXpBeWF0dlVRYlNoSXQ0N0pLUDdXNFdTUEJBMEh3cG1QOFN2R19zY2hUNi00Y0pmM1ZublNhWFFSekxuVlF6azlBQUNPZ1g2c3FfRGRpaC11eHYxdDhFUVBp?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [Italia Informa](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0al9nWmtBOXpBeWF0dlVRYlNoSXQ0N0pLUDdXNFdTUEJBMEh3cG1QOFN2R19zY2hUNi00Y0pmM1ZublNhWFFSekxuVlF6azlBQUNPZ1g2c3FfRGRpaC11eHYxdDhFUVBp?oc=5)
-
----
-
-### [Busy Philipps, il tumore al cervello scoperto per caso a 47 anni: la risonanza che oggi le restituisce il sorriso](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNS2ExU1l4eTIxZzVEaGljWGg5NF9RTjMxbUY1TTFVWW52am5EUE5oNHJ0UVFkS0s1QXJmdkpDNGRQS1VEdVBlTVZuamdac3hZUWZEcFFCVUVnM3dUWVZLdHhhcll6Q1BHMWlvZUM0eXBUc1MzdjhaNVNkZUdZWGlGbWZxS3NqMUwtYVdMbHJJX2xlc1BRZTlPZWloWGNNZXVPTk5zcXNMaXB2eHM5b0g1WmpMTzJIR3I1ZmFraGNPc25JNWZhdTkyNGpIMURBNHZoeVhnT3M2U0NwNWpEUTZGZ2tfb1Nrb24waGxiYk8xY2RnVkxqcEVwY1hUcldFUmc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNS2ExU1l4eTIxZzVEaGljWGg5NF9RTjMxbUY1TTFVWW52am5EUE5oNHJ0UVFkS0s1QXJmdkpDNGRQS1VEdVBlTVZuamdac3hZUWZEcFFCVUVnM3dUWVZLdHhhcll6Q1BHMWlvZUM0eXBUc1MzdjhaNVNkZUdZWGlGbWZxS3NqMUwtYVdMbHJJX2xlc1BRZTlPZWloWGNNZXVPTk5zcXNMaXB2eHM5b0g1WmpMTzJIR3I1ZmFraGNPc25JNWZhdTkyNGpIMURBNHZoeVhnT3M2U0NwNWpEUTZGZ2tfb1Nrb24waGxiYk8xY2RnVkxqcEVwY1hUcldFUmc?oc=5)
-
----
-
-### [Fibre e tumore al fegato, nel sangue una «firma» molecolare associata a una minore probabilità di sviluppare il cancro](https://news.google.com/rss/articles/CBMihgJBVV95cUxQOE1kV2hDSzR2TEZRVHdhUVpBbWhlTTZiWFphNHE0UVhlSVM1LXJjWnh0bTR4Um5oTktBMWNwSFdnQ2VVenBVSTFyYldmRWVOdDVoWkctc0ZHZUg5U1JWMlBPRGpDUWJrYkpMVndoZXpIQTJ0T25zazJFZjR0WFl3ckNrMEZVZFpaY0NjTzFzNzZZWm1ZZm9JcDlGclUwX0pSeVM2OU5zamlpX2FfVXYyazdHMl9ESWRrQkd6OG0tOEk1MGlRNzBlZkhyc3BKZ29LSExrYUp2dWxjZHkwSVBuRUtUZHF5SjVXQU5PLTktcjlWdTdGRVd5aGhrWnhGYTBqU01GRWRR?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMihgJBVV95cUxQOE1kV2hDSzR2TEZRVHdhUVpBbWhlTTZiWFphNHE0UVhlSVM1LXJjWnh0bTR4Um5oTktBMWNwSFdnQ2VVenBVSTFyYldmRWVOdDVoWkctc0ZHZUg5U1JWMlBPRGpDUWJrYkpMVndoZXpIQTJ0T25zazJFZjR0WFl3ckNrMEZVZFpaY0NjTzFzNzZZWm1ZZm9JcDlGclUwX0pSeVM2OU5zamlpX2FfVXYyazdHMl9ESWRrQkd6OG0tOEk1MGlRNzBlZkhyc3BKZ29LSExrYUp2dWxjZHkwSVBuRUtUZHF5SjVXQU5PLTktcjlWdTdGRVd5aGhrWnhGYTBqU01GRWRR?oc=5)
-
----
-
-### [Tumore del pancreas, l’Asp di Enna invia subito l’ordine per il nuovo farmaco daraxonrasib](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVXRoY0NHcGZ4a1FKTW40d2tmSUFuZEJNQUhNbnpLR3R5Y0g0bFRseUdHa01iOWk0S1NEQ3lKQmx5YXl1MjVRVUJTeHJ5YU1nb0JsN1RWeFpwXzhsc0ZkQnR2eVRyNDMwN01aSjZwa2g1NTNibTZKa1l1anBYb05qMi1nRGtHT2toam9HS2FNWXJEXzhndUhlZXotN0g0OUhBOWZGbHQwbk9wSjJCMHFlYl9xRzhTd2xxUmRUczZrWGpCclE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [StartNews](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVXRoY0NHcGZ4a1FKTW40d2tmSUFuZEJNQUhNbnpLR3R5Y0g0bFRseUdHa01iOWk0S1NEQ3lKQmx5YXl1MjVRVUJTeHJ5YU1nb0JsN1RWeFpwXzhsc0ZkQnR2eVRyNDMwN01aSjZwa2g1NTNibTZKa1l1anBYb05qMi1nRGtHT2toam9HS2FNWXJEXzhndUhlZXotN0g0OUhBOWZGbHQwbk9wSjJCMHFlYl9xRzhTd2xxUmRUczZrWGpCclE?oc=5)
-
----
-
-### [Da una macchia violacea alla base dell'unghia, l'uomo ha scoperto di avere un cancro alla pelle.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWmxrT2MyR1dJYm5NdDVzdmlCajYxd1dCTlpzTWxhOTZ5M1N1RmY0Yzk1dWxDclpKS29jQWVaR0owNEZEX29TQXhmMjBFY29rcENqb0ZFck04ZlEyVTZ3MW1QTlExMV9Ec0NYQkMtT1NSTWJlcXFWT1ZjUmlPaElzYkFzWEx6TzJudy02Q0Nqbw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWmxrT2MyR1dJYm5NdDVzdmlCajYxd1dCTlpzTWxhOTZ5M1N1RmY0Yzk1dWxDclpKS29jQWVaR0owNEZEX29TQXhmMjBFY29rcENqb0ZFck04ZlEyVTZ3MW1QTlExMV9Ec0NYQkMtT1NSTWJlcXFWT1ZjUmlPaElzYkFzWEx6TzJudy02Q0Nqbw?oc=5)
-
----
-
-### [Tumore al pancreas e daraxonrasib, cosa dice la farmacologa bresciana - Giornale di Brescia](https://news.google.com/rss/articles/CBMitwFBVV95cUxObUVFUmFwLWRwVWNvMHRkQmpDci01QlQweHV1QjRfNnRyUllXeDlybEJxSXRjTmVlSjVRQ25sTV9UdmRlODU3ci1jODRHQlYtcFlDY2lFUENXSWxVcDFjX0ZzREFCUXB4VEJmNl9USUo4Q3ZFWHpWeG43WUpBQURTeUs2YXlTNGduMnRiS1d0ME9PWVpFZ3l0UWpBbjFnRFhMVlNFbW1zQlJNODlxelRCd3NNeU11ZW8?oc=5)
-
-2026-12-07 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [Giornale di Brescia](https://news.google.com/rss/articles/CBMitwFBVV95cUxObUVFUmFwLWRwVWNvMHRkQmpDci01QlQweHV1QjRfNnRyUllXeDlybEJxSXRjTmVlSjVRQ25sTV9UdmRlODU3ci1jODRHQlYtcFlDY2lFUENXSWxVcDFjX0ZzREFCUXB4VEJmNl9USUo4Q3ZFWHpWeG43WUpBQURTeUs2YXlTNGduMnRiS1d0ME9PWVpFZ3l0UWpBbjFnRFhMVlNFbW1zQlJNODlxelRCd3NNeU11ZW8?oc=5)
 
 ---
 

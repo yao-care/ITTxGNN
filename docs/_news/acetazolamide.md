@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Acetazolamide. 10 indicazioni previste."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Notizie su Acetazolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Acetazolamide?">
-<strong>Acetazolamide</strong> conta attualmente <strong>4 notizie</strong> e 10 indicazioni previste.
+<strong>Acetazolamide</strong> conta attualmente <strong>5 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Acetazolamide con le
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (4)
+## Notizie correlate (5)
+
+### [La più grande sfida della CRISPR/CAS nella cardiomiopatia di Duchenne: il mosaicismo - Microbiologia Italia](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTdYcU9JV3V4emNOdzhQRUN2LTVzTjBhRHRUQzQxWml1dFNJb0p5eUNDdkV2SXhJaHJlN2oteVd2azU5bkw2eDBiUHVzVDJoa3ZNOHJUVnJuZk56U2taMEIzNUxwZTUwMEFWZkR5ZGUza1NJdXhwU3VYWldmNldTaUtrMHhtczQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cardiomiopatia</span>
+
+<span class="news-basis">Collegamento: “cardiomiopatia” → indicazione prevista «cardiomyopathy» (L5)</span>
+
+Fonte: [Microbiologia Italia](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTdYcU9JV3V4emNOdzhQRUN2LTVzTjBhRHRUQzQxWml1dFNJb0p5eUNDdkV2SXhJaHJlN2oteVd2azU5bkw2eDBiUHVzVDJoa3ZNOHJUVnJuZk56U2taMEIzNUxwZTUwMEFWZkR5ZGUza1NJdXhwU3VYWldmNldTaUtrMHhtczQ?oc=5)
+
+---
 
 ### [Le variazioni del battito sintomo della cardiomiopatia - Federazione Nazionale degli Ordini dei Biologi](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWWhPcVpvdG1qZzc2TU1DSWxnWWdrdWxOdU9XU1ZsdExjQ3dTbVhpa3ZFQ1E3aGp0WEFiTkZiWEowOG9FaURndUdIby1TRFAwSjJYTnU2eGdrRURxWDBfUWI1RnBVbmg2V3g1S1Q1NDRhaWRhdW40R00wakdYTy1uaUV2TTFfYnN4QWsyLWM0bw?oc=5)
 

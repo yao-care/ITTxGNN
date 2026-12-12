@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su cardiomiopatia (cardiomyopathy)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su cardiomiopatia (cardiomyopathy). 3 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su cardiomiopatia (cardiomyopathy). 4 notizie, 1 farmaci correlati."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Notizie su cardiomiopatia (cardiomyopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano cardiomiopatia (cardiomyopathy)?">
-<strong>cardiomiopatia (cardiomyopathy)</strong> conta attualmente <strong>3 notizie</strong> e 1 farmaci correlati.
+<strong>cardiomiopatia (cardiomyopathy)</strong> conta attualmente <strong>4 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiomiopa
 </ul>
 </div>
 
-## Notizie correlate (3)
+## Notizie correlate (4)
+
+### [La più grande sfida della CRISPR/CAS nella cardiomiopatia di Duchenne: il mosaicismo - Microbiologia Italia](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTdYcU9JV3V4emNOdzhQRUN2LTVzTjBhRHRUQzQxWml1dFNJb0p5eUNDdkV2SXhJaHJlN2oteVd2azU5bkw2eDBiUHVzVDJoa3ZNOHJUVnJuZk56U2taMEIzNUxwZTUwMEFWZkR5ZGUza1NJdXhwU3VYWldmNldTaUtrMHhtczQ?oc=5)
+
+2026-12-11
+
+Fonte: [Microbiologia Italia](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTdYcU9JV3V4emNOdzhQRUN2LTVzTjBhRHRUQzQxWml1dFNJb0p5eUNDdkV2SXhJaHJlN2oteVd2azU5bkw2eDBiUHVzVDJoa3ZNOHJUVnJuZk56U2taMEIzNUxwZTUwMEFWZkR5ZGUza1NJdXhwU3VYWldmNldTaUtrMHhtczQ?oc=5)
+
+---
 
 ### [Le variazioni del battito sintomo della cardiomiopatia - Federazione Nazionale degli Ordini dei Biologi](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWWhPcVpvdG1qZzc2TU1DSWxnWWdrdWxOdU9XU1ZsdExjQ3dTbVhpa3ZFQ1E3aGp0WEFiTkZiWEowOG9FaURndUdIby1TRFAwSjJYTnU2eGdrRURxWDBfUWI1RnBVbmg2V3g1S1Q1NDRhaWRhdW40R00wakdYTy1uaUV2TTFfYnN4QWsyLWM0bw?oc=5)
 

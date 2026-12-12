@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Rifaximin. 6 indicazioni previste."
 permalink: /news/rifaximin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Notizie su Rifaximin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Rifaximin?">
-<strong>Rifaximin</strong> conta attualmente <strong>18 notizie</strong> e 6 indicazioni previste.
+<strong>Rifaximin</strong> conta attualmente <strong>28 notizie</strong> e 6 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,107 @@ Questa pagina combina le indicazioni previste dall’IA per Rifaximin con le ult
 <p><a href="{{ '/drugs/rifaximin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (18)
+## Notizie correlate (28)
+
+### [Best Buy candida il CTO di Starbucks Anand Varadarajan a un seggio nel consiglio di amministrazione - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTVBOZW43VnhFNzJDdlVPdGJISDVza3JzSGtvV0lqWUZDTWx6UnVqVmdxNG50OUN0WE9TWkx0MGNNSnBzRk1BM0plMktGT1c1dXdOSG1rOUswSTRibGxmUl9PWjRfcUlOcExBSXROcGV0THl1ZGIyNzZQbWYwOEl6VG4zUGtLTjMyOV9DQnp5NkZHY2laVFI0TW5Rbmk0QVczSDlYanFkVEJEM3YwRGlRa3FGVEdYeXVFbDRHNFJ0WkwtZkdBdVVuOXc2cE5HVmw5N1RyM2xYNGhTX25UdE9BOENsSGFxWkRIN1E?oc=5)
+
+2026-12-11 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTVBOZW43VnhFNzJDdlVPdGJISDVza3JzSGtvV0lqWUZDTWx6UnVqVmdxNG50OUN0WE9TWkx0MGNNSnBzRk1BM0plMktGT1c1dXdOSG1rOUswSTRibGxmUl9PWjRfcUlOcExBSXROcGV0THl1ZGIyNzZQbWYwOEl6VG4zUGtLTjMyOV9DQnp5NkZHY2laVFI0TW5Rbmk0QVczSDlYanFkVEJEM3YwRGlRa3FGVEdYeXVFbDRHNFJ0WkwtZkdBdVVuOXc2cE5HVmw5N1RyM2xYNGhTX25UdE9BOENsSGFxWkRIN1E?oc=5)
+
+---
+
+### [Venezia, coabitazione tra anziani e studenti fuori sede: il Comune candida un progetto regionale - La Voce di Venezia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXA2M1pFaklJRW5QWW9sd3lVa004SGUyN1FwZkZhWG5KR3NaWWNnaEh4My1lQWRDNG53Z2pSYVNyYkJQRmY0dl9aMFVzdHNSUWxrOHNZUlpkWlBoRXdsbDdlOU9zVjlBU1FtRnAzOFVJY051TkV0UWp2MnRXeVB6dEdXNkhyUjNrTnFuUkhiUjdMcW9aUFRQM0FFUkhfeDNGUFJhb2c2X0VzbFU?oc=5)
+
+2026-12-11 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [La Voce di Venezia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXA2M1pFaklJRW5QWW9sd3lVa004SGUyN1FwZkZhWG5KR3NaWWNnaEh4My1lQWRDNG53Z2pSYVNyYkJQRmY0dl9aMFVzdHNSUWxrOHNZUlpkWlBoRXdsbDdlOU9zVjlBU1FtRnAzOFVJY051TkV0UWp2MnRXeVB6dEdXNkhyUjNrTnFuUkhiUjdMcW9aUFRQM0FFUkhfeDNGUFJhb2c2X0VzbFU?oc=5)
+
+---
+
+### [Juve ci sono: Ekhator si candida come centravanti e cancella il mercato - Tutto Juve](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZUFVWVl0YXhwSm0xWC1fYW95ekRkRkprYklYQXR3dlBmdlNQOEQzVnJVZGIwTnNTOV9PYmtBSFdHOVpuVVlzMzFhNURDRDNSS0F2TjBxNi1jZEwydEUyNWREUUFWaUNIal9wTWxUUmZSSk0zSF9ZaHAzd0I5aUgtZ1NWS1hUbzZJTUVaV25JdkczTHVzWFZTaXRQM055Wmc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [Tutto Juve](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZUFVWVl0YXhwSm0xWC1fYW95ekRkRkprYklYQXR3dlBmdlNQOEQzVnJVZGIwTnNTOV9PYmtBSFdHOVpuVVlzMzFhNURDRDNSS0F2TjBxNi1jZEwydEUyNWREUUFWaUNIal9wTWxUUmZSSk0zSF9ZaHAzd0I5aUgtZ1NWS1hUbzZJTUVaV25JdkczTHVzWFZTaXRQM055Wmc?oc=5)
+
+---
+
+### [Cremona si candida a Capitale italiana della Cultura 2029 - Strategie Amministrative](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeWM0azFKNTJaZ2dlVFJ3dHpfMjAzXzAycGdpemE2aUVKbFZTQWV1SnZvcDk2dGhMU0hBUldGRm5GYTdHeFZGNi1hd2VVMmtEV21ZWDNxcnRKWmFsV3VYMDd6T3l5TzlyWTJXcUN4elJKbGtuS2tlSWU4SEZDeTF2NjVWTm5USkNvZkk5QUJzX0hBRUpLT3JrMU9UdnZjdllGNXoyMjdTelRCNXJ6ZVBFZHFkNDlzZ0dKYkpURG9iUzdjUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [Strategie Amministrative](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeWM0azFKNTJaZ2dlVFJ3dHpfMjAzXzAycGdpemE2aUVKbFZTQWV1SnZvcDk2dGhMU0hBUldGRm5GYTdHeFZGNi1hd2VVMmtEV21ZWDNxcnRKWmFsV3VYMDd6T3l5TzlyWTJXcUN4elJKbGtuS2tlSWU4SEZDeTF2NjVWTm5USkNvZkk5QUJzX0hBRUpLT3JrMU9UdnZjdllGNXoyMjdTelRCNXJ6ZVBFZHFkNDlzZ0dKYkpURG9iUzdjUQ?oc=5)
+
+---
+
+### [Thiene, Fabio Carraro si candida a sindaco: Ascoltare Thiene diventa lista civica](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcEoyS1BhTFF6cTZEZ1gweDRveW9wcUVrZ01sY1ZuaXkzRTI5WHZ1OGtadUJyNmx5bTF2XzI0ajk1dDcyR2ZTVXdtd1FjS2lkR2N5VzhOMjRrekx4UVpDT2VvOEtGMjBXVTBMdHo0WUpaeU9lRVFlOHJvdmlZdWNsX2RGY0szMWlESFRsMEpuY2xoeFVnTFRXNkdyUVlKY0VxXzZSalJzUV9heGs?oc=5)
+
+2026-12-11 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [Vicenzareport](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcEoyS1BhTFF6cTZEZ1gweDRveW9wcUVrZ01sY1ZuaXkzRTI5WHZ1OGtadUJyNmx5bTF2XzI0ajk1dDcyR2ZTVXdtd1FjS2lkR2N5VzhOMjRrekx4UVpDT2VvOEtGMjBXVTBMdHo0WUpaeU9lRVFlOHJvdmlZdWNsX2RGY0szMWlESFRsMEpuY2xoeFVnTFRXNkdyUVlKY0VxXzZSalJzUV9heGs?oc=5)
+
+---
+
+### [THIENE – Fabio Carraro si candida a sindaco: «Voglio una città forte, viva e sicura»](https://news.google.com/rss/articles/CBMiowFBVV95cUxQR2VOMFVWRDBYWGtCZWFpdkhneDVIbHE4VjdRWDZqZHpkbXpZTzNNR1dxRTl4ckhWaHFGYTdXQnozYzc5YlNXRHQtT2tsUjVKOW9iU0xETmluU0trcVZIY0pLdzhVeG5mWS1rUW9JWVlEMDJWUHlPaU90NnVvRWpzUWtSeVR6RXdBUG05bWNORVB5NGtCbHlXdjZ0elJDNkhGWlVz?oc=5)
+
+2026-12-11 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [TViWeb](https://news.google.com/rss/articles/CBMiowFBVV95cUxQR2VOMFVWRDBYWGtCZWFpdkhneDVIbHE4VjdRWDZqZHpkbXpZTzNNR1dxRTl4ckhWaHFGYTdXQnozYzc5YlNXRHQtT2tsUjVKOW9iU0xETmluU0trcVZIY0pLdzhVeG5mWS1rUW9JWVlEMDJWUHlPaU90NnVvRWpzUWtSeVR6RXdBUG05bWNORVB5NGtCbHlXdjZ0elJDNkhGWlVz?oc=5)
+
+---
+
+### [Candida, concerto in ricordo di Giuseppe Walter Manfra - Sistema Irpinia](https://news.google.com/rss/articles/CBMinwFBVV95cUxNS2k1NTBtTUcwaTJqVEE1U0ZKeS14LXpKUXJJcHVsTkFJeEhXbjhvOXgzQkxPa3ZMZVpBcEZpRUIxRGZYUVJXRG5XTTZrUHJZRzU3dF9BZTRMZGdsSXYwNFhaZEI5MDYtelhULUFsdms2aXMyUjJkVkJxT1RiN0pxazd0X0R0N0VMWWlJcWcyREJjVGlvQXhIV3MxcXNGeDQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [Sistema Irpinia](https://news.google.com/rss/articles/CBMinwFBVV95cUxNS2k1NTBtTUcwaTJqVEE1U0ZKeS14LXpKUXJJcHVsTkFJeEhXbjhvOXgzQkxPa3ZMZVpBcEZpRUIxRGZYUVJXRG5XTTZrUHJZRzU3dF9BZTRMZGdsSXYwNFhaZEI5MDYtelhULUFsdms2aXMyUjJkVkJxT1RiN0pxazd0X0R0N0VMWWlJcWcyREJjVGlvQXhIV3MxcXNGeDQ?oc=5)
+
+---
+
+### [Ordine degli avvocati di Perugia: Michela Biancalana si candida alla presidenza - - Umbria 24](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSmNpYmdIQnJkSGR1UkhabTlaTFZWQlZUOU1ZZVMzN1hVTmxMWEt5Nnc1ZXl5SVI3WExJUHhzY1VRM2dDWWhiSXRJQnEwUkExeVM5VlEyWFBxQ09nQmZNQS1JSk5OSm00d3VnZmMtREdsOENvRHJIMTRzeU8tS1c3dVZnN19ia2NZVmMxY0Q0RnRWdHpsN1FmV21XWFd5REtSdXZnb1RuVm1EcV9vLVR5WQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [- Umbria 24](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSmNpYmdIQnJkSGR1UkhabTlaTFZWQlZUOU1ZZVMzN1hVTmxMWEt5Nnc1ZXl5SVI3WExJUHhzY1VRM2dDWWhiSXRJQnEwUkExeVM5VlEyWFBxQ09nQmZNQS1JSk5OSm00d3VnZmMtREdsOENvRHJIMTRzeU8tS1c3dVZnN19ia2NZVmMxY0Q0RnRWdHpsN1FmV21XWFd5REtSdXZnb1RuVm1EcV9vLVR5WQ?oc=5)
+
+---
+
+### [Quando il Natale entra nei cuori: l’Azione Cattolica di Candida regala sorrisi e abbracci agli anziani di Avellino](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUnI5MnQ1UmU5Qlk5U2RjS3N3alB0ZWN1TDAyeV9ZT1lWZEYzN0V3bWxhUW9LVjI4S1N3dnM1NWNkRHdvM0pUX3NnUHpvSG45alh6MTM1S3lzMGVfVXM0VmlmVU1sOEdVMDFva2RSODdiNHRHQk8tTF8yQ1Y1Zy1YMDhoRVlvclhHZEs1dkhBaVFBVnlZN1c2eGZFVWhmRWJRaVVhZHhiSHBCamw1SWJ3eFl5NmUtNkZ6amtmQk1PNEdNZlFiazMxUVhtNW4yZHU1aV9nWVFzMNIB3AFBVV95cUxNN18yZ3pob2VMTjJjWGl1bDhXbml1TXB3TzcwYTNQOTlDNk9NaEh2bmYyZ3g4UUJmYTFxX05sVDh2emFMeEl1c0VLalVYeXNsYVozZE1MbURJMC1WNmpxODdSRk5HRVZVQndOMnRYbDVxa3dTaUhKWmxVdHpTQjlLR1FsQ3MwVjNvN1JQeFV6ZVpmemNtMkhqeDk3TC1oa1o4VXh1QWhrTlp1TndZam9EUzVkLXlJaXFJamVOS2F4ZVdKWTVQVkc2bEhWaUdxU1Vla2w5RTZ1QlZhZkJL?oc=5)
+
+2026-12-11 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [Irpinianews.it](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUnI5MnQ1UmU5Qlk5U2RjS3N3alB0ZWN1TDAyeV9ZT1lWZEYzN0V3bWxhUW9LVjI4S1N3dnM1NWNkRHdvM0pUX3NnUHpvSG45alh6MTM1S3lzMGVfVXM0VmlmVU1sOEdVMDFva2RSODdiNHRHQk8tTF8yQ1Y1Zy1YMDhoRVlvclhHZEs1dkhBaVFBVnlZN1c2eGZFVWhmRWJRaVVhZHhiSHBCamw1SWJ3eFl5NmUtNkZ6amtmQk1PNEdNZlFiazMxUVhtNW4yZHU1aV9nWVFzMNIB3AFBVV95cUxNN18yZ3pob2VMTjJjWGl1bDhXbml1TXB3TzcwYTNQOTlDNk9NaEh2bmYyZ3g4UUJmYTFxX05sVDh2emFMeEl1c0VLalVYeXNsYVozZE1MbURJMC1WNmpxODdSRk5HRVZVQndOMnRYbDVxa3dTaUhKWmxVdHpTQjlLR1FsQ3MwVjNvN1JQeFV6ZVpmemNtMkhqeDk3TC1oa1o4VXh1QWhrTlp1TndZam9EUzVkLXlJaXFJamVOS2F4ZVdKWTVQVkc2bEhWaUdxU1Vla2w5RTZ1QlZhZkJL?oc=5)
+
+---
+
+### [Comunali 2027: il Movimento 5 Stelle candida Casanica. Per il centrosinistra è un altro tsunami dopo l'addio di Mezzetti al Pd - Il Messaggero](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbkJQYWpCbVE4NGdvZzctRDBPejVKZHBWdUtMRENEQUVqbFlGbVY0R29GbDNwc2w3a2VYTnZjUWNXWGw2M3dTVDJISXc0MVRhbjkzcEVkd1RsLWJVeExiRlRpZlYzTkE0eng0bFlmS25wUjc3M3Jhc1R4d0lWTFo0OXVMS084ME1fNU00WmFtSFJXWVQtLUtDb0lScF84Y0djSGRIYTlOeFAyOF9pc2poNXRtVnJsSzJiOXVzMjBDMnrSAcYBQVVfeXFMTVZ4NnNlOUlNckNpU0RxbC1vV1pzaUxleDM2SHlXWFBld0VUZjNnSlZkM3NZOHpxWk0wLVRzeGgtdUV6MEJjRU9lSlNBcng0dzJ4a1VHNDhFb05MZ1J5YW0tdkk2VEFsekhDcGdLdFVMVjdKZXJtQXhjUTJpTmphWkVtTXZaeWxKMWpKa1NsTUNCOTVzR2JmdE1WcVFHUnlGZ0s0MTRrUjZaQ09UaTg0WEU5WFBVQnUtTTBrWWxGbHN0ZHU1VWZn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbkJQYWpCbVE4NGdvZzctRDBPejVKZHBWdUtMRENEQUVqbFlGbVY0R29GbDNwc2w3a2VYTnZjUWNXWGw2M3dTVDJISXc0MVRhbjkzcEVkd1RsLWJVeExiRlRpZlYzTkE0eng0bFlmS25wUjc3M3Jhc1R4d0lWTFo0OXVMS084ME1fNU00WmFtSFJXWVQtLUtDb0lScF84Y0djSGRIYTlOeFAyOF9pc2poNXRtVnJsSzJiOXVzMjBDMnrSAcYBQVVfeXFMTVZ4NnNlOUlNckNpU0RxbC1vV1pzaUxleDM2SHlXWFBld0VUZjNnSlZkM3NZOHpxWk0wLVRzeGgtdUV6MEJjRU9lSlNBcng0dzJ4a1VHNDhFb05MZ1J5YW0tdkk2VEFsekhDcGdLdFVMVjdKZXJtQXhjUTJpTmphWkVtTXZaeWxKMWpKa1NsTUNCOTVzR2JmdE1WcVFHUnlGZ0s0MTRrUjZaQ09UaTg0WEU5WFBVQnUtTTBrWWxGbHN0ZHU1VWZn?oc=5)
+
+---
 
 ### [Luci sul futuro, si candida Milano - Corriere della Sera](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR2ZSX0J2bThZQTBwTWg1N0pPOHNQZTBrTG5sYnUwQ0FZeE1jbHZ0RjZnX04tSy1xUnJKaDNoaEdlYl9UbjNaVDFjVUNNb0xIYjl1dnF0OE1vYk5YQkhDRmU1NVBWb2FtMng2dElUZFYwY0dNV2s2blY4Ukw5R2poM2ZDQTZHV3NoVG1sLXY0c0hfZVNCckJOUUlsMGdOMVBrcEdFa1h2akFXRUFXaXdaNXVLeDJSUklhbWFvZFlESDJRQdIBxwFBVV95cUxOc2tpY2puS25yUGxKUFUxbk50TzJuMG5HYjA2WUtBTWI1UGtjN29KVUNuV1RxMGZsdVBJSW53X3VVcjR2OVFxMG9XTWdXcDZDMk82U0loTUoyYjRobmc5X2tiLXpCNFoybktWaTE0TVZHTHRTMDQ3QXUwU2l4VTRQbFRiOEY1RjY5MnhPWkg5M2U5ZkZLVnI3ZUJzXzZqU3c5a0ZORDh0NlNPSVJFT1N6dmZNT1BnNFNiRU9ScG54UGFYRExyelNz?oc=5)
 

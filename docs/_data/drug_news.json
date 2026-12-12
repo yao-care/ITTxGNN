@@ -3,12 +3,12 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Notizie su Acetazolamide",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/cardiomyopathy/",
       "title": "Notizie su cardiomiopatia (cardiomyopathy)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/intestinal-obstruction/",
@@ -107,12 +107,12 @@
     {
       "url": "/news/ampicillin/",
       "title": "Notizie su Ampicillin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bacterial-arthritis/",
       "title": "Notizie su artrite settica (bacterial arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/apixaban/": [
@@ -213,12 +213,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Notizie su Bimatoprost",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/biperiden/": [
@@ -381,7 +381,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su carcinoma (cancer)",
       "count": 50
     }
   ],
@@ -471,12 +471,12 @@
     {
       "url": "/news/cortisone/",
       "title": "Notizie su Cortisone",
-      "count": 18
+      "count": 28
     },
     {
       "url": "/news/candidiasis/",
       "title": "Notizie su candida (candidiasis)",
-      "count": 18
+      "count": 28
     }
   ],
   "/drugs/cyclosporine/": [
@@ -524,12 +524,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Notizie su Dorzolamide",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/doxazosina/": [
@@ -675,7 +675,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su carcinoma (cancer)",
       "count": 50
     }
   ],
@@ -1031,7 +1031,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su carcinoma (cancer)",
       "count": 50
     }
   ],
@@ -1167,12 +1167,12 @@
     {
       "url": "/news/moxonidine/",
       "title": "Notizie su Moxonidine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/niclosamide/": [
@@ -1232,12 +1232,12 @@
     {
       "url": "/news/oxacillin/",
       "title": "Notizie su Oxacillin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/bacterial-arthritis/",
       "title": "Notizie su artrite settica (bacterial arthritis)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/urinary-tract-infection/",
@@ -1398,7 +1398,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su carcinoma (cancer)",
       "count": 50
     },
     {
@@ -1456,7 +1456,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su carcinoma (cancer)",
       "count": 50
     }
   ],
@@ -1488,12 +1488,12 @@
     {
       "url": "/news/rifaximin/",
       "title": "Notizie su Rifaximin",
-      "count": 18
+      "count": 28
     },
     {
       "url": "/news/candidiasis/",
       "title": "Notizie su candida (candidiasis)",
-      "count": 18
+      "count": 28
     }
   ],
   "/drugs/rivaroxaban/": [
@@ -1558,7 +1558,12 @@
     {
       "url": "/news/roxadustat/",
       "title": "Notizie su Roxadustat",
-      "count": 1
+      "count": 5
+    },
+    {
+      "url": "/news/squamous-cell-carcinoma/",
+      "title": "Notizie su carcinoma squamocellulare (squamous cell carcinoma)",
+      "count": 4
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -1674,24 +1679,24 @@
     {
       "url": "/news/sulbactam/",
       "title": "Notizie su Sulbactam",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bacterial-arthritis/",
       "title": "Notizie su artrite settica (bacterial arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/tamsulosin/": [
     {
       "url": "/news/tamsulosin/",
       "title": "Notizie su Tamsulosin",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/tapentadol/": [
@@ -1710,7 +1715,7 @@
     {
       "url": "/news/tenoxicam/",
       "title": "Notizie su Tenoxicam",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/headache-disorder/",
@@ -1720,14 +1725,14 @@
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/terazosin/": [
     {
       "url": "/news/terazosin/",
       "title": "Notizie su Terazosin",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1737,7 +1742,7 @@
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/tezacaftor/": [
@@ -1914,7 +1919,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su carcinoma (cancer)",
       "count": 50
     }
   ],

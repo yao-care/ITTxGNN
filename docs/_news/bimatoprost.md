@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Bimatoprost. 10 indicazioni previste."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-12
 ---
 
 # Notizie su Bimatoprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Bimatoprost?">
-<strong>Bimatoprost</strong> conta attualmente <strong>3 notizie</strong> e 10 indicazioni previste.
+<strong>Bimatoprost</strong> conta attualmente <strong>4 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Bimatoprost con le u
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (3)
+## Notizie correlate (4)
+
+### [CALVIZIE E RICRESCITA DEI CAPELLI, LE STORIE DEI PAZIENTI](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRzVHQ29wMjZqMmN0OERqYVhkSXQybmh2MDQ5dHk1OWsyQkc3NGVxX21Fc3ZFTDB3Ny1GSEc5dUtLQjREVU9oQlQ0bTZFWXJsNFNYVzBxaVppMkduOFViOV9Nb1d1MEJhb09OdnZvZVFaWGJpcnVkSXdIN0ozMVlLS3dnejQ2V1NTSkhSczZHeHhtV2dnMUE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">calvizie</span>
+
+<span class="news-basis">Collegamento: “calvizie” → indicazione prevista «alopecia» (L5)</span>
+
+Fonte: [Telecolor](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRzVHQ29wMjZqMmN0OERqYVhkSXQybmh2MDQ5dHk1OWsyQkc3NGVxX21Fc3ZFTDB3Ny1GSEc5dUtLQjREVU9oQlQ0bTZFWXJsNFNYVzBxaVppMkduOFViOV9Nb1d1MEJhb09OdnZvZVFaWGJpcnVkSXdIN0ozMVlLS3dnejQ2V1NTSkhSczZHeHhtV2dnMUE?oc=5)
+
+---
 
 ### [Pettine elettrico contro la calvizie: cosa dice lo studio sui topi - Donne Magazine](https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTVHNlk5QWRMTkx5NS1iLVpkTWx1TDNlaGNaa180QzF6a3BoZjRZd1NaOFl4ZXhfRlBMUFFEYlFGbS1ZVHZPeFUyT3VNT1ZvMUZ1MEZiM0pjbU5NLXhJTlFPaEZsbjl6SU9lZHFoSE5yS2xmZFFETTRmYjhjUDZxMVA5dE9nZTdwYmEwbGxXaGFWRDc4QTJsNVNrUQ?oc=5)
 
