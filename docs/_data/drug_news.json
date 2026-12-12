@@ -32,16 +32,16 @@
     {
       "url": "/news/acyclovir/",
       "title": "Notizie su Acyclovir",
+      "count": 3
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "Notizie su long covid (sequela of covid-19)",
       "count": 2
     },
     {
       "url": "/news/common-wart/",
       "title": "Notizie su verruche (common wart)",
-      "count": 1
-    },
-    {
-      "url": "/news/sequela-of-covid-19/",
-      "title": "Notizie su long covid (sequela of covid-19)",
       "count": 1
     }
   ],
@@ -319,12 +319,12 @@
     {
       "url": "/news/cefazolin/",
       "title": "Notizie su Cefazolin",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/pneumonia/",
       "title": "Notizie su polmonite (pneumonia)",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/bronchitis/",
@@ -336,12 +336,12 @@
     {
       "url": "/news/cefprozil/",
       "title": "Notizie su Cefprozil",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/pneumonia/",
       "title": "Notizie su polmonite (pneumonia)",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/urinary-tract-infection/",
@@ -381,7 +381,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su carcinoma (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     }
   ],
@@ -524,12 +524,17 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Notizie su Dorzolamide",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
       "count": 4
+    },
+    {
+      "url": "/news/respiratory-failure/",
+      "title": "Notizie su insufficienza respiratoria (respiratory failure)",
+      "count": 1
     }
   ],
   "/drugs/doxazosina/": [
@@ -548,12 +553,12 @@
     {
       "url": "/news/doxofylline/",
       "title": "Notizie su Doxofylline",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Notizie su malattie cardiovascolari (heart disease)",
-      "count": 7
+      "title": "Notizie su cardiopatia (heart disease)",
+      "count": 8
     }
   ],
   "/drugs/doxycycline/": [
@@ -572,12 +577,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Notizie su Dronedarone",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/stroke/",
       "title": "Notizie su ictus (stroke)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/dupilumab/": [
@@ -613,12 +618,12 @@
     {
       "url": "/news/elbasvir/",
       "title": "Notizie su Elbasvir",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/entacapone/": [
@@ -675,7 +680,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su carcinoma (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     }
   ],
@@ -695,7 +700,7 @@
     {
       "url": "/news/famciclovir/",
       "title": "Notizie su Famciclovir",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/chickenpox/",
@@ -705,7 +710,7 @@
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Notizie su long covid (sequela of covid-19)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/famotidine/": [
@@ -736,12 +741,12 @@
     {
       "url": "/news/flecainide/",
       "title": "Notizie su Flecainide",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/stroke/",
       "title": "Notizie su ictus (stroke)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/flucloxacillin/": [
@@ -796,12 +801,12 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Notizie su Glecaprevir",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/glimepiride/": [
@@ -849,12 +854,12 @@
     {
       "url": "/news/grazoprevir/",
       "title": "Notizie su Grazoprevir",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/inclisiran/": [
@@ -1031,8 +1036,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su carcinoma (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Notizie su leucemia mieloide (myeloid leukemia)",
+      "count": 1
     }
   ],
   "/drugs/methadone/": [
@@ -1105,6 +1115,18 @@
       "count": 15
     }
   ],
+  "/drugs/miglustat/": [
+    {
+      "url": "/news/miglustat/",
+      "title": "Notizie su Miglustat",
+      "count": 1
+    },
+    {
+      "url": "/news/metachromatic-leukodystrophy/",
+      "title": "Notizie su leucodistrofia metacromatica (metachromatic leukodystrophy)",
+      "count": 1
+    }
+  ],
   "/drugs/modafinil/": [
     {
       "url": "/news/modafinil/",
@@ -1150,7 +1172,7 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Notizie su Moxifloxacin",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
@@ -1160,7 +1182,7 @@
     {
       "url": "/news/pneumonia/",
       "title": "Notizie su polmonite (pneumonia)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/moxonidine/": [
@@ -1179,12 +1201,12 @@
     {
       "url": "/news/niclosamide/",
       "title": "Notizie su Niclosamide",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Notizie su malattie cardiovascolari (heart disease)",
-      "count": 7
+      "title": "Notizie su cardiopatia (heart disease)",
+      "count": 8
     }
   ],
   "/drugs/nortriptyline/": [
@@ -1285,12 +1307,12 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Notizie su Pibrentasvir",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/pimozide/": [
@@ -1398,7 +1420,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su carcinoma (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     },
     {
@@ -1411,12 +1433,12 @@
     {
       "url": "/news/prulifloxacin/",
       "title": "Notizie su Prulifloxacin",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Notizie su malattie cardiovascolari (heart disease)",
-      "count": 7
+      "title": "Notizie su cardiopatia (heart disease)",
+      "count": 8
     }
   ],
   "/drugs/rasagiline/": [
@@ -1456,8 +1478,20 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su carcinoma (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
+    }
+  ],
+  "/drugs/ribavirin/": [
+    {
+      "url": "/news/ribavirin/",
+      "title": "Notizie su Ribavirin",
+      "count": 1
+    },
+    {
+      "url": "/news/chronic-hepatitis-b-virus-infection/",
+      "title": "Notizie su epatite B cronica (chronic hepatitis b virus infection)",
+      "count": 1
     }
   ],
   "/drugs/rifabutin/": [
@@ -1645,11 +1679,16 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Notizie su Sofosbuvir",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
+      "count": 3
+    },
+    {
+      "url": "/news/chronic-hepatitis-b-virus-infection/",
+      "title": "Notizie su epatite B cronica (chronic hepatitis b virus infection)",
       "count": 1
     }
   ],
@@ -1769,6 +1808,18 @@
       "count": 20
     }
   ],
+  "/drugs/ticagrelor/": [
+    {
+      "url": "/news/ticagrelor/",
+      "title": "Notizie su Ticagrelor",
+      "count": 4
+    },
+    {
+      "url": "/news/ischemic-disease/",
+      "title": "Notizie su ischemia (ischemic disease)",
+      "count": 4
+    }
+  ],
   "/drugs/tobramycin/": [
     {
       "url": "/news/tobramycin/",
@@ -1862,12 +1913,12 @@
     {
       "url": "/news/valsartan/",
       "title": "Notizie su Valsartan",
-      "count": 14
+      "count": 18
     },
     {
       "url": "/news/hypertension/",
-      "title": "Notizie su ipertensione (hypertension)",
-      "count": 14
+      "title": "Notizie su pressione alta (hypertension)",
+      "count": 18
     }
   ],
   "/drugs/vancomycin/": [
@@ -1891,12 +1942,12 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Notizie su Velpatasvir",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/vildagliptin/": [
@@ -1919,7 +1970,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su carcinoma (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     }
   ],
@@ -1939,11 +1990,16 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Notizie su Voxilaprevir",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
+      "count": 3
+    },
+    {
+      "url": "/news/chronic-hepatitis-b-virus-infection/",
+      "title": "Notizie su epatite B cronica (chronic hepatitis b virus infection)",
       "count": 1
     }
   ],

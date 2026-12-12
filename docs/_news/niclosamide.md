@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Niclosamide. 10 indicazioni previste."
 permalink: /news/niclosamide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # Notizie su Niclosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Niclosamide?">
-<strong>Niclosamide</strong> conta attualmente <strong>7 notizie</strong> e 10 indicazioni previste.
+<strong>Niclosamide</strong> conta attualmente <strong>8 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Niclosamide con le u
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (7)
+## Notizie correlate (8)
+
+### [Un bambino è sopravvissuto a una grave cardiopatia scoperta durante un programma di controlli sanitari a livello nazionale.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQOXEwVmhMZll3dEZiaXpzSVVJNDBZTnplVWttMlpjSUhneWZaaHp0MEJGLTI4b1JWNFY5UkdzbEgtOWdmSTM4QlZ6bmdXUHduQVh0Wm5LNk8wZ041OElnSUtvVm95TDNudHppN0ZZVzlCc1lydnJHeFJKMjJtNjF3UHlFSVQxNVFpYzd4UU0xMHFWQ3JXUWZITjNPRWpXR2pX?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cardiopatia</span>
+
+<span class="news-basis">Collegamento: “cardiopatia” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQOXEwVmhMZll3dEZiaXpzSVVJNDBZTnplVWttMlpjSUhneWZaaHp0MEJGLTI4b1JWNFY5UkdzbEgtOWdmSTM4QlZ6bmdXUHduQVh0Wm5LNk8wZ041OElnSUtvVm95TDNudHppN0ZZVzlCc1lydnJHeFJKMjJtNjF3UHlFSVQxNVFpYzd4UU0xMHFWQ3JXUWZITjNPRWpXR2pX?oc=5)
+
+---
 
 ### [Prevenzione malattie cardiovascolari. Anche al “Ruggi” un’opera della Mostra Diffusa “Da Quore a Cuore”. - 105 Tv](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGItT2h5SmRvZGNMNzk4N0FQdHRiX29uVXNsMVltX3k5c2ZvU1NvakRqSW1pYU43d3V5WDNWb3F2bWprWURDM2RtNGowbVlDVE1kQV9udHZXUnZwRk5Hc1FhZkdoOW5KQW56RzViUFJqMVBpY05qVXJ2aThLeU9PR0JYUkZTbkdXX0hmUlZkNlRzSEVHYmtfZzBVTHRLZDQ3TTBwM0pCU1FDQmpDTUlyMVRtVVEwenRZMlRN?oc=5)
 

@@ -1,7 +1,1066 @@
 {
-  "generated": "2026-12-12T06:11:11.811058+00:00",
-  "count": 523,
+  "generated": "2026-12-12T22:45:47.063549+00:00",
+  "count": 542,
   "news": [
+    {
+      "id": "aba745237276",
+      "title": "Jessica, chi è la sorella di Justine Mattera: dal tumore al trapianto di cuore, la fede e la rinascita",
+      "published": "2026-12-12T13:20:32+00:00",
+      "sources": [
+        {
+          "name": "IlSussidiario.net",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVzhKUkJyTTZXdjBoTm5lYVp4ODJCakpnbnNKcFljTGdIZE5yc3Q0bmsyNjU3c185UW5CWlgtR1NXLUpROHB3dVc4Y0MzeTZQRUZiY0szWUlXektEUmI4b1JocTRoOW54bS1pUzN0UjBpdzdqZ25nUHBHbDFnMGdpTnE2U3JmbUNXLVpndm50UGtwd3hGYVhYTS1mZl9CRDRUd0ZQSUZNeXdycXQwVzdnMjk5bU5XcXhOMUJGaXBYRnU4ZHdtYnIwTnVsMnNFdVJJbzkxMHZTeS1lM2fSAeABQVVfeXFMTXl3NXUySjhobTAwQlVOSnN0VWhydVB1QV9za2VDUGoxZW9xWUdSY0JZV2xLTHJYZnY0dzBiaUhHanU3NUV5MEx0dTk0RkY4VkMyMDFUaFJxNWZlSHl3M09Wdl84OGNUMFQ5aTFtaXNrTHNYeWhtVlJPbV9hNlJqT19jTzJKVVBUVllFOUVjbFpTNXNQQ2tmanZrVllwNDgyOGRFTjdEX1U0cXdMTmRlWkJ2VzdCRVV1WG1TRU4yYmhjRjgxRnh5YkFqWXJxYUw0X3JDcHFNVzQ1M0dTcWJsNWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac4d6dc8835b",
+      "title": "Trombosi e ischemia, come riconoscerle? Progetto pilota da 200mila euro senza dover andare in Pronto Soccorso - Il Gazzettino",
+      "published": "2026-12-12T12:28:32+00:00",
+      "sources": [
+        {
+          "name": "Il Gazzettino",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQjQzTU9aVkZGUGE5VV9vRHUybVNPV0d3UFFmZG1GTTJ3ai1ZUm1qSFUtck9OaUItMnBodW12TjF1WVp1dDRCekYtMWtVTk9FSlhWR184VUdtcGVhUmQ5NVpmRHRhTWp2eXNEdUN3SmJMbUpyZHAzME91VHpHVVRhUVh2RXgwTkhvQ0dCQ0tlT0loYXYzNEJwQWxuR3VueHRmRFHSAZwBQVVfeXFMUC1jMGZ6YVdPdXVPeER6QkxjS3lENGVZQVRGR05PQXFKOTlDYUUtbkdmVC1WVXYyVW5CT092eXZUblZMUFZJUnd6ODBGcGtRMy1ZQ3NYRDNRYnVGQXd4TC1tdTdqODVuT1VScnB6UjVpSDdPdjlLYXZxbVV0eDZkMlUwc3FkT0gyZDBQcGZjYjlfWnhVcmtfbHhmTi1F?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ischemic disease",
+          "keyword": "ischemia",
+          "related_drugs": [
+            {
+              "slug": "ticagrelor",
+              "name": "Ticagrelor",
+              "url": "/drugs/ticagrelor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "289fff30266a",
+      "title": "HBsAg positivo dopo il vaccino contro l'epatite B: quando ripetere il test? - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-11T17:35:03+00:00",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNlFJZm1RMTNkMUtFa05OVGhfQnc2OWVXMW10N3N5Z1RWZkdMU2VHYXU2UHlocnZYa25pbnRmNmFJS2V1T3BoX0Z3MVQ5M2NURE9lZ2tPaHdrM2RMUUhKaWd6MVFQVG1nbFJjcXZHeDN5MFZsV2NJdEJKdmVuNXFoRGNNS0diV09PSnZudWlCWk9USG9FQVh5WHp3ejNGN2M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "epatite B",
+          "related_drugs": [
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0a7162bcd734",
+      "title": "Tumore al pancreas, l'assessore del Piemonte: \"60 milioni all'anno per il farmaco Daraxonrasib, la salute viene prima del bilancio\" - La Fedeltà",
+      "published": "2026-12-11T12:02:00+00:00",
+      "sources": [
+        {
+          "name": "La Fedeltà",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNR1J4N2kweE1JZFA2SWRqUmRKNXdsdWxNQ0VFWVVQNkVyb29EQU41Mml6WmR4anZiVTd5XzZsU2hYY0Y2MlFUQmdsLTAyYmFsanJKeEhCNkVYZ2JaV0lnMmdoa21aMC1iN29LTzlfdEhjeUFBblpnM3kwdThId2w2RTZaLVpCX0Nyam9MNWZCRVh1dUtJaUtjNWNkSGtlZGZRcm1fdk5vR3dhbG8yTFVrQzdhMEc0TkpmZ01acl91RW9vcm9vSnpQZ2FFdmxuT0hYUGhjbGljaWRzVEkzdmR2RjNZWDV1UHpFOEtZRG93Q1B1NFZlR01lWFBuNnhMOWEyZE9TQllqbnFTdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee2ec0abecc0",
+      "title": "La pressione alta è spesso asintomatica: ogni quanto fare i controlli - upday News",
+      "published": "2026-12-11T08:04:33+00:00",
+      "sources": [
+        {
+          "name": "upday News",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObnZmWmZXRGNPRUUtWDlicmFwQnN6c28ydnExU3lwYkNzckJ3MU0wUWlGZERwVXNBNU5VQXJxUzNnR2NhM1BzZmRQUmZvQjItdmc5VXFQQ3BManJzQTM1d3V5czBoNk1ZQkNYTGczTWYzRVplLVdHb0tmOEdVYk5SOUlia2g0SFZmY3AzRWdEcUJwbzk3am5YVGtRMElzd184UGRF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "pressione alta",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "fd109ebcbc26",
+      "title": "Insufficienza respiratoria acuta dopo 2 giorni di infezione da influenza A.",
+      "published": "2026-12-11T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0Mjl1VnM1TkVMRUh2aUd3MmpuVjQxeUV2eUJOMFlEYWs4bWotcl9WV1Q0a3BQMjB6REFFWGdQUjE5TVZKSl9WcUZUSnpkN3NDZ3pRZFdfd3JTRzE0SldXVEdfcnUwVDNEM0t4UER3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "insufficienza respiratoria",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9b3f41f5a813",
+      "title": "Sintomi da polmonite, 91enne viene dimessa con gli esami di un’altra paziente",
+      "published": "2026-12-10T23:33:00+00:00",
+      "sources": [
+        {
+          "name": "LeccePrima",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZMDBoc1p4YktQNWlaYjdtdm56dF9jTVI2cW9tb1lxTDZraU96TFJxeXJyNDlaWnY3M0JHZFRKdS1teFF1X1BFWXU1V2ZUNkJFbGNwME5BZlBMNGdCMGtVM2h0MnpUY3Y2bXdUZ0RUSFVqdWlWN0FXankxYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "polmonite",
+          "related_drugs": [
+            {
+              "slug": "cefprozil",
+              "name": "Cefprozil",
+              "url": "/drugs/cefprozil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e1b7c706603d",
+      "title": "Colesterolo Ldl, una persona su due a rischio infarto e ictus non lo controlla o non lo cura bene - Il Sole 24 ORE",
+      "published": "2026-12-10T19:32:54+00:00",
+      "sources": [
+        {
+          "name": "Il Sole 24 ORE",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaU9MRVZSSGVJT0o0SmRLOG40NXl6THJROVlSaFo1SlVabmNaeWhGTnZGOENpVGphb2FjdXJKWEEzbzN3ajFrX2lFN1YtYk55R0Y0S2ZDekdQbzVfUFpYNXd4QjJLc1RSTHRQMUd5eUN5TmRuajNBQ214QU9tMzRYcFdTcWZWQ0ZxZWtzNnBCMUpzWGEtanpjWDZWSXR0VUFTMXl5eHdaQ3NhRmZyS24xVXRCakpjaWd2WHBvVEgtMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ced3e4baf154",
+      "title": "Novo Nordisk e i National Institutes of Health statunitensi studieranno il semaglutide per il long COVID - MarketScreener Italia",
+      "published": "2026-12-10T14:02:59+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Italia",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb1B6V1RMbHF6dHR2b0VBaTRnTFdLTzdlV085VXF0eVgwT0NmWGpwc09venZUQWc3dmp3Q2RubEI2a0dKcXd1SzY3YVpzMjVNZWZXM1lzODRKRzhXMmdjXy1aTm1weWtoR0pSYm9uaTd6cWFzY2lIa1hDekVQX2NIblZ3d0ZmT3hzbmhScEtSbnVReEpNZUs3U1pkZ1hpMTJHOHJ2RHlmWE9WbXRPLTA4OW9qZ2lydUdXdmpielFkZFU5R2ctbHdlRFRlVDV6b2wxSVQ3Y1NtMHlJMzlCbDF0V2pLRE5kU294VUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long covid",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "805ba5602dcd",
+      "title": "Bridging the Distance per la leucemia mieloide acuta",
+      "published": "2026-12-10T11:18:38+00:00",
+      "sources": [
+        {
+          "name": "INNLIFES",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Ha0JFQ01GMThudmZUQ0ZsaXg4Sl9FS2pCTnBMQ0tRb0ZDN0NDbi0yYW1NMzZWaENTVnZGNnhESHdyaUt1eXZMdjNuVHJKR19nN3FOa2daZnVJUVkyemdYRHFWcjV6dG8wdENEbnNPWFhkczg4aXd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia mieloide",
+          "related_drugs": [
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d7f259471c5",
+      "title": "Leucodistrofia metacromatica, il primo neonato in Italia trattato prima dei sintomi grazie allo screening neonatale",
+      "published": "2026-12-10T08:36:41+00:00",
+      "sources": [
+        {
+          "name": "INNLIFES",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfc1hnc21JelZsblRhQzBNNHkwLTBtQjBFVEt5YTFlTkc4Z3NHczZ3emY1N2pNejhDRlU5Z2U5S2c3QXlzT1hOaG9ISngyYXZuc3JVeFByc2s5RXQ2ZXdVYXc2eE4telZYYzRRZnc2NllDbEQ2Y2JhQ0ln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "metachromatic leukodystrophy",
+          "keyword": "leucodistrofia metacromatica",
+          "related_drugs": [
+            {
+              "slug": "miglustat",
+              "name": "Miglustat",
+              "url": "/drugs/miglustat/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b7d4b2c09c51",
+      "title": "Tumore del collo dell’utero, arriva un nuovo farmaco. Ma la vera sfida resta evitare la malattia",
+      "published": "2026-12-10T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVG1NdXZBdjJJLW01eEdWbEJXSUUwQWRTY2ZrQ01UcGZZeW45NFlJUDRGM01KMWVMb2J1UEtyNjlmTmlWVWtPYjBYbUNZOW5iMjBpTGpvc1BQM2t2SzdZdUR6YXBhUjd3a3NsTnA5UWJNVTgxQ2RZVndUcFRvaV9hcGxoYUZMd0NFc1lwTFF1emJPY25WZEVDWVRJbUtZWldiQUo2anEyVDAzVGVieHMwSE9rRHktcmhzUnlLVTdNTFg5YXRPOURpQ3VXM1lJQWd4RkpWeW15SHc1emZQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "596f74ddd848",
+      "title": "Studio collega pressione alta in gravidanza a pericolo di infarto o ictus - Italia Informa",
+      "published": "2026-12-10T02:00:00+00:00",
+      "sources": [
+        {
+          "name": "Italia Informa",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FVDRweWNvWW9mWWt6MXlmN3ZKQnlaejZDTHQ4MzlvQzhSMjJhN2JWc1NzeWMtVEZjSnBPbnI3YlZScGllbk9LcTVQYWJqYkxJZzhvcGpTei1mb0k5VTFQQzhTZGo0bnlHMGJ4R1FaendYVDNrWEtzeTV2NA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "pressione alta",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "095d0879ef4c",
+      "title": "Errol Musk padre di Elon e il ricovero dopo un' ischemia | Curato gratis in un ospedale italiano non può essere vero Bravissimi - Zazoom Social News",
+      "published": "2026-12-09T09:51:00+00:00",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPaFFfNTRpal9XUVJfbDc4V1A1U0plUXFCZmtwMmM0YS1rWlNNNGJZUVZfcEdCMV9aU0FKZTJKb1o5T3ZMeWxSNGRSREVNWFo2N1ROZXVjeEZjUk15dldfRGYxazBlMDFSLWhpaHRqTDg0MVgwTnJVeXFtMmJpSzFoTi13S1d3SVRndVZOaU9fZUVPcGh6bUs3c0p0WUFoVHdOcDJiTXQtTzBhVHlNb0lTTU5zX01OcUpjUHBYZFdHWkFYbDk0Ui1EZ04xczhmbm9BYTgxbHo3WElLM054NHJ3SWdLLU1mUDBZaWtXbmN4N1Z1SWVUZ2tfRVd3?oc=5"
+        },
+        {
+          "name": "Today",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb1BYY0ZPbWZtLXlXZEpSLXd6S0ZBX19heGVfQnpJWjhqN2R1bHBYWmUtOFFzODZhRHpxRE9KQTRFV0dTTmFPOVU2YlFYYm1fdHdMQ2J2Q1lSMGpoVm9EelVxTmo0UVpGNWN1OU9Rdnp1QXlTY1JHMzZKMUMxSE00NHRKTdIBgwFBVV95cUxQN3p5V2c1Q2tpRW5acE50S1J2WGo2bi03Vzc4ZFJTaHBiUzBXVlllYzhaczlhdS1McDlBQll1eXp1aFRVX0RuWThJQU90bjJHMzNiWU5wNGNPbUdQRUR1YktnbDMyMXZUdHB5d2s2ZG9XRXAtSTZSX29wdDlKNGN0WjlfNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ischemic disease",
+          "keyword": "ischemia",
+          "related_drugs": [
+            {
+              "slug": "ticagrelor",
+              "name": "Ticagrelor",
+              "url": "/drugs/ticagrelor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "67b935ba343d",
+      "title": "Tumore ai testicoli: Sintomi, prevenzione, cause, diagnosi",
+      "published": "2026-12-09T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "AIRC",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLUEwa0tnN2xNMnpUVnExN1hRMFZ0YnRNbExDOXBrWVVxdEh1eTNGRTBoTmcxWUFlNTc1bVRhVU5rTURXQ2RuMGVMMzdkakJCM1F3Zjd3Q1BLRmR5eFFRcl8wcTZ4TTduX0pHMkJueTN2RWlUVFppMVljb1JUcUlMRm50ZkRiX2VwTUFV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "82ecb3704959",
+      "title": "Melanoma: regressione del tumore grazie ad una nuova combinazione di farmaci, nel 70% dei pazienti - Corriere della Sera",
+      "published": "2026-12-09T05:40:01+00:00",
+      "sources": [
+        {
+          "name": "Corriere della Sera",
+          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOS3dwQUdjZkJfeTJ6SzMxX3BrNEhLRWlTRFVvbWtYaV8zUHUzaXoxMXNEajZjVXNWSnAxeWJZMXIwQUN4QVRvbTI4c0R4YlktUGljMmJLYXg3SjkyaHBuYlZkRTNKeUxCNmxJb3B3QUFsY2N5emQ2eFZ3YzdGTDJSdmh1dWxCZFBFcTU1cXFpZ0VLeFZLQmZCaEJJTUgzTWhtaHFuMllFUHYxMzE5amNIeHpKa1FXZENRNjY2NjB6YVVRbWNqSXpyNjRjTEc1NlJHV2Q0SjNYeE1rd2NPdGhrMU45Si1jd0hZakpEckpBcEZpQ2FjQTNDVnlBa0F0MXBKRzJIQU4zaWstVkw3LXo4NW9MMGI0S3poWlY0cWNwY0c3OXN4YlEzb9IBrgJBVV95cUxOUTc5TVVYUzZWdHpZWXFXQUFVRnVEZUo3d2NoOXZHSjFWU3BCNGlTeWFuTGhrd3dmYUZVb3lJeVhWdzJ4S0RTUFJGd1c0R2VQbjB2Q0hHd2FEMVBOYUJlRDJkYnVvN2N1OXJMV2FMSmNSWVk2Vk45WjhSVXRzYlBlVkpGUVlxN3MybElfNF9nVm1saDR3cDJXeDllcVIyeEs2SVR6c2FabE5kLXJwVF9PN0lKOV84WFc0UE1sc2d5eGpqRDJrcHRhVTh0bzEzeTdVVFprdjlZellOcFBEY1I2OFVNc0ptUWtVQUE2OC1QdDFjU2llbFhTTl9EYnZUcWhSelBMb19YbWREZHJOaUZQckw4ZE94WThzeHN3NFdwTGxoMWU3VmhTVUFNMzU5QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1770af17aeca",
+      "title": "Aggiornamento sulle notizie sanitarie del 9 dicembre: allerta sul rischio di cancro al fegato nelle persone affette da epatite B cronica.",
+      "published": "2026-12-09T04:21:35+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSENuNnZ6RzNUdXBLQzFoZzJ2Uy1mVFNIWk1MYWdCc2FMc3EtbjE4eGJGLU1VaEk4T1BROXRhZ1lhSk5DczJWZlcwdjI3OVlzb0VfdzBlWnBOdWFtWEJKWnMyTFBFTDBoOHNxSjJzQ1NER2VhaElHSDJnSmhKWU5kTHh4SHFZYWFVdkctOGp0NS1LMUIzc1JsZ2pzQWowX0JYTndmSnlWU09RTWl0eVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancro",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "epatite B",
+          "related_drugs": [
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "chronic hepatitis b virus infection",
+          "keyword": "epatite B cronica",
+          "related_drugs": [
+            {
+              "slug": "ribavirin",
+              "name": "Ribavirin",
+              "url": "/drugs/ribavirin/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d30226cd07af",
+      "title": "Varicella negli adulti: non bisogna sottovalutare il problema.",
+      "published": "2026-12-09T01:15:56+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41WmRLV2ZwNzlBRk95d3NJQ0ItRjhIcjV0OHhHNXh4a3QwYzR4U1F4R01IMkJvaEZtM19QZ0FyVGJWaTloX0w4UXpUaWVQOXBUcVFhQ1RHRzMyeU91aG5XZVVmU3Zyb3lHanMyWGxWNXkzaGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "varicella",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5b0b1611e84",
+      "title": "Un ragazzo di 15 anni, a cui è stata diagnosticata l'ipertensione durante una visita medica di controllo, si trova ora in condizioni critiche a causa di problemi cardiaci.",
+      "published": "2026-12-08T17:11:45+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXZjSXNycUF5V1JfVC1ybjlHTjhsSUZYX0U0VmdnYlVPUXJId0NVeTR0ZV9vVzFQRTZIdEduS3BNY3hZbm00ZXZqSFl6NGV4aFZaUzZQVklUeW5PMzVMckpCVXFTcjBWYzNUd1g4dzU1V0FJYVJwcmI2RTZFLTdNel8zWEF5alJRYWFXWUxyX0hwTjc3TDh5OF9XOTc4aDVrVGU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "ipertensione",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9bd6d6cc576f",
+      "title": "Ragazzo di 15 anni in condizioni critiche a causa dell'ipertensione.",
+      "published": "2026-12-08T15:59:29+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsTGZYOEhfQVJxazlsTVQ2R19oRWtzYS1mWGdQbDJvOVJSSXlEdVN2aWticFNTYVEyQ2E2bUplMjFQUXF1NXpMOThVOFo1Nm1ERzFVblhDQXNPdDBzQU9WSENDMHVaWkUxaWFuZTFOaXg4Y3Z1ekk3Wg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "ipertensione",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f84e237a04ce",
+      "title": "Un bambino è sopravvissuto a una grave cardiopatia scoperta durante un programma di controlli sanitari a livello nazionale.",
+      "published": "2026-12-08T03:27:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOXEwVmhMZll3dEZiaXpzSVVJNDBZTnplVWttMlpjSUhneWZaaHp0MEJGLTI4b1JWNFY5UkdzbEgtOWdmSTM4QlZ6bmdXUHduQVh0Wm5LNk8wZ041OElnSUtvVm95TDNudHppN0ZZVzlCc1lydnJHeFJKMjJtNjF3UHlFSVQxNVFpYzd4UU0xMHFWQ3JXUWZITjNPRWpXR2pX?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "cardiopatia",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            },
+            {
+              "slug": "prulifloxacin",
+              "name": "Prulifloxacin",
+              "url": "/drugs/prulifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b60368d3aa53",
+      "title": "Sconfigge un tumore e torna in campo un anno dopo: la rinascita dell'ex Frosinone e Roma - Gazzetta Regionale",
+      "published": "2026-12-07T11:45:00+00:00",
+      "sources": [
+        {
+          "name": "Gazzetta Regionale",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOODhzZnR6YW8tRzUyeDhTTm0xcnZyM1BzY18xMjIyZE52RUNHVmx4ZGpxNG9STTFGLU9lRldoX1dYTG9WSUFERFAxaGRjTVphSVVVTmlfbEhFX0J4Um1kUzdsQXFLbVlPZHZCeDNJa1V6dnRQVk53MDZMcXZfa05mZ0VuWUo2aG5IZUZTR0dVUmE3bURoeGg5TUxKLWw1SDhRUXQzeF90di1lSWtuOUswSC0tcUUtTEJXYXktdUdnWlFXZi1pNDQ3ektLaGIzTkdoUXk0a2dFSEQwLVBnci1BM1FQTU9YMk85VmNF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0c19aaf5fe27",
+      "title": "Errol Musk padre di Elon lascia l' ospedale di Roma contro il parere medico | era ricoverato per un' ischemia - Zazoom Social News",
+      "published": "2026-12-06T18:47:00+00:00",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQenNrbXlFZldpQm82enUzbzJ6STJQRWk0QmtXNDNJNDRlSVRvZ0JwMzg0RGczaTZ4Z0kyMWVQanlXbmZ3MkpkNXZtSldFRUpBLWE0Mjd1SWx2OVJyRjNtRkxiWDQ4UFhvZk41UV9Lazl3UHFJa1NZNFFQY2RrRXdTbXFOaXI5R2NwdUlYQlh1a1Nvc1JUSnpmWXBlVlY1dUhfR0RVVWF3U3ZOendrU2thOEhoOEZ0YmtXOWI5VzdXWDN0dGt2bHdkVUZvSUpqTzlhZzZUWEVESUo3ZDBOR3k4?oc=5"
+        },
+        {
+          "name": "Virgilio",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNjJOdXlCQ201dDZSOWplM2NucHcyei0yMDlZNzBGbW53UFltSmlwamlWalk5TE91eEtlZXVjZlBHSlBsS2xGT3F5MUJHdWNZWWpobFBhOUFjM1k1d3MtV0xrWERUeXdDcUtqTGMxcVJDSTFoMGR5andUbUZ3N2xraU55dkNvZ2IzeFVEcW5ya1lDN2VxTUJGVHpjV0FCTksxM0d5T0hjZHlqaHI2NDVFYzZBSjRjaTdhcWRIRVpHZ3psRzBGYW1FOEhlODRrYTB1NE9IUWtPSlZ0Vl9YbFHSAeMBQVVfeXFMT1ktU1FhY1prb3JrTnZVSXp6dExZaGlvTmxTMnBoSzM1Y0YyNlVkZ082UHU2QjZBNmxwWXlRZDFEOFNiWE84dVNfWXBUaVIxRFRnWTJFTGhET2tVWVp1TWl0eDNUTWN0ME16ZEVhTHpzRm0wYlAyVXRhUzhrSWRZU3o0c2dCX2hwSUJDSjNmSmRvcEJETENkNzdEX3p5RkpyWmFzcnNRdF9DTjY3U2pRZFYyN0NzNFZsczI1LXBFYVdLX2hOZ0FWRUNJTjl6MVktWng1c2t3TWZRQjl2NWlxajNmTUU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ischemic disease",
+          "keyword": "ischemia",
+          "related_drugs": [
+            {
+              "slug": "ticagrelor",
+              "name": "Ticagrelor",
+              "url": "/drugs/ticagrelor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "999f0737b1bc",
+      "title": "Roma malore improvviso per il padre di Elon Musk | ricoverato in terapia intensiva per ischemia transitoria non è grave - Zazoom Social News",
+      "published": "2026-12-06T08:18:13+00:00",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdC0yWjFLUnE4dTlDeFFWQy1CZXVzUzJ6SzhQaVJzXzhWYmYxMGhUZEs5OHpqRThETEFRRkxiYlhTQjdKdTVzS2NjYnItZ1BoYWlTblQ2S3NuMzFzVV9jektyZm9JSk9BZHB6S0JwTk9jSGlYTHU4dTZRbzFUX1lXRHo1ZUpMSHJtelJtZmFNbmlSSHFtQS1CRWNlaFpOVVQ2WFR3SkU2T2RrY0lUVzV5R3NfaER3ZnY1b0E4YmhRdGIxcjljdDRZTGNBQVF5RUdTUlFCakY5NG8yQjFrNTRqQlZ5cW9JcENCNi1mN21Sck80QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ischemic disease",
+          "keyword": "ischemia",
+          "related_drugs": [
+            {
+              "slug": "ticagrelor",
+              "name": "Ticagrelor",
+              "url": "/drugs/ticagrelor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8c8bd0cc567",
+      "title": "Tumore al pancreas, Aifa approva l'erogazione del farmaco daraxonrasib - Regione Emilia",
+      "published": "2026-12-04T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Regione Emilia-Romagna",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYlZScnN5bE1fQm9iZXpkS3NncW9QX1I2elJLY1JUcVJ2Y01fc19qV3JmRzlKM3p4NzkySVZIeUJOWWh5NjZGdF93MmxwU3luVTFiSW1SdWhkVlhybWlXTWRSeFVfYmpTeDBIN1FibWtxYXFuQWJKZFZGcDF2ek5BN05ON1NuOUN0VUdEZ3dBcDdrV3FjU0ZiOEsxUXd1NWgxa2lSOUdlaFhlVWlDTEF6UUludGdlN1F4QzBmUHJueW1QdlBVZmtzQ3JRVlB4ZVg0QkdPZHRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d4e3b734466a",
+      "title": "Tumore al pancreas, l'Aifa dà il via libera al farmaco daraxonrasib a carico del Ssn - Sky TG24",
+      "published": "2026-12-03T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Sky TG24",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGFlVEVKdnczTDE3bWpydmxiV0hNYWlEMzVsamNneVN3Z3AtLUlPa1hYcXRXckdPVVhtaXNSSWtudnZnNWZDZTF2UnhtaktFU2NnVjN3WU5Ib25jR2JfUEJoZEd5V1pIejJuV3dmUDk2UXdiVGdYLU1YSURCOXpWUFhnOXBLVmk0cThXejVyaXZQZkVLRUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13965dd5d409",
+      "title": "Daraxonrasib e tumore del pancreas: cosa sappiamo davvero - Scienza in rete",
+      "published": "2026-12-03T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Scienza in rete",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VVDhXLS1lbDNUUmVxMjZqUTIwY0R5d2o5UzFDdkZsbmpIa3JTZDlsRzlNcXlZQ09XWlpCOXJEUjdCRTROVlBtZy1UeFo1b2pJOVMxeHJrZUF6MGNaNTVRQkxIQlJwZG9nSnpPeEw4b1dCUWxMNkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c94749d2ca0",
+      "title": "Farmaci per diabete e obesità: dopo un anno migliora la qualità degli spermatozoi, cosa rivela lo studio",
+      "published": "2026-12-02T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "dba787e95342",
       "title": "Carcinoma polmonare. Amivantamab è rimborsato - Quotidiano Nazionale",
@@ -1075,56 +2134,6 @@
       ]
     },
     {
-      "id": "0a7162bcd734",
-      "title": "Tumore al pancreas, l'assessore del Piemonte: \"60 milioni all'anno per il farmaco Daraxonrasib, la salute viene prima del bilancio\" - La Fedeltà",
-      "published": "2026-12-11T12:02:00+00:00",
-      "sources": [
-        {
-          "name": "La Fedeltà",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNR1J4N2kweE1JZFA2SWRqUmRKNXdsdWxNQ0VFWVVQNkVyb29EQU41Mml6WmR4anZiVTd5XzZsU2hYY0Y2MlFUQmdsLTAyYmFsanJKeEhCNkVYZ2JaV0lnMmdoa21aMC1iN29LTzlfdEhjeUFBblpnM3kwdThId2w2RTZaLVpCX0Nyam9MNWZCRVh1dUtJaUtjNWNkSGtlZGZRcm1fdk5vR3dhbG8yTFVrQzdhMEc0TkpmZ01acl91RW9vcm9vSnpQZ2FFdmxuT0hYUGhjbGljaWRzVEkzdmR2RjNZWDV1UHpFOEtZRG93Q1B1NFZlR01lWFBuNnhMOWEyZE9TQllqbnFTdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "3dd1d4d52a6d",
       "title": "Ordine degli avvocati di Perugia: Michela Biancalana si candida alla presidenza - - Umbria 24",
       "published": "2026-12-11T11:23:23+00:00",
@@ -1465,56 +2474,6 @@
       ]
     },
     {
-      "id": "b7d4b2c09c51",
-      "title": "Tumore del collo dell’utero, arriva un nuovo farmaco. Ma la vera sfida resta evitare la malattia",
-      "published": "2026-12-10T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVG1NdXZBdjJJLW01eEdWbEJXSUUwQWRTY2ZrQ01UcGZZeW45NFlJUDRGM01KMWVMb2J1UEtyNjlmTmlWVWtPYjBYbUNZOW5iMjBpTGpvc1BQM2t2SzdZdUR6YXBhUjd3a3NsTnA5UWJNVTgxQ2RZVndUcFRvaV9hcGxoYUZMd0NFc1lwTFF1emJPY25WZEVDWVRJbUtZWldiQUo2anEyVDAzVGVieHMwSE9rRHktcmhzUnlLVTdNTFg5YXRPOURpQ3VXM1lJQWd4RkpWeW15SHc1emZQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "bd169487b1e5",
       "title": "Artrite settica, il caso di Samantha De Grenet: perché un ginocchio gonfio e dolorante può nascondere un'infezione pericolosa - Vanity Fair Italia",
       "published": "2026-12-09T06:38:03+00:00",
@@ -1544,56 +2503,6 @@
               "slug": "sulbactam",
               "name": "Sulbactam",
               "url": "/drugs/sulbactam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "82ecb3704959",
-      "title": "Melanoma: regressione del tumore grazie ad una nuova combinazione di farmaci, nel 70% dei pazienti - Corriere della Sera",
-      "published": "2026-12-09T05:40:01+00:00",
-      "sources": [
-        {
-          "name": "Corriere della Sera",
-          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOS3dwQUdjZkJfeTJ6SzMxX3BrNEhLRWlTRFVvbWtYaV8zUHUzaXoxMXNEajZjVXNWSnAxeWJZMXIwQUN4QVRvbTI4c0R4YlktUGljMmJLYXg3SjkyaHBuYlZkRTNKeUxCNmxJb3B3QUFsY2N5emQ2eFZ3YzdGTDJSdmh1dWxCZFBFcTU1cXFpZ0VLeFZLQmZCaEJJTUgzTWhtaHFuMllFUHYxMzE5amNIeHpKa1FXZENRNjY2NjB6YVVRbWNqSXpyNjRjTEc1NlJHV2Q0SjNYeE1rd2NPdGhrMU45Si1jd0hZakpEckpBcEZpQ2FjQTNDVnlBa0F0MXBKRzJIQU4zaWstVkw3LXo4NW9MMGI0S3poWlY0cWNwY0c3OXN4YlEzb9IBrgJBVV95cUxOUTc5TVVYUzZWdHpZWXFXQUFVRnVEZUo3d2NoOXZHSjFWU3BCNGlTeWFuTGhrd3dmYUZVb3lJeVhWdzJ4S0RTUFJGd1c0R2VQbjB2Q0hHd2FEMVBOYUJlRDJkYnVvN2N1OXJMV2FMSmNSWVk2Vk45WjhSVXRzYlBlVkpGUVlxN3MybElfNF9nVm1saDR3cDJXeDllcVIyeEs2SVR6c2FabE5kLXJwVF9PN0lKOV84WFc0UE1sc2d5eGpqRDJrcHRhVTh0bzEzeTdVVFprdjlZellOcFBEY1I2OFVNc0ptUWtVQUE2OC1QdDFjU2llbFhTTl9EYnZUcWhSelBMb19YbWREZHJOaUZQckw4ZE94WThzeHN3NFdwTGxoMWU3VmhTVUFNMzU5QQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -1976,175 +2885,6 @@
               "url": "/drugs/vinorelbine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "b8c8bd0cc567",
-      "title": "Tumore al pancreas, Aifa approva l'erogazione del farmaco daraxonrasib - Regione Emilia",
-      "published": "2026-12-04T01:56:00+00:00",
-      "sources": [
-        {
-          "name": "Regione Emilia-Romagna",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYlZScnN5bE1fQm9iZXpkS3NncW9QX1I2elJLY1JUcVJ2Y01fc19qV3JmRzlKM3p4NzkySVZIeUJOWWh5NjZGdF93MmxwU3luVTFiSW1SdWhkVlhybWlXTWRSeFVfYmpTeDBIN1FibWtxYXFuQWJKZFZGcDF2ek5BN05ON1NuOUN0VUdEZ3dBcDdrV3FjU0ZiOEsxUXd1NWgxa2lSOUdlaFhlVWlDTEF6UUludGdlN1F4QzBmUHJueW1QdlBVZmtzQ3JRVlB4ZVg0QkdPZHRB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d4e3b734466a",
-      "title": "Tumore al pancreas, l'Aifa dà il via libera al farmaco daraxonrasib a carico del Ssn - Sky TG24",
-      "published": "2026-12-03T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Sky TG24",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGFlVEVKdnczTDE3bWpydmxiV0hNYWlEMzVsamNneVN3Z3AtLUlPa1hYcXRXckdPVVhtaXNSSWtudnZnNWZDZTF2UnhtaktFU2NnVjN3WU5Ib25jR2JfUEJoZEd5V1pIejJuV3dmUDk2UXdiVGdYLU1YSURCOXpWUFhnOXBLVmk0cThXejVyaXZQZkVLRUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "13965dd5d409",
-      "title": "Daraxonrasib e tumore del pancreas: cosa sappiamo davvero - Scienza in rete",
-      "published": "2026-12-03T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Scienza in rete",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VVDhXLS1lbDNUUmVxMjZqUTIwY0R5d2o5UzFDdkZsbmpIa3JTZDlsRzlNcXlZQ09XWlpCOXJEUjdCRTROVlBtZy1UeFo1b2pJOVMxeHJrZUF6MGNaNTVRQkxIQlJwZG9nSnpPeEw4b1dCUWxMNkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9c94749d2ca0",
-      "title": "Farmaci per diabete e obesità: dopo un anno migliora la qualità degli spermatozoi, cosa rivela lo studio",
-      "published": "2026-12-02T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
         }
       ]
     },
@@ -3203,56 +3943,6 @@
               "slug": "rivastigmine",
               "name": "Rivastigmine",
               "url": "/drugs/rivastigmine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "67b935ba343d",
-      "title": "Tumore ai testicoli: Sintomi, prevenzione, cause, diagnosi",
-      "published": "2026-12-09T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "AIRC",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLUEwa0tnN2xNMnpUVnExN1hRMFZ0YnRNbExDOXBrWVVxdEh1eTNGRTBoTmcxWUFlNTc1bVRhVU5rTURXQ2RuMGVMMzdkakJCM1F3Zjd3Q1BLRmR5eFFRcl8wcTZ4TTduX0pHMkJueTN2RWlUVFppMVljb1JUcUlMRm50ZkRiX2VwTUFV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -7270,31 +7960,6 @@
               "slug": "voxilaprevir",
               "name": "Voxilaprevir",
               "url": "/drugs/voxilaprevir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d30226cd07af",
-      "title": "Varicella negli adulti: non bisogna sottovalutare il problema.",
-      "published": "2026-12-09T01:15:56+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41WmRLV2ZwNzlBRk95d3NJQ0ItRjhIcjV0OHhHNXh4a3QwYzR4U1F4R01IMkJvaEZtM19QZ0FyVGJWaTloX0w4UXpUaWVQOXBUcVFhQ1RHRzMyeU91aG5XZVVmU3Zyb3lHanMyWGxWNXkzaGs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "varicella",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
             }
           ]
         }

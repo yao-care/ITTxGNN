@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Famciclovir. 9 indicazioni previste."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Notizie su Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Famciclovir?">
-<strong>Famciclovir</strong> conta attualmente <strong>5 notizie</strong> e 9 indicazioni previste.
+<strong>Famciclovir</strong> conta attualmente <strong>6 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Famciclovir con le u
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (6)
+
+### [Novo Nordisk e i National Institutes of Health statunitensi studieranno il semaglutide per il long COVID - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb1B6V1RMbHF6dHR2b0VBaTRnTFdLTzdlV085VXF0eVgwT0NmWGpwc09venZUQWc3dmp3Q2RubEI2a0dKcXd1SzY3YVpzMjVNZWZXM1lzODRKRzhXMmdjXy1aTm1weWtoR0pSYm9uaTd6cWFzY2lIa1hDekVQX2NIblZ3d0ZmT3hzbmhScEtSbnVReEpNZUs3U1pkZ1hpMTJHOHJ2RHlmWE9WbXRPLTA4OW9qZ2lydUdXdmpielFkZFU5R2ctbHdlRFRlVDV6b2wxSVQ3Y1NtMHlJMzlCbDF0V2pLRE5kU294VUE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Collegamento: “long covid” → indicazione prevista «sequela of COVID-19» (L5)</span>
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb1B6V1RMbHF6dHR2b0VBaTRnTFdLTzdlV085VXF0eVgwT0NmWGpwc09venZUQWc3dmp3Q2RubEI2a0dKcXd1SzY3YVpzMjVNZWZXM1lzODRKRzhXMmdjXy1aTm1weWtoR0pSYm9uaTd6cWFzY2lIa1hDekVQX2NIblZ3d0ZmT3hzbmhScEtSbnVReEpNZUs3U1pkZ1hpMTJHOHJ2RHlmWE9WbXRPLTA4OW9qZ2lydUdXdmpielFkZFU5R2ctbHdlRFRlVDV6b2wxSVQ3Y1NtMHlJMzlCbDF0V2pLRE5kU294VUE?oc=5)
+
+---
 
 ### [Varicella negli adulti: non bisogna sottovalutare il problema.](https://news.google.com/rss/articles/CBMic0FVX3lxTE41WmRLV2ZwNzlBRk95d3NJQ0ItRjhIcjV0OHhHNXh4a3QwYzR4U1F4R01IMkJvaEZtM19QZ0FyVGJWaTloX0w4UXpUaWVQOXBUcVFhQ1RHRzMyeU91aG5XZVVmU3Zyb3lHanMyWGxWNXkzaGs?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Dronedarone. 9 indicazioni previste."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # Notizie su Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Dronedarone?">
-<strong>Dronedarone</strong> conta attualmente <strong>4 notizie</strong> e 9 indicazioni previste.
+<strong>Dronedarone</strong> conta attualmente <strong>6 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Questa pagina combina le indicazioni previste dall’IA per Dronedarone con le u
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (4)
+## Notizie correlate (6)
+
+### [Colesterolo Ldl, una persona su due a rischio infarto e ictus non lo controlla o non lo cura bene - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMivwFBVV95cUxQaU9MRVZSSGVJT0o0SmRLOG40NXl6THJROVlSaFo1SlVabmNaeWhGTnZGOENpVGphb2FjdXJKWEEzbzN3ajFrX2lFN1YtYk55R0Y0S2ZDekdQbzVfUFpYNXd4QjJLc1RSTHRQMUd5eUN5TmRuajNBQ214QU9tMzRYcFdTcWZWQ0ZxZWtzNnBCMUpzWGEtanpjWDZWSXR0VUFTMXl5eHdaQ3NhRmZyS24xVXRCakpjaWd2WHBvVEgtMA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMivwFBVV95cUxQaU9MRVZSSGVJT0o0SmRLOG40NXl6THJROVlSaFo1SlVabmNaeWhGTnZGOENpVGphb2FjdXJKWEEzbzN3ajFrX2lFN1YtYk55R0Y0S2ZDekdQbzVfUFpYNXd4QjJLc1RSTHRQMUd5eUN5TmRuajNBQ214QU9tMzRYcFdTcWZWQ0ZxZWtzNnBCMUpzWGEtanpjWDZWSXR0VUFTMXl5eHdaQ3NhRmZyS24xVXRCakpjaWd2WHBvVEgtMA?oc=5)
+
+---
+
+### [Studio collega pressione alta in gravidanza a pericolo di infarto o ictus - Italia Informa](https://news.google.com/rss/articles/CBMie0FVX3lxTE1FVDRweWNvWW9mWWt6MXlmN3ZKQnlaejZDTHQ4MzlvQzhSMjJhN2JWc1NzeWMtVEZjSnBPbnI3YlZScGllbk9LcTVQYWJqYkxJZzhvcGpTei1mb0k5VTFQQzhTZGo0bnlHMGJ4R1FaendYVDNrWEtzeTV2NA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">pressione alta</span> <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [Italia Informa](https://news.google.com/rss/articles/CBMie0FVX3lxTE1FVDRweWNvWW9mWWt6MXlmN3ZKQnlaejZDTHQ4MzlvQzhSMjJhN2JWc1NzeWMtVEZjSnBPbnI3YlZScGllbk9LcTVQYWJqYkxJZzhvcGpTei1mb0k5VTFQQzhTZGo0bnlHMGJ4R1FaendYVDNrWEtzeTV2NA?oc=5)
+
+---
 
 ### [L'ansia aumenta il rischio di ictus del 71%: i pazienti cardiopatici non devono sottovalutare il problema.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOY3N6bFZpTHpzc2ZoR3hIZ29XcnViTlE2YlVfZTYtaWpnUnJRbmJvV09rQkJtcEwwMTJBemkyenJqb0pnSGVhRXBfSTEtN1kxMUlocnc2OWMxak5pM0pBRnBoNHh3UXRkOEVmeURwc0NMUmcxNXp4UnJUWVg1R2VackVoclVjQ1JGT1ZRemxncWE?oc=5)
 

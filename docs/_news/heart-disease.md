@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su malattie cardiovascolari (heart disease)"
+title: "Notizie su cardiopatia (heart disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su malattie cardiovascolari (heart disease). 7 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su cardiopatia (heart disease). 8 notizie, 3 farmaci correlati."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
-# Notizie su malattie cardiovascolari (heart disease)
+# Notizie su cardiopatia (heart disease)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano malattie cardiovascolari (heart disease)?">
-<strong>malattie cardiovascolari (heart disease)</strong> conta attualmente <strong>7 notizie</strong> e 3 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano cardiopatia (heart disease)?">
+<strong>cardiopatia (heart disease)</strong> conta attualmente <strong>8 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «malattie cardiovascolari» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiopatia» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «malattie ca
 </ul>
 </div>
 
-## Notizie correlate (7)
+## Notizie correlate (8)
+
+### [Un bambino è sopravvissuto a una grave cardiopatia scoperta durante un programma di controlli sanitari a livello nazionale.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQOXEwVmhMZll3dEZiaXpzSVVJNDBZTnplVWttMlpjSUhneWZaaHp0MEJGLTI4b1JWNFY5UkdzbEgtOWdmSTM4QlZ6bmdXUHduQVh0Wm5LNk8wZ041OElnSUtvVm95TDNudHppN0ZZVzlCc1lydnJHeFJKMjJtNjF3UHlFSVQxNVFpYzd4UU0xMHFWQ3JXUWZITjNPRWpXR2pX?oc=5)
+
+2026-12-08
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQOXEwVmhMZll3dEZiaXpzSVVJNDBZTnplVWttMlpjSUhneWZaaHp0MEJGLTI4b1JWNFY5UkdzbEgtOWdmSTM4QlZ6bmdXUHduQVh0Wm5LNk8wZ041OElnSUtvVm95TDNudHppN0ZZVzlCc1lydnJHeFJKMjJtNjF3UHlFSVQxNVFpYzd4UU0xMHFWQ3JXUWZITjNPRWpXR2pX?oc=5)
+
+---
 
 ### [Prevenzione malattie cardiovascolari. Anche al “Ruggi” un’opera della Mostra Diffusa “Da Quore a Cuore”. - 105 Tv](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGItT2h5SmRvZGNMNzk4N0FQdHRiX29uVXNsMVltX3k5c2ZvU1NvakRqSW1pYU43d3V5WDNWb3F2bWprWURDM2RtNGowbVlDVE1kQV9udHZXUnZwRk5Hc1FhZkdoOW5KQW56RzViUFJqMVBpY05qVXJ2aThLeU9PR0JYUkZTbkdXX0hmUlZkNlRzSEVHYmtfZzBVTHRLZDQ3TTBwM0pCU1FDQmpDTUlyMVRtVVEwenRZMlRN?oc=5)
 

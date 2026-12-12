@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Dorzolamide?">
-<strong>Dorzolamide</strong> conta attualmente <strong>4 notizie</strong> e 7 indicazioni previste.
+<strong>Dorzolamide</strong> conta attualmente <strong>5 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,23 @@ Questa pagina combina le indicazioni previste dall’IA per Dorzolamide con le u
 <li>diffuse alopecia areata</li>
 <li>congestive heart failure</li>
 <li>acute pulmonary heart disease</li>
-<li>respiratory failure</li>
+<li class="indication-matched">respiratory failure<span class="indication-tag">📰 insufficienza respiratoria</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (4)
+## Notizie correlate (5)
+
+### [Insufficienza respiratoria acuta dopo 2 giorni di infezione da influenza A.](https://news.google.com/rss/articles/CBMibkFVX3lxTFB0Mjl1VnM1TkVMRUh2aUd3MmpuVjQxeUV2eUJOMFlEYWs4bWotcl9WV1Q0a3BQMjB6REFFWGdQUjE5TVZKSl9WcUZUSnpkN3NDZ3pRZFdfd3JTRzE0SldXVEdfcnUwVDNEM0t4UER3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">insufficienza respiratoria</span>
+
+<span class="news-basis">Collegamento: “insufficienza respiratoria” → indicazione prevista «respiratory failure» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMibkFVX3lxTFB0Mjl1VnM1TkVMRUh2aUd3MmpuVjQxeUV2eUJOMFlEYWs4bWotcl9WV1Q0a3BQMjB6REFFWGdQUjE5TVZKSl9WcUZUSnpkN3NDZ3pRZFdfd3JTRzE0SldXVEdfcnUwVDNEM0t4UER3?oc=5)
+
+---
 
 ### [CALVIZIE E RICRESCITA DEI CAPELLI, LE STORIE DEI PAZIENTI](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRzVHQ29wMjZqMmN0OERqYVhkSXQybmh2MDQ5dHk1OWsyQkc3NGVxX21Fc3ZFTDB3Ny1GSEc5dUtLQjREVU9oQlQ0bTZFWXJsNFNYVzBxaVppMkduOFViOV9Nb1d1MEJhb09OdnZvZVFaWGJpcnVkSXdIN0ozMVlLS3dnejQ2V1NTSkhSczZHeHhtV2dnMUE?oc=5)
 

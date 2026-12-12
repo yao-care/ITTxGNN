@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Velpatasvir. 10 indicazioni previste."
 permalink: /news/velpatasvir/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Notizie su Velpatasvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Velpatasvir?">
-<strong>Velpatasvir</strong> conta attualmente <strong>1 notizie</strong> e 10 indicazioni previste.
+<strong>Velpatasvir</strong> conta attualmente <strong>3 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Questa pagina combina le indicazioni previste dall’IA per Velpatasvir con le u
 <p><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (3)
+
+### [HBsAg positivo dopo il vaccino contro l'epatite B: quando ripetere il test? - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNlFJZm1RMTNkMUtFa05OVGhfQnc2OWVXMW10N3N5Z1RWZkdMU2VHYXU2UHlocnZYa25pbnRmNmFJS2V1T3BoX0Z3MVQ5M2NURE9lZ2tPaHdrM2RMUUhKaWd6MVFQVG1nbFJjcXZHeDN5MFZsV2NJdEJKdmVuNXFoRGNNS0diV09PSnZudWlCWk9USG9FQVh5WHp3ejNGN2M?oc=5)
+
+2026-12-11 <span class="news-indication-tag">epatite B</span>
+
+<span class="news-basis">Collegamento: “epatite B” → indicazione prevista «infezione da virus dell'epatite B (hepatitis B virus infection)» (L5)</span>
+
+Fonte: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNlFJZm1RMTNkMUtFa05OVGhfQnc2OWVXMW10N3N5Z1RWZkdMU2VHYXU2UHlocnZYa25pbnRmNmFJS2V1T3BoX0Z3MVQ5M2NURE9lZ2tPaHdrM2RMUUhKaWd6MVFQVG1nbFJjcXZHeDN5MFZsV2NJdEJKdmVuNXFoRGNNS0diV09PSnZudWlCWk9USG9FQVh5WHp3ejNGN2M?oc=5)
+
+---
+
+### [Aggiornamento sulle notizie sanitarie del 9 dicembre: allerta sul rischio di cancro al fegato nelle persone affette da epatite B cronica.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSENuNnZ6RzNUdXBLQzFoZzJ2Uy1mVFNIWk1MYWdCc2FMc3EtbjE4eGJGLU1VaEk4T1BROXRhZ1lhSk5DczJWZlcwdjI3OVlzb0VfdzBlWnBOdWFtWEJKWnMyTFBFTDBoOHNxSjJzQ1NER2VhaElHSDJnSmhKWU5kTHh4SHFZYWFVdkctOGp0NS1LMUIzc1JsZ2pzQWowX0JYTndmSnlWU09RTWl0eVE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancro</span> <span class="news-indication-tag">epatite B</span> <span class="news-indication-tag">epatite B cronica</span>
+
+<span class="news-basis">Collegamento: “epatite B” → indicazione prevista «infezione da virus dell'epatite B (hepatitis B virus infection)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSENuNnZ6RzNUdXBLQzFoZzJ2Uy1mVFNIWk1MYWdCc2FMc3EtbjE4eGJGLU1VaEk4T1BROXRhZ1lhSk5DczJWZlcwdjI3OVlzb0VfdzBlWnBOdWFtWEJKWnMyTFBFTDBoOHNxSjJzQ1NER2VhaElHSDJnSmhKWU5kTHh4SHFZYWFVdkctOGp0NS1LMUIzc1JsZ2pzQWowX0JYTndmSnlWU09RTWl0eVE?oc=5)
+
+---
 
 ### [Perché i bambini nati da madri infette da epatite B hanno bisogno di vaccinazione e immunoglobuline?](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWmRQZllVdmRFVC04aGlBSjczZXJaN29jMmxNVHBQQXV6VUdka29LYk9YM1JSblNLMnFEdkIwOGY0Y0F6WEl5TnlnYVJmYm5zNEp6WHZQTk93bV9tc2N0dnZZS3FGWGYzVm5BdDFKZHIzUmJoNlNqTVlsMWh5aENScDlkR0szOVJJMlJvT3BZUEdfQUxiZEhkZzFiM2phdWhY?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su carcinoma (cancer)"
+title: "Notizie su tumore (cancer)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su carcinoma (cancer). 50 notizie, 6 farmaci correlati."
+description: "Notizie sulla salute su tumore (cancer). 50 notizie, 6 farmaci correlati."
 permalink: /news/cancer/
 last_modified_at: 2026-12-12
 ---
 
-# Notizie su carcinoma (cancer)
+# Notizie su tumore (cancer)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano carcinoma (cancer)?">
-<strong>carcinoma (cancer)</strong> conta attualmente <strong>50 notizie</strong> e 6 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano tumore (cancer)?">
+<strong>tumore (cancer)</strong> conta attualmente <strong>50 notizie</strong> e 6 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «carcinoma» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tumore» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -36,6 +36,14 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «carcinoma»
 </div>
 
 ## Notizie correlate (50)
+
+### [Jessica, chi è la sorella di Justine Mattera: dal tumore al trapianto di cuore, la fede e la rinascita](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVzhKUkJyTTZXdjBoTm5lYVp4ODJCakpnbnNKcFljTGdIZE5yc3Q0bmsyNjU3c185UW5CWlgtR1NXLUpROHB3dVc4Y0MzeTZQRUZiY0szWUlXektEUmI4b1JocTRoOW54bS1pUzN0UjBpdzdqZ25nUHBHbDFnMGdpTnE2U3JmbUNXLVpndm50UGtwd3hGYVhYTS1mZl9CRDRUd0ZQSUZNeXdycXQwVzdnMjk5bU5XcXhOMUJGaXBYRnU4ZHdtYnIwTnVsMnNFdVJJbzkxMHZTeS1lM2fSAeABQVVfeXFMTXl3NXUySjhobTAwQlVOSnN0VWhydVB1QV9za2VDUGoxZW9xWUdSY0JZV2xLTHJYZnY0dzBiaUhHanU3NUV5MEx0dTk0RkY4VkMyMDFUaFJxNWZlSHl3M09Wdl84OGNUMFQ5aTFtaXNrTHNYeWhtVlJPbV9hNlJqT19jTzJKVVBUVllFOUVjbFpTNXNQQ2tmanZrVllwNDgyOGRFTjdEX1U0cXdMTmRlWkJ2VzdCRVV1WG1TRU4yYmhjRjgxRnh5YkFqWXJxYUw0X3JDcHFNVzQ1M0dTcWJsNWc?oc=5)
+
+2026-12-12
+
+Fonte: [IlSussidiario.net](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVzhKUkJyTTZXdjBoTm5lYVp4ODJCakpnbnNKcFljTGdIZE5yc3Q0bmsyNjU3c185UW5CWlgtR1NXLUpROHB3dVc4Y0MzeTZQRUZiY0szWUlXektEUmI4b1JocTRoOW54bS1pUzN0UjBpdzdqZ25nUHBHbDFnMGdpTnE2U3JmbUNXLVpndm50UGtwd3hGYVhYTS1mZl9CRDRUd0ZQSUZNeXdycXQwVzdnMjk5bU5XcXhOMUJGaXBYRnU4ZHdtYnIwTnVsMnNFdVJJbzkxMHZTeS1lM2fSAeABQVVfeXFMTXl3NXUySjhobTAwQlVOSnN0VWhydVB1QV9za2VDUGoxZW9xWUdSY0JZV2xLTHJYZnY0dzBiaUhHanU3NUV5MEx0dTk0RkY4VkMyMDFUaFJxNWZlSHl3M09Wdl84OGNUMFQ5aTFtaXNrTHNYeWhtVlJPbV9hNlJqT19jTzJKVVBUVllFOUVjbFpTNXNQQ2tmanZrVllwNDgyOGRFTjdEX1U0cXdMTmRlWkJ2VzdCRVV1WG1TRU4yYmhjRjgxRnh5YkFqWXJxYUw0X3JDcHFNVzQ1M0dTcWJsNWc?oc=5)
+
+---
 
 ### [Carcinoma polmonare. Amivantamab è rimborsato - Quotidiano Nazionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMldVY0NtcER2ZXZkdFJBbnRaZEJtNW1QMDV3RmJmZ0d6dXRNOE94eGZZMy1XTkViRExRN2o1LXd1ZFY5VlAwUllfSTVCMUVNTlhhUkUzYjF0dHZGWGJNNUR5TGpJajBDWjhjckVBdm5GZWhacVR3Zko0ZFNEZGlmOWI2S3ZveFdnUVprVmcxbVJGTzBvYUow?oc=5)
 
@@ -413,27 +421,19 @@ Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMiqAJBVV95cU
 
 ---
 
+### [Aggiornamento sulle notizie sanitarie del 9 dicembre: allerta sul rischio di cancro al fegato nelle persone affette da epatite B cronica.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSENuNnZ6RzNUdXBLQzFoZzJ2Uy1mVFNIWk1MYWdCc2FMc3EtbjE4eGJGLU1VaEk4T1BROXRhZ1lhSk5DczJWZlcwdjI3OVlzb0VfdzBlWnBOdWFtWEJKWnMyTFBFTDBoOHNxSjJzQ1NER2VhaElHSDJnSmhKWU5kTHh4SHFZYWFVdkctOGp0NS1LMUIzc1JsZ2pzQWowX0JYTndmSnlWU09RTWl0eVE?oc=5)
+
+2026-12-09
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSENuNnZ6RzNUdXBLQzFoZzJ2Uy1mVFNIWk1MYWdCc2FMc3EtbjE4eGJGLU1VaEk4T1BROXRhZ1lhSk5DczJWZlcwdjI3OVlzb0VfdzBlWnBOdWFtWEJKWnMyTFBFTDBoOHNxSjJzQ1NER2VhaElHSDJnSmhKWU5kTHh4SHFZYWFVdkctOGp0NS1LMUIzc1JsZ2pzQWowX0JYTndmSnlWU09RTWl0eVE?oc=5)
+
+---
+
 ### [La Russia amplia l'elenco dei trattamenti contro il cancro.](https://news.google.com/rss/articles/CBMieEFVX3lxTE5fYnlobDRVa0thOHhWdUZXLTYtT2EzaWdmNm1fUVI2cUVCX0NadmphWjA1YW5KVndVOFpfYXRIclpkQlRzYU1YRTlzU3dTVzZ6WTdYLU5WWVpLaTRQR1pvOUZrY0s5bmhTWHBvam5DYTQxQjJ3di1wTA?oc=5)
 
 2026-12-09
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE5fYnlobDRVa0thOHhWdUZXLTYtT2EzaWdmNm1fUVI2cUVCX0NadmphWjA1YW5KVndVOFpfYXRIclpkQlRzYU1YRTlzU3dTVzZ6WTdYLU5WWVpLaTRQR1pvOUZrY0s5bmhTWHBvam5DYTQxQjJ3di1wTA?oc=5)
-
----
-
-### [Sophie, a 21 anni il tumore al colon al quarto stadio: oggi si dice guarita](https://news.google.com/rss/articles/CBMie0FVX3lxTFBxMGFMdldnbmxIeWZmNHhxQ3FsQWRKZUhHQWZSYmN3cVNaLTVVYjg2SkFkeFpFTkxpaDVHYXpOTk5GV0VLdzR0VTEyWHFBZjdUM2VVMHI3MWQ5dzJxTWUwZGozUV9PTzJNWlZKb3N0MUxScGNhWEJMSUdYOA?oc=5)
-
-2026-12-08
-
-Fonte: [ControCopertina](https://news.google.com/rss/articles/CBMie0FVX3lxTFBxMGFMdldnbmxIeWZmNHhxQ3FsQWRKZUhHQWZSYmN3cVNaLTVVYjg2SkFkeFpFTkxpaDVHYXpOTk5GV0VLdzR0VTEyWHFBZjdUM2VVMHI3MWQ5dzJxTWUwZGozUV9PTzJNWlZKb3N0MUxScGNhWEJMSUdYOA?oc=5)
-
----
-
-### [«A 21 anni ho un tumore incurabile al colon. Così l'ho scoperto e affrontato: le terapie non servono più»](https://news.google.com/rss/articles/CBMirgFBVV95cUxOLTdtTEZZcktiWnkyNzlyd1pzdTRnYVl5MS1OT2ZreVp3N1M2SXhkZFpfSk5uUGxfb2ZGWEY2LVM5QThPZS1DYV94M3MwRnJTLTBxZWtValhMSlN4bnp6N1RYYmZsZ2t6ZUd3V1JxZUdiM3ZoUXExZlhfZTJPR3NoS1lWQktaYjhDZFBoX1JWOHQ4ZTBZV0dPZkJTb01MOEpLdjdjc0NVMGJxTlV6b2fSAZYBQVVfeXFMUHRVU0hHQ3R4eDF2YjAxaWtOczBIdG5IOWpzVFNfQzBMazZVN0xIUWdiS3AySDM3X3dBYlduWXRhaS0zMDJmUnRVbjdoNUwzSEJlUlZNeFZ1U3p1RUJiLVYxNHRWTVhNNUZtNnpNdV9iTWFPMXFCWGx4X1pVWENSWjFnUFhGMkJhRnpyQ2FkWjVOSl9wZmN3?oc=5)
-
-2026-12-08
-
-Fonte: [Leggo.it](https://news.google.com/rss/articles/CBMirgFBVV95cUxOLTdtTEZZcktiWnkyNzlyd1pzdTRnYVl5MS1OT2ZreVp3N1M2SXhkZFpfSk5uUGxfb2ZGWEY2LVM5QThPZS1DYV94M3MwRnJTLTBxZWtValhMSlN4bnp6N1RYYmZsZ2t6ZUd3V1JxZUdiM3ZoUXExZlhfZTJPR3NoS1lWQktaYjhDZFBoX1JWOHQ4ZTBZV0dPZkJTb01MOEpLdjdjc0NVMGJxTlV6b2fSAZYBQVVfeXFMUHRVU0hHQ3R4eDF2YjAxaWtOczBIdG5IOWpzVFNfQzBMazZVN0xIUWdiS3AySDM3X3dBYlduWXRhaS0zMDJmUnRVbjdoNUwzSEJlUlZNeFZ1U3p1RUJiLVYxNHRWTVhNNUZtNnpNdV9iTWFPMXFCWGx4X1pVWENSWjFnUFhGMkJhRnpyQ2FkWjVOSl9wZmN3?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su long covid (sequela of covid-19)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su long covid (sequela of covid-19). 1 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su long covid (sequela of covid-19). 2 notizie, 2 farmaci correlati."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-12
 ---
 
 # Notizie su long covid (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> conta attualmente <strong>1 notizie</strong> e 2 farmaci correlati.
+<strong>long covid (sequela of covid-19)</strong> conta attualmente <strong>2 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti Â«long covidÂ
 </ul>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (2)
+
+### [Novo Nordisk e i National Institutes of Health statunitensi studieranno il semaglutide per il long COVID - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb1B6V1RMbHF6dHR2b0VBaTRnTFdLTzdlV085VXF0eVgwT0NmWGpwc09venZUQWc3dmp3Q2RubEI2a0dKcXd1SzY3YVpzMjVNZWZXM1lzODRKRzhXMmdjXy1aTm1weWtoR0pSYm9uaTd6cWFzY2lIa1hDekVQX2NIblZ3d0ZmT3hzbmhScEtSbnVReEpNZUs3U1pkZ1hpMTJHOHJ2RHlmWE9WbXRPLTA4OW9qZ2lydUdXdmpielFkZFU5R2ctbHdlRFRlVDV6b2wxSVQ3Y1NtMHlJMzlCbDF0V2pLRE5kU294VUE?oc=5)
+
+2026-12-10
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb1B6V1RMbHF6dHR2b0VBaTRnTFdLTzdlV085VXF0eVgwT0NmWGpwc09venZUQWc3dmp3Q2RubEI2a0dKcXd1SzY3YVpzMjVNZWZXM1lzODRKRzhXMmdjXy1aTm1weWtoR0pSYm9uaTd6cWFzY2lIa1hDekVQX2NIblZ3d0ZmT3hzbmhScEtSbnVReEpNZUs3U1pkZ1hpMTJHOHJ2RHlmWE9WbXRPLTA4OW9qZ2lydUdXdmpielFkZFU5R2ctbHdlRFRlVDV6b2wxSVQ3Y1NtMHlJMzlCbDF0V2pLRE5kU294VUE?oc=5)
+
+---
 
 ### [Rafforzare la ricerca sul cervello per affrontare gli effetti della sindrome da long COVID](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcENmMXRnclh1Tkp6TFVFUm9wZkdpVUdZZExiY2NPeHVXWWtTYWl5dHBoOVBYVDM3OWJoaGlMX1ZEWDhmQnhJak9DVnl2T1k4VW9YTmpIZjROMXVmZjl5X01rTTF3TkpyLVhBc0FTZXNPOXNkdHA2LTdDUWNkMkZHLVlDY2ZObVJwMXBnWmJBZnNqUnhhYmhxc3d5WEJkblEwSDMxTHg2Qk9tdnM2cWd6Vg?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Acyclovir. 10 indicazioni previste."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Notizie su Acyclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Acyclovir?">
-<strong>Acyclovir</strong> conta attualmente <strong>2 notizie</strong> e 10 indicazioni previste.
+<strong>Acyclovir</strong> conta attualmente <strong>3 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Acyclovir con le ult
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (2)
+## Notizie correlate (3)
+
+### [Novo Nordisk e i National Institutes of Health statunitensi studieranno il semaglutide per il long COVID - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb1B6V1RMbHF6dHR2b0VBaTRnTFdLTzdlV085VXF0eVgwT0NmWGpwc09venZUQWc3dmp3Q2RubEI2a0dKcXd1SzY3YVpzMjVNZWZXM1lzODRKRzhXMmdjXy1aTm1weWtoR0pSYm9uaTd6cWFzY2lIa1hDekVQX2NIblZ3d0ZmT3hzbmhScEtSbnVReEpNZUs3U1pkZ1hpMTJHOHJ2RHlmWE9WbXRPLTA4OW9qZ2lydUdXdmpielFkZFU5R2ctbHdlRFRlVDV6b2wxSVQ3Y1NtMHlJMzlCbDF0V2pLRE5kU294VUE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Collegamento: “long covid” → indicazione prevista «sequela of COVID-19» (L5)</span>
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb1B6V1RMbHF6dHR2b0VBaTRnTFdLTzdlV085VXF0eVgwT0NmWGpwc09venZUQWc3dmp3Q2RubEI2a0dKcXd1SzY3YVpzMjVNZWZXM1lzODRKRzhXMmdjXy1aTm1weWtoR0pSYm9uaTd6cWFzY2lIa1hDekVQX2NIblZ3d0ZmT3hzbmhScEtSbnVReEpNZUs3U1pkZ1hpMTJHOHJ2RHlmWE9WbXRPLTA4OW9qZ2lydUdXdmpielFkZFU5R2ctbHdlRFRlVDV6b2wxSVQ3Y1NtMHlJMzlCbDF0V2pLRE5kU294VUE?oc=5)
+
+---
 
 ### [Liquidi per la rimozione delle verruche al 2035: premiumizzazione ed e-commerce alimentano la crescita - Notizie e Statistiche](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTDNzLUpxVWZmVVlGTkVzbXlWR3g5NE5xRkJMTjB5TEY3WDdJdjNwYjVGTkh4dFVDVFBUYl9BVkh6bFhpRDBRMnI0MWtEaFJGM0stbGJEbTJIZFU4UGRZc2lBQmRmSUtRZTRUR1dxWXhJU2w4M080ZVBpdUNwMlBiOTlaRnRRRmQzZjV4aWxHS1F6NXRyelZiLXdGUEJOa1dYb0JNOWsxbWszUUJWd0FZY2h2Y2diWFgxcUZSUno3dmVKQ0E?oc=5)
 

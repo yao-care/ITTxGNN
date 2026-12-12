@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su ictus (stroke)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su ictus (stroke). 4 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su ictus (stroke). 6 notizie, 2 farmaci correlati."
 permalink: /news/stroke/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # Notizie su ictus (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano ictus (stroke)?">
-<strong>ictus (stroke)</strong> conta attualmente <strong>4 notizie</strong> e 2 farmaci correlati.
+<strong>ictus (stroke)</strong> conta attualmente <strong>6 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ictus» ed 
 </ul>
 </div>
 
-## Notizie correlate (4)
+## Notizie correlate (6)
+
+### [Colesterolo Ldl, una persona su due a rischio infarto e ictus non lo controlla o non lo cura bene - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMivwFBVV95cUxQaU9MRVZSSGVJT0o0SmRLOG40NXl6THJROVlSaFo1SlVabmNaeWhGTnZGOENpVGphb2FjdXJKWEEzbzN3ajFrX2lFN1YtYk55R0Y0S2ZDekdQbzVfUFpYNXd4QjJLc1RSTHRQMUd5eUN5TmRuajNBQ214QU9tMzRYcFdTcWZWQ0ZxZWtzNnBCMUpzWGEtanpjWDZWSXR0VUFTMXl5eHdaQ3NhRmZyS24xVXRCakpjaWd2WHBvVEgtMA?oc=5)
+
+2026-12-10
+
+Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMivwFBVV95cUxQaU9MRVZSSGVJT0o0SmRLOG40NXl6THJROVlSaFo1SlVabmNaeWhGTnZGOENpVGphb2FjdXJKWEEzbzN3ajFrX2lFN1YtYk55R0Y0S2ZDekdQbzVfUFpYNXd4QjJLc1RSTHRQMUd5eUN5TmRuajNBQ214QU9tMzRYcFdTcWZWQ0ZxZWtzNnBCMUpzWGEtanpjWDZWSXR0VUFTMXl5eHdaQ3NhRmZyS24xVXRCakpjaWd2WHBvVEgtMA?oc=5)
+
+---
+
+### [Studio collega pressione alta in gravidanza a pericolo di infarto o ictus - Italia Informa](https://news.google.com/rss/articles/CBMie0FVX3lxTE1FVDRweWNvWW9mWWt6MXlmN3ZKQnlaejZDTHQ4MzlvQzhSMjJhN2JWc1NzeWMtVEZjSnBPbnI3YlZScGllbk9LcTVQYWJqYkxJZzhvcGpTei1mb0k5VTFQQzhTZGo0bnlHMGJ4R1FaendYVDNrWEtzeTV2NA?oc=5)
+
+2026-12-10
+
+Fonte: [Italia Informa](https://news.google.com/rss/articles/CBMie0FVX3lxTE1FVDRweWNvWW9mWWt6MXlmN3ZKQnlaejZDTHQ4MzlvQzhSMjJhN2JWc1NzeWMtVEZjSnBPbnI3YlZScGllbk9LcTVQYWJqYkxJZzhvcGpTei1mb0k5VTFQQzhTZGo0bnlHMGJ4R1FaendYVDNrWEtzeTV2NA?oc=5)
+
+---
 
 ### [L'ansia aumenta il rischio di ictus del 71%: i pazienti cardiopatici non devono sottovalutare il problema.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOY3N6bFZpTHpzc2ZoR3hIZ29XcnViTlE2YlVfZTYtaWpnUnJRbmJvV09rQkJtcEwwMTJBemkyenJqb0pnSGVhRXBfSTEtN1kxMUlocnc2OWMxak5pM0pBRnBoNHh3UXRkOEVmeURwc0NMUmcxNXp4UnJUWVg1R2VackVoclVjQ1JGT1ZRemxncWE?oc=5)
 

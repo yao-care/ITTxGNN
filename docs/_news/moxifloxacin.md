@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Moxifloxacin. 9 indicazioni previste."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Notizie su Moxifloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Moxifloxacin?">
-<strong>Moxifloxacin</strong> conta attualmente <strong>22 notizie</strong> e 9 indicazioni previste.
+<strong>Moxifloxacin</strong> conta attualmente <strong>23 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Moxifloxacin con le 
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (22)
+## Notizie correlate (23)
 
 ### [Ho vinto una scommessa con il sindaco di Mosca ingurgitando 23 shot di vodka Poi sono finito a rotolarmi nudo nella neve facendo sesso con David Mi è costato una polmonite con tre mesi di ricovero | così Guillermo Mariotto - Zazoom Social News](https://news.google.com/rss/articles/CBMizwJBVV95cUxQSVZEMzVXUi1PbFo3QWV5RTNVLXdjZG5iSFk5cl9tOXhhTVBsTEIxWXVxTDhqN3RwdElYRUVsek9Ob0Ntd2Z4Yzc4aHJ1R0lMb25uQWlsNjF2SmpqTlZwbWhCb242Z1k4Yno3NkpoZDAwOEdPYk1vdVE2UGFZNmZyRVdzdk92VEF5NXpYSEZMcTMxQlBVODhrSUFTZnc4S19rQVo1T0pWaXhKSWR1emxiZV9CMlVJQWE0M2pkeVNjR2RTaHB2OFZQU25SN25mUGh4QnhSOWpMZjQ1N1c1c2x2amFOWmh3blZGdnY4Q1QtTmktUnFTeGluMlFUTFBNbzdfWjM1V0hUcHE3N3Z2ZVNma2dhTGw5STNwampkNkRmTTRQMlU5d3VlbmFBNUlaZzIwb0g3MmZScTZLWHlPRmJtQzF6RXUwa3k0bHB1aVFuZw?oc=5)
 
@@ -60,6 +60,16 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMizwJBVV95cUx
 <span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
 
 Fonte: [LeccePrima](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSzVINEdYbXRadnZ6aEZwbjk0RG4tbFhLOFY3VFF6eHN3YTNmU1Q4Z3NBZlVONmM4VU9RZlJPMURCRi1SQWRLanFZMTZIb3hUZFcyM2FleFZWdnY3dEt5QXlycEdfeFpXTGZUVWVSWjk1Y0g3WThjQkNwOS11NXo5NFAxZDNJUF81MGplVjFUSHJ3aGM4aU50XzR4YWFYaTdncGhvUWp0S0RvZVFqZFY1ZnJ6SzVtZHpN?oc=5)
+
+---
+
+### [Sintomi da polmonite, 91enne viene dimessa con gli esami di un’altra paziente](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZMDBoc1p4YktQNWlaYjdtdm56dF9jTVI2cW9tb1lxTDZraU96TFJxeXJyNDlaWnY3M0JHZFRKdS1teFF1X1BFWXU1V2ZUNkJFbGNwME5BZlBMNGdCMGtVM2h0MnpUY3Y2bXdUZ0RUSFVqdWlWN0FXankxYw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [LeccePrima](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZMDBoc1p4YktQNWlaYjdtdm56dF9jTVI2cW9tb1lxTDZraU96TFJxeXJyNDlaWnY3M0JHZFRKdS1teFF1X1BFWXU1V2ZUNkJFbGNwME5BZlBMNGdCMGtVM2h0MnpUY3Y2bXdUZ0RUSFVqdWlWN0FXankxYw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Valsartan. 6 indicazioni previste."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Notizie su Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Valsartan?">
-<strong>Valsartan</strong> conta attualmente <strong>14 notizie</strong> e 6 indicazioni previste.
+<strong>Valsartan</strong> conta attualmente <strong>18 notizie</strong> e 6 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Questa pagina combina le indicazioni previste dall’IA per Valsartan con le ult
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (14)
+## Notizie correlate (18)
+
+### [La pressione alta è spesso asintomatica: ogni quanto fare i controlli - upday News](https://news.google.com/rss/articles/CBMiowFBVV95cUxObnZmWmZXRGNPRUUtWDlicmFwQnN6c28ydnExU3lwYkNzckJ3MU0wUWlGZERwVXNBNU5VQXJxUzNnR2NhM1BzZmRQUmZvQjItdmc5VXFQQ3BManJzQTM1d3V5czBoNk1ZQkNYTGczTWYzRVplLVdHb0tmOEdVYk5SOUlia2g0SFZmY3AzRWdEcUJwbzk3am5YVGtRMElzd184UGRF?oc=5)
+
+2026-12-11 <span class="news-indication-tag">pressione alta</span>
+
+<span class="news-basis">Collegamento: “pressione alta” → indicazione originale</span>
+
+Fonte: [upday News](https://news.google.com/rss/articles/CBMiowFBVV95cUxObnZmWmZXRGNPRUUtWDlicmFwQnN6c28ydnExU3lwYkNzckJ3MU0wUWlGZERwVXNBNU5VQXJxUzNnR2NhM1BzZmRQUmZvQjItdmc5VXFQQ3BManJzQTM1d3V5czBoNk1ZQkNYTGczTWYzRVplLVdHb0tmOEdVYk5SOUlia2g0SFZmY3AzRWdEcUJwbzk3am5YVGtRMElzd184UGRF?oc=5)
+
+---
 
 ### [Farmaci per l’ipertensione: mattina o sera, qual è il momento migliore secondo la scienza? - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc2pyaGV0WF94dWRMN3B1clpPYzNyUlpJNlc1clBRcy1jVnlIWFBfb0luNUFmZ3Z1Rjc1NXk0X1VDTWQyQl9kN3dlNTI2VnBhQXR6aWlDeXdEc3RFNTBDNjhXeUtBSEVpMmp2ZVJvN3dLV1NVU2pKdHVzbmFpQXFzbUZidUNtLUN5U25LMnlPeUVoX0Zva2UtdWgtZkxtaFlYSHZKbUtOSGs2aTNCODhEZjNVMk05VFBZZ2VLNklGS1pUUUhVcE9tOFlZOTlaUWx2?oc=5)
 
@@ -57,6 +67,36 @@ Fonte: [Futura, le média qui explore le monde](https://news.google.com/rss/arti
 <span class="news-basis">Collegamento: “ipertensione” → indicazione originale</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmdSc25uT2c4RjU4N3BXOEJTNGpCckQzaW5ZYUUtVWlZcHBkd21wSUJxdTRGRmRLZTViQW1TTjdVUmFDMnZ0T3dNZkJXYldqbi1OQXRwTl82enYzeU5zVy1aUGQtS0VnenlhRjdmVHdvU1lPNFl3RUNwTWtZbWtjRENQeTNfMk9hT1JGd0hCdFk0c09HTWxiNGZEZUE?oc=5)
+
+---
+
+### [Studio collega pressione alta in gravidanza a pericolo di infarto o ictus - Italia Informa](https://news.google.com/rss/articles/CBMie0FVX3lxTE1FVDRweWNvWW9mWWt6MXlmN3ZKQnlaejZDTHQ4MzlvQzhSMjJhN2JWc1NzeWMtVEZjSnBPbnI3YlZScGllbk9LcTVQYWJqYkxJZzhvcGpTei1mb0k5VTFQQzhTZGo0bnlHMGJ4R1FaendYVDNrWEtzeTV2NA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">pressione alta</span> <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “pressione alta” → indicazione originale</span>
+
+Fonte: [Italia Informa](https://news.google.com/rss/articles/CBMie0FVX3lxTE1FVDRweWNvWW9mWWt6MXlmN3ZKQnlaejZDTHQ4MzlvQzhSMjJhN2JWc1NzeWMtVEZjSnBPbnI3YlZScGllbk9LcTVQYWJqYkxJZzhvcGpTei1mb0k5VTFQQzhTZGo0bnlHMGJ4R1FaendYVDNrWEtzeTV2NA?oc=5)
+
+---
+
+### [Un ragazzo di 15 anni, a cui è stata diagnosticata l'ipertensione durante una visita medica di controllo, si trova ora in condizioni critiche a causa di problemi cardiaci.](https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXZjSXNycUF5V1JfVC1ybjlHTjhsSUZYX0U0VmdnYlVPUXJId0NVeTR0ZV9vVzFQRTZIdEduS3BNY3hZbm00ZXZqSFl6NGV4aFZaUzZQVklUeW5PMzVMckpCVXFTcjBWYzNUd1g4dzU1V0FJYVJwcmI2RTZFLTdNel8zWEF5alJRYWFXWUxyX0hwTjc3TDh5OF9XOTc4aDVrVGU0?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ipertensione</span>
+
+<span class="news-basis">Collegamento: “ipertensione” → indicazione originale</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXZjSXNycUF5V1JfVC1ybjlHTjhsSUZYX0U0VmdnYlVPUXJId0NVeTR0ZV9vVzFQRTZIdEduS3BNY3hZbm00ZXZqSFl6NGV4aFZaUzZQVklUeW5PMzVMckpCVXFTcjBWYzNUd1g4dzU1V0FJYVJwcmI2RTZFLTdNel8zWEF5alJRYWFXWUxyX0hwTjc3TDh5OF9XOTc4aDVrVGU0?oc=5)
+
+---
+
+### [Ragazzo di 15 anni in condizioni critiche a causa dell'ipertensione.](https://news.google.com/rss/articles/CBMieEFVX3lxTFBsTGZYOEhfQVJxazlsTVQ2R19oRWtzYS1mWGdQbDJvOVJSSXlEdVN2aWticFNTYVEyQ2E2bUplMjFQUXF1NXpMOThVOFo1Nm1ERzFVblhDQXNPdDBzQU9WSENDMHVaWkUxaWFuZTFOaXg4Y3Z1ekk3Wg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ipertensione</span>
+
+<span class="news-basis">Collegamento: “ipertensione” → indicazione originale</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTFBsTGZYOEhfQVJxazlsTVQ2R19oRWtzYS1mWGdQbDJvOVJSSXlEdVN2aWticFNTYVEyQ2E2bUplMjFQUXF1NXpMOThVOFo1Nm1ERzFVblhDQXNPdDBzQU9WSENDMHVaWkUxaWFuZTFOaXg4Y3Z1ekk3Wg?oc=5)
 
 ---
 
