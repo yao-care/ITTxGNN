@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su BPCO (obstructive lung disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su BPCO (obstructive lung disease). 14 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su BPCO (obstructive lung disease). 15 notizie, 1 farmaci correlati."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Notizie su BPCO (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano BPCO (obstructive lung disease)?">
-<strong>BPCO (obstructive lung disease)</strong> conta attualmente <strong>14 notizie</strong> e 1 farmaci correlati.
+<strong>BPCO (obstructive lung disease)</strong> conta attualmente <strong>15 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «BPCO» ed e
 </ul>
 </div>
 
-## Notizie correlate (14)
+## Notizie correlate (15)
+
+### [Asma e BPCO, arrivano gli inalatori a basso impatto ambientale: fino al 90% di emissioni in meno - Qui Salute Magazine](https://news.google.com/rss/articles/CBMibkFVX3lxTE9za2FiU3ZQR2xsSXRocHpoSElGUWpibmpZdEVwS2ZfZFhVclAzdXJhZmFRTWhVdmN3RHl6SjJNMFFFdjlieWpTancyM0E4VFAwYmZkUEdnOFRrNEFTOFBQNGFfRlZfMUNFUU5ILU53?oc=5)
+
+2026-12-13
+
+Fonte: [Qui Salute Magazine](https://news.google.com/rss/articles/CBMibkFVX3lxTE9za2FiU3ZQR2xsSXRocHpoSElGUWpibmpZdEVwS2ZfZFhVclAzdXJhZmFRTWhVdmN3RHl6SjJNMFFFdjlieWpTancyM0E4VFAwYmZkUEdnOFRrNEFTOFBQNGFfRlZfMUNFUU5ILU53?oc=5)
+
+---
 
 ### [Bpco, oppioidi e farmaci per il dolore neuropatico](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQzd2YkhRdUdTUXZqLS1PWWZDZ29XTnZrWEV5a0twR0ItVnBtb2RIQTd1VEpKMEd3czc3UmVUSDJ5MkVNWEhZOGtkVXhFLUJPT0VYMS1WU1RPNGxpa0lCTlNFLVR6YkhFMzd3QVlZeTVtckx0T2wzR21Ha2h0UVJJLUZhYUFxeWk1ZnpWSC1WSHNDWXlBS0RvOEF6dHRYaWFnR2w5X3VjeHZYWkV2aHRySTc0V2ZUQ1FrX2lDaG5iTXM2eXRORXFxbzhVRkk4S25tZ0RnaHBFRk9pblNxancwXzRBN001cUVuZmVzUHZSblZGYUlka3I1bkFB?oc=5)
 

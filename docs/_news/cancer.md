@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute su tumore (cancer). 50 notizie, 6 farmaci correlati."
 permalink: /news/cancer/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Notizie su tumore (cancer)
@@ -36,6 +36,14 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tumore» ed
 </div>
 
 ## Notizie correlate (50)
+
+### [Tumore del cranio, farmaco e impulsi elettrici per preservare l’osso](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTHA1TUNid0JPUnQ4bGtpdmlVNVBEYzFCR1NxeXMxYnhUTFEyM1BUS254Wm5lNUc3cjZDOUlKYUYyeDFKN0w5RVJfckxXeElIVUw2TjZSZEw4WnlaTU5rV0p2SE1iQWxjZE0yMjljUnZIc1pnWGlzOXRiOU1ja1BWWlBLMHBKc1NVNHBucFlKaGhkOFJaVWk1ZGlocFhMbXZEZGV4YmJZUF9nSklkRzhLT3ExX242WHFq?oc=5)
+
+2026-12-13
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTHA1TUNid0JPUnQ4bGtpdmlVNVBEYzFCR1NxeXMxYnhUTFEyM1BUS254Wm5lNUc3cjZDOUlKYUYyeDFKN0w5RVJfckxXeElIVUw2TjZSZEw4WnlaTU5rV0p2SE1iQWxjZE0yMjljUnZIc1pnWGlzOXRiOU1ja1BWWlBLMHBKc1NVNHBucFlKaGhkOFJaVWk1ZGlocFhMbXZEZGV4YmJZUF9nSklkRzhLT3ExX242WHFq?oc=5)
+
+---
 
 ### [Jessica, chi è la sorella di Justine Mattera: dal tumore al trapianto di cuore, la fede e la rinascita](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVzhKUkJyTTZXdjBoTm5lYVp4ODJCakpnbnNKcFljTGdIZE5yc3Q0bmsyNjU3c185UW5CWlgtR1NXLUpROHB3dVc4Y0MzeTZQRUZiY0szWUlXektEUmI4b1JocTRoOW54bS1pUzN0UjBpdzdqZ25nUHBHbDFnMGdpTnE2U3JmbUNXLVpndm50UGtwd3hGYVhYTS1mZl9CRDRUd0ZQSUZNeXdycXQwVzdnMjk5bU5XcXhOMUJGaXBYRnU4ZHdtYnIwTnVsMnNFdVJJbzkxMHZTeS1lM2fSAeABQVVfeXFMTXl3NXUySjhobTAwQlVOSnN0VWhydVB1QV9za2VDUGoxZW9xWUdSY0JZV2xLTHJYZnY0dzBiaUhHanU3NUV5MEx0dTk0RkY4VkMyMDFUaFJxNWZlSHl3M09Wdl84OGNUMFQ5aTFtaXNrTHNYeWhtVlJPbV9hNlJqT19jTzJKVVBUVllFOUVjbFpTNXNQQ2tmanZrVllwNDgyOGRFTjdEX1U0cXdMTmRlWkJ2VzdCRVV1WG1TRU4yYmhjRjgxRnh5YkFqWXJxYUw0X3JDcHFNVzQ1M0dTcWJsNWc?oc=5)
 
@@ -426,14 +434,6 @@ Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMiqAJBVV95cU
 2026-12-09
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSENuNnZ6RzNUdXBLQzFoZzJ2Uy1mVFNIWk1MYWdCc2FMc3EtbjE4eGJGLU1VaEk4T1BROXRhZ1lhSk5DczJWZlcwdjI3OVlzb0VfdzBlWnBOdWFtWEJKWnMyTFBFTDBoOHNxSjJzQ1NER2VhaElHSDJnSmhKWU5kTHh4SHFZYWFVdkctOGp0NS1LMUIzc1JsZ2pzQWowX0JYTndmSnlWU09RTWl0eVE?oc=5)
-
----
-
-### [La Russia amplia l'elenco dei trattamenti contro il cancro.](https://news.google.com/rss/articles/CBMieEFVX3lxTE5fYnlobDRVa0thOHhWdUZXLTYtT2EzaWdmNm1fUVI2cUVCX0NadmphWjA1YW5KVndVOFpfYXRIclpkQlRzYU1YRTlzU3dTVzZ6WTdYLU5WWVpLaTRQR1pvOUZrY0s5bmhTWHBvam5DYTQxQjJ3di1wTA?oc=5)
-
-2026-12-09
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE5fYnlobDRVa0thOHhWdUZXLTYtT2EzaWdmNm1fUVI2cUVCX0NadmphWjA1YW5KVndVOFpfYXRIclpkQlRzYU1YRTlzU3dTVzZ6WTdYLU5WWVpLaTRQR1pvOUZrY0s5bmhTWHBvam5DYTQxQjJ3di1wTA?oc=5)
 
 ---
 

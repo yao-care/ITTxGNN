@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Dorzolamide. 7 indicazioni previste."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Notizie su Dorzolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Dorzolamide?">
-<strong>Dorzolamide</strong> conta attualmente <strong>5 notizie</strong> e 7 indicazioni previste.
+<strong>Dorzolamide</strong> conta attualmente <strong>7 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Questa pagina combina le indicazioni previste dall’IA per Dorzolamide con le u
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (7)
+
+### [Una donna di 63 anni è in condizioni critiche a causa di insufficienza respiratoria dopo essere entrata in contatto con il nipote affetto da influenza A.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOc25IZ0IzNi1hRm9EOXlxRGJlbHVHRlRicUpkdDVNUXZzN2RVQXYxendCT19ScTFJXzFxaVh0UkF0cjFpaXJBb0Exc2NtWHRvRjVld29NS04wY3pfaWhIR3lObzVwblV0WDdCeVhrSW9LRE1wYW5ET2R6dXJJN3p4a0xjRmx0dXJjV0NBeUZVTjJRTWtvT1FaTW1DVXFETW8?oc=5)
+
+2026-12-13 <span class="news-indication-tag">insufficienza respiratoria</span>
+
+<span class="news-basis">Collegamento: “insufficienza respiratoria” → indicazione prevista «respiratory failure» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOc25IZ0IzNi1hRm9EOXlxRGJlbHVHRlRicUpkdDVNUXZzN2RVQXYxendCT19ScTFJXzFxaVh0UkF0cjFpaXJBb0Exc2NtWHRvRjVld29NS04wY3pfaWhIR3lObzVwblV0WDdCeVhrSW9LRE1wYW5ET2R6dXJJN3p4a0xjRmx0dXJjV0NBeUZVTjJRTWtvT1FaTW1DVXFETW8?oc=5)
+
+---
 
 ### [Insufficienza respiratoria acuta dopo 2 giorni di infezione da influenza A.](https://news.google.com/rss/articles/CBMibkFVX3lxTFB0Mjl1VnM1TkVMRUh2aUd3MmpuVjQxeUV2eUJOMFlEYWs4bWotcl9WV1Q0a3BQMjB6REFFWGdQUjE5TVZKSl9WcUZUSnpkN3NDZ3pRZFdfd3JTRzE0SldXVEdfcnUwVDNEM0t4UER3?oc=5)
 
@@ -58,6 +68,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMibkFVX3lxTFB0Mjl1VnM
 <span class="news-basis">Collegamento: “calvizie” → indicazione prevista «alopecia» (L5)</span>
 
 Fonte: [Telecolor](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRzVHQ29wMjZqMmN0OERqYVhkSXQybmh2MDQ5dHk1OWsyQkc3NGVxX21Fc3ZFTDB3Ny1GSEc5dUtLQjREVU9oQlQ0bTZFWXJsNFNYVzBxaVppMkduOFViOV9Nb1d1MEJhb09OdnZvZVFaWGJpcnVkSXdIN0ozMVlLS3dnejQ2V1NTSkhSczZHeHhtV2dnMUE?oc=5)
+
+---
+
+### [Covid, ecco come aggrava l’insufficienza respiratoria negli anziani](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXlfNWxjMFpnOXNWemstaVFRdWxBeHhxbkRKb01FVWk2d1dXQ1FCcGtpNUNrRWR0TzVpQjgzOU44QUEzSDV5QTEwS0pqRmJ1X1F6SUprUG9MMGkxUG5MTVZ2YTdHZW5rdFZmeVROcjZINTBjV1EwaUoxRDg5N1JWWlV2NmFsZ0tnYzJaVF9iLVgycG9yajN2ZXU1M1ZXbVpQUWdYVHY3X0VBYTA0STBkcGhXQQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">insufficienza respiratoria</span>
+
+<span class="news-basis">Collegamento: “insufficienza respiratoria” → indicazione prevista «respiratory failure» (L5)</span>
+
+Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXlfNWxjMFpnOXNWemstaVFRdWxBeHhxbkRKb01FVWk2d1dXQ1FCcGtpNUNrRWR0TzVpQjgzOU44QUEzSDV5QTEwS0pqRmJ1X1F6SUprUG9MMGkxUG5MTVZ2YTdHZW5rdFZmeVROcjZINTBjV1EwaUoxRDg5N1JWWlV2NmFsZ0tnYzJaVF9iLVgycG9yajN2ZXU1M1ZXbVpQUWdYVHY3X0VBYTA0STBkcGhXQQ?oc=5)
 
 ---
 

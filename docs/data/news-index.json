@@ -1,15 +1,130 @@
 {
-  "generated": "2026-12-12T22:45:47.063549+00:00",
-  "count": 542,
+  "generated": "2026-12-13T10:18:29.689971+00:00",
+  "count": 562,
   "news": [
     {
-      "id": "aba745237276",
-      "title": "Jessica, chi è la sorella di Justine Mattera: dal tumore al trapianto di cuore, la fede e la rinascita",
-      "published": "2026-12-12T13:20:32+00:00",
+      "id": "7cdbe129031f",
+      "title": "ChatGPT salva un israeliano da un mini-ictus. Io, a darle retta, sarei finito 155 volte al pronto soccorso - il Giornale",
+      "published": "2026-12-13T09:44:44+00:00",
       "sources": [
         {
-          "name": "IlSussidiario.net",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVzhKUkJyTTZXdjBoTm5lYVp4ODJCakpnbnNKcFljTGdIZE5yc3Q0bmsyNjU3c185UW5CWlgtR1NXLUpROHB3dVc4Y0MzeTZQRUZiY0szWUlXektEUmI4b1JocTRoOW54bS1pUzN0UjBpdzdqZ25nUHBHbDFnMGdpTnE2U3JmbUNXLVpndm50UGtwd3hGYVhYTS1mZl9CRDRUd0ZQSUZNeXdycXQwVzdnMjk5bU5XcXhOMUJGaXBYRnU4ZHdtYnIwTnVsMnNFdVJJbzkxMHZTeS1lM2fSAeABQVVfeXFMTXl3NXUySjhobTAwQlVOSnN0VWhydVB1QV9za2VDUGoxZW9xWUdSY0JZV2xLTHJYZnY0dzBiaUhHanU3NUV5MEx0dTk0RkY4VkMyMDFUaFJxNWZlSHl3M09Wdl84OGNUMFQ5aTFtaXNrTHNYeWhtVlJPbV9hNlJqT19jTzJKVVBUVllFOUVjbFpTNXNQQ2tmanZrVllwNDgyOGRFTjdEX1U0cXdMTmRlWkJ2VzdCRVV1WG1TRU4yYmhjRjgxRnh5YkFqWXJxYUw0X3JDcHFNVzQ1M0dTcWJsNWc?oc=5"
+          "name": "il Giornale",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX1hNdmdfWnhFQnZ5OUs5Y3dRLVNTNVdoTkloN3A4a29HVVFnQzE0OGpjM1d4VjVxcDRPN29iVzg2U1RTbTNTMWtFNXE4NVRUWmlKaHg0ZnRpZVl6NVF4QUZmTzJQQzY3TktyM013YmY4OW5ibVZQVnc1blRJdUV4ZHhPOWctMFNFNGMzd3FIbkhkanFBZVN4ejRnUmxWVHdnbi1KWlVldXREWnBHdVdpYVZiYjBhOG9sR0RmT2FiMkZkYVZHbmtyTHBqWXp0Q2k5QWtoTm1LNFIzUjNSTkZIMVNjbFF0dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "60cb58fcf0b9",
+      "title": "«Chiama subito l'ambulanza»: così ChatGPT ha salvato un 60enne da un mini-ictus",
+      "published": "2026-12-13T09:06:01+00:00",
+      "sources": [
+        {
+          "name": "Leggo.it",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOclRoU3VURGhjUkhsYTNyWThsSXZJV0E1MkJhYzl2cE1BdkZneGhTQ3VuLVlENVJqMk9lUjFkRDdXVlBTY2FtZjRpRjdRRFdBMUV1T2NZUzF1Z1VjVmthd0x5a04yYWlNeWlKWnBqQ3QzTEZXX0dnSi1ZVzVhb1R0YTc0TllHR0JyWDM2Z0otRU90MzJrMXdGVkFBNljSAYQBQVVfeXFMTjBpcnduMmxYS0J1UldLRVl3V09ZVU05Y1FSVHJKT2RHZWdJZGFXUFkxV2ZiRE1FUGR5OUdGX2UzajREaExOcEQ1MnVKMW1EclFHcHd3R1l4OWFfM3ZEdVRvNmJDMEtSSzhZVjIyTktJUjY3Ymd2QW40U0F4RnhhLWtyY3Jm?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef419c3f5a1c",
+      "title": "Asma e BPCO, arrivano gli inalatori a basso impatto ambientale: fino al 90% di emissioni in meno - Qui Salute Magazine",
+      "published": "2026-12-13T08:15:00+00:00",
+      "sources": [
+        {
+          "name": "Qui Salute Magazine",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9za2FiU3ZQR2xsSXRocHpoSElGUWpibmpZdEVwS2ZfZFhVclAzdXJhZmFRTWhVdmN3RHl6SjJNMFFFdjlieWpTancyM0E4VFAwYmZkUEdnOFRrNEFTOFBQNGFfRlZfMUNFUU5ILU53?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "BPCO",
+          "related_drugs": [
+            {
+              "slug": "adrenalina",
+              "name": "Adrenalina",
+              "url": "/drugs/adrenalina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5daa697d799",
+      "title": "Al Leong è morto a 74 anni / L’attore di „Die Hard” ha avuto complicazioni dopo un ictus",
+      "published": "2026-12-13T06:33:25+00:00",
+      "sources": [
+        {
+          "name": "Informat.ro",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc19Ja0owN3Bzam56VzltUGhpcnhvZEN3SHExTlktZkZDMXFpeGlEVm1rWnc3d1lKeENZeHRtRzR6NndDVGZHZ0dXTGZxZnVyVng3ZkhIcWRnMVhtWUJSM0EyX01zREZKeWttaUx2b0NfcnFyWm1BczE3MmFDeUluR1owWGc5MlhYY3RCVG13RmM4bU03WExaNmRvSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cea5a6b704ee",
+      "title": "Tumore del cranio, farmaco e impulsi elettrici per preservare l’osso",
+      "published": "2026-12-13T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTHA1TUNid0JPUnQ4bGtpdmlVNVBEYzFCR1NxeXMxYnhUTFEyM1BUS254Wm5lNUc3cjZDOUlKYUYyeDFKN0w5RVJfckxXeElIVUw2TjZSZEw4WnlaTU5rV0p2SE1iQWxjZE0yMjljUnZIc1pnWGlzOXRiOU1ja1BWWlBLMHBKc1NVNHBucFlKaGhkOFJaVWk1ZGlocFhMbXZEZGV4YmJZUF9nSklkRzhLT3ExX242WHFq?oc=5"
         }
       ],
       "keywords": [
@@ -53,6 +168,181 @@
       ]
     },
     {
+      "id": "6d30df01ea7e",
+      "title": "Ictus dei piccoli vasi, un indizio nella carotide si associa alle tracce che la risonanza trova nel cervello",
+      "published": "2026-12-13T04:50:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPR3FZRzU0d19lYkNtWFBRYkNTS3BPd05ydXdwNlU0M1VqZ3Joek9GMjlPb2lPZEhjekthLUVPaE1qMjZ2NEV5dHBjM1V2VmNncjBqcmNiRmdFbzdVcl8tdHVFaU03SXlwTkNJaGxHbGg4ZG85bW9qTmd0MW9YYzV4b0lwRmFrSUhFSDVkcGpRNnRvb2JlVjA4T3I0U19GVnViY015ejk5YmRkNnlQT2ZfVHhuOHpKamh6dE5UdWhOcWVNSlgyRTUtV29VenBkQkNZa0NidHIyalFSWDVNcEFPX053TEt2QkZ0MWV2UHk5MkUyZm1ucHpOb0ZTaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "62570b831f66",
+      "title": "Ictus, il San Pio di Vasto premiato con il Gold ESO Angels Award -",
+      "published": "2026-12-13T04:46:00+00:00",
+      "sources": [
+        {
+          "name": "Zonalocale",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92cFFJRUhGb29JZTRXMnVkU3hUVVZNQzg1ZkxwY1hZYVRlMWxZTm1xbmxFbjFxNUpvX0JTQ1ZiN1RyN2EzQmsyaUhuV2VBSmNQcC1yYlJyUGF4TS1iX01xcDhTYjY2c3lHcHc1cjREbTUtQW9k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "533164af07a2",
+      "title": "Una donna di 63 anni è in condizioni critiche a causa di insufficienza respiratoria dopo essere entrata in contatto con il nipote affetto da influenza A.",
+      "published": "2026-12-13T01:10:38+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc25IZ0IzNi1hRm9EOXlxRGJlbHVHRlRicUpkdDVNUXZzN2RVQXYxendCT19ScTFJXzFxaVh0UkF0cjFpaXJBb0Exc2NtWHRvRjVld29NS04wY3pfaWhIR3lObzVwblV0WDdCeVhrSW9LRE1wYW5ET2R6dXJJN3p4a0xjRmx0dXJjV0NBeUZVTjJRTWtvT1FaTW1DVXFETW8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "insufficienza respiratoria",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1bb5e79c12c2",
+      "title": "Morto Al Leong, il volto di «Arma letale» e «Trappola di cristallo»: perché un ictus può essere fatale anche dopo settimane",
+      "published": "2026-12-12T22:16:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWEJBMnFldXd6ZTZQVG82WVZ6bHpJMGdLSHd4SmdPVUlwcDAwT2RzQmMzdzR5cWJoUWJtZ1VYdkVLWkpPRVMxamdzRzRJcFBfaFV1SXJ2MktwS3o5c1BhQV92bnoxM2xLYVFMYU43Q25FY1RXSmxaQXplM09DVF9HMHdZck5WZ3hBU0FocGNNUW1xQUZqSHdVbXVIUXl6T25oVnFBbkV2OEE5cDZYdE1abDRMUDB3VFRoeXhpNFl3TlVMQzFLNW1TdVJKVUpJdzRTNHNZWU11TFo3ZHNZNHJDQU1ZSU56Rk42clVxVWRBZDUzV2czZXBmVE83R3VxQ1BTWGd0UUhfNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1f95cba7a0a8",
+      "title": "Ictus, raffreddare il cervello durante la trombectomia? Due studi danno risposte opposte",
+      "published": "2026-12-12T16:32:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaFhuTWZVck92MHpESl9KRXp1Mm5JeE1FT1lQYWMyandvSXBfbzcxR1UyZ084eEdKS1BWajZwY3Q5dW9VNl9JbS11ejRuLXd4NnliZVFvOW04aVI0dmNLZ2RmSmFlUXM5SFJwcmc5T2ZlMzdlZ0psWE5fdG9kTXlURXhTU291RGVvWXlRYm9FaHpUVzZEcXJQZ2lkbVd4UVRuRkhfd2VmMlZtVDhJdkl5algzRi1tUUFaS3NVRnZkbE5nTG12SHQ4dXN0aFcwbXdIN0tF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2d2f43da8695",
+      "title": "Andrea Vianello, la moglie Francesca Romana Ceci, i figli e l’ictus: il legame con la famiglia",
+      "published": "2026-12-12T13:56:18+00:00",
+      "sources": [
+        {
+          "name": "IlSussidiario.net",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVF9QN2JFV2ZoY1hpUGh1bGNqUDM1UnhQVUJpejFmSHE4LXdIZ1lqQW1uZjZSUVQ5QWREZDgzOTdobzJLV2tyMXU0NlB2STM5elBTTzJoUHBPcGduLVNDamhQOHNIVmJNX1ZIRTFSY1Q4OVRGTzFkamRtRTc4Y2k2RkFBanFSQlpZcFJTVkZxNFFPUkdlb1JrdU9VV21MbTR3NjRIYUNEeVVaYmpEaEZGX2IxSEFYOTJIbk04dGE0bXVpX1k2QTV0VTZ6eTU1MWfSAdQBQVVfeXFMTUdXSmxrODNya2pTRURmSFdwSnc4QVRwZWUyaEVIS3BLTlhRc01SMDc2RUswTURZeEgwXzZzRVFPR3o5dW04T2QzSDZMWEVfTEpXN0RhbEYtR3dIUnlManQ2MTRodTVlWUF1Ym95a2IxX3BTVWY2ZkFibExtR09qcExCNTV5b1VSZGRjU3NZOTcyQkcwY29HblhrSllrS2pkYklkdG1BWWpFeW93cmptQ0Q3c2d6bVhuRVdReHl4cU1hY0JDMHM2NHNESFRQT05JbUgzVXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "ac4d6dc8835b",
       "title": "Trombosi e ischemia, come riconoscerle? Progetto pilota da 200mila euro senza dover andare in Pronto Soccorso - Il Gazzettino",
       "published": "2026-12-12T12:28:32+00:00",
@@ -72,6 +362,36 @@
               "slug": "ticagrelor",
               "name": "Ticagrelor",
               "url": "/drugs/ticagrelor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a9afc6920cae",
+      "title": "Ceprano, una giornata dedicata alla prevenzione dell’ictus: controlli e screening gratuiti presso la sede dell’Avis - Frosinone News",
+      "published": "2026-12-12T10:07:15+00:00",
+      "sources": [
+        {
+          "name": "Frosinone News",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xV29sanVqbVRULTkwVGxsTlZNTTN0cVdYVmZqTzdYb2JaS05MZk94MzVob3gya0xINVA2SXI5Tl9NMkFtM25lbTR3ZnFYZzDSAeABQVVfeXFMUFU5WkxTOHhfOVRJbGI3NEpYQ1dSODFwc1BkRHBTY3d4TXdFUi16V2hfZXNhdUpIN3ZySUZKUWdVMWhYTExKam44RHFoRHd5TWNJZ1ZfQ2tuNUxOdnpmN0NhWDFyTVQ1UGRCVDd4LXRxWWxMZkJ4TmJDT25QVmNCb3FkZ2NMVWNNdmpjNS1GTnItT1hDX3FkWXRyWWJUam5XXzdOMDh3VFM1T2pOYzVsRlhaSHJ1bFZsU1NsTEd6VHJCVlRyYlpSWHB6SGlCdUR0NHNSdDNoeGtDb3p4dlM2LUw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
             }
           ]
         }
@@ -183,6 +503,85 @@
       ]
     },
     {
+      "id": "ce5a50d54d0b",
+      "title": "Novo Nordisk punta sul Regno Unito e investe oltre 200 mln di sterline per la ricerca su obesità e diabete - Fortune Italia",
+      "published": "2026-12-11T11:00:53+00:00",
+      "sources": [
+        {
+          "name": "Fortune Italia",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYW9OR3V3MC1ZMHUzWTdMaURaQlJPeFhoUHYwdWtJSzUwQXZYUkhsVUN3OTZoanItbzdmQWFXdnBzcVdYSmNwc2x2VVRkRW5vNWlpNU9vOEVFNmVPZnp2c0ZxZmo4WmtCQml3eE03Tjc2MG9NRkRzZnFRQXZRWmxMT1BhYnZ5SVpsNTNEQ3pQR1A5dTRUTVJsTk5ZMVNIUFJ5dHFzNEUwV2Z3YVJVNUJCb3JPVzlmLTZIQnJfa1p0N2RiQzJUbzBTcjNDWnNyRnhFcDB1UV9HZG50TEJndWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4df6eef2051e",
+      "title": "Ictus, primo Gold ESO Angels Award per l’ospedale San Pio di Vasto: premiata la qualità delle cure e il lavoro di squadra",
+      "published": "2026-12-11T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "insalutenews.it",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZlVMd1N3Z0JEeF9DbndnamZWSVdYc1RPOFJpd0FBUXlwZzI4Z0ZTWDAwc2MtTDI5SzBJSnB5RVVaUGRVX3pJYzFESlhyMF8ycWZTbENBU1pMVTRMTGJnRDBLUEVOamFLZVBlYW9ITElyQXdpY2ZvaTBQVWNrOXZVc2t2U0FmdzVtTF9qUzg4MFpwSi1IYmRsbjQ1dUh5ZGxFcGhZaWVSc2c2a1NZTEd4V3Q0cHhNVGxaTi1YTjBEY1QxRjQ1Uy1MbG4yaFNMdGNKcVFKeFJiSTFndnlXQVNMc0dRVW1hVkhfTWpoM1Zn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ec0c5147a91",
+      "title": "Ospedale San Pio di Vasto, arriva il primo Gold ESO Angels Award: premiata l’eccellenza nella cura dell’ictus - Il Giornale di Chieti",
+      "published": "2026-12-11T09:14:15+00:00",
+      "sources": [
+        {
+          "name": "Il Giornale di Chieti",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNanA1TkwxUjNXS1UyNE42SzFNZGtyVGhOZUREVGRNcEQyUEk1QXpOYXd4TGdraXJRWDMtcDNaQXY0QjhwbDhTUXRMWTVEd2ZocXdpZVozSmhZaGFUVmg5U2pEdE1TMlJqY3JvY2NWbnprX1ZSdXphcjQ4QlBnUngtQ25yS3Nab2czRDlwSmhwV3I4TnpOWWNIRVVUcTliQml0Ujl6Rlk4SWtEZHE3a012M21feXpCSmVpcHc0dGk4RkRZNF9BSzZSZWpOWWxqdS1Kd2dCMUhjMlNSbTRWbjAwVWxHQ3JDb093SGVHdFo3S085VkNzQkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "ee2ec0abecc0",
       "title": "La pressione alta è spesso asintomatica: ogni quanto fare i controlli - upday News",
       "published": "2026-12-11T08:04:33+00:00",
@@ -227,6 +626,36 @@
       ]
     },
     {
+      "id": "ff8737bb6137",
+      "title": "Stroke Unit di Vasto, premio internazionale per l’eccellenza nella cura dell’ictus",
+      "published": "2026-12-11T00:15:22+00:00",
+      "sources": [
+        {
+          "name": "Howl.Link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5HcTVDdGtiVG9Jd244LUNRWEFvcExQbHJiZVBmdTZ1Q2N3dFhuM3M5R2FNSy1Jc3Q3SW1z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "9b3f41f5a813",
       "title": "Sintomi da polmonite, 91enne viene dimessa con gli esami di un’altra paziente",
       "published": "2026-12-10T23:33:00+00:00",
@@ -246,6 +675,36 @@
               "slug": "cefprozil",
               "name": "Cefprozil",
               "url": "/drugs/cefprozil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d91e6db56e69",
+      "title": "Vasto, riconoscimento internazionale alla Stroke Unit per l’assistenza ai pazienti con ictus - Notizie d'Abruzzo",
+      "published": "2026-12-10T20:54:25+00:00",
+      "sources": [
+        {
+          "name": "Notizie d'Abruzzo",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdHI1RVFYZGd6VVEwejR0RTV2RXkwLTEwYXBVOGpzTUFUT2FxX2NvdmdneTZzSEVuQmdWSnpXaWIyT21pQXRxOUNDLS1mUFVPd1NVQWY2SlBRYWs0Q2pYN3BoeDJ3bDJWU1hfM2xCYTlhWWFGSGVoRzN2ZVFnX2pMTzVjdGFqQnpvenRQR0lyZElYVElvX1ZUdjItUzBMb2l6SThIVlZKc2FpcTdHVHpvNUx0NXBtdEE2enJ6c2YyaVp1M3hIZkNVOHZNaWVJRXZJWk1yTUZ6UTlCQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
             }
           ]
         }
@@ -282,55 +741,90 @@
       ]
     },
     {
-      "id": "ced3e4baf154",
-      "title": "Novo Nordisk e i National Institutes of Health statunitensi studieranno il semaglutide per il long COVID - MarketScreener Italia",
-      "published": "2026-12-10T14:02:59+00:00",
+      "id": "4f430efaf6fa",
+      "title": "Alla Neurologia di Vasto il premio internazionale per la cura dell’ictus - Abruzzo Speciale",
+      "published": "2026-12-10T15:21:51+00:00",
       "sources": [
         {
-          "name": "MarketScreener Italia",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb1B6V1RMbHF6dHR2b0VBaTRnTFdLTzdlV085VXF0eVgwT0NmWGpwc09venZUQWc3dmp3Q2RubEI2a0dKcXd1SzY3YVpzMjVNZWZXM1lzODRKRzhXMmdjXy1aTm1weWtoR0pSYm9uaTd6cWFzY2lIa1hDekVQX2NIblZ3d0ZmT3hzbmhScEtSbnVReEpNZUs3U1pkZ1hpMTJHOHJ2RHlmWE9WbXRPLTA4OW9qZ2lydUdXdmpielFkZFU5R2ctbHdlRFRlVDV6b2wxSVQ3Y1NtMHlJMzlCbDF0V2pLRE5kU294VUE?oc=5"
+          "name": "Abruzzo Speciale",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUmZwRTNHN3NTVkZubkIxcm9jTWExbEF1X3F3RFB2TUpueGswR2I2RnJUbGwwWTJqMWdSZWFyeDVOQ0FNa202MnY2dW5iOWRoUkUtUHotZ3N2ZnRuR3pIT1pPZHdYeExhU1Q5ZU51b3pwa0FhMGlTVktTNVBXbFM3dVVKX0VfS1VVNExRSHZBWlNZZ29jV2ZaYXVfWDBRT3BXTzFYRUJqaDhIaUNHVHlZV1hjQko?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "long covid",
+          "name": "stroke",
+          "keyword": "ictus",
           "related_drugs": [
             {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
             },
             {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
             }
           ]
         }
       ]
     },
     {
-      "id": "805ba5602dcd",
-      "title": "Bridging the Distance per la leucemia mieloide acuta",
-      "published": "2026-12-10T11:18:38+00:00",
+      "id": "2527b2590a86",
+      "title": "Il 'Gold Eso Angels Award' alla Stroke Unit Clinica Neurologica di Vasto",
+      "published": "2026-12-10T13:02:00+00:00",
       "sources": [
         {
-          "name": "INNLIFES",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Ha0JFQ01GMThudmZUQ0ZsaXg4Sl9FS2pCTnBMQ0tRb0ZDN0NDbi0yYW1NMzZWaENTVnZGNnhESHdyaUt1eXZMdjNuVHJKR19nN3FOa2daZnVJUVkyemdYRHFWcjV6dG8wdENEbnNPWFhkczg4aXd3?oc=5"
+          "name": "ANSA",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMDFQMnNacWdMaUlGU1lCU3FpbzlqQ1ppRUQ3V003ZkZuQUdmbm1vTmpuZWt3QmtlTWp5QjFDcHc0R2t6SVpxd1hSZ3Y5bERXZnFVT2ltd0Mya0ZfV0RISEFnYXNZN25qLWhnMTgzRUdCVnFmRVFtMXZGQklnUWFLbERWOWd4R29lTzhxR0xCMkFwVTdEbEZVVU1XemFxR2lIVjA2R0Y4X3JUZnBwUmJTWVRLeHlIbzg5Uno0VXFicjRPNHU2bm5MS3QyS2F3Y3ZaVEZYT3RyUzBXUjBmdmdqenJEbWptcmIwWC1Ddk1DbGTSAfYBQVVfeXFMUGFQSk14UWhtdDJlUnUtcjcyZDVnQVlMV3FkVFUzS1RCN252OTgwUFUwOExlSmNJQUdZaW52RWdraEdhb0YxbngxaVZvSF8tRjhEX3p5S3YyYkJRRThkY2dWN05uZVJDUVZ0S0M1TmpfbDJtTnNQZ0dXdkM3YkE3RlVmLXFib05rS2RtSUs2YU1HbjRiVWhfMWIxYmJtU3NJX0RkUUVVSFlldHhwM2RXOWhNdlV3MXlIUFJ6WE5ibW1lT0FkdDlEd2VyS1pXdEhKSnFZa1RDeFZNdUZlU1F2ei12RXdnTDZxZDRaNzJUb3dIQzVIYVBR?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "leucemia mieloide",
+          "name": "stroke",
+          "keyword": "stroke",
           "related_drugs": [
             {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7e812efec6a1",
+      "title": "Il “Gold Eso Angels Award” alla Stroke Unit della Clinica Neurologica dell’Ospedale di Vasto - Università degli Studi \"G. d'Annunzio\" Chieti",
+      "published": "2026-12-10T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "Università degli Studi \"G. d'Annunzio\" Chieti – Pescara",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUmluNjBBTkpFaWk0aWxheUR3Zkc2RUJFa3M4M2pEOC1tdWYwaWdORlgwRzE1Zm1kZ3U0dXR4Y2NpbWVUUXBleWRySXgyelk5UlNTRFZ2M1lwd0lyX1o5YUo2d25Jam9rZ0M5aXFNMVlHZ0g2VmFIYkUwVzJ1ZElSLVBacWdPQVM0Vm1MbkhDU0wwRkF1QjdiWVhPd3dEcjl2U3ZzbHpCa2VKNTVfRF9LclBRLV9LOWtXcGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
             }
           ]
         }
@@ -412,42 +906,6 @@
       ]
     },
     {
-      "id": "596f74ddd848",
-      "title": "Studio collega pressione alta in gravidanza a pericolo di infarto o ictus - Italia Informa",
-      "published": "2026-12-10T02:00:00+00:00",
-      "sources": [
-        {
-          "name": "Italia Informa",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FVDRweWNvWW9mWWt6MXlmN3ZKQnlaejZDTHQ4MzlvQzhSMjJhN2JWc1NzeWMtVEZjSnBPbnI3YlZScGllbk9LcTVQYWJqYkxJZzhvcGpTei1mb0k5VTFQQzhTZGo0bnlHMGJ4R1FaendYVDNrWEtzeTV2NA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "pressione alta",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "095d0879ef4c",
       "title": "Errol Musk padre di Elon e il ricovero dopo un' ischemia | Curato gratis in un ospedale italiano non può essere vero Bravissimi - Zazoom Social News",
       "published": "2026-12-09T09:51:00+00:00",
@@ -471,56 +929,6 @@
               "slug": "ticagrelor",
               "name": "Ticagrelor",
               "url": "/drugs/ticagrelor/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "67b935ba343d",
-      "title": "Tumore ai testicoli: Sintomi, prevenzione, cause, diagnosi",
-      "published": "2026-12-09T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "AIRC",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLUEwa0tnN2xNMnpUVnExN1hRMFZ0YnRNbExDOXBrWVVxdEh1eTNGRTBoTmcxWUFlNTc1bVRhVU5rTURXQ2RuMGVMMzdkakJCM1F3Zjd3Q1BLRmR5eFFRcl8wcTZ4TTduX0pHMkJueTN2RWlUVFppMVljb1JUcUlMRm50ZkRiX2VwTUFV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -716,44 +1124,6 @@
       ]
     },
     {
-      "id": "d5b0b1611e84",
-      "title": "Un ragazzo di 15 anni, a cui è stata diagnosticata l'ipertensione durante una visita medica di controllo, si trova ora in condizioni critiche a causa di problemi cardiaci.",
-      "published": "2026-12-08T17:11:45+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXZjSXNycUF5V1JfVC1ybjlHTjhsSUZYX0U0VmdnYlVPUXJId0NVeTR0ZV9vVzFQRTZIdEduS3BNY3hZbm00ZXZqSFl6NGV4aFZaUzZQVklUeW5PMzVMckpCVXFTcjBWYzNUd1g4dzU1V0FJYVJwcmI2RTZFLTdNel8zWEF5alJRYWFXWUxyX0hwTjc3TDh5OF9XOTc4aDVrVGU0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "ipertensione",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "9bd6d6cc576f",
-      "title": "Ragazzo di 15 anni in condizioni critiche a causa dell'ipertensione.",
-      "published": "2026-12-08T15:59:29+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsTGZYOEhfQVJxazlsTVQ2R19oRWtzYS1mWGdQbDJvOVJSSXlEdVN2aWticFNTYVEyQ2E2bUplMjFQUXF1NXpMOThVOFo1Nm1ERzFVblhDQXNPdDBzQU9WSENDMHVaWkUxaWFuZTFOaXg4Y3Z1ekk3Wg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "ipertensione",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "f84e237a04ce",
       "title": "Un bambino è sopravvissuto a una grave cardiopatia scoperta durante un programma di controlli sanitari a livello nazionale.",
       "published": "2026-12-08T03:27:30+00:00",
@@ -789,50 +1159,25 @@
       ]
     },
     {
-      "id": "b60368d3aa53",
-      "title": "Sconfigge un tumore e torna in campo un anno dopo: la rinascita dell'ex Frosinone e Roma - Gazzetta Regionale",
-      "published": "2026-12-07T11:45:00+00:00",
+      "id": "358ac0b4e313",
+      "title": "Covid, ecco come aggrava l’insufficienza respiratoria negli anziani",
+      "published": "2026-12-07T13:15:00+00:00",
       "sources": [
         {
-          "name": "Gazzetta Regionale",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOODhzZnR6YW8tRzUyeDhTTm0xcnZyM1BzY18xMjIyZE52RUNHVmx4ZGpxNG9STTFGLU9lRldoX1dYTG9WSUFERFAxaGRjTVphSVVVTmlfbEhFX0J4Um1kUzdsQXFLbVlPZHZCeDNJa1V6dnRQVk53MDZMcXZfa05mZ0VuWUo2aG5IZUZTR0dVUmE3bURoeGg5TUxKLWw1SDhRUXQzeF90di1lSWtuOUswSC0tcUUtTEJXYXktdUdnWlFXZi1pNDQ3ektLaGIzTkdoUXk0a2dFSEQwLVBnci1BM1FQTU9YMk85VmNF?oc=5"
+          "name": "Pazienti.it",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXlfNWxjMFpnOXNWemstaVFRdWxBeHhxbkRKb01FVWk2d1dXQ1FCcGtpNUNrRWR0TzVpQjgzOU44QUEzSDV5QTEwS0pqRmJ1X1F6SUprUG9MMGkxUG5MTVZ2YTdHZW5rdFZmeVROcjZINTBjV1EwaUoxRDg5N1JWWlV2NmFsZ0tnYzJaVF9iLVgycG9yajN2ZXU1M1ZXbVpQUWdYVHY3X0VBYTA0STBkcGhXQQ?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
+          "name": "respiratory failure",
+          "keyword": "insufficienza respiratoria",
           "related_drugs": [
             {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
             }
           ]
         }
@@ -850,31 +1195,6 @@
         {
           "name": "Virgilio",
           "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNjJOdXlCQ201dDZSOWplM2NucHcyei0yMDlZNzBGbW53UFltSmlwamlWalk5TE91eEtlZXVjZlBHSlBsS2xGT3F5MUJHdWNZWWpobFBhOUFjM1k1d3MtV0xrWERUeXdDcUtqTGMxcVJDSTFoMGR5andUbUZ3N2xraU55dkNvZ2IzeFVEcW5ya1lDN2VxTUJGVHpjV0FCTksxM0d5T0hjZHlqaHI2NDVFYzZBSjRjaTdhcWRIRVpHZ3psRzBGYW1FOEhlODRrYTB1NE9IUWtPSlZ0Vl9YbFHSAeMBQVVfeXFMT1ktU1FhY1prb3JrTnZVSXp6dExZaGlvTmxTMnBoSzM1Y0YyNlVkZ082UHU2QjZBNmxwWXlRZDFEOFNiWE84dVNfWXBUaVIxRFRnWTJFTGhET2tVWVp1TWl0eDNUTWN0ME16ZEVhTHpzRm0wYlAyVXRhUzhrSWRZU3o0c2dCX2hwSUJDSjNmSmRvcEJETENkNzdEX3p5RkpyWmFzcnNRdF9DTjY3U2pRZFYyN0NzNFZsczI1LXBFYVdLX2hOZ0FWRUNJTjl6MVktWng1c2t3TWZRQjl2NWlxajNmTUU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "ischemic disease",
-          "keyword": "ischemia",
-          "related_drugs": [
-            {
-              "slug": "ticagrelor",
-              "name": "Ticagrelor",
-              "url": "/drugs/ticagrelor/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "999f0737b1bc",
-      "title": "Roma malore improvviso per il padre di Elon Musk | ricoverato in terapia intensiva per ischemia transitoria non è grave - Zazoom Social News",
-      "published": "2026-12-06T08:18:13+00:00",
-      "sources": [
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdC0yWjFLUnE4dTlDeFFWQy1CZXVzUzJ6SzhQaVJzXzhWYmYxMGhUZEs5OHpqRThETEFRRkxiYlhTQjdKdTVzS2NjYnItZ1BoYWlTblQ2S3NuMzFzVV9jektyZm9JSk9BZHB6S0JwTk9jSGlYTHU4dTZRbzFUX1lXRHo1ZUpMSHJtelJtZmFNbmlSSHFtQS1CRWNlaFpOVVQ2WFR3SkU2T2RrY0lUVzV5R3NfaER3ZnY1b0E4YmhRdGIxcjljdDRZTGNBQVF5RUdTUlFCakY5NG8yQjFrNTRqQlZ5cW9JcENCNi1mN21Sck80QQ?oc=5"
         }
       ],
       "keywords": [
@@ -1058,6 +1378,310 @@
           "name": "diabetes mellitus",
           "keyword": "diabete",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "aba745237276",
+      "title": "Jessica, chi è la sorella di Justine Mattera: dal tumore al trapianto di cuore, la fede e la rinascita",
+      "published": "2026-12-12T13:20:32+00:00",
+      "sources": [
+        {
+          "name": "IlSussidiario.net",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVzhKUkJyTTZXdjBoTm5lYVp4ODJCakpnbnNKcFljTGdIZE5yc3Q0bmsyNjU3c185UW5CWlgtR1NXLUpROHB3dVc4Y0MzeTZQRUZiY0szWUlXektEUmI4b1JocTRoOW54bS1pUzN0UjBpdzdqZ25nUHBHbDFnMGdpTnE2U3JmbUNXLVpndm50UGtwd3hGYVhYTS1mZl9CRDRUd0ZQSUZNeXdycXQwVzdnMjk5bU5XcXhOMUJGaXBYRnU4ZHdtYnIwTnVsMnNFdVJJbzkxMHZTeS1lM2fSAeABQVVfeXFMTXl3NXUySjhobTAwQlVOSnN0VWhydVB1QV9za2VDUGoxZW9xWUdSY0JZV2xLTHJYZnY0dzBiaUhHanU3NUV5MEx0dTk0RkY4VkMyMDFUaFJxNWZlSHl3M09Wdl84OGNUMFQ5aTFtaXNrTHNYeWhtVlJPbV9hNlJqT19jTzJKVVBUVllFOUVjbFpTNXNQQ2tmanZrVllwNDgyOGRFTjdEX1U0cXdMTmRlWkJ2VzdCRVV1WG1TRU4yYmhjRjgxRnh5YkFqWXJxYUw0X3JDcHFNVzQ1M0dTcWJsNWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ced3e4baf154",
+      "title": "Novo Nordisk e i National Institutes of Health statunitensi studieranno il semaglutide per il long COVID - MarketScreener Italia",
+      "published": "2026-12-10T14:02:59+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Italia",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb1B6V1RMbHF6dHR2b0VBaTRnTFdLTzdlV085VXF0eVgwT0NmWGpwc09venZUQWc3dmp3Q2RubEI2a0dKcXd1SzY3YVpzMjVNZWZXM1lzODRKRzhXMmdjXy1aTm1weWtoR0pSYm9uaTd6cWFzY2lIa1hDekVQX2NIblZ3d0ZmT3hzbmhScEtSbnVReEpNZUs3U1pkZ1hpMTJHOHJ2RHlmWE9WbXRPLTA4OW9qZ2lydUdXdmpielFkZFU5R2ctbHdlRFRlVDV6b2wxSVQ3Y1NtMHlJMzlCbDF0V2pLRE5kU294VUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long covid",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "805ba5602dcd",
+      "title": "Bridging the Distance per la leucemia mieloide acuta",
+      "published": "2026-12-10T11:18:38+00:00",
+      "sources": [
+        {
+          "name": "INNLIFES",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Ha0JFQ01GMThudmZUQ0ZsaXg4Sl9FS2pCTnBMQ0tRb0ZDN0NDbi0yYW1NMzZWaENTVnZGNnhESHdyaUt1eXZMdjNuVHJKR19nN3FOa2daZnVJUVkyemdYRHFWcjV6dG8wdENEbnNPWFhkczg4aXd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia mieloide",
+          "related_drugs": [
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "596f74ddd848",
+      "title": "Studio collega pressione alta in gravidanza a pericolo di infarto o ictus - Italia Informa",
+      "published": "2026-12-10T02:00:00+00:00",
+      "sources": [
+        {
+          "name": "Italia Informa",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FVDRweWNvWW9mWWt6MXlmN3ZKQnlaejZDTHQ4MzlvQzhSMjJhN2JWc1NzeWMtVEZjSnBPbnI3YlZScGllbk9LcTVQYWJqYkxJZzhvcGpTei1mb0k5VTFQQzhTZGo0bnlHMGJ4R1FaendYVDNrWEtzeTV2NA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "pressione alta",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "67b935ba343d",
+      "title": "Tumore ai testicoli: Sintomi, prevenzione, cause, diagnosi",
+      "published": "2026-12-09T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "AIRC",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLUEwa0tnN2xNMnpUVnExN1hRMFZ0YnRNbExDOXBrWVVxdEh1eTNGRTBoTmcxWUFlNTc1bVRhVU5rTURXQ2RuMGVMMzdkakJCM1F3Zjd3Q1BLRmR5eFFRcl8wcTZ4TTduX0pHMkJueTN2RWlUVFppMVljb1JUcUlMRm50ZkRiX2VwTUFV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5b0b1611e84",
+      "title": "Un ragazzo di 15 anni, a cui è stata diagnosticata l'ipertensione durante una visita medica di controllo, si trova ora in condizioni critiche a causa di problemi cardiaci.",
+      "published": "2026-12-08T17:11:45+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXZjSXNycUF5V1JfVC1ybjlHTjhsSUZYX0U0VmdnYlVPUXJId0NVeTR0ZV9vVzFQRTZIdEduS3BNY3hZbm00ZXZqSFl6NGV4aFZaUzZQVklUeW5PMzVMckpCVXFTcjBWYzNUd1g4dzU1V0FJYVJwcmI2RTZFLTdNel8zWEF5alJRYWFXWUxyX0hwTjc3TDh5OF9XOTc4aDVrVGU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "ipertensione",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9bd6d6cc576f",
+      "title": "Ragazzo di 15 anni in condizioni critiche a causa dell'ipertensione.",
+      "published": "2026-12-08T15:59:29+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsTGZYOEhfQVJxazlsTVQ2R19oRWtzYS1mWGdQbDJvOVJSSXlEdVN2aWticFNTYVEyQ2E2bUplMjFQUXF1NXpMOThVOFo1Nm1ERzFVblhDQXNPdDBzQU9WSENDMHVaWkUxaWFuZTFOaXg4Y3Z1ekk3Wg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "ipertensione",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b60368d3aa53",
+      "title": "Sconfigge un tumore e torna in campo un anno dopo: la rinascita dell'ex Frosinone e Roma - Gazzetta Regionale",
+      "published": "2026-12-07T11:45:00+00:00",
+      "sources": [
+        {
+          "name": "Gazzetta Regionale",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOODhzZnR6YW8tRzUyeDhTTm0xcnZyM1BzY18xMjIyZE52RUNHVmx4ZGpxNG9STTFGLU9lRldoX1dYTG9WSUFERFAxaGRjTVphSVVVTmlfbEhFX0J4Um1kUzdsQXFLbVlPZHZCeDNJa1V6dnRQVk53MDZMcXZfa05mZ0VuWUo2aG5IZUZTR0dVUmE3bURoeGg5TUxKLWw1SDhRUXQzeF90di1lSWtuOUswSC0tcUUtTEJXYXktdUdnWlFXZi1pNDQ3ektLaGIzTkdoUXk0a2dFSEQwLVBnci1BM1FQTU9YMk85VmNF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "999f0737b1bc",
+      "title": "Roma malore improvviso per il padre di Elon Musk | ricoverato in terapia intensiva per ischemia transitoria non è grave - Zazoom Social News",
+      "published": "2026-12-06T08:18:13+00:00",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdC0yWjFLUnE4dTlDeFFWQy1CZXVzUzJ6SzhQaVJzXzhWYmYxMGhUZEs5OHpqRThETEFRRkxiYlhTQjdKdTVzS2NjYnItZ1BoYWlTblQ2S3NuMzFzVV9jektyZm9JSk9BZHB6S0JwTk9jSGlYTHU4dTZRbzFUX1lXRHo1ZUpMSHJtelJtZmFNbmlSSHFtQS1CRWNlaFpOVVQ2WFR3SkU2T2RrY0lUVzV5R3NfaER3ZnY1b0E4YmhRdGIxcjljdDRZTGNBQVF5RUdTUlFCakY5NG8yQjFrNTRqQlZ5cW9JcENCNi1mN21Sck80QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ischemic disease",
+          "keyword": "ischemia",
+          "related_drugs": [
+            {
+              "slug": "ticagrelor",
+              "name": "Ticagrelor",
+              "url": "/drugs/ticagrelor/"
+            }
+          ]
         }
       ]
     },
@@ -2160,25 +2784,6 @@
               "url": "/drugs/rifaximin/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "ce5a50d54d0b",
-      "title": "Novo Nordisk punta sul Regno Unito e investe oltre 200 mln di sterline per la ricerca su obesità e diabete - Fortune Italia",
-      "published": "2026-12-11T11:00:53+00:00",
-      "sources": [
-        {
-          "name": "Fortune Italia",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYW9OR3V3MC1ZMHUzWTdMaURaQlJPeFhoUHYwdWtJSzUwQXZYUkhsVUN3OTZoanItbzdmQWFXdnBzcVdYSmNwc2x2VVRkRW5vNWlpNU9vOEVFNmVPZnp2c0ZxZmo4WmtCQml3eE03Tjc2MG9NRkRzZnFRQXZRWmxMT1BhYnZ5SVpsNTNEQ3pQR1A5dTRUTVJsTk5ZMVNIUFJ5dHFzNEUwV2Z3YVJVNUJCb3JPVzlmLTZIQnJfa1p0N2RiQzJUbzBTcjNDWnNyRnhFcDB1UV9HZG50TEJndWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
         }
       ]
     },
