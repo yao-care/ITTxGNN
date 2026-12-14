@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Pimozide. 10 indicazioni previste."
 permalink: /news/pimozide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # Notizie su Pimozide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Pimozide?">
-<strong>Pimozide</strong> conta attualmente <strong>26 notizie</strong> e 10 indicazioni previste.
+<strong>Pimozide</strong> conta attualmente <strong>32 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ Questa pagina combina le indicazioni previste dall’IA per Pimozide con le ulti
 <p><a href="{{ '/drugs/pimozide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (26)
+## Notizie correlate (32)
+
+### [ADHD in Veneto, emendamento sui percorsi per le famiglie](https://news.google.com/rss/articles/CBMid0FVX3lxTE9sYmhLM0VoUHZQR0hTNm5PQ1ZvTmVoOTczUlZhb2Y1cjgtQnZmLWJmZGdCR2FpN1Q3ejFGNU5oUmduNHlEWWVZSHFrckZpc09ESVcxS3F0T0RxRmJxNHloZFpDSVdOejQ2MkJsZzAyQjdzUTJjX05B?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [ViPiù](https://news.google.com/rss/articles/CBMid0FVX3lxTE9sYmhLM0VoUHZQR0hTNm5PQ1ZvTmVoOTczUlZhb2Y1cjgtQnZmLWJmZGdCR2FpN1Q3ejFGNU5oUmduNHlEWWVZSHFrckZpc09ESVcxS3F0T0RxRmJxNHloZFpDSVdOejQ2MkJsZzAyQjdzUTJjX05B?oc=5)
+
+---
+
+### [The Middle: Ep. 10 - Insonnia ad Orson City Video - Mediaset Infinity](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMkM0Qk9NTlVuaDBFOEtSdUh5bHVJSTFnMk9mTFBPLWg0QUhpWEhKYk80RVN5VzVVbnZHbE5oV1Nnd0VmRWFTUURZaWpJR2FxM0xOeXFsU1JIV1BCdkhHN0lrSm9fbUUxcmVnWUNxX0lGV0lPX1VTV3d5WFp1cjJBMzJiMkZqOVVxQ0I3LTlkUWs1dUdBMGpLVUI5SGxrTENG?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Mediaset Infinity](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMkM0Qk9NTlVuaDBFOEtSdUh5bHVJSTFnMk9mTFBPLWg0QUhpWEhKYk80RVN5VzVVbnZHbE5oV1Nnd0VmRWFTUURZaWpJR2FxM0xOeXFsU1JIV1BCdkhHN0lrSm9fbUUxcmVnWUNxX0lGV0lPX1VTV3d5WFp1cjJBMzJiMkZqOVVxQ0I3LTlkUWs1dUdBMGpLVUI5SGxrTENG?oc=5)
+
+---
+
+### [The Middle-Insonnia ad Orson City su Italia 1 - Quotidiano Nazionale](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMU4xb3pDV0xCMTdYMkZ2UndXS2M4XzVRX2tpRmp6SWdXTW1KcW55cW9SUlk1YjNFQWlsTm1YVWhWSTNsYktnUDBNeWU1ZjZPbXVTQVJac18zQjYySzAxcUNsLTZnUzNZS0FrY0RpcG05cTc5b0xWRnYyNVpDNXctQ3p6bFh6eW1pajRUWUJtMS1peTFwbnJpemVB?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMU4xb3pDV0xCMTdYMkZ2UndXS2M4XzVRX2tpRmp6SWdXTW1KcW55cW9SUlk1YjNFQWlsTm1YVWhWSTNsYktnUDBNeWU1ZjZPbXVTQVJac18zQjYySzAxcUNsLTZnUzNZS0FrY0RpcG05cTc5b0xWRnYyNVpDNXctQ3p6bFh6eW1pajRUWUJtMS1peTFwbnJpemVB?oc=5)
+
+---
+
+### [Una nuova, grande ricerca dimostra che l'insonnia non è affatto un problema moderno e che è dalla notte dei tempi che gli esseri umani si lamentano di dormire abbastanza - Rivista Studio](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcmVIZW1kOHg4YWxOOEthcm8yM1NMLXBHVWI3YmMzbW42ZVhkeWhSNUZVNmJtbnR1eTVUdG15ZlpKN09BNnhsVGx4NVN5YzRGU1NrOWJWU3d3dDdHNmQ4NlVHZXFBYXctZEVoVVNQYjdFVmx3aVY5cy1oSEJuTFN3Y2xIMUhWSDJhQXlrVjRsSVVtQQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Rivista Studio](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcmVIZW1kOHg4YWxOOEthcm8yM1NMLXBHVWI3YmMzbW42ZVhkeWhSNUZVNmJtbnR1eTVUdG15ZlpKN09BNnhsVGx4NVN5YzRGU1NrOWJWU3d3dDdHNmQ4NlVHZXFBYXctZEVoVVNQYjdFVmx3aVY5cy1oSEJuTFN3Y2xIMUhWSDJhQXlrVjRsSVVtQQ?oc=5)
+
+---
+
+### [Lezioni di scacchi neurodivertenti: “Alleniamo i bimbi con Adhd a concentrarsi e a gestire emozioni” - la Repubblica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVU3c0NGcUJ2RnhfUGM1bkJiY1VCQ3BNcXRwQjZJc2dfQTZ2dXVGUVVmZzFKWlM4V3VVOHhVSkY2RVJqRjhhV2FtVUlEQ0NvRzViYnZwcnJmYndrS3gwUkNQZHA3T1kweVlxcVgteW9tQkNudlZrdExkQjdoc1VVUkg0aEM5UTk5SUxMdlRYcmY1ek1rX25DM0hCMXh3cDVsOVV3OHpFZUNTRXB6ZmZuNGVSMFBrVjN6aHZaeXNHOS13SkE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVU3c0NGcUJ2RnhfUGM1bkJiY1VCQ3BNcXRwQjZJc2dfQTZ2dXVGUVVmZzFKWlM4V3VVOHhVSkY2RVJqRjhhV2FtVUlEQ0NvRzViYnZwcnJmYndrS3gwUkNQZHA3T1kweVlxcVgteW9tQkNudlZrdExkQjdoc1VVUkg0aEM5UTk5SUxMdlRYcmY1ek1rX25DM0hCMXh3cDVsOVV3OHpFZUNTRXB6ZmZuNGVSMFBrVjN6aHZaeXNHOS13SkE?oc=5)
+
+---
+
+### [Il QB dei Giants J.J. McCarthy tra geloni, ADHD e la sua rivincita](https://news.google.com/rss/articles/CBMizgFBVV95cUxPV05rRmx1dXROc2l2TUJBZzJrS2IwaEg4cUhwSzBGbl9EVllrVEJ0Yk00WGlQZWlaN25YaDZ2S1ViMG9oT3hXRHNCaV9ZM3dPU1FlXzhnVDVxVmlVVzh3cmw3STlRZ0ZxXzN4VHlWTlBIMHJRb05Xa3FKd0dOdjZyRDREVjJkNEV3RFd5MUtvN0VnRkhxeGhlMGRILUY3b1FsX3NnQWYxeU1JbVBZbGllWTFtRnl4M3F5ZWRZQ2pmTWRnaWVQYUVRNUVBMG9fQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [DAZN](https://news.google.com/rss/articles/CBMizgFBVV95cUxPV05rRmx1dXROc2l2TUJBZzJrS2IwaEg4cUhwSzBGbl9EVllrVEJ0Yk00WGlQZWlaN25YaDZ2S1ViMG9oT3hXRHNCaV9ZM3dPU1FlXzhnVDVxVmlVVzh3cmw3STlRZ0ZxXzN4VHlWTlBIMHJRb05Xa3FKd0dOdjZyRDREVjJkNEV3RFd5MUtvN0VnRkhxeGhlMGRILUY3b1FsX3NnQWYxeU1JbVBZbGllWTFtRnl4M3F5ZWRZQ2pmTWRnaWVQYUVRNUVBMG9fQQ?oc=5)
+
+---
+
+### [Stress, nostalgia, insonnia? BENU Farmacia lancia "Cultura da banco. Il benessere ha tante storie"](https://news.google.com/rss/articles/CBMizAFBVV95cUxOdTI0bFUwdktfbEZrYVJfYTJiMWpleGhtM0d6cmVGWGp2QmlhMURDRHRsaGgzQjZ6dkdkZ2ctQnRvMERlTDlBODA5N3BBQmkxMkZGUU1Db3I5X1ltVGVxaTYtY09ncms5SktNMS1TSy1MYVU3bDc4bW1UQkRvcVgySlh6dDY1dVJkb1NaYnNwbk1rTHlGS3VZV0tlYXl4RTEwZkVzb2pVUVZyUVBpTllsU3BpQk5KN3ZwWUNyY01FRmp2UTZQdTJPU0FfVGw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [BolognaToday](https://news.google.com/rss/articles/CBMizAFBVV95cUxOdTI0bFUwdktfbEZrYVJfYTJiMWpleGhtM0d6cmVGWGp2QmlhMURDRHRsaGgzQjZ6dkdkZ2ctQnRvMERlTDlBODA5N3BBQmkxMkZGUU1Db3I5X1ltVGVxaTYtY09ncms5SktNMS1TSy1MYVU3bDc4bW1UQkRvcVgySlh6dDY1dVJkb1NaYnNwbk1rTHlGS3VZV0tlYXl4RTEwZkVzb2pVUVZyUVBpTllsU3BpQk5KN3ZwWUNyY01FRmp2UTZQdTJPU0FfVGw?oc=5)
+
+---
 
 ### [ADHD, la grande revisione su JAMA: in 2 casi su 3 continua da adulti - Dossier Salute](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRHl3Qml3TXdKOWxrcmZRdk1hWlFKVjNReHFEWTVVcmtnb2JKaEdaTFRPS3FGLVBCbjJZWG5GZER5S1VwdUxKREV6MVpNVWpwVkFiY2xQclFZaHY4alVaMEh3Z09pcDdHVkJ0OVN1eEw2SW0wRE42dlUzWXBoY2s?oc=5)
 
@@ -81,16 +151,6 @@ Fonte: [ReggioTV](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNemZMSGMtc
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [CagliariToday](https://news.google.com/rss/articles/CBMipwFBVV95cUxQd3RNLThvUldUZFFLMWw4bUo2bHZnZmVHVWZSTXExTDRKLVZJZDZDOFdCOFRxNjdGVXAzUmc4cFFEQ2tpQWRma242NGVBX2ptdTQyQndUR0gzOWM1QXFLS1VBUzdtTk81OGZBNVR3Z29XUU9iNmtCc3BQSERFVVVraDBYSEJscXQ5Z2l1TkpVaWJjcTNkbTBfZTFPY2tsOVBkNTBTZG00Yw?oc=5)
-
----
-
-### [The Middle-Insonnia ad Orson City su Italia 1 - Quotidiano Nazionale](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMU4xb3pDV0xCMTdYMkZ2UndXS2M4XzVRX2tpRmp6SWdXTW1KcW55cW9SUlk1YjNFQWlsTm1YVWhWSTNsYktnUDBNeWU1ZjZPbXVTQVJac18zQjYySzAxcUNsLTZnUzNZS0FrY0RpcG05cTc5b0xWRnYyNVpDNXctQ3p6bFh6eW1pajRUWUJtMS1peTFwbnJpemVB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMU4xb3pDV0xCMTdYMkZ2UndXS2M4XzVRX2tpRmp6SWdXTW1KcW55cW9SUlk1YjNFQWlsTm1YVWhWSTNsYktnUDBNeWU1ZjZPbXVTQVJac18zQjYySzAxcUNsLTZnUzNZS0FrY0RpcG05cTc5b0xWRnYyNVpDNXctQ3p6bFh6eW1pajRUWUJtMS1peTFwbnJpemVB?oc=5)
 
 ---
 

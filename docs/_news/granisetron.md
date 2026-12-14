@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Granisetron. 10 indicazioni previste."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
 # Notizie su Granisetron
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Granisetron?">
-<strong>Granisetron</strong> conta attualmente <strong>15 notizie</strong> e 10 indicazioni previste.
+<strong>Granisetron</strong> conta attualmente <strong>19 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Questa pagina combina le indicazioni previste dall’IA per Granisetron con le u
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (15)
+## Notizie correlate (19)
+
+### [Simona Ventura risponde a D’Urso: Il mio occhio? Solo congiuntivite](https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3ZJUUpkdzVYTV9naklZUjRMazVPTmZ4TzNockpnNVpZT2l3TDBUR2lBRnY3ZEtWQUFWc1BNeEMzdGxrX2xRYXozTUJMREVobVdBS0VYZ3FZVzQzWE9ZU2RkMHNrX1NsZEhJaU9odGY4MnAySlhhQWJpZm16QXh4NlY3eVpRX1VkZjh5UE8tdEE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Congiuntivite</span>
+
+<span class="news-basis">Collegamento: “Congiuntivite” → indicazione prevista «Congiuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [V-news.it](https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3ZJUUpkdzVYTV9naklZUjRMazVPTmZ4TzNockpnNVpZT2l3TDBUR2lBRnY3ZEtWQUFWc1BNeEMzdGxrX2xRYXozTUJMREVobVdBS0VYZ3FZVzQzWE9ZU2RkMHNrX1NsZEhJaU9odGY4MnAySlhhQWJpZm16QXh4NlY3eVpRX1VkZjh5UE8tdEE?oc=5)
+
+---
+
+### [Simona Ventura con gli occhiali in tv: "Ho la congiuntivite, spero che la situazione migliori"](https://news.google.com/rss/articles/CBMifkFVX3lxTFBEOFh2bzB4NVlDckR4SjhkaDlCNG40Qi1yY2VJdm5lTEhIS1V3Q0JpX3pYMzlQWVhDS2lBWXFJakVrcjRVUk9zSDMxRC12ZzN4UlU0OHhBcEY1UVYxZnZZU0szZlg2Q3JMVzZVTXYtWmhxU1p6bHNNVEtibklFUdIBfkFVX3lxTFBEOFh2bzB4NVlDckR4SjhkaDlCNG40Qi1yY2VJdm5lTEhIS1V3Q0JpX3pYMzlQWVhDS2lBWXFJakVrcjRVUk9zSDMxRC12ZzN4UlU0OHhBcEY1UVYxZnZZU0szZlg2Q3JMVzZVTXYtWmhxU1p6bHNNVEtibklFUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Congiuntivite</span>
+
+<span class="news-basis">Collegamento: “Congiuntivite” → indicazione prevista «Congiuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [Today](https://news.google.com/rss/articles/CBMifkFVX3lxTFBEOFh2bzB4NVlDckR4SjhkaDlCNG40Qi1yY2VJdm5lTEhIS1V3Q0JpX3pYMzlQWVhDS2lBWXFJakVrcjRVUk9zSDMxRC12ZzN4UlU0OHhBcEY1UVYxZnZZU0szZlg2Q3JMVzZVTXYtWmhxU1p6bHNNVEtibklFUdIBfkFVX3lxTFBEOFh2bzB4NVlDckR4SjhkaDlCNG40Qi1yY2VJdm5lTEhIS1V3Q0JpX3pYMzlQWVhDS2lBWXFJakVrcjRVUk9zSDMxRC12ZzN4UlU0OHhBcEY1UVYxZnZZU0szZlg2Q3JMVzZVTXYtWmhxU1p6bHNNVEtibklFUQ?oc=5)
+
+---
+
+### [Simona Ventura punge D’Urso a La volta buona. E sull’occhio ‘malconcio’: “Avevo la congiuntivite” - Spot and Web](https://news.google.com/rss/articles/CBMiyAJBVV95cUxNaHNxd0xqOWZBSi1DUW04TnI3OGsyT29tNVE5UV9IcWJfb1hwSUYxalk1VjVkbWg2MWNLaVpfTlRtd3lsN3RWbjdOV2hJMEpRRXhEQXNRZWFGTnhxc2g0dzR6eWxCZkFCbGRhMGRNS0RSMlhldmtrd1RvZkpaUmRXRW91Y044YXpla080NkV2Q09rM1NaODVrSW1nd3piVUh2SmhsVy15azZ6cnkzX1dYY3lkRTcyUUJJci1WVXZxQm5JLU1ha1RLVzBMdFN5NWZwRS03QUpXUzlETVRoNTQwMUhaTnItU09DcWRPVGdaS0wxZXdZR3VzVnlpVTJxT013R1Z4RUsxbHBYeXJ1R2ZxM2tKVTVZcUI4SnZ6OXR1S2JJbS1uNV9PME1fZjg5dDVROFZDWGpBbWhfclZuYjhjR3VFVlNJWGtS?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Congiuntivite</span>
+
+<span class="news-basis">Collegamento: “Congiuntivite” → indicazione prevista «Congiuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [Spot and Web](https://news.google.com/rss/articles/CBMiyAJBVV95cUxNaHNxd0xqOWZBSi1DUW04TnI3OGsyT29tNVE5UV9IcWJfb1hwSUYxalk1VjVkbWg2MWNLaVpfTlRtd3lsN3RWbjdOV2hJMEpRRXhEQXNRZWFGTnhxc2g0dzR6eWxCZkFCbGRhMGRNS0RSMlhldmtrd1RvZkpaUmRXRW91Y044YXpla080NkV2Q09rM1NaODVrSW1nd3piVUh2SmhsVy15azZ6cnkzX1dYY3lkRTcyUUJJci1WVXZxQm5JLU1ha1RLVzBMdFN5NWZwRS03QUpXUzlETVRoNTQwMUhaTnItU09DcWRPVGdaS0wxZXdZR3VzVnlpVTJxT013R1Z4RUsxbHBYeXJ1R2ZxM2tKVTVZcUI4SnZ6OXR1S2JJbS1uNV9PME1fZjg5dDVROFZDWGpBbWhfclZuYjhjR3VFVlNJWGtS?oc=5) · [Cremaoggi](https://news.google.com/rss/articles/CBMixAFBVV95cUxQUkdjM2lsYnExTEQ3dm1iZF9NZGJGWkxuN0h4UkRMa09VRTBMTnJQczg4SmxvWjltaFBOMG52c19mWHNyTWZEOUFuX3V0bk1PT01kLUI4TlFQYVV0ajFja3NmWnJKM0Qzc2RGUGhXYTZFR1NlVTVJY3lLMjFaLUpEaERQcGl5S1BqejRONkc2TEJJRTlRVEpkTHNGM2ZTTGpqcm0tZ1lqQmoyeDRPUFZseHhMbHpoYjhNNGphazhCNzhBRFcw?oc=5) · [Cremonaoggi](https://news.google.com/rss/articles/CBMixwFBVV95cUxPMXFGaVBQWEFrNDVUUWlpa19OWFF6RU11NHJ0TDlodkFMeGFuOTdRdV9vZzktM1g5R2JNRnpkNzJaQW00Rzh4dXJ2RkJwc2JCWnZGUmpORmc2TW11SFAta1BleDQtRTFvSHhJMzBLeEJia1ZTcTcydlQybHdqLWNOMWwwdnlqN3UybDVCNkY4aEo4YmJpckVOejkzeFZKUVJyaXl2TTUtLWR1TGxqdUV4SUllM2pLWmxiZlVUTlp6VldpbnhaMUpv?oc=5) · [Zazoom Social News](https://news.google.com/rss/articles/CBMizAFBVV95cUxQeEpjZjlBN1ZGbndGa0ZTd2kzZWtWTFR6c2JuNmdWUmpsZzluaXZURDdwTXRaSXQ0WF84Z0Y5OTZsckpqeVBoZzhPeVp6VlExXzVpOHpONzNpLVZQcU9BRGtJTnIwejFid2dUb1dFeWhxT2JLM3ZROUFpU3FwWExYWWY3S2FCNkVram9MSXRvRmJpd29mY0Qtb2trdFUzYlRWRFJXSmRLWnhzaGtVeTFVQndmZnJLRnJpaUF1UkItbGREVEZqX2JRazhISjY?oc=5) · [ReggioTV](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0VBYUJ0M2RTdVpUMFMyVjc1RXNIdzBPOFRhWkxiRVBkWUdESnUwNmdwWWlaNWxZaVcxd0dKOEoxb0NKRjZYaWZrTG02SzRXRDNWTWJndGlJS05zZkJDRGYybDI3cVU1R1FLUTNUbXlZZEJnODFGUUlMcDFBTVNYUm9GQTh6cnVjLTBLdGtMLVNJZ2tCT00zRThiSFVlYk4zQUlBdDVUNGh0OUotcGJfdEZqRUduMzZD?oc=5)
+
+---
+
+### [Enrico Brignano al gelo allo show di Ancona la moglie Flora Canto | Pubblico morto di freddo lui con la bronchite Il consorzio | Guasto imprevisto ci dispiace - Zazoom Social News](https://news.google.com/rss/articles/CBMiowJBVV95cUxQLXdEMEJ3c0FwUjJHQ2ZhVlVBSFItdHd0UnZjU3hfUWhoQ3JMQU1RQTJZdlQxcnp5ODRSSGFmSW9pOG15TGFXR1hGU3JTRWluWWkwVDVCeVJqaWF3b0dzQW5vNXpCU3FYWEVDWFVnTi16VnJQZzIxU0dTQU9RdkpwWUhfVmhuR3lUbWxjLVdUMG5EM0RWeFlRUUxXYUZCaTJOVDJjbzByeVZQenNwX2QyZnRwNUpzWTZFam1QYXh2OS1walZ3WjJYeEpfNGVvWGRmNGtzcmxLVjdKRDAzSk81SEh6ajM0X3htZExFdTlnS2ZsZlpOcU9FcmptU3RRbEZPRTZERDN5YjUxakRXM1NGVWgxNFlvbUZJZ1QwVFdDdWhwZWs?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiowJBVV95cUxQLXdEMEJ3c0FwUjJHQ2ZhVlVBSFItdHd0UnZjU3hfUWhoQ3JMQU1RQTJZdlQxcnp5ODRSSGFmSW9pOG15TGFXR1hGU3JTRWluWWkwVDVCeVJqaWF3b0dzQW5vNXpCU3FYWEVDWFVnTi16VnJQZzIxU0dTQU9RdkpwWUhfVmhuR3lUbWxjLVdUMG5EM0RWeFlRUUxXYUZCaTJOVDJjbzByeVZQenNwX2QyZnRwNUpzWTZFam1QYXh2OS1walZ3WjJYeEpfNGVvWGRmNGtzcmxLVjdKRDAzSk81SEh6ajM0X3htZExFdTlnS2ZsZlpOcU9FcmptU3RRbEZPRTZERDN5YjUxakRXM1NGVWgxNFlvbUZJZ1QwVFdDdWhwZWs?oc=5) · [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMisAJBVV95cUxQU21fdm9EdjlvXzlBRzRTWktWVllrUGpZdjBKQm4xdVBSVWZMOUVyb21kM3c3Mlg5THo4XzdRbUtVdVh6N3JGemNYMHFRVWt1NDdNR0R0RDkzMko1X2RUR2ZndmhUVm5iN05rUGkwVS1rQlBrNzYtc3dBVV9tTWVkRERhaWt5NGd0VGhXSGV4akk5Z0xJaFp0NXUxWDhFS3pGMG9Wc2xsXzJQWUxJeTNpLW9QVUY0SEc1MGFMX0RyWEFKNEpocFNZOU9Zcy1kVFBfLTdhVFZLNzRtdTBLWm9OWVc1RlktNnNydHJGYlVhbndQOU4zMFQteElVOEU0RWxOX2ZfaU8yVDlzcGk5SVJWUXRtbmZjekRmaDlrZm9uX2l4ZGI2cnJxa2lOZlFGR2Vr?oc=5)
+
+---
 
 ### [Robert Aramayo, protagonista di 'I Swear': "La sindrome di Tourette non significa soltanto dire parolacce. Dobbiamo imparare a capire chi è diverso da noi"](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUxCSFMzNUY1SWhlS2wwWTBvVDNtZWZNUHpneGsxaXRQQjE3MHM2ay1ZaU84Q3gzV1JpLXlNaWEzQTJIeFJUcTc1Rmx2WGxSM2hULU5wOTJzV3RqNzFrRzdsOV9MajFzTVdOQ2dCWU94dDA2YkFDVmNsSHFpSUpqSUtWYUZCb2dBVmtMNGpSZllEbzI0ZmfSAZYBQVVfeXFMTkk2U2FSY20tUTV5ZzdlT01hTktPbVVQSkFTSE1sTGpPRWFlUlVua3BOQS0ydzFoeGhtelBYVWxnTTB3X0dOTUM1Mko5TlF1QjJReGJQM2JXdmVCNzc5dF9EQl90Mk13TElHaTZWUHVfRzYxNmtzTVZGekhrMkhLQ1Q0ZjUyVjExV0VLbDBycFJ5aDN5cW9n?oc=5)
 

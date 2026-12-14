@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su mal di testa (headache disorder)"
+title: "Notizie su Cefalea (headache disorder)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su mal di testa (headache disorder). 6 notizie, 5 farmaci correlati."
+description: "Notizie sulla salute su Cefalea (headache disorder). 10 notizie, 5 farmaci correlati."
 permalink: /news/headache-disorder/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
-# Notizie su mal di testa (headache disorder)
+# Notizie su Cefalea (headache disorder)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano mal di testa (headache disorder)?">
-<strong>mal di testa (headache disorder)</strong> conta attualmente <strong>6 notizie</strong> e 5 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano Cefalea (headache disorder)?">
+<strong>Cefalea (headache disorder)</strong> conta attualmente <strong>10 notizie</strong> e 5 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «mal di testa» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Cefalea» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,39 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «mal di test
 </ul>
 </div>
 
-## Notizie correlate (6)
+## Notizie correlate (10)
+
+### [Smartphone, usarlo per oltre quattro ore al giorno può aumentare il rischio di mal di schiena e cefalea - Sanità Informazione](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdnNmQ2NsbS0tcGNTb2FBLXhoOTVwM3I2LWhoR0pESThtcmJaZGEyY2c5RGFJWDhwSTJBdXNEYXMzT19wS3VWZEhaSHdVaUU1RjFJXzZ5U0JvU0lJWjQzYmlGY0F4NUdzSXBRWTdSRTJUZGdkZF8yU0oyQ25TaWhIZEZoNFpoQXdzV3JVdFRGYXkzZ2dGUEt2YURUSlRWSDYwaWZ3WTVmUnNFRER6QVVyNzdOa3FXbW9fSXBIdF9rTXc0Y2FmZ0Y4YTFidFJTX09iNnVj?oc=5)
+
+2026-12-14
+
+Fonte: [Sanità Informazione](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdnNmQ2NsbS0tcGNTb2FBLXhoOTVwM3I2LWhoR0pESThtcmJaZGEyY2c5RGFJWDhwSTJBdXNEYXMzT19wS3VWZEhaSHdVaUU1RjFJXzZ5U0JvU0lJWjQzYmlGY0F4NUdzSXBRWTdSRTJUZGdkZF8yU0oyQ25TaWhIZEZoNFpoQXdzV3JVdFRGYXkzZ2dGUEt2YURUSlRWSDYwaWZ3WTVmUnNFRER6QVVyNzdOa3FXbW9fSXBIdF9rTXc0Y2FmZ0Y4YTFidFJTX09iNnVj?oc=5)
+
+---
+
+### [Smartphone per più di 4 ore al giorno, perché aumentano mal di schiena e mal di testa? Cosa dice uno studio su quasi 14mila persone](https://news.google.com/rss/articles/CBMimAJBVV95cUxNYzNMQ053MTZaWXVybXBITExIM09iVGpOS3Noa25oVEFIWDR6SkNxYVYwYUxYbGROWFdGcWFRQ21HWGt4OC1Ec3pyRll4ZkNmRS1pRXI5eVYzNFF4MW56cktwZE1DbUNNY251QlhTcTZhWmlvbUFScXVvakVMQ3Eya3BrcmZVLU9pMmZVNTVMZ2FSUk9ZRjVOTGtjU0FCcUg3N2hudUpPcFdoaEVmbDlKTWI4ZS1qSkwwV0hDSzJzWkptM1JDM3JsaW5JbkZyYTJDeDJQQkZlV3BEV3ByTFdtV05rM0JkSmEzd3k2aFJ6dXBvVUJ5SUlIR3pNdnVCTlRtdEZDdXJ6WjZSTUNEOGV3RURBeTJhdzh2?oc=5)
+
+2026-12-12
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMimAJBVV95cUxNYzNMQ053MTZaWXVybXBITExIM09iVGpOS3Noa25oVEFIWDR6SkNxYVYwYUxYbGROWFdGcWFRQ21HWGt4OC1Ec3pyRll4ZkNmRS1pRXI5eVYzNFF4MW56cktwZE1DbUNNY251QlhTcTZhWmlvbUFScXVvakVMQ3Eya3BrcmZVLU9pMmZVNTVMZ2FSUk9ZRjVOTGtjU0FCcUg3N2hudUpPcFdoaEVmbDlKTWI4ZS1qSkwwV0hDSzJzWkptM1JDM3JsaW5JbkZyYTJDeDJQQkZlV3BEV3ByTFdtV05rM0JkSmEzd3k2aFJ6dXBvVUJ5SUlIR3pNdnVCTlRtdEZDdXJ6WjZSTUNEOGV3RURBeTJhdzh2?oc=5)
+
+---
+
+### [Il mal di testa di una ragazza di 25 anni: quando un sintomo comune nasconde altro](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd09Oblh6UDhjUUZ3T29Canc3b3lKTTRLdVBodUk3ZktBU3FfQVVzX25KeERKRkJUb0Zfdk8zVUlTekRWYl9jb042MTlxSS1yY045empmMXVLaGJucUZOMFZqQ3ZadnhLNEFmdllOQ0lVeGpBSlp1eGFucGV2MUlyVG4tczRfaElWZV90MzRUWV8zNk43R1pCMm0tbnBqaURrRXl5WW5yc1A1bnMzcU5vT1J0ZUhYSDNUbGthQVNwc1ZxZkXSAcgBQVVfeXFMTmUzVFpabElhdmh4RXg4LUE4QlBTRS1peWZUdElDSzI0TEl3ZnJHeTFrLURoclJjQ0hqQ2ZHbDFFWmZ5c2tlbDN0RnM3bXJHMUhVWHdGekZLVWxUWUVxV05xY2ZiWmRJSEJOdnVMdlJXeTRtdmM2dWw3OEhiU1dfYW9oLUp2M2NFQ2Z6NjVxZ0VWVU5ZZWcyaTZaWk1XMHFha2pUR0xoNGhuQmV3U05hVGUtMGNuel9rT3FvZTBLWWNPaVhSVEFNQzU?oc=5)
+
+2026-12-11
+
+Fonte: [StrettoWeb](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd09Oblh6UDhjUUZ3T29Canc3b3lKTTRLdVBodUk3ZktBU3FfQVVzX25KeERKRkJUb0Zfdk8zVUlTekRWYl9jb042MTlxSS1yY045empmMXVLaGJucUZOMFZqQ3ZadnhLNEFmdllOQ0lVeGpBSlp1eGFucGV2MUlyVG4tczRfaElWZV90MzRUWV8zNk43R1pCMm0tbnBqaURrRXl5WW5yc1A1bnMzcU5vT1J0ZUhYSDNUbGthQVNwc1ZxZkXSAcgBQVVfeXFMTmUzVFpabElhdmh4RXg4LUE4QlBTRS1peWZUdElDSzI0TEl3ZnJHeTFrLURoclJjQ0hqQ2ZHbDFFWmZ5c2tlbDN0RnM3bXJHMUhVWHdGekZLVWxUWUVxV05xY2ZiWmRJSEJOdnVMdlJXeTRtdmM2dWw3OEhiU1dfYW9oLUp2M2NFQ2Z6NjVxZ0VWVU5ZZWcyaTZaWk1XMHFha2pUR0xoNGhuQmV3U05hVGUtMGNuel9rT3FvZTBLWWNPaVhSVEFNQzU?oc=5)
+
+---
+
+### [Ti viene mal di testa prima che cambi il tempo? La spiegazione potrebbe nascondersi nella pressione atmosferica](https://news.google.com/rss/articles/CBMi8wFBVV95cUxObTlLdUpZSGNQUUVhcEF1VEYwWC1NQVJwZFJfaEhsV05jdkhINWJab0ZiMk92ZEpCV242alFKWGhIMjNKTzdIeXBhMDl3V204bjFzeDMzZVpqQzl2TlNRY0ROU0lVZzJtY1dVVFh4NlpzLWhIVXlIaGk5Qm9tenVVN094eXNLcnliM2thdi1LWko2cHhGMDhQQUpVakJQVng3a1JzZTVpVjRMVEVMOXRxQ09YM2V5WG9kX184cFN4MWZCbWdVaGRKdVNGdFpYRGpLMEpLRXR4N3NXemlhR1h6V2JUQk95bkR5LVVmVjZUSHZpRWs?oc=5)
+
+2026-12-11
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi8wFBVV95cUxObTlLdUpZSGNQUUVhcEF1VEYwWC1NQVJwZFJfaEhsV05jdkhINWJab0ZiMk92ZEpCV242alFKWGhIMjNKTzdIeXBhMDl3V204bjFzeDMzZVpqQzl2TlNRY0ROU0lVZzJtY1dVVFh4NlpzLWhIVXlIaGk5Qm9tenVVN094eXNLcnliM2thdi1LWko2cHhGMDhQQUpVakJQVng3a1JzZTVpVjRMVEVMOXRxQ09YM2V5WG9kX184cFN4MWZCbWdVaGRKdVNGdFpYRGpLMEpLRXR4N3NXemlhR1h6V2JUQk95bkR5LVVmVjZUSHZpRWs?oc=5)
+
+---
 
 ### [I medici dell'ospedale Bach Mai mettono in guardia contro i pericolosi sintomi del mal di testa.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQSTZqS3FsTHQydXNKV3JkZzF4SUVpT2xqd2pwQ1hia0drcmhrNGtCSDRSenN0Zmt0ekFHMlVjUm9STXZJRk01eFBLWFFvckFwNUpMMGJrdzZCU0pIN1BuZUdYYWFlRzlUQjZVZmFtYzExSjloWjlGSUNZNFotQjBNc2J2ZlV5NkpjVlFjblNBLUs?oc=5)
 

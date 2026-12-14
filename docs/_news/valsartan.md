@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Valsartan. 6 indicazioni previste."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Notizie su Valsartan
@@ -39,6 +39,16 @@ Questa pagina combina le indicazioni previste dall’IA per Valsartan con le ult
 </div>
 
 ## Notizie correlate (18)
+
+### [Pressione alta: cosa succede se si mangia meno sale per una settimana?](https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnZzbkZzcDV4ZVV3VkNobG1tTENUSWxyWE1iYkZSbWlJZzN3dldCaTlyWE1CcVRWREFYNTZUbG5CMTJPeTJLdTdCRXRHcnE1RksweFliUEhleGRrUDV4ZmhJbGluNkJnWFI3cTRkanpSSHYzWUd0TmxmZHphZnhCWndGMWM3RmdCblFUNFBCQXdMYy1qa2I2U2lrR1owUlJIci11MzkyUmcwREwtMnJLNERKcjQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">pressione alta</span>
+
+<span class="news-basis">Collegamento: “pressione alta” → indicazione originale</span>
+
+Fonte: [My-personaltrainer](https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnZzbkZzcDV4ZVV3VkNobG1tTENUSWxyWE1iYkZSbWlJZzN3dldCaTlyWE1CcVRWREFYNTZUbG5CMTJPeTJLdTdCRXRHcnE1RksweFliUEhleGRrUDV4ZmhJbGluNkJnWFI3cTRkanpSSHYzWUd0TmxmZHphZnhCWndGMWM3RmdCblFUNFBCQXdMYy1qa2I2U2lrR1owUlJIci11MzkyUmcwREwtMnJLNERKcjQ?oc=5)
+
+---
 
 ### [La pressione alta è spesso asintomatica: ogni quanto fare i controlli - upday News](https://news.google.com/rss/articles/CBMiowFBVV95cUxObnZmWmZXRGNPRUUtWDlicmFwQnN6c28ydnExU3lwYkNzckJ3MU0wUWlGZERwVXNBNU5VQXJxUzNnR2NhM1BzZmRQUmZvQjItdmc5VXFQQ3BManJzQTM1d3V5czBoNk1ZQkNYTGczTWYzRVplLVdHb0tmOEdVYk5SOUlia2g0SFZmY3AzRWdEcUJwbzk3am5YVGtRMElzd184UGRF?oc=5)
 
@@ -207,16 +217,6 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi3gFBVV95cUx
 <span class="news-basis">Collegamento: “ipertensione” → indicazione originale</span>
 
 Fonte: [vetrina tv](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcEJudGl3NlpiRVVtb0RmNW5GeXdtQzNacEZtNHowTG1GZ3YzZ0cxNkhpNjdXQ0VCcXpyZTBSQzFfckZDZEt0QXRCLTZFX29DaVA3bUIxQ3doWjBabUZDelo0M1dOd2U5OHFqdk9DcWxnUlpZVS1MVkFfYURycW9nZGYtdEJvZ2R1ZXIweUZpdUFfOFJsdkdVSVRKOUtrOHMwcUpVWmFKaVQ4UjRO?oc=5) · [Il Resto del Carlino](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLXRzN0hjMllBcWVqS0tVeW1ZQ0NCSU5XY3BweTgyNWNDbmNNdmJPbHRJcEo1R0liV1luYWdkRTNZcVBsOVpDNzhGaE5kQjdkMHFZRjI4cEpmY3NFd2xFS2pCWVE1SVVUeTJHcmdhQzhqb3VHZkZBenJmV2dCNHRSWGVtOHJlWFdzWS1OVHlxd2t5Zk9odDBPcUYzbnR0VEkwTGdpRFFIeWpsUTI5Wkh2OUxVTzBNRldhcjdnckxVWkpBcGtuTWJrOTlCbWNXMGZf?oc=5)
-
----
-
-### [Pressione alta, arriva un nuovo farmaco per chi non riesce ad abbassarla: i risultati sono promettenti](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWm5yUGhQTUZOVG5JeEpLeUtqTTd0Mkdobkl6UnVxVUdId0Q3MVp4WUNHa3pRRWlBTEU1SUhtWXd0MEtjeV8xQW5Ea015Qkw2SmNYcFd0cE9rd3JsVFlVZUVGT3RPNFVaOEpxZ1dGX3pXQk1WMF96QzFFNjdxNmc3R3VMaDFHRlBCd3pySFNqMEhBcUR6Z19ySmFZZWJicVg1YjJnYmp0U1FsbjFpNWpXOEJ5UlJpNTh4SUREZUdhclpITTc1dERGcG5tYmtyckpIU2ZYcDRRRnZpYVg2aEFXdVdrLUJlQQ?oc=5)
-
-2026-11-14 <span class="news-indication-tag">pressione alta</span>
-
-<span class="news-basis">Collegamento: “pressione alta” → indicazione originale</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWm5yUGhQTUZOVG5JeEpLeUtqTTd0Mkdobkl6UnVxVUdId0Q3MVp4WUNHa3pRRWlBTEU1SUhtWXd0MEtjeV8xQW5Ea015Qkw2SmNYcFd0cE9rd3JsVFlVZUVGT3RPNFVaOEpxZ1dGX3pXQk1WMF96QzFFNjdxNmc3R3VMaDFHRlBCd3pySFNqMEhBcUR6Z19ySmFZZWJicVg1YjJnYmp0U1FsbjFpNWpXOEJ5UlJpNTh4SUREZUdhclpITTc1dERGcG5tYmtyckpIU2ZYcDRRRnZpYVg2aEFXdVdrLUJlQQ?oc=5)
 
 ---
 

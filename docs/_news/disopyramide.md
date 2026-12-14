@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Disopyramide. 10 indicazioni previste."
 permalink: /news/disopyramide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # Notizie su Disopyramide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Disopyramide?">
-<strong>Disopyramide</strong> conta attualmente <strong>19 notizie</strong> e 10 indicazioni previste.
+<strong>Disopyramide</strong> conta attualmente <strong>22 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Questa pagina combina le indicazioni previste dall’IA per Disopyramide con le 
 <p><a href="{{ '/drugs/disopyramide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (19)
+## Notizie correlate (22)
+
+### [ADHD in Veneto, emendamento sui percorsi per le famiglie](https://news.google.com/rss/articles/CBMid0FVX3lxTE9sYmhLM0VoUHZQR0hTNm5PQ1ZvTmVoOTczUlZhb2Y1cjgtQnZmLWJmZGdCR2FpN1Q3ejFGNU5oUmduNHlEWWVZSHFrckZpc09ESVcxS3F0T0RxRmJxNHloZFpDSVdOejQ2MkJsZzAyQjdzUTJjX05B?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [ViPiù](https://news.google.com/rss/articles/CBMid0FVX3lxTE9sYmhLM0VoUHZQR0hTNm5PQ1ZvTmVoOTczUlZhb2Y1cjgtQnZmLWJmZGdCR2FpN1Q3ejFGNU5oUmduNHlEWWVZSHFrckZpc09ESVcxS3F0T0RxRmJxNHloZFpDSVdOejQ2MkJsZzAyQjdzUTJjX05B?oc=5)
+
+---
+
+### [Lezioni di scacchi neurodivertenti: “Alleniamo i bimbi con Adhd a concentrarsi e a gestire emozioni” - la Repubblica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVU3c0NGcUJ2RnhfUGM1bkJiY1VCQ3BNcXRwQjZJc2dfQTZ2dXVGUVVmZzFKWlM4V3VVOHhVSkY2RVJqRjhhV2FtVUlEQ0NvRzViYnZwcnJmYndrS3gwUkNQZHA3T1kweVlxcVgteW9tQkNudlZrdExkQjdoc1VVUkg0aEM5UTk5SUxMdlRYcmY1ek1rX25DM0hCMXh3cDVsOVV3OHpFZUNTRXB6ZmZuNGVSMFBrVjN6aHZaeXNHOS13SkE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVU3c0NGcUJ2RnhfUGM1bkJiY1VCQ3BNcXRwQjZJc2dfQTZ2dXVGUVVmZzFKWlM4V3VVOHhVSkY2RVJqRjhhV2FtVUlEQ0NvRzViYnZwcnJmYndrS3gwUkNQZHA3T1kweVlxcVgteW9tQkNudlZrdExkQjdoc1VVUkg0aEM5UTk5SUxMdlRYcmY1ek1rX25DM0hCMXh3cDVsOVV3OHpFZUNTRXB6ZmZuNGVSMFBrVjN6aHZaeXNHOS13SkE?oc=5)
+
+---
+
+### [Il QB dei Giants J.J. McCarthy tra geloni, ADHD e la sua rivincita](https://news.google.com/rss/articles/CBMizgFBVV95cUxPV05rRmx1dXROc2l2TUJBZzJrS2IwaEg4cUhwSzBGbl9EVllrVEJ0Yk00WGlQZWlaN25YaDZ2S1ViMG9oT3hXRHNCaV9ZM3dPU1FlXzhnVDVxVmlVVzh3cmw3STlRZ0ZxXzN4VHlWTlBIMHJRb05Xa3FKd0dOdjZyRDREVjJkNEV3RFd5MUtvN0VnRkhxeGhlMGRILUY3b1FsX3NnQWYxeU1JbVBZbGllWTFtRnl4M3F5ZWRZQ2pmTWRnaWVQYUVRNUVBMG9fQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [DAZN](https://news.google.com/rss/articles/CBMizgFBVV95cUxPV05rRmx1dXROc2l2TUJBZzJrS2IwaEg4cUhwSzBGbl9EVllrVEJ0Yk00WGlQZWlaN25YaDZ2S1ViMG9oT3hXRHNCaV9ZM3dPU1FlXzhnVDVxVmlVVzh3cmw3STlRZ0ZxXzN4VHlWTlBIMHJRb05Xa3FKd0dOdjZyRDREVjJkNEV3RFd5MUtvN0VnRkhxeGhlMGRILUY3b1FsX3NnQWYxeU1JbVBZbGllWTFtRnl4M3F5ZWRZQ2pmTWRnaWVQYUVRNUVBMG9fQQ?oc=5)
+
+---
 
 ### [ADHD, la grande revisione su JAMA: in 2 casi su 3 continua da adulti - Dossier Salute](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRHl3Qml3TXdKOWxrcmZRdk1hWlFKVjNReHFEWTVVcmtnb2JKaEdaTFRPS3FGLVBCbjJZWG5GZER5S1VwdUxKREV6MVpNVWpwVkFiY2xQclFZaHY4alVaMEh3Z09pcDdHVkJ0OVN1eEw2SW0wRE42dlUzWXBoY2s?oc=5)
 

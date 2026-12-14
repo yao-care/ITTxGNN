@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cefazolin. 8 indicazioni previste."
 permalink: /news/cefazolin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Notizie su Cefazolin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cefazolin?">
-<strong>Cefazolin</strong> conta attualmente <strong>18 notizie</strong> e 8 indicazioni previste.
+<strong>Cefazolin</strong> conta attualmente <strong>19 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Questa pagina combina le indicazioni previste dall’IA per Cefazolin con le ult
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (18)
+## Notizie correlate (19)
 
 ### [Ho vinto una scommessa con il sindaco di Mosca ingurgitando 23 shot di vodka Poi sono finito a rotolarmi nudo nella neve facendo sesso con David Mi è costato una polmonite con tre mesi di ricovero | così Guillermo Mariotto - Zazoom Social News](https://news.google.com/rss/articles/CBMizwJBVV95cUxQSVZEMzVXUi1PbFo3QWV5RTNVLXdjZG5iSFk5cl9tOXhhTVBsTEIxWXVxTDhqN3RwdElYRUVsek9Ob0Ntd2Z4Yzc4aHJ1R0lMb25uQWlsNjF2SmpqTlZwbWhCb242Z1k4Yno3NkpoZDAwOEdPYk1vdVE2UGFZNmZyRVdzdk92VEF5NXpYSEZMcTMxQlBVODhrSUFTZnc4S19rQVo1T0pWaXhKSWR1emxiZV9CMlVJQWE0M2pkeVNjR2RTaHB2OFZQU25SN25mUGh4QnhSOWpMZjQ1N1c1c2x2amFOWmh3blZGdnY4Q1QtTmktUnFTeGluMlFUTFBNbzdfWjM1V0hUcHE3N3Z2ZVNma2dhTGw5STNwampkNkRmTTRQMlU5d3VlbmFBNUlaZzIwb0g3MmZScTZLWHlPRmJtQzF6RXUwa3k0bHB1aVFuZw?oc=5)
 
@@ -49,6 +49,16 @@ Questa pagina combina le indicazioni previste dall’IA per Cefazolin con le ult
 <span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
 
 Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMizwJBVV95cUxQSVZEMzVXUi1PbFo3QWV5RTNVLXdjZG5iSFk5cl9tOXhhTVBsTEIxWXVxTDhqN3RwdElYRUVsek9Ob0Ntd2Z4Yzc4aHJ1R0lMb25uQWlsNjF2SmpqTlZwbWhCb242Z1k4Yno3NkpoZDAwOEdPYk1vdVE2UGFZNmZyRVdzdk92VEF5NXpYSEZMcTMxQlBVODhrSUFTZnc4S19rQVo1T0pWaXhKSWR1emxiZV9CMlVJQWE0M2pkeVNjR2RTaHB2OFZQU25SN25mUGh4QnhSOWpMZjQ1N1c1c2x2amFOWmh3blZGdnY4Q1QtTmktUnFTeGluMlFUTFBNbzdfWjM1V0hUcHE3N3Z2ZVNma2dhTGw5STNwampkNkRmTTRQMlU5d3VlbmFBNUlaZzIwb0g3MmZScTZLWHlPRmJtQzF6RXUwa3k0bHB1aVFuZw?oc=5)
+
+---
+
+### [Enrico Brignano al gelo allo show di Ancona la moglie Flora Canto | Pubblico morto di freddo lui con la bronchite Il consorzio | Guasto imprevisto ci dispiace - Zazoom Social News](https://news.google.com/rss/articles/CBMiowJBVV95cUxQLXdEMEJ3c0FwUjJHQ2ZhVlVBSFItdHd0UnZjU3hfUWhoQ3JMQU1RQTJZdlQxcnp5ODRSSGFmSW9pOG15TGFXR1hGU3JTRWluWWkwVDVCeVJqaWF3b0dzQW5vNXpCU3FYWEVDWFVnTi16VnJQZzIxU0dTQU9RdkpwWUhfVmhuR3lUbWxjLVdUMG5EM0RWeFlRUUxXYUZCaTJOVDJjbzByeVZQenNwX2QyZnRwNUpzWTZFam1QYXh2OS1walZ3WjJYeEpfNGVvWGRmNGtzcmxLVjdKRDAzSk81SEh6ajM0X3htZExFdTlnS2ZsZlpOcU9FcmptU3RRbEZPRTZERDN5YjUxakRXM1NGVWgxNFlvbUZJZ1QwVFdDdWhwZWs?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiowJBVV95cUxQLXdEMEJ3c0FwUjJHQ2ZhVlVBSFItdHd0UnZjU3hfUWhoQ3JMQU1RQTJZdlQxcnp5ODRSSGFmSW9pOG15TGFXR1hGU3JTRWluWWkwVDVCeVJqaWF3b0dzQW5vNXpCU3FYWEVDWFVnTi16VnJQZzIxU0dTQU9RdkpwWUhfVmhuR3lUbWxjLVdUMG5EM0RWeFlRUUxXYUZCaTJOVDJjbzByeVZQenNwX2QyZnRwNUpzWTZFam1QYXh2OS1walZ3WjJYeEpfNGVvWGRmNGtzcmxLVjdKRDAzSk81SEh6ajM0X3htZExFdTlnS2ZsZlpOcU9FcmptU3RRbEZPRTZERDN5YjUxakRXM1NGVWgxNFlvbUZJZ1QwVFdDdWhwZWs?oc=5) · [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMisAJBVV95cUxQU21fdm9EdjlvXzlBRzRTWktWVllrUGpZdjBKQm4xdVBSVWZMOUVyb21kM3c3Mlg5THo4XzdRbUtVdVh6N3JGemNYMHFRVWt1NDdNR0R0RDkzMko1X2RUR2ZndmhUVm5iN05rUGkwVS1rQlBrNzYtc3dBVV9tTWVkRERhaWt5NGd0VGhXSGV4akk5Z0xJaFp0NXUxWDhFS3pGMG9Wc2xsXzJQWUxJeTNpLW9QVUY0SEc1MGFMX0RyWEFKNEpocFNZOU9Zcy1kVFBfLTdhVFZLNzRtdTBLWm9OWVc1RlktNnNydHJGYlVhbndQOU4zMFQteElVOEU0RWxOX2ZfaU8yVDlzcGk5SVJWUXRtbmZjekRmaDlrZm9uX2l4ZGI2cnJxa2lOZlFGR2Vr?oc=5)
 
 ---
 

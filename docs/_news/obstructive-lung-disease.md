@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su BPCO (obstructive lung disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su BPCO (obstructive lung disease). 15 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su BPCO (obstructive lung disease). 19 notizie, 1 farmaci correlati."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Notizie su BPCO (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano BPCO (obstructive lung disease)?">
-<strong>BPCO (obstructive lung disease)</strong> conta attualmente <strong>15 notizie</strong> e 1 farmaci correlati.
+<strong>BPCO (obstructive lung disease)</strong> conta attualmente <strong>19 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,45 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «BPCO» ed e
 </ul>
 </div>
 
-## Notizie correlate (15)
+## Notizie correlate (19)
+
+### [BPCO, proteine del siero del latte e ginnastica respiratoria: perché recuperare i muscoli può aiutare anche chi ha il fiato corto](https://news.google.com/rss/articles/CBMilgJBVV95cUxNNHF2N3NITEdxU0tMLWNQcnZUMVlKbjE1aGJCMkJxa3NyOWF1QjVfVlVydEJQVUIzTXFON2hONG1sWUd0dkRjME9XX1FsX0hIV2Y4S1dzV0lFUUNpX3BKX2NHTnpGM0Q4aHR5UjF1M1o1bGJvbW9Qb19xSlJuR0ZXS0Q0bW1VOWo4WWZTQ3ByOGV2SFljR3pvQU1iZnVHaDdfNlRLSUVFTDZRSi11VGxrTGg4QkRJWnFkMkZYamViMF96eDd5MDYxaFFKOW5RYzNUcTJSejRLOVQydkJVQzlrc1E5QVM3bm5aRlk0YXROTmltbGZaTG0wcFFqbW1uZTFKQWFrbDRCbTdFTDNfSkdpTXMxYmI2Zw?oc=5)
+
+2026-12-14
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMilgJBVV95cUxNNHF2N3NITEdxU0tMLWNQcnZUMVlKbjE1aGJCMkJxa3NyOWF1QjVfVlVydEJQVUIzTXFON2hONG1sWUd0dkRjME9XX1FsX0hIV2Y4S1dzV0lFUUNpX3BKX2NHTnpGM0Q4aHR5UjF1M1o1bGJvbW9Qb19xSlJuR0ZXS0Q0bW1VOWo4WWZTQ3ByOGV2SFljR3pvQU1iZnVHaDdfNlRLSUVFTDZRSi11VGxrTGg4QkRJWnFkMkZYamViMF96eDd5MDYxaFFKOW5RYzNUcTJSejRLOVQydkJVQzlrc1E5QVM3bm5aRlk0YXROTmltbGZaTG0wcFFqbW1uZTFKQWFrbDRCbTdFTDNfSkdpTXMxYmI2Zw?oc=5)
+
+---
 
 ### [Asma e BPCO, arrivano gli inalatori a basso impatto ambientale: fino al 90% di emissioni in meno - Qui Salute Magazine](https://news.google.com/rss/articles/CBMibkFVX3lxTE9za2FiU3ZQR2xsSXRocHpoSElGUWpibmpZdEVwS2ZfZFhVclAzdXJhZmFRTWhVdmN3RHl6SjJNMFFFdjlieWpTancyM0E4VFAwYmZkUEdnOFRrNEFTOFBQNGFfRlZfMUNFUU5ILU53?oc=5)
 
 2026-12-13
 
 Fonte: [Qui Salute Magazine](https://news.google.com/rss/articles/CBMibkFVX3lxTE9za2FiU3ZQR2xsSXRocHpoSElGUWpibmpZdEVwS2ZfZFhVclAzdXJhZmFRTWhVdmN3RHl6SjJNMFFFdjlieWpTancyM0E4VFAwYmZkUEdnOFRrNEFTOFBQNGFfRlZfMUNFUU5ILU53?oc=5)
+
+---
+
+### [BPCO: nuovo punteggio predice il rischio di insorgenza della malattia - Corriere Nazionale](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOUNQbWxmdjVrUTNjX2xPUDNMX2JsYkxuRkZ5MUdBNnFDUVJMd2ZySlo0d0dwenJuMXYyYXVXQWI0Q25ib01kRkM2T3VBWFFFVWJBS3YzalBHS1pqQ1VfVlhuVTZfLW9BdGE5b0FQQThxQTI1Wl81VlRWYVVjUFgtWUFxaGtxSTZOOUdMV0o2R2NGd21mdXdKMHFsejBiR0JZNE50QnpYUEl3ZEQ3ZlVVVUE2UQ?oc=5)
+
+2026-12-12
+
+Fonte: [Corriere Nazionale](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOUNQbWxmdjVrUTNjX2xPUDNMX2JsYkxuRkZ5MUdBNnFDUVJMd2ZySlo0d0dwenJuMXYyYXVXQWI0Q25ib01kRkM2T3VBWFFFVWJBS3YzalBHS1pqQ1VfVlhuVTZfLW9BdGE5b0FQQThxQTI1Wl81VlRWYVVjUFgtWUFxaGtxSTZOOUdMV0o2R2NGd21mdXdKMHFsejBiR0JZNE50QnpYUEl3ZEQ3ZlVVVUE2UQ?oc=5)
+
+---
+
+### [Mercato dei dispositivi inalatori a dose calibrata al 2035: asma e BPCO sostengono la crescita - Notizie e Statistiche](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSUY5UU8wQnd4bzhZb3V5aS1BdWVHTUgtaGVOTlVHQnJnbF93eXZYYlI2QlN6eGlvbHpFVUdZVnRqVTVwdmpuUFhmUU53WlB1OGFad1dBVlBYNWtNTTZhN2NkbXJyb2xVM1N1Rng1NXJFc0I5TFFwM1hMNFNWaEJVa3ZKWU9UbUtYUV8tbVZVblF5RzdleWdLc2hrMW1hWDhaNTZJMloyc2JQYjZnNmpxeWxqNUtYRXVZYk9Ja0RIVkhPMDQ0THV2Nw?oc=5)
+
+2026-12-11
+
+Fonte: [IndexBox](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSUY5UU8wQnd4bzhZb3V5aS1BdWVHTUgtaGVOTlVHQnJnbF93eXZYYlI2QlN6eGlvbHpFVUdZVnRqVTVwdmpuUFhmUU53WlB1OGFad1dBVlBYNWtNTTZhN2NkbXJyb2xVM1N1Rng1NXJFc0I5TFFwM1hMNFNWaEJVa3ZKWU9UbUtYUV8tbVZVblF5RzdleWdLc2hrMW1hWDhaNTZJMloyc2JQYjZnNmpxeWxqNUtYRXVZYk9Ja0RIVkhPMDQ0THV2Nw?oc=5)
+
+---
+
+### [BPCO, dalle linee guida GOLD 2025 alla terapia personalizzata. Scarica la nuova Intelligence Review - Quotidiano Sanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxORlBlUVRILUNyS3A3UHpwZl9FTWhsMkxSM3hLaHhQb2xZbVo5Q2t4SVlaTmJkaDVVS2Q1anV0Y050ejFVU0xLN1p6QWJCOWpGbmlNQTFSMzV3SjZSN0RRSThRNWU4bi1RTGs0UmVveWdRWS1BUW80bXRjVEdxazhoQnhsQzZRMHBDOXJfcFdHYWZxM0M5OFU4Z1l4WTFxa3diSWs0T2FnUjI1OF9zMlQzODB6UXpFUFRKTTE0UDEtUXA4RkJYZU9aUVc1S0NfWUk2emVZSGZQUnBLc0Zt?oc=5)
+
+2026-12-10
+
+Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxORlBlUVRILUNyS3A3UHpwZl9FTWhsMkxSM3hLaHhQb2xZbVo5Q2t4SVlaTmJkaDVVS2Q1anV0Y050ejFVU0xLN1p6QWJCOWpGbmlNQTFSMzV3SjZSN0RRSThRNWU4bi1RTGs0UmVveWdRWS1BUW80bXRjVEdxazhoQnhsQzZRMHBDOXJfcFdHYWZxM0M5OFU4Z1l4WTFxa3diSWs0T2FnUjI1OF9zMlQzODB6UXpFUFRKTTE0UDEtUXA4RkJYZU9aUVc1S0NfWUk2emVZSGZQUnBLc0Zt?oc=5)
 
 ---
 

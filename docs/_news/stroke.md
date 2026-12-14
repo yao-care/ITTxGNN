@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su ictus (stroke)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su ictus (stroke). 22 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su ictus (stroke). 24 notizie, 2 farmaci correlati."
 permalink: /news/stroke/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Notizie su ictus (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano ictus (stroke)?">
-<strong>ictus (stroke)</strong> conta attualmente <strong>22 notizie</strong> e 2 farmaci correlati.
+<strong>ictus (stroke)</strong> conta attualmente <strong>24 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ictus» ed 
 </ul>
 </div>
 
-## Notizie correlate (22)
+## Notizie correlate (24)
+
+### [Emicrania e sigarette, il rischio ictus cresce nelle donne](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV21uUkFGU2xqOUNZYTh6eGVPaVJCclNiWFoxN2lVcXI1WGZWdEhNUkxsVDFSZkJGQm91a0dpbEZNRjZaM2s1ZGpndkZ6a0ktNmgyMmhSN2ZLZ0VwazlDRmt1Y1BVWEgtMGJRNGlqUkZvUTQyRVdGRl9UZi00cG5abThmTkd0c1E?oc=5)
+
+2026-12-13
+
+Fonte: [MetroToday](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV21uUkFGU2xqOUNZYTh6eGVPaVJCclNiWFoxN2lVcXI1WGZWdEhNUkxsVDFSZkJGQm91a0dpbEZNRjZaM2s1ZGpndkZ6a0ktNmgyMmhSN2ZLZ0VwazlDRmt1Y1BVWEgtMGJRNGlqUkZvUTQyRVdGRl9UZi00cG5abThmTkd0c1E?oc=5)
+
+---
 
 ### [ChatGPT salva un israeliano da un mini-ictus. Io, a darle retta, sarei finito 155 volte al pronto soccorso - il Giornale](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX1hNdmdfWnhFQnZ5OUs5Y3dRLVNTNVdoTkloN3A4a29HVVFnQzE0OGpjM1d4VjVxcDRPN29iVzg2U1RTbTNTMWtFNXE4NVRUWmlKaHg0ZnRpZVl6NVF4QUZmTzJQQzY3TktyM013YmY4OW5ibVZQVnc1blRJdUV4ZHhPOWctMFNFNGMzd3FIbkhkanFBZVN4ejRnUmxWVHdnbi1KWlVldXREWnBHdVdpYVZiYjBhOG9sR0RmT2FiMkZkYVZHbmtyTHBqWXp0Q2k5QWtoTm1LNFIzUjNSTkZIMVNjbFF0dw?oc=5)
 
@@ -70,6 +78,14 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPR3FZR
 2026-12-13
 
 Fonte: [Zonalocale](https://news.google.com/rss/articles/CBMidEFVX3lxTE92cFFJRUhGb29JZTRXMnVkU3hUVVZNQzg1ZkxwY1hZYVRlMWxZTm1xbmxFbjFxNUpvX0JTQ1ZiN1RyN2EzQmsyaUhuV2VBSmNQcC1yYlJyUGF4TS1iX01xcDhTYjY2c3lHcHc1cjREbTUtQW9k?oc=5)
+
+---
+
+### [Aggiornamento medico del 13 dicembre: Ridurre il divario nel trattamento dell'ictus, rafforzare la prevenzione precoce.](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVDRSZFVnQW9DUW1HWW9rM3hzeVVOUkVMbnJ4bFlRQ1EyQ1NiMndSZnZzVk1KQnpBa2llWUNfbG85VGJrM2hPNjJ4RU9Wc3k5U05mY2lyOUZLMVlXM0xsaXJkR2R5bVkyUDBIcFBWTC1SQWdXb3VuYk41alJydG9IT3FCVlVCa0hCVXQwTXhsSjJ5Sjd0ZEFCR2N4d1NheTFaMHVpUlV5YU1NbWxTM2JWOC1abw?oc=5)
+
+2026-12-13
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVDRSZFVnQW9DUW1HWW9rM3hzeVVOUkVMbnJ4bFlRQ1EyQ1NiMndSZnZzVk1KQnpBa2llWUNfbG85VGJrM2hPNjJ4RU9Wc3k5U05mY2lyOUZLMVlXM0xsaXJkR2R5bVkyUDBIcFBWTC1SQWdXb3VuYk41alJydG9IT3FCVlVCa0hCVXQwTXhsSjJ5Sjd0ZEFCR2N4d1NheTFaMHVpUlV5YU1NbWxTM2JWOC1abw?oc=5)
 
 ---
 

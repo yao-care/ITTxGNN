@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Biperiden. 10 indicazioni previste."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # Notizie su Biperiden
@@ -43,6 +43,36 @@ Questa pagina combina le indicazioni previste dall’IA per Biperiden con le ult
 </div>
 
 ## Notizie correlate (50)
+
+### [ADHD in Veneto, emendamento sui percorsi per le famiglie](https://news.google.com/rss/articles/CBMid0FVX3lxTE9sYmhLM0VoUHZQR0hTNm5PQ1ZvTmVoOTczUlZhb2Y1cjgtQnZmLWJmZGdCR2FpN1Q3ejFGNU5oUmduNHlEWWVZSHFrckZpc09ESVcxS3F0T0RxRmJxNHloZFpDSVdOejQ2MkJsZzAyQjdzUTJjX05B?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [ViPiù](https://news.google.com/rss/articles/CBMid0FVX3lxTE9sYmhLM0VoUHZQR0hTNm5PQ1ZvTmVoOTczUlZhb2Y1cjgtQnZmLWJmZGdCR2FpN1Q3ejFGNU5oUmduNHlEWWVZSHFrckZpc09ESVcxS3F0T0RxRmJxNHloZFpDSVdOejQ2MkJsZzAyQjdzUTJjX05B?oc=5)
+
+---
+
+### [Lezioni di scacchi neurodivertenti: “Alleniamo i bimbi con Adhd a concentrarsi e a gestire emozioni” - la Repubblica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVU3c0NGcUJ2RnhfUGM1bkJiY1VCQ3BNcXRwQjZJc2dfQTZ2dXVGUVVmZzFKWlM4V3VVOHhVSkY2RVJqRjhhV2FtVUlEQ0NvRzViYnZwcnJmYndrS3gwUkNQZHA3T1kweVlxcVgteW9tQkNudlZrdExkQjdoc1VVUkg0aEM5UTk5SUxMdlRYcmY1ek1rX25DM0hCMXh3cDVsOVV3OHpFZUNTRXB6ZmZuNGVSMFBrVjN6aHZaeXNHOS13SkE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVU3c0NGcUJ2RnhfUGM1bkJiY1VCQ3BNcXRwQjZJc2dfQTZ2dXVGUVVmZzFKWlM4V3VVOHhVSkY2RVJqRjhhV2FtVUlEQ0NvRzViYnZwcnJmYndrS3gwUkNQZHA3T1kweVlxcVgteW9tQkNudlZrdExkQjdoc1VVUkg0aEM5UTk5SUxMdlRYcmY1ek1rX25DM0hCMXh3cDVsOVV3OHpFZUNTRXB6ZmZuNGVSMFBrVjN6aHZaeXNHOS13SkE?oc=5)
+
+---
+
+### [Il QB dei Giants J.J. McCarthy tra geloni, ADHD e la sua rivincita](https://news.google.com/rss/articles/CBMizgFBVV95cUxPV05rRmx1dXROc2l2TUJBZzJrS2IwaEg4cUhwSzBGbl9EVllrVEJ0Yk00WGlQZWlaN25YaDZ2S1ViMG9oT3hXRHNCaV9ZM3dPU1FlXzhnVDVxVmlVVzh3cmw3STlRZ0ZxXzN4VHlWTlBIMHJRb05Xa3FKd0dOdjZyRDREVjJkNEV3RFd5MUtvN0VnRkhxeGhlMGRILUY3b1FsX3NnQWYxeU1JbVBZbGllWTFtRnl4M3F5ZWRZQ2pmTWRnaWVQYUVRNUVBMG9fQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [DAZN](https://news.google.com/rss/articles/CBMizgFBVV95cUxPV05rRmx1dXROc2l2TUJBZzJrS2IwaEg4cUhwSzBGbl9EVllrVEJ0Yk00WGlQZWlaN25YaDZ2S1ViMG9oT3hXRHNCaV9ZM3dPU1FlXzhnVDVxVmlVVzh3cmw3STlRZ0ZxXzN4VHlWTlBIMHJRb05Xa3FKd0dOdjZyRDREVjJkNEV3RFd5MUtvN0VnRkhxeGhlMGRILUY3b1FsX3NnQWYxeU1JbVBZbGllWTFtRnl4M3F5ZWRZQ2pmTWRnaWVQYUVRNUVBMG9fQQ?oc=5)
+
+---
 
 ### [ADHD, la grande revisione su JAMA: in 2 casi su 3 continua da adulti - Dossier Salute](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRHl3Qml3TXdKOWxrcmZRdk1hWlFKVjNReHFEWTVVcmtnb2JKaEdaTFRPS3FGLVBCbjJZWG5GZER5S1VwdUxKREV6MVpNVWpwVkFiY2xQclFZaHY4alVaMEh3Z09pcDdHVkJ0OVN1eEw2SW0wRE42dlUzWXBoY2s?oc=5)
 
@@ -511,36 +541,6 @@ Fonte: [Latina Oggi](https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3g0TT
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMihgFBVV95cUxORmlnV2ZXMzFXb0FNTTlubm5jU1d2WDR5ejFUeEtzYVFLR2plMENtN1FSbDk5WlNWUGR1WUVVWnM4XzR2Y3hBbS1zVmNGaXgxS0Y3a1J4YzdyejFQVjlzM05UUERUS2plT240ZXFwaXVRbXUzaXpSYkE3V1RuUlFXUl81NmkwZ9IBiwFBVV95cUxQdXhfcXhQUjVfOHgtcTQzT21sYnU1VWtXZ3MzNVhKWXdmd0kteUZjMGF3VmFLUEwyZVFJdVJZaFhkaEVPSXlmTS0yWmI1bmtiNmZublkyWTVmRlQyUDhHdzZ2MzRDXzFLMkVkdFVuZDF5NllGYWNodjNsdzA4OVY1VE8zd3JkbGtwTlZF?oc=5)
-
----
-
-### [La piazza Ragazze e Ragazzi del Salvemini 1990 di Casalecchio di Reno finalista al The Plan Award 2026](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNk54T3hOTllzak44RVdSd3JIa3FwMEhkLWpqWGp4QXhYaGN5QjB3YkJqY1RxTHJ6eDFhY3NaSi15OElrMFNOMGtKdGlKMmZtOEZqYWVBNm5CYkoxdm03eV9ibW54WWZTTUlXWTlVSVRDSDNEeV94eGE1OHAtYzVnaENFTTJaRFBZazdHM1NjQ05wMHNQU3VZbFR3VHMyTDZtZTlORURhdVpHcmNoUkcwTHI5WUQxY0RUMmh0RlRGTWptS19NNENkWHNsRzc2WFFTdDkyeg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [Zarabazà](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNk54T3hOTllzak44RVdSd3JIa3FwMEhkLWpqWGp4QXhYaGN5QjB3YkJqY1RxTHJ6eDFhY3NaSi15OElrMFNOMGtKdGlKMmZtOEZqYWVBNm5CYkoxdm03eV9ibW54WWZTTUlXWTlVSVRDSDNEeV94eGE1OHAtYzVnaENFTTJaRFBZazdHM1NjQ05wMHNQU3VZbFR3VHMyTDZtZTlORURhdVpHcmNoUkcwTHI5WUQxY0RUMmh0RlRGTWptS19NNENkWHNsRzc2WFFTdDkyeg?oc=5)
-
----
-
-### [YouTube TV Raises Base Plan Price by $7 to $89.99 per Month](https://news.google.com/rss/articles/CBMiakFVX3lxTE9qLTlzOHZQUDJ3NENjTy1IWTM2WDBHem41X3ZnRENod2RDU0VBOGlBS3VDQnpPM3RpRmMxT1hQOXpsUzdIX0ltRFQybHlSN3hJUzhNbVB3R2QwdnJnOXZaVlJaOERqdnJXTlE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE9qLTlzOHZQUDJ3NENjTy1IWTM2WDBHem41X3ZnRENod2RDU0VBOGlBS3VDQnpPM3RpRmMxT1hQOXpsUzdIX0ltRFQybHlSN3hJUzhNbVB3R2QwdnJnOXZaVlJaOERqdnJXTlE?oc=5)
-
----
-
-### [YouTube TV Hikes Price of Base Plan as Content Costs Rise](https://news.google.com/rss/articles/CBMiakFVX3lxTE5LNVhQM19UV09kTkN5RERaM2dTeS1hbTd3SHJBOVR0dDJTYl8zRmNraVNDT19lTmxCTGFhWkhrbkxza3pDdHREdzFwckpzQXI4c3lSUVVlcVc4OEJsbXBFWl8tbDcxMmpuNUE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE5LNVhQM19UV09kTkN5RERaM2dTeS1hbTd3SHJBOVR0dDJTYl8zRmNraVNDT19lTmxCTGFhWkhrbkxza3pDdHREdzFwckpzQXI4c3lSUVVlcVc4OEJsbXBFWl8tbDcxMmpuNUE?oc=5)
 
 ---
 

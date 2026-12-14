@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Indacaterol?">
-<strong>Indacaterol</strong> conta attualmente <strong>19 notizie</strong> e 10 indicazioni previste.
+<strong>Indacaterol</strong> conta attualmente <strong>23 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Questa pagina combina le indicazioni previste dall’IA per Indacaterol con le u
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (19)
+## Notizie correlate (23)
+
+### [Smartphone, usarlo per oltre quattro ore al giorno può aumentare il rischio di mal di schiena e cefalea - Sanità Informazione](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdnNmQ2NsbS0tcGNTb2FBLXhoOTVwM3I2LWhoR0pESThtcmJaZGEyY2c5RGFJWDhwSTJBdXNEYXMzT19wS3VWZEhaSHdVaUU1RjFJXzZ5U0JvU0lJWjQzYmlGY0F4NUdzSXBRWTdSRTJUZGdkZF8yU0oyQ25TaWhIZEZoNFpoQXdzV3JVdFRGYXkzZ2dGUEt2YURUSlRWSDYwaWZ3WTVmUnNFRER6QVVyNzdOa3FXbW9fSXBIdF9rTXc0Y2FmZ0Y4YTFidFJTX09iNnVj?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Cefalea</span>
+
+<span class="news-basis">Collegamento: “Cefalea” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Sanità Informazione](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdnNmQ2NsbS0tcGNTb2FBLXhoOTVwM3I2LWhoR0pESThtcmJaZGEyY2c5RGFJWDhwSTJBdXNEYXMzT19wS3VWZEhaSHdVaUU1RjFJXzZ5U0JvU0lJWjQzYmlGY0F4NUdzSXBRWTdSRTJUZGdkZF8yU0oyQ25TaWhIZEZoNFpoQXdzV3JVdFRGYXkzZ2dGUEt2YURUSlRWSDYwaWZ3WTVmUnNFRER6QVVyNzdOa3FXbW9fSXBIdF9rTXc0Y2FmZ0Y4YTFidFJTX09iNnVj?oc=5)
+
+---
+
+### [Smartphone per più di 4 ore al giorno, perché aumentano mal di schiena e mal di testa? Cosa dice uno studio su quasi 14mila persone](https://news.google.com/rss/articles/CBMimAJBVV95cUxNYzNMQ053MTZaWXVybXBITExIM09iVGpOS3Noa25oVEFIWDR6SkNxYVYwYUxYbGROWFdGcWFRQ21HWGt4OC1Ec3pyRll4ZkNmRS1pRXI5eVYzNFF4MW56cktwZE1DbUNNY251QlhTcTZhWmlvbUFScXVvakVMQ3Eya3BrcmZVLU9pMmZVNTVMZ2FSUk9ZRjVOTGtjU0FCcUg3N2hudUpPcFdoaEVmbDlKTWI4ZS1qSkwwV0hDSzJzWkptM1JDM3JsaW5JbkZyYTJDeDJQQkZlV3BEV3ByTFdtV05rM0JkSmEzd3k2aFJ6dXBvVUJ5SUlIR3pNdnVCTlRtdEZDdXJ6WjZSTUNEOGV3RURBeTJhdzh2?oc=5)
+
+2026-12-12 <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMimAJBVV95cUxNYzNMQ053MTZaWXVybXBITExIM09iVGpOS3Noa25oVEFIWDR6SkNxYVYwYUxYbGROWFdGcWFRQ21HWGt4OC1Ec3pyRll4ZkNmRS1pRXI5eVYzNFF4MW56cktwZE1DbUNNY251QlhTcTZhWmlvbUFScXVvakVMQ3Eya3BrcmZVLU9pMmZVNTVMZ2FSUk9ZRjVOTGtjU0FCcUg3N2hudUpPcFdoaEVmbDlKTWI4ZS1qSkwwV0hDSzJzWkptM1JDM3JsaW5JbkZyYTJDeDJQQkZlV3BEV3ByTFdtV05rM0JkSmEzd3k2aFJ6dXBvVUJ5SUlIR3pNdnVCTlRtdEZDdXJ6WjZSTUNEOGV3RURBeTJhdzh2?oc=5)
+
+---
+
+### [Il mal di testa di una ragazza di 25 anni: quando un sintomo comune nasconde altro](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd09Oblh6UDhjUUZ3T29Canc3b3lKTTRLdVBodUk3ZktBU3FfQVVzX25KeERKRkJUb0Zfdk8zVUlTekRWYl9jb042MTlxSS1yY045empmMXVLaGJucUZOMFZqQ3ZadnhLNEFmdllOQ0lVeGpBSlp1eGFucGV2MUlyVG4tczRfaElWZV90MzRUWV8zNk43R1pCMm0tbnBqaURrRXl5WW5yc1A1bnMzcU5vT1J0ZUhYSDNUbGthQVNwc1ZxZkXSAcgBQVVfeXFMTmUzVFpabElhdmh4RXg4LUE4QlBTRS1peWZUdElDSzI0TEl3ZnJHeTFrLURoclJjQ0hqQ2ZHbDFFWmZ5c2tlbDN0RnM3bXJHMUhVWHdGekZLVWxUWUVxV05xY2ZiWmRJSEJOdnVMdlJXeTRtdmM2dWw3OEhiU1dfYW9oLUp2M2NFQ2Z6NjVxZ0VWVU5ZZWcyaTZaWk1XMHFha2pUR0xoNGhuQmV3U05hVGUtMGNuel9rT3FvZTBLWWNPaVhSVEFNQzU?oc=5)
+
+2026-12-11 <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [StrettoWeb](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd09Oblh6UDhjUUZ3T29Canc3b3lKTTRLdVBodUk3ZktBU3FfQVVzX25KeERKRkJUb0Zfdk8zVUlTekRWYl9jb042MTlxSS1yY045empmMXVLaGJucUZOMFZqQ3ZadnhLNEFmdllOQ0lVeGpBSlp1eGFucGV2MUlyVG4tczRfaElWZV90MzRUWV8zNk43R1pCMm0tbnBqaURrRXl5WW5yc1A1bnMzcU5vT1J0ZUhYSDNUbGthQVNwc1ZxZkXSAcgBQVVfeXFMTmUzVFpabElhdmh4RXg4LUE4QlBTRS1peWZUdElDSzI0TEl3ZnJHeTFrLURoclJjQ0hqQ2ZHbDFFWmZ5c2tlbDN0RnM3bXJHMUhVWHdGekZLVWxUWUVxV05xY2ZiWmRJSEJOdnVMdlJXeTRtdmM2dWw3OEhiU1dfYW9oLUp2M2NFQ2Z6NjVxZ0VWVU5ZZWcyaTZaWk1XMHFha2pUR0xoNGhuQmV3U05hVGUtMGNuel9rT3FvZTBLWWNPaVhSVEFNQzU?oc=5)
+
+---
+
+### [Ti viene mal di testa prima che cambi il tempo? La spiegazione potrebbe nascondersi nella pressione atmosferica](https://news.google.com/rss/articles/CBMi8wFBVV95cUxObTlLdUpZSGNQUUVhcEF1VEYwWC1NQVJwZFJfaEhsV05jdkhINWJab0ZiMk92ZEpCV242alFKWGhIMjNKTzdIeXBhMDl3V204bjFzeDMzZVpqQzl2TlNRY0ROU0lVZzJtY1dVVFh4NlpzLWhIVXlIaGk5Qm9tenVVN094eXNLcnliM2thdi1LWko2cHhGMDhQQUpVakJQVng3a1JzZTVpVjRMVEVMOXRxQ09YM2V5WG9kX184cFN4MWZCbWdVaGRKdVNGdFpYRGpLMEpLRXR4N3NXemlhR1h6V2JUQk95bkR5LVVmVjZUSHZpRWs?oc=5)
+
+2026-12-11 <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi8wFBVV95cUxObTlLdUpZSGNQUUVhcEF1VEYwWC1NQVJwZFJfaEhsV05jdkhINWJab0ZiMk92ZEpCV242alFKWGhIMjNKTzdIeXBhMDl3V204bjFzeDMzZVpqQzl2TlNRY0ROU0lVZzJtY1dVVFh4NlpzLWhIVXlIaGk5Qm9tenVVN094eXNLcnliM2thdi1LWko2cHhGMDhQQUpVakJQVng3a1JzZTVpVjRMVEVMOXRxQ09YM2V5WG9kX184cFN4MWZCbWdVaGRKdVNGdFpYRGpLMEpLRXR4N3NXemlhR1h6V2JUQk95bkR5LVVmVjZUSHZpRWs?oc=5)
+
+---
 
 ### [Anafilassi e autoiniettore di adrenalina, cosa deve sapere il paziente al momento della dispensazione](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcUlXa09yRWxFVDY5c0FoMEhubEl3dDNaSld0dFR0UEUyYnRvMGgtcTRVYXRjRjJ2WVV1OENwNXJVWnJlVEEtMVVVdFBFRGttaVdpQkYybFFyMlJTNjN5Z2tVQ0JsaVZSclNucEpXVkoxTk5Bbm1WOGlmTHF3bWRhanJpYWdqbFkyc2pKZEVqVkQtZXdPX1RJaFpPcVNrdmJSSFNXWE03SjhMNTZMOUJuQUhfTG1aTl9sS0NQd19jVDhLMjlJMEhjWTZ3bEdBYURncW9GZTVxZnNqMjhnTmpvaVhpeGNFdGVpRlh3dlV3ZjlWOUNTSlRJWXZPbw?oc=5)
 
