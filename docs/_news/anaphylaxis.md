@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su shock anafilattico (anaphylaxis)"
+title: "Notizie su anafilassi (anaphylaxis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su shock anafilattico (anaphylaxis). 12 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su anafilassi (anaphylaxis). 13 notizie, 2 farmaci correlati."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
-# Notizie su shock anafilattico (anaphylaxis)
+# Notizie su anafilassi (anaphylaxis)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano shock anafilattico (anaphylaxis)?">
-<strong>shock anafilattico (anaphylaxis)</strong> conta attualmente <strong>12 notizie</strong> e 2 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano anafilassi (anaphylaxis)?">
+<strong>anafilassi (anaphylaxis)</strong> conta attualmente <strong>13 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «shock anafilattico» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «anafilassi» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «shock anafi
 </ul>
 </div>
 
-## Notizie correlate (12)
+## Notizie correlate (13)
+
+### [Anafilassi e autoiniettore di adrenalina, cosa deve sapere il paziente al momento della dispensazione](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcUlXa09yRWxFVDY5c0FoMEhubEl3dDNaSld0dFR0UEUyYnRvMGgtcTRVYXRjRjJ2WVV1OENwNXJVWnJlVEEtMVVVdFBFRGttaVdpQkYybFFyMlJTNjN5Z2tVQ0JsaVZSclNucEpXVkoxTk5Bbm1WOGlmTHF3bWRhanJpYWdqbFkyc2pKZEVqVkQtZXdPX1RJaFpPcVNrdmJSSFNXWE03SjhMNTZMOUJuQUhfTG1aTl9sS0NQd19jVDhLMjlJMEhjWTZ3bEdBYURncW9GZTVxZnNqMjhnTmpvaVhpeGNFdGVpRlh3dlV3ZjlWOUNTSlRJWXZPbw?oc=5)
+
+2026-12-09
+
+Fonte: [Farmacista33](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcUlXa09yRWxFVDY5c0FoMEhubEl3dDNaSld0dFR0UEUyYnRvMGgtcTRVYXRjRjJ2WVV1OENwNXJVWnJlVEEtMVVVdFBFRGttaVdpQkYybFFyMlJTNjN5Z2tVQ0JsaVZSclNucEpXVkoxTk5Bbm1WOGlmTHF3bWRhanJpYWdqbFkyc2pKZEVqVkQtZXdPX1RJaFpPcVNrdmJSSFNXWE03SjhMNTZMOUJuQUhfTG1aTl9sS0NQd19jVDhLMjlJMEhjWTZ3bEdBYURncW9GZTVxZnNqMjhnTmpvaVhpeGNFdGVpRlh3dlV3ZjlWOUNTSlRJWXZPbw?oc=5)
+
+---
 
 ### [Wurstel ritirati dai supermercati, rischio shock anafilattico: ecco quali sono le marche coinvolte - Il Messaggero](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcEhnQUN0OHdJQ2NkRjFGVmk3aUdPQ05GT3hGak9nRUN2RmlkN05QOE9ScHpNcnZpRFpvcGJsMDV3TkIyNDZQem0wVnFXRGNtcmo4a0Rad3VaWXRnR1hnbXBWVHVMaExlRGt5UmJKa0l0bHJqRmhuYjlmMS1XOXpIVFZLbjl4M0Y2QlFoSmFselZ3c03SAZgBQVVfeXFMTzNHcGZnS0N4WTAtelptTThybzFGQ1NURDg0c1Q5eExRaFU3QVFickpfTFBKUWp0Tno3Tkg1MVA1Vl80M3ROVmVLVHlNQ0Q2bm5KaWF0VDZSV0lCZWJfYmgxZEg2R0tzNVJubkhaME8xS0ZNRGdRYnJvTHdXWDlaQkVRRXpVSUQ5R0FhREQwdHU2SU93Q0xueWM?oc=5)
 

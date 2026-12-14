@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Pramipexole. 10 indicazioni previste."
 permalink: /news/pramipexole/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # Notizie su Pramipexole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Pramipexole?">
-<strong>Pramipexole</strong> conta attualmente <strong>18 notizie</strong> e 10 indicazioni previste.
+<strong>Pramipexole</strong> conta attualmente <strong>20 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Pramipexole con le u
 <p><a href="{{ '/drugs/pramipexole/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (18)
+## Notizie correlate (20)
 
 ### [ADHD, la grande revisione su JAMA: in 2 casi su 3 continua da adulti - Dossier Salute](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRHl3Qml3TXdKOWxrcmZRdk1hWlFKVjNReHFEWTVVcmtnb2JKaEdaTFRPS3FGLVBCbjJZWG5GZER5S1VwdUxKREV6MVpNVWpwVkFiY2xQclFZaHY4alVaMEh3Z09pcDdHVkJ0OVN1eEw2SW0wRE42dlUzWXBoY2s?oc=5)
 
@@ -51,6 +51,16 @@ Questa pagina combina le indicazioni previste dall’IA per Pramipexole con le u
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L4)</span>
 
 Fonte: [Dossier Salute](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRHl3Qml3TXdKOWxrcmZRdk1hWlFKVjNReHFEWTVVcmtnb2JKaEdaTFRPS3FGLVBCbjJZWG5GZER5S1VwdUxKREV6MVpNVWpwVkFiY2xQclFZaHY4alVaMEh3Z09pcDdHVkJ0OVN1eEw2SW0wRE42dlUzWXBoY2s?oc=5)
+
+---
+
+### [Bolojan accusa il PSD di schizofrenia politica / Quando si trova davanti a qualcosa di difficile, il PSD scappa. È quello che ha fatto ogni volta finora](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWkQ2bWtiZ0lvTW0xVTVwMzV1N0dQRW14N2I4elk2WDViMVpmdEZmUEdLXzdXZEtZSnI5QXduUDJ5cHlaSlFmZTdfcXRBMEZqV01Ua2I5RnE2aEdHY2k3aEVhNndoQ0dnVTFZZVNVRlluRlRFcnRvXy15dlVvRmd6MGJsUzhDYVItUmgxLW5ZUGtGQWdSc21V?oc=5)
+
+2026-12-09 <span class="news-indication-tag">schizofrenia</span>
+
+<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
+
+Fonte: [Informat.ro](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWkQ2bWtiZ0lvTW0xVTVwMzV1N0dQRW14N2I4elk2WDViMVpmdEZmUEdLXzdXZEtZSnI5QXduUDJ5cHlaSlFmZTdfcXRBMEZqV01Ua2I5RnE2aEdHY2k3aEVhNndoQ0dnVTFZZVNVRlluRlRFcnRvXy15dlVvRmd6MGJsUzhDYVItUmgxLW5ZUGtGQWdSc21V?oc=5)
 
 ---
 
@@ -81,6 +91,16 @@ Fonte: [CagliariToday](https://news.google.com/rss/articles/CBMipwFBVV95cUxQd3RN
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L4)</span>
 
 Fonte: [TradingView](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcXRwSDl0UFUyaHZzUXRFSkRRZGpMQlAyTENVcDZMMUVncWZ0eERIUm5CbURVLVZtSWFKSldMeHB4VHBaTlFjYU5ILUJxdC1fcFp1X0QxbmJINnZVdWxKbzJiZW9hUWdtQ2ZUVWJwYXBKNV9TajZvam81UWNpeVhCVXhJUmlqRmR6ekJSMXJneUxOaU5tWVc3MS1vam5fN1hHeUNtUV9LczVKSDFjemJUSTFQX0FRTGFpOVJoak4zdzVQenc?oc=5)
+
+---
+
+### [CorFio: "Schizofrenia tattica e alibi. Vanoli in confusione, la Viola rischia" - Viola News](https://news.google.com/rss/articles/CBMiugFBVV95cUxOQXBzLUhjWTAteXBUdzZSazE4c1VkU0xwS1VwNEtCMUlpNWhYNXpTLUNmMm8wSzBienNKQ3EyVnBoOURWajhSajZ3WjdBSGFWWkREbVFHTnpDMXVBNWJkVEhkcWRseHVDWnlKMmplR1YxN2JtY3lNQURGbjJnd2VCYW8zUldBVUQtYTUwN191TlBCdDdZYnBISlFiU0pPZ3JfR25MQ3FZbFlNU0MyNkM4ZW9NNG4xTDh1VUHSAb8BQVVfeXFMUDV6UllTLWxrSDRTNVpWS250T1dKX1huZlVFQ1Nha3NBNFA1QnFwb2xYcmJOXzZvX09CYkZEOU0xeUI3Z3RLRHVWY0ZncThOWUE3dFd4OTJ2czJnYkhPUmg1SjhGdUo5QjRQcUJaUHFvd2lxSGdOX2ZTRUtzZ3lPQzItWTEzaklZWFNGZFhzT0NzQ3BwODBLVllYcWo4X1BRbUhvcnJTWE03N2g2S2tzTHN4NldWeHFKYkpvMlJWU0E?oc=5)
+
+2026-12-07 <span class="news-indication-tag">schizofrenia</span>
+
+<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
+
+Fonte: [Viola News](https://news.google.com/rss/articles/CBMiugFBVV95cUxOQXBzLUhjWTAteXBUdzZSazE4c1VkU0xwS1VwNEtCMUlpNWhYNXpTLUNmMm8wSzBienNKQ3EyVnBoOURWajhSajZ3WjdBSGFWWkREbVFHTnpDMXVBNWJkVEhkcWRseHVDWnlKMmplR1YxN2JtY3lNQURGbjJnd2VCYW8zUldBVUQtYTUwN191TlBCdDdZYnBISlFiU0pPZ3JfR25MQ3FZbFlNU0MyNkM4ZW9NNG4xTDh1VUHSAb8BQVVfeXFMUDV6UllTLWxrSDRTNVpWS250T1dKX1huZlVFQ1Nha3NBNFA1QnFwb2xYcmJOXzZvX09CYkZEOU0xeUI3Z3RLRHVWY0ZncThOWUE3dFd4OTJ2czJnYkhPUmg1SjhGdUo5QjRQcUJaUHFvd2lxSGdOX2ZTRUtzZ3lPQzItWTEzaklZWFNGZFhzT0NzQ3BwODBLVllYcWo4X1BRbUhvcnJTWE03N2g2S2tzTHN4NldWeHFKYkpvMlJWU0E?oc=5)
 
 ---
 

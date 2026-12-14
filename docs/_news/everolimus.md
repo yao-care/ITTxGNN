@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Everolimus. 8 indicazioni previste."
 permalink: /news/everolimus/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Notizie su Everolimus
@@ -41,6 +41,16 @@ Questa pagina combina le indicazioni previste dall’IA per Everolimus con le ul
 </div>
 
 ## Notizie correlate (50)
+
+### [Burioni e i dati sul farmaco per il tumore al pancreas: "Dopo un anno, vivi il 53% dei pazienti"](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX1hpM2NfQ2s2ZTFRZ3didlhEeG1WSTd4U3VZRXNRbkNTdnVtZUhiaHp1VktScEpjZmQxN1pvLWVBYV9GN05FM0NrMTFIV2NmQUJXeFdfY3dZNXBuQnZVQW1DTC1VVFJEQW9DNWN3dFRzWXFOTDdvNU51YlFjZlVPakxmdTYwTHVqVV9ESzNqam9hRUZmX2FWME01M2xDYjJfdHFsODZJdENFTWhOOUZscFNTYjBOcE8xRFo0WVFYOE9XZDFWelJiV3BLTDItQlNPeVV3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [ilQuaderno](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX1hpM2NfQ2s2ZTFRZ3didlhEeG1WSTd4U3VZRXNRbkNTdnVtZUhiaHp1VktScEpjZmQxN1pvLWVBYV9GN05FM0NrMTFIV2NmQUJXeFdfY3dZNXBuQnZVQW1DTC1VVFJEQW9DNWN3dFRzWXFOTDdvNU51YlFjZlVPakxmdTYwTHVqVV9ESzNqam9hRUZmX2FWME01M2xDYjJfdHFsODZJdENFTWhOOUZscFNTYjBOcE8xRFo0WVFYOE9XZDFWelJiV3BLTDItQlNPeVV3?oc=5)
+
+---
 
 ### [Tumore del cranio, farmaco e impulsi elettrici per preservare l’osso](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTHA1TUNid0JPUnQ4bGtpdmlVNVBEYzFCR1NxeXMxYnhUTFEyM1BUS254Wm5lNUc3cjZDOUlKYUYyeDFKN0w5RVJfckxXeElIVUw2TjZSZEw4WnlaTU5rV0p2SE1iQWxjZE0yMjljUnZIc1pnWGlzOXRiOU1ja1BWWlBLMHBKc1NVNHBucFlKaGhkOFJaVWk1ZGlocFhMbXZEZGV4YmJZUF9nSklkRzhLT3ExX242WHFq?oc=5)
 
@@ -222,6 +232,16 @@ Fonte: [La Fedeltà](https://news.google.com/rss/articles/CBMiigJBVV95cUxNR1J4N2
 
 ---
 
+### [Tumore al colon-retto a 21 anni: quali sintomi devono preoccupare? La storia di Sophie](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ0FTSmxMZk5CeUlpSDVwRVpoY1hIWGxyY2s4bzdWMWJ0Y0tQZ3ppZ0Y3REl0c1NGVFkzcmxZV0Z3OXI1M3hqY1ZTNFU1amVsR2hFS19JYk1kMzBSMm5WXzk3UE41b2ZfZmxLTWhCRzBTby1BRmJjcXBtNHZGejFsZW4tU3p2S0o4bXVZOFFpQWlIY0xJMlVRdnlTN3NDN2hsQl9lV2NjUndqVXdJZ2lPSEdta0hNeDBWNWVtcW05S091MXJqVTludjNnMFhpcHRF?oc=5)
+
+2026-12-11 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ0FTSmxMZk5CeUlpSDVwRVpoY1hIWGxyY2s4bzdWMWJ0Y0tQZ3ppZ0Y3REl0c1NGVFkzcmxZV0Z3OXI1M3hqY1ZTNFU1amVsR2hFS19JYk1kMzBSMm5WXzk3UE41b2ZfZmxLTWhCRzBTby1BRmJjcXBtNHZGejFsZW4tU3p2S0o4bXVZOFFpQWlIY0xJMlVRdnlTN3NDN2hsQl9lV2NjUndqVXdJZ2lPSEdta0hNeDBWNWVtcW05S091MXJqVTludjNnMFhpcHRF?oc=5)
+
+---
+
 ### [Tumore ovarico, test FOLR1 gratuito: la proposta in legge di bilancio attende il via libera](https://news.google.com/rss/articles/CBMitAFBVV95cUxQczE4ZVpPdlBGVTZ2VF9maFF0b1pKNjMxQmczRW54YmVRUF83QzRPdkQ1M1RzOWR0XzFaT2xuc1NOOENvbjZIZm5kRlBxVVE0RTdDVEZscWVLdGNwdHQ5WVRWZzd1R25lUGNobVQ4LXNhQ1lKM0V3WHZPLVI1aURtUjBKZDdtYml5XzlXMERzeEFUQTNKMUFYU09vYkxHQWZ6YnpocGVwZUpGTk5HWVNfQ2c3X3M?oc=5)
 
 2026-12-11 <span class="news-indication-tag">tumore</span>
@@ -239,6 +259,16 @@ Fonte: [HealthDesk](https://news.google.com/rss/articles/CBMitAFBVV95cUxQczE4ZVp
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
 
 Fonte: [Corriere Nazionale](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWmFiQ01tWmFxUy1YRENkNXV0YnpZd1YzZnZoTkZFbVpGTFEtY01pc1gtalpmbHNVQm93MkV1TUlEQXZKWVVJajJ5cTI3eWRfWC1hZWtxT2lkUi1la0szczZDSUtnSWV4SXd0X2E5cWx2MEhXTU9DVFdYNlFKODVsTzRJWEM1a2s0Y1hKaFRjUGhaOV9OQ0VxSzhVLUdoc1pLazNWMWJDU2RZME9XWm5idXVQUGc?oc=5)
+
+---
+
+### [In base ai metodi di "digiuno" promossi online, è vero che il digiuno può curare il cancro?](https://news.google.com/rss/articles/CBMirwFBVV95cUxONmFSNHBYall6UGFTb1I2Zzlsbm5UVkxBWXo3cVZidTVTSE1jcnJMVjBiSXBySm9SUmFxbFpodHVfYkREdW9TMlM5QTl4OFc0SVp4NHphMlVJM1FMUzlva2NPekpsZjYtRF80U3Y0UVlXRF8wMUQ5QzZscTMzVkJSQ2hnZEhzWW84bUlBM3JOaFFKY05SNHRTZ0NMYzRCb2dYRTl6YmgtQmNsc09VTmtF?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxONmFSNHBYall6UGFTb1I2Zzlsbm5UVkxBWXo3cVZidTVTSE1jcnJMVjBiSXBySm9SUmFxbFpodHVfYkREdW9TMlM5QTl4OFc0SVp4NHphMlVJM1FMUzlva2NPekpsZjYtRF80U3Y0UVlXRF8wMUQ5QzZscTMzVkJSQ2hnZEhzWW84bUlBM3JOaFFKY05SNHRTZ0NMYzRCb2dYRTl6YmgtQmNsc09VTmtF?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Fonte: [ANSA](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVGNEZ0lVejF4Z
 <span class="news-basis">Collegamento: “carcinoma” → indicazione prevista «liposarcoma» (L2)</span>
 
 Fonte: [Microbioma.it](https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjhYV1R0YTE4S2pfamFWNWozRWZIN0t5YW9YNEZtS0VyVC1MVUFmazhGeDVCcGlmRWVSTmVyVDlTeDRsUEtoQ3lsVU5CbEJuQWt1Y2RoeGFlME1zWDdoSncxRUU1MEdEQ080WFFoaG9NN3BROGotbWNxa2xOMlBCNEd4eS1XcE1pd1ZPU2EtM3Zod1RFem5HTDBIbDBKNVBPMXg4ZmV3aDhobHo5ZWNFSHEwVQ?oc=5)
-
----
-
-### [Tumore ai testicoli: Sintomi, prevenzione, cause, diagnosi](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLUEwa0tnN2xNMnpUVnExN1hRMFZ0YnRNbExDOXBrWVVxdEh1eTNGRTBoTmcxWUFlNTc1bVRhVU5rTURXQ2RuMGVMMzdkakJCM1F3Zjd3Q1BLRmR5eFFRcl8wcTZ4TTduX0pHMkJueTN2RWlUVFppMVljb1JUcUlMRm50ZkRiX2VwTUFV?oc=5)
-
-2026-12-09 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [AIRC](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLUEwa0tnN2xNMnpUVnExN1hRMFZ0YnRNbExDOXBrWVVxdEh1eTNGRTBoTmcxWUFlNTc1bVRhVU5rTURXQ2RuMGVMMzdkakJCM1F3Zjd3Q1BLRmR5eFFRcl8wcTZ4TTduX0pHMkJueTN2RWlUVFppMVljb1JUcUlMRm50ZkRiX2VwTUFV?oc=5)
-
----
-
-### [Melanoma: regressione del tumore grazie ad una nuova combinazione di farmaci, nel 70% dei pazienti - Corriere della Sera](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOS3dwQUdjZkJfeTJ6SzMxX3BrNEhLRWlTRFVvbWtYaV8zUHUzaXoxMXNEajZjVXNWSnAxeWJZMXIwQUN4QVRvbTI4c0R4YlktUGljMmJLYXg3SjkyaHBuYlZkRTNKeUxCNmxJb3B3QUFsY2N5emQ2eFZ3YzdGTDJSdmh1dWxCZFBFcTU1cXFpZ0VLeFZLQmZCaEJJTUgzTWhtaHFuMllFUHYxMzE5amNIeHpKa1FXZENRNjY2NjB6YVVRbWNqSXpyNjRjTEc1NlJHV2Q0SjNYeE1rd2NPdGhrMU45Si1jd0hZakpEckpBcEZpQ2FjQTNDVnlBa0F0MXBKRzJIQU4zaWstVkw3LXo4NW9MMGI0S3poWlY0cWNwY0c3OXN4YlEzb9IBrgJBVV95cUxOUTc5TVVYUzZWdHpZWXFXQUFVRnVEZUo3d2NoOXZHSjFWU3BCNGlTeWFuTGhrd3dmYUZVb3lJeVhWdzJ4S0RTUFJGd1c0R2VQbjB2Q0hHd2FEMVBOYUJlRDJkYnVvN2N1OXJMV2FMSmNSWVk2Vk45WjhSVXRzYlBlVkpGUVlxN3MybElfNF9nVm1saDR3cDJXeDllcVIyeEs2SVR6c2FabE5kLXJwVF9PN0lKOV84WFc0UE1sc2d5eGpqRDJrcHRhVTh0bzEzeTdVVFprdjlZellOcFBEY1I2OFVNc0ptUWtVQUE2OC1QdDFjU2llbFhTTl9EYnZUcWhSelBMb19YbWREZHJOaUZQckw4ZE94WThzeHN3NFdwTGxoMWU3VmhTVUFNMzU5QQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOS3dwQUdjZkJfeTJ6SzMxX3BrNEhLRWlTRFVvbWtYaV8zUHUzaXoxMXNEajZjVXNWSnAxeWJZMXIwQUN4QVRvbTI4c0R4YlktUGljMmJLYXg3SjkyaHBuYlZkRTNKeUxCNmxJb3B3QUFsY2N5emQ2eFZ3YzdGTDJSdmh1dWxCZFBFcTU1cXFpZ0VLeFZLQmZCaEJJTUgzTWhtaHFuMllFUHYxMzE5amNIeHpKa1FXZENRNjY2NjB6YVVRbWNqSXpyNjRjTEc1NlJHV2Q0SjNYeE1rd2NPdGhrMU45Si1jd0hZakpEckpBcEZpQ2FjQTNDVnlBa0F0MXBKRzJIQU4zaWstVkw3LXo4NW9MMGI0S3poWlY0cWNwY0c3OXN4YlEzb9IBrgJBVV95cUxOUTc5TVVYUzZWdHpZWXFXQUFVRnVEZUo3d2NoOXZHSjFWU3BCNGlTeWFuTGhrd3dmYUZVb3lJeVhWdzJ4S0RTUFJGd1c0R2VQbjB2Q0hHd2FEMVBOYUJlRDJkYnVvN2N1OXJMV2FMSmNSWVk2Vk45WjhSVXRzYlBlVkpGUVlxN3MybElfNF9nVm1saDR3cDJXeDllcVIyeEs2SVR6c2FabE5kLXJwVF9PN0lKOV84WFc0UE1sc2d5eGpqRDJrcHRhVTh0bzEzeTdVVFprdjlZellOcFBEY1I2OFVNc0ptUWtVQUE2OC1QdDFjU2llbFhTTl9EYnZUcWhSelBMb19YbWREZHJOaUZQckw4ZE94WThzeHN3NFdwTGxoMWU3VmhTVUFNMzU5QQ?oc=5)
-
----
-
-### [Aggiornamento sulle notizie sanitarie del 9 dicembre: allerta sul rischio di cancro al fegato nelle persone affette da epatite B cronica.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSENuNnZ6RzNUdXBLQzFoZzJ2Uy1mVFNIWk1MYWdCc2FMc3EtbjE4eGJGLU1VaEk4T1BROXRhZ1lhSk5DczJWZlcwdjI3OVlzb0VfdzBlWnBOdWFtWEJKWnMyTFBFTDBoOHNxSjJzQ1NER2VhaElHSDJnSmhKWU5kTHh4SHFZYWFVdkctOGp0NS1LMUIzc1JsZ2pzQWowX0JYTndmSnlWU09RTWl0eVE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancro</span> <span class="news-indication-tag">epatite B</span> <span class="news-indication-tag">epatite B cronica</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSENuNnZ6RzNUdXBLQzFoZzJ2Uy1mVFNIWk1MYWdCc2FMc3EtbjE4eGJGLU1VaEk4T1BROXRhZ1lhSk5DczJWZlcwdjI3OVlzb0VfdzBlWnBOdWFtWEJKWnMyTFBFTDBoOHNxSjJzQ1NER2VhaElHSDJnSmhKWU5kTHh4SHFZYWFVdkctOGp0NS1LMUIzc1JsZ2pzQWowX0JYTndmSnlWU09RTWl0eVE?oc=5)
 
 ---
 

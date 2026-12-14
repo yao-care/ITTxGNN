@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Adrenalina. 3 indicazioni previste."
 permalink: /news/adrenalina/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Notizie su Adrenalina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Adrenalina?">
-<strong>Adrenalina</strong> conta attualmente <strong>17 notizie</strong> e 3 indicazioni previste.
+<strong>Adrenalina</strong> conta attualmente <strong>19 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Questa pagina combina le indicazioni previste dall’IA per Adrenalina con le ul
 <p><a href="{{ '/drugs/adrenalina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (17)
+## Notizie correlate (19)
 
 ### [Asma e BPCO, arrivano gli inalatori a basso impatto ambientale: fino al 90% di emissioni in meno - Qui Salute Magazine](https://news.google.com/rss/articles/CBMibkFVX3lxTE9za2FiU3ZQR2xsSXRocHpoSElGUWpibmpZdEVwS2ZfZFhVclAzdXJhZmFRTWhVdmN3RHl6SjJNMFFFdjlieWpTancyM0E4VFAwYmZkUEdnOFRrNEFTOFBQNGFfRlZfMUNFUU5ILU53?oc=5)
 
@@ -44,6 +44,26 @@ Questa pagina combina le indicazioni previste dall’IA per Adrenalina con le ul
 <span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
 
 Fonte: [Qui Salute Magazine](https://news.google.com/rss/articles/CBMibkFVX3lxTE9za2FiU3ZQR2xsSXRocHpoSElGUWpibmpZdEVwS2ZfZFhVclAzdXJhZmFRTWhVdmN3RHl6SjJNMFFFdjlieWpTancyM0E4VFAwYmZkUEdnOFRrNEFTOFBQNGFfRlZfMUNFUU5ILU53?oc=5)
+
+---
+
+### [Quattordicenne morta dopo aver mangiato una pizza, gli allergologi: "Portare sempre con se l'adrenalina"](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY1pIZHBUekMwbnYtWkVSS05wMmExd0lCVFFzbmNNNTZYQ0ZFOTFZNENBMUR2QTdEQmhCZjBkUll3VTd3TzQzOUhMVllrV3dhZHlqdWJiRFJmUUxCaDZZWG5IcktBellydlFqaWtPWExMa05HVHdVNVVjOHdMMkVLS0NhankwVnZkUGtVbnBrbk45Qm0tMjJnYW5pcXZnNG95WEJDdWdmbkFaSThsaDBEUnNGX2hPbDdRM3AxaDVWZURXdS1IWlhaV19DOVFfSWctU1dQSEs4TQ?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Adrenalina</span>
+
+<span class="news-basis">Collegamento: “adrenalina” → la notizia menziona questo farmaco</span>
+
+Fonte: [Borderline24.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY1pIZHBUekMwbnYtWkVSS05wMmExd0lCVFFzbmNNNTZYQ0ZFOTFZNENBMUR2QTdEQmhCZjBkUll3VTd3TzQzOUhMVllrV3dhZHlqdWJiRFJmUUxCaDZZWG5IcktBellydlFqaWtPWExMa05HVHdVNVVjOHdMMkVLS0NhankwVnZkUGtVbnBrbk45Qm0tMjJnYW5pcXZnNG95WEJDdWdmbkFaSThsaDBEUnNGX2hPbDdRM3AxaDVWZURXdS1IWlhaV19DOVFfSWctU1dQSEs4TQ?oc=5)
+
+---
+
+### [Anafilassi e autoiniettore di adrenalina, cosa deve sapere il paziente al momento della dispensazione](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcUlXa09yRWxFVDY5c0FoMEhubEl3dDNaSld0dFR0UEUyYnRvMGgtcTRVYXRjRjJ2WVV1OENwNXJVWnJlVEEtMVVVdFBFRGttaVdpQkYybFFyMlJTNjN5Z2tVQ0JsaVZSclNucEpXVkoxTk5Bbm1WOGlmTHF3bWRhanJpYWdqbFkyc2pKZEVqVkQtZXdPX1RJaFpPcVNrdmJSSFNXWE03SjhMNTZMOUJuQUhfTG1aTl9sS0NQd19jVDhLMjlJMEhjWTZ3bEdBYURncW9GZTVxZnNqMjhnTmpvaVhpeGNFdGVpRlh3dlV3ZjlWOUNTSlRJWXZPbw?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Adrenalina</span> <span class="news-indication-tag">anafilassi</span>
+
+<span class="news-basis">Collegamento: “adrenalina” → la notizia menziona questo farmaco</span>
+
+Fonte: [Farmacista33](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcUlXa09yRWxFVDY5c0FoMEhubEl3dDNaSld0dFR0UEUyYnRvMGgtcTRVYXRjRjJ2WVV1OENwNXJVWnJlVEEtMVVVdFBFRGttaVdpQkYybFFyMlJTNjN5Z2tVQ0JsaVZSclNucEpXVkoxTk5Bbm1WOGlmTHF3bWRhanJpYWdqbFkyc2pKZEVqVkQtZXdPX1RJaFpPcVNrdmJSSFNXWE03SjhMNTZMOUJuQUhfTG1aTl9sS0NQd19jVDhLMjlJMEhjWTZ3bEdBYURncW9GZTVxZnNqMjhnTmpvaVhpeGNFdGVpRlh3dlV3ZjlWOUNTSlRJWXZPbw?oc=5)
 
 ---
 
