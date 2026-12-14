@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 4
 monitor_inn: "Atorvastatin"
 predicted_indications: ["HIV infectious disease", "brain stem infarction", "cholesterol-ester transfer protein deficiency", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Atorvastatin: nuova indicazione prevista, Infezione da HIV (HIV infectious disease) (livello di evidenza L2). In Italia, confezioni AIFA: almeno 20"
 ---
 
@@ -52,7 +52,7 @@ con **13 studi clinici** e **20 pubblicazioni** raccolti nei dati compilati per 
 | Nuova indicazione prevista | Infezione da HIV (HIV infectious disease) |
 | Punteggio di predizione TxGNN | 0,9931 |
 | Livello di evidenza | L2 |
-| Stato di mercato in Italia | In commercio (autorizzazioni valide: almeno 17) |
+| Stato di mercato in Italia | In commercio (autorizzazioni valide: almeno 16) |
 | Numero di autorizzazioni | almeno 20 |
 | Decisione raccomandata | Proceed with Guardrails |
 
@@ -123,12 +123,12 @@ Poiché nessuno studio citato valuta un effetto sull'infezione da HIV come malat
 | 040678524 | ATORVASTATINA\*30 cpr rivestite 80 mg | SUN PHARMACEUTICAL IND.EU.B.V. | Autorizzata |
 | 041325046 | VASTAT\*30 cpr rivestite 20 mg | S.F. GROUP Srl | Autorizzata |
 | 042772020 | TAXAT\*30 cpr rivestite 20 mg | S.F. GROUP Srl | Autorizzata |
-| 045140011 | ATORVASTATINA DOCGEN\*30 cpr rivestite 10 mg | DOC GENERICI Srl | Autorizzata |
 | 041443437 | ATORVASTATINA\*30 cpr rivestite 20 mg | VIATRIS PHARMA Srl | Autorizzata |
 | 033006065 | TOTALIP\*30 cpr rivestite 40 mg | LABORATORI GUIDOTTI SpA | Autorizzata |
 | 041470028 | OMEGASTATIN\*30 cpr rivestite 10 mg | SO.SE.PHARM Srl | Autorizzata |
 | 039996032 | ATORVASTATINA\*30 cpr rivestite 10 mg | LABORATORI ALTER Srl | Non più autorizzata |
 | 045067055 | ATORVASTATINA\*30 cpr rivestite 60 mg | NISURA FARMACEUTICI Srl | Non più autorizzata |
+| 045140011 | ATORVASTATINA DOCGEN\*30 cpr rivestite 10 mg | DOC GENERICI Srl | Non più autorizzata |
 | 040090058 | ATORVASTATINA\*30 cpr rivestite 10 mg | TOWA PHARMACEUTICAL SpA | Non più autorizzata |
 
 Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrativo; confezioni autorizzate per prime.

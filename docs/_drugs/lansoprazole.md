@@ -5,7 +5,7 @@ parent: Solo previsione del modello (L5)
 nav_order: 257
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "lansoprazole"
 predicted_indications: ["duodenal obstruction"]
 description: "Lansoprazole: nuova indicazione prevista, Duodenal obstruction (livello di evidenza L5). In Italia, confezioni AIFA: almeno 20"
@@ -51,7 +51,7 @@ Il modello TxGNN prevede che possa essere efficace per il **reflusso duodeno-gas
 | Nuova indicazione prevista | Duodenal obstruction |
 | Punteggio di predizione TxGNN | 0.9968 |
 | Livello di evidenza | L5 (solo evidenza indiretta; nessuno studio specifico) |
-| Stato di mercato in Italia | In commercio (autorizzazioni valide: almeno 20) |
+| Stato di mercato in Italia | In commercio (autorizzazioni valide: almeno 19) |
 | Numero di autorizzazioni | almeno 20 |
 | Decisione raccomandata | Hold |
 
@@ -101,7 +101,6 @@ Il testo delle indicazioni approvate e la forma farmaceutica non sono riportati 
 | 042680052 | LANSOPRAZOLO\*14 cps gastrores 30 mg | AUROBINDO PHARMA ITALIA Srl | Autorizzata |
 | 037265042 | LANSOPRAZOLO\*28 cps gastrores 30 mg | ALMUS Srl | Autorizzata |
 | 043054079 | TANZOLAN\*28 cps gastrores 15 mg | S.F. GROUP Srl | Autorizzata |
-| 049796016 | LIMPIDEX\*14 cps 30 mg | BB FARMA Srl | Autorizzata |
 | 044145074 | LANSOPRAZOLO\*14 cpr orodispers 30 mg | EG SpA | Autorizzata |
 | 050951058 | LANSOPRAZOLO\*14 cps 30 mg | TECNIMEDE SOC.TECNICO-MED.S.A. | Autorizzata |
 | 037529029 | LANSOPRAZOLO\*28 cps gastrores 15 mg | SUN PHARMACEUTICAL IND.EU.B.V. | Autorizzata |
@@ -115,8 +114,10 @@ Il testo delle indicazioni approvate e la forma farmaceutica non sono riportati 
 | 044145086 | LANSOPRAZOLO\*28 cpr orodispers 30 mg | EG SpA | Autorizzata |
 | 036704070 | LANSOPRAZOLO\*14 cps gastrores 30 mg flacone | TOWA PHARMACEUTICAL SpA | Autorizzata |
 | 037187010 | LANSOPRAZOLO\*14 cps gastrores 15 mg | TECNIGEN Srl | Autorizzata |
+| 049796016 | LIMPIDEX\*14 cps 30 mg | BB FARMA Srl | Non più autorizzata |
 
 Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrativo; confezioni autorizzate per prime.
+«Non più autorizzata»: la confezione non figura più nell'elenco AIFA delle confezioni autorizzate.
 I dati contengono solo una parte delle autorizzazioni; l'elenco può essere incompleto.
 
 <!-- licenses:end -->
