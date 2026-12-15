@@ -1,7 +1,429 @@
 {
-  "generated": "2026-12-15T02:36:52.261425+00:00",
-  "count": 627,
+  "generated": "2026-12-15T14:27:20.271394+00:00",
+  "count": 629,
   "news": [
+    {
+      "id": "21da84962b08",
+      "title": "Sindrome da Chilomicronemia Familiare, il caso di Silvana: «Una volta, a un compleanno, mi è bastato un cucchiaino di cheesecake per finire in pancreatite acuta». Dalla diagnosi alle terapie, il peso della vita quotidiana di una malattia ultrarara - Vanity Fair Italia",
+      "published": "2026-12-15T05:30:00+00:00",
+      "sources": [
+        {
+          "name": "Vanity Fair Italia",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQVkM3eUYta29KWFV0bHllQzZVS1gwYWxsWHoyT0k2YXQ4ZmJuNG4xQXZpd2VDZEJaSTZtWWlSX01OZmNlamtNbzFlZWl6aU0tUW5GaHNFTXFVTklMUUVRVGlGc29HajdRb0dYMU9XYXdwbHdDVWh6MWpQMTV3Q1N2aHV6cHZBWDlKSmkzZHkxVHlrbGp5VzlPcnJRV3dEdDFJa0kzX00wVXc0ckRacXhRcEhwaEVxcmZlTW5vTDlrZGpMeENOSGpxanMwQ2JwQnc1V0pFcF95bl9rSDg0alRaTmlGREJhdThtbUUyam0xZzhiaHM0aHp1ZHdCam5pQ3ZQLVc4NldZQTdRcVN6dkRGVEJSeGxXYk5M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatite acuta",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7acf9b0d0628",
+      "title": "Pressione alta: cosa succede se si mangia meno sale per una settimana?",
+      "published": "2026-12-14T16:11:00+00:00",
+      "sources": [
+        {
+          "name": "My-personaltrainer",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnZzbkZzcDV4ZVV3VkNobG1tTENUSWxyWE1iYkZSbWlJZzN3dldCaTlyWE1CcVRWREFYNTZUbG5CMTJPeTJLdTdCRXRHcnE1RksweFliUEhleGRrUDV4ZmhJbGluNkJnWFI3cTRkanpSSHYzWUd0TmxmZHphZnhCWndGMWM3RmdCblFUNFBCQXdMYy1qa2I2U2lrR1owUlJIci11MzkyUmcwREwtMnJLNERKcjQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "pressione alta",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ac7c2f88a43d",
+      "title": "Sanremo, una donna di 75 anni dimessa dal Pronto soccorso scopre di avere una polmonite: il racconto del figlio",
+      "published": "2026-12-14T15:44:03+00:00",
+      "sources": [
+        {
+          "name": "Sanremonews",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOLXcyV21HTWc4OHpWM2pPalRsSDRsOGtaSkNhTEp0blMzZzFXOVlKVE1CaXp2UEYzbEsxNTJ0dWhNcXo4LUpKVldNczVlbHJpdWRROTlkRkRnZEVZby1KRHJwS2piNFNlT1E2T1RNRlpoNUNhZWVaUnp5SkNLbkg3R3JiSmYxdnljMkpoamtIQTE1VFk3UDZCOF9PXzlCTGlxOWRJX0JJV0p0QTJwb0VvX01qR1dkczBScFhrTEhmQS1jdXJlTjgtTUJjUnVmZEFKT0FKU25zdHQyVDZsMThPNU93VXhBZ2g0ZnJqOHpZNzg5ZzdTQXdteWhTanJhb2VIUXlJV01BWUtZbkxHMzJpcGhIVFFCWTR30gGLAkFVX3lxTE9MbTdlLUxpNVVELWlITGxSNC1uUHZkVk1KNElzRGRSWmVkZlJkaXo3Z0FEZWQ1QWQ2UDV3dEhTRXFodFRxWXR4VjNaMDVPZ2lIOHVvc1VmY1N3V0hUY2tUbkhoWndMMVY3czVlaGdGY1hMYzhxQTlOLW5QNS1pV3R2NEZjUk1EM1F6NnR6NFd0TUdWMG9JSk1VTkZMMDBIckpKMGJTVWJvTGhRY09HbmROOUxOTllmSzRiMnhWYV9UckdrT0ZTWF9jV1d6b1V4VGxrM2tfTXlDMVdTSGFvbnI5RzFEVDA5VzVaYXI5RjRBb0tzSVlnRXl4bHhCVUdfelpuaGtwQXZBdnk1MA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "polmonite",
+          "related_drugs": [
+            {
+              "slug": "cefprozil",
+              "name": "Cefprozil",
+              "url": "/drugs/cefprozil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ad189ba91614",
+      "title": "Pancreatite acuta causata da calcoli biliari; scoperta di una cisti ovarica aggiuntiva in una giovane ragazza.",
+      "published": "2026-12-14T10:11:04+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONG1DOEhNaml6V21ITU56R2N3NGhWd1BTaUlTcF9sOEJGOFRnQlV5NkVhbEQ3aGQ1ZU5KdTJ3Vk5Qb0RFSEFtaVRBY1QtV0Y2bHUtSEgweE84ME5fNFF0SlIwa0RyU3lCNWZuYTZ1YVIwODR2M0RWcUtfNmFrYmlSUXlfZUgxOEVaUllSTlhxOExaZXJGblJuUDVn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatite acuta",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4da09cc40e3c",
+      "title": "In un bambino con dolori addominali è stata riscontrata una serie di magneti che avevano perforato l'intestino tenue, causando peritonite.",
+      "published": "2026-12-14T07:19:36+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN3h1VUVMYVdxUy1Kc3hqcUhXeERGZVozdFhud2dRa1lLRFFmNUhqc0F4TjZIZnRwNi1LeDlQQmhBTW9oaDBaVUExNWVPOVlLVS12aFZyQkFMNWlxU0czY25wcEpiYUxQeXR1SFN6VndmOEFsX2UxaUpTMk9sSmFBMUFfYURwdEJFYlVzT19NaEtnQkRRVkJ2ZVBDMnU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peritonitis",
+          "keyword": "peritonite",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "paromomycin",
+              "name": "Paromomycin",
+              "url": "/drugs/paromomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ab6b479ca3a",
+      "title": "Dopo soli due giorni di febbre e tosse, la donna ha sviluppato una grave insufficienza cardiaca, con una prognosi infausta.",
+      "published": "2026-12-13T09:26:07+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSmxSX3Y4dWs5M2Nka2o4OER2R0Rqam9CUXhiOXF2UGdpV2YxNUlLVmxVRXYtUVoxcHNMOFYyYWlGU2dCUktaTDNHNEVlbHVueWdlVmtENFl6eDMydWNmb2k3RGR2MHlIekVUdUhqVFdKcDRQMlgzQ2FuR3FvbzZiUzN6SVZfSXpxRDVWWWd3UWdqeEloZDJV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "insufficienza cardiaca",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            },
+            {
+              "slug": "prulifloxacin",
+              "name": "Prulifloxacin",
+              "url": "/drugs/prulifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4d2225e5ac1",
+      "title": "Ho vinto una scommessa con il sindaco di Mosca ingurgitando 23 shot di vodka Poi sono finito a rotolarmi nudo nella neve facendo sesso con David Mi è costato una polmonite con tre mesi di ricovero | così Guillermo Mariotto - Zazoom Social News",
+      "published": "2026-12-11T12:02:40+00:00",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQSVZEMzVXUi1PbFo3QWV5RTNVLXdjZG5iSFk5cl9tOXhhTVBsTEIxWXVxTDhqN3RwdElYRUVsek9Ob0Ntd2Z4Yzc4aHJ1R0lMb25uQWlsNjF2SmpqTlZwbWhCb242Z1k4Yno3NkpoZDAwOEdPYk1vdVE2UGFZNmZyRVdzdk92VEF5NXpYSEZMcTMxQlBVODhrSUFTZnc4S19rQVo1T0pWaXhKSWR1emxiZV9CMlVJQWE0M2pkeVNjR2RTaHB2OFZQU25SN25mUGh4QnhSOWpMZjQ1N1c1c2x2amFOWmh3blZGdnY4Q1QtTmktUnFTeGluMlFUTFBNbzdfWjM1V0hUcHE3N3Z2ZVNma2dhTGw5STNwampkNkRmTTRQMlU5d3VlbmFBNUlaZzIwb0g3MmZScTZLWHlPRmJtQzF6RXUwa3k0bHB1aVFuZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "polmonite",
+          "related_drugs": [
+            {
+              "slug": "cefprozil",
+              "name": "Cefprozil",
+              "url": "/drugs/cefprozil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f692b905b015",
+      "title": "Con il diabete vacciniamoci: appuntamento il 13 novembre al Civile",
+      "published": "2026-12-11T00:58:37+00:00",
+      "sources": [
+        {
+          "name": "BsNews.it",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd0o2WVdvd2xYSUxpRVotY1l6TlE4QjM4Q1RBenhLWW16ckE1Ty1pamJCRmpjT01jVDNrTGViUE52T2xXYTB2Q1pYY0Z0SjdEb1YyczVlWVc0SnU5NjB3MUQwRlA0c1kzZGZHc09BNkczbGZ0U3VQVFdXMURXQnZQY1FRdF93R092UnBOMjhhRjVSVmQ2VHh2THZOd9IBogFBVV95cUxQLTJSN2NBZWtEMXNTZFpHejFETmJBeHFGNWxaUGhUaUVGZGQ4ckNOVmVTenJPVmgwTi1yTUxPRGNVSjVzNFkwSWEzaElvVTFnNzBZcWxmaVhoTVl2VXFCdTg0bzlQbHVhNWJ3VkJuYWJiUUlaVkpLQ3BCQ09kcV9BdmQ5dXc2eWhiZ0MxTVVYRmktcnlsRElBejRkaldqcGxpLXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b7d4b2c09c51",
+      "title": "Tumore del collo dell’utero, arriva un nuovo farmaco. Ma la vera sfida resta evitare la malattia",
+      "published": "2026-12-10T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVG1NdXZBdjJJLW01eEdWbEJXSUUwQWRTY2ZrQ01UcGZZeW45NFlJUDRGM01KMWVMb2J1UEtyNjlmTmlWVWtPYjBYbUNZOW5iMjBpTGpvc1BQM2t2SzdZdUR6YXBhUjd3a3NsTnA5UWJNVTgxQ2RZVndUcFRvaV9hcGxoYUZMd0NFc1lwTFF1emJPY25WZEVDWVRJbUtZWldiQUo2anEyVDAzVGVieHMwSE9rRHktcmhzUnlLVTdNTFg5YXRPOURpQ3VXM1lJQWd4RkpWeW15SHc1emZQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8c8bd0cc567",
+      "title": "Tumore al pancreas, Aifa approva l'erogazione del farmaco daraxonrasib - Regione Emilia",
+      "published": "2026-12-04T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Regione Emilia-Romagna",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYlZScnN5bE1fQm9iZXpkS3NncW9QX1I2elJLY1JUcVJ2Y01fc19qV3JmRzlKM3p4NzkySVZIeUJOWWh5NjZGdF93MmxwU3luVTFiSW1SdWhkVlhybWlXTWRSeFVfYmpTeDBIN1FibWtxYXFuQWJKZFZGcDF2ek5BN05ON1NuOUN0VUdEZ3dBcDdrV3FjU0ZiOEsxUXd1NWgxa2lSOUdlaFhlVWlDTEF6UUludGdlN1F4QzBmUHJueW1QdlBVZmtzQ3JRVlB4ZVg0QkdPZHRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d4e3b734466a",
+      "title": "Tumore al pancreas, l'Aifa dà il via libera al farmaco daraxonrasib a carico del Ssn - Sky TG24",
+      "published": "2026-12-03T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Sky TG24",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGFlVEVKdnczTDE3bWpydmxiV0hNYWlEMzVsamNneVN3Z3AtLUlPa1hYcXRXckdPVVhtaXNSSWtudnZnNWZDZTF2UnhtaktFU2NnVjN3WU5Ib25jR2JfUEJoZEd5V1pIejJuV3dmUDk2UXdiVGdYLU1YSURCOXpWUFhnOXBLVmk0cThXejVyaXZQZkVLRUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a26fe4b29a1b",
+      "title": "Tumore pancreas, ok Aifa al rimborso del daraxonrasib: come funziona - Sky TG24",
+      "published": "2026-12-03T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Sky TG24",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM05jbjUyRFI1Nk5ISDVKa1YzSzBXcTg1V1NkZ29Sa2ZGZW1fVmxRUEVSb2x4Mzc5X1BSX0FLSWRPX01BQjZYNV9BX0RZc0Vpc2ZxQzZqS1NEbjVCVUFjSFpFQzBtZll6Nlk0ODdhaXNYbkNpemVERHlMNWE4ekRZV2w1a1hzQURfZ3hhblRTME1YNlQwb0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c94749d2ca0",
+      "title": "Farmaci per diabete e obesità: dopo un anno migliora la qualità degli spermatozoi, cosa rivela lo studio",
+      "published": "2026-12-02T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "c46022aa9876",
       "title": "La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno",
@@ -98,25 +520,6 @@
       ]
     },
     {
-      "id": "7acf9b0d0628",
-      "title": "Pressione alta: cosa succede se si mangia meno sale per una settimana?",
-      "published": "2026-12-14T16:11:00+00:00",
-      "sources": [
-        {
-          "name": "My-personaltrainer",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnZzbkZzcDV4ZVV3VkNobG1tTENUSWxyWE1iYkZSbWlJZzN3dldCaTlyWE1CcVRWREFYNTZUbG5CMTJPeTJLdTdCRXRHcnE1RksweFliUEhleGRrUDV4ZmhJbGluNkJnWFI3cTRkanpSSHYzWUd0TmxmZHphZnhCWndGMWM3RmdCblFUNFBCQXdMYy1qa2I2U2lrR1owUlJIci11MzkyUmcwREwtMnJLNERKcjQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "pressione alta",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "4a5c3dcefa00",
       "title": "Sanremo, una donna di 75 anni dimessa dal Pronto soccorso scopre di avere una polmonite: il racconto del figlio",
       "published": "2026-12-14T15:44:03+00:00",
@@ -166,96 +569,6 @@
               "slug": "vancomycin",
               "name": "Vancomycin",
               "url": "/drugs/vancomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ad189ba91614",
-      "title": "Pancreatite acuta causata da calcoli biliari; scoperta di una cisti ovarica aggiuntiva in una giovane ragazza.",
-      "published": "2026-12-14T10:11:04+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONG1DOEhNaml6V21ITU56R2N3NGhWd1BTaUlTcF9sOEJGOFRnQlV5NkVhbEQ3aGQ1ZU5KdTJ3Vk5Qb0RFSEFtaVRBY1QtV0Y2bHUtSEgweE84ME5fNFF0SlIwa0RyU3lCNWZuYTZ1YVIwODR2M0RWcUtfNmFrYmlSUXlfZUgxOEVaUllSTlhxOExaZXJGblJuUDVn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pancreatitis",
-          "keyword": "pancreatite acuta",
-          "related_drugs": [
-            {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4da09cc40e3c",
-      "title": "In un bambino con dolori addominali è stata riscontrata una serie di magneti che avevano perforato l'intestino tenue, causando peritonite.",
-      "published": "2026-12-14T07:19:36+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN3h1VUVMYVdxUy1Kc3hqcUhXeERGZVozdFhud2dRa1lLRFFmNUhqc0F4TjZIZnRwNi1LeDlQQmhBTW9oaDBaVUExNWVPOVlLVS12aFZyQkFMNWlxU0czY25wcEpiYUxQeXR1SFN6VndmOEFsX2UxaUpTMk9sSmFBMUFfYURwdEJFYlVzT19NaEtnQkRRVkJ2ZVBDMnU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peritonitis",
-          "keyword": "peritonite",
-          "related_drugs": [
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            },
-            {
-              "slug": "paromomycin",
-              "name": "Paromomycin",
-              "url": "/drugs/paromomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0ab6b479ca3a",
-      "title": "Dopo soli due giorni di febbre e tosse, la donna ha sviluppato una grave insufficienza cardiaca, con una prognosi infausta.",
-      "published": "2026-12-13T09:26:07+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSmxSX3Y4dWs5M2Nka2o4OER2R0Rqam9CUXhiOXF2UGdpV2YxNUlLVmxVRXYtUVoxcHNMOFYyYWlGU2dCUktaTDNHNEVlbHVueWdlVmtENFl6eDMydWNmb2k3RGR2MHlIekVUdUhqVFdKcDRQMlgzQ2FuR3FvbzZiUzN6SVZfSXpxRDVWWWd3UWdqeEloZDJV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "insufficienza cardiaca",
-          "related_drugs": [
-            {
-              "slug": "doxofylline",
-              "name": "Doxofylline",
-              "url": "/drugs/doxofylline/"
-            },
-            {
-              "slug": "niclosamide",
-              "name": "Niclosamide",
-              "url": "/drugs/niclosamide/"
-            },
-            {
-              "slug": "prulifloxacin",
-              "name": "Prulifloxacin",
-              "url": "/drugs/prulifloxacin/"
             }
           ]
         }
@@ -432,31 +745,6 @@
       ]
     },
     {
-      "id": "c4d2225e5ac1",
-      "title": "Ho vinto una scommessa con il sindaco di Mosca ingurgitando 23 shot di vodka Poi sono finito a rotolarmi nudo nella neve facendo sesso con David Mi è costato una polmonite con tre mesi di ricovero | così Guillermo Mariotto - Zazoom Social News",
-      "published": "2026-12-11T12:02:40+00:00",
-      "sources": [
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQSVZEMzVXUi1PbFo3QWV5RTNVLXdjZG5iSFk5cl9tOXhhTVBsTEIxWXVxTDhqN3RwdElYRUVsek9Ob0Ntd2Z4Yzc4aHJ1R0lMb25uQWlsNjF2SmpqTlZwbWhCb242Z1k4Yno3NkpoZDAwOEdPYk1vdVE2UGFZNmZyRVdzdk92VEF5NXpYSEZMcTMxQlBVODhrSUFTZnc4S19rQVo1T0pWaXhKSWR1emxiZV9CMlVJQWE0M2pkeVNjR2RTaHB2OFZQU25SN25mUGh4QnhSOWpMZjQ1N1c1c2x2amFOWmh3blZGdnY4Q1QtTmktUnFTeGluMlFUTFBNbzdfWjM1V0hUcHE3N3Z2ZVNma2dhTGw5STNwampkNkRmTTRQMlU5d3VlbmFBNUlaZzIwb0g3MmZScTZLWHlPRmJtQzF6RXUwa3k0bHB1aVFuZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pneumonia",
-          "keyword": "polmonite",
-          "related_drugs": [
-            {
-              "slug": "cefprozil",
-              "name": "Cefprozil",
-              "url": "/drugs/cefprozil/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "8dfa34232cf7",
       "title": "Allarme salmonella nell'acqua a Vittoria: obbligo di bollitura prima di poterla bere. In corso gli accertamenti degli organismi sanitari - Corriere di Ragusa",
       "published": "2026-12-11T09:45:37+00:00",
@@ -533,25 +821,6 @@
               "url": "/drugs/vinorelbine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "f692b905b015",
-      "title": "Con il diabete vacciniamoci: appuntamento il 13 novembre al Civile",
-      "published": "2026-12-11T00:58:37+00:00",
-      "sources": [
-        {
-          "name": "BsNews.it",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd0o2WVdvd2xYSUxpRVotY1l6TlE4QjM4Q1RBenhLWW16ckE1Ty1pamJCRmpjT01jVDNrTGViUE52T2xXYTB2Q1pYY0Z0SjdEb1YyczVlWVc0SnU5NjB3MUQwRlA0c1kzZGZHc09BNkczbGZ0U3VQVFdXMURXQnZQY1FRdF93R092UnBOMjhhRjVSVmQ2VHh2THZOd9IBogFBVV95cUxQLTJSN2NBZWtEMXNTZFpHejFETmJBeHFGNWxaUGhUaUVGZGQ4ckNOVmVTenJPVmgwTi1yTUxPRGNVSjVzNFkwSWEzaElvVTFnNzBZcWxmaVhoTVl2VXFCdTg0bzlQbHVhNWJ3VkJuYWJiUUlaVkpLQ3BCQ09kcV9BdmQ5dXc2eWhiZ0MxTVVYRmktcnlsRElBejRkaldqcGxpLXc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
         }
       ]
     },
@@ -646,156 +915,6 @@
       ]
     },
     {
-      "id": "b7d4b2c09c51",
-      "title": "Tumore del collo dell’utero, arriva un nuovo farmaco. Ma la vera sfida resta evitare la malattia",
-      "published": "2026-12-10T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVG1NdXZBdjJJLW01eEdWbEJXSUUwQWRTY2ZrQ01UcGZZeW45NFlJUDRGM01KMWVMb2J1UEtyNjlmTmlWVWtPYjBYbUNZOW5iMjBpTGpvc1BQM2t2SzdZdUR6YXBhUjd3a3NsTnA5UWJNVTgxQ2RZVndUcFRvaV9hcGxoYUZMd0NFc1lwTFF1emJPY25WZEVDWVRJbUtZWldiQUo2anEyVDAzVGVieHMwSE9rRHktcmhzUnlLVTdNTFg5YXRPOURpQ3VXM1lJQWd4RkpWeW15SHc1emZQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b8c8bd0cc567",
-      "title": "Tumore al pancreas, Aifa approva l'erogazione del farmaco daraxonrasib - Regione Emilia",
-      "published": "2026-12-04T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Regione Emilia-Romagna",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYlZScnN5bE1fQm9iZXpkS3NncW9QX1I2elJLY1JUcVJ2Y01fc19qV3JmRzlKM3p4NzkySVZIeUJOWWh5NjZGdF93MmxwU3luVTFiSW1SdWhkVlhybWlXTWRSeFVfYmpTeDBIN1FibWtxYXFuQWJKZFZGcDF2ek5BN05ON1NuOUN0VUdEZ3dBcDdrV3FjU0ZiOEsxUXd1NWgxa2lSOUdlaFhlVWlDTEF6UUludGdlN1F4QzBmUHJueW1QdlBVZmtzQ3JRVlB4ZVg0QkdPZHRB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d4e3b734466a",
-      "title": "Tumore al pancreas, l'Aifa dà il via libera al farmaco daraxonrasib a carico del Ssn - Sky TG24",
-      "published": "2026-12-03T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Sky TG24",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGFlVEVKdnczTDE3bWpydmxiV0hNYWlEMzVsamNneVN3Z3AtLUlPa1hYcXRXckdPVVhtaXNSSWtudnZnNWZDZTF2UnhtaktFU2NnVjN3WU5Ib25jR2JfUEJoZEd5V1pIejJuV3dmUDk2UXdiVGdYLU1YSURCOXpWUFhnOXBLVmk0cThXejVyaXZQZkVLRUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "13965dd5d409",
       "title": "Daraxonrasib e tumore del pancreas: cosa sappiamo davvero - Scienza in rete",
       "published": "2026-12-03T08:00:00+00:00",
@@ -842,25 +961,6 @@
               "url": "/drugs/vinorelbine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "9c94749d2ca0",
-      "title": "Farmaci per diabete e obesità: dopo un anno migliora la qualità degli spermatozoi, cosa rivela lo studio",
-      "published": "2026-12-02T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
         }
       ]
     },
@@ -13214,56 +13314,6 @@
               "slug": "adrenalina",
               "name": "Adrenalina",
               "url": "/drugs/adrenalina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a26fe4b29a1b",
-      "title": "Tumore pancreas, ok Aifa al rimborso del daraxonrasib: come funziona - Sky TG24",
-      "published": "2026-12-03T16:56:10+00:00",
-      "sources": [
-        {
-          "name": "Sky TG24",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM05jbjUyRFI1Nk5ISDVKa1YzSzBXcTg1V1NkZ29Sa2ZGZW1fVmxRUEVSb2x4Mzc5X1BSX0FLSWRPX01BQjZYNV9BX0RZc0Vpc2ZxQzZqS1NEbjVCVUFjSFpFQzBtZll6Nlk0ODdhaXNYbkNpemVERHlMNWE4ekRZV2w1a1hzQURfZ3hhblRTME1YNlQwb0E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
