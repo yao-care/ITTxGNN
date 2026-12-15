@@ -103,6 +103,18 @@
       "count": 5
     }
   ],
+  "/drugs/amlodipina/": [
+    {
+      "url": "/news/amlodipina/",
+      "title": "Notizie su Amlodipina",
+      "count": 1
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "Notizie su emorragia cerebrale (intracerebral hemorrhage)",
+      "count": 1
+    }
+  ],
   "/drugs/ampicillin/": [
     {
       "url": "/news/ampicillin/",
@@ -459,7 +471,7 @@
     {
       "url": "/news/clozapina/",
       "title": "Notizie su Clozapina",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -470,6 +482,11 @@
       "url": "/news/tourette-syndrome/",
       "title": "Notizie su Tourette (tourette syndrome)",
       "count": 8
+    },
+    {
+      "url": "/news/bipolar-disorder/",
+      "title": "Notizie su disturbo bipolare (bipolar disorder)",
+      "count": 1
     }
   ],
   "/drugs/cortisone/": [
@@ -641,6 +658,18 @@
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Notizie su PLAN (pla2g6-associated neurodegeneration)",
       "count": 44
+    }
+  ],
+  "/drugs/entecavir/": [
+    {
+      "url": "/news/entecavir/",
+      "title": "Notizie su Entecavir",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-c-virus-infection/",
+      "title": "Notizie su epatite C (hepatitis c virus infection)",
+      "count": 1
     }
   ],
   "/drugs/ethambutol/": [
@@ -855,13 +884,13 @@
       "count": 19
     },
     {
-      "url": "/news/bronchitis/",
-      "title": "Notizie su Bronchite (bronchitis)",
+      "url": "/news/tourette-syndrome/",
+      "title": "Notizie su Tourette (tourette syndrome)",
       "count": 8
     },
     {
-      "url": "/news/tourette-syndrome/",
-      "title": "Notizie su Tourette (tourette syndrome)",
+      "url": "/news/bronchitis/",
+      "title": "Notizie su Bronchite (bronchitis)",
       "count": 8
     },
     {
@@ -1495,6 +1524,18 @@
       "count": 9
     }
   ],
+  "/drugs/ramipril/": [
+    {
+      "url": "/news/ramipril/",
+      "title": "Notizie su Ramipril",
+      "count": 1
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "Notizie su emorragia cerebrale (intracerebral hemorrhage)",
+      "count": 1
+    }
+  ],
   "/drugs/rasagiline/": [
     {
       "url": "/news/rasagiline/",
@@ -1817,6 +1858,18 @@
       "url": "/news/migraine-disorder/",
       "title": "Notizie su Emicrania (migraine disorder)",
       "count": 25
+    }
+  ],
+  "/drugs/telmisartan/": [
+    {
+      "url": "/news/telmisartan/",
+      "title": "Notizie su Telmisartan",
+      "count": 1
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "Notizie su emorragia cerebrale (intracerebral hemorrhage)",
+      "count": 1
     }
   ],
   "/drugs/tenoxicam/": [

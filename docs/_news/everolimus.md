@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Everolimus. 8 indicazioni previste."
 permalink: /news/everolimus/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Notizie su Everolimus
@@ -41,6 +41,16 @@ Questa pagina combina le indicazioni previste dall’IA per Everolimus con le ul
 </div>
 
 ## Notizie correlate (50)
+
+### [Osteosarcoma, se il tumore resiste alla chemioterapia: la nuova via per renderlo di nuovo vulnerabile](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWEE2NmFFdTZid3RlaktiMnNGYVd6M0dBcXhPTXM1dFZ4R2h4LUoxaWFXM0hQS0lmcEhYOWZvQ1dEZzI1akZQT25zWjFHX0g0Vm5rWHNkWU1qeVF6TnB3OWYxYW1kN2Nqci1rYWc2QjJBXy1BMVgyYTF5c1ZmZ2ZYZE41MTl6UmJzdDlFUExSZ2E5WUxkSkpoNUI3emtfcU5jSVRMQVR2TUVua3BIVW5pZGtFZF95TWFLRjh4THdCN05OOVcwSlREU1F0ak9OMzBOblh6ZnpDSUZHM28?oc=5)
+
+2026-12-15 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [My-personaltrainer](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWEE2NmFFdTZid3RlaktiMnNGYVd6M0dBcXhPTXM1dFZ4R2h4LUoxaWFXM0hQS0lmcEhYOWZvQ1dEZzI1akZQT25zWjFHX0g0Vm5rWHNkWU1qeVF6TnB3OWYxYW1kN2Nqci1rYWc2QjJBXy1BMVgyYTF5c1ZmZ2ZYZE41MTl6UmJzdDlFUExSZ2E5WUxkSkpoNUI3emtfcU5jSVRMQVR2TUVua3BIVW5pZGtFZF95TWFLRjh4THdCN05OOVcwSlREU1F0ak9OMzBOblh6ZnpDSUZHM28?oc=5)
+
+---
 
 ### [Burioni e i dati sul farmaco per il tumore al pancreas: "Dopo un anno, vivi il 53% dei pazienti"](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX1hpM2NfQ2s2ZTFRZ3didlhEeG1WSTd4U3VZRXNRbkNTdnVtZUhiaHp1VktScEpjZmQxN1pvLWVBYV9GN05FM0NrMTFIV2NmQUJXeFdfY3dZNXBuQnZVQW1DTC1VVFJEQW9DNWN3dFRzWXFOTDdvNU51YlFjZlVPakxmdTYwTHVqVV9ESzNqam9hRUZmX2FWME01M2xDYjJfdHFsODZJdENFTWhOOUZscFNTYjBOcE8xRFo0WVFYOE9XZDFWelJiV3BLTDItQlNPeVV3?oc=5)
 
@@ -529,16 +539,6 @@ Fonte: [Abitare A Roma](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbER
 <span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
 
 Fonte: [ANSA](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVGNEZ0lVejF4ZDNTR08tZFpyNkk0M0J5Sm5PUzczYU8tcnZOVHhwZGdLME93SEpZcDZVbmZCNTdyUkhCMVN6TzJwb2FISGJEeDNIR3ZLd3FGSnhpRWozY2Y2aEh0VC1xVkg5Z1dKM2R6ZHNlSTRYcTJlN21NMm5vc3RxOUpDQ240Sy12ODNaTG1aYTFTUUpjdW93Z0FrTWZDUFE2cS0zRVIzQTgtOGxyYWV6YS1nZXlNNk1BRExoT3RYaV92SktDOXlremIxQ2JKaWZmVExBZ2xGRzNSTmsxT0ROLU5IZnhNUVRfREpkT2_SAfYBQVVfeXFMTnhzRFdPblJxRnVTNDVuZUM2VHpGU3M5bFZQcGRDeW8yTkVJSEZTZFVPaHhITFRmMjZjWmNibnJ1cWwwZzNIeFlhYjNTOWVnT1dOczlRUXQ3WEhqSTVVdzY3b1VPNk1VS1VmUDRobzZBb3ZablQwWmlzdEVBc1hONWh0cHlNYjRkREF0Y1hLcFZFanQ3dzVleVNwX01jamVQN09IZFhURExyU1RWY19zYUh6eGVueElOaWpWQzhRSmhxN0dMaVlyazNWU3o5WndsUkZKVU11RXdydmVueUc1MkFlclNwMUQ5NENDZ0liQmlYSmhtZDN3?oc=5)
-
----
-
-### [Carcinoma del rinofaringe, due generi batterici legati alla risposta alle terapie](https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjhYV1R0YTE4S2pfamFWNWozRWZIN0t5YW9YNEZtS0VyVC1MVUFmazhGeDVCcGlmRWVSTmVyVDlTeDRsUEtoQ3lsVU5CbEJuQWt1Y2RoeGFlME1zWDdoSncxRUU1MEdEQ080WFFoaG9NN3BROGotbWNxa2xOMlBCNEd4eS1XcE1pd1ZPU2EtM3Zod1RFem5HTDBIbDBKNVBPMXg4ZmV3aDhobHo5ZWNFSHEwVQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Collegamento: “carcinoma” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Microbioma.it](https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjhYV1R0YTE4S2pfamFWNWozRWZIN0t5YW9YNEZtS0VyVC1MVUFmazhGeDVCcGlmRWVSTmVyVDlTeDRsUEtoQ3lsVU5CbEJuQWt1Y2RoeGFlME1zWDdoSncxRUU1MEdEQ080WFFoaG9NN3BROGotbWNxa2xOMlBCNEd4eS1XcE1pd1ZPU2EtM3Zod1RFem5HTDBIbDBKNVBPMXg4ZmV3aDhobHo5ZWNFSHEwVQ?oc=5)
 
 ---
 

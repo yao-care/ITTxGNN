@@ -1,27 +1,77 @@
 {
-  "generated": "2026-12-15T14:27:20.271394+00:00",
-  "count": 629,
+  "generated": "2026-12-15T22:06:30.869602+00:00",
+  "count": 633,
   "news": [
     {
-      "id": "21da84962b08",
-      "title": "Sindrome da Chilomicronemia Familiare, il caso di Silvana: «Una volta, a un compleanno, mi è bastato un cucchiaino di cheesecake per finire in pancreatite acuta». Dalla diagnosi alle terapie, il peso della vita quotidiana di una malattia ultrarara - Vanity Fair Italia",
-      "published": "2026-12-15T05:30:00+00:00",
+      "id": "6ed3a6479a59",
+      "title": "Osteosarcoma, se il tumore resiste alla chemioterapia: la nuova via per renderlo di nuovo vulnerabile",
+      "published": "2026-12-15T14:58:00+00:00",
       "sources": [
         {
-          "name": "Vanity Fair Italia",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQVkM3eUYta29KWFV0bHllQzZVS1gwYWxsWHoyT0k2YXQ4ZmJuNG4xQXZpd2VDZEJaSTZtWWlSX01OZmNlamtNbzFlZWl6aU0tUW5GaHNFTXFVTklMUUVRVGlGc29HajdRb0dYMU9XYXdwbHdDVWh6MWpQMTV3Q1N2aHV6cHZBWDlKSmkzZHkxVHlrbGp5VzlPcnJRV3dEdDFJa0kzX00wVXc0ckRacXhRcEhwaEVxcmZlTW5vTDlrZGpMeENOSGpxanMwQ2JwQnc1V0pFcF95bl9rSDg0alRaTmlGREJhdThtbUUyam0xZzhiaHM0aHp1ZHdCam5pQ3ZQLVc4NldZQTdRcVN6dkRGVEJSeGxXYk5M?oc=5"
+          "name": "My-personaltrainer",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWEE2NmFFdTZid3RlaktiMnNGYVd6M0dBcXhPTXM1dFZ4R2h4LUoxaWFXM0hQS0lmcEhYOWZvQ1dEZzI1akZQT25zWjFHX0g0Vm5rWHNkWU1qeVF6TnB3OWYxYW1kN2Nqci1rYWc2QjJBXy1BMVgyYTF5c1ZmZ2ZYZE41MTl6UmJzdDlFUExSZ2E5WUxkSkpoNUI3emtfcU5jSVRMQVR2TUVua3BIVW5pZGtFZF95TWFLRjh4THdCN05OOVcwSlREU1F0ak9OMzBOblh6ZnpDSUZHM28?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "pancreatitis",
-          "keyword": "pancreatite acuta",
+          "name": "cancer",
+          "keyword": "tumore",
           "related_drugs": [
             {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "863c951d72e9",
+      "title": "Screening gratuiti sabato ad Avellino: mammografia, colon-retto ed epatite C",
+      "published": "2026-12-14T16:52:00+00:00",
+      "sources": [
+        {
+          "name": "AvellinoToday",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1pPN0tsbWhmV2UtX1M5TzRvVU04WVFwLWpFQXVDNm5tUzhUTkRITTVRLUlZd3pmdHBjUkVoMzFHekR2cUVSQkgyTHhYcXhqUmZyS0o5WUk0aHhNSS1mQ3huc1FyN1hJVXYwX0Z1Y0xLQ1Qyd2dCWnZYRHpqdXY3V1lPcm5OZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "epatite C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
             }
           ]
         }
@@ -47,161 +97,136 @@
       ]
     },
     {
-      "id": "ac7c2f88a43d",
-      "title": "Sanremo, una donna di 75 anni dimessa dal Pronto soccorso scopre di avere una polmonite: il racconto del figlio",
-      "published": "2026-12-14T15:44:03+00:00",
+      "id": "8bdbbe895741",
+      "title": "Non risponde al telefono e sfondano la porta di casa: 53 enne di AVERSA colpita da emorragia cerebrale",
+      "published": "2026-12-14T08:52:00+00:00",
       "sources": [
         {
-          "name": "Sanremonews",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOLXcyV21HTWc4OHpWM2pPalRsSDRsOGtaSkNhTEp0blMzZzFXOVlKVE1CaXp2UEYzbEsxNTJ0dWhNcXo4LUpKVldNczVlbHJpdWRROTlkRkRnZEVZby1KRHJwS2piNFNlT1E2T1RNRlpoNUNhZWVaUnp5SkNLbkg3R3JiSmYxdnljMkpoamtIQTE1VFk3UDZCOF9PXzlCTGlxOWRJX0JJV0p0QTJwb0VvX01qR1dkczBScFhrTEhmQS1jdXJlTjgtTUJjUnVmZEFKT0FKU25zdHQyVDZsMThPNU93VXhBZ2g0ZnJqOHpZNzg5ZzdTQXdteWhTanJhb2VIUXlJV01BWUtZbkxHMzJpcGhIVFFCWTR30gGLAkFVX3lxTE9MbTdlLUxpNVVELWlITGxSNC1uUHZkVk1KNElzRGRSWmVkZlJkaXo3Z0FEZWQ1QWQ2UDV3dEhTRXFodFRxWXR4VjNaMDVPZ2lIOHVvc1VmY1N3V0hUY2tUbkhoWndMMVY3czVlaGdGY1hMYzhxQTlOLW5QNS1pV3R2NEZjUk1EM1F6NnR6NFd0TUdWMG9JSk1VTkZMMDBIckpKMGJTVWJvTGhRY09HbmROOUxOTllmSzRiMnhWYV9UckdrT0ZTWF9jV1d6b1V4VGxrM2tfTXlDMVdTSGFvbnI5RzFEVDA5VzVaYXI5RjRBb0tzSVlnRXl4bHhCVUdfelpuaGtwQXZBdnk1MA?oc=5"
+          "name": "CasertaCE",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcXV2Z05Fel9QQklVYi1hdWd6aHlMWUpZSUs4eF8yb1Nuc3BTZW1TYXRVdTd1Q3R2bDFLZFVLSGNmeUlwSWRNR3kwZXc4TVlKbUhwRUpyX2ZpRzQtQ1NnUndXcUtUS19CYXZNOVJ6Yk5wbUxMRE9MbmtTaUtFRzktYXdIYW9MaURJbHpBR3lEY0xJMlRKN0RoNThWMGc2RkpPUXFWTXpQejBIZkNHZ0dNQjNibG9xU3NPajBNN1JFNndwdw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "pneumonia",
-          "keyword": "polmonite",
+          "name": "intracerebral hemorrhage",
+          "keyword": "emorragia cerebrale",
           "related_drugs": [
             {
-              "slug": "cefprozil",
-              "name": "Cefprozil",
-              "url": "/drugs/cefprozil/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ad189ba91614",
-      "title": "Pancreatite acuta causata da calcoli biliari; scoperta di una cisti ovarica aggiuntiva in una giovane ragazza.",
-      "published": "2026-12-14T10:11:04+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONG1DOEhNaml6V21ITU56R2N3NGhWd1BTaUlTcF9sOEJGOFRnQlV5NkVhbEQ3aGQ1ZU5KdTJ3Vk5Qb0RFSEFtaVRBY1QtV0Y2bHUtSEgweE84ME5fNFF0SlIwa0RyU3lCNWZuYTZ1YVIwODR2M0RWcUtfNmFrYmlSUXlfZUgxOEVaUllSTlhxOExaZXJGblJuUDVn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pancreatitis",
-          "keyword": "pancreatite acuta",
-          "related_drugs": [
-            {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4da09cc40e3c",
-      "title": "In un bambino con dolori addominali è stata riscontrata una serie di magneti che avevano perforato l'intestino tenue, causando peritonite.",
-      "published": "2026-12-14T07:19:36+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN3h1VUVMYVdxUy1Kc3hqcUhXeERGZVozdFhud2dRa1lLRFFmNUhqc0F4TjZIZnRwNi1LeDlQQmhBTW9oaDBaVUExNWVPOVlLVS12aFZyQkFMNWlxU0czY25wcEpiYUxQeXR1SFN6VndmOEFsX2UxaUpTMk9sSmFBMUFfYURwdEJFYlVzT19NaEtnQkRRVkJ2ZVBDMnU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peritonitis",
-          "keyword": "peritonite",
-          "related_drugs": [
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
             },
             {
-              "slug": "paromomycin",
-              "name": "Paromomycin",
-              "url": "/drugs/paromomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0ab6b479ca3a",
-      "title": "Dopo soli due giorni di febbre e tosse, la donna ha sviluppato una grave insufficienza cardiaca, con una prognosi infausta.",
-      "published": "2026-12-13T09:26:07+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSmxSX3Y4dWs5M2Nka2o4OER2R0Rqam9CUXhiOXF2UGdpV2YxNUlLVmxVRXYtUVoxcHNMOFYyYWlGU2dCUktaTDNHNEVlbHVueWdlVmtENFl6eDMydWNmb2k3RGR2MHlIekVUdUhqVFdKcDRQMlgzQ2FuR3FvbzZiUzN6SVZfSXpxRDVWWWd3UWdqeEloZDJV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "insufficienza cardiaca",
-          "related_drugs": [
-            {
-              "slug": "doxofylline",
-              "name": "Doxofylline",
-              "url": "/drugs/doxofylline/"
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
             },
             {
-              "slug": "niclosamide",
-              "name": "Niclosamide",
-              "url": "/drugs/niclosamide/"
-            },
-            {
-              "slug": "prulifloxacin",
-              "name": "Prulifloxacin",
-              "url": "/drugs/prulifloxacin/"
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
             }
           ]
         }
       ]
     },
     {
-      "id": "c4d2225e5ac1",
-      "title": "Ho vinto una scommessa con il sindaco di Mosca ingurgitando 23 shot di vodka Poi sono finito a rotolarmi nudo nella neve facendo sesso con David Mi è costato una polmonite con tre mesi di ricovero | così Guillermo Mariotto - Zazoom Social News",
-      "published": "2026-12-11T12:02:40+00:00",
+      "id": "2bdaf33bd579",
+      "title": "Disturbo bipolare, l’IA prevede la risposta al litio: ecco come la ricerca italiana rivoluziona le cure",
+      "published": "2026-12-13T13:00:00+00:00",
       "sources": [
         {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQSVZEMzVXUi1PbFo3QWV5RTNVLXdjZG5iSFk5cl9tOXhhTVBsTEIxWXVxTDhqN3RwdElYRUVsek9Ob0Ntd2Z4Yzc4aHJ1R0lMb25uQWlsNjF2SmpqTlZwbWhCb242Z1k4Yno3NkpoZDAwOEdPYk1vdVE2UGFZNmZyRVdzdk92VEF5NXpYSEZMcTMxQlBVODhrSUFTZnc4S19rQVo1T0pWaXhKSWR1emxiZV9CMlVJQWE0M2pkeVNjR2RTaHB2OFZQU25SN25mUGh4QnhSOWpMZjQ1N1c1c2x2amFOWmh3blZGdnY4Q1QtTmktUnFTeGluMlFUTFBNbzdfWjM1V0hUcHE3N3Z2ZVNma2dhTGw5STNwampkNkRmTTRQMlU5d3VlbmFBNUlaZzIwb0g3MmZScTZLWHlPRmJtQzF6RXUwa3k0bHB1aVFuZw?oc=5"
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOU5Sa1BOODJqbE03eVFwVGN2VHRTQTg4Wm9fQ2c1bGVWX0JnS1JreHltR0JwZkFEVDVqOHJJWlJDNjU4b2VZbmF2SmFnN202LXF4RWNCQjQ2WXRiNWJBV2VSV0lQSEExRUNyeS1HOTJRMEJmLV94OWt1ek5DQnhVVlZYWGNlcGtKT2M1QUdCcWlUcU8zbm9xcEoydkl1VDlFZDJQUVo0UllPWFZwWHB5d3FfWGZRZ2tXajMwVzV1SjVzT0RxaTdPNGVxVlFfblh5Qlh2R01RVmVqSWkwMkdpY3c5bmxYQQ?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "pneumonia",
-          "keyword": "polmonite",
+          "name": "bipolar disorder",
+          "keyword": "disturbo bipolare",
           "related_drugs": [
             {
-              "slug": "cefprozil",
-              "name": "Cefprozil",
-              "url": "/drugs/cefprozil/"
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
             }
           ]
         }
       ]
     },
     {
-      "id": "f692b905b015",
-      "title": "Con il diabete vacciniamoci: appuntamento il 13 novembre al Civile",
-      "published": "2026-12-11T00:58:37+00:00",
+      "id": "7decdd2cee41",
+      "title": "Depressione maggiore, bretisilocin di Abbvie verso la fase III - Corriere Nazionale",
+      "published": "2026-12-12T05:05:15+00:00",
       "sources": [
         {
-          "name": "BsNews.it",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd0o2WVdvd2xYSUxpRVotY1l6TlE4QjM4Q1RBenhLWW16ckE1Ty1pamJCRmpjT01jVDNrTGViUE52T2xXYTB2Q1pYY0Z0SjdEb1YyczVlWVc0SnU5NjB3MUQwRlA0c1kzZGZHc09BNkczbGZ0U3VQVFdXMURXQnZQY1FRdF93R092UnBOMjhhRjVSVmQ2VHh2THZOd9IBogFBVV95cUxQLTJSN2NBZWtEMXNTZFpHejFETmJBeHFGNWxaUGhUaUVGZGQ4ckNOVmVTenJPVmgwTi1yTUxPRGNVSjVzNFkwSWEzaElvVTFnNzBZcWxmaVhoTVl2VXFCdTg0bzlQbHVhNWJ3VkJuYWJiUUlaVkpLQ3BCQ09kcV9BdmQ5dXc2eWhiZ0MxTVVYRmktcnlsRElBejRkaldqcGxpLXc?oc=5"
+          "name": "Corriere Nazionale",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWG5oZ2ozYjEtbXNLN2FzMG8wc2Z5VnlHcnoyazZjS2VhaDQ1b2dBb2RaN1E3SklKRnoyaFkxUDB2Z3BYb1hqcmxRQ3F4VGVWaXJFc2M4WEk0LWpTdjM5ajBxbVZ3TmFCYW83WDJGSWwtQmdkWEtyNzdoc3VzVFdZcmFqZXZwR3Jma1F4QjBraFg1azY1QnUtWDY1NE10U1BuYWtjUDB3aUJFdw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
+          "name": "depression",
+          "keyword": "depressione",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "289fff30266a",
+      "title": "HBsAg positivo dopo il vaccino contro l'epatite B: quando ripetere il test? - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-11T17:35:03+00:00",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNlFJZm1RMTNkMUtFa05OVGhfQnc2OWVXMW10N3N5Z1RWZkdMU2VHYXU2UHlocnZYa25pbnRmNmFJS2V1T3BoX0Z3MVQ5M2NURE9lZ2tPaHdrM2RMUUhKaWd6MVFQVG1nbFJjcXZHeDN5MFZsV2NJdEJKdmVuNXFoRGNNS0diV09PSnZudWlCWk9USG9FQVh5WHp3ejNGN2M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "epatite B",
+          "related_drugs": [
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
         }
       ]
     },
@@ -250,6 +275,76 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20975894a37c",
+      "title": "Robert Aramayo, protagonista di 'I Swear': \"La sindrome di Tourette non significa soltanto dire parolacce. Dobbiamo imparare a capire chi è diverso da noi\"",
+      "published": "2026-12-09T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Today",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUxCSFMzNUY1SWhlS2wwWTBvVDNtZWZNUHpneGsxaXRQQjE3MHM2ay1ZaU84Q3gzV1JpLXlNaWEzQTJIeFJUcTc1Rmx2WGxSM2hULU5wOTJzV3RqNzFrRzdsOV9MajFzTVdOQ2dCWU94dDA2YkFDVmNsSHFpSUpqSUtWYUZCb2dBVmtMNGpSZllEbzI0ZmfSAZYBQVVfeXFMTkk2U2FSY20tUTV5ZzdlT01hTktPbVVQSkFTSE1sTGpPRWFlUlVua3BOQS0ydzFoeGhtelBYVWxnTTB3X0dOTUM1Mko5TlF1QjJReGJQM2JXdmVCNzc5dF9EQl90Mk13TElHaTZWUHVfRzYxNmtzTVZGekhrMkhLQ1Q0ZjUyVjExV0VLbDBycFJ5aDN5cW9n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
             }
           ]
         }
@@ -413,6 +508,190 @@
         {
           "name": "Mondosanità",
           "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "21da84962b08",
+      "title": "Sindrome da Chilomicronemia Familiare, il caso di Silvana: «Una volta, a un compleanno, mi è bastato un cucchiaino di cheesecake per finire in pancreatite acuta». Dalla diagnosi alle terapie, il peso della vita quotidiana di una malattia ultrarara - Vanity Fair Italia",
+      "published": "2026-12-15T05:30:00+00:00",
+      "sources": [
+        {
+          "name": "Vanity Fair Italia",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQVkM3eUYta29KWFV0bHllQzZVS1gwYWxsWHoyT0k2YXQ4ZmJuNG4xQXZpd2VDZEJaSTZtWWlSX01OZmNlamtNbzFlZWl6aU0tUW5GaHNFTXFVTklMUUVRVGlGc29HajdRb0dYMU9XYXdwbHdDVWh6MWpQMTV3Q1N2aHV6cHZBWDlKSmkzZHkxVHlrbGp5VzlPcnJRV3dEdDFJa0kzX00wVXc0ckRacXhRcEhwaEVxcmZlTW5vTDlrZGpMeENOSGpxanMwQ2JwQnc1V0pFcF95bl9rSDg0alRaTmlGREJhdThtbUUyam0xZzhiaHM0aHp1ZHdCam5pQ3ZQLVc4NldZQTdRcVN6dkRGVEJSeGxXYk5M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatite acuta",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac7c2f88a43d",
+      "title": "Sanremo, una donna di 75 anni dimessa dal Pronto soccorso scopre di avere una polmonite: il racconto del figlio",
+      "published": "2026-12-14T15:44:03+00:00",
+      "sources": [
+        {
+          "name": "Sanremonews",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOLXcyV21HTWc4OHpWM2pPalRsSDRsOGtaSkNhTEp0blMzZzFXOVlKVE1CaXp2UEYzbEsxNTJ0dWhNcXo4LUpKVldNczVlbHJpdWRROTlkRkRnZEVZby1KRHJwS2piNFNlT1E2T1RNRlpoNUNhZWVaUnp5SkNLbkg3R3JiSmYxdnljMkpoamtIQTE1VFk3UDZCOF9PXzlCTGlxOWRJX0JJV0p0QTJwb0VvX01qR1dkczBScFhrTEhmQS1jdXJlTjgtTUJjUnVmZEFKT0FKU25zdHQyVDZsMThPNU93VXhBZ2g0ZnJqOHpZNzg5ZzdTQXdteWhTanJhb2VIUXlJV01BWUtZbkxHMzJpcGhIVFFCWTR30gGLAkFVX3lxTE9MbTdlLUxpNVVELWlITGxSNC1uUHZkVk1KNElzRGRSWmVkZlJkaXo3Z0FEZWQ1QWQ2UDV3dEhTRXFodFRxWXR4VjNaMDVPZ2lIOHVvc1VmY1N3V0hUY2tUbkhoWndMMVY3czVlaGdGY1hMYzhxQTlOLW5QNS1pV3R2NEZjUk1EM1F6NnR6NFd0TUdWMG9JSk1VTkZMMDBIckpKMGJTVWJvTGhRY09HbmROOUxOTllmSzRiMnhWYV9UckdrT0ZTWF9jV1d6b1V4VGxrM2tfTXlDMVdTSGFvbnI5RzFEVDA5VzVaYXI5RjRBb0tzSVlnRXl4bHhCVUdfelpuaGtwQXZBdnk1MA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "polmonite",
+          "related_drugs": [
+            {
+              "slug": "cefprozil",
+              "name": "Cefprozil",
+              "url": "/drugs/cefprozil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ad189ba91614",
+      "title": "Pancreatite acuta causata da calcoli biliari; scoperta di una cisti ovarica aggiuntiva in una giovane ragazza.",
+      "published": "2026-12-14T10:11:04+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONG1DOEhNaml6V21ITU56R2N3NGhWd1BTaUlTcF9sOEJGOFRnQlV5NkVhbEQ3aGQ1ZU5KdTJ3Vk5Qb0RFSEFtaVRBY1QtV0Y2bHUtSEgweE84ME5fNFF0SlIwa0RyU3lCNWZuYTZ1YVIwODR2M0RWcUtfNmFrYmlSUXlfZUgxOEVaUllSTlhxOExaZXJGblJuUDVn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatite acuta",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4da09cc40e3c",
+      "title": "In un bambino con dolori addominali è stata riscontrata una serie di magneti che avevano perforato l'intestino tenue, causando peritonite.",
+      "published": "2026-12-14T07:19:36+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN3h1VUVMYVdxUy1Kc3hqcUhXeERGZVozdFhud2dRa1lLRFFmNUhqc0F4TjZIZnRwNi1LeDlQQmhBTW9oaDBaVUExNWVPOVlLVS12aFZyQkFMNWlxU0czY25wcEpiYUxQeXR1SFN6VndmOEFsX2UxaUpTMk9sSmFBMUFfYURwdEJFYlVzT19NaEtnQkRRVkJ2ZVBDMnU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peritonitis",
+          "keyword": "peritonite",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "paromomycin",
+              "name": "Paromomycin",
+              "url": "/drugs/paromomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ab6b479ca3a",
+      "title": "Dopo soli due giorni di febbre e tosse, la donna ha sviluppato una grave insufficienza cardiaca, con una prognosi infausta.",
+      "published": "2026-12-13T09:26:07+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSmxSX3Y4dWs5M2Nka2o4OER2R0Rqam9CUXhiOXF2UGdpV2YxNUlLVmxVRXYtUVoxcHNMOFYyYWlGU2dCUktaTDNHNEVlbHVueWdlVmtENFl6eDMydWNmb2k3RGR2MHlIekVUdUhqVFdKcDRQMlgzQ2FuR3FvbzZiUzN6SVZfSXpxRDVWWWd3UWdqeEloZDJV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "insufficienza cardiaca",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            },
+            {
+              "slug": "prulifloxacin",
+              "name": "Prulifloxacin",
+              "url": "/drugs/prulifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4d2225e5ac1",
+      "title": "Ho vinto una scommessa con il sindaco di Mosca ingurgitando 23 shot di vodka Poi sono finito a rotolarmi nudo nella neve facendo sesso con David Mi è costato una polmonite con tre mesi di ricovero | così Guillermo Mariotto - Zazoom Social News",
+      "published": "2026-12-11T12:02:40+00:00",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQSVZEMzVXUi1PbFo3QWV5RTNVLXdjZG5iSFk5cl9tOXhhTVBsTEIxWXVxTDhqN3RwdElYRUVsek9Ob0Ntd2Z4Yzc4aHJ1R0lMb25uQWlsNjF2SmpqTlZwbWhCb242Z1k4Yno3NkpoZDAwOEdPYk1vdVE2UGFZNmZyRVdzdk92VEF5NXpYSEZMcTMxQlBVODhrSUFTZnc4S19rQVo1T0pWaXhKSWR1emxiZV9CMlVJQWE0M2pkeVNjR2RTaHB2OFZQU25SN25mUGh4QnhSOWpMZjQ1N1c1c2x2amFOWmh3blZGdnY4Q1QtTmktUnFTeGluMlFUTFBNbzdfWjM1V0hUcHE3N3Z2ZVNma2dhTGw5STNwampkNkRmTTRQMlU5d3VlbmFBNUlaZzIwb0g3MmZScTZLWHlPRmJtQzF6RXUwa3k0bHB1aVFuZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "polmonite",
+          "related_drugs": [
+            {
+              "slug": "cefprozil",
+              "name": "Cefprozil",
+              "url": "/drugs/cefprozil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f692b905b015",
+      "title": "Con il diabete vacciniamoci: appuntamento il 13 novembre al Civile",
+      "published": "2026-12-11T00:58:37+00:00",
+      "sources": [
+        {
+          "name": "BsNews.it",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd0o2WVdvd2xYSUxpRVotY1l6TlE4QjM4Q1RBenhLWW16ckE1Ty1pamJCRmpjT01jVDNrTGViUE52T2xXYTB2Q1pYY0Z0SjdEb1YyczVlWVc0SnU5NjB3MUQwRlA0c1kzZGZHc09BNkczbGZ0U3VQVFdXMURXQnZQY1FRdF93R092UnBOMjhhRjVSVmQ2VHh2THZOd9IBogFBVV95cUxQLTJSN2NBZWtEMXNTZFpHejFETmJBeHFGNWxaUGhUaUVGZGQ4ckNOVmVTenJPVmgwTi1yTUxPRGNVSjVzNFkwSWEzaElvVTFnNzBZcWxmaVhoTVl2VXFCdTg0bzlQbHVhNWJ3VkJuYWJiUUlaVkpLQ3BCQ09kcV9BdmQ5dXc2eWhiZ0MxTVVYRmktcnlsRElBejRkaldqcGxpLXc?oc=5"
         }
       ],
       "keywords": [
@@ -2252,25 +2531,6 @@
       ]
     },
     {
-      "id": "7decdd2cee41",
-      "title": "Depressione maggiore, bretisilocin di Abbvie verso la fase III - Corriere Nazionale",
-      "published": "2026-12-12T05:05:15+00:00",
-      "sources": [
-        {
-          "name": "Corriere Nazionale",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWG5oZ2ozYjEtbXNLN2FzMG8wc2Z5VnlHcnoyazZjS2VhaDQ1b2dBb2RaN1E3SklKRnoyaFkxUDB2Z3BYb1hqcmxRQ3F4VGVWaXJFc2M4WEk0LWpTdjM5ajBxbVZ3TmFCYW83WDJGSWwtQmdkWEtyNzdoc3VzVFdZcmFqZXZwR3Jma1F4QjBraFg1azY1QnUtWDY1NE10U1BuYWtjUDB3aUJFdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depressione",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "07a636010d18",
       "title": "Emicrania mestruale, ubrogepant previene attacchi - Corriere Nazionale",
       "published": "2026-12-12T05:02:14+00:00",
@@ -3049,76 +3309,6 @@
               "slug": "adrenalina",
               "name": "Adrenalina",
               "url": "/drugs/adrenalina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "20975894a37c",
-      "title": "Robert Aramayo, protagonista di 'I Swear': \"La sindrome di Tourette non significa soltanto dire parolacce. Dobbiamo imparare a capire chi è diverso da noi\"",
-      "published": "2026-12-09T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Today",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUxCSFMzNUY1SWhlS2wwWTBvVDNtZWZNUHpneGsxaXRQQjE3MHM2ay1ZaU84Q3gzV1JpLXlNaWEzQTJIeFJUcTc1Rmx2WGxSM2hULU5wOTJzV3RqNzFrRzdsOV9MajFzTVdOQ2dCWU94dDA2YkFDVmNsSHFpSUpqSUtWYUZCb2dBVmtMNGpSZllEbzI0ZmfSAZYBQVVfeXFMTkk2U2FSY20tUTV5ZzdlT01hTktPbVVQSkFTSE1sTGpPRWFlUlVua3BOQS0ydzFoeGhtelBYVWxnTTB3X0dOTUM1Mko5TlF1QjJReGJQM2JXdmVCNzc5dF9EQl90Mk13TElHaTZWUHVfRzYxNmtzTVZGekhrMkhLQ1Q0ZjUyVjExV0VLbDBycFJ5aDN5cW9n?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette",
-          "related_drugs": [
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
             }
           ]
         }
@@ -4251,61 +4441,6 @@
               "slug": "flecainide",
               "name": "Flecainide",
               "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "289fff30266a",
-      "title": "HBsAg positivo dopo il vaccino contro l'epatite B: quando ripetere il test? - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-11T17:35:03+00:00",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNlFJZm1RMTNkMUtFa05OVGhfQnc2OWVXMW10N3N5Z1RWZkdMU2VHYXU2UHlocnZYa25pbnRmNmFJS2V1T3BoX0Z3MVQ5M2NURE9lZ2tPaHdrM2RMUUhKaWd6MVFQVG1nbFJjcXZHeDN5MFZsV2NJdEJKdmVuNXFoRGNNS0diV09PSnZudWlCWk9USG9FQVh5WHp3ejNGN2M?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "epatite B",
-          "related_drugs": [
-            {
-              "slug": "elbasvir",
-              "name": "Elbasvir",
-              "url": "/drugs/elbasvir/"
-            },
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "grazoprevir",
-              "name": "Grazoprevir",
-              "url": "/drugs/grazoprevir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            },
-            {
-              "slug": "voxilaprevir",
-              "name": "Voxilaprevir",
-              "url": "/drugs/voxilaprevir/"
             }
           ]
         }

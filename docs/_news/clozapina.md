@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clozapina. 9 indicazioni previste."
 permalink: /news/clozapina/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Notizie su Clozapina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Clozapina?">
-<strong>Clozapina</strong> conta attualmente <strong>22 notizie</strong> e 9 indicazioni previste.
+<strong>Clozapina</strong> conta attualmente <strong>23 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Questa pagina combina le indicazioni previste dall’IA per Clozapina con le ult
 <li>Tourette syndrome</li>
 <li>trichotillomania</li>
 <li>schizophreniform disorder</li>
-<li>bipolar disorder</li>
+<li class="indication-matched">bipolar disorder<span class="indication-tag">📰 disturbo bipolare</span></li>
 <li>major affective disorder</li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Clozapina con le ult
 <p><a href="{{ '/drugs/clozapina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (22)
+## Notizie correlate (23)
 
 ### [ADHD in Veneto, emendamento sui percorsi per le famiglie](https://news.google.com/rss/articles/CBMid0FVX3lxTE9sYmhLM0VoUHZQR0hTNm5PQ1ZvTmVoOTczUlZhb2Y1cjgtQnZmLWJmZGdCR2FpN1Q3ejFGNU5oUmduNHlEWWVZSHFrckZpc09ESVcxS3F0T0RxRmJxNHloZFpDSVdOejQ2MkJsZzAyQjdzUTJjX05B?oc=5)
 
@@ -50,6 +50,16 @@ Questa pagina combina le indicazioni previste dall’IA per Clozapina con le ult
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fonte: [ViPiù](https://news.google.com/rss/articles/CBMid0FVX3lxTE9sYmhLM0VoUHZQR0hTNm5PQ1ZvTmVoOTczUlZhb2Y1cjgtQnZmLWJmZGdCR2FpN1Q3ejFGNU5oUmduNHlEWWVZSHFrckZpc09ESVcxS3F0T0RxRmJxNHloZFpDSVdOejQ2MkJsZzAyQjdzUTJjX05B?oc=5)
+
+---
+
+### [Disturbo bipolare, l’IA prevede la risposta al litio: ecco come la ricerca italiana rivoluziona le cure](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOU5Sa1BOODJqbE03eVFwVGN2VHRTQTg4Wm9fQ2c1bGVWX0JnS1JreHltR0JwZkFEVDVqOHJJWlJDNjU4b2VZbmF2SmFnN202LXF4RWNCQjQ2WXRiNWJBV2VSV0lQSEExRUNyeS1HOTJRMEJmLV94OWt1ek5DQnhVVlZYWGNlcGtKT2M1QUdCcWlUcU8zbm9xcEoydkl1VDlFZDJQUVo0UllPWFZwWHB5d3FfWGZRZ2tXajMwVzV1SjVzT0RxaTdPNGVxVlFfblh5Qlh2R01RVmVqSWkwMkdpY3c5bmxYQQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">disturbo bipolare</span>
+
+<span class="news-basis">Collegamento: “disturbo bipolare” → indicazione prevista «bipolar disorder» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOU5Sa1BOODJqbE03eVFwVGN2VHRTQTg4Wm9fQ2c1bGVWX0JnS1JreHltR0JwZkFEVDVqOHJJWlJDNjU4b2VZbmF2SmFnN202LXF4RWNCQjQ2WXRiNWJBV2VSV0lQSEExRUNyeS1HOTJRMEJmLV94OWt1ek5DQnhVVlZYWGNlcGtKT2M1QUdCcWlUcU8zbm9xcEoydkl1VDlFZDJQUVo0UllPWFZwWHB5d3FfWGZRZ2tXajMwVzV1SjVzT0RxaTdPNGVxVlFfblh5Qlh2R01RVmVqSWkwMkdpY3c5bmxYQQ?oc=5)
 
 ---
 
