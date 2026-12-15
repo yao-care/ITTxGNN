@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cefprozil. 10 indicazioni previste."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Notizie su Cefprozil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cefprozil?">
-<strong>Cefprozil</strong> conta attualmente <strong>12 notizie</strong> e 10 indicazioni previste.
+<strong>Cefprozil</strong> conta attualmente <strong>13 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Cefprozil con le ult
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (12)
+## Notizie correlate (13)
+
+### [Sanremo, una donna di 75 anni dimessa dal Pronto soccorso scopre di avere una polmonite: il racconto del figlio](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTG03ZS1MaTVVRC1pSExsUjQtblB2ZFZNSjRJc0RkUlplZGZSZGl6N2dBRGVkNUFkNlA1d3RIU0VxaHRUcVl0eFYzWjA1T2dpSDh1b3NVZmNTd1dIVGNrVG5IaFp3TDFWN3M1ZWhnRmNYTGM4cUE5Ti1uUDUtaVd0djRGY1JNRDNRejZ0ejRXdE1HVjBvSUpNVU5GTDAwSHJKSjBiU1Vib0xoUWNPR25kTjlMTk5ZZks0YjJ4VmFfVHJHa09GU1hfY1dXem9VeFRsazNrX015QzFXU0hhb25yOUcxRFQwOVc1WmFyOUY0QW9Lc0lZZ0V5eGx4QlVHX3pabmhrcEF2QXZ5NTDSAYsCQVVfeXFMT0xtN2UtTGk1VUQtaUhMbFI0LW5QdmRWTUo0SXNEZFJaZWRmUmRpejdnQURlZDVBZDZQNXd0SFNFcWh0VHFZdHhWM1owNU9naUg4dW9zVWZjU3dXSFRja1RuSGhad0wxVjdzNWVoZ0ZjWExjOHFBOU4tblA1LWlXdHY0RmNSTUQzUXo2dHo0V3RNR1Ywb0lKTVVORkwwMEhySkowYlNVYm9MaFFjT0duZE45TE5OWWZLNGIyeFZhX1RyR2tPRlNYX2NXV3pvVXhUbGsza19NeUMxV1NIYW9ucjlHMURUMDlXNVphcjlGNEFvS3NJWWdFeXhseEJVR196Wm5oa3BBdkF2eTUw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione prevista «polmonite (pneumonia)» (L5)</span>
+
+Fonte: [Sanremonews](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTG03ZS1MaTVVRC1pSExsUjQtblB2ZFZNSjRJc0RkUlplZGZSZGl6N2dBRGVkNUFkNlA1d3RIU0VxaHRUcVl0eFYzWjA1T2dpSDh1b3NVZmNTd1dIVGNrVG5IaFp3TDFWN3M1ZWhnRmNYTGM4cUE5Ti1uUDUtaVd0djRGY1JNRDNRejZ0ejRXdE1HVjBvSUpNVU5GTDAwSHJKSjBiU1Vib0xoUWNPR25kTjlMTk5ZZks0YjJ4VmFfVHJHa09GU1hfY1dXem9VeFRsazNrX015QzFXU0hhb25yOUcxRFQwOVc1WmFyOUY0QW9Lc0lZZ0V5eGx4QlVHX3pabmhrcEF2QXZ5NTDSAYsCQVVfeXFMT0xtN2UtTGk1VUQtaUhMbFI0LW5QdmRWTUo0SXNEZFJaZWRmUmRpejdnQURlZDVBZDZQNXd0SFNFcWh0VHFZdHhWM1owNU9naUg4dW9zVWZjU3dXSFRja1RuSGhad0wxVjdzNWVoZ0ZjWExjOHFBOU4tblA1LWlXdHY0RmNSTUQzUXo2dHo0V3RNR1Ywb0lKTVVORkwwMEhySkowYlNVYm9MaFFjT0duZE45TE5OWWZLNGIyeFZhX1RyR2tPRlNYX2NXV3pvVXhUbGsza19NeUMxV1NIYW9ucjlHMURUMDlXNVphcjlGNEFvS3NJWWdFeXhseEJVR196Wm5oa3BBdkF2eTUw?oc=5)
+
+---
 
 ### [Ho vinto una scommessa con il sindaco di Mosca ingurgitando 23 shot di vodka Poi sono finito a rotolarmi nudo nella neve facendo sesso con David Mi è costato una polmonite con tre mesi di ricovero | così Guillermo Mariotto - Zazoom Social News](https://news.google.com/rss/articles/CBMizwJBVV95cUxQSVZEMzVXUi1PbFo3QWV5RTNVLXdjZG5iSFk5cl9tOXhhTVBsTEIxWXVxTDhqN3RwdElYRUVsek9Ob0Ntd2Z4Yzc4aHJ1R0lMb25uQWlsNjF2SmpqTlZwbWhCb242Z1k4Yno3NkpoZDAwOEdPYk1vdVE2UGFZNmZyRVdzdk92VEF5NXpYSEZMcTMxQlBVODhrSUFTZnc4S19rQVo1T0pWaXhKSWR1emxiZV9CMlVJQWE0M2pkeVNjR2RTaHB2OFZQU25SN25mUGh4QnhSOWpMZjQ1N1c1c2x2amFOWmh3blZGdnY4Q1QtTmktUnFTeGluMlFUTFBNbzdfWjM1V0hUcHE3N3Z2ZVNma2dhTGw5STNwampkNkRmTTRQMlU5d3VlbmFBNUlaZzIwb0g3MmZScTZLWHlPRmJtQzF6RXUwa3k0bHB1aVFuZw?oc=5)
 

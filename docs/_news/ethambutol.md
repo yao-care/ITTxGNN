@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Ethambutol. 5 indicazioni previste."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-15
 ---
 
 # Notizie su Ethambutol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Ethambutol?">
-<strong>Ethambutol</strong> conta attualmente <strong>9 notizie</strong> e 5 indicazioni previste.
+<strong>Ethambutol</strong> conta attualmente <strong>10 notizie</strong> e 5 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -30,14 +30,24 @@ Questa pagina combina le indicazioni previste dall’IA per Ethambutol con le ul
 <li>epiglottite (epiglottitis)</li>
 <li>laringite (laryngitis)</li>
 <li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningite meningococcica</span></li>
-<li>peritonitis</li>
+<li class="indication-matched">peritonitis<span class="indication-tag">📰 peritonite</span></li>
 <li>Otite media infettiva (infectious otitis media)</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (9)
+## Notizie correlate (10)
+
+### [In un bambino con dolori addominali è stata riscontrata una serie di magneti che avevano perforato l'intestino tenue, causando peritonite.](https://news.google.com/rss/articles/CBMinAFBVV95cUxQN3h1VUVMYVdxUy1Kc3hqcUhXeERGZVozdFhud2dRa1lLRFFmNUhqc0F4TjZIZnRwNi1LeDlQQmhBTW9oaDBaVUExNWVPOVlLVS12aFZyQkFMNWlxU0czY25wcEpiYUxQeXR1SFN6VndmOEFsX2UxaUpTMk9sSmFBMUFfYURwdEJFYlVzT19NaEtnQkRRVkJ2ZVBDMnU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">peritonite</span>
+
+<span class="news-basis">Collegamento: “peritonite” → indicazione prevista «peritonitis» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQN3h1VUVMYVdxUy1Kc3hqcUhXeERGZVozdFhud2dRa1lLRFFmNUhqc0F4TjZIZnRwNi1LeDlQQmhBTW9oaDBaVUExNWVPOVlLVS12aFZyQkFMNWlxU0czY25wcEpiYUxQeXR1SFN6VndmOEFsX2UxaUpTMk9sSmFBMUFfYURwdEJFYlVzT19NaEtnQkRRVkJ2ZVBDMnU?oc=5)
+
+---
 
 ### [Nella provincia di Ca Mau, alcuni studenti sono risultati positivi alla meningite meningococcica; 307 persone sono state a stretto contatto con loro.](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZHBMVzdTWEIwUFpiQl90clBLSXoyaE93T1A1R2ljeFBGdVJXa2lwLVQzMXBpTHR3ZXhpWkNUVTdTc1FiYU8xZjRoRkVqTEw0ZWY2SnhMaV9ZUGxpZ1ZEZ2VlV3djSDQ5Y1cyczhvLTZSQTNWQ2RZRXVUaU4xa21sR05SN0NJd2RXQlpiNno5WXdWLWRUamMzekVLSQ?oc=5)
 

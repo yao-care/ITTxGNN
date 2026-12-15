@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su retinopatia diabetica (diabetic retinopathy)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su retinopatia diabetica (diabetic retinopathy). 6 notizie, 4 farmaci correlati."
+description: "Notizie sulla salute su retinopatia diabetica (diabetic retinopathy). 7 notizie, 4 farmaci correlati."
 permalink: /news/diabetic-retinopathy/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Notizie su retinopatia diabetica (diabetic retinopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano retinopatia diabetica (diabetic retinopathy)?">
-<strong>retinopatia diabetica (diabetic retinopathy)</strong> conta attualmente <strong>6 notizie</strong> e 4 farmaci correlati.
+<strong>retinopatia diabetica (diabetic retinopathy)</strong> conta attualmente <strong>7 notizie</strong> e 4 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «retinopatia
 </ul>
 </div>
 
-## Notizie correlate (6)
+## Notizie correlate (7)
+
+### [La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxPcDFxSEw5TFQ5c2hhdW9ob01oaWp1SHgxcXZJR2Y4SUtWMVpONlNOMm1ubVdtWXNhNDVfa3FiY2pSU2NNUkFFQUdGWlp0dm1xY0NSZmtZZnR2cEVRQkhFdXNOVEtUTGdubjN0TldQaG9hZi15MGhFU0VXT0xleHg0V2ZHZWlTNC00ZGlleWZxNHRQRGt2dW9vTVRQNmQwenJOaFgtM3pONkY3M3p0dDhOeGcwdDU4ek5ZdGc?oc=5)
+
+2026-12-14
+
+Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxPcDFxSEw5TFQ5c2hhdW9ob01oaWp1SHgxcXZJR2Y4SUtWMVpONlNOMm1ubVdtWXNhNDVfa3FiY2pSU2NNUkFFQUdGWlp0dm1xY0NSZmtZZnR2cEVRQkhFdXNOVEtUTGdubjN0TldQaG9hZi15MGhFU0VXT0xleHg0V2ZHZWlTNC00ZGlleWZxNHRQRGt2dW9vTVRQNmQwenJOaFgtM3pONkY3M3p0dDhOeGcwdDU4ek5ZdGc?oc=5)
+
+---
 
 ### [La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxOREZoaXJYRGNLQ2JRMjlJOGJjQkNpc0NsNmxfLURCYTdHWDY0bnR3anZaakdLODdTX2RfTkJwcmNIZzc2cEJqSEdGQnNCSVNBQ2xSOGNUWE5RQ0RBSDNQX1NjWXJKMEYyNVJaQm1sTGY0OUZBUFM1cGh6VDBka3NYMUJKZTJPQkp2ZTk0S1BCV2ZfazNXRVpnSk1wNVFCOFFsY0ZRaWJnR2xrMVBjVHJWQUw1dkhRNVY1QVE?oc=5)
 

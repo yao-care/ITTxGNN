@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Glimepiride. 9 indicazioni previste."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # Notizie su Glimepiride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Glimepiride?">
-<strong>Glimepiride</strong> conta attualmente <strong>11 notizie</strong> e 9 indicazioni previste.
+<strong>Glimepiride</strong> conta attualmente <strong>12 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Glimepiride con le u
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (11)
+## Notizie correlate (12)
 
 ### [Novo Nordisk punta sul Regno Unito e investe oltre 200 mln di sterline per la ricerca su obesità e diabete - Fortune Italia](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYW9OR3V3MC1ZMHUzWTdMaURaQlJPeFhoUHYwdWtJSzUwQXZYUkhsVUN3OTZoanItbzdmQWFXdnBzcVdYSmNwc2x2VVRkRW5vNWlpNU9vOEVFNmVPZnp2c0ZxZmo4WmtCQml3eE03Tjc2MG9NRkRzZnFRQXZRWmxMT1BhYnZ5SVpsNTNEQ3pQR1A5dTRUTVJsTk5ZMVNIUFJ5dHFzNEUwV2Z3YVJVNUJCb3JPVzlmLTZIQnJfa1p0N2RiQzJUbzBTcjNDWnNyRnhFcDB1UV9HZG50TEJndWc?oc=5)
 
@@ -60,6 +60,16 @@ Fonte: [Fortune Italia](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYW9
 <span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
 
 Fonte: [QuiFinanza](https://news.google.com/rss/articles/CBMidEFVX3lxTE1CYnI0dlYxTkoxRndGRGJKOHZPeV9Hel9XQXFNY241NGJsMWppVHFDeVFvWVg4Tm4yWGlSekZuUUQzUXNnQWZ2X2FMNXNfQWV3SF9iblZqRXZBUW9EWnNBLTFiSEV0LUtkbVptRzY0NFN2eHRn0gF6QVVfeXFMTnljV3EyQXlHUkt0QW5KRmc0Z3hxdDc0RE1xMEVNSTVUYUNtaHVOQ0lfbkZXVVNHQ2pTeHhlN2hqT2R3aFROeHpqOGhYeXFjS1dBOUZVUVcycWxIQ2NKd1ppQkxwcFRnVVlNLTg1MXBWc3dxRU9jWEJNYlE?oc=5)
+
+---
+
+### [Con il diabete vacciniamoci: appuntamento il 13 novembre al Civile](https://news.google.com/rss/articles/CBMimwFBVV95cUxNd0o2WVdvd2xYSUxpRVotY1l6TlE4QjM4Q1RBenhLWW16ckE1Ty1pamJCRmpjT01jVDNrTGViUE52T2xXYTB2Q1pYY0Z0SjdEb1YyczVlWVc0SnU5NjB3MUQwRlA0c1kzZGZHc09BNkczbGZ0U3VQVFdXMURXQnZQY1FRdF93R092UnBOMjhhRjVSVmQ2VHh2THZOd9IBogFBVV95cUxQLTJSN2NBZWtEMXNTZFpHejFETmJBeHFGNWxaUGhUaUVGZGQ4ckNOVmVTenJPVmgwTi1yTUxPRGNVSjVzNFkwSWEzaElvVTFnNzBZcWxmaVhoTVl2VXFCdTg0bzlQbHVhNWJ3VkJuYWJiUUlaVkpLQ3BCQ09kcV9BdmQ5dXc2eWhiZ0MxTVVYRmktcnlsRElBejRkaldqcGxpLXc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [BsNews.it](https://news.google.com/rss/articles/CBMimwFBVV95cUxNd0o2WVdvd2xYSUxpRVotY1l6TlE4QjM4Q1RBenhLWW16ckE1Ty1pamJCRmpjT01jVDNrTGViUE52T2xXYTB2Q1pYY0Z0SjdEb1YyczVlWVc0SnU5NjB3MUQwRlA0c1kzZGZHc09BNkczbGZ0U3VQVFdXMURXQnZQY1FRdF93R092UnBOMjhhRjVSVmQ2VHh2THZOd9IBogFBVV95cUxQLTJSN2NBZWtEMXNTZFpHejFETmJBeHFGNWxaUGhUaUVGZGQ4ckNOVmVTenJPVmgwTi1yTUxPRGNVSjVzNFkwSWEzaElvVTFnNzBZcWxmaVhoTVl2VXFCdTg0bzlQbHVhNWJ3VkJuYWJiUUlaVkpLQ3BCQ09kcV9BdmQ5dXc2eWhiZ0MxTVVYRmktcnlsRElBejRkaldqcGxpLXc?oc=5)
 
 ---
 

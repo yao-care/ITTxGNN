@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Methadone. 7 indicazioni previste."
 permalink: /news/methadone/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Notizie su Methadone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Methadone?">
-<strong>Methadone</strong> conta attualmente <strong>18 notizie</strong> e 7 indicazioni previste.
+<strong>Methadone</strong> conta attualmente <strong>19 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,13 @@ Questa pagina combina le indicazioni previste dall’IA per Methadone con le ult
 <li>Cefalea (headache disorder)</li>
 <li>Disturbo bipolare affettivo maniacale (manic bipolar affective disorder)</li>
 <li>trigeminal autonomic cephalalgia</li>
-<li>common cold</li>
+<li class="indication-matched">common cold<span class="indication-tag">📰 raffreddore comune</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (18)
+## Notizie correlate (19)
 
 ### [Smartphone, usarlo per oltre quattro ore al giorno può aumentare il rischio di mal di schiena e cefalea - Sanità Informazione](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdnNmQ2NsbS0tcGNTb2FBLXhoOTVwM3I2LWhoR0pESThtcmJaZGEyY2c5RGFJWDhwSTJBdXNEYXMzT19wS3VWZEhaSHdVaUU1RjFJXzZ5U0JvU0lJWjQzYmlGY0F4NUdzSXBRWTdSRTJUZGdkZF8yU0oyQ25TaWhIZEZoNFpoQXdzV3JVdFRGYXkzZ2dGUEt2YURUSlRWSDYwaWZ3WTVmUnNFRER6QVVyNzdOa3FXbW9fSXBIdF9rTXc0Y2FmZ0Y4YTFidFJTX09iNnVj?oc=5)
 
@@ -58,6 +58,16 @@ Fonte: [Sanità Informazione](https://news.google.com/rss/articles/CBMi0wFBVV95c
 <span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMimAJBVV95cUxNYzNMQ053MTZaWXVybXBITExIM09iVGpOS3Noa25oVEFIWDR6SkNxYVYwYUxYbGROWFdGcWFRQ21HWGt4OC1Ec3pyRll4ZkNmRS1pRXI5eVYzNFF4MW56cktwZE1DbUNNY251QlhTcTZhWmlvbUFScXVvakVMQ3Eya3BrcmZVLU9pMmZVNTVMZ2FSUk9ZRjVOTGtjU0FCcUg3N2hudUpPcFdoaEVmbDlKTWI4ZS1qSkwwV0hDSzJzWkptM1JDM3JsaW5JbkZyYTJDeDJQQkZlV3BEV3ByTFdtV05rM0JkSmEzd3k2aFJ6dXBvVUJ5SUlIR3pNdnVCTlRtdEZDdXJ6WjZSTUNEOGV3RURBeTJhdzh2?oc=5)
+
+---
+
+### [Il rinovirus causa il raffreddore comune: nemmeno i bambini sani sono immuni al rischio di ammalarsi.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPLU5xV3NmZGMzTHk2ZDRMYWM2UnprdFE5TnZ2bVBGd3BhazAySVJwR1JDV0hEMnJrTzJrMXdWSFV3NUczZUgxbnpMWXkyd0hPSkszV3NBNDljeDJkVU1ZV2lVZjByNm5ZRURBNzg5dnNVOUQwc0hQR01vSEVjVllkVm1fVUpYN1lraFBJTC1BOGNtVzVkTmRERk95ZjJBa1Jsa3hwQQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">raffreddore comune</span>
+
+<span class="news-basis">Collegamento: “raffreddore comune” → indicazione prevista «common cold» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPLU5xV3NmZGMzTHk2ZDRMYWM2UnprdFE5TnZ2bVBGd3BhazAySVJwR1JDV0hEMnJrTzJrMXdWSFV3NUczZUgxbnpMWXkyd0hPSkszV3NBNDljeDJkVU1ZV2lVZjByNm5ZRURBNzg5dnNVOUQwc0hQR01vSEVjVllkVm1fVUpYN1lraFBJTC1BOGNtVzVkTmRERk95ZjJBa1Jsa3hwQQ?oc=5)
 
 ---
 

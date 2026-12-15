@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Salbutamol. 8 indicazioni previste."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Notizie su Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Salbutamol?">
-<strong>Salbutamol</strong> conta attualmente <strong>13 notizie</strong> e 8 indicazioni previste.
+<strong>Salbutamol</strong> conta attualmente <strong>14 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Questa pagina combina le indicazioni previste dall’IA per Salbutamol con le ul
 <li>pharyngitis</li>
 <li>acute laryngopharyngitis</li>
 <li class="indication-matched">anaphylaxis<span class="indication-tag">📰 shock anafilattico</span></li>
-<li>common cold</li>
+<li class="indication-matched">common cold<span class="indication-tag">📰 raffreddore comune</span></li>
 <li>atopic conjunctivitis</li>
 <li>anorectal stricture</li>
 </ul></li>
@@ -40,7 +40,17 @@ Questa pagina combina le indicazioni previste dall’IA per Salbutamol con le ul
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (13)
+## Notizie correlate (14)
+
+### [Il rinovirus causa il raffreddore comune: nemmeno i bambini sani sono immuni al rischio di ammalarsi.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPLU5xV3NmZGMzTHk2ZDRMYWM2UnprdFE5TnZ2bVBGd3BhazAySVJwR1JDV0hEMnJrTzJrMXdWSFV3NUczZUgxbnpMWXkyd0hPSkszV3NBNDljeDJkVU1ZV2lVZjByNm5ZRURBNzg5dnNVOUQwc0hQR01vSEVjVllkVm1fVUpYN1lraFBJTC1BOGNtVzVkTmRERk95ZjJBa1Jsa3hwQQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">raffreddore comune</span>
+
+<span class="news-basis">Collegamento: “raffreddore comune” → indicazione prevista «common cold» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPLU5xV3NmZGMzTHk2ZDRMYWM2UnprdFE5TnZ2bVBGd3BhazAySVJwR1JDV0hEMnJrTzJrMXdWSFV3NUczZUgxbnpMWXkyd0hPSkszV3NBNDljeDJkVU1ZV2lVZjByNm5ZRURBNzg5dnNVOUQwc0hQR01vSEVjVllkVm1fVUpYN1lraFBJTC1BOGNtVzVkTmRERk95ZjJBa1Jsa3hwQQ?oc=5)
+
+---
 
 ### [Anafilassi e autoiniettore di adrenalina, cosa deve sapere il paziente al momento della dispensazione](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcUlXa09yRWxFVDY5c0FoMEhubEl3dDNaSld0dFR0UEUyYnRvMGgtcTRVYXRjRjJ2WVV1OENwNXJVWnJlVEEtMVVVdFBFRGttaVdpQkYybFFyMlJTNjN5Z2tVQ0JsaVZSclNucEpXVkoxTk5Bbm1WOGlmTHF3bWRhanJpYWdqbFkyc2pKZEVqVkQtZXdPX1RJaFpPcVNrdmJSSFNXWE03SjhMNTZMOUJuQUhfTG1aTl9sS0NQd19jVDhLMjlJMEhjWTZ3bEdBYURncW9GZTVxZnNqMjhnTmpvaVhpeGNFdGVpRlh3dlV3ZjlWOUNTSlRJWXZPbw?oc=5)
 
