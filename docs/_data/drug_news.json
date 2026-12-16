@@ -49,7 +49,7 @@
     {
       "url": "/news/adrenalina/",
       "title": "Notizie su Adrenalina",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/obstructive-lung-disease/",
@@ -160,12 +160,12 @@
     {
       "url": "/news/atomoxetine/",
       "title": "Notizie su Atomoxetine",
-      "count": 8
+      "count": 14
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Notizie su Tourette (tourette syndrome)",
-      "count": 8
+      "count": 14
     }
   ],
   "/drugs/baclofen/": [
@@ -247,7 +247,7 @@
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Notizie su PLAN (pla2g6-associated neurodegeneration)",
-      "count": 44
+      "count": 50
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -430,7 +430,7 @@
     {
       "url": "/news/clonidine/",
       "title": "Notizie su Clonidine",
-      "count": 33
+      "count": 39
     },
     {
       "url": "/news/migraine-disorder/",
@@ -440,7 +440,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Notizie su Tourette (tourette syndrome)",
-      "count": 8
+      "count": 14
     }
   ],
   "/drugs/clopidogrel/": [
@@ -471,17 +471,17 @@
     {
       "url": "/news/clozapina/",
       "title": "Notizie su Clozapina",
-      "count": 23
+      "count": 29
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Notizie su Tourette (tourette syndrome)",
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
       "count": 14
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Notizie su Tourette (tourette syndrome)",
-      "count": 8
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -529,17 +529,17 @@
     {
       "url": "/news/disopyramide/",
       "title": "Notizie su Disopyramide",
-      "count": 22
+      "count": 28
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Notizie su Tourette (tourette syndrome)",
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
       "count": 14
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Notizie su Tourette (tourette syndrome)",
-      "count": 8
     }
   ],
   "/drugs/dorzolamide/": [
@@ -652,12 +652,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Notizie su Entacapone",
-      "count": 44
+      "count": 50
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Notizie su PLAN (pla2g6-associated neurodegeneration)",
-      "count": 44
+      "count": 50
     }
   ],
   "/drugs/entecavir/": [
@@ -857,12 +857,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Notizie su Glimepiride",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/glucagon/": [
@@ -881,12 +881,12 @@
     {
       "url": "/news/granisetron/",
       "title": "Notizie su Granisetron",
-      "count": 19
+      "count": 25
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Notizie su Tourette (tourette syndrome)",
-      "count": 8
+      "count": 14
     },
     {
       "url": "/news/bronchitis/",
@@ -995,7 +995,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Notizie su Tourette (tourette syndrome)",
-      "count": 8
+      "count": 14
     }
   ],
   "/drugs/lamotrigine/": [
@@ -1110,17 +1110,17 @@
     {
       "url": "/news/methadone/",
       "title": "Notizie su Methadone",
-      "count": 19
+      "count": 25
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Notizie su Tourette (tourette syndrome)",
+      "count": 14
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Notizie su Cefalea (headache disorder)",
       "count": 10
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Notizie su Tourette (tourette syndrome)",
-      "count": 8
     },
     {
       "url": "/news/common-cold/",
@@ -1221,7 +1221,7 @@
     {
       "url": "/news/morphine/",
       "title": "Notizie su Morphine",
-      "count": 33
+      "count": 39
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1231,7 +1231,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Notizie su Tourette (tourette syndrome)",
-      "count": 8
+      "count": 14
     }
   ],
   "/drugs/moxifloxacin/": [
@@ -1540,12 +1540,12 @@
     {
       "url": "/news/rasagiline/",
       "title": "Notizie su Rasagiline",
-      "count": 44
+      "count": 50
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Notizie su PLAN (pla2g6-associated neurodegeneration)",
-      "count": 44
+      "count": 50
     }
   ],
   "/drugs/reboxetine/": [
@@ -1731,12 +1731,12 @@
     {
       "url": "/news/safinamide/",
       "title": "Notizie su Safinamide",
-      "count": 44
+      "count": 50
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Notizie su PLAN (pla2g6-associated neurodegeneration)",
-      "count": 44
+      "count": 50
     }
   ],
   "/drugs/salbutamol/": [
@@ -1958,24 +1958,24 @@
     {
       "url": "/news/tolcapone/",
       "title": "Notizie su Tolcapone",
-      "count": 44
+      "count": 50
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Notizie su PLAN (pla2g6-associated neurodegeneration)",
-      "count": 44
+      "count": 50
     }
   ],
   "/drugs/travoprost/": [
     {
       "url": "/news/travoprost/",
       "title": "Notizie su Travoprost",
-      "count": 19
+      "count": 28
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
       "title": "Notizie su SCAD (idiopathic spontaneous coronary artery dissection)",
-      "count": 19
+      "count": 28
     }
   ],
   "/drugs/trazodone/": [
@@ -2076,12 +2076,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Notizie su Vildagliptin",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/vinorelbine/": [
@@ -2129,24 +2129,24 @@
     {
       "url": "/news/ziprasidone/",
       "title": "Notizie su Ziprasidone",
-      "count": 8
+      "count": 14
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Notizie su Tourette (tourette syndrome)",
-      "count": 8
+      "count": 14
     }
   ],
   "/drugs/zonisamide/": [
     {
       "url": "/news/zonisamide/",
       "title": "Notizie su Zonisamide",
-      "count": 18
+      "count": 24
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Notizie su Tourette (tourette syndrome)",
-      "count": 8
+      "count": 14
     },
     {
       "url": "/news/fibromyalgia/",

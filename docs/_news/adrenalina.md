@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Adrenalina. 3 indicazioni previste."
 permalink: /news/adrenalina/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Notizie su Adrenalina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Adrenalina?">
-<strong>Adrenalina</strong> conta attualmente <strong>23 notizie</strong> e 3 indicazioni previste.
+<strong>Adrenalina</strong> conta attualmente <strong>24 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Questa pagina combina le indicazioni previste dall’IA per Adrenalina con le ul
 <p><a href="{{ '/drugs/adrenalina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (23)
+## Notizie correlate (24)
 
 ### [BPCO, proteine del siero del latte e ginnastica respiratoria: perché recuperare i muscoli può aiutare anche chi ha il fiato corto](https://news.google.com/rss/articles/CBMilgJBVV95cUxNNHF2N3NITEdxU0tMLWNQcnZUMVlKbjE1aGJCMkJxa3NyOWF1QjVfVlVydEJQVUIzTXFON2hONG1sWUd0dkRjME9XX1FsX0hIV2Y4S1dzV0lFUUNpX3BKX2NHTnpGM0Q4aHR5UjF1M1o1bGJvbW9Qb19xSlJuR0ZXS0Q0bW1VOWo4WWZTQ3ByOGV2SFljR3pvQU1iZnVHaDdfNlRLSUVFTDZRSi11VGxrTGg4QkRJWnFkMkZYamViMF96eDd5MDYxaFFKOW5RYzNUcTJSejRLOVQydkJVQzlrc1E5QVM3bm5aRlk0YXROTmltbGZaTG0wcFFqbW1uZTFKQWFrbDRCbTdFTDNfSkdpTXMxYmI2Zw?oc=5)
 
@@ -54,6 +54,16 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMilgJBVV95cUxNNHF2N
 <span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
 
 Fonte: [Qui Salute Magazine](https://news.google.com/rss/articles/CBMibkFVX3lxTE9za2FiU3ZQR2xsSXRocHpoSElGUWpibmpZdEVwS2ZfZFhVclAzdXJhZmFRTWhVdmN3RHl6SjJNMFFFdjlieWpTancyM0E4VFAwYmZkUEdnOFRrNEFTOFBQNGFfRlZfMUNFUU5ILU53?oc=5)
+
+---
+
+### [Quando è... più forte di me è la sindrome di Tourette. Adrenalina con detective Conan - Il Resto del Carlino](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTTQtaHNkUU1RWmpqM1piR0w4R1RiRlYtR1lubnRUcURUaFlKaUhYNzdrbnVEcUVFcTVYdTRRQVZNOUJ1SXFVbkJVd21scWg5VGdVTnEwY1FhSzdGUXR4NS1yd08tdXFlVWF5RnhWamZnNTJzdy1UTmxBZFBDTlVpSTlhU3U?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Adrenalina</span> <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “adrenalina” → la notizia menziona questo farmaco</span>
+
+Fonte: [Il Resto del Carlino](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTTQtaHNkUU1RWmpqM1piR0w4R1RiRlYtR1lubnRUcURUaFlKaUhYNzdrbnVEcUVFcTVYdTRRQVZNOUJ1SXFVbkJVd21scWg5VGdVTnEwY1FhSzdGUXR4NS1yd08tdXFlVWF5RnhWamZnNTJzdy1UTmxBZFBDTlVpSTlhU3U?oc=5)
 
 ---
 

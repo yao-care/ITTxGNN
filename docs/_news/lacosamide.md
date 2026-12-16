@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Lacosamide. 10 indicazioni previste."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Notizie su Lacosamide
@@ -44,6 +44,16 @@ Questa pagina combina le indicazioni previste dall’IA per Lacosamide con le ul
 
 ## Notizie correlate (50)
 
+### [I Swear, la storia di John Davidson affetto dalla sindrome di Tourette dimostra che solo affetto e comprensione aiutano a vivere (Donatella Rosetti)](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHZaTWExOWktUmVidGVmN2xTSzV1WXB5WTFySnBuRndxNlNobE8xWEVENXpuVHEtTHpDangzX09GRG11REdQWGFEemhHS2NRQkk0am93czFyMVEwMmU4azVSeVg4VmpCVS1ibG9EQWw2YjNyUmQ2b3hYbDhVRThsczZqMHNZcmpsYndIelpnSXA1N3dCWTVmajlZVW9XOU52OFV3QUZGXzBSUS1Jb2JiOGRybE91ZFlSZ1N4SnZRdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [FarodiRoma](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHZaTWExOWktUmVidGVmN2xTSzV1WXB5WTFySnBuRndxNlNobE8xWEVENXpuVHEtTHpDangzX09GRG11REdQWGFEemhHS2NRQkk0am93czFyMVEwMmU4azVSeVg4VmpCVS1ibG9EQWw2YjNyUmQ2b3hYbDhVRThsczZqMHNZcmpsYndIelpnSXA1N3dCWTVmajlZVW9XOU52OFV3QUZGXzBSUS1Jb2JiOGRybE91ZFlSZ1N4SnZRdw?oc=5)
+
+---
+
 ### [Emicrania: il congresso SISC Sicilia tra rete territoriale e nuove terapie - in sanitas](https://news.google.com/rss/articles/CBMiygFBVV95cUxQT2xQUjM4X2RrU0d6N0ZBck0xZmRQcjUtRWpaMUhYQ3AzbnEtQkVGSjQzRjE1VmlHTmg3SWxxN0NnU1d4UlUybVgyZ0hJcGJlZEx1S1JZeUxWN0RzdjlKMWNYRGdNVzk1MDdnRGJoYzFObDI3YkE2YjhGTlQxRmtTc1BSTWFMVU1tWHJJTURxR2d1eW9BV2VQVE9PVnZ0dHBPLUxpMUI5Z2U3YTVRd25ncllSMU9MUHF2dWdEVXV5X1pHQ1R0Ti0wNldR?oc=5)
 
 2026-12-14 <span class="news-indication-tag">Emicrania</span>
@@ -51,6 +61,26 @@ Questa pagina combina le indicazioni previste dall’IA per Lacosamide con le ul
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [in sanitas](https://news.google.com/rss/articles/CBMiygFBVV95cUxQT2xQUjM4X2RrU0d6N0ZBck0xZmRQcjUtRWpaMUhYQ3AzbnEtQkVGSjQzRjE1VmlHTmg3SWxxN0NnU1d4UlUybVgyZ0hJcGJlZEx1S1JZeUxWN0RzdjlKMWNYRGdNVzk1MDdnRGJoYzFObDI3YkE2YjhGTlQxRmtTc1BSTWFMVU1tWHJJTURxR2d1eW9BV2VQVE9PVnZ0dHBPLUxpMUI5Z2U3YTVRd25ncllSMU9MUHF2dWdEVXV5X1pHQ1R0Ti0wNldR?oc=5)
+
+---
+
+### [In pratica è Ken Loach, ma più leggero e con la Tourette. “VECCHIO DI MERDA!”](https://news.google.com/rss/articles/CBMib0FVX3lxTE1HOHJNa2dBYlpncy1lalpCSEt2QzZwWmtuWUx5VTd5d0ROYi1Ma2FSa1JKSjl4aEF2UE1Hd2l0dU1lZkJtZ3B2ZEh0bXFIT2NmTVRGX2d2ajY4X0kyVjZkUWhtSG5NaklfeTFWSjVYWQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [MYmovies](https://news.google.com/rss/articles/CBMib0FVX3lxTE1HOHJNa2dBYlpncy1lalpCSEt2QzZwWmtuWUx5VTd5d0ROYi1Ma2FSa1JKSjl4aEF2UE1Hd2l0dU1lZkJtZ3B2ZEh0bXFIT2NmTVRGX2d2ajY4X0kyVjZkUWhtSG5NaklfeTFWSjVYWQ?oc=5)
+
+---
+
+### [Robert Aramayo, un fuoriclasse ai Bafta: “Capire che cos’è davvero la Tourette aiuterebbe tutti” - la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN3diYTVZSzFsTTBtaE1NX3dhamtud29DM0lHeGJHRnltcHB4VXh3RlRZN1k3YWkxZzlxOE9faFl4c05Vd1R0QWhVdVFUQTBQcEJCQUZwc2l5a1BnM1Fab1dlR2tYMWRvcnFPQmFYbjk4UW9Nc1BWd2ZmZzhfMmdWQUgtVjl3RmdHMmNTcV9MbEhvX1dXd2hpNEFIYnlsZDl0dVZqOW4yOTd4MFN5aFg5U1NBS3dHNGswRks3eTMyRW5PWlNfbXc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN3diYTVZSzFsTTBtaE1NX3dhamtud29DM0lHeGJHRnltcHB4VXh3RlRZN1k3YWkxZzlxOE9faFl4c05Vd1R0QWhVdVFUQTBQcEJCQUZwc2l5a1BnM1Fab1dlR2tYMWRvcnFPQmFYbjk4UW9Nc1BWd2ZmZzhfMmdWQUgtVjl3RmdHMmNTcV9MbEhvX1dXd2hpNEFIYnlsZDl0dVZqOW4yOTd4MFN5aFg5U1NBS3dHNGswRks3eTMyRW5PWlNfbXc?oc=5)
 
 ---
 
@@ -104,6 +134,16 @@ Fonte: [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMimgFBVV95c
 
 ---
 
+### [Quando è... più forte di me è la sindrome di Tourette. Adrenalina con detective Conan - Il Resto del Carlino](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTTQtaHNkUU1RWmpqM1piR0w4R1RiRlYtR1lubnRUcURUaFlKaUhYNzdrbnVEcUVFcTVYdTRRQVZNOUJ1SXFVbkJVd21scWg5VGdVTnEwY1FhSzdGUXR4NS1yd08tdXFlVWF5RnhWamZnNTJzdy1UTmxBZFBDTlVpSTlhU3U?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Adrenalina</span> <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Il Resto del Carlino](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTTQtaHNkUU1RWmpqM1piR0w4R1RiRlYtR1lubnRUcURUaFlKaUhYNzdrbnVEcUVFcTVYdTRRQVZNOUJ1SXFVbkJVd21scWg5VGdVTnEwY1FhSzdGUXR4NS1yd08tdXFlVWF5RnhWamZnNTJzdy1UTmxBZFBDTlVpSTlhU3U?oc=5)
+
+---
+
 ### [Una nuova, grande ricerca dimostra che l'insonnia non è affatto un problema moderno e che è dalla notte dei tempi che gli esseri umani si lamentano di dormire abbastanza - Rivista Studio](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcmVIZW1kOHg4YWxOOEthcm8yM1NMLXBHVWI3YmMzbW42ZVhkeWhSNUZVNmJtbnR1eTVUdG15ZlpKN09BNnhsVGx4NVN5YzRGU1NrOWJWU3d3dDdHNmQ4NlVHZXFBYXctZEVoVVNQYjdFVmx3aVY5cy1oSEJuTFN3Y2xIMUhWSDJhQXlrVjRsSVVtQQ?oc=5)
 
 2026-12-12 <span class="news-indication-tag">Insonnia</span>
@@ -111,6 +151,26 @@ Fonte: [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMimgFBVV95c
 <span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
 
 Fonte: [Rivista Studio](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcmVIZW1kOHg4YWxOOEthcm8yM1NMLXBHVWI3YmMzbW42ZVhkeWhSNUZVNmJtbnR1eTVUdG15ZlpKN09BNnhsVGx4NVN5YzRGU1NrOWJWU3d3dDdHNmQ4NlVHZXFBYXctZEVoVVNQYjdFVmx3aVY5cy1oSEJuTFN3Y2xIMUhWSDJhQXlrVjRsSVVtQQ?oc=5)
+
+---
+
+### [John Davidson adolescente scozzese deve imparare a convivere con la sindrome di Tourette - Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPb1Z0QnpZQjRvdWxVSS1VSXJ3QllPVDR2czBvSFYzWGYwWThWRXpUTTZWdXU5MGZsNjBVWktPa3BtYkd2akpvTmh2RHlldmNSbEgtNTdiX1JRMUdKV0NtVHJJOWVSbVFHSjJLcXZ2UW1iUVpaam9ORUN3UlB4NHJIVlBJZnRKTjlNOG02aWxyUFhWb0lPZWc1NmFzdGtZWGtRa1I4RTNpX3lzclpQU0pOTGNhNGJTSDlxdGxOUGE5VEg0RHBhNGl5SnVXNA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPb1Z0QnpZQjRvdWxVSS1VSXJ3QllPVDR2czBvSFYzWGYwWThWRXpUTTZWdXU5MGZsNjBVWktPa3BtYkd2akpvTmh2RHlldmNSbEgtNTdiX1JRMUdKV0NtVHJJOWVSbVFHSjJLcXZ2UW1iUVpaam9ORUN3UlB4NHJIVlBJZnRKTjlNOG02aWxyUFhWb0lPZWc1NmFzdGtZWGtRa1I4RTNpX3lzclpQU0pOTGNhNGJTSDlxdGxOUGE5VEg0RHBhNGl5SnVXNA?oc=5)
+
+---
+
+### [Charlotte Gainsbourg lotta per l'aborto, l'anti Downton Abbey, Fabio Volo papà, la sindrome di Tourette del giovane portiere e altri 6 film al cinema o in digitale - Corriere della Sera](https://news.google.com/rss/articles/CBMixgJBVV95cUxNMnN3NkdVeFlna04zZHJOYkllY3hKN3pFYmRNYm1TOEdWWWt2V1RfQnJPSmFEczc3TjRTVGxqUG82S1NIUDdOTEtxZFZCZ2ptUm9xNlo3cndnVEJ6Y3kzekI1M3l2azhQY0swdnVWQW9PdEdXMjhNVXVfNnhXa0VCemJLdHV1Ui1uZlloU0ROUGsyYkk0M2hmMkRSUVVndHAtcVViLUx2Z2dUUmVaSDZNbFZTODgyN2RhNVlPZldqeFgwRHo1NjgwaERfc3JxVV9MbldoOW5fYzJ4TFk5am9SWXFtSGhLZXA0d3FfazZ3dV81bzF1VTBkQkxpYTQ2NzVWY1lhYWl4S0NiaDVfWXVJSkhyUXVTMjFDVTZtWnNyQ051VlQ3aFhoa2dzUG5hV2YtWjBYWTBoRmZCekNrbmhGVFJfenBMZ9IB0wJBVV95cUxPTHdCSWE4ekMzRkZmM2hfME5sMHZmckxYd0YzbjZxMERZY21rYW0zVVlJT2EzWUlwejYwSkRpd2VnS1VkMFBpLXVrMFk2T0NTSFczbzBsazFsay03MDBEcGxLWlE2cFdseDZ0VUg0SjdmN1BLY3VSWHE2dTFTUXZWTFc1VFRNMGI0TjktZVFyNDktclFOQnRWb3dHS3BqT1dkOU02Z0s4WTc1ZERrSjhKNWJ2elZGZ0xvUS16eXkxNXVYd0VNdFM1cTVyV3MxSTdQY0RqakxwWnBnZ3hsR1ppY1hPU0NqbEY5M2t2am1KTjRMZWs2RnJHcFJpcTlneTJnaXRneUpQbTlWajlQV05hY3huYkNSMkVRakZHaUUzeUZ6RS1TenNmaUh4NWlNaFp4TUhCZmE2T3V3Z3JPenExakkxYTBMT1VrNUt3SjR5MG45OGM?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMixgJBVV95cUxNMnN3NkdVeFlna04zZHJOYkllY3hKN3pFYmRNYm1TOEdWWWt2V1RfQnJPSmFEczc3TjRTVGxqUG82S1NIUDdOTEtxZFZCZ2ptUm9xNlo3cndnVEJ6Y3kzekI1M3l2azhQY0swdnVWQW9PdEdXMjhNVXVfNnhXa0VCemJLdHV1Ui1uZlloU0ROUGsyYkk0M2hmMkRSUVVndHAtcVViLUx2Z2dUUmVaSDZNbFZTODgyN2RhNVlPZldqeFgwRHo1NjgwaERfc3JxVV9MbldoOW5fYzJ4TFk5am9SWXFtSGhLZXA0d3FfazZ3dV81bzF1VTBkQkxpYTQ2NzVWY1lhYWl4S0NiaDVfWXVJSkhyUXVTMjFDVTZtWnNyQ051VlQ3aFhoa2dzUG5hV2YtWjBYWTBoRmZCekNrbmhGVFJfenBMZ9IB0wJBVV95cUxPTHdCSWE4ekMzRkZmM2hfME5sMHZmckxYd0YzbjZxMERZY21rYW0zVVlJT2EzWUlwejYwSkRpd2VnS1VkMFBpLXVrMFk2T0NTSFczbzBsazFsay03MDBEcGxLWlE2cFdseDZ0VUg0SjdmN1BLY3VSWHE2dTFTUXZWTFc1VFRNMGI0TjktZVFyNDktclFOQnRWb3dHS3BqT1dkOU02Z0s4WTc1ZERrSjhKNWJ2elZGZ0xvUS16eXkxNXVYd0VNdFM1cTVyV3MxSTdQY0RqakxwWnBnZ3hsR1ppY1hPU0NqbEY5M2t2am1KTjRMZWs2RnJHcFJpcTlneTJnaXRneUpQbTlWajlQV05hY3huYkNSMkVRakZHaUUzeUZ6RS1TenNmaUh4NWlNaFp4TUhCZmE2T3V3Z3JPenExakkxYTBMT1VrNUt3SjR5MG45OGM?oc=5)
 
 ---
 
@@ -481,66 +541,6 @@ Fonte: [ANSA](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTHpLN0JBMnBWM
 <span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
 
 Fonte: [Spettacolo.eu](https://news.google.com/rss/articles/CBMicEFVX3lxTE1DLVFVWDB2X3ZaMmtUbVFkZjg3VFBGQXgxSHBDQ2FScUpZdlBXZUNobHBVZnBXMGluTnJGc3o1cmZ1R0FSek5vTWZyYlVvVUJHVzU1N0dBaDNWMy12Ull2ZVRaQy0xZnQwR3IxazhpUlU?oc=5)
-
----
-
-### [Integratori per l'insonnia al 2035: la crescita passa dalla consapevolezza del sonno e dall'invecchiamento della popolazione - Notizie e Statistiche](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONzBoNjduZ1I0UldjQTdUUzVGTWp4MW9QZVZFdklmRGx2aFM5T21jcThPM3VUa0RaaHRPbnAtOXJ3Q2VOTFM3ZnNNTFJpVm5CUW9TYTYyQU9YdWtHZjhNLU94aFprYXphS3djM29lNFBHMU9wdWRwcFhrVzFKNG1YcVZTOUdycFRZZjAxbFZVcmZEdFhvd0Z4QXhjNmhwcmdacXdjQ1NreUV2WkNIVnlnTE0tNS1QUHlyTkpxY0o0R3ZLLThEMGRHVkVSUTB1YmpzS0VELWlIYmp6MEVKSHliQWNLQVVhUDQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [IndexBox](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONzBoNjduZ1I0UldjQTdUUzVGTWp4MW9QZVZFdklmRGx2aFM5T21jcThPM3VUa0RaaHRPbnAtOXJ3Q2VOTFM3ZnNNTFJpVm5CUW9TYTYyQU9YdWtHZjhNLU94aFprYXphS3djM29lNFBHMU9wdWRwcFhrVzFKNG1YcVZTOUdycFRZZjAxbFZVcmZEdFhvd0Z4QXhjNmhwcmdacXdjQ1NreUV2WkNIVnlnTE0tNS1QUHlyTkpxY0o0R3ZLLThEMGRHVkVSUTB1YmpzS0VELWlIYmp6MEVKSHliQWNLQVVhUDQ?oc=5)
-
----
-
-### [Il medico di famiglia davanti all’emicrania: guardare oltre l’attacco - SISMED - Società Italiana Scienze Mediche](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbU5ENkVxLUtPSHh4cFRJZUgwU0dMUUNqU3RXSTJLQllxYnZ2bXNyMHJuT0c5Qy1QS210YlpIdFQ0dlR3MzctYjVKejdBVUs1VVNQTWI3U0hCa3pGRkd5aE85OThfNlYzNHl0aHFPU2lUX3phMEUzT3RyN2JlXzBHbHByQ0dndnI3ZFBGVWtRYnhzaG5xR2c4?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
-
-Fonte: [SISMED - Società Italiana Scienze Mediche](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbU5ENkVxLUtPSHh4cFRJZUgwU0dMUUNqU3RXSTJLQllxYnZ2bXNyMHJuT0c5Qy1QS210YlpIdFQ0dlR3MzctYjVKejdBVUs1VVNQTWI3U0hCa3pGRkd5aE85OThfNlYzNHl0aHFPU2lUX3phMEUzT3RyN2JlXzBHbHByQ0dndnI3ZFBGVWtRYnhzaG5xR2c4?oc=5)
-
----
-
-### [Emicrania. Non posso mica prendere una pastiglia ogni volta che ho mal di testa](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">Emicrania</span> <span class="news-indication-tag">mal di testa</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
-
----
-
-### [I pazienti considerano il magnesio una "cura miracolosa" per l'insonnia; un medico lancia un avvertimento urgente.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjRIS3BRdWZzSE9BT3BoazJ0N1FWWWc2NGV0dUVXU1dEX2Iyd3pPb05wTW9pNXU1Nk02U0VlTDUxTjZod29hZmpJNDNQQm83YlpfV3gzVzBFZGdTOWVNRWp1a2pPS293c2h5QXBKanNlbzBLV01ldXBBaFBMTl9BSWFyQUtJSW1FX3ZsU0pvUTJ6NTBFTG5B?oc=5)
-
-2026-11-28 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjRIS3BRdWZzSE9BT3BoazJ0N1FWWWc2NGV0dUVXU1dEX2Iyd3pPb05wTW9pNXU1Nk02U0VlTDUxTjZod29hZmpJNDNQQm83YlpfV3gzVzBFZGdTOWVNRWp1a2pPS293c2h5QXBKanNlbzBLV01ldXBBaFBMTl9BSWFyQUtJSW1FX3ZsU0pvUTJ6NTBFTG5B?oc=5)
-
----
-
-### [Insonnia gli errori da evitare prima di andare a letto - Zazoom Social News](https://news.google.com/rss/articles/CBMingFBVV95cUxQMzExT3Bub1NJSGJiYVhMUnVCcGlkUFY2NmQ4TndDS0xxdG5UT2JyMkpKMDJDQlFkaWNuSzMtZEZGR180aVZkQ2laX2JOLVFZbXpwN2lBaG93Q0VUSjBPcnpIVFRjbndkM0NvNUhYSy1NQTUwWXpBeEdVTlJqcW9oUElmMUZJdUl2Q2NUUDRpSEVqQ3JnalBFVm9yZk0yQQ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMingFBVV95cUxQMzExT3Bub1NJSGJiYVhMUnVCcGlkUFY2NmQ4TndDS0xxdG5UT2JyMkpKMDJDQlFkaWNuSzMtZEZGR180aVZkQ2laX2JOLVFZbXpwN2lBaG93Q0VUSjBPcnpIVFRjbndkM0NvNUhYSy1NQTUwWXpBeEdVTlJqcW9oUElmMUZJdUl2Q2NUUDRpSEVqQ3JnalBFVm9yZk0yQQ?oc=5) · [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYWFoYmNvajVCVF9zZExrWko5bzFQcVFXdV9TUk5fR2lzU1hzSEd6RDFvdUhUeXlxTnUxOTlxODNEWWtxaDkyLVdJa2FmUFNRMGpZMXFnSW84NENtTDAwRGZsLWVNSWRzUFNQQUVLSzZwdndwY1U1ZjhEWUhrbFdJUTZIVGRmWlI2bG80?oc=5)
-
----
-
-### [Cannabis e emicrania: il presunto collegamento non regge alle correzioni statistiche - Hanf Magazin](https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ2dDSXpHc3N3WXpKdFJpVzN4ZVpLX3BTUGhGOEFwendNc0h3amdiZ0NXWEhOWFQycVJjdkdXQ2o5VnRxaVI2U1FKN3lMT2NmUmpCRGE0OXVPX3pudzRseE5hNnVDTHBHN1dKQ2Z2ME8tblRXNVc1eExsLUlQT2RwMXdB?oc=5)
-
-2026-11-28 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
-
-Fonte: [Hanf Magazin](https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ2dDSXpHc3N3WXpKdFJpVzN4ZVpLX3BTUGhGOEFwendNc0h3amdiZ0NXWEhOWFQycVJjdkdXQ2o5VnRxaVI2U1FKN3lMT2NmUmpCRGE0OXVPX3pudzRseE5hNnVDTHBHN1dKQ2Z2ME8tblRXNVc1eExsLUlQT2RwMXdB?oc=5)
 
 ---
 

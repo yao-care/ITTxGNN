@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Vinorelbine. 8 indicazioni previste."
 permalink: /news/vinorelbine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Notizie su Vinorelbine
@@ -49,6 +49,26 @@ Questa pagina combina le indicazioni previste dall’IA per Vinorelbine con le u
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [My-personaltrainer](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWEE2NmFFdTZid3RlaktiMnNGYVd6M0dBcXhPTXM1dFZ4R2h4LUoxaWFXM0hQS0lmcEhYOWZvQ1dEZzI1akZQT25zWjFHX0g0Vm5rWHNkWU1qeVF6TnB3OWYxYW1kN2Nqci1rYWc2QjJBXy1BMVgyYTF5c1ZmZ2ZYZE41MTl6UmJzdDlFUExSZ2E5WUxkSkpoNUI3emtfcU5jSVRMQVR2TUVua3BIVW5pZGtFZF95TWFLRjh4THdCN05OOVcwSlREU1F0ak9OMzBOblh6ZnpDSUZHM28?oc=5)
+
+---
+
+### ["Ho perso la gamba dopo il cancro ma la vita ricomincia da qui: gara di solidarietà per la protesi"](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTFRQZzhOYVRLbG9pNTkteUgxN2Q2eHZJeHotbUxVQVEwQUd0ZUpIMDJ5S2NCU2NNMTdrVG9iRUNodVNuLXZtQUNUWmVObUljVUNVWk1STFpLSWhNRWN4enNSUW9mQmFWNHZuQlFpOFhYZTBEc29yWFA4N1M0WE9kRjJUN0JRY3dVVV90aUJRR2JLd0Q3a08tNFIwa0xJSEFMOUlLNmkwaTZmSlE4dUw5Z0tHM0NhNHUwbkZ1RFltQ1NLeVFiN0I5aDE2OGtSbDlVUDQyYmJFUEpVM3Rsc1dEUWlwakVQeFJkNlhreFN1Z1ZJcTTSAfgBQVVfeXFMTmtVN1dja0tXR1p3UzlKejRVZWdLeDdfOUNYVmtVbnBudmFOcVJtajFfRXU1RHEtMXZsSm9ldWVpLWsyUkRmNmtnc3Z6dzBfQmdWeXFjc3hGOHNGb1RFbUtnQ1B1aTN0WDJBYk12MEhnV0kyNnRMSUstUThkTy1hWjRWRkRyM3FIczlOc3hIZ3JUcWticFBFc0FBX201VXllTHRBZGpQTWpKN0VIZngzWk9HZmVybDN3QWRaVUtCdHNMNjN5Y21GOFNZb0Q1OE9FNnVqUUhoNFlESElxeTJWR2gwc0NERk1WWXhTSFV4bEtGVXVjemcxUkQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Virgilio](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTFRQZzhOYVRLbG9pNTkteUgxN2Q2eHZJeHotbUxVQVEwQUd0ZUpIMDJ5S2NCU2NNMTdrVG9iRUNodVNuLXZtQUNUWmVObUljVUNVWk1STFpLSWhNRWN4enNSUW9mQmFWNHZuQlFpOFhYZTBEc29yWFA4N1M0WE9kRjJUN0JRY3dVVV90aUJRR2JLd0Q3a08tNFIwa0xJSEFMOUlLNmkwaTZmSlE4dUw5Z0tHM0NhNHUwbkZ1RFltQ1NLeVFiN0I5aDE2OGtSbDlVUDQyYmJFUEpVM3Rsc1dEUWlwakVQeFJkNlhreFN1Z1ZJcTTSAfgBQVVfeXFMTmtVN1dja0tXR1p3UzlKejRVZWdLeDdfOUNYVmtVbnBudmFOcVJtajFfRXU1RHEtMXZsSm9ldWVpLWsyUkRmNmtnc3Z6dzBfQmdWeXFjc3hGOHNGb1RFbUtnQ1B1aTN0WDJBYk12MEhnV0kyNnRMSUstUThkTy1hWjRWRkRyM3FIczlOc3hIZ3JUcWticFBFc0FBX201VXllTHRBZGpQTWpKN0VIZngzWk9HZmVybDN3QWRaVUtCdHNMNjN5Y21GOFNZb0Q1OE9FNnVqUUhoNFlESElxeTJWR2gwc0NERk1WWXhTSFV4bEtGVXVjemcxUkQ?oc=5) · [la Repubblica](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQ3h5WngxQktmRWtHMkFuT25HSWowMjlhOTl4YVhhUGQ5c2swbmYyU0JiZ0xzZkw4ZkcxUHNCNGlkb0ctY0x1d3Q3NTFMMGt5TC1iM29WNW0xRy0yWFJIVGZTeW1VaUgtS1RrZlRNVnd3cUU4X3U1ejQycTJCX29EQW1JNTYyRnZVdkJlQlZSYWZUS2RqaXdJWXd4Yjl1U0x2X2d3R09Tck1FVjRDMHZ1UTdqamNCLVUtUEt2cmVwV0V3ckxlcGlhaUFLR1VNcVZCRnV1RVNrbXhvRC1BbHQyR3J3RGRHcXJiYXpUd0dUbw?oc=5)
+
+---
+
+### [Gioia del Colle, 14 anni di battaglie contro un tumore poi l'amputazione: Roberto non si arrende e lancia un appello - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMihwJBVV95cUxOSGtBMW9QZXJ6Y0ZGYVFuMm1HLWE2TWZtSkU2bkZ5a0VOZGhqV0pLU2RmOFZaLTBSRDdjXzllX0dQRDYtVHFYM3NCZ3pUcGgxSE0yZHFMTmhmR3lCbm95Z2U5TjhNamU3aXBYTjRWcnZkWHZvVmxKenZZbXRJbGtWRDVDOFhNRV8xbXRGOUJfTFpKY2VmdFU4MzJHaWRGZHJDVUZxTk5PRFZnM0VzamlfLWFiZDRfelJfNkxhdWlyRWljVHA1MUNpZ0dqWmkzVzNkZzF5LXFoTVdhUjNfeTVPNXZ0UDhZVzYxd3RHd0tVek8xMXlEc3NsMjdMWE5nZERuZzV5cnVLTdIBhwJBVV95cUxOSGtBMW9QZXJ6Y0ZGYVFuMm1HLWE2TWZtSkU2bkZ5a0VOZGhqV0pLU2RmOFZaLTBSRDdjXzllX0dQRDYtVHFYM3NCZ3pUcGgxSE0yZHFMTmhmR3lCbm95Z2U5TjhNamU3aXBYTjRWcnZkWHZvVmxKenZZbXRJbGtWRDVDOFhNRV8xbXRGOUJfTFpKY2VmdFU4MzJHaWRGZHJDVUZxTk5PRFZnM0VzamlfLWFiZDRfelJfNkxhdWlyRWljVHA1MUNpZ0dqWmkzVzNkZzF5LXFoTVdhUjNfeTVPNXZ0UDhZVzYxd3RHd0tVek8xMXlEc3NsMjdMWE5nZERuZzV5cnVLTQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMihwJBVV95cUxOSGtBMW9QZXJ6Y0ZGYVFuMm1HLWE2TWZtSkU2bkZ5a0VOZGhqV0pLU2RmOFZaLTBSRDdjXzllX0dQRDYtVHFYM3NCZ3pUcGgxSE0yZHFMTmhmR3lCbm95Z2U5TjhNamU3aXBYTjRWcnZkWHZvVmxKenZZbXRJbGtWRDVDOFhNRV8xbXRGOUJfTFpKY2VmdFU4MzJHaWRGZHJDVUZxTk5PRFZnM0VzamlfLWFiZDRfelJfNkxhdWlyRWljVHA1MUNpZ0dqWmkzVzNkZzF5LXFoTVdhUjNfeTVPNXZ0UDhZVzYxd3RHd0tVek8xMXlEc3NsMjdMWE5nZERuZzV5cnVLTdIBhwJBVV95cUxOSGtBMW9QZXJ6Y0ZGYVFuMm1HLWE2TWZtSkU2bkZ5a0VOZGhqV0pLU2RmOFZaLTBSRDdjXzllX0dQRDYtVHFYM3NCZ3pUcGgxSE0yZHFMTmhmR3lCbm95Z2U5TjhNamU3aXBYTjRWcnZkWHZvVmxKenZZbXRJbGtWRDVDOFhNRV8xbXRGOUJfTFpKY2VmdFU4MzJHaWRGZHJDVUZxTk5PRFZnM0VzamlfLWFiZDRfelJfNkxhdWlyRWljVHA1MUNpZ0dqWmkzVzNkZzF5LXFoTVdhUjNfeTVPNXZ0UDhZVzYxd3RHd0tVek8xMXlEc3NsMjdMWE5nZERuZzV5cnVLTQ?oc=5)
 
 ---
 
@@ -412,6 +432,16 @@ Fonte: [MeteoWeb](https://news.google.com/rss/articles/CBMivgFBVV95cUxORGoyTEY4S
 
 ---
 
+### [Biagio De Angelis (Bambino Gesù): "Il primo bimbo curato dal cancro con le CAR-T: la paura di fallire, la gioia di vederlo guarire" - HuffPost Italia](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRk9Zb09lWlotTmZEQ0Q5YkN1QloxcmhjeGFhYVdUMDljSVAzcksyRmlhSlVMSzZXT0ZaaGdCam9WLTJWNncxMWkyYXRkX1NRUEp3dDg3dG5pVlFaRnJiSzF5Q21Jd2lxLTZXUktaOUZ4a2l3M0ljSy1fWDRleGM4eG9USkszdlk3RG5QaXhxeEhwOGsydjhpY1c4NXh0YkU2QjRnSnFTaWlxZy03VVZkQThHb0czbThKTkUxUXJZcXNSUVRreWE5bUZXSTlkd2tJanNTMjdFQVBYMDZ2OUZHaGlHa1ZvZDBSSzB3a2JaeTFDZUVqQUE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [HuffPost Italia](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRk9Zb09lWlotTmZEQ0Q5YkN1QloxcmhjeGFhYVdUMDljSVAzcksyRmlhSlVMSzZXT0ZaaGdCam9WLTJWNncxMWkyYXRkX1NRUEp3dDg3dG5pVlFaRnJiSzF5Q21Jd2lxLTZXUktaOUZ4a2l3M0ljSy1fWDRleGM4eG9USkszdlk3RG5QaXhxeEhwOGsydjhpY1c4NXh0YkU2QjRnSnFTaWlxZy03VVZkQThHb0czbThKTkUxUXJZcXNSUVRreWE5bUZXSTlkd2tJanNTMjdFQVBYMDZ2OUZHaGlHa1ZvZDBSSzB3a2JaeTFDZUVqQUE?oc=5)
+
+---
+
 ### [Tumore ovarico, la nuova tecnica che aumenta la sopravvivenza: il congresso a Candiolo - La Stampa](https://news.google.com/rss/articles/CBMixwFBVV95cUxOd2FtYVJBZTAwZFkzZkdCVy1HTWplcnY2Q2hKdEh1SGZTV1VoYWhnYUo5VWJvcGk3VUtZeHdYRkNvR21wa0NHWGk2UDkyd0xZVE1ZbVFnajg1WTh1bjdhcWdlRXo0bUE1ampQemd5X1h1dnUxR3NXdUdKbkpmTmRONE5wNjVzMVpWOExUX3lGS0dnaFFzZmZSWl9YNWJscHZGaGd2dXBURFk1X0ZiSjBJemVJSXBsUDhXXzVHUnUyVWY0THlQS3dF?oc=5)
 
 2026-12-10 <span class="news-indication-tag">tumore</span>
@@ -509,36 +539,6 @@ Fonte: [Demócrata](https://news.google.com/rss/articles/CBMiywFBVV95cUxOS3hUOTB
 <span class="news-basis">Collegamento: “carcinoma” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [RTTR](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeGc0dG1KY05Idm1KRjdGWUEtVWFxU0JnTFVIcVNzZl9ZaGNDQk1YS2FmYVdWX3FhS1ZINGNWbkNrcGIwOXh4MEhLTXZPT0h1bmN3cERWUDlWQldJSVdWRW54Q1lRbmUyXzlqckFHMnpjWVhDMElJV1V6Mll6YXQwbHRyRjFLOHpkWXRtU014d2VQZjlCZjZHVXZWM2lYUU4yWWJzY2gxcXNTeEhsTnJJOEpwVmFpVHltZE55bU82T21pSEdWN1ZNMVlGbnZKNWZv?oc=5)
-
----
-
-### [Cancro, le CAR-T puntano ai tumori solidi: la nuova scoperta italiana](https://news.google.com/rss/articles/CBMixgFBVV95cUxNaTQwQllfaHBSNHVycmlTQ2lKSmJVRno3VmgybVkwRU9Jc1YydmZPV29BMHhIbFJPcWNDdTFjVDFkVnhUYXd0RXJVZ3VfbVJNWUMzMERuOWdxWmMtUWpKdWR4NERSLVlNZ19faGxmMTRrNjY1NzE1SlZQcnVFWkg4TkNrQ2o3RDRiZ19udFY4QUoyVTlEUE5BYnlzdlRqN0lmSnFnR3ZHOWZIVUIwb3NMd0lJdlFVamQtU0RHQ0hYakdHVVVlWmc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMixgFBVV95cUxNaTQwQllfaHBSNHVycmlTQ2lKSmJVRno3VmgybVkwRU9Jc1YydmZPV29BMHhIbFJPcWNDdTFjVDFkVnhUYXd0RXJVZ3VfbVJNWUMzMERuOWdxWmMtUWpKdWR4NERSLVlNZ19faGxmMTRrNjY1NzE1SlZQcnVFWkg4TkNrQ2o3RDRiZ19udFY4QUoyVTlEUE5BYnlzdlRqN0lmSnFnR3ZHOWZIVUIwb3NMd0lJdlFVamQtU0RHQ0hYakdHVVVlWmc?oc=5)
-
----
-
-### [Platani di Roma, allarme per il “cancro rosso”: Curaa contro gli abbattimenti, "Prima verificare lo stato degli alberi" - Abitare A Roma](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbERZdmZqX1VxdHRudnF5NmJkTUVHUWNhdFV1QUZHMU4tSWpnTjRHSzhBdnlCblFneUM4ZXVWQU5xTFZrTk1aNEdldWFMQVVyR002bE5UNkw0eUItV29NODJQam5PbVo3cnh2UHRNdTQ0S2ctZUlJd21ocWhXbmZodGI3b05WVmU1MmVjTnNObzdsSnlKaGh4Vk1oVUtmR3ZoVFZmenRWcGdPRDdkdDVaLUpubVdyT2Z1el9WQXFjNDdRcUd2UXNoX1gyM2ZnMXlvT3Zj?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Abitare A Roma](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbERZdmZqX1VxdHRudnF5NmJkTUVHUWNhdFV1QUZHMU4tSWpnTjRHSzhBdnlCblFneUM4ZXVWQU5xTFZrTk1aNEdldWFMQVVyR002bE5UNkw0eUItV29NODJQam5PbVo3cnh2UHRNdTQ0S2ctZUlJd21ocWhXbmZodGI3b05WVmU1MmVjTnNObzdsSnlKaGh4Vk1oVUtmR3ZoVFZmenRWcGdPRDdkdDVaLUpubVdyT2Z1el9WQXFjNDdRcUd2UXNoX1gyM2ZnMXlvT3Zj?oc=5)
-
----
-
-### [L'Arma dei carabinieri al fianco di Candiolo per la ricerca sul cancro](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVGNEZ0lVejF4ZDNTR08tZFpyNkk0M0J5Sm5PUzczYU8tcnZOVHhwZGdLME93SEpZcDZVbmZCNTdyUkhCMVN6TzJwb2FISGJEeDNIR3ZLd3FGSnhpRWozY2Y2aEh0VC1xVkg5Z1dKM2R6ZHNlSTRYcTJlN21NMm5vc3RxOUpDQ240Sy12ODNaTG1aYTFTUUpjdW93Z0FrTWZDUFE2cS0zRVIzQTgtOGxyYWV6YS1nZXlNNk1BRExoT3RYaV92SktDOXlremIxQ2JKaWZmVExBZ2xGRzNSTmsxT0ROLU5IZnhNUVRfREpkT2_SAfYBQVVfeXFMTnhzRFdPblJxRnVTNDVuZUM2VHpGU3M5bFZQcGRDeW8yTkVJSEZTZFVPaHhITFRmMjZjWmNibnJ1cWwwZzNIeFlhYjNTOWVnT1dOczlRUXQ3WEhqSTVVdzY3b1VPNk1VS1VmUDRobzZBb3ZablQwWmlzdEVBc1hONWh0cHlNYjRkREF0Y1hLcFZFanQ3dzVleVNwX01jamVQN09IZFhURExyU1RWY19zYUh6eGVueElOaWpWQzhRSmhxN0dMaVlyazNWU3o5WndsUkZKVU11RXdydmVueUc1MkFlclNwMUQ5NENDZ0liQmlYSmhtZDN3?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [ANSA](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVGNEZ0lVejF4ZDNTR08tZFpyNkk0M0J5Sm5PUzczYU8tcnZOVHhwZGdLME93SEpZcDZVbmZCNTdyUkhCMVN6TzJwb2FISGJEeDNIR3ZLd3FGSnhpRWozY2Y2aEh0VC1xVkg5Z1dKM2R6ZHNlSTRYcTJlN21NMm5vc3RxOUpDQ240Sy12ODNaTG1aYTFTUUpjdW93Z0FrTWZDUFE2cS0zRVIzQTgtOGxyYWV6YS1nZXlNNk1BRExoT3RYaV92SktDOXlremIxQ2JKaWZmVExBZ2xGRzNSTmsxT0ROLU5IZnhNUVRfREpkT2_SAfYBQVVfeXFMTnhzRFdPblJxRnVTNDVuZUM2VHpGU3M5bFZQcGRDeW8yTkVJSEZTZFVPaHhITFRmMjZjWmNibnJ1cWwwZzNIeFlhYjNTOWVnT1dOczlRUXQ3WEhqSTVVdzY3b1VPNk1VS1VmUDRobzZBb3ZablQwWmlzdEVBc1hONWh0cHlNYjRkREF0Y1hLcFZFanQ3dzVleVNwX01jamVQN09IZFhURExyU1RWY19zYUh6eGVueElOaWpWQzhRSmhxN0dMaVlyazNWU3o5WndsUkZKVU11RXdydmVueUc1MkFlclNwMUQ5NENDZ0liQmlYSmhtZDN3?oc=5)
 
 ---
 
