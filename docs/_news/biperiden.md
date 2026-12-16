@@ -44,6 +44,56 @@ Questa pagina combina le indicazioni previste dall’IA per Biperiden con le ult
 
 ## Notizie correlate (50)
 
+### [Bianca Balti racconta come la diagnosi di ADHD le abbia permesso di perdonare il passato e svela il sogno di un altro figlio - Zazoom Social News](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVmZwYXdjSDUydFBuR21FVEdhUkNvNFhGbjVRTHpkcTdKeWh3eGNqTng5cGVUb01kVTdhVEdqRzNidWg0MF9wQzBVY0k2aTBNamFoWmFxd29sdTMtUmJnRjU5RE1XUTMyeGhSd2JLeW9OX3lRTG9fc1JsejcxaUZ0cGkwZTF1ZjB5OGxmamtTUnZmMkNfSWhWM2Mya3p1THB6NDd4WFBYY1Q0Uk1jN3VDWWN0X1ExeTZ6WVE1YU9DYVRmTGtOMkpfSnhlTnFSOFBuUkNrQVZvWjJVX00xS3d0M0gtOVhfMEwyN0lMeHd0TGZ6cHFLQzV2Q0tGcw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVmZwYXdjSDUydFBuR21FVEdhUkNvNFhGbjVRTHpkcTdKeWh3eGNqTng5cGVUb01kVTdhVEdqRzNidWg0MF9wQzBVY0k2aTBNamFoWmFxd29sdTMtUmJnRjU5RE1XUTMyeGhSd2JLeW9OX3lRTG9fc1JsejcxaUZ0cGkwZTF1ZjB5OGxmamtTUnZmMkNfSWhWM2Mya3p1THB6NDd4WFBYY1Q0Uk1jN3VDWWN0X1ExeTZ6WVE1YU9DYVRmTGtOMkpfSnhlTnFSOFBuUkNrQVZvWjJVX00xS3d0M0gtOVhfMEwyN0lMeHd0TGZ6cHFLQzV2Q0tGcw?oc=5) · [ScreenWorld.it](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQS3hQWXdVM2lZWVRoRE5JZk96UVVpLVczZVI2OGs5dFdYbVByNlhVUlhHekFicVNRbnM0b3Y3end5RFJEVWN2V3NkR3pNUjdEWmN4b2IydGZ4UVdUeGgwRkxhREtFS3pzNHFtdzBZUG5JekNBVVFLMjVLVGU5bUU1bmNQT0E3dVFJdlF3MndDM0E2cjdjT2xqcWF5TndfNTA5alJaNGhvdWVQY0VzWlZjTGEzU01JSk1yM25INzExd0JKVWdoeE9fU2c5bjZBSzJYbDU0WDJybDJMV29YZmpubmF6TzJPMmR5dFd3YUY4ZE4?oc=5)
+
+---
+
+### [CALTANISSETTA, GRANDE PARTECIPAZIONE PER IL WORKSHOP SULL’ADHD - la voce del nisseno](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGdqLXhhdkppd2RMa1pmR3JIMVN6YW9QQUpHVklMWmVldjZaV0JhQzV4XzFLUU1UNFV3dURqbE8tdkd3SVlRYjZNSU9PYkM3cXMzMlNKeUFuUUE2ZG5VSWtlVVQxc2U2WlNTOGY5X29ueHZ5X3pXU3o4ZllhRl8tM2RTaG1oYVVSUTBFd09SSE1GM1IxT1hlbQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [la voce del nisseno](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGdqLXhhdkppd2RMa1pmR3JIMVN6YW9QQUpHVklMWmVldjZaV0JhQzV4XzFLUU1UNFV3dURqbE8tdkd3SVlRYjZNSU9PYkM3cXMzMlNKeUFuUUE2ZG5VSWtlVVQxc2U2WlNTOGY5X29ueHZ5X3pXU3o4ZllhRl8tM2RTaG1oYVVSUTBFd09SSE1GM1IxT1hlbQ?oc=5)
+
+---
+
+### [Bianca Balti e l’ADHD ‘da grandi’, che cos’è e come riconoscere il problema](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzQzLWtIdjFRaVdvb0pQUHUzXzNGOVV6Z0RlYThhMUVnbGJFc3NHWDM2UWtEMmtNN3VtaVFoSXEtajZBRGE1NVdmWWtQN0lveFBfcUJ3ZGZfSWF6cTgwb0h0aFNnN3pMSFM5R1FNZHdqdWVWTGl3U2FYd2dtVEpMMHpUMkRkN3F2UTJyUVp3WVB0SHFpVUtXODhxZEpGXzZ4MnBUNnhSODROUjFtcUJSMHMwWQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [LaPresse](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzQzLWtIdjFRaVdvb0pQUHUzXzNGOVV6Z0RlYThhMUVnbGJFc3NHWDM2UWtEMmtNN3VtaVFoSXEtajZBRGE1NVdmWWtQN0lveFBfcUJ3ZGZfSWF6cTgwb0h0aFNnN3pMSFM5R1FNZHdqdWVWTGl3U2FYd2dtVEpMMHpUMkRkN3F2UTJyUVp3WVB0SHFpVUtXODhxZEpGXzZ4MnBUNnhSODROUjFtcUJSMHMwWQ?oc=5)
+
+---
+
+### [Bianca Balti si racconta | Ho l' ADHD; con Alessandro pensiamo a un altro figlio - Zazoom Social News](https://news.google.com/rss/articles/CBMiugFBVV95cUxNa3ZNZGh6dVFja1pDWU9mVHhGR19ONnZFcndnQUVFU0lPODU1a3gwOUk1eDRYbWVQakY2RlBYbWJNTW4xZkhEOXFWXy1PV3ZsQ0REOS1jRmR5NThibVNkNXVYcU94Sm55SksyNmpJNE1JaUcyMzdRNGg2UFhDXzVoVnJpVzhMQmgwbllCdHBKQVRneHNxTVQxU1FuYWRJZnZzMXlSdzZvUkRjTHJRV3d5SExRXzJZc1dMUXc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiugFBVV95cUxNa3ZNZGh6dVFja1pDWU9mVHhGR19ONnZFcndnQUVFU0lPODU1a3gwOUk1eDRYbWVQakY2RlBYbWJNTW4xZkhEOXFWXy1PV3ZsQ0REOS1jRmR5NThibVNkNXVYcU94Sm55SksyNmpJNE1JaUcyMzdRNGg2UFhDXzVoVnJpVzhMQmgwbllCdHBKQVRneHNxTVQxU1FuYWRJZnZzMXlSdzZvUkRjTHJRV3d5SExRXzJZc1dMUXc?oc=5) · [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMiywFBVV95cUxOOTQxSkVBX3YtV212VzJ4RW1OelRWVDBDR0dyRjY3YWJMbjIwbjFPX1dsQWdGRzNlaTNVVUhkV1R4aWwyaV9jLUFaZk5ONDF5NjdRTFhXZ2xESThuejBiRUVnWUNGMGY3aXRhSzBBWi1WMWVtUmFFaWczWTIwU2VodEZZaHZqSS1fY29fUVBMRHRGS3BlTkVheEcxUlVlRUlReURfNWthS0NNcUk0SnczWGVhLTI3Y08zaEw3ZzJaQkI5LUtPR2ZnQTdvNNIB0AFBVV95cUxNVE1rb2xSSTlnLTVNLXhLcnIyLWlQeFJlVE9zYXUtb1Jzak5jV0NHTWg5RDNUNk9qNTBoZ3dQU1NqTHB3N0k0ZGJTd1U0aUFXN0N6ODdQaFgzUDdIZ3lWVWtlRlB5M1lFSHVkWS1HY0xhNVdiSnhodVlCYzNLcmxKODRvOVk2aHg5WmhsV1gydmo1RDhwbTlvV252STk0bXYyeE5zQ3RXQ2gzOWJkQ1RWcjJPdnltNlQxQTdLY1h0Mjg2d0dPV2ZobTBJd3JTakpl?oc=5)
+
+---
+
+### [Bianca Balti: «La menopausa fa schifo, l'ADHD l'ho ereditato anch'io» - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMiyAJBVV95cUxObVM0a2hWZm1CMWhJQnpkcVd3TDlrZkY0SnpOb0w3d3lEQkw5aHVDeVNxSXVWWjZiUFRCS3VndTNyaGJRWEY5cm1Mclh1aXFSUXlnWklOMGJsNDJhTlhtbHRXUFVzeU5PV0NIT1c3NzRSMFRvTWZtOU9ESlY1eFU4dk1ETDNQSGVCZWF0b0NwcHRqcFRfNFdNOXMtVlBFV3NZVjFqbkU3WXd6WVFHOENKLW94R1VoU2RpbVVDZndpU00yQ3ZpeHBnMzY4bjFMcEZrbTVLelh1LTFiYUZWSFJaam1qLVhGTDhjUmdmR2RtY0kxd3Z6ZFVKcUFpNDcxR3VmdnFDNzR1dGVtamxJVmZ4TjFIeU9iX1VtSmhQS3QzMzluSFVpYzlkY2JPa0hOM3lEOExhNzczTG9vY0w5cE94V05tejMyN25k?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMiyAJBVV95cUxObVM0a2hWZm1CMWhJQnpkcVd3TDlrZkY0SnpOb0w3d3lEQkw5aHVDeVNxSXVWWjZiUFRCS3VndTNyaGJRWEY5cm1Mclh1aXFSUXlnWklOMGJsNDJhTlhtbHRXUFVzeU5PV0NIT1c3NzRSMFRvTWZtOU9ESlY1eFU4dk1ETDNQSGVCZWF0b0NwcHRqcFRfNFdNOXMtVlBFV3NZVjFqbkU3WXd6WVFHOENKLW94R1VoU2RpbVVDZndpU00yQ3ZpeHBnMzY4bjFMcEZrbTVLelh1LTFiYUZWSFJaam1qLVhGTDhjUmdmR2RtY0kxd3Z6ZFVKcUFpNDcxR3VmdnFDNzR1dGVtamxJVmZ4TjFIeU9iX1VtSmhQS3QzMzluSFVpYzlkY2JPa0hOM3lEOExhNzczTG9vY0w5cE94V05tejMyN25k?oc=5) · [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMiywJBVV95cUxNSkNaM19QVlNUbXVtS1NSM0ZHaVZSLWxhSUFXaE9ZN0ZoLVVYM1JnbERvRWhWSzMzZzRaRnBvWGNxSjFvdXY1TEd3cm1DSWRYd0VTcW9aQ3I2eS1YVndVY3ZHZVpSWkQtdzZ0M3RqYmZ2NTJibjVybTY4cUJkSURTM0twcGxvUU1zUHEySXZIN3kxd2xLRFRvMVE5M0lNUWthR2FtQnN3enREMGFSVFgtbjJ5RHpPQlBOajFNempxdTlZdUJFSlh1QjJ3bTdrY1JFMTY1aHNwNmpkclVpaFVyMXJiY1RfWEtEeGtMMWNLSlFVWkRXS3pOWldXd3JwQWVuLUVsYlFSc0ZQNS03aFZOZ2xLajhfUTZoWFFOeDhOT0h3SkxTcTE4MlVoS1JfX01ERnBURVNVT19BM01uUG9mdTJjcUF3alAteFhZ?oc=5) · [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMiywJBVV95cUxPLURBSjdCQm8zMi1ZaWFELWhjNy1VaktBYVZIX1FLMjlSUnF6NC01eXJKSXVDN3B1OXVzNXhWNGpWOEJNdlU3cmYzRnRad3ljczVFWUQ5ZmpUNTRvTkU2WWM1NWpyU2lBWUhWTF9vQzM2V1NoUFl5TDE5bEFMd205V2lKSUtDeXNkeXJnMkpwUE9NNl9OS2ltTnlDRlFENUhRRkRYb3V0ZlNxZFdkQTRmYm5wNFRXZVpQQVY3UTFUT0puTGNmdl9GTDFGQlVhdTVlWWd2VkoyeHlSVnJUVnZZM3FxNE0zQVRYVGNEYkpxenYtZmRlaG42by1nd2lRRmdYSEFTTHRyUEZZcFRDVVBBQ1p3UUlXTk1vSmI4TEZzQWg0RWRhM290ckhKQW9TV3dhYkhGZ0lOZUJob3VaY0pUd3NvWWgxSWx1TDg4?oc=5)
+
+---
+
 ### [Nebius Lost 60% in Three Months. Its $45 Billion 2027 Plan Has to Get Funded First](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYlo5d2daQ3VJcnJLdXBuU3ByczRNZjNVSFpXRmd5TFNJanhKZzNtOS1DUW5UWVAwdFdFdm5FU3dPVHU5MDBBVjR1cnJVZl96R1duOEpEcWFDbm1Edi01SWFVa1h0cVRXUmlxLUpqSnkwd2xESVFnazJPRlJHZUR5cWtIcUhUODJjZTExLXRLQmx4Y013UlQ2dm5NR2FJUXhmUHZ4b1gtUVQ5Mmcy?oc=5)
 
 2026-12-16 <span class="news-indication-tag">PLAN</span>
@@ -491,56 +541,6 @@ Fonte: [Academy of Motion Picture Arts and Sciences](https://news.google.com/rss
 <span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fonte: [Sardiniapost.it](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOekIyWWFYNHlsZ2I4dGQzZlRrMGtBS29BZGtCRDNoNDR4ZFBzQVB3dGRNOUNteTJnSGJHWDJlWUJ5XzNvb1lhamNmck0xTEtQLXkteXBUd0dQb1FsUWp1ZlY3OGdPb0ZQQmFLR1BsbEhoMmZtX0ZDRVNDdGFfSm0xaGNDa2F6SFkyUjAyd1JnSFBoQmo4ZFNiNVRmOGVuS18yY2s2LXYxcHUwZDJkZHMxS2MzZkg4c1BYS3Y3cy1yNFY1SzF0OXF4cGU3N2xtMDN4dlN2Xzdxdw?oc=5)
-
----
-
-### [Slam Dunk Festival 2027: la line up completa del festival con Simple Plan, The Interrupters](https://news.google.com/rss/articles/CBMizwFBVV95cUxOXzRzZFd3TG13ei1EOHZuSGQwT1hMbExsNUE4cmxfdXN5TGtwZEN2enVLWGRMRkFzeWFYdW1EVi1taXhmdldoa0E1N0JBdVMtV2p3ZjRJQUUxZXVqdE1KUXpZQVV4QUJIbGt5U2FNWkxjM3RabE1lYXJJY2RXemhwLWpCX1prZkRPV2ZMaXVRMzItSmpLQkwxOURLY3RqY2E3Rk5ITXBYaHl3OExzV0tpc05QYzNzZzFVaXdLck9LUm43NHVjQ3dfR1NCemFuQnM?oc=5)
-
-2026-12-05 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [Music-News.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxOXzRzZFd3TG13ei1EOHZuSGQwT1hMbExsNUE4cmxfdXN5TGtwZEN2enVLWGRMRkFzeWFYdW1EVi1taXhmdldoa0E1N0JBdVMtV2p3ZjRJQUUxZXVqdE1KUXpZQVV4QUJIbGt5U2FNWkxjM3RabE1lYXJJY2RXemhwLWpCX1prZkRPV2ZMaXVRMzItSmpLQkwxOURLY3RqY2E3Rk5ITXBYaHl3OExzV0tpc05QYzNzZzFVaXdLck9LUm43NHVjQ3dfR1NCemFuQnM?oc=5)
-
----
-
-### [Pnrr, ecco come il Recovery Plan trascina l’economia italiana - Milano Finanza](https://news.google.com/rss/articles/CBMiswFBVV95cUxPSUhMQ3pITElaSmIxZjNmYWFYYlRJdzA2d2wyX2FSWE1IRXJvNHlpRjNRUm0zcGZFSi1Oa2NrejFyQkNURFozQzZzMUFMMnZ3TkVIQ0xQNWdYai1NOFlZSkVYRTgtd2xoYVJhSkNKRW95eUM3SnBRb2htMHBqVGVVMmR0OXBOcEltaDZ2dkJlLWZqb0VjU0NwLWVFdHpYQ0lSaTdPSTNTNVpGeEVmSkRuemZnOA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [Milano Finanza](https://news.google.com/rss/articles/CBMiswFBVV95cUxPSUhMQ3pITElaSmIxZjNmYWFYYlRJdzA2d2wyX2FSWE1IRXJvNHlpRjNRUm0zcGZFSi1Oa2NrejFyQkNURFozQzZzMUFMMnZ3TkVIQ0xQNWdYai1NOFlZSkVYRTgtd2xoYVJhSkNKRW95eUM3SnBRb2htMHBqVGVVMmR0OXBOcEltaDZ2dkJlLWZqb0VjU0NwLWVFdHpYQ0lSaTdPSTNTNVpGeEVmSkRuemZnOA?oc=5)
-
----
-
-### [Comunicazione del presidente di NUBURU agli azionisti: disponibilità delle previsioni sul fatturato 2027 e del business plan per il settore Difesa e Sicurezza prima dell'assemblea annuale fissata per il 29 dicembre](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNUHVJUWF0TU93M203MG5UMFpxQzBBY09WSVNSbjlvcTBPNW9oLWlpeE9aUDNfMDNtVGVLb2xwUXNJOVoxV1BpaVFQMXBON0ZLSldhLXl6aU9UXzZZSWJXSWt1dnB6OXkzTC16ZWdpdFRHdllyemxGemZudENUNUxjTTNJSmtZSTAtNXNaRG5ROGlOMzFTd0lEaHZ0Z2pMNTQ3dXdTYkZUbmNuMXhJdXlZb0pxRTRiWHljQWYyNWpyX3JFSTNKNFNtb3lOX1pDMGFnN2tuZXRZaUw1RlNJZXd5RnROdWdMczY3RmNFRjh2OWd4X2toSGtsREJidFZtMXQ2NUN6NURwa0RBbUtUdFE0cW55dFZlYjdfM3I5VHV6Q3FOTEx4N0hvemxqYXdtdmc3WDdVelU2SW4wTkhidXpIZw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [01net](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNUHVJUWF0TU93M203MG5UMFpxQzBBY09WSVNSbjlvcTBPNW9oLWlpeE9aUDNfMDNtVGVLb2xwUXNJOVoxV1BpaVFQMXBON0ZLSldhLXl6aU9UXzZZSWJXSWt1dnB6OXkzTC16ZWdpdFRHdllyemxGemZudENUNUxjTTNJSmtZSTAtNXNaRG5ROGlOMzFTd0lEaHZ0Z2pMNTQ3dXdTYkZUbmNuMXhJdXlZb0pxRTRiWHljQWYyNWpyX3JFSTNKNFNtb3lOX1pDMGFnN2tuZXRZaUw1RlNJZXd5RnROdWdMczY3RmNFRjh2OWd4X2toSGtsREJidFZtMXQ2NUN6NURwa0RBbUtUdFE0cW55dFZlYjdfM3I5VHV6Q3FOTEx4N0hvemxqYXdtdmc3WDdVelU2SW4wTkhidXpIZw?oc=5)
-
----
-
-### [TeraWulf Sinks 13% on $5 Billion Anthropic Bond Plan: CFO Says Lease Is “Backstopped by Google”](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa3RNdkk3djNRZ2JtUnRlS1p4dXk4MExqWXpwQmpucXNGdmwzMkdRVEttZ2ZqdkI2Y0Nxbl9kVk5sS3NFRjlaUm1LUnBBbThtRTlkYWVmb0pJU1ItZUFxY19zUmdPV1Z0ay1Ccl9QT1BfNUhwYnFnTEpTdWZBanlBRzJJNHJXaWRpQ3JwUU1leGZfekVjM3huNWlxYmpSS1Rpa0Rhc1RER2JYTWVxRmQ0eHVVT0ZpdThMNE80?oc=5)
-
-2026-12-05 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa3RNdkk3djNRZ2JtUnRlS1p4dXk4MExqWXpwQmpucXNGdmwzMkdRVEttZ2ZqdkI2Y0Nxbl9kVk5sS3NFRjlaUm1LUnBBbThtRTlkYWVmb0pJU1ItZUFxY19zUmdPV1Z0ay1Ccl9QT1BfNUhwYnFnTEpTdWZBanlBRzJJNHJXaWRpQ3JwUU1leGZfekVjM3huNWlxYmpSS1Rpa0Rhc1RER2JYTWVxRmQ0eHVVT0ZpdThMNE80?oc=5)
-
----
-
-### [Escape Plan - Fuga dall'inferno (2013)](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUjlfMG5xb0RSczRSQ2xlS3FNbG05Y3NqSmtKdEgtdWxGamdJMUlwTjZ5YnZtWV9zTTkzUVFjMy1QbDBNcVlnNFc4ODF6TG5QTEVjcThrMXR1aGdYWDNEZGlfaS1faS10eERyRzhVcW1wMy1aaExuV1o5VTFyOS1zMlBmY2c?oc=5)
-
-2026-12-04 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [IMDb](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUjlfMG5xb0RSczRSQ2xlS3FNbG05Y3NqSmtKdEgtdWxGamdJMUlwTjZ5YnZtWV9zTTkzUVFjMy1QbDBNcVlnNFc4ODF6TG5QTEVjcThrMXR1aGdYWDNEZGlfaS1faS10eERyRzhVcW1wMy1aaExuV1o5VTFyOS1zMlBmY2c?oc=5)
 
 ---
 

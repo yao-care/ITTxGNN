@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Methadone?">
-<strong>Methadone</strong> conta attualmente <strong>25 notizie</strong> e 7 indicazioni previste.
+<strong>Methadone</strong> conta attualmente <strong>26 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Questa pagina combina le indicazioni previste dall’IA per Methadone con le ult
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (25)
+## Notizie correlate (26)
+
+### [Dalla cefalea alla prevenzione dell’ictus: un polo multidisciplinare lancia un percorso di neurologia per le donne](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmt6QzgtcFFjWF9SaUU0a2x1WjFKcmI2SzhPRmlpcTczRjZhRWdKNGh6ZnRwZWpNNkQzb2Jndy1YSUpRMjhEbTVEdG9URTUtQnNFSHViRHpfejJkS3Y4MTlnSlJXeWZrR3g5eW0xLUNxNWtxeldYR2FfU0p6M0J1NVJyekw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">Cefalea</span>
+
+<span class="news-basis">Collegamento: “Cefalea” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [RomaToday](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmt6QzgtcFFjWF9SaUU0a2x1WjFKcmI2SzhPRmlpcTczRjZhRWdKNGh6ZnRwZWpNNkQzb2Jndy1YSUpRMjhEbTVEdG9URTUtQnNFSHViRHpfejJkS3Y4MTlnSlJXeWZrR3g5eW0xLUNxNWtxeldYR2FfU0p6M0J1NVJyekw?oc=5)
+
+---
 
 ### [I Swear, la storia di John Davidson affetto dalla sindrome di Tourette dimostra che solo affetto e comprensione aiutano a vivere (Donatella Rosetti)](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHZaTWExOWktUmVidGVmN2xTSzV1WXB5WTFySnBuRndxNlNobE8xWEVENXpuVHEtTHpDangzX09GRG11REdQWGFEemhHS2NRQkk0am93czFyMVEwMmU4azVSeVg4VmpCVS1ibG9EQWw2YjNyUmQ2b3hYbDhVRThsczZqMHNZcmpsYndIelpnSXA1N3dCWTVmajlZVW9XOU52OFV3QUZGXzBSUS1Jb2JiOGRybE91ZFlSZ1N4SnZRdw?oc=5)
 

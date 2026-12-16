@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cefazolin. 8 indicazioni previste."
 permalink: /news/cefazolin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Notizie su Cefazolin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cefazolin?">
-<strong>Cefazolin</strong> conta attualmente <strong>21 notizie</strong> e 8 indicazioni previste.
+<strong>Cefazolin</strong> conta attualmente <strong>23 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Questa pagina combina le indicazioni previste dall’IA per Cefazolin con le ult
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (21)
+## Notizie correlate (23)
+
+### [Due dipendenti con la bronchite cronica per aver respirato guano di piccione: condannato il datore di lavoro - La Stampa](https://news.google.com/rss/articles/CBMiugFBVV95cUxNMm1ERHp2WkpRSW95a1hNN3ZGSUhJdkZRWC1EZkNVRlRxUmRpcElHODkzb1FYeHlBYS1ta3BXVVp4TXUtbUhhdzV6QTBScU92WHRxM05MX1pYcWZ3d0k0X3NmX0VMOVh0b3FXMC1QNUVyUzVkOVc4SG1rVGZfLXYtZDJCTUNQMWFYTFlMNGl4T1JJUEdUMnJDcjdXVjFJWlJLX0UxeFRVdkFFY3ZrM2NBa19HTzJLZTJneWc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [La Stampa](https://news.google.com/rss/articles/CBMiugFBVV95cUxNMm1ERHp2WkpRSW95a1hNN3ZGSUhJdkZRWC1EZkNVRlRxUmRpcElHODkzb1FYeHlBYS1ta3BXVVp4TXUtbUhhdzV6QTBScU92WHRxM05MX1pYcWZ3d0k0X3NmX0VMOVh0b3FXMC1QNUVyUzVkOVc4SG1rVGZfLXYtZDJCTUNQMWFYTFlMNGl4T1JJUEdUMnJDcjdXVjFJWlJLX0UxeFRVdkFFY3ZrM2NBa19HTzJLZTJneWc?oc=5)
+
+---
 
 ### [Sanremo, una donna di 75 anni dimessa dal Pronto soccorso scopre di avere una polmonite: il racconto del figlio](https://news.google.com/rss/articles/CBMimAJBVV95cUxOLXcyV21HTWc4OHpWM2pPalRsSDRsOGtaSkNhTEp0blMzZzFXOVlKVE1CaXp2UEYzbEsxNTJ0dWhNcXo4LUpKVldNczVlbHJpdWRROTlkRkRnZEVZby1KRHJwS2piNFNlT1E2T1RNRlpoNUNhZWVaUnp5SkNLbkg3R3JiSmYxdnljMkpoamtIQTE1VFk3UDZCOF9PXzlCTGlxOWRJX0JJV0p0QTJwb0VvX01qR1dkczBScFhrTEhmQS1jdXJlTjgtTUJjUnVmZEFKT0FKU25zdHQyVDZsMThPNU93VXhBZ2g0ZnJqOHpZNzg5ZzdTQXdteWhTanJhb2VIUXlJV01BWUtZbkxHMzJpcGhIVFFCWTR30gGLAkFVX3lxTE9MbTdlLUxpNVVELWlITGxSNC1uUHZkVk1KNElzRGRSWmVkZlJkaXo3Z0FEZWQ1QWQ2UDV3dEhTRXFodFRxWXR4VjNaMDVPZ2lIOHVvc1VmY1N3V0hUY2tUbkhoWndMMVY3czVlaGdGY1hMYzhxQTlOLW5QNS1pV3R2NEZjUk1EM1F6NnR6NFd0TUdWMG9JSk1VTkZMMDBIckpKMGJTVWJvTGhRY09HbmROOUxOTllmSzRiMnhWYV9UckdrT0ZTWF9jV1d6b1V4VGxrM2tfTXlDMVdTSGFvbnI5RzFEVDA5VzVaYXI5RjRBb0tzSVlnRXl4bHhCVUdfelpuaGtwQXZBdnk1MA?oc=5)
 
@@ -59,6 +69,16 @@ Fonte: [Sanremonews](https://news.google.com/rss/articles/CBMimAJBVV95cUxOLXcyV2
 <span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
 
 Fonte: [Sanremonews](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTG03ZS1MaTVVRC1pSExsUjQtblB2ZFZNSjRJc0RkUlplZGZSZGl6N2dBRGVkNUFkNlA1d3RIU0VxaHRUcVl0eFYzWjA1T2dpSDh1b3NVZmNTd1dIVGNrVG5IaFp3TDFWN3M1ZWhnRmNYTGM4cUE5Ti1uUDUtaVd0djRGY1JNRDNRejZ0ejRXdE1HVjBvSUpNVU5GTDAwSHJKSjBiU1Vib0xoUWNPR25kTjlMTk5ZZks0YjJ4VmFfVHJHa09GU1hfY1dXem9VeFRsazNrX015QzFXU0hhb25yOUcxRFQwOVc1WmFyOUY0QW9Lc0lZZ0V5eGx4QlVHX3pabmhrcEF2QXZ5NTDSAYsCQVVfeXFMT0xtN2UtTGk1VUQtaUhMbFI0LW5QdmRWTUo0SXNEZFJaZWRmUmRpejdnQURlZDVBZDZQNXd0SFNFcWh0VHFZdHhWM1owNU9naUg4dW9zVWZjU3dXSFRja1RuSGhad0wxVjdzNWVoZ0ZjWExjOHFBOU4tblA1LWlXdHY0RmNSTUQzUXo2dHo0V3RNR1Ywb0lKTVVORkwwMEhySkowYlNVYm9MaFFjT0duZE45TE5OWWZLNGIyeFZhX1RyR2tPRlNYX2NXV3pvVXhUbGsza19NeUMxV1NIYW9ucjlHMURUMDlXNVphcjlGNEFvS3NJWWdFeXhseEJVR196Wm5oa3BBdkF2eTUw?oc=5)
+
+---
+
+### [Matteo Bassetti - 🫁 BRONCHITE NON SIGNIFICA ANTIBIOTICO!(14.12.26)](https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHFocTMyV1lPMW5FYzRLMVJVV2dlUFh6Q0FoejJMc2hoTmJjWHh4V011dUtPQWwyRnMwUmNtazJDVW4xVGZDckxRT0NsdHdzYWs5QnlicHQ0ZmV1bFR1R1VoazdMdEJHTmlHMXlJbXBfYkItYUNBY0ItZ1N6WHNneHZZdkxlMFpWelV2by1uT3ExY0taTkdYUkpwSGpNWFlEdHVNQ1VYUDVCU1Jx?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Pupia.tv](https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHFocTMyV1lPMW5FYzRLMVJVV2dlUFh6Q0FoejJMc2hoTmJjWHh4V011dUtPQWwyRnMwUmNtazJDVW4xVGZDckxRT0NsdHdzYWs5QnlicHQ0ZmV1bFR1R1VoazdMdEJHTmlHMXlJbXBfYkItYUNBY0ItZ1N6WHNneHZZdkxlMFpWelV2by1uT3ExY0taTkdYUkpwSGpNWFlEdHVNQ1VYUDVCU1Jx?oc=5)
 
 ---
 

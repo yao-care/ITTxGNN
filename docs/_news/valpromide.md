@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Valpromide. 1 indicazioni previste."
 permalink: /news/valpromide/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Notizie su Valpromide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Valpromide?">
-<strong>Valpromide</strong> conta attualmente <strong>18 notizie</strong> e 1 indicazioni previste.
+<strong>Valpromide</strong> conta attualmente <strong>19 notizie</strong> e 1 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Questa pagina combina le indicazioni previste dall’IA per Valpromide con le ul
 <p><a href="{{ '/drugs/valpromide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (18)
+## Notizie correlate (19)
+
+### [L'insonnia e lo stress prolungato possono scatenare episodi di sonnambulismo.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQTRvS3pmMXR1akdsdEp1N01xc1ZUcjRZakNGOG5tenQwaFRmSDVOUk4td0ZhV29GRDBzZVI3R0RGOWRnLTd5X3p2Yl9iS1Z1Tndrak13bEpHcVVUNnBXc2Vjb2JDUjkyQkRiZ2M0anFNcEVUSmd5dnAxbU5ycGxCYWV0aVMzRmloclpEYU1B?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQTRvS3pmMXR1akdsdEp1N01xc1ZUcjRZakNGOG5tenQwaFRmSDVOUk4td0ZhV29GRDBzZVI3R0RGOWRnLTd5X3p2Yl9iS1Z1Tndrak13bEpHcVVUNnBXc2Vjb2JDUjkyQkRiZ2M0anFNcEVUSmd5dnAxbU5ycGxCYWV0aVMzRmloclpEYU1B?oc=5)
+
+---
 
 ### [The Middle: Ep. 10 - Insonnia ad Orson City Video - Mediaset Infinity](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMkM0Qk9NTlVuaDBFOEtSdUh5bHVJSTFnMk9mTFBPLWg0QUhpWEhKYk80RVN5VzVVbnZHbE5oV1Nnd0VmRWFTUURZaWpJR2FxM0xOeXFsU1JIV1BCdkhHN0lrSm9fbUUxcmVnWUNxX0lGV0lPX1VTV3d5WFp1cjJBMzJiMkZqOVVxQ0I3LTlkUWs1dUdBMGpLVUI5SGxrTENG?oc=5)
 

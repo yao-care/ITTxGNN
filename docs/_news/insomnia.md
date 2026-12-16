@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Insonnia (insomnia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Insonnia (insomnia). 18 notizie, 9 farmaci correlati."
+description: "Notizie sulla salute su Insonnia (insomnia). 19 notizie, 9 farmaci correlati."
 permalink: /news/insomnia/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Notizie su Insonnia (insomnia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Insonnia (insomnia)?">
-<strong>Insonnia (insomnia)</strong> conta attualmente <strong>18 notizie</strong> e 9 farmaci correlati.
+<strong>Insonnia (insomnia)</strong> conta attualmente <strong>19 notizie</strong> e 9 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Insonnia» 
 </ul>
 </div>
 
-## Notizie correlate (18)
+## Notizie correlate (19)
+
+### [L'insonnia e lo stress prolungato possono scatenare episodi di sonnambulismo.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQTRvS3pmMXR1akdsdEp1N01xc1ZUcjRZakNGOG5tenQwaFRmSDVOUk4td0ZhV29GRDBzZVI3R0RGOWRnLTd5X3p2Yl9iS1Z1Tndrak13bEpHcVVUNnBXc2Vjb2JDUjkyQkRiZ2M0anFNcEVUSmd5dnAxbU5ycGxCYWV0aVMzRmloclpEYU1B?oc=5)
+
+2026-12-14
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQTRvS3pmMXR1akdsdEp1N01xc1ZUcjRZakNGOG5tenQwaFRmSDVOUk4td0ZhV29GRDBzZVI3R0RGOWRnLTd5X3p2Yl9iS1Z1Tndrak13bEpHcVVUNnBXc2Vjb2JDUjkyQkRiZ2M0anFNcEVUSmd5dnAxbU5ycGxCYWV0aVMzRmloclpEYU1B?oc=5)
+
+---
 
 ### [The Middle: Ep. 10 - Insonnia ad Orson City Video - Mediaset Infinity](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMkM0Qk9NTlVuaDBFOEtSdUh5bHVJSTFnMk9mTFBPLWg0QUhpWEhKYk80RVN5VzVVbnZHbE5oV1Nnd0VmRWFTUURZaWpJR2FxM0xOeXFsU1JIV1BCdkhHN0lrSm9fbUUxcmVnWUNxX0lGV0lPX1VTV3d5WFp1cjJBMzJiMkZqOVVxQ0I3LTlkUWs1dUdBMGpLVUI5SGxrTENG?oc=5)
 

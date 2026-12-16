@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Montelukast. 2 indicazioni previste."
 permalink: /news/montelukast/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Notizie su Montelukast
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Montelukast?">
-<strong>Montelukast</strong> conta attualmente <strong>8 notizie</strong> e 2 indicazioni previste.
+<strong>Montelukast</strong> conta attualmente <strong>10 notizie</strong> e 2 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Questa pagina combina le indicazioni previste dall’IA per Montelukast con le u
 <p><a href="{{ '/drugs/montelukast/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (8)
+## Notizie correlate (10)
+
+### [Due dipendenti con la bronchite cronica per aver respirato guano di piccione: condannato il datore di lavoro - La Stampa](https://news.google.com/rss/articles/CBMiugFBVV95cUxNMm1ERHp2WkpRSW95a1hNN3ZGSUhJdkZRWC1EZkNVRlRxUmRpcElHODkzb1FYeHlBYS1ta3BXVVp4TXUtbUhhdzV6QTBScU92WHRxM05MX1pYcWZ3d0k0X3NmX0VMOVh0b3FXMC1QNUVyUzVkOVc4SG1rVGZfLXYtZDJCTUNQMWFYTFlMNGl4T1JJUEdUMnJDcjdXVjFJWlJLX0UxeFRVdkFFY3ZrM2NBa19HTzJLZTJneWc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L2)</span>
+
+Fonte: [La Stampa](https://news.google.com/rss/articles/CBMiugFBVV95cUxNMm1ERHp2WkpRSW95a1hNN3ZGSUhJdkZRWC1EZkNVRlRxUmRpcElHODkzb1FYeHlBYS1ta3BXVVp4TXUtbUhhdzV6QTBScU92WHRxM05MX1pYcWZ3d0k0X3NmX0VMOVh0b3FXMC1QNUVyUzVkOVc4SG1rVGZfLXYtZDJCTUNQMWFYTFlMNGl4T1JJUEdUMnJDcjdXVjFJWlJLX0UxeFRVdkFFY3ZrM2NBa19HTzJLZTJneWc?oc=5)
+
+---
+
+### [Matteo Bassetti - 🫁 BRONCHITE NON SIGNIFICA ANTIBIOTICO!(14.12.26)](https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHFocTMyV1lPMW5FYzRLMVJVV2dlUFh6Q0FoejJMc2hoTmJjWHh4V011dUtPQWwyRnMwUmNtazJDVW4xVGZDckxRT0NsdHdzYWs5QnlicHQ0ZmV1bFR1R1VoazdMdEJHTmlHMXlJbXBfYkItYUNBY0ItZ1N6WHNneHZZdkxlMFpWelV2by1uT3ExY0taTkdYUkpwSGpNWFlEdHVNQ1VYUDVCU1Jx?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L2)</span>
+
+Fonte: [Pupia.tv](https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHFocTMyV1lPMW5FYzRLMVJVV2dlUFh6Q0FoejJMc2hoTmJjWHh4V011dUtPQWwyRnMwUmNtazJDVW4xVGZDckxRT0NsdHdzYWs5QnlicHQ0ZmV1bFR1R1VoazdMdEJHTmlHMXlJbXBfYkItYUNBY0ItZ1N6WHNneHZZdkxlMFpWelV2by1uT3ExY0taTkdYUkpwSGpNWFlEdHVNQ1VYUDVCU1Jx?oc=5)
+
+---
 
 ### [Enrico Brignano al gelo allo show di Ancona la moglie Flora Canto | Pubblico morto di freddo lui con la bronchite Il consorzio | Guasto imprevisto ci dispiace - Zazoom Social News](https://news.google.com/rss/articles/CBMiowJBVV95cUxQLXdEMEJ3c0FwUjJHQ2ZhVlVBSFItdHd0UnZjU3hfUWhoQ3JMQU1RQTJZdlQxcnp5ODRSSGFmSW9pOG15TGFXR1hGU3JTRWluWWkwVDVCeVJqaWF3b0dzQW5vNXpCU3FYWEVDWFVnTi16VnJQZzIxU0dTQU9RdkpwWUhfVmhuR3lUbWxjLVdUMG5EM0RWeFlRUUxXYUZCaTJOVDJjbzByeVZQenNwX2QyZnRwNUpzWTZFam1QYXh2OS1walZ3WjJYeEpfNGVvWGRmNGtzcmxLVjdKRDAzSk81SEh6ajM0X3htZExFdTlnS2ZsZlpOcU9FcmptU3RRbEZPRTZERDN5YjUxakRXM1NGVWgxNFlvbUZJZ1QwVFdDdWhwZWs?oc=5)
 

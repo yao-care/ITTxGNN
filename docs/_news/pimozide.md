@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Pimozide. 10 indicazioni previste."
 permalink: /news/pimozide/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Notizie su Pimozide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Pimozide?">
-<strong>Pimozide</strong> conta attualmente <strong>32 notizie</strong> e 10 indicazioni previste.
+<strong>Pimozide</strong> conta attualmente <strong>38 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Questa pagina combina le indicazioni previste dall’IA per Pimozide con le ulti
 <p><a href="{{ '/drugs/pimozide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (32)
+## Notizie correlate (38)
+
+### [Bianca Balti racconta come la diagnosi di ADHD le abbia permesso di perdonare il passato e svela il sogno di un altro figlio - Zazoom Social News](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVmZwYXdjSDUydFBuR21FVEdhUkNvNFhGbjVRTHpkcTdKeWh3eGNqTng5cGVUb01kVTdhVEdqRzNidWg0MF9wQzBVY0k2aTBNamFoWmFxd29sdTMtUmJnRjU5RE1XUTMyeGhSd2JLeW9OX3lRTG9fc1JsejcxaUZ0cGkwZTF1ZjB5OGxmamtTUnZmMkNfSWhWM2Mya3p1THB6NDd4WFBYY1Q0Uk1jN3VDWWN0X1ExeTZ6WVE1YU9DYVRmTGtOMkpfSnhlTnFSOFBuUkNrQVZvWjJVX00xS3d0M0gtOVhfMEwyN0lMeHd0TGZ6cHFLQzV2Q0tGcw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVmZwYXdjSDUydFBuR21FVEdhUkNvNFhGbjVRTHpkcTdKeWh3eGNqTng5cGVUb01kVTdhVEdqRzNidWg0MF9wQzBVY0k2aTBNamFoWmFxd29sdTMtUmJnRjU5RE1XUTMyeGhSd2JLeW9OX3lRTG9fc1JsejcxaUZ0cGkwZTF1ZjB5OGxmamtTUnZmMkNfSWhWM2Mya3p1THB6NDd4WFBYY1Q0Uk1jN3VDWWN0X1ExeTZ6WVE1YU9DYVRmTGtOMkpfSnhlTnFSOFBuUkNrQVZvWjJVX00xS3d0M0gtOVhfMEwyN0lMeHd0TGZ6cHFLQzV2Q0tGcw?oc=5) · [ScreenWorld.it](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQS3hQWXdVM2lZWVRoRE5JZk96UVVpLVczZVI2OGs5dFdYbVByNlhVUlhHekFicVNRbnM0b3Y3end5RFJEVWN2V3NkR3pNUjdEWmN4b2IydGZ4UVdUeGgwRkxhREtFS3pzNHFtdzBZUG5JekNBVVFLMjVLVGU5bUU1bmNQT0E3dVFJdlF3MndDM0E2cjdjT2xqcWF5TndfNTA5alJaNGhvdWVQY0VzWlZjTGEzU01JSk1yM25INzExd0JKVWdoeE9fU2c5bjZBSzJYbDU0WDJybDJMV29YZmpubmF6TzJPMmR5dFd3YUY4ZE4?oc=5)
+
+---
+
+### [CALTANISSETTA, GRANDE PARTECIPAZIONE PER IL WORKSHOP SULL’ADHD - la voce del nisseno](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGdqLXhhdkppd2RMa1pmR3JIMVN6YW9QQUpHVklMWmVldjZaV0JhQzV4XzFLUU1UNFV3dURqbE8tdkd3SVlRYjZNSU9PYkM3cXMzMlNKeUFuUUE2ZG5VSWtlVVQxc2U2WlNTOGY5X29ueHZ5X3pXU3o4ZllhRl8tM2RTaG1oYVVSUTBFd09SSE1GM1IxT1hlbQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [la voce del nisseno](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGdqLXhhdkppd2RMa1pmR3JIMVN6YW9QQUpHVklMWmVldjZaV0JhQzV4XzFLUU1UNFV3dURqbE8tdkd3SVlRYjZNSU9PYkM3cXMzMlNKeUFuUUE2ZG5VSWtlVVQxc2U2WlNTOGY5X29ueHZ5X3pXU3o4ZllhRl8tM2RTaG1oYVVSUTBFd09SSE1GM1IxT1hlbQ?oc=5)
+
+---
+
+### [Bianca Balti e l’ADHD ‘da grandi’, che cos’è e come riconoscere il problema](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzQzLWtIdjFRaVdvb0pQUHUzXzNGOVV6Z0RlYThhMUVnbGJFc3NHWDM2UWtEMmtNN3VtaVFoSXEtajZBRGE1NVdmWWtQN0lveFBfcUJ3ZGZfSWF6cTgwb0h0aFNnN3pMSFM5R1FNZHdqdWVWTGl3U2FYd2dtVEpMMHpUMkRkN3F2UTJyUVp3WVB0SHFpVUtXODhxZEpGXzZ4MnBUNnhSODROUjFtcUJSMHMwWQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [LaPresse](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzQzLWtIdjFRaVdvb0pQUHUzXzNGOVV6Z0RlYThhMUVnbGJFc3NHWDM2UWtEMmtNN3VtaVFoSXEtajZBRGE1NVdmWWtQN0lveFBfcUJ3ZGZfSWF6cTgwb0h0aFNnN3pMSFM5R1FNZHdqdWVWTGl3U2FYd2dtVEpMMHpUMkRkN3F2UTJyUVp3WVB0SHFpVUtXODhxZEpGXzZ4MnBUNnhSODROUjFtcUJSMHMwWQ?oc=5)
+
+---
+
+### [Bianca Balti si racconta | Ho l' ADHD; con Alessandro pensiamo a un altro figlio - Zazoom Social News](https://news.google.com/rss/articles/CBMiugFBVV95cUxNa3ZNZGh6dVFja1pDWU9mVHhGR19ONnZFcndnQUVFU0lPODU1a3gwOUk1eDRYbWVQakY2RlBYbWJNTW4xZkhEOXFWXy1PV3ZsQ0REOS1jRmR5NThibVNkNXVYcU94Sm55SksyNmpJNE1JaUcyMzdRNGg2UFhDXzVoVnJpVzhMQmgwbllCdHBKQVRneHNxTVQxU1FuYWRJZnZzMXlSdzZvUkRjTHJRV3d5SExRXzJZc1dMUXc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiugFBVV95cUxNa3ZNZGh6dVFja1pDWU9mVHhGR19ONnZFcndnQUVFU0lPODU1a3gwOUk1eDRYbWVQakY2RlBYbWJNTW4xZkhEOXFWXy1PV3ZsQ0REOS1jRmR5NThibVNkNXVYcU94Sm55SksyNmpJNE1JaUcyMzdRNGg2UFhDXzVoVnJpVzhMQmgwbllCdHBKQVRneHNxTVQxU1FuYWRJZnZzMXlSdzZvUkRjTHJRV3d5SExRXzJZc1dMUXc?oc=5) · [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMiywFBVV95cUxOOTQxSkVBX3YtV212VzJ4RW1OelRWVDBDR0dyRjY3YWJMbjIwbjFPX1dsQWdGRzNlaTNVVUhkV1R4aWwyaV9jLUFaZk5ONDF5NjdRTFhXZ2xESThuejBiRUVnWUNGMGY3aXRhSzBBWi1WMWVtUmFFaWczWTIwU2VodEZZaHZqSS1fY29fUVBMRHRGS3BlTkVheEcxUlVlRUlReURfNWthS0NNcUk0SnczWGVhLTI3Y08zaEw3ZzJaQkI5LUtPR2ZnQTdvNNIB0AFBVV95cUxNVE1rb2xSSTlnLTVNLXhLcnIyLWlQeFJlVE9zYXUtb1Jzak5jV0NHTWg5RDNUNk9qNTBoZ3dQU1NqTHB3N0k0ZGJTd1U0aUFXN0N6ODdQaFgzUDdIZ3lWVWtlRlB5M1lFSHVkWS1HY0xhNVdiSnhodVlCYzNLcmxKODRvOVk2aHg5WmhsV1gydmo1RDhwbTlvV252STk0bXYyeE5zQ3RXQ2gzOWJkQ1RWcjJPdnltNlQxQTdLY1h0Mjg2d0dPV2ZobTBJd3JTakpl?oc=5)
+
+---
+
+### [Bianca Balti: «La menopausa fa schifo, l'ADHD l'ho ereditato anch'io» - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMiyAJBVV95cUxObVM0a2hWZm1CMWhJQnpkcVd3TDlrZkY0SnpOb0w3d3lEQkw5aHVDeVNxSXVWWjZiUFRCS3VndTNyaGJRWEY5cm1Mclh1aXFSUXlnWklOMGJsNDJhTlhtbHRXUFVzeU5PV0NIT1c3NzRSMFRvTWZtOU9ESlY1eFU4dk1ETDNQSGVCZWF0b0NwcHRqcFRfNFdNOXMtVlBFV3NZVjFqbkU3WXd6WVFHOENKLW94R1VoU2RpbVVDZndpU00yQ3ZpeHBnMzY4bjFMcEZrbTVLelh1LTFiYUZWSFJaam1qLVhGTDhjUmdmR2RtY0kxd3Z6ZFVKcUFpNDcxR3VmdnFDNzR1dGVtamxJVmZ4TjFIeU9iX1VtSmhQS3QzMzluSFVpYzlkY2JPa0hOM3lEOExhNzczTG9vY0w5cE94V05tejMyN25k?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMiyAJBVV95cUxObVM0a2hWZm1CMWhJQnpkcVd3TDlrZkY0SnpOb0w3d3lEQkw5aHVDeVNxSXVWWjZiUFRCS3VndTNyaGJRWEY5cm1Mclh1aXFSUXlnWklOMGJsNDJhTlhtbHRXUFVzeU5PV0NIT1c3NzRSMFRvTWZtOU9ESlY1eFU4dk1ETDNQSGVCZWF0b0NwcHRqcFRfNFdNOXMtVlBFV3NZVjFqbkU3WXd6WVFHOENKLW94R1VoU2RpbVVDZndpU00yQ3ZpeHBnMzY4bjFMcEZrbTVLelh1LTFiYUZWSFJaam1qLVhGTDhjUmdmR2RtY0kxd3Z6ZFVKcUFpNDcxR3VmdnFDNzR1dGVtamxJVmZ4TjFIeU9iX1VtSmhQS3QzMzluSFVpYzlkY2JPa0hOM3lEOExhNzczTG9vY0w5cE94V05tejMyN25k?oc=5) · [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMiywJBVV95cUxNSkNaM19QVlNUbXVtS1NSM0ZHaVZSLWxhSUFXaE9ZN0ZoLVVYM1JnbERvRWhWSzMzZzRaRnBvWGNxSjFvdXY1TEd3cm1DSWRYd0VTcW9aQ3I2eS1YVndVY3ZHZVpSWkQtdzZ0M3RqYmZ2NTJibjVybTY4cUJkSURTM0twcGxvUU1zUHEySXZIN3kxd2xLRFRvMVE5M0lNUWthR2FtQnN3enREMGFSVFgtbjJ5RHpPQlBOajFNempxdTlZdUJFSlh1QjJ3bTdrY1JFMTY1aHNwNmpkclVpaFVyMXJiY1RfWEtEeGtMMWNLSlFVWkRXS3pOWldXd3JwQWVuLUVsYlFSc0ZQNS03aFZOZ2xLajhfUTZoWFFOeDhOT0h3SkxTcTE4MlVoS1JfX01ERnBURVNVT19BM01uUG9mdTJjcUF3alAteFhZ?oc=5) · [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMiywJBVV95cUxPLURBSjdCQm8zMi1ZaWFELWhjNy1VaktBYVZIX1FLMjlSUnF6NC01eXJKSXVDN3B1OXVzNXhWNGpWOEJNdlU3cmYzRnRad3ljczVFWUQ5ZmpUNTRvTkU2WWM1NWpyU2lBWUhWTF9vQzM2V1NoUFl5TDE5bEFMd205V2lKSUtDeXNkeXJnMkpwUE9NNl9OS2ltTnlDRlFENUhRRkRYb3V0ZlNxZFdkQTRmYm5wNFRXZVpQQVY3UTFUT0puTGNmdl9GTDFGQlVhdTVlWWd2VkoyeHlSVnJUVnZZM3FxNE0zQVRYVGNEYkpxenYtZmRlaG42by1nd2lRRmdYSEFTTHRyUEZZcFRDVVBBQ1p3UUlXTk1vSmI4TEZzQWg0RWRhM290ckhKQW9TV3dhYkhGZ0lOZUJob3VaY0pUd3NvWWgxSWx1TDg4?oc=5)
+
+---
 
 ### [ADHD in Veneto, emendamento sui percorsi per le famiglie](https://news.google.com/rss/articles/CBMid0FVX3lxTE9sYmhLM0VoUHZQR0hTNm5PQ1ZvTmVoOTczUlZhb2Y1cjgtQnZmLWJmZGdCR2FpN1Q3ejFGNU5oUmduNHlEWWVZSHFrckZpc09ESVcxS3F0T0RxRmJxNHloZFpDSVdOejQ2MkJsZzAyQjdzUTJjX05B?oc=5)
 
@@ -51,6 +101,16 @@ Questa pagina combina le indicazioni previste dall’IA per Pimozide con le ulti
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [ViPiù](https://news.google.com/rss/articles/CBMid0FVX3lxTE9sYmhLM0VoUHZQR0hTNm5PQ1ZvTmVoOTczUlZhb2Y1cjgtQnZmLWJmZGdCR2FpN1Q3ejFGNU5oUmduNHlEWWVZSHFrckZpc09ESVcxS3F0T0RxRmJxNHloZFpDSVdOejQ2MkJsZzAyQjdzUTJjX05B?oc=5)
+
+---
+
+### [L'insonnia e lo stress prolungato possono scatenare episodi di sonnambulismo.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQTRvS3pmMXR1akdsdEp1N01xc1ZUcjRZakNGOG5tenQwaFRmSDVOUk4td0ZhV29GRDBzZVI3R0RGOWRnLTd5X3p2Yl9iS1Z1Tndrak13bEpHcVVUNnBXc2Vjb2JDUjkyQkRiZ2M0anFNcEVUSmd5dnAxbU5ycGxCYWV0aVMzRmloclpEYU1B?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQTRvS3pmMXR1akdsdEp1N01xc1ZUcjRZakNGOG5tenQwaFRmSDVOUk4td0ZhV29GRDBzZVI3R0RGOWRnLTd5X3p2Yl9iS1Z1Tndrak13bEpHcVVUNnBXc2Vjb2JDUjkyQkRiZ2M0anFNcEVUSmd5dnAxbU5ycGxCYWV0aVMzRmloclpEYU1B?oc=5)
 
 ---
 

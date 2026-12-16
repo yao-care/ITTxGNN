@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Emicrania (migraine disorder)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Emicrania (migraine disorder). 25 notizie, 21 farmaci correlati."
+description: "Notizie sulla salute su Emicrania (migraine disorder). 27 notizie, 21 farmaci correlati."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Notizie su Emicrania (migraine disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Emicrania (migraine disorder)?">
-<strong>Emicrania (migraine disorder)</strong> conta attualmente <strong>25 notizie</strong> e 21 farmaci correlati.
+<strong>Emicrania (migraine disorder)</strong> conta attualmente <strong>27 notizie</strong> e 21 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -56,7 +56,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Emicrania»
 </ul>
 </div>
 
-## Notizie correlate (25)
+## Notizie correlate (27)
+
+### [L'emicrania non aumenta il rischio di demenza - Corriere della Sera](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdWl3Y2NVaWVuOHBXVjlPVFJCanFELVd6UWh4WjlJdTZTYzB2eXhocTBNRmF3am9vZTV4cHlTcEg5aERWbGdVMDNwamcxLWpaYUdYaENUMnl0c3lPbEJ4UGJjQ2VzUEttRUttbFEzVE8zdU8yRFhRVGFmaElLaEpob3M5SjJEWFF1dU0yc1pSY3NPNjVUMDlMRWxjUklLZlRKdUNJYXZrcEpISlZEY2taVFctVWhYeFJtY1preTE3cjdhdmgwc19IZjFMb0NKVUxXUDVZN0ZxcG1wSHVFQnFpTdIB5gFBVV95cUxQQkxKaEdpNEFoa2cwR2JQZzZ4cU5Kck81VmdVSXdEVUR5SGhiZWdVaVhpQlI3M1BTbTQ1dVVJUWxuY0hiY1ZpLTlDRUwzTHd6SndtTHhFd2lKaEFOWi1kX2JzNDk4Zk15eGQydWJWVnp6dkJpSkVKZkZHa3Bva2ZiTWk5Yjc2QUFrdE5LVDltN3g1VDBoQXVhdUF4ak9XNmZqTU1WZzhGc2wwQWgzU3pnWGU2WFE5Sm1aUENPdE5CRTJGNWxXRVpXb2wwOXpheXhpQmNYX25WRXFKd2RGc0pyMXhCdVBadw?oc=5)
+
+2026-12-16
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdWl3Y2NVaWVuOHBXVjlPVFJCanFELVd6UWh4WjlJdTZTYzB2eXhocTBNRmF3am9vZTV4cHlTcEg5aERWbGdVMDNwamcxLWpaYUdYaENUMnl0c3lPbEJ4UGJjQ2VzUEttRUttbFEzVE8zdU8yRFhRVGFmaElLaEpob3M5SjJEWFF1dU0yc1pSY3NPNjVUMDlMRWxjUklLZlRKdUNJYXZrcEpISlZEY2taVFctVWhYeFJtY1preTE3cjdhdmgwc19IZjFMb0NKVUxXUDVZN0ZxcG1wSHVFQnFpTdIB5gFBVV95cUxQQkxKaEdpNEFoa2cwR2JQZzZ4cU5Kck81VmdVSXdEVUR5SGhiZWdVaVhpQlI3M1BTbTQ1dVVJUWxuY0hiY1ZpLTlDRUwzTHd6SndtTHhFd2lKaEFOWi1kX2JzNDk4Zk15eGQydWJWVnp6dkJpSkVKZkZHa3Bva2ZiTWk5Yjc2QUFrdE5LVDltN3g1VDBoQXVhdUF4ak9XNmZqTU1WZzhGc2wwQWgzU3pnWGU2WFE5Sm1aUENPdE5CRTJGNWxXRVpXb2wwOXpheXhpQmNYX25WRXFKd2RGc0pyMXhCdVBadw?oc=5)
+
+---
+
+### [Emicrania ed endometriosi, cosa svela il DNA su due dolori che spesso si incontrano](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeUNjNHY0bGNBQzlDX05pRkpsS1lucy1xVTBacHowTWI1Q1EtckFXR01WSjNRdnFOZS1CemtDSkFOOW9uTmhQT1ozREc3SldLRjNWLXpCYXdCby1QbVN1R200WC04b1NFZHdnRjJhQThMQU4wUG55TlRuYVBvNnhYV09Tb3AzVHBrRG1JLW5ETUxJVUtlY2FJM0lucDFSckJHMUNyYjR2V0tHWk1qSUdMQk1LbFhQa1YwVmgtTU42UU5MV1JCcTI2X3ZUUXByMEw0V1hucmY2WVFEZw?oc=5)
+
+2026-12-14
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeUNjNHY0bGNBQzlDX05pRkpsS1lucy1xVTBacHowTWI1Q1EtckFXR01WSjNRdnFOZS1CemtDSkFOOW9uTmhQT1ozREc3SldLRjNWLXpCYXdCby1QbVN1R200WC04b1NFZHdnRjJhQThMQU4wUG55TlRuYVBvNnhYV09Tb3AzVHBrRG1JLW5ETUxJVUtlY2FJM0lucDFSckJHMUNyYjR2V0tHWk1qSUdMQk1LbFhQa1YwVmgtTU42UU5MV1JCcTI2X3ZUUXByMEw0V1hucmY2WVFEZw?oc=5)
+
+---
 
 ### [Emicrania: il congresso SISC Sicilia tra rete territoriale e nuove terapie - in sanitas](https://news.google.com/rss/articles/CBMiygFBVV95cUxQT2xQUjM4X2RrU0d6N0ZBck0xZmRQcjUtRWpaMUhYQ3AzbnEtQkVGSjQzRjE1VmlHTmg3SWxxN0NnU1d4UlUybVgyZ0hJcGJlZEx1S1JZeUxWN0RzdjlKMWNYRGdNVzk1MDdnRGJoYzFObDI3YkE2YjhGTlQxRmtTc1BSTWFMVU1tWHJJTURxR2d1eW9BV2VQVE9PVnZ0dHBPLUxpMUI5Z2U3YTVRd25ncllSMU9MUHF2dWdEVXV5X1pHQ1R0Ti0wNldR?oc=5)
 

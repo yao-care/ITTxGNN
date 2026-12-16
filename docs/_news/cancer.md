@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su tumore (cancer)"
+title: "Notizie su oncologia (cancer)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su tumore (cancer). 50 notizie, 6 farmaci correlati."
+description: "Notizie sulla salute su oncologia (cancer). 50 notizie, 6 farmaci correlati."
 permalink: /news/cancer/
 last_modified_at: 2026-12-16
 ---
 
-# Notizie su tumore (cancer)
+# Notizie su oncologia (cancer)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano tumore (cancer)?">
-<strong>tumore (cancer)</strong> conta attualmente <strong>50 notizie</strong> e 6 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano oncologia (cancer)?">
+<strong>oncologia (cancer)</strong> conta attualmente <strong>50 notizie</strong> e 6 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tumore» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «oncologia» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -36,6 +36,14 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tumore» ed
 </div>
 
 ## Notizie correlate (50)
+
+### [Oncologia, la sfida dell’accesso: dalle terapie innovative alle nuove regole del sistema](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelRsRnVtYUFnWnQ4cG01TGxhX2tVVlp3VW9QaENzcC1TZ2prblZFX253TG0ycVpaX1VjVTFMWkVmWThuTXZSN2pNVnhIWkVpVUZFLW5fblRRT05LVkJPNTFPZkt2LXRpcy0zOHZhMW1LS2YzUDFCMVJyQWx5ajFRUjgxN1BTUFJYZTg4VVRSMmM3U3BxTjZ1OGFEWmxKb2VRX0p5cG4teGp2OU5oYXRGSnZPcmRaME5KRHk3RVRFZnRHOFRSLUJDQm9pWUlCZw?oc=5)
+
+2026-12-16
+
+Fonte: [AboutPharma](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelRsRnVtYUFnWnQ4cG01TGxhX2tVVlp3VW9QaENzcC1TZ2prblZFX253TG0ycVpaX1VjVTFMWkVmWThuTXZSN2pNVnhIWkVpVUZFLW5fblRRT05LVkJPNTFPZkt2LXRpcy0zOHZhMW1LS2YzUDFCMVJyQWx5ajFRUjgxN1BTUFJYZTg4VVRSMmM3U3BxTjZ1OGFEWmxKb2VRX0p5cG4teGp2OU5oYXRGSnZPcmRaME5KRHk3RVRFZnRHOFRSLUJDQm9pWUlCZw?oc=5)
+
+---
 
 ### [Osteosarcoma, se il tumore resiste alla chemioterapia: la nuova via per renderlo di nuovo vulnerabile](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWEE2NmFFdTZid3RlaktiMnNGYVd6M0dBcXhPTXM1dFZ4R2h4LUoxaWFXM0hQS0lmcEhYOWZvQ1dEZzI1akZQT25zWjFHX0g0Vm5rWHNkWU1qeVF6TnB3OWYxYW1kN2Nqci1rYWc2QjJBXy1BMVgyYTF5c1ZmZ2ZYZE41MTl6UmJzdDlFUExSZ2E5WUxkSkpoNUI3emtfcU5jSVRMQVR2TUVua3BIVW5pZGtFZF95TWFLRjh4THdCN05OOVcwSlREU1F0ak9OMzBOblh6ZnpDSUZHM28?oc=5)
 
@@ -426,14 +434,6 @@ Fonte: [ELLE](https://news.google.com/rss/articles/CBMiekFVX3lxTE9XbEhJZk5ZSkF5V
 2026-12-09
 
 Fonte: [Demócrata](https://news.google.com/rss/articles/CBMiywFBVV95cUxOS3hUOTBwRlNhaXA2M3NIRDNkT1dNV0lPQ29MeVk2eGtPWDd0MEYwY0FwdDhkaWNzWGFfdVc5MXk4anF1T01iM2xreDc2N1ZPbG1INk9jeE5FTUpaODJBU0VMazR2TEpRUk5CdUpleFQ2cl9GUEF0dTZ4S0wzSmZuT25WME02ek1nZlhTeXo0bmIwTGRhbnNjNUV3YWpZSXU3X25WcjQtRHU3S0hhR0RMVFpObEw5OXpqdHRkTGZCQXliOGVjMVdYOUxRb9IB0AFBVV95cUxOTmVDRXo0WUZvR2VwVkkyMWhfUVRFVmpjQ1l3eU80QWRFRkFuM0FFYm9QZGMweXhoRTJ2YXZJaktEZTlnOGQ1bkF4TkhXcVhDVzlzU3pqempTSkJUSGNadTIxVHVLdWpmOGphMF90VWp2RXQyWHdad19SNlBMM09VbmVsRDZvaldmVml4Mk5GWVVkejk5ZVJqZzd1TUxMSWRrRGRha2tBRHkxMjhMTFNIcmVGcUowTElXTzhSQ3ZWZzJQS2RoRm41ME1xWHJZTGgy?oc=5)
-
----
-
-### [CARCINOMA MAMMARIO, IN ALTO-ADIGE IL CONGRESSO PER I 20 ANNI DELL’INAUGURAZIONE DEL CENTRO SENOLOGICO](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeGc0dG1KY05Idm1KRjdGWUEtVWFxU0JnTFVIcVNzZl9ZaGNDQk1YS2FmYVdWX3FhS1ZINGNWbkNrcGIwOXh4MEhLTXZPT0h1bmN3cERWUDlWQldJSVdWRW54Q1lRbmUyXzlqckFHMnpjWVhDMElJV1V6Mll6YXQwbHRyRjFLOHpkWXRtU014d2VQZjlCZjZHVXZWM2lYUU4yWWJzY2gxcXNTeEhsTnJJOEpwVmFpVHltZE55bU82T21pSEdWN1ZNMVlGbnZKNWZv?oc=5)
-
-2026-12-09
-
-Fonte: [RTTR](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeGc0dG1KY05Idm1KRjdGWUEtVWFxU0JnTFVIcVNzZl9ZaGNDQk1YS2FmYVdWX3FhS1ZINGNWbkNrcGIwOXh4MEhLTXZPT0h1bmN3cERWUDlWQldJSVdWRW54Q1lRbmUyXzlqckFHMnpjWVhDMElJV1V6Mll6YXQwbHRyRjFLOHpkWXRtU014d2VQZjlCZjZHVXZWM2lYUU4yWWJzY2gxcXNTeEhsTnJJOEpwVmFpVHltZE55bU82T21pSEdWN1ZNMVlGbnZKNWZv?oc=5)
 
 ---
 

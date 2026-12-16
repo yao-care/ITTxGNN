@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Dronedarone. 9 indicazioni previste."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Notizie su Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Dronedarone?">
-<strong>Dronedarone</strong> conta attualmente <strong>24 notizie</strong> e 9 indicazioni previste.
+<strong>Dronedarone</strong> conta attualmente <strong>27 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Questa pagina combina le indicazioni previste dall’IA per Dronedarone con le u
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (24)
+## Notizie correlate (27)
+
+### [Dalla cefalea alla prevenzione dell’ictus: un polo multidisciplinare lancia un percorso di neurologia per le donne](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmt6QzgtcFFjWF9SaUU0a2x1WjFKcmI2SzhPRmlpcTczRjZhRWdKNGh6ZnRwZWpNNkQzb2Jndy1YSUpRMjhEbTVEdG9URTUtQnNFSHViRHpfejJkS3Y4MTlnSlJXeWZrR3g5eW0xLUNxNWtxeldYR2FfU0p6M0J1NVJyekw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">Cefalea</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [RomaToday](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmt6QzgtcFFjWF9SaUU0a2x1WjFKcmI2SzhPRmlpcTczRjZhRWdKNGh6ZnRwZWpNNkQzb2Jndy1YSUpRMjhEbTVEdG9URTUtQnNFSHViRHpfejJkS3Y4MTlnSlJXeWZrR3g5eW0xLUNxNWtxeldYR2FfU0p6M0J1NVJyekw?oc=5)
+
+---
+
+### [Fuoco di Sant’Antonio: più rischio di infarto e ictus, nuovi studi sui vaccini - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWjZlQzZpUnFhQmoyNk84cTR2SzN4d25oODdMaGVaWXBmUms1V2lRcE5LZG1zUTFIeEthdVcyaTVLYjY5bGQ5RDlJUllTSDgyMXZUMUFSb0xQVkhRNGlod2tNRkxXV0pNak5SX2F5YVhXcHVtTm9EYjRvT0REZndIX1ZXR3Y2bzRJUWJzVWVub1pGWEZ5R0RNT0FnNVNpU2JtaEpMRG5ha2pZZFU?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWjZlQzZpUnFhQmoyNk84cTR2SzN4d25oODdMaGVaWXBmUms1V2lRcE5LZG1zUTFIeEthdVcyaTVLYjY5bGQ5RDlJUllTSDgyMXZUMUFSb0xQVkhRNGlod2tNRkxXV0pNak5SX2F5YVhXcHVtTm9EYjRvT0REZndIX1ZXR3Y2bzRJUWJzVWVub1pGWEZ5R0RNT0FnNVNpU2JtaEpMRG5ha2pZZFU?oc=5)
+
+---
+
+### [Il vaccino contro l'herpes zoster contribuisce a ridurre il rischio di infarto e ictus?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ1N3WWlKZHhLU2xWTUFPS1M0ODc2b3dBTEhCdGRpSGE4QXpRTDFvR2p4TmtSei0zOHRXRmVTSU9UT1pQUXU1RUNGTnYwUGFSYjh2X0FyTEYzZzhVdmlLT3BTbXRiMkZXWV93b3JxY2hPaUtVMnVwMHZsYmFMMy0zNjY1YjJ3aE9oaGNXY1VaVkZTVFI2VDNKNEJ3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ1N3WWlKZHhLU2xWTUFPS1M0ODc2b3dBTEhCdGRpSGE4QXpRTDFvR2p4TmtSei0zOHRXRmVTSU9UT1pQUXU1RUNGTnYwUGFSYjh2X0FyTEYzZzhVdmlLT3BTbXRiMkZXWV93b3JxY2hPaUtVMnVwMHZsYmFMMy0zNjY1YjJ3aE9oaGNXY1VaVkZTVFI2VDNKNEJ3?oc=5)
+
+---
 
 ### [Emicrania e sigarette, il rischio ictus cresce nelle donne](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV21uUkFGU2xqOUNZYTh6eGVPaVJCclNiWFoxN2lVcXI1WGZWdEhNUkxsVDFSZkJGQm91a0dpbEZNRjZaM2s1ZGpndkZ6a0ktNmgyMmhSN2ZLZ0VwazlDRmt1Y1BVWEgtMGJRNGlqUkZvUTQyRVdGRl9UZi00cG5abThmTkd0c1E?oc=5)
 
