@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T19:21:00.201681+00:00",
+  "fetched_at": "2026-12-17T23:03:30.097264+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -14,16 +14,6 @@
       }
     },
     {
-      "id": "1280d2720695",
-      "title": "Morire a 17 anni per uno scambio di farmaci: non basta cercare un colpevole, bisogna cambiare il sistema - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSktiUWdBSTZPZ09yVWU4Y3V2Mjd1bTVJUjRHdlR3Q0FvaDJIeU9lenJ0eWRQODhnRDY0TXFmdGpMYzRWTlVHbnQ0S0R1Ri1rbGRzbmRCU0QzU0dETXZFMzVmcTBsUjJoeVkxalpsVUhPNEZJVS1ZRVAyUV9CcGNNbTFxSkhYTUlkRkRKdHFoRWwxYVdndm91Tk1TY0tTYWtCdUkxcG9Vc1pmeFdoYWNDa21uNFlDZmpCMk45TjJtRGM2UG4xV0tvSzlBaHhuYk1HcVUwSU8yVGlNNDUwTUgwSzduaEgzVVd2?oc=5",
-      "published": "2026-12-16T08:16:00+00:00",
-      "source": {
-        "name": "Mondosanità",
-        "url": "https://www.mondosanita.it"
-      }
-    },
-    {
       "id": "ce33920eb122",
       "title": "La Salute Vien Mangiando - I farmaci sono sempre più innovativi e mirati - La Gazzetta del Mezzogiorno",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRi0yQTl2ZWlxYkFJaVAxT3JWTHYzVWtrY3ktRGgzOTFWZ1JNVXlpQ2JrdWlPSklVUHJmY2dQWXpXLVAzQ1VaVGJlUnhUaGdfZFpEUU5KelFuU0o3S21LcnBLT0hlbDRhTEFuR2hib1ZVOXIwY2J6dDNiWHdSUGRORURFd2dnLTZub0VqcEdOMzRrbVRaUGhfWFRzZkxnM3J3Vk0tV1ZKVmNMWV9tUVhKLW5PNGdzY3Y0elFjNXIydWJzbEZicTA3UmRDSGMwU3gzWV91QjB3?oc=5",
@@ -31,6 +21,16 @@
       "source": {
         "name": "La Gazzetta del Mezzogiorno",
         "url": "https://www.lagazzettadelmezzogiorno.it"
+      }
+    },
+    {
+      "id": "1280d2720695",
+      "title": "Morire a 17 anni per uno scambio di farmaci: non basta cercare un colpevole, bisogna cambiare il sistema - Mondosanità",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSktiUWdBSTZPZ09yVWU4Y3V2Mjd1bTVJUjRHdlR3Q0FvaDJIeU9lenJ0eWRQODhnRDY0TXFmdGpMYzRWTlVHbnQ0S0R1Ri1rbGRzbmRCU0QzU0dETXZFMzVmcTBsUjJoeVkxalpsVUhPNEZJVS1ZRVAyUV9CcGNNbTFxSkhYTUlkRkRKdHFoRWwxYVdndm91Tk1TY0tTYWtCdUkxcG9Vc1pmeFdoYWNDa21uNFlDZmpCMk45TjJtRGM2UG4xV0tvSzlBaHhuYk1HcVUwSU8yVGlNNDUwTUgwSzduaEgzVVd2?oc=5",
+      "published": "2026-12-16T08:16:00+00:00",
+      "source": {
+        "name": "Mondosanità",
+        "url": "https://www.mondosanita.it"
       }
     },
     {
@@ -74,13 +74,13 @@
       }
     },
     {
-      "id": "9fb263f40370",
-      "title": "Oltre 100 farmaci salva vita fermi tra USA e Europa: la guerra dei prezzi che penalizza i malati - OK Salute e Benessere",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVWZrS2pBcVp5RWg1Z0ItT1d3eTZNU1dXOXROVzJlNzg3RDZORDhPUHZBQWs3NHc5MHBuN0IyWmNIV3FjeDBVTDBtZEU2NXo2UWdqRURCQ0F3TEhKekdmM3E3OWtMd0xhOVFkRFp2NmN1Yy1LZUdjalR1TlBFVTlTcGZqUXIxcnZ5VHR6SVdINGFxZ2FDcVFhZ014OGpyaUlFbC1ZWEN0LUdhdTd3dkkyVGRhcnh2OVpOVnc0TVZXdW9tWExX?oc=5",
-      "published": "2026-12-15T19:33:39+00:00",
+      "id": "ad796b2a9291",
+      "title": "Mancano farmaci salvavita in Italia? La risposta di Farmindustria e la sfida per l’Europa - LaPresse",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbEZHWHhBb0RxN0VlNDFscTdDUTRlTzFUZkJUbk5FemhWRlZjYTFKLVNqdWNSclZfY0pMdHZ0X3JkQ1NScHFWd3J0Q1RvTFE1M21RNmxrXzAtNF9sTzV4YmFjOUNHU2twTXpZUjRETXFUcFZwaEQ4RzN4ejlwTVRRZC02UDJvdmlaZlFFR3FmZVdqcU92cnZVSGRXNDdJRjdOWTlZVmVKdS1CVXlWak80VWo4M2hFaFZfU1ZoSHdyMmphLTUzbUotWktGOExYSTFGNHYxcA?oc=5",
+      "published": "2026-12-16T11:27:12+00:00",
       "source": {
-        "name": "OK Salute e Benessere",
-        "url": "https://www.ok-salute.it"
+        "name": "LaPresse",
+        "url": "https://www.lapresse.it"
       }
     },
     {
@@ -94,18 +94,18 @@
       }
     },
     {
-      "id": "0e9a89e95148",
-      "title": "L'intelligenza artificiale non basta ancora per creare nuovi farmaci (Il caso Ely Lilly lo dimostra) - Panorama",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaWhVV3d2V2YtNVlrOVRsdzBvX212YllkMTBLREg2WWJQTWZ5MlhJSDVKWkJ5T0RHd0dPbVRXVmNHcm9ZVHFMNjdtU2xQaGh3M2dZOG1NZ1dQbVRBbk5MRElXd3k5RFl2bW15ZFJJRWFNN1dkLWRCRFZuMEhMSFdZYUZUQ201NjR2YkxWRXRyTDVyZDRvQjNZUThmSVllV0l3c0lud1M3RjlWSU95Y0dGWEhxby13RWdXM0VfWmo2ME1PWXhZR2xIblNWRi1ZR1FaVG94OUdn?oc=5",
-      "published": "2026-12-15T07:12:42+00:00",
+      "id": "9fb263f40370",
+      "title": "Oltre 100 farmaci salva vita fermi tra USA e Europa: la guerra dei prezzi che penalizza i malati - OK Salute e Benessere",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVWZrS2pBcVp5RWg1Z0ItT1d3eTZNU1dXOXROVzJlNzg3RDZORDhPUHZBQWs3NHc5MHBuN0IyWmNIV3FjeDBVTDBtZEU2NXo2UWdqRURCQ0F3TEhKekdmM3E3OWtMd0xhOVFkRFp2NmN1Yy1LZUdjalR1TlBFVTlTcGZqUXIxcnZ5VHR6SVdINGFxZ2FDcVFhZ014OGpyaUlFbC1ZWEN0LUdhdTd3dkkyVGRhcnh2OVpOVnc0TVZXdW9tWExX?oc=5",
+      "published": "2026-12-15T19:33:39+00:00",
       "source": {
-        "name": "Panorama",
-        "url": "https://www.panorama.it"
+        "name": "OK Salute e Benessere",
+        "url": "https://www.ok-salute.it"
       }
     },
     {
-      "id": "7606974c3bd1",
-      "title": "Farmaci innovativi, Farmaci innovativi, cosa prevede la Legge di bilancio. Dall’approvazione europea al paziente: dove si accumulano i ritardi - Mondosanità",
+      "id": "1085cfee9f4b",
+      "title": "Farmaci innovativi, cosa prevede la Legge di bilancio. Dall’approvazione europea al paziente: dove si accumulano i ritardi - Mondosanità",
       "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQcFQ3QnNqal81RGt2ZjRqUkJBMFZIVVRSb3dXYUxTRjZyOWNkcGhXUHZ0WllSdmlsQlRuMWlZc3pTQTQ3Q3lUS0FJbl82dTY5eG44TnNZYWpoQzdoWXRwdzd1eVhUUjdJZld1WHdOTVN6bDUwdC1UVmFiTnNMdVhmekFPVV9wTm1RM3FIdTlKMDZiblZDcmFsdFNpdjdvcWlNY3NpajUwMWNyV0tBeWlhYnJDUXFuSDBKQUpSd0FYeVpJTjZMeU9zQ1VIbDRXeDN1cmtGd21BSldxS2l2NU5Ba0g5RDdCQnhrUWxjRXo5ZmlDSVRYcWFkZkNqUnVUVUNBTTZXYVU5V08zYTN5R21oczBkcFhvc3c?oc=5",
       "published": "2026-12-17T18:09:00+00:00",
       "source": {
@@ -184,6 +184,16 @@
       }
     },
     {
+      "id": "8657496fc66b",
+      "title": "Mitigare gli impatti della BPCO sulla salute e sul Ssn superando l’inerzia terapeutica - AboutPharma",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU1BiZHVtOXlQWjNLNDhLQnZMOUlMLUhNeEZLQ2xqTHhBeGF2RlN4bjVEamsxLUpkNWxIS1M0TENYdjhtZGx0dkFvWFdabEduUG5laGpuMlJyeFBLQ0UwUG1ldGliZ0g3Tlk3UUstdzRxc0ZOc3N3V0xvd1gxa0dSM0x6dFNOb1F5T3R4b3BySmlwWTdlWXVMbEROcEcwajFrUHVZTE5NZVkzbTN1VU9KdWN4RUl6ci10WUJFM3lDd05jV2lzak1MRDRJd20?oc=5",
+      "published": "2026-12-17T08:35:52+00:00",
+      "source": {
+        "name": "AboutPharma",
+        "url": "https://www.aboutpharma.com"
+      }
+    },
+    {
       "id": "7d24a73646a6",
       "title": "Morire per un farmaco sbagliato: le regole ci sono, devono arrivare al letto - Mondosanità",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUkFFR1N0QW9qUDRFWkw5ODZGMFVSVHZzemNxclV0OU5EMEhuWXc4RC1QampXM0cteHhaYk5TM3V5WlEzdHdLeFgxYUN4N1lEZzJtWFpNNVJEUVBmQkVxT0NVTW5aZEFJLUlxZ1J0ZUJXbnNzdTNFVllOLV9UdlFYVDJVQ3VydnhfdE1lSW5HM2oyNk9sSXJXeVpINi1JNnlkWkExVXRCV28zV1hWeVBOR040NFhzODd3U1dIU0h2V3JxVkxCMEJyNm4wZnJTQQ?oc=5",
@@ -244,16 +254,6 @@
       }
     },
     {
-      "id": "96aecea9c776",
-      "title": "Farmaci, blackout e cyberattacchi: l’Europa vuole ospedali capaci di funzionare anche durante le grandi crisi - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZDMtWHdMMkY3ek9aUjl6WHRWaUhxZHN1b05vaXpXV2F4YWkydXVTX2xyZ0s5Yy1VWVg5WEJtOVhPNTVBbTRoaVktXzVBT3J1OG5SS0NIdkl0dlloSWR2c0hTeG10endZMmRlckctYjVwUmxkTWk0YzFLM1B3MUphN0FIc01rOG8yWktPUU9jRlhqRGUzaFhmWHVJMDllQWJZclFWdVl5VFF0aHRkODZ3NFE0d2lVRENsejVISHJjOWJiUUNTRndWMXh5WU8zTzVfSWRSVFg4dzIwbDEyMTZMTk42MDliYXZPVWxjRDJqOUhJT1VzSFVzbg?oc=5",
-      "published": "2026-12-15T14:30:01+00:00",
-      "source": {
-        "name": "Mondosanità",
-        "url": "https://www.mondosanita.it"
-      }
-    },
-    {
       "id": "63a452bb9487",
       "title": "Sanità toscana, in arrivo il ticket sui farmaci nel 2027: gettito stimato tra 42 e 52 milioni - Firenze e dintorni",
       "link": "https://news.google.com/rss/articles/CBMinwRBVV95cUxOSHREMHRRUDlock9fakdwYTBvVnFDRDdaY2piSGtMd0dCU29LZU5jdVZXSVhYWi1lRE5mRzFzNW5FRXB2X1A2QnRaSUZqTE4ycWdfN2NqSUh6SmU2bjU1a3h3cjRrUUhlS2g1d1JkWHJXZHhxVVJWNUp2bjJsS1lKTk9HcFc2T05OT3o2czN1RDk5OGVVbGhOQ3VUS1Iyc2x2dVpoOElsTnhiVGVvS3Jsa3phdklRYUlKQlNKc3k4VDd4N2pGOGNPZEtJQ0xhNHFHMThfeGl4TGpQdkh4OS1vYnhMWGlNX1dIVl9hek5zVFdlZVVKYTlVTEN1anF4SkdjOHF3YXR4dzE0VW4xS3B1MUprbVFNYWEyRk5Ybkx4Q1V4Ym5RVWxJZ0FQZGVKRGRKanMwNWdmZFBUdk1JUUNKN2JuYVUwSXFWbHViT0pMWXZYUjFSZTl2aGdXVVpaaTlqeWdaTG03dTA4VjJyanBXWk9ndHFvV3JwU21Ld1VFOWdEWG1kTDlvT1pTc3ZfZmtpX2c2ekR1bjBKQVdqcjB3dVBaM3gxazZUZ05IUHZ6eFlyT3g4dDNTcERNQmJmb09fak03ckZrZm9vaGM3Q2czQ1NCWUplN0NLcUpybVdRdnNOS053eUVOWnU1cy1GSWw5YlJwRVJtY2MzNVJidmdLYTBHXzBBdzR5Y1BwMXNKX0VSclMzSl90S2tTd29XZHc?oc=5",
@@ -274,16 +274,6 @@
       }
     },
     {
-      "id": "c37081ffabd3",
-      "title": "Danni al cuore da chemioterapia, il ruolo chiave dei vasi sanguigni - RaiNews",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMlFsQ2JIekN6X0J4ckh3RGxRd3UxZVhLcnM3Y2VhZGxjd0xScW9OQ3BoYk1FQWhrS1VkVU9UeWdLZ2JLMk1yNEJGSnp4Vkt2dU1iSWRSTlRtM3NPM1NzcG9IS19hMDJ0RXdFcC1aNkljUjlCVFY0WnFTbEhYaUxFLUFQeDFyLWVHdXFwcnc5TlQzVU5GNFpuUXB5T3dFdGdtVkY4clBOcTRPLVlITEc0LWlRczd1NUR1MXFERjZaaTZSVm5U0gHKAUFVX3lxTE5vT3pUejRtTS1QTmFPU0RscjRGM3B4dlNIZkk0cFZvaFZKQVE3TS1qN09GN0NJaVdZT0xqQk1DWFFTOGdRai1NbXV1TlB5cHh3bFBDc1pfTDBkd0pDdV81QWVvd1RKenY5VXFIZXUzblJhN0NIVW9zdDF4QkpnX3U2VW1Hc0lYdlhIUTNnMmhIYUd5ekJKQjR2TTJkWkZzS3lTNXhPNTJvTVlXcUVoajlMRGtjRUJsdXJRVlFabVBGYmpoTHpOSEkxZHc?oc=5",
-      "published": "2026-12-17T14:54:17+00:00",
-      "source": {
-        "name": "RaiNews",
-        "url": "https://www.rainews.it"
-      }
-    },
-    {
       "id": "5d6c293c0cf1",
       "title": "Riso rosso fermentato: divieto UE, rischi e cosa fare - www.altroconsumo.it",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16NS03eDkwWlJLY3A3MFJFZC1yRzNPbnJpam12QU9NZzB4bnZwbjRDTlhiOWI3Ny1SWnlNeVc4UW5KQUVSUFprX0xieWRBTXowNGpWOUQ2ZE5mNzVhS3ltUk5DQnp3Uy1xdXdSUjNTcGZiWmdUZmNUbQ?oc=5",
@@ -291,36 +281,6 @@
       "source": {
         "name": "www.altroconsumo.it",
         "url": "https://www.altroconsumo.it"
-      }
-    },
-    {
-      "id": "2717740f0a1b",
-      "title": "Obesità e diabete, una compressa al posto delle iniezioni: c'è l'ok dell'Europa - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGROc3dlOVBKWWdqVU9lV213OGVjbG54N1ZETDBqelFydXE2V2tCNmdiWTNQckpaeHo5N3NOQ1N6LU85QWhlcjgtbGtTZUlWdmZFR0M4d3R3MWpNbG8xNFBmVWptWEJrODhTMUF2c2lDUG5MbmpfbWxOb2U3ZlRmUUJJaU5PTzY3ZE02YWU3SFc5eGJyQUV2TFhvU2RGcnJpVWZMN3Vlc3BVSnF5bWpJQ1hEZTZ0d1YtX3hJbF9FSnh3NU8xa2Zn?oc=5",
-      "published": "2026-12-16T05:44:01+00:00",
-      "source": {
-        "name": "Mondosanità",
-        "url": "https://www.mondosanita.it"
-      }
-    },
-    {
-      "id": "eb383c1ce30d",
-      "title": "Diabete e obesità, via libera europeo alla nuova terapia in pillole: quando arriverà in Italia - Panorama",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYnJ4VFdYN1NQY2pEN2tPYUZ2aGZrdmJFNGNoSkR2dVBPNHNDZkt6QmQzTDE1d3RkRDVXVE5QcjZmTjJVekNwQ19ackUzMmdaVjZoMEs0ZWZ1bVh0Q19DQUI1MVdBN3YwblFVd0JvbElfZnktX0ZHcktSYVBKdkxSZGNLYmRRZVpjWnBqT1hzV2VfWjhHcjB4ckxvU0htaENzOWhkSFl5b2NFWTVBR1pGejZtNWNDRWNkS2twRjRIaGdRVHYwbzFhT2pRdVJzQQ?oc=5",
-      "published": "2026-12-17T15:00:00+00:00",
-      "source": {
-        "name": "Panorama",
-        "url": "https://www.panorama.it"
-      }
-    },
-    {
-      "id": "9c94749d2ca0",
-      "title": "Farmaci per diabete e obesità: dopo un anno migliora la qualità degli spermatozoi, cosa rivela lo studio - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5",
-      "published": "2026-12-02T08:00:00+00:00",
-      "source": {
-        "name": "Mondosanità",
-        "url": "https://www.mondosanita.it"
       }
     },
     {
@@ -334,13 +294,23 @@
       }
     },
     {
-      "id": "36085592b917",
-      "title": "Farmaci, l’Europa avvia il foglietto illustrativo digitale: si parte dai vaccini - Panorama della Sanità",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ0h2WkN3VjZadjR2TWJ3LXhuQzlNUk1GS200blZpQVlhdnNDSjVaTlJIakFsT0lsT0RmMlhqNnlpZnBSRmh3NUxjT1NqTlJ4NzZBZW04S2kyS29SdU9UNzFfQS1QcGpId1U5ZExVdktOMVFBTXdJTnN3ZS01dVNYa0k3aWhZYlV2akpQcjMzLUI5eTkyT0x3N0pHcld5ZGtKckFKTnFCOWV4RVRIYnRNZ2xuZWg?oc=5",
-      "published": "2026-12-15T06:39:02+00:00",
+      "id": "c37081ffabd3",
+      "title": "Danni al cuore da chemioterapia, il ruolo chiave dei vasi sanguigni - RaiNews",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMlFsQ2JIekN6X0J4ckh3RGxRd3UxZVhLcnM3Y2VhZGxjd0xScW9OQ3BoYk1FQWhrS1VkVU9UeWdLZ2JLMk1yNEJGSnp4Vkt2dU1iSWRSTlRtM3NPM1NzcG9IS19hMDJ0RXdFcC1aNkljUjlCVFY0WnFTbEhYaUxFLUFQeDFyLWVHdXFwcnc5TlQzVU5GNFpuUXB5T3dFdGdtVkY4clBOcTRPLVlITEc0LWlRczd1NUR1MXFERjZaaTZSVm5U0gHKAUFVX3lxTE5vT3pUejRtTS1QTmFPU0RscjRGM3B4dlNIZkk0cFZvaFZKQVE3TS1qN09GN0NJaVdZT0xqQk1DWFFTOGdRai1NbXV1TlB5cHh3bFBDc1pfTDBkd0pDdV81QWVvd1RKenY5VXFIZXUzblJhN0NIVW9zdDF4QkpnX3U2VW1Hc0lYdlhIUTNnMmhIYUd5ekJKQjR2TTJkWkZzS3lTNXhPNTJvTVlXcUVoajlMRGtjRUJsdXJRVlFabVBGYmpoTHpOSEkxZHc?oc=5",
+      "published": "2026-12-17T14:54:17+00:00",
       "source": {
-        "name": "Panorama della Sanità",
-        "url": "https://panoramadellasanita.it"
+        "name": "RaiNews",
+        "url": "https://www.rainews.it"
+      }
+    },
+    {
+      "id": "2717740f0a1b",
+      "title": "Obesità e diabete, una compressa al posto delle iniezioni: c'è l'ok dell'Europa - Mondosanità",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGROc3dlOVBKWWdqVU9lV213OGVjbG54N1ZETDBqelFydXE2V2tCNmdiWTNQckpaeHo5N3NOQ1N6LU85QWhlcjgtbGtTZUlWdmZFR0M4d3R3MWpNbG8xNFBmVWptWEJrODhTMUF2c2lDUG5MbmpfbWxOb2U3ZlRmUUJJaU5PTzY3ZE02YWU3SFc5eGJyQUV2TFhvU2RGcnJpVWZMN3Vlc3BVSnF5bWpJQ1hEZTZ0d1YtX3hJbF9FSnh3NU8xa2Zn?oc=5",
+      "published": "2026-12-16T05:44:01+00:00",
+      "source": {
+        "name": "Mondosanità",
+        "url": "https://www.mondosanita.it"
       }
     },
     {
@@ -351,6 +321,56 @@
       "source": {
         "name": "Farmacista33",
         "url": "https://www.farmacista33.it"
+      }
+    },
+    {
+      "id": "386d73a4ea84",
+      "title": "Farmaci e nuovo Prontuario: \"Il conto lo pagano imprese e cittadini\" - LaPresse",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQamZONThCNTU0X0YzZlR6NkNiUGp0U2FfWmo4WV9Gd3BJZ09oczZFTUV4QlA2OGhHM3lSV0FlT2tNYlladENrS2VSbkM4RmhVZkZIQkVHemNON1JmUTBkV28tQ0VDQ01uOGhnM0h4QzJFN1Izem5xUTc2Z21NU3FwMzVZXzlNUFluQXhvZXRVa0xOQ1JQRTJQNTMxUk4tanpHcmRwOW9ZRzFfb2Voal9BV2ZxU1EwSWs?oc=5",
+      "published": "2026-12-16T12:10:33+00:00",
+      "source": {
+        "name": "LaPresse",
+        "url": "https://www.lapresse.it"
+      }
+    },
+    {
+      "id": "b0af4786f996",
+      "title": "Equivalenti e biosimilari, farmaci essenziali per la salute pubblica - Farmacista33",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTlJMZjBuTWdPR3oycFBDNjIyd0pxM3lTWkdGa0VTdUx4YkJpX3J2Nk04QmZaWWhNaXJXRDFPejV1SmdHOG1IQjFoY3R2VTd6Y1UzWHhndFgzMzIzNFlUaExGU1g2czdpZkFPV3Y4YUhLNE14MHFlQ2J1VWIydi1sTEtzY1NYbFRReEtmZ2dEYmlhRERTZGNXa3BhRkFtdzUxeEdmU2R5a0tBTjNFY0JSTzVoM2c3ZkhuanVseGdHdWtFVUk?oc=5",
+      "published": "2026-12-02T08:00:00+00:00",
+      "source": {
+        "name": "Farmacista33",
+        "url": "https://www.farmacista33.it"
+      }
+    },
+    {
+      "id": "379b4abdb5eb",
+      "title": "Farmaci in Italia, 2026 da record per le imprese: ecco le 3 priorità - LaPresse",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVUJOX016MlNDMERQWVhhdjVWcVhDQzNvYnBuMThSZVllMjNNTldhSjNnQzVBVi04UXM4NUZEaTFIcUt1T3dHQWlCaU80NXRIa1dlZEFJYlhjU3NHaEhDbGlzUDVWUzlhaDVlRG0tTlY1N2ZiRGNFSFFxRnBsckJ6RUpTRGhDMXdEc1YwVVVXYV9xVWdjaWhUTGloUFFpaDVyR1VXRzVwRDBZYXVDVnNSVzBLOUVTMjJr?oc=5",
+      "published": "2026-12-16T12:35:00+00:00",
+      "source": {
+        "name": "LaPresse",
+        "url": "https://www.lapresse.it"
+      }
+    },
+    {
+      "id": "9c94749d2ca0",
+      "title": "Farmaci per diabete e obesità: dopo un anno migliora la qualità degli spermatozoi, cosa rivela lo studio - Mondosanità",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5",
+      "published": "2026-12-02T08:00:00+00:00",
+      "source": {
+        "name": "Mondosanità",
+        "url": "https://www.mondosanita.it"
+      }
+    },
+    {
+      "id": "36085592b917",
+      "title": "Farmaci, l’Europa avvia il foglietto illustrativo digitale: si parte dai vaccini - Panorama della Sanità",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ0h2WkN3VjZadjR2TWJ3LXhuQzlNUk1GS200blZpQVlhdnNDSjVaTlJIakFsT0lsT0RmMlhqNnlpZnBSRmh3NUxjT1NqTlJ4NzZBZW04S2kyS29SdU9UNzFfQS1QcGpId1U5ZExVdktOMVFBTXdJTnN3ZS01dVNYa0k3aWhZYlV2akpQcjMzLUI5eTkyT0x3N0pHcld5ZGtKckFKTnFCOWV4RVRIYnRNZ2xuZWg?oc=5",
+      "published": "2026-12-15T06:39:02+00:00",
+      "source": {
+        "name": "Panorama della Sanità",
+        "url": "https://panoramadellasanita.it"
       }
     },
     {
@@ -374,6 +394,16 @@
       }
     },
     {
+      "id": "eb383c1ce30d",
+      "title": "Diabete e obesità, via libera europeo alla nuova terapia in pillole: quando arriverà in Italia - Panorama",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYnJ4VFdYN1NQY2pEN2tPYUZ2aGZrdmJFNGNoSkR2dVBPNHNDZkt6QmQzTDE1d3RkRDVXVE5QcjZmTjJVekNwQ19ackUzMmdaVjZoMEs0ZWZ1bVh0Q19DQUI1MVdBN3YwblFVd0JvbElfZnktX0ZHcktSYVBKdkxSZGNLYmRRZVpjWnBqT1hzV2VfWjhHcjB4ckxvU0htaENzOWhkSFl5b2NFWTVBR1pGejZtNWNDRWNkS2twRjRIaGdRVHYwbzFhT2pRdVJzQQ?oc=5",
+      "published": "2026-12-17T15:00:00+00:00",
+      "source": {
+        "name": "Panorama",
+        "url": "https://www.panorama.it"
+      }
+    },
+    {
       "id": "3c7a75df55b9",
       "title": "Al via in Sardegna il piano transitorio per garantire l'accesso al farmaco per il tumore al pancreas - Sardiniapost.it",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYzNOb2wtZExRUUxBODl0MTl0Zk1rWV9QSkJZZ1d0R0N4N3pGd2VsZzJzWS1HNnRJYkVYZ05jUW1vQ0xCdWNMNlhqTVY3dnpYXzFTRnZkcDhQMFQ5Q1Q0Njh2XzFwZE9DTlZmNTBnVFk1SGZIQ1BNZnYzdDl3SWtGdGtydldScDVnYk1OSFNiYjFjWmN2M19EcWp1Sm5xRlBtc1h1SUpoX0k5WmhFTFpYMEtRMWlZVjJUS1ZmMWt1aEl3eHNybmVOZTNfUHEyaTRWanNUZE1Nd285ZmtC?oc=5",
@@ -384,23 +414,23 @@
       }
     },
     {
-      "id": "e01b4d4e9ce1",
-      "title": "Vaccini in farmacia, dall’HPV al fuoco di Sant’Antonio. La mappa delle Regioni - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdkczT0dTSHVtQTREbjBYNjZ3M25YZWVEZVdkcVlmc0VGX0VwcmtUMGZpYkJJa0FGYldabDdtS2R1VTFUY25Qb1lRRmduUXZscWFRUkFUOW9EejVabTA3a2ZJeFBXXzNYc2NhSUVKVkJ6U3dEeldsalcyZjJtS0pncEdLOXc2Q3ZsenZiaGlFdGtRc1VDakZzWDdYZW1XRVl1cnB4VVUxTTZCcGhrYnYxdTdsSmhYckFaRmozTkxEUG1yVTQ?oc=5",
-      "published": "2026-12-13T22:19:09+00:00",
+      "id": "17afd0c46f99",
+      "title": "Via libera in Europa alla pillola contro obesità e diabete - la Repubblica",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcU1vWjRES1prNGNfWkxHb2ZkakFKejdZMTlmTnZPSkhWYklKeWZndHloWXYxLWVuRXZEbUZaVk9XTGZaUzNIdUFudWNYc0FSRW41VjhjaVotSVFlOHZEWDBIakpKVm4wNE93TG9sM0llVTExTGZxVjIwN3dteTJtR2dPWkM2TklWanItb2ZaeWFGZFNrd24wbUpTaHVnUTUwREhUMFYzNkFaZEtILVRKU3FHWnRlOHB4TmJaMWhBQjlBTkpKZDBIWHZKYXU0aE5h?oc=5",
+      "published": "2026-12-16T10:05:43+00:00",
       "source": {
-        "name": "Mondosanità",
-        "url": "https://www.mondosanita.it"
+        "name": "la Repubblica",
+        "url": "https://www.repubblica.it"
       }
     },
     {
-      "id": "b0af4786f996",
-      "title": "Equivalenti e biosimilari, farmaci essenziali per la salute pubblica - Farmacista33",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTlJMZjBuTWdPR3oycFBDNjIyd0pxM3lTWkdGa0VTdUx4YkJpX3J2Nk04QmZaWWhNaXJXRDFPejV1SmdHOG1IQjFoY3R2VTd6Y1UzWHhndFgzMzIzNFlUaExGU1g2czdpZkFPV3Y4YUhLNE14MHFlQ2J1VWIydi1sTEtzY1NYbFRReEtmZ2dEYmlhRERTZGNXa3BhRkFtdzUxeEdmU2R5a0tBTjNFY0JSTzVoM2c3ZkhuanVseGdHdWtFVUk?oc=5",
-      "published": "2026-12-02T08:00:00+00:00",
+      "id": "8986b2f8d262",
+      "title": "Biocodex rileva Spasfon®, Vogalène® e Vogalib® da Teva Santé - Business Wire",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJQjRjeVdsX2NTay16VG1TTjQtNTR1akY0ZHV1NW42a2xlNTlwcGpEM3lHTDQyUG1FMTVFVVpScXBycXRoWU93TXJiaEQ5TDZQbXhobGlaeE5XeDEzOEpjVWtRb2JSTmc?oc=5",
+      "published": "2026-12-17T21:42:00+00:00",
       "source": {
-        "name": "Farmacista33",
-        "url": "https://www.farmacista33.it"
+        "name": "Business Wire",
+        "url": "https://www.businesswire.com"
       }
     },
     {
@@ -434,13 +464,13 @@
       }
     },
     {
-      "id": "34762aee1da5",
-      "title": "Farmacie lombarde: aderenza e televisita tra le priorità del 2027 - FarmaciaVirtuale.it",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ2hYa293bnZ4WE14bDFuRGxDcW1ncHN5RklUYzVSYzh6ZDQyZkNEd1pXLWxlSUxZQTFQcDl4OFgwYjFnaVZjakVQR0lHTlRXdEZEWldpM1ZwOU9sYjczX2FFZlVuVkxKdUpibHJXMnZUSlRiOGU0TzR3UlY2WmQ3RXpYRGE4Ym5wU09reHRlMGxYbDUtVnRQYg?oc=5",
-      "published": "2026-12-16T03:15:00+00:00",
+      "id": "daf44dcc487c",
+      "title": "Farmaci, arriva il bugiardino elettronico in Ue - Il Sole 24 ORE",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYndPTkNaQVdqWGZBcHF5NzhaUEFwUHk5ajVOS3loNWVZRzU4dFRyWXp0c2tISGs2dzNjbFd1Zi1VOFVDYlFncmFGSmJMN0c3TU5ESHhuSkxsV0JQQXM5N2gtMWNmTzVYYnpuV1g3NlZHTWszaV90RFVZcnFicDZwcjBnQ1MtRnR2cE9BSzFoNkg1d3NqRWFFeHBTbw?oc=5",
+      "published": "2026-12-16T11:05:14+00:00",
       "source": {
-        "name": "FarmaciaVirtuale.it",
-        "url": "https://farmaciavirtuale.it"
+        "name": "Il Sole 24 ORE",
+        "url": "https://stream24.ilsole24ore.com"
       }
     },
     {
@@ -454,23 +484,13 @@
       }
     },
     {
-      "id": "17afd0c46f99",
-      "title": "Via libera in Europa alla pillola contro obesità e diabete - la Repubblica",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcU1vWjRES1prNGNfWkxHb2ZkakFKejdZMTlmTnZPSkhWYklKeWZndHloWXYxLWVuRXZEbUZaVk9XTGZaUzNIdUFudWNYc0FSRW41VjhjaVotSVFlOHZEWDBIakpKVm4wNE93TG9sM0llVTExTGZxVjIwN3dteTJtR2dPWkM2TklWanItb2ZaeWFGZFNrd24wbUpTaHVnUTUwREhUMFYzNkFaZEtILVRKU3FHWnRlOHB4TmJaMWhBQjlBTkpKZDBIWHZKYXU0aE5h?oc=5",
-      "published": "2026-12-16T10:05:43+00:00",
+      "id": "ad353529fc37",
+      "title": "Oncologia, la sfida dell’accesso: dalle terapie innovative alle nuove regole del sistema - AboutPharma",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNelRsRnVtYUFnWnQ4cG01TGxhX2tVVlp3VW9QaENzcC1TZ2prblZFX253TG0ycVpaX1VjVTFMWkVmWThuTXZSN2pNVnhIWkVpVUZFLW5fblRRT05LVkJPNTFPZkt2LXRpcy0zOHZhMW1LS2YzUDFCMVJyQWx5ajFRUjgxN1BTUFJYZTg4VVRSMmM3U3BxTjZ1OGFEWmxKb2VRX0p5cG4teGp2OU5oYXRGSnZPcmRaME5KRHk3RVRFZnRHOFRSLUJDQm9pWUlCZw?oc=5",
+      "published": "2026-12-16T13:42:58+00:00",
       "source": {
-        "name": "la Repubblica",
-        "url": "https://www.repubblica.it"
-      }
-    },
-    {
-      "id": "014eeb433876",
-      "title": "FDA approva farmaco per il linfoma primario del sistema nervoso centrale - Italia Informa",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04VjVRaDJpR3ZnYXpITk12WW45amh0amZ6V3NFU2lzZ0U2YlQ3RFB6a1p0Y0preDhqQVRfMU1vMXZQemkxN2c0WGs2bUdMaFRPM0lDSFB2RQ?oc=5",
-      "published": "2026-12-17T04:29:06+00:00",
-      "source": {
-        "name": "Italia Informa",
-        "url": "https://italia-informa.com"
+        "name": "AboutPharma",
+        "url": "https://www.aboutpharma.com"
       }
     },
     {
@@ -484,13 +504,23 @@
       }
     },
     {
-      "id": "ad353529fc37",
-      "title": "Oncologia, la sfida dell’accesso: dalle terapie innovative alle nuove regole del sistema - AboutPharma",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNelRsRnVtYUFnWnQ4cG01TGxhX2tVVlp3VW9QaENzcC1TZ2prblZFX253TG0ycVpaX1VjVTFMWkVmWThuTXZSN2pNVnhIWkVpVUZFLW5fblRRT05LVkJPNTFPZkt2LXRpcy0zOHZhMW1LS2YzUDFCMVJyQWx5ajFRUjgxN1BTUFJYZTg4VVRSMmM3U3BxTjZ1OGFEWmxKb2VRX0p5cG4teGp2OU5oYXRGSnZPcmRaME5KRHk3RVRFZnRHOFRSLUJDQm9pWUlCZw?oc=5",
-      "published": "2026-12-16T13:42:58+00:00",
+      "id": "8f6bc996e0ee",
+      "title": "La prima pillola Glp-1 per obesità e diabete arriva in Europa, come funziona - LaPresse",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmhZUVRLM2tmVDZHSlBZNktGcDk3aVdPcXZrdmwwTE56M2xMb1M4bEw2djRxRzd4cW9aME9EcTJoeVhDQVNaU25haTY0MktoM1dXZDJCS0o2aGxlOFdlczNvemFtLUhIRlZBel9oYXRGZ2hYajNaOXd4b29HQUhWaHcxRFZZd0Nod0RfN1hRSlBzaUhkREExeFNnV29QWE1FVkpLR0l0VndSMXNWWXpxMHpCZkp6bVlsVXpHZ1p3cm8wcjZJ?oc=5",
+      "published": "2026-12-15T19:25:39+00:00",
       "source": {
-        "name": "AboutPharma",
-        "url": "https://www.aboutpharma.com"
+        "name": "LaPresse",
+        "url": "https://www.lapresse.it"
+      }
+    },
+    {
+      "id": "5ac190c9438e",
+      "title": "Manovra, Cattani: “Guardiamo con fiducia a ulteriore miglioramento” - LaPresse",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNkFIb2lXRV9WRXRoMmRSZGhkeFFWaUpQNGRHejJHOWRYdkhhRHlTdXRLUlBsM1dlN1hGcTc3NDJ2Y1RaTkk4RkFwcENFVTRTUC01dXpXU1VZSWZyQ05nTWZ6ZGJSRWFJc3Q0cjlLME5tQnVQdlRrR3lvYXdJcEZQZkVtejktcVZ2aGQ2bFBnM25YUFRxdG8xbXZEWkxZTWlYN0ZMQ190WFc4bzBxRHJqOXYzYVI?oc=5",
+      "published": "2026-12-16T10:41:14+00:00",
+      "source": {
+        "name": "LaPresse",
+        "url": "https://www.lapresse.it"
       }
     },
     {
@@ -501,6 +531,16 @@
       "source": {
         "name": "Mondosanità",
         "url": "https://www.mondosanita.it"
+      }
+    },
+    {
+      "id": "0e3aa5f37f14",
+      "title": "Ema, María Lamas alla guida dell’Agenzia europea del farmaco dal 2027 - Farmacista33",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaFF5WU1TRVRLajEtRnpROXdRNDdpcHFxc1JHTXlBMGR4Umdta3JmSGltRFppaVFYVUF5MG5xRmRRNEVMR1M0SGZCMmY2X1M2a0tUeVA0R196REk2QkFYT1dLbmV1SUdPalkxVUU0WlVxbXpUVjYtazRMWWltNkVJeWcxdlpqeDZ4WlBGeTRQLS1KOU11MC1ENVBQaGs1X2s2SnRueEZDZWhjU2dJWHpDdFFGeDVCRi1PUk4tYkhKNkk?oc=5",
+      "published": "2026-12-16T00:00:00+00:00",
+      "source": {
+        "name": "Farmacista33",
+        "url": "https://www.farmacista33.it"
       }
     },
     {
@@ -524,6 +564,16 @@
       }
     },
     {
+      "id": "17c7383f0265",
+      "title": "Salute: farmaci accessibili in Italia, le 4 richieste di Egualia e la risposta di Gemmato - Il Sole 24 ORE",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNXN6QWk2MmlvLXEyNXA4VFJpQjByLTFjZm95dkpJU1NkdWFXMU5IdGNmS1lzaElGNGFkbUdYeE8xRHpCZWFSamlkNzlIWmhQdkEzVVhwckZmR1p1OHpxUDNFbENrVFgxSFh0M1RVT1I3VUE3b0dhc0hWdjZOb2x1bGVsSmc1cmlRQjZWdlptSHQtZHNacEY3VFlzOUFoQ2ZFejkxQ2R5NkZ3UnNlSzZCQ0dvV0w3ZWo3bEs5cG5ua09xLW9wQnc?oc=5",
+      "published": "2026-09-29T07:00:00+00:00",
+      "source": {
+        "name": "Il Sole 24 ORE",
+        "url": "https://stream24.ilsole24ore.com"
+      }
+    },
+    {
       "id": "aba428cd1a9b",
       "title": "Medicinali stupefacenti e psicotropi: pubblicate le FAQ del Ministero della Salute sul D.M. 15 settembre 2026 - fnovi",
       "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Qd2RzdDdENGxyellRMlZEY3VRV2ROX3V0Z09qV0dfbmtmWjZaNllRQUlYV1NHX052WER0Y2trYjc?oc=5",
@@ -534,23 +584,13 @@
       }
     },
     {
-      "id": "c3c7d8057767",
-      "title": "L’Europa scopre che senza farmaci non esiste sovranità. E l’Italia continua a comprarli al prezzo più basso? - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTjR5dzEzYTRiZXNOd2NLM3ZLN18teG1lQXM5T2ZxZDN1Tkd0V1c0LWF0bl83c3FTSEU0Yl8yckhjUzZIS0hRT0xFLUZtZFBCY1QxaWFEWFJiMzhCdUx3YU5LVF9nZzZyV25FMHViQUlJdDJSb19TWTFpOFF1Tjc1SDhsanc4clRub29ZVUZKNEgyamdWQmh0SDd6M1QwbVY5VWlFbzRlRkp3SVllcnB4eFlpczFsVjJ1dUJPcV9rWW9sZXBZTEU2V2JNdUYyOGM5Zml0VXFYTVRxeVpicVJ5cXF3elNzQUZNZjlxRHVYN19xVVdBVGc?oc=5",
-      "published": "2026-12-11T14:56:18+00:00",
+      "id": "6803d62b70e0",
+      "title": "Coenzima Q10 e statine: serve davvero contro i dolori muscolari? - My-PersonalTrainer",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRk4wR0loRmUwQ25BNlJpSHViMS1udEJzSHFaeUFmemZmTGFNX3NVZUVkZFpDY3VSMGdELUx5dDlERjFmOC1OanFSR24xZE0xbFh2eHJ5THMybDVKVnlZS2pNWFFRWjFWbEZjeFBCXzNTaHFOaXVDckN2d1RwYWZmWVdLRTB1WV9va2NDUlZJRVRSeHFCMXd1ZlNBUGphYXdVTmRpeFREUHhKSjZMRmF3c3lWampBc2lqMTYwQmZlanJDa1FY?oc=5",
+      "published": "2026-12-17T21:10:00+00:00",
       "source": {
-        "name": "Mondosanità",
-        "url": "https://www.mondosanita.it"
-      }
-    },
-    {
-      "id": "daf44dcc487c",
-      "title": "Farmaci, arriva il bugiardino elettronico in Ue - Il Sole 24 ORE",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYndPTkNaQVdqWGZBcHF5NzhaUEFwUHk5ajVOS3loNWVZRzU4dFRyWXp0c2tISGs2dzNjbFd1Zi1VOFVDYlFncmFGSmJMN0c3TU5ESHhuSkxsV0JQQXM5N2gtMWNmTzVYYnpuV1g3NlZHTWszaV90RFVZcnFicDZwcjBnQ1MtRnR2cE9BSzFoNkg1d3NqRWFFeHBTbw?oc=5",
-      "published": "2026-12-16T11:05:14+00:00",
-      "source": {
-        "name": "Il Sole 24 ORE",
-        "url": "https://stream24.ilsole24ore.com"
+        "name": "My-PersonalTrainer",
+        "url": "https://www.my-personaltrainer.it"
       }
     },
     {
@@ -574,13 +614,13 @@
       }
     },
     {
-      "id": "00b078139617",
-      "title": "Pillola per obesità e diabete: via libera Ue a orforglipron - Dossier Salute",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLWkNKSFVscFJoMVQwS3p4b1prcm5jQnlacDktNzdxQWh6R25tNTk5cy0ybHhDZFB5c2JrQU1ZcU5vdGUtQnJVTU43LVRILTM1WXFxYjdRUXljZFM1TUhzenNBSmhDRFN0MHFOSXJqUXd3cV91eWhTdE1R?oc=5",
-      "published": "2026-12-16T10:43:25+00:00",
+      "id": "c3c7d8057767",
+      "title": "L’Europa scopre che senza farmaci non esiste sovranità. E l’Italia continua a comprarli al prezzo più basso? - Mondosanità",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTjR5dzEzYTRiZXNOd2NLM3ZLN18teG1lQXM5T2ZxZDN1Tkd0V1c0LWF0bl83c3FTSEU0Yl8yckhjUzZIS0hRT0xFLUZtZFBCY1QxaWFEWFJiMzhCdUx3YU5LVF9nZzZyV25FMHViQUlJdDJSb19TWTFpOFF1Tjc1SDhsanc4clRub29ZVUZKNEgyamdWQmh0SDd6M1QwbVY5VWlFbzRlRkp3SVllcnB4eFlpczFsVjJ1dUJPcV9rWW9sZXBZTEU2V2JNdUYyOGM5Zml0VXFYTVRxeVpicVJ5cXF3elNzQUZNZjlxRHVYN19xVVdBVGc?oc=5",
+      "published": "2026-12-11T14:56:18+00:00",
       "source": {
-        "name": "Dossier Salute",
-        "url": "https://www.dossiersalute.com"
+        "name": "Mondosanità",
+        "url": "https://www.mondosanita.it"
       }
     },
     {
@@ -591,6 +631,66 @@
       "source": {
         "name": "insalutenews.it",
         "url": "https://www.insalutenews.it"
+      }
+    },
+    {
+      "id": "00b078139617",
+      "title": "Pillola per obesità e diabete: via libera Ue a orforglipron - Dossier Salute",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLWkNKSFVscFJoMVQwS3p4b1prcm5jQnlacDktNzdxQWh6R25tNTk5cy0ybHhDZFB5c2JrQU1ZcU5vdGUtQnJVTU43LVRILTM1WXFxYjdRUXljZFM1TUhzenNBSmhDRFN0MHFOSXJqUXd3cV91eWhTdE1R?oc=5",
+      "published": "2026-12-16T10:43:25+00:00",
+      "source": {
+        "name": "Dossier Salute",
+        "url": "https://www.dossiersalute.com"
+      }
+    },
+    {
+      "id": "6717ec3d3f2e",
+      "title": "Fda riconosce come terapia innovativa un farmaco Made in Italy per gli occhi - Alto Adige",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYkF3bXAxS05nUE9GMGc2VkFfSTZFSGJXaTdBYmJ0N3BPRklwZDUxeHRaZjhJb1ZEaTAwaHdvUGhoMTNuMzkyZFZWRjIwX3VaN3FSeDdNeWFpYl9zV25pbGJhNURyR0RPakx2QUhncDBWU1d4ZncyR1VzZWVYdnprQXhlX2V5dFMtNEVHYUdYQlhvV1Q5eGhveTFTSk5tWEpsVFFjV2MyTUxCMUpDUWZ3Z2gxc1VNbVdfRksxcUZyQVpIa2pYNVdRag?oc=5",
+      "published": "2026-12-17T11:11:00+00:00",
+      "source": {
+        "name": "Alto Adige",
+        "url": "https://www.altoadige.it"
+      }
+    },
+    {
+      "id": "69160afc569b",
+      "title": "Arriva il nuovo Bugiardino elettronico: cosa cambia da dicembre - Pazienti.it",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdWNmWElVWjB1OGlKVUNfdjAxSUZhSmFFWm44UU92Z0JQSm12V2dQMGdPWkRFZWhfRnRTQmR1MEtqZ2lDN0gyUlVhNEdxenNIclJrdXYxSDRGeDRxcTRyRjQteFNBcEliS01Wa3RqQ3RMOEYxckp3OW9aWjhlMTNpUFpMbU1CVXRqSFY3czFRZFdUU0FieDVfb21KQXNPQmJpbjgybGhRQkt3ckM1SFlv?oc=5",
+      "published": "2026-12-16T09:18:00+00:00",
+      "source": {
+        "name": "Pazienti.it",
+        "url": "https://www.pazienti.it"
+      }
+    },
+    {
+      "id": "222b4f8fd662",
+      "title": "Statine dopo i 75 anni: quali sono i reali benefici e quando lo specialista potrebbe rivalutarle - My-PersonalTrainer",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPblFIZkRnWmZRTG9DbDdQV1hxMWFPZklVRUdGdVZsUko4ZHlIRTlNdFh0bEREYXJ2ME13S0ZuazZBNnJHWG9BWmNPYS1MZE9ybjA3MmU1MnY4dUdGTjdFbU9ubU5ra2FyZzRyY1FIVTZNYXZ3MkRBSi1xdEJTNVlaU3FxUlY4ajdIUXZyaQ?oc=5",
+      "published": "2026-12-16T16:30:00+00:00",
+      "source": {
+        "name": "My-PersonalTrainer",
+        "url": "https://www.my-personaltrainer.it"
+      }
+    },
+    {
+      "id": "abc236a2f369",
+      "title": "Alexandru Rogobete annuncia l’aggiornamento dei prezzi dei farmaci rimborsati e l’indicizzazione di quelli economici in base al tasso d’inflazione - Informat.ro",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcmxJM05MUzdTRDVDZmI4UHVTTER5NkJHdmJrSjYyYWhnc095Tk5WZnlqSE9mWDBUMmVjZzBLbmU0b0xab2pLMWsxcTBjSGh5LWxBOXdyTXozcXdQUkdCT2ZjZmJpaUlxQWxTOE9hU3FBWldXSVhGLTQ0ZDMtU1VGWDNTY1lkUVJZdWZHbzh1Tld1bFNaYnAwTzNGY1RPMEFuOHZfSEJxS0Y?oc=5",
+      "published": "2026-12-17T15:32:28+00:00",
+      "source": {
+        "name": "Informat.ro",
+        "url": "https://informat.ro"
+      }
+    },
+    {
+      "id": "0247d24b6ebe",
+      "title": "Parlamento europeo approva riforma Ue dei farmaci: cosa cambia - Euronews.com",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNlhoTFNkNUQwRmdqZXA4SDhNd05iWlRqSUhBbE4xcFJROGphTl8zWk5yanFRMC1PRzZ5T0txcWFIdG9Zd1B0QjBQb3pKejNaYVJ0a2tWMEN1TGNLd2NEN3pkTklYYk55ZURWODhSNnNSYmRtUFhsbERma1Y1N2xpMGctVC01enRpVnZqQUVpbHhsV25xMDllNUIxUko?oc=5",
+      "published": "2026-11-25T08:00:00+00:00",
+      "source": {
+        "name": "Euronews.com",
+        "url": "https://it.euronews.com"
       }
     },
     {
@@ -614,16 +714,6 @@
       }
     },
     {
-      "id": "cc6a34d56b83",
-      "title": "Mobilità e Well-Ageing: la nuova frontiera della salute funzionale in farmacia - Il Farmacista Online",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOenVnWWtKWTZab1h1dnNaN1JOOXRGN2Z6UUNpaVdJaENaWVRnT0Q1WnhSUHlyQWQxdXRxeHViaDRSY0FrbUEteVVObll6LUx0WjlWUmthdXllOHV6MldSN2pVTG1NVUlRc2gwOUpGWldTMDlMdGhhQ0VPR3ZmdHJUSHNVOWZKZWJYTE9v?oc=5",
-      "published": "2026-11-20T08:00:00+00:00",
-      "source": {
-        "name": "Il Farmacista Online",
-        "url": "https://www.ilfarmacistaonline.it"
-      }
-    },
-    {
       "id": "0b090f250766",
       "title": "Rinnovo del contratto dei farmacisti collaboratori, Mandelli: «Non è più rinviabile» - Farmacia News",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMExVenFVXzVKeS1HandoREV1TTFuc09LSEJXeXJBRUFPdTgzVXRjZklrNURBUGJuaE1Ra0pkMDJfcE1rdXQ1OTVKTVhrb2tWSjBNVzR4TVFWaTNYN19JaC1nMU9rbXE1b3ZmTjJtWUp6bmtpTC1tclVtLXhicG5OVGMtYjVGSDJSaU5KdldaaEVMaFFTVk1OM21JdkxKQXRCWnBXanp2bUZzeDJVWEE?oc=5",
@@ -634,13 +724,13 @@
       }
     },
     {
-      "id": "3bffd18111bf",
-      "title": "Tumori resistenti ai farmaci: il ruolo del butirrato - Scienza in rete",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rdTFZM0dKZmFaRzZBYXlyWnI2b1lqLWtGeUt4UGJ5bHdIVUJHQzU5WGhFcFBSMEo1eFRlVXJDb2U2Ymk0V0FaU3RZUnlCVmUzQkpsWXNFa3pReUl5NzlmRC1RWmRNX3B1Mm1yTlBGeXdHakZVeDg1NjhmNHhaQWc?oc=5",
-      "published": "2026-11-20T08:00:00+00:00",
+      "id": "0e0c0f9a04ba",
+      "title": "Malattia di Wilson, effetto inatteso di D-penicillamina e acetato di zinco: riducono un batterio intestinale chiave - My-PersonalTrainer",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPb2REcGtHSkdWWGpHSUx6VGg3Y2pzQVF1ZG9vLThiTzRrdjV3dnlLY3pWZHlsMFN5elpvRFhuVno2WXQ3TFlMVFVPWTU4X0tuSmthYzhjVUVScXRYSVotZG8tNjN2TjVHZ21oenB2SkVFcVRjWWh3SlFBS0dDc2ptenpobjcwLThTazJHSk1jdzBrM3EtZ1lkeVRJMDNCY3ExMVlSR0ZkVks0d0Jvb3pPeVd0dEhSaHVxNnNkYmQ3VGI1dEVkY1E5elV3OXRsb2JWenltX0ZEcW94UnlsQnFlRjZQenl2WUJ6S1B2VzJ3?oc=5",
+      "published": "2026-12-16T11:01:00+00:00",
       "source": {
-        "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it"
+        "name": "My-PersonalTrainer",
+        "url": "https://www.my-personaltrainer.it"
       }
     },
     {
@@ -654,13 +744,33 @@
       }
     },
     {
-      "id": "0e3aa5f37f14",
-      "title": "Ema, María Lamas alla guida dell’Agenzia europea del farmaco dal 2027 - Farmacista33",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaFF5WU1TRVRLajEtRnpROXdRNDdpcHFxc1JHTXlBMGR4Umdta3JmSGltRFppaVFYVUF5MG5xRmRRNEVMR1M0SGZCMmY2X1M2a0tUeVA0R196REk2QkFYT1dLbmV1SUdPalkxVUU0WlVxbXpUVjYtazRMWWltNkVJeWcxdlpqeDZ4WlBGeTRQLS1KOU11MC1ENVBQaGs1X2s2SnRueEZDZWhjU2dJWHpDdFFGeDVCRi1PUk4tYkhKNkk?oc=5",
-      "published": "2026-12-16T00:00:00+00:00",
+      "id": "22cca9bf1df0",
+      "title": "Farmaci e salute delle donne: la roadmap dell’EMA per una ricerca clinica più inclusiva e rappresentativa - INNLIFES",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tdnNaVVdIQUFXTl8xR3dDdHRKUjZabmUzVVU3X1ZxczhmWGZ5MGNYNDZ6c3RCSHc0VzdPcFNmZWVhUWtfZ2c4dy1WU3BJV2hoX0ZGTEh2Ti10UU1fakxENW5YLWlkZkQzVzhXdnhHSjRtcktz?oc=5",
+      "published": "2026-09-30T13:22:48+00:00",
       "source": {
-        "name": "Farmacista33",
-        "url": "https://www.farmacista33.it"
+        "name": "INNLIFES",
+        "url": "https://www.innlifes.com"
+      }
+    },
+    {
+      "id": "cc6a34d56b83",
+      "title": "Mobilità e Well-Ageing: la nuova frontiera della salute funzionale in farmacia - Il Farmacista Online",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOenVnWWtKWTZab1h1dnNaN1JOOXRGN2Z6UUNpaVdJaENaWVRnT0Q1WnhSUHlyQWQxdXRxeHViaDRSY0FrbUEteVVObll6LUx0WjlWUmthdXllOHV6MldSN2pVTG1NVUlRc2gwOUpGWldTMDlMdGhhQ0VPR3ZmdHJUSHNVOWZKZWJYTE9v?oc=5",
+      "published": "2026-11-20T08:00:00+00:00",
+      "source": {
+        "name": "Il Farmacista Online",
+        "url": "https://www.ilfarmacistaonline.it"
+      }
+    },
+    {
+      "id": "3bffd18111bf",
+      "title": "Tumori resistenti ai farmaci: il ruolo del butirrato - Scienza in rete",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rdTFZM0dKZmFaRzZBYXlyWnI2b1lqLWtGeUt4UGJ5bHdIVUJHQzU5WGhFcFBSMEo1eFRlVXJDb2U2Ymk0V0FaU3RZUnlCVmUzQkpsWXNFa3pReUl5NzlmRC1RWmRNX3B1Mm1yTlBGeXdHakZVeDg1NjhmNHhaQWc?oc=5",
+      "published": "2026-11-20T08:00:00+00:00",
+      "source": {
+        "name": "Scienza in rete",
+        "url": "https://www.scienzainrete.it"
       }
     },
     {
@@ -684,36 +794,6 @@
       }
     },
     {
-      "id": "22cca9bf1df0",
-      "title": "Farmaci e salute delle donne: la roadmap dell’EMA per una ricerca clinica più inclusiva e rappresentativa - INNLIFES",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tdnNaVVdIQUFXTl8xR3dDdHRKUjZabmUzVVU3X1ZxczhmWGZ5MGNYNDZ6c3RCSHc0VzdPcFNmZWVhUWtfZ2c4dy1WU3BJV2hoX0ZGTEh2Ti10UU1fakxENW5YLWlkZkQzVzhXdnhHSjRtcktz?oc=5",
-      "published": "2026-09-30T13:22:48+00:00",
-      "source": {
-        "name": "INNLIFES",
-        "url": "https://www.innlifes.com"
-      }
-    },
-    {
-      "id": "0247d24b6ebe",
-      "title": "Parlamento europeo approva riforma Ue dei farmaci: cosa cambia - Euronews.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNlhoTFNkNUQwRmdqZXA4SDhNd05iWlRqSUhBbE4xcFJROGphTl8zWk5yanFRMC1PRzZ5T0txcWFIdG9Zd1B0QjBQb3pKejNaYVJ0a2tWMEN1TGNLd2NEN3pkTklYYk55ZURWODhSNnNSYmRtUFhsbERma1Y1N2xpMGctVC01enRpVnZqQUVpbHhsV25xMDllNUIxUko?oc=5",
-      "published": "2026-11-25T08:00:00+00:00",
-      "source": {
-        "name": "Euronews.com",
-        "url": "https://it.euronews.com"
-      }
-    },
-    {
-      "id": "69160afc569b",
-      "title": "Arriva il nuovo Bugiardino elettronico: cosa cambia da dicembre - Pazienti.it",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdWNmWElVWjB1OGlKVUNfdjAxSUZhSmFFWm44UU92Z0JQSm12V2dQMGdPWkRFZWhfRnRTQmR1MEtqZ2lDN0gyUlVhNEdxenNIclJrdXYxSDRGeDRxcTRyRjQteFNBcEliS01Wa3RqQ3RMOEYxckp3OW9aWjhlMTNpUFpMbU1CVXRqSFY3czFRZFdUU0FieDVfb21KQXNPQmJpbjgybGhRQkt3ckM1SFlv?oc=5",
-      "published": "2026-12-16T09:18:00+00:00",
-      "source": {
-        "name": "Pazienti.it",
-        "url": "https://www.pazienti.it"
-      }
-    },
-    {
       "id": "31f5cd38c1c4",
       "title": "Farmaci. Il Ministero della Salute invia al Mef il piano anti-MFN: tetto al payback, nuovi fondi e accesso precoce. Ma il conto supera i 5 miliardi - Quotidiano Sanità",
       "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPQlZweVJITEtKd2VRajNxUWlhdjJobjd4aElmSHpMSHdrRERYeFdsT2V2RkY5WGJ5bTc2M3hYU1hiMkx3dS1nb25VMkczT1BRZnlBQUJTZ1JXcy1BcTJYWXR3eWdYbXkzQU9iN2tRbHhXaHV0eFJFQ1FKU241Rkt3WVUzMFdpZVhPN1VWTHJYTldBdWxEa1VZckRHREpVZnhsNXlwbk1KanduUVhlTWw5S3MwTGxReE1TRFNwN2JLelQxRVFQcFJyQ3ljVUNlMHhZZEZNelBNMUplZG5qdjk4N3VlZ1U3YzlKM3RBeWt6bllLS251eDQ4bWtBMWpVWTZBN3lYMnBfZVVYS0p1YUxpVFlCdzBHeTVBNzJrWmoxZ1oteUU?oc=5",
@@ -724,73 +804,13 @@
       }
     },
     {
-      "id": "17c7383f0265",
-      "title": "Salute: farmaci accessibili in Italia, le 4 richieste di Egualia e la risposta di Gemmato - Il Sole 24 ORE",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNXN6QWk2MmlvLXEyNXA4VFJpQjByLTFjZm95dkpJU1NkdWFXMU5IdGNmS1lzaElGNGFkbUdYeE8xRHpCZWFSamlkNzlIWmhQdkEzVVhwckZmR1p1OHpxUDNFbENrVFgxSFh0M1RVT1I3VUE3b0dhc0hWdjZOb2x1bGVsSmc1cmlRQjZWdlptSHQtZHNacEY3VFlzOUFoQ2ZFejkxQ2R5NkZ3UnNlSzZCQ0dvV0w3ZWo3bEs5cG5ua09xLW9wQnc?oc=5",
-      "published": "2026-09-29T07:00:00+00:00",
+      "id": "a16425a841e0",
+      "title": "Paracetamolo: l’antidolorifico preferito dai medici avrebbe un effetto insospettato sul cervello - Futura, le média qui explore le monde",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeWpVSDJ2WnRmekJyUE5GR2pjQ1BjWGwySkVyV1VySlBXLUNjU0o3dndHSjdFRktjN29NNzJDbTZzOVg2N2E2S2RqeHRIU1hhNXU5dW5Taklkal9FcVpKZ0YwRm9rZXJRMzc5WUxUWVNmaUZuRUJzekpmVmJ0MmV0bGpVX1hYX2N1NXZUMEVQdE9uQXh0V1VjbGZXRnBvRThoS2ZEZjhxOVQtbkJCVWUxVzBOS05ZMmRMNWZiYnVHbHE4ZzNIMV9jUTY5NlRneG1qbnNnODBKWW42ZlU?oc=5",
+      "published": "2026-12-17T08:38:21+00:00",
       "source": {
-        "name": "Il Sole 24 ORE",
-        "url": "https://stream24.ilsole24ore.com"
-      }
-    },
-    {
-      "id": "6ca5eb6adebf",
-      "title": "Non solo distributori di farmaci, ma sempre di più un punto di riferimento per cittadine e cittadini - Regione Emilia-Romagna",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaDhtZnc0aWNqdDdxeFQ1RHlrX0VJOVk1MXNmaHpjaElzQXhQZ3NCUHlKZ0dFcVF0YkNqVmtRZUxPRkVkcXdqalZybUV2X0N2dDU2bUVPc1NIU3VlVFd0b3h5OUw4ZFBMd2pRc1FIN29GQ2NmQkoxSGlRN0kwdTlCWWljcWJ2WGxDdnpaOGJ3dU9JakNyTUhFYzhwWlFlM05HMHJBZDBxWEh4X1JLY3VHd1N2aGJENEFuZl9mWE1hOVVRNnVKMExpVnBGa1lDOHhZMVJIZERubkNOWjE1bndHUjRGQTJBTnNQNTlHZ1plSE1NaGFleWZHOFNXdXo?oc=5",
-      "published": "2026-07-13T07:00:00+00:00",
-      "source": {
-        "name": "Regione Emilia-Romagna",
-        "url": "https://salute.regione.emilia-romagna.it"
-      }
-    },
-    {
-      "id": "222b4f8fd662",
-      "title": "Statine dopo i 75 anni: quali sono i reali benefici e quando lo specialista potrebbe rivalutarle - My-PersonalTrainer",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPblFIZkRnWmZRTG9DbDdQV1hxMWFPZklVRUdGdVZsUko4ZHlIRTlNdFh0bEREYXJ2ME13S0ZuazZBNnJHWG9BWmNPYS1MZE9ybjA3MmU1MnY4dUdGTjdFbU9ubU5ra2FyZzRyY1FIVTZNYXZ3MkRBSi1xdEJTNVlaU3FxUlY4ajdIUXZyaQ?oc=5",
-      "published": "2026-12-16T16:30:00+00:00",
-      "source": {
-        "name": "My-PersonalTrainer",
-        "url": "https://www.my-personaltrainer.it"
-      }
-    },
-    {
-      "id": "6717ec3d3f2e",
-      "title": "Fda riconosce come terapia innovativa un farmaco Made in Italy per gli occhi - Alto Adige",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYkF3bXAxS05nUE9GMGc2VkFfSTZFSGJXaTdBYmJ0N3BPRklwZDUxeHRaZjhJb1ZEaTAwaHdvUGhoMTNuMzkyZFZWRjIwX3VaN3FSeDdNeWFpYl9zV25pbGJhNURyR0RPakx2QUhncDBWU1d4ZncyR1VzZWVYdnprQXhlX2V5dFMtNEVHYUdYQlhvV1Q5eGhveTFTSk5tWEpsVFFjV2MyTUxCMUpDUWZ3Z2gxc1VNbVdfRksxcUZyQVpIa2pYNVdRag?oc=5",
-      "published": "2026-12-17T11:11:00+00:00",
-      "source": {
-        "name": "Alto Adige",
-        "url": "https://www.altoadige.it"
-      }
-    },
-    {
-      "id": "33979a5de8e4",
-      "title": "Farmaci, via libera al \"deblistering\": in farmacia arrivano le dosi personalizzate. Il decreto in GU - Il Farmacista Online",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQTlYOVZDRDdsbmo2LUZtWUFScTJJeGkxc216OVBVaGkwQjV1TjBBWVdlSUxjdzJGc1Fpd3NJR0Q1ZTZhdHQ2VE1kUHlWUHVSb1RBeEJHcWdVSG9wTk5oOHZBUGNTZFBmaDhnanNfQnYwZEZRTUZUYjRnc2d1bUhEN2h6ZzM2aUQ1UGR1Yg?oc=5",
-      "published": "2026-10-15T07:00:00+00:00",
-      "source": {
-        "name": "Il Farmacista Online",
-        "url": "https://www.ilfarmacistaonline.it"
-      }
-    },
-    {
-      "id": "0e0c0f9a04ba",
-      "title": "Malattia di Wilson, effetto inatteso di D-penicillamina e acetato di zinco: riducono un batterio intestinale chiave - My-PersonalTrainer",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPb2REcGtHSkdWWGpHSUx6VGg3Y2pzQVF1ZG9vLThiTzRrdjV3dnlLY3pWZHlsMFN5elpvRFhuVno2WXQ3TFlMVFVPWTU4X0tuSmthYzhjVUVScXRYSVotZG8tNjN2TjVHZ21oenB2SkVFcVRjWWh3SlFBS0dDc2ptenpobjcwLThTazJHSk1jdzBrM3EtZ1lkeVRJMDNCY3ExMVlSR0ZkVks0d0Jvb3pPeVd0dEhSaHVxNnNkYmQ3VGI1dEVkY1E5elV3OXRsb2JWenltX0ZEcW94UnlsQnFlRjZQenl2WUJ6S1B2VzJ3?oc=5",
-      "published": "2026-12-16T11:01:00+00:00",
-      "source": {
-        "name": "My-PersonalTrainer",
-        "url": "https://www.my-personaltrainer.it"
-      }
-    },
-    {
-      "id": "1b657b9d1acf",
-      "title": "Farmaci scaduti: perché non vanno nel WC o nell’indifferenziata e dove portarli - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRjB2WDBSV2RWdWw5bEp4N0I2VExSSWZCNU53NUI4RkhYUTBHLTNiR3VjLVViNWtxelNfdjdRXzNqQ0ZvcUdyM0RQZEtfQlJMYUpyMm41NVduQ3FLeTNsZ0NBcTlxSUdiMW9jRVhWX2hGblFOd0IwYjdLcVN1eUdNRFhNMzFNRVNaMG5aVENFSV96cGFpTzdzajhYYUM5UnNOZUlNMjEyQXF1TWx1Z2lKMHU2YUc1R25tcHRNeVBnR0VZTk53M0JZ?oc=5",
-      "published": "2026-10-24T07:00:00+00:00",
-      "source": {
-        "name": "Mondosanità",
-        "url": "https://www.mondosanita.it"
+        "name": "Futura, le média qui explore le monde",
+        "url": "https://www.futura-sciences.com"
       }
     },
     {
@@ -804,6 +824,36 @@
       }
     },
     {
+      "id": "6ca5eb6adebf",
+      "title": "Non solo distributori di farmaci, ma sempre di più un punto di riferimento per cittadine e cittadini - Regione Emilia-Romagna",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaDhtZnc0aWNqdDdxeFQ1RHlrX0VJOVk1MXNmaHpjaElzQXhQZ3NCUHlKZ0dFcVF0YkNqVmtRZUxPRkVkcXdqalZybUV2X0N2dDU2bUVPc1NIU3VlVFd0b3h5OUw4ZFBMd2pRc1FIN29GQ2NmQkoxSGlRN0kwdTlCWWljcWJ2WGxDdnpaOGJ3dU9JakNyTUhFYzhwWlFlM05HMHJBZDBxWEh4X1JLY3VHd1N2aGJENEFuZl9mWE1hOVVRNnVKMExpVnBGa1lDOHhZMVJIZERubkNOWjE1bndHUjRGQTJBTnNQNTlHZ1plSE1NaGFleWZHOFNXdXo?oc=5",
+      "published": "2026-07-13T07:00:00+00:00",
+      "source": {
+        "name": "Regione Emilia-Romagna",
+        "url": "https://salute.regione.emilia-romagna.it"
+      }
+    },
+    {
+      "id": "6f2899ae7698",
+      "title": "Consumo di antibiotici: in 10 anni dimezzati negli allevamenti ma stabili nell’uomo. Ora tornano a crescere - Farmacista33",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOUU02Y3JJOTlQQVdRX2lrSUlKb1NZOHA5eFpKNHRmc2NjanhZQ25fdXVQOWx2RFVPWDZwZE9aaDJoWkY5RnVNWE8xZGtueExtRW12UXpubHoxbmpwQ1lxQUxmM3Y3eWp2VThWNVp6VmxRVmNwMWVNZVFjU0VEOWVCLWlGNmhiMm9PODl6cnUycHpPUXVGSzBQYnR3dWZYdEd2UmNlQWlvWmE5V2EtM05wNFYzU3NUcUdlVEcyR2tpeUVxWXVsbExndHBSQ1BOMXJldzNwRjVzNUNVVUdfQU1GY1R2Ry04bDBjY2NGUUdLNkh4Q2p1VkFFRWNmdWFreDZXYlE?oc=5",
+      "published": "2026-12-16T00:00:00+00:00",
+      "source": {
+        "name": "Farmacista33",
+        "url": "https://www.farmacista33.it"
+      }
+    },
+    {
+      "id": "1b657b9d1acf",
+      "title": "Farmaci scaduti: perché non vanno nel WC o nell’indifferenziata e dove portarli - Mondosanità",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRjB2WDBSV2RWdWw5bEp4N0I2VExSSWZCNU53NUI4RkhYUTBHLTNiR3VjLVViNWtxelNfdjdRXzNqQ0ZvcUdyM0RQZEtfQlJMYUpyMm41NVduQ3FLeTNsZ0NBcTlxSUdiMW9jRVhWX2hGblFOd0IwYjdLcVN1eUdNRFhNMzFNRVNaMG5aVENFSV96cGFpTzdzajhYYUM5UnNOZUlNMjEyQXF1TWx1Z2lKMHU2YUc1R25tcHRNeVBnR0VZTk53M0JZ?oc=5",
+      "published": "2026-10-24T07:00:00+00:00",
+      "source": {
+        "name": "Mondosanità",
+        "url": "https://www.mondosanita.it"
+      }
+    },
+    {
       "id": "f2d6f2f93a25",
       "title": "Prediabete, i farmaci per il peso proteggono anche il cuore? Il grande studio che apre nuove prospettive - Mondosanità",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU2pTaWthRjdlMk1RTnB4WklMcEdvaXYxOUhMVVpYZ2t0cU5mS2U3dTN3Vm5LR3doRk9GTnlXelJubnVUTDBJaXkzaEVyenE0MUNtUzFyaVo3eWF5cVZGVzJsRng3ekd1WEFyMVVXUVpOMldXYVdDQ1ZQZExfRk5vTm1IbEdPWVVTa19UTmFfX0RsTWhSNHdPdHNFQVZlbC1lbk5Qd09Qa0w0WG92SVNSVDFPY2RwNjNJQUNPWlBCWHhob3pxVFd5QVp2MzFMVlQ4alVsbWxaYXFRWVgtalJMenBXZ05hVG1G?oc=5",
@@ -811,6 +861,16 @@
       "source": {
         "name": "Mondosanità",
         "url": "https://www.mondosanita.it"
+      }
+    },
+    {
+      "id": "aab3999477e3",
+      "title": "Farmindustria, 'serve impegno su early access, payback e farmaci ospedalieri' - Alto Adige",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbUpFaVI2RzhkZEkzekMtX25XOFNYb3ZNdTR0RG1XdjRxTHg5WXFFUlFOLVNyNUYzSDFIWHZ1c3dpZjVQb1NISl9VX3NRNlVGcGZOamZNMUpiTXVCQmxRN3dxTm45Ulh5d2luUWxfQU1yR0tPSm9pR2pVeTZNVE02aEZHYWVXblZLeVZMUGxjRUR2OUFmUDhhbGNnc2w2Mndma09uR01ndWpfb05LRHJtSE16aXB6N0dfY2VMc00tSERlZFJh?oc=5",
+      "published": "2026-12-16T08:48:00+00:00",
+      "source": {
+        "name": "Alto Adige",
+        "url": "https://www.altoadige.it"
       }
     },
     {
@@ -844,13 +904,13 @@
       }
     },
     {
-      "id": "a16425a841e0",
-      "title": "Paracetamolo: l’antidolorifico preferito dai medici avrebbe un effetto insospettato sul cervello - Futura, le média qui explore le monde",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeWpVSDJ2WnRmekJyUE5GR2pjQ1BjWGwySkVyV1VySlBXLUNjU0o3dndHSjdFRktjN29NNzJDbTZzOVg2N2E2S2RqeHRIU1hhNXU5dW5Taklkal9FcVpKZ0YwRm9rZXJRMzc5WUxUWVNmaUZuRUJzekpmVmJ0MmV0bGpVX1hYX2N1NXZUMEVQdE9uQXh0V1VjbGZXRnBvRThoS2ZEZjhxOVQtbkJCVWUxVzBOS05ZMmRMNWZiYnVHbHE4ZzNIMV9jUTY5NlRneG1qbnNnODBKWW42ZlU?oc=5",
-      "published": "2026-12-17T08:38:21+00:00",
+      "id": "01e1b4c3fabd",
+      "title": "Unomattina 2025/26 - Salute e vacanze: farmaci e dispositivi da mettere in valigia - 24/06/2026 - Video - RaiPlay",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdEx3X1l5NV9QQm9XVTNNWDhidklnZXNmamxYdTJDRW1ZWlZndU9KVW1HUzcwak9GdGdZLV9ral9OTmlCc0Vfa3hZVFZ5NHk0YlFyblB3S2RYLW5acWpDVHZwXzRpdVRDOUh0NWF2SFV3bEI0U0ItOFpZWTlub201b3Z5MGpsaWpfWjV2VjdmTUsxYlJwSnZ6cnpVNF9Ea1NoV3dJdVEyVUFOY2dXTmZJZGdNWDRyWWlnMlc0b0hNTjdzalZUUF9OOUpOSHFrcU5XRGRnYVZZVmVVLXdNY3cyakMtd0ZRODM2NWtleWRpd2VqYWs?oc=5",
+      "published": "2026-06-24T07:00:00+00:00",
       "source": {
-        "name": "Futura, le média qui explore le monde",
-        "url": "https://www.futura-sciences.com"
+        "name": "RaiPlay",
+        "url": "https://www.raiplay.it"
       }
     },
     {
@@ -874,16 +934,6 @@
       }
     },
     {
-      "id": "01e1b4c3fabd",
-      "title": "Unomattina 2025/26 - Salute e vacanze: farmaci e dispositivi da mettere in valigia - 24/06/2026 - Video - RaiPlay",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdEx3X1l5NV9QQm9XVTNNWDhidklnZXNmamxYdTJDRW1ZWlZndU9KVW1HUzcwak9GdGdZLV9ral9OTmlCc0Vfa3hZVFZ5NHk0YlFyblB3S2RYLW5acWpDVHZwXzRpdVRDOUh0NWF2SFV3bEI0U0ItOFpZWTlub201b3Z5MGpsaWpfWjV2VjdmTUsxYlJwSnZ6cnpVNF9Ea1NoV3dJdVEyVUFOY2dXTmZJZGdNWDRyWWlnMlc0b0hNTjdzalZUUF9OOUpOSHFrcU5XRGRnYVZZVmVVLXdNY3cyakMtd0ZRODM2NWtleWRpd2VqYWs?oc=5",
-      "published": "2026-06-24T07:00:00+00:00",
-      "source": {
-        "name": "RaiPlay",
-        "url": "https://www.raiplay.it"
-      }
-    },
-    {
       "id": "15d827a85b55",
       "title": "Farmaci innovativi. Aifa: \"Non solo voce di costo, ma investimento per la salute\". A Genova il confronto nazionale sul valore delle terapie - Quotidiano Sanità",
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPR0E2SWVBYV9EY0tqcUp4dFd6di1ENEE0MFhOQ3FCb1NkQzNXbG0xZGtCY3hyUTMtTVBZQTJwNGVUWDJkV2NpbVQzYVdkRVBhNm9OOTRkNEE1UEpYRDNCemJ3bzlKVXppb1ZmeWZvU25xOUh4Z1liWTl0YXY5Smc1SUtkV0JhVlgwN2I5MEVxdWNNd3Z2SVhLTEJFOWcxdVVoVFpUNWZOYWVqN2lWUTBvcUpnT05qYlVtRkhJOE5wRnRpYlgxOGllTm5IdDRVT0lUaTVrUzZPdUhpbHNGWVRoNVZDLXV0Rl9LdXFXQURta1dDSmFJMnBhem1hUVQteXJ1WGlqMjNJYzd5dkVY?oc=5",
@@ -894,20 +944,30 @@
       }
     },
     {
-      "id": "ebcb5ff18e46",
-      "title": "Un bambino su otto vive in povertà assoluta: torna “In Farmacia per i Bambini”, la raccolta nazionale per chi ha bisogno - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeDBRN3hTOEMwSHROY0JmV3UyV3pGb25tYlB2N0ZrcVppcURFS19pS1Z4VFhpekhlZHhGWm5zVEh0V29vTmowZmFYLWZGNXJtajE0Ums3RXo5dFJhVzdKcUhQZ1JfTEtRYTJJbXNGWmFmU2l0XzRTbmpTdEJQczN5Q2dIcEIwRUY4dnpHU2tvU1JTSmdzbkUtUFluZ05OUWhKMGxJMFhYVWZyNnlyZGFMSlJyM1k0OVJ1cGJGRnczWVRBdm5DNGdid0tuUmtYWWUxejhjX1pzVDhGOFZhQlBDQ2RyVHE5eEVXakNWbEJZZ1hEa0VMV2FUczhEaw?oc=5",
-      "published": "2026-11-26T08:00:00+00:00",
+      "id": "29ad0a4c5e71",
+      "title": "Farmaci contro l’obesità: costano troppo o fanno risparmiare? La risposta arriva dagli Stati Uniti - Mondosanità",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbkRUcmtqWmlRSmxNOHdHeEp4U2VHdy1kSjlTeFhVTExjY0JuZkRTdXFkd0xRbFp6cDFiOUEyZjFITDhvcWVGeWJJckxGTzd2UzZLR1QxQ2ZMYnBkVzdyZndZR2xhRE5FRGxta3Y5T3hRcnN1STZsR2w2ZWM4dWJnMUlxcE82bF9talNERWFYYjRSSzlrU3RPTERYOWlKM1dBMHNNUHVPM1lweWgwZkhBamFEWFRJSzZ5cm02c1pQVEJXbGFSSWVXRVpKWkJEVTY3Mzd4dVNScXVRUHQwajNR?oc=5",
+      "published": "2026-11-16T08:00:00+00:00",
       "source": {
         "name": "Mondosanità",
         "url": "https://www.mondosanita.it"
       }
     },
     {
-      "id": "29ad0a4c5e71",
-      "title": "Farmaci contro l’obesità: costano troppo o fanno risparmiare? La risposta arriva dagli Stati Uniti - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbkRUcmtqWmlRSmxNOHdHeEp4U2VHdy1kSjlTeFhVTExjY0JuZkRTdXFkd0xRbFp6cDFiOUEyZjFITDhvcWVGeWJJckxGTzd2UzZLR1QxQ2ZMYnBkVzdyZndZR2xhRE5FRGxta3Y5T3hRcnN1STZsR2w2ZWM4dWJnMUlxcE82bF9talNERWFYYjRSSzlrU3RPTERYOWlKM1dBMHNNUHVPM1lweWgwZkhBamFEWFRJSzZ5cm02c1pQVEJXbGFSSWVXRVpKWkJEVTY3Mzd4dVNScXVRUHQwajNR?oc=5",
-      "published": "2026-11-16T08:00:00+00:00",
+      "id": "ee3222560793",
+      "title": "Tumore del seno, Aifa approva farmaco per vampate di calore indotte dalle terapie - Alto Adige",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNjR3azBsSUtYQTRCRHFyU2RNVGM2RExENmZyY29wLW5KRHlkVUNEQ2pZT3B1RVZFZEFZQWViTXAzYVY3clpQRUpPWWRsbVZXUVAzclBfYnhJNDNiMVhpUndxMDRJZjEyS2VTeUZYdm1KcHAtUGhMM2VCN0hiOERoeGNWeWliSHpnbFBSOGFwa3B6NUpGZDlFZzB5eUV3bmNLNURIemp2amdsWXM3MGw4MHJ5aVFPbjVJRm5LbWZmQ2tTVlZPUkZzMVVLSVRGZw?oc=5",
+      "published": "2026-12-17T10:33:00+00:00",
+      "source": {
+        "name": "Alto Adige",
+        "url": "https://www.altoadige.it"
+      }
+    },
+    {
+      "id": "ebcb5ff18e46",
+      "title": "Un bambino su otto vive in povertà assoluta: torna “In Farmacia per i Bambini”, la raccolta nazionale per chi ha bisogno - Mondosanità",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeDBRN3hTOEMwSHROY0JmV3UyV3pGb25tYlB2N0ZrcVppcURFS19pS1Z4VFhpekhlZHhGWm5zVEh0V29vTmowZmFYLWZGNXJtajE0Ums3RXo5dFJhVzdKcUhQZ1JfTEtRYTJJbXNGWmFmU2l0XzRTbmpTdEJQczN5Q2dIcEIwRUY4dnpHU2tvU1JTSmdzbkUtUFluZ05OUWhKMGxJMFhYVWZyNnlyZGFMSlJyM1k0OVJ1cGJGRnczWVRBdm5DNGdid0tuUmtYWWUxejhjX1pzVDhGOFZhQlBDQ2RyVHE5eEVXakNWbEJZZ1hEa0VMV2FUczhEaw?oc=5",
+      "published": "2026-11-26T08:00:00+00:00",
       "source": {
         "name": "Mondosanità",
         "url": "https://www.mondosanita.it"
@@ -941,66 +1001,6 @@
       "source": {
         "name": "FNOPI",
         "url": "https://www.fnopi.it"
-      }
-    },
-    {
-      "id": "6a7835bd38e3",
-      "title": "Farmaci antiobesità: è boom di consumi privati e senza controllo medico. AME: \"Il dimagrimento fai-da-te può mettere a rischio la salute\" - Quotidiano Sanità",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQREhmRGxEYk1qNk5LSHBSZXFsdlZudm5qM0JTYlgwOVJHVGhhdXdYNnR4OVFOZlRjWmRTc0NrOWF0aVNyRTJDbVJBVXRVUnFoOWs1bm5VT3VDbFFZNFNuUjJLaldOSHpLNXNjaUloZ205R2RHZ2M3eFdYdVRTVVp4LXF5dDFSZ1l6Y0l2X0RoQ2dQVERHUEdacVZXRUJrMENNN05WWlZHb3N0YjdaT2RMaHhpMGFhN19pZHlwTWZLZS1Zd0FPWVB6R1BPMTlEMHpabmVabHJsMGJkZEJ3RUQ5WnNEbFpSUlEycVVWVnBmTFVSalBDOC1xYXp0LTRhckxaREFQVmVqRzlOVWM?oc=5",
-      "published": "2026-11-13T08:00:00+00:00",
-      "source": {
-        "name": "Quotidiano Sanità",
-        "url": "https://www.quotidianosanita.it"
-      }
-    },
-    {
-      "id": "5b06e29fc384",
-      "title": "Farmaci, l’Italia spende 9 miliardi in quattro mesi. Ma il vero problema è spendere troppo o sapere quanto valgono le cure? - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbjk4a01uaVVqdjItZmJ4NFAzMG85c29kZUJHUG00Wmhad25XZDBuQXM2NHk0V0pUektEZVU5SHB2eVJ5cW41Sm50SjduYU9fTVVvNWEwLVpwcXZ3UU56ckp5LUNyVUZpWUNzU25MUFVJTExiTHV0ZXl0NkkyQl9hYjhHaWRrbGxGWW04d3hxcUk3MElrczZuR0RYSEp1My1yRXYyOGRWT3VUc2pEcnR2cEstdFpOR0dHQXNnYVJXaE1ZRll5ZUNVLTh5a2pwUmVDWldCTE1YdnltLWJCZGVYbHpscEJCcFk1a2xjTklHdGZiN2ZZYlNkR2lOQjEwWDQ?oc=5",
-      "published": "2026-11-10T08:00:00+00:00",
-      "source": {
-        "name": "Mondosanità",
-        "url": "https://www.mondosanita.it"
-      }
-    },
-    {
-      "id": "6f2899ae7698",
-      "title": "Consumo di antibiotici: in 10 anni dimezzati negli allevamenti ma stabili nell’uomo. Ora tornano a crescere - Farmacista33",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOUU02Y3JJOTlQQVdRX2lrSUlKb1NZOHA5eFpKNHRmc2NjanhZQ25fdXVQOWx2RFVPWDZwZE9aaDJoWkY5RnVNWE8xZGtueExtRW12UXpubHoxbmpwQ1lxQUxmM3Y3eWp2VThWNVp6VmxRVmNwMWVNZVFjU0VEOWVCLWlGNmhiMm9PODl6cnUycHpPUXVGSzBQYnR3dWZYdEd2UmNlQWlvWmE5V2EtM05wNFYzU3NUcUdlVEcyR2tpeUVxWXVsbExndHBSQ1BOMXJldzNwRjVzNUNVVUdfQU1GY1R2Ry04bDBjY2NGUUdLNkh4Q2p1VkFFRWNmdWFreDZXYlE?oc=5",
-      "published": "2026-12-16T00:00:00+00:00",
-      "source": {
-        "name": "Farmacista33",
-        "url": "https://www.farmacista33.it"
-      }
-    },
-    {
-      "id": "4dc514db2292",
-      "title": "Farmaci innovativi senza attendere il rimborso del SSN: cosa prevede la Manovra 2027 - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRTlmUXdiaE9VcHZIVG1ObHczd1d6WktCVGFBdkZCRnRVVjRORnc3VTl3ekV1bUJHY0IzamkwbGxvMmtjbWI5QnhKbTZBUFNZQ3BKbkVhZnEwSjFIR2ozR3NRZ2pPcFNYaUFWdnZTV2hrM0dHTHRpRWFNcEk1S3gxOXZQdU5PTXJZMGJ4MTBnZ0hlLXRKdEZObmgxR3hQelpoNXlBMGNoamRaTnM4YkFYenVJQ0psb0VLMWJVOE9McE5keVZhRGl2QVQyNHUtNXc?oc=5",
-      "published": "2026-11-03T08:00:00+00:00",
-      "source": {
-        "name": "Mondosanità",
-        "url": "https://www.mondosanita.it"
-      }
-    },
-    {
-      "id": "54bd29d76ed4",
-      "title": "Farmaci off-label, cosa sono e quando un medico può prescriverli per usi diversi da quelli autorizzati - OK Salute e Benessere",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObmJMX1NQbVZpQTI3cjUxSG9ONUkzMG5aWkI0VzFJLWpGdGxxNnJWb01hRjU5Q1FTMldlOGVCSEdHMC04S2xMbTh3WnN5NzV4dlBfMW1uN0xGVkJQU2lDV3RfdEdSS19rOGVsNUZ2YmZzVTFqSDhMbVZ1ZUNjUTN4SUFMdFFGem96V3REUXZVMWJ0aDU0SGwzV0xKWExrWV81bUFBTkgtRzB3eUh1TUktZWNUeE02N01KMl96dVVEWDNrcHFrTkd2RHFuaS0?oc=5",
-      "published": "2026-11-10T08:00:00+00:00",
-      "source": {
-        "name": "OK Salute e Benessere",
-        "url": "https://www.ok-salute.it"
-      }
-    },
-    {
-      "id": "73eb2b0c5f7c",
-      "title": "Semaglutide e salute mentale: un’associazione da approfondire - Fondazione Umberto Veronesi",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYVJpR0lYeFV6ZVQxWngzZkJ5TzJOSDE5TlhBVTZ5MmxtSW1jakh4N0wxRmxhdTl4ZG5VNFRRYVY3TFZIRldpSDh2R285VlRncFNQbHo4SzlKalBxTE51NTQ2U1NESW1qZHREOVlTNS1nU1dzTFBTdFVGWC1xRkhDODZqUDRMUDdWWFZHWi12cTNTTDFZLTdtZkhkd3JlQlBSbUVmalpOT2l3ZmJiS2VrWGV4aGdVUQ?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "source": {
-        "name": "Fondazione Umberto Veronesi",
-        "url": "https://www.fondazioneveronesi.it"
       }
     }
   ]

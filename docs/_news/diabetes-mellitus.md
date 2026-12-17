@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su diabete (diabetes mellitus)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su diabete (diabetes mellitus). 21 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su diabete (diabetes mellitus). 24 notizie, 2 farmaci correlati."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano diabete (diabetes mellitus)?">
-<strong>diabete (diabetes mellitus)</strong> conta attualmente <strong>21 notizie</strong> e 2 farmaci correlati.
+<strong>diabete (diabetes mellitus)</strong> conta attualmente <strong>24 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «diabete» e
 </ul>
 </div>
 
-## Notizie correlate (21)
+## Notizie correlate (24)
+
+### [Ictus, infarto, diabete e obesità: il ruolo degli zuccheri che beviamo ogni giorno](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeF9DaE94RjFTN1FLaVVmMG5aMDl0VHpLZV9ZLUdoWmx5ZGQyUEo4aW94ZGs0eDNOeGVXb3BROFRkUnRnM2k2TnV4VlloMXdsdjVBVVA5eS1nTmNIWU5RZ0hMbHBqYU5fRGlSeVBuczNlWGRwdzZkRUN2cXJrek5vV25HM0s4azZvV3QzeXA5cllDdGNmOTBmRHAyc1A3amloN1QyeXA5MVZDSjhoaEE5Tk5mQTNpU1ZBTjByS1pqWXhkRWxpY1VpZFV2TEtzWC1nOXZnbThR?oc=5)
+
+2026-12-17
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeF9DaE94RjFTN1FLaVVmMG5aMDl0VHpLZV9ZLUdoWmx5ZGQyUEo4aW94ZGs0eDNOeGVXb3BROFRkUnRnM2k2TnV4VlloMXdsdjVBVVA5eS1nTmNIWU5RZ0hMbHBqYU5fRGlSeVBuczNlWGRwdzZkRUN2cXJrek5vV25HM0s4azZvV3QzeXA5cllDdGNmOTBmRHAyc1A3amloN1QyeXA5MVZDSjhoaEE5Tk5mQTNpU1ZBTjByS1pqWXhkRWxpY1VpZFV2TEtzWC1nOXZnbThR?oc=5)
+
+---
 
 ### [Diabete e obesità, via libera europeo alla nuova terapia in pillole: quando arriverà in Italia](https://news.google.com/rss/articles/CBMizgFBVV95cUxOYnJ4VFdYN1NQY2pEN2tPYUZ2aGZrdmJFNGNoSkR2dVBPNHNDZkt6QmQzTDE1d3RkRDVXVE5QcjZmTjJVekNwQ19ackUzMmdaVjZoMEs0ZWZ1bVh0Q19DQUI1MVdBN3YwblFVd0JvbElfZnktX0ZHcktSYVBKdkxSZGNLYmRRZVpjWnBqT1hzV2VfWjhHcjB4ckxvU0htaENzOWhkSFl5b2NFWTVBR1pGejZtNWNDRWNkS2twRjRIaGdRVHYwbzFhT2pRdVJzQQ?oc=5)
 
@@ -81,6 +89,14 @@ Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcU1v
 
 ---
 
+### [A Can Tho, i pazienti affetti da ipertensione e diabete saranno assistiti presso le strutture sanitarie locali.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNG93OVdGWE5oclltZ3ZRVng1blB4UWdvY3ZjQjVHVEk1RjNSeGF1bDl3Y1pIQlVIb1lCcHN0OHRDVE1FTHk5eEpQYXZFWkI0WVdHMi1MXzV3a3k2aThLMi1Td01NWTFtTldNVm5ETUt1RTV1dWwtb2FVVXd5d3J6UVlmN0F1WFY3MGJweUppY0ZsQklKendNUDhtc0VDcl92RE1yYi1reFQ?oc=5)
+
+2026-12-16
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNG93OVdGWE5oclltZ3ZRVng1blB4UWdvY3ZjQjVHVEk1RjNSeGF1bDl3Y1pIQlVIb1lCcHN0OHRDVE1FTHk5eEpQYXZFWkI0WVdHMi1MXzV3a3k2aThLMi1Td01NWTFtTldNVm5ETUt1RTV1dWwtb2FVVXd5d3J6UVlmN0F1WFY3MGJweUppY0ZsQklKendNUDhtc0VDcl92RE1yYi1reFQ?oc=5)
+
+---
+
 ### [Obesità e diabete, una compressa al posto delle iniezioni: c'è l'ok dell'Europa](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGROc3dlOVBKWWdqVU9lV213OGVjbG54N1ZETDBqelFydXE2V2tCNmdiWTNQckpaeHo5N3NOQ1N6LU85QWhlcjgtbGtTZUlWdmZFR0M4d3R3MWpNbG8xNFBmVWptWEJrODhTMUF2c2lDUG5MbmpfbWxOb2U3ZlRmUUJJaU5PTzY3ZE02YWU3SFc5eGJyQUV2TFhvU2RGcnJpVWZMN3Vlc3BVSnF5bWpJQ1hEZTZ0d1YtX3hJbF9FSnh3NU8xa2Zn?oc=5)
 
 2026-12-16
@@ -94,6 +110,14 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGROc
 2026-12-16
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMG9WTWdoU1RjUGF5ckRPME9QMk43d0diRVFaeEdRNFVpY2lyVUtoNzhtSzNiN2FvQ1NsUHhPX2JlVW04MW9Xd3BKTnk1UTBOVGczVC1RNG9MenlzYml5YmsxWjhncEtOTTdlN3I5TW9oalM1bGk2aXBnMmtScGRfQUtLbDYxVzFDbVdGTHlqNVRoUmlLeURBMk1IMTBDcTVLMXNqd3VzVzAzVnV0eVMtaFBGVk4yc3RjNndwRFZWaTZSQmlaSjFJbExKLXhRYWFpMUk1R1NEaW15SXNOSTNxM28weHZqU3hjTTB3THYyUGlLUzVJTEdoOFR1RnU3NkpUZWc?oc=5)
+
+---
+
+### [La prima pillola Glp-1 per obesità e diabete arriva in Europa, come funziona](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmhZUVRLM2tmVDZHSlBZNktGcDk3aVdPcXZrdmwwTE56M2xMb1M4bEw2djRxRzd4cW9aME9EcTJoeVhDQVNaU25haTY0MktoM1dXZDJCS0o2aGxlOFdlczNvemFtLUhIRlZBel9oYXRGZ2hYajNaOXd4b29HQUhWaHcxRFZZd0Nod0RfN1hRSlBzaUhkREExeFNnV29QWE1FVkpLR0l0VndSMXNWWXpxMHpCZkp6bVlsVXpHZ1p3cm8wcjZJ?oc=5)
+
+2026-12-15
+
+Fonte: [LaPresse](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmhZUVRLM2tmVDZHSlBZNktGcDk3aVdPcXZrdmwwTE56M2xMb1M4bEw2djRxRzd4cW9aME9EcTJoeVhDQVNaU25haTY0MktoM1dXZDJCS0o2aGxlOFdlczNvemFtLUhIRlZBel9oYXRGZ2hYajNaOXd4b29HQUhWaHcxRFZZd0Nod0RfN1hRSlBzaUhkREExeFNnV29QWE1FVkpLR0l0VndSMXNWWXpxMHpCZkp6bVlsVXpHZ1p3cm8wcjZJ?oc=5)
 
 ---
 

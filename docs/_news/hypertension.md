@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su ipertensione (hypertension)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su ipertensione (hypertension). 21 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su ipertensione (hypertension). 22 notizie, 1 farmaci correlati."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano ipertensione (hypertension)?">
-<strong>ipertensione (hypertension)</strong> conta attualmente <strong>21 notizie</strong> e 1 farmaci correlati.
+<strong>ipertensione (hypertension)</strong> conta attualmente <strong>22 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ipertension
 </ul>
 </div>
 
-## Notizie correlate (21)
+## Notizie correlate (22)
+
+### [A Can Tho, i pazienti affetti da ipertensione e diabete saranno assistiti presso le strutture sanitarie locali.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNG93OVdGWE5oclltZ3ZRVng1blB4UWdvY3ZjQjVHVEk1RjNSeGF1bDl3Y1pIQlVIb1lCcHN0OHRDVE1FTHk5eEpQYXZFWkI0WVdHMi1MXzV3a3k2aThLMi1Td01NWTFtTldNVm5ETUt1RTV1dWwtb2FVVXd5d3J6UVlmN0F1WFY3MGJweUppY0ZsQklKendNUDhtc0VDcl92RE1yYi1reFQ?oc=5)
+
+2026-12-16
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNG93OVdGWE5oclltZ3ZRVng1blB4UWdvY3ZjQjVHVEk1RjNSeGF1bDl3Y1pIQlVIb1lCcHN0OHRDVE1FTHk5eEpQYXZFWkI0WVdHMi1MXzV3a3k2aThLMi1Td01NWTFtTldNVm5ETUt1RTV1dWwtb2FVVXd5d3J6UVlmN0F1WFY3MGJweUppY0ZsQklKendNUDhtc0VDcl92RE1yYi1reFQ?oc=5)
+
+---
 
 ### [Ictus prima dei 45 anni, a Shenzhen crescono i casi con ipertensione o diabete. Ma la curva non è uguale per tutti](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMG9WTWdoU1RjUGF5ckRPME9QMk43d0diRVFaeEdRNFVpY2lyVUtoNzhtSzNiN2FvQ1NsUHhPX2JlVW04MW9Xd3BKTnk1UTBOVGczVC1RNG9MenlzYml5YmsxWjhncEtOTTdlN3I5TW9oalM1bGk2aXBnMmtScGRfQUtLbDYxVzFDbVdGTHlqNVRoUmlLeURBMk1IMTBDcTVLMXNqd3VzVzAzVnV0eVMtaFBGVk4yc3RjNndwRFZWaTZSQmlaSjFJbExKLXhRYWFpMUk1R1NEaW15SXNOSTNxM28weHZqU3hjTTB3THYyUGlLUzVJTEdoOFR1RnU3NkpUZWc?oc=5)
 

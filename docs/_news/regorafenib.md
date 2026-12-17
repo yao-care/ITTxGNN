@@ -42,6 +42,16 @@ Questa pagina combina le indicazioni previste dall’IA per Regorafenib con le u
 
 ## Notizie correlate (50)
 
+### [Epatite C non diagnosticata: 280mila italiani rischiano il tumore al fegato - Microbiologia Italia](https://news.google.com/rss/articles/CBMifkFVX3lxTE12WUd0OHZYdEM3NHRPbUZ5eVJibHA5Qkx0NUNkN3lWaGVnSi1iMTVjUjJWU3NwZWw2ZFF2TV9pc2FaMG5IWUxHd3lOMHdWSnZOLUpqZ1BEdS1pbjFFdnlsRGw1QU5oU1ljWVQ5bjY4ZGRWbzJ1R01XMExOZndXdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Microbiologia Italia](https://news.google.com/rss/articles/CBMifkFVX3lxTE12WUd0OHZYdEM3NHRPbUZ5eVJibHA5Qkx0NUNkN3lWaGVnSi1iMTVjUjJWU3NwZWw2ZFF2TV9pc2FaMG5IWUxHd3lOMHdWSnZOLUpqZ1BEdS1pbjFFdnlsRGw1QU5oU1ljWVQ5bjY4ZGRWbzJ1R01XMExOZndXdw?oc=5)
+
+---
+
 ### [Al via in Sardegna il piano transitorio per garantire l'accesso al farmaco per il tumore al pancreas](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYzNOb2wtZExRUUxBODl0MTl0Zk1rWV9QSkJZZ1d0R0N4N3pGd2VsZzJzWS1HNnRJYkVYZ05jUW1vQ0xCdWNMNlhqTVY3dnpYXzFTRnZkcDhQMFQ5Q1Q0Njh2XzFwZE9DTlZmNTBnVFk1SGZIQ1BNZnYzdDl3SWtGdGtydldScDVnYk1OSFNiYjFjWmN2M19EcWp1Sm5xRlBtc1h1SUpoX0k5WmhFTFpYMEtRMWlZVjJUS1ZmMWt1aEl3eHNybmVOZTNfUHEyaTRWanNUZE1Nd285ZmtC?oc=5)
 
 2026-12-17 <span class="news-indication-tag">tumore</span>
@@ -172,6 +182,16 @@ Fonte: [Vallo Più](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0NuZzR
 
 ---
 
+### [Raucedine persistente: un segnale d'allarme per il cancro alla laringe.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT3FSVWVfY1FKei12V2FOb3J3S1FaSzdqRjJ2dWU3YmFWam4zSW03OS1JNmxjc296aTh1am9MQUs3WmRjMnpJanRFQV9za2xOaExIOW5XX1lRV0l5Y2VUNG5iclE2NF9SNXNYTENJdEFVdVlGMy1IZWZrVmdneTlvZHhmRTJxSWRL?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT3FSVWVfY1FKei12V2FOb3J3S1FaSzdqRjJ2dWU3YmFWam4zSW03OS1JNmxjc296aTh1am9MQUs3WmRjMnpJanRFQV9za2xOaExIOW5XX1lRV0l5Y2VUNG5iclE2NF9SNXNYTENJdEFVdVlGMy1IZWZrVmdneTlvZHhmRTJxSWRL?oc=5)
+
+---
+
 ### [In Italia quasi 400mila casi di cancro all'anno. Ma sempre più sopravvissuti](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWGtmSDFSSHlKVXJpd1NGeXBJRXVick1taDNfMEtnOU5GUkxEV2E0WHNLZVRzYnprNGVCZ0pqMTVHRkhyVkVXZlRoM19BWmhIZUdUcjVTTWxHSTBmdlRtenNkeVJQQ3hwVXZCcWJBOTFWRVZlVFRuV2FrYmtna3h2QzczZHN5bWRXLXFKZ3ZuQ2FKSW9kSDd1UjVjTmRjaS1FRzh0NkE4dWxWNGh3TFVGUXNNb19iUQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cancro</span>
@@ -232,6 +252,16 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiygFBVV95cUx
 
 ---
 
+### [Emangioendotelioma kaposiforme: il tumore che ha le sembianze di un ematoma - OMaR – Osservatorio Malattie Rare](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOam1oSlJId0xQNm4zaDBwSHg1Z2xoS1VZdUFwVm10SUZJM3ZfWmJQaklHNHFQeldHdmdzY1JGV1dubEJPVFlWSWtYWTZuczBDTDYwdHZjaTQ4VkstOHRsODBsZVlkWW5xN19rR29ZNTlUb1UyQmU3R1ZwTF9vR2F2OWFYM2dhYnFNSFVfdmFHcFhKNTRscVkyYlVOSWNkeWtyaW85SjlRM25JQ2hxX0kwYWw0a1lVTDhYWDI4a1NINm9ackxsVnF5OHpaUWFWQzVMajB5RWtRTEFTNnFSbkJFS0RpS0tjUzQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">emangioendotelioma</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [OMaR – Osservatorio Malattie Rare](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOam1oSlJId0xQNm4zaDBwSHg1Z2xoS1VZdUFwVm10SUZJM3ZfWmJQaklHNHFQeldHdmdzY1JGV1dubEJPVFlWSWtYWTZuczBDTDYwdHZjaTQ4VkstOHRsODBsZVlkWW5xN19rR29ZNTlUb1UyQmU3R1ZwTF9vR2F2OWFYM2dhYnFNSFVfdmFHcFhKNTRscVkyYlVOSWNkeWtyaW85SjlRM25JQ2hxX0kwYWw0a1lVTDhYWDI4a1NINm9ackxsVnF5OHpaUWFWQzVMajB5RWtRTEFTNnFSbkJFS0RpS0tjUzQ?oc=5)
+
+---
+
 ### [Osteosarcoma, se il tumore resiste alla chemioterapia: la nuova via per renderlo di nuovo vulnerabile](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWEE2NmFFdTZid3RlaktiMnNGYVd6M0dBcXhPTXM1dFZ4R2h4LUoxaWFXM0hQS0lmcEhYOWZvQ1dEZzI1akZQT25zWjFHX0g0Vm5rWHNkWU1qeVF6TnB3OWYxYW1kN2Nqci1rYWc2QjJBXy1BMVgyYTF5c1ZmZ2ZYZE41MTl6UmJzdDlFUExSZ2E5WUxkSkpoNUI3emtfcU5jSVRMQVR2TUVua3BIVW5pZGtFZF95TWFLRjh4THdCN05OOVcwSlREU1F0ak9OMzBOblh6ZnpDSUZHM28?oc=5)
 
 2026-12-15 <span class="news-indication-tag">tumore</span>
@@ -289,6 +319,26 @@ Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMihw
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
 
 Fonte: [ilQuaderno](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX1hpM2NfQ2s2ZTFRZ3didlhEeG1WSTd4U3VZRXNRbkNTdnVtZUhiaHp1VktScEpjZmQxN1pvLWVBYV9GN05FM0NrMTFIV2NmQUJXeFdfY3dZNXBuQnZVQW1DTC1VVFJEQW9DNWN3dFRzWXFOTDdvNU51YlFjZlVPakxmdTYwTHVqVV9ESzNqam9hRUZmX2FWME01M2xDYjJfdHFsODZJdENFTWhOOUZscFNTYjBOcE8xRFo0WVFYOE9XZDFWelJiV3BLTDItQlNPeVV3?oc=5)
+
+---
+
+### [Tumore al fegato: epatite C prima causa, ma in Italia in tanti ci convivono senza saperlo - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMjFDaFBxNUpHOUFqX0pWSkNIbmd6WndfaGQ4R1lONks3OEFFRmtUbmVxWUZleTF1LXk0OTRfUm1CZWdGZjh4Z2RMN3dQaWtESmZCSlVNLV95YTNrOG1YN2ZMeHBWYnZQT1dXajVFTVFqTG1HeU5vTkU4dk50RzlJQXU3cXc5eDg0UUsxWE5RZGFxcE1EMHB4cTRCMVVGNFZDZWp2MkJKSGNhSlhzenp4cUUyVmFwUGEtSURXVm03ekF4RWZiUlRvSks5UTJxSXNuYnZWM2lBYU9GUi1EOVRBbDY0QmhmZ9IBxAFBVV95cUxNTlY3a0RHTXFISnBQbWdLRHRESmRsS2hMaGxPclFqZmJ1WTZwdGZrYmIzV29XNUc0OFVIVGZqZVlhTFJlLXR6N1ZvVVFZTFJ3bFotdUlhMWZuOWgtcS00b0JhZWlUcTF6ZlBSV3haWlFIcmZLekMtUndqb1VSdlFnRGtJSF9vc2RjRUNRZHd5eXdwM0pCaU5oZmhFeEozUEJmbGQ2SUNBclhfb09NclFpNG9VUXZFeEthN3R6NVBTRUdIYWpT?oc=5)
+
+2026-12-13 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">epatite C</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMjFDaFBxNUpHOUFqX0pWSkNIbmd6WndfaGQ4R1lONks3OEFFRmtUbmVxWUZleTF1LXk0OTRfUm1CZWdGZjh4Z2RMN3dQaWtESmZCSlVNLV95YTNrOG1YN2ZMeHBWYnZQT1dXajVFTVFqTG1HeU5vTkU4dk50RzlJQXU3cXc5eDg0UUsxWE5RZGFxcE1EMHB4cTRCMVVGNFZDZWp2MkJKSGNhSlhzenp4cUUyVmFwUGEtSURXVm03ekF4RWZiUlRvSks5UTJxSXNuYnZWM2lBYU9GUi1EOVRBbDY0QmhmZ9IBxAFBVV95cUxNTlY3a0RHTXFISnBQbWdLRHRESmRsS2hMaGxPclFqZmJ1WTZwdGZrYmIzV29XNUc0OFVIVGZqZVlhTFJlLXR6N1ZvVVFZTFJ3bFotdUlhMWZuOWgtcS00b0JhZWlUcTF6ZlBSV3haWlFIcmZLekMtUndqb1VSdlFnRGtJSF9vc2RjRUNRZHd5eXdwM0pCaU5oZmhFeEozUEJmbGQ2SUNBclhfb09NclFpNG9VUXZFeEthN3R6NVBTRUdIYWpT?oc=5)
+
+---
+
+### [La principale causa di cancro al fegato: i medici ne sottolineano i segnali d'allarme.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdm5LNlA0WWFQMUR4bm92SVNFVzhtUXVmSE9OUC1zX19ZN1Y0RWw5MXQ1TnFQQmVYbVV0NjV6VWtLOTdRejVQZGNGOHIzNTNueUlHSE91RVYtaUdoMFF6R3p3OXdqVjNXNEszd0tkRTFqRHpTbEdFM29lX21RTnh2UmdMMmNteXJGQzF0VDRHb2FGVm1zNVFr?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdm5LNlA0WWFQMUR4bm92SVNFVzhtUXVmSE9OUC1zX19ZN1Y0RWw5MXQ1TnFQQmVYbVV0NjV6VWtLOTdRejVQZGNGOHIzNTNueUlHSE91RVYtaUdoMFF6R3p3OXdqVjNXNEszd0tkRTFqRHpTbEdFM29lX21RTnh2UmdMMmNteXJGQzF0VDRHb2FGVm1zNVFr?oc=5)
 
 ---
 
@@ -489,56 +539,6 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi0wFBVV95cUx
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
 
 Fonte: [La Fedeltà](https://news.google.com/rss/articles/CBMiigJBVV95cUxNR1J4N2kweE1JZFA2SWRqUmRKNXdsdWxNQ0VFWVVQNkVyb29EQU41Mml6WmR4anZiVTd5XzZsU2hYY0Y2MlFUQmdsLTAyYmFsanJKeEhCNkVYZ2JaV0lnMmdoa21aMC1iN29LTzlfdEhjeUFBblpnM3kwdThId2w2RTZaLVpCX0Nyam9MNWZCRVh1dUtJaUtjNWNkSGtlZGZRcm1fdk5vR3dhbG8yTFVrQzdhMEc0TkpmZ01acl91RW9vcm9vSnpQZ2FFdmxuT0hYUGhjbGljaWRzVEkzdmR2RjNZWDV1UHpFOEtZRG93Q1B1NFZlR01lWFBuNnhMOWEyZE9TQllqbnFTdw?oc=5)
-
----
-
-### [Tumore al colon-retto a 21 anni: quali sintomi devono preoccupare? La storia di Sophie](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ0FTSmxMZk5CeUlpSDVwRVpoY1hIWGxyY2s4bzdWMWJ0Y0tQZ3ppZ0Y3REl0c1NGVFkzcmxZV0Z3OXI1M3hqY1ZTNFU1amVsR2hFS19JYk1kMzBSMm5WXzk3UE41b2ZfZmxLTWhCRzBTby1BRmJjcXBtNHZGejFsZW4tU3p2S0o4bXVZOFFpQWlIY0xJMlVRdnlTN3NDN2hsQl9lV2NjUndqVXdJZ2lPSEdta0hNeDBWNWVtcW05S091MXJqVTludjNnMFhpcHRF?oc=5)
-
-2026-12-11 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ0FTSmxMZk5CeUlpSDVwRVpoY1hIWGxyY2s4bzdWMWJ0Y0tQZ3ppZ0Y3REl0c1NGVFkzcmxZV0Z3OXI1M3hqY1ZTNFU1amVsR2hFS19JYk1kMzBSMm5WXzk3UE41b2ZfZmxLTWhCRzBTby1BRmJjcXBtNHZGejFsZW4tU3p2S0o4bXVZOFFpQWlIY0xJMlVRdnlTN3NDN2hsQl9lV2NjUndqVXdJZ2lPSEdta0hNeDBWNWVtcW05S091MXJqVTludjNnMFhpcHRF?oc=5)
-
----
-
-### [Tumore ovarico, test FOLR1 gratuito: la proposta in legge di bilancio attende il via libera](https://news.google.com/rss/articles/CBMitAFBVV95cUxQczE4ZVpPdlBGVTZ2VF9maFF0b1pKNjMxQmczRW54YmVRUF83QzRPdkQ1M1RzOWR0XzFaT2xuc1NOOENvbjZIZm5kRlBxVVE0RTdDVEZscWVLdGNwdHQ5WVRWZzd1R25lUGNobVQ4LXNhQ1lKM0V3WHZPLVI1aURtUjBKZDdtYml5XzlXMERzeEFUQTNKMUFYU09vYkxHQWZ6YnpocGVwZUpGTk5HWVNfQ2c3X3M?oc=5)
-
-2026-12-11 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [HealthDesk](https://news.google.com/rss/articles/CBMitAFBVV95cUxQczE4ZVpPdlBGVTZ2VF9maFF0b1pKNjMxQmczRW54YmVRUF83QzRPdkQ1M1RzOWR0XzFaT2xuc1NOOENvbjZIZm5kRlBxVVE0RTdDVEZscWVLdGNwdHQ5WVRWZzd1R25lUGNobVQ4LXNhQ1lKM0V3WHZPLVI1aURtUjBKZDdtYml5XzlXMERzeEFUQTNKMUFYU09vYkxHQWZ6YnpocGVwZUpGTk5HWVNfQ2c3X3M?oc=5)
-
----
-
-### [Tumore del polmone, ivonescimab meglio di pembrolizumab in prima linea - Corriere Nazionale](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWmFiQ01tWmFxUy1YRENkNXV0YnpZd1YzZnZoTkZFbVpGTFEtY01pc1gtalpmbHNVQm93MkV1TUlEQXZKWVVJajJ5cTI3eWRfWC1hZWtxT2lkUi1la0szczZDSUtnSWV4SXd0X2E5cWx2MEhXTU9DVFdYNlFKODVsTzRJWEM1a2s0Y1hKaFRjUGhaOV9OQ0VxSzhVLUdoc1pLazNWMWJDU2RZME9XWm5idXVQUGc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Corriere Nazionale](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWmFiQ01tWmFxUy1YRENkNXV0YnpZd1YzZnZoTkZFbVpGTFEtY01pc1gtalpmbHNVQm93MkV1TUlEQXZKWVVJajJ5cTI3eWRfWC1hZWtxT2lkUi1la0szczZDSUtnSWV4SXd0X2E5cWx2MEhXTU9DVFdYNlFKODVsTzRJWEM1a2s0Y1hKaFRjUGhaOV9OQ0VxSzhVLUdoc1pLazNWMWJDU2RZME9XWm5idXVQUGc?oc=5)
-
----
-
-### [In base ai metodi di "digiuno" promossi online, è vero che il digiuno può curare il cancro?](https://news.google.com/rss/articles/CBMirwFBVV95cUxONmFSNHBYall6UGFTb1I2Zzlsbm5UVkxBWXo3cVZidTVTSE1jcnJMVjBiSXBySm9SUmFxbFpodHVfYkREdW9TMlM5QTl4OFc0SVp4NHphMlVJM1FMUzlva2NPekpsZjYtRF80U3Y0UVlXRF8wMUQ5QzZscTMzVkJSQ2hnZEhzWW84bUlBM3JOaFFKY05SNHRTZ0NMYzRCb2dYRTl6YmgtQmNsc09VTmtF?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxONmFSNHBYall6UGFTb1I2Zzlsbm5UVkxBWXo3cVZidTVTSE1jcnJMVjBiSXBySm9SUmFxbFpodHVfYkREdW9TMlM5QTl4OFc0SVp4NHphMlVJM1FMUzlva2NPekpsZjYtRF80U3Y0UVlXRF8wMUQ5QzZscTMzVkJSQ2hnZEhzWW84bUlBM3JOaFFKY05SNHRTZ0NMYzRCb2dYRTl6YmgtQmNsc09VTmtF?oc=5)
-
----
-
-### [Tumore al seno: dalla prevenzione alla cura, l'importanza di un percorso unico e integrato](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGpNeVo4enRzcS0ta0I4TG56Mkl5Y2Q5VVZTaWk5UzZVQS1mRUNoMmhDRGZBY1ppWnljYUM2dHhfc1lTajUyQlpyRU96Qi1uNFV3MGh2MkNha083NVVTUjV0dXhmZGdPMEtXQVNpZ1VZQXNxUGxBYkVhdVgxOHVfTFhNdjU5SnMw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [RomaToday](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGpNeVo4enRzcS0ta0I4TG56Mkl5Y2Q5VVZTaWk5UzZVQS1mRUNoMmhDRGZBY1ppWnljYUM2dHhfc1lTajUyQlpyRU96Qi1uNFV3MGh2MkNha083NVVTUjV0dXhmZGdPMEtXQVNpZ1VZQXNxUGxBYkVhdVgxOHVfTFhNdjU5SnMw?oc=5)
 
 ---
 

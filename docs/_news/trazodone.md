@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Trazodone. 9 indicazioni previste."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Trazodone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Trazodone?">
-<strong>Trazodone</strong> conta attualmente <strong>2 notizie</strong> e 9 indicazioni previste.
+<strong>Trazodone</strong> conta attualmente <strong>3 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Trazodone con le ult
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (2)
+## Notizie correlate (3)
+
+### [Depressione, la luce può diventare una terapia? La lampada che imita il sole e aiuta a regolare l'umore](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdUFWdGZnMVkwRW5MX0hNWE82OEJ2dWlHRVhnT3dXeThqU2F4cGpPT3E0V1lCZnhzTUNjc25uejNGdjJmVHJqY25IVXNRVHpMVnF1U1hkSjRIaTBLYWtVUlNBYlgtMk1hVFZIX0RXRUZOT2pEUWx2emNpUTc4NW1qTFZRN3lYREN5OGpwSGVuSzJTeU9HcmllcEwzbTViVXltZld5QlYwczgyM2Qza3pOc0xfbVkzVGppSkpaOVljU1pZQ3c1eTFqWlRmR1pmSGItUk91cE1MMU41VlhySTE4bndyaXQweE0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">depressione</span>
+
+<span class="news-basis">Collegamento: “depressione” → indicazione originale</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdUFWdGZnMVkwRW5MX0hNWE82OEJ2dWlHRVhnT3dXeThqU2F4cGpPT3E0V1lCZnhzTUNjc25uejNGdjJmVHJqY25IVXNRVHpMVnF1U1hkSjRIaTBLYWtVUlNBYlgtMk1hVFZIX0RXRUZOT2pEUWx2emNpUTc4NW1qTFZRN3lYREN5OGpwSGVuSzJTeU9HcmllcEwzbTViVXltZld5QlYwczgyM2Qza3pOc0xfbVkzVGppSkpaOVljU1pZQ3c1eTFqWlRmR1pmSGItUk91cE1MMU41VlhySTE4bndyaXQweE0?oc=5)
+
+---
 
 ### [Depressione maggiore, bretisilocin di Abbvie verso la fase III - Corriere Nazionale](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWG5oZ2ozYjEtbXNLN2FzMG8wc2Z5VnlHcnoyazZjS2VhaDQ1b2dBb2RaN1E3SklKRnoyaFkxUDB2Z3BYb1hqcmxRQ3F4VGVWaXJFc2M4WEk0LWpTdjM5ajBxbVZ3TmFCYW83WDJGSWwtQmdkWEtyNzdoc3VzVFdZcmFqZXZwR3Jma1F4QjBraFg1azY1QnUtWDY1NE10U1BuYWtjUDB3aUJFdw?oc=5)
 

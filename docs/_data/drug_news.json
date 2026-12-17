@@ -61,12 +61,12 @@
     {
       "url": "/news/adrenalina/",
       "title": "Notizie su Adrenalina",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Notizie su BPCO (obstructive lung disease)",
-      "count": 20
+      "count": 21
     }
   ],
   "/drugs/amikacin/": [
@@ -418,12 +418,17 @@
     {
       "url": "/news/clomipramine/",
       "title": "Notizie su Clomipramine",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
       "count": 21
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Notizie su disturbi d'ansia (anxiety disorder)",
+      "count": 1
     }
   ],
   "/drugs/clonazepam/": [
@@ -483,7 +488,7 @@
     {
       "url": "/news/clozapina/",
       "title": "Notizie su Clozapina",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -498,7 +503,7 @@
     {
       "url": "/news/bipolar-disorder/",
       "title": "Notizie su disturbo bipolare (bipolar disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cortisone/": [
@@ -517,12 +522,12 @@
     {
       "url": "/news/cyclosporine/",
       "title": "Notizie su Cyclosporine",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/brain-aneurysm/",
       "title": "Notizie su aneurisma cerebrale (brain aneurysm)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/danazol/": [
@@ -640,12 +645,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Notizie su Dronedarone",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/stroke/",
       "title": "Notizie su ictus (stroke)",
-      "count": 43
+      "count": 44
     }
   ],
   "/drugs/dupilumab/": [
@@ -705,12 +710,12 @@
     {
       "url": "/news/entecavir/",
       "title": "Notizie su Entecavir",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Notizie su epatite C (hepatitis c virus infection)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/estriol/": [
@@ -838,12 +843,12 @@
     {
       "url": "/news/flecainide/",
       "title": "Notizie su Flecainide",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/stroke/",
       "title": "Notizie su ictus (stroke)",
-      "count": 43
+      "count": 44
     }
   ],
   "/drugs/flucloxacillin/": [
@@ -887,6 +892,18 @@
       "count": 29
     }
   ],
+  "/drugs/fluvoxamine/": [
+    {
+      "url": "/news/fluvoxamine/",
+      "title": "Notizie su Fluvoxamine",
+      "count": 1
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Notizie su disturbi d'ansia (anxiety disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/galcanezumab/": [
     {
       "url": "/news/galcanezumab/",
@@ -927,12 +944,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Notizie su Glimepiride",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 21
+      "count": 24
     }
   ],
   "/drugs/glucagon/": [
@@ -1687,17 +1704,17 @@
     {
       "url": "/news/reboxetine/",
       "title": "Notizie su Reboxetine",
-      "count": 5
+      "count": 6
+    },
+    {
+      "url": "/news/depression/",
+      "title": "Notizie su depressione (depression)",
+      "count": 3
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "Notizie su nevrosi (neurotic disorder)",
       "count": 3
-    },
-    {
-      "url": "/news/depression/",
-      "title": "Notizie su depressione (depression)",
-      "count": 2
     }
   ],
   "/drugs/regorafenib/": [
@@ -2122,24 +2139,29 @@
     {
       "url": "/news/travoprost/",
       "title": "Notizie su Travoprost",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
       "title": "Notizie su SCAD (idiopathic spontaneous coronary artery dissection)",
       "count": 28
+    },
+    {
+      "url": "/news/hemangioendothelioma/",
+      "title": "Notizie su emangioendotelioma (hemangioendothelioma)",
+      "count": 1
     }
   ],
   "/drugs/trazodone/": [
     {
       "url": "/news/trazodone/",
       "title": "Notizie su Trazodone",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/depression/",
       "title": "Notizie su depressione (depression)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/trifluoperazine/": [
@@ -2187,12 +2209,12 @@
     {
       "url": "/news/valsartan/",
       "title": "Notizie su Valsartan",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/hypertension/",
       "title": "Notizie su ipertensione (hypertension)",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/vancomycin/": [
@@ -2228,12 +2250,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Notizie su Vildagliptin",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 21
+      "count": 24
     }
   ],
   "/drugs/vinorelbine/": [

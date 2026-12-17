@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Dronedarone?">
-<strong>Dronedarone</strong> conta attualmente <strong>43 notizie</strong> e 9 indicazioni previste.
+<strong>Dronedarone</strong> conta attualmente <strong>44 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Dronedarone con le u
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (43)
+## Notizie correlate (44)
+
+### [Ictus, infarto, diabete e obesità: il ruolo degli zuccheri che beviamo ogni giorno](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeF9DaE94RjFTN1FLaVVmMG5aMDl0VHpLZV9ZLUdoWmx5ZGQyUEo4aW94ZGs0eDNOeGVXb3BROFRkUnRnM2k2TnV4VlloMXdsdjVBVVA5eS1nTmNIWU5RZ0hMbHBqYU5fRGlSeVBuczNlWGRwdzZkRUN2cXJrek5vV25HM0s4azZvV3QzeXA5cllDdGNmOTBmRHAyc1A3amloN1QyeXA5MVZDSjhoaEE5Tk5mQTNpU1ZBTjByS1pqWXhkRWxpY1VpZFV2TEtzWC1nOXZnbThR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeF9DaE94RjFTN1FLaVVmMG5aMDl0VHpLZV9ZLUdoWmx5ZGQyUEo4aW94ZGs0eDNOeGVXb3BROFRkUnRnM2k2TnV4VlloMXdsdjVBVVA5eS1nTmNIWU5RZ0hMbHBqYU5fRGlSeVBuczNlWGRwdzZkRUN2cXJrek5vV25HM0s4azZvV3QzeXA5cllDdGNmOTBmRHAyc1A3amloN1QyeXA5MVZDSjhoaEE5Tk5mQTNpU1ZBTjByS1pqWXhkRWxpY1VpZFV2TEtzWC1nOXZnbThR?oc=5)
+
+---
 
 ### [Combinazione di medicina tradizionale e moderna nel trattamento della gotta e dell'ictus.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOThNck4xcWFBY1VhVVpSS1FRajB5bWZqV285N2dnOW56ZVVYX3k3MlFpeGNXWFA4a2ZvNkJVTDRJd05MRjRfRzNuMXF6d3g2ZnZoWEdyYXZLeUtHYTQxcXFyeHJMcjdzc05PcUJ1SUNaN2pxSklmUndLemlRbUNHeXR0QndyWmNTVDhsSmcwZ0ZpNUU?oc=5)
 

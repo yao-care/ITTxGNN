@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Adrenalina?">
-<strong>Adrenalina</strong> conta attualmente <strong>26 notizie</strong> e 3 indicazioni previste.
+<strong>Adrenalina</strong> conta attualmente <strong>27 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Questa pagina combina le indicazioni previste dall’IA per Adrenalina con le ul
 <p><a href="{{ '/drugs/adrenalina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (26)
+## Notizie correlate (27)
+
+### [Mitigare gli impatti della BPCO sulla salute e sul Ssn superando l’inerzia terapeutica](https://news.google.com/rss/articles/CBMizAFBVV95cUxNU1BiZHVtOXlQWjNLNDhLQnZMOUlMLUhNeEZLQ2xqTHhBeGF2RlN4bjVEamsxLUpkNWxIS1M0TENYdjhtZGx0dkFvWFdabEduUG5laGpuMlJyeFBLQ0UwUG1ldGliZ0g3Tlk3UUstdzRxc0ZOc3N3V0xvd1gxa0dSM0x6dFNOb1F5T3R4b3BySmlwWTdlWXVMbEROcEcwajFrUHVZTE5NZVkzbTN1VU9KdWN4RUl6ci10WUJFM3lDd05jV2lzak1MRDRJd20?oc=5)
+
+2026-12-17 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [AboutPharma](https://news.google.com/rss/articles/CBMizAFBVV95cUxNU1BiZHVtOXlQWjNLNDhLQnZMOUlMLUhNeEZLQ2xqTHhBeGF2RlN4bjVEamsxLUpkNWxIS1M0TENYdjhtZGx0dkFvWFdabEduUG5laGpuMlJyeFBLQ0UwUG1ldGliZ0g3Tlk3UUstdzRxc0ZOc3N3V0xvd1gxa0dSM0x6dFNOb1F5T3R4b3BySmlwWTdlWXVMbEROcEcwajFrUHVZTE5NZVkzbTN1VU9KdWN4RUl6ci10WUJFM3lDd05jV2lzak1MRDRJd20?oc=5)
+
+---
 
 ### [BPCO, proteine del siero del latte e ginnastica respiratoria: perché recuperare i muscoli può aiutare anche chi ha il fiato corto](https://news.google.com/rss/articles/CBMilgJBVV95cUxNNHF2N3NITEdxU0tMLWNQcnZUMVlKbjE1aGJCMkJxa3NyOWF1QjVfVlVydEJQVUIzTXFON2hONG1sWUd0dkRjME9XX1FsX0hIV2Y4S1dzV0lFUUNpX3BKX2NHTnpGM0Q4aHR5UjF1M1o1bGJvbW9Qb19xSlJuR0ZXS0Q0bW1VOWo4WWZTQ3ByOGV2SFljR3pvQU1iZnVHaDdfNlRLSUVFTDZRSi11VGxrTGg4QkRJWnFkMkZYamViMF96eDd5MDYxaFFKOW5RYzNUcTJSejRLOVQydkJVQzlrc1E5QVM3bm5aRlk0YXROTmltbGZaTG0wcFFqbW1uZTFKQWFrbDRCbTdFTDNfSkdpTXMxYmI2Zw?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Clozapina?">
-<strong>Clozapina</strong> conta attualmente <strong>36 notizie</strong> e 9 indicazioni previste.
+<strong>Clozapina</strong> conta attualmente <strong>37 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Clozapina con le ult
 <p><a href="{{ '/drugs/clozapina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (36)
+## Notizie correlate (37)
+
+### [Disturbo bipolare, i segnali da riconoscere: quando cambiano sonno, energia e umore](https://news.google.com/rss/articles/CBMiywFBVV95cUxOMmNkcXNYemFCMXJNeVNuTVhIQk04UVpIaTVYblcxVHZuTlBTeHRJX3R1M3JYQmJ2cU9wNDZOMDBYajhGNGlrMmowRXVYUVctY2JyZTVuOXN3YkNVQ3R2TTdkV0dyOWlMTUdWR3JTS2tHdkFFT3NCSjRZSWdzVWMwQTVHX3hvR0tSdGpVcEppdkJQLUlNcllHUWxKb0EzaDRXQW5tQ2FFNWQ3MVRiRTNEY2FIcnFHdFAyaEwyMnktNUZSSHA0a25iSHNmUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">disturbo bipolare</span>
+
+<span class="news-basis">Collegamento: “disturbo bipolare” → indicazione prevista «bipolar disorder» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiywFBVV95cUxOMmNkcXNYemFCMXJNeVNuTVhIQk04UVpIaTVYblcxVHZuTlBTeHRJX3R1M3JYQmJ2cU9wNDZOMDBYajhGNGlrMmowRXVYUVctY2JyZTVuOXN3YkNVQ3R2TTdkV0dyOWlMTUdWR3JTS2tHdkFFT3NCSjRZSWdzVWMwQTVHX3hvR0tSdGpVcEppdkJQLUlNcllHUWxKb0EzaDRXQW5tQ2FFNWQ3MVRiRTNEY2FIcnFHdFAyaEwyMnktNUZSSHA0a25iSHNmUQ?oc=5)
+
+---
 
 ### [Scuola, 500mila euro per formare i docenti sull’ADHD: via libera dalla Regione](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGlTTTFuUDhPNFZKS2J6NVlubFBpcU15bV9ESWhFUDI0QU9FODZkYUtVWUpKRUJHcG5ESUhKaC1uS1M0czVrRnJqOXE4NS1RdmVEMVQ1bE8yWkN4d1BFM0NKYTgxcjZqWGVnaElLcWFhcENDNW5iV2UxbmdvT3NmZzNFdmlxSDc2dDg1Ry0wQ09UbGl4M0lScG1YaV9pMlBFUHBkMEZMME1jbm8zcjRyVUVEQQ?oc=5)
 

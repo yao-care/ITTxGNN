@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su epatite C (hepatitis c virus infection)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su epatite C (hepatitis c virus infection). 1 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su epatite C (hepatitis c virus infection). 2 notizie, 1 farmaci correlati."
 permalink: /news/hepatitis-c-virus-infection/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su epatite C (hepatitis c virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano epatite C (hepatitis c virus infection)?">
-<strong>epatite C (hepatitis c virus infection)</strong> conta attualmente <strong>1 notizie</strong> e 1 farmaci correlati.
+<strong>epatite C (hepatitis c virus infection)</strong> conta attualmente <strong>2 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «epatite C»
 </ul>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (2)
 
 ### [Screening gratuiti sabato ad Avellino: mammografia, colon-retto ed epatite C](https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1pPN0tsbWhmV2UtX1M5TzRvVU04WVFwLWpFQXVDNm5tUzhUTkRITTVRLUlZd3pmdHBjUkVoMzFHekR2cUVSQkgyTHhYcXhqUmZyS0o5WUk0aHhNSS1mQ3huc1FyN1hJVXYwX0Z1Y0xLQ1Qyd2dCWnZYRHpqdXY3V1lPcm5OZw?oc=5)
 
 2026-12-14
 
 Fonte: [AvellinoToday](https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1pPN0tsbWhmV2UtX1M5TzRvVU04WVFwLWpFQXVDNm5tUzhUTkRITTVRLUlZd3pmdHBjUkVoMzFHekR2cUVSQkgyTHhYcXhqUmZyS0o5WUk0aHhNSS1mQ3huc1FyN1hJVXYwX0Z1Y0xLQ1Qyd2dCWnZYRHpqdXY3V1lPcm5OZw?oc=5)
+
+---
+
+### [Tumore al fegato: epatite C prima causa, ma in Italia in tanti ci convivono senza saperlo - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMjFDaFBxNUpHOUFqX0pWSkNIbmd6WndfaGQ4R1lONks3OEFFRmtUbmVxWUZleTF1LXk0OTRfUm1CZWdGZjh4Z2RMN3dQaWtESmZCSlVNLV95YTNrOG1YN2ZMeHBWYnZQT1dXajVFTVFqTG1HeU5vTkU4dk50RzlJQXU3cXc5eDg0UUsxWE5RZGFxcE1EMHB4cTRCMVVGNFZDZWp2MkJKSGNhSlhzenp4cUUyVmFwUGEtSURXVm03ekF4RWZiUlRvSks5UTJxSXNuYnZWM2lBYU9GUi1EOVRBbDY0QmhmZ9IBxAFBVV95cUxNTlY3a0RHTXFISnBQbWdLRHRESmRsS2hMaGxPclFqZmJ1WTZwdGZrYmIzV29XNUc0OFVIVGZqZVlhTFJlLXR6N1ZvVVFZTFJ3bFotdUlhMWZuOWgtcS00b0JhZWlUcTF6ZlBSV3haWlFIcmZLekMtUndqb1VSdlFnRGtJSF9vc2RjRUNRZHd5eXdwM0pCaU5oZmhFeEozUEJmbGQ2SUNBclhfb09NclFpNG9VUXZFeEthN3R6NVBTRUdIYWpT?oc=5)
+
+2026-12-13
+
+Fonte: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMjFDaFBxNUpHOUFqX0pWSkNIbmd6WndfaGQ4R1lONks3OEFFRmtUbmVxWUZleTF1LXk0OTRfUm1CZWdGZjh4Z2RMN3dQaWtESmZCSlVNLV95YTNrOG1YN2ZMeHBWYnZQT1dXajVFTVFqTG1HeU5vTkU4dk50RzlJQXU3cXc5eDg0UUsxWE5RZGFxcE1EMHB4cTRCMVVGNFZDZWp2MkJKSGNhSlhzenp4cUUyVmFwUGEtSURXVm03ekF4RWZiUlRvSks5UTJxSXNuYnZWM2lBYU9GUi1EOVRBbDY0QmhmZ9IBxAFBVV95cUxNTlY3a0RHTXFISnBQbWdLRHRESmRsS2hMaGxPclFqZmJ1WTZwdGZrYmIzV29XNUc0OFVIVGZqZVlhTFJlLXR6N1ZvVVFZTFJ3bFotdUlhMWZuOWgtcS00b0JhZWlUcTF6ZlBSV3haWlFIcmZLekMtUndqb1VSdlFnRGtJSF9vc2RjRUNRZHd5eXdwM0pCaU5oZmhFeEozUEJmbGQ2SUNBclhfb09NclFpNG9VUXZFeEthN3R6NVBTRUdIYWpT?oc=5)
 
 ---
 

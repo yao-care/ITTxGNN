@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Clomipramine?">
-<strong>Clomipramine</strong> conta attualmente <strong>21 notizie</strong> e 8 indicazioni previste.
+<strong>Clomipramine</strong> conta attualmente <strong>22 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Questa pagina combina le indicazioni previste dall’IA per Clomipramine con le 
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (21)
+## Notizie correlate (22)
+
+### [Avviso sulla salute mentale moderna - Parte 2: Disturbi d'ansia causati da imperfezioni e auto-inflizione di emozioni](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYVBhLW4wQ3VWMWw3UmstRDg3cWZYblJibXkyNGNzZDlyZlp6Yzl0N2tZMHdMbG1yZ0FSeks4czhNTXJrY1I1UW1UNFNjZGdFekM2RFhuSDZxYlBMM0hLUlhUcndPRGk2V1V1eVh4bnBsam81dmdkUV8yd0dhazFHTXpEbHkwWHRjU0lHa2d2bnh1RlFTTWE2X2Q4bExiN3hVbTlXbnRVbXp6ei1GaE5pbUNiMl9BZUJESGpGbzhlejNSZ0VHdm1JcVJ3NVh0M0NhaTZmc1J1NGg3YlZuWkE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">disturbi d'ansia</span>
+
+<span class="news-basis">Collegamento: “disturbi d'ansia” → indicazione prevista «Disturbo d'ansia (anxiety disorder)» (L1)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYVBhLW4wQ3VWMWw3UmstRDg3cWZYblJibXkyNGNzZDlyZlp6Yzl0N2tZMHdMbG1yZ0FSeks4czhNTXJrY1I1UW1UNFNjZGdFekM2RFhuSDZxYlBMM0hLUlhUcndPRGk2V1V1eVh4bnBsam81dmdkUV8yd0dhazFHTXpEbHkwWHRjU0lHa2d2bnh1RlFTTWE2X2Q4bExiN3hVbTlXbnRVbXp6ei1GaE5pbUNiMl9BZUJESGpGbzhlejNSZ0VHdm1JcVJ3NVh0M0NhaTZmc1J1NGg3YlZuWkE?oc=5)
+
+---
 
 ### [Scuola, 500mila euro per formare i docenti sull’ADHD: via libera dalla Regione](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGlTTTFuUDhPNFZKS2J6NVlubFBpcU15bV9ESWhFUDI0QU9FODZkYUtVWUpKRUJHcG5ESUhKaC1uS1M0czVrRnJqOXE4NS1RdmVEMVQ1bE8yWkN4d1BFM0NKYTgxcjZqWGVnaElLcWFhcENDNW5iV2UxbmdvT3NmZzNFdmlxSDc2dDg1Ry0wQ09UbGl4M0lScG1YaV9pMlBFUHBkMEZMME1jbm8zcjRyVUVEQQ?oc=5)
 

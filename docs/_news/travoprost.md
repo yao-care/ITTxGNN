@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Travoprost. 10 indicazioni previste."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Travoprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Travoprost?">
-<strong>Travoprost</strong> conta attualmente <strong>28 notizie</strong> e 10 indicazioni previste.
+<strong>Travoprost</strong> conta attualmente <strong>29 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,13 @@ Questa pagina combina le indicazioni previste dall’IA per Travoprost con le ul
 <li>blue toe syndrome</li>
 <li>lymphangiectasis</li>
 <li class="indication-matched">idiopathic spontaneous coronary artery dissection<span class="indication-tag">📰 SCAD</span></li>
-<li>hemangioendothelioma</li>
+<li class="indication-matched">hemangioendothelioma<span class="indication-tag">📰 emangioendotelioma</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (28)
+## Notizie correlate (29)
 
 ### [[POLIZIA] Concorso 300 posti vice ispettore con competenze informatiche (scad. 17/12/2026)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTll1NDNUdEdVcDBTX21YTnQxVDJnV0pfV1pzalRCeHhKakhhSVRsU3JYZkdmYlFFMm8xMG1CWFVJem5ZcXFuRUp5MFdycVl2bHJ5aHlCdDJiUWZMOUY1MEk3MzJwQXJHNkE0MXl2Y3VfdWZkTmdWU0Q3dnczYk5WNFJPbWFMVFVyVEdFb0toclVDZlIxdkxQMElxOFJsSFczQUo5RWpKTGxpa3M?oc=5)
 
@@ -51,6 +51,16 @@ Questa pagina combina le indicazioni previste dall’IA per Travoprost con le ul
 <span class="news-basis">Collegamento: “SCAD” → indicazione prevista «idiopathic spontaneous coronary artery dissection» (L5)</span>
 
 Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTll1NDNUdEdVcDBTX21YTnQxVDJnV0pfV1pzalRCeHhKakhhSVRsU3JYZkdmYlFFMm8xMG1CWFVJem5ZcXFuRUp5MFdycVl2bHJ5aHlCdDJiUWZMOUY1MEk3MzJwQXJHNkE0MXl2Y3VfdWZkTmdWU0Q3dnczYk5WNFJPbWFMVFVyVEdFb0toclVDZlIxdkxQMElxOFJsSFczQUo5RWpKTGxpa3M?oc=5)
+
+---
+
+### [Emangioendotelioma kaposiforme: il tumore che ha le sembianze di un ematoma - OMaR – Osservatorio Malattie Rare](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOam1oSlJId0xQNm4zaDBwSHg1Z2xoS1VZdUFwVm10SUZJM3ZfWmJQaklHNHFQeldHdmdzY1JGV1dubEJPVFlWSWtYWTZuczBDTDYwdHZjaTQ4VkstOHRsODBsZVlkWW5xN19rR29ZNTlUb1UyQmU3R1ZwTF9vR2F2OWFYM2dhYnFNSFVfdmFHcFhKNTRscVkyYlVOSWNkeWtyaW85SjlRM25JQ2hxX0kwYWw0a1lVTDhYWDI4a1NINm9ackxsVnF5OHpaUWFWQzVMajB5RWtRTEFTNnFSbkJFS0RpS0tjUzQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">emangioendotelioma</span>
+
+<span class="news-basis">Collegamento: “emangioendotelioma” → indicazione prevista «hemangioendothelioma» (L5)</span>
+
+Fonte: [OMaR – Osservatorio Malattie Rare](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOam1oSlJId0xQNm4zaDBwSHg1Z2xoS1VZdUFwVm10SUZJM3ZfWmJQaklHNHFQeldHdmdzY1JGV1dubEJPVFlWSWtYWTZuczBDTDYwdHZjaTQ4VkstOHRsODBsZVlkWW5xN19rR29ZNTlUb1UyQmU3R1ZwTF9vR2F2OWFYM2dhYnFNSFVfdmFHcFhKNTRscVkyYlVOSWNkeWtyaW85SjlRM25JQ2hxX0kwYWw0a1lVTDhYWDI4a1NINm9ackxsVnF5OHpaUWFWQzVMajB5RWtRTEFTNnFSbkJFS0RpS0tjUzQ?oc=5)
 
 ---
 

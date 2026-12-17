@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Reboxetine?">
-<strong>Reboxetine</strong> conta attualmente <strong>5 notizie</strong> e 7 indicazioni previste.
+<strong>Reboxetine</strong> conta attualmente <strong>6 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Questa pagina combina le indicazioni previste dall’IA per Reboxetine con le ul
 <p><a href="{{ '/drugs/reboxetine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (6)
+
+### [Depressione, la luce può diventare una terapia? La lampada che imita il sole e aiuta a regolare l'umore](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdUFWdGZnMVkwRW5MX0hNWE82OEJ2dWlHRVhnT3dXeThqU2F4cGpPT3E0V1lCZnhzTUNjc25uejNGdjJmVHJqY25IVXNRVHpMVnF1U1hkSjRIaTBLYWtVUlNBYlgtMk1hVFZIX0RXRUZOT2pEUWx2emNpUTc4NW1qTFZRN3lYREN5OGpwSGVuSzJTeU9HcmllcEwzbTViVXltZld5QlYwczgyM2Qza3pOc0xfbVkzVGppSkpaOVljU1pZQ3c1eTFqWlRmR1pmSGItUk91cE1MMU41VlhySTE4bndyaXQweE0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">depressione</span>
+
+<span class="news-basis">Collegamento: “depressione” → indicazione originale</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdUFWdGZnMVkwRW5MX0hNWE82OEJ2dWlHRVhnT3dXeThqU2F4cGpPT3E0V1lCZnhzTUNjc25uejNGdjJmVHJqY25IVXNRVHpMVnF1U1hkSjRIaTBLYWtVUlNBYlgtMk1hVFZIX0RXRUZOT2pEUWx2emNpUTc4NW1qTFZRN3lYREN5OGpwSGVuSzJTeU9HcmllcEwzbTViVXltZld5QlYwczgyM2Qza3pOc0xfbVkzVGppSkpaOVljU1pZQ3c1eTFqWlRmR1pmSGItUk91cE1MMU41VlhySTE4bndyaXQweE0?oc=5)
+
+---
 
 ### [Identità forti non hanno paura di confronto. Nevrosi e certezze da Atreju](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJNVUFhdGxvR2xFbVlMNWJuV1Qta1R5cnRQRERfcGltYjJBejJHYVJWRFV6MFlIaDZWaFlYeW95OTlQSEN4WVlXaHZOenpZLVNlN0dDLVhDa1pYSTAzRkwzWGw4OHdUazBIN1dYanM3M2JwQVRyZ3pRVjZtZFZGdFVuUm9uMWhYWDhOWU1mRU1KbWlreXJOdEhIZ2F2OTBMWUtlZXBobGhuSDFfY2tCSXpibC0wejhIWTMxQ3VuYXM?oc=5)
 
