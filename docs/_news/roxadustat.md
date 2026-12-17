@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Roxadustat. 4 indicazioni previste."
 permalink: /news/roxadustat/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Roxadustat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Roxadustat?">
-<strong>Roxadustat</strong> conta attualmente <strong>6 notizie</strong> e 4 indicazioni previste.
+<strong>Roxadustat</strong> conta attualmente <strong>7 notizie</strong> e 4 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Questa pagina combina le indicazioni previste dall’IA per Roxadustat con le ul
 <p><a href="{{ '/drugs/roxadustat/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (6)
+## Notizie correlate (7)
+
+### [Un farmaco per l’occhio secco e i comportamenti legati all’autismo: cosa emerge dai test sui topi adulti - Cronache della Campania](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOFVnYUdzVENIN0N6LUZTdDBfaVQ5QnVsbXNfVkV5VEFEaWk3bTlPMG1JdTY0Vm5HMUVGRmt0Z0wwdUxOV25hX0ZlMkR1cE9PaGV3bDI1dGJfWURObmdCcTdPNUplcFJkQ0F0ZEE0bTRsSTFFU1ZGYjdNV1NMTGZDVWVQQlpuTkNYWVpTNmh1ZEZxUU5IWGluV0FtQk50dlZHc3pNcloyY0tSSHYtMHdqbG02MzZRbFN1dUhoREdnQ01VWDRFNDl1T1VQNV9ySzVlNEl6LWowLTBseHg3WVQ40gHkAUFVX3lxTFBTZmRFQnZscThndEVuZk1sUmswZmxNRDRPbXNRcHptOUI2dGt0ajY0Qm1rZkZPblNJMXVST3EycmJIeEpPREtMdkVFQUhaaWQ0YTZLYXBGSlR5SGxwQVRnS09lRFdSdWw1R3NCMzFQcmtQLUQ0RnBxT2dfWDlmYTBoclpic2RvcFVpUUcwdlQ3UjV5UC1QTzlUWVJKWE1FT1RwcEd6Y3JPMkhQaS1BVnlQQl81aEZGWjZQWXhfdkRqYVZCTTc0VGZ6Y3V4cm12YWg1SjI4SHpPWWtmZkZ1MmZJbkxkRg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">occhio secco</span>
+
+<span class="news-basis">Collegamento: “occhio secco” → indicazione prevista «Sindrome dell'occhio secco (dry eye syndrome)» (L5)</span>
+
+Fonte: [Cronache della Campania](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOFVnYUdzVENIN0N6LUZTdDBfaVQ5QnVsbXNfVkV5VEFEaWk3bTlPMG1JdTY0Vm5HMUVGRmt0Z0wwdUxOV25hX0ZlMkR1cE9PaGV3bDI1dGJfWURObmdCcTdPNUplcFJkQ0F0ZEE0bTRsSTFFU1ZGYjdNV1NMTGZDVWVQQlpuTkNYWVpTNmh1ZEZxUU5IWGluV0FtQk50dlZHc3pNcloyY0tSSHYtMHdqbG02MzZRbFN1dUhoREdnQ01VWDRFNDl1T1VQNV9ySzVlNEl6LWowLTBseHg3WVQ40gHkAUFVX3lxTFBTZmRFQnZscThndEVuZk1sUmswZmxNRDRPbXNRcHptOUI2dGt0ajY0Qm1rZkZPblNJMXVST3EycmJIeEpPREtMdkVFQUhaaWQ0YTZLYXBGSlR5SGxwQVRnS09lRFdSdWw1R3NCMzFQcmtQLUQ0RnBxT2dfWDlmYTBoclpic2RvcFVpUUcwdlQ3UjV5UC1QTzlUWVJKWE1FT1RwcEd6Y3JPMkhQaS1BVnlQQl81aEZGWjZQWXhfdkRqYVZCTTc0VGZ6Y3V4cm12YWg1SjI4SHpPWWtmZkZ1MmZJbkxkRg?oc=5)
+
+---
 
 ### [Carcinoma squamocellulare, Queirolo (Ieo): "Cemiplimab riduce del 37% il rischio di morte" - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNR0Vhb3ctVktSaUQ5QmdXQmxGeS1FR0ZCX1pmX3BNZlVfcmRoaTNDMXlWbzNkdl9BYzZsNmQyODYyanVOVXNHNk9tQnptd2NsQnlsNkJsRU9BNmZXYk1RQ2RoWkZOTU90b2lzWk9tODZ1TVh3bGszZ2wzaVlROURqa0l1STJyRjRVbWtFRUdnY3pWV3QtcnkyeWFSUWs5T0xveDJGMVY4NWZQTFF3MjlMOUNCUWdBOUFYeG5tNS04dVI0c1ZLZEo2Tk1ycW95elFBVjFDQ0h6NzJ1RzRvZEZLUDQ3ZlfSAeQBQVVfeXFMTUdFYW93LVZLUmlEOUJnV0JsRnktRUdGQl9aZl9wTWZVX3JkaGkzQzF5Vm8zZHZfQWM2bDZkMjg2Mmp1TlVzRzZPbUJ6bXdjbEJ5bDZCbEVPQTZmV2JNUUNkaFpGTk1PdG9pc1pPbTg2dU1Yd2xrM2dsM2lZUTlEamtJdUkyckY0VW1rRUVHZ2N6Vld0LXJ5MnlhUlFrOU9Mb3gyRjFWODVmUExRdzI5TDlDQlFnQTlBWHhubTUtOHVSNHNWS2RKNk5NcnFveXpRQVYxQ0NIejcydUc0b2RGS1A0N2ZX?oc=5)
 

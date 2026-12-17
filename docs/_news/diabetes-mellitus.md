@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su diabete (diabetes mellitus)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su diabete (diabetes mellitus). 18 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su diabete (diabetes mellitus). 19 notizie, 2 farmaci correlati."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano diabete (diabetes mellitus)?">
-<strong>diabete (diabetes mellitus)</strong> conta attualmente <strong>18 notizie</strong> e 2 farmaci correlati.
+<strong>diabete (diabetes mellitus)</strong> conta attualmente <strong>19 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «diabete» e
 </ul>
 </div>
 
-## Notizie correlate (18)
+## Notizie correlate (19)
+
+### [Diabete tipo 2: quando la pancia conta più dei chili sulla bilancia](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDJxQi1MNVlrd19VbEN4VXVmQS1kNEpwbHZnWU1PdHZhRWRnbmgyTmktaXBsZkpJRmhWUDF3NjNHMmxQbEliNHc0SEhVYUNnbGxlXzlhbGIwVjQ3QWtBWERhbHVDMkxyblhYNU9yc054WXJGcm9MMkJmakc0aTV4UjN0TU5MV0VuN08xN2w0V3lpLTRMM1RtOUFRMkYwcnVWMlEtVzBVYkh0V2tPTVkwRUtVMFlrVEdiMDlyUUpBS1ZlQQ?oc=5)
+
+2026-12-16
+
+Fonte: [Okmedicina](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDJxQi1MNVlrd19VbEN4VXVmQS1kNEpwbHZnWU1PdHZhRWRnbmgyTmktaXBsZkpJRmhWUDF3NjNHMmxQbEliNHc0SEhVYUNnbGxlXzlhbGIwVjQ3QWtBWERhbHVDMkxyblhYNU9yc054WXJGcm9MMkJmakc0aTV4UjN0TU5MV0VuN08xN2w0V3lpLTRMM1RtOUFRMkYwcnVWMlEtVzBVYkh0V2tPTVkwRUtVMFlrVEdiMDlyUUpBS1ZlQQ?oc=5)
+
+---
 
 ### [L’Europa approva Foundayo, la prima pillola quotidiana contro diabete e obesità. Come funziona e quando arriverà in Italia - Quotidiano Nazionale](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFBtRWZ4WlFRSnNybXlHZU1MQjhLVE80U0JqZmtMaVUyNExYQy1UVEFEbi04T0EtTExKVjNaR0JsWHVEcENEejRneE82ZVpJT1gyYnVNNzJFVUIzM08zOTV2NWIwV1lPS1NNNHZEcXFlelNzd2JvQUd2Q2RGREs1ZlZ5U1B2ZnFqS1l3dVcwRDE0VWZ3RHh5cnVwYmZuTEdXMkhrNm5WMjBYVG1Rb2RpTWFrUQ?oc=5)
 

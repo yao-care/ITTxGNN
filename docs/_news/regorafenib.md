@@ -42,6 +42,136 @@ Questa pagina combina le indicazioni previste dall’IA per Regorafenib con le u
 
 ## Notizie correlate (50)
 
+### [Una chef stellata in corsia cucina per i pazienti di Oncologia](https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ2ZRdVlqOERTWTM1RURMXzJGOEVWVmpvQ3lIYTluR2hkcEpKTHBDVVZqcVNNZDBMdFlMdU9tb3c3amdJYlZEc1VYclRWNjJ1WkRLQUxGVTdwcTZWakVpRi1sazB6dlZ5WDJUUUZ3T2dVejM0U0p4WWJZemhkQTkwakxFYVJWVldmbGpQa3p3d3FkWFVMMFFTdGM4Y2RCR2NmRmZJ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">oncologia</span>
+
+<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [ilregionale.it](https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ2ZRdVlqOERTWTM1RURMXzJGOEVWVmpvQ3lIYTluR2hkcEpKTHBDVVZqcVNNZDBMdFlMdU9tb3c3amdJYlZEc1VYclRWNjJ1WkRLQUxGVTdwcTZWakVpRi1sazB6dlZ5WDJUUUZ3T2dVejM0U0p4WWJZemhkQTkwakxFYVJWVldmbGpQa3p3d3FkWFVMMFFTdGM4Y2RCR2NmRmZJ?oc=5)
+
+---
+
+### [Aifa approva la rimborsabilità di tre farmaci orfani, due equivalenti. Nuove estensioni in oncologia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQnNBeS1CMHVadTc0d2pHeVFINTh3YVNYUURvTGtBUHJLaTJZN0lXbEpNTHhzQUNRVGJEX3IwMzdQcHZuQ3EyeHFvVTRzeXRlNS1xT0FVdEktQzkxM3RHNDVjUnpSMWdfS21JM2E1ZHZETlBRN1ZLNDVhT1NZY2taUEpJNENZMU03UzVWYi1XaktlSEJvLW43bFJEWF9fLURwUlhRcmxoQTM1eFJoN1FaTk96SDYzT0RCdHhOQ0Y4cVN0OTRKSHhkVG9vQzlBaGtOQkZiTVdkOEdIXzg0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">oncologia</span>
+
+<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [AboutPharma](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQnNBeS1CMHVadTc0d2pHeVFINTh3YVNYUURvTGtBUHJLaTJZN0lXbEpNTHhzQUNRVGJEX3IwMzdQcHZuQ3EyeHFvVTRzeXRlNS1xT0FVdEktQzkxM3RHNDVjUnpSMWdfS21JM2E1ZHZETlBRN1ZLNDVhT1NZY2taUEpJNENZMU03UzVWYi1XaktlSEJvLW43bFJEWF9fLURwUlhRcmxoQTM1eFJoN1FaTk96SDYzT0RCdHhOQ0Y4cVN0OTRKSHhkVG9vQzlBaGtOQkZiTVdkOEdIXzg0?oc=5)
+
+---
+
+### [Farmaci. Aifa dà il via libera alla rimborsabilità di tre nuovi orfani e due equivalenti. Nove nuove indicazioni in oncologia e risparmi per 35,9 milioni - Il Farmacista Online](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjVxMWJ1QTh5Y2lkaHVsOURvdEd4bjY0MDNxeVU3NDFENDdwOEpiTmJfSDVwVnlKcVdZVTNnRUloUE9TV3NIMWFTbk93X0Q0TWtoVWZ5aFFjU1NwZjBnNXpxYm9iRzdFLUJKUnl4V1d4bFRELTgzSm9HV0hudllsYW9JRDQyMUdHM1NJ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">oncologia</span>
+
+<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Il Farmacista Online](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjVxMWJ1QTh5Y2lkaHVsOURvdEd4bjY0MDNxeVU3NDFENDdwOEpiTmJfSDVwVnlKcVdZVTNnRUloUE9TV3NIMWFTbk93X0Q0TWtoVWZ5aFFjU1NwZjBnNXpxYm9iRzdFLUJKUnl4V1d4bFRELTgzSm9HV0hudllsYW9JRDQyMUdHM1NJ?oc=5)
+
+---
+
+### ["Special Cook" nell'Oncologia del Mariano Santo di Cosenza: cucina stellata e olio calabrese per i pazienti - Cosenza Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxNSlQ0SEd3MTFKTTl1UEM3eTl3UDlsRHhQLUVWSVRYQnl5eXdkcGY5aEQzS1ZQZktpQmJJZFBUQ0s0cTVWemhfaVZUWmw4WGM3N3htLThoOXpYSnZDa2ZYQmNUbEhKUzk0cnBWUzZpRXE1cUpQUDJJeGpibkNaZlozVV9DV2gtT2hoQmdkbmlvQkJTeFN2Vnh3SVJzU2xtVTZMTWdBRnFRc2dDSzBoaXpVX1hjVi1CeHFGTHAyS0dUZk1BbTJjZXpUdUhuUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">oncologia</span>
+
+<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Cosenza Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxNSlQ0SEd3MTFKTTl1UEM3eTl3UDlsRHhQLUVWSVRYQnl5eXdkcGY5aEQzS1ZQZktpQmJJZFBUQ0s0cTVWemhfaVZUWmw4WGM3N3htLThoOXpYSnZDa2ZYQmNUbEhKUzk0cnBWUzZpRXE1cUpQUDJJeGpibkNaZlozVV9DV2gtT2hoQmdkbmlvQkJTeFN2Vnh3SVJzU2xtVTZMTWdBRnFRc2dDSzBoaXpVX1hjVi1CeHFGTHAyS0dUZk1BbTJjZXpUdUhuUQ?oc=5)
+
+---
+
+### [Numeri del cancro 2026: sopravvivenza su, screening al palo - Dossier Salute](https://news.google.com/rss/articles/CBMigwFBVV95cUxQaTFiTlZKbzZGSHotckR5MGtOUTB4UExJUlpabGpTaTJ0M2JsTGtIdHZ0TDhHQW9YaExKWVNSNmxqT1lOZnpiMjBSeEhsT21OdWtIVzJaZlV3b0EtOFNGNnQ0ZThkY1d3MmVJaWI5UUhPUmFqUzNubmhlUzJmWFZwRzF2Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Dossier Salute](https://news.google.com/rss/articles/CBMigwFBVV95cUxQaTFiTlZKbzZGSHotckR5MGtOUTB4UExJUlpabGpTaTJ0M2JsTGtIdHZ0TDhHQW9YaExKWVNSNmxqT1lOZnpiMjBSeEhsT21OdWtIVzJaZlV3b0EtOFNGNnQ0ZThkY1d3MmVJaWI5UUhPUmFqUzNubmhlUzJmWFZwRzF2Zw?oc=5)
+
+---
+
+### [Daraxonrasib a San Marino: "Attenti a chi lucra sui malati di tumore al pancreas"](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZTVWdnBlWjVHNGlxNVVhZ1R6c216Mm1ZaUI2VkJFTXVicE9GTjlRS0tzRXFjUWlPNGd2NEdmd1VOb1BUNFo2MnF5dGtCblJuX0dHZThfOWEyTXVCS3llZ1RXX21ORHdZOTNTY1U0NUxWbG96dGY4X1ZvSjdKaWZYOEk1SGVoQkhlNHJ1QWEwaHdUZllPd2NkaEJiLXFCWDdDUmlaRnlISDlkdDduVGpfdVR3Y09Iel9HZ2dkN0hEbFlZWUc3aHNBSw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [LaPresse](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZTVWdnBlWjVHNGlxNVVhZ1R6c216Mm1ZaUI2VkJFTXVicE9GTjlRS0tzRXFjUWlPNGd2NEdmd1VOb1BUNFo2MnF5dGtCblJuX0dHZThfOWEyTXVCS3llZ1RXX21ORHdZOTNTY1U0NUxWbG96dGY4X1ZvSjdKaWZYOEk1SGVoQkhlNHJ1QWEwaHdUZllPd2NkaEJiLXFCWDdDUmlaRnlISDlkdDduVGpfdVR3Y09Iel9HZ2dkN0hEbFlZWUc3aHNBSw?oc=5)
+
+---
+
+### [Quattro zampe in corsia, il progetto di terapia con i cani nel reparto di oncologia](https://news.google.com/rss/articles/CBMi0AFBVV95cUxONGVIYk51NkVRR1ZJRTJRM3RtZ0FGcnQ0OGUzN3dfeVpWWXp5Q3JBdU16RzR2NHBtSzFhYmJ1RzFYaGZuN084cHNaVmRxclgyQkZPbHBYdFFPVU1JVHRxSkMxRHdCdGFDRVRRdE81NUU0RGFSTXl3NHhPaEtLUW5Rdk1iVjZYZGctNk4yRS1PaG55U0NTZGtQOEJ4bUlWaUN2Tm5Ra0tuQWZ4UjdRSnlvNEVEOTlnb0lqZDJqem1mRUlwYk4yYlBIZi1CdXlfT0820gHWAUFVX3lxTE81aFhxN1gzbkZzVVdJTGZ6Y1lKV21zaXVPU3N0X2xMQ3ItekNBaGhoTHNHVXY1R1hBUTk3elJUVFdrcXpycENCbTVKY09jQUJLRFEwU2J2Y190eE5XSFlMNFQyZjlKNGk1WnRHS1NxSTl6VmlOc0dXQlk1dnU4ZXNzSmM5dGZLV2VZT2d4XzVGTk9NLWZrd0VxQnU4Q2o3S29ldHVCQjBLdDBpeXVqZS1adHJ4UXlXTWZWaFZvcmwtRktRRmpyblhHbFJYWUh0aWp6V2p6Qnc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">oncologia</span>
+
+<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [L'Arena](https://news.google.com/rss/articles/CBMi0AFBVV95cUxONGVIYk51NkVRR1ZJRTJRM3RtZ0FGcnQ0OGUzN3dfeVpWWXp5Q3JBdU16RzR2NHBtSzFhYmJ1RzFYaGZuN084cHNaVmRxclgyQkZPbHBYdFFPVU1JVHRxSkMxRHdCdGFDRVRRdE81NUU0RGFSTXl3NHhPaEtLUW5Rdk1iVjZYZGctNk4yRS1PaG55U0NTZGtQOEJ4bUlWaUN2Tm5Ra0tuQWZ4UjdRSnlvNEVEOTlnb0lqZDJqem1mRUlwYk4yYlBIZi1CdXlfT0820gHWAUFVX3lxTE81aFhxN1gzbkZzVVdJTGZ6Y1lKV21zaXVPU3N0X2xMQ3ItekNBaGhoTHNHVXY1R1hBUTk3elJUVFdrcXpycENCbTVKY09jQUJLRFEwU2J2Y190eE5XSFlMNFQyZjlKNGk1WnRHS1NxSTl6VmlOc0dXQlk1dnU4ZXNzSmM5dGZLV2VZT2d4XzVGTk9NLWZrd0VxQnU4Q2o3S29ldHVCQjBLdDBpeXVqZS1adHJ4UXlXTWZWaFZvcmwtRktRRmpyblhHbFJYWUh0aWp6V2p6Qnc?oc=5)
+
+---
+
+### [L’oncologia del futuro, tra sfide e opportunità - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yRjk0bFB1ZlJubU5yeXdjQVJrX0pUbDVYUGFEMklaRk9SNFN2OE1uaVZZQWFra1o0ekFHaUZSTnpleU4wNGxGZ1B1eDkxTjMzd1FHdDVoc2QyV1k?oc=5)
+
+2026-12-17 <span class="news-indication-tag">oncologia</span>
+
+<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yRjk0bFB1ZlJubU5yeXdjQVJrX0pUbDVYUGFEMklaRk9SNFN2OE1uaVZZQWFra1o0ekFHaUZSTnpleU4wNGxGZ1B1eDkxTjMzd1FHdDVoc2QyV1k?oc=5)
+
+---
+
+### [Tumore del seno, Aifa approva farmaco per vampate di calore indotte dalle terapie - Alto Adige](https://news.google.com/rss/articles/CBMizgFBVV95cUxQNjR3azBsSUtYQTRCRHFyU2RNVGM2RExENmZyY29wLW5KRHlkVUNEQ2pZT3B1RVZFZEFZQWViTXAzYVY3clpQRUpPWWRsbVZXUVAzclBfYnhJNDNiMVhpUndxMDRJZjEyS2VTeUZYdm1KcHAtUGhMM2VCN0hiOERoeGNWeWliSHpnbFBSOGFwa3B6NUpGZDlFZzB5eUV3bmNLNURIemp2amdsWXM3MGw4MHJ5aVFPbjVJRm5LbWZmQ2tTVlZPUkZzMVVLSVRGZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Alto Adige](https://news.google.com/rss/articles/CBMizgFBVV95cUxQNjR3azBsSUtYQTRCRHFyU2RNVGM2RExENmZyY29wLW5KRHlkVUNEQ2pZT3B1RVZFZEFZQWViTXAzYVY3clpQRUpPWWRsbVZXUVAzclBfYnhJNDNiMVhpUndxMDRJZjEyS2VTeUZYdm1KcHAtUGhMM2VCN0hiOERoeGNWeWliSHpnbFBSOGFwa3B6NUpGZDlFZzB5eUV3bmNLNURIemp2amdsWXM3MGw4MHJ5aVFPbjVJRm5LbWZmQ2tTVlZPUkZzMVVLSVRGZw?oc=5)
+
+---
+
+### [Circolo Sociale Carlo Alberto, consegnate 9 poltrone per il Reparto Oncologia di Polla - Vallo Più](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0NuZzRPY0wyTTBjOGViSWt0eDFGUkJGN0toYXRwanVvSF83YXZzMjRHQTV6Zy1Hc3VoTVBUZ05pbktuV3dSTEd3RGM3NjdPYkVLZ2Q2WVk4M05JV1pmRC1hQTV1T3FYVUFUODkyNzNIRVIxeHJJSUV3c1VkWDNvTkJOaXlpdFdrS0x3WmJwektOZTA5WWJWZzltejhXVUJzRDVSZTZ2dlVvcXpQX0Nkd3FSc2dzY3NW?oc=5)
+
+2026-12-17 <span class="news-indication-tag">oncologia</span>
+
+<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Vallo Più](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0NuZzRPY0wyTTBjOGViSWt0eDFGUkJGN0toYXRwanVvSF83YXZzMjRHQTV6Zy1Hc3VoTVBUZ05pbktuV3dSTEd3RGM3NjdPYkVLZ2Q2WVk4M05JV1pmRC1hQTV1T3FYVUFUODkyNzNIRVIxeHJJSUV3c1VkWDNvTkJOaXlpdFdrS0x3WmJwektOZTA5WWJWZzltejhXVUJzRDVSZTZ2dlVvcXpQX0Nkd3FSc2dzY3NW?oc=5)
+
+---
+
+### [In Italia quasi 400mila casi di cancro all'anno. Ma sempre più sopravvissuti](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWGtmSDFSSHlKVXJpd1NGeXBJRXVick1taDNfMEtnOU5GUkxEV2E0WHNLZVRzYnprNGVCZ0pqMTVHRkhyVkVXZlRoM19BWmhIZUdUcjVTTWxHSTBmdlRtenNkeVJQQ3hwVXZCcWJBOTFWRVZlVFRuV2FrYmtna3h2QzczZHN5bWRXLXFKZ3ZuQ2FKSW9kSDd1UjVjTmRjaS1FRzh0NkE4dWxWNGh3TFVGUXNNb19iUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Avvenire](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWGtmSDFSSHlKVXJpd1NGeXBJRXVick1taDNfMEtnOU5GUkxEV2E0WHNLZVRzYnprNGVCZ0pqMTVHRkhyVkVXZlRoM19BWmhIZUdUcjVTTWxHSTBmdlRtenNkeVJQQ3hwVXZCcWJBOTFWRVZlVFRuV2FrYmtna3h2QzczZHN5bWRXLXFKZ3ZuQ2FKSW9kSDd1UjVjTmRjaS1FRzh0NkE4dWxWNGh3TFVGUXNNb19iUQ?oc=5)
+
+---
+
+### [Tumori, presentato ‘I numeri del cancro in Italia 2026’](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDamFyaTQ0OXlkZGtfSWhOUnhBaUxYTk1hSHdnYVRuTTJTdjltclBSRERibXY0blp6c0JLMFVLeHREbUdOR0xlVWJRaHN4Y3hETEMtaWdkRHE5M3UzWkcxRFJid0FLbzFyLXF4Xw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Adnkronos](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDamFyaTQ0OXlkZGtfSWhOUnhBaUxYTk1hSHdnYVRuTTJTdjltclBSRERibXY0blp6c0JLMFVLeHREbUdOR0xlVWJRaHN4Y3hETEMtaWdkRHE5M3UzWkcxRFJid0FLbzFyLXF4Xw?oc=5)
+
+---
+
+### [Sanità: tumore al seno, continuano i viaggi delle donne del Sud in cerca di cure](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3lWTzNIY1lSaU5jci1pZzBJMVVOZGdUZmRxbTVwZ19OeklLZkhxd1FaSjhPLTZHNVc1WER2NVVUdHNDX2JnRkpscExrQ2ZXNy1yV0FXdUMzQ3dJdFVJUkUyLUVzQmNTclZLZ1o5dGZ1SV9VeDZFMjJOa2tic0xvZDhFVWpXXzQ1VFRnRzJ1MjRrMEFEYjU3TDk0ZzhjcGpZUjMw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Ore12](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3lWTzNIY1lSaU5jci1pZzBJMVVOZGdUZmRxbTVwZ19OeklLZkhxd1FaSjhPLTZHNVc1WER2NVVUdHNDX2JnRkpscExrQ2ZXNy1yV0FXdUMzQ3dJdFVJUkUyLUVzQmNTclZLZ1o5dGZ1SV9VeDZFMjJOa2tic0xvZDhFVWpXXzQ1VFRnRzJ1MjRrMEFEYjU3TDk0ZzhjcGpZUjMw?oc=5)
+
+---
+
 ### [Oncologia, la sfida dell’accesso: dalle terapie innovative alle nuove regole del sistema](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelRsRnVtYUFnWnQ4cG01TGxhX2tVVlp3VW9QaENzcC1TZ2prblZFX253TG0ycVpaX1VjVTFMWkVmWThuTXZSN2pNVnhIWkVpVUZFLW5fblRRT05LVkJPNTFPZkt2LXRpcy0zOHZhMW1LS2YzUDFCMVJyQWx5ajFRUjgxN1BTUFJYZTg4VVRSMmM3U3BxTjZ1OGFEWmxKb2VRX0p5cG4teGp2OU5oYXRGSnZPcmRaME5KRHk3RVRFZnRHOFRSLUJDQm9pWUlCZw?oc=5)
 
 2026-12-16 <span class="news-indication-tag">oncologia</span>
@@ -62,6 +192,16 @@ Fonte: [insalutenews.it](https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ3
 
 ---
 
+### [Tumori I numeri del cancro | In Italia migliora la sopravvivenza 71% donne è vivo a 5 anni - Zazoom Social News](https://news.google.com/rss/articles/CBMiygFBVV95cUxNeHhCN3Z6bU5CWjdhVWtlNFN4YTc1NFV2SjZZZ0ZiWHNCX0JEb0NvZUg1WDhuN1RKN1hoX2QtT2pqbTJkNHFNSnd0c0dLVWg1V2VvQ1E1WmNtOHdfcmtEMFlBaUhIN0FaWkJxa1ZvQmxONGN5VHotandyenR6R1pITGVseDFYRmZmRVRjM280T1QwWUdrbDdhalpSRUhGRWF3NXBQdWdzTlhSaEI3MnYxUk1RZ1hybm0zNlktbkpSM0dwZ2JQUWRDOERR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiygFBVV95cUxNeHhCN3Z6bU5CWjdhVWtlNFN4YTc1NFV2SjZZZ0ZiWHNCX0JEb0NvZUg1WDhuN1RKN1hoX2QtT2pqbTJkNHFNSnd0c0dLVWg1V2VvQ1E1WmNtOHdfcmtEMFlBaUhIN0FaWkJxa1ZvQmxONGN5VHotandyenR6R1pITGVseDFYRmZmRVRjM280T1QwWUdrbDdhalpSRUhGRWF3NXBQdWdzTlhSaEI3MnYxUk1RZ1hybm0zNlktbkpSM0dwZ2JQUWRDOERR?oc=5)
+
+---
+
 ### [Osteosarcoma, se il tumore resiste alla chemioterapia: la nuova via per renderlo di nuovo vulnerabile](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWEE2NmFFdTZid3RlaktiMnNGYVd6M0dBcXhPTXM1dFZ4R2h4LUoxaWFXM0hQS0lmcEhYOWZvQ1dEZzI1akZQT25zWjFHX0g0Vm5rWHNkWU1qeVF6TnB3OWYxYW1kN2Nqci1rYWc2QjJBXy1BMVgyYTF5c1ZmZ2ZYZE41MTl6UmJzdDlFUExSZ2E5WUxkSkpoNUI3emtfcU5jSVRMQVR2TUVua3BIVW5pZGtFZF95TWFLRjh4THdCN05OOVcwSlREU1F0ak9OMzBOblh6ZnpDSUZHM28?oc=5)
 
 2026-12-15 <span class="news-indication-tag">tumore</span>
@@ -79,6 +219,26 @@ Fonte: [My-personaltrainer](https://news.google.com/rss/articles/CBMi2wFBVV95cUx
 <span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
 
 Fonte: [Virgilio](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTFRQZzhOYVRLbG9pNTkteUgxN2Q2eHZJeHotbUxVQVEwQUd0ZUpIMDJ5S2NCU2NNMTdrVG9iRUNodVNuLXZtQUNUWmVObUljVUNVWk1STFpLSWhNRWN4enNSUW9mQmFWNHZuQlFpOFhYZTBEc29yWFA4N1M0WE9kRjJUN0JRY3dVVV90aUJRR2JLd0Q3a08tNFIwa0xJSEFMOUlLNmkwaTZmSlE4dUw5Z0tHM0NhNHUwbkZ1RFltQ1NLeVFiN0I5aDE2OGtSbDlVUDQyYmJFUEpVM3Rsc1dEUWlwakVQeFJkNlhreFN1Z1ZJcTTSAfgBQVVfeXFMTmtVN1dja0tXR1p3UzlKejRVZWdLeDdfOUNYVmtVbnBudmFOcVJtajFfRXU1RHEtMXZsSm9ldWVpLWsyUkRmNmtnc3Z6dzBfQmdWeXFjc3hGOHNGb1RFbUtnQ1B1aTN0WDJBYk12MEhnV0kyNnRMSUstUThkTy1hWjRWRkRyM3FIczlOc3hIZ3JUcWticFBFc0FBX201VXllTHRBZGpQTWpKN0VIZngzWk9HZmVybDN3QWRaVUtCdHNMNjN5Y21GOFNZb0Q1OE9FNnVqUUhoNFlESElxeTJWR2gwc0NERk1WWXhTSFV4bEtGVXVjemcxUkQ?oc=5) · [la Repubblica](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQ3h5WngxQktmRWtHMkFuT25HSWowMjlhOTl4YVhhUGQ5c2swbmYyU0JiZ0xzZkw4ZkcxUHNCNGlkb0ctY0x1d3Q3NTFMMGt5TC1iM29WNW0xRy0yWFJIVGZTeW1VaUgtS1RrZlRNVnd3cUU4X3U1ejQycTJCX29EQW1JNTYyRnZVdkJlQlZSYWZUS2RqaXdJWXd4Yjl1U0x2X2d3R09Tck1FVjRDMHZ1UTdqamNCLVUtUEt2cmVwV0V3ckxlcGlhaUFLR1VNcVZCRnV1RVNrbXhvRC1BbHQyR3J3RGRHcXJiYXpUd0dUbw?oc=5)
+
+---
+
+### [Tumore al polmone: più personalizzazione e multidisciplinarietà contro la malattia - la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxOMlVDb3BHZUxWTExld0RwRG1IcExDdWpGck9abDI5b1RTbVFNYThIdVhQcHBHMVdDRVpfMzNpMVRfR1d5SkUwWHNRX0ptcUFsUHFzUUxXWHNJdTQ1WlFEa0l0UnhWNmtyMFRIUXV1MUE0azlib0ZlVzhud2s2ZHN0eWlCakQ2NjBYb0ZPbmlmTXJ3YWRPNWR4U1o3M19oNm5aVzFQQlJiRGxScTl0bF9lMDZoQWtiUC1SbVhIZXRpcFFBT0JjaUE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxOMlVDb3BHZUxWTExld0RwRG1IcExDdWpGck9abDI5b1RTbVFNYThIdVhQcHBHMVdDRVpfMzNpMVRfR1d5SkUwWHNRX0ptcUFsUHFzUUxXWHNJdTQ1WlFEa0l0UnhWNmtyMFRIUXV1MUE0azlib0ZlVzhud2s2ZHN0eWlCakQ2NjBYb0ZPbmlmTXJ3YWRPNWR4U1o3M19oNm5aVzFQQlJiRGxScTl0bF9lMDZoQWtiUC1SbVhIZXRpcFFBT0JjaUE?oc=5)
+
+---
+
+### [CALABRESE DI 59 ANNI RICOVERATO PER OCCLUSIONE INTESTINALE E DIFFICOLTÀ RESPIRATORIA: SCOPRE DI AVERE UN TUMORE DI 45CM NELL’INTESTINO, RIMOSSO EGREGIAMENTE A MATERA](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSGNYYnllR2I5amFFN18yNnVURXFPUXZMYzVqUGJfU3hGUm93ZFBQX0kzMUFDeXBKUGV4NnhHaU1JdXpDNWo0RXl4X2JIdDNuSFBNS0toVDk0d2tGb1pobVJiLWtwSHZpS01rWGcxbGZnQ0lVbEJ5b0VSRzhSRFZhai1BRkRLZjJQOTZlcWs1T3dvVmFsT21xTnFpRFlvT1h6TEF4dUxITXYydnBqTVpWaTQ3ZVgxZ1ptcEZvQ1JrWm5NUG0tbURrYXBnRk9WRGpNbEhZc0wxZWxUdnZKTkZwb3Rscy1ET2hRemVHOW8wQ3ZtQXd2MExrbVVybTJELTdDSU5TLTFlLThvTGdPX1JubDBuaEg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">occlusione intestinale</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Telemia](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSGNYYnllR2I5amFFN18yNnVURXFPUXZMYzVqUGJfU3hGUm93ZFBQX0kzMUFDeXBKUGV4NnhHaU1JdXpDNWo0RXl4X2JIdDNuSFBNS0toVDk0d2tGb1pobVJiLWtwSHZpS01rWGcxbGZnQ0lVbEJ5b0VSRzhSRFZhai1BRkRLZjJQOTZlcWs1T3dvVmFsT21xTnFpRFlvT1h6TEF4dUxITXYydnBqTVpWaTQ3ZVgxZ1ptcEZvQ1JrWm5NUG0tbURrYXBnRk9WRGpNbEhZc0wxZWxUdnZKTkZwb3Rscy1ET2hRemVHOW8wQ3ZtQXd2MExrbVVybTJELTdDSU5TLTFlLThvTGdPX1JubDBuaEg?oc=5)
 
 ---
 
@@ -119,6 +279,16 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTHA1T
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
 
 Fonte: [IlSussidiario.net](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVzhKUkJyTTZXdjBoTm5lYVp4ODJCakpnbnNKcFljTGdIZE5yc3Q0bmsyNjU3c185UW5CWlgtR1NXLUpROHB3dVc4Y0MzeTZQRUZiY0szWUlXektEUmI4b1JocTRoOW54bS1pUzN0UjBpdzdqZ25nUHBHbDFnMGdpTnE2U3JmbUNXLVpndm50UGtwd3hGYVhYTS1mZl9CRDRUd0ZQSUZNeXdycXQwVzdnMjk5bU5XcXhOMUJGaXBYRnU4ZHdtYnIwTnVsMnNFdVJJbzkxMHZTeS1lM2fSAeABQVVfeXFMTXl3NXUySjhobTAwQlVOSnN0VWhydVB1QV9za2VDUGoxZW9xWUdSY0JZV2xLTHJYZnY0dzBiaUhHanU3NUV5MEx0dTk0RkY4VkMyMDFUaFJxNWZlSHl3M09Wdl84OGNUMFQ5aTFtaXNrTHNYeWhtVlJPbV9hNlJqT19jTzJKVVBUVllFOUVjbFpTNXNQQ2tmanZrVllwNDgyOGRFTjdEX1U0cXdMTmRlWkJ2VzdCRVV1WG1TRU4yYmhjRjgxRnh5YkFqWXJxYUw0X3JDcHFNVzQ1M0dTcWJsNWc?oc=5)
+
+---
+
+### [Marcello operato al cuore per un raro tumore Ora potrò riprendere le immersioni da sub - Zazoom Social News](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaWJqUVZFeDdWeFZvWGd1ZElKZDFEblNUZFhCbzFnRDhmN1BFMkRyNXdZaU5YSUlzZWJsYk1oeUU1clpRdjFqc1lDc2xoQUVqMW1SNndIdjVEMW9MTlYzcDlQNy1jaXI1RFJFXzVRQ1BPTnpuLUtQVzdLV1FpejgtOE9fbEdtYzk5eGZMUHNQRkRScGR5TEkwNW5TQXE0QnhhcmJRQlNSRi1JaTVHZ3pWaUJfYmdyRzdKamMzZ3J0b0hYbURlUnAwbw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaWJqUVZFeDdWeFZvWGd1ZElKZDFEblNUZFhCbzFnRDhmN1BFMkRyNXdZaU5YSUlzZWJsYk1oeUU1clpRdjFqc1lDc2xoQUVqMW1SNndIdjVEMW9MTlYzcDlQNy1jaXI1RFJFXzVRQ1BPTnpuLUtQVzdLV1FpejgtOE9fbEdtYzk5eGZMUHNQRkRScGR5TEkwNW5TQXE0QnhhcmJRQlNSRi1JaTVHZ3pWaUJfYmdyRzdKamMzZ3J0b0hYbURlUnAwbw?oc=5) · [Il Resto del Carlino](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVFBaZlQxVUZzczc2TGhOc1Y0V1A5bGt5dEVXNGN5RXBidlo1RjRDZnRoeDVMb2lPSmEzYmxJWjhQWE4wc21VTmNCRkYyN0cyc2RsMHJNN0tKd0V5N0ZUaE5LT3NWTTl6VGExZzA5VmFjMWZsNzU3bl9pWHo1TTR3YmM2dWJ3VjFkZXprM3NNUzR3TVk?oc=5)
 
 ---
 
@@ -369,176 +539,6 @@ Fonte: [Olbianova](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRjVfYUdz
 <span class="news-basis">Collegamento: “oncologia” → indicazione prevista «liposarcoma» (L2)</span>
 
 Fonte: [News Istruzione](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWWRHRlliWEp4eXUtbFVjOWhVcXdZSndzczhpNmotQnZ3NW9aeC1FQkVPbURKUWo1RE1HeUU5WHJCRm5CZzAyYUZrMnY3TlM2ekZzVng3NTBUaTBMbWdfdUxDQ3RGRnBTZV8zbG9qLVYxYm15MFlsbE1CazUzcjNBNWc4ZE9tWVlhRTNnbjdaOGpTYXRRanBF0gGqAUFVX3lxTE5kZ1dlSUhxZGNsVEZwQ2RKZWFOWEZ1RGpYOUg1MFFsOWNsdURPcDJINVIxcjhlVTdxS3Q4RnF6ZFlNU01lbHJadkhnTmlYcDJKakZhUDhwbEVuV09sMjhEeUc2UEhvN2wwc2MzZnlxWmUwNWZTLXl5bVU1RTRTUXI4ZW9aMVJQSjMwZ3ZxYThyM1NiTzVXQUQ0Y1R2X1J3TGhYLXh6eE1TWERR?oc=5)
-
----
-
-### [Il suo cane si ammala di tumore: rinuncia ai suoi sogni e accetta ogni lavoro pur di curarlo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZEFSVDd0NTdneENZUFRidzZsLU5jUDQyZzBvczAyUDB0YUJVU0pXOFU4YmNXNWMwOXNLRXp6MUVNLVBrXzFwQ1F4VTZZSmZUSGJ6VG9rckt6MTdNbnhzZ0tGRklTTlRUWkI0U3RhTV9ETVRkYnVZMXVvY3hGNUdkY2wzbUVMTE5mX2JVcm9BY2g2bWFWYVZCLTE2UTB6dkFWRWgxNFVmcXJmZlMxbVlBS0t0YlZ1STlrLUEzRDZXa0NMa2FDRG9rdWdJOVloT2NZTmRyaUVnX1pXQdIB2gFBVV95cUxNZEFSVDd0NTdneENZUFRidzZsLU5jUDQyZzBvczAyUDB0YUJVU0pXOFU4YmNXNWMwOXNLRXp6MUVNLVBrXzFwQ1F4VTZZSmZUSGJ6VG9rckt6MTdNbnhzZ0tGRklTTlRUWkI0U3RhTV9ETVRkYnVZMXVvY3hGNUdkY2wzbUVMTE5mX2JVcm9BY2g2bWFWYVZCLTE2UTB6dkFWRWgxNFVmcXJmZlMxbVlBS0t0YlZ1STlrLUEzRDZXa0NMa2FDRG9rdWdJOVloT2NZTmRyaUVnX1pXQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Amoreaquattrozampe.it](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZEFSVDd0NTdneENZUFRidzZsLU5jUDQyZzBvczAyUDB0YUJVU0pXOFU4YmNXNWMwOXNLRXp6MUVNLVBrXzFwQ1F4VTZZSmZUSGJ6VG9rckt6MTdNbnhzZ0tGRklTTlRUWkI0U3RhTV9ETVRkYnVZMXVvY3hGNUdkY2wzbUVMTE5mX2JVcm9BY2g2bWFWYVZCLTE2UTB6dkFWRWgxNFVmcXJmZlMxbVlBS0t0YlZ1STlrLUEzRDZXa0NMa2FDRG9rdWdJOVloT2NZTmRyaUVnX1pXQdIB2gFBVV95cUxNZEFSVDd0NTdneENZUFRidzZsLU5jUDQyZzBvczAyUDB0YUJVU0pXOFU4YmNXNWMwOXNLRXp6MUVNLVBrXzFwQ1F4VTZZSmZUSGJ6VG9rckt6MTdNbnhzZ0tGRklTTlRUWkI0U3RhTV9ETVRkYnVZMXVvY3hGNUdkY2wzbUVMTE5mX2JVcm9BY2g2bWFWYVZCLTE2UTB6dkFWRWgxNFVmcXJmZlMxbVlBS0t0YlZ1STlrLUEzRDZXa0NMa2FDRG9rdWdJOVloT2NZTmRyaUVnX1pXQQ?oc=5)
-
----
-
-### [Tumore ovarico, a Candiolo la tecnica che riduce del 30% il rischio di mortalità - Torino Cronaca](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbERsd09BLXpNZEdQVC1Za1M2Rk9EQmJ4VlhPUUQ3NlNVZGozUGJrc0VyNFgzM2tTX0VtZ2ozeDM3TFJqTHk5OGI5NXBZc0N5RE1lZkdYVVFwTExVa1AwNVVIVTFHWHRwQXk5UTF1MWZKN3c0STBNTm9KTmpsd18yN0xqR3JSY2h2aWJFNHg1bEFoc0hPa0tQcUZtNDk1S2djaUplWUR1VjFQbTliWk5FQXdCdVhtSDB4YXNucFhOM2hEU0FyQlIxdS02WQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Torino Cronaca](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbERsd09BLXpNZEdQVC1Za1M2Rk9EQmJ4VlhPUUQ3NlNVZGozUGJrc0VyNFgzM2tTX0VtZ2ozeDM3TFJqTHk5OGI5NXBZc0N5RE1lZkdYVVFwTExVa1AwNVVIVTFHWHRwQXk5UTF1MWZKN3c0STBNTm9KTmpsd18yN0xqR3JSY2h2aWJFNHg1bEFoc0hPa0tQcUZtNDk1S2djaUplWUR1VjFQbTliWk5FQXdCdVhtSDB4YXNucFhOM2hEU0FyQlIxdS02WQ?oc=5)
-
----
-
-### [Alpha Tau Medical alla conferenza Sidoti: più fronti aperti nella lotta al cancro - Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWGFRZE5xSW0tN2lWNnJYN0ctWDFLU1VfQkViRURPYnNGZVpRU0gtZW9GbnNTR0N4Qm00Q0I3akxnMk5mb1JETzZHbmN1WHVzb0p2OUJNb0VyeWEwbnFTUmpYS04zZ2g1SXBJd0g3TTBLRWJLX09LWWc4d2JCY3VjNm5QZjFmTTltUGkyNkNVT3Z1eEh6TGlWV3d5Z3RuLUphdlZZMDNhRnpRaXREUVpoWUI5eDN1anpfZjBLZmV0bHdlNUlweURSTjI1UG5nX3dT?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWGFRZE5xSW0tN2lWNnJYN0ctWDFLU1VfQkViRURPYnNGZVpRU0gtZW9GbnNTR0N4Qm00Q0I3akxnMk5mb1JETzZHbmN1WHVzb0p2OUJNb0VyeWEwbnFTUmpYS04zZ2g1SXBJd0g3TTBLRWJLX09LWWc4d2JCY3VjNm5QZjFmTTltUGkyNkNVT3Z1eEh6TGlWV3d5Z3RuLUphdlZZMDNhRnpRaXREUVpoWUI5eDN1anpfZjBLZmV0bHdlNUlweURSTjI1UG5nX3dT?oc=5)
-
----
-
-### [Tumore al seno, scoperta la “doppia vita” del gene NF1 - la Repubblica](https://news.google.com/rss/articles/CBMixwFBVV95cUxPUDhzaVp3V3RCZmREOTVDRklzY3pudUJBc2pPcHhBNUFwUXVLdkhhYks1OXN6dklnRm1MT1l5Qno5dEJqTzhrOVNMWjhWNWVuSzZ6cS1SdHJ0UVA3cFR0M0MtSjFpLU9zeEtkZTdZa1lwTFdsdHZiYU1tNHZoN1BiWF84azZIdENWVXE0U0ppaXF0S0ZKNVpuMDNqelNua0JGZW5zQ2NVNjMtekJveUc0dU42LS1jWlozelJIS25KV0dELUVzM3FR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMixwFBVV95cUxPUDhzaVp3V3RCZmREOTVDRklzY3pudUJBc2pPcHhBNUFwUXVLdkhhYks1OXN6dklnRm1MT1l5Qno5dEJqTzhrOVNMWjhWNWVuSzZ6cS1SdHJ0UVA3cFR0M0MtSjFpLU9zeEtkZTdZa1lwTFdsdHZiYU1tNHZoN1BiWF84azZIdENWVXE0U0ppaXF0S0ZKNVpuMDNqelNua0JGZW5zQ2NVNjMtekJveUc0dU42LS1jWlozelJIS25KV0dELUVzM3FR?oc=5)
-
----
-
-### [Premio Ars Medica all'oncologa leccese Silvana Leo. Tutto pronto per il 15° convegno di Oncologia geriatrica salentina](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnhBcE1JeU5TLUo1MzBQX2htY2VXcnBlUXphczNrQWRrNEtGZGVKMEllaUlpdW1LbThZeHF3dEEyUnZMVnRZZzZNZFhWZ3RhTHJVX0hUR1VPSi1PSnJFcXVyeWUzNkRNaDVzOXUwQW53aVl2d2dPbWh1Y0pDYTVQcTdBaHJJQ1FkMTEtS1ZFdnJkNkIwM0xfNUFDaHpkZlU?oc=5)
-
-2026-12-10 <span class="news-indication-tag">oncologia</span>
-
-<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Leccenews24](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnhBcE1JeU5TLUo1MzBQX2htY2VXcnBlUXphczNrQWRrNEtGZGVKMEllaUlpdW1LbThZeHF3dEEyUnZMVnRZZzZNZFhWZ3RhTHJVX0hUR1VPSi1PSnJFcXVyeWUzNkRNaDVzOXUwQW53aVl2d2dPbWh1Y0pDYTVQcTdBaHJJQ1FkMTEtS1ZFdnJkNkIwM0xfNUFDaHpkZlU?oc=5)
-
----
-
-### [Cancro al polmone Egfr mutato, oncologo Gridelli: "Da studio Flaura due nuovi standard di cura" - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeTFFU0tLNTdzSHpHdzNJVEtpLWtZUllPdDFqQ1dkSWcxc2k5cmJ6UXVJcm1TR2NGTTV6Vm5ON2JNbThhT1pua2x1T0M1ODRlcS1NallHODlMUW9YZ2swc1NzM3FmLXI3REVtdFliQ21LWkRxOWNzVXNrbWdpSGlVcHdCQ3RNTkY2UlRFWmYxUEFROFNZRTdPSW5uRjBkM3lYUENRajhpc2JlOGdUa1NVN2VRNEhSWEx2TmJsOUhtUS12U2RTQm5KQ1FMSzNrNzFmOGdFOVRRS00tdUFQWFIzNGVzQ1NMT3pUT0VWaXJtMNIB7wFBVV95cUxPeTFFU0tLNTdzSHpHdzNJVEtpLWtZUllPdDFqQ1dkSWcxc2k5cmJ6UXVJcm1TR2NGTTV6Vm5ON2JNbThhT1pua2x1T0M1ODRlcS1NallHODlMUW9YZ2swc1NzM3FmLXI3REVtdFliQ21LWkRxOWNzVXNrbWdpSGlVcHdCQ3RNTkY2UlRFWmYxUEFROFNZRTdPSW5uRjBkM3lYUENRajhpc2JlOGdUa1NVN2VRNEhSWEx2TmJsOUhtUS12U2RTQm5KQ1FMSzNrNzFmOGdFOVRRS00tdUFQWFIzNGVzQ1NMT3pUT0VWaXJtMA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeTFFU0tLNTdzSHpHdzNJVEtpLWtZUllPdDFqQ1dkSWcxc2k5cmJ6UXVJcm1TR2NGTTV6Vm5ON2JNbThhT1pua2x1T0M1ODRlcS1NallHODlMUW9YZ2swc1NzM3FmLXI3REVtdFliQ21LWkRxOWNzVXNrbWdpSGlVcHdCQ3RNTkY2UlRFWmYxUEFROFNZRTdPSW5uRjBkM3lYUENRajhpc2JlOGdUa1NVN2VRNEhSWEx2TmJsOUhtUS12U2RTQm5KQ1FMSzNrNzFmOGdFOVRRS00tdUFQWFIzNGVzQ1NMT3pUT0VWaXJtMNIB7wFBVV95cUxPeTFFU0tLNTdzSHpHdzNJVEtpLWtZUllPdDFqQ1dkSWcxc2k5cmJ6UXVJcm1TR2NGTTV6Vm5ON2JNbThhT1pua2x1T0M1ODRlcS1NallHODlMUW9YZ2swc1NzM3FmLXI3REVtdFliQ21LWkRxOWNzVXNrbWdpSGlVcHdCQ3RNTkY2UlRFWmYxUEFROFNZRTdPSW5uRjBkM3lYUENRajhpc2JlOGdUa1NVN2VRNEhSWEx2TmJsOUhtUS12U2RTQm5KQ1FMSzNrNzFmOGdFOVRRS00tdUFQWFIzNGVzQ1NMT3pUT0VWaXJtMA?oc=5)
-
----
-
-### [Tumore al seno, i test genomici riducono la chemio e le cure inutili](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOVZDZGRqVFJvTUVqVkdybVJCTkNoeVZuc1AtTHV3NGdhdE5YN0x0Z0JTOWhfVnl1a1NKV3JpR25IWG9BWHlRS25abjlFMU5kQkJicGhodTFXWUZraThYQzNsUVpGY0NYLWJqUW9VcFlCOURhdE9GNWxvWGY5SHk5OUdfNTJEQ3p3ZkRwTGtVZnlXQmtmX2hIaTYyQ0dXdDBuQm43ekZvNkJhUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [insalutenews.it](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOVZDZGRqVFJvTUVqVkdybVJCTkNoeVZuc1AtTHV3NGdhdE5YN0x0Z0JTOWhfVnl1a1NKV3JpR25IWG9BWHlRS25abjlFMU5kQkJicGhodTFXWUZraThYQzNsUVpGY0NYLWJqUW9VcFlCOURhdE9GNWxvWGY5SHk5OUdfNTJEQ3p3ZkRwTGtVZnlXQmtmX2hIaTYyQ0dXdDBuQm43ekZvNkJhUQ?oc=5)
-
----
-
-### [Carcinoma squamocellulare cutaneo, nuovi dati a lungo termine per cemiplimab adiuvante](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSFR2VHpnMlVLaVlROTVtQzJVa1FCd0EwZF85ZWtfaC11Qy16S3VRYkE1N0g3eF9TZ0UwR0NxNExGTzJmeEg2cVg5akptM3pzOGlaNGdJT1Z6RS1QZmR0cDJGd1BFZENEb2VwdGVwNlVOOEZmZHBvOHlxbUF5Tjk3T0cwY2dySENyX05aX0dha3VKVVQwWlMyUEstckRpY29KYXUxbWJPWEp5Q2VnTHVmMDZmWUZPWGdneUJGRTdvX09Pdw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">carcinoma squamocellulare</span>
-
-<span class="news-basis">Collegamento: “carcinoma” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Doctor33](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSFR2VHpnMlVLaVlROTVtQzJVa1FCd0EwZF85ZWtfaC11Qy16S3VRYkE1N0g3eF9TZ0UwR0NxNExGTzJmeEg2cVg5akptM3pzOGlaNGdJT1Z6RS1QZmR0cDJGd1BFZENEb2VwdGVwNlVOOEZmZHBvOHlxbUF5Tjk3T0cwY2dySENyX05aX0dha3VKVVQwWlMyUEstckRpY29KYXUxbWJPWEp5Q2VnTHVmMDZmWUZPWGdneUJGRTdvX09Pdw?oc=5)
-
----
-
-### [Tumore del cranio, al Neuromed una nuova applicazione dell’elettrochemioterapia](https://news.google.com/rss/articles/CBMivgFBVV95cUxORGoyTEY4SEM2OFJaSjdob2plRFZrQmhUU3Z0QU14T2dDeUhaVE80V3UtZVJPTHgyenM3aFdRWWRUX0psTU9Yc0pRb0lQOWRhcmFBOWIwZDNJTUZScWQxeEdyYjJJc2RGdF9hWTFHZTk3ODJkX2MxRG1qM0RkNVNsMVY3WHQ1MmtjWlF3YmNUZENNbzFEWnJVNTBLdmR4LWRGRjA4U2tibXB2aU9VQ1JhajM4U1JQTEtodGYtZExR0gHGAUFVX3lxTE41T2JJTmxTLTZUWk1ock1fanpCV2VTT0ZQcEZma2V4OVdyNjA0MjhvYVA2b19ZN0xOZmFmdEJ6alZoejFsSmM1Y0xzbU1CVmtqSjZtMmFPMGZVOUxLS3lpY0w4S0wwWDVaOUFoeWhGOVdUdTU5YkxmMUJQWTNiZzEwVDlIdDBFWHpJOG80ZG5sWEhBVjBIaDI4cUdoMGNoN2lUN084OUFELVBVZVI5dGdkYjlHbkd6WGZLYUxUSU1pbm41emc3Zw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [MeteoWeb](https://news.google.com/rss/articles/CBMivgFBVV95cUxORGoyTEY4SEM2OFJaSjdob2plRFZrQmhUU3Z0QU14T2dDeUhaVE80V3UtZVJPTHgyenM3aFdRWWRUX0psTU9Yc0pRb0lQOWRhcmFBOWIwZDNJTUZScWQxeEdyYjJJc2RGdF9hWTFHZTk3ODJkX2MxRG1qM0RkNVNsMVY3WHQ1MmtjWlF3YmNUZENNbzFEWnJVNTBLdmR4LWRGRjA4U2tibXB2aU9VQ1JhajM4U1JQTEtodGYtZExR0gHGAUFVX3lxTE41T2JJTmxTLTZUWk1ock1fanpCV2VTT0ZQcEZma2V4OVdyNjA0MjhvYVA2b19ZN0xOZmFmdEJ6alZoejFsSmM1Y0xzbU1CVmtqSjZtMmFPMGZVOUxLS3lpY0w4S0wwWDVaOUFoeWhGOVdUdTU5YkxmMUJQWTNiZzEwVDlIdDBFWHpJOG80ZG5sWEhBVjBIaDI4cUdoMGNoN2lUN084OUFELVBVZVI5dGdkYjlHbkd6WGZLYUxUSU1pbm41emc3Zw?oc=5)
-
----
-
-### [Biagio De Angelis (Bambino Gesù): "Il primo bimbo curato dal cancro con le CAR-T: la paura di fallire, la gioia di vederlo guarire" - HuffPost Italia](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRk9Zb09lWlotTmZEQ0Q5YkN1QloxcmhjeGFhYVdUMDljSVAzcksyRmlhSlVMSzZXT0ZaaGdCam9WLTJWNncxMWkyYXRkX1NRUEp3dDg3dG5pVlFaRnJiSzF5Q21Jd2lxLTZXUktaOUZ4a2l3M0ljSy1fWDRleGM4eG9USkszdlk3RG5QaXhxeEhwOGsydjhpY1c4NXh0YkU2QjRnSnFTaWlxZy03VVZkQThHb0czbThKTkUxUXJZcXNSUVRreWE5bUZXSTlkd2tJanNTMjdFQVBYMDZ2OUZHaGlHa1ZvZDBSSzB3a2JaeTFDZUVqQUE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [HuffPost Italia](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRk9Zb09lWlotTmZEQ0Q5YkN1QloxcmhjeGFhYVdUMDljSVAzcksyRmlhSlVMSzZXT0ZaaGdCam9WLTJWNncxMWkyYXRkX1NRUEp3dDg3dG5pVlFaRnJiSzF5Q21Jd2lxLTZXUktaOUZ4a2l3M0ljSy1fWDRleGM4eG9USkszdlk3RG5QaXhxeEhwOGsydjhpY1c4NXh0YkU2QjRnSnFTaWlxZy03VVZkQThHb0czbThKTkUxUXJZcXNSUVRreWE5bUZXSTlkd2tJanNTMjdFQVBYMDZ2OUZHaGlHa1ZvZDBSSzB3a2JaeTFDZUVqQUE?oc=5)
-
----
-
-### [Tumore ovarico, la nuova tecnica che aumenta la sopravvivenza: il congresso a Candiolo - La Stampa](https://news.google.com/rss/articles/CBMixwFBVV95cUxOd2FtYVJBZTAwZFkzZkdCVy1HTWplcnY2Q2hKdEh1SGZTV1VoYWhnYUo5VWJvcGk3VUtZeHdYRkNvR21wa0NHWGk2UDkyd0xZVE1ZbVFnajg1WTh1bjdhcWdlRXo0bUE1ampQemd5X1h1dnUxR3NXdUdKbkpmTmRONE5wNjVzMVpWOExUX3lGS0dnaFFzZmZSWl9YNWJscHZGaGd2dXBURFk1X0ZiSjBJemVJSXBsUDhXXzVHUnUyVWY0THlQS3dF?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [La Stampa](https://news.google.com/rss/articles/CBMixwFBVV95cUxOd2FtYVJBZTAwZFkzZkdCVy1HTWplcnY2Q2hKdEh1SGZTV1VoYWhnYUo5VWJvcGk3VUtZeHdYRkNvR21wa0NHWGk2UDkyd0xZVE1ZbVFnajg1WTh1bjdhcWdlRXo0bUE1ampQemd5X1h1dnUxR3NXdUdKbkpmTmRONE5wNjVzMVpWOExUX3lGS0dnaFFzZmZSWl9YNWJscHZGaGd2dXBURFk1X0ZiSjBJemVJSXBsUDhXXzVHUnUyVWY0THlQS3dF?oc=5)
-
----
-
-### [Tumore del collo dell’utero, arriva un nuovo farmaco. Ma la vera sfida resta evitare la malattia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVG1NdXZBdjJJLW01eEdWbEJXSUUwQWRTY2ZrQ01UcGZZeW45NFlJUDRGM01KMWVMb2J1UEtyNjlmTmlWVWtPYjBYbUNZOW5iMjBpTGpvc1BQM2t2SzdZdUR6YXBhUjd3a3NsTnA5UWJNVTgxQ2RZVndUcFRvaV9hcGxoYUZMd0NFc1lwTFF1emJPY25WZEVDWVRJbUtZWldiQUo2anEyVDAzVGVieHMwSE9rRHktcmhzUnlLVTdNTFg5YXRPOURpQ3VXM1lJQWd4RkpWeW15SHc1emZQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVG1NdXZBdjJJLW01eEdWbEJXSUUwQWRTY2ZrQ01UcGZZeW45NFlJUDRGM01KMWVMb2J1UEtyNjlmTmlWVWtPYjBYbUNZOW5iMjBpTGpvc1BQM2t2SzdZdUR6YXBhUjd3a3NsTnA5UWJNVTgxQ2RZVndUcFRvaV9hcGxoYUZMd0NFc1lwTFF1emJPY25WZEVDWVRJbUtZWldiQUo2anEyVDAzVGVieHMwSE9rRHktcmhzUnlLVTdNTFg5YXRPOURpQ3VXM1lJQWd4RkpWeW15SHc1emZQ?oc=5)
-
----
-
-### [Tumore della vulva: l’emocromo non dice ancora se si è diffuso - The Wom Healthy](https://news.google.com/rss/articles/CBMiogFBVV95cUxNN25nV1hzRlhDVVhOSXdiYU1ZdlY2SHQxY2FTMGRfbFVSTXJEQW5PWjlOeHZlVmN0VTVlQlhqaExBNklraGJoeWE3bWJVZDYyektMWnF3bzNZdy14dDQ2YWxPR282VXdmV0NOOU1yRHFDUV9VejVGQTFsQl9oWmZBU0RHSkNMOGR0YUpYWnFBNllodlpoZXU1NUNKTHYzbDBrR2c?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">tumore della vulva</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [The Wom Healthy](https://news.google.com/rss/articles/CBMiogFBVV95cUxNN25nV1hzRlhDVVhOSXdiYU1ZdlY2SHQxY2FTMGRfbFVSTXJEQW5PWjlOeHZlVmN0VTVlQlhqaExBNklraGJoeWE3bWJVZDYyektMWnF3bzNZdy14dDQ2YWxPR282VXdmV0NOOU1yRHFDUV9VejVGQTFsQl9oWmZBU0RHSkNMOGR0YUpYWnFBNllodlpoZXU1NUNKTHYzbDBrR2c?oc=5)
-
----
-
-### [L’antica arte cinese del Taiji per combattere il cancro - Il Resto del Carlino](https://news.google.com/rss/articles/CBMimAFBVV95cUxORnc3OFp6RUwwWjdBc1JZWExFNDZlejZRWjVUS2xUZGNLbHZuOVNTZE5PZVB0dExXejNvdXRxX1psLXVZUm5kdjdPWG9DeEMwMWxfZ1RBcTF5Z2lyMExPcVpEOHU4OFFCd2JvSmF4SkdmeGgtZ0QxQlcwWm9KQlJwU3RCRWlxcUlxdk5Xbl9XcG1TZ2pMX0tDNw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Il Resto del Carlino](https://news.google.com/rss/articles/CBMimAFBVV95cUxORnc3OFp6RUwwWjdBc1JZWExFNDZlejZRWjVUS2xUZGNLbHZuOVNTZE5PZVB0dExXejNvdXRxX1psLXVZUm5kdjdPWG9DeEMwMWxfZ1RBcTF5Z2lyMExPcVpEOHU4OFFCd2JvSmF4SkdmeGgtZ0QxQlcwWm9KQlJwU3RCRWlxcUlxdk5Xbl9XcG1TZ2pMX0tDNw?oc=5)
-
----
-
-### [La Fondazione per la lotta contro il cancro della pelle risponde all'aggiornamento dello standard di prestazione dei prodotti per lampade solari della FDA. - The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVDFzdlpTZ0NYRk1WWEtlZWJsM2x3ZTZYUmVYRGVjck5YOFN0QlFXOEhxOWh6VmNodmJzYjBQcWg0eHNpOWhndWJtNWxETV9Vb3VtTjR2bVpadkVjUnF3dlU4MngxbWtXODJBc2tWT1JUV0VuV1RpU0Z5Q3lqX2ZiYWxBdks0NTZUYzFGRUh0TXNwQm5OWXlqTDlNLTZoenJPRHo1eEZjc2kxVTBqRXl4Vk45cThINmNyZC1lRTZsZ3pDaU0?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Collegamento: “cancer” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVDFzdlpTZ0NYRk1WWEtlZWJsM2x3ZTZYUmVYRGVjck5YOFN0QlFXOEhxOWh6VmNodmJzYjBQcWg0eHNpOWhndWJtNWxETV9Vb3VtTjR2bVpadkVjUnF3dlU4MngxbWtXODJBc2tWT1JUV0VuV1RpU0Z5Q3lqX2ZiYWxBdks0NTZUYzFGRUh0TXNwQm5OWXlqTDlNLTZoenJPRHo1eEZjc2kxVTBqRXl4Vk45cThINmNyZC1lRTZsZ3pDaU0?oc=5)
-
----
-
-### [Oroscopo Cancro Paolo Fox di oggi: le previsioni del 10 dicembre - Corriere della Sera](https://news.google.com/rss/articles/CBMieEFVX3lxTE90OHZOU082R0JqdDdqY2ctck1OM3d6MjlDUTdkUWphWlVTeG5MaVlLU0NveTNOSFhmWHZoQVEtY3ZBY1psal9TV3ZLUWFnaDNfMlRmZkFTQkU0cExzR2hEUHhySzBndlBEX0ZGdFA1ckNfQ2diQWFXNQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMieEFVX3lxTE90OHZOU082R0JqdDdqY2ctck1OM3d6MjlDUTdkUWphWlVTeG5MaVlLU0NveTNOSFhmWHZoQVEtY3ZBY1psal9TV3ZLUWFnaDNfMlRmZkFTQkU0cExzR2hEUHhySzBndlBEX0ZGdFA1ckNfQ2diQWFXNQ?oc=5)
-
----
-
-### [Oroscopo cancro domani: previsioni del giorno 11/12/2026 - Style Magazine](https://news.google.com/rss/articles/CBMibEFVX3lxTE8wT0ZVczRuRHplenIyeTZmcmNGUmMzY1VCWktBSEN0SHYyWG5SRXBGd0Z1cVB4MWhINXZ0emRtY2NfWE5mLVZhOFZ2YVJnWkNPRzZ1bE1VckpGUG1rRmxDVTN3OGhoWHh2a0lpbA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Style Magazine](https://news.google.com/rss/articles/CBMibEFVX3lxTE8wT0ZVczRuRHplenIyeTZmcmNGUmMzY1VCWktBSEN0SHYyWG5SRXBGd0Z1cVB4MWhINXZ0emRtY2NfWE5mLVZhOFZ2YVJnWkNPRzZ1bE1VckpGUG1rRmxDVTN3OGhoWHh2a0lpbA?oc=5)
 
 ---
 

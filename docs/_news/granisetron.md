@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Granisetron?">
-<strong>Granisetron</strong> conta attualmente <strong>30 notizie</strong> e 10 indicazioni previste.
+<strong>Granisetron</strong> conta attualmente <strong>31 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Questa pagina combina le indicazioni previste dall’IA per Granisetron con le u
 <li>Disturbo bipolare affettivo maniacale (manic bipolar affective disorder)</li>
 <li>Sindrome di Tourette (Tourette syndrome)</li>
 <li>Congiuntivite contagiosa acuta (acute contagious conjunctivitis)</li>
-<li>angioedema</li>
+<li class="indication-matched">angioedema<span class="indication-tag">📰 angioedema</span></li>
 <li>allergic urticaria</li>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 <li>Tricotillomania (trichotillomania)</li>
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Granisetron con le u
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (30)
+## Notizie correlate (31)
+
+### [Angioedema ereditario, il farmaco che riduce dell’81% gli attacchi arriva in Italia - la Repubblica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTzg3OHdGbXBMZmlEOXVSektpWXJFVU9PcTVFOXRSY2R3bFQyRGFNX3NISllDZjVOSW01Y0VOcHlsd1hZczRPT0VSSFMxS1FCWVVNX1ZEUmhnd0F3NFZhakRqdnZVMkVDc01QWHZuMU5QbHlyWnNfM0N5TTNVR0pVSmhocWo2TlNXeGgwNU9mUThoODJyNDVRRk5VVHpyZlhXaDJGaEFjUlVFYlRvc2VZTGlxNHdtOUxfaVV2SzZrUDZhOHY4MG9RaEkwRGZiS254MEh6ZEtJdjdKVFo3UU5jTkEtWWJoUHJVa2tiTlpwRTg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">angioedema</span>
+
+<span class="news-basis">Collegamento: “angioedema” → indicazione prevista «angioedema» (L5)</span>
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTzg3OHdGbXBMZmlEOXVSektpWXJFVU9PcTVFOXRSY2R3bFQyRGFNX3NISllDZjVOSW01Y0VOcHlsd1hZczRPT0VSSFMxS1FCWVVNX1ZEUmhnd0F3NFZhakRqdnZVMkVDc01QWHZuMU5QbHlyWnNfM0N5TTNVR0pVSmhocWo2TlNXeGgwNU9mUThoODJyNDVRRk5VVHpyZlhXaDJGaEFjUlVFYlRvc2VZTGlxNHdtOUxfaVV2SzZrUDZhOHY4MG9RaEkwRGZiS254MEh6ZEtJdjdKVFo3UU5jTkEtWWJoUHJVa2tiTlpwRTg?oc=5)
+
+---
 
 ### [Matteo Bassetti - BRONCHITE NON SIGNIFICA ANTIBIOTICO! (15.12.26)](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTkJ4bHJnNEZzRjJDNF9sR2ZkVl9UWU1TY1I5cDQ2MnNLWm83R3hDYUxmRzJCX0ROdWFZU05mU3JJY2RkZVdUVDVuVlFOeXVPbjMtdzdoTzVtMzBiZl9ZejJfZFpMWjJ3SjFNSmFGelNTZkV1VnFiVWY0bFF1MXpoRF91NXpDbW00Z1RqMndaalJ5Z0VuQUxkbGI3dU0?oc=5)
 

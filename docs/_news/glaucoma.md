@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su glaucoma"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su glaucoma. 2 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su glaucoma. 4 notizie, 2 farmaci correlati."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su glaucoma
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano glaucoma?">
-<strong>glaucoma</strong> conta attualmente <strong>2 notizie</strong> e 2 farmaci correlati.
+<strong>glaucoma</strong> conta attualmente <strong>4 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,29 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «glaucoma» 
 </ul>
 </div>
 
-## Notizie correlate (2)
+## Notizie correlate (4)
 
 ### [Giornata nazionale del cieco, puoi avere 10 decimi e stare perdendo la vista. Come il glaucoma inganna il cervello](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWXpSckpuanhDNGdaMzBxOHRvR2xlWU1UMEh0TndWdU1pWmlNbExjZnhYeDF6cXJEZnc1SFVsUV81VVVzc1dmUFJfUENsYnB5dE1tdncxMlk3YjBvWVF0OElVTU9ydDBWbzAyNjRQZFFsZmlIeTg1cThrMVdMaXE4bExpSDZIN2lCWFFJZ3BKcDF1NnlsOF9uWWk5cUN5WFpyQ1g3UTIwbkFHQndFZ0k1WTJaNkdTOWtGdGt0ajVkN21seEJxemF5SGRMWllPb3dJc1o0VHVrSFRNZzZmT0FLWkEzdnFpbGg3ODJCOGo2ZlptcWJGNEE?oc=5)
 
 2026-12-13
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWXpSckpuanhDNGdaMzBxOHRvR2xlWU1UMEh0TndWdU1pWmlNbExjZnhYeDF6cXJEZnc1SFVsUV81VVVzc1dmUFJfUENsYnB5dE1tdncxMlk3YjBvWVF0OElVTU9ydDBWbzAyNjRQZFFsZmlIeTg1cThrMVdMaXE4bExpSDZIN2lCWFFJZ3BKcDF1NnlsOF9uWWk5cUN5WFpyQ1g3UTIwbkFHQndFZ0k1WTJaNkdTOWtGdGt0ajVkN21seEJxemF5SGRMWllPb3dJc1o0VHVrSFRNZzZmT0FLWkEzdnFpbGg3ODJCOGo2ZlptcWJGNEE?oc=5)
+
+---
+
+### [Il professor Luigi Marino spiega come funziona SightScore il test genetico che valuta la predisposizione al glaucoma e quali prospettive apre per la diagnosi precoce - Zazoom Social News](https://news.google.com/rss/articles/CBMisgJBVV95cUxQb2czN1lnNTRESU03Wktra1h1anhJNFFVcTY0RE1ZLVFYTUtmclhpVFpsMmZ1V2tkaTRlY2VCM1VrQ2ExeVZTaUZHTU5nRlBhQWc1UXcwdGROSHV1Y2ZVRDExSzJ6b1ViRW1vQjN2LWFMRmpnLU1UbU81VG1WeEdBUHRLeHY4LU1EWXMwUTdtc1ZNalVZUklFREp6R2JaYXlrX1FwYVhUQjFJZTB5MmdpcW84ME1ucE5YVnptWUhsZkVJdzFKNmhPRjFlZ3lkdEFGdlFPSWRPbEloODROLUVnTjVYbHo1R0ZlX1hJcTZDZFRZeXZ4cjFDVkRLaU4tSUdleE5RVXF3OGxlTHJESjA4TGtLRkg4TktrNFpIYmU5bU10eFkzUFJFbHFsYWU1anBTMVE?oc=5)
+
+2026-12-11
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMisgJBVV95cUxQb2czN1lnNTRESU03Wktra1h1anhJNFFVcTY0RE1ZLVFYTUtmclhpVFpsMmZ1V2tkaTRlY2VCM1VrQ2ExeVZTaUZHTU5nRlBhQWc1UXcwdGROSHV1Y2ZVRDExSzJ6b1ViRW1vQjN2LWFMRmpnLU1UbU81VG1WeEdBUHRLeHY4LU1EWXMwUTdtc1ZNalVZUklFREp6R2JaYXlrX1FwYVhUQjFJZTB5MmdpcW84ME1ucE5YVnptWUhsZkVJdzFKNmhPRjFlZ3lkdEFGdlFPSWRPbEloODROLUVnTjVYbHo1R0ZlX1hJcTZDZFRZeXZ4cjFDVkRLaU4tSUdleE5RVXF3OGxlTHJESjA4TGtLRkg4TktrNFpIYmU5bU10eFkzUFJFbHFsYWU1anBTMVE?oc=5)
+
+---
+
+### [Glaucoma e familiarità: che cosa può rivelare un semplice test della saliva? - iO Donna](https://news.google.com/rss/articles/CBMipAFBVV95cUxQX2o0LWxMNXFkU0hQWGZKUUJSUDBkSDdfaEZkQU9SVzJBcnFwVTc2SjU2QjVFOGRRX0xNb0QzQl90RzBpeHJhZnJ6dnRaVGJRV2xKV0tDakYwT2JTX2lLcldqLVVMXzQwUWhpOFJyenByVTBDaGpUOTFxTElvM3Q2aXZLZlNjYUtYcktKdlpJSkE2NXhpM2Qxa3ZOQnZlY2VBT215aA?oc=5)
+
+2026-12-11
+
+Fonte: [iO Donna](https://news.google.com/rss/articles/CBMipAFBVV95cUxQX2o0LWxMNXFkU0hQWGZKUUJSUDBkSDdfaEZkQU9SVzJBcnFwVTc2SjU2QjVFOGRRX0xNb0QzQl90RzBpeHJhZnJ6dnRaVGJRV2xKV0tDakYwT2JTX2lLcldqLVVMXzQwUWhpOFJyenByVTBDaGpUOTFxTElvM3Q2aXZLZlNjYUtYcktKdlpJSkE2NXhpM2Qxa3ZOQnZlY2VBT215aA?oc=5)
 
 ---
 

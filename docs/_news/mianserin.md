@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Mianserin. 4 indicazioni previste."
 permalink: /news/mianserin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Mianserin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Mianserin?">
-<strong>Mianserin</strong> conta attualmente <strong>1 notizie</strong> e 4 indicazioni previste.
+<strong>Mianserin</strong> conta attualmente <strong>3 notizie</strong> e 4 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ Questa pagina combina le indicazioni previste dall’IA per Mianserin con le ult
 <p><a href="{{ '/drugs/mianserin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (3)
+
+### [Identità forti non hanno paura di confronto. Nevrosi e certezze da Atreju](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJNVUFhdGxvR2xFbVlMNWJuV1Qta1R5cnRQRERfcGltYjJBejJHYVJWRFV6MFlIaDZWaFlYeW95OTlQSEN4WVlXaHZOenpZLVNlN0dDLVhDa1pYSTAzRkwzWGw4OHdUazBIN1dYanM3M2JwQVRyZ3pRVjZtZFZGdFVuUm9uMWhYWDhOWU1mRU1KbWlreXJOdEhIZ2F2OTBMWUtlZXBobGhuSDFfY2tCSXpibC0wejhIWTMxQ3VuYXM?oc=5)
+
+2026-12-13 <span class="news-indication-tag">nevrosi</span>
+
+<span class="news-basis">Collegamento: “nevrosi” → indicazione prevista «neurotic disorder» (L5)</span>
+
+Fonte: [AlessioPorcu.it](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJNVUFhdGxvR2xFbVlMNWJuV1Qta1R5cnRQRERfcGltYjJBejJHYVJWRFV6MFlIaDZWaFlYeW95OTlQSEN4WVlXaHZOenpZLVNlN0dDLVhDa1pYSTAzRkwzWGw4OHdUazBIN1dYanM3M2JwQVRyZ3pRVjZtZFZGdFVuUm9uMWhYWDhOWU1mRU1KbWlreXJOdEhIZ2F2OTBMWUtlZXBobGhuSDFfY2tCSXpibC0wejhIWTMxQ3VuYXM?oc=5)
+
+---
+
+### [Insicurezze, nevrosi e un acido Natale si ride con Follesa e Porcelli Safonov - La Stampa](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGZfQmJwVVhWMk5YU0RKX0JxMDVPaEswUGdDODByeUFXUWRtRTR1a3B2MTBzMkVLS09mX2RjdGd2V0JUbDVKdE43d1c0b1Y0NFRFNjZWM0ZOaFVYNHI1SDJpYnotLUZVTUN4clBFcTFuX2FHV2JGNkdPQzRpQVU5NXpUM0lkeWRxcWYwbUx1ajhaekdSWEVCbUs1TjRHdklSSnNUWUVGWjFmend1aWRFbWNuRnROOWxQZ29Wb0ZkQXdJRzhLQmFlcGlVQXBlZnJQVTBKVw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">nevrosi</span>
+
+<span class="news-basis">Collegamento: “nevrosi” → indicazione prevista «neurotic disorder» (L5)</span>
+
+Fonte: [La Stampa](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGZfQmJwVVhWMk5YU0RKX0JxMDVPaEswUGdDODByeUFXUWRtRTR1a3B2MTBzMkVLS09mX2RjdGd2V0JUbDVKdE43d1c0b1Y0NFRFNjZWM0ZOaFVYNHI1SDJpYnotLUZVTUN4clBFcTFuX2FHV2JGNkdPQzRpQVU5NXpUM0lkeWRxcWYwbUx1ajhaekdSWEVCbUs1TjRHdklSSnNUWUVGWjFmend1aWRFbWNuRnROOWxQZ29Wb0ZkQXdJRzhLQmFlcGlVQXBlZnJQVTBKVw?oc=5)
+
+---
 
 ### [Opinione - Le nevrosi del ciclista - BDC Mag](https://news.google.com/rss/articles/CBMigAFBVV95cUxPYklqTnNINmtrd2Iyck54OTFHNS1iTDl6TW5KOTlXTVNJcHlfTExCOTRrOElPMlBVcGlXR0FIQzVMUDRsYWxJWEhkbkVER19FYnJJTkc5T2ZOaklUNm1MNjJadkwya25aYTM2UVNZY3h3TmdaNHMyNUJwa01RVkZYbA?oc=5)
 

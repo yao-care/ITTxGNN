@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Acetazolamide. 10 indicazioni previste."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Acetazolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Acetazolamide?">
-<strong>Acetazolamide</strong> conta attualmente <strong>5 notizie</strong> e 10 indicazioni previste.
+<strong>Acetazolamide</strong> conta attualmente <strong>8 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Questa pagina combina le indicazioni previste dall’IA per Acetazolamide con le
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (8)
+
+### [Sanità all’ospedale ‘San Luca’ di Lucca risolto per via endoscopica un raro caso di occlusione intestinale - Zazoom Social News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb3FDa3hiQi1uYkRmbVhGdDJ3V2dlV0hFQUJGeWQ2QlBkV3hVUl9Ld3dpYzJoenE0dU14SGQ3VTUySXp2bWx4VkxVX3V3WVlocHdoV0dEbEw5TW96VFNaUDBDaDBNM3hGZmd1eEFzZUNtY2dkMTd2Q0NIbG9Xa042cEVGUnl2SF9VelgzdV82R0cydWZrUFVOQ29sNkxDLWRtODBxcDU3SGlzQUFPWWNfTnFDUGMzOEZMQVVZdXRVcWFSQzZQRGxzbzVkeWVNRTVmNVprWkk2dS04dnlZN1NN?oc=5)
+
+2026-12-15 <span class="news-indication-tag">occlusione intestinale</span>
+
+<span class="news-basis">Collegamento: “occlusione intestinale” → indicazione prevista «intestinal obstruction» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb3FDa3hiQi1uYkRmbVhGdDJ3V2dlV0hFQUJGeWQ2QlBkV3hVUl9Ld3dpYzJoenE0dU14SGQ3VTUySXp2bWx4VkxVX3V3WVlocHdoV0dEbEw5TW96VFNaUDBDaDBNM3hGZmd1eEFzZUNtY2dkMTd2Q0NIbG9Xa042cEVGUnl2SF9VelgzdV82R0cydWZrUFVOQ29sNkxDLWRtODBxcDU3SGlzQUFPWWNfTnFDUGMzOEZMQVVZdXRVcWFSQzZQRGxzbzVkeWVNRTVmNVprWkk2dS04dnlZN1NN?oc=5) · [Corriere Toscano](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeDNUNFA5LUdCa3dudEdPMHZQbkJaUEhMUWNVb0U2bDBYNGxUWVluVERBYmM5MnhycHMxeGdFd2NVY1F6ZDEySWhCbTZVa2N1MlJWQ1BQNFEyMmhyX2VDcmtHMmtkRjFHWGtGdktKS0xHR1pMSXlXZTNDaG9HRTZUOHBWVDZKdVVIb3g4VXRJLUVrZkZvRUFTVk9yODFkcjh5YUh3eno5VG4ySmw0c0MxS3BBUE1HMk0?oc=5)
+
+---
+
+### [Caso raro di occlusione intestinale, l'endoscopia di Lucca evita un'operazione complessa con la sonda laser](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWWE2TThEQlRrOUNKdnJYLWdJSVF3TU5leDZtcmltTExiZFpyTVppSk9DaXhFNDJNemhHaHVXYzN5aFhxYU53amtURFR2QXFpTU54OE1GVjlvTWozcHpFRGlXNlhmMFFkam9mY2tpczRLZlpJb3NoRXc2QmZIMmVHcXNmcU8xZUFXT21LeXlRWklIY2wycjBGSmQ5M1FKcDBqRmNobDZSZS1xMEZOOWxxa0k5ZThyaG1wMVhfUnk1OVZYVHBhQTlPUTRSSFNOLXlqMzQ2aS1ZaDRCOEhXVEQyeGJ3bUk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">occlusione intestinale</span>
+
+<span class="news-basis">Collegamento: “occlusione intestinale” → indicazione prevista «intestinal obstruction» (L5)</span>
+
+Fonte: [LuccainDiretta](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWWE2TThEQlRrOUNKdnJYLWdJSVF3TU5leDZtcmltTExiZFpyTVppSk9DaXhFNDJNemhHaHVXYzN5aFhxYU53amtURFR2QXFpTU54OE1GVjlvTWozcHpFRGlXNlhmMFFkam9mY2tpczRLZlpJb3NoRXc2QmZIMmVHcXNmcU8xZUFXT21LeXlRWklIY2wycjBGSmQ5M1FKcDBqRmNobDZSZS1xMEZOOWxxa0k5ZThyaG1wMVhfUnk1OVZYVHBhQTlPUTRSSFNOLXlqMzQ2aS1ZaDRCOEhXVEQyeGJ3bUk?oc=5)
+
+---
+
+### [CALABRESE DI 59 ANNI RICOVERATO PER OCCLUSIONE INTESTINALE E DIFFICOLTÀ RESPIRATORIA: SCOPRE DI AVERE UN TUMORE DI 45CM NELL’INTESTINO, RIMOSSO EGREGIAMENTE A MATERA](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSGNYYnllR2I5amFFN18yNnVURXFPUXZMYzVqUGJfU3hGUm93ZFBQX0kzMUFDeXBKUGV4NnhHaU1JdXpDNWo0RXl4X2JIdDNuSFBNS0toVDk0d2tGb1pobVJiLWtwSHZpS01rWGcxbGZnQ0lVbEJ5b0VSRzhSRFZhai1BRkRLZjJQOTZlcWs1T3dvVmFsT21xTnFpRFlvT1h6TEF4dUxITXYydnBqTVpWaTQ3ZVgxZ1ptcEZvQ1JrWm5NUG0tbURrYXBnRk9WRGpNbEhZc0wxZWxUdnZKTkZwb3Rscy1ET2hRemVHOW8wQ3ZtQXd2MExrbVVybTJELTdDSU5TLTFlLThvTGdPX1JubDBuaEg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">occlusione intestinale</span>
+
+<span class="news-basis">Collegamento: “occlusione intestinale” → indicazione prevista «intestinal obstruction» (L5)</span>
+
+Fonte: [Telemia](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSGNYYnllR2I5amFFN18yNnVURXFPUXZMYzVqUGJfU3hGUm93ZFBQX0kzMUFDeXBKUGV4NnhHaU1JdXpDNWo0RXl4X2JIdDNuSFBNS0toVDk0d2tGb1pobVJiLWtwSHZpS01rWGcxbGZnQ0lVbEJ5b0VSRzhSRFZhai1BRkRLZjJQOTZlcWs1T3dvVmFsT21xTnFpRFlvT1h6TEF4dUxITXYydnBqTVpWaTQ3ZVgxZ1ptcEZvQ1JrWm5NUG0tbURrYXBnRk9WRGpNbEhZc0wxZWxUdnZKTkZwb3Rscy1ET2hRemVHOW8wQ3ZtQXd2MExrbVVybTJELTdDSU5TLTFlLThvTGdPX1JubDBuaEg?oc=5)
+
+---
 
 ### [La più grande sfida della CRISPR/CAS nella cardiomiopatia di Duchenne: il mosaicismo - Microbiologia Italia](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTdYcU9JV3V4emNOdzhQRUN2LTVzTjBhRHRUQzQxWml1dFNJb0p5eUNDdkV2SXhJaHJlN2oteVd2azU5bkw2eDBiUHVzVDJoa3ZNOHJUVnJuZk56U2taMEIzNUxwZTUwMEFWZkR5ZGUza1NJdXhwU3VYWldmNldTaUtrMHhtczQ?oc=5)
 
