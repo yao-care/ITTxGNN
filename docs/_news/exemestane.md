@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Exemestane. 7 indicazioni previste."
 permalink: /news/exemestane/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Exemestane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Exemestane?">
-<strong>Exemestane</strong> conta attualmente <strong>28 notizie</strong> e 7 indicazioni previste.
+<strong>Exemestane</strong> conta attualmente <strong>30 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ Questa pagina combina le indicazioni previste dall’IA per Exemestane con le ul
 <p><a href="{{ '/drugs/exemestane/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (28)
+## Notizie correlate (30)
+
+### [Dolore cronico ed emicrania: una “infiammazione nascosta” nel cervello è la nuova frontiera della ricerca - Il Messaggero](https://news.google.com/rss/articles/CBMingFBVV95cUxOeG4yT2lVb1d3VUdETTUxbFo2WnZTSkR5TmhPRUZDQzRKRFktT2doQUF6azVwMTU5VlA4MDFsR2xqR3dfcDFtUFZyLW1PWk15QVhzeFgtamZCVjZLcWFlRGJoVC1WRFE4b2ZXTHVNaF9xeURXLVZBVlp4TnBxb2VpT1M3UWdWT2E1QVRDNUVBUzZQYks1anhEQ2Y4REYzUdIBlwFBVV95cUxNRndORWowdENLeUF1ZnoteHlfaks5bW03TERja3F5ZmRfTDVSNkRHNXRuTXlMRjdJbVlQMV9vdThGbDdtVFFjdTRRWWt6R09JdTE3cmtYZXpCRlJkd0RVTGZxTlRHZjFQalZlV1ZhUTZ0R1VuSVRkOWRXVkhuM1FfczZaMnFPS2FsOERJc1N6TWtXeF9qVFVJ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMingFBVV95cUxOeG4yT2lVb1d3VUdETTUxbFo2WnZTSkR5TmhPRUZDQzRKRFktT2doQUF6azVwMTU5VlA4MDFsR2xqR3dfcDFtUFZyLW1PWk15QVhzeFgtamZCVjZLcWFlRGJoVC1WRFE4b2ZXTHVNaF9xeURXLVZBVlp4TnBxb2VpT1M3UWdWT2E1QVRDNUVBUzZQYks1anhEQ2Y4REYzUdIBlwFBVV95cUxNRndORWowdENLeUF1ZnoteHlfaks5bW03TERja3F5ZmRfTDVSNkRHNXRuTXlMRjdJbVlQMV9vdThGbDdtVFFjdTRRWWt6R09JdTE3cmtYZXpCRlJkd0RVTGZxTlRHZjFQalZlV1ZhUTZ0R1VuSVRkOWRXVkhuM1FfczZaMnFPS2FsOERJc1N6TWtXeF9qVFVJ?oc=5) · [Eventi e News](https://news.google.com/rss/articles/CBMitwFBVV95cUxNcS1MNmlfYkR2dmZTcFJ1bi0zY3YxZVZaanlKdjJlblIwV2Y0M1dlUTYzSlRXakt6UXZfZHBHUUZYTnJfcEsyQlRERzdycEQ0TkdnemJOWlFzNDRYU3VyQ29jdXRScTF2Unc4OFVUdEVIN3BaLTJQRlBLM28yQThTdHJ3blN6R1ZmZnVEWmVvSFpGV1VVd3UtWU84LWYyNWRuU1dsTzlwTlNZaWVtTEpyRFFwRHc4RTA?oc=5) · [ANSA](https://news.google.com/rss/articles/CBMipgJBVV95cUxQdlBzMWluRTJrU2N3SUt6X2NMc1NiNlEyYjhPM1dsX2ctaWJEZVlLazNYSC1YRVBOY3lCV0NJeGhNNkRzOVhRTmZmWjVZQUgzb0NEV2RaUl9LaHNfODBVMXpRWGlPNDg4MzdXa0Z3VVlGcGs5WEJCeXNURFFjQUtwUVA3WEZUNGhJWW9NUFJLX18xZGVPMmtzZkphSHFIQl9vLWFxZF9naGc0d1hWb3BwX1RDcUwxZEpHLWlxRURFaGdabWRYcmkyT2EzQ0VuaFBBOXVuYVIyWkotVzFWTnJJWjdUemU0eE5Fcy1QSDZxTVdjdjBnSlBXeUU2UnhxRURJNGRBNXJ5QWtYYnVPUk44dy1KU1h1czUyUFdJbW00dXhINUlTQ1HSAasCQVVfeXFMTy1KWmFGeTBRckkyUUdNd0M5Zk1Ddkt5ZXZhd3lVX3lhdm55cDhoNF9RODNhV3diSDc1ZXh3eE5YY0lIdzdRVmFDajB1M3VzMWpVRFFCSGtEU3FGTlVtWXM5eDdXVFRBc1JlajYxS2JYN0dIQkpveDlCdlhYTGlrbExLQm83SzNPaGtwNkluc2dGRFEwcGhodXZwMUk2b3J1MkZDaFB5dTRLOG5tcTdBQXVaYXFMbmoyb3hROVpmazFnYUdMbTRPSlRBZmRTNEwtd0dJb0lYc2l3aTlLNlVRdHJDenBhS2lfRTQxb3V5VXNHTVd3Y09mbmVBTnZYdFZBWEt6S242SXBueWplV0U0T3hMVUJPNU4tYXI5LVJkQjZNWWcybVdTLWNlTnM?oc=5)
+
+---
+
+### [Una vita col mal di testa. Incontro sull'emicrania domani al Circolo di Cultura - Autore: Redazione | Attualità - Tele Monte Kronio](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOUhYOF95U0Jjcm9abmlVNTVDNlVaSmpBcFh1Z0pWcWY1OXJxZWFLd1dVdnNScnRmaGtCLUhqWThGbzFwUUhXMXlzZnpOeFU3UmJvUDFWNC12ZWxrNXlDa0JoRXNpcjV4bm1HVV9xUFV4SmtLRWNDMEdEazlLYVlvUUxwaTVVLUI5SXlNMGtNdXB6bERFOE9XbGFmdUlrUUNoTHRscW1QYjIwZnR4aGttRkpEdHRvRExLWWNxbnU4eXZfUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Emicrania</span> <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [Tele Monte Kronio](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOUhYOF95U0Jjcm9abmlVNTVDNlVaSmpBcFh1Z0pWcWY1OXJxZWFLd1dVdnNScnRmaGtCLUhqWThGbzFwUUhXMXlzZnpOeFU3UmJvUDFWNC12ZWxrNXlDa0JoRXNpcjV4bm1HVV9xUFV4SmtLRWNDMEdEazlLYVlvUUxwaTVVLUI5SXlNMGtNdXB6bERFOE9XbGFmdUlrUUNoTHRscW1QYjIwZnR4aGttRkpEdHRvRExLWWNxbnU4eXZfUQ?oc=5)
+
+---
+
+### [FARMACI ANTI-CGRP PER L’EMICRANIA, CRISI DIMEZZATE FINO A 7 PAZIENTI SU 10 - Sanità Oggi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE9FT0Ntc1M2LTNXZmpEOHVENjUwOVQtNEVQQ2dya0ZPbWpLdDJnTmV1aHJUVFdmOTcxeGtDZUNQMmptQkhyY3g4M3B1ZTRJUjhkVm5iUjhFd29GVmRFVEZtMmE3ZGFTMmsyaDg0YUdlcGZCVHk1cHlsSV80MkpWSVdHb0pKYWpjV2xNLW5WWFFtS0hfNkpPSTM2MA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [Sanità Oggi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE9FT0Ntc1M2LTNXZmpEOHVENjUwOVQtNEVQQ2dya0ZPbWpLdDJnTmV1aHJUVFdmOTcxeGtDZUNQMmptQkhyY3g4M3B1ZTRJUjhkVm5iUjhFd29GVmRFVEZtMmE3ZGFTMmsyaDg0YUdlcGZCVHk1cHlsSV80MkpWSVdHb0pKYWpjV2xNLW5WWFFtS0hfNkpPSTM2MA?oc=5)
+
+---
 
 ### [L'emicrania non aumenta il rischio di demenza - Corriere della Sera](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdWl3Y2NVaWVuOHBXVjlPVFJCanFELVd6UWh4WjlJdTZTYzB2eXhocTBNRmF3am9vZTV4cHlTcEg5aERWbGdVMDNwamcxLWpaYUdYaENUMnl0c3lPbEJ4UGJjQ2VzUEttRUttbFEzVE8zdU8yRFhRVGFmaElLaEpob3M5SjJEWFF1dU0yc1pSY3NPNjVUMDlMRWxjUklLZlRKdUNJYXZrcEpISlZEY2taVFctVWhYeFJtY1preTE3cjdhdmgwc19IZjFMb0NKVUxXUDVZN0ZxcG1wSHVFQnFpTdIB5gFBVV95cUxQQkxKaEdpNEFoa2cwR2JQZzZ4cU5Kck81VmdVSXdEVUR5SGhiZWdVaVhpQlI3M1BTbTQ1dVVJUWxuY0hiY1ZpLTlDRUwzTHd6SndtTHhFd2lKaEFOWi1kX2JzNDk4Zk15eGQydWJWVnp6dkJpSkVKZkZHa3Bva2ZiTWk5Yjc2QUFrdE5LVDltN3g1VDBoQXVhdUF4ak9XNmZqTU1WZzhGc2wwQWgzU3pnWGU2WFE5Sm1aUENPdE5CRTJGNWxXRVpXb2wwOXpheXhpQmNYX25WRXFKd2RGc0pyMXhCdVBadw?oc=5)
 
@@ -81,6 +111,16 @@ Fonte: [Eventi e News](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdlVp
 
 ---
 
+### [Cosa succede al corpo se si smette di bere caffè l'esperto | Emicrania e sbalzi d'umore effetti temporanei - Zazoom Social News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmFvLURxUHBjb25GZ3lqVVJOR0Jpb0VueVhLWmduX1BjNEY0WWh5bEp5N21rTWZEODRrRVp2LVVTamRkYkFTY1FybGxYY0M2aXg0R2tqOHE5dEdIa1pOem1MelJISFVxc1NfRFFGUFB0bnMwSnJ4QVl6RTQ4QnlaZDJrOXlDdUh4Vzh4NTByUldVMi1kU0ZoQ0lWOVhDQUlqejh1Z2htWDVVblM0YlJGeDJzNDk5Yko1T1NILUNKeC1tTlF3SzRZYjNkcHBEc3pRa09ON2ZHMDJsNDNiSnc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmFvLURxUHBjb25GZ3lqVVJOR0Jpb0VueVhLWmduX1BjNEY0WWh5bEp5N21rTWZEODRrRVp2LVVTamRkYkFTY1FybGxYY0M2aXg0R2tqOHE5dEdIa1pOem1MelJISFVxc1NfRFFGUFB0bnMwSnJ4QVl6RTQ4QnlaZDJrOXlDdUh4Vzh4NTByUldVMi1kU0ZoQ0lWOVhDQUlqejh1Z2htWDVVblM0YlJGeDJzNDk5Yko1T1NILUNKeC1tTlF3SzRZYjNkcHBEc3pRa09ON2ZHMDJsNDNiSnc?oc=5)
+
+---
+
 ### [Emicrania e sigarette, il rischio ictus cresce nelle donne](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV21uUkFGU2xqOUNZYTh6eGVPaVJCclNiWFoxN2lVcXI1WGZWdEhNUkxsVDFSZkJGQm91a0dpbEZNRjZaM2s1ZGpndkZ6a0ktNmgyMmhSN2ZLZ0VwazlDRmt1Y1BVWEgtMGJRNGlqUkZvUTQyRVdGRl9UZi00cG5abThmTkd0c1E?oc=5)
 
 2026-12-13 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">Emicrania</span>
@@ -88,26 +128,6 @@ Fonte: [Eventi e News](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdlVp
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [MetroToday](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV21uUkFGU2xqOUNZYTh6eGVPaVJCclNiWFoxN2lVcXI1WGZWdEhNUkxsVDFSZkJGQm91a0dpbEZNRjZaM2s1ZGpndkZ6a0ktNmgyMmhSN2ZLZ0VwazlDRmt1Y1BVWEgtMGJRNGlqUkZvUTQyRVdGRl9UZi00cG5abThmTkd0c1E?oc=5)
-
----
-
-### [Cosa succede al corpo se si smette di bere caffè l'esperto | Emicrania e sbalzi d'umore effetti temporanei - Zazoom Social News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmFvLURxUHBjb25GZ3lqVVJOR0Jpb0VueVhLWmduX1BjNEY0WWh5bEp5N21rTWZEODRrRVp2LVVTamRkYkFTY1FybGxYY0M2aXg0R2tqOHE5dEdIa1pOem1MelJISFVxc1NfRFFGUFB0bnMwSnJ4QVl6RTQ4QnlaZDJrOXlDdUh4Vzh4NTByUldVMi1kU0ZoQ0lWOVhDQUlqejh1Z2htWDVVblM0YlJGeDJzNDk5Yko1T1NILUNKeC1tTlF3SzRZYjNkcHBEc3pRa09ON2ZHMDJsNDNiSnc?oc=5)
-
-2026-12-13 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
-
-Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmFvLURxUHBjb25GZ3lqVVJOR0Jpb0VueVhLWmduX1BjNEY0WWh5bEp5N21rTWZEODRrRVp2LVVTamRkYkFTY1FybGxYY0M2aXg0R2tqOHE5dEdIa1pOem1MelJISFVxc1NfRFFGUFB0bnMwSnJ4QVl6RTQ4QnlaZDJrOXlDdUh4Vzh4NTByUldVMi1kU0ZoQ0lWOVhDQUlqejh1Z2htWDVVblM0YlJGeDJzNDk5Yko1T1NILUNKeC1tTlF3SzRZYjNkcHBEc3pRa09ON2ZHMDJsNDNiSnc?oc=5) · [Fanpage](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMFVnQy1xU1Y1OFVLcEx2Y3hKY05lM2Z5aDc2bE9yVXpJczNZYi1PTklyUXpQZWxNSnA5ZlAtN2R2SWY1MUdPS0piY1NsVHNoSTlPVjRxdlBuSGItWTREU0tTTlBsYzBIbjRsdkNlQ3BvOURTQ0xlN2NTWXRXcUVPMk55am8zekJNMk5oSVV6SXhwdEZvQVZGalRpX2ctNHAzM2NXX0NqMFFLemlwT2Q0VjJYQUpodTg4R0ZaV2RadW43R0JmT2Y2UTRGbVd5aHp6WTVRdlJpTGI4M0pyS2doRUNnTXk?oc=5)
-
----
-
-### [FARMACI ANTI-CGRP PER L’EMICRANIA, CRISI DIMEZZATE FINO A 7 PAZIENTI SU 10 - Sanità Oggi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE9FT0Ntc1M2LTNXZmpEOHVENjUwOVQtNEVQQ2dya0ZPbWpLdDJnTmV1aHJUVFdmOTcxeGtDZUNQMmptQkhyY3g4M3B1ZTRJUjhkVm5iUjhFd29GVmRFVEZtMmE3ZGFTMmsyaDg0YUdlcGZCVHk1cHlsSV80MkpWSVdHb0pKYWpjV2xNLW5WWFFtS0hfNkpPSTM2MA?oc=5)
-
-2026-12-13 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
-
-Fonte: [Sanità Oggi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE9FT0Ntc1M2LTNXZmpEOHVENjUwOVQtNEVQQ2dya0ZPbWpLdDJnTmV1aHJUVFdmOTcxeGtDZUNQMmptQkhyY3g4M3B1ZTRJUjhkVm5iUjhFd29GVmRFVEZtMmE3ZGFTMmsyaDg0YUdlcGZCVHk1cHlsSV80MkpWSVdHb0pKYWpjV2xNLW5WWFFtS0hfNkpPSTM2MA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su FIRES (febrile infection-related epilepsy syndrome)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su FIRES (febrile infection-related epilepsy syndrome). 12 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su FIRES (febrile infection-related epilepsy syndrome). 13 notizie, 1 farmaci correlati."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> conta attualmente <strong>12 notizie</strong> e 1 farmaci correlati.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> conta attualmente <strong>13 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «FIRES» ed 
 </ul>
 </div>
 
-## Notizie correlate (12)
+## Notizie correlate (13)
+
+### [‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts”](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GNFprUXNpT19jbVkwcURVWXZmXzROMHdFU2V6OUJON2FUQjVvRHNVb2RoeFNCNkpzQ0lKUkF4UEpNS1lyMGRwY05vUmswU1ZRbXE4Y3pCNXdQZG9NUTQyM0hUa1k3QUFOOHc?oc=5)
+
+2026-12-16
+
+Fonte: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GNFprUXNpT19jbVkwcURVWXZmXzROMHdFU2V6OUJON2FUQjVvRHNVb2RoeFNCNkpzQ0lKUkF4UEpNS1lyMGRwY05vUmswU1ZRbXE4Y3pCNXdQZG9NUTQyM0hUa1k3QUFOOHc?oc=5)
+
+---
 
 ### [Jason Kelce Fires Back at Viral ‘Hot Mic’ Clip, Denies Trash-Talking Troy Aikman on ESPN](https://news.google.com/rss/articles/CBMiakFVX3lxTE0wN2V3NExMRnp3WTZjd2FkcFZ1WTVkeE0tdTNfUnR4V2txTHo4QnRBUHJMdGt3NmYtdGpnX0NGSV9XY0w2OE1JRVQ0YU82TWdWQ09MVnJXQmVRU0lzTUNiV3JGX1RJNmUyMlE?oc=5)
 
@@ -48,11 +56,11 @@ Fonte: [Forza Football](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWXQ
 
 ---
 
-### [Jeremie Boga fires in fourth goal against Udinese](https://news.google.com/rss/articles/CBMilgFBVV95cUxPa0ZMNGVRelVkYzlqbGtkdEo5R2FwR3lGWGFiVE9lSHA5WVdST0QzX3FYbGJFQU1NWi1tUDAxRE1TVFZ5Q01TcEZWZTFkal9tdmlueThhOHBMM0x6b3l1WkZkTzZVNHhHdzc4RXBtUms3SXJJbHZWVE9ycWh0VGVWa0tiaGZkc0pTZFFWTVZISFB1S0syRFE?oc=5)
+### [Jeremie Boga fires in fourth goal against Udinese](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXRMSmc0OFRfdGVmOVluc1VEblRUQ0hWc1M3QWd2SlloYTV3LWlfWTJYOTEyQW1RaXdHTVo5SHlfUWl0NUdzUTAxcXFXdExmNTVLQ3Zudjl6eGo4dnFiQ1BGZ1N0b2g3cGNhY05EeTdfdU9rUlBvRlNSZllQLUtMNjVFdURpelJrQzZSQ2NPVUhHQ2pFZGc?oc=5)
 
 2026-12-14
 
-Fonte: [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxPa0ZMNGVRelVkYzlqbGtkdEo5R2FwR3lGWGFiVE9lSHA5WVdST0QzX3FYbGJFQU1NWi1tUDAxRE1TVFZ5Q01TcEZWZTFkal9tdmlueThhOHBMM0x6b3l1WkZkTzZVNHhHdzc4RXBtUms3SXJJbHZWVE9ycWh0VGVWa0tiaGZkc0pTZFFWTVZISFB1S0syRFE?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXRMSmc0OFRfdGVmOVluc1VEblRUQ0hWc1M3QWd2SlloYTV3LWlfWTJYOTEyQW1RaXdHTVo5SHlfUWl0NUdzUTAxcXFXdExmNTVLQ3Zudjl6eGo4dnFiQ1BGZ1N0b2g3cGNhY05EeTdfdU9rUlBvRlNSZllQLUtMNjVFdURpelJrQzZSQ2NPVUhHQ2pFZGc?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0VtbzB5VWFSVHphS2trQWpJOGtlVXBIWmpiSTJlbzZ5R2JzOHR0aFlFWllabWZWM3p1N2s3eHhXZjdmWTU4S0EtMHZWT1I3VFp5QjlIRWRoWWoyMFF5NUhHeVhVbHA1Y1dzbHpXWWtKT2RhanV0N2JmQnRlM2xZQWQzdWhiRzlHbHY4YnBZV3NaZEZ4M1E?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzl1dUlhbzN6TC1ndmpmMXFtYXkxVEpnWUE2WmRudkExaDZTcTRDT19jUGZaNERNNE4wNnFxM3ZqX0o4RWkxRW5aQkJleWF5UkFuT0tUQWt6Tnp6VFRoaVNMbVN5ZzMxdjBfcVQwRWFfS3R6Qmk0YzhtSUZyVVFURzQ3dnZZczFVci0yRWx2RC1wLWVBeWkwdXAwSU9wNUdGUlBtbEljM2t5TDE0OU9z?oc=5)
+Fonte: [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXRMSmc0OFRfdGVmOVluc1VEblRUQ0hWc1M3QWd2SlloYTV3LWlfWTJYOTEyQW1RaXdHTVo5SHlfUWl0NUdzUTAxcXFXdExmNTVLQ3Zudjl6eGo4dnFiQ1BGZ1N0b2g3cGNhY05EeTdfdU9rUlBvRlNSZllQLUtMNjVFdURpelJrQzZSQ2NPVUhHQ2pFZGc?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxPa0ZMNGVRelVkYzlqbGtkdEo5R2FwR3lGWGFiVE9lSHA5WVdST0QzX3FYbGJFQU1NWi1tUDAxRE1TVFZ5Q01TcEZWZTFkal9tdmlueThhOHBMM0x6b3l1WkZkTzZVNHhHdzc4RXBtUms3SXJJbHZWVE9ycWh0VGVWa0tiaGZkc0pTZFFWTVZISFB1S0syRFE?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0VtbzB5VWFSVHphS2trQWpJOGtlVXBIWmpiSTJlbzZ5R2JzOHR0aFlFWllabWZWM3p1N2s3eHhXZjdmWTU4S0EtMHZWT1I3VFp5QjlIRWRoWWoyMFF5NUhHeVhVbHA1Y1dzbHpXWWtKT2RhanV0N2JmQnRlM2xZQWQzdWhiRzlHbHY4YnBZV3NaZEZ4M1E?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzl1dUlhbzN6TC1ndmpmMXFtYXkxVEpnWUE2WmRudkExaDZTcTRDT19jUGZaNERNNE4wNnFxM3ZqX0o4RWkxRW5aQkJleWF5UkFuT0tUQWt6Tnp6VFRoaVNMbVN5ZzMxdjBfcVQwRWFfS3R6Qmk0YzhtSUZyVVFURzQ3dnZZczFVci0yRWx2RC1wLWVBeWkwdXAwSU9wNUdGUlBtbEljM2t5TDE0OU9z?oc=5)
 
 ---
 
@@ -60,7 +68,7 @@ Fonte: [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxPa0ZMNG
 
 2026-12-14
 
-Fonte: [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeHBLcmowYnpuMW9LYWlQREtGRy1BUGJqXzl4Qlk5WkgyTG1pazhwUC1TTFo4c0FEZHp2UFhMTjhEVWFrNXA3MWxBVjJWR09pWU1kUVgwbUo4MmdCcWtpM3U4RmhkMUloNWZnZ043cU9jVDZNSXVmQlJFaUtrWGpURnBaV2tZZWVIOEZBU3oxWkFmYzJSMGc?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlVYNGgtbVotdnVwUVNKN2h0M21mREtLM2JJWklTUmlZSzF0VnN5bDZlcTNoOHNPZ2Y5QW5IZVhQQzhKMGxzTV95UUxyOFZJaS16N1ZkdFZfb0w1R2tIM2tpWHRpRGxsV3NGanBXcDFpeTZZNlJpSUpJZzNuMV9scVdpX3FrbnJQUWpiN0czWTIwQ09tY3A0VFQtaVNRenkxN1hGSE9NbGY1SUMwN0tR?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNl9jc016N2NfSG53Wl84QW4wclN2M2FXT1dlOUFwVmVUQUtkZWw0YjlucjFiWXNwVm83LWVsbGNGYVV3YWFVZW5RMnd0Zk1aaTJibDFGUHNONXUyUFk1bmVPQ0xOSHo3WkJiTTFfSDNJcE5oeVZxR3EwUzhtTklpMUhkRkp2RDhnZWkzSTdSbnZIZFhGTHc?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTUFvWlk0VkNPQTBZM0luNkJKZjdJZ2cxWHNNUDRPb3ZEczBKRlpNRnRQbXlLUzRxWUpEWmt3aUxfVXBHcVdSNVJZV0xKMFRSY0tIZXlsZEtBMmg5YzhYZmxhUVJDWUtxbDlObk9CemxZazNOMWF1UkhPaklqb3ZZd1pmb3BBeU9JMWw4RmRsQmlsSXh3TkRiYVdkalhfRTY0MWYzTmFDbTZieEY4Z2tr?oc=5)
+Fonte: [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeHBLcmowYnpuMW9LYWlQREtGRy1BUGJqXzl4Qlk5WkgyTG1pazhwUC1TTFo4c0FEZHp2UFhMTjhEVWFrNXA3MWxBVjJWR09pWU1kUVgwbUo4MmdCcWtpM3U4RmhkMUloNWZnZ043cU9jVDZNSXVmQlJFaUtrWGpURnBaV2tZZWVIOEZBU3oxWkFmYzJSMGc?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlVYNGgtbVotdnVwUVNKN2h0M21mREtLM2JJWklTUmlZSzF0VnN5bDZlcTNoOHNPZ2Y5QW5IZVhQQzhKMGxzTV95UUxyOFZJaS16N1ZkdFZfb0w1R2tIM2tpWHRpRGxsV3NGanBXcDFpeTZZNlJpSUpJZzNuMV9scVdpX3FrbnJQUWpiN0czWTIwQ09tY3A0VFQtaVNRenkxN1hGSE9NbGY1SUMwN0tR?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTUFvWlk0VkNPQTBZM0luNkJKZjdJZ2cxWHNNUDRPb3ZEczBKRlpNRnRQbXlLUzRxWUpEWmt3aUxfVXBHcVdSNVJZV0xKMFRSY0tIZXlsZEtBMmg5YzhYZmxhUVJDWUtxbDlObk9CemxZazNOMWF1UkhPaklqb3ZZd1pmb3BBeU9JMWw4RmRsQmlsSXh3TkRiYVdkalhfRTY0MWYzTmFDbTZieEY4Z2tr?oc=5)
 
 ---
 

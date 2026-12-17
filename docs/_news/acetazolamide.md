@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Acetazolamide?">
-<strong>Acetazolamide</strong> conta attualmente <strong>8 notizie</strong> e 10 indicazioni previste.
+<strong>Acetazolamide</strong> conta attualmente <strong>9 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Acetazolamide con le
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (8)
+## Notizie correlate (9)
+
+### [Cardiomiopatia Aritmogena? (16/12/2026) | Forum Cardiologia | Il Medico Risponde - Corriere della Sera](https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ3ZVTlQxYkQxNjZNLTBaRkFSdnRUY2FSN3ppVHBRXzVGUGVzcXpBZWJEaVE4UXdVUlcwLXhUVkhlcXlmRWpkZE5SLVVaWks2aEl1SmlkdGhxTGpBM1lKbGctT29zLUtfRlpoNUFqbTNoV19LUWhSb05zMldCMlk2YkJhdHZ0VjUxVUxzVHN2eFUxYVRnUjZxVl9nNlJtcmlJR1htTkFlaDdSeV9kVldaRWRDS2xYcUFkZWc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cardiomiopatia</span>
+
+<span class="news-basis">Collegamento: “cardiomiopatia” → indicazione prevista «cardiomyopathy» (L5)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ3ZVTlQxYkQxNjZNLTBaRkFSdnRUY2FSN3ppVHBRXzVGUGVzcXpBZWJEaVE4UXdVUlcwLXhUVkhlcXlmRWpkZE5SLVVaWks2aEl1SmlkdGhxTGpBM1lKbGctT29zLUtfRlpoNUFqbTNoV19LUWhSb05zMldCMlk2YkJhdHZ0VjUxVUxzVHN2eFUxYVRnUjZxVl9nNlJtcmlJR1htTkFlaDdSeV9kVldaRWRDS2xYcUFkZWc?oc=5)
+
+---
 
 ### [Sanità all’ospedale ‘San Luca’ di Lucca risolto per via endoscopica un raro caso di occlusione intestinale - Zazoom Social News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb3FDa3hiQi1uYkRmbVhGdDJ3V2dlV0hFQUJGeWQ2QlBkV3hVUl9Ld3dpYzJoenE0dU14SGQ3VTUySXp2bWx4VkxVX3V3WVlocHdoV0dEbEw5TW96VFNaUDBDaDBNM3hGZmd1eEFzZUNtY2dkMTd2Q0NIbG9Xa042cEVGUnl2SF9VelgzdV82R0cydWZrUFVOQ29sNkxDLWRtODBxcDU3SGlzQUFPWWNfTnFDUGMzOEZMQVVZdXRVcWFSQzZQRGxzbzVkeWVNRTVmNVprWkk2dS04dnlZN1NN?oc=5)
 

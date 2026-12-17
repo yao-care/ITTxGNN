@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Insonnia (insomnia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Insonnia (insomnia). 19 notizie, 9 farmaci correlati."
+description: "Notizie sulla salute su Insonnia (insomnia). 22 notizie, 9 farmaci correlati."
 permalink: /news/insomnia/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Insonnia (insomnia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Insonnia (insomnia)?">
-<strong>Insonnia (insomnia)</strong> conta attualmente <strong>19 notizie</strong> e 9 farmaci correlati.
+<strong>Insonnia (insomnia)</strong> conta attualmente <strong>22 notizie</strong> e 9 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,31 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Insonnia» 
 </ul>
 </div>
 
-## Notizie correlate (19)
+## Notizie correlate (22)
+
+### [Un adolescente, afflitto da prurito e insonnia, si è recato dal medico, che ha riscontrato un'infezione da ascaridi del cane e del gatto e da trematodi epatici.](https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmFZQm1OVVNOeUdwa3FHYlB1ZE9aQm5NTGU0Uzl3Mzg4aEZobFFZSEpHam9TRllHNS1jLV9maU9EcXRKZnJBYVAtWVBycjJvaGpBUjBDWVZUUGhMRDE3cXFkaFYyTkE0WUM1eDhodUlJMmJ1eFNKVXVDMmZycWZqeDFkdHBQR0NBLU1uSGhoYWxQM05BaDM1YUFwdjJIQUxNTWZreDNkZVNoclkt?oc=5)
+
+2026-12-17
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmFZQm1OVVNOeUdwa3FHYlB1ZE9aQm5NTGU0Uzl3Mzg4aEZobFFZSEpHam9TRllHNS1jLV9maU9EcXRKZnJBYVAtWVBycjJvaGpBUjBDWVZUUGhMRDE3cXFkaFYyTkE0WUM1eDhodUlJMmJ1eFNKVXVDMmZycWZqeDFkdHBQR0NBLU1uSGhoYWxQM05BaDM1YUFwdjJIQUxNTWZreDNkZVNoclkt?oc=5)
+
+---
+
+### [L’insonnia quando cala il buio e la mente non riesce a spegnersi - Zazoom Social News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc2FYQmIwM0piVG02VG5HNDBCcEVHQTdWZTRNeXhfVTNweWFWRmRSZUZQYzhKYXY5WEtvYlJIQ1B6ZURnaE5zMnlxOEVISUlxbE53NjFsYkpybmR4SWpFTG9NNXBYRUxoT1pwUVRKa1FKSWM5NVRhX3VReG9vX1FTV1FXTzltZ2RtTEVmSVNwc2dqRzlmOVRLTnNSQlNUQmpYcFh0aWFZZ19LUQ?oc=5)
+
+2026-12-16
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc2FYQmIwM0piVG02VG5HNDBCcEVHQTdWZTRNeXhfVTNweWFWRmRSZUZQYzhKYXY5WEtvYlJIQ1B6ZURnaE5zMnlxOEVISUlxbE53NjFsYkpybmR4SWpFTG9NNXBYRUxoT1pwUVRKa1FKSWM5NVRhX3VReG9vX1FTV1FXTzltZ2RtTEVmSVNwc2dqRzlmOVRLTnNSQlNUQmpYcFh0aWFZZ19LUQ?oc=5)
+
+---
+
+### [Insonnia, 3000 anni di rimedi: da Caligola al cuculo di Plinio](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWZ0bXNtWVJlLVpITjlTNF9SS0FBWmJETXIyekxjWEF2VVpLS1VMb2M1V1JRYmNXNVRfQjVxek5tY0ZnYW9GLTFnR1JTWjFmZll0QW42OEZZX25BV2VVX1ZlTU9XcXU3akh6NU0xeklvUS1GRkEyWVpERnNSNWxjWkYzRUtxUzRUcFJQT3otemhITzJscXRjQUdxZWVCSWNuZFdHUg?oc=5)
+
+2026-12-16
+
+Fonte: [TecnoAndroid](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWZ0bXNtWVJlLVpITjlTNF9SS0FBWmJETXIyekxjWEF2VVpLS1VMb2M1V1JRYmNXNVRfQjVxek5tY0ZnYW9GLTFnR1JTWjFmZll0QW42OEZZX25BV2VVX1ZlTU9XcXU3akh6NU0xeklvUS1GRkEyWVpERnNSNWxjWkYzRUtxUzRUcFJQT3otemhITzJscXRjQUdxZWVCSWNuZFdHUg?oc=5)
+
+---
 
 ### [L'insonnia e lo stress prolungato possono scatenare episodi di sonnambulismo.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQTRvS3pmMXR1akdsdEp1N01xc1ZUcjRZakNGOG5tenQwaFRmSDVOUk4td0ZhV29GRDBzZVI3R0RGOWRnLTd5X3p2Yl9iS1Z1Tndrak13bEpHcVVUNnBXc2Vjb2JDUjkyQkRiZ2M0anFNcEVUSmd5dnAxbU5ycGxCYWV0aVMzRmloclpEYU1B?oc=5)
 

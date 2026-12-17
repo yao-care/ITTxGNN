@@ -35,6 +35,26 @@ Questa pagina combina le indicazioni previste dall’IA per Clobetasol con le ul
 
 ## Notizie correlate (50)
 
+### [Al via in Sardegna il piano transitorio per garantire l'accesso al farmaco per il tumore al pancreas](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYzNOb2wtZExRUUxBODl0MTl0Zk1rWV9QSkJZZ1d0R0N4N3pGd2VsZzJzWS1HNnRJYkVYZ05jUW1vQ0xCdWNMNlhqTVY3dnpYXzFTRnZkcDhQMFQ5Q1Q0Njh2XzFwZE9DTlZmNTBnVFk1SGZIQ1BNZnYzdDl3SWtGdGtydldScDVnYk1OSFNiYjFjWmN2M19EcWp1Sm5xRlBtc1h1SUpoX0k5WmhFTFpYMEtRMWlZVjJUS1ZmMWt1aEl3eHNybmVOZTNfUHEyaTRWanNUZE1Nd285ZmtC?oc=5)
+
+2026-12-17 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [Sardiniapost.it](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYzNOb2wtZExRUUxBODl0MTl0Zk1rWV9QSkJZZ1d0R0N4N3pGd2VsZzJzWS1HNnRJYkVYZ05jUW1vQ0xCdWNMNlhqTVY3dnpYXzFTRnZkcDhQMFQ5Q1Q0Njh2XzFwZE9DTlZmNTBnVFk1SGZIQ1BNZnYzdDl3SWtGdGtydldScDVnYk1OSFNiYjFjWmN2M19EcWp1Sm5xRlBtc1h1SUpoX0k5WmhFTFpYMEtRMWlZVjJUS1ZmMWt1aEl3eHNybmVOZTNfUHEyaTRWanNUZE1Nd285ZmtC?oc=5)
+
+---
+
+### [Tumore al pancreas, al Brotzu e all'Aou di Sassari arriva il nuovo farmaco](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb1l2UUQ5QXhwcXZtX2Q5YVVUNEVjRU42SjY2cXQ1QlBHYmVCUGxuV2J5ZXFpZ3RTc1NPcnpMQ0thdzJZY01xekg0ZTRoQTYtUVFJVFotRGc2RkwzUF94a1pSWkx6LUk3NG04T3VOcmFOUjNISEo3WXhBR0Y3TXhSTUlHMzMyUEIzOFlNWlZldjVOTmF1ckZDNUxpMGhVSFlseWdoR3JFemlPalNDaV96WHNwbW1QemR3R1FaNmd5Y2p0ZUJuY0hGaENTUzFBVVRBQ3BBRUlhTXVtRkpyRHZUU1NyY1RiV24xOVZfcHliSmdKZXd6WThfVnV1Z9IBgAJBVV95cUxOZXFRMDh3RTU3cFNCUnZuTXc3ZUNtbUM0dXp2UGg3THpfeHRPOUFLYVp2djRNYzBGcmh3V090WlJmZ3FnZy15QTZaN3k3YlVfVmN0LUxONC1Rei1ESkRpcV9FSnJ5OTlud2xPWmE0X19ob2xTY2FPSEZ1MTNMSThxckU4eGZxd25Cd1dVTzVMZEhQeDYzSGphQ29fVUpGbExHNF9pTW5fVVhSMng4UVZhT0U3UHo0OUZTdXBOcnhZY0lVQUlTVEFDWFN6ZUg1b29YUVY1XzJ3T19PSG5nSmw4MDI3T1FXWXpCWjRNTk9IUG5uUUNiQTVDbnBNUl84Y010?oc=5)
+
+2026-12-17 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb1l2UUQ5QXhwcXZtX2Q5YVVUNEVjRU42SjY2cXQ1QlBHYmVCUGxuV2J5ZXFpZ3RTc1NPcnpMQ0thdzJZY01xekg0ZTRoQTYtUVFJVFotRGc2RkwzUF94a1pSWkx6LUk3NG04T3VOcmFOUjNISEo3WXhBR0Y3TXhSTUlHMzMyUEIzOFlNWlZldjVOTmF1ckZDNUxpMGhVSFlseWdoR3JFemlPalNDaV96WHNwbW1QemR3R1FaNmd5Y2p0ZUJuY0hGaENTUzFBVVRBQ3BBRUlhTXVtRkpyRHZUU1NyY1RiV24xOVZfcHliSmdKZXd6WThfVnV1Z9IBgAJBVV95cUxOZXFRMDh3RTU3cFNCUnZuTXc3ZUNtbUM0dXp2UGg3THpfeHRPOUFLYVp2djRNYzBGcmh3V090WlJmZ3FnZy15QTZaN3k3YlVfVmN0LUxONC1Rei1ESkRpcV9FSnJ5OTlud2xPWmE0X19ob2xTY2FPSEZ1MTNMSThxckU4eGZxd25Cd1dVTzVMZEhQeDYzSGphQ29fVUpGbExHNF9pTW5fVVhSMng4UVZhT0U3UHo0OUZTdXBOcnhZY0lVQUlTVEFDWFN6ZUg1b29YUVY1XzJ3T19PSG5nSmw4MDI3T1FXWXpCWjRNTk9IUG5uUUNiQTVDbnBNUl84Y010?oc=5)
+
+---
+
 ### [Una chef stellata in corsia cucina per i pazienti di Oncologia](https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ2ZRdVlqOERTWTM1RURMXzJGOEVWVmpvQ3lIYTluR2hkcEpKTHBDVVZqcVNNZDBMdFlMdU9tb3c3amdJYlZEc1VYclRWNjJ1WkRLQUxGVTdwcTZWakVpRi1sazB6dlZ5WDJUUUZ3T2dVejM0U0p4WWJZemhkQTkwakxFYVJWVldmbGpQa3p3d3FkWFVMMFFTdGM4Y2RCR2NmRmZJ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">oncologia</span>
@@ -102,6 +122,16 @@ Fonte: [LaPresse](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZTVWdnBlW
 <span class="news-basis">Collegamento: “oncologia” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fonte: [L'Arena](https://news.google.com/rss/articles/CBMi0AFBVV95cUxONGVIYk51NkVRR1ZJRTJRM3RtZ0FGcnQ0OGUzN3dfeVpWWXp5Q3JBdU16RzR2NHBtSzFhYmJ1RzFYaGZuN084cHNaVmRxclgyQkZPbHBYdFFPVU1JVHRxSkMxRHdCdGFDRVRRdE81NUU0RGFSTXl3NHhPaEtLUW5Rdk1iVjZYZGctNk4yRS1PaG55U0NTZGtQOEJ4bUlWaUN2Tm5Ra0tuQWZ4UjdRSnlvNEVEOTlnb0lqZDJqem1mRUlwYk4yYlBIZi1CdXlfT0820gHWAUFVX3lxTE81aFhxN1gzbkZzVVdJTGZ6Y1lKV21zaXVPU3N0X2xMQ3ItekNBaGhoTHNHVXY1R1hBUTk3elJUVFdrcXpycENCbTVKY09jQUJLRFEwU2J2Y190eE5XSFlMNFQyZjlKNGk1WnRHS1NxSTl6VmlOc0dXQlk1dnU4ZXNzSmM5dGZLV2VZT2d4XzVGTk9NLWZrd0VxQnU4Q2o3S29ldHVCQjBLdDBpeXVqZS1adHJ4UXlXTWZWaFZvcmwtRktRRmpyblhHbFJYWUh0aWp6V2p6Qnc?oc=5)
+
+---
+
+### [Farmaci, AIFA amplia la rimborsabilità SSN: novità in oncologia, malattie rare e altre aree terapeutiche](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOHRwVXhhSWNhLVpGRk9DSnZnUEw3cWFpQUNKS2FubXdQQktpbWNadk1ocEgwdTN3MDBsRnpVbHNLZHBXd1ZNbXByQTlfMWlzczdMWFpBb2hCdEVvbHdUZk5BWjM2NlNJN0pMVzVOSkluZkVUSnd2aG83VXlSWjlmSjZOX3pOcjVhOElqdVVLQlR1dm05Q04zaTN5bFkwY0x3QUh3YXA3MVRid3FuNTAyMnhsMTZZY2FUU3VfaFV2ZTAwWjJoejhvX19OejBQZy1DblV2RkJKdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">oncologia</span>
+
+<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [insalutenews.it](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOHRwVXhhSWNhLVpGRk9DSnZnUEw3cWFpQUNKS2FubXdQQktpbWNadk1ocEgwdTN3MDBsRnpVbHNLZHBXd1ZNbXByQTlfMWlzczdMWFpBb2hCdEVvbHdUZk5BWjM2NlNJN0pMVzVOSkluZkVUSnd2aG83VXlSWjlmSjZOX3pOcjVhOElqdVVLQlR1dm05Q04zaTN5bFkwY0x3QUh3YXA3MVRid3FuNTAyMnhsMTZZY2FUU3VfaFV2ZTAwWjJoejhvX19OejBQZy1DblV2RkJKdw?oc=5)
 
 ---
 
@@ -502,36 +532,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxONmFSNHB
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fonte: [RomaToday](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGpNeVo4enRzcS0ta0I4TG56Mkl5Y2Q5VVZTaWk5UzZVQS1mRUNoMmhDRGZBY1ppWnljYUM2dHhfc1lTajUyQlpyRU96Qi1uNFV3MGh2MkNha083NVVTUjV0dXhmZGdPMEtXQVNpZ1VZQXNxUGxBYkVhdVgxOHVfTFhNdjU5SnMw?oc=5)
-
----
-
-### [Tumore del polmone, nuova terapia supera la resistenza ai farmaci: quasi cinque mesi di sopravvivenza in più - Vita Casalese](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNczhnYTh0UDFvN3lBWVh2SHBnUFdMTktDcjloTkxzTVJDR2gwVkt4UzA1emIwanVjMzJMbmtyb3Q5VXplYjhZSGVwaWdKNWRMaTBWazAxeTRLX0lROXBNSmpFazNtMURSMnVqZU1qOW5MZkVQM2pqWmJVZ3pqVFhFZG5LWkNNa1MxTm9jOEZWa21yRlVHdDZyRlJ3NGNQV3cwWWlRT3J3cVJiMFVaN0dyRi1ObjdvTW1DcmhySnBtNXBZaHpWUC0zenV3M3JmamZmeDlwVHVVWnBZZFM5NjVQYzY5cTdtSTdORldWTDIxbFVSUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [Vita Casalese](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNczhnYTh0UDFvN3lBWVh2SHBnUFdMTktDcjloTkxzTVJDR2gwVkt4UzA1emIwanVjMzJMbmtyb3Q5VXplYjhZSGVwaWdKNWRMaTBWazAxeTRLX0lROXBNSmpFazNtMURSMnVqZU1qOW5MZkVQM2pqWmJVZ3pqVFhFZG5LWkNNa1MxTm9jOEZWa21yRlVHdDZyRlJ3NGNQV3cwWWlRT3J3cVJiMFVaN0dyRi1ObjdvTW1DcmhySnBtNXBZaHpWUC0zenV3M3JmamZmeDlwVHVVWnBZZFM5NjVQYzY5cTdtSTdORldWTDIxbFVSUQ?oc=5)
-
----
-
-### [Olbia, la musica entra in Oncologia e risuona al MusMat](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRjVfYUdzd2JGUTdJSHlNQ3V4SzE5d0hSWHpzNGpIYnBubHNvV3JxMS1YMlViYjdOWE9mUXd5RkNsaFJJUzBGSnVmQml2MFR4dWVHRDBlQ015S3JPYW0zaEYyMjFXZ1RPWG5PMUNrQkJxNktLX2d0Z1NXQk1weW15dUd5RnlLUUk3U1JxQw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">oncologia</span>
-
-<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [Olbianova](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRjVfYUdzd2JGUTdJSHlNQ3V4SzE5d0hSWHpzNGpIYnBubHNvV3JxMS1YMlViYjdOWE9mUXd5RkNsaFJJUzBGSnVmQml2MFR4dWVHRDBlQ015S3JPYW0zaEYyMjFXZ1RPWG5PMUNrQkJxNktLX2d0Z1NXQk1weW15dUd5RnlLUUk3U1JxQw?oc=5)
-
----
-
-### [Oncologia pediatrica: premiato Aniello Murano per il progetto INFANT - News Istruzione](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWWRHRlliWEp4eXUtbFVjOWhVcXdZSndzczhpNmotQnZ3NW9aeC1FQkVPbURKUWo1RE1HeUU5WHJCRm5CZzAyYUZrMnY3TlM2ekZzVng3NTBUaTBMbWdfdUxDQ3RGRnBTZV8zbG9qLVYxYm15MFlsbE1CazUzcjNBNWc4ZE9tWVlhRTNnbjdaOGpTYXRRanBF0gGqAUFVX3lxTE5kZ1dlSUhxZGNsVEZwQ2RKZWFOWEZ1RGpYOUg1MFFsOWNsdURPcDJINVIxcjhlVTdxS3Q4RnF6ZFlNU01lbHJadkhnTmlYcDJKakZhUDhwbEVuV09sMjhEeUc2UEhvN2wwc2MzZnlxWmUwNWZTLXl5bVU1RTRTUXI4ZW9aMVJQSjMwZ3ZxYThyM1NiTzVXQUQ0Y1R2X1J3TGhYLXh6eE1TWERR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">oncologia</span>
-
-<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [News Istruzione](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWWRHRlliWEp4eXUtbFVjOWhVcXdZSndzczhpNmotQnZ3NW9aeC1FQkVPbURKUWo1RE1HeUU5WHJCRm5CZzAyYUZrMnY3TlM2ekZzVng3NTBUaTBMbWdfdUxDQ3RGRnBTZV8zbG9qLVYxYm15MFlsbE1CazUzcjNBNWc4ZE9tWVlhRTNnbjdaOGpTYXRRanBF0gGqAUFVX3lxTE5kZ1dlSUhxZGNsVEZwQ2RKZWFOWEZ1RGpYOUg1MFFsOWNsdURPcDJINVIxcjhlVTdxS3Q4RnF6ZFlNU01lbHJadkhnTmlYcDJKakZhUDhwbEVuV09sMjhEeUc2UEhvN2wwc2MzZnlxWmUwNWZTLXl5bVU1RTRTUXI4ZW9aMVJQSjMwZ3ZxYThyM1NiTzVXQUQ0Y1R2X1J3TGhYLXh6eE1TWERR?oc=5)
 
 ---
 

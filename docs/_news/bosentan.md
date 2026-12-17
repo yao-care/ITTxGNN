@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Bosentan. 8 indicazioni previste."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Bosentan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Bosentan?">
-<strong>Bosentan</strong> conta attualmente <strong>10 notizie</strong> e 8 indicazioni previste.
+<strong>Bosentan</strong> conta attualmente <strong>12 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Questa pagina combina le indicazioni previste dall’IA per Bosentan con le ulti
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (10)
+## Notizie correlate (12)
+
+### [Combinazione di medicina tradizionale e moderna nel trattamento della gotta e dell'ictus.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOThNck4xcWFBY1VhVVpSS1FRajB5bWZqV285N2dnOW56ZVVYX3k3MlFpeGNXWFA4a2ZvNkJVTDRJd05MRjRfRzNuMXF6d3g2ZnZoWEdyYXZLeUtHYTQxcXFyeHJMcjdzc05PcUJ1SUNaN2pxSklmUndLemlRbUNHeXR0QndyWmNTVDhsSmcwZ0ZpNUU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOThNck4xcWFBY1VhVVpSS1FRajB5bWZqV285N2dnOW56ZVVYX3k3MlFpeGNXWFA4a2ZvNkJVTDRJd05MRjRfRzNuMXF6d3g2ZnZoWEdyYXZLeUtHYTQxcXFyeHJMcjdzc05PcUJ1SUNaN2pxSklmUndLemlRbUNHeXR0QndyWmNTVDhsSmcwZ0ZpNUU?oc=5)
+
+---
+
+### [I pazienti affetti da gotta sviluppano deformità articolari e insufficienza surrenalica a causa dell'uso di farmaci non regolamentati.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOanJSdkEzOHRvaGRqdkJ5eWpidEwySHNndFl2RFk3VWVNMGJCbjZVc1pMTFdaZlVReF9xTF92U2h0RnkybmgyRi03OTFoX1JnQ3dQWHh2cVE0WW52OGFiZ01VQ2VwYVFsYklMcXY5ZFkxQmp4V3cwU0hKMUVkM1FTMDdWSzljcVIyRElvandMXzZvck0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOanJSdkEzOHRvaGRqdkJ5eWpidEwySHNndFl2RFk3VWVNMGJCbjZVc1pMTFdaZlVReF9xTF92U2h0RnkybmgyRi03OTFoX1JnQ3dQWHh2cVE0WW52OGFiZ01VQ2VwYVFsYklMcXY5ZFkxQmp4V3cwU0hKMUVkM1FTMDdWSzljcVIyRElvandMXzZvck0?oc=5)
+
+---
 
 ### [Henry Winkler ricoverato in Irlanda per un attacco di gotta](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZFBVdzZPUUthNlU3dGpTRjVDdVVSUExMVHM5NkxiZkxUX1lZYUpUMWRKMmVXb0JBMV95U0RYeVdWLUc2U3VSUy1EaHNYVmx1eGFxdnRlNDNkM3h4NHlLZU1TRnY5bUlVTTNDMDdrekZISTJtRndPZVpZdjNBaDM4ODh3eTFidDRFaFZCWTlqM1h6NUZRTGNybXJNVm9KZUNULWUwMWlUOUZ6MlRUaU1GdG1FeXo3TVExdk41WQ?oc=5)
 

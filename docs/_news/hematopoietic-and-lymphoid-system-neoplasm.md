@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su tumori del sangue (hematopoietic and lymphoid system neoplasm)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su tumori del sangue (hematopoietic and lymphoid system neoplasm). 17 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su tumori del sangue (hematopoietic and lymphoid system neoplasm). 18 notizie, 1 farmaci correlati."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano tumori del sangue (hematopoietic and lymphoid system neoplasm)?">
-<strong>tumori del sangue (hematopoietic and lymphoid system neoplasm)</strong> conta attualmente <strong>17 notizie</strong> e 1 farmaci correlati.
+<strong>tumori del sangue (hematopoietic and lymphoid system neoplasm)</strong> conta attualmente <strong>18 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tumori del 
 </ul>
 </div>
 
-## Notizie correlate (17)
+## Notizie correlate (18)
 
 ### [Tumori del sangue nuove frontiere | Seguiamo fino a mille pazienti - Zazoom Social News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVXllbFFRYWFvUU4wYmhaMFVTUTRwVUtoV2Nlem5ENk9CQzR1SnVxZXdvdWdBLXJuczk0RUlfNHVXYVpHMmZVc1dJX3dBekZPRFRUbVRVSE0zd0FIM1NpTm9DQVlzM2VlWTktWUU4dGJFWVAzRnVkTkw1U1VUUWVMb19ZVXY1bHFFOWdvelNIczlRZVhwdWVaVWhTU2pSZkJwV3RFck5LbFBpZm8?oc=5)
 
@@ -69,6 +69,14 @@ Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMFI3
 2026-12-14
 
 Fonte: [Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMiywFBVV95cUxNYy12Mnh5X1FEMjcwNXNUbEdsRmZ4RkQyQ0tYQl9HMVBjdFNjUEpOWVpfV01HV3BWQUZFZXZCSEh4OC02UVRMQWVHLVdhQzhzMms2S2lvaHRpMExYcWpkNlFMMVNnNHNRd2c5Ni1UbnphR0tvcTlSeENmUDBjWEpUeTlxc25Belo0dzk4QTNYcVNFS0JxSGdYODV6N0lzcWhCRE1sdXhvaVJWSngwbGJENjJlZHJIb19HeUFYNWhiMzdERTEwaTllNG1rdw?oc=5)
+
+---
+
+### [Tumori del sangue, nel reparto di Ematologia di Alessandria cento infusioni di cellule Car-T - La Stampa](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTE1La1lhcGZHQVJHZHh6YU5xT0J6T0NKME54N29DQ1Z3b2lqbXRnd1N0R29faG5DakljS3BCZGVrcmFPVURGV3N3am5oTXlwNUl3X2w1bEgtN216NUNLdlBQczBRM0pEQ1l6TjZOd2dsSk1kajFDVFVYNjJWaU5ZZUVKdl9XYjZNektlbWhKSjFmN0E1TU85dkJhNGM2bDlXLTRMOTNZaHVpZTZHSlY1WEF4enBFMVU5Ym1LeW1wYXJ2dTV6MXo0d2xhcXd4N0x5N1Vlc0dfdEpuS1QzSFIzd2JoRVVSZVNQ?oc=5)
+
+2026-12-11
+
+Fonte: [La Stampa](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTE1La1lhcGZHQVJHZHh6YU5xT0J6T0NKME54N29DQ1Z3b2lqbXRnd1N0R29faG5DakljS3BCZGVrcmFPVURGV3N3am5oTXlwNUl3X2w1bEgtN216NUNLdlBQczBRM0pEQ1l6TjZOd2dsSk1kajFDVFVYNjJWaU5ZZUVKdl9XYjZNektlbWhKSjFmN0E1TU85dkJhNGM2bDlXLTRMOTNZaHVpZTZHSlY1WEF4enBFMVU5Ym1LeW1wYXJ2dTV6MXo0d2xhcXd4N0x5N1Vlc0dfdEpuS1QzSFIzd2JoRVVSZVNQ?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Adrenalina?">
-<strong>Adrenalina</strong> conta attualmente <strong>25 notizie</strong> e 3 indicazioni previste.
+<strong>Adrenalina</strong> conta attualmente <strong>26 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Questa pagina combina le indicazioni previste dall’IA per Adrenalina con le ul
 <p><a href="{{ '/drugs/adrenalina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (25)
+## Notizie correlate (26)
 
 ### [BPCO, proteine del siero del latte e ginnastica respiratoria: perché recuperare i muscoli può aiutare anche chi ha il fiato corto](https://news.google.com/rss/articles/CBMilgJBVV95cUxNNHF2N3NITEdxU0tMLWNQcnZUMVlKbjE1aGJCMkJxa3NyOWF1QjVfVlVydEJQVUIzTXFON2hONG1sWUd0dkRjME9XX1FsX0hIV2Y4S1dzV0lFUUNpX3BKX2NHTnpGM0Q4aHR5UjF1M1o1bGJvbW9Qb19xSlJuR0ZXS0Q0bW1VOWo4WWZTQ3ByOGV2SFljR3pvQU1iZnVHaDdfNlRLSUVFTDZRSi11VGxrTGg4QkRJWnFkMkZYamViMF96eDd5MDYxaFFKOW5RYzNUcTJSejRLOVQydkJVQzlrc1E5QVM3bm5aRlk0YXROTmltbGZaTG0wcFFqbW1uZTFKQWFrbDRCbTdFTDNfSkdpTXMxYmI2Zw?oc=5)
 
@@ -94,6 +94,16 @@ Fonte: [Corriere Nazionale](https://news.google.com/rss/articles/CBMiswFBVV95cUx
 <span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
 
 Fonte: [IndexBox](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSUY5UU8wQnd4bzhZb3V5aS1BdWVHTUgtaGVOTlVHQnJnbF93eXZYYlI2QlN6eGlvbHpFVUdZVnRqVTVwdmpuUFhmUU53WlB1OGFad1dBVlBYNWtNTTZhN2NkbXJyb2xVM1N1Rng1NXJFc0I5TFFwM1hMNFNWaEJVa3ZKWU9UbUtYUV8tbVZVblF5RzdleWdLc2hrMW1hWDhaNTZJMloyc2JQYjZnNmpxeWxqNUtYRXVZYk9Ja0RIVkhPMDQ0THV2Nw?oc=5)
+
+---
+
+### [Cuore e polmoni nuovi a vent’anni: dall’adrenalina continua ai primi passi](https://news.google.com/rss/articles/CBMivwFBVV95cUxPdWtaUks0bHVBWHFkTlVvUk51SWc1Z3FRQjEwSS0wYTVaYnhjZWViUVdDUWxNaDA1RFphcjFUUEM0cFh5Ujl4dlk2TmJkaEZCRmF6UW5vQXFvLWZ0NGEyUDhyOWNRS2pNRTBqdmtZeXBFanRlQlNZTjMxaUI4emYwc0RVMUVLRzBlWTlfRkRrNFhFYWk5RU9GTTNjTlZwMjB1NzB1Wi1EZTJLZ3VSa0ZyRlVrTkpoYmE1THR0djJLMA?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Adrenalina</span>
+
+<span class="news-basis">Collegamento: “adrenalina” → la notizia menziona questo farmaco</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMivwFBVV95cUxPdWtaUks0bHVBWHFkTlVvUk51SWc1Z3FRQjEwSS0wYTVaYnhjZWViUVdDUWxNaDA1RFphcjFUUEM0cFh5Ujl4dlk2TmJkaEZCRmF6UW5vQXFvLWZ0NGEyUDhyOWNRS2pNRTBqdmtZeXBFanRlQlNZTjMxaUI4emYwc0RVMUVLRzBlWTlfRkRrNFhFYWk5RU9GTTNjTlZwMjB1NzB1Wi1EZTJLZ3VSa0ZyRlVrTkpoYmE1THR0djJLMA?oc=5)
 
 ---
 

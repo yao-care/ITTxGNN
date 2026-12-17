@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Ipertensione polmonare (pulmonary hypertension)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Ipertensione polmonare (pulmonary hypertension). 9 notizie, 8 farmaci correlati."
+description: "Notizie sulla salute su Ipertensione polmonare (pulmonary hypertension). 11 notizie, 8 farmaci correlati."
 permalink: /news/pulmonary-hypertension/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Ipertensione polmonare (pulmonary hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Ipertensione polmonare (pulmonary hypertension)?">
-<strong>Ipertensione polmonare (pulmonary hypertension)</strong> conta attualmente <strong>9 notizie</strong> e 8 farmaci correlati.
+<strong>Ipertensione polmonare (pulmonary hypertension)</strong> conta attualmente <strong>11 notizie</strong> e 8 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Ipertension
 </ul>
 </div>
 
-## Notizie correlate (9)
+## Notizie correlate (11)
+
+### [Ipertensione polmonare, Msd Italia porta a Napoli la musica di "Aria di Vita" - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VazB0OG52aHoxdElNdHcwZXVibEtQbTVOQkZxd0oydElEQU8taXlISXhoNWhpT3BKUVBjS0FQd0dlQ09pdjEzTndXbzZtcU9nME5EVGFvVG5sd3c?oc=5)
+
+2026-12-13
+
+Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VazB0OG52aHoxdElNdHcwZXVibEtQbTVOQkZxd0oydElEQU8taXlISXhoNWhpT3BKUVBjS0FQd0dlQ09pdjEzTndXbzZtcU9nME5EVGFvVG5sd3c?oc=5)
+
+---
+
+### [La Fondazione contro l’Ipertensione Polmonare amplia il finanziamento di PASION-HP e EMPATHY](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUVCSmFGY3FxY1lMSXdibGZkQmRMRDRWN2ZRSU9ENTJ2eDNRY0FXaXlHaTVkbENWUTlzbnpSak14WEJWeE44VUw2ck9hUmlRaFVnQjFaWFAzOE1GYXl1SXoyamJvblRIUHg1MV9hZmJwYzlNRlM4QU4tWkowalFkS1kwRTQwc3h2UVc5aHJKTkNDbjhrSTc4eXJiamVhWndfOXBZcW1LZDhhbWNkV0IzcGpmdFZMcU9aSzJyV1hFTHBjUmlXRnNJ0gHMAUFVX3lxTE5fZWR6U1ZWV1IxY3NwQnY5R0JKaE5oczhsUkRGSDJjUFNIS1RKN2dzcnl2ZUZJdEE4aUxJcEVubXhfLXFPalQwOGlfNDhoa3VWN0ZlSnc5VFFJaVpiMHpIX01OckNLYjBmQmVRay1nZTF6YTYzM011T00yaVIxSkVtcFZhMDRuT2tMQ2ZaRXR4dS1CNjRNX2hPQU5seDVCUC0tR3gyTDNNTXJPTlJja2YtUTJHNGwtLXVNaVlha3FMaEJqX0p1WFV3SzVKNQ?oc=5)
+
+2026-12-11
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUVCSmFGY3FxY1lMSXdibGZkQmRMRDRWN2ZRSU9ENTJ2eDNRY0FXaXlHaTVkbENWUTlzbnpSak14WEJWeE44VUw2ck9hUmlRaFVnQjFaWFAzOE1GYXl1SXoyamJvblRIUHg1MV9hZmJwYzlNRlM4QU4tWkowalFkS1kwRTQwc3h2UVc5aHJKTkNDbjhrSTc4eXJiamVhWndfOXBZcW1LZDhhbWNkV0IzcGpmdFZMcU9aSzJyV1hFTHBjUmlXRnNJ0gHMAUFVX3lxTE5fZWR6U1ZWV1IxY3NwQnY5R0JKaE5oczhsUkRGSDJjUFNIS1RKN2dzcnl2ZUZJdEE4aUxJcEVubXhfLXFPalQwOGlfNDhoa3VWN0ZlSnc5VFFJaVpiMHpIX01OckNLYjBmQmVRay1nZTF6YTYzM011T00yaVIxSkVtcFZhMDRuT2tMQ2ZaRXR4dS1CNjRNX2hPQU5seDVCUC0tR3gyTDNNTXJPTlJja2YtUTJHNGwtLXVNaVlha3FMaEJqX0p1WFV3SzVKNQ?oc=5)
+
+---
 
 ### [Ipertensione polmonare, le possibilità di cura in Calabria – VIDEO - Corriere della Calabria](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNWF1MUUwZjh0LXhaQVpmUGt4RUVSdlhsd3B3ZV9mcktpMjB5UzZjRVpHVmk4bkVMeFVfSm15WEt4QzNiZjJOb0pEZ0xGc0pETU1HejVpTjVYMWZTNjhoSjNIaDN0UW84ZnVraS04aVpNLUtCbFJDdmlvNjRFUzc4NGhuWmlsV2RKZlpTWEJFaC1aTzRKc2lLa3pTTkc5YW55ejR2YktVc0lmekVPZDUyNENR?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Pitolisant?">
-<strong>Pitolisant</strong> conta attualmente <strong>40 notizie</strong> e 3 indicazioni previste.
+<strong>Pitolisant</strong> conta attualmente <strong>43 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Questa pagina combina le indicazioni previste dall’IA per Pitolisant con le ul
 <p><a href="{{ '/drugs/pitolisant/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (40)
+## Notizie correlate (43)
+
+### [Un adolescente, afflitto da prurito e insonnia, si è recato dal medico, che ha riscontrato un'infezione da ascaridi del cane e del gatto e da trematodi epatici.](https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmFZQm1OVVNOeUdwa3FHYlB1ZE9aQm5NTGU0Uzl3Mzg4aEZobFFZSEpHam9TRllHNS1jLV9maU9EcXRKZnJBYVAtWVBycjJvaGpBUjBDWVZUUGhMRDE3cXFkaFYyTkE0WUM1eDhodUlJMmJ1eFNKVXVDMmZycWZqeDFkdHBQR0NBLU1uSGhoYWxQM05BaDM1YUFwdjJIQUxNTWZreDNkZVNoclkt?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmFZQm1OVVNOeUdwa3FHYlB1ZE9aQm5NTGU0Uzl3Mzg4aEZobFFZSEpHam9TRllHNS1jLV9maU9EcXRKZnJBYVAtWVBycjJvaGpBUjBDWVZUUGhMRDE3cXFkaFYyTkE0WUM1eDhodUlJMmJ1eFNKVXVDMmZycWZqeDFkdHBQR0NBLU1uSGhoYWxQM05BaDM1YUFwdjJIQUxNTWZreDNkZVNoclkt?oc=5)
+
+---
 
 ### [Scuola, 500mila euro per formare i docenti sull’ADHD: via libera dalla Regione](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGlTTTFuUDhPNFZKS2J6NVlubFBpcU15bV9ESWhFUDI0QU9FODZkYUtVWUpKRUJHcG5ESUhKaC1uS1M0czVrRnJqOXE4NS1RdmVEMVQ1bE8yWkN4d1BFM0NKYTgxcjZqWGVnaElLcWFhcENDNW5iV2UxbmdvT3NmZzNFdmlxSDc2dDg1Ry0wQ09UbGl4M0lScG1YaV9pMlBFUHBkMEZMME1jbm8zcjRyVUVEQQ?oc=5)
 
@@ -104,6 +114,26 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiugFBVV95cUx
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMiyAJBVV95cUxObVM0a2hWZm1CMWhJQnpkcVd3TDlrZkY0SnpOb0w3d3lEQkw5aHVDeVNxSXVWWjZiUFRCS3VndTNyaGJRWEY5cm1Mclh1aXFSUXlnWklOMGJsNDJhTlhtbHRXUFVzeU5PV0NIT1c3NzRSMFRvTWZtOU9ESlY1eFU4dk1ETDNQSGVCZWF0b0NwcHRqcFRfNFdNOXMtVlBFV3NZVjFqbkU3WXd6WVFHOENKLW94R1VoU2RpbVVDZndpU00yQ3ZpeHBnMzY4bjFMcEZrbTVLelh1LTFiYUZWSFJaam1qLVhGTDhjUmdmR2RtY0kxd3Z6ZFVKcUFpNDcxR3VmdnFDNzR1dGVtamxJVmZ4TjFIeU9iX1VtSmhQS3QzMzluSFVpYzlkY2JPa0hOM3lEOExhNzczTG9vY0w5cE94V05tejMyN25k?oc=5) · [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMiywJBVV95cUxNSkNaM19QVlNUbXVtS1NSM0ZHaVZSLWxhSUFXaE9ZN0ZoLVVYM1JnbERvRWhWSzMzZzRaRnBvWGNxSjFvdXY1TEd3cm1DSWRYd0VTcW9aQ3I2eS1YVndVY3ZHZVpSWkQtdzZ0M3RqYmZ2NTJibjVybTY4cUJkSURTM0twcGxvUU1zUHEySXZIN3kxd2xLRFRvMVE5M0lNUWthR2FtQnN3enREMGFSVFgtbjJ5RHpPQlBOajFNempxdTlZdUJFSlh1QjJ3bTdrY1JFMTY1aHNwNmpkclVpaFVyMXJiY1RfWEtEeGtMMWNLSlFVWkRXS3pOWldXd3JwQWVuLUVsYlFSc0ZQNS03aFZOZ2xLajhfUTZoWFFOeDhOT0h3SkxTcTE4MlVoS1JfX01ERnBURVNVT19BM01uUG9mdTJjcUF3alAteFhZ?oc=5)
+
+---
+
+### [L’insonnia quando cala il buio e la mente non riesce a spegnersi - Zazoom Social News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc2FYQmIwM0piVG02VG5HNDBCcEVHQTdWZTRNeXhfVTNweWFWRmRSZUZQYzhKYXY5WEtvYlJIQ1B6ZURnaE5zMnlxOEVISUlxbE53NjFsYkpybmR4SWpFTG9NNXBYRUxoT1pwUVRKa1FKSWM5NVRhX3VReG9vX1FTV1FXTzltZ2RtTEVmSVNwc2dqRzlmOVRLTnNSQlNUQmpYcFh0aWFZZ19LUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc2FYQmIwM0piVG02VG5HNDBCcEVHQTdWZTRNeXhfVTNweWFWRmRSZUZQYzhKYXY5WEtvYlJIQ1B6ZURnaE5zMnlxOEVISUlxbE53NjFsYkpybmR4SWpFTG9NNXBYRUxoT1pwUVRKa1FKSWM5NVRhX3VReG9vX1FTV1FXTzltZ2RtTEVmSVNwc2dqRzlmOVRLTnNSQlNUQmpYcFh0aWFZZ19LUQ?oc=5)
+
+---
+
+### [Insonnia, 3000 anni di rimedi: da Caligola al cuculo di Plinio](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWZ0bXNtWVJlLVpITjlTNF9SS0FBWmJETXIyekxjWEF2VVpLS1VMb2M1V1JRYmNXNVRfQjVxek5tY0ZnYW9GLTFnR1JTWjFmZll0QW42OEZZX25BV2VVX1ZlTU9XcXU3akh6NU0xeklvUS1GRkEyWVpERnNSNWxjWkYzRUtxUzRUcFJQT3otemhITzJscXRjQUdxZWVCSWNuZFdHUg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [TecnoAndroid](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWZ0bXNtWVJlLVpITjlTNF9SS0FBWmJETXIyekxjWEF2VVpLS1VMb2M1V1JRYmNXNVRfQjVxek5tY0ZnYW9GLTFnR1JTWjFmZll0QW42OEZZX25BV2VVX1ZlTU9XcXU3akh6NU0xeklvUS1GRkEyWVpERnNSNWxjWkYzRUtxUzRUcFJQT3otemhITzJscXRjQUdxZWVCSWNuZFdHUg?oc=5)
 
 ---
 

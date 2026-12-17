@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Tenoxicam. 8 indicazioni previste."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Tenoxicam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Tenoxicam?">
-<strong>Tenoxicam</strong> conta attualmente <strong>15 notizie</strong> e 8 indicazioni previste.
+<strong>Tenoxicam</strong> conta attualmente <strong>17 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Questa pagina combina le indicazioni previste dall’IA per Tenoxicam con le ult
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (15)
+## Notizie correlate (17)
+
+### [Una vita col mal di testa. Incontro sull'emicrania domani al Circolo di Cultura - Autore: Redazione | Attualità - Tele Monte Kronio](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOUhYOF95U0Jjcm9abmlVNTVDNlVaSmpBcFh1Z0pWcWY1OXJxZWFLd1dVdnNScnRmaGtCLUhqWThGbzFwUUhXMXlzZnpOeFU3UmJvUDFWNC12ZWxrNXlDa0JoRXNpcjV4bm1HVV9xUFV4SmtLRWNDMEdEazlLYVlvUUxwaTVVLUI5SXlNMGtNdXB6bERFOE9XbGFmdUlrUUNoTHRscW1QYjIwZnR4aGttRkpEdHRvRExLWWNxbnU4eXZfUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Emicrania</span> <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Tele Monte Kronio](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOUhYOF95U0Jjcm9abmlVNTVDNlVaSmpBcFh1Z0pWcWY1OXJxZWFLd1dVdnNScnRmaGtCLUhqWThGbzFwUUhXMXlzZnpOeFU3UmJvUDFWNC12ZWxrNXlDa0JoRXNpcjV4bm1HVV9xUFV4SmtLRWNDMEdEazlLYVlvUUxwaTVVLUI5SXlNMGtNdXB6bERFOE9XbGFmdUlrUUNoTHRscW1QYjIwZnR4aGttRkpEdHRvRExLWWNxbnU4eXZfUQ?oc=5)
+
+---
+
+### [Smartphone, 4 ore al giorno aumentano mal di schiena e cefalea - Italia Report USA](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGZHVGhFb2dlc2ZwczRIMDUzb1paSTNZd3llQUFBSHJKWW91WVJHWWs4VmhEaFppZnhBNlIyU0FDQUtFM1M1bzJIa2t0eUJLTU1OR3hiWWVMRlpjcDd6dmdRbEFmVzFsX01yYmJlM2ZweEtPZ3JFRGgwbmduUEExYWFxb1hiV2pjaldnWnNONGZlR0dFYlBWalY2dnVCYTVMalFuMUV4ZGtYd9IBrwFBVV95cUxPUUlBYlhLWExQRnNDazNFQlg5aGl1aFVYZUpxSE1RUXBYM1JPSmVTelA3bHYzY0g5dERSMHB1QThFSUt3MjN6ZnM0UmNFS2JGNk1MdE9GbU4tY1JValhHLXpLTmNoZFhjeFY4a3hNREhEaGE2VHVHQ09xbHpHUllpTTRIcldiR25nbldpVmFXYmhLYUVhRGdlR0Fwa1l6Y2ZwOGR4WTNPS21SZUo5dThF?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Cefalea</span>
+
+<span class="news-basis">Collegamento: “Cefalea” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Italia Report USA](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGZHVGhFb2dlc2ZwczRIMDUzb1paSTNZd3llQUFBSHJKWW91WVJHWWs4VmhEaFppZnhBNlIyU0FDQUtFM1M1bzJIa2t0eUJLTU1OR3hiWWVMRlpjcDd6dmdRbEFmVzFsX01yYmJlM2ZweEtPZ3JFRGgwbmduUEExYWFxb1hiV2pjaldnWnNONGZlR0dFYlBWalY2dnVCYTVMalFuMUV4ZGtYd9IBrwFBVV95cUxPUUlBYlhLWExQRnNDazNFQlg5aGl1aFVYZUpxSE1RUXBYM1JPSmVTelA3bHYzY0g5dERSMHB1QThFSUt3MjN6ZnM0UmNFS2JGNk1MdE9GbU4tY1JValhHLXpLTmNoZFhjeFY4a3hNREhEaGE2VHVHQ09xbHpHUllpTTRIcldiR25nbldpVmFXYmhLYUVhRGdlR0Fwa1l6Y2ZwOGR4WTNPS21SZUo5dThF?oc=5)
+
+---
 
 ### [Dalla cefalea alla prevenzione dell’ictus: un polo multidisciplinare lancia un percorso di neurologia per le donne](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmt6QzgtcFFjWF9SaUU0a2x1WjFKcmI2SzhPRmlpcTczRjZhRWdKNGh6ZnRwZWpNNkQzb2Jndy1YSUpRMjhEbTVEdG9URTUtQnNFSHViRHpfejJkS3Y4MTlnSlJXeWZrR3g5eW0xLUNxNWtxeldYR2FfU0p6M0J1NVJyekw?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Flecainide?">
-<strong>Flecainide</strong> conta attualmente <strong>41 notizie</strong> e 9 indicazioni previste.
+<strong>Flecainide</strong> conta attualmente <strong>43 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Flecainide con le ul
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (41)
+## Notizie correlate (43)
+
+### [Combinazione di medicina tradizionale e moderna nel trattamento della gotta e dell'ictus.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOThNck4xcWFBY1VhVVpSS1FRajB5bWZqV285N2dnOW56ZVVYX3k3MlFpeGNXWFA4a2ZvNkJVTDRJd05MRjRfRzNuMXF6d3g2ZnZoWEdyYXZLeUtHYTQxcXFyeHJMcjdzc05PcUJ1SUNaN2pxSklmUndLemlRbUNHeXR0QndyWmNTVDhsSmcwZ0ZpNUU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOThNck4xcWFBY1VhVVpSS1FRajB5bWZqV285N2dnOW56ZVVYX3k3MlFpeGNXWFA4a2ZvNkJVTDRJd05MRjRfRzNuMXF6d3g2ZnZoWEdyYXZLeUtHYTQxcXFyeHJMcjdzc05PcUJ1SUNaN2pxSklmUndLemlRbUNHeXR0QndyWmNTVDhsSmcwZ0ZpNUU?oc=5)
+
+---
 
 ### [La Cina ha emesso un avviso sui rischi di infarto e ictus dovuti alle basse temperature.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3gydFhKLWtPeWUtZUNyTXBiSHVKcWdiWTJwNlFqYXZqOG5DeUI2ay1RSmVZNEpXbS1vOFBjVmZPZmRJdjVPNW11dzBtYVlEcVFLTktFOXhjMHhNZjlJSzM0dEwzTm13LUg1YVJCSFpTamtsSWo3QVh1SXRnWTg0Vk4tR2dfMWN6UGJydEhjUE1EOVY2T1JZNklDUU84MUYwR1NzbG9uZzlOQQ?oc=5)
 
@@ -70,6 +80,16 @@ Fonte: [Riviera24](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMHptN0Vj
 <span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L2)</span>
 
 Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQd1RmUy1fMDJCM19NbW50S0lXcmpab0hlcnU4TEtMTERET3VXZjFGZWk2RXVudmRPTzM5Q1NuMUNRdGNnaVRKbHZhQWIxaTNxR0JaS3g4X1lwMDZBS29OM3AzNXppNFpJTUFDZ1BPRHpMYmR5M3lVaEE0Z1p2MXY2bkNXYmFnYnQzY0N3aG1uSE9EVDBaM2RSLUJvam56ajhMR2J2VUJiVkVQM1ZseWxBUnJlYWVaUDFGV25vRGs2Umt5TEp6dmpRVXNqU2pRT2dLaVNQUGhCODF1dEN0TkQ1MExsTGdHREN6VE84MFh4Z9IB9AFBVV95cUxOb2ttSGljeFYzYlZnYjlhbE80dGEtVVM5dkluRDI4a1JjQ2tfYnVlNEIwc3hKUndjQmxoR2JPM1paY2d0eWtYRE5mM0tocXBaNFRxR2JXNkd4V1ZkQXNUcVNrMjI1RUVyYWxpenFPeDNJLVV5RzRsc2Q5NXY5eWNVQkxrNHFLNUJjdnZuZGRIVkRUOGp3Y0FvYzNzQmk1MEdxUkthZVFjYV9wWmRxUENpNzNSSTRmTDdpQl9uLV90TWlTSEFCaWN1UXF2SU1RQ0tpUzBUdW5CMERCanpDM0JTak42N0JZc1JUSWJ4RVBJeGRtZ2ts?oc=5)
+
+---
+
+### [Dormire meno di 6 ore aumenta il rischio di diabete, infarto e ictus: i dati emersi al Congresso Nazionale SIMI](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcjBJbjNaZnhtUEtRQnBFczA5T1Z0M3NTb0VUaEhFZFNqcVZlb21GV3VMeW1RSjdRbWdJQ1ktazVYYzB2QXZ4RG03MEUxNTUtS0hkY0szM2s3MzFKbjBvaVRPd3RDbXRxXy12NFBCMy1ZeDVkSV9HZHhsTW44azJLSjFmYUx5dlo4ejZOcjBvQnZMdHlGd212eEN1VFJQRlJMTnhReEVVRkowQWltWWRJUW82YWJZTVpfODI0Z1pDSlRZaWVKcnUzbEQ0VExlNVVnQU1nWnAzUHljZWRDT3VVOWlBRU1EWjI50gHwAUFVX3lxTE1uUnJZbWUxU2RZeFhkYm1OdzFHZERCcUlNZU8ycFg2Q2ZsRVhXa2QtWGIyTnNzbjVwM09wTzlrYzFxNERhZXdWRjExMjB2WDJ0UFltWXRHS29selk2RjVBVmp4UDRtRC1mWkdhVDQwMy1fekVvMi1vOV9vdkhGalRPNnQxZjJORkxDTnFUcE1hVUt3eTc5NHZzNmJlaG5TemRhUm5QQ0lOMDlhMXhLdjBYT1hSVl9WRzM5T0RDMUJyQXFMMUltRG1lUVd4N1o1ekNLOHhheFE5bHNabER2R19sMTFOeUktZHFrdzliSXJyOQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L2)</span>
+
+Fonte: [MeteoWeb](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcjBJbjNaZnhtUEtRQnBFczA5T1Z0M3NTb0VUaEhFZFNqcVZlb21GV3VMeW1RSjdRbWdJQ1ktazVYYzB2QXZ4RG03MEUxNTUtS0hkY0szM2s3MzFKbjBvaVRPd3RDbXRxXy12NFBCMy1ZeDVkSV9HZHhsTW44azJLSjFmYUx5dlo4ejZOcjBvQnZMdHlGd212eEN1VFJQRlJMTnhReEVVRkowQWltWWRJUW82YWJZTVpfODI0Z1pDSlRZaWVKcnUzbEQ0VExlNVVnQU1nWnAzUHljZWRDT3VVOWlBRU1EWjI50gHwAUFVX3lxTE1uUnJZbWUxU2RZeFhkYm1OdzFHZERCcUlNZU8ycFg2Q2ZsRVhXa2QtWGIyTnNzbjVwM09wTzlrYzFxNERhZXdWRjExMjB2WDJ0UFltWXRHS29selk2RjVBVmp4UDRtRC1mWkdhVDQwMy1fekVvMi1vOV9vdkhGalRPNnQxZjJORkxDTnFUcE1hVUt3eTc5NHZzNmJlaG5TemRhUm5QQ0lOMDlhMXhLdjBYT1hSVl9WRzM5T0RDMUJyQXFMMUltRG1lUVd4N1o1ekNLOHhheFE5bHNabER2R19sMTFOeUktZHFrdzliSXJyOQ?oc=5)
 
 ---
 

@@ -1,7 +1,2530 @@
 {
-  "generated": "2026-12-17T14:39:20.145851+00:00",
-  "count": 761,
+  "generated": "2026-12-17T19:23:21.762941+00:00",
+  "count": 781,
   "news": [
+    {
+      "id": "3c7a75df55b9",
+      "title": "Al via in Sardegna il piano transitorio per garantire l'accesso al farmaco per il tumore al pancreas",
+      "published": "2026-12-17T17:12:44+00:00",
+      "sources": [
+        {
+          "name": "Sardiniapost.it",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYzNOb2wtZExRUUxBODl0MTl0Zk1rWV9QSkJZZ1d0R0N4N3pGd2VsZzJzWS1HNnRJYkVYZ05jUW1vQ0xCdWNMNlhqTVY3dnpYXzFTRnZkcDhQMFQ5Q1Q0Njh2XzFwZE9DTlZmNTBnVFk1SGZIQ1BNZnYzdDl3SWtGdGtydldScDVnYk1OSFNiYjFjWmN2M19EcWp1Sm5xRlBtc1h1SUpoX0k5WmhFTFpYMEtRMWlZVjJUS1ZmMWt1aEl3eHNybmVOZTNfUHEyaTRWanNUZE1Nd285ZmtC?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "584478b969f7",
+      "title": "Tumore al pancreas, al Brotzu e all'Aou di Sassari arriva il nuovo farmaco",
+      "published": "2026-12-17T16:27:20+00:00",
+      "sources": [
+        {
+          "name": "RaiNews",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb1l2UUQ5QXhwcXZtX2Q5YVVUNEVjRU42SjY2cXQ1QlBHYmVCUGxuV2J5ZXFpZ3RTc1NPcnpMQ0thdzJZY01xekg0ZTRoQTYtUVFJVFotRGc2RkwzUF94a1pSWkx6LUk3NG04T3VOcmFOUjNISEo3WXhBR0Y3TXhSTUlHMzMyUEIzOFlNWlZldjVOTmF1ckZDNUxpMGhVSFlseWdoR3JFemlPalNDaV96WHNwbW1QemR3R1FaNmd5Y2p0ZUJuY0hGaENTUzFBVVRBQ3BBRUlhTXVtRkpyRHZUU1NyY1RiV24xOVZfcHliSmdKZXd6WThfVnV1Z9IBgAJBVV95cUxOZXFRMDh3RTU3cFNCUnZuTXc3ZUNtbUM0dXp2UGg3THpfeHRPOUFLYVp2djRNYzBGcmh3V090WlJmZ3FnZy15QTZaN3k3YlVfVmN0LUxONC1Rei1ESkRpcV9FSnJ5OTlud2xPWmE0X19ob2xTY2FPSEZ1MTNMSThxckU4eGZxd25Cd1dVTzVMZEhQeDYzSGphQ29fVUpGbExHNF9pTW5fVVhSMng4UVZhT0U3UHo0OUZTdXBOcnhZY0lVQUlTVEFDWFN6ZUg1b29YUVY1XzJ3T19PSG5nSmw4MDI3T1FXWXpCWjRNTk9IUG5uUUNiQTVDbnBNUl84Y010?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eb383c1ce30d",
+      "title": "Diabete e obesità, via libera europeo alla nuova terapia in pillole: quando arriverà in Italia",
+      "published": "2026-12-17T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "Panorama",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYnJ4VFdYN1NQY2pEN2tPYUZ2aGZrdmJFNGNoSkR2dVBPNHNDZkt6QmQzTDE1d3RkRDVXVE5QcjZmTjJVekNwQ19ackUzMmdaVjZoMEs0ZWZ1bVh0Q19DQUI1MVdBN3YwblFVd0JvbElfZnktX0ZHcktSYVBKdkxSZGNLYmRRZVpjWnBqT1hzV2VfWjhHcjB4ckxvU0htaENzOWhkSFl5b2NFWTVBR1pGejZtNWNDRWNkS2twRjRIaGdRVHYwbzFhT2pRdVJzQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4ddd81c4102d",
+      "title": "Dolore cronico ed emicrania: una “infiammazione nascosta” nel cervello è la nuova frontiera della ricerca - Il Messaggero",
+      "published": "2026-12-17T12:07:00+00:00",
+      "sources": [
+        {
+          "name": "Il Messaggero",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeG4yT2lVb1d3VUdETTUxbFo2WnZTSkR5TmhPRUZDQzRKRFktT2doQUF6azVwMTU5VlA4MDFsR2xqR3dfcDFtUFZyLW1PWk15QVhzeFgtamZCVjZLcWFlRGJoVC1WRFE4b2ZXTHVNaF9xeURXLVZBVlp4TnBxb2VpT1M3UWdWT2E1QVRDNUVBUzZQYks1anhEQ2Y4REYzUdIBlwFBVV95cUxNRndORWowdENLeUF1ZnoteHlfaks5bW03TERja3F5ZmRfTDVSNkRHNXRuTXlMRjdJbVlQMV9vdThGbDdtVFFjdTRRWWt6R09JdTE3cmtYZXpCRlJkd0RVTGZxTlRHZjFQalZlV1ZhUTZ0R1VuSVRkOWRXVkhuM1FfczZaMnFPS2FsOERJc1N6TWtXeF9qVFVJ?oc=5"
+        },
+        {
+          "name": "Eventi e News",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcS1MNmlfYkR2dmZTcFJ1bi0zY3YxZVZaanlKdjJlblIwV2Y0M1dlUTYzSlRXakt6UXZfZHBHUUZYTnJfcEsyQlRERzdycEQ0TkdnemJOWlFzNDRYU3VyQ29jdXRScTF2Unc4OFVUdEVIN3BaLTJQRlBLM28yQThTdHJ3blN6R1ZmZnVEWmVvSFpGV1VVd3UtWU84LWYyNWRuU1dsTzlwTlNZaWVtTEpyRFFwRHc4RTA?oc=5"
+        },
+        {
+          "name": "ANSA",
+          "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQdlBzMWluRTJrU2N3SUt6X2NMc1NiNlEyYjhPM1dsX2ctaWJEZVlLazNYSC1YRVBOY3lCV0NJeGhNNkRzOVhRTmZmWjVZQUgzb0NEV2RaUl9LaHNfODBVMXpRWGlPNDg4MzdXa0Z3VVlGcGs5WEJCeXNURFFjQUtwUVA3WEZUNGhJWW9NUFJLX18xZGVPMmtzZkphSHFIQl9vLWFxZF9naGc0d1hWb3BwX1RDcUwxZEpHLWlxRURFaGdabWRYcmkyT2EzQ0VuaFBBOXVuYVIyWkotVzFWTnJJWjdUemU0eE5Fcy1QSDZxTVdjdjBnSlBXeUU2UnhxRURJNGRBNXJ5QWtYYnVPUk44dy1KU1h1czUyUFdJbW00dXhINUlTQ1HSAasCQVVfeXFMTy1KWmFGeTBRckkyUUdNd0M5Zk1Ddkt5ZXZhd3lVX3lhdm55cDhoNF9RODNhV3diSDc1ZXh3eE5YY0lIdzdRVmFDajB1M3VzMWpVRFFCSGtEU3FGTlVtWXM5eDdXVFRBc1JlajYxS2JYN0dIQkpveDlCdlhYTGlrbExLQm83SzNPaGtwNkluc2dGRFEwcGhodXZwMUk2b3J1MkZDaFB5dTRLOG5tcTdBQXVaYXFMbmoyb3hROVpmazFnYUdMbTRPSlRBZmRTNEwtd0dJb0lYc2l3aTlLNlVRdHJDenBhS2lfRTQxb3V5VXNHTVd3Y09mbmVBTnZYdFZBWEt6S242SXBueWplV0U0T3hMVUJPNU4tYXI5LVJkQjZNWWcybVdTLWNlTnM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Emicrania",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestane",
+              "name": "Exemestane",
+              "url": "/drugs/exemestane/"
+            },
+            {
+              "slug": "fluticasone",
+              "name": "Fluticasone",
+              "url": "/drugs/fluticasone/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "tiapride",
+              "name": "Tiapride",
+              "url": "/drugs/tiapride/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fb6a89c4b7a3",
+      "title": "Una vita col mal di testa. Incontro sull'emicrania domani al Circolo di Cultura - Autore: Redazione | Attualità - Tele Monte Kronio",
+      "published": "2026-12-17T11:31:00+00:00",
+      "sources": [
+        {
+          "name": "Tele Monte Kronio",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOUhYOF95U0Jjcm9abmlVNTVDNlVaSmpBcFh1Z0pWcWY1OXJxZWFLd1dVdnNScnRmaGtCLUhqWThGbzFwUUhXMXlzZnpOeFU3UmJvUDFWNC12ZWxrNXlDa0JoRXNpcjV4bm1HVV9xUFV4SmtLRWNDMEdEazlLYVlvUUxwaTVVLUI5SXlNMGtNdXB6bERFOE9XbGFmdUlrUUNoTHRscW1QYjIwZnR4aGttRkpEdHRvRExLWWNxbnU4eXZfUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Emicrania",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestane",
+              "name": "Exemestane",
+              "url": "/drugs/exemestane/"
+            },
+            {
+              "slug": "fluticasone",
+              "name": "Fluticasone",
+              "url": "/drugs/fluticasone/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "tiapride",
+              "name": "Tiapride",
+              "url": "/drugs/tiapride/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "mal di testa",
+          "related_drugs": [
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac3a27a4c2d1",
+      "title": "Angioedema ereditario, il farmaco che riduce dell’81% gli attacchi arriva in Italia - la Repubblica",
+      "published": "2026-12-17T11:08:20+00:00",
+      "sources": [
+        {
+          "name": "la Repubblica",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTzg3OHdGbXBMZmlEOXVSektpWXJFVU9PcTVFOXRSY2R3bFQyRGFNX3NISllDZjVOSW01Y0VOcHlsd1hZczRPT0VSSFMxS1FCWVVNX1ZEUmhnd0F3NFZhakRqdnZVMkVDc01QWHZuMU5QbHlyWnNfM0N5TTNVR0pVSmhocWo2TlNXeGgwNU9mUThoODJyNDVRRk5VVHpyZlhXaDJGaEFjUlVFYlRvc2VZTGlxNHdtOUxfaVV2SzZrUDZhOHY4MG9RaEkwRGZiS254MEh6ZEtJdjdKVFo3UU5jTkEtWWJoUHJVa2tiTlpwRTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "angioedema",
+          "keyword": "angioedema",
+          "related_drugs": [
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f1a56e115b1c",
+      "title": "Farmaci, AIFA amplia la rimborsabilità SSN: novità in oncologia, malattie rare e altre aree terapeutiche",
+      "published": "2026-12-17T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "insalutenews.it",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOHRwVXhhSWNhLVpGRk9DSnZnUEw3cWFpQUNKS2FubXdQQktpbWNadk1ocEgwdTN3MDBsRnpVbHNLZHBXd1ZNbXByQTlfMWlzczdMWFpBb2hCdEVvbHdUZk5BWjM2NlNJN0pMVzVOSkluZkVUSnd2aG83VXlSWjlmSjZOX3pOcjVhOElqdVVLQlR1dm05Q04zaTN5bFkwY0x3QUh3YXA3MVRid3FuNTAyMnhsMTZZY2FUU3VfaFV2ZTAwWjJoejhvX19OejBQZy1DblV2RkJKdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncologia",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "090ec3064e1e",
+      "title": "Combinazione di medicina tradizionale e moderna nel trattamento della gotta e dell'ictus.",
+      "published": "2026-12-17T10:53:12+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOThNck4xcWFBY1VhVVpSS1FRajB5bWZqV285N2dnOW56ZVVYX3k3MlFpeGNXWFA4a2ZvNkJVTDRJd05MRjRfRzNuMXF6d3g2ZnZoWEdyYXZLeUtHYTQxcXFyeHJMcjdzc05PcUJ1SUNaN2pxSklmUndLemlRbUNHeXR0QndyWmNTVDhsSmcwZ0ZpNUU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gotta",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "balsalazide",
+              "name": "Balsalazide",
+              "url": "/drugs/balsalazide/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d93fa7e0de0d",
+      "title": "Un adolescente, afflitto da prurito e insonnia, si è recato dal medico, che ha riscontrato un'infezione da ascaridi del cane e del gatto e da trematodi epatici.",
+      "published": "2026-12-17T10:47:50+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmFZQm1OVVNOeUdwa3FHYlB1ZE9aQm5NTGU0Uzl3Mzg4aEZobFFZSEpHam9TRllHNS1jLV9maU9EcXRKZnJBYVAtWVBycjJvaGpBUjBDWVZUUGhMRDE3cXFkaFYyTkE0WUM1eDhodUlJMmJ1eFNKVXVDMmZycWZqeDFkdHBQR0NBLU1uSGhoYWxQM05BaDM1YUFwdjJIQUxNTWZreDNkZVNoclkt?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Insonnia",
+          "related_drugs": [
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "clothiapine",
+              "name": "Clothiapine",
+              "url": "/drugs/clothiapine/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "midazolam",
+              "name": "Midazolam",
+              "url": "/drugs/midazolam/"
+            },
+            {
+              "slug": "modafinil",
+              "name": "Modafinil",
+              "url": "/drugs/modafinil/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            },
+            {
+              "slug": "valpromide",
+              "name": "Valpromide",
+              "url": "/drugs/valpromide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "61efb488e77a",
+      "title": "Smartphone, 4 ore al giorno aumentano mal di schiena e cefalea - Italia Report USA",
+      "published": "2026-12-17T08:39:58+00:00",
+      "sources": [
+        {
+          "name": "Italia Report USA",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGZHVGhFb2dlc2ZwczRIMDUzb1paSTNZd3llQUFBSHJKWW91WVJHWWs4VmhEaFppZnhBNlIyU0FDQUtFM1M1bzJIa2t0eUJLTU1OR3hiWWVMRlpjcDd6dmdRbEFmVzFsX01yYmJlM2ZweEtPZ3JFRGgwbmduUEExYWFxb1hiV2pjaldnWnNONGZlR0dFYlBWalY2dnVCYTVMalFuMUV4ZGtYd9IBrwFBVV95cUxPUUlBYlhLWExQRnNDazNFQlg5aGl1aFVYZUpxSE1RUXBYM1JPSmVTelA3bHYzY0g5dERSMHB1QThFSUt3MjN6ZnM0UmNFS2JGNk1MdE9GbU4tY1JValhHLXpLTmNoZFhjeFY4a3hNREhEaGE2VHVHQ09xbHpHUllpTTRIcldiR25nbldpVmFXYmhLYUVhRGdlR0Fwa1l6Y2ZwOGR4WTNPS21SZUo5dThF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "Cefalea",
+          "related_drugs": [
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "58617697d1ac",
+      "title": "I pazienti affetti da gotta sviluppano deformità articolari e insufficienza surrenalica a causa dell'uso di farmaci non regolamentati.",
+      "published": "2026-12-17T01:03:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOanJSdkEzOHRvaGRqdkJ5eWpidEwySHNndFl2RFk3VWVNMGJCbjZVc1pMTFdaZlVReF9xTF92U2h0RnkybmgyRi03OTFoX1JnQ3dQWHh2cVE0WW52OGFiZ01VQ2VwYVFsYklMcXY5ZFkxQmp4V3cwU0hKMUVkM1FTMDdWSzljcVIyRElvandMXzZvck0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gotta",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "balsalazide",
+              "name": "Balsalazide",
+              "url": "/drugs/balsalazide/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1e41026af8c",
+      "title": "‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts”",
+      "published": "2026-12-16T19:25:30+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GNFprUXNpT19jbVkwcURVWXZmXzROMHdFU2V6OUJON2FUQjVvRHNVb2RoeFNCNkpzQ0lKUkF4UEpNS1lyMGRwY05vUmswU1ZRbXE4Y3pCNXdQZG9NUTQyM0hUa1k3QUFOOHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc50287662a4",
+      "title": "FARMACI ANTI-CGRP PER L’EMICRANIA, CRISI DIMEZZATE FINO A 7 PAZIENTI SU 10 - Sanità Oggi",
+      "published": "2026-12-16T19:12:09+00:00",
+      "sources": [
+        {
+          "name": "Sanità Oggi",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE9FT0Ntc1M2LTNXZmpEOHVENjUwOVQtNEVQQ2dya0ZPbWpLdDJnTmV1aHJUVFdmOTcxeGtDZUNQMmptQkhyY3g4M3B1ZTRJUjhkVm5iUjhFd29GVmRFVEZtMmE3ZGFTMmsyaDg0YUdlcGZCVHk1cHlsSV80MkpWSVdHb0pKYWpjV2xNLW5WWFFtS0hfNkpPSTM2MA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Emicrania",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestane",
+              "name": "Exemestane",
+              "url": "/drugs/exemestane/"
+            },
+            {
+              "slug": "fluticasone",
+              "name": "Fluticasone",
+              "url": "/drugs/fluticasone/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "tiapride",
+              "name": "Tiapride",
+              "url": "/drugs/tiapride/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "73dbe67fb007",
+      "title": "Dormire meno di 6 ore aumenta il rischio di diabete, infarto e ictus: i dati emersi al Congresso Nazionale SIMI",
+      "published": "2026-12-16T14:53:00+00:00",
+      "sources": [
+        {
+          "name": "MeteoWeb",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcjBJbjNaZnhtUEtRQnBFczA5T1Z0M3NTb0VUaEhFZFNqcVZlb21GV3VMeW1RSjdRbWdJQ1ktazVYYzB2QXZ4RG03MEUxNTUtS0hkY0szM2s3MzFKbjBvaVRPd3RDbXRxXy12NFBCMy1ZeDVkSV9HZHhsTW44azJLSjFmYUx5dlo4ejZOcjBvQnZMdHlGd212eEN1VFJQRlJMTnhReEVVRkowQWltWWRJUW82YWJZTVpfODI0Z1pDSlRZaWVKcnUzbEQ0VExlNVVnQU1nWnAzUHljZWRDT3VVOWlBRU1EWjI50gHwAUFVX3lxTE1uUnJZbWUxU2RZeFhkYm1OdzFHZERCcUlNZU8ycFg2Q2ZsRVhXa2QtWGIyTnNzbjVwM09wTzlrYzFxNERhZXdWRjExMjB2WDJ0UFltWXRHS29selk2RjVBVmp4UDRtRC1mWkdhVDQwMy1fekVvMi1vOV9vdkhGalRPNnQxZjJORkxDTnFUcE1hVUt3eTc5NHZzNmJlaG5TemRhUm5QQ0lOMDlhMXhLdjBYT1hSVl9WRzM5T0RDMUJyQXFMMUltRG1lUVd4N1o1ekNLOHhheFE5bHNabER2R19sMTFOeUktZHFrdzliSXJyOQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ad353529fc37",
+      "title": "Oncologia, la sfida dell’accesso: dalle terapie innovative alle nuove regole del sistema",
+      "published": "2026-12-16T13:42:58+00:00",
+      "sources": [
+        {
+          "name": "AboutPharma",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNelRsRnVtYUFnWnQ4cG01TGxhX2tVVlp3VW9QaENzcC1TZ2prblZFX253TG0ycVpaX1VjVTFMWkVmWThuTXZSN2pNVnhIWkVpVUZFLW5fblRRT05LVkJPNTFPZkt2LXRpcy0zOHZhMW1LS2YzUDFCMVJyQWx5ajFRUjgxN1BTUFJYZTg4VVRSMmM3U3BxTjZ1OGFEWmxKb2VRX0p5cG4teGp2OU5oYXRGSnZPcmRaME5KRHk3RVRFZnRHOFRSLUJDQm9pWUlCZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncologia",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "30631ff02d80",
+      "title": "Cardiomiopatia Aritmogena? (16/12/2026) | Forum Cardiologia | Il Medico Risponde - Corriere della Sera",
+      "published": "2026-12-16T11:47:46+00:00",
+      "sources": [
+        {
+          "name": "Corriere della Sera",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ3ZVTlQxYkQxNjZNLTBaRkFSdnRUY2FSN3ppVHBRXzVGUGVzcXpBZWJEaVE4UXdVUlcwLXhUVkhlcXlmRWpkZE5SLVVaWks2aEl1SmlkdGhxTGpBM1lKbGctT29zLUtfRlpoNUFqbTNoV19LUWhSb05zMldCMlk2YkJhdHZ0VjUxVUxzVHN2eFUxYVRnUjZxVl9nNlJtcmlJR1htTkFlaDdSeV9kVldaRWRDS2xYcUFkZWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomiopatia",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00b078139617",
+      "title": "Pillola per obesità e diabete: via libera Ue a orforglipron - Dossier Salute",
+      "published": "2026-12-16T10:43:25+00:00",
+      "sources": [
+        {
+          "name": "Dossier Salute",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLWkNKSFVscFJoMVQwS3p4b1prcm5jQnlacDktNzdxQWh6R25tNTk5cy0ybHhDZFB5c2JrQU1ZcU5vdGUtQnJVTU43LVRILTM1WXFxYjdRUXljZFM1TUhzenNBSmhDRFN0MHFOSXJqUXd3cV91eWhTdE1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "17afd0c46f99",
+      "title": "Via libera in Europa alla pillola contro obesità e diabete - la Repubblica",
+      "published": "2026-12-16T10:05:43+00:00",
+      "sources": [
+        {
+          "name": "la Repubblica",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcU1vWjRES1prNGNfWkxHb2ZkakFKejdZMTlmTnZPSkhWYklKeWZndHloWXYxLWVuRXZEbUZaVk9XTGZaUzNIdUFudWNYc0FSRW41VjhjaVotSVFlOHZEWDBIakpKVm4wNE93TG9sM0llVTExTGZxVjIwN3dteTJtR2dPWkM2TklWanItb2ZaeWFGZFNrd24wbUpTaHVnUTUwREhUMFYzNkFaZEtILVRKU3FHWnRlOHB4TmJaMWhBQjlBTkpKZDBIWHZKYXU0aE5h?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "aac8780bdeca",
+      "title": "Colangite sclerosante primitiva e acido norcolico (Yorlivi): come funziona il nuovo farmaco che favorisce il lavaggio delle vie biliari",
+      "published": "2026-12-16T09:52:00+00:00",
+      "sources": [
+        {
+          "name": "My-PersonalTrainer",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNcVExbkd1cTQ2YVZfNlV2UDhMbjJONUR1WWl1ZGs5OC1VY0lSbEh1dlhCUHdKbm5CZ0dZOHphUHZwenRFeUo5cXE2NFJHVS1uTWV1R1YwWHZzOFQ4em5LdXhHb04tM3BiMmZVamg0ZXNjNXNCa2FzWXMzV25PUm4tRGpVQ0U1X1NuUkRSR1dLNjE2R3pCRXNvY05ONm1RTVdTempTMWNTMDFpZDZOUmJGcGZxeHV5MF9vVW1wMk42b0d4SVRrZFFhQ1RJRVZoSTFDd1lRRDRUMTRaN3NYM1YwenJPbXdueS1hdWg2NDd6ZV9wVUtQNVlWNnZUNXFiSkVnTkJ3endIdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sclerosing cholangitis",
+          "keyword": "colangite sclerosante",
+          "related_drugs": [
+            {
+              "slug": "gemfibrozil",
+              "name": "Gemfibrozil",
+              "url": "/drugs/gemfibrozil/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd3b4b52bae4",
+      "title": "Dalla cefalea alla prevenzione dell’ictus: un polo multidisciplinare lancia un percorso di neurologia per le donne",
+      "published": "2026-12-16T09:00:00+00:00",
+      "sources": [
+        {
+          "name": "RomaToday",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmt6QzgtcFFjWF9SaUU0a2x1WjFKcmI2SzhPRmlpcTczRjZhRWdKNGh6ZnRwZWpNNkQzb2Jndy1YSUpRMjhEbTVEdG9URTUtQnNFSHViRHpfejJkS3Y4MTlnSlJXeWZrR3g5eW0xLUNxNWtxeldYR2FfU0p6M0J1NVJyekw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "Cefalea",
+          "related_drugs": [
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d68acbc4a66d",
+      "title": "L'emicrania non aumenta il rischio di demenza - Corriere della Sera",
+      "published": "2026-12-16T08:38:00+00:00",
+      "sources": [
+        {
+          "name": "Corriere della Sera",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdWl3Y2NVaWVuOHBXVjlPVFJCanFELVd6UWh4WjlJdTZTYzB2eXhocTBNRmF3am9vZTV4cHlTcEg5aERWbGdVMDNwamcxLWpaYUdYaENUMnl0c3lPbEJ4UGJjQ2VzUEttRUttbFEzVE8zdU8yRFhRVGFmaElLaEpob3M5SjJEWFF1dU0yc1pSY3NPNjVUMDlMRWxjUklLZlRKdUNJYXZrcEpISlZEY2taVFctVWhYeFJtY1preTE3cjdhdmgwc19IZjFMb0NKVUxXUDVZN0ZxcG1wSHVFQnFpTdIB5gFBVV95cUxQQkxKaEdpNEFoa2cwR2JQZzZ4cU5Kck81VmdVSXdEVUR5SGhiZWdVaVhpQlI3M1BTbTQ1dVVJUWxuY0hiY1ZpLTlDRUwzTHd6SndtTHhFd2lKaEFOWi1kX2JzNDk4Zk15eGQydWJWVnp6dkJpSkVKZkZHa3Bva2ZiTWk5Yjc2QUFrdE5LVDltN3g1VDBoQXVhdUF4ak9XNmZqTU1WZzhGc2wwQWgzU3pnWGU2WFE5Sm1aUENPdE5CRTJGNWxXRVpXb2wwOXpheXhpQmNYX25WRXFKd2RGc0pyMXhCdVBadw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Emicrania",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestane",
+              "name": "Exemestane",
+              "url": "/drugs/exemestane/"
+            },
+            {
+              "slug": "fluticasone",
+              "name": "Fluticasone",
+              "url": "/drugs/fluticasone/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "tiapride",
+              "name": "Tiapride",
+              "url": "/drugs/tiapride/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7786cce8c05",
+      "title": "L’insonnia quando cala il buio e la mente non riesce a spegnersi - Zazoom Social News",
+      "published": "2026-12-16T06:48:22+00:00",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc2FYQmIwM0piVG02VG5HNDBCcEVHQTdWZTRNeXhfVTNweWFWRmRSZUZQYzhKYXY5WEtvYlJIQ1B6ZURnaE5zMnlxOEVISUlxbE53NjFsYkpybmR4SWpFTG9NNXBYRUxoT1pwUVRKa1FKSWM5NVRhX3VReG9vX1FTV1FXTzltZ2RtTEVmSVNwc2dqRzlmOVRLTnNSQlNUQmpYcFh0aWFZZ19LUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Insonnia",
+          "related_drugs": [
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "clothiapine",
+              "name": "Clothiapine",
+              "url": "/drugs/clothiapine/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "midazolam",
+              "name": "Midazolam",
+              "url": "/drugs/midazolam/"
+            },
+            {
+              "slug": "modafinil",
+              "name": "Modafinil",
+              "url": "/drugs/modafinil/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            },
+            {
+              "slug": "valpromide",
+              "name": "Valpromide",
+              "url": "/drugs/valpromide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "355bffd9b424",
+      "title": "Insonnia, 3000 anni di rimedi: da Caligola al cuculo di Plinio",
+      "published": "2026-12-16T06:25:00+00:00",
+      "sources": [
+        {
+          "name": "TecnoAndroid",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWZ0bXNtWVJlLVpITjlTNF9SS0FBWmJETXIyekxjWEF2VVpLS1VMb2M1V1JRYmNXNVRfQjVxek5tY0ZnYW9GLTFnR1JTWjFmZll0QW42OEZZX25BV2VVX1ZlTU9XcXU3akh6NU0xeklvUS1GRkEyWVpERnNSNWxjWkYzRUtxUzRUcFJQT3otemhITzJscXRjQUdxZWVCSWNuZFdHUg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Insonnia",
+          "related_drugs": [
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "clothiapine",
+              "name": "Clothiapine",
+              "url": "/drugs/clothiapine/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "midazolam",
+              "name": "Midazolam",
+              "url": "/drugs/midazolam/"
+            },
+            {
+              "slug": "modafinil",
+              "name": "Modafinil",
+              "url": "/drugs/modafinil/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            },
+            {
+              "slug": "valpromide",
+              "name": "Valpromide",
+              "url": "/drugs/valpromide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2717740f0a1b",
+      "title": "Obesità e diabete, una compressa al posto delle iniezioni: c'è l'ok dell'Europa",
+      "published": "2026-12-16T05:44:01+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGROc3dlOVBKWWdqVU9lV213OGVjbG54N1ZETDBqelFydXE2V2tCNmdiWTNQckpaeHo5N3NOQ1N6LU85QWhlcjgtbGtTZUlWdmZFR0M4d3R3MWpNbG8xNFBmVWptWEJrODhTMUF2c2lDUG5MbmpfbWxOb2U3ZlRmUUJJaU5PTzY3ZE02YWU3SFc5eGJyQUV2TFhvU2RGcnJpVWZMN3Vlc3BVSnF5bWpJQ1hEZTZ0d1YtX3hJbF9FSnh3NU8xa2Zn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4627111c3178",
+      "title": "Jason Kelce Fires Back at Viral ‘Hot Mic’ Clip, Denies Trash-Talking Troy Aikman on ESPN",
+      "published": "2026-12-15T14:30:41+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wN2V3NExMRnp3WTZjd2FkcFZ1WTVkeE0tdTNfUnR4V2txTHo4QnRBUHJMdGt3NmYtdGpnX0NGSV9XY0w2OE1JRVQ0YU82TWdWQ09MVnJXQmVRU0lzTUNiV3JGX1RJNmUyMlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09544a581ea6",
+      "title": "Henry Winkler ricoverato in Irlanda per un attacco di gotta",
+      "published": "2026-12-15T11:00:17+00:00",
+      "sources": [
+        {
+          "name": "Sanihelp.it",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZFBVdzZPUUthNlU3dGpTRjVDdVVSUExMVHM5NkxiZkxUX1lZYUpUMWRKMmVXb0JBMV95U0RYeVdWLUc2U3VSUy1EaHNYVmx1eGFxdnRlNDNkM3h4NHlLZU1TRnY5bUlVTTNDMDdrekZISTJtRndPZVpZdjNBaDM4ODh3eTFidDRFaFZCWTlqM1h6NUZRTGNybXJNVm9KZUNULWUwMWlUOUZ6MlRUaU1GdG1FeXo3TVExdk41WQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gotta",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "balsalazide",
+              "name": "Balsalazide",
+              "url": "/drugs/balsalazide/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b0a348072c59",
+      "title": "Gotta, perché le feste possono scatenare il dolore - La Gazzetta dello Sport",
+      "published": "2026-12-15T07:59:25+00:00",
+      "sources": [
+        {
+          "name": "La Gazzetta dello Sport",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUzNfc3RhNEpub3BXNHoxaC1HNTJoMmNFRWQ2bjNKMnZ5bFdxY0FWQVlkSUktQlFLdkdyR0xiQkNrY2pGOGVBYnBVMjhSZmE2SXJaeXI1R0M5d0ZOVTNNWmNjaFhyRmdMNzZjVm8tZEt4UDc2N1dRYXhSWUxWaFdtOTR6TTRiV0FjQVZuQjJjUDB0QTkwcE1BTjBGcnJpTnAwSjhCTlo1Yk5LZlhxNDNKVnM4bUHSAcABQVVfeXFMT3RHWnFwNE1DbjF5R1k3X1FtUXJyVXdIVER4WnFYTUpwOFdxVXpuQkZ0OE5OYkJXVHhkSmlUMWdqQ2dhQ1g5OWZlZGpOczVVWkxRZFhzUnAwLUg4R0pXOFV1anlkSW1CT3hkWThIRVRqeXNvaDJRRXp5TGpaU211ajYxUTNxOE1DNVBlbW1NbXhyb21DSXNabkRaWU95YnE4UTJaVlFMVm42ckdaR05JSDNCcXM3MGxUMEV3bkQ5ZjA1?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gotta",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "balsalazide",
+              "name": "Balsalazide",
+              "url": "/drugs/balsalazide/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ec67512c660",
+      "title": "Mourinho gotta give Carlos Espi a chance!",
+      "published": "2026-12-15T02:46:12+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYzJBQjkycTBzZk1YN3dDbTJMQWRNV3RheFFid1dXbWpBVTFfRU5fZVZrSU16WjctczNmTjVsT1ZJN1lYVTVxRDhoN3NTT3JJS1loX0NUNHUwLXlIMFRtQkg2Yktlb0o5a29GdnlLNzc3cFZiYjRUTXZial9kYkhpUTRpd25wS1JzcWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gotta",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "balsalazide",
+              "name": "Balsalazide",
+              "url": "/drugs/balsalazide/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "49e2e924e815",
+      "title": "Emicrania ed endometriosi, cosa svela il DNA su due dolori che spesso si incontrano",
+      "published": "2026-12-14T20:43:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeUNjNHY0bGNBQzlDX05pRkpsS1lucy1xVTBacHowTWI1Q1EtckFXR01WSjNRdnFOZS1CemtDSkFOOW9uTmhQT1ozREc3SldLRjNWLXpCYXdCby1QbVN1R200WC04b1NFZHdnRjJhQThMQU4wUG55TlRuYVBvNnhYV09Tb3AzVHBrRG1JLW5ETUxJVUtlY2FJM0lucDFSckJHMUNyYjR2V0tHWk1qSUdMQk1LbFhQa1YwVmgtTU42UU5MV1JCcTI2X3ZUUXByMEw0V1hucmY2WVFEZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Emicrania",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestane",
+              "name": "Exemestane",
+              "url": "/drugs/exemestane/"
+            },
+            {
+              "slug": "fluticasone",
+              "name": "Fluticasone",
+              "url": "/drugs/fluticasone/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "tiapride",
+              "name": "Tiapride",
+              "url": "/drugs/tiapride/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "481ef9a67f24",
+      "title": "Jeremie Boga fires in fourth goal against Udinese",
+      "published": "2026-12-14T13:31:34+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXRMSmc0OFRfdGVmOVluc1VEblRUQ0hWc1M3QWd2SlloYTV3LWlfWTJYOTEyQW1RaXdHTVo5SHlfUWl0NUdzUTAxcXFXdExmNTVLQ3Zudjl6eGo4dnFiQ1BGZ1N0b2g3cGNhY05EeTdfdU9rUlBvRlNSZllQLUtMNjVFdURpelJrQzZSQ2NPVUhHQ2pFZGc?oc=5"
+        },
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa0ZMNGVRelVkYzlqbGtkdEo5R2FwR3lGWGFiVE9lSHA5WVdST0QzX3FYbGJFQU1NWi1tUDAxRE1TVFZ5Q01TcEZWZTFkal9tdmlueThhOHBMM0x6b3l1WkZkTzZVNHhHdzc4RXBtUms3SXJJbHZWVE9ycWh0VGVWa0tiaGZkc0pTZFFWTVZISFB1S0syRFE?oc=5"
+        },
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0VtbzB5VWFSVHphS2trQWpJOGtlVXBIWmpiSTJlbzZ5R2JzOHR0aFlFWllabWZWM3p1N2s3eHhXZjdmWTU4S0EtMHZWT1I3VFp5QjlIRWRoWWoyMFF5NUhHeVhVbHA1Y1dzbHpXWWtKT2RhanV0N2JmQnRlM2xZQWQzdWhiRzlHbHY4YnBZV3NaZEZ4M1E?oc=5"
+        },
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzl1dUlhbzN6TC1ndmpmMXFtYXkxVEpnWUE2WmRudkExaDZTcTRDT19jUGZaNERNNE4wNnFxM3ZqX0o4RWkxRW5aQkJleWF5UkFuT0tUQWt6Tnp6VFRoaVNMbVN5ZzMxdjBfcVQwRWFfS3R6Qmk0YzhtSUZyVVFURzQ3dnZZczFVci0yRWx2RC1wLWVBeWkwdXAwSU9wNUdGUlBtbEljM2t5TDE0OU9z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ea62476bda58",
+      "title": "Sullivan fires on the rebound in Jamaica friendly",
+      "published": "2026-12-14T02:36:23+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeHBLcmowYnpuMW9LYWlQREtGRy1BUGJqXzl4Qlk5WkgyTG1pazhwUC1TTFo4c0FEZHp2UFhMTjhEVWFrNXA3MWxBVjJWR09pWU1kUVgwbUo4MmdCcWtpM3U4RmhkMUloNWZnZ043cU9jVDZNSXVmQlJFaUtrWGpURnBaV2tZZWVIOEZBU3oxWkFmYzJSMGc?oc=5"
+        },
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlVYNGgtbVotdnVwUVNKN2h0M21mREtLM2JJWklTUmlZSzF0VnN5bDZlcTNoOHNPZ2Y5QW5IZVhQQzhKMGxzTV95UUxyOFZJaS16N1ZkdFZfb0w1R2tIM2tpWHRpRGxsV3NGanBXcDFpeTZZNlJpSUpJZzNuMV9scVdpX3FrbnJQUWpiN0czWTIwQ09tY3A0VFQtaVNRenkxN1hGSE9NbGY1SUMwN0tR?oc=5"
+        },
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTUFvWlk0VkNPQTBZM0luNkJKZjdJZ2cxWHNNUDRPb3ZEczBKRlpNRnRQbXlLUzRxWUpEWmt3aUxfVXBHcVdSNVJZV0xKMFRSY0tIZXlsZEtBMmg5YzhYZmxhUVJDWUtxbDlObk9CemxZazNOMWF1UkhPaklqb3ZZd1pmb3BBeU9JMWw4RmRsQmlsSXh3TkRiYVdkalhfRTY0MWYzTmFDbTZieEY4Z2tr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7f6dc74a6ac1",
+      "title": "Smartphone, usarlo per oltre quattro ore al giorno può aumentare il rischio di mal di schiena e cefalea - Sanità Informazione",
+      "published": "2026-12-14T11:26:00+00:00",
+      "sources": [
+        {
+          "name": "Sanità Informazione",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdnNmQ2NsbS0tcGNTb2FBLXhoOTVwM3I2LWhoR0pESThtcmJaZGEyY2c5RGFJWDhwSTJBdXNEYXMzT19wS3VWZEhaSHdVaUU1RjFJXzZ5U0JvU0lJWjQzYmlGY0F4NUdzSXBRWTdSRTJUZGdkZF8yU0oyQ25TaWhIZEZoNFpoQXdzV3JVdFRGYXkzZ2dGUEt2YURUSlRWSDYwaWZ3WTVmUnNFRER6QVVyNzdOa3FXbW9fSXBIdF9rTXc0Y2FmZ0Y4YTFidFJTX09iNnVj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "Cefalea",
+          "related_drugs": [
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "309cd2468682",
+      "title": "Emicrania: il congresso SISC Sicilia tra rete territoriale e nuove terapie - in sanitas",
+      "published": "2026-12-14T11:18:39+00:00",
+      "sources": [
+        {
+          "name": "in sanitas",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT2xQUjM4X2RrU0d6N0ZBck0xZmRQcjUtRWpaMUhYQ3AzbnEtQkVGSjQzRjE1VmlHTmg3SWxxN0NnU1d4UlUybVgyZ0hJcGJlZEx1S1JZeUxWN0RzdjlKMWNYRGdNVzk1MDdnRGJoYzFObDI3YkE2YjhGTlQxRmtTc1BSTWFMVU1tWHJJTURxR2d1eW9BV2VQVE9PVnZ0dHBPLUxpMUI5Z2U3YTVRd25ncllSMU9MUHF2dWdEVXV5X1pHQ1R0Ti0wNldR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Emicrania",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestane",
+              "name": "Exemestane",
+              "url": "/drugs/exemestane/"
+            },
+            {
+              "slug": "fluticasone",
+              "name": "Fluticasone",
+              "url": "/drugs/fluticasone/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "tiapride",
+              "name": "Tiapride",
+              "url": "/drugs/tiapride/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae10551efb26",
+      "title": "Mezzo secolo d'arte racchiuso in un segno: Franco Gotta presenta il suo nuovo logo",
+      "published": "2026-12-14T08:36:00+00:00",
+      "sources": [
+        {
+          "name": "TargatoCN",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPM3dBdld2d2FpM0Y2Y3I0bjJNcEh2RWJKOTJOQTBiNXE4NTBsT2h5OEdSaTViN0tSbHE1NnZUdXZOdVNUVTdQLWEtV1pMOEp6MlFZWXlsWVZsM2tqczhMdm5acEJLSm5XUktkbWNiVE9ydnRrcC0waHFtajYyaDJYUGRma2w4ZF9KREVDMUxKYmdqNFUxNVBKUHpIZWhvZkh1MUVRQkZiR1RIaHU1M3NieW53TmlGWE5mTTZsMnNZbGZHaEZ2RkFxWjRxUHZWRTVydkxna1B1OVdfQmFsVVl0NXNoVFV4VXZUZ1BJakpYT2dFMlI1SVNSX2NqYTlTTHBWNXlsNtIB7gFBVV95cUxOazNCd0VDZnJWSWMxUWJ2amd0cmU0ZUd4N0ZCRDBHcXZwVmtiNGZtVEFZVlQzYjFUWklreW9MV2VtRnkzVXgtZER2U0J0R05iSGFiRlYtYnNFNkFFM3dDckFLZGQ4OE9rYU04VVZLYjNuMk9aQllmSVFKbkNVZHRGaTNTeGszOTAzanY4T0daUmppZC1PbHBIUThiMDVmYXVxN1I3XzM1ekhCRENtbWZCMmlhVVRiQ0lDZjNMT2FIMFVyYU9BTThTUDBfX1U1WjdWSlBDenBsSVNpT2xwNmk0emxZTmVEWWZQUHlVNGF3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gotta",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "balsalazide",
+              "name": "Balsalazide",
+              "url": "/drugs/balsalazide/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d9d5dbd7cc3a",
+      "title": "Cosa succede al corpo se si smette di bere caffè l'esperto | Emicrania e sbalzi d'umore effetti temporanei - Zazoom Social News",
+      "published": "2026-12-13T15:20:16+00:00",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmFvLURxUHBjb25GZ3lqVVJOR0Jpb0VueVhLWmduX1BjNEY0WWh5bEp5N21rTWZEODRrRVp2LVVTamRkYkFTY1FybGxYY0M2aXg0R2tqOHE5dEdIa1pOem1MelJISFVxc1NfRFFGUFB0bnMwSnJ4QVl6RTQ4QnlaZDJrOXlDdUh4Vzh4NTByUldVMi1kU0ZoQ0lWOVhDQUlqejh1Z2htWDVVblM0YlJGeDJzNDk5Yko1T1NILUNKeC1tTlF3SzRZYjNkcHBEc3pRa09ON2ZHMDJsNDNiSnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Emicrania",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "doxazosina",
+              "name": "Doxazosina",
+              "url": "/drugs/doxazosina/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestane",
+              "name": "Exemestane",
+              "url": "/drugs/exemestane/"
+            },
+            {
+              "slug": "fluticasone",
+              "name": "Fluticasone",
+              "url": "/drugs/fluticasone/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "tiapride",
+              "name": "Tiapride",
+              "url": "/drugs/tiapride/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7ea8afea124e",
+      "title": "Ipertensione polmonare, Msd Italia porta a Napoli la musica di \"Aria di Vita\" - Il Sole 24 ORE",
+      "published": "2026-12-13T09:29:01+00:00",
+      "sources": [
+        {
+          "name": "Il Sole 24 ORE",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VazB0OG52aHoxdElNdHcwZXVibEtQbTVOQkZxd0oydElEQU8taXlISXhoNWhpT3BKUVBjS0FQd0dlQ09pdjEzTndXbzZtcU9nME5EVGFvVG5sd3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "ipertensione",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "Ipertensione polmonare",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "86781a1da780",
+      "title": "Smartphone per più di 4 ore al giorno, perché aumentano mal di schiena e mal di testa? Cosa dice uno studio su quasi 14mila persone",
+      "published": "2026-12-12T16:15:01+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNYzNMQ053MTZaWXVybXBITExIM09iVGpOS3Noa25oVEFIWDR6SkNxYVYwYUxYbGROWFdGcWFRQ21HWGt4OC1Ec3pyRll4ZkNmRS1pRXI5eVYzNFF4MW56cktwZE1DbUNNY251QlhTcTZhWmlvbUFScXVvakVMQ3Eya3BrcmZVLU9pMmZVNTVMZ2FSUk9ZRjVOTGtjU0FCcUg3N2hudUpPcFdoaEVmbDlKTWI4ZS1qSkwwV0hDSzJzWkptM1JDM3JsaW5JbkZyYTJDeDJQQkZlV3BEV3ByTFdtV05rM0JkSmEzd3k2aFJ6dXBvVUJ5SUlIR3pNdnVCTlRtdEZDdXJ6WjZSTUNEOGV3RURBeTJhdzh2?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "mal di testa",
+          "related_drugs": [
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ketorolac",
+              "name": "Ketorolac",
+              "url": "/drugs/ketorolac/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1d6f0231bdd4",
+      "title": "Simona Ventura punge D'Urso a La volta buona. E sull'occhio 'malconcio': \"Avevo la congiuntivite\"",
+      "published": "2026-12-11T14:26:59+00:00",
+      "sources": [
+        {
+          "name": "Cremaoggi",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUkdjM2lsYnExTEQ3dm1iZF9NZGJGWkxuN0h4UkRMa09VRTBMTnJQczg4SmxvWjltaFBOMG52c19mWHNyTWZEOUFuX3V0bk1PT01kLUI4TlFQYVV0ajFja3NmWnJKM0Qzc2RGUGhXYTZFR1NlVTVJY3lLMjFaLUpEaERQcGl5S1BqejRONkc2TEJJRTlRVEpkTHNGM2ZTTGpqcm0tZ1lqQmoyeDRPUFZseHhMbHpoYjhNNGphazhCNzhBRFcw?oc=5"
+        },
+        {
+          "name": "Cremonaoggi",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMXFGaVBQWEFrNDVUUWlpa19OWFF6RU11NHJ0TDlodkFMeGFuOTdRdV9vZzktM1g5R2JNRnpkNzJaQW00Rzh4dXJ2RkJwc2JCWnZGUmpORmc2TW11SFAta1BleDQtRTFvSHhJMzBLeEJia1ZTcTcydlQybHdqLWNOMWwwdnlqN3UybDVCNkY4aEo4YmJpckVOejkzeFZKUVJyaXl2TTUtLWR1TGxqdUV4SUllM2pLWmxiZlVUTlp6VldpbnhaMUpv?oc=5"
+        },
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeEpjZjlBN1ZGbndGa0ZTd2kzZWtWTFR6c2JuNmdWUmpsZzluaXZURDdwTXRaSXQ0WF84Z0Y5OTZsckpqeVBoZzhPeVp6VlExXzVpOHpONzNpLVZQcU9BRGtJTnIwejFid2dUb1dFeWhxT2JLM3ZROUFpU3FwWExYWWY3S2FCNkVram9MSXRvRmJpd29mY0Qtb2trdFUzYlRWRFJXSmRLWnhzaGtVeTFVQndmZnJLRnJpaUF1UkItbGREVEZqX2JRazhISjY?oc=5"
+        },
+        {
+          "name": "Adnkronos",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMEgydERtMWRWNVJuWFdreHQzdWZmNUhabW9fUmRnNzUyazJDeG4zdXdKWUVZVDZhYWh6UnYyYWR4bjYwMzZIT1VfSzBkM1lGdmNkaUZCb1VOb1BxVnFSSG4ycjJ2UGJ5a3hJZWVBNFpwMHJ6aWpTNmhRZDlBZDQwa2IxY0VORGVjN1pFLVB5eTYzSVdUZjFib3NBbFI5dG9NV0FpNw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Congiuntivite",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7decdd2cee41",
+      "title": "Depressione maggiore, bretisilocin di Abbvie verso la fase III - Corriere Nazionale",
+      "published": "2026-12-12T05:05:15+00:00",
+      "sources": [
+        {
+          "name": "Corriere Nazionale",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWG5oZ2ozYjEtbXNLN2FzMG8wc2Z5VnlHcnoyazZjS2VhaDQ1b2dBb2RaN1E3SklKRnoyaFkxUDB2Z3BYb1hqcmxRQ3F4VGVWaXJFc2M4WEk0LWpTdjM5ajBxbVZ3TmFCYW83WDJGSWwtQmdkWEtyNzdoc3VzVFdZcmFqZXZwR3Jma1F4QjBraFg1azY1QnUtWDY1NE10U1BuYWtjUDB3aUJFdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depressione",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d555c4afe6e9",
+      "title": "Henry Winkler, il Fonzie di Happy Days finisce in ospedale per la gotta: perché l’acido urico può scatenare dolori insopportabili",
+      "published": "2026-12-12T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNZnZzaEJRWlhyNkk0NkVoUjdpRmQwdGJ1akc0djhZeVkzWnN3QkpIc3ZlRVB2UVBYU3F0R0J4UVpUbFRwdDRCWGM3aDBmREY2eE5BQUppZzBWLURNSzlfdEtGbzhJeXhDZmF0bThQUDU2X1AzNzBZRXdfdkZTRWhDcDdoYkM3UU9mS0JRa0xocVZveDZCUHl3NFVVX0RFWnVDNl9CT1hHR3F6dHhSN004d3lnSUpROXNFaWhOSEt2Nk5sVTZBSWdpbndYWFVqTVlYRnNIam1hdENMMHlvQ000dDFxWFA3S21NaG15Ml8tUHRPbVM3bDBSa3l5bGdqb21QZFhOa3JhMTdseTgtNFFEM2xHTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gotta",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "balsalazide",
+              "name": "Balsalazide",
+              "url": "/drugs/balsalazide/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "39722133c133",
+      "title": "Simona Ventura con gli occhiali in tv: \"Ho la congiuntivite, spero che la situazione migliori\"",
+      "published": "2026-12-11T15:33:00+00:00",
+      "sources": [
+        {
+          "name": "Today",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zYlljVkxRUXdKZnRvQnZnTjM2ZWJ1TEZqT2ZjM3p1R0l5WGNXandlckJpcUpJREgwY2p6RWdDYmhCX2l5WGZ0bkdhLUhQVWFIMm9SUFlhRy1iSjdJQmZhS3c2eXVPa283Qm56VDlkbE94aUJKb3dTWFcxR1RTUdIBfkFVX3lxTFBEOFh2bzB4NVlDckR4SjhkaDlCNG40Qi1yY2VJdm5lTEhIS1V3Q0JpX3pYMzlQWVhDS2lBWXFJakVrcjRVUk9zSDMxRC12ZzN4UlU0OHhBcEY1UVYxZnZZU0szZlg2Q3JMVzZVTXYtWmhxU1p6bHNNVEtibklFUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Congiuntivite",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "934e2800ec7e",
+      "title": "Tumori del sangue, nel reparto di Ematologia di Alessandria cento infusioni di cellule Car-T - La Stampa",
+      "published": "2026-12-11T14:38:00+00:00",
+      "sources": [
+        {
+          "name": "La Stampa",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTE1La1lhcGZHQVJHZHh6YU5xT0J6T0NKME54N29DQ1Z3b2lqbXRnd1N0R29faG5DakljS3BCZGVrcmFPVURGV3N3am5oTXlwNUl3X2w1bEgtN216NUNLdlBQczBRM0pEQ1l6TjZOd2dsSk1kajFDVFVYNjJWaU5ZZUVKdl9XYjZNektlbWhKSjFmN0E1TU85dkJhNGM2bDlXLTRMOTNZaHVpZTZHSlY1WEF4enBFMVU5Ym1LeW1wYXJ2dTV6MXo0d2xhcXd4N0x5N1Vlc0dfdEpuS1QzSFIzd2JoRVVSZVNQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hematopoietic and lymphoid system neoplasm",
+          "keyword": "tumori del sangue",
+          "related_drugs": [
+            {
+              "slug": "moxifloxacin",
+              "name": "Moxifloxacin",
+              "url": "/drugs/moxifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4d992f8eeae4",
+      "title": "Ventura a La Volta Buona: su D’Urso «una battuta», e l’occhio è congiuntivite",
+      "published": "2026-12-11T14:26:59+00:00",
+      "sources": [
+        {
+          "name": "Vicenzareport",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXo5R21uaEJaWnhSNDFtVElVa2tmVnQ2TktQZk5yZnBWX01Ra09NS0lQVktRS2hfaVQwYkJLS3lmemRYZlYtWXZnODM0a2Vrb29sMVFHS2lpckE2M05VMjRxVGpzaVJrQ1JJOWplTFZZckxXQjFZd3Y0cGxfOVpfU0lpZ2tKeWFkem9wVlF2b1FET0N0bXZIUnZ3Nnc0WDh0aktUWEJSSTRCY0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Congiuntivite",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "356f3ae2fcbe",
+      "title": "La Fondazione contro l’Ipertensione Polmonare amplia il finanziamento di PASION-HP e EMPATHY",
+      "published": "2026-12-11T11:06:39+00:00",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUVCSmFGY3FxY1lMSXdibGZkQmRMRDRWN2ZRSU9ENTJ2eDNRY0FXaXlHaTVkbENWUTlzbnpSak14WEJWeE44VUw2ck9hUmlRaFVnQjFaWFAzOE1GYXl1SXoyamJvblRIUHg1MV9hZmJwYzlNRlM4QU4tWkowalFkS1kwRTQwc3h2UVc5aHJKTkNDbjhrSTc4eXJiamVhWndfOXBZcW1LZDhhbWNkV0IzcGpmdFZMcU9aSzJyV1hFTHBjUmlXRnNJ0gHMAUFVX3lxTE5fZWR6U1ZWV1IxY3NwQnY5R0JKaE5oczhsUkRGSDJjUFNIS1RKN2dzcnl2ZUZJdEE4aUxJcEVubXhfLXFPalQwOGlfNDhoa3VWN0ZlSnc5VFFJaVpiMHpIX01OckNLYjBmQmVRay1nZTF6YTYzM011T00yaVIxSkVtcFZhMDRuT2tMQ2ZaRXR4dS1CNjRNX2hPQU5seDVCUC0tR3gyTDNNTXJPTlJja2YtUTJHNGwtLXVNaVlha3FMaEJqX0p1WFV3SzVKNQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "ipertensione",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "Ipertensione polmonare",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "methylergometrine",
+              "name": "Methylergometrine",
+              "url": "/drugs/methylergometrine/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5aaa6337662",
+      "title": "Cuore e polmoni nuovi a vent’anni: dall’adrenalina continua ai primi passi",
+      "published": "2026-12-11T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdWtaUks0bHVBWHFkTlVvUk51SWc1Z3FRQjEwSS0wYTVaYnhjZWViUVdDUWxNaDA1RFphcjFUUEM0cFh5Ujl4dlk2TmJkaEZCRmF6UW5vQXFvLWZ0NGEyUDhyOWNRS2pNRTBqdmtZeXBFanRlQlNZTjMxaUI4emYwc0RVMUVLRzBlWTlfRkRrNFhFYWk5RU9GTTNjTlZwMjB1NzB1Wi1EZTJLZ3VSa0ZyRlVrTkpoYmE1THR0djJLMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "adrenalina",
+          "name": "Adrenalina",
+          "slug": "adrenalina",
+          "url": "/drugs/adrenalina/"
+        }
+      ]
+    },
+    {
+      "id": "036af65f652e",
+      "title": "I medici avvertono: un uomo ha riportato una deformità articolare a causa dell'automedicazione per la gotta.",
+      "published": "2026-12-11T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM2J2Y0xBWjRSaG1reTVQeWVLbklSLWNYcFN6NUFTWmVGM1VJSkpJcFJ6dG95Y2ZfaGk1UXVta0xkZzhwUU1qdVFQLU9TY2J1UEV4djhCcERvUVRtanBnVzlENHh5RkZpRnhJVTlZb2xvZkdLdEJmM2s4NUdtTDZIck1vdHVqcmtQSkEweWQ3UlpGcVduZ1RTQzQwSVo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gotta",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "balsalazide",
+              "name": "Balsalazide",
+              "url": "/drugs/balsalazide/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8c8bd0cc567",
+      "title": "Tumore al pancreas, Aifa approva l'erogazione del farmaco daraxonrasib - Regione Emilia",
+      "published": "2026-12-04T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Regione Emilia-Romagna",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYlZScnN5bE1fQm9iZXpkS3NncW9QX1I2elJLY1JUcVJ2Y01fc19qV3JmRzlKM3p4NzkySVZIeUJOWWh5NjZGdF93MmxwU3luVTFiSW1SdWhkVlhybWlXTWRSeFVfYmpTeDBIN1FibWtxYXFuQWJKZFZGcDF2ek5BN05ON1NuOUN0VUdEZ3dBcDdrV3FjU0ZiOEsxUXd1NWgxa2lSOUdlaFhlVWlDTEF6UUludGdlN1F4QzBmUHJueW1QdlBVZmtzQ3JRVlB4ZVg0QkdPZHRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c94749d2ca0",
+      "title": "Farmaci per diabete e obesità: dopo un anno migliora la qualità degli spermatozoi, cosa rivela lo studio",
+      "published": "2026-12-02T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "66bb6bbf8b2a",
       "title": "Una chef stellata in corsia cucina per i pazienti di Oncologia",
@@ -347,31 +2870,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ac3a27a4c2d1",
-      "title": "Angioedema ereditario, il farmaco che riduce dell’81% gli attacchi arriva in Italia - la Repubblica",
-      "published": "2026-12-17T11:08:20+00:00",
-      "sources": [
-        {
-          "name": "la Repubblica",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTzg3OHdGbXBMZmlEOXVSektpWXJFVU9PcTVFOXRSY2R3bFQyRGFNX3NISllDZjVOSW01Y0VOcHlsd1hZczRPT0VSSFMxS1FCWVVNX1ZEUmhnd0F3NFZhakRqdnZVMkVDc01QWHZuMU5QbHlyWnNfM0N5TTNVR0pVSmhocWo2TlNXeGgwNU9mUThoODJyNDVRRk5VVHpyZlhXaDJGaEFjUlVFYlRvc2VZTGlxNHdtOUxfaVV2SzZrUDZhOHY4MG9RaEkwRGZiS254MEh6ZEtJdjdKVFo3UU5jTkEtWWJoUHJVa2tiTlpwRTg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "angioedema",
-          "keyword": "angioedema",
-          "related_drugs": [
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
             }
           ]
         }
@@ -727,56 +3225,6 @@
       ]
     },
     {
-      "id": "ad353529fc37",
-      "title": "Oncologia, la sfida dell’accesso: dalle terapie innovative alle nuove regole del sistema",
-      "published": "2026-12-16T13:42:58+00:00",
-      "sources": [
-        {
-          "name": "AboutPharma",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNelRsRnVtYUFnWnQ4cG01TGxhX2tVVlp3VW9QaENzcC1TZ2prblZFX253TG0ycVpaX1VjVTFMWkVmWThuTXZSN2pNVnhIWkVpVUZFLW5fblRRT05LVkJPNTFPZkt2LXRpcy0zOHZhMW1LS2YzUDFCMVJyQWx5ajFRUjgxN1BTUFJYZTg4VVRSMmM3U3BxTjZ1OGFEWmxKb2VRX0p5cG4teGp2OU5oYXRGSnZPcmRaME5KRHk3RVRFZnRHOFRSLUJDQm9pWUlCZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "oncologia",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b47673eafa2b",
       "title": "Tumori I numeri del cancro | In Italia migliora la sopravvivenza 71% donne è vivo a 5 anni - Zazoom Social News",
       "published": "2026-12-16T12:39:08+00:00",
@@ -823,44 +3271,6 @@
               "url": "/drugs/vinorelbine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "00b078139617",
-      "title": "Pillola per obesità e diabete: via libera Ue a orforglipron - Dossier Salute",
-      "published": "2026-12-16T10:43:25+00:00",
-      "sources": [
-        {
-          "name": "Dossier Salute",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLWkNKSFVscFJoMVQwS3p4b1prcm5jQnlacDktNzdxQWh6R25tNTk5cy0ybHhDZFB5c2JrQU1ZcU5vdGUtQnJVTU43LVRILTM1WXFxYjdRUXljZFM1TUhzenNBSmhDRFN0MHFOSXJqUXd3cV91eWhTdE1R?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "17afd0c46f99",
-      "title": "Via libera in Europa alla pillola contro obesità e diabete - la Repubblica",
-      "published": "2026-12-16T10:05:43+00:00",
-      "sources": [
-        {
-          "name": "la Repubblica",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcU1vWjRES1prNGNfWkxHb2ZkakFKejdZMTlmTnZPSkhWYklKeWZndHloWXYxLWVuRXZEbUZaVk9XTGZaUzNIdUFudWNYc0FSRW41VjhjaVotSVFlOHZEWDBIakpKVm4wNE93TG9sM0llVTExTGZxVjIwN3dteTJtR2dPWkM2TklWanItb2ZaeWFGZFNrd24wbUpTaHVnUTUwREhUMFYzNkFaZEtILVRKU3FHWnRlOHB4TmJaMWhBQjlBTkpKZDBIWHZKYXU0aE5h?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
         }
       ]
     },
@@ -950,25 +3360,6 @@
               "url": "/drugs/solriamfetol/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "2717740f0a1b",
-      "title": "Obesità e diabete, una compressa al posto delle iniezioni: c'è l'ok dell'Europa",
-      "published": "2026-12-16T05:44:01+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGROc3dlOVBKWWdqVU9lV213OGVjbG54N1ZETDBqelFydXE2V2tCNmdiWTNQckpaeHo5N3NOQ1N6LU85QWhlcjgtbGtTZUlWdmZFR0M4d3R3MWpNbG8xNFBmVWptWEJrODhTMUF2c2lDUG5MbmpfbWxOb2U3ZlRmUUJJaU5PTzY3ZE02YWU3SFc5eGJyQUV2TFhvU2RGcnJpVWZMN3Vlc3BVSnF5bWpJQ1hEZTZ0d1YtX3hJbF9FSnh3NU8xa2Zn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
         }
       ]
     },
@@ -1523,75 +3914,6 @@
       ]
     },
     {
-      "id": "b8c8bd0cc567",
-      "title": "Tumore al pancreas, Aifa approva l'erogazione del farmaco daraxonrasib - Regione Emilia",
-      "published": "2026-12-04T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Regione Emilia-Romagna",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYlZScnN5bE1fQm9iZXpkS3NncW9QX1I2elJLY1JUcVJ2Y01fc19qV3JmRzlKM3p4NzkySVZIeUJOWWh5NjZGdF93MmxwU3luVTFiSW1SdWhkVlhybWlXTWRSeFVfYmpTeDBIN1FibWtxYXFuQWJKZFZGcDF2ek5BN05ON1NuOUN0VUdEZ3dBcDdrV3FjU0ZiOEsxUXd1NWgxa2lSOUdlaFhlVWlDTEF6UUludGdlN1F4QzBmUHJueW1QdlBVZmtzQ3JRVlB4ZVg0QkdPZHRB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9c94749d2ca0",
-      "title": "Farmaci per diabete e obesità: dopo un anno migliora la qualità degli spermatozoi, cosa rivela lo studio",
-      "published": "2026-12-02T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "2a2581c95d1f",
       "title": "Scuola, 500mila euro per formare i docenti sull’ADHD: via libera dalla Regione",
       "published": "2026-12-16T19:00:09+00:00",
@@ -2094,68 +4416,6 @@
       ]
     },
     {
-      "id": "fd3b4b52bae4",
-      "title": "Dalla cefalea alla prevenzione dell’ictus: un polo multidisciplinare lancia un percorso di neurologia per le donne",
-      "published": "2026-12-16T09:00:00+00:00",
-      "sources": [
-        {
-          "name": "RomaToday",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmt6QzgtcFFjWF9SaUU0a2x1WjFKcmI2SzhPRmlpcTczRjZhRWdKNGh6ZnRwZWpNNkQzb2Jndy1YSUpRMjhEbTVEdG9URTUtQnNFSHViRHpfejJkS3Y4MTlnSlJXeWZrR3g5eW0xLUNxNWtxeldYR2FfU0p6M0J1NVJyekw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "headache disorder",
-          "keyword": "Cefalea",
-          "related_drugs": [
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "ketorolac",
-              "name": "Ketorolac",
-              "url": "/drugs/ketorolac/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "3bdb2689f06b",
       "title": "Matteo Bassetti - BRONCHITE NON SIGNIFICA ANTIBIOTICO! (15.12.26)",
       "published": "2026-12-16T08:46:30+00:00",
@@ -2535,51 +4795,6 @@
       ]
     },
     {
-      "id": "7f6dc74a6ac1",
-      "title": "Smartphone, usarlo per oltre quattro ore al giorno può aumentare il rischio di mal di schiena e cefalea - Sanità Informazione",
-      "published": "2026-12-14T11:26:00+00:00",
-      "sources": [
-        {
-          "name": "Sanità Informazione",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdnNmQ2NsbS0tcGNTb2FBLXhoOTVwM3I2LWhoR0pESThtcmJaZGEyY2c5RGFJWDhwSTJBdXNEYXMzT19wS3VWZEhaSHdVaUU1RjFJXzZ5U0JvU0lJWjQzYmlGY0F4NUdzSXBRWTdSRTJUZGdkZF8yU0oyQ25TaWhIZEZoNFpoQXdzV3JVdFRGYXkzZ2dGUEt2YURUSlRWSDYwaWZ3WTVmUnNFRER6QVVyNzdOa3FXbW9fSXBIdF9rTXc0Y2FmZ0Y4YTFidFJTX09iNnVj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "headache disorder",
-          "keyword": "Cefalea",
-          "related_drugs": [
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "ketorolac",
-              "name": "Ketorolac",
-              "url": "/drugs/ketorolac/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "cf34061d00fd",
       "title": "Promuovere politiche per la gestione della broncopneumopatia cronica ostruttiva (BPCO) ed estendere il trattamento precoce per ridurre il peso di 2,6 trilioni di VND.",
       "published": "2026-12-14T06:59:36+00:00",
@@ -2715,118 +4930,6 @@
       ]
     },
     {
-      "id": "86781a1da780",
-      "title": "Smartphone per più di 4 ore al giorno, perché aumentano mal di schiena e mal di testa? Cosa dice uno studio su quasi 14mila persone",
-      "published": "2026-12-12T16:15:01+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNYzNMQ053MTZaWXVybXBITExIM09iVGpOS3Noa25oVEFIWDR6SkNxYVYwYUxYbGROWFdGcWFRQ21HWGt4OC1Ec3pyRll4ZkNmRS1pRXI5eVYzNFF4MW56cktwZE1DbUNNY251QlhTcTZhWmlvbUFScXVvakVMQ3Eya3BrcmZVLU9pMmZVNTVMZ2FSUk9ZRjVOTGtjU0FCcUg3N2hudUpPcFdoaEVmbDlKTWI4ZS1qSkwwV0hDSzJzWkptM1JDM3JsaW5JbkZyYTJDeDJQQkZlV3BEV3ByTFdtV05rM0JkSmEzd3k2aFJ6dXBvVUJ5SUlIR3pNdnVCTlRtdEZDdXJ6WjZSTUNEOGV3RURBeTJhdzh2?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "headache disorder",
-          "keyword": "mal di testa",
-          "related_drugs": [
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "ketorolac",
-              "name": "Ketorolac",
-              "url": "/drugs/ketorolac/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1d6f0231bdd4",
-      "title": "Simona Ventura punge D'Urso a La volta buona. E sull'occhio 'malconcio': \"Avevo la congiuntivite\"",
-      "published": "2026-12-11T14:26:59+00:00",
-      "sources": [
-        {
-          "name": "Cremaoggi",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUkdjM2lsYnExTEQ3dm1iZF9NZGJGWkxuN0h4UkRMa09VRTBMTnJQczg4SmxvWjltaFBOMG52c19mWHNyTWZEOUFuX3V0bk1PT01kLUI4TlFQYVV0ajFja3NmWnJKM0Qzc2RGUGhXYTZFR1NlVTVJY3lLMjFaLUpEaERQcGl5S1BqejRONkc2TEJJRTlRVEpkTHNGM2ZTTGpqcm0tZ1lqQmoyeDRPUFZseHhMbHpoYjhNNGphazhCNzhBRFcw?oc=5"
-        },
-        {
-          "name": "Cremonaoggi",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMXFGaVBQWEFrNDVUUWlpa19OWFF6RU11NHJ0TDlodkFMeGFuOTdRdV9vZzktM1g5R2JNRnpkNzJaQW00Rzh4dXJ2RkJwc2JCWnZGUmpORmc2TW11SFAta1BleDQtRTFvSHhJMzBLeEJia1ZTcTcydlQybHdqLWNOMWwwdnlqN3UybDVCNkY4aEo4YmJpckVOejkzeFZKUVJyaXl2TTUtLWR1TGxqdUV4SUllM2pLWmxiZlVUTlp6VldpbnhaMUpv?oc=5"
-        },
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeEpjZjlBN1ZGbndGa0ZTd2kzZWtWTFR6c2JuNmdWUmpsZzluaXZURDdwTXRaSXQ0WF84Z0Y5OTZsckpqeVBoZzhPeVp6VlExXzVpOHpONzNpLVZQcU9BRGtJTnIwejFid2dUb1dFeWhxT2JLM3ZROUFpU3FwWExYWWY3S2FCNkVram9MSXRvRmJpd29mY0Qtb2trdFUzYlRWRFJXSmRLWnhzaGtVeTFVQndmZnJLRnJpaUF1UkItbGREVEZqX2JRazhISjY?oc=5"
-        },
-        {
-          "name": "Adnkronos",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMEgydERtMWRWNVJuWFdreHQzdWZmNUhabW9fUmRnNzUyazJDeG4zdXdKWUVZVDZhYWh6UnYyYWR4bjYwMzZIT1VfSzBkM1lGdmNkaUZCb1VOb1BxVnFSSG4ycjJ2UGJ5a3hJZWVBNFpwMHJ6aWpTNmhRZDlBZDQwa2IxY0VORGVjN1pFLVB5eTYzSVdUZjFib3NBbFI5dG9NV0FpNw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "conjunctivitis",
-          "keyword": "Congiuntivite",
-          "related_drugs": [
-            {
-              "slug": "ampicillin",
-              "name": "Ampicillin",
-              "url": "/drugs/ampicillin/"
-            },
-            {
-              "slug": "flucloxacillin",
-              "name": "Flucloxacillin",
-              "url": "/drugs/flucloxacillin/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "isoniazid",
-              "name": "Isoniazid",
-              "url": "/drugs/isoniazid/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "da95a7b79a5a",
       "title": "BPCO: nuovo punteggio predice il rischio di insorgenza della malattia - Corriere Nazionale",
       "published": "2026-12-12T04:59:12+00:00",
@@ -2871,116 +4974,6 @@
               "slug": "adrenalina",
               "name": "Adrenalina",
               "url": "/drugs/adrenalina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "39722133c133",
-      "title": "Simona Ventura con gli occhiali in tv: \"Ho la congiuntivite, spero che la situazione migliori\"",
-      "published": "2026-12-11T15:33:00+00:00",
-      "sources": [
-        {
-          "name": "Today",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zYlljVkxRUXdKZnRvQnZnTjM2ZWJ1TEZqT2ZjM3p1R0l5WGNXandlckJpcUpJREgwY2p6RWdDYmhCX2l5WGZ0bkdhLUhQVWFIMm9SUFlhRy1iSjdJQmZhS3c2eXVPa283Qm56VDlkbE94aUJKb3dTWFcxR1RTUdIBfkFVX3lxTFBEOFh2bzB4NVlDckR4SjhkaDlCNG40Qi1yY2VJdm5lTEhIS1V3Q0JpX3pYMzlQWVhDS2lBWXFJakVrcjRVUk9zSDMxRC12ZzN4UlU0OHhBcEY1UVYxZnZZU0szZlg2Q3JMVzZVTXYtWmhxU1p6bHNNVEtibklFUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "conjunctivitis",
-          "keyword": "Congiuntivite",
-          "related_drugs": [
-            {
-              "slug": "ampicillin",
-              "name": "Ampicillin",
-              "url": "/drugs/ampicillin/"
-            },
-            {
-              "slug": "flucloxacillin",
-              "name": "Flucloxacillin",
-              "url": "/drugs/flucloxacillin/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "isoniazid",
-              "name": "Isoniazid",
-              "url": "/drugs/isoniazid/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4d992f8eeae4",
-      "title": "Ventura a La Volta Buona: su D’Urso «una battuta», e l’occhio è congiuntivite",
-      "published": "2026-12-11T14:26:59+00:00",
-      "sources": [
-        {
-          "name": "Vicenzareport",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXo5R21uaEJaWnhSNDFtVElVa2tmVnQ2TktQZk5yZnBWX01Ra09NS0lQVktRS2hfaVQwYkJLS3lmemRYZlYtWXZnODM0a2Vrb29sMVFHS2lpckE2M05VMjRxVGpzaVJrQ1JJOWplTFZZckxXQjFZd3Y0cGxfOVpfU0lpZ2tKeWFkem9wVlF2b1FET0N0bXZIUnZ3Nnc0WDh0aktUWEJSSTRCY0E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "conjunctivitis",
-          "keyword": "Congiuntivite",
-          "related_drugs": [
-            {
-              "slug": "ampicillin",
-              "name": "Ampicillin",
-              "url": "/drugs/ampicillin/"
-            },
-            {
-              "slug": "flucloxacillin",
-              "name": "Flucloxacillin",
-              "url": "/drugs/flucloxacillin/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "isoniazid",
-              "name": "Isoniazid",
-              "url": "/drugs/isoniazid/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
             }
           ]
         }
@@ -4240,121 +6233,6 @@
       ]
     },
     {
-      "id": "d68acbc4a66d",
-      "title": "L'emicrania non aumenta il rischio di demenza - Corriere della Sera",
-      "published": "2026-12-16T08:38:16+00:00",
-      "sources": [
-        {
-          "name": "Corriere della Sera",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdWl3Y2NVaWVuOHBXVjlPVFJCanFELVd6UWh4WjlJdTZTYzB2eXhocTBNRmF3am9vZTV4cHlTcEg5aERWbGdVMDNwamcxLWpaYUdYaENUMnl0c3lPbEJ4UGJjQ2VzUEttRUttbFEzVE8zdU8yRFhRVGFmaElLaEpob3M5SjJEWFF1dU0yc1pSY3NPNjVUMDlMRWxjUklLZlRKdUNJYXZrcEpISlZEY2taVFctVWhYeFJtY1preTE3cjdhdmgwc19IZjFMb0NKVUxXUDVZN0ZxcG1wSHVFQnFpTdIB5gFBVV95cUxQQkxKaEdpNEFoa2cwR2JQZzZ4cU5Kck81VmdVSXdEVUR5SGhiZWdVaVhpQlI3M1BTbTQ1dVVJUWxuY0hiY1ZpLTlDRUwzTHd6SndtTHhFd2lKaEFOWi1kX2JzNDk4Zk15eGQydWJWVnp6dkJpSkVKZkZHa3Bva2ZiTWk5Yjc2QUFrdE5LVDltN3g1VDBoQXVhdUF4ak9XNmZqTU1WZzhGc2wwQWgzU3pnWGU2WFE5Sm1aUENPdE5CRTJGNWxXRVpXb2wwOXpheXhpQmNYX25WRXFKd2RGc0pyMXhCdVBadw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Emicrania",
-          "related_drugs": [
-            {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "doxazosina",
-              "name": "Doxazosina",
-              "url": "/drugs/doxazosina/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "fluticasone",
-              "name": "Fluticasone",
-              "url": "/drugs/fluticasone/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methylergometrine",
-              "name": "Methylergometrine",
-              "url": "/drugs/methylergometrine/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "tapentadol",
-              "name": "Tapentadol",
-              "url": "/drugs/tapentadol/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "tiapride",
-              "name": "Tiapride",
-              "url": "/drugs/tiapride/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "0f604a7321fe",
       "title": "Fuoco di Sant’Antonio: più rischio di infarto e ictus, nuovi studi sui vaccini - Il Sole 24 ORE",
       "published": "2026-12-15T14:33:01+00:00",
@@ -4379,303 +6257,6 @@
               "slug": "flecainide",
               "name": "Flecainide",
               "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4627111c3178",
-      "title": "Jason Kelce Fires Back at Viral ‘Hot Mic’ Clip, Denies Trash-Talking Troy Aikman on ESPN",
-      "published": "2026-12-15T14:30:41+00:00",
-      "sources": [
-        {
-          "name": "IMDb",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wN2V3NExMRnp3WTZjd2FkcFZ1WTVkeE0tdTNfUnR4V2txTHo4QnRBUHJMdGt3NmYtdGpnX0NGSV9XY0w2OE1JRVQ0YU82TWdWQ09MVnJXQmVRU0lzTUNiV3JGX1RJNmUyMlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "09544a581ea6",
-      "title": "Henry Winkler ricoverato in Irlanda per un attacco di gotta",
-      "published": "2026-12-15T11:00:17+00:00",
-      "sources": [
-        {
-          "name": "Sanihelp.it",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZFBVdzZPUUthNlU3dGpTRjVDdVVSUExMVHM5NkxiZkxUX1lZYUpUMWRKMmVXb0JBMV95U0RYeVdWLUc2U3VSUy1EaHNYVmx1eGFxdnRlNDNkM3h4NHlLZU1TRnY5bUlVTTNDMDdrekZISTJtRndPZVpZdjNBaDM4ODh3eTFidDRFaFZCWTlqM1h6NUZRTGNybXJNVm9KZUNULWUwMWlUOUZ6MlRUaU1GdG1FeXo3TVExdk41WQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "Gotta",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "balsalazide",
-              "name": "Balsalazide",
-              "url": "/drugs/balsalazide/"
-            },
-            {
-              "slug": "bosentan",
-              "name": "Bosentan",
-              "url": "/drugs/bosentan/"
-            },
-            {
-              "slug": "rivaroxaban",
-              "name": "Rivaroxaban",
-              "url": "/drugs/rivaroxaban/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b0a348072c59",
-      "title": "Gotta, perché le feste possono scatenare il dolore - La Gazzetta dello Sport",
-      "published": "2026-12-15T07:59:25+00:00",
-      "sources": [
-        {
-          "name": "La Gazzetta dello Sport",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUzNfc3RhNEpub3BXNHoxaC1HNTJoMmNFRWQ2bjNKMnZ5bFdxY0FWQVlkSUktQlFLdkdyR0xiQkNrY2pGOGVBYnBVMjhSZmE2SXJaeXI1R0M5d0ZOVTNNWmNjaFhyRmdMNzZjVm8tZEt4UDc2N1dRYXhSWUxWaFdtOTR6TTRiV0FjQVZuQjJjUDB0QTkwcE1BTjBGcnJpTnAwSjhCTlo1Yk5LZlhxNDNKVnM4bUHSAcABQVVfeXFMT3RHWnFwNE1DbjF5R1k3X1FtUXJyVXdIVER4WnFYTUpwOFdxVXpuQkZ0OE5OYkJXVHhkSmlUMWdqQ2dhQ1g5OWZlZGpOczVVWkxRZFhzUnAwLUg4R0pXOFV1anlkSW1CT3hkWThIRVRqeXNvaDJRRXp5TGpaU211ajYxUTNxOE1DNVBlbW1NbXhyb21DSXNabkRaWU95YnE4UTJaVlFMVm42ckdaR05JSDNCcXM3MGxUMEV3bkQ5ZjA1?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "Gotta",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "balsalazide",
-              "name": "Balsalazide",
-              "url": "/drugs/balsalazide/"
-            },
-            {
-              "slug": "bosentan",
-              "name": "Bosentan",
-              "url": "/drugs/bosentan/"
-            },
-            {
-              "slug": "rivaroxaban",
-              "name": "Rivaroxaban",
-              "url": "/drugs/rivaroxaban/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4ec67512c660",
-      "title": "Mourinho gotta give Carlos Espi a chance!",
-      "published": "2026-12-15T02:46:12+00:00",
-      "sources": [
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYzJBQjkycTBzZk1YN3dDbTJMQWRNV3RheFFid1dXbWpBVTFfRU5fZVZrSU16WjctczNmTjVsT1ZJN1lYVTVxRDhoN3NTT3JJS1loX0NUNHUwLXlIMFRtQkg2Yktlb0o5a29GdnlLNzc3cFZiYjRUTXZial9kYkhpUTRpd25wS1JzcWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "Gotta",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "balsalazide",
-              "name": "Balsalazide",
-              "url": "/drugs/balsalazide/"
-            },
-            {
-              "slug": "bosentan",
-              "name": "Bosentan",
-              "url": "/drugs/bosentan/"
-            },
-            {
-              "slug": "rivaroxaban",
-              "name": "Rivaroxaban",
-              "url": "/drugs/rivaroxaban/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "49e2e924e815",
-      "title": "Emicrania ed endometriosi, cosa svela il DNA su due dolori che spesso si incontrano",
-      "published": "2026-12-14T20:43:00+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeUNjNHY0bGNBQzlDX05pRkpsS1lucy1xVTBacHowTWI1Q1EtckFXR01WSjNRdnFOZS1CemtDSkFOOW9uTmhQT1ozREc3SldLRjNWLXpCYXdCby1QbVN1R200WC04b1NFZHdnRjJhQThMQU4wUG55TlRuYVBvNnhYV09Tb3AzVHBrRG1JLW5ETUxJVUtlY2FJM0lucDFSckJHMUNyYjR2V0tHWk1qSUdMQk1LbFhQa1YwVmgtTU42UU5MV1JCcTI2X3ZUUXByMEw0V1hucmY2WVFEZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Emicrania",
-          "related_drugs": [
-            {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "doxazosina",
-              "name": "Doxazosina",
-              "url": "/drugs/doxazosina/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "fluticasone",
-              "name": "Fluticasone",
-              "url": "/drugs/fluticasone/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methylergometrine",
-              "name": "Methylergometrine",
-              "url": "/drugs/methylergometrine/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "tapentadol",
-              "name": "Tapentadol",
-              "url": "/drugs/tapentadol/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "tiapride",
-              "name": "Tiapride",
-              "url": "/drugs/tiapride/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d69cb10e2ea9",
-      "title": "Jeremie Boga fires in fourth goal against Udinese",
-      "published": "2026-12-14T13:31:34+00:00",
-      "sources": [
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa0ZMNGVRelVkYzlqbGtkdEo5R2FwR3lGWGFiVE9lSHA5WVdST0QzX3FYbGJFQU1NWi1tUDAxRE1TVFZ5Q01TcEZWZTFkal9tdmlueThhOHBMM0x6b3l1WkZkTzZVNHhHdzc4RXBtUms3SXJJbHZWVE9ycWh0VGVWa0tiaGZkc0pTZFFWTVZISFB1S0syRFE?oc=5"
-        },
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXRMSmc0OFRfdGVmOVluc1VEblRUQ0hWc1M3QWd2SlloYTV3LWlfWTJYOTEyQW1RaXdHTVo5SHlfUWl0NUdzUTAxcXFXdExmNTVLQ3Zudjl6eGo4dnFiQ1BGZ1N0b2g3cGNhY05EeTdfdU9rUlBvRlNSZllQLUtMNjVFdURpelJrQzZSQ2NPVUhHQ2pFZGc?oc=5"
-        },
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0VtbzB5VWFSVHphS2trQWpJOGtlVXBIWmpiSTJlbzZ5R2JzOHR0aFlFWllabWZWM3p1N2s3eHhXZjdmWTU4S0EtMHZWT1I3VFp5QjlIRWRoWWoyMFF5NUhHeVhVbHA1Y1dzbHpXWWtKT2RhanV0N2JmQnRlM2xZQWQzdWhiRzlHbHY4YnBZV3NaZEZ4M1E?oc=5"
-        },
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzl1dUlhbzN6TC1ndmpmMXFtYXkxVEpnWUE2WmRudkExaDZTcTRDT19jUGZaNERNNE4wNnFxM3ZqX0o4RWkxRW5aQkJleWF5UkFuT0tUQWt6Tnp6VFRoaVNMbVN5ZzMxdjBfcVQwRWFfS3R6Qmk0YzhtSUZyVVFURzQ3dnZZczFVci0yRWx2RC1wLWVBeWkwdXAwSU9wNUdGUlBtbEljM2t5TDE0OU9z?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
             }
           ]
         }
@@ -4747,198 +6328,6 @@
       ]
     },
     {
-      "id": "ea62476bda58",
-      "title": "Sullivan fires on the rebound in Jamaica friendly",
-      "published": "2026-12-14T02:36:23+00:00",
-      "sources": [
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeHBLcmowYnpuMW9LYWlQREtGRy1BUGJqXzl4Qlk5WkgyTG1pazhwUC1TTFo4c0FEZHp2UFhMTjhEVWFrNXA3MWxBVjJWR09pWU1kUVgwbUo4MmdCcWtpM3U4RmhkMUloNWZnZ043cU9jVDZNSXVmQlJFaUtrWGpURnBaV2tZZWVIOEZBU3oxWkFmYzJSMGc?oc=5"
-        },
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlVYNGgtbVotdnVwUVNKN2h0M21mREtLM2JJWklTUmlZSzF0VnN5bDZlcTNoOHNPZ2Y5QW5IZVhQQzhKMGxzTV95UUxyOFZJaS16N1ZkdFZfb0w1R2tIM2tpWHRpRGxsV3NGanBXcDFpeTZZNlJpSUpJZzNuMV9scVdpX3FrbnJQUWpiN0czWTIwQ09tY3A0VFQtaVNRenkxN1hGSE9NbGY1SUMwN0tR?oc=5"
-        },
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNl9jc016N2NfSG53Wl84QW4wclN2M2FXT1dlOUFwVmVUQUtkZWw0YjlucjFiWXNwVm83LWVsbGNGYVV3YWFVZW5RMnd0Zk1aaTJibDFGUHNONXUyUFk1bmVPQ0xOSHo3WkJiTTFfSDNJcE5oeVZxR3EwUzhtTklpMUhkRkp2RDhnZWkzSTdSbnZIZFhGTHc?oc=5"
-        },
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTUFvWlk0VkNPQTBZM0luNkJKZjdJZ2cxWHNNUDRPb3ZEczBKRlpNRnRQbXlLUzRxWUpEWmt3aUxfVXBHcVdSNVJZV0xKMFRSY0tIZXlsZEtBMmg5YzhYZmxhUVJDWUtxbDlObk9CemxZazNOMWF1UkhPaklqb3ZZd1pmb3BBeU9JMWw4RmRsQmlsSXh3TkRiYVdkalhfRTY0MWYzTmFDbTZieEY4Z2tr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "309cd2468682",
-      "title": "Emicrania: il congresso SISC Sicilia tra rete territoriale e nuove terapie - in sanitas",
-      "published": "2026-12-14T11:18:39+00:00",
-      "sources": [
-        {
-          "name": "in sanitas",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT2xQUjM4X2RrU0d6N0ZBck0xZmRQcjUtRWpaMUhYQ3AzbnEtQkVGSjQzRjE1VmlHTmg3SWxxN0NnU1d4UlUybVgyZ0hJcGJlZEx1S1JZeUxWN0RzdjlKMWNYRGdNVzk1MDdnRGJoYzFObDI3YkE2YjhGTlQxRmtTc1BSTWFMVU1tWHJJTURxR2d1eW9BV2VQVE9PVnZ0dHBPLUxpMUI5Z2U3YTVRd25ncllSMU9MUHF2dWdEVXV5X1pHQ1R0Ti0wNldR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Emicrania",
-          "related_drugs": [
-            {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "doxazosina",
-              "name": "Doxazosina",
-              "url": "/drugs/doxazosina/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "fluticasone",
-              "name": "Fluticasone",
-              "url": "/drugs/fluticasone/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methylergometrine",
-              "name": "Methylergometrine",
-              "url": "/drugs/methylergometrine/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "tapentadol",
-              "name": "Tapentadol",
-              "url": "/drugs/tapentadol/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "tiapride",
-              "name": "Tiapride",
-              "url": "/drugs/tiapride/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ae10551efb26",
-      "title": "Mezzo secolo d'arte racchiuso in un segno: Franco Gotta presenta il suo nuovo logo",
-      "published": "2026-12-14T08:36:00+00:00",
-      "sources": [
-        {
-          "name": "TargatoCN",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPM3dBdld2d2FpM0Y2Y3I0bjJNcEh2RWJKOTJOQTBiNXE4NTBsT2h5OEdSaTViN0tSbHE1NnZUdXZOdVNUVTdQLWEtV1pMOEp6MlFZWXlsWVZsM2tqczhMdm5acEJLSm5XUktkbWNiVE9ydnRrcC0waHFtajYyaDJYUGRma2w4ZF9KREVDMUxKYmdqNFUxNVBKUHpIZWhvZkh1MUVRQkZiR1RIaHU1M3NieW53TmlGWE5mTTZsMnNZbGZHaEZ2RkFxWjRxUHZWRTVydkxna1B1OVdfQmFsVVl0NXNoVFV4VXZUZ1BJakpYT2dFMlI1SVNSX2NqYTlTTHBWNXlsNtIB7gFBVV95cUxOazNCd0VDZnJWSWMxUWJ2amd0cmU0ZUd4N0ZCRDBHcXZwVmtiNGZtVEFZVlQzYjFUWklreW9MV2VtRnkzVXgtZER2U0J0R05iSGFiRlYtYnNFNkFFM3dDckFLZGQ4OE9rYU04VVZLYjNuMk9aQllmSVFKbkNVZHRGaTNTeGszOTAzanY4T0daUmppZC1PbHBIUThiMDVmYXVxN1I3XzM1ekhCRENtbWZCMmlhVVRiQ0lDZjNMT2FIMFVyYU9BTThTUDBfX1U1WjdWSlBDenBsSVNpT2xwNmk0emxZTmVEWWZQUHlVNGF3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "Gotta",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "balsalazide",
-              "name": "Balsalazide",
-              "url": "/drugs/balsalazide/"
-            },
-            {
-              "slug": "bosentan",
-              "name": "Bosentan",
-              "url": "/drugs/bosentan/"
-            },
-            {
-              "slug": "rivaroxaban",
-              "name": "Rivaroxaban",
-              "url": "/drugs/rivaroxaban/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "46ec2df97b48",
       "title": "Amenorrea cosa significa vivere senza ciclo mestruale dai 20 anni - Eventi e News",
       "published": "2026-12-13T21:55:00+00:00",
@@ -4993,125 +6382,6 @@
               "slug": "teriparatide",
               "name": "Teriparatide",
               "url": "/drugs/teriparatide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d9d5dbd7cc3a",
-      "title": "Cosa succede al corpo se si smette di bere caffè l'esperto | Emicrania e sbalzi d'umore effetti temporanei - Zazoom Social News",
-      "published": "2026-12-13T14:13:22+00:00",
-      "sources": [
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmFvLURxUHBjb25GZ3lqVVJOR0Jpb0VueVhLWmduX1BjNEY0WWh5bEp5N21rTWZEODRrRVp2LVVTamRkYkFTY1FybGxYY0M2aXg0R2tqOHE5dEdIa1pOem1MelJISFVxc1NfRFFGUFB0bnMwSnJ4QVl6RTQ4QnlaZDJrOXlDdUh4Vzh4NTByUldVMi1kU0ZoQ0lWOVhDQUlqejh1Z2htWDVVblM0YlJGeDJzNDk5Yko1T1NILUNKeC1tTlF3SzRZYjNkcHBEc3pRa09ON2ZHMDJsNDNiSnc?oc=5"
-        },
-        {
-          "name": "Fanpage",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMFVnQy1xU1Y1OFVLcEx2Y3hKY05lM2Z5aDc2bE9yVXpJczNZYi1PTklyUXpQZWxNSnA5ZlAtN2R2SWY1MUdPS0piY1NsVHNoSTlPVjRxdlBuSGItWTREU0tTTlBsYzBIbjRsdkNlQ3BvOURTQ0xlN2NTWXRXcUVPMk55am8zekJNMk5oSVV6SXhwdEZvQVZGalRpX2ctNHAzM2NXX0NqMFFLemlwT2Q0VjJYQUpodTg4R0ZaV2RadW43R0JmT2Y2UTRGbVd5aHp6WTVRdlJpTGI4M0pyS2doRUNnTXk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Emicrania",
-          "related_drugs": [
-            {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "doxazosina",
-              "name": "Doxazosina",
-              "url": "/drugs/doxazosina/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "fluticasone",
-              "name": "Fluticasone",
-              "url": "/drugs/fluticasone/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methylergometrine",
-              "name": "Methylergometrine",
-              "url": "/drugs/methylergometrine/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "tapentadol",
-              "name": "Tapentadol",
-              "url": "/drugs/tapentadol/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "tiapride",
-              "name": "Tiapride",
-              "url": "/drugs/tiapride/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
             }
           ]
         }
@@ -5250,140 +6520,6 @@
       ]
     },
     {
-      "id": "dc50287662a4",
-      "title": "FARMACI ANTI-CGRP PER L’EMICRANIA, CRISI DIMEZZATE FINO A 7 PAZIENTI SU 10 - Sanità Oggi",
-      "published": "2026-12-13T10:21:26+00:00",
-      "sources": [
-        {
-          "name": "Sanità Oggi",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE9FT0Ntc1M2LTNXZmpEOHVENjUwOVQtNEVQQ2dya0ZPbWpLdDJnTmV1aHJUVFdmOTcxeGtDZUNQMmptQkhyY3g4M3B1ZTRJUjhkVm5iUjhFd29GVmRFVEZtMmE3ZGFTMmsyaDg0YUdlcGZCVHk1cHlsSV80MkpWSVdHb0pKYWpjV2xNLW5WWFFtS0hfNkpPSTM2MA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Emicrania",
-          "related_drugs": [
-            {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "doxazosina",
-              "name": "Doxazosina",
-              "url": "/drugs/doxazosina/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "fluticasone",
-              "name": "Fluticasone",
-              "url": "/drugs/fluticasone/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methylergometrine",
-              "name": "Methylergometrine",
-              "url": "/drugs/methylergometrine/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "tapentadol",
-              "name": "Tapentadol",
-              "url": "/drugs/tapentadol/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "tiapride",
-              "name": "Tiapride",
-              "url": "/drugs/tiapride/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7decdd2cee41",
-      "title": "Depressione maggiore, bretisilocin di Abbvie verso la fase III - Corriere Nazionale",
-      "published": "2026-12-12T05:05:15+00:00",
-      "sources": [
-        {
-          "name": "Corriere Nazionale",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWG5oZ2ozYjEtbXNLN2FzMG8wc2Z5VnlHcnoyazZjS2VhaDQ1b2dBb2RaN1E3SklKRnoyaFkxUDB2Z3BYb1hqcmxRQ3F4VGVWaXJFc2M4WEk0LWpTdjM5ajBxbVZ3TmFCYW83WDJGSWwtQmdkWEtyNzdoc3VzVFdZcmFqZXZwR3Jma1F4QjBraFg1azY1QnUtWDY1NE10U1BuYWtjUDB3aUJFdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depressione",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "07a636010d18",
       "title": "Emicrania mestruale, ubrogepant previene attacchi - Corriere Nazionale",
       "published": "2026-12-12T05:02:14+00:00",
@@ -5499,46 +6635,6 @@
       ]
     },
     {
-      "id": "d555c4afe6e9",
-      "title": "Henry Winkler, il Fonzie di Happy Days finisce in ospedale per la gotta: perché l’acido urico può scatenare dolori insopportabili",
-      "published": "2026-12-12T04:00:00+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNZnZzaEJRWlhyNkk0NkVoUjdpRmQwdGJ1akc0djhZeVkzWnN3QkpIc3ZlRVB2UVBYU3F0R0J4UVpUbFRwdDRCWGM3aDBmREY2eE5BQUppZzBWLURNSzlfdEtGbzhJeXhDZmF0bThQUDU2X1AzNzBZRXdfdkZTRWhDcDdoYkM3UU9mS0JRa0xocVZveDZCUHl3NFVVX0RFWnVDNl9CT1hHR3F6dHhSN004d3lnSUpROXNFaWhOSEt2Nk5sVTZBSWdpbndYWFVqTVlYRnNIam1hdENMMHlvQ000dDFxWFA3S21NaG15Ml8tUHRPbVM3bDBSa3l5bGdqb21QZFhOa3JhMTdseTgtNFFEM2xHTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "Gotta",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "balsalazide",
-              "name": "Balsalazide",
-              "url": "/drugs/balsalazide/"
-            },
-            {
-              "slug": "bosentan",
-              "name": "Bosentan",
-              "url": "/drugs/bosentan/"
-            },
-            {
-              "slug": "rivaroxaban",
-              "name": "Rivaroxaban",
-              "url": "/drugs/rivaroxaban/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "09eaa2ce37a7",
       "title": "Emicrania con aura: perché non basta pensarci solo quando arriva il dolore",
       "published": "2026-12-11T15:11:19+00:00",
@@ -5648,46 +6744,6 @@
               "slug": "urofollitropin",
               "name": "Urofollitropin",
               "url": "/drugs/urofollitropin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "036af65f652e",
-      "title": "I medici avvertono: un uomo ha riportato una deformità articolare a causa dell'automedicazione per la gotta.",
-      "published": "2026-12-11T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM2J2Y0xBWjRSaG1reTVQeWVLbklSLWNYcFN6NUFTWmVGM1VJSkpJcFJ6dG95Y2ZfaGk1UXVta0xkZzhwUU1qdVFQLU9TY2J1UEV4djhCcERvUVRtanBnVzlENHh5RkZpRnhJVTlZb2xvZkdLdEJmM2s4NUdtTDZIck1vdHVqcmtQSkEweWQ3UlpGcVduZ1RTQzQwSVo?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "Gotta",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "balsalazide",
-              "name": "Balsalazide",
-              "url": "/drugs/balsalazide/"
-            },
-            {
-              "slug": "bosentan",
-              "name": "Bosentan",
-              "url": "/drugs/bosentan/"
-            },
-            {
-              "slug": "rivaroxaban",
-              "name": "Rivaroxaban",
-              "url": "/drugs/rivaroxaban/"
             }
           ]
         }

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Rifabutin. 10 indicazioni previste."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Rifabutin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Rifabutin?">
-<strong>Rifabutin</strong> conta attualmente <strong>7 notizie</strong> e 10 indicazioni previste.
+<strong>Rifabutin</strong> conta attualmente <strong>8 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Questa pagina combina le indicazioni previste dall’IA per Rifabutin con le ult
 <li><strong>Indicazioni previste (10)</strong>:<ul>
 <li>Infezione da HIV (HIV infectious disease)</li>
 <li>multiple endocrine neoplasia</li>
-<li>sclerosing cholangitis</li>
+<li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 colangite sclerosante</span></li>
 <li>neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter</li>
 <li>Congiuntivite (conjunctivitis)</li>
 <li>Lebbra (leprosy)</li>
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Rifabutin con le ult
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (7)
+## Notizie correlate (8)
+
+### [Colangite sclerosante primitiva e acido norcolico (Yorlivi): come funziona il nuovo farmaco che favorisce il lavaggio delle vie biliari](https://news.google.com/rss/articles/CBMihwJBVV95cUxNcVExbkd1cTQ2YVZfNlV2UDhMbjJONUR1WWl1ZGs5OC1VY0lSbEh1dlhCUHdKbm5CZ0dZOHphUHZwenRFeUo5cXE2NFJHVS1uTWV1R1YwWHZzOFQ4em5LdXhHb04tM3BiMmZVamg0ZXNjNXNCa2FzWXMzV25PUm4tRGpVQ0U1X1NuUkRSR1dLNjE2R3pCRXNvY05ONm1RTVdTempTMWNTMDFpZDZOUmJGcGZxeHV5MF9vVW1wMk42b0d4SVRrZFFhQ1RJRVZoSTFDd1lRRDRUMTRaN3NYM1YwenJPbXdueS1hdWg2NDd6ZV9wVUtQNVlWNnZUNXFiSkVnTkJ3endIdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">colangite sclerosante</span>
+
+<span class="news-basis">Collegamento: “colangite sclerosante” → indicazione prevista «sclerosing cholangitis» (L5)</span>
+
+Fonte: [My-PersonalTrainer](https://news.google.com/rss/articles/CBMihwJBVV95cUxNcVExbkd1cTQ2YVZfNlV2UDhMbjJONUR1WWl1ZGs5OC1VY0lSbEh1dlhCUHdKbm5CZ0dZOHphUHZwenRFeUo5cXE2NFJHVS1uTWV1R1YwWHZzOFQ4em5LdXhHb04tM3BiMmZVamg0ZXNjNXNCa2FzWXMzV25PUm4tRGpVQ0U1X1NuUkRSR1dLNjE2R3pCRXNvY05ONm1RTVdTempTMWNTMDFpZDZOUmJGcGZxeHV5MF9vVW1wMk42b0d4SVRrZFFhQ1RJRVZoSTFDd1lRRDRUMTRaN3NYM1YwenJPbXdueS1hdWg2NDd6ZV9wVUtQNVlWNnZUNXFiSkVnTkJ3endIdw?oc=5)
+
+---
 
 ### [Simona Ventura risponde a D’Urso: Il mio occhio? Solo congiuntivite](https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3ZJUUpkdzVYTV9naklZUjRMazVPTmZ4TzNockpnNVpZT2l3TDBUR2lBRnY3ZEtWQUFWc1BNeEMzdGxrX2xRYXozTUJMREVobVdBS0VYZ3FZVzQzWE9ZU2RkMHNrX1NsZEhJaU9odGY4MnAySlhhQWJpZm16QXh4NlY3eVpRX1VkZjh5UE8tdEE?oc=5)
 

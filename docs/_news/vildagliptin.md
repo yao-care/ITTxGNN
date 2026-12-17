@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Vildagliptin?">
-<strong>Vildagliptin</strong> conta attualmente <strong>19 notizie</strong> e 9 indicazioni previste.
+<strong>Vildagliptin</strong> conta attualmente <strong>21 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Vildagliptin con le 
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (19)
+## Notizie correlate (21)
+
+### [Diabete e obesità, via libera europeo alla nuova terapia in pillole: quando arriverà in Italia](https://news.google.com/rss/articles/CBMizgFBVV95cUxOYnJ4VFdYN1NQY2pEN2tPYUZ2aGZrdmJFNGNoSkR2dVBPNHNDZkt6QmQzTDE1d3RkRDVXVE5QcjZmTjJVekNwQ19ackUzMmdaVjZoMEs0ZWZ1bVh0Q19DQUI1MVdBN3YwblFVd0JvbElfZnktX0ZHcktSYVBKdkxSZGNLYmRRZVpjWnBqT1hzV2VfWjhHcjB4ckxvU0htaENzOWhkSFl5b2NFWTVBR1pGejZtNWNDRWNkS2twRjRIaGdRVHYwbzFhT2pRdVJzQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Panorama](https://news.google.com/rss/articles/CBMizgFBVV95cUxOYnJ4VFdYN1NQY2pEN2tPYUZ2aGZrdmJFNGNoSkR2dVBPNHNDZkt6QmQzTDE1d3RkRDVXVE5QcjZmTjJVekNwQ19ackUzMmdaVjZoMEs0ZWZ1bVh0Q19DQUI1MVdBN3YwblFVd0JvbElfZnktX0ZHcktSYVBKdkxSZGNLYmRRZVpjWnBqT1hzV2VfWjhHcjB4ckxvU0htaENzOWhkSFl5b2NFWTVBR1pGejZtNWNDRWNkS2twRjRIaGdRVHYwbzFhT2pRdVJzQQ?oc=5)
+
+---
 
 ### [Diabete tipo 2: quando la pancia conta più dei chili sulla bilancia](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDJxQi1MNVlrd19VbEN4VXVmQS1kNEpwbHZnWU1PdHZhRWRnbmgyTmktaXBsZkpJRmhWUDF3NjNHMmxQbEliNHc0SEhVYUNnbGxlXzlhbGIwVjQ3QWtBWERhbHVDMkxyblhYNU9yc054WXJGcm9MMkJmakc0aTV4UjN0TU5MV0VuN08xN2w0V3lpLTRMM1RtOUFRMkYwcnVWMlEtVzBVYkh0V2tPTVkwRUtVMFlrVEdiMDlyUUpBS1ZlQQ?oc=5)
 
@@ -60,6 +70,16 @@ Fonte: [Okmedicina](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDJxQi1
 <span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
 
 Fonte: [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFBtRWZ4WlFRSnNybXlHZU1MQjhLVE80U0JqZmtMaVUyNExYQy1UVEFEbi04T0EtTExKVjNaR0JsWHVEcENEejRneE82ZVpJT1gyYnVNNzJFVUIzM08zOTV2NWIwV1lPS1NNNHZEcXFlelNzd2JvQUd2Q2RGREs1ZlZ5U1B2ZnFqS1l3dVcwRDE0VWZ3RHh5cnVwYmZuTEdXMkhrNm5WMjBYVG1Rb2RpTWFrUQ?oc=5)
+
+---
+
+### [Dormire meno di 6 ore aumenta il rischio di diabete, infarto e ictus: i dati emersi al Congresso Nazionale SIMI](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcjBJbjNaZnhtUEtRQnBFczA5T1Z0M3NTb0VUaEhFZFNqcVZlb21GV3VMeW1RSjdRbWdJQ1ktazVYYzB2QXZ4RG03MEUxNTUtS0hkY0szM2s3MzFKbjBvaVRPd3RDbXRxXy12NFBCMy1ZeDVkSV9HZHhsTW44azJLSjFmYUx5dlo4ejZOcjBvQnZMdHlGd212eEN1VFJQRlJMTnhReEVVRkowQWltWWRJUW82YWJZTVpfODI0Z1pDSlRZaWVKcnUzbEQ0VExlNVVnQU1nWnAzUHljZWRDT3VVOWlBRU1EWjI50gHwAUFVX3lxTE1uUnJZbWUxU2RZeFhkYm1OdzFHZERCcUlNZU8ycFg2Q2ZsRVhXa2QtWGIyTnNzbjVwM09wTzlrYzFxNERhZXdWRjExMjB2WDJ0UFltWXRHS29selk2RjVBVmp4UDRtRC1mWkdhVDQwMy1fekVvMi1vOV9vdkhGalRPNnQxZjJORkxDTnFUcE1hVUt3eTc5NHZzNmJlaG5TemRhUm5QQ0lOMDlhMXhLdjBYT1hSVl9WRzM5T0RDMUJyQXFMMUltRG1lUVd4N1o1ekNLOHhheFE5bHNabER2R19sMTFOeUktZHFrdzliSXJyOQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [MeteoWeb](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcjBJbjNaZnhtUEtRQnBFczA5T1Z0M3NTb0VUaEhFZFNqcVZlb21GV3VMeW1RSjdRbWdJQ1ktazVYYzB2QXZ4RG03MEUxNTUtS0hkY0szM2s3MzFKbjBvaVRPd3RDbXRxXy12NFBCMy1ZeDVkSV9HZHhsTW44azJLSjFmYUx5dlo4ejZOcjBvQnZMdHlGd212eEN1VFJQRlJMTnhReEVVRkowQWltWWRJUW82YWJZTVpfODI0Z1pDSlRZaWVKcnUzbEQ0VExlNVVnQU1nWnAzUHljZWRDT3VVOWlBRU1EWjI50gHwAUFVX3lxTE1uUnJZbWUxU2RZeFhkYm1OdzFHZERCcUlNZU8ycFg2Q2ZsRVhXa2QtWGIyTnNzbjVwM09wTzlrYzFxNERhZXdWRjExMjB2WDJ0UFltWXRHS29selk2RjVBVmp4UDRtRC1mWkdhVDQwMy1fekVvMi1vOV9vdkhGalRPNnQxZjJORkxDTnFUcE1hVUt3eTc5NHZzNmJlaG5TemRhUm5QQ0lOMDlhMXhLdjBYT1hSVl9WRzM5T0RDMUJyQXFMMUltRG1lUVd4N1o1ekNLOHhheFE5bHNabER2R19sMTFOeUktZHFrdzliSXJyOQ?oc=5)
 
 ---
 

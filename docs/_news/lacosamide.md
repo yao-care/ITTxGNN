@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Lacosamide. 10 indicazioni previste."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Lacosamide
@@ -44,6 +44,46 @@ Questa pagina combina le indicazioni previste dall’IA per Lacosamide con le ul
 
 ## Notizie correlate (50)
 
+### [Dolore cronico ed emicrania: una “infiammazione nascosta” nel cervello è la nuova frontiera della ricerca - Il Messaggero](https://news.google.com/rss/articles/CBMingFBVV95cUxOeG4yT2lVb1d3VUdETTUxbFo2WnZTSkR5TmhPRUZDQzRKRFktT2doQUF6azVwMTU5VlA4MDFsR2xqR3dfcDFtUFZyLW1PWk15QVhzeFgtamZCVjZLcWFlRGJoVC1WRFE4b2ZXTHVNaF9xeURXLVZBVlp4TnBxb2VpT1M3UWdWT2E1QVRDNUVBUzZQYks1anhEQ2Y4REYzUdIBlwFBVV95cUxNRndORWowdENLeUF1ZnoteHlfaks5bW03TERja3F5ZmRfTDVSNkRHNXRuTXlMRjdJbVlQMV9vdThGbDdtVFFjdTRRWWt6R09JdTE3cmtYZXpCRlJkd0RVTGZxTlRHZjFQalZlV1ZhUTZ0R1VuSVRkOWRXVkhuM1FfczZaMnFPS2FsOERJc1N6TWtXeF9qVFVJ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMingFBVV95cUxOeG4yT2lVb1d3VUdETTUxbFo2WnZTSkR5TmhPRUZDQzRKRFktT2doQUF6azVwMTU5VlA4MDFsR2xqR3dfcDFtUFZyLW1PWk15QVhzeFgtamZCVjZLcWFlRGJoVC1WRFE4b2ZXTHVNaF9xeURXLVZBVlp4TnBxb2VpT1M3UWdWT2E1QVRDNUVBUzZQYks1anhEQ2Y4REYzUdIBlwFBVV95cUxNRndORWowdENLeUF1ZnoteHlfaks5bW03TERja3F5ZmRfTDVSNkRHNXRuTXlMRjdJbVlQMV9vdThGbDdtVFFjdTRRWWt6R09JdTE3cmtYZXpCRlJkd0RVTGZxTlRHZjFQalZlV1ZhUTZ0R1VuSVRkOWRXVkhuM1FfczZaMnFPS2FsOERJc1N6TWtXeF9qVFVJ?oc=5) · [Eventi e News](https://news.google.com/rss/articles/CBMitwFBVV95cUxNcS1MNmlfYkR2dmZTcFJ1bi0zY3YxZVZaanlKdjJlblIwV2Y0M1dlUTYzSlRXakt6UXZfZHBHUUZYTnJfcEsyQlRERzdycEQ0TkdnemJOWlFzNDRYU3VyQ29jdXRScTF2Unc4OFVUdEVIN3BaLTJQRlBLM28yQThTdHJ3blN6R1ZmZnVEWmVvSFpGV1VVd3UtWU84LWYyNWRuU1dsTzlwTlNZaWVtTEpyRFFwRHc4RTA?oc=5) · [ANSA](https://news.google.com/rss/articles/CBMipgJBVV95cUxQdlBzMWluRTJrU2N3SUt6X2NMc1NiNlEyYjhPM1dsX2ctaWJEZVlLazNYSC1YRVBOY3lCV0NJeGhNNkRzOVhRTmZmWjVZQUgzb0NEV2RaUl9LaHNfODBVMXpRWGlPNDg4MzdXa0Z3VVlGcGs5WEJCeXNURFFjQUtwUVA3WEZUNGhJWW9NUFJLX18xZGVPMmtzZkphSHFIQl9vLWFxZF9naGc0d1hWb3BwX1RDcUwxZEpHLWlxRURFaGdabWRYcmkyT2EzQ0VuaFBBOXVuYVIyWkotVzFWTnJJWjdUemU0eE5Fcy1QSDZxTVdjdjBnSlBXeUU2UnhxRURJNGRBNXJ5QWtYYnVPUk44dy1KU1h1czUyUFdJbW00dXhINUlTQ1HSAasCQVVfeXFMTy1KWmFGeTBRckkyUUdNd0M5Zk1Ddkt5ZXZhd3lVX3lhdm55cDhoNF9RODNhV3diSDc1ZXh3eE5YY0lIdzdRVmFDajB1M3VzMWpVRFFCSGtEU3FGTlVtWXM5eDdXVFRBc1JlajYxS2JYN0dIQkpveDlCdlhYTGlrbExLQm83SzNPaGtwNkluc2dGRFEwcGhodXZwMUk2b3J1MkZDaFB5dTRLOG5tcTdBQXVaYXFMbmoyb3hROVpmazFnYUdMbTRPSlRBZmRTNEwtd0dJb0lYc2l3aTlLNlVRdHJDenBhS2lfRTQxb3V5VXNHTVd3Y09mbmVBTnZYdFZBWEt6S242SXBueWplV0U0T3hMVUJPNU4tYXI5LVJkQjZNWWcybVdTLWNlTnM?oc=5)
+
+---
+
+### [Una vita col mal di testa. Incontro sull'emicrania domani al Circolo di Cultura - Autore: Redazione | Attualità - Tele Monte Kronio](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOUhYOF95U0Jjcm9abmlVNTVDNlVaSmpBcFh1Z0pWcWY1OXJxZWFLd1dVdnNScnRmaGtCLUhqWThGbzFwUUhXMXlzZnpOeFU3UmJvUDFWNC12ZWxrNXlDa0JoRXNpcjV4bm1HVV9xUFV4SmtLRWNDMEdEazlLYVlvUUxwaTVVLUI5SXlNMGtNdXB6bERFOE9XbGFmdUlrUUNoTHRscW1QYjIwZnR4aGttRkpEdHRvRExLWWNxbnU4eXZfUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Emicrania</span> <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [Tele Monte Kronio](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOUhYOF95U0Jjcm9abmlVNTVDNlVaSmpBcFh1Z0pWcWY1OXJxZWFLd1dVdnNScnRmaGtCLUhqWThGbzFwUUhXMXlzZnpOeFU3UmJvUDFWNC12ZWxrNXlDa0JoRXNpcjV4bm1HVV9xUFV4SmtLRWNDMEdEazlLYVlvUUxwaTVVLUI5SXlNMGtNdXB6bERFOE9XbGFmdUlrUUNoTHRscW1QYjIwZnR4aGttRkpEdHRvRExLWWNxbnU4eXZfUQ?oc=5)
+
+---
+
+### [Un adolescente, afflitto da prurito e insonnia, si è recato dal medico, che ha riscontrato un'infezione da ascaridi del cane e del gatto e da trematodi epatici.](https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmFZQm1OVVNOeUdwa3FHYlB1ZE9aQm5NTGU0Uzl3Mzg4aEZobFFZSEpHam9TRllHNS1jLV9maU9EcXRKZnJBYVAtWVBycjJvaGpBUjBDWVZUUGhMRDE3cXFkaFYyTkE0WUM1eDhodUlJMmJ1eFNKVXVDMmZycWZqeDFkdHBQR0NBLU1uSGhoYWxQM05BaDM1YUFwdjJIQUxNTWZreDNkZVNoclkt?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmFZQm1OVVNOeUdwa3FHYlB1ZE9aQm5NTGU0Uzl3Mzg4aEZobFFZSEpHam9TRllHNS1jLV9maU9EcXRKZnJBYVAtWVBycjJvaGpBUjBDWVZUUGhMRDE3cXFkaFYyTkE0WUM1eDhodUlJMmJ1eFNKVXVDMmZycWZqeDFkdHBQR0NBLU1uSGhoYWxQM05BaDM1YUFwdjJIQUxNTWZreDNkZVNoclkt?oc=5)
+
+---
+
+### [FARMACI ANTI-CGRP PER L’EMICRANIA, CRISI DIMEZZATE FINO A 7 PAZIENTI SU 10 - Sanità Oggi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE9FT0Ntc1M2LTNXZmpEOHVENjUwOVQtNEVQQ2dya0ZPbWpLdDJnTmV1aHJUVFdmOTcxeGtDZUNQMmptQkhyY3g4M3B1ZTRJUjhkVm5iUjhFd29GVmRFVEZtMmE3ZGFTMmsyaDg0YUdlcGZCVHk1cHlsSV80MkpWSVdHb0pKYWpjV2xNLW5WWFFtS0hfNkpPSTM2MA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [Sanità Oggi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE9FT0Ntc1M2LTNXZmpEOHVENjUwOVQtNEVQQ2dya0ZPbWpLdDJnTmV1aHJUVFdmOTcxeGtDZUNQMmptQkhyY3g4M3B1ZTRJUjhkVm5iUjhFd29GVmRFVEZtMmE3ZGFTMmsyaDg0YUdlcGZCVHk1cHlsSV80MkpWSVdHb0pKYWpjV2xNLW5WWFFtS0hfNkpPSTM2MA?oc=5)
+
+---
+
 ### [L'emicrania non aumenta il rischio di demenza - Corriere della Sera](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdWl3Y2NVaWVuOHBXVjlPVFJCanFELVd6UWh4WjlJdTZTYzB2eXhocTBNRmF3am9vZTV4cHlTcEg5aERWbGdVMDNwamcxLWpaYUdYaENUMnl0c3lPbEJ4UGJjQ2VzUEttRUttbFEzVE8zdU8yRFhRVGFmaElLaEpob3M5SjJEWFF1dU0yc1pSY3NPNjVUMDlMRWxjUklLZlRKdUNJYXZrcEpISlZEY2taVFctVWhYeFJtY1preTE3cjdhdmgwc19IZjFMb0NKVUxXUDVZN0ZxcG1wSHVFQnFpTdIB5gFBVV95cUxQQkxKaEdpNEFoa2cwR2JQZzZ4cU5Kck81VmdVSXdEVUR5SGhiZWdVaVhpQlI3M1BTbTQ1dVVJUWxuY0hiY1ZpLTlDRUwzTHd6SndtTHhFd2lKaEFOWi1kX2JzNDk4Zk15eGQydWJWVnp6dkJpSkVKZkZHa3Bva2ZiTWk5Yjc2QUFrdE5LVDltN3g1VDBoQXVhdUF4ak9XNmZqTU1WZzhGc2wwQWgzU3pnWGU2WFE5Sm1aUENPdE5CRTJGNWxXRVpXb2wwOXpheXhpQmNYX25WRXFKd2RGc0pyMXhCdVBadw?oc=5)
 
 2026-12-16 <span class="news-indication-tag">Emicrania</span>
@@ -51,6 +91,26 @@ Questa pagina combina le indicazioni previste dall’IA per Lacosamide con le ul
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdWl3Y2NVaWVuOHBXVjlPVFJCanFELVd6UWh4WjlJdTZTYzB2eXhocTBNRmF3am9vZTV4cHlTcEg5aERWbGdVMDNwamcxLWpaYUdYaENUMnl0c3lPbEJ4UGJjQ2VzUEttRUttbFEzVE8zdU8yRFhRVGFmaElLaEpob3M5SjJEWFF1dU0yc1pSY3NPNjVUMDlMRWxjUklLZlRKdUNJYXZrcEpISlZEY2taVFctVWhYeFJtY1preTE3cjdhdmgwc19IZjFMb0NKVUxXUDVZN0ZxcG1wSHVFQnFpTdIB5gFBVV95cUxQQkxKaEdpNEFoa2cwR2JQZzZ4cU5Kck81VmdVSXdEVUR5SGhiZWdVaVhpQlI3M1BTbTQ1dVVJUWxuY0hiY1ZpLTlDRUwzTHd6SndtTHhFd2lKaEFOWi1kX2JzNDk4Zk15eGQydWJWVnp6dkJpSkVKZkZHa3Bva2ZiTWk5Yjc2QUFrdE5LVDltN3g1VDBoQXVhdUF4ak9XNmZqTU1WZzhGc2wwQWgzU3pnWGU2WFE5Sm1aUENPdE5CRTJGNWxXRVpXb2wwOXpheXhpQmNYX25WRXFKd2RGc0pyMXhCdVBadw?oc=5)
+
+---
+
+### [L’insonnia quando cala il buio e la mente non riesce a spegnersi - Zazoom Social News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc2FYQmIwM0piVG02VG5HNDBCcEVHQTdWZTRNeXhfVTNweWFWRmRSZUZQYzhKYXY5WEtvYlJIQ1B6ZURnaE5zMnlxOEVISUlxbE53NjFsYkpybmR4SWpFTG9NNXBYRUxoT1pwUVRKa1FKSWM5NVRhX3VReG9vX1FTV1FXTzltZ2RtTEVmSVNwc2dqRzlmOVRLTnNSQlNUQmpYcFh0aWFZZ19LUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc2FYQmIwM0piVG02VG5HNDBCcEVHQTdWZTRNeXhfVTNweWFWRmRSZUZQYzhKYXY5WEtvYlJIQ1B6ZURnaE5zMnlxOEVISUlxbE53NjFsYkpybmR4SWpFTG9NNXBYRUxoT1pwUVRKa1FKSWM5NVRhX3VReG9vX1FTV1FXTzltZ2RtTEVmSVNwc2dqRzlmOVRLTnNSQlNUQmpYcFh0aWFZZ19LUQ?oc=5)
+
+---
+
+### [Insonnia, 3000 anni di rimedi: da Caligola al cuculo di Plinio](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWZ0bXNtWVJlLVpITjlTNF9SS0FBWmJETXIyekxjWEF2VVpLS1VMb2M1V1JRYmNXNVRfQjVxek5tY0ZnYW9GLTFnR1JTWjFmZll0QW42OEZZX25BV2VVX1ZlTU9XcXU3akh6NU0xeklvUS1GRkEyWVpERnNSNWxjWkYzRUtxUzRUcFJQT3otemhITzJscXRjQUdxZWVCSWNuZFdHUg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [TecnoAndroid](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWZ0bXNtWVJlLVpITjlTNF9SS0FBWmJETXIyekxjWEF2VVpLS1VMb2M1V1JRYmNXNVRfQjVxek5tY0ZnYW9GLTFnR1JTWjFmZll0QW42OEZZX25BV2VVX1ZlTU9XcXU3akh6NU0xeklvUS1GRkEyWVpERnNSNWxjWkYzRUtxUzRUcFJQT3otemhITzJscXRjQUdxZWVCSWNuZFdHUg?oc=5)
 
 ---
 
@@ -114,6 +174,16 @@ Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN3di
 
 ---
 
+### [Cosa succede al corpo se si smette di bere caffè l'esperto | Emicrania e sbalzi d'umore effetti temporanei - Zazoom Social News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmFvLURxUHBjb25GZ3lqVVJOR0Jpb0VueVhLWmduX1BjNEY0WWh5bEp5N21rTWZEODRrRVp2LVVTamRkYkFTY1FybGxYY0M2aXg0R2tqOHE5dEdIa1pOem1MelJISFVxc1NfRFFGUFB0bnMwSnJ4QVl6RTQ4QnlaZDJrOXlDdUh4Vzh4NTByUldVMi1kU0ZoQ0lWOVhDQUlqejh1Z2htWDVVblM0YlJGeDJzNDk5Yko1T1NILUNKeC1tTlF3SzRZYjNkcHBEc3pRa09ON2ZHMDJsNDNiSnc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmFvLURxUHBjb25GZ3lqVVJOR0Jpb0VueVhLWmduX1BjNEY0WWh5bEp5N21rTWZEODRrRVp2LVVTamRkYkFTY1FybGxYY0M2aXg0R2tqOHE5dEdIa1pOem1MelJISFVxc1NfRFFGUFB0bnMwSnJ4QVl6RTQ4QnlaZDJrOXlDdUh4Vzh4NTByUldVMi1kU0ZoQ0lWOVhDQUlqejh1Z2htWDVVblM0YlJGeDJzNDk5Yko1T1NILUNKeC1tTlF3SzRZYjNkcHBEc3pRa09ON2ZHMDJsNDNiSnc?oc=5)
+
+---
+
 ### [Emicrania e sigarette, il rischio ictus cresce nelle donne](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV21uUkFGU2xqOUNZYTh6eGVPaVJCclNiWFoxN2lVcXI1WGZWdEhNUkxsVDFSZkJGQm91a0dpbEZNRjZaM2s1ZGpndkZ6a0ktNmgyMmhSN2ZLZ0VwazlDRmt1Y1BVWEgtMGJRNGlqUkZvUTQyRVdGRl9UZi00cG5abThmTkd0c1E?oc=5)
 
 2026-12-13 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">Emicrania</span>
@@ -121,26 +191,6 @@ Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN3di
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [MetroToday](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV21uUkFGU2xqOUNZYTh6eGVPaVJCclNiWFoxN2lVcXI1WGZWdEhNUkxsVDFSZkJGQm91a0dpbEZNRjZaM2s1ZGpndkZ6a0ktNmgyMmhSN2ZLZ0VwazlDRmt1Y1BVWEgtMGJRNGlqUkZvUTQyRVdGRl9UZi00cG5abThmTkd0c1E?oc=5)
-
----
-
-### [Cosa succede al corpo se si smette di bere caffè l'esperto | Emicrania e sbalzi d'umore effetti temporanei - Zazoom Social News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmFvLURxUHBjb25GZ3lqVVJOR0Jpb0VueVhLWmduX1BjNEY0WWh5bEp5N21rTWZEODRrRVp2LVVTamRkYkFTY1FybGxYY0M2aXg0R2tqOHE5dEdIa1pOem1MelJISFVxc1NfRFFGUFB0bnMwSnJ4QVl6RTQ4QnlaZDJrOXlDdUh4Vzh4NTByUldVMi1kU0ZoQ0lWOVhDQUlqejh1Z2htWDVVblM0YlJGeDJzNDk5Yko1T1NILUNKeC1tTlF3SzRZYjNkcHBEc3pRa09ON2ZHMDJsNDNiSnc?oc=5)
-
-2026-12-13 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
-
-Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmFvLURxUHBjb25GZ3lqVVJOR0Jpb0VueVhLWmduX1BjNEY0WWh5bEp5N21rTWZEODRrRVp2LVVTamRkYkFTY1FybGxYY0M2aXg0R2tqOHE5dEdIa1pOem1MelJISFVxc1NfRFFGUFB0bnMwSnJ4QVl6RTQ4QnlaZDJrOXlDdUh4Vzh4NTByUldVMi1kU0ZoQ0lWOVhDQUlqejh1Z2htWDVVblM0YlJGeDJzNDk5Yko1T1NILUNKeC1tTlF3SzRZYjNkcHBEc3pRa09ON2ZHMDJsNDNiSnc?oc=5) · [Fanpage](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMFVnQy1xU1Y1OFVLcEx2Y3hKY05lM2Z5aDc2bE9yVXpJczNZYi1PTklyUXpQZWxNSnA5ZlAtN2R2SWY1MUdPS0piY1NsVHNoSTlPVjRxdlBuSGItWTREU0tTTlBsYzBIbjRsdkNlQ3BvOURTQ0xlN2NTWXRXcUVPMk55am8zekJNMk5oSVV6SXhwdEZvQVZGalRpX2ctNHAzM2NXX0NqMFFLemlwT2Q0VjJYQUpodTg4R0ZaV2RadW43R0JmT2Y2UTRGbVd5aHp6WTVRdlJpTGI4M0pyS2doRUNnTXk?oc=5)
-
----
-
-### [FARMACI ANTI-CGRP PER L’EMICRANIA, CRISI DIMEZZATE FINO A 7 PAZIENTI SU 10 - Sanità Oggi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE9FT0Ntc1M2LTNXZmpEOHVENjUwOVQtNEVQQ2dya0ZPbWpLdDJnTmV1aHJUVFdmOTcxeGtDZUNQMmptQkhyY3g4M3B1ZTRJUjhkVm5iUjhFd29GVmRFVEZtMmE3ZGFTMmsyaDg0YUdlcGZCVHk1cHlsSV80MkpWSVdHb0pKYWpjV2xNLW5WWFFtS0hfNkpPSTM2MA?oc=5)
-
-2026-12-13 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
-
-Fonte: [Sanità Oggi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE9FT0Ntc1M2LTNXZmpEOHVENjUwOVQtNEVQQ2dya0ZPbWpLdDJnTmV1aHJUVFdmOTcxeGtDZUNQMmptQkhyY3g4M3B1ZTRJUjhkVm5iUjhFd29GVmRFVEZtMmE3ZGFTMmsyaDg0YUdlcGZCVHk1cHlsSV80MkpWSVdHb0pKYWpjV2xNLW5WWFFtS0hfNkpPSTM2MA?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Fonte: [ANSA](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcTJ5bmxaWXg1V
 <span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
 
 Fonte: [ANSA](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYzNOSVEzdC1mQUZ1ZGFiOHdqdjlHbEJZb2hoY0dWSFZvN0pWc0ZJN0hCcGRsZlBoQU5jSWdrV0dVX0pHcDlYY2JaSC1IRFhoNkpPdFBDaC02WnlKWDFiS1UzbkZ2dWRqWDFHZUtycEJyRi1QYS1FelZBUGZJZnJ6TVJqWmRzYXhPa09CTXI5ckwwd2MwbVVPMGhyX3V2S3lXdG9aeWx0UjBjT0hKcUlmbEhWSjF5QWNDOHVDekNMZTNoU0JmQ2xTcVVQUGNqbldjM19JaHZhOGJmSmhnY25qajI2VzhYQ1p4aEtMWjdTTlN3eXJTQkVN?oc=5)
-
----
-
-### [Emicrania cronica, oltre un paziente su due usa troppo spesso i farmaci per le crisi](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHhOWnB4SGNJNGtFNzdsaE1tb2sySkROWDYyX3Y4STM1ZVg1Tkp1YnlsWWZjU1FrTkk0YklPa2hTZ1laUV9uUkh2LUpiWUV1WkhQLXM1SkZPZVFIalVXMXdmY0hQX0JBZmZKMVM2MWE3a003WEF0WHJ4ZldNbUc0cEJIWVJFc1gzanh3c0VkWTNiV2ttaUZMdjFFM2hxVTBZZzU3TWExZmFLdVU2UmU4OGZBa1FWcHM4QktzN2FUNA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
-
-Fonte: [Doctor33](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHhOWnB4SGNJNGtFNzdsaE1tb2sySkROWDYyX3Y4STM1ZVg1Tkp1YnlsWWZjU1FrTkk0YklPa2hTZ1laUV9uUkh2LUpiWUV1WkhQLXM1SkZPZVFIalVXMXdmY0hQX0JBZmZKMVM2MWE3a003WEF0WHJ4ZldNbUc0cEJIWVJFc1gzanh3c0VkWTNiV2ttaUZMdjFFM2hxVTBZZzU3TWExZmFLdVU2UmU4OGZBa1FWcHM4QktzN2FUNA?oc=5)
-
----
-
-### [Emicrania mestruale, un farmaco punta a prevenire gli attacchi - Tom's Hardware](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXUxU0lPc0VmX1ppamhSMm8tTkdHdmhubHN6anBneHVTWDRFdlZCS3NNUXdPd21oVG53QlppRTU3OVFKQU0yVlBtcmZ0dmdraTZ2TWxhRVg1anZMNnVfcnlDSGRwR1JGdDZDeHhZWUVKNGozb1EtMzZVclJOZDlGR1B5bndEcmRYYUZveXpXUWpNMnZSaWw4aVdMaHRJRUlEeFE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
-
-Fonte: [Tom's Hardware](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXUxU0lPc0VmX1ppamhSMm8tTkdHdmhubHN6anBneHVTWDRFdlZCS3NNUXdPd21oVG53QlppRTU3OVFKQU0yVlBtcmZ0dmdraTZ2TWxhRVg1anZMNnVfcnlDSGRwR1JGdDZDeHhZWUVKNGozb1EtMzZVclJOZDlGR1B5bndEcmRYYUZveXpXUWpNMnZSaWw4aVdMaHRJRUlEeFE?oc=5)
-
----
-
-### [L'insonnia è una malattia, pesa sulla salute e sull'economia](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWHB6dTRJQzdoTGRiaW9vUlBoeF8wdEFJaTJoeThFWDA4ZjQ4enJVX1FSTU1DSXpEQUFEX3dvT3ZwY2RnRlcyS28yQkR4aXM3MFFranRQMDdjS1gxMi03bmpXSkp6N1dxaXRhWlBjSWl5RFJQWS1NaXpHb3REaEhMdVpvN0NLQ21LM3ctUkkwcFdHWlh6TGxHeXEzeXRTQ1FiUG9ld21ob1BTUmRpay1HaFkzaTdLR0UyZEhyTzIybTY3NEg5d3c4eS1ZQ0NMbXY2bGxBclh6WXRhQmQzNW1wXzg0dXJHNTR5RlpYMGs4NG11RUk?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [ANSA](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWHB6dTRJQzdoTGRiaW9vUlBoeF8wdEFJaTJoeThFWDA4ZjQ4enJVX1FSTU1DSXpEQUFEX3dvT3ZwY2RnRlcyS28yQkR4aXM3MFFranRQMDdjS1gxMi03bmpXSkp6N1dxaXRhWlBjSWl5RFJQWS1NaXpHb3REaEhMdVpvN0NLQ21LM3ctUkkwcFdHWlh6TGxHeXEzeXRTQ1FiUG9ld21ob1BTUmRpay1HaFkzaTdLR0UyZEhyTzIybTY3NEg5d3c4eS1ZQ0NMbXY2bGxBclh6WXRhQmQzNW1wXzg0dXJHNTR5RlpYMGs4NG11RUk?oc=5)
-
----
-
-### [Ubrelvy di AbbVie centra tutti gli endpoint nello studio sull’emicrania mestruale - Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTFRYTVEyODRiY2VrWnFEa0VPRHdLRmNJWUNGMHRiWDhuaUVFb1dpZkdOUWlwV2NFcWhITm9lcFBrT1JUdExIN0RsQnRYelNIUVFCNi03dWItZjFpYUdEbktuT0g0UWNNUVRpRXFDZUVacEpMUk5YLXJBSlhEcVBST2ViaGlfZV9KbTVDMVBHalRPN2RIeTJKeEJmbnRJSzZJLWV2cDdiY2NaYUZOcE1jcGpmaEFQQlVrTExWTUxQZ0EzMzRCdVJRSzlvRXAzenV0WEE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
-
-Fonte: [Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTFRYTVEyODRiY2VrWnFEa0VPRHdLRmNJWUNGMHRiWDhuaUVFb1dpZkdOUWlwV2NFcWhITm9lcFBrT1JUdExIN0RsQnRYelNIUVFCNi03dWItZjFpYUdEbktuT0g0UWNNUVRpRXFDZUVacEpMUk5YLXJBSlhEcVBST2ViaGlfZV9KbTVDMVBHalRPN2RIeTJKeEJmbnRJSzZJLWV2cDdiY2NaYUZOcE1jcGpmaEFQQlVrTExWTUxQZ0EzMzRCdVJRSzlvRXAzenV0WEE?oc=5)
-
----
-
-### [L'insonnia è una malattia, pesa sulla salute e sull'economia](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGR3UGdtMnVfMzhnSnBxSXZwZm5aMlk1WERsWGxvZ2trS0xXaVVNekJNQTBaZ19kVXhYYm03YWJqcW9hbnhZOXU4Z1ZDQ3pXNWlpaTNiT0VEQlFZV0dkdUxCM2FjaGZqMXlXeXF3UHVuejVJeGNiYm5kcGtSRGhLUHY3YnIwME56MEItRjRxY3p1Nm9CU3Nhel9OVzEtVDc4QkZvZWVFZTZhTjZ3b0paeGNXNWdfOVFiTUt1WnY4NmIxZjZHQlFOTFZpdzUzTFA4emNMMjdNVG5uRDBUemk3MFdpOXo5TWY4dk9VNGpB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [ANSA](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGR3UGdtMnVfMzhnSnBxSXZwZm5aMlk1WERsWGxvZ2trS0xXaVVNekJNQTBaZ19kVXhYYm03YWJqcW9hbnhZOXU4Z1ZDQ3pXNWlpaTNiT0VEQlFZV0dkdUxCM2FjaGZqMXlXeXF3UHVuejVJeGNiYm5kcGtSRGhLUHY3YnIwME56MEItRjRxY3p1Nm9CU3Nhel9OVzEtVDc4QkZvZWVFZTZhTjZ3b0paeGNXNWdfOVFiTUt1WnY4NmIxZjZHQlFOTFZpdzUzTFA4emNMMjdNVG5uRDBUemk3MFdpOXo5TWY4dk9VNGpB?oc=5)
 
 ---
 

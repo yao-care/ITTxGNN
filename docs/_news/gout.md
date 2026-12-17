@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Gotta (gout)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Gotta (gout). 10 notizie, 4 farmaci correlati."
+description: "Notizie sulla salute su Gotta (gout). 12 notizie, 4 farmaci correlati."
 permalink: /news/gout/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Gotta (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Gotta (gout)?">
-<strong>Gotta (gout)</strong> conta attualmente <strong>10 notizie</strong> e 4 farmaci correlati.
+<strong>Gotta (gout)</strong> conta attualmente <strong>12 notizie</strong> e 4 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Gotta» ed 
 </ul>
 </div>
 
-## Notizie correlate (10)
+## Notizie correlate (12)
+
+### [Combinazione di medicina tradizionale e moderna nel trattamento della gotta e dell'ictus.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOThNck4xcWFBY1VhVVpSS1FRajB5bWZqV285N2dnOW56ZVVYX3k3MlFpeGNXWFA4a2ZvNkJVTDRJd05MRjRfRzNuMXF6d3g2ZnZoWEdyYXZLeUtHYTQxcXFyeHJMcjdzc05PcUJ1SUNaN2pxSklmUndLemlRbUNHeXR0QndyWmNTVDhsSmcwZ0ZpNUU?oc=5)
+
+2026-12-17
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOThNck4xcWFBY1VhVVpSS1FRajB5bWZqV285N2dnOW56ZVVYX3k3MlFpeGNXWFA4a2ZvNkJVTDRJd05MRjRfRzNuMXF6d3g2ZnZoWEdyYXZLeUtHYTQxcXFyeHJMcjdzc05PcUJ1SUNaN2pxSklmUndLemlRbUNHeXR0QndyWmNTVDhsSmcwZ0ZpNUU?oc=5)
+
+---
+
+### [I pazienti affetti da gotta sviluppano deformità articolari e insufficienza surrenalica a causa dell'uso di farmaci non regolamentati.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOanJSdkEzOHRvaGRqdkJ5eWpidEwySHNndFl2RFk3VWVNMGJCbjZVc1pMTFdaZlVReF9xTF92U2h0RnkybmgyRi03OTFoX1JnQ3dQWHh2cVE0WW52OGFiZ01VQ2VwYVFsYklMcXY5ZFkxQmp4V3cwU0hKMUVkM1FTMDdWSzljcVIyRElvandMXzZvck0?oc=5)
+
+2026-12-17
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOanJSdkEzOHRvaGRqdkJ5eWpidEwySHNndFl2RFk3VWVNMGJCbjZVc1pMTFdaZlVReF9xTF92U2h0RnkybmgyRi03OTFoX1JnQ3dQWHh2cVE0WW52OGFiZ01VQ2VwYVFsYklMcXY5ZFkxQmp4V3cwU0hKMUVkM1FTMDdWSzljcVIyRElvandMXzZvck0?oc=5)
+
+---
 
 ### [Henry Winkler ricoverato in Irlanda per un attacco di gotta](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZFBVdzZPUUthNlU3dGpTRjVDdVVSUExMVHM5NkxiZkxUX1lZYUpUMWRKMmVXb0JBMV95U0RYeVdWLUc2U3VSUy1EaHNYVmx1eGFxdnRlNDNkM3h4NHlLZU1TRnY5bUlVTTNDMDdrekZISTJtRndPZVpZdjNBaDM4ODh3eTFidDRFaFZCWTlqM1h6NUZRTGNybXJNVm9KZUNULWUwMWlUOUZ6MlRUaU1GdG1FeXo3TVExdk41WQ?oc=5)
 

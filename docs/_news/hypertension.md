@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su ipertensione (hypertension)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su ipertensione (hypertension). 19 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su ipertensione (hypertension). 21 notizie, 1 farmaci correlati."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano ipertensione (hypertension)?">
-<strong>ipertensione (hypertension)</strong> conta attualmente <strong>19 notizie</strong> e 1 farmaci correlati.
+<strong>ipertensione (hypertension)</strong> conta attualmente <strong>21 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ipertension
 </ul>
 </div>
 
-## Notizie correlate (19)
+## Notizie correlate (21)
 
 ### [Ictus prima dei 45 anni, a Shenzhen crescono i casi con ipertensione o diabete. Ma la curva non è uguale per tutti](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMG9WTWdoU1RjUGF5ckRPME9QMk43d0diRVFaeEdRNFVpY2lyVUtoNzhtSzNiN2FvQ1NsUHhPX2JlVW04MW9Xd3BKTnk1UTBOVGczVC1RNG9MenlzYml5YmsxWjhncEtOTTdlN3I5TW9oalM1bGk2aXBnMmtScGRfQUtLbDYxVzFDbVdGTHlqNVRoUmlLeURBMk1IMTBDcTVLMXNqd3VzVzAzVnV0eVMtaFBGVk4yc3RjNndwRFZWaTZSQmlaSjFJbExKLXhRYWFpMUk1R1NEaW15SXNOSTNxM28weHZqU3hjTTB3THYyUGlLUzVJTEdoOFR1RnU3NkpUZWc?oc=5)
 
@@ -45,6 +45,22 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMG9WT
 2026-12-14
 
 Fonte: [My-personaltrainer](https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnZzbkZzcDV4ZVV3VkNobG1tTENUSWxyWE1iYkZSbWlJZzN3dldCaTlyWE1CcVRWREFYNTZUbG5CMTJPeTJLdTdCRXRHcnE1RksweFliUEhleGRrUDV4ZmhJbGluNkJnWFI3cTRkanpSSHYzWUd0TmxmZHphZnhCWndGMWM3RmdCblFUNFBCQXdMYy1qa2I2U2lrR1owUlJIci11MzkyUmcwREwtMnJLNERKcjQ?oc=5)
+
+---
+
+### [Ipertensione polmonare, Msd Italia porta a Napoli la musica di "Aria di Vita" - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VazB0OG52aHoxdElNdHcwZXVibEtQbTVOQkZxd0oydElEQU8taXlISXhoNWhpT3BKUVBjS0FQd0dlQ09pdjEzTndXbzZtcU9nME5EVGFvVG5sd3c?oc=5)
+
+2026-12-13
+
+Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VazB0OG52aHoxdElNdHcwZXVibEtQbTVOQkZxd0oydElEQU8taXlISXhoNWhpT3BKUVBjS0FQd0dlQ09pdjEzTndXbzZtcU9nME5EVGFvVG5sd3c?oc=5)
+
+---
+
+### [La Fondazione contro l’Ipertensione Polmonare amplia il finanziamento di PASION-HP e EMPATHY](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUVCSmFGY3FxY1lMSXdibGZkQmRMRDRWN2ZRSU9ENTJ2eDNRY0FXaXlHaTVkbENWUTlzbnpSak14WEJWeE44VUw2ck9hUmlRaFVnQjFaWFAzOE1GYXl1SXoyamJvblRIUHg1MV9hZmJwYzlNRlM4QU4tWkowalFkS1kwRTQwc3h2UVc5aHJKTkNDbjhrSTc4eXJiamVhWndfOXBZcW1LZDhhbWNkV0IzcGpmdFZMcU9aSzJyV1hFTHBjUmlXRnNJ0gHMAUFVX3lxTE5fZWR6U1ZWV1IxY3NwQnY5R0JKaE5oczhsUkRGSDJjUFNIS1RKN2dzcnl2ZUZJdEE4aUxJcEVubXhfLXFPalQwOGlfNDhoa3VWN0ZlSnc5VFFJaVpiMHpIX01OckNLYjBmQmVRay1nZTF6YTYzM011T00yaVIxSkVtcFZhMDRuT2tMQ2ZaRXR4dS1CNjRNX2hPQU5seDVCUC0tR3gyTDNNTXJPTlJja2YtUTJHNGwtLXVNaVlha3FMaEJqX0p1WFV3SzVKNQ?oc=5)
+
+2026-12-11
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUVCSmFGY3FxY1lMSXdibGZkQmRMRDRWN2ZRSU9ENTJ2eDNRY0FXaXlHaTVkbENWUTlzbnpSak14WEJWeE44VUw2ck9hUmlRaFVnQjFaWFAzOE1GYXl1SXoyamJvblRIUHg1MV9hZmJwYzlNRlM4QU4tWkowalFkS1kwRTQwc3h2UVc5aHJKTkNDbjhrSTc4eXJiamVhWndfOXBZcW1LZDhhbWNkV0IzcGpmdFZMcU9aSzJyV1hFTHBjUmlXRnNJ0gHMAUFVX3lxTE5fZWR6U1ZWV1IxY3NwQnY5R0JKaE5oczhsUkRGSDJjUFNIS1RKN2dzcnl2ZUZJdEE4aUxJcEVubXhfLXFPalQwOGlfNDhoa3VWN0ZlSnc5VFFJaVpiMHpIX01OckNLYjBmQmVRay1nZTF6YTYzM011T00yaVIxSkVtcFZhMDRuT2tMQ2ZaRXR4dS1CNjRNX2hPQU5seDVCUC0tR3gyTDNNTXJPTlJja2YtUTJHNGwtLXVNaVlha3FMaEJqX0p1WFV3SzVKNQ?oc=5)
 
 ---
 

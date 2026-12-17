@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su cardiomiopatia (cardiomyopathy)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su cardiomiopatia (cardiomyopathy). 4 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su cardiomiopatia (cardiomyopathy). 5 notizie, 1 farmaci correlati."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su cardiomiopatia (cardiomyopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano cardiomiopatia (cardiomyopathy)?">
-<strong>cardiomiopatia (cardiomyopathy)</strong> conta attualmente <strong>4 notizie</strong> e 1 farmaci correlati.
+<strong>cardiomiopatia (cardiomyopathy)</strong> conta attualmente <strong>5 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiomiopa
 </ul>
 </div>
 
-## Notizie correlate (4)
+## Notizie correlate (5)
+
+### [Cardiomiopatia Aritmogena? (16/12/2026) | Forum Cardiologia | Il Medico Risponde - Corriere della Sera](https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ3ZVTlQxYkQxNjZNLTBaRkFSdnRUY2FSN3ppVHBRXzVGUGVzcXpBZWJEaVE4UXdVUlcwLXhUVkhlcXlmRWpkZE5SLVVaWks2aEl1SmlkdGhxTGpBM1lKbGctT29zLUtfRlpoNUFqbTNoV19LUWhSb05zMldCMlk2YkJhdHZ0VjUxVUxzVHN2eFUxYVRnUjZxVl9nNlJtcmlJR1htTkFlaDdSeV9kVldaRWRDS2xYcUFkZWc?oc=5)
+
+2026-12-16
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ3ZVTlQxYkQxNjZNLTBaRkFSdnRUY2FSN3ppVHBRXzVGUGVzcXpBZWJEaVE4UXdVUlcwLXhUVkhlcXlmRWpkZE5SLVVaWks2aEl1SmlkdGhxTGpBM1lKbGctT29zLUtfRlpoNUFqbTNoV19LUWhSb05zMldCMlk2YkJhdHZ0VjUxVUxzVHN2eFUxYVRnUjZxVl9nNlJtcmlJR1htTkFlaDdSeV9kVldaRWRDS2xYcUFkZWc?oc=5)
+
+---
 
 ### [La più grande sfida della CRISPR/CAS nella cardiomiopatia di Duchenne: il mosaicismo - Microbiologia Italia](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTdYcU9JV3V4emNOdzhQRUN2LTVzTjBhRHRUQzQxWml1dFNJb0p5eUNDdkV2SXhJaHJlN2oteVd2azU5bkw2eDBiUHVzVDJoa3ZNOHJUVnJuZk56U2taMEIzNUxwZTUwMEFWZkR5ZGUza1NJdXhwU3VYWldmNldTaUtrMHhtczQ?oc=5)
 
