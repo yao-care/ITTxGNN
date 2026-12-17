@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Glimepiride. 9 indicazioni previste."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Glimepiride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Glimepiride?">
-<strong>Glimepiride</strong> conta attualmente <strong>16 notizie</strong> e 9 indicazioni previste.
+<strong>Glimepiride</strong> conta attualmente <strong>17 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Glimepiride con le u
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (16)
+## Notizie correlate (17)
 
 ### [L’Europa approva Foundayo, la prima pillola quotidiana contro diabete e obesità. Come funziona e quando arriverà in Italia - Quotidiano Nazionale](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFBtRWZ4WlFRSnNybXlHZU1MQjhLVE80U0JqZmtMaVUyNExYQy1UVEFEbi04T0EtTExKVjNaR0JsWHVEcENEejRneE82ZVpJT1gyYnVNNzJFVUIzM08zOTV2NWIwV1lPS1NNNHZEcXFlelNzd2JvQUd2Q2RGREs1ZlZ5U1B2ZnFqS1l3dVcwRDE0VWZ3RHh5cnVwYmZuTEdXMkhrNm5WMjBYVG1Rb2RpTWFrUQ?oc=5)
 
@@ -80,6 +80,16 @@ Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcU1v
 <span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGROc3dlOVBKWWdqVU9lV213OGVjbG54N1ZETDBqelFydXE2V2tCNmdiWTNQckpaeHo5N3NOQ1N6LU85QWhlcjgtbGtTZUlWdmZFR0M4d3R3MWpNbG8xNFBmVWptWEJrODhTMUF2c2lDUG5MbmpfbWxOb2U3ZlRmUUJJaU5PTzY3ZE02YWU3SFc5eGJyQUV2TFhvU2RGcnJpVWZMN3Vlc3BVSnF5bWpJQ1hEZTZ0d1YtX3hJbF9FSnh3NU8xa2Zn?oc=5)
+
+---
+
+### [Ictus prima dei 45 anni, a Shenzhen crescono i casi con ipertensione o diabete. Ma la curva non è uguale per tutti](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMG9WTWdoU1RjUGF5ckRPME9QMk43d0diRVFaeEdRNFVpY2lyVUtoNzhtSzNiN2FvQ1NsUHhPX2JlVW04MW9Xd3BKTnk1UTBOVGczVC1RNG9MenlzYml5YmsxWjhncEtOTTdlN3I5TW9oalM1bGk2aXBnMmtScGRfQUtLbDYxVzFDbVdGTHlqNVRoUmlLeURBMk1IMTBDcTVLMXNqd3VzVzAzVnV0eVMtaFBGVk4yc3RjNndwRFZWaTZSQmlaSjFJbExKLXhRYWFpMUk1R1NEaW15SXNOSTNxM28weHZqU3hjTTB3THYyUGlLUzVJTEdoOFR1RnU3NkpUZWc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMG9WTWdoU1RjUGF5ckRPME9QMk43d0diRVFaeEdRNFVpY2lyVUtoNzhtSzNiN2FvQ1NsUHhPX2JlVW04MW9Xd3BKTnk1UTBOVGczVC1RNG9MenlzYml5YmsxWjhncEtOTTdlN3I5TW9oalM1bGk2aXBnMmtScGRfQUtLbDYxVzFDbVdGTHlqNVRoUmlLeURBMk1IMTBDcTVLMXNqd3VzVzAzVnV0eVMtaFBGVk4yc3RjNndwRFZWaTZSQmlaSjFJbExKLXhRYWFpMUk1R1NEaW15SXNOSTNxM28weHZqU3hjTTB3THYyUGlLUzVJTEdoOFR1RnU3NkpUZWc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Ticagrelor. 9 indicazioni previste."
 permalink: /news/ticagrelor/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Ticagrelor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Ticagrelor?">
-<strong>Ticagrelor</strong> conta attualmente <strong>4 notizie</strong> e 9 indicazioni previste.
+<strong>Ticagrelor</strong> conta attualmente <strong>6 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Questa pagina combina le indicazioni previste dall’IA per Ticagrelor con le ul
 <p><a href="{{ '/drugs/ticagrelor/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (4)
+## Notizie correlate (6)
+
+### [Daniela Corrado, 48 anni e tre figli: dimessa dall’ospedale, poi l’ischemia e la morte. L’ultimo gesto è la donazione degli organi - Cosenza 2.0](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQzBhYVJXNHo3SERZOUIzb1NudTgyZ3pyMEhBRlFPMkJmMFQ0UzlpX0RrbGxKYXVYR25pUUMyRzY5eWpOVU4ybVlHdHlGMnotWENiVkdFalk4a2tFalhaVUdZekRaN0txVFF1c2ZBenhlMDFEcUVzMGVhbkU4R0dEN0FqU1cyTVh6YU9ib09xUU11UFhpV2VMbEtIMmpCNzF6cThkWEk3SFVuQ290VjFEQVVVT0JYUDRTWUVlNzZqS09UNUNJUFVYUEQ2NkJuTGxwck9kWkNmM21pald1NHNMbXA4dUgyYXFaV1d1VWJsNk8?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ischemia</span>
+
+<span class="news-basis">Collegamento: “ischemia” → indicazione prevista «ischemic disease» (L5)</span>
+
+Fonte: [Cosenza 2.0](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQzBhYVJXNHo3SERZOUIzb1NudTgyZ3pyMEhBRlFPMkJmMFQ0UzlpX0RrbGxKYXVYR25pUUMyRzY5eWpOVU4ybVlHdHlGMnotWENiVkdFalk4a2tFalhaVUdZekRaN0txVFF1c2ZBenhlMDFEcUVzMGVhbkU4R0dEN0FqU1cyTVh6YU9ib09xUU11UFhpV2VMbEtIMmpCNzF6cThkWEk3SFVuQ290VjFEQVVVT0JYUDRTWUVlNzZqS09UNUNJUFVYUEQ2NkJuTGxwck9kWkNmM21pald1NHNMbXA4dUgyYXFaV1d1VWJsNk8?oc=5)
+
+---
+
+### [Daniela Corrado, morta a 48 anni dopo un'ischemia - Calabria News 24](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeW9LQjI1d0NFMVFZWW1Gc2hmQks1U0RwUTB1R0MyOTRZLUwwcFppWER1bUZFUHhONWpvZUFYaktsWlMweDNTd1hkY2ZFZWNQYXpwUWZORks0ME1NbmFsc0xSeXFmV0wwOUVUVjR4WTB5RnVwaGZjYXZsc1FZZ1pvcXZTVEN4amJEVlg5S2F5NE5IaVpxcVZQSGxldUtQNVc2bFRBaUlyMC0xdDVXS3RXTk1ra2wxRU41WWozbldVeTRRUDE0TThEQnI3OTNyeThzMmFHazZqYzR0Q0V6dnY2ZEJmalIzOVNaYmlBd0prNll6VmdNOUNqWXotdUlyZFE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ischemia</span>
+
+<span class="news-basis">Collegamento: “ischemia” → indicazione prevista «ischemic disease» (L5)</span>
+
+Fonte: [Calabria News 24](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeW9LQjI1d0NFMVFZWW1Gc2hmQks1U0RwUTB1R0MyOTRZLUwwcFppWER1bUZFUHhONWpvZUFYaktsWlMweDNTd1hkY2ZFZWNQYXpwUWZORks0ME1NbmFsc0xSeXFmV0wwOUVUVjR4WTB5RnVwaGZjYXZsc1FZZ1pvcXZTVEN4amJEVlg5S2F5NE5IaVpxcVZQSGxldUtQNVc2bFRBaUlyMC0xdDVXS3RXTk1ra2wxRU41WWozbldVeTRRUDE0TThEQnI3OTNyeThzMmFHazZqYzR0Q0V6dnY2ZEJmalIzOVNaYmlBd0prNll6VmdNOUNqWXotdUlyZFE?oc=5)
+
+---
 
 ### [Trombosi e ischemia, come riconoscerle? Progetto pilota da 200mila euro senza dover andare in Pronto Soccorso - Il Gazzettino](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQjQzTU9aVkZGUGE5VV9vRHUybVNPV0d3UFFmZG1GTTJ3ai1ZUm1qSFUtck9OaUItMnBodW12TjF1WVp1dDRCekYtMWtVTk9FSlhWR184VUdtcGVhUmQ5NVpmRHRhTWp2eXNEdUN3SmJMbUpyZHAzME91VHpHVVRhUVh2RXgwTkhvQ0dCQ0tlT0loYXYzNEJwQWxuR3VueHRmRFHSAZwBQVVfeXFMUC1jMGZ6YVdPdXVPeER6QkxjS3lENGVZQVRGR05PQXFKOTlDYUUtbkdmVC1WVXYyVW5CT092eXZUblZMUFZJUnd6ODBGcGtRMy1ZQ3NYRDNRYnVGQXd4TC1tdTdqODVuT1VScnB6UjVpSDdPdjlLYXZxbVV0eDZkMlUwc3FkT0gyZDBQcGZjYjlfWnhVcmtfbHhmTi1F?oc=5)
 

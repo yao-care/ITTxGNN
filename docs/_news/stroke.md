@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su ictus (stroke)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su ictus (stroke). 27 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su ictus (stroke). 40 notizie, 2 farmaci correlati."
 permalink: /news/stroke/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su ictus (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano ictus (stroke)?">
-<strong>ictus (stroke)</strong> conta attualmente <strong>27 notizie</strong> e 2 farmaci correlati.
+<strong>ictus (stroke)</strong> conta attualmente <strong>40 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,47 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ictus» ed 
 </ul>
 </div>
 
-## Notizie correlate (27)
+## Notizie correlate (40)
+
+### [La Cina ha emesso un avviso sui rischi di infarto e ictus dovuti alle basse temperature.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3gydFhKLWtPeWUtZUNyTXBiSHVKcWdiWTJwNlFqYXZqOG5DeUI2ay1RSmVZNEpXbS1vOFBjVmZPZmRJdjVPNW11dzBtYVlEcVFLTktFOXhjMHhNZjlJSzM0dEwzTm13LUg1YVJCSFpTamtsSWo3QVh1SXRnWTg0Vk4tR2dfMWN6UGJydEhjUE1EOVY2T1JZNklDUU84MUYwR1NzbG9uZzlOQQ?oc=5)
+
+2026-12-16
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3gydFhKLWtPeWUtZUNyTXBiSHVKcWdiWTJwNlFqYXZqOG5DeUI2ay1RSmVZNEpXbS1vOFBjVmZPZmRJdjVPNW11dzBtYVlEcVFLTktFOXhjMHhNZjlJSzM0dEwzTm13LUg1YVJCSFpTamtsSWo3QVh1SXRnWTg0Vk4tR2dfMWN6UGJydEhjUE1EOVY2T1JZNklDUU84MUYwR1NzbG9uZzlOQQ?oc=5)
+
+---
+
+### [Sanremo, al Palasalute un mini appartamento per recuperare l’autonomia dopo ictus e malattie degenerative](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMHptN0VjcHc3QlRwYm1jTFBQYUc0THNIeW9ZdEY4LTlaSVVkZldmZnNOaFRQWGR6LUJ3RjFiMDd4RTNOZnh5bkNBQWR6dmVfdkJpbnJ3bEFyX0cydE5oTVA4dFU3X3lQR211cktBWnNGSWRLdTY2YzhxZ3JNT3REV1Y4elB1al9RREo4bk53OW1IVWxIMG85cjdEQWV0UWdqTlFib01oY1dPOFdXNHRiSmRwVXBzaEhDSlRnaEUxTWNqRWZOaEh1bUFUSkQ3Y1FtV25VSF9PM29XNUlX?oc=5)
+
+2026-12-16
+
+Fonte: [Riviera24](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMHptN0VjcHc3QlRwYm1jTFBQYUc0THNIeW9ZdEY4LTlaSVVkZldmZnNOaFRQWGR6LUJ3RjFiMDd4RTNOZnh5bkNBQWR6dmVfdkJpbnJ3bEFyX0cydE5oTVA4dFU3X3lQR211cktBWnNGSWRLdTY2YzhxZ3JNT3REV1Y4elB1al9RREo4bk53OW1IVWxIMG85cjdEQWV0UWdqTlFib01oY1dPOFdXNHRiSmRwVXBzaEhDSlRnaEUxTWNqRWZOaEh1bUFUSkQ3Y1FtV25VSF9PM29XNUlX?oc=5)
+
+---
+
+### [Nuovi posti letto per l'emergenza ictus all'ospedale Grassi di Ostia](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQd1RmUy1fMDJCM19NbW50S0lXcmpab0hlcnU4TEtMTERET3VXZjFGZWk2RXVudmRPTzM5Q1NuMUNRdGNnaVRKbHZhQWIxaTNxR0JaS3g4X1lwMDZBS29OM3AzNXppNFpJTUFDZ1BPRHpMYmR5M3lVaEE0Z1p2MXY2bkNXYmFnYnQzY0N3aG1uSE9EVDBaM2RSLUJvam56ajhMR2J2VUJiVkVQM1ZseWxBUnJlYWVaUDFGV25vRGs2Umt5TEp6dmpRVXNqU2pRT2dLaVNQUGhCODF1dEN0TkQ1MExsTGdHREN6VE84MFh4Z9IB9AFBVV95cUxOb2ttSGljeFYzYlZnYjlhbE80dGEtVVM5dkluRDI4a1JjQ2tfYnVlNEIwc3hKUndjQmxoR2JPM1paY2d0eWtYRE5mM0tocXBaNFRxR2JXNkd4V1ZkQXNUcVNrMjI1RUVyYWxpenFPeDNJLVV5RzRsc2Q5NXY5eWNVQkxrNHFLNUJjdnZuZGRIVkRUOGp3Y0FvYzNzQmk1MEdxUkthZVFjYV9wWmRxUENpNzNSSTRmTDdpQl9uLV90TWlTSEFCaWN1UXF2SU1RQ0tpUzBUdW5CMERCanpDM0JTak42N0JZc1JUSWJ4RVBJeGRtZ2ts?oc=5)
+
+2026-12-16
+
+Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQd1RmUy1fMDJCM19NbW50S0lXcmpab0hlcnU4TEtMTERET3VXZjFGZWk2RXVudmRPTzM5Q1NuMUNRdGNnaVRKbHZhQWIxaTNxR0JaS3g4X1lwMDZBS29OM3AzNXppNFpJTUFDZ1BPRHpMYmR5M3lVaEE0Z1p2MXY2bkNXYmFnYnQzY0N3aG1uSE9EVDBaM2RSLUJvam56ajhMR2J2VUJiVkVQM1ZseWxBUnJlYWVaUDFGV25vRGs2Umt5TEp6dmpRVXNqU2pRT2dLaVNQUGhCODF1dEN0TkQ1MExsTGdHREN6VE84MFh4Z9IB9AFBVV95cUxOb2ttSGljeFYzYlZnYjlhbE80dGEtVVM5dkluRDI4a1JjQ2tfYnVlNEIwc3hKUndjQmxoR2JPM1paY2d0eWtYRE5mM0tocXBaNFRxR2JXNkd4V1ZkQXNUcVNrMjI1RUVyYWxpenFPeDNJLVV5RzRsc2Q5NXY5eWNVQkxrNHFLNUJjdnZuZGRIVkRUOGp3Y0FvYzNzQmk1MEdxUkthZVFjYV9wWmRxUENpNzNSSTRmTDdpQl9uLV90TWlTSEFCaWN1UXF2SU1RQ0tpUzBUdW5CMERCanpDM0JTak42N0JZc1JUSWJ4RVBJeGRtZ2ts?oc=5)
+
+---
+
+### [Otto persone su dieci spagnoli non conoscono il legame tra l’influenza e il rischio di infarto o ictus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPalZyMGVZdFRLN0dJbFZRZ3FfQl9MdkV4aTZKdEpJQ3hqdFB6elplNFhPY3RhcmtiQ3EzMjhfNVFHZS0tN2hLeXZGQWl1TTQwcWxHck93a2NKWTRFekpiSWtDd0dHbFhTWHpjNTdjSUdhVzZTVEJnNDlsRTJLY1RFQUU5NEhHdWtxZndmdHRBLWc2MmZqQVJHOGJNMC0wSU9ZLUxDX25wU2lVSTZxOVlNQjRkYkZwU0ZmUmhROU9LTjNtSGlUamhQY0JxdmZBX1B2V2hPWtIB2gFBVV95cUxPY0x5UVZvOWtaRG0ySm5FMWlUbkNxMVB0MmIxdjRaVzdJLUNCRWRySW56UjhnaXY3R19EVjZ5WWR5V1pUSG02QTdudEdWa0Rla2JLWnZLd3VwbUNDMkVZMFVkSjdhVmNmRHFxM2tKZ3RGTG5PTjJMakRqOWY5b1pTSlJwX0RJeUVMdkhxWjV0QkhDY2VuVm9CSTBMVzdXSDVIcFA0NmVLRkNqQ3Izd3E3c19rbnZJV2NGc0tJdm5KaEwwRXJUVEVkTDVfOG40UlZldW1OU0pHNFhpdw?oc=5)
+
+2026-12-16
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPalZyMGVZdFRLN0dJbFZRZ3FfQl9MdkV4aTZKdEpJQ3hqdFB6elplNFhPY3RhcmtiQ3EzMjhfNVFHZS0tN2hLeXZGQWl1TTQwcWxHck93a2NKWTRFekpiSWtDd0dHbFhTWHpjNTdjSUdhVzZTVEJnNDlsRTJLY1RFQUU5NEhHdWtxZndmdHRBLWc2MmZqQVJHOGJNMC0wSU9ZLUxDX25wU2lVSTZxOVlNQjRkYkZwU0ZmUmhROU9LTjNtSGlUamhQY0JxdmZBX1B2V2hPWtIB2gFBVV95cUxPY0x5UVZvOWtaRG0ySm5FMWlUbkNxMVB0MmIxdjRaVzdJLUNCRWRySW56UjhnaXY3R19EVjZ5WWR5V1pUSG02QTdudEdWa0Rla2JLWnZLd3VwbUNDMkVZMFVkSjdhVmNmRHFxM2tKZ3RGTG5PTjJMakRqOWY5b1pTSlJwX0RJeUVMdkhxWjV0QkhDY2VuVm9CSTBMVzdXSDVIcFA0NmVLRkNqQ3Izd3E3c19rbnZJV2NGc0tJdm5KaEwwRXJUVEVkTDVfOG40UlZldW1OU0pHNFhpdw?oc=5)
+
+---
+
+### [Al Grassi di Ostia la nuova Stroke Unit con quattro posti letto - In Terris](https://news.google.com/rss/articles/CBMinwFBVV95cUxNOVd1NkZJb29kSHZvT3VVMk5fNkJJd21VUzhmVG9pYmZieDdPYkU5NkZQSWNiSUhVREVtM0V0VTI4dUVmVnU1QTVNWlpmOEJHVkNBZVFTemg4N251YWJlWTBWeWZIN1Y4aWFUa3ExQWNabzZyU05xT0tVLWZZU1VSU2ZTeWpFSi1TUHI4NjRyOHozQlpHZW5pU2I2Z3hQcnM?oc=5)
+
+2026-12-16
+
+Fonte: [In Terris](https://news.google.com/rss/articles/CBMinwFBVV95cUxNOVd1NkZJb29kSHZvT3VVMk5fNkJJd21VUzhmVG9pYmZieDdPYkU5NkZQSWNiSUhVREVtM0V0VTI4dUVmVnU1QTVNWlpmOEJHVkNBZVFTemg4N251YWJlWTBWeWZIN1Y4aWFUa3ExQWNabzZyU05xT0tVLWZZU1VSU2ZTeWpFSi1TUHI4NjRyOHozQlpHZW5pU2I2Z3hQcnM?oc=5)
+
+---
 
 ### [Dalla cefalea alla prevenzione dell’ictus: un polo multidisciplinare lancia un percorso di neurologia per le donne](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmt6QzgtcFFjWF9SaUU0a2x1WjFKcmI2SzhPRmlpcTczRjZhRWdKNGh6ZnRwZWpNNkQzb2Jndy1YSUpRMjhEbTVEdG9URTUtQnNFSHViRHpfejJkS3Y4MTlnSlJXeWZrR3g5eW0xLUNxNWtxeldYR2FfU0p6M0J1NVJyekw?oc=5)
 
@@ -41,11 +81,75 @@ Fonte: [RomaToday](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmt6Qzgt
 
 ---
 
+### [Il rischio di ictus potrebbe diminuire con questa quantità di caffè al giorno, secondo i cardiologi - Men's Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZFQ2RVI3cjFkZEF6UFhjRFEyRE5XenpBb19ad20zeVJ0NmRlUkIyaWg0YVJNVkxpODlOck5uSXVXSEtOQmItd2R4Y0hfR19kNklzcFE4UE4tVVowdGFwX1FvRVRBZW5vNlpqd3FiZWhOeURJS1l4VElHMVozTm9DV1M0WU5KYjFZcHdlN3J3?oc=5)
+
+2026-12-16
+
+Fonte: [Men's Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZFQ2RVI3cjFkZEF6UFhjRFEyRE5XenpBb19ad20zeVJ0NmRlUkIyaWg0YVJNVkxpODlOck5uSXVXSEtOQmItd2R4Y0hfR19kNklzcFE4UE4tVVowdGFwX1FvRVRBZW5vNlpqd3FiZWhOeURJS1l4VElHMVozTm9DV1M0WU5KYjFZcHdlN3J3?oc=5)
+
+---
+
+### [Ictus prima dei 45 anni, a Shenzhen crescono i casi con ipertensione o diabete. Ma la curva non è uguale per tutti](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMG9WTWdoU1RjUGF5ckRPME9QMk43d0diRVFaeEdRNFVpY2lyVUtoNzhtSzNiN2FvQ1NsUHhPX2JlVW04MW9Xd3BKTnk1UTBOVGczVC1RNG9MenlzYml5YmsxWjhncEtOTTdlN3I5TW9oalM1bGk2aXBnMmtScGRfQUtLbDYxVzFDbVdGTHlqNVRoUmlLeURBMk1IMTBDcTVLMXNqd3VzVzAzVnV0eVMtaFBGVk4yc3RjNndwRFZWaTZSQmlaSjFJbExKLXhRYWFpMUk1R1NEaW15SXNOSTNxM28weHZqU3hjTTB3THYyUGlLUzVJTEdoOFR1RnU3NkpUZWc?oc=5)
+
+2026-12-16
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMG9WTWdoU1RjUGF5ckRPME9QMk43d0diRVFaeEdRNFVpY2lyVUtoNzhtSzNiN2FvQ1NsUHhPX2JlVW04MW9Xd3BKTnk1UTBOVGczVC1RNG9MenlzYml5YmsxWjhncEtOTTdlN3I5TW9oalM1bGk2aXBnMmtScGRfQUtLbDYxVzFDbVdGTHlqNVRoUmlLeURBMk1IMTBDcTVLMXNqd3VzVzAzVnV0eVMtaFBGVk4yc3RjNndwRFZWaTZSQmlaSjFJbExKLXhRYWFpMUk1R1NEaW15SXNOSTNxM28weHZqU3hjTTB3THYyUGlLUzVJTEdoOFR1RnU3NkpUZWc?oc=5)
+
+---
+
 ### [Fuoco di Sant’Antonio: più rischio di infarto e ictus, nuovi studi sui vaccini - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWjZlQzZpUnFhQmoyNk84cTR2SzN4d25oODdMaGVaWXBmUms1V2lRcE5LZG1zUTFIeEthdVcyaTVLYjY5bGQ5RDlJUllTSDgyMXZUMUFSb0xQVkhRNGlod2tNRkxXV0pNak5SX2F5YVhXcHVtTm9EYjRvT0REZndIX1ZXR3Y2bzRJUWJzVWVub1pGWEZ5R0RNT0FnNVNpU2JtaEpMRG5ha2pZZFU?oc=5)
 
 2026-12-15
 
 Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWjZlQzZpUnFhQmoyNk84cTR2SzN4d25oODdMaGVaWXBmUms1V2lRcE5LZG1zUTFIeEthdVcyaTVLYjY5bGQ5RDlJUllTSDgyMXZUMUFSb0xQVkhRNGlod2tNRkxXV0pNak5SX2F5YVhXcHVtTm9EYjRvT0REZndIX1ZXR3Y2bzRJUWJzVWVub1pGWEZ5R0RNT0FnNVNpU2JtaEpMRG5ha2pZZFU?oc=5)
+
+---
+
+### [Ospedali Grassi di Ostia, apre la Stroke Unit - Quotidiano Sanità](https://news.google.com/rss/articles/CBMilgFBVV95cUxOR0w4eERaQ2FlZTU2QXV3TjNmenFlNWNJd0Q0RGFnejZoSnZ2b0R5T3lGZFFreE13WnlLYnB4SHF6OUdleUVtSExVU3ducjZnQU9nSHpfb2d2QjgwRlBZaUtPM1VzUDFXV1dpeXp5TmxNWFFSUDNBeUFKZEtacUdOQi1wR1FqeXlmbDF0R1gtSUt4RGN4Ync?oc=5)
+
+2026-12-15
+
+Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMilgFBVV95cUxOR0w4eERaQ2FlZTU2QXV3TjNmenFlNWNJd0Q0RGFnejZoSnZ2b0R5T3lGZFFreE13WnlLYnB4SHF6OUdleUVtSExVU3ducjZnQU9nSHpfb2d2QjgwRlBZaUtPM1VzUDFXV1dpeXp5TmxNWFFSUDNBeUFKZEtacUdOQi1wR1FqeXlmbDF0R1gtSUt4RGN4Ync?oc=5)
+
+---
+
+### [Stroke Unit all'ospedale Grassi di Ostia, 4 posti per l'ictus - Vivere Roma](https://news.google.com/rss/articles/CBMipwFBVV95cUxNbjlEcUJyX1JKQzd1YUFWc2k2RkxmZFpRY05Jd3p4UWFTZGlnNTVydzItMU00ak9Ra1FuMmpyelNkLVN6MlZ0ZlpBOFU2V202RTJiSGp0dlBWYnZ4WThsNEIxTmtvQ3o2ZU92T0FrMl9QTHdNN0RMZ1NKbmhLaVVmNlIyUmdkYkNFckZtTTNwSDZfWXZvVFJYdFdQc0pXQ0VzX3lHeUxOZw?oc=5)
+
+2026-12-15
+
+Fonte: [Vivere Roma](https://news.google.com/rss/articles/CBMipwFBVV95cUxNbjlEcUJyX1JKQzd1YUFWc2k2RkxmZFpRY05Jd3p4UWFTZGlnNTVydzItMU00ak9Ra1FuMmpyelNkLVN6MlZ0ZlpBOFU2V202RTJiSGp0dlBWYnZ4WThsNEIxTmtvQ3o2ZU92T0FrMl9QTHdNN0RMZ1NKbmhLaVVmNlIyUmdkYkNFckZtTTNwSDZfWXZvVFJYdFdQc0pXQ0VzX3lHeUxOZw?oc=5)
+
+---
+
+### [Ospedale Grassi di Ostia attivati 4 posti letto nella Stroke unit - Zazoom Social News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUcxdHc3Z0J0bU92dnRFSFgwMUVPUV9vZlpjUmhXTk9FMTdaSU9YNlBSZlQya19ieEVSX3ZERTdwdzlCaVctd05oRlFZaFdCSzExdS1CaGdwcFRnQk5JTnZtS182WmtOLV81SjRlWEN6MFpob0dycUV4TlR2enBMNkowUnFuTk5XVl80aGQzSmdXcXloS0N6YmFCZ3g3eXlRcGprMms5ZkpQcERB?oc=5)
+
+2026-12-15
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUcxdHc3Z0J0bU92dnRFSFgwMUVPUV9vZlpjUmhXTk9FMTdaSU9YNlBSZlQya19ieEVSX3ZERTdwdzlCaVctd05oRlFZaFdCSzExdS1CaGdwcFRnQk5JTnZtS182WmtOLV81SjRlWEN6MFpob0dycUV4TlR2enBMNkowUnFuTk5XVl80aGQzSmdXcXloS0N6YmFCZ3g3eXlRcGprMms5ZkpQcERB?oc=5) · [Corriere Roma](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQci1jVzlRbTN0V1R4OHVpTGU2ekxMTHJiRThUTHlEMm5vc3ROWGFkUm00OGpBZFM0dlYwVEE0U3cwQmJJWjlyYWtnWFB5RHdZd3Z0RzJsNW5zSXM4RGFLMkI4czVwV3hjZ19OdGZpdU9KaGQ2YWNKNmdnUGRuWDdmdEY5eUxSbnFBTmlsR3hYZndwX2Y3TE1qWHhDaThoc3VnbU5jMC1BRERHd0V0SU9KQ0lfX2hGUVRvU2paUGRxSkMyWU5idkVUS1dRZkl3cjhwVGtMUWI5b2tMSl8xaVpFN3VRalZ1U1RRYXJUanFndmI2aUY1aVJn0gH8AUFVX3lxTFAxRUt6LVhPSE1xdy1mYW9lYXM2QWctc1ZiTHdhYzY3cWFodEdBVVBDclI5YlY3V24teWpDVEZXRmtMTEhqUHF4emUyTEZSa0llOXNTTDZXOTByX3RhS0ZlZFpIejB4WkZpWnQ4STNWU203MnNzZVQ4c2hXVEFXbWJUSEdJRmpCdHhxWmtCNVJmQ2c4dV8xU1hJOWFNV3pJYmNOS05sWDBqSWJwbzlDMFdra3ZOOXFfY2dFMC15MkJPaTVfWV83clVSNlZmT1YwU0U1TFV5eS1yWExULWhFRE5MN21fWjFvT3dEUWFyWXlpSkpIMEdvaU4yU2JUTw?oc=5)
+
+---
+
+### [ASL Roma 3: apre la ‘Stroke Unit’ dell’ospedale Grassi di Ostia - Radio Roma](https://news.google.com/rss/articles/CBMimgFBVV95cUxONmpPT3QzTktEUmNWTW5KNG1VLW5nZFpHR0k4NmxlWVhidU5MN0xKTnhMcm5aazhQNDNKdklHM2U2R0NFN3YzUUdBcXp5ejNxWE8wVkFlTVJjUGN0SVJsTDFjV3ctN3BZR3ZzSmpHczFzUGJnZU5VdVFyd3FCdHBLdjhCWXFkWnBYbkZoaE5BN05UVnIzTTkyNmNB?oc=5)
+
+2026-12-14
+
+Fonte: [Radio Roma](https://news.google.com/rss/articles/CBMimgFBVV95cUxONmpPT3QzTktEUmNWTW5KNG1VLW5nZFpHR0k4NmxlWVhidU5MN0xKTnhMcm5aazhQNDNKdklHM2U2R0NFN3YzUUdBcXp5ejNxWE8wVkFlTVJjUGN0SVJsTDFjV3ctN3BZR3ZzSmpHczFzUGJnZU5VdVFyd3FCdHBLdjhCWXFkWnBYbkZoaE5BN05UVnIzTTkyNmNB?oc=5)
+
+---
+
+### [Nuova Stroke Unit all’Ospedale Grassi di Ostia | ASL Roma 3 potenzia l’emergenza - Zazoom Social News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3pINmVDSGZONENvc3BFYVlPUTZNZHZod0h0QXQwYmt2NWtVWWE4S2R6Z3I3TU81QmZaUWlkRk1PR2RfRzBiTkoxaVhUQWNrMVA1ZFpWYkpOZ2hvY055Tm5PcDJHcEhzNHBlTFk0WU54MzFZWW5nYTE3ZkIwMkNDRVdDNExsSWRuZjJmUWc0Qk1kRXFQVHBzUS1qMmhSOXRCMElXR2I3NDdneW1tcXZLZ1pZY2JFRDRXcmx3?oc=5)
+
+2026-12-14
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3pINmVDSGZONENvc3BFYVlPUTZNZHZod0h0QXQwYmt2NWtVWWE4S2R6Z3I3TU81QmZaUWlkRk1PR2RfRzBiTkoxaVhUQWNrMVA1ZFpWYkpOZ2hvY055Tm5PcDJHcEhzNHBlTFk0WU54MzFZWW5nYTE3ZkIwMkNDRVdDNExsSWRuZjJmUWc0Qk1kRXFQVHBzUS1qMmhSOXRCMElXR2I3NDdneW1tcXZLZ1pZY2JFRDRXcmx3?oc=5) · [EZ Rome](https://news.google.com/rss/articles/CBMizgFBVV95cUxNMUFVa2ZFU0d6bGRYX1k5VEw2eC0xd0pyeUczc1E1OV9Od0hKRlc4VmUwcGdGNWU0TlAwZ3lpUXZPbjVjcEFNa29xZENPZlhyNTVRSDdYUzIxRzJIWDg4UkFGODFOTUJJZDNVY0FqN1Y5VlY3cy11UG9iRDF1Tl9FNk9rcUhheUdBODNnSl8wS1p0bW1ybTJmdkhyTm1aSHkxd0l3cUVHRFRmdnFkN1ExaFJtR3d3SWxMTmlvazdjQnhmQ3hzdmo4NmpXbkJOZw?oc=5)
+
+---
+
+### [Alla Stroke Unit dell’Ospedale G.B. Grassi di Ostia quattro nuovi posti letto - Radio Roma Capitale](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTW1SM1VSQzN6WUUwYy1LNllLZGR4NHpoVDB1Z19xWms2bmQ1cFpfam5XUDBYRnR2QU1vQV80YnZieXZtU0lFVTJyWFYzR0xsa2RRQ2JWWXFSZE95eWxWcld3aWFtR1VsTkhoNzNkSDVjS1Y3dW5MUUYtX3NsREZPNTVmWTZNWFVJRl9rdkRrU0RBa2p1eXFNY1BiRWplVDBtR2FpQlM3SlN0OTBxZGdHenNNQmVyaGp5cHc?oc=5)
+
+2026-12-14
+
+Fonte: [Radio Roma Capitale](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTW1SM1VSQzN6WUUwYy1LNllLZGR4NHpoVDB1Z19xWms2bmQ1cFpfam5XUDBYRnR2QU1vQV80YnZieXZtU0lFVTJyWFYzR0xsa2RRQ2JWWXFSZE95eWxWcld3aWFtR1VsTkhoNzNkSDVjS1Y3dW5MUUYtX3NsREZPNTVmWTZNWFVJRl9rdkRrU0RBa2p1eXFNY1BiRWplVDBtR2FpQlM3SlN0OTBxZGdHenNNQmVyaGp5cHc?oc=5)
 
 ---
 

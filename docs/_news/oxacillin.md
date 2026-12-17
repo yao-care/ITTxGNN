@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Oxacillin. 4 indicazioni previste."
 permalink: /news/oxacillin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Oxacillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Oxacillin?">
-<strong>Oxacillin</strong> conta attualmente <strong>3 notizie</strong> e 4 indicazioni previste.
+<strong>Oxacillin</strong> conta attualmente <strong>4 notizie</strong> e 4 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Questa pagina combina le indicazioni previste dall’IA per Oxacillin con le ult
 <p><a href="{{ '/drugs/oxacillin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (3)
+## Notizie correlate (4)
+
+### [Esterasi dei leucociti nelle urine: infezione urinaria o falso positivo? - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWRxRVhNUFc2d2JIcDFpQWx6VFJrQ3oweU56LVRZc2FYODNZZHY5bTBPa256SWNpdXYxakJCQi1oU1BiV1l3dDhmYngya1RuaWZZN01JdDZqTVg2SXpCQkk2eVEzZ3hYQ2dEVEFyUnFYRlkzakVlTlI4eUM2Y3ViY1NXY1htdDk2NDBfN1E3U3FVMzBTUGRkYzFPMm5fbi1lTnc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">infezione urinaria</span>
+
+<span class="news-basis">Collegamento: “infezione urinaria” → indicazione prevista «Infezione delle vie urinarie (urinary tract infection (disease))» (L4)</span>
+
+Fonte: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWRxRVhNUFc2d2JIcDFpQWx6VFJrQ3oweU56LVRZc2FYODNZZHY5bTBPa256SWNpdXYxakJCQi1oU1BiV1l3dDhmYngya1RuaWZZN01JdDZqTVg2SXpCQkk2eVEzZ3hYQ2dEVEFyUnFYRlkzakVlTlI4eUM2Y3ViY1NXY1htdDk2NDBfN1E3U3FVMzBTUGRkYzFPMm5fbi1lTnc?oc=5)
+
+---
 
 ### [Artrite settica, dopo il caso di Samantha De Grenet come riconoscerla e curarla](https://news.google.com/rss/articles/CBMivgFBVV95cUxPMm44SFNLNVJ5VUlWbHdBZE8zajBjTXRqdHgtRW12bm1FZW5TR2ZaU2FEUUNqRGVFVGFELXFDS3duNHlYNVBlbTlfdWNjNUZ1MmtVNlRKU2hzV2hia2t1SXhqVmJ1RW82eGFzc2ZoUW0td1dpSGxoTlRSMC14MVI0UjF0YWppdHdrakgwYjhLcW52NURxZXM2eVl4MVlCRFZvMF9Pc210ZlZHMWk3aGIzZDFNTldMOU1pOW9JUmln?oc=5)
 

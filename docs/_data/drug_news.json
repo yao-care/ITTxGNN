@@ -365,7 +365,7 @@
     {
       "url": "/news/cefprozil/",
       "title": "Notizie su Cefprozil",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/pneumonia/",
@@ -374,8 +374,8 @@
     },
     {
       "url": "/news/urinary-tract-infection/",
-      "title": "Notizie su cistite (urinary tract infection)",
-      "count": 1
+      "title": "Notizie su infezione urinaria (urinary tract infection)",
+      "count": 2
     }
   ],
   "/drugs/ciclesonide/": [
@@ -553,6 +553,11 @@
     {
       "url": "/news/dienogest/",
       "title": "Notizie su Dienogest",
+      "count": 2
+    },
+    {
+      "url": "/news/primary-ovarian-failure/",
+      "title": "Notizie su menopausa precoce (primary ovarian failure)",
       "count": 1
     },
     {
@@ -611,12 +616,12 @@
     {
       "url": "/news/doxofylline/",
       "title": "Notizie su Doxofylline",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/heart-disease/",
       "title": "Notizie su insufficienza cardiaca (heart disease)",
-      "count": 9
+      "count": 11
     }
   ],
   "/drugs/doxycycline/": [
@@ -635,12 +640,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Notizie su Dronedarone",
-      "count": 27
+      "count": 40
     },
     {
       "url": "/news/stroke/",
       "title": "Notizie su ictus (stroke)",
-      "count": 27
+      "count": 40
     }
   ],
   "/drugs/dupilumab/": [
@@ -833,12 +838,12 @@
     {
       "url": "/news/flecainide/",
       "title": "Notizie su Flecainide",
-      "count": 27
+      "count": 40
     },
     {
       "url": "/news/stroke/",
       "title": "Notizie su ictus (stroke)",
-      "count": 27
+      "count": 40
     }
   ],
   "/drugs/flucloxacillin/": [
@@ -910,12 +915,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Notizie su Glimepiride",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 16
+      "count": 17
     }
   ],
   "/drugs/glucagon/": [
@@ -1168,7 +1173,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notizie su leucemia mieloide (myeloid leukemia)",
-      "count": 1
+      "count": 10
     }
   ],
   "/drugs/methadone/": [
@@ -1250,12 +1255,12 @@
     {
       "url": "/news/miglustat/",
       "title": "Notizie su Miglustat",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/metachromatic-leukodystrophy/",
       "title": "Notizie su leucodistrofia metacromatica (metachromatic leukodystrophy)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/misoprostol/": [
@@ -1349,12 +1354,12 @@
     {
       "url": "/news/niclosamide/",
       "title": "Notizie su Niclosamide",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/heart-disease/",
       "title": "Notizie su insufficienza cardiaca (heart disease)",
-      "count": 9
+      "count": 11
     }
   ],
   "/drugs/nortriptyline/": [
@@ -1402,17 +1407,17 @@
     {
       "url": "/news/oxacillin/",
       "title": "Notizie su Oxacillin",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/urinary-tract-infection/",
+      "title": "Notizie su infezione urinaria (urinary tract infection)",
+      "count": 2
     },
     {
       "url": "/news/bacterial-arthritis/",
       "title": "Notizie su artrite settica (bacterial arthritis)",
       "count": 2
-    },
-    {
-      "url": "/news/urinary-tract-infection/",
-      "title": "Notizie su cistite (urinary tract infection)",
-      "count": 1
     }
   ],
   "/drugs/paromomycin/": [
@@ -1593,12 +1598,12 @@
     {
       "url": "/news/prulifloxacin/",
       "title": "Notizie su Prulifloxacin",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/heart-disease/",
       "title": "Notizie su insufficienza cardiaca (heart disease)",
-      "count": 9
+      "count": 11
     }
   ],
   "/drugs/ramipril/": [
@@ -2023,12 +2028,12 @@
     {
       "url": "/news/ticagrelor/",
       "title": "Notizie su Ticagrelor",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/ischemic-disease/",
       "title": "Notizie su ischemia (ischemic disease)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/tobramycin/": [
@@ -2124,12 +2129,12 @@
     {
       "url": "/news/valsartan/",
       "title": "Notizie su Valsartan",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/hypertension/",
-      "title": "Notizie su pressione alta (hypertension)",
-      "count": 18
+      "title": "Notizie su ipertensione (hypertension)",
+      "count": 19
     }
   ],
   "/drugs/vancomycin/": [
@@ -2165,12 +2170,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Notizie su Vildagliptin",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 16
+      "count": 17
     }
   ],
   "/drugs/vinorelbine/": [

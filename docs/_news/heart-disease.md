@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su insufficienza cardiaca (heart disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su insufficienza cardiaca (heart disease). 9 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su insufficienza cardiaca (heart disease). 11 notizie, 3 farmaci correlati."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su insufficienza cardiaca (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano insufficienza cardiaca (heart disease)?">
-<strong>insufficienza cardiaca (heart disease)</strong> conta attualmente <strong>9 notizie</strong> e 3 farmaci correlati.
+<strong>insufficienza cardiaca (heart disease)</strong> conta attualmente <strong>11 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «insufficien
 </ul>
 </div>
 
-## Notizie correlate (9)
+## Notizie correlate (11)
+
+### [Insufficienza cardiaca e cibi ultraprocessati: ogni porzione al giorno in più, +5% di rischio - The Wom Healthy](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmxoeFJSZnR2b0tFV3U0R1BUM0Uzc2E4R1F2N2hpSTZHZzdhY2J6Z2VJU1ZPbG9jYmpack9oelZOVm9DaHQxODVuZWhBQ0RTcTBKZ2YyTmx1U0dmR1hDSzdJaS1LZ1oxYTNVTERmclYzbXZOaXlKQWVsd3dObnJlUUxfb1FYZDZYUW9KVFNSbk1NMjVpV2FnRHRoRmNLNnJ4a092WDcwaHBsTGNnc0xQVmhFR2ZCUUZMdkdv?oc=5)
+
+2026-12-16
+
+Fonte: [The Wom Healthy](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmxoeFJSZnR2b0tFV3U0R1BUM0Uzc2E4R1F2N2hpSTZHZzdhY2J6Z2VJU1ZPbG9jYmpack9oelZOVm9DaHQxODVuZWhBQ0RTcTBKZ2YyTmx1U0dmR1hDSzdJaS1LZ1oxYTNVTERmclYzbXZOaXlKQWVsd3dObnJlUUxfb1FYZDZYUW9KVFNSbk1NMjVpV2FnRHRoRmNLNnJ4a092WDcwaHBsTGNnc0xQVmhFR2ZCUUZMdkdv?oc=5)
+
+---
+
+### [La sostituzione valvolare cardiaca transcatetere ha salvato la vita a un uomo di 73 anni affetto da una grave cardiopatia.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZEp1Vm1vbUxSZ19VSFRMZHFyXzRLY1dYWXd0Uk82ZTcyclZpc1RxdWhSWk1JUnpDMVpIdkNEYThvTEpHcTBFaUh3RjRQWmRiYUJsUVM4LVljMmVBWmJsVFBlOUFLcGJpOGkxOUhfSWU3eDNoQVFxRmttMURDU1QtdDNYMklKQ0FYalE?oc=5)
+
+2026-12-14
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZEp1Vm1vbUxSZ19VSFRMZHFyXzRLY1dYWXd0Uk82ZTcyclZpc1RxdWhSWk1JUnpDMVpIdkNEYThvTEpHcTBFaUh3RjRQWmRiYUJsUVM4LVljMmVBWmJsVFBlOUFLcGJpOGkxOUhfSWU3eDNoQVFxRmttMURDU1QtdDNYMklKQ0FYalE?oc=5)
+
+---
 
 ### [Dopo soli due giorni di febbre e tosse, la donna ha sviluppato una grave insufficienza cardiaca, con una prognosi infausta.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSmxSX3Y4dWs5M2Nka2o4OER2R0Rqam9CUXhiOXF2UGdpV2YxNUlLVmxVRXYtUVoxcHNMOFYyYWlGU2dCUktaTDNHNEVlbHVueWdlVmtENFl6eDMydWNmb2k3RGR2MHlIekVUdUhqVFdKcDRQMlgzQ2FuR3FvbzZiUzN6SVZfSXpxRDVWWWd3UWdqeEloZDJV?oc=5)
 

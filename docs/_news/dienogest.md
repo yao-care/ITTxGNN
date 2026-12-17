@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Dienogest. 10 indicazioni previste."
 permalink: /news/dienogest/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Dienogest
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Dienogest?">
-<strong>Dienogest</strong> conta attualmente <strong>1 notizie</strong> e 10 indicazioni previste.
+<strong>Dienogest</strong> conta attualmente <strong>2 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ Questa pagina combina le indicazioni previste dall’IA per Dienogest con le ult
 <li><strong>Livello di evidenza</strong>: L5</li>
 <li><strong>Indicazioni previste (10)</strong>:<ul>
 <li>amenorrea (amenorrhea (disease))</li>
-<li>primary ovarian failure</li>
+<li class="indication-matched">primary ovarian failure<span class="indication-tag">📰 menopausa precoce</span></li>
 <li>malattia fibrocistica della mammella (breast fibrocystic disease)</li>
 <li>isolated growth hormone deficiency</li>
 <li>symptomatic form of fragile X syndrome in female carrier</li>
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Dienogest con le ult
 <p><a href="{{ '/drugs/dienogest/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (2)
 
 ### [Amenorrea cosa significa vivere senza ciclo mestruale dai 20 anni - Eventi e News](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdlVpd29WakZhZjBUYmMxZjkxQ2hjUWJPUnl1MlZ3NUo2RThWaXpQWm55QTliMTFfcm1ZR0xRMGRzVVFINy1ZR1hfM0E5T0hrUUtCT3FKZ2wyNmNMSTZOVjY1alhaMExUbzB1eko0S0YtMWQ0UzVNRzkwRWJNZFNlT0h3SWlwcm9HRzVjcWstTnhtNEU?oc=5)
 
@@ -51,6 +51,16 @@ Questa pagina combina le indicazioni previste dall’IA per Dienogest con le ult
 <span class="news-basis">Collegamento: “Amenorrea” → indicazione prevista «amenorrea (amenorrhea (disease))» (L5)</span>
 
 Fonte: [Eventi e News](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdlVpd29WakZhZjBUYmMxZjkxQ2hjUWJPUnl1MlZ3NUo2RThWaXpQWm55QTliMTFfcm1ZR0xRMGRzVVFINy1ZR1hfM0E5T0hrUUtCT3FKZ2wyNmNMSTZOVjY1alhaMExUbzB1eko0S0YtMWQ0UzVNRzkwRWJNZFNlT0h3SWlwcm9HRzVjcWstTnhtNEU?oc=5)
+
+---
+
+### [Menopausa precoce e demenza, quanto contano alimentazione, relazioni sociali e salute del cuore](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMGVSQUExVmV3M3lwSEo0ZWs2UUstWEtRR2Y1QWNsVjlSMEt1ZGV2S2tqb0htQmNwV0ctd3I3XzI4Y28zSVRGM3hoLTcyc0RsQ3UtSkZEd0czbVJKVld1QWhYOVpVaU5IQWVvOEhrVS1PWG90V1B2R3Q2UWxCbGF6MmMxMG0tNGl3Wk9JZU0tOFpZbE5kMmN3MWx6Y0wtRzdUelUtTmNTRmZ5Sk14RHRXWW04NlRsM0d5LW1HUnhka2ZqX2hZYTRQQ0RuUkhXTl9MaEFtWWlfY2ZpTXJT?oc=5)
+
+2026-12-13 <span class="news-indication-tag">menopausa precoce</span>
+
+<span class="news-basis">Collegamento: “menopausa precoce” → indicazione prevista «primary ovarian failure» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMGVSQUExVmV3M3lwSEo0ZWs2UUstWEtRR2Y1QWNsVjlSMEt1ZGV2S2tqb0htQmNwV0ctd3I3XzI4Y28zSVRGM3hoLTcyc0RsQ3UtSkZEd0czbVJKVld1QWhYOVpVaU5IQWVvOEhrVS1PWG90V1B2R3Q2UWxCbGF6MmMxMG0tNGl3Wk9JZU0tOFpZbE5kMmN3MWx6Y0wtRzdUelUtTmNTRmZ5Sk14RHRXWW04NlRsM0d5LW1HUnhka2ZqX2hZYTRQQ0RuUkhXTl9MaEFtWWlfY2ZpTXJT?oc=5)
 
 ---
 

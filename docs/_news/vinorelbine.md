@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Vinorelbine. 8 indicazioni previste."
 permalink: /news/vinorelbine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Vinorelbine
@@ -109,6 +109,16 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTHA1T
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [IlSussidiario.net](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVzhKUkJyTTZXdjBoTm5lYVp4ODJCakpnbnNKcFljTGdIZE5yc3Q0bmsyNjU3c185UW5CWlgtR1NXLUpROHB3dVc4Y0MzeTZQRUZiY0szWUlXektEUmI4b1JocTRoOW54bS1pUzN0UjBpdzdqZ25nUHBHbDFnMGdpTnE2U3JmbUNXLVpndm50UGtwd3hGYVhYTS1mZl9CRDRUd0ZQSUZNeXdycXQwVzdnMjk5bU5XcXhOMUJGaXBYRnU4ZHdtYnIwTnVsMnNFdVJJbzkxMHZTeS1lM2fSAeABQVVfeXFMTXl3NXUySjhobTAwQlVOSnN0VWhydVB1QV9za2VDUGoxZW9xWUdSY0JZV2xLTHJYZnY0dzBiaUhHanU3NUV5MEx0dTk0RkY4VkMyMDFUaFJxNWZlSHl3M09Wdl84OGNUMFQ5aTFtaXNrTHNYeWhtVlJPbV9hNlJqT19jTzJKVVBUVllFOUVjbFpTNXNQQ2tmanZrVllwNDgyOGRFTjdEX1U0cXdMTmRlWkJ2VzdCRVV1WG1TRU4yYmhjRjgxRnh5YkFqWXJxYUw0X3JDcHFNVzQ1M0dTcWJsNWc?oc=5)
+
+---
+
+### [Un uomo scopre un tumore alla vescica dopo aver urinato sangue senza provare dolore.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOQkxYYWxFQTVmUjNnSEFKSUVIWXJRN1BJQ2UweC1McDVVN2VhMEtRSGowSGFWSXVSOXlheWJzc19oQ3pNaGUzVkhNdXZVV2lYWWQ3VVAzeTRFWkFyWGZDYi1wc3VUVVltS3FKOGUtVzBnUEt2ZTMyaU10b01FaXBRd0lKVmJydU9vVHV5ekFLYjJJWklxdk9r?oc=5)
+
+2026-12-12 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOQkxYYWxFQTVmUjNnSEFKSUVIWXJRN1BJQ2UweC1McDVVN2VhMEtRSGowSGFWSXVSOXlheWJzc19oQ3pNaGUzVkhNdXZVV2lYWWQ3VVAzeTRFWkFyWGZDYi1wc3VUVVltS3FKOGUtVzBnUEt2ZTMyaU10b01FaXBRd0lKVmJydU9vVHV5ekFLYjJJWklxdk9r?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Fonte: [Style Magazine](https://news.google.com/rss/articles/CBMibEFVX3lxTE8wT0Z
 <span class="news-basis">Collegamento: “cancro” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [ELLE](https://news.google.com/rss/articles/CBMiekFVX3lxTE9XbEhJZk5ZSkF5VnY2WXh3ZUl4WTMyUGt6bi1UTlRHZTZUWDB4WG9nX29qd0lmVUIxSnlab0tmaFBqUFdmTTF1MUpOUmJobktac2tOUXlndkk2S0FYWDQtcDFLZFg3RDZva1BiTlpPZlBtSUhNZ0Y1VU93?oc=5)
-
----
-
-### [Menarini Group presenterà nuovi dati sul cancro al seno al Simposio di San Antonio 2026](https://news.google.com/rss/articles/CBMiywFBVV95cUxOS3hUOTBwRlNhaXA2M3NIRDNkT1dNV0lPQ29MeVk2eGtPWDd0MEYwY0FwdDhkaWNzWGFfdVc5MXk4anF1T01iM2xreDc2N1ZPbG1INk9jeE5FTUpaODJBU0VMazR2TEpRUk5CdUpleFQ2cl9GUEF0dTZ4S0wzSmZuT25WME02ek1nZlhTeXo0bmIwTGRhbnNjNUV3YWpZSXU3X25WcjQtRHU3S0hhR0RMVFpObEw5OXpqdHRkTGZCQXliOGVjMVdYOUxRb9IB0AFBVV95cUxOTmVDRXo0WUZvR2VwVkkyMWhfUVRFVmpjQ1l3eU80QWRFRkFuM0FFYm9QZGMweXhoRTJ2YXZJaktEZTlnOGQ1bkF4TkhXcVhDVzlzU3pqempTSkJUSGNadTIxVHVLdWpmOGphMF90VWp2RXQyWHdad19SNlBMM09VbmVsRDZvaldmVml4Mk5GWVVkejk5ZVJqZzd1TUxMSWRrRGRha2tBRHkxMjhMTFNIcmVGcUowTElXTzhSQ3ZWZzJQS2RoRm41ME1xWHJZTGgy?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Demócrata](https://news.google.com/rss/articles/CBMiywFBVV95cUxOS3hUOTBwRlNhaXA2M3NIRDNkT1dNV0lPQ29MeVk2eGtPWDd0MEYwY0FwdDhkaWNzWGFfdVc5MXk4anF1T01iM2xreDc2N1ZPbG1INk9jeE5FTUpaODJBU0VMazR2TEpRUk5CdUpleFQ2cl9GUEF0dTZ4S0wzSmZuT25WME02ek1nZlhTeXo0bmIwTGRhbnNjNUV3YWpZSXU3X25WcjQtRHU3S0hhR0RMVFpObEw5OXpqdHRkTGZCQXliOGVjMVdYOUxRb9IB0AFBVV95cUxOTmVDRXo0WUZvR2VwVkkyMWhfUVRFVmpjQ1l3eU80QWRFRkFuM0FFYm9QZGMweXhoRTJ2YXZJaktEZTlnOGQ1bkF4TkhXcVhDVzlzU3pqempTSkJUSGNadTIxVHVLdWpmOGphMF90VWp2RXQyWHdad19SNlBMM09VbmVsRDZvaldmVml4Mk5GWVVkejk5ZVJqZzd1TUxMSWRrRGRha2tBRHkxMjhMTFNIcmVGcUowTElXTzhSQ3ZWZzJQS2RoRm41ME1xWHJZTGgy?oc=5)
 
 ---
 
