@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Granisetron. 10 indicazioni previste."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Granisetron
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Granisetron?">
-<strong>Granisetron</strong> conta attualmente <strong>29 notizie</strong> e 10 indicazioni previste.
+<strong>Granisetron</strong> conta attualmente <strong>30 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Granisetron con le u
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (29)
+## Notizie correlate (30)
+
+### [Matteo Bassetti - BRONCHITE NON SIGNIFICA ANTIBIOTICO! (15.12.26)](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTkJ4bHJnNEZzRjJDNF9sR2ZkVl9UWU1TY1I5cDQ2MnNLWm83R3hDYUxmRzJCX0ROdWFZU05mU3JJY2RkZVdUVDVuVlFOeXVPbjMtdzdoTzVtMzBiZl9ZejJfZFpMWjJ3SjFNSmFGelNTZkV1VnFiVWY0bFF1MXpoRF91NXpDbW00Z1RqMndaalJ5Z0VuQUxkbGI3dU0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Pupia.tv](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTkJ4bHJnNEZzRjJDNF9sR2ZkVl9UWU1TY1I5cDQ2MnNLWm83R3hDYUxmRzJCX0ROdWFZU05mU3JJY2RkZVdUVDVuVlFOeXVPbjMtdzdoTzVtMzBiZl9ZejJfZFpMWjJ3SjFNSmFGelNTZkV1VnFiVWY0bFF1MXpoRF91NXpDbW00Z1RqMndaalJ5Z0VuQUxkbGI3dU0?oc=5)
+
+---
 
 ### [I Swear, la storia di John Davidson affetto dalla sindrome di Tourette dimostra che solo affetto e comprensione aiutano a vivere (Donatella Rosetti)](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHZaTWExOWktUmVidGVmN2xTSzV1WXB5WTFySnBuRndxNlNobE8xWEVENXpuVHEtTHpDangzX09GRG11REdQWGFEemhHS2NRQkk0am93czFyMVEwMmU4azVSeVg4VmpCVS1ibG9EQWw2YjNyUmQ2b3hYbDhVRThsczZqMHNZcmpsYndIelpnSXA1N3dCWTVmajlZVW9XOU52OFV3QUZGXzBSUS1Jb2JiOGRybE91ZFlSZ1N4SnZRdw?oc=5)
 

@@ -72,6 +72,16 @@ Fonte: [AboutPharma](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelRsRn
 
 ---
 
+### [CAR-T, l’Aou di Modena entra nel progetto europeo per sviluppare nuove terapie contro il cancro](https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ3c4OHZZbTNlaVNPcGNCQWNiYWpuRDd5a2ltQ3dIMzBfMU93U2VVZ0F3VEdJejJabVRuSG5jUlVxZ0dqNDJhLWlDc29XWVg2Z0NLak1LRDVLaHBFWUhVRVJCUENsRC1PMVlkaGlDSlFTRUJEMGw5VFNMVG9fNGl1QzlGTmo2SGVFSUF6SnMyX2dPazNYSndxcHVxYnkzMDhNYnhHei0wZjdiMGlXTExBVlQxOHMydkVfcFE4YTdwSVJJVDVlckFKOUxQQWM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [insalutenews.it](https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ3c4OHZZbTNlaVNPcGNCQWNiYWpuRDd5a2ltQ3dIMzBfMU93U2VVZ0F3VEdJejJabVRuSG5jUlVxZ0dqNDJhLWlDc29XWVg2Z0NLak1LRDVLaHBFWUhVRVJCUENsRC1PMVlkaGlDSlFTRUJEMGw5VFNMVG9fNGl1QzlGTmo2SGVFSUF6SnMyX2dPazNYSndxcHVxYnkzMDhNYnhHei0wZjdiMGlXTExBVlQxOHMydkVfcFE4YTdwSVJJVDVlckFKOUxQQWM?oc=5)
+
+---
+
 ### [Nuove prospettive di cura per i bambini con leucemia mieloide acuta: risultati promettenti dalla prima sperimentazione clinica con cellule CAR-T - Corriere della Sera](https://news.google.com/rss/articles/CBMi1gJBVV95cUxOVERNUlNMUmk4bFVNemVBR3ZDQ1dScnd3MllEcU0teGlyZDctOGYzRHJYSWk3b2cySUZ5SGs1VFpMbTdwVGU4RC1tZ0JsVVQ1em5kNE1RYlBfdGE0RjhlWlVRQ1d2Q3N5S3M3NUxVVG9GOWF4QkF1UjJZWjVIWkZldC1CUm1ab0ExTEYtZEl4MWc1VHJKTGNtc1p4LXN2S05PQnZSNmVmQ0hfYUFkQ1E3MW5Ca0ltdU1abVpnVHFPeTZXU3p2RzhFaEFZNVJyekFzYWZ1Y2N2TmJhVzF3VFdYOGQ4VjJwMkdUX3AyYUlDNjMyVjliVFBURW9sLUlubUhVejNuZ3JoVWJ0V2dVVVgyQXdDMGhfdVdZUi1CN1Z1UHQxdHI5QVJfVFZOY1FKY0RfeS03ekhQQnE5TkRDbEx2cVl3Z1A3U0l5cXc4Vzc5Zk1lVW1uR0HSAdYCQVVfeXFMTlRETVJTTFJpOGxVTXplQUd2Q0NXUnJ3dzJZRHFNLXhpcmQ3LThmM0RyWElpN29nMklGeUhrNVRaTG03cFRlOEQtbWdCbFVUNXpuZDRNUWJQX3RhNEY4ZVpVUUNXdkNzeUtzNzVMVVRvRjlheEJBdVIyWVo1SFpGZXQtQlJtWm9BMUxGLWRJeDFnNVRySkxjbXNaeC1zdktOT0J2UjZlZkNIX2FBZENRNzFuQmtJbXVNWm1aZ1RxT3k2V1N6dkc4RWhBWTVScnpBc2FmdWNjdk5iYVcxd1RXWDhkOFYycDJHVF9wMmFJQzYzMlY5YlRQVEVvbC1Jbm1IVXozbmdyaFVidFdnVVVYMkF3QzBoX3VXWVItQjdWdVB0MXRyOUFSX1RWTmNRSmNEX3ktN3pIUEJxOU5EQ2xMdnFZd2dQN1NJeXF3OFc3OWZNZVVtbkdB?oc=5)
 
 2026-12-15 <span class="news-indication-tag">leucemia mieloide</span>
@@ -529,16 +539,6 @@ Fonte: [insalutenews.it](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOV
 <span class="news-basis">Collegamento: “leucemia mieloide” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
 
 Fonte: [INNLIFES](https://news.google.com/rss/articles/CBMid0FVX3lxTE5Ha0JFQ01GMThudmZUQ0ZsaXg4Sl9FS2pCTnBMQ0tRb0ZDN0NDbi0yYW1NMzZWaENTVnZGNnhESHdyaUt1eXZMdjNuVHJKR19nN3FOa2daZnVJUVkyemdYRHFWcjV6dG8wdENEbnNPWFhkczg4aXd3?oc=5)
-
----
-
-### [Carcinoma squamocellulare cutaneo, nuovi dati a lungo termine per cemiplimab adiuvante](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSFR2VHpnMlVLaVlROTVtQzJVa1FCd0EwZF85ZWtfaC11Qy16S3VRYkE1N0g3eF9TZ0UwR0NxNExGTzJmeEg2cVg5akptM3pzOGlaNGdJT1Z6RS1QZmR0cDJGd1BFZENEb2VwdGVwNlVOOEZmZHBvOHlxbUF5Tjk3T0cwY2dySENyX05aX0dha3VKVVQwWlMyUEstckRpY29KYXUxbWJPWEp5Q2VnTHVmMDZmWUZPWGdneUJGRTdvX09Pdw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">carcinoma squamocellulare</span>
-
-<span class="news-basis">Collegamento: “carcinoma” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Doctor33](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSFR2VHpnMlVLaVlROTVtQzJVa1FCd0EwZF85ZWtfaC11Qy16S3VRYkE1N0g3eF9TZ0UwR0NxNExGTzJmeEg2cVg5akptM3pzOGlaNGdJT1Z6RS1QZmR0cDJGd1BFZENEb2VwdGVwNlVOOEZmZHBvOHlxbUF5Tjk3T0cwY2dySENyX05aX0dha3VKVVQwWlMyUEstckRpY29KYXUxbWJPWEp5Q2VnTHVmMDZmWUZPWGdneUJGRTdvX09Pdw?oc=5)
 
 ---
 

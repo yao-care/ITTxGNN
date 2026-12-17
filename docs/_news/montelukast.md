@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Montelukast. 2 indicazioni previste."
 permalink: /news/montelukast/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Montelukast
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Montelukast?">
-<strong>Montelukast</strong> conta attualmente <strong>10 notizie</strong> e 2 indicazioni previste.
+<strong>Montelukast</strong> conta attualmente <strong>11 notizie</strong> e 2 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Questa pagina combina le indicazioni previste dall’IA per Montelukast con le u
 <p><a href="{{ '/drugs/montelukast/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (10)
+## Notizie correlate (11)
+
+### [Matteo Bassetti - BRONCHITE NON SIGNIFICA ANTIBIOTICO! (15.12.26)](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTkJ4bHJnNEZzRjJDNF9sR2ZkVl9UWU1TY1I5cDQ2MnNLWm83R3hDYUxmRzJCX0ROdWFZU05mU3JJY2RkZVdUVDVuVlFOeXVPbjMtdzdoTzVtMzBiZl9ZejJfZFpMWjJ3SjFNSmFGelNTZkV1VnFiVWY0bFF1MXpoRF91NXpDbW00Z1RqMndaalJ5Z0VuQUxkbGI3dU0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L2)</span>
+
+Fonte: [Pupia.tv](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTkJ4bHJnNEZzRjJDNF9sR2ZkVl9UWU1TY1I5cDQ2MnNLWm83R3hDYUxmRzJCX0ROdWFZU05mU3JJY2RkZVdUVDVuVlFOeXVPbjMtdzdoTzVtMzBiZl9ZejJfZFpMWjJ3SjFNSmFGelNTZkV1VnFiVWY0bFF1MXpoRF91NXpDbW00Z1RqMndaalJ5Z0VuQUxkbGI3dU0?oc=5)
+
+---
 
 ### [Due dipendenti con la bronchite cronica per aver respirato guano di piccione: condannato il datore di lavoro - La Stampa](https://news.google.com/rss/articles/CBMiugFBVV95cUxNMm1ERHp2WkpRSW95a1hNN3ZGSUhJdkZRWC1EZkNVRlRxUmRpcElHODkzb1FYeHlBYS1ta3BXVVp4TXUtbUhhdzV6QTBScU92WHRxM05MX1pYcWZ3d0k0X3NmX0VMOVh0b3FXMC1QNUVyUzVkOVc4SG1rVGZfLXYtZDJCTUNQMWFYTFlMNGl4T1JJUEdUMnJDcjdXVjFJWlJLX0UxeFRVdkFFY3ZrM2NBa19HTzJLZTJneWc?oc=5)
 

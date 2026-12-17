@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su BPCO (obstructive lung disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su BPCO (obstructive lung disease). 19 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su BPCO (obstructive lung disease). 20 notizie, 1 farmaci correlati."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su BPCO (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano BPCO (obstructive lung disease)?">
-<strong>BPCO (obstructive lung disease)</strong> conta attualmente <strong>19 notizie</strong> e 1 farmaci correlati.
+<strong>BPCO (obstructive lung disease)</strong> conta attualmente <strong>20 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «BPCO» ed e
 </ul>
 </div>
 
-## Notizie correlate (19)
+## Notizie correlate (20)
 
 ### [BPCO, proteine del siero del latte e ginnastica respiratoria: perché recuperare i muscoli può aiutare anche chi ha il fiato corto](https://news.google.com/rss/articles/CBMilgJBVV95cUxNNHF2N3NITEdxU0tMLWNQcnZUMVlKbjE1aGJCMkJxa3NyOWF1QjVfVlVydEJQVUIzTXFON2hONG1sWUd0dkRjME9XX1FsX0hIV2Y4S1dzV0lFUUNpX3BKX2NHTnpGM0Q4aHR5UjF1M1o1bGJvbW9Qb19xSlJuR0ZXS0Q0bW1VOWo4WWZTQ3ByOGV2SFljR3pvQU1iZnVHaDdfNlRLSUVFTDZRSi11VGxrTGg4QkRJWnFkMkZYamViMF96eDd5MDYxaFFKOW5RYzNUcTJSejRLOVQydkJVQzlrc1E5QVM3bm5aRlk0YXROTmltbGZaTG0wcFFqbW1uZTFKQWFrbDRCbTdFTDNfSkdpTXMxYmI2Zw?oc=5)
 
 2026-12-14
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMilgJBVV95cUxNNHF2N3NITEdxU0tMLWNQcnZUMVlKbjE1aGJCMkJxa3NyOWF1QjVfVlVydEJQVUIzTXFON2hONG1sWUd0dkRjME9XX1FsX0hIV2Y4S1dzV0lFUUNpX3BKX2NHTnpGM0Q4aHR5UjF1M1o1bGJvbW9Qb19xSlJuR0ZXS0Q0bW1VOWo4WWZTQ3ByOGV2SFljR3pvQU1iZnVHaDdfNlRLSUVFTDZRSi11VGxrTGg4QkRJWnFkMkZYamViMF96eDd5MDYxaFFKOW5RYzNUcTJSejRLOVQydkJVQzlrc1E5QVM3bm5aRlk0YXROTmltbGZaTG0wcFFqbW1uZTFKQWFrbDRCbTdFTDNfSkdpTXMxYmI2Zw?oc=5)
+
+---
+
+### [Promuovere politiche per la gestione della broncopneumopatia cronica ostruttiva (BPCO) ed estendere il trattamento precoce per ridurre il peso di 2,6 trilioni di VND.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdF9rZ2JYbDJNWVNhSmUzMFVUYVJjYXBLMUxnOU9nRXdVNVBUVDAtSXVLZDYtVUJSYmd2Y3pjYjUydDVoOEowMDhWLXprRXJRNXlPRUMxU2NWakUtcGJrNFlkMlMzQk5fMVFtVGNEb1c0YTBKaXhzQ1AtUm01VGNoUjM4ZndzcTIwYmliRVpuWDhRcWtyV1pwU1NiaEtjZDRIRElCSkUtMlBmQ2ZaWnlZZktmZlIxWmNVaGlaZngtMG1FT2hFSDZNTTRmcVRYM1R5aHJ5a1hR?oc=5)
+
+2026-12-14
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdF9rZ2JYbDJNWVNhSmUzMFVUYVJjYXBLMUxnOU9nRXdVNVBUVDAtSXVLZDYtVUJSYmd2Y3pjYjUydDVoOEowMDhWLXprRXJRNXlPRUMxU2NWakUtcGJrNFlkMlMzQk5fMVFtVGNEb1c0YTBKaXhzQ1AtUm01VGNoUjM4ZndzcTIwYmliRVpuWDhRcWtyV1pwU1NiaEtjZDRIRElCSkUtMlBmQ2ZaWnlZZktmZlIxWmNVaGlaZngtMG1FT2hFSDZNTTRmcVRYM1R5aHJ5a1hR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Moxifloxacin. 9 indicazioni previste."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Moxifloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Moxifloxacin?">
-<strong>Moxifloxacin</strong> conta attualmente <strong>26 notizie</strong> e 9 indicazioni previste.
+<strong>Moxifloxacin</strong> conta attualmente <strong>31 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ Questa pagina combina le indicazioni previste dall’IA per Moxifloxacin con le 
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (26)
+## Notizie correlate (31)
+
+### [Tumori del sangue nuove frontiere | Seguiamo fino a mille pazienti - Zazoom Social News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVXllbFFRYWFvUU4wYmhaMFVTUTRwVUtoV2Nlem5ENk9CQzR1SnVxZXdvdWdBLXJuczk0RUlfNHVXYVpHMmZVc1dJX3dBekZPRFRUbVRVSE0zd0FIM1NpTm9DQVlzM2VlWTktWUU4dGJFWVAzRnVkTkw1U1VUUWVMb19ZVXY1bHFFOWdvelNIczlRZVhwdWVaVWhTU2pSZkJwV3RFck5LbFBpZm8?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tumori del sangue</span>
+
+<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVXllbFFRYWFvUU4wYmhaMFVTUTRwVUtoV2Nlem5ENk9CQzR1SnVxZXdvdWdBLXJuczk0RUlfNHVXYVpHMmZVc1dJX3dBekZPRFRUbVRVSE0zd0FIM1NpTm9DQVlzM2VlWTktWUU4dGJFWVAzRnVkTkw1U1VUUWVMb19ZVXY1bHFFOWdvelNIczlRZVhwdWVaVWhTU2pSZkJwV3RFck5LbFBpZm8?oc=5)
+
+---
+
+### [Tumori del sangue, nuove frontiere: "Seguiamo fino a mille pazienti" - Il Resto del Carlino](https://news.google.com/rss/articles/CBMikwFBVV95cUxNajhXVlRDR09pbGs2eGl1M2RRS09nUmZLWnd6aWdBZnZNVjY3TTc5aWthdEsxR1ZpSk1UMUZDdUtZTHJrMWVOMW1mNktscGkzSEtNRlZRQUpTWmpHYlJkc2hVREE1YVZBOXA0MzFZUWxUNFdJcnBDVVMxenhVVXpQZ2xuZDN3WE1iYVc3UjRyYmZWUDg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tumori del sangue</span>
+
+<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fonte: [Il Resto del Carlino](https://news.google.com/rss/articles/CBMikwFBVV95cUxNajhXVlRDR09pbGs2eGl1M2RRS09nUmZLWnd6aWdBZnZNVjY3TTc5aWthdEsxR1ZpSk1UMUZDdUtZTHJrMWVOMW1mNktscGkzSEtNRlZRQUpTWmpHYlJkc2hVREE1YVZBOXA0MzFZUWxUNFdJcnBDVVMxenhVVXpQZ2xuZDN3WE1iYVc3UjRyYmZWUDg?oc=5)
+
+---
+
+### [Tumori del sangue, le terapie CAR-T conquistano nuovi centri negli Usa](https://news.google.com/rss/articles/CBMipwFBVV95cUxPVjZhVkdFMDRrLUVOcHVmc2tDZm9vU3pBOXNBd1pFRTA5c2g0QVNNLWVfZ2JWUTNiLXFoQjUwT2ZFdnlRYjI4R3NXWEFyS2Jrak8tdVlsRm1uczlSTWxHYkVZZEFZcG1mVnVpSDF6Yl8wcE05d0o3dk9RMFg2QjF1QVpmbmdlSUFKQmlrRGNqMjdsUnBzNUgtNXFfZXVZVHFHdXY0dDFicw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">tumori del sangue</span>
+
+<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fonte: [Dazebaonews](https://news.google.com/rss/articles/CBMipwFBVV95cUxPVjZhVkdFMDRrLUVOcHVmc2tDZm9vU3pBOXNBd1pFRTA5c2g0QVNNLWVfZ2JWUTNiLXFoQjUwT2ZFdnlRYjI4R3NXWEFyS2Jrak8tdVlsRm1uczlSTWxHYkVZZEFZcG1mVnVpSDF6Yl8wcE05d0o3dk9RMFg2QjF1QVpmbmdlSUFKQmlrRGNqMjdsUnBzNUgtNXFfZXVZVHFHdXY0dDFicw?oc=5)
+
+---
+
+### [Tumori del sangue, nuove prospettive di cura senza chemio per il linfoma mantellare - la Repubblica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMFI3MDVSSEtUdDYwdDlaM1FlV29kZ3BVYWx3R1FQTU40VWdBV1l0QmFPRUVWWkxNSGZmbkxsdzdPc0w3ZFpsWHBVa05zVXJWWEtoeHloNGZQLUFuQ3ppXzlsUHVDelo4M0ZjYUVMdWFSeTU4Wmg2VUVOcGtsQ2ZMRWZ1eFlyNzlTX3liMXFxQUFKeE8tRnU3dThmZkcwMGp6VzhZeHV6YS0zc09mZG01aC1lNTEtUGIwMVV0cU4zT1ZUTXMwelpLNDhpSHdmdUk5TmY5cTgyazF3SFdYVWxlY1Z2MURuc1RlZ2tzMXJMSnQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">tumori del sangue</span>
+
+<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMFI3MDVSSEtUdDYwdDlaM1FlV29kZ3BVYWx3R1FQTU40VWdBV1l0QmFPRUVWWkxNSGZmbkxsdzdPc0w3ZFpsWHBVa05zVXJWWEtoeHloNGZQLUFuQ3ppXzlsUHVDelo4M0ZjYUVMdWFSeTU4Wmg2VUVOcGtsQ2ZMRWZ1eFlyNzlTX3liMXFxQUFKeE8tRnU3dThmZkcwMGp6VzhZeHV6YS0zc09mZG01aC1lNTEtUGIwMVV0cU4zT1ZUTXMwelpLNDhpSHdmdUk5TmY5cTgyazF3SFdYVWxlY1Z2MURuc1RlZ2tzMXJMSnQ?oc=5)
+
+---
 
 ### [Sanremo, una donna di 75 anni dimessa dal Pronto soccorso scopre di avere una polmonite: il racconto del figlio](https://news.google.com/rss/articles/CBMimAJBVV95cUxOLXcyV21HTWc4OHpWM2pPalRsSDRsOGtaSkNhTEp0blMzZzFXOVlKVE1CaXp2UEYzbEsxNTJ0dWhNcXo4LUpKVldNczVlbHJpdWRROTlkRkRnZEVZby1KRHJwS2piNFNlT1E2T1RNRlpoNUNhZWVaUnp5SkNLbkg3R3JiSmYxdnljMkpoamtIQTE1VFk3UDZCOF9PXzlCTGlxOWRJX0JJV0p0QTJwb0VvX01qR1dkczBScFhrTEhmQS1jdXJlTjgtTUJjUnVmZEFKT0FKU25zdHQyVDZsMThPNU93VXhBZ2g0ZnJqOHpZNzg5ZzdTQXdteWhTanJhb2VIUXlJV01BWUtZbkxHMzJpcGhIVFFCWTR30gGLAkFVX3lxTE9MbTdlLUxpNVVELWlITGxSNC1uUHZkVk1KNElzRGRSWmVkZlJkaXo3Z0FEZWQ1QWQ2UDV3dEhTRXFodFRxWXR4VjNaMDVPZ2lIOHVvc1VmY1N3V0hUY2tUbkhoWndMMVY3czVlaGdGY1hMYzhxQTlOLW5QNS1pV3R2NEZjUk1EM1F6NnR6NFd0TUdWMG9JSk1VTkZMMDBIckpKMGJTVWJvTGhRY09HbmROOUxOTllmSzRiMnhWYV9UckdrT0ZTWF9jV1d6b1V4VGxrM2tfTXlDMVdTSGFvbnI5RzFEVDA5VzVaYXI5RjRBb0tzSVlnRXl4bHhCVUdfelpuaGtwQXZBdnk1MA?oc=5)
 
@@ -60,6 +100,16 @@ Fonte: [Sanremonews](https://news.google.com/rss/articles/CBMimAJBVV95cUxOLXcyV2
 <span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
 
 Fonte: [Sanremonews](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTG03ZS1MaTVVRC1pSExsUjQtblB2ZFZNSjRJc0RkUlplZGZSZGl6N2dBRGVkNUFkNlA1d3RIU0VxaHRUcVl0eFYzWjA1T2dpSDh1b3NVZmNTd1dIVGNrVG5IaFp3TDFWN3M1ZWhnRmNYTGM4cUE5Ti1uUDUtaVd0djRGY1JNRDNRejZ0ejRXdE1HVjBvSUpNVU5GTDAwSHJKSjBiU1Vib0xoUWNPR25kTjlMTk5ZZks0YjJ4VmFfVHJHa09GU1hfY1dXem9VeFRsazNrX015QzFXU0hhb25yOUcxRFQwOVc1WmFyOUY0QW9Lc0lZZ0V5eGx4QlVHX3pabmhrcEF2QXZ5NTDSAYsCQVVfeXFMT0xtN2UtTGk1VUQtaUhMbFI0LW5QdmRWTUo0SXNEZFJaZWRmUmRpejdnQURlZDVBZDZQNXd0SFNFcWh0VHFZdHhWM1owNU9naUg4dW9zVWZjU3dXSFRja1RuSGhad0wxVjdzNWVoZ0ZjWExjOHFBOU4tblA1LWlXdHY0RmNSTUQzUXo2dHo0V3RNR1Ywb0lKTVVORkwwMEhySkowYlNVYm9MaFFjT0duZE45TE5OWWZLNGIyeFZhX1RyR2tPRlNYX2NXV3pvVXhUbGsza19NeUMxV1NIYW9ucjlHMURUMDlXNVphcjlGNEFvS3NJWWdFeXhseEJVR196Wm5oa3BBdkF2eTUw?oc=5)
+
+---
+
+### [TScan presenta dati di fase 1 per TSC-101 nei pazienti con tumori del sangue - Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMiywFBVV95cUxNYy12Mnh5X1FEMjcwNXNUbEdsRmZ4RkQyQ0tYQl9HMVBjdFNjUEpOWVpfV01HV3BWQUZFZXZCSEh4OC02UVRMQWVHLVdhQzhzMms2S2lvaHRpMExYcWpkNlFMMVNnNHNRd2c5Ni1UbnphR0tvcTlSeENmUDBjWEpUeTlxc25Belo0dzk4QTNYcVNFS0JxSGdYODV6N0lzcWhCRE1sdXhvaVJWSngwbGJENjJlZHJIb19HeUFYNWhiMzdERTEwaTllNG1rdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">tumori del sangue</span>
+
+<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fonte: [Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMiywFBVV95cUxNYy12Mnh5X1FEMjcwNXNUbEdsRmZ4RkQyQ0tYQl9HMVBjdFNjUEpOWVpfV01HV3BWQUZFZXZCSEh4OC02UVRMQWVHLVdhQzhzMms2S2lvaHRpMExYcWpkNlFMMVNnNHNRd2c5Ni1UbnphR0tvcTlSeENmUDBjWEpUeTlxc25Belo0dzk4QTNYcVNFS0JxSGdYODV6N0lzcWhCRE1sdXhvaVJWSngwbGJENjJlZHJIb19HeUFYNWhiMzdERTEwaTllNG1rdw?oc=5)
 
 ---
 

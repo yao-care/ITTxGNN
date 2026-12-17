@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Adrenalina. 3 indicazioni previste."
 permalink: /news/adrenalina/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Adrenalina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Adrenalina?">
-<strong>Adrenalina</strong> conta attualmente <strong>24 notizie</strong> e 3 indicazioni previste.
+<strong>Adrenalina</strong> conta attualmente <strong>25 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Questa pagina combina le indicazioni previste dall’IA per Adrenalina con le ul
 <p><a href="{{ '/drugs/adrenalina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (24)
+## Notizie correlate (25)
 
 ### [BPCO, proteine del siero del latte e ginnastica respiratoria: perché recuperare i muscoli può aiutare anche chi ha il fiato corto](https://news.google.com/rss/articles/CBMilgJBVV95cUxNNHF2N3NITEdxU0tMLWNQcnZUMVlKbjE1aGJCMkJxa3NyOWF1QjVfVlVydEJQVUIzTXFON2hONG1sWUd0dkRjME9XX1FsX0hIV2Y4S1dzV0lFUUNpX3BKX2NHTnpGM0Q4aHR5UjF1M1o1bGJvbW9Qb19xSlJuR0ZXS0Q0bW1VOWo4WWZTQ3ByOGV2SFljR3pvQU1iZnVHaDdfNlRLSUVFTDZRSi11VGxrTGg4QkRJWnFkMkZYamViMF96eDd5MDYxaFFKOW5RYzNUcTJSejRLOVQydkJVQzlrc1E5QVM3bm5aRlk0YXROTmltbGZaTG0wcFFqbW1uZTFKQWFrbDRCbTdFTDNfSkdpTXMxYmI2Zw?oc=5)
 
@@ -44,6 +44,16 @@ Questa pagina combina le indicazioni previste dall’IA per Adrenalina con le ul
 <span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMilgJBVV95cUxNNHF2N3NITEdxU0tMLWNQcnZUMVlKbjE1aGJCMkJxa3NyOWF1QjVfVlVydEJQVUIzTXFON2hONG1sWUd0dkRjME9XX1FsX0hIV2Y4S1dzV0lFUUNpX3BKX2NHTnpGM0Q4aHR5UjF1M1o1bGJvbW9Qb19xSlJuR0ZXS0Q0bW1VOWo4WWZTQ3ByOGV2SFljR3pvQU1iZnVHaDdfNlRLSUVFTDZRSi11VGxrTGg4QkRJWnFkMkZYamViMF96eDd5MDYxaFFKOW5RYzNUcTJSejRLOVQydkJVQzlrc1E5QVM3bm5aRlk0YXROTmltbGZaTG0wcFFqbW1uZTFKQWFrbDRCbTdFTDNfSkdpTXMxYmI2Zw?oc=5)
+
+---
+
+### [Promuovere politiche per la gestione della broncopneumopatia cronica ostruttiva (BPCO) ed estendere il trattamento precoce per ridurre il peso di 2,6 trilioni di VND.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdF9rZ2JYbDJNWVNhSmUzMFVUYVJjYXBLMUxnOU9nRXdVNVBUVDAtSXVLZDYtVUJSYmd2Y3pjYjUydDVoOEowMDhWLXprRXJRNXlPRUMxU2NWakUtcGJrNFlkMlMzQk5fMVFtVGNEb1c0YTBKaXhzQ1AtUm01VGNoUjM4ZndzcTIwYmliRVpuWDhRcWtyV1pwU1NiaEtjZDRIRElCSkUtMlBmQ2ZaWnlZZktmZlIxWmNVaGlaZngtMG1FT2hFSDZNTTRmcVRYM1R5aHJ5a1hR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdF9rZ2JYbDJNWVNhSmUzMFVUYVJjYXBLMUxnOU9nRXdVNVBUVDAtSXVLZDYtVUJSYmd2Y3pjYjUydDVoOEowMDhWLXprRXJRNXlPRUMxU2NWakUtcGJrNFlkMlMzQk5fMVFtVGNEb1c0YTBKaXhzQ1AtUm01VGNoUjM4ZndzcTIwYmliRVpuWDhRcWtyV1pwU1NiaEtjZDRIRElCSkUtMlBmQ2ZaWnlZZktmZlIxWmNVaGlaZngtMG1FT2hFSDZNTTRmcVRYM1R5aHJ5a1hR?oc=5)
 
 ---
 

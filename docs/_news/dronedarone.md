@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Dronedarone?">
-<strong>Dronedarone</strong> conta attualmente <strong>40 notizie</strong> e 9 indicazioni previste.
+<strong>Dronedarone</strong> conta attualmente <strong>41 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Dronedarone con le u
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (40)
+## Notizie correlate (41)
 
 ### [La Cina ha emesso un avviso sui rischi di infarto e ictus dovuti alle basse temperature.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3gydFhKLWtPeWUtZUNyTXBiSHVKcWdiWTJwNlFqYXZqOG5DeUI2ay1RSmVZNEpXbS1vOFBjVmZPZmRJdjVPNW11dzBtYVlEcVFLTktFOXhjMHhNZjlJSzM0dEwzTm13LUg1YVJCSFpTamtsSWo3QVh1SXRnWTg0Vk4tR2dfMWN6UGJydEhjUE1EOVY2T1JZNklDUU84MUYwR1NzbG9uZzlOQQ?oc=5)
 
@@ -120,6 +120,16 @@ Fonte: [Men's Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZFQ2R
 <span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMG9WTWdoU1RjUGF5ckRPME9QMk43d0diRVFaeEdRNFVpY2lyVUtoNzhtSzNiN2FvQ1NsUHhPX2JlVW04MW9Xd3BKTnk1UTBOVGczVC1RNG9MenlzYml5YmsxWjhncEtOTTdlN3I5TW9oalM1bGk2aXBnMmtScGRfQUtLbDYxVzFDbVdGTHlqNVRoUmlLeURBMk1IMTBDcTVLMXNqd3VzVzAzVnV0eVMtaFBGVk4yc3RjNndwRFZWaTZSQmlaSjFJbExKLXhRYWFpMUk1R1NEaW15SXNOSTNxM28weHZqU3hjTTB3THYyUGlLUzVJTEdoOFR1RnU3NkpUZWc?oc=5)
+
+---
+
+### [Fuoco di Sant’Antonio: più rischio di infarto e ictus, nuovi studi sui vaccini](https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXUwYWFRU2gxN0E0SHFVVzludWZuNVBfMFkzdFpGOXctSGRtV3h2UU8wb0hPSnJ0MkcwUGxYLXZYTXBZTG9Ddm4yT1hyalNoWWlhRlB0WWl0M1c2czRiY1BnanRVeEsxOHkzWWdIMlItZkdURkw0VEN1QUdySklUa2kyVXhrX085NmNrMDU0b1ZSLUZBTUJMZERlUkNxLXd0Ny1NaQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [lmservizi.it](https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXUwYWFRU2gxN0E0SHFVVzludWZuNVBfMFkzdFpGOXctSGRtV3h2UU8wb0hPSnJ0MkcwUGxYLXZYTXBZTG9Ddm4yT1hyalNoWWlhRlB0WWl0M1c2czRiY1BnanRVeEsxOHkzWWdIMlItZkdURkw0VEN1QUdySklUa2kyVXhrX085NmNrMDU0b1ZSLUZBTUJMZERlUkNxLXd0Ny1NaQ?oc=5)
 
 ---
 

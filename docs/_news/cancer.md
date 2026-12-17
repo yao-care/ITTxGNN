@@ -45,6 +45,14 @@ Fonte: [AboutPharma](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelRsRn
 
 ---
 
+### [CAR-T, l’Aou di Modena entra nel progetto europeo per sviluppare nuove terapie contro il cancro](https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ3c4OHZZbTNlaVNPcGNCQWNiYWpuRDd5a2ltQ3dIMzBfMU93U2VVZ0F3VEdJejJabVRuSG5jUlVxZ0dqNDJhLWlDc29XWVg2Z0NLak1LRDVLaHBFWUhVRVJCUENsRC1PMVlkaGlDSlFTRUJEMGw5VFNMVG9fNGl1QzlGTmo2SGVFSUF6SnMyX2dPazNYSndxcHVxYnkzMDhNYnhHei0wZjdiMGlXTExBVlQxOHMydkVfcFE4YTdwSVJJVDVlckFKOUxQQWM?oc=5)
+
+2026-12-16
+
+Fonte: [insalutenews.it](https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ3c4OHZZbTNlaVNPcGNCQWNiYWpuRDd5a2ltQ3dIMzBfMU93U2VVZ0F3VEdJejJabVRuSG5jUlVxZ0dqNDJhLWlDc29XWVg2Z0NLak1LRDVLaHBFWUhVRVJCUENsRC1PMVlkaGlDSlFTRUJEMGw5VFNMVG9fNGl1QzlGTmo2SGVFSUF6SnMyX2dPazNYSndxcHVxYnkzMDhNYnhHei0wZjdiMGlXTExBVlQxOHMydkVfcFE4YTdwSVJJVDVlckFKOUxQQWM?oc=5)
+
+---
+
 ### [Osteosarcoma, se il tumore resiste alla chemioterapia: la nuova via per renderlo di nuovo vulnerabile](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWEE2NmFFdTZid3RlaktiMnNGYVd6M0dBcXhPTXM1dFZ4R2h4LUoxaWFXM0hQS0lmcEhYOWZvQ1dEZzI1akZQT25zWjFHX0g0Vm5rWHNkWU1qeVF6TnB3OWYxYW1kN2Nqci1rYWc2QjJBXy1BMVgyYTF5c1ZmZ2ZYZE41MTl6UmJzdDlFUExSZ2E5WUxkSkpoNUI3emtfcU5jSVRMQVR2TUVua3BIVW5pZGtFZF95TWFLRjh4THdCN05OOVcwSlREU1F0ak9OMzBOblh6ZnpDSUZHM28?oc=5)
 
 2026-12-15
@@ -426,14 +434,6 @@ Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMieEFVX3lxTE
 2026-12-09
 
 Fonte: [Style Magazine](https://news.google.com/rss/articles/CBMibEFVX3lxTE8wT0ZVczRuRHplenIyeTZmcmNGUmMzY1VCWktBSEN0SHYyWG5SRXBGd0Z1cVB4MWhINXZ0emRtY2NfWE5mLVZhOFZ2YVJnWkNPRzZ1bE1VckpGUG1rRmxDVTN3OGhoWHh2a0lpbA?oc=5)
-
----
-
-### [Oroscopo del Cancro dal 10 al 15 dicembre 2026](https://news.google.com/rss/articles/CBMiekFVX3lxTE9XbEhJZk5ZSkF5VnY2WXh3ZUl4WTMyUGt6bi1UTlRHZTZUWDB4WG9nX29qd0lmVUIxSnlab0tmaFBqUFdmTTF1MUpOUmJobktac2tOUXlndkk2S0FYWDQtcDFLZFg3RDZva1BiTlpPZlBtSUhNZ0Y1VU93?oc=5)
-
-2026-12-09
-
-Fonte: [ELLE](https://news.google.com/rss/articles/CBMiekFVX3lxTE9XbEhJZk5ZSkF5VnY2WXh3ZUl4WTMyUGt6bi1UTlRHZTZUWDB4WG9nX29qd0lmVUIxSnlab0tmaFBqUFdmTTF1MUpOUmJobktac2tOUXlndkk2S0FYWDQtcDFLZFg3RDZva1BiTlpPZlBtSUhNZ0Y1VU93?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su diabete (diabetes mellitus)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su diabete (diabetes mellitus). 17 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su diabete (diabetes mellitus). 18 notizie, 2 farmaci correlati."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano diabete (diabetes mellitus)?">
-<strong>diabete (diabetes mellitus)</strong> conta attualmente <strong>17 notizie</strong> e 2 farmaci correlati.
+<strong>diabete (diabetes mellitus)</strong> conta attualmente <strong>18 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «diabete» e
 </ul>
 </div>
 
-## Notizie correlate (17)
+## Notizie correlate (18)
 
 ### [L’Europa approva Foundayo, la prima pillola quotidiana contro diabete e obesità. Come funziona e quando arriverà in Italia - Quotidiano Nazionale](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFBtRWZ4WlFRSnNybXlHZU1MQjhLVE80U0JqZmtMaVUyNExYQy1UVEFEbi04T0EtTExKVjNaR0JsWHVEcENEejRneE82ZVpJT1gyYnVNNzJFVUIzM08zOTV2NWIwV1lPS1NNNHZEcXFlelNzd2JvQUd2Q2RGREs1ZlZ5U1B2ZnFqS1l3dVcwRDE0VWZ3RHh5cnVwYmZuTEdXMkhrNm5WMjBYVG1Rb2RpTWFrUQ?oc=5)
 
@@ -70,6 +70,14 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGROc
 2026-12-16
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMG9WTWdoU1RjUGF5ckRPME9QMk43d0diRVFaeEdRNFVpY2lyVUtoNzhtSzNiN2FvQ1NsUHhPX2JlVW04MW9Xd3BKTnk1UTBOVGczVC1RNG9MenlzYml5YmsxWjhncEtOTTdlN3I5TW9oalM1bGk2aXBnMmtScGRfQUtLbDYxVzFDbVdGTHlqNVRoUmlLeURBMk1IMTBDcTVLMXNqd3VzVzAzVnV0eVMtaFBGVk4yc3RjNndwRFZWaTZSQmlaSjFJbExKLXhRYWFpMUk1R1NEaW15SXNOSTNxM28weHZqU3hjTTB3THYyUGlLUzVJTEdoOFR1RnU3NkpUZWc?oc=5)
+
+---
+
+### [La prima pillola Glp-1 per peso e diabete arriva in Europa, come funziona](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRVBNa2ZCdE00UER1UFVtbC1Mc0pySUM0d3ZXRXJaSGwwUnZ0ODlreEVHOVFNLWhtak1XRFd6QjdtQnBTZWRaYmYtLWVsMWdJTDdINFNvUFJjbGstWmdwUld4YTBnN1BzZUNvTVNKYUIyZ0h2LXZQMHhsSkVYeGZTOGVEc1ItVXNOd045dndRSXJQRDdnamdJU3dmbWEzdVdLN3FrSG9HVGNsY2dTeEhHZTVsVlJ5R08yeWFvMUtzNlU?oc=5)
+
+2026-12-15
+
+Fonte: [LaPresse](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRVBNa2ZCdE00UER1UFVtbC1Mc0pySUM0d3ZXRXJaSGwwUnZ0ODlreEVHOVFNLWhtak1XRFd6QjdtQnBTZWRaYmYtLWVsMWdJTDdINFNvUFJjbGstWmdwUld4YTBnN1BzZUNvTVNKYUIyZ0h2LXZQMHhsSkVYeGZTOGVEc1ItVXNOd045dndRSXJQRDdnamdJU3dmbWEzdVdLN3FrSG9HVGNsY2dTeEhHZTVsVlJ5R08yeWFvMUtzNlU?oc=5)
 
 ---
 
