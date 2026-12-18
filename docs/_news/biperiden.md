@@ -44,6 +44,36 @@ Questa pagina combina le indicazioni previste dall’IA per Biperiden con le ult
 
 ## Notizie correlate (50)
 
+### [Maresca Rules on Haaland, Sanction Threat When Revealing Man City’s January Plan - Forza Football](https://news.google.com/rss/articles/CBMivwFBVV95cUxOamVMWkViczFEUGVzYk9qRUZjUFRfWnZnSHY2NXh2bjhhSG0za213bUJsZkhpT003OFF2NWNDSVdJN2RwRTQ0ZVA5dnlsVnZVUUo2QVY5N3lnNlFTQzBWZEdUWjgyOFZ2S1ZOZkRWSkdGYldkU1FMdDBna2dkOFRJS2lVcXloSWlPSlZmQnZ4a0lYcERPdUJRdkdKdlFMWlRaa214R2hDM2kxZ0FoM0lDRHdTRWltQ0JNMF9lS2xLUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [Forza Football](https://news.google.com/rss/articles/CBMivwFBVV95cUxOamVMWkViczFEUGVzYk9qRUZjUFRfWnZnSHY2NXh2bjhhSG0za213bUJsZkhpT003OFF2NWNDSVdJN2RwRTQ0ZVA5dnlsVnZVUUo2QVY5N3lnNlFTQzBWZEdUWjgyOFZ2S1ZOZkRWSkdGYldkU1FMdDBna2dkOFRJS2lVcXloSWlPSlZmQnZ4a0lYcERPdUJRdkdKdlFMWlRaa214R2hDM2kxZ0FoM0lDRHdTRWltQ0JNMF9lS2xLUQ?oc=5)
+
+---
+
+### [‘We Were Talking’—Diego Simeone Confirms Atletico Madrid’s Plan for Julian Alvarez - Forza Football](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcU5vUGtxemZtem54N3FfTk9welUyUDBTbFM3UGJTM3M2RWxjYVRkZG9tZ0RjNDZBOWhSemdCQTlVd2hHeDloRVMtOVlFTHpBajBCWU9HYVc4bGZoSGRoS1J5TVlrX0dqR0dFcEotbDMwZXB5R2VMX0FLRklDblhsQ2JGOG9vU0ZONGJTRDBVN0RRcWJQcFhELXVGOGVsLVFtYjdRNm1ObFB6ZFRONjNyRjJMLXNrZENySjhwRG1SazE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [Forza Football](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcU5vUGtxemZtem54N3FfTk9welUyUDBTbFM3UGJTM3M2RWxjYVRkZG9tZ0RjNDZBOWhSemdCQTlVd2hHeDloRVMtOVlFTHpBajBCWU9HYVc4bGZoSGRoS1J5TVlrX0dqR0dFcEotbDMwZXB5R2VMX0FLRklDblhsQ2JGOG9vU0ZONGJTRDBVN0RRcWJQcFhELXVGOGVsLVFtYjdRNm1ObFB6ZFRONjNyRjJMLXNrZENySjhwRG1SazE?oc=5)
+
+---
+
+### [City - Maresca : "Cherki titulaire ? Tout dépend du plan de jeu"](https://news.google.com/rss/articles/CBMinwFBVV95cUxQMVRpTERQaXczdVJGaVBvQUs0VlNYcHpBUVoxeUEySG90Y0NFWDBoYTViV2RYZzFfNmZ3LWxTTXhTVE9NcThWVlB4cmxLVzhZTGVtcFRJLVRoLXp5TUF1enE5V1RycUg1MnBLYUlhYWVPNVpadVFsYUpLZGRSUVR5djJYblZWZlB1N0RyX1p3Z3NaQkVfS196REhoUmMzMWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [OneFootball](https://news.google.com/rss/articles/CBMinwFBVV95cUxQMVRpTERQaXczdVJGaVBvQUs0VlNYcHpBUVoxeUEySG90Y0NFWDBoYTViV2RYZzFfNmZ3LWxTTXhTVE9NcThWVlB4cmxLVzhZTGVtcFRJLVRoLXp5TUF1enE5V1RycUg1MnBLYUlhYWVPNVpadVFsYUpLZGRSUVR5djJYblZWZlB1N0RyX1p3Z3NaQkVfS196REhoUmMzMWc?oc=5)
+
+---
+
 ### [BBC.COM * BUSINESS: «HOUSE OF LORDS TO BE SCRAPPED IN BURNHAM'S 10-YEAR PLAN AS PALACE SEEKS ASSURANCES ON DETAILS - agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYl9oZGpyaE1BaWZfTWUtU19jRS1nc2ZDYmlPN1hKZHNUb2RqeDA3YVlsakxpYmZ2cHl1UHdUaTdPdGNwbDFoSWxXd3llWWVMczRBSnJpRDBKc1AxeTdXVDRFRkMxcGx2aTk3X25EcmxxWDVWRURMUmRnRVEwM2dMc2oyN1Y3VzdmZUg0MkF2Y0hJU1RDQXFiOTg0YTlHc282eGZ4OWs0cTJTQWZoTGxYaTM1Ymt4NXhWdWhtUnhSRVhLV2NQYzVFbmNvanRrM3BTOFBwRTBwLWIxaTZoTXFqTG5SWWxjNkNlTW1ZbEhlODZId203R0ZVdg?oc=5)
 
 2026-12-18 <span class="news-indication-tag">PLAN</span>
@@ -61,6 +91,16 @@ Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ1Jna2VubVItSk9NSXdHU0lGN2s2TU81UHg0MEFNSTJ4WVhhRGtFVGpNS2loakxDS2RyRHNkaDdMaFdidVlkNWlUbHN2c04tRGxQZEgyMDZtNjM3RXhmbnVEU3p5WmlfZ0NyTGg5UzlOeUlpcUNhTFNqTElPSXEydlI3Mmx1NnRCcWFweHZGWUpsakpPd0F4aDRKdUpTbldqbmVzRVlzOFFKVWtEQU9zUzBYUU1ZLWhKUTFzWUQtLVJWYkpCdHJ3VXZRMDdxYnhBMWRvUXpqY21DQVpC?oc=5)
+
+---
+
+### [Burnham's plan to abolish the House of Lords sparks debate, with Buckingham Palace also raising concerns. - Agenzia Nova](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZzkwdjhHRGV5akpaalRVUUpiUVVRSktQNW9CZDlYa1pFbUZEUk9FRkh3dlBSa3o3ZHRxUEpEX1hqaFhFVkRhdGtidjd4Ym5KQzk3TzB6TnlDMTA4SG9aR0tfSlJMQXhuTlV1ODNEWm5rU1dtcTJMUkFDN3NxN09acFdZY2NfNDF4U0d2Q212bnIzcV9VMzZ3SXB3WjZJX0dCRUlKb1djc09ackgtTWlGZC1aSWxQZW50ME16NGhaOGVPUkE0OHJkMm9ZMXdURlZkYXlBb1lzRjc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fonte: [Agenzia Nova](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZzkwdjhHRGV5akpaalRVUUpiUVVRSktQNW9CZDlYa1pFbUZEUk9FRkh3dlBSa3o3ZHRxUEpEX1hqaFhFVkRhdGtidjd4Ym5KQzk3TzB6TnlDMTA4SG9aR0tfSlJMQXhuTlV1ODNEWm5rU1dtcTJMUkFDN3NxN09acFdZY2NfNDF4U0d2Q212bnIzcV9VMzZ3SXB3WjZJX0dCRUlKb1djc09ackgtTWlGZC1aSWxQZW50ME16NGhaOGVPUkE0OHJkMm9ZMXdURlZkYXlBb1lzRjc?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Fonte: [3BMeteo](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HT1lRR0ROSF
 <span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fonte: [3BMeteo](https://news.google.com/rss/articles/CBMidEFVX3lxTFBuR0lnS010QTVsRnQ3aHEwcTUtLWdwSHZrNDNhanFxaDE4cF9CbG43SktHRFFLZF9wRWhONXBWUlNQak9fbWhMQTBEWHZiZG9PT0tnYVdYcHNUb1A0clpWcHRwNXExcUpITDdMRjJDcEFLMGNM?oc=5)
-
----
-
-### [Iran's Araghchi: A fair and equitable plan is on the table, it is time for a decision](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbmszckVhZ2NIM0dxS19Pc0NzRTIzWFJsejVITVN5RkFyUWlvdmdTUlBROVBpcktjdE5zMHIwVk5rM1ljbzdCWGNoMFRkZlJ2UDViN2IwTTlDOW1lVFRtMjJIVXRLN3RqcXJhdUF1LVk0NGU3WlEyUUlZN3I0SF9Tb0FvdDFyY3lvWkhpNXBxLVFxdFBiMHZyRzViQng1b0VWdUllNXFKa25DRzBNOE4xLVhZbmtKdHFlemNHSnB4MndfTjZPWVQ2UDIwRkJmLVlGbWdvbHdLUkpONlVZbl83Z3Nn?oc=5)
-
-2026-12-07 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [tmgm.com](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbmszckVhZ2NIM0dxS19Pc0NzRTIzWFJsejVITVN5RkFyUWlvdmdTUlBROVBpcktjdE5zMHIwVk5rM1ljbzdCWGNoMFRkZlJ2UDViN2IwTTlDOW1lVFRtMjJIVXRLN3RqcXJhdUF1LVk0NGU3WlEyUUlZN3I0SF9Tb0FvdDFyY3lvWkhpNXBxLVFxdFBiMHZyRzViQng1b0VWdUllNXFKa25DRzBNOE4xLVhZbmtKdHFlemNHSnB4MndfTjZPWVQ2UDIwRkJmLVlGbWdvbHdLUkpONlVZbl83Z3Nn?oc=5)
-
----
-
-### [Harry Potter Season 2 & Beyond’s Release Plan On HBO Max Clarified By Showrunner](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zLW1CQ2Q2RkhjelRhS05adFI3dnFJX1ZvRE95R0Z3SFR4czFIQlR3MndBODNIWS1uaVJqbU80T0NxZUV3Q3ROMW5kSEFTX1NzSS1ONURSSi10ZEdBWDNfbmlKc1I?oc=5)
-
-2026-12-07 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [IMDb](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zLW1CQ2Q2RkhjelRhS05adFI3dnFJX1ZvRE95R0Z3SFR4czFIQlR3MndBODNIWS1uaVJqbU80T0NxZUV3Q3ROMW5kSEFTX1NzSS1ONURSSi10ZEdBWDNfbmlKc1I?oc=5)
-
----
-
-### [‘The White Lotus’ Six-Season Plan Revealed, Ending with a Possible All-Star Season!](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrQ0lGRzVOZzZ2cEtlMFdlbldNc3Q1QnRIZnYyZUZCdnZNa3lyQlp3ZlRTUEJENnhjYUpxX2U0QWd5cUlxYVQzWUxKbnQ5eEpqUHVETmpWWW5BdFhNUXhnLWg5RzVldw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [IMDb](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrQ0lGRzVOZzZ2cEtlMFdlbldNc3Q1QnRIZnYyZUZCdnZNa3lyQlp3ZlRTUEJENnhjYUpxX2U0QWd5cUlxYVQzWUxKbnQ5eEpqUHVETmpWWW5BdFhNUXhnLWg5RzVldw?oc=5)
-
----
-
-### [Plan de Corones, a lezione di sicurezza sugli sci coi Carabinieri](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGVKU21WZEE2bG5sREE1RlhZZFczR1VBcVc0WkhVVzY3NC04bzRUXzV5RHhqcVBoSW1NWnNtYVExR2d1RWF2b0pPb0FoQWRhUVBfM0RnMlB5ZGdHRURxeEVrNXFvVmdzRHdVdFFPRE44NFVtUXlua254dlRvX2lVZUNFdXAtSlhFb0drZmd5UF9rRTQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [https://www.tv33.it/](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGVKU21WZEE2bG5sREE1RlhZZFczR1VBcVc0WkhVVzY3NC04bzRUXzV5RHhqcVBoSW1NWnNtYVExR2d1RWF2b0pPb0FoQWRhUVBfM0RnMlB5ZGdHRURxeEVrNXFvVmdzRHdVdFFPRE44NFVtUXlua254dlRvX2lVZUNFdXAtSlhFb0drZmd5UF9rRTQ?oc=5)
 
 ---
 

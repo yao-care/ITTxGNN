@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Gotta (gout)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Gotta (gout). 12 notizie, 4 farmaci correlati."
+description: "Notizie sulla salute su Gotta (gout). 16 notizie, 4 farmaci correlati."
 permalink: /news/gout/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Gotta (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Gotta (gout)?">
-<strong>Gotta (gout)</strong> conta attualmente <strong>12 notizie</strong> e 4 farmaci correlati.
+<strong>Gotta (gout)</strong> conta attualmente <strong>16 notizie</strong> e 4 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,39 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Gotta» ed 
 </ul>
 </div>
 
-## Notizie correlate (12)
+## Notizie correlate (16)
+
+### [Crisi di maggioranza ad Acqui, Gotta nuova assessora al Bilancio - La Stampa](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVVFmMjhRQ1FSSkN5ZWZhWExVX01nS1hqbjJIeHpyaUJaSGRLNmFfWVhyWXdzZ2RWeDVPSlFPQlJYM0tfeUNDdUFXUU1Ra2owRWczckJ1V0RpZ0hYTE9zYzlKUG1jUVV5VjFNcVliUEpSckxNeVktTDd0Rkk0S2FlRE8ybDJ5SnRnakEyVFdub2dmVGNaQkMxR1lKUElfcVpjQng3RGFMR2JEQkpGR3ltUG53Wl9VVGs?oc=5)
+
+2026-12-18
+
+Fonte: [La Stampa](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVVFmMjhRQ1FSSkN5ZWZhWExVX01nS1hqbjJIeHpyaUJaSGRLNmFfWVhyWXdzZ2RWeDVPSlFPQlJYM0tfeUNDdUFXUU1Ra2owRWczckJ1V0RpZ0hYTE9zYzlKUG1jUVV5VjFNcVliUEpSckxNeVktTDd0Rkk0S2FlRE8ybDJ5SnRnakEyVFdub2dmVGNaQkMxR1lKUElfcVpjQng3RGFMR2JEQkpGR3ltUG53Wl9VVGs?oc=5)
+
+---
+
+### [Acqui Terme: a Elena Gotta la delega al Bilancio, Bonicelli e Bianco entrano in Consiglio - Settimanale LAncora](https://news.google.com/rss/articles/CBMizgFBVV95cUxQQUdlcGw3bWgyVHFmZG03NU9uNEJDUHlwMVYwVnRuTXV3UURzZzFvaHZDQ0QzaEE2Y1dvR0o2ODBJRklYOFpHellXelFDODNmVW01aUE4dXRJWmhZVVlwajlfaUFnQ2t5Sk1MQ1hqQWpxNlJVbHlobzVVRlE3ci1aVkc3QVl4VlN4Tmw5M2wwVmZlVmpsdnlWc2h3NWhiSVpmRnZZVjVfYjNFcVR2bTdkZGFrVWtsdzJIZFY0TFZlUnZFSXNWVGwwWGwwLWwtdw?oc=5)
+
+2026-12-18
+
+Fonte: [Settimanale LAncora](https://news.google.com/rss/articles/CBMizgFBVV95cUxQQUdlcGw3bWgyVHFmZG03NU9uNEJDUHlwMVYwVnRuTXV3UURzZzFvaHZDQ0QzaEE2Y1dvR0o2ODBJRklYOFpHellXelFDODNmVW01aUE4dXRJWmhZVVlwajlfaUFnQ2t5Sk1MQ1hqQWpxNlJVbHlobzVVRlE3ci1aVkc3QVl4VlN4Tmw5M2wwVmZlVmpsdnlWc2h3NWhiSVpmRnZZVjVfYjNFcVR2bTdkZGFrVWtsdzJIZFY0TFZlUnZFSXNWVGwwWGwwLWwtdw?oc=5)
+
+---
+
+### [Acqui Terme, le deleghe di Pasqualino ad Elena Gotta](https://news.google.com/rss/articles/CBMimwFBVV95cUxOcUlDWUZkQ0lWck1jTEh4TlZNQXNranY1UkZTa21sMWwtcGdGdHJENnBDR2hRODB0TV9SR2NxcVM5b3EtS2IzRzZxMVNTcHJKcTRPcFJ6LTJkb0JmZzJGNlptX0xHZ2V5MzVydlhJS1FldUNBemU3X0Rwd1Z1MGNucDR6ZmVld1hXb2N4NjhZb0toa25VV1JCeDNjMA?oc=5)
+
+2026-12-18
+
+Fonte: [AcquiNews](https://news.google.com/rss/articles/CBMimwFBVV95cUxOcUlDWUZkQ0lWck1jTEh4TlZNQXNranY1UkZTa21sMWwtcGdGdHJENnBDR2hRODB0TV9SR2NxcVM5b3EtS2IzRzZxMVNTcHJKcTRPcFJ6LTJkb0JmZzJGNlptX0xHZ2V5MzVydlhJS1FldUNBemU3X0Rwd1Z1MGNucDR6ZmVld1hXb2N4NjhZb0toa25VV1JCeDNjMA?oc=5)
+
+---
+
+### [Gotta Love Victoria's Secret](https://news.google.com/rss/articles/CBMic0FVX3lxTE1WYkM2WV9qdkNramZjVkF6U2lmbjRKU1JpRXQwMk9HSDlkUnJISGwyME1DT3VoQmlBRUJaNnFwOFctemNJcF9GSmxBSThpZk1yX1JOZXdtZ3FjYUw5bXhVR1NZQjg4cjhwcnF3MzdCMkRDTFU?oc=5)
+
+2026-12-18
+
+Fonte: [IMDb](https://news.google.com/rss/articles/CBMic0FVX3lxTE1WYkM2WV9qdkNramZjVkF6U2lmbjRKU1JpRXQwMk9HSDlkUnJISGwyME1DT3VoQmlBRUJaNnFwOFctemNJcF9GSmxBSThpZk1yX1JOZXdtZ3FjYUw5bXhVR1NZQjg4cjhwcnF3MzdCMkRDTFU?oc=5)
+
+---
 
 ### [Combinazione di medicina tradizionale e moderna nel trattamento della gotta e dell'ictus.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOThNck4xcWFBY1VhVVpSS1FRajB5bWZqV285N2dnOW56ZVVYX3k3MlFpeGNXWFA4a2ZvNkJVTDRJd05MRjRfRzNuMXF6d3g2ZnZoWEdyYXZLeUtHYTQxcXFyeHJMcjdzc05PcUJ1SUNaN2pxSklmUndLemlRbUNHeXR0QndyWmNTVDhsSmcwZ0ZpNUU?oc=5)
 

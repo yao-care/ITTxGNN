@@ -107,12 +107,12 @@
     {
       "url": "/news/amiodarone/",
       "title": "Notizie su Amiodarone",
-      "count": 12
+      "count": 16
     },
     {
       "url": "/news/gout/",
       "title": "Notizie su Gotta (gout)",
-      "count": 12
+      "count": 16
     }
   ],
   "/drugs/amlodipina/": [
@@ -206,12 +206,12 @@
     {
       "url": "/news/balsalazide/",
       "title": "Notizie su Balsalazide",
-      "count": 12
+      "count": 16
     },
     {
       "url": "/news/gout/",
       "title": "Notizie su Gotta (gout)",
-      "count": 12
+      "count": 16
     }
   ],
   "/drugs/benralizumab/": [
@@ -276,12 +276,12 @@
     {
       "url": "/news/bosentan/",
       "title": "Notizie su Bosentan",
-      "count": 12
+      "count": 16
     },
     {
       "url": "/news/gout/",
       "title": "Notizie su Gotta (gout)",
-      "count": 12
+      "count": 16
     }
   ],
   "/drugs/bromocriptine/": [
@@ -440,12 +440,12 @@
     {
       "url": "/news/clonazepam/",
       "title": "Notizie su Clonazepam",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/clonidine/": [
@@ -481,12 +481,12 @@
     {
       "url": "/news/clothiapine/",
       "title": "Notizie su Clothiapine",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/clozapina/": [
@@ -949,12 +949,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Notizie su Glimepiride",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 26
+      "count": 27
     }
   ],
   "/drugs/glucagon/": [
@@ -1111,7 +1111,7 @@
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1306,12 +1306,12 @@
     {
       "url": "/news/midazolam/",
       "title": "Notizie su Midazolam",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/miglustat/": [
@@ -1342,19 +1342,19 @@
     {
       "url": "/news/modafinil/",
       "title": "Notizie su Modafinil",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/montelukast/": [
     {
       "url": "/news/montelukast/",
       "title": "Notizie su Montelukast",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/bronchitis/",
@@ -1383,16 +1383,16 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Notizie su Moxifloxacin",
-      "count": 37
-    },
-    {
-      "url": "/news/pneumonia/",
-      "title": "Notizie su polmonite (pneumonia)",
-      "count": 18
+      "count": 38
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "Notizie su tumori del sangue (hematopoietic and lymphoid system neoplasm)",
+      "count": 19
+    },
+    {
+      "url": "/news/pneumonia/",
+      "title": "Notizie su polmonite (pneumonia)",
       "count": 18
     },
     {
@@ -1547,17 +1547,17 @@
     {
       "url": "/news/pimozide/",
       "title": "Notizie su Pimozide",
-      "count": 45
+      "count": 47
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Notizie su Insonnia (insomnia)",
+      "count": 24
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
       "count": 23
-    },
-    {
-      "url": "/news/insomnia/",
-      "title": "Notizie su Insonnia (insomnia)",
-      "count": 22
     }
   ],
   "/drugs/piperacillin/": [
@@ -1576,17 +1576,17 @@
     {
       "url": "/news/pitolisant/",
       "title": "Notizie su Pitolisant",
-      "count": 45
+      "count": 47
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Notizie su Insonnia (insomnia)",
+      "count": 24
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
       "count": 23
-    },
-    {
-      "url": "/news/insomnia/",
-      "title": "Notizie su Insonnia (insomnia)",
-      "count": 22
     }
   ],
   "/drugs/pramipexole/": [
@@ -1801,12 +1801,12 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Notizie su Rivaroxaban",
-      "count": 12
+      "count": 16
     },
     {
       "url": "/news/gout/",
       "title": "Notizie su Gotta (gout)",
-      "count": 12
+      "count": 16
     }
   ],
   "/drugs/rivastigmine/": [
@@ -1971,14 +1971,14 @@
       "count": 50
     },
     {
+      "url": "/news/insomnia/",
+      "title": "Notizie su Insonnia (insomnia)",
+      "count": 24
+    },
+    {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
       "count": 23
-    },
-    {
-      "url": "/news/insomnia/",
-      "title": "Notizie su Insonnia (insomnia)",
-      "count": 22
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
@@ -2156,12 +2156,12 @@
     {
       "url": "/news/travoprost/",
       "title": "Notizie su Travoprost",
-      "count": 35
+      "count": 38
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
       "title": "Notizie su SCAD (idiopathic spontaneous coronary artery dissection)",
-      "count": 34
+      "count": 37
     },
     {
       "url": "/news/hemangioendothelioma/",
@@ -2214,12 +2214,12 @@
     {
       "url": "/news/valpromide/",
       "title": "Notizie su Valpromide",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/valsartan/": [
@@ -2267,12 +2267,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Notizie su Vildagliptin",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 26
+      "count": 27
     }
   ],
   "/drugs/vinorelbine/": [

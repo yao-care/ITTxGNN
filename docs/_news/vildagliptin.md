@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Vildagliptin?">
-<strong>Vildagliptin</strong> conta attualmente <strong>26 notizie</strong> e 9 indicazioni previste.
+<strong>Vildagliptin</strong> conta attualmente <strong>27 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Vildagliptin con le 
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (26)
+## Notizie correlate (27)
+
+### [Salute, in Europa la prima pillola Glp-1 per diabete e obesità - Il Messaggero](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcXk4Q1hXemF0UGpwWmktZnVqUTh1NXZGbmJ2LVMzZUpTOWlKenRfNjU3Q1lMVzk3RWRDbTZFLXBPS2NMaFYyVHJSamxscmxMTlhkY2w3c0NpRlBZRU1aZkYzNWJLUV9DSEt0YWZGdGRGMjN3WS1ydnlwTng2SnkzU0xiRXIwVENy0gGEAUFVX3lxTE5ZVXpMRnBQYXhYRDI4VDlqa0dMSkN1eGMxQ3ZkS1VEMU5Jc243Z0dmT0FCT2w3akI0V1lqazRBLW5TRHlrNUg5RUNGbUgxcHlJU3VTYWR4dmdVa1RQeU9qZlh1UHlEamFPOGtWTDc4UV91ckhITXJ6NkNKZWszVkxHZ25fVw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcXk4Q1hXemF0UGpwWmktZnVqUTh1NXZGbmJ2LVMzZUpTOWlKenRfNjU3Q1lMVzk3RWRDbTZFLXBPS2NMaFYyVHJSamxscmxMTlhkY2w3c0NpRlBZRU1aZkYzNWJLUV9DSEt0YWZGdGRGMjN3WS1ydnlwTng2SnkzU0xiRXIwVENy0gGEAUFVX3lxTE5ZVXpMRnBQYXhYRDI4VDlqa0dMSkN1eGMxQ3ZkS1VEMU5Jc243Z0dmT0FCT2w3akI0V1lqazRBLW5TRHlrNUg5RUNGbUgxcHlJU3VTYWR4dmdVa1RQeU9qZlh1UHlEamFPOGtWTDc4UV91ckhITXJ6NkNKZWszVkxHZ25fVw?oc=5) · [Il Mattino](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0NyejR4cTBGSXlTYXZtZmFBYUF0enUwMWhRVWhZanFmdzNPMjk2ZkJxLXpmRGt1VVpNRU10NHNwM0JkOTVoUUI5LTFHdF9oNV9ERnN0aklYTXZJUGFoY0pmeGJncjRPVFRDajJPSkRCS0ZJcGVTLWdRdGdET1M3VjY0N1VuTG1maklvQnAwNm1aUFoxSkMxc05CYzZNYlV3YU1iTFBHWVBOZ2dZM09ELUFMa1A0aTBYNjR4VkI1ckfSAbcBQVVfeXFMTVU4V1JzWTktTmkybVV3V2lfRlpvNktUTXJwSF9HMXdYMDZMaERiOGUtZ3phV0kyUjRPSUVxQkU2Nktld293WmxOdFYzQ1c0bklEX1hCMVktZnE0aTNidG1zbW9wNk9aTFFQajZ4UHhDTUNUdl9oYzk0b1VsMmEydmRvaTNRcjJhS1l2RnBOOG5jajJRamo3WWljNWJ6OXRIN2E1dktNcDhFVHhCNVYyQlFULUU5eUxZ?oc=5)
+
+---
 
 ### [Diabete e depressione: la ricerca che svela perchè aumenta il rischio di complicanze - Libero Quotidiano](https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTVFT2JyLUdULWh4N3pHc3R1Z3FCNkE2ai1ERUhVNC03LW1fUmg1NlpfMFVRQmRIOVdIWmotelJTeC1HaUpYMmYwMTVESWtKYzBZcThHdE9zcmpsUjNLR1NQMmJHMVB6Zkg2QzU4TG5DVGFZaXNLNXEyVngxMWJzemRxeUZlYnlRTkwwS3d0MV8wWmF3YVFIWjBoeDdVbkp6YWVYdE1rOU1YOWR0TUUzNVBnaEE4Y2dRTGFKdllXY3ByWWg3ZnU0?oc=5)
 

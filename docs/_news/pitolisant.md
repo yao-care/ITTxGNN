@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Pitolisant?">
-<strong>Pitolisant</strong> conta attualmente <strong>45 notizie</strong> e 3 indicazioni previste.
+<strong>Pitolisant</strong> conta attualmente <strong>47 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ Questa pagina combina le indicazioni previste dall’IA per Pitolisant con le ul
 <p><a href="{{ '/drugs/pitolisant/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (45)
+## Notizie correlate (47)
+
+### [Farmaco per l’asma nei bambini: più rischio di insonnia e incubi con montelukast - OK Salute e Benessere](https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0VMbG1UdVA5eUhBYVJQc2hTWENYSnQ3MFRPclBtR2JNZ3RuOTZ2b0l0YnBtYms2VmdxX2xWQmFPZDVOZ3JmbkhVamtMWDJfQmEzQVBVWU16aGE2dkJFYzNMbGxHdDRKeWN3MVFzZnBwZU5RMmJTRVBwLUljQUxLeU0zZHZ3QzNYQXUtSTd5VDhCQVNlMVBYc2lGbjRydDdEbTNJSDhzaUZudzlfM3FxTmNn?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Montelukast</span> <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [OK Salute e Benessere](https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0VMbG1UdVA5eUhBYVJQc2hTWENYSnQ3MFRPclBtR2JNZ3RuOTZ2b0l0YnBtYms2VmdxX2xWQmFPZDVOZ3JmbkhVamtMWDJfQmEzQVBVWU16aGE2dkJFYzNMbGxHdDRKeWN3MVFzZnBwZU5RMmJTRVBwLUljQUxLeU0zZHZ3QzNYQXUtSTd5VDhCQVNlMVBYc2lGbjRydDdEbTNJSDhzaUZudzlfM3FxTmNn?oc=5)
+
+---
+
+### [Ritrovare un sonno ristoratore con le erbe: le storie di chi ha sofferto di insonnia cronica.](https://news.google.com/rss/articles/CBMirgFBVV95cUxOa0REaXUxaTJ6ZHZQc3o3TU1EODZROW82cEEyX1hZUVZ2aUs2TjN1MTRYbHhqanBMdENBTGI1d0ZONXBCWS0zWkVXTENheWdBVHh4RXJfWnE3SjRrcm5CSC1HaGRtNno1ZzRWZDlHOFUzVzdrQldaTy11WEtpVkRNd3k3RGJ3dW40bUd6VnJhU1A4azJ5WXZGUUxkcld6dlFMYmN5ODVwWERDZWVncnc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOa0REaXUxaTJ6ZHZQc3o3TU1EODZROW82cEEyX1hZUVZ2aUs2TjN1MTRYbHhqanBMdENBTGI1d0ZONXBCWS0zWkVXTENheWdBVHh4RXJfWnE3SjRrcm5CSC1HaGRtNno1ZzRWZDlHOFUzVzdrQldaTy11WEtpVkRNd3k3RGJ3dW40bUd6VnJhU1A4azJ5WXZGUUxkcld6dlFMYmN5ODVwWERDZWVncnc?oc=5)
+
+---
 
 ### [Adhd, via libera dell'Ars a un fondo regionale da 3 milioni per pazienti e famiglie](https://news.google.com/rss/articles/CBMifkFVX3lxTFBUcFpXLThFazJLazQ2cHhUQXdyNktjMmhGNjBFdlNzejhVYldTZk9uLVRhSTlJTGw0elUyLTU5TElLTnNjcjBpcmNhdUN4QXNqSzVsbHRabW1xTGlYWFJGR1VFenM1OTJiV3MtN0tXYWZINlRLMjVwWG9DN2ZWQQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su tumori del sangue (hematopoietic and lymphoid system neoplasm)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su tumori del sangue (hematopoietic and lymphoid system neoplasm). 18 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su tumori del sangue (hematopoietic and lymphoid system neoplasm). 19 notizie, 1 farmaci correlati."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su tumori del sangue (hematopoietic and lymphoid system neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano tumori del sangue (hematopoietic and lymphoid system neoplasm)?">
-<strong>tumori del sangue (hematopoietic and lymphoid system neoplasm)</strong> conta attualmente <strong>18 notizie</strong> e 1 farmaci correlati.
+<strong>tumori del sangue (hematopoietic and lymphoid system neoplasm)</strong> conta attualmente <strong>19 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tumori del 
 </ul>
 </div>
 
-## Notizie correlate (18)
+## Notizie correlate (19)
+
+### [Terapia CAR-T: una rivoluzione nella lotta contro i tumori del sangue - Vita Casalese](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUDk2Vk5XRnJhQ250T2NXc21NRXpIc215dXFoU3N4ZHpRM1ZRNzVCWjN3aEpuSW9fUERGcUhsZXlFZDBuSENweWZfOVNFeDluRDc1U2dxYmZfaGJDZ0ZtaVE5QlZVcXpEbzl1UkdabDc2R3laMFpYd1YzaHlsbUNscGNaQUdIMUFTX1ZOTV9tOTRtMTFsTUdJSnN4b2psNmxGUGQzTldmX3pENm15T3gwNC1pMmNrcG5vT0E?oc=5)
+
+2026-12-18
+
+Fonte: [Vita Casalese](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUDk2Vk5XRnJhQ250T2NXc21NRXpIc215dXFoU3N4ZHpRM1ZRNzVCWjN3aEpuSW9fUERGcUhsZXlFZDBuSENweWZfOVNFeDluRDc1U2dxYmZfaGJDZ0ZtaVE5QlZVcXpEbzl1UkdabDc2R3laMFpYd1YzaHlsbUNscGNaQUdIMUFTX1ZOTV9tOTRtMTFsTUdJSnN4b2psNmxGUGQzTldmX3pENm15T3gwNC1pMmNrcG5vT0E?oc=5)
+
+---
 
 ### [Tumori del sangue nuove frontiere | Seguiamo fino a mille pazienti - Zazoom Social News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVXllbFFRYWFvUU4wYmhaMFVTUTRwVUtoV2Nlem5ENk9CQzR1SnVxZXdvdWdBLXJuczk0RUlfNHVXYVpHMmZVc1dJX3dBekZPRFRUbVRVSE0zd0FIM1NpTm9DQVlzM2VlWTktWUU4dGJFWVAzRnVkTkw1U1VUUWVMb19ZVXY1bHFFOWdvelNIczlRZVhwdWVaVWhTU2pSZkJwV3RFck5LbFBpZm8?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Moxifloxacin?">
-<strong>Moxifloxacin</strong> conta attualmente <strong>37 notizie</strong> e 9 indicazioni previste.
+<strong>Moxifloxacin</strong> conta attualmente <strong>38 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Moxifloxacin con le 
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (37)
+## Notizie correlate (38)
 
 ### [Michael Durrell morto di polmonite Tori Spelling ricorda l' attore di Beverly Hills 90210 | Era incredibile - Zazoom Social News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUHRxRkxPMVRSdVNoSkF5Ym95NmYtYUs0NjltemEtTTB6eG56bUxNWFE0WDNXUzh2T2ROSFY1UGk2OUU3NURRdkwtX1I1V2VyTlNEWDBIbzc5UnR1aW15YmpZOFNFVkpCcUk5SDJzTWhnT281RGR0SXp3M01Xa1BIVG1XcWlIV2JpbnFPVENQSTVVck10V3h4YlJaZjhUU0lRTHp6NHVGUGozR0hGR2JnS2k4UURDQlQ2RDJzbjYzaEktaS1sZXUtcS1BWlE2TUNvdE9kWWN1TnBEOHBTY3Nv?oc=5)
 
@@ -90,6 +90,16 @@ Fonte: [blue News](https://news.google.com/rss/articles/CBMizAFBVV95cUxPSzRKdmJL
 <span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
 
 Fonte: [IlSussidiario.net](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ0pyR3BHY29sQjRIS1RDNy1tUTUtNWNJQlByOUd3VHc2WUt5MnFIYXU4bVBxa25QWHdMdTUtNEhyOWpCLVpsU3JwaUdsY3dKOEdMdllBT2prcnN0LTdFTDdMcmk1OHB1WE1jSklHdWp1eVNJTEZOY2MtblFRWUdUN3pFQjlKamlMNVFlUW1BMzFiOUN0QWhNSkxUalBtMVp0blpsOTVJV0I4ei04MWFQemlmcFJQT3ZZRjd5UWhybVhZbTIwVnhWdTE4NUJzazI4QTQ1YXhEd9IB3AFBVV95cUxNTG9jRDgxRGJ2SlVHTktJZWsyRG9UbTEzdldjSTFjTTRHUVRMUlhIeS00MVF4MW93dGNldzVkRFpKb1hZZ2pIV1g4X0twWUFIeFA1ZExIZ3hoYzNvNFN0QTlCd2RfNTNZTlVFMGlsdHViV0tUZjdTSWRkZzJNanBVbUxibG9xaGhZOXJ6YUJ0aVZWNjdlaXVpRTdwMXJVUWNXNVNEaW9sSWdKbTNnb2VQY3laYmNCRXZHOUJweTk4cUxScFFJdy0tUTdrdWVDSU10cXpzdVFXdndyV3JT?oc=5)
+
+---
+
+### [Terapia CAR-T: una rivoluzione nella lotta contro i tumori del sangue - Vita Casalese](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUDk2Vk5XRnJhQ250T2NXc21NRXpIc215dXFoU3N4ZHpRM1ZRNzVCWjN3aEpuSW9fUERGcUhsZXlFZDBuSENweWZfOVNFeDluRDc1U2dxYmZfaGJDZ0ZtaVE5QlZVcXpEbzl1UkdabDc2R3laMFpYd1YzaHlsbUNscGNaQUdIMUFTX1ZOTV9tOTRtMTFsTUdJSnN4b2psNmxGUGQzTldmX3pENm15T3gwNC1pMmNrcG5vT0E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tumori del sangue</span>
+
+<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fonte: [Vita Casalese](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUDk2Vk5XRnJhQ250T2NXc21NRXpIc215dXFoU3N4ZHpRM1ZRNzVCWjN3aEpuSW9fUERGcUhsZXlFZDBuSENweWZfOVNFeDluRDc1U2dxYmZfaGJDZ0ZtaVE5QlZVcXpEbzl1UkdabDc2R3laMFpYd1YzaHlsbUNscGNaQUdIMUFTX1ZOTV9tOTRtMTFsTUdJSnN4b2psNmxGUGQzTldmX3pENm15T3gwNC1pMmNrcG5vT0E?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su SCAD (idiopathic spontaneous coronary artery dissection)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su SCAD (idiopathic spontaneous coronary artery dissection). 34 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su SCAD (idiopathic spontaneous coronary artery dissection). 37 notizie, 1 farmaci correlati."
 permalink: /news/idiopathic-spontaneous-coronary-artery-dissection/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano SCAD (idiopathic spontaneous coronary artery dissection)?">
-<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> conta attualmente <strong>34 notizie</strong> e 1 farmaci correlati.
+<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> conta attualmente <strong>37 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «SCAD» ed e
 </ul>
 </div>
 
-## Notizie correlate (34)
+## Notizie correlate (37)
+
+### [[RISERVA FFAA] Concorso 2 posti infermiere (scad. 20/01/2027)](https://news.google.com/rss/articles/CBMihAFBVV95cUxPdTRZWmFEZExCNzFiSEpKaWpOT1l6eE9fLU5yQWhjMnV2b2VUNkgxaXJjbktxMXNpSE1mUDVPU3pPV3NXZFctcEJYckJzdFNDTnBmNlk4U2p6U0NoRkxUd0lrc1lFaTN6LUhyb0lYZzloTVViS2ZIRlo1bmZ1UUNUWl9SczM?oc=5)
+
+2026-12-18
+
+Fonte: [www.grnet.it](https://news.google.com/rss/articles/CBMihAFBVV95cUxPdTRZWmFEZExCNzFiSEpKaWpOT1l6eE9fLU5yQWhjMnV2b2VUNkgxaXJjbktxMXNpSE1mUDVPU3pPV3NXZFctcEJYckJzdFNDTnBmNlk4U2p6U0NoRkxUd0lrc1lFaTN6LUhyb0lYZzloTVViS2ZIRlo1bmZ1UUNUWl9SczM?oc=5)
+
+---
+
+### [[RISERVA FFAA] Concorso 4 posti Operatore Socio Sanitario (scad. 02/01/2027)](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSU94UnVNcWl1c0lNQmppN2dEaWJ1UHk0bURPSW1vaEQwVnljU3lmbXlwQm9CZUtHckQ5X0hIdUk2ZXAyM01zZmlEM0NVY3QwNS1RdFRhR3VsN3NrNDhKeGtnX0JqVzBRd3d4UzlpbGZzbldVMmlPcnk2a3MyanVkdTY1VjNxd2luWkNGQVV5VWhaNEY1RVRqVA?oc=5)
+
+2026-12-18
+
+Fonte: [www.grnet.it](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSU94UnVNcWl1c0lNQmppN2dEaWJ1UHk0bURPSW1vaEQwVnljU3lmbXlwQm9CZUtHckQ5X0hIdUk2ZXAyM01zZmlEM0NVY3QwNS1RdFRhR3VsN3NrNDhKeGtnX0JqVzBRd3d4UzlpbGZzbldVMmlPcnk2a3MyanVkdTY1VjNxd2luWkNGQVV5VWhaNEY1RVRqVA?oc=5)
+
+---
+
+### [[CARABINIERI] Concorso 69 posti Allievo Ufficiale dell’Arma (scad. 16/01/2027)](https://news.google.com/rss/articles/CBMimgFBVV95cUxPREJLZlIyS0tKOTJaRjJIaHlIN01Nck9reHRNM1ZSNG0yZ0liZ3MwaWItOENPa0J3VGpLcXNsYm5MWlB5MHgwLWZnVktSWHhyMFNveVoxU3Y3XzRwY1pNeWJreTR1eXc0SDl5R0t0a21fVnBvaWdZTGExS211RkJtSEhhRmsyQlVCWkVpZ0ZTdFdRM3ljZUZCMnln?oc=5)
+
+2026-12-18
+
+Fonte: [www.grnet.it](https://news.google.com/rss/articles/CBMimgFBVV95cUxPREJLZlIyS0tKOTJaRjJIaHlIN01Nck9reHRNM1ZSNG0yZ0liZ3MwaWItOENPa0J3VGpLcXNsYm5MWlB5MHgwLWZnVktSWHhyMFNveVoxU3Y3XzRwY1pNeWJreTR1eXc0SDl5R0t0a21fVnBvaWdZTGExS211RkJtSEhhRmsyQlVCWkVpZ0ZTdFdRM3ljZUZCMnln?oc=5)
+
+---
 
 ### [[RISERVA FFAA] Concorso 1 posto istruttore di vigilanza agente polizia locale (scad. 18/12/2026)](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUFlTXQ5WnRqSWlBUkJXNVN2OFZOZjdLdy1KNnVlQmRBaEw0dkEwYjl1S0pDSU03cWdWOWg5QTgxeExCcVdlSUU5bWctazZzRVZITndzdFJUSFNkTXJYdnNKcGNaYWR0UmZ3bWJpczg1NXRpRTl0RDczNmRldlNlUTh3LXk3LUx6dklFS3RGTkEtNkVuUDVjbzc5T3EtWGRrQTEtRlFCYVp0bHJUQldESXNuOA?oc=5)
 
@@ -84,7 +108,7 @@ Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSTVCR3Utd
 
 2026-12-16
 
-Fonte: [www.grnet.it](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMDJfaHdPbjUyOHd1eG5nTDUzSFB5Ul9nejVtdGs2cC1VTmJMZ0M0QjhXV0hlTUFWMkl5RU1XUDRlc01IS3VnWlJTNjdNeDJrdUwyWUFmbkYzRmhMT1NGNGxfZUEyNTA1UXhtemdSeWxOQ2lLSXR0azZVa2RrTzNycDBtVjl1NEpCUnJOS1M0V09qTlM2NGM4?oc=5)
+Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMDJfaHdPbjUyOHd1eG5nTDUzSFB5Ul9nejVtdGs2cC1VTmJMZ0M0QjhXV0hlTUFWMkl5RU1XUDRlc01IS3VnWlJTNjdNeDJrdUwyWUFmbkYzRmhMT1NGNGxfZUEyNTA1UXhtemdSeWxOQ2lLSXR0azZVa2RrTzNycDBtVjl1NEpCUnJOS1M0V09qTlM2NGM4?oc=5)
 
 ---
 

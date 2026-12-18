@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clothiapine. 1 indicazioni previste."
 permalink: /news/clothiapine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Clothiapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Clothiapine?">
-<strong>Clothiapine</strong> conta attualmente <strong>22 notizie</strong> e 1 indicazioni previste.
+<strong>Clothiapine</strong> conta attualmente <strong>24 notizie</strong> e 1 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ Questa pagina combina le indicazioni previste dall’IA per Clothiapine con le u
 <p><a href="{{ '/drugs/clothiapine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (22)
+## Notizie correlate (24)
+
+### [Farmaco per l’asma nei bambini: più rischio di insonnia e incubi con montelukast - OK Salute e Benessere](https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0VMbG1UdVA5eUhBYVJQc2hTWENYSnQ3MFRPclBtR2JNZ3RuOTZ2b0l0YnBtYms2VmdxX2xWQmFPZDVOZ3JmbkhVamtMWDJfQmEzQVBVWU16aGE2dkJFYzNMbGxHdDRKeWN3MVFzZnBwZU5RMmJTRVBwLUljQUxLeU0zZHZ3QzNYQXUtSTd5VDhCQVNlMVBYc2lGbjRydDdEbTNJSDhzaUZudzlfM3FxTmNn?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Montelukast</span> <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [OK Salute e Benessere](https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0VMbG1UdVA5eUhBYVJQc2hTWENYSnQ3MFRPclBtR2JNZ3RuOTZ2b0l0YnBtYms2VmdxX2xWQmFPZDVOZ3JmbkhVamtMWDJfQmEzQVBVWU16aGE2dkJFYzNMbGxHdDRKeWN3MVFzZnBwZU5RMmJTRVBwLUljQUxLeU0zZHZ3QzNYQXUtSTd5VDhCQVNlMVBYc2lGbjRydDdEbTNJSDhzaUZudzlfM3FxTmNn?oc=5)
+
+---
+
+### [Ritrovare un sonno ristoratore con le erbe: le storie di chi ha sofferto di insonnia cronica.](https://news.google.com/rss/articles/CBMirgFBVV95cUxOa0REaXUxaTJ6ZHZQc3o3TU1EODZROW82cEEyX1hZUVZ2aUs2TjN1MTRYbHhqanBMdENBTGI1d0ZONXBCWS0zWkVXTENheWdBVHh4RXJfWnE3SjRrcm5CSC1HaGRtNno1ZzRWZDlHOFUzVzdrQldaTy11WEtpVkRNd3k3RGJ3dW40bUd6VnJhU1A4azJ5WXZGUUxkcld6dlFMYmN5ODVwWERDZWVncnc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOa0REaXUxaTJ6ZHZQc3o3TU1EODZROW82cEEyX1hZUVZ2aUs2TjN1MTRYbHhqanBMdENBTGI1d0ZONXBCWS0zWkVXTENheWdBVHh4RXJfWnE3SjRrcm5CSC1HaGRtNno1ZzRWZDlHOFUzVzdrQldaTy11WEtpVkRNd3k3RGJ3dW40bUd6VnJhU1A4azJ5WXZGUUxkcld6dlFMYmN5ODVwWERDZWVncnc?oc=5)
+
+---
 
 ### [Un adolescente, afflitto da prurito e insonnia, si è recato dal medico, che ha riscontrato un'infezione da ascaridi del cane e del gatto e da trematodi epatici.](https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmFZQm1OVVNOeUdwa3FHYlB1ZE9aQm5NTGU0Uzl3Mzg4aEZobFFZSEpHam9TRllHNS1jLV9maU9EcXRKZnJBYVAtWVBycjJvaGpBUjBDWVZUUGhMRDE3cXFkaFYyTkE0WUM1eDhodUlJMmJ1eFNKVXVDMmZycWZqeDFkdHBQR0NBLU1uSGhoYWxQM05BaDM1YUFwdjJIQUxNTWZreDNkZVNoclkt?oc=5)
 
