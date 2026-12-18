@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Oxacillin. 4 indicazioni previste."
 permalink: /news/oxacillin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Oxacillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Oxacillin?">
-<strong>Oxacillin</strong> conta attualmente <strong>4 notizie</strong> e 4 indicazioni previste.
+<strong>Oxacillin</strong> conta attualmente <strong>5 notizie</strong> e 4 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Questa pagina combina le indicazioni previste dall’IA per Oxacillin con le ult
 <p><a href="{{ '/drugs/oxacillin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (4)
+## Notizie correlate (5)
+
+### [Dalla pressione alla cistite: 5 benefici dei mirtilli rossi per la salute - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaEpteDJISGpfeWRXWUZJN2hHdkdjMXJpWk1YVTNkTUw4b0psemVIQS1xVGVROEdsUGNRTjlhY3V0X3pWZDJfQy1naUhzSFJNNzhUcFB5cHJaR1p4c0E4Q1V0bHFoTGlBM1Y2bzB5OW9ta2JwTWFIa0ZnSmFuR2gzY0ZhZWtTMXJHNS1SMmlsYWlHSVJMa0xoZGxjVEdRUVYyVDl2eUd6U2pHSUtISy0tZ0lSdVNLQTVxaFhZWGpEbGlPTHhPb1hicDBBejNLa05HMUxJc2VxZ1d2YjFSVmtnbkFlVEs?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cistite</span>
+
+<span class="news-basis">Collegamento: “cistite” → indicazione prevista «Infezione delle vie urinarie (urinary tract infection (disease))» (L4)</span>
+
+Fonte: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaEpteDJISGpfeWRXWUZJN2hHdkdjMXJpWk1YVTNkTUw4b0psemVIQS1xVGVROEdsUGNRTjlhY3V0X3pWZDJfQy1naUhzSFJNNzhUcFB5cHJaR1p4c0E4Q1V0bHFoTGlBM1Y2bzB5OW9ta2JwTWFIa0ZnSmFuR2gzY0ZhZWtTMXJHNS1SMmlsYWlHSVJMa0xoZGxjVEdRUVYyVDl2eUd6U2pHSUtISy0tZ0lSdVNLQTVxaFhZWGpEbGlPTHhPb1hicDBBejNLa05HMUxJc2VxZ1d2YjFSVmtnbkFlVEs?oc=5)
+
+---
 
 ### [Esterasi dei leucociti nelle urine: infezione urinaria o falso positivo? - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWRxRVhNUFc2d2JIcDFpQWx6VFJrQ3oweU56LVRZc2FYODNZZHY5bTBPa256SWNpdXYxakJCQi1oU1BiV1l3dDhmYngya1RuaWZZN01JdDZqTVg2SXpCQkk2eVEzZ3hYQ2dEVEFyUnFYRlkzakVlTlI4eUM2Y3ViY1NXY1htdDk2NDBfN1E3U3FVMzBTUGRkYzFPMm5fbi1lTnc?oc=5)
 

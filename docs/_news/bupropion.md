@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Bupropion. 10 indicazioni previste."
 permalink: /news/bupropion/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Bupropion
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Bupropion?">
-<strong>Bupropion</strong> conta attualmente <strong>21 notizie</strong> e 10 indicazioni previste.
+<strong>Bupropion</strong> conta attualmente <strong>23 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Questa pagina combina le indicazioni previste dall’IA per Bupropion con le ult
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (21)
+## Notizie correlate (23)
+
+### [Adhd, via libera dell'Ars a un fondo regionale da 3 milioni per pazienti e famiglie](https://news.google.com/rss/articles/CBMifkFVX3lxTFBUcFpXLThFazJLazQ2cHhUQXdyNktjMmhGNjBFdlNzejhVYldTZk9uLVRhSTlJTGw0elUyLTU5TElLTnNjcjBpcmNhdUN4QXNqSzVsbHRabW1xTGlYWFJGR1VFenM1OTJiV3MtN0tXYWZINlRLMjVwWG9DN2ZWQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L1)</span>
+
+Fonte: [CataniaToday](https://news.google.com/rss/articles/CBMifkFVX3lxTFBUcFpXLThFazJLazQ2cHhUQXdyNktjMmhGNjBFdlNzejhVYldTZk9uLVRhSTlJTGw0elUyLTU5TElLTnNjcjBpcmNhdUN4QXNqSzVsbHRabW1xTGlYWFJGR1VFenM1OTJiV3MtN0tXYWZINlRLMjVwWG9DN2ZWQQ?oc=5)
+
+---
+
+### [Adhd, dalla diagnosi alle terapie in bambini e adulti. Le evidenze dalla revisione di Jama](https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3FmZEtnbnZVN0huaXdHcmluVDlwaERXSjlqUUdBMlZkT2FXM2ZYb0dQeWlmQ0NuZTJGZjh5dG83Y1prWF9vS0dDX2w4ejdCOUlMNzhWMGZRb1Vrdkx3c2pKWFpqWTZ3YWhqN3o4ajhmTW5mSXRtU0dPVWUxU0FKUGE4U0JhbVpZM1M3RHdxWWw1dHdveXEyTWJLNDVSX29WUE5PWFpTT084WkRYckJIN2ZHcl9tWnJUVFFOTU5xcTRVaHNBNlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L1)</span>
+
+Fonte: [Doctor33](https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3FmZEtnbnZVN0huaXdHcmluVDlwaERXSjlqUUdBMlZkT2FXM2ZYb0dQeWlmQ0NuZTJGZjh5dG83Y1prWF9vS0dDX2w4ejdCOUlMNzhWMGZRb1Vrdkx3c2pKWFpqWTZ3YWhqN3o4ajhmTW5mSXRtU0dPVWUxU0FKUGE4U0JhbVpZM1M3RHdxWWw1dHdveXEyTWJLNDVSX29WUE5PWFpTT084WkRYckJIN2ZHcl9tWnJUVFFOTU5xcTRVaHNBNlE?oc=5)
+
+---
 
 ### [Scuola, 500mila euro per formare i docenti sull’ADHD: via libera dalla Regione](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGlTTTFuUDhPNFZKS2J6NVlubFBpcU15bV9ESWhFUDI0QU9FODZkYUtVWUpKRUJHcG5ESUhKaC1uS1M0czVrRnJqOXE4NS1RdmVEMVQ1bE8yWkN4d1BFM0NKYTgxcjZqWGVnaElLcWFhcENDNW5iV2UxbmdvT3NmZzNFdmlxSDc2dDg1Ry0wQ09UbGl4M0lScG1YaV9pMlBFUHBkMEZMME1jbm8zcjRyVUVEQQ?oc=5)
 
@@ -74,16 +94,6 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi-wFBVV95cUx
 
 ---
 
-### [CALTANISSETTA, GRANDE PARTECIPAZIONE PER IL WORKSHOP SULL’ADHD - la voce del nisseno](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGdqLXhhdkppd2RMa1pmR3JIMVN6YW9QQUpHVklMWmVldjZaV0JhQzV4XzFLUU1UNFV3dURqbE8tdkd3SVlRYjZNSU9PYkM3cXMzMlNKeUFuUUE2ZG5VSWtlVVQxc2U2WlNTOGY5X29ueHZ5X3pXU3o4ZllhRl8tM2RTaG1oYVVSUTBFd09SSE1GM1IxT1hlbQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L1)</span>
-
-Fonte: [la voce del nisseno](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGdqLXhhdkppd2RMa1pmR3JIMVN6YW9QQUpHVklMWmVldjZaV0JhQzV4XzFLUU1UNFV3dURqbE8tdkd3SVlRYjZNSU9PYkM3cXMzMlNKeUFuUUE2ZG5VSWtlVVQxc2U2WlNTOGY5X29ueHZ5X3pXU3o4ZllhRl8tM2RTaG1oYVVSUTBFd09SSE1GM1IxT1hlbQ?oc=5)
-
----
-
 ### [Bianca Balti e l’ADHD ‘da grandi’, che cos’è e come riconoscere il problema](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzQzLWtIdjFRaVdvb0pQUHUzXzNGOVV6Z0RlYThhMUVnbGJFc3NHWDM2UWtEMmtNN3VtaVFoSXEtajZBRGE1NVdmWWtQN0lveFBfcUJ3ZGZfSWF6cTgwb0h0aFNnN3pMSFM5R1FNZHdqdWVWTGl3U2FYd2dtVEpMMHpUMkRkN3F2UTJyUVp3WVB0SHFpVUtXODhxZEpGXzZ4MnBUNnhSODROUjFtcUJSMHMwWQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">ADHD</span>
@@ -111,6 +121,16 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiugFBVV95cUx
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L1)</span>
 
 Fonte: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMiyAJBVV95cUxObVM0a2hWZm1CMWhJQnpkcVd3TDlrZkY0SnpOb0w3d3lEQkw5aHVDeVNxSXVWWjZiUFRCS3VndTNyaGJRWEY5cm1Mclh1aXFSUXlnWklOMGJsNDJhTlhtbHRXUFVzeU5PV0NIT1c3NzRSMFRvTWZtOU9ESlY1eFU4dk1ETDNQSGVCZWF0b0NwcHRqcFRfNFdNOXMtVlBFV3NZVjFqbkU3WXd6WVFHOENKLW94R1VoU2RpbVVDZndpU00yQ3ZpeHBnMzY4bjFMcEZrbTVLelh1LTFiYUZWSFJaam1qLVhGTDhjUmdmR2RtY0kxd3Z6ZFVKcUFpNDcxR3VmdnFDNzR1dGVtamxJVmZ4TjFIeU9iX1VtSmhQS3QzMzluSFVpYzlkY2JPa0hOM3lEOExhNzczTG9vY0w5cE94V05tejMyN25k?oc=5) · [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMiywJBVV95cUxNSkNaM19QVlNUbXVtS1NSM0ZHaVZSLWxhSUFXaE9ZN0ZoLVVYM1JnbERvRWhWSzMzZzRaRnBvWGNxSjFvdXY1TEd3cm1DSWRYd0VTcW9aQ3I2eS1YVndVY3ZHZVpSWkQtdzZ0M3RqYmZ2NTJibjVybTY4cUJkSURTM0twcGxvUU1zUHEySXZIN3kxd2xLRFRvMVE5M0lNUWthR2FtQnN3enREMGFSVFgtbjJ5RHpPQlBOajFNempxdTlZdUJFSlh1QjJ3bTdrY1JFMTY1aHNwNmpkclVpaFVyMXJiY1RfWEtEeGtMMWNLSlFVWkRXS3pOWldXd3JwQWVuLUVsYlFSc0ZQNS03aFZOZ2xLajhfUTZoWFFOeDhOT0h3SkxTcTE4MlVoS1JfX01ERnBURVNVT19BM01uUG9mdTJjcUF3alAteFhZ?oc=5)
+
+---
+
+### [CALTANISSETTA, GRANDE PARTECIPAZIONE PER IL WORKSHOP SULL’ADHD - la voce del nisseno](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGdqLXhhdkppd2RMa1pmR3JIMVN6YW9QQUpHVklMWmVldjZaV0JhQzV4XzFLUU1UNFV3dURqbE8tdkd3SVlRYjZNSU9PYkM3cXMzMlNKeUFuUUE2ZG5VSWtlVVQxc2U2WlNTOGY5X29ueHZ5X3pXU3o4ZllhRl8tM2RTaG1oYVVSUTBFd09SSE1GM1IxT1hlbQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L1)</span>
+
+Fonte: [la voce del nisseno](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGdqLXhhdkppd2RMa1pmR3JIMVN6YW9QQUpHVklMWmVldjZaV0JhQzV4XzFLUU1UNFV3dURqbE8tdkd3SVlRYjZNSU9PYkM3cXMzMlNKeUFuUUE2ZG5VSWtlVVQxc2U2WlNTOGY5X29ueHZ5X3pXU3o4ZllhRl8tM2RTaG1oYVVSUTBFd09SSE1GM1IxT1hlbQ?oc=5)
 
 ---
 

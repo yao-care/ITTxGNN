@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Rifabutin. 10 indicazioni previste."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Rifabutin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Rifabutin?">
-<strong>Rifabutin</strong> conta attualmente <strong>8 notizie</strong> e 10 indicazioni previste.
+<strong>Rifabutin</strong> conta attualmente <strong>9 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Rifabutin con le ult
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (8)
+## Notizie correlate (9)
 
 ### [Colangite sclerosante primitiva e acido norcolico (Yorlivi): come funziona il nuovo farmaco che favorisce il lavaggio delle vie biliari](https://news.google.com/rss/articles/CBMihwJBVV95cUxNcVExbkd1cTQ2YVZfNlV2UDhMbjJONUR1WWl1ZGs5OC1VY0lSbEh1dlhCUHdKbm5CZ0dZOHphUHZwenRFeUo5cXE2NFJHVS1uTWV1R1YwWHZzOFQ4em5LdXhHb04tM3BiMmZVamg0ZXNjNXNCa2FzWXMzV25PUm4tRGpVQ0U1X1NuUkRSR1dLNjE2R3pCRXNvY05ONm1RTVdTempTMWNTMDFpZDZOUmJGcGZxeHV5MF9vVW1wMk42b0d4SVRrZFFhQ1RJRVZoSTFDd1lRRDRUMTRaN3NYM1YwenJPbXdueS1hdWg2NDd6ZV9wVUtQNVlWNnZUNXFiSkVnTkJ3endIdw?oc=5)
 
@@ -51,6 +51,16 @@ Questa pagina combina le indicazioni previste dall’IA per Rifabutin con le ult
 <span class="news-basis">Collegamento: “colangite sclerosante” → indicazione prevista «sclerosing cholangitis» (L5)</span>
 
 Fonte: [My-PersonalTrainer](https://news.google.com/rss/articles/CBMihwJBVV95cUxNcVExbkd1cTQ2YVZfNlV2UDhMbjJONUR1WWl1ZGs5OC1VY0lSbEh1dlhCUHdKbm5CZ0dZOHphUHZwenRFeUo5cXE2NFJHVS1uTWV1R1YwWHZzOFQ4em5LdXhHb04tM3BiMmZVamg0ZXNjNXNCa2FzWXMzV25PUm4tRGpVQ0U1X1NuUkRSR1dLNjE2R3pCRXNvY05ONm1RTVdTempTMWNTMDFpZDZOUmJGcGZxeHV5MF9vVW1wMk42b0d4SVRrZFFhQ1RJRVZoSTFDd1lRRDRUMTRaN3NYM1YwenJPbXdueS1hdWg2NDd6ZV9wVUtQNVlWNnZUNXFiSkVnTkJ3endIdw?oc=5)
+
+---
+
+### [Chmp (Ema): dieci nuovi pareri positivi a dicembre 2026, novità per la colangite sclerosante primitiva e la fibrodisplasia ossificante progressiva](https://news.google.com/rss/articles/CBMilwJBVV95cUxNd1phVzQtWlg4OUpyVldjUXhhN2tRUV8ycGpwUDE1RHBFckdpVGtvcW1QLS16UUMzOWJjZm1wVnZDcFdyVDNnT2xtZnJYX1JBcjlPVUFjeEJwM2loenVfSEN1VlZnQjJiX1NkZVEzTmxNMk13M1RidDJtT3YxUWNjcUJRbVlObXc4bFAzV2lqbUQ3ZGI4RXRiSnFGb3pHcmdfeDBWRF9nT1FqSHN4ZnpjZ2JCbFh3V2xrY0haMFZ3emJkN1F1c0l0TGphbHlWbUJHQUhiclF6M2JkZWJCNVQ3TWI4MkJMLTBjRXl1ejRDMlYzVUowaXY1b1hDREZLenl5bmdxNllsWG1rMXRhYTNxZ2VvdFVUMzA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">colangite sclerosante</span>
+
+<span class="news-basis">Collegamento: “colangite sclerosante” → indicazione prevista «sclerosing cholangitis» (L5)</span>
+
+Fonte: [AboutPharma](https://news.google.com/rss/articles/CBMilwJBVV95cUxNd1phVzQtWlg4OUpyVldjUXhhN2tRUV8ycGpwUDE1RHBFckdpVGtvcW1QLS16UUMzOWJjZm1wVnZDcFdyVDNnT2xtZnJYX1JBcjlPVUFjeEJwM2loenVfSEN1VlZnQjJiX1NkZVEzTmxNMk13M1RidDJtT3YxUWNjcUJRbVlObXc4bFAzV2lqbUQ3ZGI4RXRiSnFGb3pHcmdfeDBWRF9nT1FqSHN4ZnpjZ2JCbFh3V2xrY0haMFZ3emJkN1F1c0l0TGphbHlWbUJHQUhiclF6M2JkZWJCNVQ3TWI4MkJMLTBjRXl1ejRDMlYzVUowaXY1b1hDREZLenl5bmdxNllsWG1rMXRhYTNxZ2VvdFVUMzA?oc=5)
 
 ---
 

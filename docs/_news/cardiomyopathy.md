@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su cardiomiopatia (cardiomyopathy)"
+title: "Notizie su cardiomiopatie (cardiomyopathy)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su cardiomiopatia (cardiomyopathy). 5 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su cardiomiopatie (cardiomyopathy). 6 notizie, 1 farmaci correlati."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# Notizie su cardiomiopatia (cardiomyopathy)
+# Notizie su cardiomiopatie (cardiomyopathy)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano cardiomiopatia (cardiomyopathy)?">
-<strong>cardiomiopatia (cardiomyopathy)</strong> conta attualmente <strong>5 notizie</strong> e 1 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano cardiomiopatie (cardiomyopathy)?">
+<strong>cardiomiopatie (cardiomyopathy)</strong> conta attualmente <strong>6 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiomiopatia» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiomiopatie» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiomiopa
 </ul>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (6)
+
+### [ambulatorio cardarelli cardiomiopatie rare riconoscimento - Molise Tabloid](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSkhCSUNYMXNlLW12eURNV1U0S3J6eGwwMjB0US0xclNzZHpsb0ZJQXotbVZoNW5wN2ZkbmFQNGxxVkE0OGNCZUZXV2Z5MFR5Z3lqNHF2SHctSm1JVTliV1FFWGtSVk5RbkZkdFltNFB1NHRXNW1YUXNKeWtRM0VRNWxOQzN1VFdiY24zVFNjdGFJOHhidER3azVSWjZxOGNKaWhiRlpDSW92Q3hyQXVCYThweEwxOEpRRW5MdjFWbUg3UWxwdUV4ck5ER19wdWhGa2ZkNDZDYUhGR29rajFsMjZleks1aUk3SW41Zm50cDFmTGc1OFVzNHBLdmZDTVlGYzJwc1BLTXE?oc=5)
+
+2026-12-16
+
+Fonte: [Molise Tabloid](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSkhCSUNYMXNlLW12eURNV1U0S3J6eGwwMjB0US0xclNzZHpsb0ZJQXotbVZoNW5wN2ZkbmFQNGxxVkE0OGNCZUZXV2Z5MFR5Z3lqNHF2SHctSm1JVTliV1FFWGtSVk5RbkZkdFltNFB1NHRXNW1YUXNKeWtRM0VRNWxOQzN1VFdiY24zVFNjdGFJOHhidER3azVSWjZxOGNKaWhiRlpDSW92Q3hyQXVCYThweEwxOEpRRW5MdjFWbUg3UWxwdUV4ck5ER19wdWhGa2ZkNDZDYUhGR29rajFsMjZleks1aUk3SW41Zm50cDFmTGc1OFVzNHBLdmZDTVlGYzJwc1BLTXE?oc=5)
+
+---
 
 ### [Cardiomiopatia Aritmogena? (16/12/2026) | Forum Cardiologia | Il Medico Risponde - Corriere della Sera](https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ3ZVTlQxYkQxNjZNLTBaRkFSdnRUY2FSN3ppVHBRXzVGUGVzcXpBZWJEaVE4UXdVUlcwLXhUVkhlcXlmRWpkZE5SLVVaWks2aEl1SmlkdGhxTGpBM1lKbGctT29zLUtfRlpoNUFqbTNoV19LUWhSb05zMldCMlk2YkJhdHZ0VjUxVUxzVHN2eFUxYVRnUjZxVl9nNlJtcmlJR1htTkFlaDdSeV9kVldaRWRDS2xYcUFkZWc?oc=5)
 

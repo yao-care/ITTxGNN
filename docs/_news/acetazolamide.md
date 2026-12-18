@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Acetazolamide. 10 indicazioni previste."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Acetazolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Acetazolamide?">
-<strong>Acetazolamide</strong> conta attualmente <strong>9 notizie</strong> e 10 indicazioni previste.
+<strong>Acetazolamide</strong> conta attualmente <strong>10 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Acetazolamide con le
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (9)
+## Notizie correlate (10)
+
+### [ambulatorio cardarelli cardiomiopatie rare riconoscimento - Molise Tabloid](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSkhCSUNYMXNlLW12eURNV1U0S3J6eGwwMjB0US0xclNzZHpsb0ZJQXotbVZoNW5wN2ZkbmFQNGxxVkE0OGNCZUZXV2Z5MFR5Z3lqNHF2SHctSm1JVTliV1FFWGtSVk5RbkZkdFltNFB1NHRXNW1YUXNKeWtRM0VRNWxOQzN1VFdiY24zVFNjdGFJOHhidER3azVSWjZxOGNKaWhiRlpDSW92Q3hyQXVCYThweEwxOEpRRW5MdjFWbUg3UWxwdUV4ck5ER19wdWhGa2ZkNDZDYUhGR29rajFsMjZleks1aUk3SW41Zm50cDFmTGc1OFVzNHBLdmZDTVlGYzJwc1BLTXE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cardiomiopatie</span>
+
+<span class="news-basis">Collegamento: “cardiomiopatie” → indicazione prevista «cardiomyopathy» (L5)</span>
+
+Fonte: [Molise Tabloid](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSkhCSUNYMXNlLW12eURNV1U0S3J6eGwwMjB0US0xclNzZHpsb0ZJQXotbVZoNW5wN2ZkbmFQNGxxVkE0OGNCZUZXV2Z5MFR5Z3lqNHF2SHctSm1JVTliV1FFWGtSVk5RbkZkdFltNFB1NHRXNW1YUXNKeWtRM0VRNWxOQzN1VFdiY24zVFNjdGFJOHhidER3azVSWjZxOGNKaWhiRlpDSW92Q3hyQXVCYThweEwxOEpRRW5MdjFWbUg3UWxwdUV4ck5ER19wdWhGa2ZkNDZDYUhGR29rajFsMjZleks1aUk3SW41Zm50cDFmTGc1OFVzNHBLdmZDTVlGYzJwc1BLTXE?oc=5)
+
+---
 
 ### [Cardiomiopatia Aritmogena? (16/12/2026) | Forum Cardiologia | Il Medico Risponde - Corriere della Sera](https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ3ZVTlQxYkQxNjZNLTBaRkFSdnRUY2FSN3ppVHBRXzVGUGVzcXpBZWJEaVE4UXdVUlcwLXhUVkhlcXlmRWpkZE5SLVVaWks2aEl1SmlkdGhxTGpBM1lKbGctT29zLUtfRlpoNUFqbTNoV19LUWhSb05zMldCMlk2YkJhdHZ0VjUxVUxzVHN2eFUxYVRnUjZxVl9nNlJtcmlJR1htTkFlaDdSeV9kVldaRWRDS2xYcUFkZWc?oc=5)
 

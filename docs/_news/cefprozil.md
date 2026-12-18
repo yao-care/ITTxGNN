@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cefprozil. 10 indicazioni previste."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Cefprozil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cefprozil?">
-<strong>Cefprozil</strong> conta attualmente <strong>15 notizie</strong> e 10 indicazioni previste.
+<strong>Cefprozil</strong> conta attualmente <strong>16 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Cefprozil con le ult
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (15)
+## Notizie correlate (16)
+
+### [Dalla pressione alla cistite: 5 benefici dei mirtilli rossi per la salute - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaEpteDJISGpfeWRXWUZJN2hHdkdjMXJpWk1YVTNkTUw4b0psemVIQS1xVGVROEdsUGNRTjlhY3V0X3pWZDJfQy1naUhzSFJNNzhUcFB5cHJaR1p4c0E4Q1V0bHFoTGlBM1Y2bzB5OW9ta2JwTWFIa0ZnSmFuR2gzY0ZhZWtTMXJHNS1SMmlsYWlHSVJMa0xoZGxjVEdRUVYyVDl2eUd6U2pHSUtISy0tZ0lSdVNLQTVxaFhZWGpEbGlPTHhPb1hicDBBejNLa05HMUxJc2VxZ1d2YjFSVmtnbkFlVEs?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cistite</span>
+
+<span class="news-basis">Collegamento: “cistite” → indicazione prevista «Infezione delle vie urinarie (urinary tract infection (disease))» (L1)</span>
+
+Fonte: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaEpteDJISGpfeWRXWUZJN2hHdkdjMXJpWk1YVTNkTUw4b0psemVIQS1xVGVROEdsUGNRTjlhY3V0X3pWZDJfQy1naUhzSFJNNzhUcFB5cHJaR1p4c0E4Q1V0bHFoTGlBM1Y2bzB5OW9ta2JwTWFIa0ZnSmFuR2gzY0ZhZWtTMXJHNS1SMmlsYWlHSVJMa0xoZGxjVEdRUVYyVDl2eUd6U2pHSUtISy0tZ0lSdVNLQTVxaFhZWGpEbGlPTHhPb1hicDBBejNLa05HMUxJc2VxZ1d2YjFSVmtnbkFlVEs?oc=5)
+
+---
 
 ### [Sanremo, una donna di 75 anni dimessa dal Pronto soccorso scopre di avere una polmonite: il racconto del figlio](https://news.google.com/rss/articles/CBMimAJBVV95cUxOLXcyV21HTWc4OHpWM2pPalRsSDRsOGtaSkNhTEp0blMzZzFXOVlKVE1CaXp2UEYzbEsxNTJ0dWhNcXo4LUpKVldNczVlbHJpdWRROTlkRkRnZEVZby1KRHJwS2piNFNlT1E2T1RNRlpoNUNhZWVaUnp5SkNLbkg3R3JiSmYxdnljMkpoamtIQTE1VFk3UDZCOF9PXzlCTGlxOWRJX0JJV0p0QTJwb0VvX01qR1dkczBScFhrTEhmQS1jdXJlTjgtTUJjUnVmZEFKT0FKU25zdHQyVDZsMThPNU93VXhBZ2g0ZnJqOHpZNzg5ZzdTQXdteWhTanJhb2VIUXlJV01BWUtZbkxHMzJpcGhIVFFCWTR30gGLAkFVX3lxTE9MbTdlLUxpNVVELWlITGxSNC1uUHZkVk1KNElzRGRSWmVkZlJkaXo3Z0FEZWQ1QWQ2UDV3dEhTRXFodFRxWXR4VjNaMDVPZ2lIOHVvc1VmY1N3V0hUY2tUbkhoWndMMVY3czVlaGdGY1hMYzhxQTlOLW5QNS1pV3R2NEZjUk1EM1F6NnR6NFd0TUdWMG9JSk1VTkZMMDBIckpKMGJTVWJvTGhRY09HbmROOUxOTllmSzRiMnhWYV9UckdrT0ZTWF9jV1d6b1V4VGxrM2tfTXlDMVdTSGFvbnI5RzFEVDA5VzVaYXI5RjRBb0tzSVlnRXl4bHhCVUdfelpuaGtwQXZBdnk1MA?oc=5)
 

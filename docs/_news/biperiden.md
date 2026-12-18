@@ -64,6 +64,16 @@ Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBM
 
 ---
 
+### [Adhd, via libera dell'Ars a un fondo regionale da 3 milioni per pazienti e famiglie](https://news.google.com/rss/articles/CBMifkFVX3lxTFBUcFpXLThFazJLazQ2cHhUQXdyNktjMmhGNjBFdlNzejhVYldTZk9uLVRhSTlJTGw0elUyLTU5TElLTnNjcjBpcmNhdUN4QXNqSzVsbHRabW1xTGlYWFJGR1VFenM1OTJiV3MtN0tXYWZINlRLMjVwWG9DN2ZWQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [CataniaToday](https://news.google.com/rss/articles/CBMifkFVX3lxTFBUcFpXLThFazJLazQ2cHhUQXdyNktjMmhGNjBFdlNzejhVYldTZk9uLVRhSTlJTGw0elUyLTU5TElLTnNjcjBpcmNhdUN4QXNqSzVsbHRabW1xTGlYWFJGR1VFenM1OTJiV3MtN0tXYWZINlRLMjVwWG9DN2ZWQQ?oc=5)
+
+---
+
 ### [Back to Starbucks Is “Clearly a Growth Plan” Now, Says Starbucks CEO Brian Niccol. Its Rich Multiple Needs It](https://news.google.com/rss/articles/CBMizwFBVV95cUxPMG5IdVM4SFhKQWdXWmkyQk91S0dVZHI0YTZGcGJRVXlfcUhMSnp2c0J5NGxrOU9CeVEtczdRZnY3WmxVN090b3V2VE80UXNDZmpFeF9KdWhHemhGMk92cTM2d212VTF3cDc5QWxKUjQtODVJVDBxSHV5YnpHeXctVmVLQzJEQ2FiYmN6RFpwSkIzS0lpcGpuWUxFNnFNRk9qZEpoN1RFeEhpbDc0Zml2dDlwczAxRU1taVRnOEd0TGtoanpzX3h5UFJsVUlRaWc?oc=5)
 
 2026-12-17 <span class="news-indication-tag">PLAN</span>
@@ -91,6 +101,16 @@ Fonte: [Comune di San Benedetto del Tronto](https://news.google.com/rss/articles
 <span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMiowFBVV95cUxPMlNsbWlOMXhlWFN3ckp3aUhDZXJkcHM5SXVHRGxUbnVWZDN3d0tXRTluVkoyY1F2S3pmWVJSTDNfLUFMQzcwVUFnblRrVHJocWxGaWVXUWprUGFJbXQwemRYcTVRbUx6R2V6Q3p6em1Bak4wQnNOTzFleFRqVy1GeUxwUGJIaGdldGRMZmhkeXlIWjEtempsNkpoZlFFYWFaRUdv?oc=5)
+
+---
+
+### [Adhd, dalla diagnosi alle terapie in bambini e adulti. Le evidenze dalla revisione di Jama](https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3FmZEtnbnZVN0huaXdHcmluVDlwaERXSjlqUUdBMlZkT2FXM2ZYb0dQeWlmQ0NuZTJGZjh5dG83Y1prWF9vS0dDX2w4ejdCOUlMNzhWMGZRb1Vrdkx3c2pKWFpqWTZ3YWhqN3o4ajhmTW5mSXRtU0dPVWUxU0FKUGE4U0JhbVpZM1M3RHdxWWw1dHdveXEyTWJLNDVSX29WUE5PWFpTT084WkRYckJIN2ZHcl9tWnJUVFFOTU5xcTRVaHNBNlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Doctor33](https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3FmZEtnbnZVN0huaXdHcmluVDlwaERXSjlqUUdBMlZkT2FXM2ZYb0dQeWlmQ0NuZTJGZjh5dG83Y1prWF9vS0dDX2w4ejdCOUlMNzhWMGZRb1Vrdkx3c2pKWFpqWTZ3YWhqN3o4ajhmTW5mSXRtU0dPVWUxU0FKUGE4U0JhbVpZM1M3RHdxWWw1dHdveXEyTWJLNDVSX29WUE5PWFpTT084WkRYckJIN2ZHcl9tWnJUVFFOTU5xcTRVaHNBNlE?oc=5)
 
 ---
 
@@ -174,16 +194,6 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi-wFBVV95cUx
 
 ---
 
-### [CALTANISSETTA, GRANDE PARTECIPAZIONE PER IL WORKSHOP SULL’ADHD - la voce del nisseno](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGdqLXhhdkppd2RMa1pmR3JIMVN6YW9QQUpHVklMWmVldjZaV0JhQzV4XzFLUU1UNFV3dURqbE8tdkd3SVlRYjZNSU9PYkM3cXMzMlNKeUFuUUE2ZG5VSWtlVVQxc2U2WlNTOGY5X29ueHZ5X3pXU3o4ZllhRl8tM2RTaG1oYVVSUTBFd09SSE1GM1IxT1hlbQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fonte: [la voce del nisseno](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGdqLXhhdkppd2RMa1pmR3JIMVN6YW9QQUpHVklMWmVldjZaV0JhQzV4XzFLUU1UNFV3dURqbE8tdkd3SVlRYjZNSU9PYkM3cXMzMlNKeUFuUUE2ZG5VSWtlVVQxc2U2WlNTOGY5X29ueHZ5X3pXU3o4ZllhRl8tM2RTaG1oYVVSUTBFd09SSE1GM1IxT1hlbQ?oc=5)
-
----
-
 ### [Bianca Balti e l’ADHD ‘da grandi’, che cos’è e come riconoscere il problema](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzQzLWtIdjFRaVdvb0pQUHUzXzNGOVV6Z0RlYThhMUVnbGJFc3NHWDM2UWtEMmtNN3VtaVFoSXEtajZBRGE1NVdmWWtQN0lveFBfcUJ3ZGZfSWF6cTgwb0h0aFNnN3pMSFM5R1FNZHdqdWVWTGl3U2FYd2dtVEpMMHpUMkRkN3F2UTJyUVp3WVB0SHFpVUtXODhxZEpGXzZ4MnBUNnhSODROUjFtcUJSMHMwWQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">ADHD</span>
@@ -241,6 +251,16 @@ Fonte: [Alto Adige](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQek1WMHB
 <span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaFk4U3Zla1NPNGtKVU1hWDNjRkFGNERnMjZ4T0J0WElKY1F1d3I1VFFxM09wQjVDX24zb005ZTdFa29jNWMxZ1hiU09QU0ZHUkM0dnVDc29VczVaVDdZX1paOFFpeWFIeV90OGdkMHVocm5BUWJqZmNJV0pPR0Izci04UGE2MG11bl96Sml3X0I0MEktYkt5dkdvQmtibHY4eWlWV05zU0Y0Q2UxaTMxWUpzMHBJUG9fTHJMXzZuTlJQZ1VCckx6U3gxd2tZVHZLQ0JEZVJ6LTJMNl9lS21EcFlLVXdab0RMNVZoemdPV0N5WVRlaHl3M3lUaGpWeTNzejFkZWdsSzc?oc=5)
+
+---
+
+### [CALTANISSETTA, GRANDE PARTECIPAZIONE PER IL WORKSHOP SULL’ADHD - la voce del nisseno](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGdqLXhhdkppd2RMa1pmR3JIMVN6YW9QQUpHVklMWmVldjZaV0JhQzV4XzFLUU1UNFV3dURqbE8tdkd3SVlRYjZNSU9PYkM3cXMzMlNKeUFuUUE2ZG5VSWtlVVQxc2U2WlNTOGY5X29ueHZ5X3pXU3o4ZllhRl8tM2RTaG1oYVVSUTBFd09SSE1GM1IxT1hlbQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [la voce del nisseno](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGdqLXhhdkppd2RMa1pmR3JIMVN6YW9QQUpHVklMWmVldjZaV0JhQzV4XzFLUU1UNFV3dURqbE8tdkd3SVlRYjZNSU9PYkM3cXMzMlNKeUFuUUE2ZG5VSWtlVVQxc2U2WlNTOGY5X29ueHZ5X3pXU3o4ZllhRl8tM2RTaG1oYVVSUTBFd09SSE1GM1IxT1hlbQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fonte: [IMDb](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrQ0lGRzVOZzZ2c
 <span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fonte: [https://www.tv33.it/](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGVKU21WZEE2bG5sREE1RlhZZFczR1VBcVc0WkhVVzY3NC04bzRUXzV5RHhqcVBoSW1NWnNtYVExR2d1RWF2b0pPb0FoQWRhUVBfM0RnMlB5ZGdHRURxeEVrNXFvVmdzRHdVdFFPRE44NFVtUXlua254dlRvX2lVZUNFdXAtSlhFb0drZmd5UF9rRTQ?oc=5)
-
----
-
-### [‘The White Lotus’ Six-Season Plan Revealed, Ending with a Possible All-Star Season!](https://news.google.com/rss/articles/CBMiakFVX3lxTE1CMUNkeHFVaXNidWFmTlF3XzBTUVhJTlhEdkZCQkxyVDNPX2tJNi04MkRSajJyUTBvQTZOa3VlT2ZkSVc0c0ptbnlaSHRaMmw5TWRCb25MSzlyMlliX1hiamxGcGpjazg2REE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE1CMUNkeHFVaXNidWFmTlF3XzBTUVhJTlhEdkZCQkxyVDNPX2tJNi04MkRSajJyUTBvQTZOa3VlT2ZkSVc0c0ptbnlaSHRaMmw5TWRCb25MSzlyMlliX1hiamxGcGpjazg2REE?oc=5)
-
----
-
-### [Plan d'acziun cunter criminalitad organisada - Radiotelevisiun Svizra Rumantscha (RTR)](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDlWSHgzWEZoNm1ReHBxWW5DQWdhS3p1Mi0xNmV4eFdLMlRaRGhITmpPREFfck9jcWFmSFZRZTQ4WHdQempTT1JsbGZSVGpkXzdYOVhMOXkzMnFjaXA0U25zMlZhdDMyYmVkaVFZMm1DX01xQVQ5Sks5aXJPOUJTOHVBRll0cVpIOENzMmUzUFV1R01IR3FEYlQ2RjE3Q2locDBvM296OA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [Radiotelevisiun Svizra Rumantscha (RTR)](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDlWSHgzWEZoNm1ReHBxWW5DQWdhS3p1Mi0xNmV4eFdLMlRaRGhITmpPREFfck9jcWFmSFZRZTQ4WHdQempTT1JsbGZSVGpkXzdYOVhMOXkzMnFjaXA0U25zMlZhdDMyYmVkaVFZMm1DX01xQVQ5Sks5aXJPOUJTOHVBRll0cVpIOENzMmUzUFV1R01IR3FEYlQ2RjE3Q2locDBvM296OA?oc=5)
 
 ---
 
