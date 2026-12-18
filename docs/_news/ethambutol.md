@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Ethambutol. 5 indicazioni previste."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Ethambutol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Ethambutol?">
-<strong>Ethambutol</strong> conta attualmente <strong>14 notizie</strong> e 5 indicazioni previste.
+<strong>Ethambutol</strong> conta attualmente <strong>15 notizie</strong> e 5 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Questa pagina combina le indicazioni previste dall’IA per Ethambutol con le ul
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (14)
+## Notizie correlate (15)
 
 ### [Proteggere proattivamente i bambini dal rischio di meningite meningococcica.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ3daY2tFdkJjeXR4cUpZM2hYd1QwZE1ZcnV5ZTFZbnh5RjhyOThKbWUyU2c4b1BFZThBa0ZpUm5HX2xKTmNqYkpqSk01VjhIejIwOGFTQm5vbkp2aUJiZjVpV1N2ZG1wTmNHSVVGSkN6VVNzakVkVFVpbFRUcHJBUjgzTWtDdw?oc=5)
 
@@ -76,6 +76,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQN3h1VUV
 <span class="news-basis">Collegamento: “meningite meningococcica” → indicazione prevista «meningococcal infection» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMVQ3c2pDaGRIU28zOVY1eV90clJTZlkwcnhyZDZmNC11YUI0Z0htaUw2U1NSR1ZjWi1KT05LSVJzTVdjZ2twa2NHOHVxZzM5ZE5WQ2owNHpGREN4Q2lnaTBVMFIyaFdPcHItZG1TdGc2WjZ1TV9NR0lxdUFGQUdKS3RtMzh3dlBPa1RXMzAzUVNxemkySjNqTlItYkE?oc=5)
+
+---
+
+### [A breve, oltre 400 persone che hanno avuto contatti con un caso di meningite meningococcica a Ca Mau saranno rilasciate dal periodo di monitoraggio.](https://news.google.com/rss/articles/CBMingFBVV95cUxPRTZqWDM5Nmp1Zmt3b3FoY2FBN0VhaDlVNDNHMFRuelo2REZwc1BRTnRfM3NtMkNlbDBnT3lSNmNYRy1GX1kyU2RWd3lJSk9lMVpCODdkeUt3aXYwNXZuUThQRVNSRlZ3ZWlRUEU2YzVMdXhUT3JMU1VISkNTSmxLZWVNZDZ5V2dBUlRGLUswVDhXTUxVZUVxUnFwWFB3UQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">meningite meningococcica</span>
+
+<span class="news-basis">Collegamento: “meningite meningococcica” → indicazione prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPRTZqWDM5Nmp1Zmt3b3FoY2FBN0VhaDlVNDNHMFRuelo2REZwc1BRTnRfM3NtMkNlbDBnT3lSNmNYRy1GX1kyU2RWd3lJSk9lMVpCODdkeUt3aXYwNXZuUThQRVNSRlZ3ZWlRUEU2YzVMdXhUT3JMU1VISkNTSmxLZWVNZDZ5V2dBUlRGLUswVDhXTUxVZUVxUnFwWFB3UQ?oc=5)
 
 ---
 

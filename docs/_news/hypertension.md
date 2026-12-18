@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su ipertensione (hypertension)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su ipertensione (hypertension). 22 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su ipertensione (hypertension). 23 notizie, 1 farmaci correlati."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su ipertensione (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano ipertensione (hypertension)?">
-<strong>ipertensione (hypertension)</strong> conta attualmente <strong>22 notizie</strong> e 1 farmaci correlati.
+<strong>ipertensione (hypertension)</strong> conta attualmente <strong>23 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ipertension
 </ul>
 </div>
 
-## Notizie correlate (22)
+## Notizie correlate (23)
 
 ### [A Can Tho, i pazienti affetti da ipertensione e diabete saranno assistiti presso le strutture sanitarie locali.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNG93OVdGWE5oclltZ3ZRVng1blB4UWdvY3ZjQjVHVEk1RjNSeGF1bDl3Y1pIQlVIb1lCcHN0OHRDVE1FTHk5eEpQYXZFWkI0WVdHMi1MXzV3a3k2aThLMi1Td01NWTFtTldNVm5ETUt1RTV1dWwtb2FVVXd5d3J6UVlmN0F1WFY3MGJweUppY0ZsQklKendNUDhtc0VDcl92RE1yYi1reFQ?oc=5)
 
@@ -61,6 +61,14 @@ Fonte: [My-personaltrainer](https://news.google.com/rss/articles/CBMitAFBVV95cUx
 2026-12-13
 
 Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VazB0OG52aHoxdElNdHcwZXVibEtQbTVOQkZxd0oydElEQU8taXlISXhoNWhpT3BKUVBjS0FQd0dlQ09pdjEzTndXbzZtcU9nME5EVGFvVG5sd3c?oc=5)
+
+---
+
+### [Coloranti alimentari lo studio che lancia l’allarme “Aumenta il rischio di ipertensione” - Libero Quotidiano](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeTE1SlNFQ2xZUjNhSERQUGUtRGVOOGNDc1hqOUh3ZFhGdUhlOEF2WlFmYVN5alNRemxlcFd4aXRvX1MxMFUtb0ppY0RKVWFUSnFrUWo0Q29LVC0zZXU4MHBFZ3o5dHJtektJdmhCSzhrZTJWZFVmZGlYSjIzRGRoNUFGdnVvOXRmenRobFY2Tm4zMUlac0tac1pxMjltdlp0b2pWOFpBTjlOQWhBNFFaOHVYeUo5bHlVRl9oNXBDLVpJNnZzSW5jTW5R?oc=5)
+
+2026-12-12
+
+Fonte: [Libero Quotidiano](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeTE1SlNFQ2xZUjNhSERQUGUtRGVOOGNDc1hqOUh3ZFhGdUhlOEF2WlFmYVN5alNRemxlcFd4aXRvX1MxMFUtb0ppY0RKVWFUSnFrUWo0Q29LVC0zZXU4MHBFZ3o5dHJtektJdmhCSzhrZTJWZFVmZGlYSjIzRGRoNUFGdnVvOXRmenRobFY2Tm4zMUlac0tac1pxMjltdlp0b2pWOFpBTjlOQWhBNFFaOHVYeUo5bHlVRl9oNXBDLVpJNnZzSW5jTW5R?oc=5)
 
 ---
 

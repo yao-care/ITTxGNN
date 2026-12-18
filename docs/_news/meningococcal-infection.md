@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su meningite meningococcica (meningococcal infection)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su meningite meningococcica (meningococcal infection). 13 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su meningite meningococcica (meningococcal infection). 14 notizie, 1 farmaci correlati."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su meningite meningococcica (meningococcal infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano meningite meningococcica (meningococcal infection)?">
-<strong>meningite meningococcica (meningococcal infection)</strong> conta attualmente <strong>13 notizie</strong> e 1 farmaci correlati.
+<strong>meningite meningococcica (meningococcal infection)</strong> conta attualmente <strong>14 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «meningite m
 </ul>
 </div>
 
-## Notizie correlate (13)
+## Notizie correlate (14)
 
 ### [Proteggere proattivamente i bambini dal rischio di meningite meningococcica.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ3daY2tFdkJjeXR4cUpZM2hYd1QwZE1ZcnV5ZTFZbnh5RjhyOThKbWUyU2c4b1BFZThBa0ZpUm5HX2xKTmNqYkpqSk01VjhIejIwOGFTQm5vbkp2aUJiZjVpV1N2ZG1wTmNHSVVGSkN6VVNzakVkVFVpbFRUcHJBUjgzTWtDdw?oc=5)
 
@@ -53,6 +53,14 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQWmtnYkl
 2026-12-13
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMVQ3c2pDaGRIU28zOVY1eV90clJTZlkwcnhyZDZmNC11YUI0Z0htaUw2U1NSR1ZjWi1KT05LSVJzTVdjZ2twa2NHOHVxZzM5ZE5WQ2owNHpGREN4Q2lnaTBVMFIyaFdPcHItZG1TdGc2WjZ1TV9NR0lxdUFGQUdKS3RtMzh3dlBPa1RXMzAzUVNxemkySjNqTlItYkE?oc=5)
+
+---
+
+### [A breve, oltre 400 persone che hanno avuto contatti con un caso di meningite meningococcica a Ca Mau saranno rilasciate dal periodo di monitoraggio.](https://news.google.com/rss/articles/CBMingFBVV95cUxPRTZqWDM5Nmp1Zmt3b3FoY2FBN0VhaDlVNDNHMFRuelo2REZwc1BRTnRfM3NtMkNlbDBnT3lSNmNYRy1GX1kyU2RWd3lJSk9lMVpCODdkeUt3aXYwNXZuUThQRVNSRlZ3ZWlRUEU2YzVMdXhUT3JMU1VISkNTSmxLZWVNZDZ5V2dBUlRGLUswVDhXTUxVZUVxUnFwWFB3UQ?oc=5)
+
+2026-12-13
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPRTZqWDM5Nmp1Zmt3b3FoY2FBN0VhaDlVNDNHMFRuelo2REZwc1BRTnRfM3NtMkNlbDBnT3lSNmNYRy1GX1kyU2RWd3lJSk9lMVpCODdkeUt3aXYwNXZuUThQRVNSRlZ3ZWlRUEU2YzVMdXhUT3JMU1VISkNTSmxLZWVNZDZ5V2dBUlRGLUswVDhXTUxVZUVxUnFwWFB3UQ?oc=5)
 
 ---
 

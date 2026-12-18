@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Valsartan. 6 indicazioni previste."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Valsartan?">
-<strong>Valsartan</strong> conta attualmente <strong>22 notizie</strong> e 6 indicazioni previste.
+<strong>Valsartan</strong> conta attualmente <strong>23 notizie</strong> e 6 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Questa pagina combina le indicazioni previste dall’IA per Valsartan con le ult
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (22)
+## Notizie correlate (23)
 
 ### [A Can Tho, i pazienti affetti da ipertensione e diabete saranno assistiti presso le strutture sanitarie locali.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNG93OVdGWE5oclltZ3ZRVng1blB4UWdvY3ZjQjVHVEk1RjNSeGF1bDl3Y1pIQlVIb1lCcHN0OHRDVE1FTHk5eEpQYXZFWkI0WVdHMi1MXzV3a3k2aThLMi1Td01NWTFtTldNVm5ETUt1RTV1dWwtb2FVVXd5d3J6UVlmN0F1WFY3MGJweUppY0ZsQklKendNUDhtc0VDcl92RE1yYi1reFQ?oc=5)
 
@@ -77,6 +77,16 @@ Fonte: [My-personaltrainer](https://news.google.com/rss/articles/CBMitAFBVV95cUx
 <span class="news-basis">Collegamento: “ipertensione” → indicazione originale</span>
 
 Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VazB0OG52aHoxdElNdHcwZXVibEtQbTVOQkZxd0oydElEQU8taXlISXhoNWhpT3BKUVBjS0FQd0dlQ09pdjEzTndXbzZtcU9nME5EVGFvVG5sd3c?oc=5)
+
+---
+
+### [Coloranti alimentari lo studio che lancia l’allarme “Aumenta il rischio di ipertensione” - Libero Quotidiano](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeTE1SlNFQ2xZUjNhSERQUGUtRGVOOGNDc1hqOUh3ZFhGdUhlOEF2WlFmYVN5alNRemxlcFd4aXRvX1MxMFUtb0ppY0RKVWFUSnFrUWo0Q29LVC0zZXU4MHBFZ3o5dHJtektJdmhCSzhrZTJWZFVmZGlYSjIzRGRoNUFGdnVvOXRmenRobFY2Tm4zMUlac0tac1pxMjltdlp0b2pWOFpBTjlOQWhBNFFaOHVYeUo5bHlVRl9oNXBDLVpJNnZzSW5jTW5R?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ipertensione</span>
+
+<span class="news-basis">Collegamento: “ipertensione” → indicazione originale</span>
+
+Fonte: [Libero Quotidiano](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeTE1SlNFQ2xZUjNhSERQUGUtRGVOOGNDc1hqOUh3ZFhGdUhlOEF2WlFmYVN5alNRemxlcFd4aXRvX1MxMFUtb0ppY0RKVWFUSnFrUWo0Q29LVC0zZXU4MHBFZ3o5dHJtektJdmhCSzhrZTJWZFVmZGlYSjIzRGRoNUFGdnVvOXRmenRobFY2Tm4zMUlac0tac1pxMjltdlp0b2pWOFpBTjlOQWhBNFFaOHVYeUo5bHlVRl9oNXBDLVpJNnZzSW5jTW5R?oc=5)
 
 ---
 

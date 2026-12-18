@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su insufficienza cardiaca (heart disease)"
+title: "Notizie su malattie cardiovascolari (heart disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su insufficienza cardiaca (heart disease). 11 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su malattie cardiovascolari (heart disease). 13 notizie, 3 farmaci correlati."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# Notizie su insufficienza cardiaca (heart disease)
+# Notizie su malattie cardiovascolari (heart disease)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano insufficienza cardiaca (heart disease)?">
-<strong>insufficienza cardiaca (heart disease)</strong> conta attualmente <strong>11 notizie</strong> e 3 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano malattie cardiovascolari (heart disease)?">
+<strong>malattie cardiovascolari (heart disease)</strong> conta attualmente <strong>13 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «insufficienza cardiaca» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «malattie cardiovascolari» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «insufficien
 </ul>
 </div>
 
-## Notizie correlate (11)
+## Notizie correlate (13)
+
+### [Obesità e malattie cardiovascolari: a Matera prevenzione tra i banchi e in piazza. Il progetto - Matera News](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlBPcHo4cHV2YW1WcE51UHAtM0VLOFFwTjVrVS14UXhFWC00ZlZGR19fUGhEWUhGd3Y3U1NzMXR3V19JRmQ1ZUdWSi1yZkJQMktfMVdzTVJrTURtVkgwdjRUT2Z2bXhNU0k1Ql9GMWlwTHFsOG05d1dnWlVvYWpyVXVmUGFRU2FqdHc0NDlXa3pKcVJYMFNGU2VLVk1UcGFBWWU4SHFBajFCdU5rUHBkN3RDcUFJRC15QTFwVw?oc=5)
+
+2026-12-17
+
+Fonte: [Matera News](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlBPcHo4cHV2YW1WcE51UHAtM0VLOFFwTjVrVS14UXhFWC00ZlZGR19fUGhEWUhGd3Y3U1NzMXR3V19JRmQ1ZUdWSi1yZkJQMktfMVdzTVJrTURtVkgwdjRUT2Z2bXhNU0k1Ql9GMWlwTHFsOG05d1dnWlVvYWpyVXVmUGFRU2FqdHc0NDlXa3pKcVJYMFNGU2VLVk1UcGFBWWU4SHFBajFCdU5rUHBkN3RDcUFJRC15QTFwVw?oc=5)
+
+---
+
+### [Sono stati offerti screening e consulenze gratuite per le malattie cardiovascolari a quasi 2.200 persone.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNUUZRZXJFNWlzUURIUGlnYktaQWVDUWtsRldER2hGQnEzTElTMHQzRWJFQVlsR2hRT1VzaUJtWW5mVnB5a09nRktiT1hzVmJEZEJqMVB2d3RvQjJHQ1BINlFuYnF0SjBaTGIyWDhTOWdKUGwybzdZMzFSTk1Xay1OUzhDNVdLaHJ2ODdhS1p2ZVd1MDg?oc=5)
+
+2026-12-16
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNUUZRZXJFNWlzUURIUGlnYktaQWVDUWtsRldER2hGQnEzTElTMHQzRWJFQVlsR2hRT1VzaUJtWW5mVnB5a09nRktiT1hzVmJEZEJqMVB2d3RvQjJHQ1BINlFuYnF0SjBaTGIyWDhTOWdKUGwybzdZMzFSTk1Xay1OUzhDNVdLaHJ2ODdhS1p2ZVd1MDg?oc=5)
+
+---
 
 ### [Insufficienza cardiaca e cibi ultraprocessati: ogni porzione al giorno in più, +5% di rischio - The Wom Healthy](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmxoeFJSZnR2b0tFV3U0R1BUM0Uzc2E4R1F2N2hpSTZHZzdhY2J6Z2VJU1ZPbG9jYmpack9oelZOVm9DaHQxODVuZWhBQ0RTcTBKZ2YyTmx1U0dmR1hDSzdJaS1LZ1oxYTNVTERmclYzbXZOaXlKQWVsd3dObnJlUUxfb1FYZDZYUW9KVFNSbk1NMjVpV2FnRHRoRmNLNnJ4a092WDcwaHBsTGNnc0xQVmhFR2ZCUUZMdkdv?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Niclosamide. 10 indicazioni previste."
 permalink: /news/niclosamide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Niclosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Niclosamide?">
-<strong>Niclosamide</strong> conta attualmente <strong>11 notizie</strong> e 10 indicazioni previste.
+<strong>Niclosamide</strong> conta attualmente <strong>13 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Questa pagina combina le indicazioni previste dall’IA per Niclosamide con le u
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (11)
+## Notizie correlate (13)
+
+### [Obesità e malattie cardiovascolari: a Matera prevenzione tra i banchi e in piazza. Il progetto - Matera News](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlBPcHo4cHV2YW1WcE51UHAtM0VLOFFwTjVrVS14UXhFWC00ZlZGR19fUGhEWUhGd3Y3U1NzMXR3V19JRmQ1ZUdWSi1yZkJQMktfMVdzTVJrTURtVkgwdjRUT2Z2bXhNU0k1Ql9GMWlwTHFsOG05d1dnWlVvYWpyVXVmUGFRU2FqdHc0NDlXa3pKcVJYMFNGU2VLVk1UcGFBWWU4SHFBajFCdU5rUHBkN3RDcUFJRC15QTFwVw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">malattie cardiovascolari</span>
+
+<span class="news-basis">Collegamento: “malattie cardiovascolari” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
+
+Fonte: [Matera News](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlBPcHo4cHV2YW1WcE51UHAtM0VLOFFwTjVrVS14UXhFWC00ZlZGR19fUGhEWUhGd3Y3U1NzMXR3V19JRmQ1ZUdWSi1yZkJQMktfMVdzTVJrTURtVkgwdjRUT2Z2bXhNU0k1Ql9GMWlwTHFsOG05d1dnWlVvYWpyVXVmUGFRU2FqdHc0NDlXa3pKcVJYMFNGU2VLVk1UcGFBWWU4SHFBajFCdU5rUHBkN3RDcUFJRC15QTFwVw?oc=5)
+
+---
+
+### [Sono stati offerti screening e consulenze gratuite per le malattie cardiovascolari a quasi 2.200 persone.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNUUZRZXJFNWlzUURIUGlnYktaQWVDUWtsRldER2hGQnEzTElTMHQzRWJFQVlsR2hRT1VzaUJtWW5mVnB5a09nRktiT1hzVmJEZEJqMVB2d3RvQjJHQ1BINlFuYnF0SjBaTGIyWDhTOWdKUGwybzdZMzFSTk1Xay1OUzhDNVdLaHJ2ODdhS1p2ZVd1MDg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">malattie cardiovascolari</span>
+
+<span class="news-basis">Collegamento: “malattie cardiovascolari” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNUUZRZXJFNWlzUURIUGlnYktaQWVDUWtsRldER2hGQnEzTElTMHQzRWJFQVlsR2hRT1VzaUJtWW5mVnB5a09nRktiT1hzVmJEZEJqMVB2d3RvQjJHQ1BINlFuYnF0SjBaTGIyWDhTOWdKUGwybzdZMzFSTk1Xay1OUzhDNVdLaHJ2ODdhS1p2ZVd1MDg?oc=5)
+
+---
 
 ### [Insufficienza cardiaca e cibi ultraprocessati: ogni porzione al giorno in più, +5% di rischio - The Wom Healthy](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmxoeFJSZnR2b0tFV3U0R1BUM0Uzc2E4R1F2N2hpSTZHZzdhY2J6Z2VJU1ZPbG9jYmpack9oelZOVm9DaHQxODVuZWhBQ0RTcTBKZ2YyTmx1U0dmR1hDSzdJaS1LZ1oxYTNVTERmclYzbXZOaXlKQWVsd3dObnJlUUxfb1FYZDZYUW9KVFNSbk1NMjVpV2FnRHRoRmNLNnJ4a092WDcwaHBsTGNnc0xQVmhFR2ZCUUZMdkdv?oc=5)
 

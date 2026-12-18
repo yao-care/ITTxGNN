@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Mercaptopurine. 8 indicazioni previste."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Mercaptopurine
@@ -69,6 +69,16 @@ Fonte: [Sardiniapost.it](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYz
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
 
 Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb1l2UUQ5QXhwcXZtX2Q5YVVUNEVjRU42SjY2cXQ1QlBHYmVCUGxuV2J5ZXFpZ3RTc1NPcnpMQ0thdzJZY01xekg0ZTRoQTYtUVFJVFotRGc2RkwzUF94a1pSWkx6LUk3NG04T3VOcmFOUjNISEo3WXhBR0Y3TXhSTUlHMzMyUEIzOFlNWlZldjVOTmF1ckZDNUxpMGhVSFlseWdoR3JFemlPalNDaV96WHNwbW1QemR3R1FaNmd5Y2p0ZUJuY0hGaENTUzFBVVRBQ3BBRUlhTXVtRkpyRHZUU1NyY1RiV24xOVZfcHliSmdKZXd6WThfVnV1Z9IBgAJBVV95cUxOZXFRMDh3RTU3cFNCUnZuTXc3ZUNtbUM0dXp2UGg3THpfeHRPOUFLYVp2djRNYzBGcmh3V090WlJmZ3FnZy15QTZaN3k3YlVfVmN0LUxONC1Rei1ESkRpcV9FSnJ5OTlud2xPWmE0X19ob2xTY2FPSEZ1MTNMSThxckU4eGZxd25Cd1dVTzVMZEhQeDYzSGphQ29fVUpGbExHNF9pTW5fVVhSMng4UVZhT0U3UHo0OUZTdXBOcnhZY0lVQUlTVEFDWFN6ZUg1b29YUVY1XzJ3T19PSG5nSmw4MDI3T1FXWXpCWjRNTk9IUG5uUUNiQTVDbnBNUl84Y010?oc=5)
+
+---
+
+### [Tumore del colon-retto, Aiom: 'definire percorsi assistenziali dedicati per under 50'](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV290bWo0Mjd4WjF3OUd0ZU9laVViWW5jTjljeW9GUW1tdWdjeDNTeGJJaXo4d0EwM3F2Z1NBSlZlVXYzZVJjRDl6d0tqWHJQUDZOcUFCVDNGR3NQNnJMZEZCT0l2UDVxLWZubVp4MTBlNGh3LWhaeDZJaWIxOFR5al9ORF9temlpYjVjLTUyQl9KZC1nSE03OFhBWjU0QmFRdlFnUTBPVWthSFZTbXhxZ0VfR1hZRFZRa0Y5YkE0RHhYbVhmajdkWDBJT1BQYWE3UlhJ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [Adnkronos](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV290bWo0Mjd4WjF3OUd0ZU9laVViWW5jTjljeW9GUW1tdWdjeDNTeGJJaXo4d0EwM3F2Z1NBSlZlVXYzZVJjRDl6d0tqWHJQUDZOcUFCVDNGR3NQNnJMZEZCT0l2UDVxLWZubVp4MTBlNGh3LWhaeDZJaWIxOFR5al9ORF9temlpYjVjLTUyQl9KZC1nSE03OFhBWjU0QmFRdlFnUTBPVWthSFZTbXhxZ0VfR1hZRFZRa0Y5YkE0RHhYbVhmajdkWDBJT1BQYWE3UlhJ?oc=5)
 
 ---
 
@@ -332,6 +342,16 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdTRye
 
 ---
 
+### [Infertilità maschile, rischio di tumore ai testicoli doppio rispetto agli uomini fertili - Sanità Informazione](https://news.google.com/rss/articles/CBMivwFBVV95cUxORkdoRWxrdnFWNllqc2M2WnR6bEhCeUVjSEVRV2xZSnMtWHd5emNjakRsRExqcnlUTjFQdGQzZEV5cEFSejhSVzZ0QlJHZTgxeFQ2a255QTFsQndlY3VvTWYzQklQLUJqX1M0ZVNVbk8yUk5rSy1TY3lvdFM2N3h0V3BHSEllbDdzRTVuc0hMdEJOUktFVTJyemdZSjNBUDVuc2pucWd6WTdVV2lySDlONnJvR2MzUVFqRGJibWE0TQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [Sanità Informazione](https://news.google.com/rss/articles/CBMivwFBVV95cUxORkdoRWxrdnFWNllqc2M2WnR6bEhCeUVjSEVRV2xZSnMtWHd5emNjakRsRExqcnlUTjFQdGQzZEV5cEFSejhSVzZ0QlJHZTgxeFQ2a255QTFsQndlY3VvTWYzQklQLUJqX1M0ZVNVbk8yUk5rSy1TY3lvdFM2N3h0V3BHSEllbDdzRTVuc0hMdEJOUktFVTJyemdZSjNBUDVuc2pucWd6WTdVV2lySDlONnJvR2MzUVFqRGJibWE0TQ?oc=5)
+
+---
+
 ### ["Ho perso la gamba dopo il cancro ma la vita ricomincia da qui: gara di solidarietà per la protesi"](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTFRQZzhOYVRLbG9pNTkteUgxN2Q2eHZJeHotbUxVQVEwQUd0ZUpIMDJ5S2NCU2NNMTdrVG9iRUNodVNuLXZtQUNUWmVObUljVUNVWk1STFpLSWhNRWN4enNSUW9mQmFWNHZuQlFpOFhYZTBEc29yWFA4N1M0WE9kRjJUN0JRY3dVVV90aUJRR2JLd0Q3a08tNFIwa0xJSEFMOUlLNmkwaTZmSlE4dUw5Z0tHM0NhNHUwbkZ1RFltQ1NLeVFiN0I5aDE2OGtSbDlVUDQyYmJFUEpVM3Rsc1dEUWlwakVQeFJkNlhreFN1Z1ZJcTTSAfgBQVVfeXFMTmtVN1dja0tXR1p3UzlKejRVZWdLeDdfOUNYVmtVbnBudmFOcVJtajFfRXU1RHEtMXZsSm9ldWVpLWsyUkRmNmtnc3Z6dzBfQmdWeXFjc3hGOHNGb1RFbUtnQ1B1aTN0WDJBYk12MEhnV0kyNnRMSUstUThkTy1hWjRWRkRyM3FIczlOc3hIZ3JUcWticFBFc0FBX201VXllTHRBZGpQTWpKN0VIZngzWk9HZmVybDN3QWRaVUtCdHNMNjN5Y21GOFNZb0Q1OE9FNnVqUUhoNFlESElxeTJWR2gwc0NERk1WWXhTSFV4bEtGVXVjemcxUkQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cancro</span>
@@ -519,26 +539,6 @@ Fonte: [www.amica.it](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ta3lsd
 <span class="news-basis">Collegamento: “cancro” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
 
 Fonte: [MetroToday](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DNHl0X1ozM3oxWUJrNUYwNHZMRV9ZbWdOTUpYZnJkZjgwX28wMUtaQ1FndXJfcGZqYnExWlM2ZVFPb0hZWEpUTjFJZUdqbWs?oc=5)
-
----
-
-### [Scoprire un nuovo approccio nella cura del cancro.](https://news.google.com/rss/articles/CBMigwFBVV95cUxOc04xcU1vdzY4bDAzQmN1LTFTQXhwa0xkTEpmTGtSRWFEX0hmVEVOdnVYZWpPNFRhcHhrZ3pmS080anFtTktNRkpIWUNITUNxeTg1X2x6THBKM2toXzRDVm5uaXdrYWFQdmR4bVI5c0Z4aDBINVBtY2pmS0NHMU14LU1rZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxOc04xcU1vdzY4bDAzQmN1LTFTQXhwa0xkTEpmTGtSRWFEX0hmVEVOdnVYZWpPNFRhcHhrZ3pmS080anFtTktNRkpIWUNITUNxeTg1X2x6THBKM2toXzRDVm5uaXdrYWFQdmR4bVI5c0Z4aDBINVBtY2pmS0NHMU14LU1rZw?oc=5)
-
----
-
-### [Oroscopo di Oggi Cancro: le previsioni del giorno](https://news.google.com/rss/articles/CBMiWEFVX3lxTE13aENQRFRmTmc2U1FsYXFPdWVqTnJ3aFZmelBXWHAxVDhfU3hHc3lhdjFQNGNVZFVTLUl6SzlBTFpuUGJkYTJ1ZlJWcVBIRWVrS1B6ZnlfV3Q?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Virgilio](https://news.google.com/rss/articles/CBMiWEFVX3lxTE13aENQRFRmTmc2U1FsYXFPdWVqTnJ3aFZmelBXWHAxVDhfU3hHc3lhdjFQNGNVZFVTLUl6SzlBTFpuUGJkYTJ1ZlJWcVBIRWVrS1B6ZnlfV3Q?oc=5)
 
 ---
 
