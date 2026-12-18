@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute su PLAN (pla2g6-associated neurodegeneration). 50 notizie, 5 farmaci correlati."
 permalink: /news/pla2g6-associated-neurodegeneration/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su PLAN (pla2g6-associated neurodegeneration)
@@ -35,6 +35,86 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «PLAN» ed e
 </div>
 
 ## Notizie correlate (50)
+
+### [BBC.COM * BUSINESS: «HOUSE OF LORDS TO BE SCRAPPED IN BURNHAM'S 10-YEAR PLAN AS PALACE SEEKS ASSURANCES ON DETAILS - agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYl9oZGpyaE1BaWZfTWUtU19jRS1nc2ZDYmlPN1hKZHNUb2RqeDA3YVlsakxpYmZ2cHl1UHdUaTdPdGNwbDFoSWxXd3llWWVMczRBSnJpRDBKc1AxeTdXVDRFRkMxcGx2aTk3X25EcmxxWDVWRURMUmRnRVEwM2dMc2oyN1Y3VzdmZUg0MkF2Y0hJU1RDQXFiOTg0YTlHc282eGZ4OWs0cTJTQWZoTGxYaTM1Ymt4NXhWdWhtUnhSRVhLV2NQYzVFbmNvanRrM3BTOFBwRTBwLWIxaTZoTXFqTG5SWWxjNkNlTW1ZbEhlODZId203R0ZVdg?oc=5)
+
+2026-12-18
+
+Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYl9oZGpyaE1BaWZfTWUtU19jRS1nc2ZDYmlPN1hKZHNUb2RqeDA3YVlsakxpYmZ2cHl1UHdUaTdPdGNwbDFoSWxXd3llWWVMczRBSnJpRDBKc1AxeTdXVDRFRkMxcGx2aTk3X25EcmxxWDVWRURMUmRnRVEwM2dMc2oyN1Y3VzdmZUg0MkF2Y0hJU1RDQXFiOTg0YTlHc282eGZ4OWs0cTJTQWZoTGxYaTM1Ymt4NXhWdWhtUnhSRVhLV2NQYzVFbmNvanRrM3BTOFBwRTBwLWIxaTZoTXFqTG5SWWxjNkNlTW1ZbEhlODZId203R0ZVdg?oc=5)
+
+---
+
+### [BBC.COM * BUSINESS: «HOUSING, HEALTH AND WELFARE: BBC REPORTERS ON WHAT PM'S PLAN MEANS FOR YOU - agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ1Jna2VubVItSk9NSXdHU0lGN2s2TU81UHg0MEFNSTJ4WVhhRGtFVGpNS2loakxDS2RyRHNkaDdMaFdidVlkNWlUbHN2c04tRGxQZEgyMDZtNjM3RXhmbnVEU3p5WmlfZ0NyTGg5UzlOeUlpcUNhTFNqTElPSXEydlI3Mmx1NnRCcWFweHZGWUpsakpPd0F4aDRKdUpTbldqbmVzRVlzOFFKVWtEQU9zUzBYUU1ZLWhKUTFzWUQtLVJWYkpCdHJ3VXZRMDdxYnhBMWRvUXpqY21DQVpC?oc=5)
+
+2026-12-18
+
+Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ1Jna2VubVItSk9NSXdHU0lGN2s2TU81UHg0MEFNSTJ4WVhhRGtFVGpNS2loakxDS2RyRHNkaDdMaFdidVlkNWlUbHN2c04tRGxQZEgyMDZtNjM3RXhmbnVEU3p5WmlfZ0NyTGg5UzlOeUlpcUNhTFNqTElPSXEydlI3Mmx1NnRCcWFweHZGWUpsakpPd0F4aDRKdUpTbldqbmVzRVlzOFFKVWtEQU9zUzBYUU1ZLWhKUTFzWUQtLVJWYkpCdHJ3VXZRMDdxYnhBMWRvUXpqY21DQVpC?oc=5)
+
+---
+
+### [Back to Starbucks Is “Clearly a Growth Plan” Now, Says Starbucks CEO Brian Niccol. Its Rich Multiple Needs It](https://news.google.com/rss/articles/CBMizwFBVV95cUxPMG5IdVM4SFhKQWdXWmkyQk91S0dVZHI0YTZGcGJRVXlfcUhMSnp2c0J5NGxrOU9CeVEtczdRZnY3WmxVN090b3V2VE80UXNDZmpFeF9KdWhHemhGMk92cTM2d212VTF3cDc5QWxKUjQtODVJVDBxSHV5YnpHeXctVmVLQzJEQ2FiYmN6RFpwSkIzS0lpcGpuWUxFNnFNRk9qZEpoN1RFeEhpbDc0Zml2dDlwczAxRU1taVRnOEd0TGtoanpzX3h5UFJsVUlRaWc?oc=5)
+
+2026-12-17
+
+Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxPMG5IdVM4SFhKQWdXWmkyQk91S0dVZHI0YTZGcGJRVXlfcUhMSnp2c0J5NGxrOU9CeVEtczdRZnY3WmxVN090b3V2VE80UXNDZmpFeF9KdWhHemhGMk92cTM2d212VTF3cDc5QWxKUjQtODVJVDBxSHV5YnpHeXctVmVLQzJEQ2FiYmN6RFpwSkIzS0lpcGpuWUxFNnFNRk9qZEpoN1RFeEhpbDc0Zml2dDlwczAxRU1taVRnOEd0TGtoanpzX3h5UFJsVUlRaWc?oc=5)
+
+---
+
+### [DMO "Riviera e Borghi del Piceno" : si presentano statuto, piano di destinazione e business plan - Comune di San Benedetto del Tronto](https://news.google.com/rss/articles/CBMixwFBVV95cUxOd1ZUVHFFOHpUQTNCR09USWpCaE9iS2tkdVpYQUpBT1kwbkw1dzJKOHg1MFpveVZfTGJuVjR0S1ZuRWFMSDU1MmdrN1FzNDhKZ2ZaWEdzbHlqamJ4LTlVUUs3YXhVbDNsMWRDb2VBZ1FXSUxaX0RXZzRUWjQtUEhBTXIxNWItMURxd29qUFM0TXhOaTRHR2tTRWxKWXY2Rk5GV0xJaUNlUkdzT2hOWVpRZUh3d3lHckFta25kUElJbGpPQzBGNDlv?oc=5)
+
+2026-12-17
+
+Fonte: [Comune di San Benedetto del Tronto](https://news.google.com/rss/articles/CBMixwFBVV95cUxOd1ZUVHFFOHpUQTNCR09USWpCaE9iS2tkdVpYQUpBT1kwbkw1dzJKOHg1MFpveVZfTGJuVjR0S1ZuRWFMSDU1MmdrN1FzNDhKZ2ZaWEdzbHlqamJ4LTlVUUs3YXhVbDNsMWRDb2VBZ1FXSUxaX0RXZzRUWjQtUEhBTXIxNWItMURxd29qUFM0TXhOaTRHR2tTRWxKWXY2Rk5GV0xJaUNlUkdzT2hOWVpRZUh3d3lHckFta25kUElJbGpPQzBGNDlv?oc=5)
+
+---
+
+### [BBC.COM * BUSINESS: «WHAT WE KNOW ABOUT ANDY BURNHAM’S 10-YEAR PLAN» - agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMiowFBVV95cUxPMlNsbWlOMXhlWFN3ckp3aUhDZXJkcHM5SXVHRGxUbnVWZDN3d0tXRTluVkoyY1F2S3pmWVJSTDNfLUFMQzcwVUFnblRrVHJocWxGaWVXUWprUGFJbXQwemRYcTVRbUx6R2V6Q3p6em1Bak4wQnNOTzFleFRqVy1GeUxwUGJIaGdldGRMZmhkeXlIWjEtempsNkpoZlFFYWFaRUdv?oc=5)
+
+2026-12-17
+
+Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMiowFBVV95cUxPMlNsbWlOMXhlWFN3ckp3aUhDZXJkcHM5SXVHRGxUbnVWZDN3d0tXRTluVkoyY1F2S3pmWVJSTDNfLUFMQzcwVUFnblRrVHJocWxGaWVXUWprUGFJbXQwemRYcTVRbUx6R2V6Q3p6em1Bak4wQnNOTzFleFRqVy1GeUxwUGJIaGdldGRMZmhkeXlIWjEtempsNkpoZlFFYWFaRUdv?oc=5)
+
+---
+
+### [BBC.COM * BUSINESS: «BURNHAM TO UNVEIL 10-YEAR PLAN TO 'PUT POWER BACK INTO PEOPLE'S HANDS' - agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazVZZHliYTdZQVFHUDhBb3dscTBYd3AzLTJPVFdlQWlWa2lOV1NxN1UxdWlZT3BnRzNSakJzVlhVcGNxSlh6dnFva09laDhhTmdtQUZ6cWNPZnFFTFNSd0VJRlVDb1Bad1V2N1N1REhXLXVsSnpIbnNQWDhDem1XY1FZZDJBcjJ1Z3lGMllxVEtCTEpBdGlEVk5LSmpQWXhMbmJJX3BudWxyZEs2bGExN0o1UVl6WjNGb1dEZHA4cHhILVhUbElXR0l0R3gzY1JJR0NCbnVqMA?oc=5)
+
+2026-12-17
+
+Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazVZZHliYTdZQVFHUDhBb3dscTBYd3AzLTJPVFdlQWlWa2lOV1NxN1UxdWlZT3BnRzNSakJzVlhVcGNxSlh6dnFva09laDhhTmdtQUZ6cWNPZnFFTFNSd0VJRlVDb1Bad1V2N1N1REhXLXVsSnpIbnNQWDhDem1XY1FZZDJBcjJ1Z3lGMllxVEtCTEpBdGlEVk5LSmpQWXhMbmJJX3BudWxyZEs2bGExN0o1UVl6WjNGb1dEZHA4cHhILVhUbElXR0l0R3gzY1JJR0NCbnVqMA?oc=5)
+
+---
+
+### [Ita Airways, -50% of revenues compared to the plan: "It weighs not having won the tender for continuity in Sardinia" - L'Unione Sarda](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbmNicXI0cVhPUFdfVlZoVHVlcDhFUUg1RTFoUzdLblhPUWx6bl91TXpfaFJNdXRrTVBPQ0xIUzhzbFdsR3VOSXRrTHlVTlhaQU5KcjN3a3lILUltcmQ4OHhxWHRxbFV4a0ZfVDU2aW1MTTY5TmRrZVlUWXgyY0IzajV4b0hfUzVWQV9NUzEyd0x2cWl1azVlRXFxS3pla3ZUYjVVODFyWFJINTZQUnllcHR2bjBvVFZhWEd2Z3ZQS2hDTkt5UlVhbVdFMG5nTVQwenpLWkJUV1k1M0ZBNWdtdHRaMzhJXzcxWmhj0gHzAUFVX3lxTFBXaUVHdEdHMEtXR2hJeGh2QmJyVHBTaEktbVBRU2xUaHc3R2hJOUlBQkd4S2pVZzIxNkV1azJOcGxWVHlUV0dOWWNwaVFnS1poeTh1YW84b3l5em5xczI1ay1pVWJKbzY2REFjZXB2UjhBajQ3aXdYWHRpX3FjaDk1ODBHM2xhbFNIOE9GV1lrNldyX1FVSzNtQURlV1lONGFfWXhLTFgwMmRQTUdvUkVMR01kVXg3Wl9kZ2NIVmVpc2tnM1hubzFzM0RzQU91MmNXZDg3eUk3ejdockExOWczSms1Q3VXVXRWcmZ5dUswOUJxdw?oc=5)
+
+2026-12-17
+
+Fonte: [L'Unione Sarda](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbmNicXI0cVhPUFdfVlZoVHVlcDhFUUg1RTFoUzdLblhPUWx6bl91TXpfaFJNdXRrTVBPQ0xIUzhzbFdsR3VOSXRrTHlVTlhaQU5KcjN3a3lILUltcmQ4OHhxWHRxbFV4a0ZfVDU2aW1MTTY5TmRrZVlUWXgyY0IzajV4b0hfUzVWQV9NUzEyd0x2cWl1azVlRXFxS3pla3ZUYjVVODFyWFJINTZQUnllcHR2bjBvVFZhWEd2Z3ZQS2hDTkt5UlVhbVdFMG5nTVQwenpLWkJUV1k1M0ZBNWdtdHRaMzhJXzcxWmhj0gHzAUFVX3lxTFBXaUVHdEdHMEtXR2hJeGh2QmJyVHBTaEktbVBRU2xUaHc3R2hJOUlBQkd4S2pVZzIxNkV1azJOcGxWVHlUV0dOWWNwaVFnS1poeTh1YW84b3l5em5xczI1ay1pVWJKbzY2REFjZXB2UjhBajQ3aXdYWHRpX3FjaDk1ODBHM2xhbFNIOE9GV1lrNldyX1FVSzNtQURlV1lONGFfWXhLTFgwMmRQTUdvUkVMR01kVXg3Wl9kZ2NIVmVpc2tnM1hubzFzM0RzQU91MmNXZDg3eUk3ejdockExOWczSms1Q3VXVXRWcmZ5dUswOUJxdw?oc=5)
+
+---
+
+### [BBC.COM * BUSINESS: «NEW BBC £150 LICENCE FEE PLAN FOR EVERY HOUSEHOLD SET OUT BY CULTURE SECRETARY - agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWDVJbWl1MmlsMFBRd25UVmNLX1dVbXgyQmtLcmlJWnJwN0IzSFUtNnVrdTRJYTJXZE5YRjFVdnZmdnpUS0Qzclp3Z2M2LTVJTm1JNGl2TEtpRFM0TFRsUVZoWG1RVFB4NXdKaF80YldyX3JNeTU3UU9zanh1MGxrQ0taMHlwSERNWXVnc2lWamd1Q1RXUXlDUXlWcFVsYVp5VUpvMlJmOTJtWUlWbXl0bWxJbzlKdER3SHAtLXZIRTdfLWZWZzJVenFGZVl2OGo5cmxZTWZYcWF0ekR0X1diT2dmdWw?oc=5)
+
+2026-12-17
+
+Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWDVJbWl1MmlsMFBRd25UVmNLX1dVbXgyQmtLcmlJWnJwN0IzSFUtNnVrdTRJYTJXZE5YRjFVdnZmdnpUS0Qzclp3Z2M2LTVJTm1JNGl2TEtpRFM0TFRsUVZoWG1RVFB4NXdKaF80YldyX3JNeTU3UU9zanh1MGxrQ0taMHlwSERNWXVnc2lWamd1Q1RXUXlDUXlWcFVsYVp5VUpvMlJmOTJtWUlWbXl0bWxJbzlKdER3SHAtLXZIRTdfLWZWZzJVenFGZVl2OGo5cmxZTWZYcWF0ekR0X1diT2dmdWw?oc=5)
+
+---
+
+### [Plan de Corones: trëi porsones cioches sön pista é gnüdes straufades](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOalFzSjZsbEZrcmE5SHk2dEpfQVIxRXRwRjUtcm9tcVhDbWhnY1ZZanhrV3BTamg3aU1ySjhvc3NuRDNFb3k0T2lzQVYtb2d5bjF2cjZqbzFuOU5FYTFscHpBSU5FcHNQRHcteFVoajc1QXJoc3pKX1F4T09hTVFEREM4QjFvazVveVpsTENwaUQyZ1JrWGk2U2VMbDdUUEtxMkR4OVIyY1dKeFRzZVJfTW1hNTdyU1EwcThxd3dVZkdobXYyelZWX2RKd1hyU2ZMeWJHeE01emVqMmZ6WE5xUmZKdkFnaDZnNVhyR3B3SXfSAfYBQVVfeXFMTjliOE9qVF81NW5qUFBXNDRQTEl4eVYzYjVUakY1Z213RFFMNlJLbWg5dUxEOFZ6ZXFVb0xHZngxLUpQMk5oSEM5anBFbFJUMTdGeDBlQnVmb0F0Q283UnhTa21oTGpxNlg1d1l0NV9CQUo1S1BlT1VROWthZzBEQjRlM1NvZ1JQeGlsM1dKMm0yQll6YlJHMkhvMkhEYXVyT014aTY5T0k4NldQeXltdXhSRzRMYzlQdUF1Z3gtZEdHNDVLbmJfSmdQSHh2X0E1VkkwUTlNdnE3MjY2Z1ZOU3NVOWRwLVlYcFZrQWs0cG91dHRGeTln?oc=5)
+
+2026-12-17
+
+Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOalFzSjZsbEZrcmE5SHk2dEpfQVIxRXRwRjUtcm9tcVhDbWhnY1ZZanhrV3BTamg3aU1ySjhvc3NuRDNFb3k0T2lzQVYtb2d5bjF2cjZqbzFuOU5FYTFscHpBSU5FcHNQRHcteFVoajc1QXJoc3pKX1F4T09hTVFEREM4QjFvazVveVpsTENwaUQyZ1JrWGk2U2VMbDdUUEtxMkR4OVIyY1dKeFRzZVJfTW1hNTdyU1EwcThxd3dVZkdobXYyelZWX2RKd1hyU2ZMeWJHeE01emVqMmZ6WE5xUmZKdkFnaDZnNVhyR3B3SXfSAfYBQVVfeXFMTjliOE9qVF81NW5qUFBXNDRQTEl4eVYzYjVUakY1Z213RFFMNlJLbWg5dUxEOFZ6ZXFVb0xHZngxLUpQMk5oSEM5anBFbFJUMTdGeDBlQnVmb0F0Q283UnhTa21oTGpxNlg1d1l0NV9CQUo1S1BlT1VROWthZzBEQjRlM1NvZ1JQeGlsM1dKMm0yQll6YlJHMkhvMkhEYXVyT014aTY5T0k4NldQeXltdXhSRzRMYzlQdUF1Z3gtZEdHNDVLbmJfSmdQSHh2X0E1VkkwUTlNdnE3MjY2Z1ZOU3NVOWRwLVlYcFZrQWs0cG91dHRGeTln?oc=5)
+
+---
+
+### [Plan de Corones, tre sciatori ubriachi fermati dai Carabinieri: allontanati dalle piste - Bolzano Quotidiano](https://news.google.com/rss/articles/CBMixgFBVV95cUxQU3Y2S3B5Sm90dUNkRUZPTFBsWWs0cmZPb2pVY2RsbjlkblhDTmwtd3RyeThHclNMZmhHY1o1RkZFeFMxOVdfLUhTMDFBUlJXdHZTcnNENWYtZVROXzFqeXRjakdRdkVkMUM4RFNGaDlKc0U0M0FXZERVZTE4d1MzZ0psWWo4VkJtZDU0cm9aQkpmQlpHQ2ZEczliSEYwZ2xONHlFeE1nMmc0TzVLbWhJUzJvbGlLTUhjSTJoM0ZiNTJUMnZtOVE?oc=5)
+
+2026-12-16
+
+Fonte: [Bolzano Quotidiano](https://news.google.com/rss/articles/CBMixgFBVV95cUxQU3Y2S3B5Sm90dUNkRUZPTFBsWWs0cmZPb2pVY2RsbjlkblhDTmwtd3RyeThHclNMZmhHY1o1RkZFeFMxOVdfLUhTMDFBUlJXdHZTcnNENWYtZVROXzFqeXRjakdRdkVkMUM4RFNGaDlKc0U0M0FXZERVZTE4d1MzZ0psWWo4VkJtZDU0cm9aQkpmQlpHQ2ZEczliSEYwZ2xONHlFeE1nMmc0TzVLbWhJUzJvbGlLTUhjSTJoM0ZiNTJUMnZtOVE?oc=5)
+
+---
 
 ### [Nebius Lost 60% in Three Months. Its $45 Billion 2027 Plan Has to Get Funded First](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYlo5d2daQ3VJcnJLdXBuU3ByczRNZjNVSFpXRmd5TFNJanhKZzNtOS1DUW5UWVAwdFdFdm5FU3dPVHU5MDBBVjR1cnJVZl96R1duOEpEcWFDbm1Edi01SWFVa1h0cVRXUmlxLUpqSnkwd2xESVFnazJPRlJHZUR5cWtIcUhUODJjZTExLXRLQmx4Y013UlQ2dm5NR2FJUXhmUHZ4b1gtUVQ5Mmcy?oc=5)
 
@@ -353,86 +433,6 @@ Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa3RNdkk3d
 2026-12-04
 
 Fonte: [IMDb](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUjlfMG5xb0RSczRSQ2xlS3FNbG05Y3NqSmtKdEgtdWxGamdJMUlwTjZ5YnZtWV9zTTkzUVFjMy1QbDBNcVlnNFc4ODF6TG5QTEVjcThrMXR1aGdYWDNEZGlfaS1faS10eERyRzhVcW1wMy1aaExuV1o5VTFyOS1zMlBmY2c?oc=5)
-
----
-
-### [BuzzFeed TV Is Coming: Here’s Byron Allen’s Plan to Reinvent Struggling Company as Free Streaming Platform](https://news.google.com/rss/articles/CBMiakFVX3lxTE1LUTVnZWI2UHp6MDczdTBpVnAyYzRleFJzOXduU2ptTHpETmF2NVVWRWZUVXNRRmtmSHhDOXlJbzdJUXlUWUZvTU9GNDY5d3RWTG5iMjIzNmQ2VnI4TGV6V1BrSVhkQXBWTVE?oc=5)
-
-2026-12-04
-
-Fonte: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE1LUTVnZWI2UHp6MDczdTBpVnAyYzRleFJzOXduU2ptTHpETmF2NVVWRWZUVXNRRmtmSHhDOXlJbzdJUXlUWUZvTU9GNDY5d3RWTG5iMjIzNmQ2VnI4TGV6V1BrSVhkQXBWTVE?oc=5)
-
----
-
-### [Piemonte, contributi a startup innovative per business plan e progetti energetici](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcnhCT0ZWdU9ud0VQdlpHSzRvSFRzbDUxeXFoLXUtUUx4c3V1Tndac3d5M25JNGtMdU9kWnFWMGdiV2hIM3cxTVRBbjVOdUhVSGp4ZklydFV5aGJIbjVVUEZzVEZGY2Q4dkZMWXQ0bGpaeFllZkF1NFhkMlpfeFlYMjBxQlFMUFFEUG5LTmpaa2JyUzdyZDlsajFwUk5scW1ZQWlDejhDNlBHcHlNUTIteFZYSE1JMkha?oc=5)
-
-2026-12-04
-
-Fonte: [QualEnergia.it](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcnhCT0ZWdU9ud0VQdlpHSzRvSFRzbDUxeXFoLXUtUUx4c3V1Tndac3d5M25JNGtMdU9kWnFWMGdiV2hIM3cxTVRBbjVOdUhVSGp4ZklydFV5aGJIbjVVUEZzVEZGY2Q4dkZMWXQ0bGpaeFllZkF1NFhkMlpfeFlYMjBxQlFMUFFEUG5LTmpaa2JyUzdyZDlsajFwUk5scW1ZQWlDejhDNlBHcHlNUTIteFZYSE1JMkha?oc=5)
-
----
-
-### [UNI Commerce Global Union, la Conferenza mondiale di Bangkok approva all’unanimità l’Action Plan 2026-2030](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XTUJuQk9uSlJTTzVaRlZBVzBBYjNhbFdLMDVwNldJYTNXNzNfc295dnkzeGdRMWV4OFpac1cySUctR0xqazlXUUVWeHc3QmRpd2llYlhJeko?oc=5)
-
-2026-12-04
-
-Fonte: [Fisascat](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XTUJuQk9uSlJTTzVaRlZBVzBBYjNhbFdLMDVwNldJYTNXNzNfc295dnkzeGdRMWV4OFpac1cySUctR0xqazlXUUVWeHc3QmRpd2llYlhJeko?oc=5)
-
----
-
-### [Business plan con IA](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LekNSQXBodXk5QjJ0QUhpYlhYM3lnZzJsaEd0NUprQmRHV2F2dVFOSjFSVHFCZHo1UnBfeF9nYVBkd19qYXRSTXNHdlFvaGZ1cWI4NHl1TFhqbUxvT1JwRlc4SQ?oc=5)
-
-2026-12-04
-
-Fonte: [remio](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LekNSQXBodXk5QjJ0QUhpYlhYM3lnZzJsaEd0NUprQmRHV2F2dVFOSjFSVHFCZHo1UnBfeF9nYVBkd19qYXRSTXNHdlFvaGZ1cWI4NHl1TFhqbUxvT1JwRlc4SQ?oc=5)
-
----
-
-### [Nvidia and Partners Plan Over 200,000 GPUs in Israel by 2030. That’s Good News for Nebius](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzdzTUpLZEFqaDBoZkVmV2tSS1JWQkZ4a25GVHNaV2JmaHlYSlQxMFZweEtITlBSTUtfVHAtaHRLRG1oY3ZHcTdXdERSMkxMQmJOXzdFaHR0VVJ3aGtibzhxOTYxMDB5SVhxV2tSOFhjeEpocTdESENxYnlsVXNaem1fYmlpMmJlbWxGOEpJbHI1Y2EwdW0xVE9nZlNLbVZDQ25uR3Nyb0lmWUhoQ2J0X2JBbUU4dw?oc=5)
-
-2026-12-04
-
-Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzdzTUpLZEFqaDBoZkVmV2tSS1JWQkZ4a25GVHNaV2JmaHlYSlQxMFZweEtITlBSTUtfVHAtaHRLRG1oY3ZHcTdXdERSMkxMQmJOXzdFaHR0VVJ3aGtibzhxOTYxMDB5SVhxV2tSOFhjeEpocTdESENxYnlsVXNaem1fYmlpMmJlbWxGOEpJbHI1Y2EwdW0xVE9nZlNLbVZDQ25uR3Nyb0lmWUhoQ2J0X2JBbUU4dw?oc=5)
-
----
-
-### [La piazza Ragazze e Ragazzi del Salvemini 1990 di Casalecchio di Reno finalista al The Plan Award 2026](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNk54T3hOTllzak44RVdSd3JIa3FwMEhkLWpqWGp4QXhYaGN5QjB3YkJqY1RxTHJ6eDFhY3NaSi15OElrMFNOMGtKdGlKMmZtOEZqYWVBNm5CYkoxdm03eV9ibW54WWZTTUlXWTlVSVRDSDNEeV94eGE1OHAtYzVnaENFTTJaRFBZazdHM1NjQ05wMHNQU3VZbFR3VHMyTDZtZTlORURhdVpHcmNoUkcwTHI5WUQxY0RUMmh0RlRGTWptS19NNENkWHNsRzc2WFFTdDkyeg?oc=5)
-
-2026-12-03
-
-Fonte: [Zarabazà](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNk54T3hOTllzak44RVdSd3JIa3FwMEhkLWpqWGp4QXhYaGN5QjB3YkJqY1RxTHJ6eDFhY3NaSi15OElrMFNOMGtKdGlKMmZtOEZqYWVBNm5CYkoxdm03eV9ibW54WWZTTUlXWTlVSVRDSDNEeV94eGE1OHAtYzVnaENFTTJaRFBZazdHM1NjQ05wMHNQU3VZbFR3VHMyTDZtZTlORURhdVpHcmNoUkcwTHI5WUQxY0RUMmh0RlRGTWptS19NNENkWHNsRzc2WFFTdDkyeg?oc=5)
-
----
-
-### [YouTube TV Raises Base Plan Price by $7 to $89.99 per Month](https://news.google.com/rss/articles/CBMiakFVX3lxTE9qLTlzOHZQUDJ3NENjTy1IWTM2WDBHem41X3ZnRENod2RDU0VBOGlBS3VDQnpPM3RpRmMxT1hQOXpsUzdIX0ltRFQybHlSN3hJUzhNbVB3R2QwdnJnOXZaVlJaOERqdnJXTlE?oc=5)
-
-2026-12-03
-
-Fonte: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE9qLTlzOHZQUDJ3NENjTy1IWTM2WDBHem41X3ZnRENod2RDU0VBOGlBS3VDQnpPM3RpRmMxT1hQOXpsUzdIX0ltRFQybHlSN3hJUzhNbVB3R2QwdnJnOXZaVlJaOERqdnJXTlE?oc=5)
-
----
-
-### [YouTube TV Hikes Price of Base Plan as Content Costs Rise](https://news.google.com/rss/articles/CBMiakFVX3lxTE5LNVhQM19UV09kTkN5RERaM2dTeS1hbTd3SHJBOVR0dDJTYl8zRmNraVNDT19lTmxCTGFhWkhrbkxza3pDdHREdzFwckpzQXI4c3lSUVVlcVc4OEJsbXBFWl8tbDcxMmpuNUE?oc=5)
-
-2026-12-03
-
-Fonte: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE5LNVhQM19UV09kTkN5RERaM2dTeS1hbTd3SHJBOVR0dDJTYl8zRmNraVNDT19lTmxCTGFhWkhrbkxza3pDdHREdzFwckpzQXI4c3lSUVVlcVc4OEJsbXBFWl8tbDcxMmpuNUE?oc=5)
-
----
-
-### [YouTube TV Base Plan Price Is Going Up by $7 per Month](https://news.google.com/rss/articles/CBMiakFVX3lxTE1vTzEwcWpTVnhfZFdaalV3Y24zUU1jYXRVX19ncTVLS0dsaWtjak9LaExCNW02VVd5MFAtMExKU2ZPNHVFLWEzYVBCdmdna0o4NzI5MFNfbDNTZll5NTB5RGdlTm1Yb2Z1WXc?oc=5)
-
-2026-12-03
-
-Fonte: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE1vTzEwcWpTVnhfZFdaalV3Y24zUU1jYXRVX19ncTVLS0dsaWtjak9LaExCNW02VVd5MFAtMExKU2ZPNHVFLWEzYVBCdmdna0o4NzI5MFNfbDNTZll5NTB5RGdlTm1Yb2Z1WXc?oc=5)
-
----
-
-### [Nvidia and Partners Plan Over 200,000 GPUs in Israel by 2030. That’s Good News for Nebius](https://news.google.com/rss/articles/CBMixwFBVV95cUxOUVZQbUk0eUJYci1WbmdKcWpIcHJVcHZvZWV4T2NxUjRjX0JacF9IN3ozeUdqTi11ajl5clFlbGtIcE9IZEJZaWljcHhsUE1qVEZWb2R5U1dBRlViaGVWR2xmbHExbEVseldjNUFMTGd4NTFncVl0ZzFxN1pYWXpKQ0xkbG0wcHJmY0VCNVRDb1pwbm5jV3FxdmNnTmNHV0U4emIyY1p1eUJzRHpHbDJ4bE9jSVhaZ0k4MVFxSnF0UC1WZm4tT2Jr?oc=5)
-
-2026-12-03
-
-Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxOUVZQbUk0eUJYci1WbmdKcWpIcHJVcHZvZWV4T2NxUjRjX0JacF9IN3ozeUdqTi11ajl5clFlbGtIcE9IZEJZaWljcHhsUE1qVEZWb2R5U1dBRlViaGVWR2xmbHExbEVseldjNUFMTGd4NTFncVl0ZzFxN1pYWXpKQ0xkbG0wcHJmY0VCNVRDb1pwbm5jV3FxdmNnTmNHV0U4emIyY1p1eUJzRHpHbDJ4bE9jSVhaZ0k4MVFxSnF0UC1WZm4tT2Jr?oc=5)
 
 ---
 

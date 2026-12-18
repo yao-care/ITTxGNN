@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Tourette (tourette syndrome)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Tourette (tourette syndrome). 14 notizie, 10 farmaci correlati."
+description: "Notizie sulla salute su Tourette (tourette syndrome). 16 notizie, 10 farmaci correlati."
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Tourette (tourette syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Tourette (tourette syndrome)?">
-<strong>Tourette (tourette syndrome)</strong> conta attualmente <strong>14 notizie</strong> e 10 farmaci correlati.
+<strong>Tourette (tourette syndrome)</strong> conta attualmente <strong>16 notizie</strong> e 10 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Tourette» 
 </ul>
 </div>
 
-## Notizie correlate (14)
+## Notizie correlate (16)
+
+### [Il premio contro la Tourette](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5)
+
+2026-12-17
+
+Fonte: [Internazionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5)
+
+---
+
+### [“I SWEAR – È PIÙ FORTE DI ME”, IL RACCONTO SENZA FILTRI E DRAMMATIZZAZIONI DELLA SINDROME DI TOURETTE - Cinemonitor -](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5)
+
+2026-12-16
+
+Fonte: [Cinemonitor -](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5)
+
+---
 
 ### [I Swear, la storia di John Davidson affetto dalla sindrome di Tourette dimostra che solo affetto e comprensione aiutano a vivere (Donatella Rosetti)](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHZaTWExOWktUmVidGVmN2xTSzV1WXB5WTFySnBuRndxNlNobE8xWEVENXpuVHEtTHpDangzX09GRG11REdQWGFEemhHS2NRQkk0am93czFyMVEwMmU4azVSeVg4VmpCVS1ibG9EQWw2YjNyUmQ2b3hYbDhVRThsczZqMHNZcmpsYndIelpnSXA1N3dCWTVmajlZVW9XOU52OFV3QUZGXzBSUS1Jb2JiOGRybE91ZFlSZ1N4SnZRdw?oc=5)
 

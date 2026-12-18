@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cortisone. 7 indicazioni previste."
 permalink: /news/cortisone/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Cortisone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cortisone?">
-<strong>Cortisone</strong> conta attualmente <strong>28 notizie</strong> e 7 indicazioni previste.
+<strong>Cortisone</strong> conta attualmente <strong>29 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Questa pagina combina le indicazioni previste dall’IA per Cortisone con le ult
 <p><a href="{{ '/drugs/cortisone/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (28)
+## Notizie correlate (29)
+
+### [Glaucoma da cortisone, le gocce oculari sviluppate con l’AI: lo studio](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZE1iM1JjNmhrQy1YMXZ4OXprdDFlMG9TWGl1YVR4OW9BZGltRHVMMGp3aG1IbWM4amJWUnFodGcxYnBYNW1ic202Szh5dVVzRmRSNi03NlVCYzBwNkF0VmZZOEFFbjF4VXZhSkp4RnV3TnVPWk1CNDQ3UjFSenJYS2F6QnhaNmYwcVdyV2hKeTJHazhZekdkNU9LblU2cjJybzNxWXhYc1p4d2tYbEtQVlM3QXJTcWROUnc?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Cortisone</span> <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Collegamento: “cortisone” → la notizia menziona questo farmaco</span>
+
+Fonte: [LaPresse](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZE1iM1JjNmhrQy1YMXZ4OXprdDFlMG9TWGl1YVR4OW9BZGltRHVMMGp3aG1IbWM4amJWUnFodGcxYnBYNW1ic202Szh5dVVzRmRSNi03NlVCYzBwNkF0VmZZOEFFbjF4VXZhSkp4RnV3TnVPWk1CNDQ3UjFSenJYS2F6QnhaNmYwcVdyV2hKeTJHazhZekdkNU9LblU2cjJybzNxWXhYc1p4d2tYbEtQVlM3QXJTcWROUnc?oc=5)
+
+---
 
 ### [Best Buy candida il CTO di Starbucks Anand Varadarajan a un seggio nel consiglio di amministrazione - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTVBOZW43VnhFNzJDdlVPdGJISDVza3JzSGtvV0lqWUZDTWx6UnVqVmdxNG50OUN0WE9TWkx0MGNNSnBzRk1BM0plMktGT1c1dXdOSG1rOUswSTRibGxmUl9PWjRfcUlOcExBSXROcGV0THl1ZGIyNzZQbWYwOEl6VG4zUGtLTjMyOV9DQnp5NkZHY2laVFI0TW5Rbmk0QVczSDlYanFkVEJEM3YwRGlRa3FGVEdYeXVFbDRHNFJ0WkwtZkdBdVVuOXc2cE5HVmw5N1RyM2xYNGhTX25UdE9BOENsSGFxWkRIN1E?oc=5)
 

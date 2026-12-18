@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Disopyramide. 10 indicazioni previste."
 permalink: /news/disopyramide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Disopyramide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Disopyramide?">
-<strong>Disopyramide</strong> conta attualmente <strong>35 notizie</strong> e 10 indicazioni previste.
+<strong>Disopyramide</strong> conta attualmente <strong>37 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Disopyramide con le 
 <p><a href="{{ '/drugs/disopyramide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (35)
+## Notizie correlate (37)
+
+### [Il premio contro la Tourette](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Internazionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5)
+
+---
 
 ### [Scuola, 500mila euro per formare i docenti sull’ADHD: via libera dalla Regione](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGlTTTFuUDhPNFZKS2J6NVlubFBpcU15bV9ESWhFUDI0QU9FODZkYUtVWUpKRUJHcG5ESUhKaC1uS1M0czVrRnJqOXE4NS1RdmVEMVQ1bE8yWkN4d1BFM0NKYTgxcjZqWGVnaElLcWFhcENDNW5iV2UxbmdvT3NmZzNFdmlxSDc2dDg1Ry0wQ09UbGl4M0lScG1YaV9pMlBFUHBkMEZMME1jbm8zcjRyVUVEQQ?oc=5)
 
@@ -51,6 +61,16 @@ Questa pagina combina le indicazioni previste dall’IA per Disopyramide con le 
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [StartNews](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGlTTTFuUDhPNFZKS2J6NVlubFBpcU15bV9ESWhFUDI0QU9FODZkYUtVWUpKRUJHcG5ESUhKaC1uS1M0czVrRnJqOXE4NS1RdmVEMVQ1bE8yWkN4d1BFM0NKYTgxcjZqWGVnaElLcWFhcENDNW5iV2UxbmdvT3NmZzNFdmlxSDc2dDg1Ry0wQ09UbGl4M0lScG1YaV9pMlBFUHBkMEZMME1jbm8zcjRyVUVEQQ?oc=5)
+
+---
+
+### [“I SWEAR – È PIÙ FORTE DI ME”, IL RACCONTO SENZA FILTRI E DRAMMATIZZAZIONI DELLA SINDROME DI TOURETTE - Cinemonitor -](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Cinemonitor -](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5)
 
 ---
 

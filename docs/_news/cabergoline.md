@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cabergoline. 4 indicazioni previste."
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Cabergoline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cabergoline?">
-<strong>Cabergoline</strong> conta attualmente <strong>5 notizie</strong> e 4 indicazioni previste.
+<strong>Cabergoline</strong> conta attualmente <strong>6 notizie</strong> e 4 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Questa pagina combina le indicazioni previste dall’IA per Cabergoline con le u
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (6)
+
+### [Glaucoma da cortisone, le gocce oculari sviluppate con l’AI: lo studio](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZE1iM1JjNmhrQy1YMXZ4OXprdDFlMG9TWGl1YVR4OW9BZGltRHVMMGp3aG1IbWM4amJWUnFodGcxYnBYNW1ic202Szh5dVVzRmRSNi03NlVCYzBwNkF0VmZZOEFFbjF4VXZhSkp4RnV3TnVPWk1CNDQ3UjFSenJYS2F6QnhaNmYwcVdyV2hKeTJHazhZekdkNU9LblU2cjJybzNxWXhYc1p4d2tYbEtQVlM3QXJTcWROUnc?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Cortisone</span> <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Collegamento: “glaucoma” → indicazione prevista «glaucoma» (L5)</span>
+
+Fonte: [LaPresse](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZE1iM1JjNmhrQy1YMXZ4OXprdDFlMG9TWGl1YVR4OW9BZGltRHVMMGp3aG1IbWM4amJWUnFodGcxYnBYNW1ic202Szh5dVVzRmRSNi03NlVCYzBwNkF0VmZZOEFFbjF4VXZhSkp4RnV3TnVPWk1CNDQ3UjFSenJYS2F6QnhaNmYwcVdyV2hKeTJHazhZekdkNU9LblU2cjJybzNxWXhYc1p4d2tYbEtQVlM3QXJTcWROUnc?oc=5)
+
+---
 
 ### [Giornata nazionale del cieco, puoi avere 10 decimi e stare perdendo la vista. Come il glaucoma inganna il cervello](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWXpSckpuanhDNGdaMzBxOHRvR2xlWU1UMEh0TndWdU1pWmlNbExjZnhYeDF6cXJEZnc1SFVsUV81VVVzc1dmUFJfUENsYnB5dE1tdncxMlk3YjBvWVF0OElVTU9ydDBWbzAyNjRQZFFsZmlIeTg1cThrMVdMaXE4bExpSDZIN2lCWFFJZ3BKcDF1NnlsOF9uWWk5cUN5WFpyQ1g3UTIwbkFHQndFZ0k1WTJaNkdTOWtGdGt0ajVkN21seEJxemF5SGRMWllPb3dJc1o0VHVrSFRNZzZmT0FLWkEzdnFpbGg3ODJCOGo2ZlptcWJGNEE?oc=5)
 

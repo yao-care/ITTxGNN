@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su SCAD (idiopathic spontaneous coronary artery dissection)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su SCAD (idiopathic spontaneous coronary artery dissection). 28 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su SCAD (idiopathic spontaneous coronary artery dissection). 34 notizie, 1 farmaci correlati."
 permalink: /news/idiopathic-spontaneous-coronary-artery-dissection/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su SCAD (idiopathic spontaneous coronary artery dissection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano SCAD (idiopathic spontaneous coronary artery dissection)?">
-<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> conta attualmente <strong>28 notizie</strong> e 1 farmaci correlati.
+<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> conta attualmente <strong>34 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «SCAD» ed e
 </ul>
 </div>
 
-## Notizie correlate (28)
+## Notizie correlate (34)
+
+### [[RISERVA FFAA] Concorso 1 posto istruttore di vigilanza agente polizia locale (scad. 18/12/2026)](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUFlTXQ5WnRqSWlBUkJXNVN2OFZOZjdLdy1KNnVlQmRBaEw0dkEwYjl1S0pDSU03cWdWOWg5QTgxeExCcVdlSUU5bWctazZzRVZITndzdFJUSFNkTXJYdnNKcGNaYWR0UmZ3bWJpczg1NXRpRTl0RDczNmRldlNlUTh3LXk3LUx6dklFS3RGTkEtNkVuUDVjbzc5T3EtWGRrQTEtRlFCYVp0bHJUQldESXNuOA?oc=5)
+
+2026-12-17
+
+Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUFlTXQ5WnRqSWlBUkJXNVN2OFZOZjdLdy1KNnVlQmRBaEw0dkEwYjl1S0pDSU03cWdWOWg5QTgxeExCcVdlSUU5bWctazZzRVZITndzdFJUSFNkTXJYdnNKcGNaYWR0UmZ3bWJpczg1NXRpRTl0RDczNmRldlNlUTh3LXk3LUx6dklFS3RGTkEtNkVuUDVjbzc5T3EtWGRrQTEtRlFCYVp0bHJUQldESXNuOA?oc=5)
+
+---
+
+### [[RISERVA FFAA] Concorso 1 posto istruttore di polizia locale — Comune di Vergiate (scad. 19/12/2026)](https://news.google.com/rss/articles/CBMitgFBVV95cUxQb0NFLTNteGYwcllrdml6S3M0QmVYMTVVRUtON3k5OFdNdV9PN09ONThEc3NTZ2t0OGd6emlyaFFGSFVObHU5dl9IekRoM0dxZU91cU1SSTBDc0pOa2c4OXMwNmpKM1R4VFpDSE02RWxXNkplWDA2ZmNuaVgxZks2QWhiWnBDRVl0cmY2b09iRmxzVUU1ZmN6SkNQU1RjcTNXX1ptZGQ5RDJpM1dOYkhRS2wybkxZUQ?oc=5)
+
+2026-12-17
+
+Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMitgFBVV95cUxQb0NFLTNteGYwcllrdml6S3M0QmVYMTVVRUtON3k5OFdNdV9PN09ONThEc3NTZ2t0OGd6emlyaFFGSFVObHU5dl9IekRoM0dxZU91cU1SSTBDc0pOa2c4OXMwNmpKM1R4VFpDSE02RWxXNkplWDA2ZmNuaVgxZks2QWhiWnBDRVl0cmY2b09iRmxzVUU1ZmN6SkNQU1RjcTNXX1ptZGQ5RDJpM1dOYkhRS2wybkxZUQ?oc=5)
+
+---
+
+### [[CARABINIERI] Concorso 18 posti orchestrali presso la banda musicale dell'arma (scad. 18/12/2026)](https://news.google.com/rss/articles/CBMiswFBVV95cUxPT29OR1NTS01YV0JXSzlsY3ZxcWRtcHBNeFZncEdxaE9uYUh5OHN2Z1ZFbFBTSDFGelBHMWF5WFBUZU1DSFRQOXItbXZTNFdFZkdpS2xSS1BVMWV4R1BjMmFhV2ZlLTJPSWZUSFRzb3RPUmhEa0FxMnhQZ2pRUzl2NkxWVlZ2WmtiVE8xY3RXWUN2T1MxR1NPZkEzcEludnllcGFMdTQwdm5JSEFHODVOdHl6RQ?oc=5)
+
+2026-12-16
+
+Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMiswFBVV95cUxPT29OR1NTS01YV0JXSzlsY3ZxcWRtcHBNeFZncEdxaE9uYUh5OHN2Z1ZFbFBTSDFGelBHMWF5WFBUZU1DSFRQOXItbXZTNFdFZkdpS2xSS1BVMWV4R1BjMmFhV2ZlLTJPSWZUSFRzb3RPUmhEa0FxMnhQZ2pRUzl2NkxWVlZ2WmtiVE8xY3RXWUN2T1MxR1NPZkEzcEludnllcGFMdTQwdm5JSEFHODVOdHl6RQ?oc=5)
+
+---
+
+### [[RISERVA FFAA] Concorso 1 posto specialista in attività tecniche e progettuali (scad. 16/12/2026)](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVGFYUG81TG8yNDI1RlJpZk1FMzNjaXZwTnNRTnVOUjlsYWNBUVBrRVJrRmR4VlNfalNETktkTlBuMFVIN1A2ZFlvQXZGX3lNZjlzSzh3QzVZRFFpN1A1WUwwankzaUJoZFRRTkk0SzlaWnV2enQ0dlZkYm9jWmFldkZJZmRFUzlEanNXTzFHUjJvWk85ZGRuY0JkLVFYSjhXYkRfbFl6bjNHeUxIdmxDMzZ5a00?oc=5)
+
+2026-12-16
+
+Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVGFYUG81TG8yNDI1RlJpZk1FMzNjaXZwTnNRTnVOUjlsYWNBUVBrRVJrRmR4VlNfalNETktkTlBuMFVIN1A2ZFlvQXZGX3lNZjlzSzh3QzVZRFFpN1A1WUwwankzaUJoZFRRTkk0SzlaWnV2enQ0dlZkYm9jWmFldkZJZmRFUzlEanNXTzFHUjJvWk85ZGRuY0JkLVFYSjhXYkRfbFl6bjNHeUxIdmxDMzZ5a00?oc=5)
+
+---
+
+### [[RISERVA FFAA] Concorso 8 posti guardia particolare giurata armata (scad. 18/12/2026)](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVJ6U1pPTzZ5TnBUeVhpRnEzTVpqdEprc2dnVF9TbXU5MlJEU0E5cFItUFlGdTRKTUQ3ZC1KYUxiMEd0S0I0Slh1V1pXVHdNczFvSmxuWWZkZnNlNDNBQ0t3LS1GNWdZRWluVWRxejVxbnhUSVpzTlVCV0FzTkZDR1AyeUVzT3FsdVNJZ0NZUWwxQmdUS3JRZ3FTRGtsbjZXQ3dycg?oc=5)
+
+2026-12-16
+
+Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVJ6U1pPTzZ5TnBUeVhpRnEzTVpqdEprc2dnVF9TbXU5MlJEU0E5cFItUFlGdTRKTUQ3ZC1KYUxiMEd0S0I0Slh1V1pXVHdNczFvSmxuWWZkZnNlNDNBQ0t3LS1GNWdZRWluVWRxejVxbnhUSVpzTlVCV0FzTkZDR1AyeUVzT3FsdVNJZ0NZUWwxQmdUS3JRZ3FTRGtsbjZXQ3dycg?oc=5)
+
+---
+
+### [[RISERVA FFAA] Concorso 2 posti Istruttore Amministrativo — Comune di Ercolano (scad. 04/01/2027)](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSTVCR3Utdk0yYzVxemprc0N0OVVKSjhTWVpjY3hOOUN4Q2R4U1pxVk1DZGNETVVPUDgwTk4tV1lxVEx4eWZxYUYxYVpQbDBLMThEZ05MbWRTN3g3YjNWQk5wRnVnNVM3NENMU1h5blFIMWlmYUF1VjZZZGtyU2tWUGpUdVhwNURuQ2NkUEozVWMtdVNaTTRESEs1TXZfcnRjbmdWczF6UXB2T01NaVhWMUZB?oc=5)
+
+2026-12-16
+
+Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSTVCR3Utdk0yYzVxemprc0N0OVVKSjhTWVpjY3hOOUN4Q2R4U1pxVk1DZGNETVVPUDgwTk4tV1lxVEx4eWZxYUYxYVpQbDBLMThEZ05MbWRTN3g3YjNWQk5wRnVnNVM3NENMU1h5blFIMWlmYUF1VjZZZGtyU2tWUGpUdVhwNURuQ2NkUEozVWMtdVNaTTRESEs1TXZfcnRjbmdWczF6UXB2T01NaVhWMUZB?oc=5)
+
+---
+
+### [[RISERVA FFAA] Concorso 2 posti agente di polizia locale (scad. 14/01/2027)](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMDJfaHdPbjUyOHd1eG5nTDUzSFB5Ul9nejVtdGs2cC1VTmJMZ0M0QjhXV0hlTUFWMkl5RU1XUDRlc01IS3VnWlJTNjdNeDJrdUwyWUFmbkYzRmhMT1NGNGxfZUEyNTA1UXhtemdSeWxOQ2lLSXR0azZVa2RrTzNycDBtVjl1NEpCUnJOS1M0V09qTlM2NGM4?oc=5)
+
+2026-12-16
+
+Fonte: [www.grnet.it](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMDJfaHdPbjUyOHd1eG5nTDUzSFB5Ul9nejVtdGs2cC1VTmJMZ0M0QjhXV0hlTUFWMkl5RU1XUDRlc01IS3VnWlJTNjdNeDJrdUwyWUFmbkYzRmhMT1NGNGxfZUEyNTA1UXhtemdSeWxOQ2lLSXR0azZVa2RrTzNycDBtVjl1NEpCUnJOS1M0V09qTlM2NGM4?oc=5)
+
+---
 
 ### [[POLIZIA] Concorso 300 posti vice ispettore con competenze informatiche (scad. 17/12/2026)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTll1NDNUdEdVcDBTX21YTnQxVDJnV0pfV1pzalRCeHhKakhhSVRsU3JYZkdmYlFFMm8xMG1CWFVJem5ZcXFuRUp5MFdycVl2bHJ5aHlCdDJiUWZMOUY1MEk3MzJwQXJHNkE0MXl2Y3VfdWZkTmdWU0Q3dnczYk5WNFJPbWFMVFVyVEdFb0toclVDZlIxdkxQMElxOFJsSFczQUo5RWpKTGxpa3M?oc=5)
 
@@ -52,7 +108,7 @@ Fonte: [Comune di Senigallia](https://news.google.com/rss/articles/CBMiwwFBVV95c
 
 2026-12-15
 
-Fonte: [www.grnet.it](https://news.google.com/rss/articles/CBMiowFBVV95cUxPaUJUa1RBcnJjeGxoRVVSZ3NnWV9GekZMcDFjRUJWTmp1RDhrczZEWmdwUHpKTmNLRFVNcWczUVc3dTNMWXdZbHI4WmE4N01FRXpvT0lVellMOXU1Rkd3WVFteXBIbEhZdGFjMlJ5SFBkdXpHd1VKbFZ1cnRHOUIyWVZKZXlWcG5mcjBpNktha2R3STZoRlEzaXNiQmFBYmxrTFlr?oc=5)
+Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMiowFBVV95cUxPaUJUa1RBcnJjeGxoRVVSZ3NnWV9GekZMcDFjRUJWTmp1RDhrczZEWmdwUHpKTmNLRFVNcWczUVc3dTNMWXdZbHI4WmE4N01FRXpvT0lVellMOXU1Rkd3WVFteXBIbEhZdGFjMlJ5SFBkdXpHd1VKbFZ1cnRHOUIyWVZKZXlWcG5mcjBpNktha2R3STZoRlEzaXNiQmFBYmxrTFlr?oc=5)
 
 ---
 
@@ -60,7 +116,7 @@ Fonte: [www.grnet.it](https://news.google.com/rss/articles/CBMiowFBVV95cUxPaUJUa
 
 2026-12-15
 
-Fonte: [www.grnet.it](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbVg2aE1kcF9NQTdZOWE3bHpJa1hfM1JtZGhwd2lNc0c1QldscFRrYzRmNEZlUnkzcTN5bXhaUllJbGRIOXQ5RjFqX01lTThZWFUzYlVXTjU2UlVpOThsUTdDaUh3ME0zZDlpSU9iS3Y1MkR5LWZxQWlXSzdXVUE2aEtnN2RZRlN2Qnc0eDBfVC04ZVljMEt5UmJlRjJVQkpLV2dsQXZ6TjM?oc=5)
+Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbVg2aE1kcF9NQTdZOWE3bHpJa1hfM1JtZGhwd2lNc0c1QldscFRrYzRmNEZlUnkzcTN5bXhaUllJbGRIOXQ5RjFqX01lTThZWFUzYlVXTjU2UlVpOThsUTdDaUh3ME0zZDlpSU9iS3Y1MkR5LWZxQWlXSzdXVUE2aEtnN2RZRlN2Qnc0eDBfVC04ZVljMEt5UmJlRjJVQkpLV2dsQXZ6TjM?oc=5)
 
 ---
 
@@ -93,14 +149,6 @@ Fonte: [www.grnet.it](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUUNOZ
 2026-12-15
 
 Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMimwFBVV95cUxPTm5YV0FKVFN1VkNhT3FXa19yazhXX3dHMk1LaE9oVFpVYUJ4THd3bXNDSWZaVk5rZ3JtR2h4eDJkN3JGN05oVkV6QXNncWl3SnVhSWlZcVp5MTctczFXemVJQTJMNlB1LWM3QjZQd2VWQ0lyVXZ4TGVudkRnaS1acGdvMnl3VUwzYTZmSTV5eEp4bUNyOXdmZUtiVQ?oc=5)
-
----
-
-### [[RISERVA FFAA] Concorso 1 posto specialista in attività tecniche e progettuali (scad. 16/12/2026)](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVGFYUG81TG8yNDI1RlJpZk1FMzNjaXZwTnNRTnVOUjlsYWNBUVBrRVJrRmR4VlNfalNETktkTlBuMFVIN1A2ZFlvQXZGX3lNZjlzSzh3QzVZRFFpN1A1WUwwankzaUJoZFRRTkk0SzlaWnV2enQ0dlZkYm9jWmFldkZJZmRFUzlEanNXTzFHUjJvWk85ZGRuY0JkLVFYSjhXYkRfbFl6bjNHeUxIdmxDMzZ5a00?oc=5)
-
-2026-12-14
-
-Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVGFYUG81TG8yNDI1RlJpZk1FMzNjaXZwTnNRTnVOUjlsYWNBUVBrRVJrRmR4VlNfalNETktkTlBuMFVIN1A2ZFlvQXZGX3lNZjlzSzh3QzVZRFFpN1A1WUwwankzaUJoZFRRTkk0SzlaWnV2enQ0dlZkYm9jWmFldkZJZmRFUzlEanNXTzFHUjJvWk85ZGRuY0JkLVFYSjhXYkRfbFl6bjNHeUxIdmxDMzZ5a00?oc=5)
 
 ---
 

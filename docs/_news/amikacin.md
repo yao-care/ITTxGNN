@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Amikacin. 10 indicazioni previste."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Amikacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Amikacin?">
-<strong>Amikacin</strong> conta attualmente <strong>44 notizie</strong> e 10 indicazioni previste.
+<strong>Amikacin</strong> conta attualmente <strong>45 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Amikacin con le ulti
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (44)
+## Notizie correlate (45)
+
+### [Il pres del Barletta: "Appaiati a Cosenza e Salernitana, da metterci la firma" - Tifo Cosenza](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3dYN3JNZ3ViWUZoN1FBcTFmMGxublZPcmpJTWFfT1U1RVZoeUZmWHAtVXJGLTlWbmVHLTdlN2VYUXlGNVp2M2J1T3o5ZkFtRzBwZFprUmR5SzlSdE83Q2pJTzlwM3ljUE8wYTNMLTNXSVRSaEplc3I0cl9zZ1FXOFFCdXU0SldwLUFud0VSNjBoeGxRbjdEampMS0daMXJ5M0ZvZXJCMjJYU195TTlxUEt2MA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3dYN3JNZ3ViWUZoN1FBcTFmMGxublZPcmpJTWFfT1U1RVZoeUZmWHAtVXJGLTlWbmVHLTdlN2VYUXlGNVp2M2J1T3o5ZkFtRzBwZFprUmR5SzlSdE83Q2pJTzlwM3ljUE8wYTNMLTNXSVRSaEplc3I0cl9zZ1FXOFFCdXU0SldwLUFud0VSNjBoeGxRbjdEampMS0daMXJ5M0ZvZXJCMjJYU195TTlxUEt2MA?oc=5)
+
+---
 
 ### [Vittoria, salmonella sparita da Molinello: si attende il secondo prelievo per l’acqua - Ragusa Oggi](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRDFwMU1LU2RPWG1zZFlHdWNpZzZlNnllUE1aVENwdkMzWTMyeFFIX0NGaHNweGdvejBsTmFXbGRWSUlUMWNFdzVLUFFRUU1qRko0OW1rUnZsQjA4LXNWSGtjZHZ1a1NBbjI2aUpqMDlTQW9xM3dKTkRhWmpzd2p1WlJHRXFYb1Q0UEd1dmE5OTloNzlZNEtHcmU4VnlYdEtFNkhranlKSTJaTDlwT0E?oc=5)
 

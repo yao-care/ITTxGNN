@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su tifo (typhoid fever)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su tifo (typhoid fever). 21 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su tifo (typhoid fever). 22 notizie, 2 farmaci correlati."
 permalink: /news/typhoid-fever/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su tifo (typhoid fever)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano tifo (typhoid fever)?">
-<strong>tifo (typhoid fever)</strong> conta attualmente <strong>21 notizie</strong> e 2 farmaci correlati.
+<strong>tifo (typhoid fever)</strong> conta attualmente <strong>22 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tifo» ed e
 </ul>
 </div>
 
-## Notizie correlate (21)
+## Notizie correlate (22)
+
+### [Il pres del Barletta: "Appaiati a Cosenza e Salernitana, da metterci la firma" - Tifo Cosenza](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3dYN3JNZ3ViWUZoN1FBcTFmMGxublZPcmpJTWFfT1U1RVZoeUZmWHAtVXJGLTlWbmVHLTdlN2VYUXlGNVp2M2J1T3o5ZkFtRzBwZFprUmR5SzlSdE83Q2pJTzlwM3ljUE8wYTNMLTNXSVRSaEplc3I0cl9zZ1FXOFFCdXU0SldwLUFud0VSNjBoeGxRbjdEampMS0daMXJ5M0ZvZXJCMjJYU195TTlxUEt2MA?oc=5)
+
+2026-12-18
+
+Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3dYN3JNZ3ViWUZoN1FBcTFmMGxublZPcmpJTWFfT1U1RVZoeUZmWHAtVXJGLTlWbmVHLTdlN2VYUXlGNVp2M2J1T3o5ZkFtRzBwZFprUmR5SzlSdE83Q2pJTzlwM3ljUE8wYTNMLTNXSVRSaEplc3I0cl9zZ1FXOFFCdXU0SldwLUFud0VSNjBoeGxRbjdEampMS0daMXJ5M0ZvZXJCMjJYU195TTlxUEt2MA?oc=5)
+
+---
 
 ### [Serie C, gli squalificati per il prossimo turno - Tifo Brescia](https://news.google.com/rss/articles/CBMijgFBVV95cUxQQlpXd2ZCcGRCNzBnMkRaME00MkZyZ29NZWdsaTAwa3BTM1ltTTdodnJvS2RnVTJtWFh4b3d5cm5QcVV2SFNYb1QyVTdyYzcyRGRXX2dGNU1ZYzVCS2J1cVprdjBUUXl4T1M5RC1fOTkzRXh0ZkFSaVlxNUVRREFxejNWdjI3MlFXbHlSYzFB?oc=5)
 
