@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su anafilassi (anaphylaxis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su anafilassi (anaphylaxis). 13 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su anafilassi (anaphylaxis). 14 notizie, 2 farmaci correlati."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su anafilassi (anaphylaxis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano anafilassi (anaphylaxis)?">
-<strong>anafilassi (anaphylaxis)</strong> conta attualmente <strong>13 notizie</strong> e 2 farmaci correlati.
+<strong>anafilassi (anaphylaxis)</strong> conta attualmente <strong>14 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti Â«anafilassiÂ
 </ul>
 </div>
 
-## Notizie correlate (13)
+## Notizie correlate (14)
+
+### [Come riconoscere l'anafilassi e che cosa fare (subito) - Corriere della Sera](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMFd2TXcwSmVWSzdCc0YyZ3pOdTJaVGpaODU0dGhGdFdsc3NzTlk4V2RPVkpJVmppLTVhT3hyRnRuckF0eVpGLThtV3dWb2JSTG5Kbm1UczNtb2pwak5ickFOVU5KVmk2TE5JWm9ZdERIWVBGMC1LR1pIdFZEV1VQWUlUdE5NaURCdy1fM3ZfNGpTdGVLMVpTc09qUlAtMjNuMzZCN0lHUGVWel9qTksxQ2ZIRzZ2eVlNWmxzbkhaQThadEFPbkZWZExGbm1KT3NMUTI1Z1BFYXPSAd4BQVVfeXFMUEw0X3drSUpwSWQwMWlCdm5BUS1KSmhiMVlwbjNBUHJoY0J3RUw4ZWRSR1l0TlNJSGpfa2VzLXlGN1FLM2c5Y3JwV0MzaWE4aEJvYWF3WUItcHlnUHREM19vOG5WdG5fczdKRjEtSG9kMm5WclY4eEwxVlFSQlNEWVluX3d2bG8wR1I1MThPMjVnaS10LWIxT0VvbFV0eHpsb0xEbnpZbHIxZnlSU2J1TG4yZE1ZbXhQSlVWM3ZtSXJPSDV3UklxY2Z1dHdURkYtVHNkcWFnbFFUM1RDS0Nn?oc=5)
+
+2026-12-16
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMFd2TXcwSmVWSzdCc0YyZ3pOdTJaVGpaODU0dGhGdFdsc3NzTlk4V2RPVkpJVmppLTVhT3hyRnRuckF0eVpGLThtV3dWb2JSTG5Kbm1UczNtb2pwak5ickFOVU5KVmk2TE5JWm9ZdERIWVBGMC1LR1pIdFZEV1VQWUlUdE5NaURCdy1fM3ZfNGpTdGVLMVpTc09qUlAtMjNuMzZCN0lHUGVWel9qTksxQ2ZIRzZ2eVlNWmxzbkhaQThadEFPbkZWZExGbm1KT3NMUTI1Z1BFYXPSAd4BQVVfeXFMUEw0X3drSUpwSWQwMWlCdm5BUS1KSmhiMVlwbjNBUHJoY0J3RUw4ZWRSR1l0TlNJSGpfa2VzLXlGN1FLM2c5Y3JwV0MzaWE4aEJvYWF3WUItcHlnUHREM19vOG5WdG5fczdKRjEtSG9kMm5WclY4eEwxVlFSQlNEWVluX3d2bG8wR1I1MThPMjVnaS10LWIxT0VvbFV0eHpsb0xEbnpZbHIxZnlSU2J1TG4yZE1ZbXhQSlVWM3ZtSXJPSDV3UklxY2Z1dHdURkYtVHNkcWFnbFFUM1RDS0Nn?oc=5)
+
+---
 
 ### [Anafilassi e autoiniettore di adrenalina, cosa deve sapere il paziente al momento della dispensazione](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcUlXa09yRWxFVDY5c0FoMEhubEl3dDNaSld0dFR0UEUyYnRvMGgtcTRVYXRjRjJ2WVV1OENwNXJVWnJlVEEtMVVVdFBFRGttaVdpQkYybFFyMlJTNjN5Z2tVQ0JsaVZSclNucEpXVkoxTk5Bbm1WOGlmTHF3bWRhanJpYWdqbFkyc2pKZEVqVkQtZXdPX1RJaFpPcVNrdmJSSFNXWE03SjhMNTZMOUJuQUhfTG1aTl9sS0NQd19jVDhLMjlJMEhjWTZ3bEdBYURncW9GZTVxZnNqMjhnTmpvaVhpeGNFdGVpRlh3dlV3ZjlWOUNTSlRJWXZPbw?oc=5)
 

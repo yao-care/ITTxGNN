@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Salbutamol. 8 indicazioni previste."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Salbutamol?">
-<strong>Salbutamol</strong> conta attualmente <strong>14 notizie</strong> e 8 indicazioni previste.
+<strong>Salbutamol</strong> conta attualmente <strong>15 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Questa pagina combina le indicazioni previste dall’IA per Salbutamol con le ul
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (14)
+## Notizie correlate (15)
+
+### [Come riconoscere l'anafilassi e che cosa fare (subito) - Corriere della Sera](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMFd2TXcwSmVWSzdCc0YyZ3pOdTJaVGpaODU0dGhGdFdsc3NzTlk4V2RPVkpJVmppLTVhT3hyRnRuckF0eVpGLThtV3dWb2JSTG5Kbm1UczNtb2pwak5ickFOVU5KVmk2TE5JWm9ZdERIWVBGMC1LR1pIdFZEV1VQWUlUdE5NaURCdy1fM3ZfNGpTdGVLMVpTc09qUlAtMjNuMzZCN0lHUGVWel9qTksxQ2ZIRzZ2eVlNWmxzbkhaQThadEFPbkZWZExGbm1KT3NMUTI1Z1BFYXPSAd4BQVVfeXFMUEw0X3drSUpwSWQwMWlCdm5BUS1KSmhiMVlwbjNBUHJoY0J3RUw4ZWRSR1l0TlNJSGpfa2VzLXlGN1FLM2c5Y3JwV0MzaWE4aEJvYWF3WUItcHlnUHREM19vOG5WdG5fczdKRjEtSG9kMm5WclY4eEwxVlFSQlNEWVluX3d2bG8wR1I1MThPMjVnaS10LWIxT0VvbFV0eHpsb0xEbnpZbHIxZnlSU2J1TG4yZE1ZbXhQSlVWM3ZtSXJPSDV3UklxY2Z1dHdURkYtVHNkcWFnbFFUM1RDS0Nn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anafilassi</span>
+
+<span class="news-basis">Collegamento: “anafilassi” → indicazione prevista «anaphylaxis» (L5)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMFd2TXcwSmVWSzdCc0YyZ3pOdTJaVGpaODU0dGhGdFdsc3NzTlk4V2RPVkpJVmppLTVhT3hyRnRuckF0eVpGLThtV3dWb2JSTG5Kbm1UczNtb2pwak5ickFOVU5KVmk2TE5JWm9ZdERIWVBGMC1LR1pIdFZEV1VQWUlUdE5NaURCdy1fM3ZfNGpTdGVLMVpTc09qUlAtMjNuMzZCN0lHUGVWel9qTksxQ2ZIRzZ2eVlNWmxzbkhaQThadEFPbkZWZExGbm1KT3NMUTI1Z1BFYXPSAd4BQVVfeXFMUEw0X3drSUpwSWQwMWlCdm5BUS1KSmhiMVlwbjNBUHJoY0J3RUw4ZWRSR1l0TlNJSGpfa2VzLXlGN1FLM2c5Y3JwV0MzaWE4aEJvYWF3WUItcHlnUHREM19vOG5WdG5fczdKRjEtSG9kMm5WclY4eEwxVlFSQlNEWVluX3d2bG8wR1I1MThPMjVnaS10LWIxT0VvbFV0eHpsb0xEbnpZbHIxZnlSU2J1TG4yZE1ZbXhQSlVWM3ZtSXJPSDV3UklxY2Z1dHdURkYtVHNkcWFnbFFUM1RDS0Nn?oc=5)
+
+---
 
 ### [Il rinovirus causa il raffreddore comune: nemmeno i bambini sani sono immuni al rischio di ammalarsi.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPLU5xV3NmZGMzTHk2ZDRMYWM2UnprdFE5TnZ2bVBGd3BhazAySVJwR1JDV0hEMnJrTzJrMXdWSFV3NUczZUgxbnpMWXkyd0hPSkszV3NBNDljeDJkVU1ZV2lVZjByNm5ZRURBNzg5dnNVOUQwc0hQR01vSEVjVllkVm1fVUpYN1lraFBJTC1BOGNtVzVkTmRERk95ZjJBa1Jsa3hwQQ?oc=5)
 

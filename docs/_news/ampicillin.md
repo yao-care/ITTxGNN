@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Ampicillin. 9 indicazioni previste."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Ampicillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Ampicillin?">
-<strong>Ampicillin</strong> conta attualmente <strong>7 notizie</strong> e 9 indicazioni previste.
+<strong>Ampicillin</strong> conta attualmente <strong>8 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Questa pagina combina le indicazioni previste dall’IA per Ampicillin con le ul
 <li><strong>Indicazioni previste (9)</strong>:<ul>
 <li>laringite (laryngitis)</li>
 <li>Uretrite da Ureaplasma (Ureaplasma urethritis)</li>
-<li>chronic rhinosinusitis</li>
+<li class="indication-matched">chronic rhinosinusitis<span class="indication-tag">📰 rinosinusite cronica</span></li>
 <li>chronic ethmoidal sinusitis</li>
 <li>gingivitis</li>
 <li>paranasal sinus neoplasm (disease)</li>
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Ampicillin con le ul
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (7)
+## Notizie correlate (8)
+
+### [Upstream Bio Inc annuncia risultati positivi dello studio VIBRANT di Fase 2 su verekitug nella rinosinusite cronica con polipi nasali - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSWdGV3FlaWtRczViQ0Mxd1cyWkVZTERFSTQ0cFF3dWRPX2pPTnBEb2VRRTBjLVdKSmNiRklLekxMYWZWTldndDZ2MFJCMWNoRVJ5NVhQazJrdGZWVTgyMkFOZy12aEFRQV9wc0hYejFBZWhEQkl3UHRyZ1U1Y0txRS1FbFlYcTB3ZnRnZGFOWGxlNVNSQ0c5M3FIVDM0TDBzblJiMWt1RFhvZWViNXdSS1o2Wm9uQ2hMaWJPY3lLZDI0SVlWVy1JNGtCS2YtNVZDT2UtSDRmVXQ4TGdaT21CVEtvcDBpOEp6RzhV?oc=5)
+
+2026-12-17 <span class="news-indication-tag">rinosinusite cronica</span>
+
+<span class="news-basis">Collegamento: “rinosinusite cronica” → indicazione prevista «chronic rhinosinusitis» (L5)</span>
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSWdGV3FlaWtRczViQ0Mxd1cyWkVZTERFSTQ0cFF3dWRPX2pPTnBEb2VRRTBjLVdKSmNiRklLekxMYWZWTldndDZ2MFJCMWNoRVJ5NVhQazJrdGZWVTgyMkFOZy12aEFRQV9wc0hYejFBZWhEQkl3UHRyZ1U1Y0txRS1FbFlYcTB3ZnRnZGFOWGxlNVNSQ0c5M3FIVDM0TDBzblJiMWt1RFhvZWViNXdSS1o2Wm9uQ2hMaWJPY3lLZDI0SVlWVy1JNGtCS2YtNVZDT2UtSDRmVXQ4TGdaT21CVEtvcDBpOEp6RzhV?oc=5)
+
+---
 
 ### [Simona Ventura risponde a D’Urso: Il mio occhio? Solo congiuntivite](https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3ZJUUpkdzVYTV9naklZUjRMazVPTmZ4TzNockpnNVpZT2l3TDBUR2lBRnY3ZEtWQUFWc1BNeEMzdGxrX2xRYXozTUJMREVobVdBS0VYZ3FZVzQzWE9ZU2RkMHNrX1NsZEhJaU9odGY4MnAySlhhQWJpZm16QXh4NlY3eVpRX1VkZjh5UE8tdEE?oc=5)
 

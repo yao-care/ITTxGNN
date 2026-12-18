@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Adrenalina. 3 indicazioni previste."
 permalink: /news/adrenalina/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Adrenalina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Adrenalina?">
-<strong>Adrenalina</strong> conta attualmente <strong>27 notizie</strong> e 3 indicazioni previste.
+<strong>Adrenalina</strong> conta attualmente <strong>28 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Questa pagina combina le indicazioni previste dall’IA per Adrenalina con le ul
 <p><a href="{{ '/drugs/adrenalina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (27)
+## Notizie correlate (28)
+
+### [Asma e Bpco, revisione dell’uso dei farmaci (Mur) nelle farmacie siciliane: i risultati dello studio](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQUxJZ3p0NkRTSllOVnpkY0xIV0tZTTRLYUhmVjBZeTJNWWJWY3QzZmVIek9jNUpuUFZOQnJzeUx1WVNQTF8xYklIb1RQazBhbUlVTTlLNVBNamFueE9qY0w4Z01DR2YzRkJraVFKM3N1ZXN5Ym5tUzFLTkhnTGFpdHZ3SlBSdF9qMWt3WEc4MGw1ektrV3J0RDdwV3Zwbkl6NnpscFhrQ09teWJMUGx4MmlOcWY1UVZjVWNKX0NlYkdEMDdvWVNHU2hPMGpTRmVWZklDMDFJN2Eya3EwXzdqVmVBdDFtVEtMZWxrQmZaQ1ZlekJMRFE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [Farmacista33](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQUxJZ3p0NkRTSllOVnpkY0xIV0tZTTRLYUhmVjBZeTJNWWJWY3QzZmVIek9jNUpuUFZOQnJzeUx1WVNQTF8xYklIb1RQazBhbUlVTTlLNVBNamFueE9qY0w4Z01DR2YzRkJraVFKM3N1ZXN5Ym5tUzFLTkhnTGFpdHZ3SlBSdF9qMWt3WEc4MGw1ektrV3J0RDdwV3Zwbkl6NnpscFhrQ09teWJMUGx4MmlOcWY1UVZjVWNKX0NlYkdEMDdvWVNHU2hPMGpTRmVWZklDMDFJN2Eya3EwXzdqVmVBdDFtVEtMZWxrQmZaQ1ZlekJMRFE?oc=5)
+
+---
 
 ### [Mitigare gli impatti della BPCO sulla salute e sul Ssn superando l’inerzia terapeutica](https://news.google.com/rss/articles/CBMizAFBVV95cUxNU1BiZHVtOXlQWjNLNDhLQnZMOUlMLUhNeEZLQ2xqTHhBeGF2RlN4bjVEamsxLUpkNWxIS1M0TENYdjhtZGx0dkFvWFdabEduUG5laGpuMlJyeFBLQ0UwUG1ldGliZ0g3Tlk3UUstdzRxc0ZOc3N3V0xvd1gxa0dSM0x6dFNOb1F5T3R4b3BySmlwWTdlWXVMbEROcEcwajFrUHVZTE5NZVkzbTN1VU9KdWN4RUl6ci10WUJFM3lDd05jV2lzak1MRDRJd20?oc=5)
 

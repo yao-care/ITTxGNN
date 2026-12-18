@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Amikacin?">
-<strong>Amikacin</strong> conta attualmente <strong>45 notizie</strong> e 10 indicazioni previste.
+<strong>Amikacin</strong> conta attualmente <strong>50 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Amikacin con le ulti
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (45)
+## Notizie correlate (50)
+
+### [Döner di pollo: Salmonella e Listeria in 12 porzioni su 50 analizzate - Microbiologia Italia](https://news.google.com/rss/articles/CBMickFVX3lxTE43YTNsczFmOG53MV9EVVkxUXJ4alVieXd2TG5FN0I5Zi1SakZTYVhqbWprT3p2eWZ5ODJ5a2Zac3NzUUFCNXc1aWhFbHR5QU9peTlyNm5mYThrVnFwWnJ4a2FTVWY4QnkwWm5Mb2ZDZnFaQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
+
+Fonte: [Microbiologia Italia](https://news.google.com/rss/articles/CBMickFVX3lxTE43YTNsczFmOG53MV9EVVkxUXJ4alVieXd2TG5FN0I5Zi1SakZTYVhqbWprT3p2eWZ5ODJ5a2Zac3NzUUFCNXc1aWhFbHR5QU9peTlyNm5mYThrVnFwWnJ4a2FTVWY4QnkwWm5Mb2ZDZnFaQQ?oc=5)
+
+---
 
 ### [Il pres del Barletta: "Appaiati a Cosenza e Salernitana, da metterci la firma" - Tifo Cosenza](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3dYN3JNZ3ViWUZoN1FBcTFmMGxublZPcmpJTWFfT1U1RVZoeUZmWHAtVXJGLTlWbmVHLTdlN2VYUXlGNVp2M2J1T3o5ZkFtRzBwZFprUmR5SzlSdE83Q2pJTzlwM3ljUE8wYTNMLTNXSVRSaEplc3I0cl9zZ1FXOFFCdXU0SldwLUFud0VSNjBoeGxRbjdEampMS0daMXJ5M0ZvZXJCMjJYU195TTlxUEt2MA?oc=5)
 
@@ -51,6 +61,56 @@ Questa pagina combina le indicazioni previste dall’IA per Amikacin con le ulti
 <span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
 
 Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3dYN3JNZ3ViWUZoN1FBcTFmMGxublZPcmpJTWFfT1U1RVZoeUZmWHAtVXJGLTlWbmVHLTdlN2VYUXlGNVp2M2J1T3o5ZkFtRzBwZFprUmR5SzlSdE83Q2pJTzlwM3ljUE8wYTNMLTNXSVRSaEplc3I0cl9zZ1FXOFFCdXU0SldwLUFud0VSNjBoeGxRbjdEampMS0daMXJ5M0ZvZXJCMjJYU195TTlxUEt2MA?oc=5)
+
+---
+
+### [Vittoria, revocato il divieto sull'acqua: rientra l'allarme salmonella, rubinetti nuovamente sicuri - La Sicilia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZXNMZ1ctcWlZRUd2YzdPREFVNWxGbjJNd2gweEVSeXgyUS1NVHBBeUVjMFlwWm9GdTBQMFFTc0VZcWpSejJxaXpwYjF3ZWp5Vnprc2RHY2ZCRTl4TTMxeFhzWUs2Y0ZHMmN5SFVRZURKamRkMExEeXRiSGwxdWtnOGJleXdCZVhLZ1JlSjI3RGx3bHZjWnhSUklWS05lN0NwOHd1cFBYOUpFM1N3TmRheVBwSTZsZTBRczlHZmFlNUd5YjRjRXFWYXdvUC1SaW9ldkxZbktHYkhjU21P?oc=5)
+
+2026-12-17 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
+
+Fonte: [La Sicilia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZXNMZ1ctcWlZRUd2YzdPREFVNWxGbjJNd2gweEVSeXgyUS1NVHBBeUVjMFlwWm9GdTBQMFFTc0VZcWpSejJxaXpwYjF3ZWp5Vnprc2RHY2ZCRTl4TTMxeFhzWUs2Y0ZHMmN5SFVRZURKamRkMExEeXRiSGwxdWtnOGJleXdCZVhLZ1JlSjI3RGx3bHZjWnhSUklWS05lN0NwOHd1cFBYOUpFM1N3TmRheVBwSTZsZTBRczlHZmFlNUd5YjRjRXFWYXdvUC1SaW9ldkxZbktHYkhjU21P?oc=5)
+
+---
+
+### [Vittoria, l’acqua torna potabile: revocata l’ordinanza dopo la salmonella - Ragusa Oggi](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVkYwVkUzQTdjQ2QxUUVtdldaaVAyY0twWlFXM0RpV3BGVUVjLWt3Y2JQVUwybzVOQldZU2hGc2NOck4tVTJlREktLWxpazVZRDZnV3VnWTdqcnJmQUIwV09YS3l5Zi1hTjlMVE5TS29qbEhpaWh3XzJMdVhtTUtqVVpQczFncUFWYmZVal9iODUwbmc0bWk1MG1saWE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
+
+Fonte: [Ragusa Oggi](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVkYwVkUzQTdjQ2QxUUVtdldaaVAyY0twWlFXM0RpV3BGVUVjLWt3Y2JQVUwybzVOQldZU2hGc2NOck4tVTJlREktLWxpazVZRDZnV3VnWTdqcnJmQUIwV09YS3l5Zi1hTjlMVE5TS29qbEhpaWh3XzJMdVhtTUtqVVpQczFncUFWYmZVal9iODUwbmc0bWk1MG1saWE?oc=5)
+
+---
+
+### [Salmonella resistente agli antibiotici negli allevamenti che riforniscono McDonald’s e KFC: l’inchiesta sul pollo dei fast food](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOb0IzV2ZGOUJmOEpoVm9xdVNYaXY5YXk1V2lCRjk0S0d2SktyS1gxS1ZCbDNlTktodEJhMTlHdmZyVkt5bW5wMlBfRkQyVlNzbmk2ZERlOFZ2NXhZeXpyYjBmUTR6U051eDFMcUFjTUdXbkFnbFVPSEEtVGtURGdQXzQzZXVTbWctZFBVV0dWVHc1dmt0RF9DR1hVblg0Mm9NTXlBcV9vYkVIMkNDdkxJdWJQUlVGNWliaGxTZEwzZUdwSGlfVTYtX0FUSnNzMzFOd0JyMFREMTNpN1U5UW5xM2s5c1RYUmQxeDJ0dXZEWVZmdmZpakpDOXA4OS0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
+
+Fonte: [greenMe](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOb0IzV2ZGOUJmOEpoVm9xdVNYaXY5YXk1V2lCRjk0S0d2SktyS1gxS1ZCbDNlTktodEJhMTlHdmZyVkt5bW5wMlBfRkQyVlNzbmk2ZERlOFZ2NXhZeXpyYjBmUTR6U051eDFMcUFjTUdXbkFnbFVPSEEtVGtURGdQXzQzZXVTbWctZFBVV0dWVHc1dmt0RF9DR1hVblg0Mm9NTXlBcV9vYkVIMkNDdkxJdWJQUlVGNWliaGxTZEwzZUdwSGlfVTYtX0FUSnNzMzFOd0JyMFREMTNpN1U5UW5xM2s5c1RYUmQxeDJ0dXZEWVZmdmZpakpDOXA4OS0?oc=5)
+
+---
+
+### [Revocato a Gela il divieto temporaneo di utilizzo dell’acqua: esclusa la presenza di salmonella](https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFdlc04za2tDQzE4NHBkYWVReGpxRGtmakxsNWpBQXBaQXNSb1JvV29hR1pkS1d4cFN2ZlhhbGFOSHV3dy1iSlp1eUZvQjNzTkVITU9CbzExNEl6Mm50OWNqUHdWTXdqMERDcVc1c1d0X2tzd2JfQWRvMTdtd2ZLQ0pvanR4ZU8tOXZ1dklUcHZWdkNNUG90NEhfbUpESUtCMl81MS1lUUN6MjR4MFVVOEpLaXpvUmVXQXpJNG5qRGNxT09f?oc=5)
+
+2026-12-15 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
+
+Fonte: [www.edacommunication.it](https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFdlc04za2tDQzE4NHBkYWVReGpxRGtmakxsNWpBQXBaQXNSb1JvV29hR1pkS1d4cFN2ZlhhbGFOSHV3dy1iSlp1eUZvQjNzTkVITU9CbzExNEl6Mm50OWNqUHdWTXdqMERDcVc1c1d0X2tzd2JfQWRvMTdtd2ZLQ0pvanR4ZU8tOXZ1dklUcHZWdkNNUG90NEhfbUpESUtCMl81MS1lUUN6MjR4MFVVOEpLaXpvUmVXQXpJNG5qRGNxT09f?oc=5)
+
+---
+
+### [Salmonella. L’Oms rinnova la collaborazione con l’Istituto Pasteur per rafforzare la sorveglianza globale - Quotidiano Sanità](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOWlUOGpQRm0zbWxmSE8zd0ZlZ0lOTzFCa0Jsb2dCeWdUNDFNNk1nMEhLdV9yUEltblNsdmRjcUhsNTQxNU1xVlMyZHRramRmelNORHIxTW5oVjNXNjBSekF3d1o5UDgySlFPb1ZobTVuaWdNY0J6NE51QmNKSGJVYl9NZXZhUnQ2ZEhYQ2FMNFRUbE4tX3gxSWlXbHBQQ3lmaWxvSi0yb3pLanFyemZFNk9KS2NaN2tuLXVCck9wU0FFaGctaE4zRnBRZ0NUMVl5SlFVcGtPdklEMlpyTkFMYVh2aw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
+
+Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOWlUOGpQRm0zbWxmSE8zd0ZlZ0lOTzFCa0Jsb2dCeWdUNDFNNk1nMEhLdV9yUEltblNsdmRjcUhsNTQxNU1xVlMyZHRramRmelNORHIxTW5oVjNXNjBSekF3d1o5UDgySlFPb1ZobTVuaWdNY0J6NE51QmNKSGJVYl9NZXZhUnQ2ZEhYQ2FMNFRUbE4tX3gxSWlXbHBQQ3lmaWxvSi0yb3pLanFyemZFNk9KS2NaN2tuLXVCck9wU0FFaGctaE4zRnBRZ0NUMVl5SlFVcGtPdklEMlpyTkFMYVh2aw?oc=5)
 
 ---
 
@@ -81,6 +141,16 @@ Fonte: [il Salvagente](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWmI3
 <span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
 
 Fonte: [La Sicilia](https://news.google.com/rss/articles/CBMitgFBVV95cUxOck55VkR1Z1hRMEtvNm4xWjRPdVpkNnFTNXhqSG50T2lIbFpBbzFyRlloUVJMVGxtRndiZS00Zmt0QTJ4U01wa2FHQTVaS09sTTZXNzRsT2xRdTBRT1M0R0ZUaTZfbWdxUGdVSnJSdGF0WWltcEpYaEhXYUF0QzlaTkZHSHM2cFAxSUUxd3RfdTVVMUVIeXNHSFBmd3o0MFMyMEU0N0pldjJhbjZ5R2RCamVONk1MQQ?oc=5)
+
+---
+
+### [Zoonosi: in Italia crescono campilobatteriosi e salmonellosi, dalla listeria i casi più gravi - Frosinone News](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MNHJESEJPdGh6X3cxZTFkOU4yMHJsQU5CaXFiLWkyLUNvNVRPdWRCSEhVUnEzdElURDRiZzkwWXBmNnlSUUJFUDFjQnFDSTDSAcYBQVVfeXFMTjdXcFpYbmZmQUhlTV9ROXBDSk0zcTIwMnVYdlBzVHh5MnlidUFhYWFwY2xuamxGaEFJNHo0YVFRY21XZ0FLd3phOFBNQVhFN0k0WVZ3ZFZNaHB4WGVSNW4zR1dyaGpwRFpwa3JsZXdoR3RmWnRQZTdPOG5wb3VQNkhOTEtIVjE3a0RSY0JRN0llQnp5VnZfeG5qaVphcWhUQjdwXy1FN2dPUTNOTVp1TUVCX3NYeG5Nc1Bob2RvMlN5LTJPV0hB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">salmonellosi</span>
+
+<span class="news-basis">Collegamento: “salmonellosi” → indicazione prevista «salmonellosis» (L5)</span>
+
+Fonte: [Frosinone News](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MNHJESEJPdGh6X3cxZTFkOU4yMHJsQU5CaXFiLWkyLUNvNVRPdWRCSEhVUnEzdElURDRiZzkwWXBmNnlSUUJFUDFjQnFDSTDSAcYBQVVfeXFMTjdXcFpYbmZmQUhlTV9ROXBDSk0zcTIwMnVYdlBzVHh5MnlidUFhYWFwY2xuamxGaEFJNHo0YVFRY21XZ0FLd3phOFBNQVhFN0k0WVZ3ZFZNaHB4WGVSNW4zR1dyaGpwRFpwa3JsZXdoR3RmWnRQZTdPOG5wb3VQNkhOTEtIVjE3a0RSY0JRN0llQnp5VnZfeG5qaVphcWhUQjdwXy1FN2dPUTNOTVp1TUVCX3NYeG5Nc1Bob2RvMlN5LTJPV0hB?oc=5)
 
 ---
 
@@ -471,26 +541,6 @@ Fonte: [Demócrata](https://news.google.com/rss/articles/CBMirwFBVV95cUxNeTVELWh
 <span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVEhZemNHVi1DOVNHUm13dGpkZmMxTlN5WHZLeXk5WHpGNFRXbEkwWGxWQmczaDR4Mk81TS02SHc4ajllUTkxeFYtei1uM01aSGwxX1BGM1lHaS1tMVJyQ1VOaENneG5QMUktU0cyaG9QQlh4TUlLbDlZTkJNdUhPZU5LUm5PWGFGWTFuaFJvZDVObVJIU3FfNGduSFp5Y1phT2l5NDVJeE90Y3c3WkdkTFhkS190TUpvTUoyUS1nRUhqRVkzbEFUYmQwNjlOU3piYWNxRktvZHU4YnNPOWJWNlE3Y0ZXcmNLVW13REMtS1haeGU4TEFUcmkzM1Q?oc=5)
-
----
-
-### [Allerta salmonella nel formaggio: il controllo immediato da fare in frigo per la sicurezza dei bambini](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZW5BcXpndFpDSU8tbnRjUWZTN2tVU2lYV3lQUUZ3MUFqdWdSaV9VMVNGWnkzbEtyM2tfdE5La3JvSlFSaUxGWVVkam9wNUVGeUJCNFhVTEhKZFdrOTZMbVNIWHNfWVNONTc4Sk5FV0ZfemMyWlF3dFFvTFl3UENPN1NWYWlWQ09IbGNEVkdOcTFhTGdseVFWazB5TXItSlB0RXcwNzFhN243U1AxNDZkeTczMU82T3RLTzB3LWNvNEc5TTNxZF9rd2hhNXRfQ1BEeFNFWW5BYjVwbFAtelFWaVl6X0FmZUpZM1E?oc=5)
-
-2026-11-27 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [PianetaMamma.it](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZW5BcXpndFpDSU8tbnRjUWZTN2tVU2lYV3lQUUZ3MUFqdWdSaV9VMVNGWnkzbEtyM2tfdE5La3JvSlFSaUxGWVVkam9wNUVGeUJCNFhVTEhKZFdrOTZMbVNIWHNfWVNONTc4Sk5FV0ZfemMyWlF3dFFvTFl3UENPN1NWYWlWQ09IbGNEVkdOcTFhTGdseVFWazB5TXItSlB0RXcwNzFhN243U1AxNDZkeTczMU82T3RLTzB3LWNvNEc5TTNxZF9rd2hhNXRfQ1BEeFNFWW5BYjVwbFAtelFWaVl6X0FmZUpZM1E?oc=5)
-
----
-
-### [Formaggio Iperal richiamato per Salmonella: i due lotti da controllare](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdC1SdXFlUDdIY0QtNS00N2RDZ0Y2NF9DWnNhSDVBV1ItTllDRVcyUmpOOTM0dGlaNTU1QlJUZ2VwZFBkUXNad2w0ZFNULW5lN0VmeklJM0dhWDAxRVhsbVR2TUlRd2tTRnM5WUFwT3FobElWS3djS2dTUjQwZXBaa19UNHR1YWY0T1h4RVRMNG50NUpva2Z3dE83NThwQzgyb0xvN29qMHhhcUdOT2pialB5M09GVVQ2?oc=5)
-
-2026-11-26 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdC1SdXFlUDdIY0QtNS00N2RDZ0Y2NF9DWnNhSDVBV1ItTllDRVcyUmpOOTM0dGlaNTU1QlJUZ2VwZFBkUXNad2w0ZFNULW5lN0VmeklJM0dhWDAxRVhsbVR2TUlRd2tTRnM5WUFwT3FobElWS3djS2dTUjQwZXBaa19UNHR1YWY0T1h4RVRMNG50NUpva2Z3dE83NThwQzgyb0xvN29qMHhhcUdOT2pialB5M09GVVQ2?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Flecainide. 9 indicazioni previste."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Flecainide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Flecainide?">
-<strong>Flecainide</strong> conta attualmente <strong>44 notizie</strong> e 9 indicazioni previste.
+<strong>Flecainide</strong> conta attualmente <strong>45 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Flecainide con le ul
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (44)
+## Notizie correlate (45)
+
+### [Dopo aver subito un ictus a causa del freddo, l'uomo è rimasto a casa per 3 giorni e si è spalmato addosso un balsamo al mentolo.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWHdWei05WmVUc2JHTkdRMnpjajh6aXZJa2FDeHd3NFE0UXpDanRKMlZXQWRELV9WQ3pEZzZxWnVXNUh1YXBTTG1pRGRSQmU0SDcwWmw5UTBQUnBQSU9HUmNDTUVKSW53YTFGdEM1dWF3OXNjal9MSTgyUDRiUHdFLUNwem9nYTYwQmE4NzU0YTF1UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWHdWei05WmVUc2JHTkdRMnpjajh6aXZJa2FDeHd3NFE0UXpDanRKMlZXQWRELV9WQ3pEZzZxWnVXNUh1YXBTTG1pRGRSQmU0SDcwWmw5UTBQUnBQSU9HUmNDTUVKSW53YTFGdEM1dWF3OXNjal9MSTgyUDRiUHdFLUNwem9nYTYwQmE4NzU0YTF1UQ?oc=5)
+
+---
 
 ### [Ictus, infarto, diabete e obesità: il ruolo degli zuccheri che beviamo ogni giorno](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeF9DaE94RjFTN1FLaVVmMG5aMDl0VHpLZV9ZLUdoWmx5ZGQyUEo4aW94ZGs0eDNOeGVXb3BROFRkUnRnM2k2TnV4VlloMXdsdjVBVVA5eS1nTmNIWU5RZ0hMbHBqYU5fRGlSeVBuczNlWGRwdzZkRUN2cXJrek5vV25HM0s4azZvV3QzeXA5cllDdGNmOTBmRHAyc1A3amloN1QyeXA5MVZDSjhoaEE5Tk5mQTNpU1ZBTjByS1pqWXhkRWxpY1VpZFV2TEtzWC1nOXZnbThR?oc=5)
 

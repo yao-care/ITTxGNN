@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su ictus (stroke)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su ictus (stroke). 44 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su ictus (stroke). 45 notizie, 2 farmaci correlati."
 permalink: /news/stroke/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su ictus (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano ictus (stroke)?">
-<strong>ictus (stroke)</strong> conta attualmente <strong>44 notizie</strong> e 2 farmaci correlati.
+<strong>ictus (stroke)</strong> conta attualmente <strong>45 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ictus» ed 
 </ul>
 </div>
 
-## Notizie correlate (44)
+## Notizie correlate (45)
+
+### [Dopo aver subito un ictus a causa del freddo, l'uomo è rimasto a casa per 3 giorni e si è spalmato addosso un balsamo al mentolo.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWHdWei05WmVUc2JHTkdRMnpjajh6aXZJa2FDeHd3NFE0UXpDanRKMlZXQWRELV9WQ3pEZzZxWnVXNUh1YXBTTG1pRGRSQmU0SDcwWmw5UTBQUnBQSU9HUmNDTUVKSW53YTFGdEM1dWF3OXNjal9MSTgyUDRiUHdFLUNwem9nYTYwQmE4NzU0YTF1UQ?oc=5)
+
+2026-12-18
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWHdWei05WmVUc2JHTkdRMnpjajh6aXZJa2FDeHd3NFE0UXpDanRKMlZXQWRELV9WQ3pEZzZxWnVXNUh1YXBTTG1pRGRSQmU0SDcwWmw5UTBQUnBQSU9HUmNDTUVKSW53YTFGdEM1dWF3OXNjal9MSTgyUDRiUHdFLUNwem9nYTYwQmE4NzU0YTF1UQ?oc=5)
+
+---
 
 ### [Ictus, infarto, diabete e obesità: il ruolo degli zuccheri che beviamo ogni giorno](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeF9DaE94RjFTN1FLaVVmMG5aMDl0VHpLZV9ZLUdoWmx5ZGQyUEo4aW94ZGs0eDNOeGVXb3BROFRkUnRnM2k2TnV4VlloMXdsdjVBVVA5eS1nTmNIWU5RZ0hMbHBqYU5fRGlSeVBuczNlWGRwdzZkRUN2cXJrek5vV25HM0s4azZvV3QzeXA5cllDdGNmOTBmRHAyc1A3amloN1QyeXA5MVZDSjhoaEE5Tk5mQTNpU1ZBTjByS1pqWXhkRWxpY1VpZFV2TEtzWC1nOXZnbThR?oc=5)
 

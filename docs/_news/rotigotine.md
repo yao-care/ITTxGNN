@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Rotigotine?">
-<strong>Rotigotine</strong> conta attualmente <strong>32 notizie</strong> e 10 indicazioni previste.
+<strong>Rotigotine</strong> conta attualmente <strong>34 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Rotigotine con le ul
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (32)
+## Notizie correlate (34)
 
 ### [Adhd, via libera dell'Ars a un fondo regionale da 3 milioni per pazienti e famiglie](https://news.google.com/rss/articles/CBMifkFVX3lxTFBUcFpXLThFazJLazQ2cHhUQXdyNktjMmhGNjBFdlNzejhVYldTZk9uLVRhSTlJTGw0elUyLTU5TElLTnNjcjBpcmNhdUN4QXNqSzVsbHRabW1xTGlYWFJGR1VFenM1OTJiV3MtN0tXYWZINlRLMjVwWG9DN2ZWQQ?oc=5)
 
@@ -101,6 +101,26 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi-wFBVV95cUx
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [LaPresse](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzQzLWtIdjFRaVdvb0pQUHUzXzNGOVV6Z0RlYThhMUVnbGJFc3NHWDM2UWtEMmtNN3VtaVFoSXEtajZBRGE1NVdmWWtQN0lveFBfcUJ3ZGZfSWF6cTgwb0h0aFNnN3pMSFM5R1FNZHdqdWVWTGl3U2FYd2dtVEpMMHpUMkRkN3F2UTJyUVp3WVB0SHFpVUtXODhxZEpGXzZ4MnBUNnhSODROUjFtcUJSMHMwWQ?oc=5)
+
+---
+
+### [Consorzio FG/4, Sgarro, «Una schizofrenia amministrativa che rischia di costare cara»](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPXzNEWFVPS29LVkxUVTJILVg1dGlIVnBzaU41RkJZMXU3QUhRdVhMa3JPRjlCTVBZZHM2U3pjNFEzeXVrRDdYdFo5MFl1WV9oR1JqUUlkYU8xeUpwWGFjSlpmSTIwRFpoZG1ZOVAycmJDajJkT1hRbzRxbnl5S2hDeEdkcVFBSXdYNXpDV3dYMHZpUEtKQnBUS1dKR0xsa3RaaEZSWm1RVVQ5eC1oWUVVZUFzUUFVNll6UGI1b0w4VmM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizofrenia</span>
+
+<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
+
+Fonte: [StatoQuotidiano](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPXzNEWFVPS29LVkxUVTJILVg1dGlIVnBzaU41RkJZMXU3QUhRdVhMa3JPRjlCTVBZZHM2U3pjNFEzeXVrRDdYdFo5MFl1WV9oR1JqUUlkYU8xeUpwWGFjSlpmSTIwRFpoZG1ZOVAycmJDajJkT1hRbzRxbnl5S2hDeEdkcVFBSXdYNXpDV3dYMHZpUEtKQnBUS1dKR0xsa3RaaEZSWm1RVVQ5eC1oWUVVZUFzUUFVNll6UGI1b0w4VmM?oc=5)
+
+---
+
+### [Cerignola, Consorzio rifiuti FG/4 nel mirino della Corte dei conti: atti in Procura. Sgarro: “Schizofrenia amministrativa”](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNa3FZYmVJNmxfaEhiU0puajlsVDNGNTdWTEFXNXV1cmprNnAxc1QzLURKZ1I3RDV1MTJuWFJDUGRkUno1NVE1dFpiZnI0My1kZ0otUmhQOVcyTHp5Z2tfMUlqekRqT2pMbVAyMjhTN0p2RE1uNVd5Q0o0RFhUMW42elVWdlFtQ2N1UUtvcFYwbjMzQ1MtUTVmVXhCXzJrSGh6S2NDakhld24tSUMtXzZXV1RPWHhDaThHWWNzUVNCVFM2X0htSkVkMXg3UWRQZDJJY2ZhR3NkR2ZwSDJUX1B1TFpFbnhnV3cwUkE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizofrenia</span>
+
+<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
+
+Fonte: [l'Immediato](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNa3FZYmVJNmxfaEhiU0puajlsVDNGNTdWTEFXNXV1cmprNnAxc1QzLURKZ1I3RDV1MTJuWFJDUGRkUno1NVE1dFpiZnI0My1kZ0otUmhQOVcyTHp5Z2tfMUlqekRqT2pMbVAyMjhTN0p2RE1uNVd5Q0o0RFhUMW42elVWdlFtQ2N1UUtvcFYwbjMzQ1MtUTVmVXhCXzJrSGh6S2NDakhld24tSUMtXzZXV1RPWHhDaThHWWNzUVNCVFM2X0htSkVkMXg3UWRQZDJJY2ZhR3NkR2ZwSDJUX1B1TFpFbnhnV3cwUkE?oc=5)
 
 ---
 

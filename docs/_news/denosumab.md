@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Denosumab. 2 indicazioni previste."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Denosumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Denosumab?">
-<strong>Denosumab</strong> conta attualmente <strong>7 notizie</strong> e 2 indicazioni previste.
+<strong>Denosumab</strong> conta attualmente <strong>8 notizie</strong> e 2 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Questa pagina combina le indicazioni previste dall’IA per Denosumab con le ult
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (7)
+## Notizie correlate (8)
+
+### [La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxQOHJnaWd2aDlOUnVRTlNXZTRZT1Z5MVhlNXFJZXFwOGwyb1NjRGpnQ0RsSjJoVllPM2RxZ2NJd01OMjZLRGFwN2RGeERqWWd3R1dIc0pUVTlMU3Q3T1ZqTE5TX29WSWd5RzZMblRQQkUyUlB6SFUtQ1N1eDl2RGNzU0wtdlkzR0hNS0VtMFBKV1NNY0pWUGY2ZzlVeVRRLWU0dEJOWURqaXpfQU51RGFlcERHU1pkX1BFaGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">retinopatia diabetica</span>
+
+<span class="news-basis">Collegamento: “retinopatia diabetica” → indicazione prevista «diabetic retinopathy» (L5)</span>
+
+Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxQOHJnaWd2aDlOUnVRTlNXZTRZT1Z5MVhlNXFJZXFwOGwyb1NjRGpnQ0RsSjJoVllPM2RxZ2NJd01OMjZLRGFwN2RGeERqWWd3R1dIc0pUVTlMU3Q3T1ZqTE5TX29WSWd5RzZMblRQQkUyUlB6SFUtQ1N1eDl2RGNzU0wtdlkzR0hNS0VtMFBKV1NNY0pWUGY2ZzlVeVRRLWU0dEJOWURqaXpfQU51RGFlcERHU1pkX1BFaGc?oc=5)
+
+---
 
 ### [La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxPcDFxSEw5TFQ5c2hhdW9ob01oaWp1SHgxcXZJR2Y4SUtWMVpONlNOMm1ubVdtWXNhNDVfa3FiY2pSU2NNUkFFQUdGWlp0dm1xY0NSZmtZZnR2cEVRQkhFdXNOVEtUTGdubjN0TldQaG9hZi15MGhFU0VXT0xleHg0V2ZHZWlTNC00ZGlleWZxNHRQRGt2dW9vTVRQNmQwenJOaFgtM3pONkY3M3p0dDhOeGcwdDU4ek5ZdGc?oc=5)
 

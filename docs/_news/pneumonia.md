@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su polmonite (pneumonia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su polmonite (pneumonia). 13 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su polmonite (pneumonia). 18 notizie, 3 farmaci correlati."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su polmonite (pneumonia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano polmonite (pneumonia)?">
-<strong>polmonite (pneumonia)</strong> conta attualmente <strong>13 notizie</strong> e 3 farmaci correlati.
+<strong>polmonite (pneumonia)</strong> conta attualmente <strong>18 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,47 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «polmonite»
 </ul>
 </div>
 
-## Notizie correlate (13)
+## Notizie correlate (18)
+
+### [Michael Durrell morto di polmonite Tori Spelling ricorda l' attore di Beverly Hills 90210 | Era incredibile - Zazoom Social News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUHRxRkxPMVRSdVNoSkF5Ym95NmYtYUs0NjltemEtTTB6eG56bUxNWFE0WDNXUzh2T2ROSFY1UGk2OUU3NURRdkwtX1I1V2VyTlNEWDBIbzc5UnR1aW15YmpZOFNFVkpCcUk5SDJzTWhnT281RGR0SXp3M01Xa1BIVG1XcWlIV2JpbnFPVENQSTVVck10V3h4YlJaZjhUU0lRTHp6NHVGUGozR0hGR2JnS2k4UURDQlQ2RDJzbjYzaEktaS1sZXUtcS1BWlE2TUNvdE9kWWN1TnBEOHBTY3Nv?oc=5)
+
+2026-12-18
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUHRxRkxPMVRSdVNoSkF5Ym95NmYtYUs0NjltemEtTTB6eG56bUxNWFE0WDNXUzh2T2ROSFY1UGk2OUU3NURRdkwtX1I1V2VyTlNEWDBIbzc5UnR1aW15YmpZOFNFVkpCcUk5SDJzTWhnT281RGR0SXp3M01Xa1BIVG1XcWlIV2JpbnFPVENQSTVVck10V3h4YlJaZjhUU0lRTHp6NHVGUGozR0hGR2JnS2k4UURDQlQ2RDJzbjYzaEktaS1sZXUtcS1BWlE2TUNvdE9kWWN1TnBEOHBTY3Nv?oc=5)
+
+---
+
+### [Addio a Michael Durrell, morto a 87 anni per una polmonite l'attore di Beverly Hills 90210, interpretò il papà di Donna Martin - Il Giornale d'Italia](https://news.google.com/rss/articles/CBMijgJBVV95cUxQeUZ2UFZRcXRQeFRTSnZvVjdMX0lLYmlPTVNBdkZuRWdZT3hQS0dETGQ3c3IxeTdieXVsczMtaGJxQzN6MXlqUl9GZXN1MTZzT19XSVZ5eVpqZnNXTXpLM3Z4UTlmMl9vZnZFVGFUNVVuOF81VGQ3dmh1WERFUXczS2psVmlfSFJvSWxPajc0TldSekhMMG9MbXBTSUpPQWhUN1dYSzFpZDFQV3Utbk1jZTQzOVhJQmNkS3QwQXdnWTVVVzN2cEF4bE42MnBXZWpvZ1NhS29KRlRxTndaazFVLVVGdkhDckNrTU5NaWJNQ0Q3UkdaSVl2VzBYTzJ5NWVuZ0Zmc0pWdTg4SWRvN3c?oc=5)
+
+2026-12-18
+
+Fonte: [Il Giornale d'Italia](https://news.google.com/rss/articles/CBMijgJBVV95cUxQeUZ2UFZRcXRQeFRTSnZvVjdMX0lLYmlPTVNBdkZuRWdZT3hQS0dETGQ3c3IxeTdieXVsczMtaGJxQzN6MXlqUl9GZXN1MTZzT19XSVZ5eVpqZnNXTXpLM3Z4UTlmMl9vZnZFVGFUNVVuOF81VGQ3dmh1WERFUXczS2psVmlfSFJvSWxPajc0TldSekhMMG9MbXBTSUpPQWhUN1dYSzFpZDFQV3Utbk1jZTQzOVhJQmNkS3QwQXdnWTVVVzN2cEF4bE42MnBXZWpvZ1NhS29KRlRxTndaazFVLVVGdkhDckNrTU5NaWJNQ0Q3UkdaSVl2VzBYTzJ5NWVuZ0Zmc0pWdTg4SWRvN3c?oc=5)
+
+---
+
+### [Michael Durrell morto a Los Angeles per una polmonite: addio al dottor John Martin, il papà di Donna in Beverly Hills 90210](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcW9PajByakZVY0xMcEhsU3VkaGMzcmtwdUJENXZjWUZHOExhaEcxTndIQXVZLUt0VU11MDBfcVhJZ1dna3h1alhaWjBkeFFISXdYZkRiTzM4QTlxVWs5bDdORXhORHlVNl9xLWowMlhBd3ljQlBKRlVaUG1vejdidlEwRmJLVUdSeGNPdWhDZW8xTzltbC1GaXVaWHF4d2ZvT2p3NWZmX2dabHZRb3ZuLVBRYU04eUxVcWtOcFRxck5XUTJRM1dIcl9RYWxMNWdfZzd1aF9DY2M2RVlKNmxyTGh5LUVPWk8tTGNQd2JR?oc=5)
+
+2026-12-18
+
+Fonte: [AlphabetCity](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcW9PajByakZVY0xMcEhsU3VkaGMzcmtwdUJENXZjWUZHOExhaEcxTndIQXVZLUt0VU11MDBfcVhJZ1dna3h1alhaWjBkeFFISXdYZkRiTzM4QTlxVWs5bDdORXhORHlVNl9xLWowMlhBd3ljQlBKRlVaUG1vejdidlEwRmJLVUdSeGNPdWhDZW8xTzltbC1GaXVaWHF4d2ZvT2p3NWZmX2dabHZRb3ZuLVBRYU04eUxVcWtOcFRxck5XUTJRM1dIcl9RYWxMNWdfZzd1aF9DY2M2RVlKNmxyTGh5LUVPWk8tTGNQd2JR?oc=5)
+
+---
+
+### [Christoph Blocher è stato ricoverato d'urgenza in ospedale per una polmonite - blue News](https://news.google.com/rss/articles/CBMizAFBVV95cUxPSzRKdmJLYXVGTjZCN3JCQ05UdDIwTVhkNnYzS0trREN1VzBBRnc5SFBVd3VNaHQ3aDNMdEF3NXd0QnJNVUxZcDNwOF93V2xRaFI2eE1oWWxzbS14b1ZPRkcyWVhVaGNRemljOFh4VUJRZXFnbDlPM2pKS1otczRxb1RFbzhZNUtxSG5YNDBjdWJKekZKajE2VklVdF9DRUZ6QmNjU2p1OW5pYldFYUNQcGpFczVPMk5lUFVPeDBZV0h2UXpmUlJLV3FJLWM?oc=5)
+
+2026-12-18
+
+Fonte: [blue News](https://news.google.com/rss/articles/CBMizAFBVV95cUxPSzRKdmJLYXVGTjZCN3JCQ05UdDIwTVhkNnYzS0trREN1VzBBRnc5SFBVd3VNaHQ3aDNMdEF3NXd0QnJNVUxZcDNwOF93V2xRaFI2eE1oWWxzbS14b1ZPRkcyWVhVaGNRemljOFh4VUJRZXFnbDlPM2pKS1otczRxb1RFbzhZNUtxSG5YNDBjdWJKekZKajE2VklVdF9DRUZ6QmNjU2p1OW5pYldFYUNQcGpFczVPMk5lUFVPeDBZV0h2UXpmUlJLV3FJLWM?oc=5)
+
+---
+
+### [È morto Michael Durrell, celebre attore di Beverly Hills 90210’: aveva 87 anni | Fatale una polmonite](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ0pyR3BHY29sQjRIS1RDNy1tUTUtNWNJQlByOUd3VHc2WUt5MnFIYXU4bVBxa25QWHdMdTUtNEhyOWpCLVpsU3JwaUdsY3dKOEdMdllBT2prcnN0LTdFTDdMcmk1OHB1WE1jSklHdWp1eVNJTEZOY2MtblFRWUdUN3pFQjlKamlMNVFlUW1BMzFiOUN0QWhNSkxUalBtMVp0blpsOTVJV0I4ei04MWFQemlmcFJQT3ZZRjd5UWhybVhZbTIwVnhWdTE4NUJzazI4QTQ1YXhEd9IB3AFBVV95cUxNTG9jRDgxRGJ2SlVHTktJZWsyRG9UbTEzdldjSTFjTTRHUVRMUlhIeS00MVF4MW93dGNldzVkRFpKb1hZZ2pIV1g4X0twWUFIeFA1ZExIZ3hoYzNvNFN0QTlCd2RfNTNZTlVFMGlsdHViV0tUZjdTSWRkZzJNanBVbUxibG9xaGhZOXJ6YUJ0aVZWNjdlaXVpRTdwMXJVUWNXNVNEaW9sSWdKbTNnb2VQY3laYmNCRXZHOUJweTk4cUxScFFJdy0tUTdrdWVDSU10cXpzdVFXdndyV3JT?oc=5)
+
+2026-12-18
+
+Fonte: [IlSussidiario.net](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ0pyR3BHY29sQjRIS1RDNy1tUTUtNWNJQlByOUd3VHc2WUt5MnFIYXU4bVBxa25QWHdMdTUtNEhyOWpCLVpsU3JwaUdsY3dKOEdMdllBT2prcnN0LTdFTDdMcmk1OHB1WE1jSklHdWp1eVNJTEZOY2MtblFRWUdUN3pFQjlKamlMNVFlUW1BMzFiOUN0QWhNSkxUalBtMVp0blpsOTVJV0I4ei04MWFQemlmcFJQT3ZZRjd5UWhybVhZbTIwVnhWdTE4NUJzazI4QTQ1YXhEd9IB3AFBVV95cUxNTG9jRDgxRGJ2SlVHTktJZWsyRG9UbTEzdldjSTFjTTRHUVRMUlhIeS00MVF4MW93dGNldzVkRFpKb1hZZ2pIV1g4X0twWUFIeFA1ZExIZ3hoYzNvNFN0QTlCd2RfNTNZTlVFMGlsdHViV0tUZjdTSWRkZzJNanBVbUxibG9xaGhZOXJ6YUJ0aVZWNjdlaXVpRTdwMXJVUWNXNVNEaW9sSWdKbTNnb2VQY3laYmNCRXZHOUJweTk4cUxScFFJdy0tUTdrdWVDSU10cXpzdVFXdndyV3JT?oc=5)
+
+---
 
 ### [Sanremo, una donna di 75 anni dimessa dal Pronto soccorso scopre di avere una polmonite: il racconto del figlio](https://news.google.com/rss/articles/CBMimAJBVV95cUxOLXcyV21HTWc4OHpWM2pPalRsSDRsOGtaSkNhTEp0blMzZzFXOVlKVE1CaXp2UEYzbEsxNTJ0dWhNcXo4LUpKVldNczVlbHJpdWRROTlkRkRnZEVZby1KRHJwS2piNFNlT1E2T1RNRlpoNUNhZWVaUnp5SkNLbkg3R3JiSmYxdnljMkpoamtIQTE1VFk3UDZCOF9PXzlCTGlxOWRJX0JJV0p0QTJwb0VvX01qR1dkczBScFhrTEhmQS1jdXJlTjgtTUJjUnVmZEFKT0FKU25zdHQyVDZsMThPNU93VXhBZ2g0ZnJqOHpZNzg5ZzdTQXdteWhTanJhb2VIUXlJV01BWUtZbkxHMzJpcGhIVFFCWTR30gGLAkFVX3lxTE9MbTdlLUxpNVVELWlITGxSNC1uUHZkVk1KNElzRGRSWmVkZlJkaXo3Z0FEZWQ1QWQ2UDV3dEhTRXFodFRxWXR4VjNaMDVPZ2lIOHVvc1VmY1N3V0hUY2tUbkhoWndMMVY3czVlaGdGY1hMYzhxQTlOLW5QNS1pV3R2NEZjUk1EM1F6NnR6NFd0TUdWMG9JSk1VTkZMMDBIckpKMGJTVWJvTGhRY09HbmROOUxOTllmSzRiMnhWYV9UckdrT0ZTWF9jV1d6b1V4VGxrM2tfTXlDMVdTSGFvbnI5RzFEVDA5VzVaYXI5RjRBb0tzSVlnRXl4bHhCVUdfelpuaGtwQXZBdnk1MA?oc=5)
 

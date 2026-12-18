@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cefprozil?">
-<strong>Cefprozil</strong> conta attualmente <strong>16 notizie</strong> e 10 indicazioni previste.
+<strong>Cefprozil</strong> conta attualmente <strong>21 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Questa pagina combina le indicazioni previste dall’IA per Cefprozil con le ult
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (16)
+## Notizie correlate (21)
+
+### [Michael Durrell morto di polmonite Tori Spelling ricorda l' attore di Beverly Hills 90210 | Era incredibile - Zazoom Social News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUHRxRkxPMVRSdVNoSkF5Ym95NmYtYUs0NjltemEtTTB6eG56bUxNWFE0WDNXUzh2T2ROSFY1UGk2OUU3NURRdkwtX1I1V2VyTlNEWDBIbzc5UnR1aW15YmpZOFNFVkpCcUk5SDJzTWhnT281RGR0SXp3M01Xa1BIVG1XcWlIV2JpbnFPVENQSTVVck10V3h4YlJaZjhUU0lRTHp6NHVGUGozR0hGR2JnS2k4UURDQlQ2RDJzbjYzaEktaS1sZXUtcS1BWlE2TUNvdE9kWWN1TnBEOHBTY3Nv?oc=5)
+
+2026-12-18 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione prevista «polmonite (pneumonia)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUHRxRkxPMVRSdVNoSkF5Ym95NmYtYUs0NjltemEtTTB6eG56bUxNWFE0WDNXUzh2T2ROSFY1UGk2OUU3NURRdkwtX1I1V2VyTlNEWDBIbzc5UnR1aW15YmpZOFNFVkpCcUk5SDJzTWhnT281RGR0SXp3M01Xa1BIVG1XcWlIV2JpbnFPVENQSTVVck10V3h4YlJaZjhUU0lRTHp6NHVGUGozR0hGR2JnS2k4UURDQlQ2RDJzbjYzaEktaS1sZXUtcS1BWlE2TUNvdE9kWWN1TnBEOHBTY3Nv?oc=5)
+
+---
+
+### [Addio a Michael Durrell, morto a 87 anni per una polmonite l'attore di Beverly Hills 90210, interpretò il papà di Donna Martin - Il Giornale d'Italia](https://news.google.com/rss/articles/CBMijgJBVV95cUxQeUZ2UFZRcXRQeFRTSnZvVjdMX0lLYmlPTVNBdkZuRWdZT3hQS0dETGQ3c3IxeTdieXVsczMtaGJxQzN6MXlqUl9GZXN1MTZzT19XSVZ5eVpqZnNXTXpLM3Z4UTlmMl9vZnZFVGFUNVVuOF81VGQ3dmh1WERFUXczS2psVmlfSFJvSWxPajc0TldSekhMMG9MbXBTSUpPQWhUN1dYSzFpZDFQV3Utbk1jZTQzOVhJQmNkS3QwQXdnWTVVVzN2cEF4bE42MnBXZWpvZ1NhS29KRlRxTndaazFVLVVGdkhDckNrTU5NaWJNQ0Q3UkdaSVl2VzBYTzJ5NWVuZ0Zmc0pWdTg4SWRvN3c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione prevista «polmonite (pneumonia)» (L5)</span>
+
+Fonte: [Il Giornale d'Italia](https://news.google.com/rss/articles/CBMijgJBVV95cUxQeUZ2UFZRcXRQeFRTSnZvVjdMX0lLYmlPTVNBdkZuRWdZT3hQS0dETGQ3c3IxeTdieXVsczMtaGJxQzN6MXlqUl9GZXN1MTZzT19XSVZ5eVpqZnNXTXpLM3Z4UTlmMl9vZnZFVGFUNVVuOF81VGQ3dmh1WERFUXczS2psVmlfSFJvSWxPajc0TldSekhMMG9MbXBTSUpPQWhUN1dYSzFpZDFQV3Utbk1jZTQzOVhJQmNkS3QwQXdnWTVVVzN2cEF4bE42MnBXZWpvZ1NhS29KRlRxTndaazFVLVVGdkhDckNrTU5NaWJNQ0Q3UkdaSVl2VzBYTzJ5NWVuZ0Zmc0pWdTg4SWRvN3c?oc=5)
+
+---
+
+### [Michael Durrell morto a Los Angeles per una polmonite: addio al dottor John Martin, il papà di Donna in Beverly Hills 90210](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcW9PajByakZVY0xMcEhsU3VkaGMzcmtwdUJENXZjWUZHOExhaEcxTndIQXVZLUt0VU11MDBfcVhJZ1dna3h1alhaWjBkeFFISXdYZkRiTzM4QTlxVWs5bDdORXhORHlVNl9xLWowMlhBd3ljQlBKRlVaUG1vejdidlEwRmJLVUdSeGNPdWhDZW8xTzltbC1GaXVaWHF4d2ZvT2p3NWZmX2dabHZRb3ZuLVBRYU04eUxVcWtOcFRxck5XUTJRM1dIcl9RYWxMNWdfZzd1aF9DY2M2RVlKNmxyTGh5LUVPWk8tTGNQd2JR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione prevista «polmonite (pneumonia)» (L5)</span>
+
+Fonte: [AlphabetCity](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcW9PajByakZVY0xMcEhsU3VkaGMzcmtwdUJENXZjWUZHOExhaEcxTndIQXVZLUt0VU11MDBfcVhJZ1dna3h1alhaWjBkeFFISXdYZkRiTzM4QTlxVWs5bDdORXhORHlVNl9xLWowMlhBd3ljQlBKRlVaUG1vejdidlEwRmJLVUdSeGNPdWhDZW8xTzltbC1GaXVaWHF4d2ZvT2p3NWZmX2dabHZRb3ZuLVBRYU04eUxVcWtOcFRxck5XUTJRM1dIcl9RYWxMNWdfZzd1aF9DY2M2RVlKNmxyTGh5LUVPWk8tTGNQd2JR?oc=5)
+
+---
+
+### [Christoph Blocher è stato ricoverato d'urgenza in ospedale per una polmonite - blue News](https://news.google.com/rss/articles/CBMizAFBVV95cUxPSzRKdmJLYXVGTjZCN3JCQ05UdDIwTVhkNnYzS0trREN1VzBBRnc5SFBVd3VNaHQ3aDNMdEF3NXd0QnJNVUxZcDNwOF93V2xRaFI2eE1oWWxzbS14b1ZPRkcyWVhVaGNRemljOFh4VUJRZXFnbDlPM2pKS1otczRxb1RFbzhZNUtxSG5YNDBjdWJKekZKajE2VklVdF9DRUZ6QmNjU2p1OW5pYldFYUNQcGpFczVPMk5lUFVPeDBZV0h2UXpmUlJLV3FJLWM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione prevista «polmonite (pneumonia)» (L5)</span>
+
+Fonte: [blue News](https://news.google.com/rss/articles/CBMizAFBVV95cUxPSzRKdmJLYXVGTjZCN3JCQ05UdDIwTVhkNnYzS0trREN1VzBBRnc5SFBVd3VNaHQ3aDNMdEF3NXd0QnJNVUxZcDNwOF93V2xRaFI2eE1oWWxzbS14b1ZPRkcyWVhVaGNRemljOFh4VUJRZXFnbDlPM2pKS1otczRxb1RFbzhZNUtxSG5YNDBjdWJKekZKajE2VklVdF9DRUZ6QmNjU2p1OW5pYldFYUNQcGpFczVPMk5lUFVPeDBZV0h2UXpmUlJLV3FJLWM?oc=5)
+
+---
+
+### [È morto Michael Durrell, celebre attore di Beverly Hills 90210’: aveva 87 anni | Fatale una polmonite](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ0pyR3BHY29sQjRIS1RDNy1tUTUtNWNJQlByOUd3VHc2WUt5MnFIYXU4bVBxa25QWHdMdTUtNEhyOWpCLVpsU3JwaUdsY3dKOEdMdllBT2prcnN0LTdFTDdMcmk1OHB1WE1jSklHdWp1eVNJTEZOY2MtblFRWUdUN3pFQjlKamlMNVFlUW1BMzFiOUN0QWhNSkxUalBtMVp0blpsOTVJV0I4ei04MWFQemlmcFJQT3ZZRjd5UWhybVhZbTIwVnhWdTE4NUJzazI4QTQ1YXhEd9IB3AFBVV95cUxNTG9jRDgxRGJ2SlVHTktJZWsyRG9UbTEzdldjSTFjTTRHUVRMUlhIeS00MVF4MW93dGNldzVkRFpKb1hZZ2pIV1g4X0twWUFIeFA1ZExIZ3hoYzNvNFN0QTlCd2RfNTNZTlVFMGlsdHViV0tUZjdTSWRkZzJNanBVbUxibG9xaGhZOXJ6YUJ0aVZWNjdlaXVpRTdwMXJVUWNXNVNEaW9sSWdKbTNnb2VQY3laYmNCRXZHOUJweTk4cUxScFFJdy0tUTdrdWVDSU10cXpzdVFXdndyV3JT?oc=5)
+
+2026-12-18 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione prevista «polmonite (pneumonia)» (L5)</span>
+
+Fonte: [IlSussidiario.net](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ0pyR3BHY29sQjRIS1RDNy1tUTUtNWNJQlByOUd3VHc2WUt5MnFIYXU4bVBxa25QWHdMdTUtNEhyOWpCLVpsU3JwaUdsY3dKOEdMdllBT2prcnN0LTdFTDdMcmk1OHB1WE1jSklHdWp1eVNJTEZOY2MtblFRWUdUN3pFQjlKamlMNVFlUW1BMzFiOUN0QWhNSkxUalBtMVp0blpsOTVJV0I4ei04MWFQemlmcFJQT3ZZRjd5UWhybVhZbTIwVnhWdTE4NUJzazI4QTQ1YXhEd9IB3AFBVV95cUxNTG9jRDgxRGJ2SlVHTktJZWsyRG9UbTEzdldjSTFjTTRHUVRMUlhIeS00MVF4MW93dGNldzVkRFpKb1hZZ2pIV1g4X0twWUFIeFA1ZExIZ3hoYzNvNFN0QTlCd2RfNTNZTlVFMGlsdHViV0tUZjdTSWRkZzJNanBVbUxibG9xaGhZOXJ6YUJ0aVZWNjdlaXVpRTdwMXJVUWNXNVNEaW9sSWdKbTNnb2VQY3laYmNCRXZHOUJweTk4cUxScFFJdy0tUTdrdWVDSU10cXpzdVFXdndyV3JT?oc=5)
+
+---
 
 ### [Dalla pressione alla cistite: 5 benefici dei mirtilli rossi per la salute - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaEpteDJISGpfeWRXWUZJN2hHdkdjMXJpWk1YVTNkTUw4b0psemVIQS1xVGVROEdsUGNRTjlhY3V0X3pWZDJfQy1naUhzSFJNNzhUcFB5cHJaR1p4c0E4Q1V0bHFoTGlBM1Y2bzB5OW9ta2JwTWFIa0ZnSmFuR2gzY0ZhZWtTMXJHNS1SMmlsYWlHSVJMa0xoZGxjVEdRUVYyVDl2eUd6U2pHSUtISy0tZ0lSdVNLQTVxaFhZWGpEbGlPTHhPb1hicDBBejNLa05HMUxJc2VxZ1d2YjFSVmtnbkFlVEs?oc=5)
 

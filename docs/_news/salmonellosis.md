@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su salmonella (salmonellosis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su salmonella (salmonellosis). 23 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su salmonella (salmonellosis). 30 notizie, 2 farmaci correlati."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su salmonella (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>23 notizie</strong> e 2 farmaci correlati.
+<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>30 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,55 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «salmonella�
 </ul>
 </div>
 
-## Notizie correlate (23)
+## Notizie correlate (30)
+
+### [Döner di pollo: Salmonella e Listeria in 12 porzioni su 50 analizzate - Microbiologia Italia](https://news.google.com/rss/articles/CBMickFVX3lxTE43YTNsczFmOG53MV9EVVkxUXJ4alVieXd2TG5FN0I5Zi1SakZTYVhqbWprT3p2eWZ5ODJ5a2Zac3NzUUFCNXc1aWhFbHR5QU9peTlyNm5mYThrVnFwWnJ4a2FTVWY4QnkwWm5Mb2ZDZnFaQQ?oc=5)
+
+2026-12-18
+
+Fonte: [Microbiologia Italia](https://news.google.com/rss/articles/CBMickFVX3lxTE43YTNsczFmOG53MV9EVVkxUXJ4alVieXd2TG5FN0I5Zi1SakZTYVhqbWprT3p2eWZ5ODJ5a2Zac3NzUUFCNXc1aWhFbHR5QU9peTlyNm5mYThrVnFwWnJ4a2FTVWY4QnkwWm5Mb2ZDZnFaQQ?oc=5)
+
+---
+
+### [Vittoria, revocato il divieto sull'acqua: rientra l'allarme salmonella, rubinetti nuovamente sicuri - La Sicilia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZXNMZ1ctcWlZRUd2YzdPREFVNWxGbjJNd2gweEVSeXgyUS1NVHBBeUVjMFlwWm9GdTBQMFFTc0VZcWpSejJxaXpwYjF3ZWp5Vnprc2RHY2ZCRTl4TTMxeFhzWUs2Y0ZHMmN5SFVRZURKamRkMExEeXRiSGwxdWtnOGJleXdCZVhLZ1JlSjI3RGx3bHZjWnhSUklWS05lN0NwOHd1cFBYOUpFM1N3TmRheVBwSTZsZTBRczlHZmFlNUd5YjRjRXFWYXdvUC1SaW9ldkxZbktHYkhjU21P?oc=5)
+
+2026-12-17
+
+Fonte: [La Sicilia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZXNMZ1ctcWlZRUd2YzdPREFVNWxGbjJNd2gweEVSeXgyUS1NVHBBeUVjMFlwWm9GdTBQMFFTc0VZcWpSejJxaXpwYjF3ZWp5Vnprc2RHY2ZCRTl4TTMxeFhzWUs2Y0ZHMmN5SFVRZURKamRkMExEeXRiSGwxdWtnOGJleXdCZVhLZ1JlSjI3RGx3bHZjWnhSUklWS05lN0NwOHd1cFBYOUpFM1N3TmRheVBwSTZsZTBRczlHZmFlNUd5YjRjRXFWYXdvUC1SaW9ldkxZbktHYkhjU21P?oc=5)
+
+---
+
+### [Vittoria, l’acqua torna potabile: revocata l’ordinanza dopo la salmonella - Ragusa Oggi](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVkYwVkUzQTdjQ2QxUUVtdldaaVAyY0twWlFXM0RpV3BGVUVjLWt3Y2JQVUwybzVOQldZU2hGc2NOck4tVTJlREktLWxpazVZRDZnV3VnWTdqcnJmQUIwV09YS3l5Zi1hTjlMVE5TS29qbEhpaWh3XzJMdVhtTUtqVVpQczFncUFWYmZVal9iODUwbmc0bWk1MG1saWE?oc=5)
+
+2026-12-16
+
+Fonte: [Ragusa Oggi](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVkYwVkUzQTdjQ2QxUUVtdldaaVAyY0twWlFXM0RpV3BGVUVjLWt3Y2JQVUwybzVOQldZU2hGc2NOck4tVTJlREktLWxpazVZRDZnV3VnWTdqcnJmQUIwV09YS3l5Zi1hTjlMVE5TS29qbEhpaWh3XzJMdVhtTUtqVVpQczFncUFWYmZVal9iODUwbmc0bWk1MG1saWE?oc=5)
+
+---
+
+### [Salmonella resistente agli antibiotici negli allevamenti che riforniscono McDonald’s e KFC: l’inchiesta sul pollo dei fast food](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOb0IzV2ZGOUJmOEpoVm9xdVNYaXY5YXk1V2lCRjk0S0d2SktyS1gxS1ZCbDNlTktodEJhMTlHdmZyVkt5bW5wMlBfRkQyVlNzbmk2ZERlOFZ2NXhZeXpyYjBmUTR6U051eDFMcUFjTUdXbkFnbFVPSEEtVGtURGdQXzQzZXVTbWctZFBVV0dWVHc1dmt0RF9DR1hVblg0Mm9NTXlBcV9vYkVIMkNDdkxJdWJQUlVGNWliaGxTZEwzZUdwSGlfVTYtX0FUSnNzMzFOd0JyMFREMTNpN1U5UW5xM2s5c1RYUmQxeDJ0dXZEWVZmdmZpakpDOXA4OS0?oc=5)
+
+2026-12-15
+
+Fonte: [greenMe](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOb0IzV2ZGOUJmOEpoVm9xdVNYaXY5YXk1V2lCRjk0S0d2SktyS1gxS1ZCbDNlTktodEJhMTlHdmZyVkt5bW5wMlBfRkQyVlNzbmk2ZERlOFZ2NXhZeXpyYjBmUTR6U051eDFMcUFjTUdXbkFnbFVPSEEtVGtURGdQXzQzZXVTbWctZFBVV0dWVHc1dmt0RF9DR1hVblg0Mm9NTXlBcV9vYkVIMkNDdkxJdWJQUlVGNWliaGxTZEwzZUdwSGlfVTYtX0FUSnNzMzFOd0JyMFREMTNpN1U5UW5xM2s5c1RYUmQxeDJ0dXZEWVZmdmZpakpDOXA4OS0?oc=5)
+
+---
+
+### [Revocato a Gela il divieto temporaneo di utilizzo dell’acqua: esclusa la presenza di salmonella](https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFdlc04za2tDQzE4NHBkYWVReGpxRGtmakxsNWpBQXBaQXNSb1JvV29hR1pkS1d4cFN2ZlhhbGFOSHV3dy1iSlp1eUZvQjNzTkVITU9CbzExNEl6Mm50OWNqUHdWTXdqMERDcVc1c1d0X2tzd2JfQWRvMTdtd2ZLQ0pvanR4ZU8tOXZ1dklUcHZWdkNNUG90NEhfbUpESUtCMl81MS1lUUN6MjR4MFVVOEpLaXpvUmVXQXpJNG5qRGNxT09f?oc=5)
+
+2026-12-15
+
+Fonte: [www.edacommunication.it](https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFdlc04za2tDQzE4NHBkYWVReGpxRGtmakxsNWpBQXBaQXNSb1JvV29hR1pkS1d4cFN2ZlhhbGFOSHV3dy1iSlp1eUZvQjNzTkVITU9CbzExNEl6Mm50OWNqUHdWTXdqMERDcVc1c1d0X2tzd2JfQWRvMTdtd2ZLQ0pvanR4ZU8tOXZ1dklUcHZWdkNNUG90NEhfbUpESUtCMl81MS1lUUN6MjR4MFVVOEpLaXpvUmVXQXpJNG5qRGNxT09f?oc=5)
+
+---
+
+### [Salmonella. L’Oms rinnova la collaborazione con l’Istituto Pasteur per rafforzare la sorveglianza globale - Quotidiano Sanità](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOWlUOGpQRm0zbWxmSE8zd0ZlZ0lOTzFCa0Jsb2dCeWdUNDFNNk1nMEhLdV9yUEltblNsdmRjcUhsNTQxNU1xVlMyZHRramRmelNORHIxTW5oVjNXNjBSekF3d1o5UDgySlFPb1ZobTVuaWdNY0J6NE51QmNKSGJVYl9NZXZhUnQ2ZEhYQ2FMNFRUbE4tX3gxSWlXbHBQQ3lmaWxvSi0yb3pLanFyemZFNk9KS2NaN2tuLXVCck9wU0FFaGctaE4zRnBRZ0NUMVl5SlFVcGtPdklEMlpyTkFMYVh2aw?oc=5)
+
+2026-12-15
+
+Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOWlUOGpQRm0zbWxmSE8zd0ZlZ0lOTzFCa0Jsb2dCeWdUNDFNNk1nMEhLdV9yUEltblNsdmRjcUhsNTQxNU1xVlMyZHRramRmelNORHIxTW5oVjNXNjBSekF3d1o5UDgySlFPb1ZobTVuaWdNY0J6NE51QmNKSGJVYl9NZXZhUnQ2ZEhYQ2FMNFRUbE4tX3gxSWlXbHBQQ3lmaWxvSi0yb3pLanFyemZFNk9KS2NaN2tuLXVCck9wU0FFaGctaE4zRnBRZ0NUMVl5SlFVcGtPdklEMlpyTkFMYVh2aw?oc=5)
+
+---
 
 ### [Vittoria, salmonella sparita da Molinello: si attende il secondo prelievo per l’acqua - Ragusa Oggi](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRDFwMU1LU2RPWG1zZFlHdWNpZzZlNnllUE1aVENwdkMzWTMyeFFIX0NGaHNweGdvejBsTmFXbGRWSUlUMWNFdzVLUFFRUU1qRko0OW1rUnZsQjA4LXNWSGtjZHZ1a1NBbjI2aUpqMDlTQW9xM3dKTkRhWmpzd2p1WlJHRXFYb1Q0UEd1dmE5OTloNzlZNEtHcmU4VnlYdEtFNkhranlKSTJaTDlwT0E?oc=5)
 
@@ -54,6 +102,14 @@ Fonte: [il Salvagente](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWmI3
 2026-12-14
 
 Fonte: [La Sicilia](https://news.google.com/rss/articles/CBMitgFBVV95cUxOck55VkR1Z1hRMEtvNm4xWjRPdVpkNnFTNXhqSG50T2lIbFpBbzFyRlloUVJMVGxtRndiZS00Zmt0QTJ4U01wa2FHQTVaS09sTTZXNzRsT2xRdTBRT1M0R0ZUaTZfbWdxUGdVSnJSdGF0WWltcEpYaEhXYUF0QzlaTkZHSHM2cFAxSUUxd3RfdTVVMUVIeXNHSFBmd3o0MFMyMEU0N0pldjJhbjZ5R2RCamVONk1MQQ?oc=5)
+
+---
+
+### [Zoonosi: in Italia crescono campilobatteriosi e salmonellosi, dalla listeria i casi più gravi - Frosinone News](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MNHJESEJPdGh6X3cxZTFkOU4yMHJsQU5CaXFiLWkyLUNvNVRPdWRCSEhVUnEzdElURDRiZzkwWXBmNnlSUUJFUDFjQnFDSTDSAcYBQVVfeXFMTjdXcFpYbmZmQUhlTV9ROXBDSk0zcTIwMnVYdlBzVHh5MnlidUFhYWFwY2xuamxGaEFJNHo0YVFRY21XZ0FLd3phOFBNQVhFN0k0WVZ3ZFZNaHB4WGVSNW4zR1dyaGpwRFpwa3JsZXdoR3RmWnRQZTdPOG5wb3VQNkhOTEtIVjE3a0RSY0JRN0llQnp5VnZfeG5qaVphcWhUQjdwXy1FN2dPUTNOTVp1TUVCX3NYeG5Nc1Bob2RvMlN5LTJPV0hB?oc=5)
+
+2026-12-14
+
+Fonte: [Frosinone News](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MNHJESEJPdGh6X3cxZTFkOU4yMHJsQU5CaXFiLWkyLUNvNVRPdWRCSEhVUnEzdElURDRiZzkwWXBmNnlSUUJFUDFjQnFDSTDSAcYBQVVfeXFMTjdXcFpYbmZmQUhlTV9ROXBDSk0zcTIwMnVYdlBzVHh5MnlidUFhYWFwY2xuamxGaEFJNHo0YVFRY21XZ0FLd3phOFBNQVhFN0k0WVZ3ZFZNaHB4WGVSNW4zR1dyaGpwRFpwa3JsZXdoR3RmWnRQZTdPOG5wb3VQNkhOTEtIVjE3a0RSY0JRN0llQnp5VnZfeG5qaVphcWhUQjdwXy1FN2dPUTNOTVp1TUVCX3NYeG5Nc1Bob2RvMlN5LTJPV0hB?oc=5)
 
 ---
 
