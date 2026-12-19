@@ -39,6 +39,16 @@ Questa pagina combina le indicazioni previste dall’IA per Procarbazine con le 
 
 ## Notizie correlate (50)
 
+### [Tumore del pancreas, un nuovo farmaco e un’Europa che finalmente lavora insieme](https://news.google.com/rss/articles/CBMixwFBVV95cUxQakZzZjZFVVFmZTRreFpCMGdGekV5aWlUZEN4aXZwNzFrd2tzTlh1NHM4NGNUbnVzckZfMFNXRjBES053UkZSX3U2UDdOcGJVNXphOW5fZHp4WWo0S3JYS09LVUx5TG1hRnRzV3RybzRSbVgtV1MxblJjTzFUbGZCZFItT1VITVNXWlJDQVpoallzb21td1hoUTNKR0FiQldzMXpUSWNJTG1aV3RmN1M2MS1sd1lXWnFSN2liNHk2MVNVZTloVEtz?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMixwFBVV95cUxQakZzZjZFVVFmZTRreFpCMGdGekV5aWlUZEN4aXZwNzFrd2tzTlh1NHM4NGNUbnVzckZfMFNXRjBES053UkZSX3U2UDdOcGJVNXphOW5fZHp4WWo0S3JYS09LVUx5TG1hRnRzV3RybzRSbVgtV1MxblJjTzFUbGZCZFItT1VITVNXWlJDQVpoallzb21td1hoUTNKR0FiQldzMXpUSWNJTG1aV3RmN1M2MS1sd1lXWnFSN2liNHk2MVNVZTloVEtz?oc=5)
+
+---
+
 ### [Tumore del fegato, iniziare prima la terapia mirata si è associato a più tempo senza recidiva](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUmN2M083djItZjVma1dUb1dhaGNUMVYwMTBqLWM1TnRtdklwMGhmVzNmVUFwbk9CUU5vWHhTeGZ4elFmTkhiZ1h4QktvVG1OWXhUT2JCTTR6aks0Z2NJZ2sxUmUtTThOY2hTMXY3bHNTa3FDZlZFUFIxUkpXbkNEQW5tbHFJTndSZ1hpX3ZHWVRCOHJYb2xSczRTUU56T2NkLTFZZ0pUTkUwQkhKRnFLV0NsRS1Ea21IYzdyb093Q1dwM3FxdG5JeVJqTi1iaW9HMV9PTXl3NzhsVF9hdzRuc3p0TTFZOVU?oc=5)
 
 2026-12-19 <span class="news-indication-tag">tumore</span>
@@ -526,16 +536,6 @@ Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxOMlVD
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
 
 Fonte: [Telemia](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSGNYYnllR2I5amFFN18yNnVURXFPUXZMYzVqUGJfU3hGUm93ZFBQX0kzMUFDeXBKUGV4NnhHaU1JdXpDNWo0RXl4X2JIdDNuSFBNS0toVDk0d2tGb1pobVJiLWtwSHZpS01rWGcxbGZnQ0lVbEJ5b0VSRzhSRFZhai1BRkRLZjJQOTZlcWs1T3dvVmFsT21xTnFpRFlvT1h6TEF4dUxITXYydnBqTVpWaTQ3ZVgxZ1ptcEZvQ1JrWm5NUG0tbURrYXBnRk9WRGpNbEhZc0wxZWxUdnZKTkZwb3Rscy1ET2hRemVHOW8wQ3ZtQXd2MExrbVVybTJELTdDSU5TLTFlLThvTGdPX1JubDBuaEg?oc=5)
-
----
-
-### [Gioia del Colle, 14 anni di battaglie contro un tumore poi l'amputazione: Roberto non si arrende e lancia un appello - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMihwJBVV95cUxOSGtBMW9QZXJ6Y0ZGYVFuMm1HLWE2TWZtSkU2bkZ5a0VOZGhqV0pLU2RmOFZaLTBSRDdjXzllX0dQRDYtVHFYM3NCZ3pUcGgxSE0yZHFMTmhmR3lCbm95Z2U5TjhNamU3aXBYTjRWcnZkWHZvVmxKenZZbXRJbGtWRDVDOFhNRV8xbXRGOUJfTFpKY2VmdFU4MzJHaWRGZHJDVUZxTk5PRFZnM0VzamlfLWFiZDRfelJfNkxhdWlyRWljVHA1MUNpZ0dqWmkzVzNkZzF5LXFoTVdhUjNfeTVPNXZ0UDhZVzYxd3RHd0tVek8xMXlEc3NsMjdMWE5nZERuZzV5cnVLTdIBhwJBVV95cUxOSGtBMW9QZXJ6Y0ZGYVFuMm1HLWE2TWZtSkU2bkZ5a0VOZGhqV0pLU2RmOFZaLTBSRDdjXzllX0dQRDYtVHFYM3NCZ3pUcGgxSE0yZHFMTmhmR3lCbm95Z2U5TjhNamU3aXBYTjRWcnZkWHZvVmxKenZZbXRJbGtWRDVDOFhNRV8xbXRGOUJfTFpKY2VmdFU4MzJHaWRGZHJDVUZxTk5PRFZnM0VzamlfLWFiZDRfelJfNkxhdWlyRWljVHA1MUNpZ0dqWmkzVzNkZzF5LXFoTVdhUjNfeTVPNXZ0UDhZVzYxd3RHd0tVek8xMXlEc3NsMjdMWE5nZERuZzV5cnVLTQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMihwJBVV95cUxOSGtBMW9QZXJ6Y0ZGYVFuMm1HLWE2TWZtSkU2bkZ5a0VOZGhqV0pLU2RmOFZaLTBSRDdjXzllX0dQRDYtVHFYM3NCZ3pUcGgxSE0yZHFMTmhmR3lCbm95Z2U5TjhNamU3aXBYTjRWcnZkWHZvVmxKenZZbXRJbGtWRDVDOFhNRV8xbXRGOUJfTFpKY2VmdFU4MzJHaWRGZHJDVUZxTk5PRFZnM0VzamlfLWFiZDRfelJfNkxhdWlyRWljVHA1MUNpZ0dqWmkzVzNkZzF5LXFoTVdhUjNfeTVPNXZ0UDhZVzYxd3RHd0tVek8xMXlEc3NsMjdMWE5nZERuZzV5cnVLTdIBhwJBVV95cUxOSGtBMW9QZXJ6Y0ZGYVFuMm1HLWE2TWZtSkU2bkZ5a0VOZGhqV0pLU2RmOFZaLTBSRDdjXzllX0dQRDYtVHFYM3NCZ3pUcGgxSE0yZHFMTmhmR3lCbm95Z2U5TjhNamU3aXBYTjRWcnZkWHZvVmxKenZZbXRJbGtWRDVDOFhNRV8xbXRGOUJfTFpKY2VmdFU4MzJHaWRGZHJDVUZxTk5PRFZnM0VzamlfLWFiZDRfelJfNkxhdWlyRWljVHA1MUNpZ0dqWmkzVzNkZzF5LXFoTVdhUjNfeTVPNXZ0UDhZVzYxd3RHd0tVek8xMXlEc3NsMjdMWE5nZERuZzV5cnVLTQ?oc=5)
 
 ---
 

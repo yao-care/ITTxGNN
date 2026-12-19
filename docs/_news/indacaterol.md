@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Indacaterol. 10 indicazioni previste."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Indacaterol?">
-<strong>Indacaterol</strong> conta attualmente <strong>27 notizie</strong> e 10 indicazioni previste.
+<strong>Indacaterol</strong> conta attualmente <strong>29 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Indacaterol con le u
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (27)
+## Notizie correlate (29)
+
+### [Non sottovalutate il prurito dopo l'assunzione di farmaci; il rischio di shock anafilattico è potenzialmente letale.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNkFYQVpFYUJGN0lycWFsekpGaDJ3eDNfTE9TNHRKUlRVMXlaRFpMeEU3ekdDYi0tS2FzVnJNSzFZY19DUlBQU3hBMW1SN3JHZEdkajlXX3h3U24wR2QxLWJfaGZKWFhQak9MOUw1eFJDekQ1NHNaRGN5TG1NS0dMZzJRZDQ2NktzS2l5UGhKT051YmJuN1U0VElEMzljOG1P?oc=5)
+
+2026-12-18 <span class="news-indication-tag">shock anafilattico</span>
+
+<span class="news-basis">Collegamento: “shock anafilattico” → indicazione prevista «anaphylaxis» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNkFYQVpFYUJGN0lycWFsekpGaDJ3eDNfTE9TNHRKUlRVMXlaRFpMeEU3ekdDYi0tS2FzVnJNSzFZY19DUlBQU3hBMW1SN3JHZEdkajlXX3h3U24wR2QxLWJfaGZKWFhQak9MOUw1eFJDekQ1NHNaRGN5TG1NS0dMZzJRZDQ2NktzS2l5UGhKT051YmJuN1U0VElEMzljOG1P?oc=5)
+
+---
 
 ### [Una vita col mal di testa. Incontro sull'emicrania domani al Circolo di Cultura - Autore: Redazione | Attualità - Tele Monte Kronio](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOUhYOF95U0Jjcm9abmlVNTVDNlVaSmpBcFh1Z0pWcWY1OXJxZWFLd1dVdnNScnRmaGtCLUhqWThGbzFwUUhXMXlzZnpOeFU3UmJvUDFWNC12ZWxrNXlDa0JoRXNpcjV4bm1HVV9xUFV4SmtLRWNDMEdEazlLYVlvUUxwaTVVLUI5SXlNMGtNdXB6bERFOE9XbGFmdUlrUUNoTHRscW1QYjIwZnR4aGttRkpEdHRvRExLWWNxbnU4eXZfUQ?oc=5)
 
@@ -71,6 +81,16 @@ Fonte: [Italia Report USA](https://news.google.com/rss/articles/CBMiqgFBVV95cUxO
 <span class="news-basis">Collegamento: “Cefalea” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
 
 Fonte: [RomaToday](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmt6QzgtcFFjWF9SaUU0a2x1WjFKcmI2SzhPRmlpcTczRjZhRWdKNGh6ZnRwZWpNNkQzb2Jndy1YSUpRMjhEbTVEdG9URTUtQnNFSHViRHpfejJkS3Y4MTlnSlJXeWZrR3g5eW0xLUNxNWtxeldYR2FfU0p6M0J1NVJyekw?oc=5)
+
+---
+
+### [Un uomo di 91 anni è stato colpito da shock anafilattico a seguito di una puntura d'ape.](https://news.google.com/rss/articles/CBMif0FVX3lxTE41MTUtVUFyS2V2WEVNN0lERG9aQ2g5V1V2YmY5ZENlNGxyb2NLaW1Za0JEbVBhTUdHU0duaGtqRGZYdGtDN0tWV3NGWHZXUmpRUkdnQ1ZXTlB5MW5xMVF3YnJDRWJXRkMwb0s1ajdBdHlQUUtvejVMa250a0xWUDA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">shock anafilattico</span>
+
+<span class="news-basis">Collegamento: “shock anafilattico” → indicazione prevista «anaphylaxis» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE41MTUtVUFyS2V2WEVNN0lERG9aQ2g5V1V2YmY5ZENlNGxyb2NLaW1Za0JEbVBhTUdHU0duaGtqRGZYdGtDN0tWV3NGWHZXUmpRUkdnQ1ZXTlB5MW5xMVF3YnJDRWJXRkMwb0s1ajdBdHlQUUtvejVMa250a0xWUDA?oc=5)
 
 ---
 

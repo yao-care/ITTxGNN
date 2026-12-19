@@ -64,6 +64,16 @@ Fonte: [Io Tifo Inter](https://news.google.com/rss/articles/CBMizAFBVV95cUxQcHpW
 
 ---
 
+### [Maxi intossicazione dopo congresso a Turi, 4 ricoverati: ipotesi salmonella e escherichia coli. Sospetti su mozzarella - Quinto Potere](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcVluSjU3ZHo1ZFpyZ3p5TGZCSkRuZlE3cEpxNjZBRzBUb1BGLTNKeHF1TG42bFMzcVNTbTdGQVVNZjVtQ3ctdjlqNzVTQkJMaGdRY1VmbkpvOEluS1ZheHBEYWkycXpBYzlXVjBhMUpUenZjQkNpalc4dDZYTTRBVmVyTjZZbnFSU2NMYkhuSWJhVUdwZ1lhcXlrOTNvYmZVVS1iWjdmSVUyanprVWE2SXdJWVhvZ2h2dkh4OVhBSTc3RVlaRjZSNEhMMHRuNGF2bS15SlRtUUJwTDRR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
+
+Fonte: [Quinto Potere](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcVluSjU3ZHo1ZFpyZ3p5TGZCSkRuZlE3cEpxNjZBRzBUb1BGLTNKeHF1TG42bFMzcVNTbTdGQVVNZjVtQ3ctdjlqNzVTQkJMaGdRY1VmbkpvOEluS1ZheHBEYWkycXpBYzlXVjBhMUpUenZjQkNpalc4dDZYTTRBVmVyTjZZbnFSU2NMYkhuSWJhVUdwZ1lhcXlrOTNvYmZVVS1iWjdmSVUyanprVWE2SXdJWVhvZ2h2dkh4OVhBSTc3RVlaRjZSNEhMMHRuNGF2bS15SlRtUUJwTDRR?oc=5)
+
+---
+
 ### [Cosenza, sono 23 i convocati per la partita con il Barletta - Tifo Cosenza](https://news.google.com/rss/articles/CBMingFBVV95cUxOcW5wdjU3bkhfcElxX0R6SmhQcURJYlZtWWh5c0d2U3BUTGVZcTY5WFdVTldiZldlcjdOZFl5b0Y3QkxkazhVcGdCLTAzU2xsM1Q1VXZ1TXhXWlJ3OEpuTXo1YmlXU3hwbmZTejZ3UTE0VEpGQkI3MUIzckhZX3pXaEFHWnFjZFdNZW51UzhOOGNwVlZtd0g1Tnl5anJ6QQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">tifo</span>
@@ -531,16 +541,6 @@ Fonte: [Laziochannel.it](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZl
 <span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
 
 Fonte: [Roma Giallorossa](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcVFGR0EzOWJ5UUlIa0J0TUd4aFdoNE1lTDhTNVJQRHBfMjVXd1h3cktQMEpPZmllRjdSUEtOWnRSU3B3UUNidk1Xb0V3Nkd1Z1VlSktSNUJ1YW1QbW5KNXBEZmREeUdNRlYyLThRNG5EOERsN1pwUnZCVXpNYjMxYW9YZXZJVUZ6OG5RY3hTQ0ZYV0Jqa3B5Y0RNckVzM0w4U0dkbWpCWEhrUkZnNzVsX1RfQUM1VTV1MFItNC1hQ2pxY2FPR2JWN3I4UGdnQVluZTdoNm1Ub3ZFYzR5OWtWV3ZwbkhNTnRPdUMw?oc=5)
-
----
-
-### [Juventus-Udinese senza tifo ospite: gli ultras friulani disertano la trasferta dello Stadium, il motivo](https://news.google.com/rss/articles/CBMixAFBVV95cUxNeGVmWHNDc29oMGxZN19FeHNXX1F6dkt0WmJCVDlHcHpFQlRFeWNkbGRwdzdYdFQ3b09zTjVONVkyaVNHQXBxM1JXdWJxLTRaa3JCM1dyVVlWRUZuQW9JVnZjSzc0TjRyaE9vVWxKU2VlMnZLWHE2VEVLMm91OVBvNkR5VTFXcjVwX1M5aVVqRUtvWmZrQ1hZaU9aS2pGZTg2RnhGQ3B5LTd2VXRjSERJQTlGVXRrVW1jUnhXS2NBdVczV2hO0gHKAUFVX3lxTE9lNUo0NFIzZmVPZ3RJQkxZM1cyRU9VUXZmQ29hRjJLWThnNkg4blNsNTBEM0RNd1NISlRoMzQxRkpZTGlublZXZmdnbU0ySFJkLXFxUzloNVNERHAtMzVZcHlJZm1WbURiU1diUjUweXI4TWo3cmRCajcydGQ5YWUzellKMVpkUTFoRHlUaFNPM0d5WmViOFBQTjdRUVVETlpkeC1MLUdacTZGWmNGYTZMUklhMXdEcXhBYTlWeVB2T3pXZUR1MEJKX0E?oc=5)
-
-2026-12-05 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [Tribuna.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxNeGVmWHNDc29oMGxZN19FeHNXX1F6dkt0WmJCVDlHcHpFQlRFeWNkbGRwdzdYdFQ3b09zTjVONVkyaVNHQXBxM1JXdWJxLTRaa3JCM1dyVVlWRUZuQW9JVnZjSzc0TjRyaE9vVWxKU2VlMnZLWHE2VEVLMm91OVBvNkR5VTFXcjVwX1M5aVVqRUtvWmZrQ1hZaU9aS2pGZTg2RnhGQ3B5LTd2VXRjSERJQTlGVXRrVW1jUnhXS2NBdVczV2hO0gHKAUFVX3lxTE9lNUo0NFIzZmVPZ3RJQkxZM1cyRU9VUXZmQ29hRjJLWThnNkg4blNsNTBEM0RNd1NISlRoMzQxRkpZTGlublZXZmdnbU0ySFJkLXFxUzloNVNERHAtMzVZcHlJZm1WbURiU1diUjUweXI4TWo3cmRCajcydGQ5YWUzellKMVpkUTFoRHlUaFNPM0d5WmViOFBQTjdRUVVETlpkeC1MLUdacTZGWmNGYTZMUklhMXdEcXhBYTlWeVB2T3pXZUR1MEJKX0E?oc=5)
 
 ---
 

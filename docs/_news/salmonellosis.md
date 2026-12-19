@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su salmonella (salmonellosis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su salmonella (salmonellosis). 30 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su salmonella (salmonellosis). 31 notizie, 2 farmaci correlati."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su salmonella (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>30 notizie</strong> e 2 farmaci correlati.
+<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>31 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «salmonella�
 </ul>
 </div>
 
-## Notizie correlate (30)
+## Notizie correlate (31)
+
+### [Maxi intossicazione dopo congresso a Turi, 4 ricoverati: ipotesi salmonella e escherichia coli. Sospetti su mozzarella - Quinto Potere](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcVluSjU3ZHo1ZFpyZ3p5TGZCSkRuZlE3cEpxNjZBRzBUb1BGLTNKeHF1TG42bFMzcVNTbTdGQVVNZjVtQ3ctdjlqNzVTQkJMaGdRY1VmbkpvOEluS1ZheHBEYWkycXpBYzlXVjBhMUpUenZjQkNpalc4dDZYTTRBVmVyTjZZbnFSU2NMYkhuSWJhVUdwZ1lhcXlrOTNvYmZVVS1iWjdmSVUyanprVWE2SXdJWVhvZ2h2dkh4OVhBSTc3RVlaRjZSNEhMMHRuNGF2bS15SlRtUUJwTDRR?oc=5)
+
+2026-12-18
+
+Fonte: [Quinto Potere](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcVluSjU3ZHo1ZFpyZ3p5TGZCSkRuZlE3cEpxNjZBRzBUb1BGLTNKeHF1TG42bFMzcVNTbTdGQVVNZjVtQ3ctdjlqNzVTQkJMaGdRY1VmbkpvOEluS1ZheHBEYWkycXpBYzlXVjBhMUpUenZjQkNpalc4dDZYTTRBVmVyTjZZbnFSU2NMYkhuSWJhVUdwZ1lhcXlrOTNvYmZVVS1iWjdmSVUyanprVWE2SXdJWVhvZ2h2dkh4OVhBSTc3RVlaRjZSNEhMMHRuNGF2bS15SlRtUUJwTDRR?oc=5)
+
+---
 
 ### [Döner di pollo: Salmonella e Listeria in 12 porzioni su 50 analizzate - Microbiologia Italia](https://news.google.com/rss/articles/CBMickFVX3lxTE43YTNsczFmOG53MV9EVVkxUXJ4alVieXd2TG5FN0I5Zi1SakZTYVhqbWprT3p2eWZ5ODJ5a2Zac3NzUUFCNXc1aWhFbHR5QU9peTlyNm5mYThrVnFwWnJ4a2FTVWY4QnkwWm5Mb2ZDZnFaQQ?oc=5)
 

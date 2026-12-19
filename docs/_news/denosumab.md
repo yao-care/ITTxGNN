@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Denosumab. 2 indicazioni previste."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Denosumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Denosumab?">
-<strong>Denosumab</strong> conta attualmente <strong>8 notizie</strong> e 2 indicazioni previste.
+<strong>Denosumab</strong> conta attualmente <strong>12 notizie</strong> e 2 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,47 @@ Questa pagina combina le indicazioni previste dall’IA per Denosumab con le ult
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (8)
+## Notizie correlate (12)
+
+### [La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZEtab1VIY2ZNc01nOEpRUF9VT0Y1LTd4dHdJSUNPWUlBSDFRUXpselA0ZnpWZnlKVTZtTk42aWpCUlZoSndQQzM4OHNHQnZDREdSUDMtd2RaSGZmQ2ZuOFZ1aURDWVl1ZzlRSVZaSndYeEp1WjNHNTc0TzEybTRRb0U1dlc0VF96MVBzdnp2VmNyM3BjVnZnTkN3Y1NWRmNFdmZwOUFPc21kbndZZ0pEbEYySFJNVGc4bFE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">retinopatia diabetica</span>
+
+<span class="news-basis">Collegamento: “retinopatia diabetica” → indicazione prevista «diabetic retinopathy» (L5)</span>
+
+Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZEtab1VIY2ZNc01nOEpRUF9VT0Y1LTd4dHdJSUNPWUlBSDFRUXpselA0ZnpWZnlKVTZtTk42aWpCUlZoSndQQzM4OHNHQnZDREdSUDMtd2RaSGZmQ2ZuOFZ1aURDWVl1ZzlRSVZaSndYeEp1WjNHNTc0TzEybTRRb0U1dlc0VF96MVBzdnp2VmNyM3BjVnZnTkN3Y1NWRmNFdmZwOUFPc21kbndZZ0pEbEYySFJNVGc4bFE?oc=5)
+
+---
+
+### [Dal Medio Oriente al Policlinico di Bari: specialisti stranieri a scuola di cura per la retinopatia diabetica](https://news.google.com/rss/articles/CBMirgFBVV95cUxOYVhqdFJsalJHU1MyV2xZcVFnVGZRV01sdk5PWXluZlhNUG04V0J4RjRlLWNmZ1ZMWDQwcEUyQ01MbzVndGFzNFBiSDZQRDlTTnZrS0pfQ05lZVFSOWJyMGdud0FsOEdTRmFuVVhXTG90aXVodzBNa3pBZG9idUFfVzJCRk1RNGVZLWJSa3V0UHB5eVU5dXNVbl9fMjNIZnFnMzRyZTZMamxtOWg1Tmc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">retinopatia diabetica</span>
+
+<span class="news-basis">Collegamento: “retinopatia diabetica” → indicazione prevista «diabetic retinopathy» (L5)</span>
+
+Fonte: [BariToday](https://news.google.com/rss/articles/CBMirgFBVV95cUxOYVhqdFJsalJHU1MyV2xZcVFnVGZRV01sdk5PWXluZlhNUG04V0J4RjRlLWNmZ1ZMWDQwcEUyQ01MbzVndGFzNFBiSDZQRDlTTnZrS0pfQ05lZVFSOWJyMGdud0FsOEdTRmFuVVhXTG90aXVodzBNa3pBZG9idUFfVzJCRk1RNGVZLWJSa3V0UHB5eVU5dXNVbl9fMjNIZnFnMzRyZTZMamxtOWg1Tmc?oc=5)
+
+---
+
+### [Oftalmologia, specialisti dal Medio Oriente al Policlinico di Bari per studiare la retinopatia diabetica - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi-gFBVV95cUxORXg2dEp6YlRiZVpZWTRfWVhYR0J3OTBGQUJ1TW1GTHl2eW5nd3VvYURkWmJsY2UySEJiQUE3M2h4TWVSZkFkTno1X0RlWUR4X2xGN1RLNjRJVUFoTnE5Y0NxOTByTDBUZVYyM3FETHBsZXdPaEVQb0phdDV1bUJSRGNMR3VmRDl5aXFEV1U4M3g2ZUhNcmZfSmpRZU5fQlIwazZMd2sweGw2dXQwUUNQTHFRQnhJWkxkVk8tX0NUSDNYU2pleWtZb3pRUnNNamwwUFhPSU1DOF9lRzU3NXBjMEdNdFhpeWZXRF90SDlQVjNVcXI1MGZXNGpB0gH4AUFVX3lxTFBMNkpROVVuSVlyTlNVMlR5SWdzY2pWeHkzNGs0N0k4Uk40LUw5SER6VFJfQkhULXVzQmgxWjBEVmRtdDFWbUFDb0QyQ0tPQXpkXy1DZHJtUjE5YlBpQkZLNTFMNmpUWndsRWJWcXlnTkZma0lhU0pWSkRlaGhTdzBtbU5qSFdSdVlqUlFTTG9HVlp6azNfUGJ6cEszQ0ZFSmlNR192NW84TngzQ193RUoyOTNXcVNRR2NaTk9yLUJ3Z0J0YzVobjBCWGh1MW56Ukk4Z0VfaHZBSmFTT1BHOHNzSW9OaWhRR3pnRzFjWnBsZlQ5SFJxbGd6?oc=5)
+
+2026-12-19 <span class="news-indication-tag">retinopatia diabetica</span>
+
+<span class="news-basis">Collegamento: “retinopatia diabetica” → indicazione prevista «diabetic retinopathy» (L5)</span>
+
+Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi-gFBVV95cUxORXg2dEp6YlRiZVpZWTRfWVhYR0J3OTBGQUJ1TW1GTHl2eW5nd3VvYURkWmJsY2UySEJiQUE3M2h4TWVSZkFkTno1X0RlWUR4X2xGN1RLNjRJVUFoTnE5Y0NxOTByTDBUZVYyM3FETHBsZXdPaEVQb0phdDV1bUJSRGNMR3VmRDl5aXFEV1U4M3g2ZUhNcmZfSmpRZU5fQlIwazZMd2sweGw2dXQwUUNQTHFRQnhJWkxkVk8tX0NUSDNYU2pleWtZb3pRUnNNamwwUFhPSU1DOF9lRzU3NXBjMEdNdFhpeWZXRF90SDlQVjNVcXI1MGZXNGpB0gH4AUFVX3lxTFBMNkpROVVuSVlyTlNVMlR5SWdzY2pWeHkzNGs0N0k4Uk40LUw5SER6VFJfQkhULXVzQmgxWjBEVmRtdDFWbUFDb0QyQ0tPQXpkXy1DZHJtUjE5YlBpQkZLNTFMNmpUWndsRWJWcXlnTkZma0lhU0pWSkRlaGhTdzBtbU5qSFdSdVlqUlFTTG9HVlp6azNfUGJ6cEszQ0ZFSmlNR192NW84TngzQ193RUoyOTNXcVNRR2NaTk9yLUJ3Z0J0YzVobjBCWGh1MW56Ukk4Z0VfaHZBSmFTT1BHOHNzSW9OaWhRR3pnRzFjWnBsZlQ5SFJxbGd6?oc=5)
+
+---
+
+### [Oftalmologia, specialisti dal Medio Oriente al Policlinico di Bari per approfondire le cure della retinopatia diabetica - Giornale di Puglia](https://news.google.com/rss/articles/CBMihwFBVV95cUxOUmVfdmZILVZ4QkdWY0dWMHNUM2hzZ0FuQndpSjliZmJHUXFzNjZUN01oTnBJU0lBTjVJVDd4c3JvYVBVR2Y0NFJjVlYzQ1JWNHhkZWtlaldXcEs3djhlWTBGN2lTQXByRjRTQ1A0ay1BZzJ2X2p2enhYVWdlSHItSi1vTGtjekk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">retinopatia diabetica</span>
+
+<span class="news-basis">Collegamento: “retinopatia diabetica” → indicazione prevista «diabetic retinopathy» (L5)</span>
+
+Fonte: [Giornale di Puglia](https://news.google.com/rss/articles/CBMihwFBVV95cUxOUmVfdmZILVZ4QkdWY0dWMHNUM2hzZ0FuQndpSjliZmJHUXFzNjZUN01oTnBJU0lBTjVJVDd4c3JvYVBVR2Y0NFJjVlYzQ1JWNHhkZWtlaldXcEs3djhlWTBGN2lTQXByRjRTQ1A0ay1BZzJ2X2p2enhYVWdlSHItSi1vTGtjekk?oc=5)
+
+---
 
 ### [La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxQOHJnaWd2aDlOUnVRTlNXZTRZT1Z5MVhlNXFJZXFwOGwyb1NjRGpnQ0RsSjJoVllPM2RxZ2NJd01OMjZLRGFwN2RGeERqWWd3R1dIc0pUVTlMU3Q3T1ZqTE5TX29WSWd5RzZMblRQQkUyUlB6SFUtQ1N1eDl2RGNzU0wtdlkzR0hNS0VtMFBKV1NNY0pWUGY2ZzlVeVRRLWU0dEJOWURqaXpfQU51RGFlcERHU1pkX1BFaGc?oc=5)
 

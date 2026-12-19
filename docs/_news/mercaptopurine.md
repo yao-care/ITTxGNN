@@ -42,6 +42,16 @@ Questa pagina combina le indicazioni previste dall’IA per Mercaptopurine con l
 
 ## Notizie correlate (50)
 
+### [Tumore del pancreas, un nuovo farmaco e un’Europa che finalmente lavora insieme](https://news.google.com/rss/articles/CBMixwFBVV95cUxQakZzZjZFVVFmZTRreFpCMGdGekV5aWlUZEN4aXZwNzFrd2tzTlh1NHM4NGNUbnVzckZfMFNXRjBES053UkZSX3U2UDdOcGJVNXphOW5fZHp4WWo0S3JYS09LVUx5TG1hRnRzV3RybzRSbVgtV1MxblJjTzFUbGZCZFItT1VITVNXWlJDQVpoallzb21td1hoUTNKR0FiQldzMXpUSWNJTG1aV3RmN1M2MS1sd1lXWnFSN2liNHk2MVNVZTloVEtz?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMixwFBVV95cUxQakZzZjZFVVFmZTRreFpCMGdGekV5aWlUZEN4aXZwNzFrd2tzTlh1NHM4NGNUbnVzckZfMFNXRjBES053UkZSX3U2UDdOcGJVNXphOW5fZHp4WWo0S3JYS09LVUx5TG1hRnRzV3RybzRSbVgtV1MxblJjTzFUbGZCZFItT1VITVNXWlJDQVpoallzb21td1hoUTNKR0FiQldzMXpUSWNJTG1aV3RmN1M2MS1sd1lXWnFSN2liNHk2MVNVZTloVEtz?oc=5)
+
+---
+
 ### [Tumore del fegato, iniziare prima la terapia mirata si è associato a più tempo senza recidiva](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUmN2M083djItZjVma1dUb1dhaGNUMVYwMTBqLWM1TnRtdklwMGhmVzNmVUFwbk9CUU5vWHhTeGZ4elFmTkhiZ1h4QktvVG1OWXhUT2JCTTR6aks0Z2NJZ2sxUmUtTThOY2hTMXY3bHNTa3FDZlZFUFIxUkpXbkNEQW5tbHFJTndSZ1hpX3ZHWVRCOHJYb2xSczRTUU56T2NkLTFZZ0pUTkUwQkhKRnFLV0NsRS1Ea21IYzdyb093Q1dwM3FxdG5JeVJqTi1iaW9HMV9PTXl3NzhsVF9hdzRuc3p0TTFZOVU?oc=5)
 
 2026-12-19 <span class="news-indication-tag">tumore</span>
@@ -529,16 +539,6 @@ Fonte: [ilmonito](https://news.google.com/rss/articles/CBMirAJBVV95cUxOQlJCaWpVU
 <span class="news-basis">Collegamento: “leucemia mieloide” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
 
 Fonte: [AboutPharma](https://news.google.com/rss/articles/CBMizgFBVV95cUxPbXFEZ2o4cnFRMkhUWG5XVFF3b1B2Rm9RZ3FYTGVSNGlsZURuWm1POVNwNXA1SHVUU09NY05zYkZBcHFmYTNOc0t3VFVCMzdjR2JIcUJJMlhiTzdjYktCbkVTZmxZQTRZVGtUTElsS1JCMjBWTVhqTEdHYnBfOGhuc3UzeThWajhqMktyV0FNUVpZX0FISnRpc1pKVm1objJDUk82OUZxLTJPdURNZkxiU1pHODZya25YUW1vNW9WOUR3Nng0dktsM1F1aWs0Zw?oc=5)
-
----
-
-### [Una nuova frontiera contro la leucemia mieloide acuta: le Car-T di precisione aprono nuove speranze - Eventi e News](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcTY3eXFFeUd2eTdVVGJzcmJPYm1ndVBqM2xzRFY0RUQwOVdBb1JkU3kwaklsQjUyUDRCcHBlOWp1VWpLUzdYOEExUENocG9jUTg4V0JwOTRvR1huQ1gzcWcyZkV5aVZYNHNfUUpGRVI3UVhfejZQdjI2aG9vQUxkNmFlbFlValhhLXZmdUJwTDYtZ2dOUlBBSFd6akp2VlJBR2V3X0hOcERjT0dpN1RFTVJERG5lbTU0VWRaS3FlQQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">leucemia mieloide</span>
-
-<span class="news-basis">Collegamento: “leucemia mieloide” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Eventi e News](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcTY3eXFFeUd2eTdVVGJzcmJPYm1ndVBqM2xzRFY0RUQwOVdBb1JkU3kwaklsQjUyUDRCcHBlOWp1VWpLUzdYOEExUENocG9jUTg4V0JwOTRvR1huQ1gzcWcyZkV5aVZYNHNfUUpGRVI3UVhfejZQdjI2aG9vQUxkNmFlbFlValhhLXZmdUJwTDYtZ2dOUlBBSFd6akp2VlJBR2V3X0hOcERjT0dpN1RFTVJERG5lbTU0VWRaS3FlQQ?oc=5)
 
 ---
 
