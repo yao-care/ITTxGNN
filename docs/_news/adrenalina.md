@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Adrenalina. 3 indicazioni previste."
 permalink: /news/adrenalina/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Adrenalina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Adrenalina?">
-<strong>Adrenalina</strong> conta attualmente <strong>28 notizie</strong> e 3 indicazioni previste.
+<strong>Adrenalina</strong> conta attualmente <strong>29 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Questa pagina combina le indicazioni previste dall’IA per Adrenalina con le ul
 <p><a href="{{ '/drugs/adrenalina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (28)
+## Notizie correlate (29)
+
+### [Il tabacco è la principale causa di broncopneumopatia cronica ostruttiva (BPCO).](https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3hwZkJENjZzcnNybjFrMkk0UllNWXlWRkxPUWYwVWNHQVgwYmZibWtwbkUzRUdrT0swTXdnbHk0RTNqemJadGxudnQ2bXY4Vk9NR0ZzSUtaX0NrM2liZGlqVU44aEN6S21WbnBSSGFDQWtkS01tcV9iUTNZU20zdWhLNEpMTXU2MzdGWjln?oc=5)
+
+2026-12-19 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3hwZkJENjZzcnNybjFrMkk0UllNWXlWRkxPUWYwVWNHQVgwYmZibWtwbkUzRUdrT0swTXdnbHk0RTNqemJadGxudnQ2bXY4Vk9NR0ZzSUtaX0NrM2liZGlqVU44aEN6S21WbnBSSGFDQWtkS01tcV9iUTNZU20zdWhLNEpMTXU2MzdGWjln?oc=5)
+
+---
 
 ### [Asma e Bpco, revisione dell’uso dei farmaci (Mur) nelle farmacie siciliane: i risultati dello studio](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQUxJZ3p0NkRTSllOVnpkY0xIV0tZTTRLYUhmVjBZeTJNWWJWY3QzZmVIek9jNUpuUFZOQnJzeUx1WVNQTF8xYklIb1RQazBhbUlVTTlLNVBNamFueE9qY0w4Z01DR2YzRkJraVFKM3N1ZXN5Ym5tUzFLTkhnTGFpdHZ3SlBSdF9qMWt3WEc4MGw1ektrV3J0RDdwV3Zwbkl6NnpscFhrQ09teWJMUGx4MmlOcWY1UVZjVWNKX0NlYkdEMDdvWVNHU2hPMGpTRmVWZklDMDFJN2Eya3EwXzdqVmVBdDFtVEtMZWxrQmZaQ1ZlekJMRFE?oc=5)
 

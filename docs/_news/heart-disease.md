@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su malattie cardiovascolari (heart disease)"
+title: "Notizie su insufficienza cardiaca (heart disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su malattie cardiovascolari (heart disease). 13 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su insufficienza cardiaca (heart disease). 15 notizie, 3 farmaci correlati."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
-# Notizie su malattie cardiovascolari (heart disease)
+# Notizie su insufficienza cardiaca (heart disease)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano malattie cardiovascolari (heart disease)?">
-<strong>malattie cardiovascolari (heart disease)</strong> conta attualmente <strong>13 notizie</strong> e 3 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano insufficienza cardiaca (heart disease)?">
+<strong>insufficienza cardiaca (heart disease)</strong> conta attualmente <strong>15 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «malattie cardiovascolari» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «insufficienza cardiaca» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «malattie ca
 </ul>
 </div>
 
-## Notizie correlate (13)
+## Notizie correlate (15)
+
+### [La gestione dell’iperkaliemia nelle linee guida ESC 2026 sull’insufficienza cardiaca](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRVBSQlluSGx3TkxyNElieUpRQ1hmdVNpaWExYWt3N01lMk1CWHI3UUM4NTlRSmZUUjE0TFdIVTVwVkt1STVHbTYyQWowOGt0NWhsNmhveTdzVklFN0hfMmlzeUQteXBzTEtfQ3VMTVpPMlp1UHhEQXpzZG9hTUc4ZmxOT0w3bXJtdUx2S3g4Y2l1VURpV0pXQnh2ZWhpem9xYTBEb3ljU0ZsbHF0d19vU3d5QXlMZTA?oc=5)
+
+2026-12-18
+
+Fonte: [CardioInfo](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRVBSQlluSGx3TkxyNElieUpRQ1hmdVNpaWExYWt3N01lMk1CWHI3UUM4NTlRSmZUUjE0TFdIVTVwVkt1STVHbTYyQWowOGt0NWhsNmhveTdzVklFN0hfMmlzeUQteXBzTEtfQ3VMTVpPMlp1UHhEQXpzZG9hTUc4ZmxOT0w3bXJtdUx2S3g4Y2l1VURpV0pXQnh2ZWhpem9xYTBEb3ljU0ZsbHF0d19vU3d5QXlMZTA?oc=5)
+
+---
+
+### [Il ruolo degli ARNI nelle linee guida ESC 2026 sull’insufficienza cardiaca](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMW9Gc29mRDduTWpQRm5sN1RMMURQaWpFSmlWbVF1TnF3NzIxT1l5Y1RidVBnSTVfRndtd2Y0cXZBWjYxZW4xY0RGRmhINlp0RUhYbFRybkpIbzNlYWhkc0lRYklVUWFDLS14MjFPeVZqOHZfWWNUOGtZcEo0VTg3WTUzcDhPTWtQNW1ybmFSUkdid1RTMGE5ek5wcTV3dFhMNVdUVDF5R013WFk?oc=5)
+
+2026-12-18
+
+Fonte: [CardioInfo](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMW9Gc29mRDduTWpQRm5sN1RMMURQaWpFSmlWbVF1TnF3NzIxT1l5Y1RidVBnSTVfRndtd2Y0cXZBWjYxZW4xY0RGRmhINlp0RUhYbFRybkpIbzNlYWhkc0lRYklVUWFDLS14MjFPeVZqOHZfWWNUOGtZcEo0VTg3WTUzcDhPTWtQNW1ybmFSUkdid1RTMGE5ek5wcTV3dFhMNVdUVDF5R013WFk?oc=5)
+
+---
 
 ### [Obesità e malattie cardiovascolari: a Matera prevenzione tra i banchi e in piazza. Il progetto - Matera News](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlBPcHo4cHV2YW1WcE51UHAtM0VLOFFwTjVrVS14UXhFWC00ZlZGR19fUGhEWUhGd3Y3U1NzMXR3V19JRmQ1ZUdWSi1yZkJQMktfMVdzTVJrTURtVkgwdjRUT2Z2bXhNU0k1Ql9GMWlwTHFsOG05d1dnWlVvYWpyVXVmUGFRU2FqdHc0NDlXa3pKcVJYMFNGU2VLVk1UcGFBWWU4SHFBajFCdU5rUHBkN3RDcUFJRC15QTFwVw?oc=5)
 
