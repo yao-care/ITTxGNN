@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute su PLAN (pla2g6-associated neurodegeneration). 50 notizie, 5 farmaci correlati."
 permalink: /news/pla2g6-associated-neurodegeneration/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su PLAN (pla2g6-associated neurodegeneration)
@@ -35,6 +35,38 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «PLAN» ed e
 </div>
 
 ## Notizie correlate (50)
+
+### [From car sharing to electric bikes: Cagliari's plan to ban private cars - L'Unione Sarda](https://news.google.com/rss/articles/CBMivAFBVV95cUxPUHhmczRmV2lrakxPUVJFVjRRRHR4RWFUWm92N0EtdFBrMUpWUFc0VDVzOGtwRVJHQXgyTk5jNmF1SFpfYjliNVphMy1MeVBUbXo3Q1JISXZGS3FlYTJzZlhrZlpWT21DSHhsVFZhSGw5b2hJbllFX1l4cTJlMXc5VVZzcXMwQUQtT3RIMGkyMWtaa2szMXFBRmtiLTNJWmVob2dwTkcwaVZZNlBCUDJqUVlyS0FxQllGZDFrbtIBxAFBVV95cUxQOEwyT1VGd1ExdTRmQ2dfX3NPVGw3Wk1OTHlZT2xIOFlVaDNWRFN2c0ViaXFWUkIyQnpUb1JDcGh5NFFsMjl3NGd4Z3ZvTU5QTmFSb1pmQkJ3MllrSzEtNjE1cGM5YVgzNE9Dcjg5NnVrekVOWFFlX3BSZUt3dHFKSTJncVMxMzllSzVfdk5ncHBhLWRLOVlTbDREbXhkNWQySkZmeEoxejRaVURIei1vRmdnQUNyRG5XaEVTUHp2QV9ITTBU?oc=5)
+
+2026-12-19
+
+Fonte: [L'Unione Sarda](https://news.google.com/rss/articles/CBMivAFBVV95cUxPUHhmczRmV2lrakxPUVJFVjRRRHR4RWFUWm92N0EtdFBrMUpWUFc0VDVzOGtwRVJHQXgyTk5jNmF1SFpfYjliNVphMy1MeVBUbXo3Q1JISXZGS3FlYTJzZlhrZlpWT21DSHhsVFZhSGw5b2hJbllFX1l4cTJlMXc5VVZzcXMwQUQtT3RIMGkyMWtaa2szMXFBRmtiLTNJWmVob2dwTkcwaVZZNlBCUDJqUVlyS0FxQllGZDFrbtIBxAFBVV95cUxQOEwyT1VGd1ExdTRmQ2dfX3NPVGw3Wk1OTHlZT2xIOFlVaDNWRFN2c0ViaXFWUkIyQnpUb1JDcGh5NFFsMjl3NGd4Z3ZvTU5QTmFSb1pmQkJ3MllrSzEtNjE1cGM5YVgzNE9Dcjg5NnVrekVOWFFlX3BSZUt3dHFKSTJncVMxMzllSzVfdk5ncHBhLWRLOVlTbDREbXhkNWQySkZmeEoxejRaVURIei1vRmdnQUNyRG5XaEVTUHp2QV9ITTBU?oc=5)
+
+---
+
+### [Meta’s 2027 Plan Is to Train a Model “in the Same Class as Today’s Leaders.” Meta’s Capex Isn’t Done](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUVdtaHF5akFhSmtKeGtYVjl0TGhHa0haX3RUcVlRckZEYUxQcHhsMXFKbG5NdDVPMllzZm9JVUVIRzJxNXRxQk80a3dEN3NNeDRKRHkzZUppRlFwQXZlQ2h6REpXUmVCVE1PNjdEaW5SRERldVNlTm8wTDRRZkVaYTdCSTluQThRVWxqdGZ5SVF4YV9ta0VLamdEYzRUWVI4RUtzYUMyc0dIT3BZQnh2cTFlUUZMeVI4Q3F6OC1sbi0?oc=5)
+
+2026-12-19
+
+Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUVdtaHF5akFhSmtKeGtYVjl0TGhHa0haX3RUcVlRckZEYUxQcHhsMXFKbG5NdDVPMllzZm9JVUVIRzJxNXRxQk80a3dEN3NNeDRKRHkzZUppRlFwQXZlQ2h6REpXUmVCVE1PNjdEaW5SRERldVNlTm8wTDRRZkVaYTdCSTluQThRVWxqdGZ5SVF4YV9ta0VLamdEYzRUWVI4RUtzYUMyc0dIT3BZQnh2cTFlUUZMeVI4Q3F6OC1sbi0?oc=5)
+
+---
+
+### [“We’re Losing Market Share,” Admits Nike’s CFO. His Plan Still Targets $3 to $3.50 of EPS by Fiscal 2031](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUDVvQU9QMDFOQ2IxX2wxVHZVM2tuZk9MRFN3MDR6WXZZc2UyUVhNb25va1l4TGVDMTV3RUtTR3dnZ1hSMlNHNFVkQzlWM00tZkVTNEdLd2tLTWtNQzhiSnE1LWVUTXZfSGtpY0xnZlFHNlFCb002VmFGRm85S3lMT2hwLXMtRjdFOFdSWTlnQm1vdVNZSG8zMnhDWm5uX2lnTFNJelhLTTFzYUJCQmQxUkJBUjFmT2RwVzduXzBCMVkzTlU?oc=5)
+
+2026-12-19
+
+Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUDVvQU9QMDFOQ2IxX2wxVHZVM2tuZk9MRFN3MDR6WXZZc2UyUVhNb25va1l4TGVDMTV3RUtTR3dnZ1hSMlNHNFVkQzlWM00tZkVTNEdLd2tLTWtNQzhiSnE1LWVUTXZfSGtpY0xnZlFHNlFCb002VmFGRm85S3lMT2hwLXMtRjdFOFdSWTlnQm1vdVNZSG8zMnhDWm5uX2lnTFNJelhLTTFzYUJCQmQxUkJBUjFmT2RwVzduXzBCMVkzTlU?oc=5)
+
+---
+
+### [YouTube TV Hikes Price of Base Plan as Content Costs Rise](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKbzEza3o3TENWN3pEekV2QjJMN2paallPYTUybHdUaE13NExOWGVpQkpkbGN5UmxneUY4dFk4aDNrWDZ3ZmJRMzFYeDF5SS1JLUE?oc=5)
+
+2026-12-18
+
+Fonte: [IMDb](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKbzEza3o3TENWN3pEekV2QjJMN2paallPYTUybHdUaE13NExOWGVpQkpkbGN5UmxneUY4dFk4aDNrWDZ3ZmJRMzFYeDF5SS1JLUE?oc=5)
+
+---
 
 ### [Maresca Rules on Haaland, Sanction Threat When Revealing Man City’s January Plan - Forza Football](https://news.google.com/rss/articles/CBMivwFBVV95cUxOamVMWkViczFEUGVzYk9qRUZjUFRfWnZnSHY2NXh2bjhhSG0za213bUJsZkhpT003OFF2NWNDSVdJN2RwRTQ0ZVA5dnlsVnZVUUo2QVY5N3lnNlFTQzBWZEdUWjgyOFZ2S1ZOZkRWSkdGYldkU1FMdDBna2dkOFRJS2lVcXloSWlPSlZmQnZ4a0lYcERPdUJRdkdKdlFMWlRaa214R2hDM2kxZ0FoM0lDRHdTRWltQ0JNMF9lS2xLUQ?oc=5)
 
@@ -73,6 +105,14 @@ Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBM
 2026-12-18
 
 Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ1Jna2VubVItSk9NSXdHU0lGN2s2TU81UHg0MEFNSTJ4WVhhRGtFVGpNS2loakxDS2RyRHNkaDdMaFdidVlkNWlUbHN2c04tRGxQZEgyMDZtNjM3RXhmbnVEU3p5WmlfZ0NyTGg5UzlOeUlpcUNhTFNqTElPSXEydlI3Mmx1NnRCcWFweHZGWUpsakpPd0F4aDRKdUpTbldqbmVzRVlzOFFKVWtEQU9zUzBYUU1ZLWhKUTFzWUQtLVJWYkpCdHJ3VXZRMDdxYnhBMWRvUXpqY21DQVpC?oc=5)
+
+---
+
+### [Burnhamov plan za ukidanje Doma lordova izaziva raspravu, a zabrinutost izaziva i Buckinghamska palača. - Agenzia Nova](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTEt3Z1BMZ2lrZ2FndEl1b2dQdDZYbC0zSWxRWkpKOTF6cDg2VW11T1I3N0FCcWxrZkJHNWpIc3k2NjY0N1UzREZsUWJGY1NfMXpPSTFwZWFuT1J1NDVhb0w1dU83TTU2cGFvaVJseDN5Z0d5UWJ4Rmg0ZzFwWUo4OHQ5UGFwYmRCZXFYSjR4RGZBYmdDcFhRLXBGbExYeUNLV1F5M2pBWDk5SDVucV9lUGhiNEpkdERJaG5hWlRROXh4ZU1sNWEtNWtIQ2EydzNfR3Jhb2xGQ0U?oc=5)
+
+2026-12-18
+
+Fonte: [Agenzia Nova](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTEt3Z1BMZ2lrZ2FndEl1b2dQdDZYbC0zSWxRWkpKOTF6cDg2VW11T1I3N0FCcWxrZkJHNWpIc3k2NjY0N1UzREZsUWJGY1NfMXpPSTFwZWFuT1J1NDVhb0w1dU83TTU2cGFvaVJseDN5Z0d5UWJ4Rmg0ZzFwWUo4OHQ5UGFwYmRCZXFYSjR4RGZBYmdDcFhRLXBGbExYeUNLV1F5M2pBWDk5SDVucV9lUGhiNEpkdERJaG5hWlRROXh4ZU1sNWEtNWtIQ2EydzNfR3Jhb2xGQ0U?oc=5)
 
 ---
 
@@ -393,46 +433,6 @@ Fonte: [IMDb](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oMnFfbTBQSXMyX
 2026-12-06
 
 Fonte: [IMDb](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YQVZ6cHFJRXpaY1Uwd1RmdE1PQ05kYkZRMjVlU2RxUzd1dXlJbndqSWpGNU85STlCQ0NzWXBWY3pCbHRHSkpNNUx4cjFHNVhQQlU2dk4tMmJpaDBpYnR2MVluSm8?oc=5)
-
----
-
-### [“Vita nova” per l’ex Cariplo di Cagliari. Il progetto in finale per The Plan Award - Sardegna Notizie 24](https://news.google.com/rss/articles/CBMirAFBVV95cUxOajM2c0cwS25GYzc2LUFsMlpMNmNDa3UwZ3k3QjFIVER0S2xKQUE1M3R2M2ZUUHVmWERGWUtCYi1YWElKMDFoSDJRYjVoX0hXTnBWeWJYWklTOG1xekdfdXlxYlhaN3pkcGw5dnZTRHE0Z29HQXBvN0lFOUE3eHY0XzM1R19PZ3lSbU1SbXZhVWRKQXAzcVE4ZWRoaVJ1d3ZzOWM3NHRobHNGWnVX?oc=5)
-
-2026-12-06
-
-Fonte: [Sardegna Notizie 24](https://news.google.com/rss/articles/CBMirAFBVV95cUxOajM2c0cwS25GYzc2LUFsMlpMNmNDa3UwZ3k3QjFIVER0S2xKQUE1M3R2M2ZUUHVmWERGWUtCYi1YWElKMDFoSDJRYjVoX0hXTnBWeWJYWklTOG1xekdfdXlxYlhaN3pkcGw5dnZTRHE0Z29HQXBvN0lFOUE3eHY0XzM1R19PZ3lSbU1SbXZhVWRKQXAzcVE4ZWRoaVJ1d3ZzOWM3NHRobHNGWnVX?oc=5)
-
----
-
-### [Il debutto di Mutina Editions da Plan C Framework - d la Repubblica](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWNtWnpnanMxUzFqUHJGd0RpcTh3UUVDWkphcV9qRXA1d2JELXJjNnlIZk80dG9HUkxiZkxXV0R2azQxNWhuU3M4VjV2UFFDckZ0c2YzLUxMQ0w2cUt5UF9sWW0xbXFOX3MyYzkySjlDanZWTTlQbGk4RlBCV0NnTXVpTjAzc2tJcHpzcW1GU0YwSjdXaU00YkFCVVdIRUYwQkE?oc=5)
-
-2026-12-06
-
-Fonte: [d la Repubblica](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWNtWnpnanMxUzFqUHJGd0RpcTh3UUVDWkphcV9qRXA1d2JELXJjNnlIZk80dG9HUkxiZkxXV0R2azQxNWhuU3M4VjV2UFFDckZ0c2YzLUxMQ0w2cUt5UF9sWW0xbXFOX3MyYzkySjlDanZWTTlQbGk4RlBCV0NnTXVpTjAzc2tJcHpzcW1GU0YwSjdXaU00YkFCVVdIRUYwQkE?oc=5)
-
----
-
-### [Marshall Plan Collection - Academy of Motion Picture Arts and Sciences](https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzFHbFpLQ1pvT3VxWENWeGlDOXpQZFlvYTNjeUJaeTFMNDRCUklPakZZdHY2ejcteDlDXzZNaURteEhNM25JZENpQS13a3Q5UWFEZnUxV2c3b3NndXc1Rmw1MktDNkxOcm1UdFdYbDJkNkFLdDJSOFNqNEZwd1A5ZA?oc=5)
-
-2026-12-05
-
-Fonte: [Academy of Motion Picture Arts and Sciences](https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzFHbFpLQ1pvT3VxWENWeGlDOXpQZFlvYTNjeUJaeTFMNDRCUklPakZZdHY2ejcteDlDXzZNaURteEhNM25JZENpQS13a3Q5UWFEZnUxV2c3b3NndXc1Rmw1MktDNkxOcm1UdFdYbDJkNkFLdDJSOFNqNEZwd1A5ZA?oc=5)
-
----
-
-### [Cagliari, il progetto di riconversione dell'ex Cariplo finalista ai The Plan Awards: ecco che cosa prevede](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOekIyWWFYNHlsZ2I4dGQzZlRrMGtBS29BZGtCRDNoNDR4ZFBzQVB3dGRNOUNteTJnSGJHWDJlWUJ5XzNvb1lhamNmck0xTEtQLXkteXBUd0dQb1FsUWp1ZlY3OGdPb0ZQQmFLR1BsbEhoMmZtX0ZDRVNDdGFfSm0xaGNDa2F6SFkyUjAyd1JnSFBoQmo4ZFNiNVRmOGVuS18yY2s2LXYxcHUwZDJkZHMxS2MzZkg4c1BYS3Y3cy1yNFY1SzF0OXF4cGU3N2xtMDN4dlN2Xzdxdw?oc=5)
-
-2026-12-05
-
-Fonte: [Sardiniapost.it](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOekIyWWFYNHlsZ2I4dGQzZlRrMGtBS29BZGtCRDNoNDR4ZFBzQVB3dGRNOUNteTJnSGJHWDJlWUJ5XzNvb1lhamNmck0xTEtQLXkteXBUd0dQb1FsUWp1ZlY3OGdPb0ZQQmFLR1BsbEhoMmZtX0ZDRVNDdGFfSm0xaGNDa2F6SFkyUjAyd1JnSFBoQmo4ZFNiNVRmOGVuS18yY2s2LXYxcHUwZDJkZHMxS2MzZkg4c1BYS3Y3cy1yNFY1SzF0OXF4cGU3N2xtMDN4dlN2Xzdxdw?oc=5)
-
----
-
-### [Slam Dunk Festival 2027: la line up completa del festival con Simple Plan, The Interrupters](https://news.google.com/rss/articles/CBMizwFBVV95cUxOXzRzZFd3TG13ei1EOHZuSGQwT1hMbExsNUE4cmxfdXN5TGtwZEN2enVLWGRMRkFzeWFYdW1EVi1taXhmdldoa0E1N0JBdVMtV2p3ZjRJQUUxZXVqdE1KUXpZQVV4QUJIbGt5U2FNWkxjM3RabE1lYXJJY2RXemhwLWpCX1prZkRPV2ZMaXVRMzItSmpLQkwxOURLY3RqY2E3Rk5ITXBYaHl3OExzV0tpc05QYzNzZzFVaXdLck9LUm43NHVjQ3dfR1NCemFuQnM?oc=5)
-
-2026-12-05
-
-Fonte: [Music-News.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxOXzRzZFd3TG13ei1EOHZuSGQwT1hMbExsNUE4cmxfdXN5TGtwZEN2enVLWGRMRkFzeWFYdW1EVi1taXhmdldoa0E1N0JBdVMtV2p3ZjRJQUUxZXVqdE1KUXpZQVV4QUJIbGt5U2FNWkxjM3RabE1lYXJJY2RXemhwLWpCX1prZkRPV2ZMaXVRMzItSmpLQkwxOURLY3RqY2E3Rk5ITXBYaHl3OExzV0tpc05QYzNzZzFVaXdLck9LUm43NHVjQ3dfR1NCemFuQnM?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su calvizie (alopecia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su calvizie (alopecia). 4 notizie, 6 farmaci correlati."
+description: "Notizie sulla salute su calvizie (alopecia). 6 notizie, 6 farmaci correlati."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su calvizie (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano calvizie (alopecia)?">
-<strong>calvizie (alopecia)</strong> conta attualmente <strong>4 notizie</strong> e 6 farmaci correlati.
+<strong>calvizie (alopecia)</strong> conta attualmente <strong>6 notizie</strong> e 6 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «calvizie» 
 </ul>
 </div>
 
-## Notizie correlate (4)
+## Notizie correlate (6)
+
+### [Alopecia, perché lo stesso trattamento con il plasma non dà sempre gli stessi risultati](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXBfMkdXaHRNQ2FzX2loN0xGWWhxc1p6LTdDdFIxNkJfYUltd2hKSUdEQjFUQnR6Vkw3ZXRidE1sd0RRMlgtSFJVaGJkVEdVa190dlBVTDFwWUtFS0JSMm1OQW4zLTFOalVNaWx2OGd3YmxrVXd6R1RuTjkzOUI1UmZWMXhJNnE3NTdEbUVTQ1F4Rms1VEhVOVoxY2NhT3hWQW9RZnpGM3Rndi1PM3FHcFl0ZV9FcnN3eS1Ld0FMQnBTWE5JaWs4UEJ0WXlqZ2dfcHBkdEVZM1JSU1lrc3Vr?oc=5)
+
+2026-12-19
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXBfMkdXaHRNQ2FzX2loN0xGWWhxc1p6LTdDdFIxNkJfYUltd2hKSUdEQjFUQnR6Vkw3ZXRidE1sd0RRMlgtSFJVaGJkVEdVa190dlBVTDFwWUtFS0JSMm1OQW4zLTFOalVNaWx2OGd3YmxrVXd6R1RuTjkzOUI1UmZWMXhJNnE3NTdEbUVTQ1F4Rms1VEhVOVoxY2NhT3hWQW9RZnpGM3Rndi1PM3FHcFl0ZV9FcnN3eS1Ld0FMQnBTWE5JaWs4UEJ0WXlqZ2dfcHBkdEVZM1JSU1lrc3Vr?oc=5)
+
+---
+
+### [A lungo tabù, l’alopecia femminile è diventata una preoccupazione estetica di primo piano - Le Temps](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5)
+
+2026-12-14
+
+Fonte: [Le Temps](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5)
+
+---
 
 ### [CALVIZIE E RICRESCITA DEI CAPELLI, LE STORIE DEI PAZIENTI](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRzVHQ29wMjZqMmN0OERqYVhkSXQybmh2MDQ5dHk1OWsyQkc3NGVxX21Fc3ZFTDB3Ny1GSEc5dUtLQjREVU9oQlQ0bTZFWXJsNFNYVzBxaVppMkduOFViOV9Nb1d1MEJhb09OdnZvZVFaWGJpcnVkSXdIN0ozMVlLS3dnejQ2V1NTSkhSczZHeHhtV2dnMUE?oc=5)
 

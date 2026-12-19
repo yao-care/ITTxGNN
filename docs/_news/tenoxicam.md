@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Tenoxicam. 8 indicazioni previste."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Tenoxicam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Tenoxicam?">
-<strong>Tenoxicam</strong> conta attualmente <strong>17 notizie</strong> e 8 indicazioni previste.
+<strong>Tenoxicam</strong> conta attualmente <strong>19 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Questa pagina combina le indicazioni previste dall’IA per Tenoxicam con le ult
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (17)
+## Notizie correlate (19)
+
+### [Alopecia, perché lo stesso trattamento con il plasma non dà sempre gli stessi risultati](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXBfMkdXaHRNQ2FzX2loN0xGWWhxc1p6LTdDdFIxNkJfYUltd2hKSUdEQjFUQnR6Vkw3ZXRidE1sd0RRMlgtSFJVaGJkVEdVa190dlBVTDFwWUtFS0JSMm1OQW4zLTFOalVNaWx2OGd3YmxrVXd6R1RuTjkzOUI1UmZWMXhJNnE3NTdEbUVTQ1F4Rms1VEhVOVoxY2NhT3hWQW9RZnpGM3Rndi1PM3FHcFl0ZV9FcnN3eS1Ld0FMQnBTWE5JaWs4UEJ0WXlqZ2dfcHBkdEVZM1JSU1lrc3Vr?oc=5)
+
+2026-12-19 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Collegamento: “alopecia” → indicazione prevista «alopecia» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXBfMkdXaHRNQ2FzX2loN0xGWWhxc1p6LTdDdFIxNkJfYUltd2hKSUdEQjFUQnR6Vkw3ZXRidE1sd0RRMlgtSFJVaGJkVEdVa190dlBVTDFwWUtFS0JSMm1OQW4zLTFOalVNaWx2OGd3YmxrVXd6R1RuTjkzOUI1UmZWMXhJNnE3NTdEbUVTQ1F4Rms1VEhVOVoxY2NhT3hWQW9RZnpGM3Rndi1PM3FHcFl0ZV9FcnN3eS1Ld0FMQnBTWE5JaWs4UEJ0WXlqZ2dfcHBkdEVZM1JSU1lrc3Vr?oc=5)
+
+---
 
 ### [Una vita col mal di testa. Incontro sull'emicrania domani al Circolo di Cultura - Autore: Redazione | Attualità - Tele Monte Kronio](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOUhYOF95U0Jjcm9abmlVNTVDNlVaSmpBcFh1Z0pWcWY1OXJxZWFLd1dVdnNScnRmaGtCLUhqWThGbzFwUUhXMXlzZnpOeFU3UmJvUDFWNC12ZWxrNXlDa0JoRXNpcjV4bm1HVV9xUFV4SmtLRWNDMEdEazlLYVlvUUxwaTVVLUI5SXlNMGtNdXB6bERFOE9XbGFmdUlrUUNoTHRscW1QYjIwZnR4aGttRkpEdHRvRExLWWNxbnU4eXZfUQ?oc=5)
 
@@ -79,6 +89,16 @@ Fonte: [RomaToday](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmt6Qzgt
 <span class="news-basis">Collegamento: “Cefalea” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
 
 Fonte: [Sanità Informazione](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdnNmQ2NsbS0tcGNTb2FBLXhoOTVwM3I2LWhoR0pESThtcmJaZGEyY2c5RGFJWDhwSTJBdXNEYXMzT19wS3VWZEhaSHdVaUU1RjFJXzZ5U0JvU0lJWjQzYmlGY0F4NUdzSXBRWTdSRTJUZGdkZF8yU0oyQ25TaWhIZEZoNFpoQXdzV3JVdFRGYXkzZ2dGUEt2YURUSlRWSDYwaWZ3WTVmUnNFRER6QVVyNzdOa3FXbW9fSXBIdF9rTXc0Y2FmZ0Y4YTFidFJTX09iNnVj?oc=5)
+
+---
+
+### [A lungo tabù, l’alopecia femminile è diventata una preoccupazione estetica di primo piano - Le Temps](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Collegamento: “alopecia” → indicazione prevista «alopecia» (L5)</span>
+
+Fonte: [Le Temps](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5)
 
 ---
 

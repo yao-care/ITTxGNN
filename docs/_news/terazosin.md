@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Terazosin. 10 indicazioni previste."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Terazosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Terazosin?">
-<strong>Terazosin</strong> conta attualmente <strong>33 notizie</strong> e 10 indicazioni previste.
+<strong>Terazosin</strong> conta attualmente <strong>35 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Terazosin con le ult
 <p><a href="{{ '/drugs/terazosin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (33)
+## Notizie correlate (35)
+
+### [Alopecia, perché lo stesso trattamento con il plasma non dà sempre gli stessi risultati](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXBfMkdXaHRNQ2FzX2loN0xGWWhxc1p6LTdDdFIxNkJfYUltd2hKSUdEQjFUQnR6Vkw3ZXRidE1sd0RRMlgtSFJVaGJkVEdVa190dlBVTDFwWUtFS0JSMm1OQW4zLTFOalVNaWx2OGd3YmxrVXd6R1RuTjkzOUI1UmZWMXhJNnE3NTdEbUVTQ1F4Rms1VEhVOVoxY2NhT3hWQW9RZnpGM3Rndi1PM3FHcFl0ZV9FcnN3eS1Ld0FMQnBTWE5JaWs4UEJ0WXlqZ2dfcHBkdEVZM1JSU1lrc3Vr?oc=5)
+
+2026-12-19 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Collegamento: “alopecia” → indicazione prevista «alopecia» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXBfMkdXaHRNQ2FzX2loN0xGWWhxc1p6LTdDdFIxNkJfYUltd2hKSUdEQjFUQnR6Vkw3ZXRidE1sd0RRMlgtSFJVaGJkVEdVa190dlBVTDFwWUtFS0JSMm1OQW4zLTFOalVNaWx2OGd3YmxrVXd6R1RuTjkzOUI1UmZWMXhJNnE3NTdEbUVTQ1F4Rms1VEhVOVoxY2NhT3hWQW9RZnpGM3Rndi1PM3FHcFl0ZV9FcnN3eS1Ld0FMQnBTWE5JaWs4UEJ0WXlqZ2dfcHBkdEVZM1JSU1lrc3Vr?oc=5)
+
+---
 
 ### [Dolore cronico ed emicrania: una “infiammazione nascosta” nel cervello è la nuova frontiera della ricerca - Il Messaggero](https://news.google.com/rss/articles/CBMingFBVV95cUxOeG4yT2lVb1d3VUdETTUxbFo2WnZTSkR5TmhPRUZDQzRKRFktT2doQUF6azVwMTU5VlA4MDFsR2xqR3dfcDFtUFZyLW1PWk15QVhzeFgtamZCVjZLcWFlRGJoVC1WRFE4b2ZXTHVNaF9xeURXLVZBVlp4TnBxb2VpT1M3UWdWT2E1QVRDNUVBUzZQYks1anhEQ2Y4REYzUdIBlwFBVV95cUxNRndORWowdENLeUF1ZnoteHlfaks5bW03TERja3F5ZmRfTDVSNkRHNXRuTXlMRjdJbVlQMV9vdThGbDdtVFFjdTRRWWt6R09JdTE3cmtYZXpCRlJkd0RVTGZxTlRHZjFQalZlV1ZhUTZ0R1VuSVRkOWRXVkhuM1FfczZaMnFPS2FsOERJc1N6TWtXeF9qVFVJ?oc=5)
 
@@ -101,6 +111,16 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeUNjN
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L4)</span>
 
 Fonte: [in sanitas](https://news.google.com/rss/articles/CBMiygFBVV95cUxQT2xQUjM4X2RrU0d6N0ZBck0xZmRQcjUtRWpaMUhYQ3AzbnEtQkVGSjQzRjE1VmlHTmg3SWxxN0NnU1d4UlUybVgyZ0hJcGJlZEx1S1JZeUxWN0RzdjlKMWNYRGdNVzk1MDdnRGJoYzFObDI3YkE2YjhGTlQxRmtTc1BSTWFMVU1tWHJJTURxR2d1eW9BV2VQVE9PVnZ0dHBPLUxpMUI5Z2U3YTVRd25ncllSMU9MUHF2dWdEVXV5X1pHQ1R0Ti0wNldR?oc=5)
+
+---
+
+### [A lungo tabù, l’alopecia femminile è diventata una preoccupazione estetica di primo piano - Le Temps](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Collegamento: “alopecia” → indicazione prevista «alopecia» (L5)</span>
+
+Fonte: [Le Temps](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5)
 
 ---
 

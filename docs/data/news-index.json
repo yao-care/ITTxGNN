@@ -1,7 +1,52 @@
 {
-  "generated": "2026-12-19T17:56:54.483520+00:00",
-  "count": 937,
+  "generated": "2026-12-19T21:43:51.029363+00:00",
+  "count": 953,
   "news": [
+    {
+      "id": "edbbfd840a7a",
+      "title": "From car sharing to electric bikes: Cagliari's plan to ban private cars - L'Unione Sarda",
+      "published": "2026-12-19T17:32:33+00:00",
+      "sources": [
+        {
+          "name": "L'Unione Sarda",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUHhmczRmV2lrakxPUVJFVjRRRHR4RWFUWm92N0EtdFBrMUpWUFc0VDVzOGtwRVJHQXgyTk5jNmF1SFpfYjliNVphMy1MeVBUbXo3Q1JISXZGS3FlYTJzZlhrZlpWT21DSHhsVFZhSGw5b2hJbllFX1l4cTJlMXc5VVZzcXMwQUQtT3RIMGkyMWtaa2szMXFBRmtiLTNJWmVob2dwTkcwaVZZNlBCUDJqUVlyS0FxQllGZDFrbtIBxAFBVV95cUxQOEwyT1VGd1ExdTRmQ2dfX3NPVGw3Wk1OTHlZT2xIOFlVaDNWRFN2c0ViaXFWUkIyQnpUb1JDcGh5NFFsMjl3NGd4Z3ZvTU5QTmFSb1pmQkJ3MllrSzEtNjE1cGM5YVgzNE9Dcjg5NnVrekVOWFFlX3BSZUt3dHFKSTJncVMxMzllSzVfdk5ncHBhLWRLOVlTbDREbXhkNWQySkZmeEoxejRaVURIei1vRmdnQUNyRG5XaEVTUHp2QV9ITTBU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "674b136c8028",
       "title": "Tumore del pancreas, un nuovo farmaco e un’Europa che finalmente lavora insieme",
@@ -49,6 +94,1736 @@
               "url": "/drugs/vinorelbine/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "2778c5a0e7fa",
+      "title": "[RISERVA FFAA] Concorso 3 posti operatore esperto — Comune di Limone sul Garda (scad. 21/12/2026)",
+      "published": "2026-12-19T17:11:50+00:00",
+      "sources": [
+        {
+          "name": "GrNet.it",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZkZCcnNOcnZpZmgtbmU3SFR5anRVdTd4TUpZLTNQWXpKQVE1RXk2VnFTeTQyZnY0czRwa1czUTNqN3RGWnUzX1lLWlR6UDdSdUdObWJ0WW5RdDZaMnBkd3pJS0dfOHdLcUsxVldzbW1YX05QUDV1UHpIM2J0anQ2N3dXb1RHQk1oa3Ztbl9FX1VrMk5sZXVMeENES1FmMU9ZTl9XOEJVLVVKdDZRZEhDaGhB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3a104d48360",
+      "title": "[RISERVA FFAA] Concorso 6 posti Coll. servizi supporto e sorveglianza cultura (scad. 18/01/2027)",
+      "published": "2026-12-19T14:03:40+00:00",
+      "sources": [
+        {
+          "name": "www.grnet.it",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSjMyN2d2ejZiTS1LX2ZxbVA2MVRHTGQ3T2FMSHdOcVhZSjdOOU1ZZzFicG9ueUJ2MkRuRFpDTU5hZFFzNVVDbzgtTXRNVUROaUtjU0JxUWhYRXFDaXA4RllWWDFMSzN1VENFVzVQcG54RjVzU1BTMG9WWi1TOENCREhsRjRUUkdOYWxjcTRQandjMzNrS0NkaGJ6M1k3Uzh6YV9VY1lNNHNPcmFLMVBnVUR3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "52213fc34b38",
+      "title": "[RISERVA FFAA] Concorso 1 posto Tecnologo — Universita' Iuav di Venezia (scad. 18/01/2027)",
+      "published": "2026-12-19T14:03:39+00:00",
+      "sources": [
+        {
+          "name": "www.grnet.it",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa2k5eE9Rc21va2xfM2N0d0V4elRpRGRscXpmSm9zZDhNbG9UQmx4SVJMQW10U2pMVTZNM3Y1VHVmZXRUMzEydUNndVIwTGJMcmJ1YklveHVycUNUOGJoeUtRdUUtNEVicW9hNDFsdjJjRS00bWxVUVVJbzFFMVdVRS0xeHhvSkFidElxM3pBUGtmMG5PRWFmVEJWZ1ZpS3ZPUlRUQTFuOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e17ea5eac661",
+      "title": "[RISERVA FFAA] Concorso 1 posto Istruttore di Polizia Locale — Comune di Seriate (scad. 17/01/2027)",
+      "published": "2026-12-19T14:03:38+00:00",
+      "sources": [
+        {
+          "name": "GrNet.it",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaER3d0NneHNFeTZ4YzVXZVkwWFVhMlJDLUpMN1dVcTJkMURpTXRhakhfeW0tc1BFNGdYSXpWMzMybE15djdyZVJkbmtweHBYQjJkMW4xbHBLZ1N4eERDeHp6bGV1NTdkempaY01qZTlvUUxYdU1iRkZUSU5vbkdyZXo4cHc4YXhjNFhUVUxwTndhV3ZpQ21rdGFuQ3c1Q2Y4UWtqQ3RKX2hMeWl4N2x5aC03M1A?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cb7a754cd263",
+      "title": "[RISERVA FFAA] Concorso 1 posto Funzionario amministrativo — Comune di Susegana (scad. 18/01/2027)",
+      "published": "2026-12-19T14:03:36+00:00",
+      "sources": [
+        {
+          "name": "www.grnet.it",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV052Y1pJdF84c2RTZ3dXTTdRbERiLWExTTRGTUNxeGRYWXk2eTB4ekRqbFFFLTdsVEwtOG1xcVpTX0U3VUZOaldTZWlOQVFCVEF6X1RjU084NGRYR0VPSUZXTVNsaWtFbTUxcHpGQWJ5VHhHY0w3SlZzR1U1S1pPOFcyY3pjeEtBREx2N19LU0FVbW9reUoyUzRMSC1XSU5neW9BcTFPRkdjS3c5RzJjeWlHNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5dc962ec86aa",
+      "title": "[RISERVA FFAA] Concorso 1 posto conduttore di macchine operatrici complesse –… (scad. 18/01/2027)",
+      "published": "2026-12-19T14:03:33+00:00",
+      "sources": [
+        {
+          "name": "www.grnet.it",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSkVKN1lYeTZNdE80X1BWWFlreWJnLVcxaUJQTVVweWxUaWxBWnBYN2VrWmJRRGZuVmNMWlU2THZoeWZuRk0tTXFzMnNwX2NHZ1k5S0FkQmlpM1NmclFvbmhMbHBCc0Y5aExqa0pPTTVVZFhXNmVQYktkUHh3VFpjaDBlSlFkNXo5Vkl1N0tIRFRpRXlVRkl2RVRTU1lReVBpVjNtSjNLcDFlcm0zTmUxeA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0c48ff280251",
+      "title": "[RISERVA FFAA] Concorso 1 posto tecnico esperto/a in impianti, profilo… (scad. 17/01/2027)",
+      "published": "2026-12-19T14:03:27+00:00",
+      "sources": [
+        {
+          "name": "GrNet.it",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNnBIZ2swaHNWOTVlU2JqVThrdU9hN1V6eGNFZkowTjBXRTI3V1RlZGp2eWphUnBYWlR0ZU5CV1o4ZUtfVmg4b3N5a2lyYUJaNC0tRXI3STZ0RFlOMVpsWjd0SkJDeGdlVENlZHVLSlo0RzFfcmlwdWNJZ0FTRkxjd212RURkdGtzaDJ3RHU2aDdzZjNuNW1mSWVwcXBlUFNmR2xqMEpaY18?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cb8f312a1be1",
+      "title": "Meta’s 2027 Plan Is to Train a Model “in the Same Class as Today’s Leaders.” Meta’s Capex Isn’t Done",
+      "published": "2026-12-19T13:32:52+00:00",
+      "sources": [
+        {
+          "name": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUVdtaHF5akFhSmtKeGtYVjl0TGhHa0haX3RUcVlRckZEYUxQcHhsMXFKbG5NdDVPMllzZm9JVUVIRzJxNXRxQk80a3dEN3NNeDRKRHkzZUppRlFwQXZlQ2h6REpXUmVCVE1PNjdEaW5SRERldVNlTm8wTDRRZkVaYTdCSTluQThRVWxqdGZ5SVF4YV9ta0VLamdEYzRUWVI4RUtzYUMyc0dIT3BZQnh2cTFlUUZMeVI4Q3F6OC1sbi0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "775c559b67b9",
+      "title": "“We’re Losing Market Share,” Admits Nike’s CFO. His Plan Still Targets $3 to $3.50 of EPS by Fiscal 2031",
+      "published": "2026-12-19T08:04:04+00:00",
+      "sources": [
+        {
+          "name": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUDVvQU9QMDFOQ2IxX2wxVHZVM2tuZk9MRFN3MDR6WXZZc2UyUVhNb25va1l4TGVDMTV3RUtTR3dnZ1hSMlNHNFVkQzlWM00tZkVTNEdLd2tLTWtNQzhiSnE1LWVUTXZfSGtpY0xnZlFHNlFCb002VmFGRm85S3lMT2hwLXMtRjdFOFdSWTlnQm1vdVNZSG8zMnhDWm5uX2lnTFNJelhLTTFzYUJCQmQxUkJBUjFmT2RwVzduXzBCMVkzTlU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7710f7ca3a7f",
+      "title": "Alopecia, perché lo stesso trattamento con il plasma non dà sempre gli stessi risultati",
+      "published": "2026-12-19T04:32:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXBfMkdXaHRNQ2FzX2loN0xGWWhxc1p6LTdDdFIxNkJfYUltd2hKSUdEQjFUQnR6Vkw3ZXRidE1sd0RRMlgtSFJVaGJkVEdVa190dlBVTDFwWUtFS0JSMm1OQW4zLTFOalVNaWx2OGd3YmxrVXd6R1RuTjkzOUI1UmZWMXhJNnE3NTdEbUVTQ1F4Rms1VEhVOVoxY2NhT3hWQW9RZnpGM3Rndi1PM3FHcFl0ZV9FcnN3eS1Ld0FMQnBTWE5JaWs4UEJ0WXlqZ2dfcHBkdEVZM1JSU1lrc3Vr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e80b77b9def3",
+      "title": "Disturbo del sonno REM e diabete dopo i 65 anni: due classi di farmaci legate a meno Parkinson - The Wom Healthy",
+      "published": "2026-12-19T03:51:04+00:00",
+      "sources": [
+        {
+          "name": "The Wom Healthy",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZzU5RE9FN0puMUhUT3FWTUw4VHBmZTNPVXJwVTNlR1hreUFZZk9kd1NEMkZKUHN2UUl5bEczVGxnN2QyaHpvLWtQRUUwdWM1b0w0MUhNMHlxNU9kUTdrT3hVYmpnSjc4X0lZWW1YZGdyWEp0MkdNWnhTUnhPTDlNSm5DbW5HWml0ZXdYQXJMQkdBRnA3VjFJRkxYZ1ZPMHRURHlPTw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9b2e9418fceb",
+      "title": "[CARABINIERI] Concorso 18 posti orchestrali presso la banda musicale dell'arma (scad. 18/12/2026)",
+      "published": "2026-12-18T22:16:02+00:00",
+      "sources": [
+        {
+          "name": "GrNet.it",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT29OR1NTS01YV0JXSzlsY3ZxcWRtcHBNeFZncEdxaE9uYUh5OHN2Z1ZFbFBTSDFGelBHMWF5WFBUZU1DSFRQOXItbXZTNFdFZkdpS2xSS1BVMWV4R1BjMmFhV2ZlLTJPSWZUSFRzb3RPUmhEa0FxMnhQZ2pRUzl2NkxWVlZ2WmtiVE8xY3RXWUN2T1MxR1NPZkEzcEludnllcGFMdTQwdm5JSEFHODVOdHl6RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2ea6de33825",
+      "title": "[RISERVA FFAA] Concorso 1 posto Istr. Tecnico — Comune di Cavenago di Brianza (scad. 18/12/2026)",
+      "published": "2026-12-18T20:02:13+00:00",
+      "sources": [
+        {
+          "name": "GrNet.it",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN1lybkFITzJncVVPei12eTAzV3JjT1JObVJ0bTRNVVBpcGkxRktkS3pmVGVLSDFmeWFXdldKR0xRSXB2RVM3OTZuZ0JVd3ZROHJXaVEtRTBGQWxtTkZDdXpoeWZ0dXJlTk5PTTh0cDZSejYtdHBPSWxiY00xelE1cmJKdzc5X2FncDdPc25XMkZDVThEa2g1Q0FnLXlHVUg0OTYzeEJQd3BaMm5iOEZV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aec72fab057c",
+      "title": "Salute, in Europa la prima pillola Glp-1 per diabete e obesità - Il Messaggero",
+      "published": "2026-12-18T17:57:16+00:00",
+      "sources": [
+        {
+          "name": "Il Messaggero",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcXk4Q1hXemF0UGpwWmktZnVqUTh1NXZGbmJ2LVMzZUpTOWlKenRfNjU3Q1lMVzk3RWRDbTZFLXBPS2NMaFYyVHJSamxscmxMTlhkY2w3c0NpRlBZRU1aZkYzNWJLUV9DSEt0YWZGdGRGMjN3WS1ydnlwTng2SnkzU0xiRXIwVENy0gGEAUFVX3lxTE5ZVXpMRnBQYXhYRDI4VDlqa0dMSkN1eGMxQ3ZkS1VEMU5Jc243Z0dmT0FCT2w3akI0V1lqazRBLW5TRHlrNUg5RUNGbUgxcHlJU3VTYWR4dmdVa1RQeU9qZlh1UHlEamFPOGtWTDc4UV91ckhITXJ6NkNKZWszVkxHZ25fVw?oc=5"
+        },
+        {
+          "name": "Il Sole 24 ORE",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeDZvcjRFVWp5di1LRUFZLXptbG9INl8xc1RLSHNlR2hyU1hISFplbHFqdllxUGdKcWdWMnFucDlWRmdYcXRhaWYxM3NUbl80bTlfT2YtbG42MVg2MGVWVlk5aVE5UlpuRWh4SHBiUS1uT2oxRjRTbFBYUi13NTAzZ0pkcmdINTJrTzJPbi1adjlEaFFwb09NSUhZcWkyYjF6cFUwa2NuN0NWY2wtNkZnMTVqcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c38b80e4bf3d",
+      "title": "Farmaco per l’asma nei bambini: più rischio di insonnia e incubi con montelukast - OK Salute e Benessere",
+      "published": "2026-12-18T17:32:46+00:00",
+      "sources": [
+        {
+          "name": "OK Salute e Benessere",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0VMbG1UdVA5eUhBYVJQc2hTWENYSnQ3MFRPclBtR2JNZ3RuOTZ2b0l0YnBtYms2VmdxX2xWQmFPZDVOZ3JmbkhVamtMWDJfQmEzQVBVWU16aGE2dkJFYzNMbGxHdDRKeWN3MVFzZnBwZU5RMmJTRVBwLUljQUxLeU0zZHZ3QzNYQXUtSTd5VDhCQVNlMVBYc2lGbjRydDdEbTNJSDhzaUZudzlfM3FxTmNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "montelukast",
+          "name": "Montelukast",
+          "slug": "montelukast",
+          "url": "/drugs/montelukast/"
+        },
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Insonnia",
+          "related_drugs": [
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "clothiapine",
+              "name": "Clothiapine",
+              "url": "/drugs/clothiapine/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "midazolam",
+              "name": "Midazolam",
+              "url": "/drugs/midazolam/"
+            },
+            {
+              "slug": "modafinil",
+              "name": "Modafinil",
+              "url": "/drugs/modafinil/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            },
+            {
+              "slug": "valpromide",
+              "name": "Valpromide",
+              "url": "/drugs/valpromide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "399c92d72c1f",
+      "title": "YouTube TV Hikes Price of Base Plan as Content Costs Rise",
+      "published": "2026-12-18T15:09:53+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKbzEza3o3TENWN3pEekV2QjJMN2paallPYTUybHdUaE13NExOWGVpQkpkbGN5UmxneUY4dFk4aDNrWDZ3ZmJRMzFYeDF5SS1JLUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10f4b8b64674",
+      "title": "[RISERVA FFAA] Concorso 2 posti infermiere (scad. 20/01/2027)",
+      "published": "2026-12-18T14:03:27+00:00",
+      "sources": [
+        {
+          "name": "GrNet.it",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdTRZWmFEZExCNzFiSEpKaWpOT1l6eE9fLU5yQWhjMnV2b2VUNkgxaXJjbktxMXNpSE1mUDVPU3pPV3NXZFctcEJYckJzdFNDTnBmNlk4U2p6U0NoRkxUd0lrc1lFaTN6LUhyb0lYZzloTVViS2ZIRlo1bmZ1UUNUWl9SczM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1f19d58cd430",
+      "title": "Maresca Rules on Haaland, Sanction Threat When Revealing Man City’s January Plan - Forza Football",
+      "published": "2026-12-18T13:42:32+00:00",
+      "sources": [
+        {
+          "name": "Forza Football",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOamVMWkViczFEUGVzYk9qRUZjUFRfWnZnSHY2NXh2bjhhSG0za213bUJsZkhpT003OFF2NWNDSVdJN2RwRTQ0ZVA5dnlsVnZVUUo2QVY5N3lnNlFTQzBWZEdUWjgyOFZ2S1ZOZkRWSkdGYldkU1FMdDBna2dkOFRJS2lVcXloSWlPSlZmQnZ4a0lYcERPdUJRdkdKdlFMWlRaa214R2hDM2kxZ0FoM0lDRHdTRWltQ0JNMF9lS2xLUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "576b9f666252",
+      "title": "‘We Were Talking’—Diego Simeone Confirms Atletico Madrid’s Plan for Julian Alvarez - Forza Football",
+      "published": "2026-12-18T12:41:07+00:00",
+      "sources": [
+        {
+          "name": "Forza Football",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcU5vUGtxemZtem54N3FfTk9welUyUDBTbFM3UGJTM3M2RWxjYVRkZG9tZ0RjNDZBOWhSemdCQTlVd2hHeDloRVMtOVlFTHpBajBCWU9HYVc4bGZoSGRoS1J5TVlrX0dqR0dFcEotbDMwZXB5R2VMX0FLRklDblhsQ2JGOG9vU0ZONGJTRDBVN0RRcWJQcFhELXVGOGVsLVFtYjdRNm1ObFB6ZFRONjNyRjJMLXNrZENySjhwRG1SazE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "668e0b4305bd",
+      "title": "City - Maresca : \"Cherki titulaire ? Tout dépend du plan de jeu\"",
+      "published": "2026-12-18T11:30:53+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMVRpTERQaXczdVJGaVBvQUs0VlNYcHpBUVoxeUEySG90Y0NFWDBoYTViV2RYZzFfNmZ3LWxTTXhTVE9NcThWVlB4cmxLVzhZTGVtcFRJLVRoLXp5TUF1enE5V1RycUg1MnBLYUlhYWVPNVpadVFsYUpLZGRSUVR5djJYblZWZlB1N0RyX1p3Z3NaQkVfS196REhoUmMzMWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7edc61106493",
+      "title": "BBC.COM * BUSINESS: «HOUSE OF LORDS TO BE SCRAPPED IN BURNHAM'S 10-YEAR PLAN AS PALACE SEEKS ASSURANCES ON DETAILS - agenzia giornalistica opinione",
+      "published": "2026-12-18T08:00:54+00:00",
+      "sources": [
+        {
+          "name": "agenzia giornalistica opinione",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYl9oZGpyaE1BaWZfTWUtU19jRS1nc2ZDYmlPN1hKZHNUb2RqeDA3YVlsakxpYmZ2cHl1UHdUaTdPdGNwbDFoSWxXd3llWWVMczRBSnJpRDBKc1AxeTdXVDRFRkMxcGx2aTk3X25EcmxxWDVWRURMUmRnRVEwM2dMc2oyN1Y3VzdmZUg0MkF2Y0hJU1RDQXFiOTg0YTlHc282eGZ4OWs0cTJTQWZoTGxYaTM1Ymt4NXhWdWhtUnhSRVhLV2NQYzVFbmNvanRrM3BTOFBwRTBwLWIxaTZoTXFqTG5SWWxjNkNlTW1ZbEhlODZId203R0ZVdg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "294cea68ca86",
+      "title": "Burnhamov plan za ukidanje Doma lordova izaziva raspravu, a zabrinutost izaziva i Buckinghamska palača. - Agenzia Nova",
+      "published": "2026-12-18T07:57:16+00:00",
+      "sources": [
+        {
+          "name": "Agenzia Nova",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTEt3Z1BMZ2lrZ2FndEl1b2dQdDZYbC0zSWxRWkpKOTF6cDg2VW11T1I3N0FCcWxrZkJHNWpIc3k2NjY0N1UzREZsUWJGY1NfMXpPSTFwZWFuT1J1NDVhb0w1dU83TTU2cGFvaVJseDN5Z0d5UWJ4Rmg0ZzFwWUo4OHQ5UGFwYmRCZXFYSjR4RGZBYmdDcFhRLXBGbExYeUNLV1F5M2pBWDk5SDVucV9lUGhiNEpkdERJaG5hWlRROXh4ZU1sNWEtNWtIQ2EydzNfR3Jhb2xGQ0U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bac1e5d57a8a",
+      "title": "Il pres del Barletta: \"Appaiati a Cosenza e Salernitana, da metterci la firma\" - Tifo Cosenza",
+      "published": "2026-12-18T07:21:00+00:00",
+      "sources": [
+        {
+          "name": "Tifo Cosenza",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3dYN3JNZ3ViWUZoN1FBcTFmMGxublZPcmpJTWFfT1U1RVZoeUZmWHAtVXJGLTlWbmVHLTdlN2VYUXlGNVp2M2J1T3o5ZkFtRzBwZFprUmR5SzlSdE83Q2pJTzlwM3ljUE8wYTNMLTNXSVRSaEplc3I0cl9zZ1FXOFFCdXU0SldwLUFud0VSNjBoeGxRbjdEampMS0daMXJ5M0ZvZXJCMjJYU195TTlxUEt2MA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "tifo",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef4f53543d31",
+      "title": "Vampate e disturbi del sonno, disponibile in Italia un nuovo farmaco anche per le donne in menopausa con cancro al seno - Corriere della Sera",
+      "published": "2026-12-18T05:40:00+00:00",
+      "sources": [
+        {
+          "name": "Corriere della Sera",
+          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPcUdTYlZZcE0zQ2xBRHljdzd4eWRnTWFWMldlQm5VTk02dTZkX0xYTVdEQmFNRXF0SkJwZ3JXTFpXWi1HVjd2UlJ2emJQUUhwNHBhTE9yQnpIZXh5Yzl3bEpnMUQtN1NGdWNqQzc1OGowa01ZcHNsdTZIaG1BUFY1Q1BjQkJtMDVMYnRXMjhPNERKTUVpYlVRRDFRdVJyWkNVSVBQekxQWDJxOGliYlNRWTNGYmFZYlA2Wm9aNzUwc0Z5R2NYSldldmdzQnFIOWFfbFk3UWNpVEN5NkJEQWgtcURZbmdWZUwwUEdNU21Db3VYMEtaeGcwRWFHWUJYSUNCQmNzZi1kR083WGVWWjdqVENyRGRrMm9uQmNDTlhYQklFdkMtUzliam5icWhoYjZ4V19qaEpmb1M2d0h6cEVpb1I0VEp2UkXSAcwCQVVfeXFMTUJzSktSeVZva0lRRTF2dGxkbnlYZnFkRk5nOTB3VDBlTWlSVlJTY0hiV0w5UDJLTWQyeXAxY2ZzZWhvb2h4R1RxX2RKT1dBTnhJbXkxZUxKR04zT3EtcWR1clE4MzcwbE1XaE05OXpCeC1TNjI4WGtNdk9mbkVSelM3U3FZbWlZMUVBY1VnOHdfSXVrOTVaOE5uOWpLUGEtVzB0TEg2eHN6dlRNcEM0SlBraWUxUkp2Q3BISF9seDZ3eVVlUF92d0oyN0N5WGpobko2VWhjdzRWSkpEaGZOTWdXR0dKRmRKYVJxZE5kVk1IVk96QmFKdHJVVDkyNW9pYkI2bFJmM2xmSktsSXdwQ1ZRdVRLNjB6OUFmeFEwYjhnWnpocGlPd3hYYmZVOFFmMXBXUU9Kd1YzeTV0ZVVQTldPbFlsSE85Vkt1Qmg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancro",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02dd8157c1e5",
+      "title": "Asma e Bpco, revisione dell’uso dei farmaci (Mur) nelle farmacie siciliane: i risultati dello studio",
+      "published": "2026-12-18T00:00:00+00:00",
+      "sources": [
+        {
+          "name": "Farmacista33",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQUxJZ3p0NkRTSllOVnpkY0xIV0tZTTRLYUhmVjBZeTJNWWJWY3QzZmVIek9jNUpuUFZOQnJzeUx1WVNQTF8xYklIb1RQazBhbUlVTTlLNVBNamFueE9qY0w4Z01DR2YzRkJraVFKM3N1ZXN5Ym5tUzFLTkhnTGFpdHZ3SlBSdF9qMWt3WEc4MGw1ektrV3J0RDdwV3Zwbkl6NnpscFhrQ09teWJMUGx4MmlOcWY1UVZjVWNKX0NlYkdEMDdvWVNHU2hPMGpTRmVWZklDMDFJN2Eya3EwXzdqVmVBdDFtVEtMZWxrQmZaQ1ZlekJMRFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "BPCO",
+          "related_drugs": [
+            {
+              "slug": "adrenalina",
+              "name": "Adrenalina",
+              "url": "/drugs/adrenalina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "584478b969f7",
+      "title": "Tumore al pancreas, al Brotzu e all'Aou di Sassari arriva il nuovo farmaco",
+      "published": "2026-12-17T16:27:20+00:00",
+      "sources": [
+        {
+          "name": "RaiNews",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb1l2UUQ5QXhwcXZtX2Q5YVVUNEVjRU42SjY2cXQ1QlBHYmVCUGxuV2J5ZXFpZ3RTc1NPcnpMQ0thdzJZY01xekg0ZTRoQTYtUVFJVFotRGc2RkwzUF94a1pSWkx6LUk3NG04T3VOcmFOUjNISEo3WXhBR0Y3TXhSTUlHMzMyUEIzOFlNWlZldjVOTmF1ckZDNUxpMGhVSFlseWdoR3JFemlPalNDaV96WHNwbW1QemR3R1FaNmd5Y2p0ZUJuY0hGaENTUzFBVVRBQ3BBRUlhTXVtRkpyRHZUU1NyY1RiV24xOVZfcHliSmdKZXd6WThfVnV1Z9IBgAJBVV95cUxOZXFRMDh3RTU3cFNCUnZuTXc3ZUNtbUM0dXp2UGg3THpfeHRPOUFLYVp2djRNYzBGcmh3V090WlJmZ3FnZy15QTZaN3k3YlVfVmN0LUxONC1Rei1ESkRpcV9FSnJ5OTlud2xPWmE0X19ob2xTY2FPSEZ1MTNMSThxckU4eGZxd25Cd1dVTzVMZEhQeDYzSGphQ29fVUpGbExHNF9pTW5fVVhSMng4UVZhT0U3UHo0OUZTdXBOcnhZY0lVQUlTVEFDWFN6ZUg1b29YUVY1XzJ3T19PSG5nSmw4MDI3T1FXWXpCWjRNTk9IUG5uUUNiQTVDbnBNUl84Y010?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dfe88a10dde6",
+      "title": "Aneurisma cerebrale gigante, maratona di 12 ore al Civico di Palermo: salva una giovane mamma",
+      "published": "2026-12-17T13:35:48+00:00",
+      "sources": [
+        {
+          "name": "TP24.it",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSEltVHpQV0lIQXJiV0dpaXk3VUFIOGF5YWd3a2ZUN0NOZDZYdnIwRU1odThZRjBacF9QVlF1NDFnQVN3QlVXTjJoMVlYYlhRLTBMNjFSM1Q5cXNjQlNOTE5WWFFDVE9wNTU2SHRKaWh5Nno3cmNtNXBkRW01aXZyVmZGS3MybFZfWktHaXlnS1JDOHhfckxOZ2RzSE5QVC1kdmoyTjZMVHNWU1I4TllscThLTVJKU0RZeXpIQ0hpZVdsLWNsUDNud0RhT3VGUUE1ZlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebrale",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "016548070ca1",
+      "title": "Aneurisma cerebrale ad altissimo rischio, intervento record al Civico di Palermo salva giovane mamma",
+      "published": "2026-12-17T13:20:00+00:00",
+      "sources": [
+        {
+          "name": "insalutenews.it",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcXAzUkVWVW5OWUViXzRGQ3BFaGNSUzBtTmY5ZVBJTl9WSVJpaER0NTNSYllLOXdWZUdPMFlGTmEwejlFWW1ENER4QWNjVUQ5dDRmNnNoeGRCamNVOHVsdjJreWNzTXN4bjNkQkVva3RSN3F4T0dKUGlPbWhZZGNXQlp0Y0RzcnVxbWpDZ3NVLTZZODRrNWItV1hBVWtRWklYWFgyTWNMaHlCVFBkM1NSaWlBRktJVFI5b0x6cXZ5LXZ5d0tWOEpNOEVBbm5xMUFFM1Y0UA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebrale",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a32f2afed7f9",
+      "title": "Aneurisma cerebrale gigante, dopo intervento di 12 ore salva una giovane mamma al Civico di Palermo - Quotidiano di Palermo",
+      "published": "2026-12-17T12:20:16+00:00",
+      "sources": [
+        {
+          "name": "Quotidiano di Palermo",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdXo3dlVMQ2pXVWtLX18zczZmQkgzVW1MM1dRbkhlLXdtMVMycEYwU0l4TEFNd2twdnc1dW8tSm4xZWlJY2E3UUNKcWZZTTJscUR0VnNhT05kWUpxUUU1c3czYlZCV1N3OXE1Y2ptYUtaLU52ZGJoVkp0SnJFTWlrMzVZYzlteGtNMHpZZ1VoZlNNZVdLVklQYV9wTUNXLWZGUWZWSThPYVM5d1c2MF9vaWtkVHBYQzVFYV9JTlZybWttb0lsODVaMVdB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebrale",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3b8846628eb",
+      "title": "Il premio contro la Tourette",
+      "published": "2026-12-17T11:44:19+00:00",
+      "sources": [
+        {
+          "name": "Internazionale",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d70cea9a135a",
+      "title": "Aneurisma cerebrale gigante intervento di 12 ore | l’alleanza tra due eccellenze italiane salva una giovane mamma - Zazoom Social News",
+      "published": "2026-12-17T11:32:20+00:00",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdDdieTZna2ZQVzVjbVJIUnVRZm4zZ1hMSy02c0huMjdIcEplNHZXekFQSTNYVjVmT2U4ZDhjdkstc0k0ZUJJTlAzTEEtSTNZamZxYlZHa2NCOGJkM2dfQ0VOSW9Ub1R0U2t1WE82Q0JlcnV6TnpkaDZwbzFHRWktYUZ3Ul9OdVZrUmZSMWtHQm9Pd2NqeUpveGwtTHNjQzNJdUlLN0tCOUJEVThpaTg0OU5mQ0NlTTZiMUE4N0QxVmRlRWFTeWh4YllqS01EZHM2N0p3dS05ejRwaDhnZmtudkU5NUN5MzRl?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebrale",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f1a56e115b1c",
+      "title": "Farmaci, AIFA amplia la rimborsabilità SSN: novità in oncologia, malattie rare e altre aree terapeutiche",
+      "published": "2026-12-17T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "insalutenews.it",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOHRwVXhhSWNhLVpGRk9DSnZnUEw3cWFpQUNKS2FubXdQQktpbWNadk1ocEgwdTN3MDBsRnpVbHNLZHBXd1ZNbXByQTlfMWlzczdMWFpBb2hCdEVvbHdUZk5BWjM2NlNJN0pMVzVOSkluZkVUSnd2aG83VXlSWjlmSjZOX3pOcjVhOElqdVVLQlR1dm05Q04zaTN5bFkwY0x3QUh3YXA3MVRid3FuNTAyMnhsMTZZY2FUU3VfaFV2ZTAwWjJoejhvX19OejBQZy1DblV2RkJKdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncologia",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8657496fc66b",
+      "title": "Mitigare gli impatti della BPCO sulla salute e sul Ssn superando l’inerzia terapeutica",
+      "published": "2026-12-17T08:35:52+00:00",
+      "sources": [
+        {
+          "name": "AboutPharma",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU1BiZHVtOXlQWjNLNDhLQnZMOUlMLUhNeEZLQ2xqTHhBeGF2RlN4bjVEamsxLUpkNWxIS1M0TENYdjhtZGx0dkFvWFdabEduUG5laGpuMlJyeFBLQ0UwUG1ldGliZ0g3Tlk3UUstdzRxc0ZOc3N3V0xvd1gxa0dSM0x6dFNOb1F5T3R4b3BySmlwWTdlWXVMbEROcEcwajFrUHVZTE5NZVkzbTN1VU9KdWN4RUl6ci10WUJFM3lDd05jV2lzak1MRDRJd20?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "BPCO",
+          "related_drugs": [
+            {
+              "slug": "adrenalina",
+              "name": "Adrenalina",
+              "url": "/drugs/adrenalina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "50de8cdfcf27",
+      "title": "“I SWEAR – È PIÙ FORTE DI ME”, IL RACCONTO SENZA FILTRI E DRAMMATIZZAZIONI DELLA SINDROME DI TOURETTE - Cinemonitor -",
+      "published": "2026-12-16T18:34:23+00:00",
+      "sources": [
+        {
+          "name": "Cinemonitor -",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6ee3a2e18160",
+      "title": "CAR-T, l’Aou di Modena entra nel progetto europeo per sviluppare nuove terapie contro il cancro",
+      "published": "2026-12-16T13:20:00+00:00",
+      "sources": [
+        {
+          "name": "insalutenews.it",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ3c4OHZZbTNlaVNPcGNCQWNiYWpuRDd5a2ltQ3dIMzBfMU93U2VVZ0F3VEdJejJabVRuSG5jUlVxZ0dqNDJhLWlDc29XWVg2Z0NLak1LRDVLaHBFWUhVRVJCUENsRC1PMVlkaGlDSlFTRUJEMGw5VFNMVG9fNGl1QzlGTmo2SGVFSUF6SnMyX2dPazNYSndxcHVxYnkzMDhNYnhHei0wZjdiMGlXTExBVlQxOHMydkVfcFE4YTdwSVJJVDVlckFKOUxQQWM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancro",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00b078139617",
+      "title": "Pillola per obesità e diabete: via libera Ue a orforglipron - Dossier Salute",
+      "published": "2026-12-16T10:43:25+00:00",
+      "sources": [
+        {
+          "name": "Dossier Salute",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLWkNKSFVscFJoMVQwS3p4b1prcm5jQnlacDktNzdxQWh6R25tNTk5cy0ybHhDZFB5c2JrQU1ZcU5vdGUtQnJVTU43LVRILTM1WXFxYjdRUXljZFM1TUhzenNBSmhDRFN0MHFOSXJqUXd3cV91eWhTdE1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2717740f0a1b",
+      "title": "Obesità e diabete, una compressa al posto delle iniezioni: c'è l'ok dell'Europa",
+      "published": "2026-12-16T05:44:01+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGROc3dlOVBKWWdqVU9lV213OGVjbG54N1ZETDBqelFydXE2V2tCNmdiWTNQckpaeHo5N3NOQ1N6LU85QWhlcjgtbGtTZUlWdmZFR0M4d3R3MWpNbG8xNFBmVWptWEJrODhTMUF2c2lDUG5MbmpfbWxOb2U3ZlRmUUJJaU5PTzY3ZE02YWU3SFc5eGJyQUV2TFhvU2RGcnJpVWZMN3Vlc3BVSnF5bWpJQ1hEZTZ0d1YtX3hJbF9FSnh3NU8xa2Zn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8f6bc996e0ee",
+      "title": "La prima pillola Glp-1 per obesità e diabete arriva in Europa, come funziona",
+      "published": "2026-12-15T19:25:39+00:00",
+      "sources": [
+        {
+          "name": "LaPresse",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmhZUVRLM2tmVDZHSlBZNktGcDk3aVdPcXZrdmwwTE56M2xMb1M4bEw2djRxRzd4cW9aME9EcTJoeVhDQVNaU25haTY0MktoM1dXZDJCS0o2aGxlOFdlczNvemFtLUhIRlZBel9oYXRGZ2hYajNaOXd4b29HQUhWaHcxRFZZd0Nod0RfN1hRSlBzaUhkREExeFNnV29QWE1FVkpLR0l0VndSMXNWWXpxMHpCZkp6bVlsVXpHZ1p3cm8wcjZJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "de85e43c274d",
+      "title": "I Swear, la storia di John Davidson affetto dalla sindrome di Tourette dimostra che solo affetto e comprensione aiutano a vivere (Donatella Rosetti)",
+      "published": "2026-12-14T18:12:15+00:00",
+      "sources": [
+        {
+          "name": "FarodiRoma",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHZaTWExOWktUmVidGVmN2xTSzV1WXB5WTFySnBuRndxNlNobE8xWEVENXpuVHEtTHpDangzX09GRG11REdQWGFEemhHS2NRQkk0am93czFyMVEwMmU4azVSeVg4VmpCVS1ibG9EQWw2YjNyUmQ2b3hYbDhVRThsczZqMHNZcmpsYndIelpnSXA1N3dCWTVmajlZVW9XOU52OFV3QUZGXzBSUS1Jb2JiOGRybE91ZFlSZ1N4SnZRdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5566d3947c8e",
+      "title": "In pratica è Ken Loach, ma più leggero e con la Tourette. “VECCHIO DI MERDA!”",
+      "published": "2026-12-14T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "MYmovies",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HOHJNa2dBYlpncy1lalpCSEt2QzZwWmtuWUx5VTd5d0ROYi1Ma2FSa1JKSjl4aEF2UE1Hd2l0dU1lZkJtZ3B2ZEh0bXFIT2NmTVRGX2d2ajY4X0kyVjZkUWhtSG5NaklfeTFWSjVYWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "63f1c2b17147",
+      "title": "Robert Aramayo, un fuoriclasse ai Bafta: “Capire che cos’è davvero la Tourette aiuterebbe tutti” - la Repubblica",
+      "published": "2026-12-14T07:32:27+00:00",
+      "sources": [
+        {
+          "name": "la Repubblica",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN3diYTVZSzFsTTBtaE1NX3dhamtud29DM0lHeGJHRnltcHB4VXh3RlRZN1k3YWkxZzlxOE9faFl4c05Vd1R0QWhVdVFUQTBQcEJCQUZwc2l5a1BnM1Fab1dlR2tYMWRvcnFPQmFYbjk4UW9Nc1BWd2ZmZzhfMmdWQUgtVjl3RmdHMmNTcV9MbEhvX1dXd2hpNEFIYnlsZDl0dVZqOW4yOTd4MFN5aFg5U1NBS3dHNGswRks3eTMyRW5PWlNfbXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7b621cb94ec5",
+      "title": "A lungo tabù, l’alopecia femminile è diventata una preoccupazione estetica di primo piano - Le Temps",
+      "published": "2026-12-14T05:16:28+00:00",
+      "sources": [
+        {
+          "name": "Le Temps",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0197722e6cc5",
+      "title": "Gioia del Colle, 14 anni di battaglie contro un tumore poi l'amputazione: Roberto non si arrende e lancia un appello - La Gazzetta del Mezzogiorno",
+      "published": "2026-12-14T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "La Gazzetta del Mezzogiorno",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSGtBMW9QZXJ6Y0ZGYVFuMm1HLWE2TWZtSkU2bkZ5a0VOZGhqV0pLU2RmOFZaLTBSRDdjXzllX0dQRDYtVHFYM3NCZ3pUcGgxSE0yZHFMTmhmR3lCbm95Z2U5TjhNamU3aXBYTjRWcnZkWHZvVmxKenZZbXRJbGtWRDVDOFhNRV8xbXRGOUJfTFpKY2VmdFU4MzJHaWRGZHJDVUZxTk5PRFZnM0VzamlfLWFiZDRfelJfNkxhdWlyRWljVHA1MUNpZ0dqWmkzVzNkZzF5LXFoTVdhUjNfeTVPNXZ0UDhZVzYxd3RHd0tVek8xMXlEc3NsMjdMWE5nZERuZzV5cnVLTdIBhwJBVV95cUxOSGtBMW9QZXJ6Y0ZGYVFuMm1HLWE2TWZtSkU2bkZ5a0VOZGhqV0pLU2RmOFZaLTBSRDdjXzllX0dQRDYtVHFYM3NCZ3pUcGgxSE0yZHFMTmhmR3lCbm95Z2U5TjhNamU3aXBYTjRWcnZkWHZvVmxKenZZbXRJbGtWRDVDOFhNRV8xbXRGOUJfTFpKY2VmdFU4MzJHaWRGZHJDVUZxTk5PRFZnM0VzamlfLWFiZDRfelJfNkxhdWlyRWljVHA1MUNpZ0dqWmkzVzNkZzF5LXFoTVdhUjNfeTVPNXZ0UDhZVzYxd3RHd0tVek8xMXlEc3NsMjdMWE5nZERuZzV5cnVLTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8c8bd0cc567",
+      "title": "Tumore al pancreas, Aifa approva l'erogazione del farmaco daraxonrasib - Regione Emilia",
+      "published": "2026-12-04T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Regione Emilia-Romagna",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYlZScnN5bE1fQm9iZXpkS3NncW9QX1I2elJLY1JUcVJ2Y01fc19qV3JmRzlKM3p4NzkySVZIeUJOWWh5NjZGdF93MmxwU3luVTFiSW1SdWhkVlhybWlXTWRSeFVfYmpTeDBIN1FibWtxYXFuQWJKZFZGcDF2ek5BN05ON1NuOUN0VUdEZ3dBcDdrV3FjU0ZiOEsxUXd1NWgxa2lSOUdlaFhlVWlDTEF6UUludGdlN1F4QzBmUHJueW1QdlBVZmtzQ3JRVlB4ZVg0QkdPZHRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c94749d2ca0",
+      "title": "Farmaci per diabete e obesità: dopo un anno migliora la qualità degli spermatozoi, cosa rivela lo studio",
+      "published": "2026-12-02T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
         }
       ]
     },
@@ -193,25 +1968,6 @@
       ]
     },
     {
-      "id": "e80b77b9def3",
-      "title": "Disturbo del sonno REM e diabete dopo i 65 anni: due classi di farmaci legate a meno Parkinson - The Wom Healthy",
-      "published": "2026-12-19T03:51:04+00:00",
-      "sources": [
-        {
-          "name": "The Wom Healthy",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZzU5RE9FN0puMUhUT3FWTUw4VHBmZTNPVXJwVTNlR1hreUFZZk9kd1NEMkZKUHN2UUl5bEczVGxnN2QyaHpvLWtQRUUwdWM1b0w0MUhNMHlxNU9kUTdrT3hVYmpnSjc4X0lZWW1YZGdyWEp0MkdNWnhTUnhPTDlNSm5DbW5HWml0ZXdYQXJMQkdBRnA3VjFJRkxYZ1ZPMHRURHlPTw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "9aafd63055e9",
       "title": "Maxi intossicazione dopo congresso a Turi, 4 ricoverati: ipotesi salmonella e escherichia coli. Sospetti su mozzarella - Quinto Potere",
       "published": "2026-12-18T21:03:51+00:00",
@@ -236,101 +1992,6 @@
               "slug": "vancomycin",
               "name": "Vancomycin",
               "url": "/drugs/vancomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "aec72fab057c",
-      "title": "Salute, in Europa la prima pillola Glp-1 per diabete e obesità - Il Messaggero",
-      "published": "2026-12-18T17:57:16+00:00",
-      "sources": [
-        {
-          "name": "Il Messaggero",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcXk4Q1hXemF0UGpwWmktZnVqUTh1NXZGbmJ2LVMzZUpTOWlKenRfNjU3Q1lMVzk3RWRDbTZFLXBPS2NMaFYyVHJSamxscmxMTlhkY2w3c0NpRlBZRU1aZkYzNWJLUV9DSEt0YWZGdGRGMjN3WS1ydnlwTng2SnkzU0xiRXIwVENy0gGEAUFVX3lxTE5ZVXpMRnBQYXhYRDI4VDlqa0dMSkN1eGMxQ3ZkS1VEMU5Jc243Z0dmT0FCT2w3akI0V1lqazRBLW5TRHlrNUg5RUNGbUgxcHlJU3VTYWR4dmdVa1RQeU9qZlh1UHlEamFPOGtWTDc4UV91ckhITXJ6NkNKZWszVkxHZ25fVw?oc=5"
-        },
-        {
-          "name": "Il Sole 24 ORE",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeDZvcjRFVWp5di1LRUFZLXptbG9INl8xc1RLSHNlR2hyU1hISFplbHFqdllxUGdKcWdWMnFucDlWRmdYcXRhaWYxM3NUbl80bTlfT2YtbG42MVg2MGVWVlk5aVE5UlpuRWh4SHBiUS1uT2oxRjRTbFBYUi13NTAzZ0pkcmdINTJrTzJPbi1adjlEaFFwb09NSUhZcWkyYjF6cFUwa2NuN0NWY2wtNkZnMTVqcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "c38b80e4bf3d",
-      "title": "Farmaco per l’asma nei bambini: più rischio di insonnia e incubi con montelukast - OK Salute e Benessere",
-      "published": "2026-12-18T17:32:46+00:00",
-      "sources": [
-        {
-          "name": "OK Salute e Benessere",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0VMbG1UdVA5eUhBYVJQc2hTWENYSnQ3MFRPclBtR2JNZ3RuOTZ2b0l0YnBtYms2VmdxX2xWQmFPZDVOZ3JmbkhVamtMWDJfQmEzQVBVWU16aGE2dkJFYzNMbGxHdDRKeWN3MVFzZnBwZU5RMmJTRVBwLUljQUxLeU0zZHZ3QzNYQXUtSTd5VDhCQVNlMVBYc2lGbjRydDdEbTNJSDhzaUZudzlfM3FxTmNn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "montelukast",
-          "name": "Montelukast",
-          "slug": "montelukast",
-          "url": "/drugs/montelukast/"
-        },
-        {
-          "type": "indication",
-          "name": "insomnia",
-          "keyword": "Insonnia",
-          "related_drugs": [
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "clothiapine",
-              "name": "Clothiapine",
-              "url": "/drugs/clothiapine/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "midazolam",
-              "name": "Midazolam",
-              "url": "/drugs/midazolam/"
-            },
-            {
-              "slug": "modafinil",
-              "name": "Modafinil",
-              "url": "/drugs/modafinil/"
-            },
-            {
-              "slug": "pimozide",
-              "name": "Pimozide",
-              "url": "/drugs/pimozide/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            },
-            {
-              "slug": "valpromide",
-              "name": "Valpromide",
-              "url": "/drugs/valpromide/"
             }
           ]
         }
@@ -392,131 +2053,6 @@
       ]
     },
     {
-      "id": "ef4f53543d31",
-      "title": "Vampate e disturbi del sonno, disponibile in Italia un nuovo farmaco anche per le donne in menopausa con cancro al seno - Corriere della Sera",
-      "published": "2026-12-18T05:40:00+00:00",
-      "sources": [
-        {
-          "name": "Corriere della Sera",
-          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPcUdTYlZZcE0zQ2xBRHljdzd4eWRnTWFWMldlQm5VTk02dTZkX0xYTVdEQmFNRXF0SkJwZ3JXTFpXWi1HVjd2UlJ2emJQUUhwNHBhTE9yQnpIZXh5Yzl3bEpnMUQtN1NGdWNqQzc1OGowa01ZcHNsdTZIaG1BUFY1Q1BjQkJtMDVMYnRXMjhPNERKTUVpYlVRRDFRdVJyWkNVSVBQekxQWDJxOGliYlNRWTNGYmFZYlA2Wm9aNzUwc0Z5R2NYSldldmdzQnFIOWFfbFk3UWNpVEN5NkJEQWgtcURZbmdWZUwwUEdNU21Db3VYMEtaeGcwRWFHWUJYSUNCQmNzZi1kR083WGVWWjdqVENyRGRrMm9uQmNDTlhYQklFdkMtUzliam5icWhoYjZ4V19qaEpmb1M2d0h6cEVpb1I0VEp2UkXSAcwCQVVfeXFMTUJzSktSeVZva0lRRTF2dGxkbnlYZnFkRk5nOTB3VDBlTWlSVlJTY0hiV0w5UDJLTWQyeXAxY2ZzZWhvb2h4R1RxX2RKT1dBTnhJbXkxZUxKR04zT3EtcWR1clE4MzcwbE1XaE05OXpCeC1TNjI4WGtNdk9mbkVSelM3U3FZbWlZMUVBY1VnOHdfSXVrOTVaOE5uOWpLUGEtVzB0TEg2eHN6dlRNcEM0SlBraWUxUkp2Q3BISF9seDZ3eVVlUF92d0oyN0N5WGpobko2VWhjdzRWSkpEaGZOTWdXR0dKRmRKYVJxZE5kVk1IVk96QmFKdHJVVDkyNW9pYkI2bFJmM2xmSktsSXdwQ1ZRdVRLNjB6OUFmeFEwYjhnWnpocGlPd3hYYmZVOFFmMXBXUU9Kd1YzeTV0ZVVQTldPbFlsSE85Vkt1Qmg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancro",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "02dd8157c1e5",
-      "title": "Asma e Bpco, revisione dell’uso dei farmaci (Mur) nelle farmacie siciliane: i risultati dello studio",
-      "published": "2026-12-18T00:00:00+00:00",
-      "sources": [
-        {
-          "name": "Farmacista33",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQUxJZ3p0NkRTSllOVnpkY0xIV0tZTTRLYUhmVjBZeTJNWWJWY3QzZmVIek9jNUpuUFZOQnJzeUx1WVNQTF8xYklIb1RQazBhbUlVTTlLNVBNamFueE9qY0w4Z01DR2YzRkJraVFKM3N1ZXN5Ym5tUzFLTkhnTGFpdHZ3SlBSdF9qMWt3WEc4MGw1ektrV3J0RDdwV3Zwbkl6NnpscFhrQ09teWJMUGx4MmlOcWY1UVZjVWNKX0NlYkdEMDdvWVNHU2hPMGpTRmVWZklDMDFJN2Eya3EwXzdqVmVBdDFtVEtMZWxrQmZaQ1ZlekJMRFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "BPCO",
-          "related_drugs": [
-            {
-              "slug": "adrenalina",
-              "name": "Adrenalina",
-              "url": "/drugs/adrenalina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "584478b969f7",
-      "title": "Tumore al pancreas, al Brotzu e all'Aou di Sassari arriva il nuovo farmaco",
-      "published": "2026-12-17T16:27:20+00:00",
-      "sources": [
-        {
-          "name": "RaiNews",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb1l2UUQ5QXhwcXZtX2Q5YVVUNEVjRU42SjY2cXQ1QlBHYmVCUGxuV2J5ZXFpZ3RTc1NPcnpMQ0thdzJZY01xekg0ZTRoQTYtUVFJVFotRGc2RkwzUF94a1pSWkx6LUk3NG04T3VOcmFOUjNISEo3WXhBR0Y3TXhSTUlHMzMyUEIzOFlNWlZldjVOTmF1ckZDNUxpMGhVSFlseWdoR3JFemlPalNDaV96WHNwbW1QemR3R1FaNmd5Y2p0ZUJuY0hGaENTUzFBVVRBQ3BBRUlhTXVtRkpyRHZUU1NyY1RiV24xOVZfcHliSmdKZXd6WThfVnV1Z9IBgAJBVV95cUxOZXFRMDh3RTU3cFNCUnZuTXc3ZUNtbUM0dXp2UGg3THpfeHRPOUFLYVp2djRNYzBGcmh3V090WlJmZ3FnZy15QTZaN3k3YlVfVmN0LUxONC1Rei1ESkRpcV9FSnJ5OTlud2xPWmE0X19ob2xTY2FPSEZ1MTNMSThxckU4eGZxd25Cd1dVTzVMZEhQeDYzSGphQ29fVUpGbExHNF9pTW5fVVhSMng4UVZhT0U3UHo0OUZTdXBOcnhZY0lVQUlTVEFDWFN6ZUg1b29YUVY1XzJ3T19PSG5nSmw4MDI3T1FXWXpCWjRNTk9IUG5uUUNiQTVDbnBNUl84Y010?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "7118de0a314a",
       "title": "Upstream Bio Inc annuncia risultati positivi dello studio VIBRANT di Fase 2 su verekitug nella rinosinusite cronica con polipi nasali - MarketScreener Italia",
       "published": "2026-12-17T12:50:32+00:00",
@@ -541,81 +2077,6 @@
               "slug": "tetracycline",
               "name": "Tetracycline",
               "url": "/drugs/tetracycline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f1a56e115b1c",
-      "title": "Farmaci, AIFA amplia la rimborsabilità SSN: novità in oncologia, malattie rare e altre aree terapeutiche",
-      "published": "2026-12-17T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "insalutenews.it",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOHRwVXhhSWNhLVpGRk9DSnZnUEw3cWFpQUNKS2FubXdQQktpbWNadk1ocEgwdTN3MDBsRnpVbHNLZHBXd1ZNbXByQTlfMWlzczdMWFpBb2hCdEVvbHdUZk5BWjM2NlNJN0pMVzVOSkluZkVUSnd2aG83VXlSWjlmSjZOX3pOcjVhOElqdVVLQlR1dm05Q04zaTN5bFkwY0x3QUh3YXA3MVRid3FuNTAyMnhsMTZZY2FUU3VfaFV2ZTAwWjJoejhvX19OejBQZy1DblV2RkJKdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "oncologia",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8657496fc66b",
-      "title": "Mitigare gli impatti della BPCO sulla salute e sul Ssn superando l’inerzia terapeutica",
-      "published": "2026-12-17T08:35:52+00:00",
-      "sources": [
-        {
-          "name": "AboutPharma",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU1BiZHVtOXlQWjNLNDhLQnZMOUlMLUhNeEZLQ2xqTHhBeGF2RlN4bjVEamsxLUpkNWxIS1M0TENYdjhtZGx0dkFvWFdabEduUG5laGpuMlJyeFBLQ0UwUG1ldGliZ0g3Tlk3UUstdzRxc0ZOc3N3V0xvd1gxa0dSM0x6dFNOb1F5T3R4b3BySmlwWTdlWXVMbEROcEcwajFrUHVZTE5NZVkzbTN1VU9KdWN4RUl6ci10WUJFM3lDd05jV2lzak1MRDRJd20?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "BPCO",
-          "related_drugs": [
-            {
-              "slug": "adrenalina",
-              "name": "Adrenalina",
-              "url": "/drugs/adrenalina/"
             }
           ]
         }
@@ -707,25 +2168,6 @@
       ]
     },
     {
-      "id": "00b078139617",
-      "title": "Pillola per obesità e diabete: via libera Ue a orforglipron - Dossier Salute",
-      "published": "2026-12-16T10:43:25+00:00",
-      "sources": [
-        {
-          "name": "Dossier Salute",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLWkNKSFVscFJoMVQwS3p4b1prcm5jQnlacDktNzdxQWh6R25tNTk5cy0ybHhDZFB5c2JrQU1ZcU5vdGUtQnJVTU43LVRILTM1WXFxYjdRUXljZFM1TUhzenNBSmhDRFN0MHFOSXJqUXd3cV91eWhTdE1R?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "f1dae2538694",
       "title": "Un uomo di 91 anni è stato colpito da shock anafilattico a seguito di una puntura d'ape.",
       "published": "2026-12-16T08:46:38+00:00",
@@ -756,25 +2198,6 @@
       ]
     },
     {
-      "id": "2717740f0a1b",
-      "title": "Obesità e diabete, una compressa al posto delle iniezioni: c'è l'ok dell'Europa",
-      "published": "2026-12-16T05:53:20+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGROc3dlOVBKWWdqVU9lV213OGVjbG54N1ZETDBqelFydXE2V2tCNmdiWTNQckpaeHo5N3NOQ1N6LU85QWhlcjgtbGtTZUlWdmZFR0M4d3R3MWpNbG8xNFBmVWptWEJrODhTMUF2c2lDUG5MbmpfbWxOb2U3ZlRmUUJJaU5PTzY3ZE02YWU3SFc5eGJyQUV2TFhvU2RGcnJpVWZMN3Vlc3BVSnF5bWpJQ1hEZTZ0d1YtX3hJbF9FSnh3NU8xa2Zn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "c2d74bbbd9c3",
       "title": "Come riconoscere l'anafilassi e che cosa fare (subito) - Corriere della Sera",
       "published": "2026-12-16T05:38:02+00:00",
@@ -801,25 +2224,6 @@
               "url": "/drugs/salbutamol/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "8f6bc996e0ee",
-      "title": "La prima pillola Glp-1 per obesità e diabete arriva in Europa, come funziona",
-      "published": "2026-12-15T19:25:39+00:00",
-      "sources": [
-        {
-          "name": "LaPresse",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmhZUVRLM2tmVDZHSlBZNktGcDk3aVdPcXZrdmwwTE56M2xMb1M4bEw2djRxRzd4cW9aME9EcTJoeVhDQVNaU25haTY0MktoM1dXZDJCS0o2aGxlOFdlczNvemFtLUhIRlZBel9oYXRGZ2hYajNaOXd4b29HQUhWaHcxRFZZd0Nod0RfN1hRSlBzaUhkREExeFNnV29QWE1FVkpLR0l0VndSMXNWWXpxMHpCZkp6bVlsVXpHZ1p3cm8wcjZJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
         }
       ]
     },
@@ -1120,75 +2524,6 @@
               "url": "/drugs/vancomycin/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "b8c8bd0cc567",
-      "title": "Tumore al pancreas, Aifa approva l'erogazione del farmaco daraxonrasib - Regione Emilia",
-      "published": "2026-12-04T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Regione Emilia-Romagna",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYlZScnN5bE1fQm9iZXpkS3NncW9QX1I2elJLY1JUcVJ2Y01fc19qV3JmRzlKM3p4NzkySVZIeUJOWWh5NjZGdF93MmxwU3luVTFiSW1SdWhkVlhybWlXTWRSeFVfYmpTeDBIN1FibWtxYXFuQWJKZFZGcDF2ek5BN05ON1NuOUN0VUdEZ3dBcDdrV3FjU0ZiOEsxUXd1NWgxa2lSOUdlaFhlVWlDTEF6UUludGdlN1F4QzBmUHJueW1QdlBVZmtzQ3JRVlB4ZVg0QkdPZHRB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9c94749d2ca0",
-      "title": "Farmaci per diabete e obesità: dopo un anno migliora la qualità degli spermatozoi, cosa rivela lo studio",
-      "published": "2026-12-02T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
         }
       ]
     },
@@ -3552,81 +4887,6 @@
       ]
     },
     {
-      "id": "dfe88a10dde6",
-      "title": "Aneurisma cerebrale gigante, maratona di 12 ore al Civico di Palermo: salva una giovane mamma",
-      "published": "2026-12-17T13:35:48+00:00",
-      "sources": [
-        {
-          "name": "TP24.it",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSEltVHpQV0lIQXJiV0dpaXk3VUFIOGF5YWd3a2ZUN0NOZDZYdnIwRU1odThZRjBacF9QVlF1NDFnQVN3QlVXTjJoMVlYYlhRLTBMNjFSM1Q5cXNjQlNOTE5WWFFDVE9wNTU2SHRKaWh5Nno3cmNtNXBkRW01aXZyVmZGS3MybFZfWktHaXlnS1JDOHhfckxOZ2RzSE5QVC1kdmoyTjZMVHNWU1I4TllscThLTVJKU0RZeXpIQ0hpZVdsLWNsUDNud0RhT3VGUUE1ZlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebrale",
-          "related_drugs": [
-            {
-              "slug": "cyclosporine",
-              "name": "Cyclosporine",
-              "url": "/drugs/cyclosporine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "016548070ca1",
-      "title": "Aneurisma cerebrale ad altissimo rischio, intervento record al Civico di Palermo salva giovane mamma",
-      "published": "2026-12-17T13:20:00+00:00",
-      "sources": [
-        {
-          "name": "insalutenews.it",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcXAzUkVWVW5OWUViXzRGQ3BFaGNSUzBtTmY5ZVBJTl9WSVJpaER0NTNSYllLOXdWZUdPMFlGTmEwejlFWW1ENER4QWNjVUQ5dDRmNnNoeGRCamNVOHVsdjJreWNzTXN4bjNkQkVva3RSN3F4T0dKUGlPbWhZZGNXQlp0Y0RzcnVxbWpDZ3NVLTZZODRrNWItV1hBVWtRWklYWFgyTWNMaHlCVFBkM1NSaWlBRktJVFI5b0x6cXZ5LXZ5d0tWOEpNOEVBbm5xMUFFM1Y0UA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebrale",
-          "related_drugs": [
-            {
-              "slug": "cyclosporine",
-              "name": "Cyclosporine",
-              "url": "/drugs/cyclosporine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a32f2afed7f9",
-      "title": "Aneurisma cerebrale gigante, dopo intervento di 12 ore salva una giovane mamma al Civico di Palermo - Quotidiano di Palermo",
-      "published": "2026-12-17T12:20:16+00:00",
-      "sources": [
-        {
-          "name": "Quotidiano di Palermo",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdXo3dlVMQ2pXVWtLX18zczZmQkgzVW1MM1dRbkhlLXdtMVMycEYwU0l4TEFNd2twdnc1dW8tSm4xZWlJY2E3UUNKcWZZTTJscUR0VnNhT05kWUpxUUU1c3czYlZCV1N3OXE1Y2ptYUtaLU52ZGJoVkp0SnJFTWlrMzVZYzlteGtNMHpZZ1VoZlNNZVdLVklQYV9wTUNXLWZGUWZWSThPYVM5d1c2MF9vaWtkVHBYQzVFYV9JTlZybWttb0lsODVaMVdB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebrale",
-          "related_drugs": [
-            {
-              "slug": "cyclosporine",
-              "name": "Cyclosporine",
-              "url": "/drugs/cyclosporine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "7b5630d567f7",
       "title": "Raucedine persistente: un segnale d'allarme per il cancro alla laringe.",
       "published": "2026-12-17T09:43:19+00:00",
@@ -4026,31 +5286,6 @@
       ]
     },
     {
-      "id": "7ce52e45116b",
-      "title": "[RISERVA FFAA] Concorso 2 posti infermiere (scad. 20/01/2027)",
-      "published": "2026-12-18T14:03:27+00:00",
-      "sources": [
-        {
-          "name": "www.grnet.it",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdTRZWmFEZExCNzFiSEpKaWpOT1l6eE9fLU5yQWhjMnV2b2VUNkgxaXJjbktxMXNpSE1mUDVPU3pPV3NXZFctcEJYckJzdFNDTnBmNlk4U2p6U0NoRkxUd0lrc1lFaTN6LUhyb0lYZzloTVViS2ZIRlo1bmZ1UUNUWl9SczM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "SCAD",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "551f05c7ed89",
       "title": "[RISERVA FFAA] Concorso 4 posti Operatore Socio Sanitario (scad. 02/01/2027)",
       "published": "2026-12-18T14:03:19+00:00",
@@ -4095,141 +5330,6 @@
               "slug": "travoprost",
               "name": "Travoprost",
               "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1f19d58cd430",
-      "title": "Maresca Rules on Haaland, Sanction Threat When Revealing Man City’s January Plan - Forza Football",
-      "published": "2026-12-18T13:42:32+00:00",
-      "sources": [
-        {
-          "name": "Forza Football",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOamVMWkViczFEUGVzYk9qRUZjUFRfWnZnSHY2NXh2bjhhSG0za213bUJsZkhpT003OFF2NWNDSVdJN2RwRTQ0ZVA5dnlsVnZVUUo2QVY5N3lnNlFTQzBWZEdUWjgyOFZ2S1ZOZkRWSkdGYldkU1FMdDBna2dkOFRJS2lVcXloSWlPSlZmQnZ4a0lYcERPdUJRdkdKdlFMWlRaa214R2hDM2kxZ0FoM0lDRHdTRWltQ0JNMF9lS2xLUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "576b9f666252",
-      "title": "‘We Were Talking’—Diego Simeone Confirms Atletico Madrid’s Plan for Julian Alvarez - Forza Football",
-      "published": "2026-12-18T12:41:07+00:00",
-      "sources": [
-        {
-          "name": "Forza Football",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcU5vUGtxemZtem54N3FfTk9welUyUDBTbFM3UGJTM3M2RWxjYVRkZG9tZ0RjNDZBOWhSemdCQTlVd2hHeDloRVMtOVlFTHpBajBCWU9HYVc4bGZoSGRoS1J5TVlrX0dqR0dFcEotbDMwZXB5R2VMX0FLRklDblhsQ2JGOG9vU0ZONGJTRDBVN0RRcWJQcFhELXVGOGVsLVFtYjdRNm1ObFB6ZFRONjNyRjJMLXNrZENySjhwRG1SazE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "668e0b4305bd",
-      "title": "City - Maresca : \"Cherki titulaire ? Tout dépend du plan de jeu\"",
-      "published": "2026-12-18T11:30:53+00:00",
-      "sources": [
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMVRpTERQaXczdVJGaVBvQUs0VlNYcHpBUVoxeUEySG90Y0NFWDBoYTViV2RYZzFfNmZ3LWxTTXhTVE9NcThWVlB4cmxLVzhZTGVtcFRJLVRoLXp5TUF1enE5V1RycUg1MnBLYUlhYWVPNVpadVFsYUpLZGRSUVR5djJYblZWZlB1N0RyX1p3Z3NaQkVfS196REhoUmMzMWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
             }
           ]
         }
@@ -4335,51 +5435,6 @@
               "slug": "rivaroxaban",
               "name": "Rivaroxaban",
               "url": "/drugs/rivaroxaban/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7edc61106493",
-      "title": "BBC.COM * BUSINESS: «HOUSE OF LORDS TO BE SCRAPPED IN BURNHAM'S 10-YEAR PLAN AS PALACE SEEKS ASSURANCES ON DETAILS - agenzia giornalistica opinione",
-      "published": "2026-12-18T08:00:54+00:00",
-      "sources": [
-        {
-          "name": "agenzia giornalistica opinione",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYl9oZGpyaE1BaWZfTWUtU19jRS1nc2ZDYmlPN1hKZHNUb2RqeDA3YVlsakxpYmZ2cHl1UHdUaTdPdGNwbDFoSWxXd3llWWVMczRBSnJpRDBKc1AxeTdXVDRFRkMxcGx2aTk3X25EcmxxWDVWRURMUmRnRVEwM2dMc2oyN1Y3VzdmZUg0MkF2Y0hJU1RDQXFiOTg0YTlHc282eGZ4OWs0cTJTQWZoTGxYaTM1Ymt4NXhWdWhtUnhSRVhLV2NQYzVFbmNvanRrM3BTOFBwRTBwLWIxaTZoTXFqTG5SWWxjNkNlTW1ZbEhlODZId203R0ZVdg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
             }
           ]
         }
@@ -4575,36 +5630,6 @@
               "slug": "rivaroxaban",
               "name": "Rivaroxaban",
               "url": "/drugs/rivaroxaban/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bac1e5d57a8a",
-      "title": "Il pres del Barletta: \"Appaiati a Cosenza e Salernitana, da metterci la firma\" - Tifo Cosenza",
-      "published": "2026-12-18T07:21:00+00:00",
-      "sources": [
-        {
-          "name": "Tifo Cosenza",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3dYN3JNZ3ViWUZoN1FBcTFmMGxublZPcmpJTWFfT1U1RVZoeUZmWHAtVXJGLTlWbmVHLTdlN2VYUXlGNVp2M2J1T3o5ZkFtRzBwZFprUmR5SzlSdE83Q2pJTzlwM3ljUE8wYTNMLTNXSVRSaEplc3I0cl9zZ1FXOFFCdXU0SldwLUFud0VSNjBoeGxRbjdEampMS0daMXJ5M0ZvZXJCMjJYU195TTlxUEt2MA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "typhoid fever",
-          "keyword": "tifo",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
             }
           ]
         }
@@ -4811,76 +5836,6 @@
       ]
     },
     {
-      "id": "f3b8846628eb",
-      "title": "Il premio contro la Tourette",
-      "published": "2026-12-17T11:44:19+00:00",
-      "sources": [
-        {
-          "name": "Internazionale",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette",
-          "related_drugs": [
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d3a1148d638b",
       "title": "[RISERVA FFAA] Concorso 1 posto istruttore di polizia locale — Comune di Vergiate (scad. 19/12/2026)",
       "published": "2026-12-17T11:08:58+00:00",
@@ -5062,101 +6017,6 @@
               "slug": "rivaroxaban",
               "name": "Rivaroxaban",
               "url": "/drugs/rivaroxaban/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9b2e9418fceb",
-      "title": "[CARABINIERI] Concorso 18 posti orchestrali presso la banda musicale dell'arma (scad. 18/12/2026)",
-      "published": "2026-12-16T19:14:49+00:00",
-      "sources": [
-        {
-          "name": "GrNet.it",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT29OR1NTS01YV0JXSzlsY3ZxcWRtcHBNeFZncEdxaE9uYUh5OHN2Z1ZFbFBTSDFGelBHMWF5WFBUZU1DSFRQOXItbXZTNFdFZkdpS2xSS1BVMWV4R1BjMmFhV2ZlLTJPSWZUSFRzb3RPUmhEa0FxMnhQZ2pRUzl2NkxWVlZ2WmtiVE8xY3RXWUN2T1MxR1NPZkEzcEludnllcGFMdTQwdm5JSEFHODVOdHl6RQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "SCAD",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "50de8cdfcf27",
-      "title": "“I SWEAR – È PIÙ FORTE DI ME”, IL RACCONTO SENZA FILTRI E DRAMMATIZZAZIONI DELLA SINDROME DI TOURETTE - Cinemonitor -",
-      "published": "2026-12-16T18:34:23+00:00",
-      "sources": [
-        {
-          "name": "Cinemonitor -",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette",
-          "related_drugs": [
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
             }
           ]
         }
@@ -5578,196 +6438,6 @@
               "slug": "rivaroxaban",
               "name": "Rivaroxaban",
               "url": "/drugs/rivaroxaban/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "de85e43c274d",
-      "title": "I Swear, la storia di John Davidson affetto dalla sindrome di Tourette dimostra che solo affetto e comprensione aiutano a vivere (Donatella Rosetti)",
-      "published": "2026-12-14T18:12:15+00:00",
-      "sources": [
-        {
-          "name": "FarodiRoma",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHZaTWExOWktUmVidGVmN2xTSzV1WXB5WTFySnBuRndxNlNobE8xWEVENXpuVHEtTHpDangzX09GRG11REdQWGFEemhHS2NRQkk0am93czFyMVEwMmU4azVSeVg4VmpCVS1ibG9EQWw2YjNyUmQ2b3hYbDhVRThsczZqMHNZcmpsYndIelpnSXA1N3dCWTVmajlZVW9XOU52OFV3QUZGXzBSUS1Jb2JiOGRybE91ZFlSZ1N4SnZRdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette",
-          "related_drugs": [
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "63f1c2b17147",
-      "title": "Robert Aramayo, un fuoriclasse ai Bafta: “Capire che cos’è davvero la Tourette aiuterebbe tutti” - la Repubblica",
-      "published": "2026-12-14T07:32:27+00:00",
-      "sources": [
-        {
-          "name": "la Repubblica",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN3diYTVZSzFsTTBtaE1NX3dhamtud29DM0lHeGJHRnltcHB4VXh3RlRZN1k3YWkxZzlxOE9faFl4c05Vd1R0QWhVdVFUQTBQcEJCQUZwc2l5a1BnM1Fab1dlR2tYMWRvcnFPQmFYbjk4UW9Nc1BWd2ZmZzhfMmdWQUgtVjl3RmdHMmNTcV9MbEhvX1dXd2hpNEFIYnlsZDl0dVZqOW4yOTd4MFN5aFg5U1NBS3dHNGswRks3eTMyRW5PWlNfbXc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette",
-          "related_drugs": [
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0197722e6cc5",
-      "title": "Gioia del Colle, 14 anni di battaglie contro un tumore poi l'amputazione: Roberto non si arrende e lancia un appello - La Gazzetta del Mezzogiorno",
-      "published": "2026-12-14T05:00:00+00:00",
-      "sources": [
-        {
-          "name": "La Gazzetta del Mezzogiorno",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSGtBMW9QZXJ6Y0ZGYVFuMm1HLWE2TWZtSkU2bkZ5a0VOZGhqV0pLU2RmOFZaLTBSRDdjXzllX0dQRDYtVHFYM3NCZ3pUcGgxSE0yZHFMTmhmR3lCbm95Z2U5TjhNamU3aXBYTjRWcnZkWHZvVmxKenZZbXRJbGtWRDVDOFhNRV8xbXRGOUJfTFpKY2VmdFU4MzJHaWRGZHJDVUZxTk5PRFZnM0VzamlfLWFiZDRfelJfNkxhdWlyRWljVHA1MUNpZ0dqWmkzVzNkZzF5LXFoTVdhUjNfeTVPNXZ0UDhZVzYxd3RHd0tVek8xMXlEc3NsMjdMWE5nZERuZzV5cnVLTdIBhwJBVV95cUxOSGtBMW9QZXJ6Y0ZGYVFuMm1HLWE2TWZtSkU2bkZ5a0VOZGhqV0pLU2RmOFZaLTBSRDdjXzllX0dQRDYtVHFYM3NCZ3pUcGgxSE0yZHFMTmhmR3lCbm95Z2U5TjhNamU3aXBYTjRWcnZkWHZvVmxKenZZbXRJbGtWRDVDOFhNRV8xbXRGOUJfTFpKY2VmdFU4MzJHaWRGZHJDVUZxTk5PRFZnM0VzamlfLWFiZDRfelJfNkxhdWlyRWljVHA1MUNpZ0dqWmkzVzNkZzF5LXFoTVdhUjNfeTVPNXZ0UDhZVzYxd3RHd0tVek8xMXlEc3NsMjdMWE5nZERuZzV5cnVLTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -7823,56 +8493,6 @@
       ]
     },
     {
-      "id": "6ee3a2e18160",
-      "title": "CAR-T, l’Aou di Modena entra nel progetto europeo per sviluppare nuove terapie contro il cancro",
-      "published": "2026-12-16T13:20:00+00:00",
-      "sources": [
-        {
-          "name": "insalutenews.it",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ3c4OHZZbTNlaVNPcGNCQWNiYWpuRDd5a2ltQ3dIMzBfMU93U2VVZ0F3VEdJejJabVRuSG5jUlVxZ0dqNDJhLWlDc29XWVg2Z0NLak1LRDVLaHBFWUhVRVJCUENsRC1PMVlkaGlDSlFTRUJEMGw5VFNMVG9fNGl1QzlGTmo2SGVFSUF6SnMyX2dPazNYSndxcHVxYnkzMDhNYnhHei0wZjdiMGlXTExBVlQxOHMydkVfcFE4YTdwSVJJVDVlckFKOUxQQWM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancro",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ba5f99e61fd7",
       "title": "[POLIZIA] Concorso 300 posti vice ispettore con competenze informatiche (scad. 17/12/2026)",
       "published": "2026-12-16T05:15:29+00:00",
@@ -7942,76 +8562,6 @@
               "slug": "travoprost",
               "name": "Travoprost",
               "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5566d3947c8e",
-      "title": "In pratica è Ken Loach, ma più leggero e con la Tourette. “VECCHIO DI MERDA!”",
-      "published": "2026-12-14T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "MYmovies",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HOHJNa2dBYlpncy1lalpCSEt2QzZwWmtuWUx5VTd5d0ROYi1Ma2FSa1JKSjl4aEF2UE1Hd2l0dU1lZkJtZ3B2ZEh0bXFIT2NmTVRGX2d2ajY4X0kyVjZkUWhtSG5NaklfeTFWSjVYWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette",
-          "related_drugs": [
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
             }
           ]
         }

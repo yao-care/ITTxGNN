@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Travoprost. 10 indicazioni previste."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Travoprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Travoprost?">
-<strong>Travoprost</strong> conta attualmente <strong>38 notizie</strong> e 10 indicazioni previste.
+<strong>Travoprost</strong> conta attualmente <strong>46 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,97 @@ Questa pagina combina le indicazioni previste dall’IA per Travoprost con le ul
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (38)
+## Notizie correlate (46)
+
+### [[RISERVA FFAA] Concorso 3 posti operatore esperto — Comune di Limone sul Garda (scad. 21/12/2026)](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZkZCcnNOcnZpZmgtbmU3SFR5anRVdTd4TUpZLTNQWXpKQVE1RXk2VnFTeTQyZnY0czRwa1czUTNqN3RGWnUzX1lLWlR6UDdSdUdObWJ0WW5RdDZaMnBkd3pJS0dfOHdLcUsxVldzbW1YX05QUDV1UHpIM2J0anQ2N3dXb1RHQk1oa3Ztbl9FX1VrMk5sZXVMeENES1FmMU9ZTl9XOEJVLVVKdDZRZEhDaGhB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Collegamento: “SCAD” → indicazione prevista «idiopathic spontaneous coronary artery dissection» (L5)</span>
+
+Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZkZCcnNOcnZpZmgtbmU3SFR5anRVdTd4TUpZLTNQWXpKQVE1RXk2VnFTeTQyZnY0czRwa1czUTNqN3RGWnUzX1lLWlR6UDdSdUdObWJ0WW5RdDZaMnBkd3pJS0dfOHdLcUsxVldzbW1YX05QUDV1UHpIM2J0anQ2N3dXb1RHQk1oa3Ztbl9FX1VrMk5sZXVMeENES1FmMU9ZTl9XOEJVLVVKdDZRZEhDaGhB?oc=5)
+
+---
+
+### [[RISERVA FFAA] Concorso 6 posti Coll. servizi supporto e sorveglianza cultura (scad. 18/01/2027)](https://news.google.com/rss/articles/CBMisgFBVV95cUxPSjMyN2d2ejZiTS1LX2ZxbVA2MVRHTGQ3T2FMSHdOcVhZSjdOOU1ZZzFicG9ueUJ2MkRuRFpDTU5hZFFzNVVDbzgtTXRNVUROaUtjU0JxUWhYRXFDaXA4RllWWDFMSzN1VENFVzVQcG54RjVzU1BTMG9WWi1TOENCREhsRjRUUkdOYWxjcTRQandjMzNrS0NkaGJ6M1k3Uzh6YV9VY1lNNHNPcmFLMVBnVUR3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Collegamento: “SCAD” → indicazione prevista «idiopathic spontaneous coronary artery dissection» (L5)</span>
+
+Fonte: [www.grnet.it](https://news.google.com/rss/articles/CBMisgFBVV95cUxPSjMyN2d2ejZiTS1LX2ZxbVA2MVRHTGQ3T2FMSHdOcVhZSjdOOU1ZZzFicG9ueUJ2MkRuRFpDTU5hZFFzNVVDbzgtTXRNVUROaUtjU0JxUWhYRXFDaXA4RllWWDFMSzN1VENFVzVQcG54RjVzU1BTMG9WWi1TOENCREhsRjRUUkdOYWxjcTRQandjMzNrS0NkaGJ6M1k3Uzh6YV9VY1lNNHNPcmFLMVBnVUR3?oc=5)
+
+---
+
+### [[RISERVA FFAA] Concorso 1 posto Tecnologo — Universita' Iuav di Venezia (scad. 18/01/2027)](https://news.google.com/rss/articles/CBMipwFBVV95cUxOa2k5eE9Rc21va2xfM2N0d0V4elRpRGRscXpmSm9zZDhNbG9UQmx4SVJMQW10U2pMVTZNM3Y1VHVmZXRUMzEydUNndVIwTGJMcmJ1YklveHVycUNUOGJoeUtRdUUtNEVicW9hNDFsdjJjRS00bWxVUVVJbzFFMVdVRS0xeHhvSkFidElxM3pBUGtmMG5PRWFmVEJWZ1ZpS3ZPUlRUQTFuOA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Collegamento: “SCAD” → indicazione prevista «idiopathic spontaneous coronary artery dissection» (L5)</span>
+
+Fonte: [www.grnet.it](https://news.google.com/rss/articles/CBMipwFBVV95cUxOa2k5eE9Rc21va2xfM2N0d0V4elRpRGRscXpmSm9zZDhNbG9UQmx4SVJMQW10U2pMVTZNM3Y1VHVmZXRUMzEydUNndVIwTGJMcmJ1YklveHVycUNUOGJoeUtRdUUtNEVicW9hNDFsdjJjRS00bWxVUVVJbzFFMVdVRS0xeHhvSkFidElxM3pBUGtmMG5PRWFmVEJWZ1ZpS3ZPUlRUQTFuOA?oc=5)
+
+---
+
+### [[RISERVA FFAA] Concorso 1 posto Istruttore di Polizia Locale — Comune di Seriate (scad. 17/01/2027)](https://news.google.com/rss/articles/CBMitAFBVV95cUxQaER3d0NneHNFeTZ4YzVXZVkwWFVhMlJDLUpMN1dVcTJkMURpTXRhakhfeW0tc1BFNGdYSXpWMzMybE15djdyZVJkbmtweHBYQjJkMW4xbHBLZ1N4eERDeHp6bGV1NTdkempaY01qZTlvUUxYdU1iRkZUSU5vbkdyZXo4cHc4YXhjNFhUVUxwTndhV3ZpQ21rdGFuQ3c1Q2Y4UWtqQ3RKX2hMeWl4N2x5aC03M1A?oc=5)
+
+2026-12-19 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Collegamento: “SCAD” → indicazione prevista «idiopathic spontaneous coronary artery dissection» (L5)</span>
+
+Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMitAFBVV95cUxQaER3d0NneHNFeTZ4YzVXZVkwWFVhMlJDLUpMN1dVcTJkMURpTXRhakhfeW0tc1BFNGdYSXpWMzMybE15djdyZVJkbmtweHBYQjJkMW4xbHBLZ1N4eERDeHp6bGV1NTdkempaY01qZTlvUUxYdU1iRkZUSU5vbkdyZXo4cHc4YXhjNFhUVUxwTndhV3ZpQ21rdGFuQ3c1Q2Y4UWtqQ3RKX2hMeWl4N2x5aC03M1A?oc=5)
+
+---
+
+### [[RISERVA FFAA] Concorso 1 posto Funzionario amministrativo — Comune di Susegana (scad. 18/01/2027)](https://news.google.com/rss/articles/CBMiswFBVV95cUxOV052Y1pJdF84c2RTZ3dXTTdRbERiLWExTTRGTUNxeGRYWXk2eTB4ekRqbFFFLTdsVEwtOG1xcVpTX0U3VUZOaldTZWlOQVFCVEF6X1RjU084NGRYR0VPSUZXTVNsaWtFbTUxcHpGQWJ5VHhHY0w3SlZzR1U1S1pPOFcyY3pjeEtBREx2N19LU0FVbW9reUoyUzRMSC1XSU5neW9BcTFPRkdjS3c5RzJjeWlHNA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Collegamento: “SCAD” → indicazione prevista «idiopathic spontaneous coronary artery dissection» (L5)</span>
+
+Fonte: [www.grnet.it](https://news.google.com/rss/articles/CBMiswFBVV95cUxOV052Y1pJdF84c2RTZ3dXTTdRbERiLWExTTRGTUNxeGRYWXk2eTB4ekRqbFFFLTdsVEwtOG1xcVpTX0U3VUZOaldTZWlOQVFCVEF6X1RjU084NGRYR0VPSUZXTVNsaWtFbTUxcHpGQWJ5VHhHY0w3SlZzR1U1S1pPOFcyY3pjeEtBREx2N19LU0FVbW9reUoyUzRMSC1XSU5neW9BcTFPRkdjS3c5RzJjeWlHNA?oc=5)
+
+---
+
+### [[RISERVA FFAA] Concorso 1 posto conduttore di macchine operatrici complesse –… (scad. 18/01/2027)](https://news.google.com/rss/articles/CBMisAFBVV95cUxNSkVKN1lYeTZNdE80X1BWWFlreWJnLVcxaUJQTVVweWxUaWxBWnBYN2VrWmJRRGZuVmNMWlU2THZoeWZuRk0tTXFzMnNwX2NHZ1k5S0FkQmlpM1NmclFvbmhMbHBCc0Y5aExqa0pPTTVVZFhXNmVQYktkUHh3VFpjaDBlSlFkNXo5Vkl1N0tIRFRpRXlVRkl2RVRTU1lReVBpVjNtSjNLcDFlcm0zTmUxeA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Collegamento: “SCAD” → indicazione prevista «idiopathic spontaneous coronary artery dissection» (L5)</span>
+
+Fonte: [www.grnet.it](https://news.google.com/rss/articles/CBMisAFBVV95cUxNSkVKN1lYeTZNdE80X1BWWFlreWJnLVcxaUJQTVVweWxUaWxBWnBYN2VrWmJRRGZuVmNMWlU2THZoeWZuRk0tTXFzMnNwX2NHZ1k5S0FkQmlpM1NmclFvbmhMbHBCc0Y5aExqa0pPTTVVZFhXNmVQYktkUHh3VFpjaDBlSlFkNXo5Vkl1N0tIRFRpRXlVRkl2RVRTU1lReVBpVjNtSjNLcDFlcm0zTmUxeA?oc=5)
+
+---
+
+### [[RISERVA FFAA] Concorso 1 posto tecnico esperto/a in impianti, profilo… (scad. 17/01/2027)](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNnBIZ2swaHNWOTVlU2JqVThrdU9hN1V6eGNFZkowTjBXRTI3V1RlZGp2eWphUnBYWlR0ZU5CV1o4ZUtfVmg4b3N5a2lyYUJaNC0tRXI3STZ0RFlOMVpsWjd0SkJDeGdlVENlZHVLSlo0RzFfcmlwdWNJZ0FTRkxjd212RURkdGtzaDJ3RHU2aDdzZjNuNW1mSWVwcXBlUFNmR2xqMEpaY18?oc=5)
+
+2026-12-19 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Collegamento: “SCAD” → indicazione prevista «idiopathic spontaneous coronary artery dissection» (L5)</span>
+
+Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNnBIZ2swaHNWOTVlU2JqVThrdU9hN1V6eGNFZkowTjBXRTI3V1RlZGp2eWphUnBYWlR0ZU5CV1o4ZUtfVmg4b3N5a2lyYUJaNC0tRXI3STZ0RFlOMVpsWjd0SkJDeGdlVENlZHVLSlo0RzFfcmlwdWNJZ0FTRkxjd212RURkdGtzaDJ3RHU2aDdzZjNuNW1mSWVwcXBlUFNmR2xqMEpaY18?oc=5)
+
+---
+
+### [[CARABINIERI] Concorso 18 posti orchestrali presso la banda musicale dell'arma (scad. 18/12/2026)](https://news.google.com/rss/articles/CBMiswFBVV95cUxPT29OR1NTS01YV0JXSzlsY3ZxcWRtcHBNeFZncEdxaE9uYUh5OHN2Z1ZFbFBTSDFGelBHMWF5WFBUZU1DSFRQOXItbXZTNFdFZkdpS2xSS1BVMWV4R1BjMmFhV2ZlLTJPSWZUSFRzb3RPUmhEa0FxMnhQZ2pRUzl2NkxWVlZ2WmtiVE8xY3RXWUN2T1MxR1NPZkEzcEludnllcGFMdTQwdm5JSEFHODVOdHl6RQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Collegamento: “SCAD” → indicazione prevista «idiopathic spontaneous coronary artery dissection» (L5)</span>
+
+Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMiswFBVV95cUxPT29OR1NTS01YV0JXSzlsY3ZxcWRtcHBNeFZncEdxaE9uYUh5OHN2Z1ZFbFBTSDFGelBHMWF5WFBUZU1DSFRQOXItbXZTNFdFZkdpS2xSS1BVMWV4R1BjMmFhV2ZlLTJPSWZUSFRzb3RPUmhEa0FxMnhQZ2pRUzl2NkxWVlZ2WmtiVE8xY3RXWUN2T1MxR1NPZkEzcEludnllcGFMdTQwdm5JSEFHODVOdHl6RQ?oc=5)
+
+---
+
+### [[RISERVA FFAA] Concorso 1 posto Istr. Tecnico — Comune di Cavenago di Brianza (scad. 18/12/2026)](https://news.google.com/rss/articles/CBMirwFBVV95cUxQN1lybkFITzJncVVPei12eTAzV3JjT1JObVJ0bTRNVVBpcGkxRktkS3pmVGVLSDFmeWFXdldKR0xRSXB2RVM3OTZuZ0JVd3ZROHJXaVEtRTBGQWxtTkZDdXpoeWZ0dXJlTk5PTTh0cDZSejYtdHBPSWxiY00xelE1cmJKdzc5X2FncDdPc25XMkZDVThEa2g1Q0FnLXlHVUg0OTYzeEJQd3BaMm5iOEZV?oc=5)
+
+2026-12-18 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Collegamento: “SCAD” → indicazione prevista «idiopathic spontaneous coronary artery dissection» (L5)</span>
+
+Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMirwFBVV95cUxQN1lybkFITzJncVVPei12eTAzV3JjT1JObVJ0bTRNVVBpcGkxRktkS3pmVGVLSDFmeWFXdldKR0xRSXB2RVM3OTZuZ0JVd3ZROHJXaVEtRTBGQWxtTkZDdXpoeWZ0dXJlTk5PTTh0cDZSejYtdHBPSWxiY00xelE1cmJKdzc5X2FncDdPc25XMkZDVThEa2g1Q0FnLXlHVUg0OTYzeEJQd3BaMm5iOEZV?oc=5)
+
+---
 
 ### [[RISERVA FFAA] Concorso 2 posti infermiere (scad. 20/01/2027)](https://news.google.com/rss/articles/CBMihAFBVV95cUxPdTRZWmFEZExCNzFiSEpKaWpOT1l6eE9fLU5yQWhjMnV2b2VUNkgxaXJjbktxMXNpSE1mUDVPU3pPV3NXZFctcEJYckJzdFNDTnBmNlk4U2p6U0NoRkxUd0lrc1lFaTN6LUhyb0lYZzloTVViS2ZIRlo1bmZ1UUNUWl9SczM?oc=5)
 
@@ -50,7 +140,7 @@ Questa pagina combina le indicazioni previste dall’IA per Travoprost con le ul
 
 <span class="news-basis">Collegamento: “SCAD” → indicazione prevista «idiopathic spontaneous coronary artery dissection» (L5)</span>
 
-Fonte: [www.grnet.it](https://news.google.com/rss/articles/CBMihAFBVV95cUxPdTRZWmFEZExCNzFiSEpKaWpOT1l6eE9fLU5yQWhjMnV2b2VUNkgxaXJjbktxMXNpSE1mUDVPU3pPV3NXZFctcEJYckJzdFNDTnBmNlk4U2p6U0NoRkxUd0lrc1lFaTN6LUhyb0lYZzloTVViS2ZIRlo1bmZ1UUNUWl9SczM?oc=5)
+Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMihAFBVV95cUxPdTRZWmFEZExCNzFiSEpKaWpOT1l6eE9fLU5yQWhjMnV2b2VUNkgxaXJjbktxMXNpSE1mUDVPU3pPV3NXZFctcEJYckJzdFNDTnBmNlk4U2p6U0NoRkxUd0lrc1lFaTN6LUhyb0lYZzloTVViS2ZIRlo1bmZ1UUNUWl9SczM?oc=5)
 
 ---
 
@@ -91,16 +181,6 @@ Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUFlTXQ5W
 <span class="news-basis">Collegamento: “SCAD” → indicazione prevista «idiopathic spontaneous coronary artery dissection» (L5)</span>
 
 Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMitgFBVV95cUxQb0NFLTNteGYwcllrdml6S3M0QmVYMTVVRUtON3k5OFdNdV9PN09ONThEc3NTZ2t0OGd6emlyaFFGSFVObHU5dl9IekRoM0dxZU91cU1SSTBDc0pOa2c4OXMwNmpKM1R4VFpDSE02RWxXNkplWDA2ZmNuaVgxZks2QWhiWnBDRVl0cmY2b09iRmxzVUU1ZmN6SkNQU1RjcTNXX1ptZGQ5RDJpM1dOYkhRS2wybkxZUQ?oc=5)
-
----
-
-### [[CARABINIERI] Concorso 18 posti orchestrali presso la banda musicale dell'arma (scad. 18/12/2026)](https://news.google.com/rss/articles/CBMiswFBVV95cUxPT29OR1NTS01YV0JXSzlsY3ZxcWRtcHBNeFZncEdxaE9uYUh5OHN2Z1ZFbFBTSDFGelBHMWF5WFBUZU1DSFRQOXItbXZTNFdFZkdpS2xSS1BVMWV4R1BjMmFhV2ZlLTJPSWZUSFRzb3RPUmhEa0FxMnhQZ2pRUzl2NkxWVlZ2WmtiVE8xY3RXWUN2T1MxR1NPZkEzcEludnllcGFMdTQwdm5JSEFHODVOdHl6RQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">SCAD</span>
-
-<span class="news-basis">Collegamento: “SCAD” → indicazione prevista «idiopathic spontaneous coronary artery dissection» (L5)</span>
-
-Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMiswFBVV95cUxPT29OR1NTS01YV0JXSzlsY3ZxcWRtcHBNeFZncEdxaE9uYUh5OHN2Z1ZFbFBTSDFGelBHMWF5WFBUZU1DSFRQOXItbXZTNFdFZkdpS2xSS1BVMWV4R1BjMmFhV2ZlLTJPSWZUSFRzb3RPUmhEa0FxMnhQZ2pRUzl2NkxWVlZ2WmtiVE8xY3RXWUN2T1MxR1NPZkEzcEludnllcGFMdTQwdm5JSEFHODVOdHl6RQ?oc=5)
 
 ---
 
