@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Glimepiride. 9 indicazioni previste."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Glimepiride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Glimepiride?">
-<strong>Glimepiride</strong> conta attualmente <strong>27 notizie</strong> e 9 indicazioni previste.
+<strong>Glimepiride</strong> conta attualmente <strong>28 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Glimepiride con le u
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (27)
+## Notizie correlate (28)
 
 ### [Salute, in Europa la prima pillola Glp-1 per diabete e obesità - Il Messaggero](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcXk4Q1hXemF0UGpwWmktZnVqUTh1NXZGbmJ2LVMzZUpTOWlKenRfNjU3Q1lMVzk3RWRDbTZFLXBPS2NMaFYyVHJSamxscmxMTlhkY2w3c0NpRlBZRU1aZkYzNWJLUV9DSEt0YWZGdGRGMjN3WS1ydnlwTng2SnkzU0xiRXIwVENy0gGEAUFVX3lxTE5ZVXpMRnBQYXhYRDI4VDlqa0dMSkN1eGMxQ3ZkS1VEMU5Jc243Z0dmT0FCT2w3akI0V1lqazRBLW5TRHlrNUg5RUNGbUgxcHlJU3VTYWR4dmdVa1RQeU9qZlh1UHlEamFPOGtWTDc4UV91ckhITXJ6NkNKZWszVkxHZ25fVw?oc=5)
 
@@ -60,6 +60,16 @@ Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcXk4
 <span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
 
 Fonte: [Libero Quotidiano](https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTVFT2JyLUdULWh4N3pHc3R1Z3FCNkE2ai1ERUhVNC03LW1fUmg1NlpfMFVRQmRIOVdIWmotelJTeC1HaUpYMmYwMTVESWtKYzBZcThHdE9zcmpsUjNLR1NQMmJHMVB6Zkg2QzU4TG5DVGFZaXNLNXEyVngxMWJzemRxeUZlYnlRTkwwS3d0MV8wWmF3YVFIWjBoeDdVbkp6YWVYdE1rOU1YOWR0TUUzNVBnaEE4Y2dRTGFKdllXY3ByWWg3ZnU0?oc=5)
+
+---
+
+### [Ictus, infarto, diabete e obesità: il ruolo degli zuccheri che beviamo ogni giorno](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQb0lhSUdBODBxUUZUVmszZGYzVFE1ektiSUMxY3NDSGFURFkyVmF5ZjNVMklIX1lrOXRBRUxlX0JoS3l6NzRzdThnOXNROVZ1dERqR1ZWOGxuYl9SY3A5S1lFVVBxZHY5VzVnZ3ZpbEhIaV9jVnR5Z1RnRlhRRnhnejBRdlE5Yk95UU5EYUU3Q0ZwSnlVd01Wd3RMNDRlLWc2R094alY5dGRyalQtSTBlOGZNUGNPeUdZQmV4Z0x1OXNVY3NiSE02OTY2RzhOanJlcWRtUE1JczdsaHpHT3FJZjNn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQb0lhSUdBODBxUUZUVmszZGYzVFE1ektiSUMxY3NDSGFURFkyVmF5ZjNVMklIX1lrOXRBRUxlX0JoS3l6NzRzdThnOXNROVZ1dERqR1ZWOGxuYl9SY3A5S1lFVVBxZHY5VzVnZ3ZpbEhIaV9jVnR5Z1RnRlhRRnhnejBRdlE5Yk95UU5EYUU3Q0ZwSnlVd01Wd3RMNDRlLWc2R094alY5dGRyalQtSTBlOGZNUGNPeUdZQmV4Z0x1OXNVY3NiSE02OTY2RzhOanJlcWRtUE1JczdsaHpHT3FJZjNn?oc=5)
 
 ---
 

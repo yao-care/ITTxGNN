@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Zonisamide. 9 indicazioni previste."
 permalink: /news/zonisamide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Zonisamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Zonisamide?">
-<strong>Zonisamide</strong> conta attualmente <strong>28 notizie</strong> e 9 indicazioni previste.
+<strong>Zonisamide</strong> conta attualmente <strong>36 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ Questa pagina combina le indicazioni previste dall’IA per Zonisamide con le ul
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (28)
+## Notizie correlate (36)
+
+### [Fibromialgia e dolore cronico: esperti a confronto - La Sicilia](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEVHdnB5dnpZT2RZVHBrLUVFWUZfTUQwRnZ2ZEtGLVptVXRJMlZZbzJ5VENSNHdpUVR2enVEZzZ4ZXJTbm9KQWcxaXk0Z3VWVTY2blZKdFE2NHB2QUpMMnFpU2FRTTJZc3JoMGlBMExyR2tScnVxaTVOOGxiVF9fMXFybHlZWnI5MTdsMkl1ZzMyaDhRVHNZSjVKSVVlSWIxT2c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [La Sicilia](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEVHdnB5dnpZT2RZVHBrLUVFWUZfTUQwRnZ2ZEtGLVptVXRJMlZZbzJ5VENSNHdpUVR2enVEZzZ4ZXJTbm9KQWcxaXk0Z3VWVTY2blZKdFE2NHB2QUpMMnFpU2FRTTJZc3JoMGlBMExyR2tScnVxaTVOOGxiVF9fMXFybHlZWnI5MTdsMkl1ZzMyaDhRVHNZSjVKSVVlSWIxT2c?oc=5)
+
+---
+
+### [Fibromialgia, quando muoversi fa paura: ripartire con Tai Chi e Qigong](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQWV6UjQ3TVhUVHg0UVdxUFNSVlBkNnRMSkNZTGlaektrUkkzVUh1M3UwUHhucWR1SU1CdUhnemlWbV9Na0tDOEVFVFFvMjl5aU52WmZUWmRJb0I3VG1tVm1qcndiLVdaejFEUmxDMWMxQ05ZaU1YaTRqeWxLbnB5ZExDYzFvVll2YldaUzlzcGFPMXRwQURkNXFkTkxfS0F0Y2pycmQ5UzhQclBkb1pEQ3VwNHkwX0EzTHlrRXlnVUpfaE5OSVVj?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQWV6UjQ3TVhUVHg0UVdxUFNSVlBkNnRMSkNZTGlaektrUkkzVUh1M3UwUHhucWR1SU1CdUhnemlWbV9Na0tDOEVFVFFvMjl5aU52WmZUWmRJb0I3VG1tVm1qcndiLVdaejFEUmxDMWMxQ05ZaU1YaTRqeWxLbnB5ZExDYzFvVll2YldaUzlzcGFPMXRwQURkNXFkTkxfS0F0Y2pycmQ5UzhQclBkb1pEQ3VwNHkwX0EzTHlrRXlnVUpfaE5OSVVj?oc=5)
+
+---
+
+### [Via libera in Sicilia a un contributo per i soggetti affetti dalla sindrome fibromialgica - in sanitas](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSFJWSXVuQjVEaFRSZWp5aXlrbVE2RkI4dGhwb3dvY21oOEREa0hOWDBfTHZ5Qnk2b1lURTlXekkzUEVEX1hXQ0JxV1pPVXluMHhINVN0M2QtcG82MW9Wc016X3NlRmtFMnhHZTNoYVh5Z3pla01nNVBRQkRLV2lBcy02LXNOd0owT1BNVm1fVWk4N0JDWi05RnFMWmhxRFh2QVVpQmVBSmNCZ3Q0cnVUcEpiV0NKNFpYU25OX043cjI2cWMzZF9Qc2J6TGRMT29QcW9fYUpQWEppMjZIcXR3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">sindrome fibromialgica</span>
+
+<span class="news-basis">Collegamento: “sindrome fibromialgica” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [in sanitas](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSFJWSXVuQjVEaFRSZWp5aXlrbVE2RkI4dGhwb3dvY21oOEREa0hOWDBfTHZ5Qnk2b1lURTlXekkzUEVEX1hXQ0JxV1pPVXluMHhINVN0M2QtcG82MW9Wc016X3NlRmtFMnhHZTNoYVh5Z3pla01nNVBRQkRLV2lBcy02LXNOd0owT1BNVm1fVWk4N0JDWi05RnFMWmhxRFh2QVVpQmVBSmNCZ3Q0cnVUcEpiV0NKNFpYU25OX043cjI2cWMzZF9Qc2J6TGRMT29QcW9fYUpQWEppMjZIcXR3?oc=5)
+
+---
+
+### [Convegno gratuito “Fibromialgia: ascolto, cura e movimento” a cura dell'Aisf Aprilia. Appuntamento a Sonnino. - Radio Studio 93](https://news.google.com/rss/articles/CBMixAFBVV95cUxNbnBfTnFHbDV4OGZyci0tZnRrd1JQRG40cVFSR1hPNXpfWlI5d1RfWndWMzRpZEtJeGxTMEozTW0yUEEzMnRmR1IyNWZRQmtkN3Zva3EwZW5OeHZpUlBLYWhKRnF5U1dGTW9LWjBXdGd3aHhaRW5tZjltX2ttb3pGaVhZOHljQVpYaHhBRnVqaWl2elpITDZ3U3JjSF9IZ3RLd1pfRlR5TGljQWd3SmMxQUtJOEd1bkVqcTRXYVc5VldlZ2tV?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Radio Studio 93](https://news.google.com/rss/articles/CBMixAFBVV95cUxNbnBfTnFHbDV4OGZyci0tZnRrd1JQRG40cVFSR1hPNXpfWlI5d1RfWndWMzRpZEtJeGxTMEozTW0yUEEzMnRmR1IyNWZRQmtkN3Zva3EwZW5OeHZpUlBLYWhKRnF5U1dGTW9LWjBXdGd3aHhaRW5tZjltX2ttb3pGaVhZOHljQVpYaHhBRnVqaWl2elpITDZ3U3JjSF9IZ3RLd1pfRlR5TGljQWd3SmMxQUtJOEd1bkVqcTRXYVc5VldlZ2tV?oc=5)
+
+---
+
+### [Fibromialgia: pubblicate per la prima volta le linee guida](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMlpUZTk1TlA5TVNVcFZqUWhzdTlRM1NkVDIxdWRwLUxjdzlVOFpHcHluLTJBWGw4ZEFHSnJQdVZZQmZkS1d4Q284NlQ3VjB5cjdrejZSS3ZFQ2tGZE5xOWVVQW56dFNuUi01cjhVX3lubXNyNWdWaVRzZmt3MnZ1V2Y0azM5QQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [ReWriters](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMlpUZTk1TlA5TVNVcFZqUWhzdTlRM1NkVDIxdWRwLUxjdzlVOFpHcHluLTJBWGw4ZEFHSnJQdVZZQmZkS1d4Q284NlQ3VjB5cjdrejZSS3ZFQ2tGZE5xOWVVQW56dFNuUi01cjhVX3lubXNyNWdWaVRzZmt3MnZ1V2Y0azM5QQ?oc=5)
+
+---
 
 ### [Il premio contro la Tourette](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5)
 
@@ -53,6 +103,16 @@ Fonte: [Internazionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2Q
 
 ---
 
+### [La Società italiana di reumatologia presenta le nuove linee guida sulla fibromialgia](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkVLRW8zWDdyejZjY0NCUzJHOC0wczhkcmNWWjE2NDZlQ0FKcFl0VEJjSjBDeno2NGNwMlhiMF9Bb0lDUXZ1UnZJWnBZcUdfM2Rvb2lYc0VETHEtSEt6YU1rb3I5V21sTmJCVS02dzU2S1lhM3pmMzRzbXVzZTVyZDZTbkY1TWNkaGNQQjJkRVhReU0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [OrthoAcademy](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkVLRW8zWDdyejZjY0NCUzJHOC0wczhkcmNWWjE2NDZlQ0FKcFl0VEJjSjBDeno2NGNwMlhiMF9Bb0lDUXZ1UnZJWnBZcUdfM2Rvb2lYc0VETHEtSEt6YU1rb3I5V21sTmJCVS02dzU2S1lhM3pmMzRzbXVzZTVyZDZTbkY1TWNkaGNQQjJkRVhReU0?oc=5)
+
+---
+
 ### [“I SWEAR – È PIÙ FORTE DI ME”, IL RACCONTO SENZA FILTRI E DRAMMATIZZAZIONI DELLA SINDROME DI TOURETTE - Cinemonitor -](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">Tourette</span>
@@ -60,6 +120,16 @@ Fonte: [Internazionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2Q
 <span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
 
 Fonte: [Cinemonitor -](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5)
+
+---
+
+### [San Teodoro, rendicontare le spese per la fibromialgia entro il 15 gennaio](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeGFqc1QtMUw5WFlValBEUTZydHhxelEtR1JxLUFLa05feTFULUcwemhKNWRGSG9EU0g0RHppWXN5M3hVVDN1anplclR1UzZxVnNMODF5RHVOZmdUMUtFQm1TbmJ3NF9qcmV0WXB3OE91bTVGWFN5cWdZdUh1dnhPT0MtMTBXdkhmNG53Q3ktUXFrNjJHYU9tZ3h3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Olbia.it](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeGFqc1QtMUw5WFlValBEUTZydHhxelEtR1JxLUFLa05feTFULUcwemhKNWRGSG9EU0g0RHppWXN5M3hVVDN1anplclR1UzZxVnNMODF5RHVOZmdUMUtFQm1TbmJ3NF9qcmV0WXB3OE91bTVGWFN5cWdZdUh1dnhPT0MtMTBXdkhmNG53Q3ktUXFrNjJHYU9tZ3h3?oc=5)
 
 ---
 
@@ -110,6 +180,16 @@ Fonte: [Il Resto del Carlino](https://news.google.com/rss/articles/CBMihAFBVV95c
 <span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
 
 Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPb1Z0QnpZQjRvdWxVSS1VSXJ3QllPVDR2czBvSFYzWGYwWThWRXpUTTZWdXU5MGZsNjBVWktPa3BtYkd2akpvTmh2RHlldmNSbEgtNTdiX1JRMUdKV0NtVHJJOWVSbVFHSjJLcXZ2UW1iUVpaam9ORUN3UlB4NHJIVlBJZnRKTjlNOG02aWxyUFhWb0lPZWc1NmFzdGtZWGtRa1I4RTNpX3lzclpQU0pOTGNhNGJTSDlxdGxOUGE5VEg0RHBhNGl5SnVXNA?oc=5)
+
+---
+
+### [Petizione · Abolite la rendicontazione delle spese per il bonus fibromialgia in Sardegna - Italia](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdXlRalBhRHk5Zzc2eERfempTQnFPSDhMSTdGZGF4aW1sVS1aVXFXdEJGZWFaZ3RXTTJPWm1yNDRzSHJfd0wwYjhJN2ZseUdMWkdoZ3k4ZVVPVUVDNjJQVExWamU3bVdESHluMm5OMlNHRmVZS21TVEZyYm05WDZlSzRLbzVZQkp2cGFCQkllWXRHYk5WbnhhZjVoRklEeDJMOVc3enpwM0hWdUcySFhEemd5dXRhcC1XbDFXX3RkQm9tQlQ5dXZOOA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Change.org](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdXlRalBhRHk5Zzc2eERfempTQnFPSDhMSTdGZGF4aW1sVS1aVXFXdEJGZWFaZ3RXTTJPWm1yNDRzSHJfd0wwYjhJN2ZseUdMWkdoZ3k4ZVVPVUVDNjJQVExWamU3bVdESHluMm5OMlNHRmVZS21TVEZyYm05WDZlSzRLbzVZQkp2cGFCQkllWXRHYk5WbnhhZjVoRklEeDJMOVc3enpwM0hWdUcySFhEemd5dXRhcC1XbDFXX3RkQm9tQlQ5dXZOOA?oc=5)
 
 ---
 

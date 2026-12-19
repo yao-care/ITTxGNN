@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Rivastigmine. 1 indicazioni previste."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Rivastigmine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Rivastigmine?">
-<strong>Rivastigmine</strong> conta attualmente <strong>5 notizie</strong> e 1 indicazioni previste.
+<strong>Rivastigmine</strong> conta attualmente <strong>6 notizie</strong> e 1 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Questa pagina combina le indicazioni previste dall’IA per Rivastigmine con le 
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (6)
 
 ### [Glaucoma da cortisone, le gocce oculari sviluppate con l’AI: lo studio](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZE1iM1JjNmhrQy1YMXZ4OXprdDFlMG9TWGl1YVR4OW9BZGltRHVMMGp3aG1IbWM4amJWUnFodGcxYnBYNW1ic202Szh5dVVzRmRSNi03NlVCYzBwNkF0VmZZOEFFbjF4VXZhSkp4RnV3TnVPWk1CNDQ3UjFSenJYS2F6QnhaNmYwcVdyV2hKeTJHazhZekdkNU9LblU2cjJybzNxWXhYc1p4d2tYbEtQVlM3QXJTcWROUnc?oc=5)
 
@@ -42,6 +42,16 @@ Questa pagina combina le indicazioni previste dall’IA per Rivastigmine con le 
 <span class="news-basis">Collegamento: “glaucoma” → indicazione prevista «glaucoma» (L5)</span>
 
 Fonte: [LaPresse](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZE1iM1JjNmhrQy1YMXZ4OXprdDFlMG9TWGl1YVR4OW9BZGltRHVMMGp3aG1IbWM4amJWUnFodGcxYnBYNW1ic202Szh5dVVzRmRSNi03NlVCYzBwNkF0VmZZOEFFbjF4VXZhSkp4RnV3TnVPWk1CNDQ3UjFSenJYS2F6QnhaNmYwcVdyV2hKeTJHazhZekdkNU9LblU2cjJybzNxWXhYc1p4d2tYbEtQVlM3QXJTcWROUnc?oc=5)
+
+---
+
+### [Sean Dilley, il giornalista della BBC operato a entrambi gli occhi: quando il glaucoma provoca un dolore insopportabile](https://news.google.com/rss/articles/CBMihwJBVV95cUxPOGNRUjlZak5tNzlVNG5valNOS3pfTHA5X1FkbkdaOUVWdXdDT29EbngyRTIxbVlvb2IxY1BhTDhwbFg4bTg2aHd1b3V1ektnZWNGQ1NTRXlTYW9VQkZvWGR6aklIZWd5UUYxNHFVQ213UFU1cC1RMnhScGRpb0lBVVB5Yl9YbDNDdVRpUUM4dE51SDR4OV9WYk9lTFRiam5TejBSckxydlIzaUQ1NjRQZ1lfeWVqWlgzOUE0NklILXNVQkFwcGZOc2dJaVp0NG5hNkNxdWRha3ZVZC1MaXFQUDZyakpkN3l6NFBJZU1panBFYldoUEQ3dGxfbkxyRkVUM05yU0loVQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Collegamento: “glaucoma” → indicazione prevista «glaucoma» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMihwJBVV95cUxPOGNRUjlZak5tNzlVNG5valNOS3pfTHA5X1FkbkdaOUVWdXdDT29EbngyRTIxbVlvb2IxY1BhTDhwbFg4bTg2aHd1b3V1ektnZWNGQ1NTRXlTYW9VQkZvWGR6aklIZWd5UUYxNHFVQ213UFU1cC1RMnhScGRpb0lBVVB5Yl9YbDNDdVRpUUM4dE51SDR4OV9WYk9lTFRiam5TejBSckxydlIzaUQ1NjRQZ1lfeWVqWlgzOUE0NklILXNVQkFwcGZOc2dJaVp0NG5hNkNxdWRha3ZVZC1MaXFQUDZyakpkN3l6NFBJZU1panBFYldoUEQ3dGxfbkxyRkVUM05yU0loVQ?oc=5)
 
 ---
 

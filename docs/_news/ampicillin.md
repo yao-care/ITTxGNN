@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Ampicillin. 9 indicazioni previste."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Ampicillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Ampicillin?">
-<strong>Ampicillin</strong> conta attualmente <strong>8 notizie</strong> e 9 indicazioni previste.
+<strong>Ampicillin</strong> conta attualmente <strong>9 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Questa pagina combina le indicazioni previste dall’IA per Ampicillin con le ul
 <li>Uretrite da Ureaplasma (Ureaplasma urethritis)</li>
 <li class="indication-matched">chronic rhinosinusitis<span class="indication-tag">📰 rinosinusite cronica</span></li>
 <li>chronic ethmoidal sinusitis</li>
-<li>gingivitis</li>
+<li class="indication-matched">gingivitis<span class="indication-tag">📰 gengivite</span></li>
 <li>paranasal sinus neoplasm (disease)</li>
 <li>Artrite batterica (bacterial arthritis)</li>
 <li>Congiuntivite (conjunctivitis)</li>
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Ampicillin con le ul
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (8)
+## Notizie correlate (9)
+
+### [Batteri orali e Alzheimer: il legame inquietante tra gengivite e demenza - Microbiologia Italia](https://news.google.com/rss/articles/CBMid0FVX3lxTFBzT2xiTVpNWkFVYWpRbWVWTGtZT3NtNzNRSDVTamJQb3Rwd29lNEg1b2FrTy1FdWRJUmlpa1ZuYUo0Rzd4RUkyc3ZwMjE5VTVGeVVNUzA3VDluZ2hFa2t6QkVhQVdRcDlxZUQ1MVBaaG5NYlo4cnJN?oc=5)
+
+2026-12-18 <span class="news-indication-tag">gengivite</span>
+
+<span class="news-basis">Collegamento: “gengivite” → indicazione prevista «gingivitis» (L5)</span>
+
+Fonte: [Microbiologia Italia](https://news.google.com/rss/articles/CBMid0FVX3lxTFBzT2xiTVpNWkFVYWpRbWVWTGtZT3NtNzNRSDVTamJQb3Rwd29lNEg1b2FrTy1FdWRJUmlpa1ZuYUo0Rzd4RUkyc3ZwMjE5VTVGeVVNUzA3VDluZ2hFa2t6QkVhQVdRcDlxZUQ1MVBaaG5NYlo4cnJN?oc=5)
+
+---
 
 ### [Upstream Bio Inc annuncia risultati positivi dello studio VIBRANT di Fase 2 su verekitug nella rinosinusite cronica con polipi nasali - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSWdGV3FlaWtRczViQ0Mxd1cyWkVZTERFSTQ0cFF3dWRPX2pPTnBEb2VRRTBjLVdKSmNiRklLekxMYWZWTldndDZ2MFJCMWNoRVJ5NVhQazJrdGZWVTgyMkFOZy12aEFRQV9wc0hYejFBZWhEQkl3UHRyZ1U1Y0txRS1FbFlYcTB3ZnRnZGFOWGxlNVNSQ0c5M3FIVDM0TDBzblJiMWt1RFhvZWViNXdSS1o2Wm9uQ2hMaWJPY3lLZDI0SVlWVy1JNGtCS2YtNVZDT2UtSDRmVXQ4TGdaT21CVEtvcDBpOEp6RzhV?oc=5)
 

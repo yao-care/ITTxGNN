@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Grazoprevir. 10 indicazioni previste."
 permalink: /news/grazoprevir/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Grazoprevir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Grazoprevir?">
-<strong>Grazoprevir</strong> conta attualmente <strong>3 notizie</strong> e 10 indicazioni previste.
+<strong>Grazoprevir</strong> conta attualmente <strong>5 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Questa pagina combina le indicazioni previste dall’IA per Grazoprevir con le u
 <p><a href="{{ '/drugs/grazoprevir/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (3)
+## Notizie correlate (5)
+
+### [Il cancro al fegato può svilupparsi anche in assenza di cirrosi; non sottovalutate il problema se siete portatori del virus dell'epatite B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjNEQUd0eGd3SGRrVlh0TFVzNm9uLXdxbjN3ZEF0Ym9naDRQTHpqNlMwcmJ6N2xtLTFGc0tyX012RXZWRG15ejBJUDFhOWw4TTlEcHVZamlKYkhoUXRybkFxblE5QWFLSlo3OVI4Z0t1cHQ3NUVGMk5heVUwbmpQYVRMb2JaaUJjcWFqdjloY09fSU5wTzI4d0s2VHFLMWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancro</span> <span class="news-indication-tag">epatite B</span>
+
+<span class="news-basis">Collegamento: “epatite B” → indicazione prevista «Infezione da virus dell'epatite B (hepatitis B virus infection)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjNEQUd0eGd3SGRrVlh0TFVzNm9uLXdxbjN3ZEF0Ym9naDRQTHpqNlMwcmJ6N2xtLTFGc0tyX012RXZWRG15ejBJUDFhOWw4TTlEcHVZamlKYkhoUXRybkFxblE5QWFLSlo3OVI4Z0t1cHQ3NUVGMk5heVUwbmpQYVRMb2JaaUJjcWFqdjloY09fSU5wTzI4d0s2VHFLMWc?oc=5)
+
+---
+
+### [Le donne incinte affette da HIV, sifilide ed epatite B dovrebbero interrompere la gravidanza?](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMG5GWDZzTW5ETk5iaEk3SXJXaW9RLWJScXhydzgyNWFKLTJBSk92NVNPTXNQUElmUWhNb1N6Qzk3bjlsb3BMbEpaLVd0ZUZnSzk2UUprRk5rSGFqWUlaOUVjWjM2SmF4NXVIaFA5d2lkUmh2M2xiZkhNZDFrTGI5Z3JHNFF1MGYydnhrM1Z1ZThwblhs?oc=5)
+
+2026-12-18 <span class="news-indication-tag">epatite B</span>
+
+<span class="news-basis">Collegamento: “epatite B” → indicazione prevista «Infezione da virus dell'epatite B (hepatitis B virus infection)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMG5GWDZzTW5ETk5iaEk3SXJXaW9RLWJScXhydzgyNWFKLTJBSk92NVNPTXNQUElmUWhNb1N6Qzk3bjlsb3BMbEpaLVd0ZUZnSzk2UUprRk5rSGFqWUlaOUVjWjM2SmF4NXVIaFA5d2lkUmh2M2xiZkhNZDFrTGI5Z3JHNFF1MGYydnhrM1Z1ZThwblhs?oc=5)
+
+---
 
 ### [HBsAg positivo dopo il vaccino contro l'epatite B: quando ripetere il test? - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNlFJZm1RMTNkMUtFa05OVGhfQnc2OWVXMW10N3N5Z1RWZkdMU2VHYXU2UHlocnZYa25pbnRmNmFJS2V1T3BoX0Z3MVQ5M2NURE9lZ2tPaHdrM2RMUUhKaWd6MVFQVG1nbFJjcXZHeDN5MFZsV2NJdEJKdmVuNXFoRGNNS0diV09PSnZudWlCWk9USG9FQVh5WHp3ejNGN2M?oc=5)
 

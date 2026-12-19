@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clobetasol. 1 indicazioni previste."
 permalink: /news/clobetasol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Clobetasol
@@ -35,6 +35,16 @@ Questa pagina combina le indicazioni previste dall’IA per Clobetasol con le ul
 
 ## Notizie correlate (50)
 
+### [Epatite B, tumore pancreas: le scoperte del 2026 per Science](https://news.google.com/rss/articles/CBMib0FVX3lxTFB6MVRJSkk5aUh3ZF9QdWhYWktMV2ZpdGhOVGFSaHhDR2Q2VDRkLXJJcXU3cDVzQkZ0ZzdOTC0tcVNuRUZoRGNvWHhVQTVBR0NXUUREbEp6X1VxUlZjSzFpTWpwQ3FZUGJKWm5FeVFfWQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [INNLIFES](https://news.google.com/rss/articles/CBMib0FVX3lxTFB6MVRJSkk5aUh3ZF9QdWhYWktMV2ZpdGhOVGFSaHhDR2Q2VDRkLXJJcXU3cDVzQkZ0ZzdOTC0tcVNuRUZoRGNvWHhVQTVBR0NXUUREbEp6X1VxUlZjSzFpTWpwQ3FZUGJKWm5FeVFfWQ?oc=5)
+
+---
+
 ### [Cancro, Ocse: Solo il 44% dei pazienti giudica buona la propria salute - Panorama della Sanità](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdmpPc3oyWXJXX0d1Q2JrNW9GOENWLVJjTnRHZW9OMUpmNkN6NmxhWkFDSkFmT2VmVG5BeXNYSUdmM1AwQ0pYbUR0bDVtRVdpN0ZKYkx0eDlCRzlpWEt0R09Ha0pEWGQ4U0x6eHhCM2hjbWVITVU0dHJob2pPV3VNejFyLW9VVTZ3Y0FTWlJyb0U3Ym9PNTdqa014SHQtOGZqUlVLU1R5NA?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancro</span>
@@ -62,6 +72,36 @@ Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMixwJBVV95cU
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fonte: [Sbircia la Notizia Magazine](https://news.google.com/rss/articles/CBMirgFBVV95cUxOa1VVTllCR0Rpc2JQMXNYOHFIMmYwSV9mV1RSYUxzMXR0c0VkdTFMN2RMOS1zdWhpaGFUeFYweVFmQkp4U1JRd29VVGhyaWRGVC1YbmplVjZKTy1STXBGM2FidlNieDZRZ0U1a3REd1pWa3BYdWdtSjU3VTc0N0FVWTNoMEVlMGlkNWstYkhUdXYwRmw0TGNJVU1LcmlQRmJJMVVoSlNxUFM1SlJOM0E?oc=5)
+
+---
+
+### [Endocardite, perché le percentuali di mortalità cambiano quando si tiene conto del tumore e delle altre malattie](https://news.google.com/rss/articles/CBMigAJBVV95cUxQY0xQbTR1bXMzX0M4SnEtZlliblFvZXVuRHhsbm9tT0dkUld4S1B5eEtjUWlBaFd6UkdkS25jVlVjUXdsU1VENFF6Zk9CZ1ZxUHFpRU1LeTdCcU9JSUJZNGtTRzk5cTgtYkdrNDR3amhTTW04SHppa3dPeGUzSGVtLVFTNXl3YzV3VE5lYmxUZ3hNelNkTkozYmlDVHFVMWpWWUZ0eFFOX2FnZS1yelU4RFdGcUNWQ1ZwQkZzRUxTVEU2ejJxZkhjb0xQTThCZTlaaGQ0RkRoenMyNnJqZk55WTFHWGxRQmpMZ2dFemg3dTZ6dThSY2l3MXJlWmxYekpN?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">endocardite</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMigAJBVV95cUxQY0xQbTR1bXMzX0M4SnEtZlliblFvZXVuRHhsbm9tT0dkUld4S1B5eEtjUWlBaFd6UkdkS25jVlVjUXdsU1VENFF6Zk9CZ1ZxUHFpRU1LeTdCcU9JSUJZNGtTRzk5cTgtYkdrNDR3amhTTW04SHppa3dPeGUzSGVtLVFTNXl3YzV3VE5lYmxUZ3hNelNkTkozYmlDVHFVMWpWWUZ0eFFOX2FnZS1yelU4RFdGcUNWQ1ZwQkZzRUxTVEU2ejJxZkhjb0xQTThCZTlaaGQ0RkRoenMyNnJqZk55WTFHWGxRQmpMZ2dFemg3dTZ6dThSY2l3MXJlWmxYekpN?oc=5)
+
+---
+
+### [Il primario di oncologia dell'ospedale Bach Mai illustra le categorie di persone che necessitano di uno screening per il tumore al fegato.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnp5Z2pHTHhudnlJWXpqUGVhdF9VbVBQcEp1MkdvcEIyanBCN1JFM1JvOUk2VDc2aEJfVFFLWm9JbHgxVGhyNzhPeVlmbDF3MHVvRTBzOFdPMzdiTWFQbDh4TFJIUWUyNVA2aTBPSVVRMUtma05uNTJiZHhucUtSUFdyeDlvTnNEbFRBb1N3UkpjTkNEY181UDlTQ29sanZYOV9XUkk3TXJLd0E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnp5Z2pHTHhudnlJWXpqUGVhdF9VbVBQcEp1MkdvcEIyanBCN1JFM1JvOUk2VDc2aEJfVFFLWm9JbHgxVGhyNzhPeVlmbDF3MHVvRTBzOFdPMzdiTWFQbDh4TFJIUWUyNVA2aTBPSVVRMUtma05uNTJiZHhucUtSUFdyeDlvTnNEbFRBb1N3UkpjTkNEY181UDlTQ29sanZYOV9XUkk3TXJLd0E?oc=5)
+
+---
+
+### [Il cancro al fegato può svilupparsi anche in assenza di cirrosi; non sottovalutate il problema se siete portatori del virus dell'epatite B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjNEQUd0eGd3SGRrVlh0TFVzNm9uLXdxbjN3ZEF0Ym9naDRQTHpqNlMwcmJ6N2xtLTFGc0tyX012RXZWRG15ejBJUDFhOWw4TTlEcHVZamlKYkhoUXRybkFxblE5QWFLSlo3OVI4Z0t1cHQ3NUVGMk5heVUwbmpQYVRMb2JaaUJjcWFqdjloY09fSU5wTzI4d0s2VHFLMWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancro</span> <span class="news-indication-tag">epatite B</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjNEQUd0eGd3SGRrVlh0TFVzNm9uLXdxbjN3ZEF0Ym9naDRQTHpqNlMwcmJ6N2xtLTFGc0tyX012RXZWRG15ejBJUDFhOWw4TTlEcHVZamlKYkhoUXRybkFxblE5QWFLSlo3OVI4Z0t1cHQ3NUVGMk5heVUwbmpQYVRMb2JaaUJjcWFqdjloY09fSU5wTzI4d0s2VHFLMWc?oc=5)
 
 ---
 
@@ -222,6 +262,16 @@ Fonte: [Vallo Più](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0NuZzR
 <span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT3FSVWVfY1FKei12V2FOb3J3S1FaSzdqRjJ2dWU3YmFWam4zSW03OS1JNmxjc296aTh1am9MQUs3WmRjMnpJanRFQV9za2xOaExIOW5XX1lRV0l5Y2VUNG5iclE2NF9SNXNYTENJdEFVdVlGMy1IZWZrVmdneTlvZHhmRTJxSWRL?oc=5)
+
+---
+
+### [Salvare la vita di un bambino di 6 mesi affetto da rottura di un tumore al fegato.](https://news.google.com/rss/articles/CBMid0FVX3lxTE1mWW5WUzZzX2thOF9LemM0bzdCaTlYTFdHVklyaUdXQlVOT3h3T3l6dnI3cG54cjlmd3Vtc1BhelpEZE4zYzZsejJlRVI2aUtVYW1YSmkwMXkyNHRGT0lxc3p5WmgtTjVYN3ZneV9lR3A3Mmc4dERN?oc=5)
+
+2026-12-17 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE1mWW5WUzZzX2thOF9LemM0bzdCaTlYTFdHVklyaUdXQlVOT3h3T3l6dnI3cG54cjlmd3Vtc1BhelpEZE4zYzZsejJlRVI2aUtVYW1YSmkwMXkyNHRGT0lxc3p5WmgtTjVYN3ZneV9lR3A3Mmc4dERN?oc=5)
 
 ---
 
@@ -482,56 +532,6 @@ Fonte: [The Wom Healthy](https://news.google.com/rss/articles/CBMitwFBVV95cUxNNW
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ0pMd09YN0VkekswdFdRSlZybmswTU1TekpUUkhLUVBqQk9vbnFMbExTQ3JnTldERG9FRV9oc3hyYmFkZ3Y3bDc5OHlITGxBeC1fbW9zWXR5eFhWOGhqR05ReHJIVlFnV1Q2WnRiU1hxRExWTUVUVkY3ZXdhQTZUV0Y2N0xIeWE4QmVWRUJLX1ZXRm12S0Fj?oc=5)
-
----
-
-### [Carcinoma polmonare. Amivantamab è rimborsato - Quotidiano Nazionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMldVY0NtcER2ZXZkdFJBbnRaZEJtNW1QMDV3RmJmZ0d6dXRNOE94eGZZMy1XTkViRExRN2o1LXd1ZFY5VlAwUllfSTVCMUVNTlhhUkUzYjF0dHZGWGJNNUR5TGpJajBDWjhjckVBdm5GZWhacVR3Zko0ZFNEZGlmOWI2S3ZveFdnUVprVmcxbVJGTzBvYUow?oc=5)
-
-2026-12-12 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Collegamento: “carcinoma” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMldVY0NtcER2ZXZkdFJBbnRaZEJtNW1QMDV3RmJmZ0d6dXRNOE94eGZZMy1XTkViRExRN2o1LXd1ZFY5VlAwUllfSTVCMUVNTlhhUkUzYjF0dHZGWGJNNUR5TGpJajBDWjhjckVBdm5GZWhacVR3Zko0ZFNEZGlmOWI2S3ZveFdnUVprVmcxbVJGTzBvYUow?oc=5)
-
----
-
-### [Tumore del colon retto localmente avanzato, ottimi risultati con dostarlimab - Corriere Nazionale](https://news.google.com/rss/articles/CBMivAFBVV95cUxPOC0zcmZkV0FaOTh2M3ZwUjdJTmdZM3ZWUE0tY1F1S3ZtejloRkhoc1Q5WDNUOWtyZ1RRR3pPeFVKQ1lJdTBRZm5UWWpqYzI0R3Nyb0dXOVhXZEMtQjJOR2c1SzlMY3RWUHZfb25qbEJfaDh2c3VKUDJKTnM0ODRUaUpVdHFmdUl6SnlPdm5keWp4enk2WG5fSnh2ZVlxNmVmTm42b0lJX0JrbFFLQzJ1UlljV2pXUnl4UFVTTQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [Corriere Nazionale](https://news.google.com/rss/articles/CBMivAFBVV95cUxPOC0zcmZkV0FaOTh2M3ZwUjdJTmdZM3ZWUE0tY1F1S3ZtejloRkhoc1Q5WDNUOWtyZ1RRR3pPeFVKQ1lJdTBRZm5UWWpqYzI0R3Nyb0dXOVhXZEMtQjJOR2c1SzlMY3RWUHZfb25qbEJfaDh2c3VKUDJKTnM0ODRUaUpVdHFmdUl6SnlPdm5keWp4enk2WG5fSnh2ZVlxNmVmTm42b0lJX0JrbFFLQzJ1UlljV2pXUnl4UFVTTQ?oc=5)
-
----
-
-### [Oroscopo Cancro Paolo Fox di oggi: le previsioni del 12 dicembre - Corriere della Sera](https://news.google.com/rss/articles/CBMieEFVX3lxTE5JWG5MODRPVXlQU1BkSWVBVzlaYm44bmZWYjVyVTlVWUhfTzJiSkI3S1lHYVpRY3hreTlIQ3RhNG5zQkJXaHNrdUxQb0QyUXhfaHFPdU42WHRwd3ZqZllwT3lEZXJEdy1wOTNTcUNDZGMyT0JTUlBDRA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMieEFVX3lxTE5JWG5MODRPVXlQU1BkSWVBVzlaYm44bmZWYjVyVTlVWUhfTzJiSkI3S1lHYVpRY3hreTlIQ3RhNG5zQkJXaHNrdUxQb0QyUXhfaHFPdU42WHRwd3ZqZllwT3lEZXJEdy1wOTNTcUNDZGMyT0JTUlBDRA?oc=5)
-
----
-
-### [Oroscopo Cancro di domani: previsioni del giorno 13/12/2026](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ta3lsdnVFaGlLLTRVWVc3a3VpSTl6Z3NVVnI4OEdyMnR4cTZWNXlNNGFMR2NrRGlGa3h2Y0xhbTlrYWdjUzlKRkxZRE1GTzExV29IVk14LWdjNTVqVGV4Q254UV9Jdw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [www.amica.it](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ta3lsdnVFaGlLLTRVWVc3a3VpSTl6Z3NVVnI4OEdyMnR4cTZWNXlNNGFMR2NrRGlGa3h2Y0xhbTlrYWdjUzlKRkxZRE1GTzExV29IVk14LWdjNTVqVGV4Q254UV9Jdw?oc=5)
-
----
-
-### [Oroscopo Cancro oggi, 11 Dicembre 2026: le previsioni del giorno](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DNHl0X1ozM3oxWUJrNUYwNHZMRV9ZbWdOTUpYZnJkZjgwX28wMUtaQ1FndXJfcGZqYnExWlM2ZVFPb0hZWEpUTjFJZUdqbWs?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [MetroToday](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DNHl0X1ozM3oxWUJrNUYwNHZMRV9ZbWdOTUpYZnJkZjgwX28wMUtaQ1FndXJfcGZqYnExWlM2ZVFPb0hZWEpUTjFJZUdqbWs?oc=5)
 
 ---
 

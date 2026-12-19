@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Dronedarone. 9 indicazioni previste."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Dronedarone?">
-<strong>Dronedarone</strong> conta attualmente <strong>45 notizie</strong> e 9 indicazioni previste.
+<strong>Dronedarone</strong> conta attualmente <strong>46 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Dronedarone con le u
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (45)
+## Notizie correlate (46)
 
 ### [Dopo aver subito un ictus a causa del freddo, l'uomo è rimasto a casa per 3 giorni e si è spalmato addosso un balsamo al mentolo.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWHdWei05WmVUc2JHTkdRMnpjajh6aXZJa2FDeHd3NFE0UXpDanRKMlZXQWRELV9WQ3pEZzZxWnVXNUh1YXBTTG1pRGRSQmU0SDcwWmw5UTBQUnBQSU9HUmNDTUVKSW53YTFGdEM1dWF3OXNjal9MSTgyUDRiUHdFLUNwem9nYTYwQmE4NzU0YTF1UQ?oc=5)
 
@@ -50,6 +50,16 @@ Questa pagina combina le indicazioni previste dall’IA per Dronedarone con le u
 <span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWHdWei05WmVUc2JHTkdRMnpjajh6aXZJa2FDeHd3NFE0UXpDanRKMlZXQWRELV9WQ3pEZzZxWnVXNUh1YXBTTG1pRGRSQmU0SDcwWmw5UTBQUnBQSU9HUmNDTUVKSW53YTFGdEM1dWF3OXNjal9MSTgyUDRiUHdFLUNwem9nYTYwQmE4NzU0YTF1UQ?oc=5)
+
+---
+
+### [Ictus, infarto, diabete e obesità: il ruolo degli zuccheri che beviamo ogni giorno](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQb0lhSUdBODBxUUZUVmszZGYzVFE1ektiSUMxY3NDSGFURFkyVmF5ZjNVMklIX1lrOXRBRUxlX0JoS3l6NzRzdThnOXNROVZ1dERqR1ZWOGxuYl9SY3A5S1lFVVBxZHY5VzVnZ3ZpbEhIaV9jVnR5Z1RnRlhRRnhnejBRdlE5Yk95UU5EYUU3Q0ZwSnlVd01Wd3RMNDRlLWc2R094alY5dGRyalQtSTBlOGZNUGNPeUdZQmV4Z0x1OXNVY3NiSE02OTY2RzhOanJlcWRtUE1JczdsaHpHT3FJZjNn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQb0lhSUdBODBxUUZUVmszZGYzVFE1ektiSUMxY3NDSGFURFkyVmF5ZjNVMklIX1lrOXRBRUxlX0JoS3l6NzRzdThnOXNROVZ1dERqR1ZWOGxuYl9SY3A5S1lFVVBxZHY5VzVnZ3ZpbEhIaV9jVnR5Z1RnRlhRRnhnejBRdlE5Yk95UU5EYUU3Q0ZwSnlVd01Wd3RMNDRlLWc2R094alY5dGRyalQtSTBlOGZNUGNPeUdZQmV4Z0x1OXNVY3NiSE02OTY2RzhOanJlcWRtUE1JczdsaHpHT3FJZjNn?oc=5)
 
 ---
 
