@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Vancomycin. 10 indicazioni previste."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Vancomycin
@@ -29,11 +29,11 @@ Questa pagina combina le indicazioni previste dall’IA per Vancomycin con le ul
 <li><strong>Indicazioni previste (10)</strong>:<ul>
 <li>Sclerodermia diffusa (diffuse scleroderma)</li>
 <li>Febbre paratifoide (paratyphoid fever)</li>
-<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonella</span></li>
+<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonellosi</span></li>
 <li>congenital analbuminemia</li>
 <li>iperamilasemia (hyperamylasemia)</li>
 <li>sindrome da iperviscosità policlonale (polyclonal hyperviscosity syndrome)</li>
-<li class="indication-matched">typhoid fever<span class="indication-tag">📰 febbre tifoide</span></li>
+<li class="indication-matched">typhoid fever<span class="indication-tag">📰 tifo</span></li>
 <li>blood group incompatibility</li>
 <li>streptococcal pneumonia</li>
 <li>premalignant hematological system disease</li>
@@ -43,6 +43,106 @@ Questa pagina combina le indicazioni previste dall’IA per Vancomycin con le ul
 </div>
 
 ## Notizie correlate (50)
+
+### [Alvini punge l’Inter e incorona la Lazio: "La miglior squadra che ho visto finora" - Io Tifo Inter](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSzQzTmVneEtkNTIySGtFa2ZoTWRjaFhEand0WENaWW5MSHBMNGM0U296QXU0ZWhodGFFMHBvVXdpd1gzTEx3REtuYXhQRlp3OFhISXBtOE9YR0l1NEpCWU5DblFQZVU5cnBhOGVBenlyRjdvQlFhbjFCbVhhMGlFSUF1X3gweVZQWmRIT3h5TUJlY1ozMGdlU0V3ZEZ4eS02SEhjWnFVbEM4RTd5TjRQYkhzWQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Io Tifo Inter](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSzQzTmVneEtkNTIySGtFa2ZoTWRjaFhEand0WENaWW5MSHBMNGM0U296QXU0ZWhodGFFMHBvVXdpd1gzTEx3REtuYXhQRlp3OFhISXBtOE9YR0l1NEpCWU5DblFQZVU5cnBhOGVBenlyRjdvQlFhbjFCbVhhMGlFSUF1X3gweVZQWmRIT3h5TUJlY1ozMGdlU0V3ZEZ4eS02SEhjWnFVbEM4RTd5TjRQYkhzWQ?oc=5)
+
+---
+
+### [Chivu si gode la cinquina, ammette i problemi difensivi e sorprende: "Lazio favorita per lo scudetto" - Io Tifo Inter](https://news.google.com/rss/articles/CBMizAFBVV95cUxQcHpWZVphWmhEQlpWcTVNZ2lheXlpa2pubXRLVmpRU3ppVUZsbTU3X3lETFJ5emlJNHBCOVhWa1Z0MGdCQ3ozVnlORW5RYXhESUdzajlIVkNVUDRwcTVtMjA4NFFZVEtoUTJpN2VJQWVwZXJoSklvUFAzQTl6d3c4bDlvbGU4UW1ZZmI1aERqWUxBTUxPbE43aWV3OVJSSWNPUlJWMGROSGNTOHlsZENLeEJDUjR6Z3FzdW5sSlZsWlZPVmpwTm5OdTFQMEM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Io Tifo Inter](https://news.google.com/rss/articles/CBMizAFBVV95cUxQcHpWZVphWmhEQlpWcTVNZ2lheXlpa2pubXRLVmpRU3ppVUZsbTU3X3lETFJ5emlJNHBCOVhWa1Z0MGdCQ3ozVnlORW5RYXhESUdzajlIVkNVUDRwcTVtMjA4NFFZVEtoUTJpN2VJQWVwZXJoSklvUFAzQTl6d3c4bDlvbGU4UW1ZZmI1aERqWUxBTUxPbE43aWV3OVJSSWNPUlJWMGROSGNTOHlsZENLeEJDUjR6Z3FzdW5sSlZsWlZPVmpwTm5OdTFQMEM?oc=5)
+
+---
+
+### [Cosenza, sono 23 i convocati per la partita con il Barletta - Tifo Cosenza](https://news.google.com/rss/articles/CBMingFBVV95cUxOcW5wdjU3bkhfcElxX0R6SmhQcURJYlZtWWh5c0d2U3BUTGVZcTY5WFdVTldiZldlcjdOZFl5b0Y3QkxkazhVcGdCLTAzU2xsM1Q1VXZ1TXhXWlJ3OEpuTXo1YmlXU3hwbmZTejZ3UTE0VEpGQkI3MUIzckhZX3pXaEFHWnFjZFdNZW51UzhOOGNwVlZtd0g1Tnl5anJ6QQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMingFBVV95cUxOcW5wdjU3bkhfcElxX0R6SmhQcURJYlZtWWh5c0d2U3BUTGVZcTY5WFdVTldiZldlcjdOZFl5b0Y3QkxkazhVcGdCLTAzU2xsM1Q1VXZ1TXhXWlJ3OEpuTXo1YmlXU3hwbmZTejZ3UTE0VEpGQkI3MUIzckhZX3pXaEFHWnFjZFdNZW51UzhOOGNwVlZtd0g1Tnl5anJ6QQ?oc=5)
+
+---
+
+### [Il tifo nerazzurro non si ferma al novantesimo: tra San Siro e nuove esperienze digitali](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZWFHbENtTzJOVVFiRk80TXkyQ3ZCT0p3aUZtQmp3a3ZyWmZDUVdQQmhUN1J6S1htNUFpV00zd2hGNHdNd2FEMkFpNGJwVlV4SGc2Rzk0Vk1GanpaTkxoTGhaZS1zM3pHNGF6SXRjNGlCeFh5MnRhX2ZMYnhwaTQydVBQQjNla1NzTWRSdzNkbUFXRnhDZ0hNa2pVUk9Ed3AxVHRVOXlvQTRzQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [L'Interista](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZWFHbENtTzJOVVFiRk80TXkyQ3ZCT0p3aUZtQmp3a3ZyWmZDUVdQQmhUN1J6S1htNUFpV00zd2hGNHdNd2FEMkFpNGJwVlV4SGc2Rzk0Vk1GanpaTkxoTGhaZS1zM3pHNGF6SXRjNGlCeFh5MnRhX2ZMYnhwaTQydVBQQjNla1NzTWRSdzNkbUFXRnhDZ0hNa2pVUk9Ed3AxVHRVOXlvQTRzQQ?oc=5)
+
+---
+
+### [Sanremo 77, Alessandro Siani fa il tifo per Stefano De Martino: «Ci mostrerà un Festival sorprendente» - Il Mattino](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRVYzd3hnaGRPRWFQYlplOHdiSE9KUjBvclY4SUtOcVJaQTZqbWZtWElmbW1uRDZvRGRNb0VZTnF5NG5BT3hHMDA2M0JicDU4OWhTTzFFOTYxZHI2VnQtS0d1V2dRYlRUMHNRVW1DVVNnMW1wVTZaTnJ2dzJlUDFhS0pBanFZVnNsMmhycUpPOTBCakliQkp4VUtreFc5NFdzMXhVQW5hTFlmeXVOdVJFS09Zelo3T3ZDLVHSAbQBQVVfeXFMTXdmQUhnVjlHN2s1bWpkV0E2RHc1TGdKRVQ4aGp4SzZsVmhELWVxbDRIVi1XZFB6UHJfTjhaR1FZem5zbE5rcnJ4N1ZvUkJFUDk4UTdMUkdmZElWYzhJaG4xdnlPOV9xNGoxOGNucC1FalJlUDIybzJBN1J5dENXMldqRW5WNFNNMUN1RENwa2dicTdoc3ZITjdPcUJZSERWMEFpWllQVnYwZHpWR0UyT2Uzc29B?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Il Mattino](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRVYzd3hnaGRPRWFQYlplOHdiSE9KUjBvclY4SUtOcVJaQTZqbWZtWElmbW1uRDZvRGRNb0VZTnF5NG5BT3hHMDA2M0JicDU4OWhTTzFFOTYxZHI2VnQtS0d1V2dRYlRUMHNRVW1DVVNnMW1wVTZaTnJ2dzJlUDFhS0pBanFZVnNsMmhycUpPOTBCakliQkp4VUtreFc5NFdzMXhVQW5hTFlmeXVOdVJFS09Zelo3T3ZDLVHSAbQBQVVfeXFMTXdmQUhnVjlHN2s1bWpkV0E2RHc1TGdKRVQ4aGp4SzZsVmhELWVxbDRIVi1XZFB6UHJfTjhaR1FZem5zbE5rcnJ4N1ZvUkJFUDk4UTdMUkdmZElWYzhJaG4xdnlPOV9xNGoxOGNucC1FalJlUDIybzJBN1J5dENXMldqRW5WNFNNMUN1RENwa2dicTdoc3ZITjdPcUJZSERWMEFpWllQVnYwZHpWR0UyT2Uzc29B?oc=5)
+
+---
+
+### [Verso Cerignola, tanto tifo: settore ospiti è sold out - Tutto Bari](https://news.google.com/rss/articles/CBMiggFBVV95cUxNWUFoakQ5ZnM1Q3gwUDluWTNsc2FBUlVCUVJ2TkR2aE1PaXh2Vk9qbEt5M3VJb2NhbklxVDVGWjllMjRkSmhmRTVRenlNZ1lVNjlTWm5QU1AyaG5EdFNHMGVEZmc1Q0g4di1wOENZT1RIR0NId29zZUo0XzlSZUpvVGh3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tutto Bari](https://news.google.com/rss/articles/CBMiggFBVV95cUxNWUFoakQ5ZnM1Q3gwUDluWTNsc2FBUlVCUVJ2TkR2aE1PaXh2Vk9qbEt5M3VJb2NhbklxVDVGWjllMjRkSmhmRTVRenlNZ1lVNjlTWm5QU1AyaG5EdFNHMGVEZmc1Q0g4di1wOENZT1RIR0NId29zZUo0XzlSZUpvVGh3?oc=5)
+
+---
+
+### [Vivaio Union Brescia, il calendario del weekend - Tifo Brescia](https://news.google.com/rss/articles/CBMikAFBVV95cUxQS2QtRkJyWjRCclNEQ2ltbXB0YWtuNDRkdEZrM2F4YURIRWdZc2MzQzEtcjRhRnRlUy1LdTBlV3lVZnZNZDlKOE1sREJpLTBKc3dpYlQxXzZyS1VVUldKTjJ3UkFWSmgxUWVBV2UxcWw1bHFQSnNOSkpqVENIMFlwM1Bja0N6UXBfR0c2aHUxeWs?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Brescia](https://news.google.com/rss/articles/CBMikAFBVV95cUxQS2QtRkJyWjRCclNEQ2ltbXB0YWtuNDRkdEZrM2F4YURIRWdZc2MzQzEtcjRhRnRlUy1LdTBlV3lVZnZNZDlKOE1sREJpLTBKc3dpYlQxXzZyS1VVUldKTjJ3UkFWSmgxUWVBV2UxcWw1bHFQSnNOSkpqVENIMFlwM1Bja0N6UXBfR0c2aHUxeWs?oc=5)
+
+---
+
+### [Paci: "Con il Cosenza una bella sfida, siamo sereni e consapevoli" - Tifo Cosenza](https://news.google.com/rss/articles/CBMiowFBVV95cUxNOWY0Mk9pMk16Q2NWcnM2SF90V1RDZlFvSDg4eVpGLUJZakJsLThlVEp1dWs5U1RBakE4RU5tM3BTN2RPOUVKYlZfSWZoSXlNT19YSlpLZGt5VjB4eW5kY2p3eE1LeTFiYlNjSUE2bUFwMTUwOXNWbkdUc1JGbVFCUlhPMEVtZjY1UnRCTDdCNm43X1BpbE1TcjRuMU40SExiNnM4?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMiowFBVV95cUxNOWY0Mk9pMk16Q2NWcnM2SF90V1RDZlFvSDg4eVpGLUJZakJsLThlVEp1dWs5U1RBakE4RU5tM3BTN2RPOUVKYlZfSWZoSXlNT19YSlpLZGt5VjB4eW5kY2p3eE1LeTFiYlNjSUE2bUFwMTUwOXNWbkdUc1JGbVFCUlhPMEVtZjY1UnRCTDdCNm43X1BpbE1TcjRuMU40SExiNnM4?oc=5)
+
+---
+
+### [Coppitelli vuole un Cosenza sul pezzo: "Piedi per terra" - Tifo Cosenza](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWW15ME5vc2pWeC04NmdEMExJeF9RbzV0dzhvS3RsRGhIem9YT0ZfUlJaR2pRUHQwWVBqX2FON3Q0b2k3RF85NTRvWDhjVVI0NUpBRnlDUTZ3QWtNYncxb2dKUV9ZVUtEU2ZCaVZTbVhjUlRaTlBoYzFaeFZVSWdpa1ktVkxzcFZiZk0tS0pUVVNLR2RsX21R?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWW15ME5vc2pWeC04NmdEMExJeF9RbzV0dzhvS3RsRGhIem9YT0ZfUlJaR2pRUHQwWVBqX2FON3Q0b2k3RF85NTRvWDhjVVI0NUpBRnlDUTZ3QWtNYncxb2dKUV9ZVUtEU2ZCaVZTbVhjUlRaTlBoYzFaeFZVSWdpa1ktVkxzcFZiZk0tS0pUVVNLR2RsX21R?oc=5)
+
+---
+
+### [Tifo positivo, a Rieti un confronto sul rispetto e sui valori dello sport](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcnk0YmFuTm5QMFVqNGR3V1JENjRRN2I2N2Ezb2k2UndCZXAwVDBtVGQ0b2RlUTlhQUd2Zks3LVY0QVBhMDkxSkg1RHYtaldObEtVcENmN2RseTEzd1V1TUtnM3MydVhQMTBIREJqZEFJbWJhTWVaSDZaWW9nOWlSX3B5RkswcVd4V2hzSmxrVk1Xa1dmNmZoV2VDbzRrVlg5NjFiQ0w2dWdLYjB2Rjlv?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [RietiLife](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcnk0YmFuTm5QMFVqNGR3V1JENjRRN2I2N2Ezb2k2UndCZXAwVDBtVGQ0b2RlUTlhQUd2Zks3LVY0QVBhMDkxSkg1RHYtaldObEtVcENmN2RseTEzd1V1TUtnM3MydVhQMTBIREJqZEFJbWJhTWVaSDZaWW9nOWlSX3B5RkswcVd4V2hzSmxrVk1Xa1dmNmZoV2VDbzRrVlg5NjFiQ0w2dWdLYjB2Rjlv?oc=5)
+
+---
 
 ### [Döner di pollo: Salmonella e Listeria in 12 porzioni su 50 analizzate - Microbiologia Italia](https://news.google.com/rss/articles/CBMickFVX3lxTE43YTNsczFmOG53MV9EVVkxUXJ4alVieXd2TG5FN0I5Zi1SakZTYVhqbWprT3p2eWZ5ODJ5a2Zac3NzUUFCNXc1aWhFbHR5QU9peTlyNm5mYThrVnFwWnJ4a2FTVWY4QnkwWm5Mb2ZDZnFaQQ?oc=5)
 
@@ -441,106 +541,6 @@ Fonte: [Roma Giallorossa](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQc
 <span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
 
 Fonte: [Tribuna.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxNeGVmWHNDc29oMGxZN19FeHNXX1F6dkt0WmJCVDlHcHpFQlRFeWNkbGRwdzdYdFQ3b09zTjVONVkyaVNHQXBxM1JXdWJxLTRaa3JCM1dyVVlWRUZuQW9JVnZjSzc0TjRyaE9vVWxKU2VlMnZLWHE2VEVLMm91OVBvNkR5VTFXcjVwX1M5aVVqRUtvWmZrQ1hZaU9aS2pGZTg2RnhGQ3B5LTd2VXRjSERJQTlGVXRrVW1jUnhXS2NBdVczV2hO0gHKAUFVX3lxTE9lNUo0NFIzZmVPZ3RJQkxZM1cyRU9VUXZmQ29hRjJLWThnNkg4blNsNTBEM0RNd1NISlRoMzQxRkpZTGlublZXZmdnbU0ySFJkLXFxUzloNVNERHAtMzVZcHlJZm1WbURiU1diUjUweXI4TWo3cmRCajcydGQ5YWUzellKMVpkUTFoRHlUaFNPM0d5WmViOFBQTjdRUVVETlpkeC1MLUdacTZGWmNGYTZMUklhMXdEcXhBYTlWeVB2T3pXZUR1MEJKX0E?oc=5)
-
----
-
-### [Samb, D'Alesio: "La classifica non ci fa stare tranquilli, ci manca il tifo della curva" - Tutto C](https://news.google.com/rss/articles/CBMinwFBVV95cUxQS1k0VVA0V2dnWVRHUEY0Y080eXhDbkd4Q25sOE93b3B1TmphZ3ZkZ3ctM1NwMzl1MHlEOThHUXZGaWwtNFRlOEM0bGZETFZNODRGeEZEVGVmTVFvckxTUzFITzdBdU82eDM0bVJVNnhTVEphY2N4SWZ5X1pUNVJCNzZGbGNNSm94Q2RWd0ZMX1JvLW14TkpjMVNCZWI0VEk?oc=5)
-
-2026-12-05 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [Tutto C](https://news.google.com/rss/articles/CBMinwFBVV95cUxQS1k0VVA0V2dnWVRHUEY0Y080eXhDbkd4Q25sOE93b3B1TmphZ3ZkZ3ctM1NwMzl1MHlEOThHUXZGaWwtNFRlOEM0bGZETFZNODRGeEZEVGVmTVFvckxTUzFITzdBdU82eDM0bVJVNnhTVEphY2N4SWZ5X1pUNVJCNzZGbGNNSm94Q2RWd0ZMX1JvLW14TkpjMVNCZWI0VEk?oc=5)
-
----
-
-### [La Salernitana recupera Villa per la sfida al Cosenza - Tifo Cosenza](https://news.google.com/rss/articles/CBMilwFBVV95cUxPOFRQM0Z6djRlYWxEWkswQkp2d1lscDd1ZzA4SzRKQmtKVDgwNEZnYVpzY05vZk02NzQ1aTV0YnF3Q29ERmtOY01TUllTemdaWTNGUG1uOEp4TW5pMXF6R3hDRGhsNHJib2JFSDdxVEZFdk9JbXZQNjRyNmRmRFZxSmFWRHdkUThGc0ZqQkJhSDBBeWh1VXo4?oc=5)
-
-2026-12-05 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMilwFBVV95cUxPOFRQM0Z6djRlYWxEWkswQkp2d1lscDd1ZzA4SzRKQmtKVDgwNEZnYVpzY05vZk02NzQ1aTV0YnF3Q29ERmtOY01TUllTemdaWTNGUG1uOEp4TW5pMXF6R3hDRGhsNHJib2JFSDdxVEZFdk9JbXZQNjRyNmRmRFZxSmFWRHdkUThGc0ZqQkJhSDBBeWh1VXo4?oc=5)
-
----
-
-### [Dumfries, malumore al Real Madrid. L’ex Inter ha giocato solo 10 minuti in cinque partite - Io Tifo Inter](https://news.google.com/rss/articles/CBMivgFBVV95cUxQeE43TXBRVmdCS1d1QkhxbHlGdDFHTTd0cjVVSjk0eEVQbWVKQjVraHJ0QmROcEdZcXpYTzNpei1BbVdJWDlDclZtSTdFV2UzQkhwbTcyZmlmQ1ktd29pOUEzSzV5SlRxMWhpWFVnLUhJNGFmdlRmNTFrOTh6Mk8tVGpmaWFKUUc0MU1fcXduWldGY1YtOUJDYTNpNHAyemFaVDZHYUFZbEVyYW05UVJRSVNPZHliQzRtRjF1OG5n?oc=5)
-
-2026-12-05 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [Io Tifo Inter](https://news.google.com/rss/articles/CBMivgFBVV95cUxQeE43TXBRVmdCS1d1QkhxbHlGdDFHTTd0cjVVSjk0eEVQbWVKQjVraHJ0QmROcEdZcXpYTzNpei1BbVdJWDlDclZtSTdFV2UzQkhwbTcyZmlmQ1ktd29pOUEzSzV5SlRxMWhpWFVnLUhJNGFmdlRmNTFrOTh6Mk8tVGpmaWFKUUc0MU1fcXduWldGY1YtOUJDYTNpNHAyemFaVDZHYUFZbEVyYW05UVJRSVNPZHliQzRtRjF1OG5n?oc=5)
-
----
-
-### [Brindisi, possibile focolaio di salmonella al nido: quattro bambini positivi. Accertamenti dell'Asl - Quinto Potere](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbHE2SkQyQ3p6d3VuaWJWQmZ4dno3Z2NwRnhyb1d5M1FGeGRrRmNhNnpEa0pBMFk2a1JtZ0VENmVnSk1wNXVheEl2VWRCcExMRFpGQ1pKRjRrVjBqMGkwYTdJaU91cGJPTG1tWllxRjJGYlVXY2tVcmdrd3lQY1VCTGJ1bWhjX3VFRWg2TmhGR0Z6VExoZnc2cHREaXNqTWlCUWhBanRoLUxlQkFaRXpyekdOR1dpYXEyMFNlWl9zQk5fZw?oc=5)
-
-2026-11-29 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [Quinto Potere](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbHE2SkQyQ3p6d3VuaWJWQmZ4dno3Z2NwRnhyb1d5M1FGeGRrRmNhNnpEa0pBMFk2a1JtZ0VENmVnSk1wNXVheEl2VWRCcExMRFpGQ1pKRjRrVjBqMGkwYTdJaU91cGJPTG1tWllxRjJGYlVXY2tVcmdrd3lQY1VCTGJ1bWhjX3VFRWg2TmhGR0Z6VExoZnc2cHREaXNqTWlCUWhBanRoLUxlQkFaRXpyekdOR1dpYXEyMFNlWl9zQk5fZw?oc=5)
-
----
-
-### [Salmonellosi, tornano i pomodori crudi nelle mense: esclusi quelli provenienti da Caltanissetta e Ragusa - La Gazzetta di San Severo](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazVtUTF2N0l3Nm9IQ3dVUUxZcFhxZ01tZW03Wmh0by1MUk4zZWUyaWFVejliT3F0bGNqNXNpd2FSTjB6a25UVFVHNFR5a2diQm5WaE1UUVRWSkFwTlVjc0xmZW8zYUlYNUNSMjZ3LTRSWVBxQXN2bmRVRDJTak93N0MzRlpDbGNVbjlaQVZLa2VobE9zYWdhLWQ1MmEtUnFHTHFGZEIwWW0wX05pOXNJLXN3anVSZW91Xy1pdDR1NnpTTmFJUGlEUUZJcGpWamtGbHFESE9JUQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">salmonellosi</span>
-
-<span class="news-basis">Collegamento: “salmonellosi” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [La Gazzetta di San Severo](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazVtUTF2N0l3Nm9IQ3dVUUxZcFhxZ01tZW03Wmh0by1MUk4zZWUyaWFVejliT3F0bGNqNXNpd2FSTjB6a25UVFVHNFR5a2diQm5WaE1UUVRWSkFwTlVjc0xmZW8zYUlYNUNSMjZ3LTRSWVBxQXN2bmRVRDJTak93N0MzRlpDbGNVbjlaQVZLa2VobE9zYWdhLWQ1MmEtUnFHTHFGZEIwWW0wX05pOXNJLXN3anVSZW91Xy1pdDR1NnpTTmFJUGlEUUZJcGpWamtGbHFESE9JUQ?oc=5)
-
----
-
-### [Febbre tifoide, il batterio resiste sempre più agli antibiotici](https://news.google.com/rss/articles/CBMirwFBVV95cUxQOEp6S3N2cktxQnlNV3dOQnZTeU00RHlDc1o1cEgweHN3TVdRc1RkMVhsSUdBY1dEeWZRNENxXzZiX2g5U1RxeW5jMWlkY2pLamlHdDh1NVBJbUc3N0t3WC1RWmUtY0NVejh5dGdhc2ZIRnp4UUZtYkRBYlZmb1NQODVXY3FpSnA2Z19tT3NldTdtUHJJaDJqdkxvMllEX0V4c3NDMUdocGRmLTBzemFv?oc=5)
-
-2026-11-28 <span class="news-indication-tag">febbre tifoide</span>
-
-<span class="news-basis">Collegamento: “febbre tifoide” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMirwFBVV95cUxQOEp6S3N2cktxQnlNV3dOQnZTeU00RHlDc1o1cEgweHN3TVdRc1RkMVhsSUdBY1dEeWZRNENxXzZiX2g5U1RxeW5jMWlkY2pLamlHdDh1NVBJbUc3N0t3WC1RWmUtY0NVejh5dGdhc2ZIRnp4UUZtYkRBYlZmb1NQODVXY3FpSnA2Z19tT3NldTdtUHJJaDJqdkxvMllEX0V4c3NDMUdocGRmLTBzemFv?oc=5)
-
----
-
-### [Allerta per la salmonella nelle uova Eroski e Larrabe: lotti interessati](https://news.google.com/rss/articles/CBMirwFBVV95cUxNT193YldLcENIUlJrYW1sQkpsYWhONE1qQUJzaFBXOXl2dnhDWXVKM0dUYU1VdEg4MjdNZ0R5RUZ4ZDlKdmtlMGwzN2xmZHFjc09fdjRUT2lMc3gxeWJ0M2FtS25uLVJIUUp1R1E0TUNwNDRsaUU0c3p0MTg3WXlKVDVhc0hJcUU1b2lpZC1YRXRkV3pVT3B2YkZCaU1wZUFwMXZ3YnZ1QW1TNlpzNW400gG0AUFVX3lxTE9Gb1pFVGlnNW1LQ0M3UHhzWmtLZXpXeV9mZGRPaTNqTkJjOWhtTDgwZ0xPamtXQjFHRW1OVmJlRW9ua3VpUnpqZWJ4YUFaOHV0UGc2eGZNekZNR3FON0xlZHkySUNHV3AzMUZ3ai0xc01JNHRnMldWcVRndkxJY1hvLU1EeWthV1U3Z3RSMUtScHBoWHZBT1pYanM4eUY0QjlUWldHWjdnbEFNeGxITnVINnVzdw?oc=5)
-
-2026-11-28 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [Demócrata](https://news.google.com/rss/articles/CBMirwFBVV95cUxNT193YldLcENIUlJrYW1sQkpsYWhONE1qQUJzaFBXOXl2dnhDWXVKM0dUYU1VdEg4MjdNZ0R5RUZ4ZDlKdmtlMGwzN2xmZHFjc09fdjRUT2lMc3gxeWJ0M2FtS25uLVJIUUp1R1E0TUNwNDRsaUU0c3p0MTg3WXlKVDVhc0hJcUU1b2lpZC1YRXRkV3pVT3B2YkZCaU1wZUFwMXZ3YnZ1QW1TNlpzNW400gG0AUFVX3lxTE9Gb1pFVGlnNW1LQ0M3UHhzWmtLZXpXeV9mZGRPaTNqTkJjOWhtTDgwZ0xPamtXQjFHRW1OVmJlRW9ua3VpUnpqZWJ4YUFaOHV0UGc2eGZNekZNR3FON0xlZHkySUNHV3AzMUZ3ai0xc01JNHRnMldWcVRndkxJY1hvLU1EeWthV1U3Z3RSMUtScHBoWHZBT1pYanM4eUY0QjlUWldHWjdnbEFNeGxITnVINnVzdw?oc=5)
-
----
-
-### [Formaggio Iperal richiamato per salmonella: i lotti da non consumare - Eventi e News](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVFdxQVhWWGlSWmh1T1BLSVY3VGVwQl9JRk1tbnJ2VVZ0Z25SNnVVRW5YeVhBb3R0TEVfS3NCXzhKaGlMOUhHQXlVTzBOSW95MUk5T28ySVNzM2pqOUl1Zl9LV0JMelNxMnItTGEyQUVBa2lZZ0dMLV8zQzVqeXNsVHpaMlFjbmc?oc=5)
-
-2026-11-27 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [Eventi e News](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVFdxQVhWWGlSWmh1T1BLSVY3VGVwQl9JRk1tbnJ2VVZ0Z25SNnVVRW5YeVhBb3R0TEVfS3NCXzhKaGlMOUhHQXlVTzBOSW95MUk5T28ySVNzM2pqOUl1Zl9LV0JMelNxMnItTGEyQUVBa2lZZ0dMLV8zQzVqeXNsVHpaMlFjbmc?oc=5)
-
----
-
-### [Eroski estende il ritiro preventivo delle uova per rischio di salmonella](https://news.google.com/rss/articles/CBMirwFBVV95cUxNeTVELWhrVDIxYkVxMnA5Q29JS0R0UkJfYjNEbGZZUnhMdUprN2pkRzRWbFluQVdaOGlJcEk0Z0JSbmxIR05lcmR0SFZHTVByX296VG9nSVVIa3dlMmpSb01iN0NIb0dxb01mQWtWM1hSdm1hZmtfOHRkQlFKSklYUUFXMWFDbi0wSXJiRzVxVVJzNm1Nb2kwM1p3Um9Lcm1JN1dEeXVlbkxfTEczVnZj0gG0AUFVX3lxTE1RYi1YZnhua2dodDRJdl9UZjJyQjQ5WEdzVTVOdW9ZVHZVWWtobUdnQVRHOHc3TDdMM1ZHZlFZQ29HNGNFM0luUVhIN0FubWhXd0xlbGFsbGJfdnpwYmZrV3hfMjVqNWFJV2IzWERpZEJRQWxLN0xxMnM1b3BRa21sWHRNb3g1Q3hTTjdQQzhYeUR3eXEtVDF3S0lPLXJBZmxIbXJ4ZG04NVhDc3h3UEhfdGpqMw?oc=5)
-
-2026-11-27 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [Demócrata](https://news.google.com/rss/articles/CBMirwFBVV95cUxNeTVELWhrVDIxYkVxMnA5Q29JS0R0UkJfYjNEbGZZUnhMdUprN2pkRzRWbFluQVdaOGlJcEk0Z0JSbmxIR05lcmR0SFZHTVByX296VG9nSVVIa3dlMmpSb01iN0NIb0dxb01mQWtWM1hSdm1hZmtfOHRkQlFKSklYUUFXMWFDbi0wSXJiRzVxVVJzNm1Nb2kwM1p3Um9Lcm1JN1dEeXVlbkxfTEczVnZj0gG0AUFVX3lxTE1RYi1YZnhua2dodDRJdl9UZjJyQjQ5WEdzVTVOdW9ZVHZVWWtobUdnQVRHOHc3TDdMM1ZHZlFZQ29HNGNFM0luUVhIN0FubWhXd0xlbGFsbGJfdnpwYmZrV3hfMjVqNWFJV2IzWERpZEJRQWxLN0xxMnM1b3BRa21sWHRNb3g1Q3hTTjdQQzhYeUR3eXEtVDF3S0lPLXJBZmxIbXJ4ZG04NVhDc3h3UEhfdGpqMw?oc=5)
-
----
-
-### [Un virus contro la Salmonella nelle uova: in 12 ore abbatte la carica batterica di oltre tre milioni di volte](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVEhZemNHVi1DOVNHUm13dGpkZmMxTlN5WHZLeXk5WHpGNFRXbEkwWGxWQmczaDR4Mk81TS02SHc4ajllUTkxeFYtei1uM01aSGwxX1BGM1lHaS1tMVJyQ1VOaENneG5QMUktU0cyaG9QQlh4TUlLbDlZTkJNdUhPZU5LUm5PWGFGWTFuaFJvZDVObVJIU3FfNGduSFp5Y1phT2l5NDVJeE90Y3c3WkdkTFhkS190TUpvTUoyUS1nRUhqRVkzbEFUYmQwNjlOU3piYWNxRktvZHU4YnNPOWJWNlE3Y0ZXcmNLVW13REMtS1haeGU4TEFUcmkzM1Q?oc=5)
-
-2026-11-27 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVEhZemNHVi1DOVNHUm13dGpkZmMxTlN5WHZLeXk5WHpGNFRXbEkwWGxWQmczaDR4Mk81TS02SHc4ajllUTkxeFYtei1uM01aSGwxX1BGM1lHaS1tMVJyQ1VOaENneG5QMUktU0cyaG9QQlh4TUlLbDlZTkJNdUhPZU5LUm5PWGFGWTFuaFJvZDVObVJIU3FfNGduSFp5Y1phT2l5NDVJeE90Y3c3WkdkTFhkS190TUpvTUoyUS1nRUhqRVkzbEFUYmQwNjlOU3piYWNxRktvZHU4YnNPOWJWNlE3Y0ZXcmNLVW13REMtS1haeGU4TEFUcmkzM1Q?oc=5)
 
 ---
 

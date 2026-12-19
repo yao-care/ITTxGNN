@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Balsalazide. 10 indicazioni previste."
 permalink: /news/balsalazide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Balsalazide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Balsalazide?">
-<strong>Balsalazide</strong> conta attualmente <strong>16 notizie</strong> e 10 indicazioni previste.
+<strong>Balsalazide</strong> conta attualmente <strong>17 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Questa pagina combina le indicazioni previste dall’IA per Balsalazide con le u
 <li><strong>Indicazioni previste (10)</strong>:<ul>
 <li>Gotta (gout)</li>
 <li>congenital hypotrichosis with juvenile macular dystrophy</li>
-<li>ankylosing spondylitis</li>
+<li class="indication-matched">ankylosing spondylitis<span class="indication-tag">📰 spondilite anchilosante</span></li>
 <li>artrite reumatoide (rheumatoid arthritis)</li>
 <li>rheumatoid vasculitis</li>
 <li>hypermobility of coccyx</li>
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Balsalazide con le u
 <p><a href="{{ '/drugs/balsalazide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (16)
+## Notizie correlate (17)
 
 ### [Crisi di maggioranza ad Acqui, Gotta nuova assessora al Bilancio - La Stampa](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVVFmMjhRQ1FSSkN5ZWZhWExVX01nS1hqbjJIeHpyaUJaSGRLNmFfWVhyWXdzZ2RWeDVPSlFPQlJYM0tfeUNDdUFXUU1Ra2owRWczckJ1V0RpZ0hYTE9zYzlKUG1jUVV5VjFNcVliUEpSckxNeVktTDd0Rkk0S2FlRE8ybDJ5SnRnakEyVFdub2dmVGNaQkMxR1lKUElfcVpjQng3RGFMR2JEQkpGR3ltUG53Wl9VVGs?oc=5)
 
@@ -151,6 +151,16 @@ Fonte: [TargatoCN](https://news.google.com/rss/articles/CBMihAJBVV95cUxPM3dBdld2
 <span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
 
 Fonte: [TargatoCN](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOazNCd0VDZnJWSWMxUWJ2amd0cmU0ZUd4N0ZCRDBHcXZwVmtiNGZtVEFZVlQzYjFUWklreW9MV2VtRnkzVXgtZER2U0J0R05iSGFiRlYtYnNFNkFFM3dDckFLZGQ4OE9rYU04VVZLYjNuMk9aQllmSVFKbkNVZHRGaTNTeGszOTAzanY4T0daUmppZC1PbHBIUThiMDVmYXVxN1I3XzM1ekhCRENtbWZCMmlhVVRiQ0lDZjNMT2FIMFVyYU9BTThTUDBfX1U1WjdWSlBDenBsSVNpT2xwNmk0emxZTmVEWWZQUHlVNGF30gHuAUFVX3lxTE5rM0J3RUNmclZJYzFRYnZqZ3RyZTRlR3g3RkJEMEdxdnBWa2I0Zm1UQVlWVDNiMVRaSWt5b0xXZW1GeTNVeC1kRHZTQnRHTmJIYWJGVi1ic0U2QUUzd0NyQUtkZDg4T2thTThVVktiM24yT1pCWWZJUUpuQ1VkdEZpM1N4azM5MDNqdjhPR1pSamlkLU9scEhROGIwNWZhdXE3UjdfMzV6SEJEQ21tZkIyaWFVVGJDSUNmM0xPYUgwVXJhT0FNOFNQMF9fVTVaN1ZKUEN6cGxJU2lPbHA2aTR6bFlOZURZZlBQeVU0YXc?oc=5)
+
+---
+
+### [Spondilite anchilosante, la risonanza trova una differenza anche nei muscoli che sostengono la schiena](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRXE5LUlsZ2pmRTZKSjRXVlZNMklNUGI1ZXNXVkg3V1hMdjJJU1hldGpNNXQ3LXFtcVdIeURlSF9lRGNWRF9VcHVNS2JGdU9sck5Jajl3NnZGTDljWkg2QWhCQjk2d0N0XzFzUjA3Y20yS05DTEt0clZKbTd0UExjNU5sTW55b3JWcG5WcGRwenVnMUtnT1ctZkxPWDkwVnhBT0oyOFZGMEtPX0tkRUJKT2VSSEE1ZFFrZXNUUl8tM1FmcVRIUndERDZUQU1pc19SVGh0cjBGNzBrLUF1VEFkRVp1SHptUTRESnVmNDctREF5eWM?oc=5)
+
+2026-12-13 <span class="news-indication-tag">spondilite anchilosante</span> <span class="news-indication-tag">spondilite</span>
+
+<span class="news-basis">Collegamento: “spondilite anchilosante” → indicazione prevista «ankylosing spondylitis» (L5); “spondilite” → indicazione prevista «Spondilopatia infiammatoria (inflammatory spondylopathy)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRXE5LUlsZ2pmRTZKSjRXVlZNMklNUGI1ZXNXVkg3V1hMdjJJU1hldGpNNXQ3LXFtcVdIeURlSF9lRGNWRF9VcHVNS2JGdU9sck5Jajl3NnZGTDljWkg2QWhCQjk2d0N0XzFzUjA3Y20yS05DTEt0clZKbTd0UExjNU5sTW55b3JWcG5WcGRwenVnMUtnT1ctZkxPWDkwVnhBT0oyOFZGMEtPX0tkRUJKT2VSSEE1ZFFrZXNUUl8tM1FmcVRIUndERDZUQU1pc19SVGh0cjBGNzBrLUF1VEFkRVp1SHptUTRESnVmNDctREF5eWM?oc=5)
 
 ---
 

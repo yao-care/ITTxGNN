@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su tifo (typhoid fever)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su tifo (typhoid fever). 22 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su tifo (typhoid fever). 32 notizie, 2 farmaci correlati."
 permalink: /news/typhoid-fever/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su tifo (typhoid fever)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano tifo (typhoid fever)?">
-<strong>tifo (typhoid fever)</strong> conta attualmente <strong>22 notizie</strong> e 2 farmaci correlati.
+<strong>tifo (typhoid fever)</strong> conta attualmente <strong>32 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,87 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tifo» ed e
 </ul>
 </div>
 
-## Notizie correlate (22)
+## Notizie correlate (32)
+
+### [Alvini punge l’Inter e incorona la Lazio: "La miglior squadra che ho visto finora" - Io Tifo Inter](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSzQzTmVneEtkNTIySGtFa2ZoTWRjaFhEand0WENaWW5MSHBMNGM0U296QXU0ZWhodGFFMHBvVXdpd1gzTEx3REtuYXhQRlp3OFhISXBtOE9YR0l1NEpCWU5DblFQZVU5cnBhOGVBenlyRjdvQlFhbjFCbVhhMGlFSUF1X3gweVZQWmRIT3h5TUJlY1ozMGdlU0V3ZEZ4eS02SEhjWnFVbEM4RTd5TjRQYkhzWQ?oc=5)
+
+2026-12-19
+
+Fonte: [Io Tifo Inter](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSzQzTmVneEtkNTIySGtFa2ZoTWRjaFhEand0WENaWW5MSHBMNGM0U296QXU0ZWhodGFFMHBvVXdpd1gzTEx3REtuYXhQRlp3OFhISXBtOE9YR0l1NEpCWU5DblFQZVU5cnBhOGVBenlyRjdvQlFhbjFCbVhhMGlFSUF1X3gweVZQWmRIT3h5TUJlY1ozMGdlU0V3ZEZ4eS02SEhjWnFVbEM4RTd5TjRQYkhzWQ?oc=5)
+
+---
+
+### [Chivu si gode la cinquina, ammette i problemi difensivi e sorprende: "Lazio favorita per lo scudetto" - Io Tifo Inter](https://news.google.com/rss/articles/CBMizAFBVV95cUxQcHpWZVphWmhEQlpWcTVNZ2lheXlpa2pubXRLVmpRU3ppVUZsbTU3X3lETFJ5emlJNHBCOVhWa1Z0MGdCQ3ozVnlORW5RYXhESUdzajlIVkNVUDRwcTVtMjA4NFFZVEtoUTJpN2VJQWVwZXJoSklvUFAzQTl6d3c4bDlvbGU4UW1ZZmI1aERqWUxBTUxPbE43aWV3OVJSSWNPUlJWMGROSGNTOHlsZENLeEJDUjR6Z3FzdW5sSlZsWlZPVmpwTm5OdTFQMEM?oc=5)
+
+2026-12-19
+
+Fonte: [Io Tifo Inter](https://news.google.com/rss/articles/CBMizAFBVV95cUxQcHpWZVphWmhEQlpWcTVNZ2lheXlpa2pubXRLVmpRU3ppVUZsbTU3X3lETFJ5emlJNHBCOVhWa1Z0MGdCQ3ozVnlORW5RYXhESUdzajlIVkNVUDRwcTVtMjA4NFFZVEtoUTJpN2VJQWVwZXJoSklvUFAzQTl6d3c4bDlvbGU4UW1ZZmI1aERqWUxBTUxPbE43aWV3OVJSSWNPUlJWMGROSGNTOHlsZENLeEJDUjR6Z3FzdW5sSlZsWlZPVmpwTm5OdTFQMEM?oc=5)
+
+---
+
+### [Cosenza, sono 23 i convocati per la partita con il Barletta - Tifo Cosenza](https://news.google.com/rss/articles/CBMingFBVV95cUxOcW5wdjU3bkhfcElxX0R6SmhQcURJYlZtWWh5c0d2U3BUTGVZcTY5WFdVTldiZldlcjdOZFl5b0Y3QkxkazhVcGdCLTAzU2xsM1Q1VXZ1TXhXWlJ3OEpuTXo1YmlXU3hwbmZTejZ3UTE0VEpGQkI3MUIzckhZX3pXaEFHWnFjZFdNZW51UzhOOGNwVlZtd0g1Tnl5anJ6QQ?oc=5)
+
+2026-12-18
+
+Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMingFBVV95cUxOcW5wdjU3bkhfcElxX0R6SmhQcURJYlZtWWh5c0d2U3BUTGVZcTY5WFdVTldiZldlcjdOZFl5b0Y3QkxkazhVcGdCLTAzU2xsM1Q1VXZ1TXhXWlJ3OEpuTXo1YmlXU3hwbmZTejZ3UTE0VEpGQkI3MUIzckhZX3pXaEFHWnFjZFdNZW51UzhOOGNwVlZtd0g1Tnl5anJ6QQ?oc=5)
+
+---
+
+### [Il tifo nerazzurro non si ferma al novantesimo: tra San Siro e nuove esperienze digitali](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZWFHbENtTzJOVVFiRk80TXkyQ3ZCT0p3aUZtQmp3a3ZyWmZDUVdQQmhUN1J6S1htNUFpV00zd2hGNHdNd2FEMkFpNGJwVlV4SGc2Rzk0Vk1GanpaTkxoTGhaZS1zM3pHNGF6SXRjNGlCeFh5MnRhX2ZMYnhwaTQydVBQQjNla1NzTWRSdzNkbUFXRnhDZ0hNa2pVUk9Ed3AxVHRVOXlvQTRzQQ?oc=5)
+
+2026-12-18
+
+Fonte: [L'Interista](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZWFHbENtTzJOVVFiRk80TXkyQ3ZCT0p3aUZtQmp3a3ZyWmZDUVdQQmhUN1J6S1htNUFpV00zd2hGNHdNd2FEMkFpNGJwVlV4SGc2Rzk0Vk1GanpaTkxoTGhaZS1zM3pHNGF6SXRjNGlCeFh5MnRhX2ZMYnhwaTQydVBQQjNla1NzTWRSdzNkbUFXRnhDZ0hNa2pVUk9Ed3AxVHRVOXlvQTRzQQ?oc=5)
+
+---
+
+### [Sanremo 77, Alessandro Siani fa il tifo per Stefano De Martino: «Ci mostrerà un Festival sorprendente» - Il Mattino](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRVYzd3hnaGRPRWFQYlplOHdiSE9KUjBvclY4SUtOcVJaQTZqbWZtWElmbW1uRDZvRGRNb0VZTnF5NG5BT3hHMDA2M0JicDU4OWhTTzFFOTYxZHI2VnQtS0d1V2dRYlRUMHNRVW1DVVNnMW1wVTZaTnJ2dzJlUDFhS0pBanFZVnNsMmhycUpPOTBCakliQkp4VUtreFc5NFdzMXhVQW5hTFlmeXVOdVJFS09Zelo3T3ZDLVHSAbQBQVVfeXFMTXdmQUhnVjlHN2s1bWpkV0E2RHc1TGdKRVQ4aGp4SzZsVmhELWVxbDRIVi1XZFB6UHJfTjhaR1FZem5zbE5rcnJ4N1ZvUkJFUDk4UTdMUkdmZElWYzhJaG4xdnlPOV9xNGoxOGNucC1FalJlUDIybzJBN1J5dENXMldqRW5WNFNNMUN1RENwa2dicTdoc3ZITjdPcUJZSERWMEFpWllQVnYwZHpWR0UyT2Uzc29B?oc=5)
+
+2026-12-18
+
+Fonte: [Il Mattino](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRVYzd3hnaGRPRWFQYlplOHdiSE9KUjBvclY4SUtOcVJaQTZqbWZtWElmbW1uRDZvRGRNb0VZTnF5NG5BT3hHMDA2M0JicDU4OWhTTzFFOTYxZHI2VnQtS0d1V2dRYlRUMHNRVW1DVVNnMW1wVTZaTnJ2dzJlUDFhS0pBanFZVnNsMmhycUpPOTBCakliQkp4VUtreFc5NFdzMXhVQW5hTFlmeXVOdVJFS09Zelo3T3ZDLVHSAbQBQVVfeXFMTXdmQUhnVjlHN2s1bWpkV0E2RHc1TGdKRVQ4aGp4SzZsVmhELWVxbDRIVi1XZFB6UHJfTjhaR1FZem5zbE5rcnJ4N1ZvUkJFUDk4UTdMUkdmZElWYzhJaG4xdnlPOV9xNGoxOGNucC1FalJlUDIybzJBN1J5dENXMldqRW5WNFNNMUN1RENwa2dicTdoc3ZITjdPcUJZSERWMEFpWllQVnYwZHpWR0UyT2Uzc29B?oc=5)
+
+---
+
+### [Verso Cerignola, tanto tifo: settore ospiti è sold out - Tutto Bari](https://news.google.com/rss/articles/CBMiggFBVV95cUxNWUFoakQ5ZnM1Q3gwUDluWTNsc2FBUlVCUVJ2TkR2aE1PaXh2Vk9qbEt5M3VJb2NhbklxVDVGWjllMjRkSmhmRTVRenlNZ1lVNjlTWm5QU1AyaG5EdFNHMGVEZmc1Q0g4di1wOENZT1RIR0NId29zZUo0XzlSZUpvVGh3?oc=5)
+
+2026-12-18
+
+Fonte: [Tutto Bari](https://news.google.com/rss/articles/CBMiggFBVV95cUxNWUFoakQ5ZnM1Q3gwUDluWTNsc2FBUlVCUVJ2TkR2aE1PaXh2Vk9qbEt5M3VJb2NhbklxVDVGWjllMjRkSmhmRTVRenlNZ1lVNjlTWm5QU1AyaG5EdFNHMGVEZmc1Q0g4di1wOENZT1RIR0NId29zZUo0XzlSZUpvVGh3?oc=5)
+
+---
+
+### [Vivaio Union Brescia, il calendario del weekend - Tifo Brescia](https://news.google.com/rss/articles/CBMikAFBVV95cUxQS2QtRkJyWjRCclNEQ2ltbXB0YWtuNDRkdEZrM2F4YURIRWdZc2MzQzEtcjRhRnRlUy1LdTBlV3lVZnZNZDlKOE1sREJpLTBKc3dpYlQxXzZyS1VVUldKTjJ3UkFWSmgxUWVBV2UxcWw1bHFQSnNOSkpqVENIMFlwM1Bja0N6UXBfR0c2aHUxeWs?oc=5)
+
+2026-12-18
+
+Fonte: [Tifo Brescia](https://news.google.com/rss/articles/CBMikAFBVV95cUxQS2QtRkJyWjRCclNEQ2ltbXB0YWtuNDRkdEZrM2F4YURIRWdZc2MzQzEtcjRhRnRlUy1LdTBlV3lVZnZNZDlKOE1sREJpLTBKc3dpYlQxXzZyS1VVUldKTjJ3UkFWSmgxUWVBV2UxcWw1bHFQSnNOSkpqVENIMFlwM1Bja0N6UXBfR0c2aHUxeWs?oc=5)
+
+---
+
+### [Paci: "Con il Cosenza una bella sfida, siamo sereni e consapevoli" - Tifo Cosenza](https://news.google.com/rss/articles/CBMiowFBVV95cUxNOWY0Mk9pMk16Q2NWcnM2SF90V1RDZlFvSDg4eVpGLUJZakJsLThlVEp1dWs5U1RBakE4RU5tM3BTN2RPOUVKYlZfSWZoSXlNT19YSlpLZGt5VjB4eW5kY2p3eE1LeTFiYlNjSUE2bUFwMTUwOXNWbkdUc1JGbVFCUlhPMEVtZjY1UnRCTDdCNm43X1BpbE1TcjRuMU40SExiNnM4?oc=5)
+
+2026-12-18
+
+Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMiowFBVV95cUxNOWY0Mk9pMk16Q2NWcnM2SF90V1RDZlFvSDg4eVpGLUJZakJsLThlVEp1dWs5U1RBakE4RU5tM3BTN2RPOUVKYlZfSWZoSXlNT19YSlpLZGt5VjB4eW5kY2p3eE1LeTFiYlNjSUE2bUFwMTUwOXNWbkdUc1JGbVFCUlhPMEVtZjY1UnRCTDdCNm43X1BpbE1TcjRuMU40SExiNnM4?oc=5)
+
+---
+
+### [Coppitelli vuole un Cosenza sul pezzo: "Piedi per terra" - Tifo Cosenza](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWW15ME5vc2pWeC04NmdEMExJeF9RbzV0dzhvS3RsRGhIem9YT0ZfUlJaR2pRUHQwWVBqX2FON3Q0b2k3RF85NTRvWDhjVVI0NUpBRnlDUTZ3QWtNYncxb2dKUV9ZVUtEU2ZCaVZTbVhjUlRaTlBoYzFaeFZVSWdpa1ktVkxzcFZiZk0tS0pUVVNLR2RsX21R?oc=5)
+
+2026-12-18
+
+Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWW15ME5vc2pWeC04NmdEMExJeF9RbzV0dzhvS3RsRGhIem9YT0ZfUlJaR2pRUHQwWVBqX2FON3Q0b2k3RF85NTRvWDhjVVI0NUpBRnlDUTZ3QWtNYncxb2dKUV9ZVUtEU2ZCaVZTbVhjUlRaTlBoYzFaeFZVSWdpa1ktVkxzcFZiZk0tS0pUVVNLR2RsX21R?oc=5)
+
+---
+
+### [Tifo positivo, a Rieti un confronto sul rispetto e sui valori dello sport](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcnk0YmFuTm5QMFVqNGR3V1JENjRRN2I2N2Ezb2k2UndCZXAwVDBtVGQ0b2RlUTlhQUd2Zks3LVY0QVBhMDkxSkg1RHYtaldObEtVcENmN2RseTEzd1V1TUtnM3MydVhQMTBIREJqZEFJbWJhTWVaSDZaWW9nOWlSX3B5RkswcVd4V2hzSmxrVk1Xa1dmNmZoV2VDbzRrVlg5NjFiQ0w2dWdLYjB2Rjlv?oc=5)
+
+2026-12-18
+
+Fonte: [RietiLife](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcnk0YmFuTm5QMFVqNGR3V1JENjRRN2I2N2Ezb2k2UndCZXAwVDBtVGQ0b2RlUTlhQUd2Zks3LVY0QVBhMDkxSkg1RHYtaldObEtVcENmN2RseTEzd1V1TUtnM3MydVhQMTBIREJqZEFJbWJhTWVaSDZaWW9nOWlSX3B5RkswcVd4V2hzSmxrVk1Xa1dmNmZoV2VDbzRrVlg5NjFiQ0w2dWdLYjB2Rjlv?oc=5)
+
+---
 
 ### [Il pres del Barletta: "Appaiati a Cosenza e Salernitana, da metterci la firma" - Tifo Cosenza](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3dYN3JNZ3ViWUZoN1FBcTFmMGxublZPcmpJTWFfT1U1RVZoeUZmWHAtVXJGLTlWbmVHLTdlN2VYUXlGNVp2M2J1T3o5ZkFtRzBwZFprUmR5SzlSdE83Q2pJTzlwM3ljUE8wYTNMLTNXSVRSaEplc3I0cl9zZ1FXOFFCdXU0SldwLUFud0VSNjBoeGxRbjdEampMS0daMXJ5M0ZvZXJCMjJYU195TTlxUEt2MA?oc=5)
 

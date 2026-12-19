@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Baclofen. 2 indicazioni previste."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Baclofen?">
-<strong>Baclofen</strong> conta attualmente <strong>25 notizie</strong> e 2 indicazioni previste.
+<strong>Baclofen</strong> conta attualmente <strong>26 notizie</strong> e 2 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Questa pagina combina le indicazioni previste dall’IA per Baclofen con le ulti
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (25)
+## Notizie correlate (26)
 
 ### [Adhd, via libera dell'Ars a un fondo regionale da 3 milioni per pazienti e famiglie](https://news.google.com/rss/articles/CBMifkFVX3lxTFBUcFpXLThFazJLazQ2cHhUQXdyNktjMmhGNjBFdlNzejhVYldTZk9uLVRhSTlJTGw0elUyLTU5TElLTnNjcjBpcmNhdUN4QXNqSzVsbHRabW1xTGlYWFJGR1VFenM1OTJiV3MtN0tXYWZINlRLMjVwWG9DN2ZWQQ?oc=5)
 
@@ -133,6 +133,16 @@ Fonte: [la voce del nisseno](https://news.google.com/rss/articles/CBMimAFBVV95cU
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [ViPiù](https://news.google.com/rss/articles/CBMid0FVX3lxTE9sYmhLM0VoUHZQR0hTNm5PQ1ZvTmVoOTczUlZhb2Y1cjgtQnZmLWJmZGdCR2FpN1Q3ejFGNU5oUmduNHlEWWVZSHFrckZpc09ESVcxS3F0T0RxRmJxNHloZFpDSVdOejQ2MkJsZzAyQjdzUTJjX05B?oc=5)
+
+---
+
+### [Prevenzione del tabagismo: concluso il progetto “Libera il Respiro” alla scuola Monterisi](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaXdwWWc5Tnpvb3FjVHZVVlRCeWhrUGMtTWR1T0NOc2d2ekxXZ0QwN21aQnBCSlg1d3A5MzZqMnB6TzEtLV9YcEw3MnlGSGl0d2x3Z2hXS256RWJGc0p6cW1SaVFZWmt1T3dPYXppaEhMdGFWS2FBY0pIQTNZV3R6dUtSZDdwUDVCeGl5RjN5cklPTDJGZFVYLUl5aEpLTFlGQ0NTSmRhdnhzNFZyZmJUWGgwdmZoZ0JqMG1Icl9YWlFMQQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">tabagismo</span>
+
+<span class="news-basis">Collegamento: “tabagismo” → indicazione prevista «nicotine dependence» (L5)</span>
+
+Fonte: [Bisceglie24](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaXdwWWc5Tnpvb3FjVHZVVlRCeWhrUGMtTWR1T0NOc2d2ekxXZ0QwN21aQnBCSlg1d3A5MzZqMnB6TzEtLV9YcEw3MnlGSGl0d2x3Z2hXS256RWJGc0p6cW1SaVFZWmt1T3dPYXppaEhMdGFWS2FBY0pIQTNZV3R6dUtSZDdwUDVCeGl5RjN5cklPTDJGZFVYLUl5aEpLTFlGQ0NTSmRhdnhzNFZyZmJUWGgwdmZoZ0JqMG1Icl9YWlFMQQ?oc=5)
 
 ---
 

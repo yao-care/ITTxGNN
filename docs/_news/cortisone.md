@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cortisone. 7 indicazioni previste."
 permalink: /news/cortisone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Cortisone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cortisone?">
-<strong>Cortisone</strong> conta attualmente <strong>29 notizie</strong> e 7 indicazioni previste.
+<strong>Cortisone</strong> conta attualmente <strong>30 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ Questa pagina combina le indicazioni previste dall’IA per Cortisone con le ult
 <li><strong>Livello di evidenza</strong>: L5</li>
 <li><strong>Indicazioni previste (7)</strong>:<ul>
 <li>linfoma cutaneo a cellule T primario (primary cutaneous T-cell lymphoma)</li>
-<li>myelodysplastic syndrome</li>
+<li class="indication-matched">myelodysplastic syndrome<span class="indication-tag">📰 sindromi mielodisplastiche</span></li>
 <li>lymphosarcoma</li>
 <li class="indication-matched">candidiasis<span class="indication-tag">📰 candida</span></li>
 <li>refractory cytopenia of childhood</li>
@@ -39,7 +39,7 @@ Questa pagina combina le indicazioni previste dall’IA per Cortisone con le ult
 <p><a href="{{ '/drugs/cortisone/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (29)
+## Notizie correlate (30)
 
 ### [Glaucoma da cortisone, le gocce oculari sviluppate con l’AI: lo studio](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZE1iM1JjNmhrQy1YMXZ4OXprdDFlMG9TWGl1YVR4OW9BZGltRHVMMGp3aG1IbWM4amJWUnFodGcxYnBYNW1ic202Szh5dVVzRmRSNi03NlVCYzBwNkF0VmZZOEFFbjF4VXZhSkp4RnV3TnVPWk1CNDQ3UjFSenJYS2F6QnhaNmYwcVdyV2hKeTJHazhZekdkNU9LblU2cjJybzNxWXhYc1p4d2tYbEtQVlM3QXJTcWROUnc?oc=5)
 
@@ -48,6 +48,16 @@ Questa pagina combina le indicazioni previste dall’IA per Cortisone con le ult
 <span class="news-basis">Collegamento: “cortisone” → la notizia menziona questo farmaco</span>
 
 Fonte: [LaPresse](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZE1iM1JjNmhrQy1YMXZ4OXprdDFlMG9TWGl1YVR4OW9BZGltRHVMMGp3aG1IbWM4amJWUnFodGcxYnBYNW1ic202Szh5dVVzRmRSNi03NlVCYzBwNkF0VmZZOEFFbjF4VXZhSkp4RnV3TnVPWk1CNDQ3UjFSenJYS2F6QnhaNmYwcVdyV2hKeTJHazhZekdkNU9LblU2cjJybzNxWXhYc1p4d2tYbEtQVlM3QXJTcWROUnc?oc=5)
+
+---
+
+### [Sindromi mielodisplastiche: nel DNA gli indizi per una terapia personalizzata — Italiano - Unibo Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPY3pkbzl5a2dUQWV3SE1TWHhQeTYyajFZenNrV1ZrdmVEc1FUTFdXTGNyLUc0dTF6SUxlVS0tOFVlYmd6amw2M1F3T0ZXQTRkVm91Y3dJb1k5UTdQb2hKWldTeDhqWjF0ckc4Y3N6Q0Y0UFBlZTZnMXNucDQxZFBGRTF4X2V6cjRGRHh4S3JKVG5Dc1RRZXQ1R1U0My15SzNwQVJVVFNaM09ucUNjd0F2VWtNVnk?oc=5)
+
+2026-12-14 <span class="news-indication-tag">sindromi mielodisplastiche</span>
+
+<span class="news-basis">Collegamento: “sindromi mielodisplastiche” → indicazione prevista «myelodysplastic syndrome» (L5)</span>
+
+Fonte: [Unibo Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPY3pkbzl5a2dUQWV3SE1TWHhQeTYyajFZenNrV1ZrdmVEc1FUTFdXTGNyLUc0dTF6SUxlVS0tOFVlYmd6amw2M1F3T0ZXQTRkVm91Y3dJb1k5UTdQb2hKWldTeDhqWjF0ckc4Y3N6Q0Y0UFBlZTZnMXNucDQxZFBGRTF4X2V6cjRGRHh4S3JKVG5Dc1RRZXQ1R1U0My15SzNwQVJVVFNaM09ucUNjd0F2VWtNVnk?oc=5)
 
 ---
 

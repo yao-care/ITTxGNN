@@ -44,12 +44,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Notizie su Acyclovir",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Notizie su long covid (sequela of covid-19)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/common-wart/",
@@ -76,14 +76,14 @@
       "count": 50
     },
     {
+      "url": "/news/typhoid-fever/",
+      "title": "Notizie su tifo (typhoid fever)",
+      "count": 32
+    },
+    {
       "url": "/news/salmonellosis/",
       "title": "Notizie su salmonella (salmonellosis)",
       "count": 30
-    },
-    {
-      "url": "/news/typhoid-fever/",
-      "title": "Notizie su tifo (typhoid fever)",
-      "count": 22
     }
   ],
   "/drugs/aminophylline/": [
@@ -194,7 +194,7 @@
     {
       "url": "/news/baclofen/",
       "title": "Notizie su Baclofen",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -204,19 +204,29 @@
     {
       "url": "/news/nicotine-dependence/",
       "title": "Notizie su tabagismo (nicotine dependence)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/balsalazide/": [
     {
       "url": "/news/balsalazide/",
       "title": "Notizie su Balsalazide",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/gout/",
       "title": "Notizie su Gotta (gout)",
       "count": 16
+    },
+    {
+      "url": "/news/ankylosing-spondylitis/",
+      "title": "Notizie su spondilite anchilosante (ankylosing spondylitis)",
+      "count": 1
+    },
+    {
+      "url": "/news/inflammatory-spondylopathy/",
+      "title": "Notizie su spondilite (inflammatory spondylopathy)",
+      "count": 1
     }
   ],
   "/drugs/benralizumab/": [
@@ -520,12 +530,17 @@
     {
       "url": "/news/cortisone/",
       "title": "Notizie su Cortisone",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/candidiasis/",
       "title": "Notizie su candida (candidiasis)",
       "count": 28
+    },
+    {
+      "url": "/news/myelodysplastic-syndrome/",
+      "title": "Notizie su sindromi mielodisplastiche (myelodysplastic syndrome)",
+      "count": 1
     }
   ],
   "/drugs/cyclosporine/": [
@@ -812,7 +827,7 @@
     {
       "url": "/news/famciclovir/",
       "title": "Notizie su Famciclovir",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/chickenpox/",
@@ -822,7 +837,7 @@
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Notizie su long covid (sequela of covid-19)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/famotidine/": [
@@ -954,12 +969,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Notizie su Glimepiride",
-      "count": 28
+      "count": 30
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 28
+      "count": 30
     }
   ],
   "/drugs/glucagon/": [
@@ -2251,14 +2266,14 @@
       "count": 50
     },
     {
+      "url": "/news/typhoid-fever/",
+      "title": "Notizie su tifo (typhoid fever)",
+      "count": 32
+    },
+    {
       "url": "/news/salmonellosis/",
       "title": "Notizie su salmonella (salmonellosis)",
       "count": 30
-    },
-    {
-      "url": "/news/typhoid-fever/",
-      "title": "Notizie su tifo (typhoid fever)",
-      "count": 22
     }
   ],
   "/drugs/velpatasvir/": [
@@ -2277,12 +2292,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Notizie su Vildagliptin",
-      "count": 28
+      "count": 30
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 28
+      "count": 30
     }
   ],
   "/drugs/vinorelbine/": [
