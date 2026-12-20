@@ -42,13 +42,13 @@ Questa pagina combina le indicazioni previste dall’IA per Mercaptopurine con l
 
 ## Notizie correlate (50)
 
-### [Vieste, la battaglia di Cristina contro il tumore al pancreas prosegue: iniziata la terapia con il Daraxonrasib](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZHdqLXFnNEVjcVVDLVJxQ0c2UGJpRUdSazdRckU5Mzh0VWc4eEJFS0JxVW44X2R4LVVsS21fdHRmc0N3YUdlREUyaGRHOFZHRVBvaWFnNnZWYW4tSEZIUXFPeWszLVVpaUo0dEFRd2I5QXR3SDktcHh1U3E0ckE2RjloaUIyRmJWMi1zSzlyT1ZlVFpjZ2dIMmxvQ0hKZEpPLU4tTE9CcUhsbTA?oc=5)
+### [Vieste, la battaglia di Cristina contro il tumore al pancreas prosegue: iniziata la terapia con il Daraxonrasib - FoggiaToday - cronaca e notizie da Foggia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZHdqLXFnNEVjcVVDLVJxQ0c2UGJpRUdSazdRckU5Mzh0VWc4eEJFS0JxVW44X2R4LVVsS21fdHRmc0N3YUdlREUyaGRHOFZHRVBvaWFnNnZWYW4tSEZIUXFPeWszLVVpaUo0dEFRd2I5QXR3SDktcHh1U3E0ckE2RjloaUIyRmJWMi1zSzlyT1ZlVFpjZ2dIMmxvQ0hKZEpPLU4tTE9CcUhsbTA?oc=5)
 
 2026-12-20 <span class="news-indication-tag">tumore</span>
 
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
 
-Fonte: [FoggiaToday](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZHdqLXFnNEVjcVVDLVJxQ0c2UGJpRUdSazdRckU5Mzh0VWc4eEJFS0JxVW44X2R4LVVsS21fdHRmc0N3YUdlREUyaGRHOFZHRVBvaWFnNnZWYW4tSEZIUXFPeWszLVVpaUo0dEFRd2I5QXR3SDktcHh1U3E0ckE2RjloaUIyRmJWMi1zSzlyT1ZlVFpjZ2dIMmxvQ0hKZEpPLU4tTE9CcUhsbTA?oc=5)
+Fonte: [FoggiaToday - cronaca e notizie da Foggia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZHdqLXFnNEVjcVVDLVJxQ0c2UGJpRUdSazdRckU5Mzh0VWc4eEJFS0JxVW44X2R4LVVsS21fdHRmc0N3YUdlREUyaGRHOFZHRVBvaWFnNnZWYW4tSEZIUXFPeWszLVVpaUo0dEFRd2I5QXR3SDktcHh1U3E0ckE2RjloaUIyRmJWMi1zSzlyT1ZlVFpjZ2dIMmxvQ0hKZEpPLU4tTE9CcUhsbTA?oc=5)
 
 ---
 

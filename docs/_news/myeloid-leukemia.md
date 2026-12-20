@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su leucemia mieloide (myeloid leukemia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su leucemia mieloide (myeloid leukemia). 10 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su leucemia mieloide (myeloid leukemia). 11 notizie, 1 farmaci correlati."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Notizie su leucemia mieloide (myeloid leukemia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano leucemia mieloide (myeloid leukemia)?">
-<strong>leucemia mieloide (myeloid leukemia)</strong> conta attualmente <strong>10 notizie</strong> e 1 farmaci correlati.
+<strong>leucemia mieloide (myeloid leukemia)</strong> conta attualmente <strong>11 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «leucemia mi
 </ul>
 </div>
 
-## Notizie correlate (10)
+## Notizie correlate (11)
 
 ### [L'aggiunta di un farmaco al trattamento della leucemia mieloide acuta migliora significativamente gli esiti: la scoperta](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOazdmR21weG04N1lZdzYwUFhoQzFmSnBEZ3lZb0x0ckhqQm5JWnA3RHlpV2FNdE9WLW92WGV5OXZIWUY1NTRiNk9ldzFwSVFDMHFaN0poQlQtRUI0d3AzNjJVUnZPMlAwVzgyc3ROdzhsd0JSVEdod3RoMlZBcmNXVlhjT0ZGRmdFQW1XZnNrWWNFSXNQNlB3MXhjcld4bXhtMUtrWEw2Y0hqS3lVdDhuWHVoM3JYQXdvZTVJRnlxT3ZNN2g1dmJCSENUU1R3NlEyQjZ0YUpReEpZVDAyRHdldENTaXQtQkFlazdlVg?oc=5)
 
@@ -69,6 +69,14 @@ Fonte: [AboutPharma](https://news.google.com/rss/articles/CBMizgFBVV95cUxPbXFEZ2
 2026-12-15
 
 Fonte: [Eventi e News](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcTY3eXFFeUd2eTdVVGJzcmJPYm1ndVBqM2xzRFY0RUQwOVdBb1JkU3kwaklsQjUyUDRCcHBlOWp1VWpLUzdYOEExUENocG9jUTg4V0JwOTRvR1huQ1gzcWcyZkV5aVZYNHNfUUpGRVI3UVhfejZQdjI2aG9vQUxkNmFlbFlValhhLXZmdUJwTDYtZ2dOUlBBSFd6akp2VlJBR2V3X0hOcERjT0dpN1RFTVJERG5lbTU0VWRaS3FlQQ?oc=5)
+
+---
+
+### [Leucemia mieloide acuta, la terapia mirata aggiunta alla chemio dimezza il rischio di morte](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPai1Gd0tGbmlBTURMbmRzTS1QaV93enhxY2FxMUZkVjluT2dZYXBDcWZFT0dpMmt5MU9vSWFYeE5yR2FndEhXT25FTkhkeG5rcEJrLWJmNlZzQk5oWVRReDJscXdIN015RkFkaFhkM3BrNUp4VTY1VTVQS21mTk5NYXY5X21aWXR1MkdTY2RyY1VCdmlsZ1laRzFxS0NvU3BsZzZoejBULXBLX2FudEx0UENvb05nWF9hRUtlRnZXY2t4U0xqSmtjV09yMEhXLWd2TDlMRlBuNFNYZHRraUJ3eXhkbGg?oc=5)
+
+2026-12-15
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPai1Gd0tGbmlBTURMbmRzTS1QaV93enhxY2FxMUZkVjluT2dZYXBDcWZFT0dpMmt5MU9vSWFYeE5yR2FndEhXT25FTkhkeG5rcEJrLWJmNlZzQk5oWVRReDJscXdIN015RkFkaFhkM3BrNUp4VTY1VTVQS21mTk5NYXY5X21aWXR1MkdTY2RyY1VCdmlsZ1laRzFxS0NvU3BsZzZoejBULXBLX2FudEx0UENvb05nWF9hRUtlRnZXY2t4U0xqSmtjV09yMEhXLWd2TDlMRlBuNFNYZHRraUJ3eXhkbGg?oc=5)
 
 ---
 
