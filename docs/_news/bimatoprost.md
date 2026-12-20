@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Bimatoprost. 10 indicazioni previste."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Notizie su Bimatoprost
@@ -56,7 +56,7 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXBfM
 
 ### [A lungo tabù, l’alopecia femminile è diventata una preoccupazione estetica di primo piano - Le Temps](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5)
 
-2026-12-14 <span class="news-indication-tag">alopecia</span>
+2026-12-15 <span class="news-indication-tag">alopecia</span>
 
 <span class="news-basis">Collegamento: “alopecia” → indicazione prevista «alopecia» (L5)</span>
 

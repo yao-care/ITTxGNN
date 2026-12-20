@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su shock anafilattico (anaphylaxis)"
+title: "Notizie su anafilassi (anaphylaxis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su shock anafilattico (anaphylaxis). 16 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su anafilassi (anaphylaxis). 18 notizie, 2 farmaci correlati."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
-# Notizie su shock anafilattico (anaphylaxis)
+# Notizie su anafilassi (anaphylaxis)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano shock anafilattico (anaphylaxis)?">
-<strong>shock anafilattico (anaphylaxis)</strong> conta attualmente <strong>16 notizie</strong> e 2 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano anafilassi (anaphylaxis)?">
+<strong>anafilassi (anaphylaxis)</strong> conta attualmente <strong>18 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «shock anafilattico» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «anafilassi» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «shock anafi
 </ul>
 </div>
 
-## Notizie correlate (16)
+## Notizie correlate (18)
+
+### [Anafilassi, fondamentale riconoscere i segnali e sapere come intervenire - Milano Finanza](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMjVNWUQzRjg1dUhGNmp1bko0alJrMEFoc1dtUnNvUHU3c0ZWVk9LZmw3NTQteTdiaWZ2TGdaNnZ2Z0xnV0sta2U3WUdkbTJyYW5vQXpsX0VzQVJvSWlLUmNoaXV0bmNJdWNfSlNlNl9nYk85dXJVbnE2VGI3S0RkWTJOVV9ValI1NnpNLThWS1NkVGVqUlVpZ2x3RnBaenNlVTMtbG9ILTZWdHdhTXhKemhYZjhZRFloMmZDSmVyNjZZUQ?oc=5)
+
+2026-12-18
+
+Fonte: [Milano Finanza](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMjVNWUQzRjg1dUhGNmp1bko0alJrMEFoc1dtUnNvUHU3c0ZWVk9LZmw3NTQteTdiaWZ2TGdaNnZ2Z0xnV0sta2U3WUdkbTJyYW5vQXpsX0VzQVJvSWlLUmNoaXV0bmNJdWNfSlNlNl9nYk85dXJVbnE2VGI3S0RkWTJOVV9ValI1NnpNLThWS1NkVGVqUlVpZ2x3RnBaenNlVTMtbG9ILTZWdHdhTXhKemhYZjhZRFloMmZDSmVyNjZZUQ?oc=5)
+
+---
 
 ### [Non sottovalutate il prurito dopo l'assunzione di farmaci; il rischio di shock anafilattico è potenzialmente letale.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNkFYQVpFYUJGN0lycWFsekpGaDJ3eDNfTE9TNHRKUlRVMXlaRFpMeEU3ekdDYi0tS2FzVnJNSzFZY19DUlBQU3hBMW1SN3JHZEdkajlXX3h3U24wR2QxLWJfaGZKWFhQak9MOUw1eFJDekQ1NHNaRGN5TG1NS0dMZzJRZDQ2NktzS2l5UGhKT051YmJuN1U0VElEMzljOG1P?oc=5)
 
@@ -54,6 +62,14 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE41MTUtVUF
 2026-12-16
 
 Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMFd2TXcwSmVWSzdCc0YyZ3pOdTJaVGpaODU0dGhGdFdsc3NzTlk4V2RPVkpJVmppLTVhT3hyRnRuckF0eVpGLThtV3dWb2JSTG5Kbm1UczNtb2pwak5ickFOVU5KVmk2TE5JWm9ZdERIWVBGMC1LR1pIdFZEV1VQWUlUdE5NaURCdy1fM3ZfNGpTdGVLMVpTc09qUlAtMjNuMzZCN0lHUGVWel9qTksxQ2ZIRzZ2eVlNWmxzbkhaQThadEFPbkZWZExGbm1KT3NMUTI1Z1BFYXPSAd4BQVVfeXFMUEw0X3drSUpwSWQwMWlCdm5BUS1KSmhiMVlwbjNBUHJoY0J3RUw4ZWRSR1l0TlNJSGpfa2VzLXlGN1FLM2c5Y3JwV0MzaWE4aEJvYWF3WUItcHlnUHREM19vOG5WdG5fczdKRjEtSG9kMm5WclY4eEwxVlFSQlNEWVluX3d2bG8wR1I1MThPMjVnaS10LWIxT0VvbFV0eHpsb0xEbnpZbHIxZnlSU2J1TG4yZE1ZbXhQSlVWM3ZtSXJPSDV3UklxY2Z1dHdURkYtVHNkcWFnbFFUM1RDS0Nn?oc=5)
+
+---
+
+### [Un anziano ha subito un grave shock anafilattico dopo essere stato punto da un'ape.](https://news.google.com/rss/articles/CBMid0FVX3lxTE02Sms5eC1QeFE3UV9KY3hEcS1NSGF3d0wzZmlfaGlaU01nTWZYenpIQnU1bHk0bUZjaUdmRjBYaXJiMDRucDNfMFVtVS0tRFhYT1pzRFFBV2dmbmZiRGw4LXZpaU5tVk5uLUJNNDhxNUZ6UzVmb2RJ?oc=5)
+
+2026-12-15
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE02Sms5eC1QeFE3UV9KY3hEcS1NSGF3d0wzZmlfaGlaU01nTWZYenpIQnU1bHk0bUZjaUdmRjBYaXJiMDRucDNfMFVtVS0tRFhYT1pzRFFBV2dmbmZiRGw4LXZpaU5tVk5uLUJNNDhxNUZ6UzVmb2RJ?oc=5)
 
 ---
 

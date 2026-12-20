@@ -381,6 +381,14 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT3FSVWV
 
 ---
 
+### [Tumore del retto, l'équipe ravennate a Londra a confronto con i maggiori esperti internazionali](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRDZXWXdoSVBtYzRteDc3ZlBIWGxKSXJSbUtkd2dJVG9JdjFMclFJaktlTUh2eG5seWJJc1ZqSm5CNVpYTTBfdjE0SzVMb3JJNXlib3BaY19sbE9ZUEctdTFzRE5veldGRFF1QThMS0EwM3N4NUR0UW1ROTV5bDNTaA?oc=5)
+
+2026-12-17
+
+Fonte: [RavennaToday](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRDZXWXdoSVBtYzRteDc3ZlBIWGxKSXJSbUtkd2dJVG9JdjFMclFJaktlTUh2eG5seWJJc1ZqSm5CNVpYTTBfdjE0SzVMb3JJNXlib3BaY19sbE9ZUEctdTFzRE5veldGRFF1QThMS0EwM3N4NUR0UW1ROTV5bDNTaA?oc=5)
+
+---
+
 ### [Salvare la vita di un bambino di 6 mesi affetto da rottura di un tumore al fegato.](https://news.google.com/rss/articles/CBMid0FVX3lxTE1mWW5WUzZzX2thOF9LemM0bzdCaTlYTFdHVklyaUdXQlVOT3h3T3l6dnI3cG54cjlmd3Vtc1BhelpEZE4zYzZsejJlRVI2aUtVYW1YSmkwMXkyNHRGT0lxc3p5WmgtTjVYN3ZneV9lR3A3Mmc4dERN?oc=5)
 
 2026-12-17
@@ -426,14 +434,6 @@ Fonte: [Ore12](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3lWTzNIY1lS
 2026-12-16
 
 Fonte: [AboutPharma](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelRsRnVtYUFnWnQ4cG01TGxhX2tVVlp3VW9QaENzcC1TZ2prblZFX253TG0ycVpaX1VjVTFMWkVmWThuTXZSN2pNVnhIWkVpVUZFLW5fblRRT05LVkJPNTFPZkt2LXRpcy0zOHZhMW1LS2YzUDFCMVJyQWx5ajFRUjgxN1BTUFJYZTg4VVRSMmM3U3BxTjZ1OGFEWmxKb2VRX0p5cG4teGp2OU5oYXRGSnZPcmRaME5KRHk3RVRFZnRHOFRSLUJDQm9pWUlCZw?oc=5)
-
----
-
-### [CAR-T, l’Aou di Modena entra nel progetto europeo per sviluppare nuove terapie contro il cancro](https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ3c4OHZZbTNlaVNPcGNCQWNiYWpuRDd5a2ltQ3dIMzBfMU93U2VVZ0F3VEdJejJabVRuSG5jUlVxZ0dqNDJhLWlDc29XWVg2Z0NLak1LRDVLaHBFWUhVRVJCUENsRC1PMVlkaGlDSlFTRUJEMGw5VFNMVG9fNGl1QzlGTmo2SGVFSUF6SnMyX2dPazNYSndxcHVxYnkzMDhNYnhHei0wZjdiMGlXTExBVlQxOHMydkVfcFE4YTdwSVJJVDVlckFKOUxQQWM?oc=5)
-
-2026-12-16
-
-Fonte: [insalutenews.it](https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ3c4OHZZbTNlaVNPcGNCQWNiYWpuRDd5a2ltQ3dIMzBfMU93U2VVZ0F3VEdJejJabVRuSG5jUlVxZ0dqNDJhLWlDc29XWVg2Z0NLak1LRDVLaHBFWUhVRVJCUENsRC1PMVlkaGlDSlFTRUJEMGw5VFNMVG9fNGl1QzlGTmo2SGVFSUF6SnMyX2dPazNYSndxcHVxYnkzMDhNYnhHei0wZjdiMGlXTExBVlQxOHMydkVfcFE4YTdwSVJJVDVlckFKOUxQQWM?oc=5)
 
 ---
 

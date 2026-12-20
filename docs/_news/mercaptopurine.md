@@ -472,6 +472,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT3FSVWV
 
 ---
 
+### [Tumore del retto, l'équipe ravennate a Londra a confronto con i maggiori esperti internazionali](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRDZXWXdoSVBtYzRteDc3ZlBIWGxKSXJSbUtkd2dJVG9JdjFMclFJaktlTUh2eG5seWJJc1ZqSm5CNVpYTTBfdjE0SzVMb3JJNXlib3BaY19sbE9ZUEctdTFzRE5veldGRFF1QThMS0EwM3N4NUR0UW1ROTV5bDNTaA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [RavennaToday](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRDZXWXdoSVBtYzRteDc3ZlBIWGxKSXJSbUtkd2dJVG9JdjFMclFJaktlTUh2eG5seWJJc1ZqSm5CNVpYTTBfdjE0SzVMb3JJNXlib3BaY19sbE9ZUEctdTFzRE5veldGRFF1QThMS0EwM3N4NUR0UW1ROTV5bDNTaA?oc=5)
+
+---
+
 ### [Salvare la vita di un bambino di 6 mesi affetto da rottura di un tumore al fegato.](https://news.google.com/rss/articles/CBMid0FVX3lxTE1mWW5WUzZzX2thOF9LemM0bzdCaTlYTFdHVklyaUdXQlVOT3h3T3l6dnI3cG54cjlmd3Vtc1BhelpEZE4zYzZsejJlRVI2aUtVYW1YSmkwMXkyNHRGT0lxc3p5WmgtTjVYN3ZneV9lR3A3Mmc4dERN?oc=5)
 
 2026-12-17 <span class="news-indication-tag">tumore</span>
@@ -529,16 +539,6 @@ Fonte: [Adnkronos](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDamFyaTQ0
 <span class="news-basis">Collegamento: “leucemia mieloide” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
 
 Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMitwFBVV95cUxNRExUdF94T1B0djJfN2t3Y2p4UFhLbmM3SVloWXpMblVtRklmN085U0pBVGZjQnlSWXcwRWU5TWZodXR1OUpzVTFwdVFOSDRabUhrNGJjcFZHNE9mUlBLSUVWMkVFOFFfN0JwUEhucFBnYUk1aEpNNUFrZGF0UWQ1S3EzWVV0bVF2d3ZxcGNvRDlReHhXb3I4WkN6VWZOQmJVQTk2SFJ5Q3hxa0M1U3pQTmdrTnhIaUE?oc=5) · [LaPresse](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQellBc0Jfdk5xQ2w0UC1zYTduc3Bqb0xXLWN3UTBHQ24ydG5UOEloUDc5d0pMRUs4bUVfdEtxX1JDV0tkSW5tUHExbUJlZDRWYVpvdWc0LXRDMmV2R1h4QW91cVJTLWp5aWhLdDlCcXZvM3VnSDlqaV9HYWxYSFdoZjgtTnJPRTRXeVY0UFJLcEtIODJLVG55dFc0VWV6YjN1eFZqeXIwMlBfMUsxdUxpMm1UZElIOG5rYWNlcXZMVGhXQQ?oc=5)
-
----
-
-### [Sanità: tumore al seno, continuano i viaggi delle donne del Sud in cerca di cure](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3lWTzNIY1lSaU5jci1pZzBJMVVOZGdUZmRxbTVwZ19OeklLZkhxd1FaSjhPLTZHNVc1WER2NVVUdHNDX2JnRkpscExrQ2ZXNy1yV0FXdUMzQ3dJdFVJUkUyLUVzQmNTclZLZ1o5dGZ1SV9VeDZFMjJOa2tic0xvZDhFVWpXXzQ1VFRnRzJ1MjRrMEFEYjU3TDk0ZzhjcGpZUjMw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Ore12](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3lWTzNIY1lSaU5jci1pZzBJMVVOZGdUZmRxbTVwZ19OeklLZkhxd1FaSjhPLTZHNVc1WER2NVVUdHNDX2JnRkpscExrQ2ZXNy1yV0FXdUMzQ3dJdFVJUkUyLUVzQmNTclZLZ1o5dGZ1SV9VeDZFMjJOa2tic0xvZDhFVWpXXzQ1VFRnRzJ1MjRrMEFEYjU3TDk0ZzhjcGpZUjMw?oc=5)
 
 ---
 

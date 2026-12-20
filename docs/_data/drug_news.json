@@ -131,7 +131,7 @@
     {
       "url": "/news/ampicillin/",
       "title": "Notizie su Ampicillin",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/conjunctivitis/",
@@ -141,7 +141,7 @@
     {
       "url": "/news/bacterial-arthritis/",
       "title": "Notizie su artrite settica (bacterial arthritis)",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/gingivitis/",
@@ -1068,12 +1068,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Notizie su Indacaterol",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Notizie su shock anafilattico (anaphylaxis)",
-      "count": 16
+      "title": "Notizie su anafilassi (anaphylaxis)",
+      "count": 18
     },
     {
       "url": "/news/headache-disorder/",
@@ -1490,17 +1490,17 @@
     {
       "url": "/news/oxacillin/",
       "title": "Notizie su Oxacillin",
-      "count": 5
+      "count": 7
+    },
+    {
+      "url": "/news/bacterial-arthritis/",
+      "title": "Notizie su artrite settica (bacterial arthritis)",
+      "count": 4
     },
     {
       "url": "/news/urinary-tract-infection/",
       "title": "Notizie su cistite (urinary tract infection)",
       "count": 3
-    },
-    {
-      "url": "/news/bacterial-arthritis/",
-      "title": "Notizie su artrite settica (bacterial arthritis)",
-      "count": 2
     }
   ],
   "/drugs/paromomycin/": [
@@ -1930,12 +1930,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Notizie su Salbutamol",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Notizie su shock anafilattico (anaphylaxis)",
-      "count": 16
+      "title": "Notizie su anafilassi (anaphylaxis)",
+      "count": 18
     },
     {
       "url": "/news/common-cold/",
@@ -2015,12 +2015,12 @@
     {
       "url": "/news/sulbactam/",
       "title": "Notizie su Sulbactam",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/bacterial-arthritis/",
       "title": "Notizie su artrite settica (bacterial arthritis)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/tamsulosin/": [
