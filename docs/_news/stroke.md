@@ -33,11 +33,43 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ictus» ed 
 
 ## Notizie correlate (50)
 
+### [USA: Il proprietario viene colpito da un ictus, il cane rimane intrappolato in auto per 5 giorni, finale commovente.](https://news.google.com/rss/articles/CBMilgFBVV95cUxONG56alFLNXZGNzJpVUdHb0M2QVRER1RGRTdQRXhoNjFWQW12NlpzSmtHc2d4QUFhRFlVdzMwaTM4MWFxWmVqc1hZaFZCZVVpZG14eWZxdUo0SWI2djVHWjN5X085N2gxRHZ5Mm5KWk1wMlNkamQtUVItaHRiZjQ3MlhWQ2FESGd3eDlfUGVodkN5UG9ERmc?oc=5)
+
+2026-12-20
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxONG56alFLNXZGNzJpVUdHb0M2QVRER1RGRTdQRXhoNjFWQW12NlpzSmtHc2d4QUFhRFlVdzMwaTM4MWFxWmVqc1hZaFZCZVVpZG14eWZxdUo0SWI2djVHWjN5X085N2gxRHZ5Mm5KWk1wMlNkamQtUVItaHRiZjQ3MlhWQ2FESGd3eDlfUGVodkN5UG9ERmc?oc=5)
+
+---
+
+### [Con l'abbassamento delle temperature, i medici mettono in guardia su 5 principi per proteggere la salute cardiovascolare e prevenire l'ictus.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQZjJYejJnX2w2RV8tUk9jeWVfOWpUV3VPZ2dyUVhIYUdhRkpfdS10X21TanVIMlVPQlVyR1VsXzRQdHN2dTNETDlFYlA0V3VsbEtWcHppWVRkcHVUR2pSWjFGUVo3VEdZNmUxbW9RenVhRnJHZnJjOWV1QlNDbnRDelBiWTg0blNBcElNN3g0ZFY3eng5R0JoNWlIVkJIWFhweUYwLQ?oc=5)
+
+2026-12-20
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQZjJYejJnX2w2RV8tUk9jeWVfOWpUV3VPZ2dyUVhIYUdhRkpfdS10X21TanVIMlVPQlVyR1VsXzRQdHN2dTNETDlFYlA0V3VsbEtWcHppWVRkcHVUR2pSWjFGUVo3VEdZNmUxbW9RenVhRnJHZnJjOWV1QlNDbnRDelBiWTg0blNBcElNN3g0ZFY3eng5R0JoNWlIVkJIWFhweUYwLQ?oc=5)
+
+---
+
+### [Con l'arrivo del freddo che ha bloccato il numero di pazienti ricoverati in ospedale, si lancia un allarme sulle gravi complicazioni dell'influenza e sul rischio incombente di ictus.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3lNeGFyMzUxT2ViTXprTF91RC1CeEpUU2FfOFBvcGd1eWpuNzF3R1NMRGlRdzRELXpNTDhUTngxdWt3ZVBkRmhuOHdaWngzQUVONmhLdzl3bm01T2lPMkdDSFBEdXVkb0toakJDc2pDY0NpUVRqcGpOcmNhdWtoeUd2Y0QtQlZCRkxsd2dsY2FlSTVjYW5fdi05cFhqU2N6d0l2eU9xR2tkWkppaUE?oc=5)
+
+2026-12-20
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3lNeGFyMzUxT2ViTXprTF91RC1CeEpUU2FfOFBvcGd1eWpuNzF3R1NMRGlRdzRELXpNTDhUTngxdWt3ZVBkRmhuOHdaWngzQUVONmhLdzl3bm01T2lPMkdDSFBEdXVkb0toakJDc2pDY0NpUVRqcGpOcmNhdWtoeUd2Y0QtQlZCRkxsd2dsY2FlSTVjYW5fdi05cFhqU2N6d0l2eU9xR2tkWkppaUE?oc=5)
+
+---
+
 ### [Johnson & Johnson Is Up 22.6% in 2026 Despite Milvexian’s Stroke Miss: Take Profits, or Buy More?](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZkx5em52a2xxLTcwTUZzcHNfVlRJWVY3bVdpSm1Da2g2TDBpQm82WXJpQkdjVWRKMHJ3NlQ3TDJmVlg4elZwbTY5aVNfNWZwSnNIdnVIZ3IwZEdESHlCdTMxekNZNENCaE0yQ1U1ZThlUEV2ZzRpTllOUHN2UlR1QnlyUjNNMTkwRXZzblBrR3NKN0lUTTZNNUZELUs3dFRPMWlCSlZUQjd0RzRPOF9NMEhWQ29RSzJneExN?oc=5)
 
 2026-12-19
 
 Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZkx5em52a2xxLTcwTUZzcHNfVlRJWVY3bVdpSm1Da2g2TDBpQm82WXJpQkdjVWRKMHJ3NlQ3TDJmVlg4elZwbTY5aVNfNWZwSnNIdnVIZ3IwZEdESHlCdTMxekNZNENCaE0yQ1U1ZThlUEV2ZzRpTllOUHN2UlR1QnlyUjNNMTkwRXZzblBrR3NKN0lUTTZNNUZELUs3dFRPMWlCSlZUQjd0RzRPOF9NMEhWQ29RSzJneExN?oc=5)
+
+---
+
+### [L'ospedale generale provinciale di Thanh Hoa ha ricevuto il Diamond Award dalla World Stroke Organization.](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ2p5QkpsSGY0MzJfTnBKSW5zYlJWWURhNXJHWG5ScjFya0psd0w5Y29XVkRsZ2Vhelh3VnVlY2pNUHJVX2J5em9sZDd6YmN4Q1V1N2xWd1FuS3J4blphVnJZNzg0b01sSTh1ZDhWanpPeWtSeVNyT2VKTnlNeDZ5VC0wNjVHWV85M0lOUWNqRkRmVzdmblluM2hhaEJTRDlsR1ZrOVJ6N0djTE52dTc4?oc=5)
+
+2026-12-19
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ2p5QkpsSGY0MzJfTnBKSW5zYlJWWURhNXJHWG5ScjFya0psd0w5Y29XVkRsZ2Vhelh3VnVlY2pNUHJVX2J5em9sZDd6YmN4Q1V1N2xWd1FuS3J4blphVnJZNzg0b01sSTh1ZDhWanpPeWtSeVNyT2VKTnlNeDZ5VC0wNjVHWV85M0lOUWNqRkRmVzdmblluM2hhaEJTRDlsR1ZrOVJ6N0djTE52dTc4?oc=5)
 
 ---
 
@@ -398,38 +430,6 @@ Fonte: [IlSussidiario.net](https://news.google.com/rss/articles/CBMizwFBVV95cUxP
 2026-12-12
 
 Fonte: [Frosinone News](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xV29sanVqbVRULTkwVGxsTlZNTTN0cVdYVmZqTzdYb2JaS05MZk94MzVob3gya0xINVA2SXI5Tl9NMkFtM25lbTR3ZnFYZzDSAeABQVVfeXFMUFU5WkxTOHhfOVRJbGI3NEpYQ1dSODFwc1BkRHBTY3d4TXdFUi16V2hfZXNhdUpIN3ZySUZKUWdVMWhYTExKam44RHFoRHd5TWNJZ1ZfQ2tuNUxOdnpmN0NhWDFyTVQ1UGRCVDd4LXRxWWxMZkJ4TmJDT25QVmNCb3FkZ2NMVWNNdmpjNS1GTnItT1hDX3FkWXRyWWJUam5XXzdOMDh3VFM1T2pOYzVsRlhaSHJ1bFZsU1NsTEd6VHJCVlRyYlpSWHB6SGlCdUR0NHNSdDNoeGtDb3p4dlM2LUw?oc=5)
-
----
-
-### [Ictus, primo Gold ESO Angels Award per l’ospedale San Pio di Vasto: premiata la qualità delle cure e il lavoro di squadra](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZlVMd1N3Z0JEeF9DbndnamZWSVdYc1RPOFJpd0FBUXlwZzI4Z0ZTWDAwc2MtTDI5SzBJSnB5RVVaUGRVX3pJYzFESlhyMF8ycWZTbENBU1pMVTRMTGJnRDBLUEVOamFLZVBlYW9ITElyQXdpY2ZvaTBQVWNrOXZVc2t2U0FmdzVtTF9qUzg4MFpwSi1IYmRsbjQ1dUh5ZGxFcGhZaWVSc2c2a1NZTEd4V3Q0cHhNVGxaTi1YTjBEY1QxRjQ1Uy1MbG4yaFNMdGNKcVFKeFJiSTFndnlXQVNMc0dRVW1hVkhfTWpoM1Zn?oc=5)
-
-2026-12-11
-
-Fonte: [insalutenews.it](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZlVMd1N3Z0JEeF9DbndnamZWSVdYc1RPOFJpd0FBUXlwZzI4Z0ZTWDAwc2MtTDI5SzBJSnB5RVVaUGRVX3pJYzFESlhyMF8ycWZTbENBU1pMVTRMTGJnRDBLUEVOamFLZVBlYW9ITElyQXdpY2ZvaTBQVWNrOXZVc2t2U0FmdzVtTF9qUzg4MFpwSi1IYmRsbjQ1dUh5ZGxFcGhZaWVSc2c2a1NZTEd4V3Q0cHhNVGxaTi1YTjBEY1QxRjQ1Uy1MbG4yaFNMdGNKcVFKeFJiSTFndnlXQVNMc0dRVW1hVkhfTWpoM1Zn?oc=5)
-
----
-
-### [Ospedale San Pio di Vasto, arriva il primo Gold ESO Angels Award: premiata l’eccellenza nella cura dell’ictus - Il Giornale di Chieti](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNanA1TkwxUjNXS1UyNE42SzFNZGtyVGhOZUREVGRNcEQyUEk1QXpOYXd4TGdraXJRWDMtcDNaQXY0QjhwbDhTUXRMWTVEd2ZocXdpZVozSmhZaGFUVmg5U2pEdE1TMlJqY3JvY2NWbnprX1ZSdXphcjQ4QlBnUngtQ25yS3Nab2czRDlwSmhwV3I4TnpOWWNIRVVUcTliQml0Ujl6Rlk4SWtEZHE3a012M21feXpCSmVpcHc0dGk4RkRZNF9BSzZSZWpOWWxqdS1Kd2dCMUhjMlNSbTRWbjAwVWxHQ3JDb093SGVHdFo3S085VkNzQkE?oc=5)
-
-2026-12-11
-
-Fonte: [Il Giornale di Chieti](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNanA1TkwxUjNXS1UyNE42SzFNZGtyVGhOZUREVGRNcEQyUEk1QXpOYXd4TGdraXJRWDMtcDNaQXY0QjhwbDhTUXRMWTVEd2ZocXdpZVozSmhZaGFUVmg5U2pEdE1TMlJqY3JvY2NWbnprX1ZSdXphcjQ4QlBnUngtQ25yS3Nab2czRDlwSmhwV3I4TnpOWWNIRVVUcTliQml0Ujl6Rlk4SWtEZHE3a012M21feXpCSmVpcHc0dGk4RkRZNF9BSzZSZWpOWWxqdS1Kd2dCMUhjMlNSbTRWbjAwVWxHQ3JDb093SGVHdFo3S085VkNzQkE?oc=5)
-
----
-
-### [Stroke Unit di Vasto, premio internazionale per l’eccellenza nella cura dell’ictus](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5HcTVDdGtiVG9Jd244LUNRWEFvcExQbHJiZVBmdTZ1Q2N3dFhuM3M5R2FNSy1Jc3Q3SW1z?oc=5)
-
-2026-12-11
-
-Fonte: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5HcTVDdGtiVG9Jd244LUNRWEFvcExQbHJiZVBmdTZ1Q2N3dFhuM3M5R2FNSy1Jc3Q3SW1z?oc=5)
-
----
-
-### [Vasto, riconoscimento internazionale alla Stroke Unit per l’assistenza ai pazienti con ictus - Notizie d'Abruzzo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdHI1RVFYZGd6VVEwejR0RTV2RXkwLTEwYXBVOGpzTUFUT2FxX2NvdmdneTZzSEVuQmdWSnpXaWIyT21pQXRxOUNDLS1mUFVPd1NVQWY2SlBRYWs0Q2pYN3BoeDJ3bDJWU1hfM2xCYTlhWWFGSGVoRzN2ZVFnX2pMTzVjdGFqQnpvenRQR0lyZElYVElvX1ZUdjItUzBMb2l6SThIVlZKc2FpcTdHVHpvNUx0NXBtdEE2enJ6c2YyaVp1M3hIZkNVOHZNaWVJRXZJWk1yTUZ6UTlCQQ?oc=5)
-
-2026-12-10
-
-Fonte: [Notizie d'Abruzzo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdHI1RVFYZGd6VVEwejR0RTV2RXkwLTEwYXBVOGpzTUFUT2FxX2NvdmdneTZzSEVuQmdWSnpXaWIyT21pQXRxOUNDLS1mUFVPd1NVQWY2SlBRYWs0Q2pYN3BoeDJ3bDJWU1hfM2xCYTlhWWFGSGVoRzN2ZVFnX2pMTzVjdGFqQnpvenRQR0lyZElYVElvX1ZUdjItUzBMb2l6SThIVlZKc2FpcTdHVHpvNUx0NXBtdEE2enJ6c2YyaVp1M3hIZkNVOHZNaWVJRXZJWk1yTUZ6UTlCQQ?oc=5)
 
 ---
 

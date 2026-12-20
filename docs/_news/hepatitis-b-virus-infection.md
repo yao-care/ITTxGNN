@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su epatite B (hepatitis b virus infection)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su epatite B (hepatitis b virus infection). 5 notizie, 7 farmaci correlati."
+description: "Notizie sulla salute su epatite B (hepatitis b virus infection). 6 notizie, 7 farmaci correlati."
 permalink: /news/hepatitis-b-virus-infection/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Notizie su epatite B (hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano epatite B (hepatitis b virus infection)?">
-<strong>epatite B (hepatitis b virus infection)</strong> conta attualmente <strong>5 notizie</strong> e 7 farmaci correlati.
+<strong>epatite B (hepatitis b virus infection)</strong> conta attualmente <strong>6 notizie</strong> e 7 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «epatite B»
 </ul>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (6)
+
+### [Molte persone necessitano di un trapianto di fegato perché sottovalutano i rischi dell'epatite B.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkUybFpTTmk0VUFsU2p3R0pnVnN4ekQ5RmltZVVnRjVmVERRWHdzeGY3SVB2UUJjOTRLa0RhZ2xvb01SZFFzSV9keWFvNUxVVlBZbmRvQ2pJSVJGNUg1OGJGS3pWdmViME83bXpKQmNhN1VZZ19TNFhuajZ2eXpYam9ZekQ?oc=5)
+
+2026-12-19
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkUybFpTTmk0VUFsU2p3R0pnVnN4ekQ5RmltZVVnRjVmVERRWHdzeGY3SVB2UUJjOTRLa0RhZ2xvb01SZFFzSV9keWFvNUxVVlBZbmRvQ2pJSVJGNUg1OGJGS3pWdmViME83bXpKQmNhN1VZZ19TNFhuajZ2eXpYam9ZekQ?oc=5)
+
+---
 
 ### [Il cancro al fegato può svilupparsi anche in assenza di cirrosi; non sottovalutate il problema se siete portatori del virus dell'epatite B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjNEQUd0eGd3SGRrVlh0TFVzNm9uLXdxbjN3ZEF0Ym9naDRQTHpqNlMwcmJ6N2xtLTFGc0tyX012RXZWRG15ejBJUDFhOWw4TTlEcHVZamlKYkhoUXRybkFxblE5QWFLSlo3OVI4Z0t1cHQ3NUVGMk5heVUwbmpQYVRMb2JaaUJjcWFqdjloY09fSU5wTzI4d0s2VHFLMWc?oc=5)
 

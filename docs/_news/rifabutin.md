@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Rifabutin. 10 indicazioni previste."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Notizie su Rifabutin
@@ -46,7 +46,7 @@ Questa pagina combina le indicazioni previste dall’IA per Rifabutin con le ult
 
 ### [Endocardite, perché le percentuali di mortalità cambiano quando si tiene conto del tumore e delle altre malattie](https://news.google.com/rss/articles/CBMigAJBVV95cUxQY0xQbTR1bXMzX0M4SnEtZlliblFvZXVuRHhsbm9tT0dkUld4S1B5eEtjUWlBaFd6UkdkS25jVlVjUXdsU1VENFF6Zk9CZ1ZxUHFpRU1LeTdCcU9JSUJZNGtTRzk5cTgtYkdrNDR3amhTTW04SHppa3dPeGUzSGVtLVFTNXl3YzV3VE5lYmxUZ3hNelNkTkozYmlDVHFVMWpWWUZ0eFFOX2FnZS1yelU4RFdGcUNWQ1ZwQkZzRUxTVEU2ejJxZkhjb0xQTThCZTlaaGQ0RkRoenMyNnJqZk55WTFHWGxRQmpMZ2dFemg3dTZ6dThSY2l3MXJlWmxYekpN?oc=5)
 
-2026-12-19 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">endocardite</span>
+2026-12-18 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">endocardite</span>
 
 <span class="news-basis">Collegamento: “endocardite” → indicazione prevista «endocarditis» (L5)</span>
 
