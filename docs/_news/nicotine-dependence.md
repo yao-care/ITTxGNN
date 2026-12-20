@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su tabagismo (nicotine dependence)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su tabagismo (nicotine dependence). 2 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su tabagismo (nicotine dependence). 3 notizie, 1 farmaci correlati."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su tabagismo (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano tabagismo (nicotine dependence)?">
-<strong>tabagismo (nicotine dependence)</strong> conta attualmente <strong>2 notizie</strong> e 1 farmaci correlati.
+<strong>tabagismo (nicotine dependence)</strong> conta attualmente <strong>3 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tabagismo»
 </ul>
 </div>
 
-## Notizie correlate (2)
+## Notizie correlate (3)
+
+### [Prevenzione del tabagismo: concluso il progetto “Libera il Respiro” alla scuola Monterisi](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaXdwWWc5Tnpvb3FjVHZVVlRCeWhrUGMtTWR1T0NOc2d2ekxXZ0QwN21aQnBCSlg1d3A5MzZqMnB6TzEtLV9YcEw3MnlGSGl0d2x3Z2hXS256RWJGc0p6cW1SaVFZWmt1T3dPYXppaEhMdGFWS2FBY0pIQTNZV3R6dUtSZDdwUDVCeGl5RjN5cklPTDJGZFVYLUl5aEpLTFlGQ0NTSmRhdnhzNFZyZmJUWGgwdmZoZ0JqMG1Icl9YWlFMQQ?oc=5)
+
+2026-12-14
+
+Fonte: [Bisceglie24](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaXdwWWc5Tnpvb3FjVHZVVlRCeWhrUGMtTWR1T0NOc2d2ekxXZ0QwN21aQnBCSlg1d3A5MzZqMnB6TzEtLV9YcEw3MnlGSGl0d2x3Z2hXS256RWJGc0p6cW1SaVFZWmt1T3dPYXppaEhMdGFWS2FBY0pIQTNZV3R6dUtSZDdwUDVCeGl5RjN5cklPTDJGZFVYLUl5aEpLTFlGQ0NTSmRhdnhzNFZyZmJUWGgwdmZoZ0JqMG1Icl9YWlFMQQ?oc=5)
+
+---
 
 ### [Prevenzione lotta ad alcol e tabagismo - Zazoom Social News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQVpMVWxpMkZWNERIN3hVTmR6QWtZZjRUOUl2ZXJ5RWpRVC15RlZRY2hlemowRGpJSXRfQjI2UURGSEUySlZVU1lJWWZ2Q1B4VlNPblU3bnF1NGhLUGhBUklCNXFncGZab005SlZZX25iUTE5RThFeWhQak0zWGM5WkJVa21KcnMz?oc=5)
 

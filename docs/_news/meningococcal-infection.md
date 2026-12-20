@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su meningite meningococcica (meningococcal infection)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su meningite meningococcica (meningococcal infection). 9 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su meningite meningococcica (meningococcal infection). 14 notizie, 1 farmaci correlati."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su meningite meningococcica (meningococcal infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano meningite meningococcica (meningococcal infection)?">
-<strong>meningite meningococcica (meningococcal infection)</strong> conta attualmente <strong>9 notizie</strong> e 1 farmaci correlati.
+<strong>meningite meningococcica (meningococcal infection)</strong> conta attualmente <strong>14 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «meningite m
 </ul>
 </div>
 
-## Notizie correlate (9)
+## Notizie correlate (14)
+
+### [Proteggere proattivamente i bambini dal rischio di meningite meningococcica.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ3daY2tFdkJjeXR4cUpZM2hYd1QwZE1ZcnV5ZTFZbnh5RjhyOThKbWUyU2c4b1BFZThBa0ZpUm5HX2xKTmNqYkpqSk01VjhIejIwOGFTQm5vbkp2aUJiZjVpV1N2ZG1wTmNHSVVGSkN6VVNzakVkVFVpbFRUcHJBUjgzTWtDdw?oc=5)
+
+2026-12-15
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ3daY2tFdkJjeXR4cUpZM2hYd1QwZE1ZcnV5ZTFZbnh5RjhyOThKbWUyU2c4b1BFZThBa0ZpUm5HX2xKTmNqYkpqSk01VjhIejIwOGFTQm5vbkp2aUJiZjVpV1N2ZG1wTmNHSVVGSkN6VVNzakVkVFVpbFRUcHJBUjgzTWtDdw?oc=5)
+
+---
+
+### [Perché gli esperti avvertono che "anche un solo caso di meningite meningococcica è troppo"?](https://news.google.com/rss/articles/CBMimgFBVV95cUxQWmtnYkl1SHBfQnpyUmExR1lBSHdwMC1DZVp0M3h4MFlhLW00RlVjX0ZWUzRaalVhakNCVURBSWtHTjB5VXg5MERmeEFJU0VhVzRFbFBQeVAzQTBmSTEyeXJUWk94Tlg3ZjBkY3g2S0stdzNlWjQwbm41RzRyNkZlbXJseTBnS1kxU2RWb2I1ZU11b3FPMjI0dXh3?oc=5)
+
+2026-12-15
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQWmtnYkl1SHBfQnpyUmExR1lBSHdwMC1DZVp0M3h4MFlhLW00RlVjX0ZWUzRaalVhakNCVURBSWtHTjB5VXg5MERmeEFJU0VhVzRFbFBQeVAzQTBmSTEyeXJUWk94Tlg3ZjBkY3g2S0stdzNlWjQwbm41RzRyNkZlbXJseTBnS1kxU2RWb2I1ZU11b3FPMjI0dXh3?oc=5)
+
+---
+
+### [La prevenzione proattiva della meningite meningococcica contribuisce a impedirne la diffusione nella comunità.](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMVQ3c2pDaGRIU28zOVY1eV90clJTZlkwcnhyZDZmNC11YUI0Z0htaUw2U1NSR1ZjWi1KT05LSVJzTVdjZ2twa2NHOHVxZzM5ZE5WQ2owNHpGREN4Q2lnaTBVMFIyaFdPcHItZG1TdGc2WjZ1TV9NR0lxdUFGQUdKS3RtMzh3dlBPa1RXMzAzUVNxemkySjNqTlItYkE?oc=5)
+
+2026-12-13
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMVQ3c2pDaGRIU28zOVY1eV90clJTZlkwcnhyZDZmNC11YUI0Z0htaUw2U1NSR1ZjWi1KT05LSVJzTVdjZ2twa2NHOHVxZzM5ZE5WQ2owNHpGREN4Q2lnaTBVMFIyaFdPcHItZG1TdGc2WjZ1TV9NR0lxdUFGQUdKS3RtMzh3dlBPa1RXMzAzUVNxemkySjNqTlItYkE?oc=5)
+
+---
+
+### [A breve, oltre 400 persone che hanno avuto contatti con un caso di meningite meningococcica a Ca Mau saranno rilasciate dal periodo di monitoraggio.](https://news.google.com/rss/articles/CBMingFBVV95cUxPRTZqWDM5Nmp1Zmt3b3FoY2FBN0VhaDlVNDNHMFRuelo2REZwc1BRTnRfM3NtMkNlbDBnT3lSNmNYRy1GX1kyU2RWd3lJSk9lMVpCODdkeUt3aXYwNXZuUThQRVNSRlZ3ZWlRUEU2YzVMdXhUT3JMU1VISkNTSmxLZWVNZDZ5V2dBUlRGLUswVDhXTUxVZUVxUnFwWFB3UQ?oc=5)
+
+2026-12-13
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPRTZqWDM5Nmp1Zmt3b3FoY2FBN0VhaDlVNDNHMFRuelo2REZwc1BRTnRfM3NtMkNlbDBnT3lSNmNYRy1GX1kyU2RWd3lJSk9lMVpCODdkeUt3aXYwNXZuUThQRVNSRlZ3ZWlRUEU2YzVMdXhUT3JMU1VISkNTSmxLZWVNZDZ5V2dBUlRGLUswVDhXTUxVZUVxUnFwWFB3UQ?oc=5)
+
+---
+
+### [Lam Dong: Le persone che hanno avuto uno stretto contatto con un caso di meningite meningococcica godono di buona salute.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWUU3MFVVZy00aFFfRHBLRFVLWWExeHg3WXVtLTI0bHQzZVpZV012OFliLTJtUnlrcXRCRW40NHo0d0ExMXZxeVBIcm94VGhIekpZQVo5RGpsd1dGejhWVGttRTlRd1Q2WXhmdkNtNXRsOHVJenN1N0FBZlkzWDdyRzZ2UHhPbEtHSXpWcXZXQTR3WDg0ckgxMmVqdmVpbzZKVUtVb2sxMHNEcGE4Nnc?oc=5)
+
+2026-12-11
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWUU3MFVVZy00aFFfRHBLRFVLWWExeHg3WXVtLTI0bHQzZVpZV012OFliLTJtUnlrcXRCRW40NHo0d0ExMXZxeVBIcm94VGhIekpZQVo5RGpsd1dGejhWVGttRTlRd1Q2WXhmdkNtNXRsOHVJenN1N0FBZlkzWDdyRzZ2UHhPbEtHSXpWcXZXQTR3WDg0ckgxMmVqdmVpbzZKVUtVb2sxMHNEcGE4Nnc?oc=5)
+
+---
 
 ### [Nella provincia di Ca Mau, alcuni studenti sono risultati positivi alla meningite meningococcica; 307 persone sono state a stretto contatto con loro.](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZHBMVzdTWEIwUFpiQl90clBLSXoyaE93T1A1R2ljeFBGdVJXa2lwLVQzMXBpTHR3ZXhpWkNUVTdTc1FiYU8xZjRoRkVqTEw0ZWY2SnhMaV9ZUGxpZ1ZEZ2VlV3djSDQ5Y1cyczhvLTZSQTNWQ2RZRXVUaU4xa21sR05SN0NJd2RXQlpiNno5WXdWLWRUamMzekVLSQ?oc=5)
 

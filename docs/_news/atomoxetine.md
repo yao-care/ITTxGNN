@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Atomoxetine. 10 indicazioni previste."
 permalink: /news/atomoxetine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Atomoxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Atomoxetine?">
-<strong>Atomoxetine</strong> conta attualmente <strong>8 notizie</strong> e 10 indicazioni previste.
+<strong>Atomoxetine</strong> conta attualmente <strong>16 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,87 @@ Questa pagina combina le indicazioni previste dall’IA per Atomoxetine con le u
 <p><a href="{{ '/drugs/atomoxetine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (8)
+## Notizie correlate (16)
+
+### [Il premio contro la Tourette](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Internazionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5)
+
+---
+
+### [“I SWEAR – È PIÙ FORTE DI ME”, IL RACCONTO SENZA FILTRI E DRAMMATIZZAZIONI DELLA SINDROME DI TOURETTE - Cinemonitor -](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Cinemonitor -](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5)
+
+---
+
+### [I Swear, la storia di John Davidson affetto dalla sindrome di Tourette dimostra che solo affetto e comprensione aiutano a vivere (Donatella Rosetti)](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHZaTWExOWktUmVidGVmN2xTSzV1WXB5WTFySnBuRndxNlNobE8xWEVENXpuVHEtTHpDangzX09GRG11REdQWGFEemhHS2NRQkk0am93czFyMVEwMmU4azVSeVg4VmpCVS1ibG9EQWw2YjNyUmQ2b3hYbDhVRThsczZqMHNZcmpsYndIelpnSXA1N3dCWTVmajlZVW9XOU52OFV3QUZGXzBSUS1Jb2JiOGRybE91ZFlSZ1N4SnZRdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [FarodiRoma](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHZaTWExOWktUmVidGVmN2xTSzV1WXB5WTFySnBuRndxNlNobE8xWEVENXpuVHEtTHpDangzX09GRG11REdQWGFEemhHS2NRQkk0am93czFyMVEwMmU4azVSeVg4VmpCVS1ibG9EQWw2YjNyUmQ2b3hYbDhVRThsczZqMHNZcmpsYndIelpnSXA1N3dCWTVmajlZVW9XOU52OFV3QUZGXzBSUS1Jb2JiOGRybE91ZFlSZ1N4SnZRdw?oc=5)
+
+---
+
+### [In pratica è Ken Loach, ma più leggero e con la Tourette. “VECCHIO DI MERDA!”](https://news.google.com/rss/articles/CBMib0FVX3lxTE1HOHJNa2dBYlpncy1lalpCSEt2QzZwWmtuWUx5VTd5d0ROYi1Ma2FSa1JKSjl4aEF2UE1Hd2l0dU1lZkJtZ3B2ZEh0bXFIT2NmTVRGX2d2ajY4X0kyVjZkUWhtSG5NaklfeTFWSjVYWQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [MYmovies](https://news.google.com/rss/articles/CBMib0FVX3lxTE1HOHJNa2dBYlpncy1lalpCSEt2QzZwWmtuWUx5VTd5d0ROYi1Ma2FSa1JKSjl4aEF2UE1Hd2l0dU1lZkJtZ3B2ZEh0bXFIT2NmTVRGX2d2ajY4X0kyVjZkUWhtSG5NaklfeTFWSjVYWQ?oc=5)
+
+---
+
+### [Robert Aramayo, un fuoriclasse ai Bafta: “Capire che cos’è davvero la Tourette aiuterebbe tutti” - la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN3diYTVZSzFsTTBtaE1NX3dhamtud29DM0lHeGJHRnltcHB4VXh3RlRZN1k3YWkxZzlxOE9faFl4c05Vd1R0QWhVdVFUQTBQcEJCQUZwc2l5a1BnM1Fab1dlR2tYMWRvcnFPQmFYbjk4UW9Nc1BWd2ZmZzhfMmdWQUgtVjl3RmdHMmNTcV9MbEhvX1dXd2hpNEFIYnlsZDl0dVZqOW4yOTd4MFN5aFg5U1NBS3dHNGswRks3eTMyRW5PWlNfbXc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN3diYTVZSzFsTTBtaE1NX3dhamtud29DM0lHeGJHRnltcHB4VXh3RlRZN1k3YWkxZzlxOE9faFl4c05Vd1R0QWhVdVFUQTBQcEJCQUZwc2l5a1BnM1Fab1dlR2tYMWRvcnFPQmFYbjk4UW9Nc1BWd2ZmZzhfMmdWQUgtVjl3RmdHMmNTcV9MbEhvX1dXd2hpNEFIYnlsZDl0dVZqOW4yOTd4MFN5aFg5U1NBS3dHNGswRks3eTMyRW5PWlNfbXc?oc=5)
+
+---
+
+### [Quando è... più forte di me è la sindrome di Tourette. Adrenalina con detective Conan - Il Resto del Carlino](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTTQtaHNkUU1RWmpqM1piR0w4R1RiRlYtR1lubnRUcURUaFlKaUhYNzdrbnVEcUVFcTVYdTRRQVZNOUJ1SXFVbkJVd21scWg5VGdVTnEwY1FhSzdGUXR4NS1yd08tdXFlVWF5RnhWamZnNTJzdy1UTmxBZFBDTlVpSTlhU3U?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Adrenalina</span> <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Il Resto del Carlino](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTTQtaHNkUU1RWmpqM1piR0w4R1RiRlYtR1lubnRUcURUaFlKaUhYNzdrbnVEcUVFcTVYdTRRQVZNOUJ1SXFVbkJVd21scWg5VGdVTnEwY1FhSzdGUXR4NS1yd08tdXFlVWF5RnhWamZnNTJzdy1UTmxBZFBDTlVpSTlhU3U?oc=5)
+
+---
+
+### [John Davidson adolescente scozzese deve imparare a convivere con la sindrome di Tourette - Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPb1Z0QnpZQjRvdWxVSS1VSXJ3QllPVDR2czBvSFYzWGYwWThWRXpUTTZWdXU5MGZsNjBVWktPa3BtYkd2akpvTmh2RHlldmNSbEgtNTdiX1JRMUdKV0NtVHJJOWVSbVFHSjJLcXZ2UW1iUVpaam9ORUN3UlB4NHJIVlBJZnRKTjlNOG02aWxyUFhWb0lPZWc1NmFzdGtZWGtRa1I4RTNpX3lzclpQU0pOTGNhNGJTSDlxdGxOUGE5VEg0RHBhNGl5SnVXNA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPb1Z0QnpZQjRvdWxVSS1VSXJ3QllPVDR2czBvSFYzWGYwWThWRXpUTTZWdXU5MGZsNjBVWktPa3BtYkd2akpvTmh2RHlldmNSbEgtNTdiX1JRMUdKV0NtVHJJOWVSbVFHSjJLcXZ2UW1iUVpaam9ORUN3UlB4NHJIVlBJZnRKTjlNOG02aWxyUFhWb0lPZWc1NmFzdGtZWGtRa1I4RTNpX3lzclpQU0pOTGNhNGJTSDlxdGxOUGE5VEg0RHBhNGl5SnVXNA?oc=5)
+
+---
+
+### [Charlotte Gainsbourg lotta per l'aborto, l'anti Downton Abbey, Fabio Volo papà, la sindrome di Tourette del giovane portiere e altri 6 film al cinema o in digitale - Corriere della Sera](https://news.google.com/rss/articles/CBMixgJBVV95cUxNMnN3NkdVeFlna04zZHJOYkllY3hKN3pFYmRNYm1TOEdWWWt2V1RfQnJPSmFEczc3TjRTVGxqUG82S1NIUDdOTEtxZFZCZ2ptUm9xNlo3cndnVEJ6Y3kzekI1M3l2azhQY0swdnVWQW9PdEdXMjhNVXVfNnhXa0VCemJLdHV1Ui1uZlloU0ROUGsyYkk0M2hmMkRSUVVndHAtcVViLUx2Z2dUUmVaSDZNbFZTODgyN2RhNVlPZldqeFgwRHo1NjgwaERfc3JxVV9MbldoOW5fYzJ4TFk5am9SWXFtSGhLZXA0d3FfazZ3dV81bzF1VTBkQkxpYTQ2NzVWY1lhYWl4S0NiaDVfWXVJSkhyUXVTMjFDVTZtWnNyQ051VlQ3aFhoa2dzUG5hV2YtWjBYWTBoRmZCekNrbmhGVFJfenBMZ9IB0wJBVV95cUxPTHdCSWE4ekMzRkZmM2hfME5sMHZmckxYd0YzbjZxMERZY21rYW0zVVlJT2EzWUlwejYwSkRpd2VnS1VkMFBpLXVrMFk2T0NTSFczbzBsazFsay03MDBEcGxLWlE2cFdseDZ0VUg0SjdmN1BLY3VSWHE2dTFTUXZWTFc1VFRNMGI0TjktZVFyNDktclFOQnRWb3dHS3BqT1dkOU02Z0s4WTc1ZERrSjhKNWJ2elZGZ0xvUS16eXkxNXVYd0VNdFM1cTVyV3MxSTdQY0RqakxwWnBnZ3hsR1ppY1hPU0NqbEY5M2t2am1KTjRMZWs2RnJHcFJpcTlneTJnaXRneUpQbTlWajlQV05hY3huYkNSMkVRakZHaUUzeUZ6RS1TenNmaUh4NWlNaFp4TUhCZmE2T3V3Z3JPenExakkxYTBMT1VrNUt3SjR5MG45OGM?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMixgJBVV95cUxNMnN3NkdVeFlna04zZHJOYkllY3hKN3pFYmRNYm1TOEdWWWt2V1RfQnJPSmFEczc3TjRTVGxqUG82S1NIUDdOTEtxZFZCZ2ptUm9xNlo3cndnVEJ6Y3kzekI1M3l2azhQY0swdnVWQW9PdEdXMjhNVXVfNnhXa0VCemJLdHV1Ui1uZlloU0ROUGsyYkk0M2hmMkRSUVVndHAtcVViLUx2Z2dUUmVaSDZNbFZTODgyN2RhNVlPZldqeFgwRHo1NjgwaERfc3JxVV9MbldoOW5fYzJ4TFk5am9SWXFtSGhLZXA0d3FfazZ3dV81bzF1VTBkQkxpYTQ2NzVWY1lhYWl4S0NiaDVfWXVJSkhyUXVTMjFDVTZtWnNyQ051VlQ3aFhoa2dzUG5hV2YtWjBYWTBoRmZCekNrbmhGVFJfenBMZ9IB0wJBVV95cUxPTHdCSWE4ekMzRkZmM2hfME5sMHZmckxYd0YzbjZxMERZY21rYW0zVVlJT2EzWUlwejYwSkRpd2VnS1VkMFBpLXVrMFk2T0NTSFczbzBsazFsay03MDBEcGxLWlE2cFdseDZ0VUg0SjdmN1BLY3VSWHE2dTFTUXZWTFc1VFRNMGI0TjktZVFyNDktclFOQnRWb3dHS3BqT1dkOU02Z0s4WTc1ZERrSjhKNWJ2elZGZ0xvUS16eXkxNXVYd0VNdFM1cTVyV3MxSTdQY0RqakxwWnBnZ3hsR1ppY1hPU0NqbEY5M2t2am1KTjRMZWs2RnJHcFJpcTlneTJnaXRneUpQbTlWajlQV05hY3huYkNSMkVRakZHaUUzeUZ6RS1TenNmaUh4NWlNaFp4TUhCZmE2T3V3Z3JPenExakkxYTBMT1VrNUt3SjR5MG45OGM?oc=5)
+
+---
 
 ### [Robert Aramayo, protagonista di 'I Swear': "La sindrome di Tourette non significa soltanto dire parolacce. Dobbiamo imparare a capire chi è diverso da noi"](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUxCSFMzNUY1SWhlS2wwWTBvVDNtZWZNUHpneGsxaXRQQjE3MHM2ay1ZaU84Q3gzV1JpLXlNaWEzQTJIeFJUcTc1Rmx2WGxSM2hULU5wOTJzV3RqNzFrRzdsOV9MajFzTVdOQ2dCWU94dDA2YkFDVmNsSHFpSUpqSUtWYUZCb2dBVmtMNGpSZllEbzI0ZmfSAZYBQVVfeXFMTkk2U2FSY20tUTV5ZzdlT01hTktPbVVQSkFTSE1sTGpPRWFlUlVua3BOQS0ydzFoeGhtelBYVWxnTTB3X0dOTUM1Mko5TlF1QjJReGJQM2JXdmVCNzc5dF9EQl90Mk13TElHaTZWUHVfRzYxNmtzTVZGekhrMkhLQ1Q0ZjUyVjExV0VLbDBycFJ5aDN5cW9n?oc=5)
 

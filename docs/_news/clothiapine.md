@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clothiapine. 1 indicazioni previste."
 permalink: /news/clothiapine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Clothiapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Clothiapine?">
-<strong>Clothiapine</strong> conta attualmente <strong>15 notizie</strong> e 1 indicazioni previste.
+<strong>Clothiapine</strong> conta attualmente <strong>24 notizie</strong> e 1 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,107 @@ Questa pagina combina le indicazioni previste dall’IA per Clothiapine con le u
 <p><a href="{{ '/drugs/clothiapine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (15)
+## Notizie correlate (24)
+
+### [Farmaco per l’asma nei bambini: più rischio di insonnia e incubi con montelukast - OK Salute e Benessere](https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0VMbG1UdVA5eUhBYVJQc2hTWENYSnQ3MFRPclBtR2JNZ3RuOTZ2b0l0YnBtYms2VmdxX2xWQmFPZDVOZ3JmbkhVamtMWDJfQmEzQVBVWU16aGE2dkJFYzNMbGxHdDRKeWN3MVFzZnBwZU5RMmJTRVBwLUljQUxLeU0zZHZ3QzNYQXUtSTd5VDhCQVNlMVBYc2lGbjRydDdEbTNJSDhzaUZudzlfM3FxTmNn?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Montelukast</span> <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [OK Salute e Benessere](https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0VMbG1UdVA5eUhBYVJQc2hTWENYSnQ3MFRPclBtR2JNZ3RuOTZ2b0l0YnBtYms2VmdxX2xWQmFPZDVOZ3JmbkhVamtMWDJfQmEzQVBVWU16aGE2dkJFYzNMbGxHdDRKeWN3MVFzZnBwZU5RMmJTRVBwLUljQUxLeU0zZHZ3QzNYQXUtSTd5VDhCQVNlMVBYc2lGbjRydDdEbTNJSDhzaUZudzlfM3FxTmNn?oc=5)
+
+---
+
+### [Ritrovare un sonno ristoratore con le erbe: le storie di chi ha sofferto di insonnia cronica.](https://news.google.com/rss/articles/CBMirgFBVV95cUxOa0REaXUxaTJ6ZHZQc3o3TU1EODZROW82cEEyX1hZUVZ2aUs2TjN1MTRYbHhqanBMdENBTGI1d0ZONXBCWS0zWkVXTENheWdBVHh4RXJfWnE3SjRrcm5CSC1HaGRtNno1ZzRWZDlHOFUzVzdrQldaTy11WEtpVkRNd3k3RGJ3dW40bUd6VnJhU1A4azJ5WXZGUUxkcld6dlFMYmN5ODVwWERDZWVncnc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOa0REaXUxaTJ6ZHZQc3o3TU1EODZROW82cEEyX1hZUVZ2aUs2TjN1MTRYbHhqanBMdENBTGI1d0ZONXBCWS0zWkVXTENheWdBVHh4RXJfWnE3SjRrcm5CSC1HaGRtNno1ZzRWZDlHOFUzVzdrQldaTy11WEtpVkRNd3k3RGJ3dW40bUd6VnJhU1A4azJ5WXZGUUxkcld6dlFMYmN5ODVwWERDZWVncnc?oc=5)
+
+---
+
+### [Un adolescente, afflitto da prurito e insonnia, si è recato dal medico, che ha riscontrato un'infezione da ascaridi del cane e del gatto e da trematodi epatici.](https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmFZQm1OVVNOeUdwa3FHYlB1ZE9aQm5NTGU0Uzl3Mzg4aEZobFFZSEpHam9TRllHNS1jLV9maU9EcXRKZnJBYVAtWVBycjJvaGpBUjBDWVZUUGhMRDE3cXFkaFYyTkE0WUM1eDhodUlJMmJ1eFNKVXVDMmZycWZqeDFkdHBQR0NBLU1uSGhoYWxQM05BaDM1YUFwdjJIQUxNTWZreDNkZVNoclkt?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmFZQm1OVVNOeUdwa3FHYlB1ZE9aQm5NTGU0Uzl3Mzg4aEZobFFZSEpHam9TRllHNS1jLV9maU9EcXRKZnJBYVAtWVBycjJvaGpBUjBDWVZUUGhMRDE3cXFkaFYyTkE0WUM1eDhodUlJMmJ1eFNKVXVDMmZycWZqeDFkdHBQR0NBLU1uSGhoYWxQM05BaDM1YUFwdjJIQUxNTWZreDNkZVNoclkt?oc=5)
+
+---
+
+### [L’insonnia quando cala il buio e la mente non riesce a spegnersi - Zazoom Social News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc2FYQmIwM0piVG02VG5HNDBCcEVHQTdWZTRNeXhfVTNweWFWRmRSZUZQYzhKYXY5WEtvYlJIQ1B6ZURnaE5zMnlxOEVISUlxbE53NjFsYkpybmR4SWpFTG9NNXBYRUxoT1pwUVRKa1FKSWM5NVRhX3VReG9vX1FTV1FXTzltZ2RtTEVmSVNwc2dqRzlmOVRLTnNSQlNUQmpYcFh0aWFZZ19LUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc2FYQmIwM0piVG02VG5HNDBCcEVHQTdWZTRNeXhfVTNweWFWRmRSZUZQYzhKYXY5WEtvYlJIQ1B6ZURnaE5zMnlxOEVISUlxbE53NjFsYkpybmR4SWpFTG9NNXBYRUxoT1pwUVRKa1FKSWM5NVRhX3VReG9vX1FTV1FXTzltZ2RtTEVmSVNwc2dqRzlmOVRLTnNSQlNUQmpYcFh0aWFZZ19LUQ?oc=5)
+
+---
+
+### [Insonnia, 3000 anni di rimedi: da Caligola al cuculo di Plinio](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWZ0bXNtWVJlLVpITjlTNF9SS0FBWmJETXIyekxjWEF2VVpLS1VMb2M1V1JRYmNXNVRfQjVxek5tY0ZnYW9GLTFnR1JTWjFmZll0QW42OEZZX25BV2VVX1ZlTU9XcXU3akh6NU0xeklvUS1GRkEyWVpERnNSNWxjWkYzRUtxUzRUcFJQT3otemhITzJscXRjQUdxZWVCSWNuZFdHUg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [TecnoAndroid](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWZ0bXNtWVJlLVpITjlTNF9SS0FBWmJETXIyekxjWEF2VVpLS1VMb2M1V1JRYmNXNVRfQjVxek5tY0ZnYW9GLTFnR1JTWjFmZll0QW42OEZZX25BV2VVX1ZlTU9XcXU3akh6NU0xeklvUS1GRkEyWVpERnNSNWxjWkYzRUtxUzRUcFJQT3otemhITzJscXRjQUdxZWVCSWNuZFdHUg?oc=5)
+
+---
+
+### [L'insonnia e lo stress prolungato possono scatenare episodi di sonnambulismo.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQTRvS3pmMXR1akdsdEp1N01xc1ZUcjRZakNGOG5tenQwaFRmSDVOUk4td0ZhV29GRDBzZVI3R0RGOWRnLTd5X3p2Yl9iS1Z1Tndrak13bEpHcVVUNnBXc2Vjb2JDUjkyQkRiZ2M0anFNcEVUSmd5dnAxbU5ycGxCYWV0aVMzRmloclpEYU1B?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQTRvS3pmMXR1akdsdEp1N01xc1ZUcjRZakNGOG5tenQwaFRmSDVOUk4td0ZhV29GRDBzZVI3R0RGOWRnLTd5X3p2Yl9iS1Z1Tndrak13bEpHcVVUNnBXc2Vjb2JDUjkyQkRiZ2M0anFNcEVUSmd5dnAxbU5ycGxCYWV0aVMzRmloclpEYU1B?oc=5)
+
+---
+
+### [The Middle: Ep. 10 - Insonnia ad Orson City Video - Mediaset Infinity](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMkM0Qk9NTlVuaDBFOEtSdUh5bHVJSTFnMk9mTFBPLWg0QUhpWEhKYk80RVN5VzVVbnZHbE5oV1Nnd0VmRWFTUURZaWpJR2FxM0xOeXFsU1JIV1BCdkhHN0lrSm9fbUUxcmVnWUNxX0lGV0lPX1VTV3d5WFp1cjJBMzJiMkZqOVVxQ0I3LTlkUWs1dUdBMGpLVUI5SGxrTENG?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Mediaset Infinity](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMkM0Qk9NTlVuaDBFOEtSdUh5bHVJSTFnMk9mTFBPLWg0QUhpWEhKYk80RVN5VzVVbnZHbE5oV1Nnd0VmRWFTUURZaWpJR2FxM0xOeXFsU1JIV1BCdkhHN0lrSm9fbUUxcmVnWUNxX0lGV0lPX1VTV3d5WFp1cjJBMzJiMkZqOVVxQ0I3LTlkUWs1dUdBMGpLVUI5SGxrTENG?oc=5)
+
+---
+
+### [The Middle-Insonnia ad Orson City su Italia 1 - Quotidiano Nazionale](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMU4xb3pDV0xCMTdYMkZ2UndXS2M4XzVRX2tpRmp6SWdXTW1KcW55cW9SUlk1YjNFQWlsTm1YVWhWSTNsYktnUDBNeWU1ZjZPbXVTQVJac18zQjYySzAxcUNsLTZnUzNZS0FrY0RpcG05cTc5b0xWRnYyNVpDNXctQ3p6bFh6eW1pajRUWUJtMS1peTFwbnJpemVB?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMU4xb3pDV0xCMTdYMkZ2UndXS2M4XzVRX2tpRmp6SWdXTW1KcW55cW9SUlk1YjNFQWlsTm1YVWhWSTNsYktnUDBNeWU1ZjZPbXVTQVJac18zQjYySzAxcUNsLTZnUzNZS0FrY0RpcG05cTc5b0xWRnYyNVpDNXctQ3p6bFh6eW1pajRUWUJtMS1peTFwbnJpemVB?oc=5)
+
+---
+
+### [Una nuova, grande ricerca dimostra che l'insonnia non è affatto un problema moderno e che è dalla notte dei tempi che gli esseri umani si lamentano di dormire abbastanza - Rivista Studio](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcmVIZW1kOHg4YWxOOEthcm8yM1NMLXBHVWI3YmMzbW42ZVhkeWhSNUZVNmJtbnR1eTVUdG15ZlpKN09BNnhsVGx4NVN5YzRGU1NrOWJWU3d3dDdHNmQ4NlVHZXFBYXctZEVoVVNQYjdFVmx3aVY5cy1oSEJuTFN3Y2xIMUhWSDJhQXlrVjRsSVVtQQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [Rivista Studio](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcmVIZW1kOHg4YWxOOEthcm8yM1NMLXBHVWI3YmMzbW42ZVhkeWhSNUZVNmJtbnR1eTVUdG15ZlpKN09BNnhsVGx4NVN5YzRGU1NrOWJWU3d3dDdHNmQ4NlVHZXFBYXctZEVoVVNQYjdFVmx3aVY5cy1oSEJuTFN3Y2xIMUhWSDJhQXlrVjRsSVVtQQ?oc=5)
+
+---
+
+### [Stress, nostalgia, insonnia? BENU Farmacia lancia "Cultura da banco. Il benessere ha tante storie"](https://news.google.com/rss/articles/CBMizAFBVV95cUxOdTI0bFUwdktfbEZrYVJfYTJiMWpleGhtM0d6cmVGWGp2QmlhMURDRHRsaGgzQjZ6dkdkZ2ctQnRvMERlTDlBODA5N3BBQmkxMkZGUU1Db3I5X1ltVGVxaTYtY09ncms5SktNMS1TSy1MYVU3bDc4bW1UQkRvcVgySlh6dDY1dVJkb1NaYnNwbk1rTHlGS3VZV0tlYXl4RTEwZkVzb2pVUVZyUVBpTllsU3BpQk5KN3ZwWUNyY01FRmp2UTZQdTJPU0FfVGw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [BolognaToday](https://news.google.com/rss/articles/CBMizAFBVV95cUxOdTI0bFUwdktfbEZrYVJfYTJiMWpleGhtM0d6cmVGWGp2QmlhMURDRHRsaGgzQjZ6dkdkZ2ctQnRvMERlTDlBODA5N3BBQmkxMkZGUU1Db3I5X1ltVGVxaTYtY09ncms5SktNMS1TSy1MYVU3bDc4bW1UQkRvcVgySlh6dDY1dVJkb1NaYnNwbk1rTHlGS3VZV0tlYXl4RTEwZkVzb2pVUVZyUVBpTllsU3BpQk5KN3ZwWUNyY01FRmp2UTZQdTJPU0FfVGw?oc=5)
+
+---
 
 ### [Pressioni e minacce quotidiane | Bancari con ansia e insonnia - Zazoom Social News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaHMzM2NzX2w5SzgtOXhVX3NhVHR3b3VkMU5SUHVLb1k2TEt0cTlyOGxmVW0xWlE4SW5jbTV2b0FRQkVJRGJKM3BQa1ZWamo0Y19ZSXF0aHJDb3ZxdmhpZ3EySGIycGdzaTVIeFM1RGtBRWJ3Z1RFREhzdGdLTkFlc1I2aVM1VlNkWlZSSkN0MU5vbzd1aXJLUDc4Y2FsVWFCdGR4cA?oc=5)
 
@@ -42,16 +142,6 @@ Questa pagina combina le indicazioni previste dall’IA per Clothiapine con le u
 <span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
 
 Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaHMzM2NzX2w5SzgtOXhVX3NhVHR3b3VkMU5SUHVLb1k2TEt0cTlyOGxmVW0xWlE4SW5jbTV2b0FRQkVJRGJKM3BQa1ZWamo0Y19ZSXF0aHJDb3ZxdmhpZ3EySGIycGdzaTVIeFM1RGtBRWJ3Z1RFREhzdGdLTkFlc1I2aVM1VlNkWlZSSkN0MU5vbzd1aXJLUDc4Y2FsVWFCdGR4cA?oc=5) · [Il Giorno](https://news.google.com/rss/articles/CBMijAFBVV95cUxPOHpaNnBXay1QZVdtN3k3VUprY3lmOVFXdm0tVHBKZnpSLWZleHp4WXNvR3ZIV1NOcWdxZWxNMnYteEJ0bmFCbXJjMWhYR2haNmY3eEM3a3J1dU82Qm5LQURUU29yNF9iY2dhTTc0dC1xbmU3cDc0V2Q0czdiWUpEdzNiTFF0Q2VBU3RpeA?oc=5)
-
----
-
-### [The Middle-Insonnia ad Orson City su Italia 1 - Quotidiano Nazionale](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMU4xb3pDV0xCMTdYMkZ2UndXS2M4XzVRX2tpRmp6SWdXTW1KcW55cW9SUlk1YjNFQWlsTm1YVWhWSTNsYktnUDBNeWU1ZjZPbXVTQVJac18zQjYySzAxcUNsLTZnUzNZS0FrY0RpcG05cTc5b0xWRnYyNVpDNXctQ3p6bFh6eW1pajRUWUJtMS1peTFwbnJpemVB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMU4xb3pDV0xCMTdYMkZ2UndXS2M4XzVRX2tpRmp6SWdXTW1KcW55cW9SUlk1YjNFQWlsTm1YVWhWSTNsYktnUDBNeWU1ZjZPbXVTQVJac18zQjYySzAxcUNsLTZnUzNZS0FrY0RpcG05cTc5b0xWRnYyNVpDNXctQ3p6bFh6eW1pajRUWUJtMS1peTFwbnJpemVB?oc=5)
 
 ---
 

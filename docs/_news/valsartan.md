@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Valsartan. 6 indicazioni previste."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Valsartan?">
-<strong>Valsartan</strong> conta attualmente <strong>18 notizie</strong> e 6 indicazioni previste.
+<strong>Valsartan</strong> conta attualmente <strong>23 notizie</strong> e 6 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,67 @@ Questa pagina combina le indicazioni previste dall’IA per Valsartan con le ult
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (18)
+## Notizie correlate (23)
+
+### [A Can Tho, i pazienti affetti da ipertensione e diabete saranno assistiti presso le strutture sanitarie locali.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNG93OVdGWE5oclltZ3ZRVng1blB4UWdvY3ZjQjVHVEk1RjNSeGF1bDl3Y1pIQlVIb1lCcHN0OHRDVE1FTHk5eEpQYXZFWkI0WVdHMi1MXzV3a3k2aThLMi1Td01NWTFtTldNVm5ETUt1RTV1dWwtb2FVVXd5d3J6UVlmN0F1WFY3MGJweUppY0ZsQklKendNUDhtc0VDcl92RE1yYi1reFQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">ipertensione</span>
+
+<span class="news-basis">Collegamento: “ipertensione” → indicazione originale</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNG93OVdGWE5oclltZ3ZRVng1blB4UWdvY3ZjQjVHVEk1RjNSeGF1bDl3Y1pIQlVIb1lCcHN0OHRDVE1FTHk5eEpQYXZFWkI0WVdHMi1MXzV3a3k2aThLMi1Td01NWTFtTldNVm5ETUt1RTV1dWwtb2FVVXd5d3J6UVlmN0F1WFY3MGJweUppY0ZsQklKendNUDhtc0VDcl92RE1yYi1reFQ?oc=5)
+
+---
+
+### [Ictus prima dei 45 anni, a Shenzhen crescono i casi con ipertensione o diabete. Ma la curva non è uguale per tutti](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMG9WTWdoU1RjUGF5ckRPME9QMk43d0diRVFaeEdRNFVpY2lyVUtoNzhtSzNiN2FvQ1NsUHhPX2JlVW04MW9Xd3BKTnk1UTBOVGczVC1RNG9MenlzYml5YmsxWjhncEtOTTdlN3I5TW9oalM1bGk2aXBnMmtScGRfQUtLbDYxVzFDbVdGTHlqNVRoUmlLeURBMk1IMTBDcTVLMXNqd3VzVzAzVnV0eVMtaFBGVk4yc3RjNndwRFZWaTZSQmlaSjFJbExKLXhRYWFpMUk1R1NEaW15SXNOSTNxM28weHZqU3hjTTB3THYyUGlLUzVJTEdoOFR1RnU3NkpUZWc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ipertensione” → indicazione originale</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMG9WTWdoU1RjUGF5ckRPME9QMk43d0diRVFaeEdRNFVpY2lyVUtoNzhtSzNiN2FvQ1NsUHhPX2JlVW04MW9Xd3BKTnk1UTBOVGczVC1RNG9MenlzYml5YmsxWjhncEtOTTdlN3I5TW9oalM1bGk2aXBnMmtScGRfQUtLbDYxVzFDbVdGTHlqNVRoUmlLeURBMk1IMTBDcTVLMXNqd3VzVzAzVnV0eVMtaFBGVk4yc3RjNndwRFZWaTZSQmlaSjFJbExKLXhRYWFpMUk1R1NEaW15SXNOSTNxM28weHZqU3hjTTB3THYyUGlLUzVJTEdoOFR1RnU3NkpUZWc?oc=5)
+
+---
+
+### [Pressione alta: cosa succede se si mangia meno sale per una settimana?](https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnZzbkZzcDV4ZVV3VkNobG1tTENUSWxyWE1iYkZSbWlJZzN3dldCaTlyWE1CcVRWREFYNTZUbG5CMTJPeTJLdTdCRXRHcnE1RksweFliUEhleGRrUDV4ZmhJbGluNkJnWFI3cTRkanpSSHYzWUd0TmxmZHphZnhCWndGMWM3RmdCblFUNFBCQXdMYy1qa2I2U2lrR1owUlJIci11MzkyUmcwREwtMnJLNERKcjQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">pressione alta</span>
+
+<span class="news-basis">Collegamento: “pressione alta” → indicazione originale</span>
+
+Fonte: [My-personaltrainer](https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnZzbkZzcDV4ZVV3VkNobG1tTENUSWxyWE1iYkZSbWlJZzN3dldCaTlyWE1CcVRWREFYNTZUbG5CMTJPeTJLdTdCRXRHcnE1RksweFliUEhleGRrUDV4ZmhJbGluNkJnWFI3cTRkanpSSHYzWUd0TmxmZHphZnhCWndGMWM3RmdCblFUNFBCQXdMYy1qa2I2U2lrR1owUlJIci11MzkyUmcwREwtMnJLNERKcjQ?oc=5)
+
+---
+
+### [Ipertensione polmonare, Msd Italia porta a Napoli la musica di "Aria di Vita" - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VazB0OG52aHoxdElNdHcwZXVibEtQbTVOQkZxd0oydElEQU8taXlISXhoNWhpT3BKUVBjS0FQd0dlQ09pdjEzTndXbzZtcU9nME5EVGFvVG5sd3c?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
+
+<span class="news-basis">Collegamento: “ipertensione” → indicazione originale</span>
+
+Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VazB0OG52aHoxdElNdHcwZXVibEtQbTVOQkZxd0oydElEQU8taXlISXhoNWhpT3BKUVBjS0FQd0dlQ09pdjEzTndXbzZtcU9nME5EVGFvVG5sd3c?oc=5)
+
+---
+
+### [Coloranti alimentari lo studio che lancia l’allarme “Aumenta il rischio di ipertensione” - Libero Quotidiano](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeTE1SlNFQ2xZUjNhSERQUGUtRGVOOGNDc1hqOUh3ZFhGdUhlOEF2WlFmYVN5alNRemxlcFd4aXRvX1MxMFUtb0ppY0RKVWFUSnFrUWo0Q29LVC0zZXU4MHBFZ3o5dHJtektJdmhCSzhrZTJWZFVmZGlYSjIzRGRoNUFGdnVvOXRmenRobFY2Tm4zMUlac0tac1pxMjltdlp0b2pWOFpBTjlOQWhBNFFaOHVYeUo5bHlVRl9oNXBDLVpJNnZzSW5jTW5R?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ipertensione</span>
+
+<span class="news-basis">Collegamento: “ipertensione” → indicazione originale</span>
+
+Fonte: [Libero Quotidiano](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeTE1SlNFQ2xZUjNhSERQUGUtRGVOOGNDc1hqOUh3ZFhGdUhlOEF2WlFmYVN5alNRemxlcFd4aXRvX1MxMFUtb0ppY0RKVWFUSnFrUWo0Q29LVC0zZXU4MHBFZ3o5dHJtektJdmhCSzhrZTJWZFVmZGlYSjIzRGRoNUFGdnVvOXRmenRobFY2Tm4zMUlac0tac1pxMjltdlp0b2pWOFpBTjlOQWhBNFFaOHVYeUo5bHlVRl9oNXBDLVpJNnZzSW5jTW5R?oc=5)
+
+---
+
+### [La Fondazione contro l’Ipertensione Polmonare amplia il finanziamento di PASION-HP e EMPATHY](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUVCSmFGY3FxY1lMSXdibGZkQmRMRDRWN2ZRSU9ENTJ2eDNRY0FXaXlHaTVkbENWUTlzbnpSak14WEJWeE44VUw2ck9hUmlRaFVnQjFaWFAzOE1GYXl1SXoyamJvblRIUHg1MV9hZmJwYzlNRlM4QU4tWkowalFkS1kwRTQwc3h2UVc5aHJKTkNDbjhrSTc4eXJiamVhWndfOXBZcW1LZDhhbWNkV0IzcGpmdFZMcU9aSzJyV1hFTHBjUmlXRnNJ0gHMAUFVX3lxTE5fZWR6U1ZWV1IxY3NwQnY5R0JKaE5oczhsUkRGSDJjUFNIS1RKN2dzcnl2ZUZJdEE4aUxJcEVubXhfLXFPalQwOGlfNDhoa3VWN0ZlSnc5VFFJaVpiMHpIX01OckNLYjBmQmVRay1nZTF6YTYzM011T00yaVIxSkVtcFZhMDRuT2tMQ2ZaRXR4dS1CNjRNX2hPQU5seDVCUC0tR3gyTDNNTXJPTlJja2YtUTJHNGwtLXVNaVlha3FMaEJqX0p1WFV3SzVKNQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
+
+<span class="news-basis">Collegamento: “ipertensione” → indicazione originale</span>
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUVCSmFGY3FxY1lMSXdibGZkQmRMRDRWN2ZRSU9ENTJ2eDNRY0FXaXlHaTVkbENWUTlzbnpSak14WEJWeE44VUw2ck9hUmlRaFVnQjFaWFAzOE1GYXl1SXoyamJvblRIUHg1MV9hZmJwYzlNRlM4QU4tWkowalFkS1kwRTQwc3h2UVc5aHJKTkNDbjhrSTc4eXJiamVhWndfOXBZcW1LZDhhbWNkV0IzcGpmdFZMcU9aSzJyV1hFTHBjUmlXRnNJ0gHMAUFVX3lxTE5fZWR6U1ZWV1IxY3NwQnY5R0JKaE5oczhsUkRGSDJjUFNIS1RKN2dzcnl2ZUZJdEE4aUxJcEVubXhfLXFPalQwOGlfNDhoa3VWN0ZlSnc5VFFJaVpiMHpIX01OckNLYjBmQmVRay1nZTF6YTYzM011T00yaVIxSkVtcFZhMDRuT2tMQ2ZaRXR4dS1CNjRNX2hPQU5seDVCUC0tR3gyTDNNTXJPTlJja2YtUTJHNGwtLXVNaVlha3FMaEJqX0p1WFV3SzVKNQ?oc=5)
+
+---
 
 ### [La pressione alta è spesso asintomatica: ogni quanto fare i controlli - upday News](https://news.google.com/rss/articles/CBMiowFBVV95cUxObnZmWmZXRGNPRUUtWDlicmFwQnN6c28ydnExU3lwYkNzckJ3MU0wUWlGZERwVXNBNU5VQXJxUzNnR2NhM1BzZmRQUmZvQjItdmc5VXFQQ3BManJzQTM1d3V5czBoNk1ZQkNYTGczTWYzRVplLVdHb0tmOEdVYk5SOUlia2g0SFZmY3AzRWdEcUJwbzk3am5YVGtRMElzd184UGRF?oc=5)
 
@@ -207,16 +267,6 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi3gFBVV95cUx
 <span class="news-basis">Collegamento: “ipertensione” → indicazione originale</span>
 
 Fonte: [vetrina tv](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcEJudGl3NlpiRVVtb0RmNW5GeXdtQzNacEZtNHowTG1GZ3YzZ0cxNkhpNjdXQ0VCcXpyZTBSQzFfckZDZEt0QXRCLTZFX29DaVA3bUIxQ3doWjBabUZDelo0M1dOd2U5OHFqdk9DcWxnUlpZVS1MVkFfYURycW9nZGYtdEJvZ2R1ZXIweUZpdUFfOFJsdkdVSVRKOUtrOHMwcUpVWmFKaVQ4UjRO?oc=5) · [Il Resto del Carlino](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLXRzN0hjMllBcWVqS0tVeW1ZQ0NCSU5XY3BweTgyNWNDbmNNdmJPbHRJcEo1R0liV1luYWdkRTNZcVBsOVpDNzhGaE5kQjdkMHFZRjI4cEpmY3NFd2xFS2pCWVE1SVVUeTJHcmdhQzhqb3VHZkZBenJmV2dCNHRSWGVtOHJlWFdzWS1OVHlxd2t5Zk9odDBPcUYzbnR0VEkwTGdpRFFIeWpsUTI5Wkh2OUxVTzBNRldhcjdnckxVWkpBcGtuTWJrOTlCbWNXMGZf?oc=5)
-
----
-
-### [Pressione alta, arriva un nuovo farmaco per chi non riesce ad abbassarla: i risultati sono promettenti](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWm5yUGhQTUZOVG5JeEpLeUtqTTd0Mkdobkl6UnVxVUdId0Q3MVp4WUNHa3pRRWlBTEU1SUhtWXd0MEtjeV8xQW5Ea015Qkw2SmNYcFd0cE9rd3JsVFlVZUVGT3RPNFVaOEpxZ1dGX3pXQk1WMF96QzFFNjdxNmc3R3VMaDFHRlBCd3pySFNqMEhBcUR6Z19ySmFZZWJicVg1YjJnYmp0U1FsbjFpNWpXOEJ5UlJpNTh4SUREZUdhclpITTc1dERGcG5tYmtyckpIU2ZYcDRRRnZpYVg2aEFXdVdrLUJlQQ?oc=5)
-
-2026-11-14 <span class="news-indication-tag">pressione alta</span>
-
-<span class="news-basis">Collegamento: “pressione alta” → indicazione originale</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWm5yUGhQTUZOVG5JeEpLeUtqTTd0Mkdobkl6UnVxVUdId0Q3MVp4WUNHa3pRRWlBTEU1SUhtWXd0MEtjeV8xQW5Ea015Qkw2SmNYcFd0cE9rd3JsVFlVZUVGT3RPNFVaOEpxZ1dGX3pXQk1WMF96QzFFNjdxNmc3R3VMaDFHRlBCd3pySFNqMEhBcUR6Z19ySmFZZWJicVg1YjJnYmp0U1FsbjFpNWpXOEJ5UlJpNTh4SUREZUdhclpITTc1dERGcG5tYmtyckpIU2ZYcDRRRnZpYVg2aEFXdVdrLUJlQQ?oc=5)
 
 ---
 

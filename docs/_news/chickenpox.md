@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su varicella (chickenpox)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su varicella (chickenpox). 4 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su varicella (chickenpox). 5 notizie, 1 farmaci correlati."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-16
 ---
 
 # Notizie su varicella (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano varicella (chickenpox)?">
-<strong>varicella (chickenpox)</strong> conta attualmente <strong>4 notizie</strong> e 1 farmaci correlati.
+<strong>varicella (chickenpox)</strong> conta attualmente <strong>5 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «varicella»
 </ul>
 </div>
 
-## Notizie correlate (4)
+## Notizie correlate (5)
+
+### [Mattino Cinque: Herpes Zoster, virus della varicella e fuoco di Sant'Antonio Video - Mediaset Infinity](https://news.google.com/rss/articles/CBMizAFBVV95cUxNeU1Hd1ZESzVndHc1bjgzM1ItT0NaNjFsajJpYWhyRDRXZmZueEZfbUVyZ2Rqd2NmbnE1VVIxdkFUbTNzNFBzNkFkZllJMjBVektqcE9nQ3JzbTlUaUxzd0hjakJqZ1dKUzhDYWh4TTdEelNKanFiZ2pZdVk2WXRzN3hQVXB5Ti1lRlZ6c0J4OF9kU281TllWNzZjSFlnWEJMa09FbzFmZFBteGFkd2FoczhrMl9WWEs3aS04VnFxQ203R2hBRkppektUU0s?oc=5)
+
+2026-12-15
+
+Fonte: [Mediaset Infinity](https://news.google.com/rss/articles/CBMizAFBVV95cUxNeU1Hd1ZESzVndHc1bjgzM1ItT0NaNjFsajJpYWhyRDRXZmZueEZfbUVyZ2Rqd2NmbnE1VVIxdkFUbTNzNFBzNkFkZllJMjBVektqcE9nQ3JzbTlUaUxzd0hjakJqZ1dKUzhDYWh4TTdEelNKanFiZ2pZdVk2WXRzN3hQVXB5Ti1lRlZ6c0J4OF9kU281TllWNzZjSFlnWEJMa09FbzFmZFBteGFkd2FoczhrMl9WWEs3aS04VnFxQ203R2hBRkppektUU0s?oc=5)
+
+---
 
 ### [Varicella negli adulti: non bisogna sottovalutare il problema.](https://news.google.com/rss/articles/CBMic0FVX3lxTE41WmRLV2ZwNzlBRk95d3NJQ0ItRjhIcjV0OHhHNXh4a3QwYzR4U1F4R01IMkJvaEZtM19QZ0FyVGJWaTloX0w4UXpUaWVQOXBUcVFhQ1RHRzMyeU91aG5XZVVmU3Zyb3lHanMyWGxWNXkzaGs?oc=5)
 

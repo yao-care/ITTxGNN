@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Bronchite (bronchitis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Bronchite (bronchitis). 7 notizie, 9 farmaci correlati."
+description: "Notizie sulla salute su Bronchite (bronchitis). 11 notizie, 9 farmaci correlati."
 permalink: /news/bronchitis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Bronchite (bronchitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Bronchite (bronchitis)?">
-<strong>Bronchite (bronchitis)</strong> conta attualmente <strong>7 notizie</strong> e 9 farmaci correlati.
+<strong>Bronchite (bronchitis)</strong> conta attualmente <strong>11 notizie</strong> e 9 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,39 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Bronchite»
 </ul>
 </div>
 
-## Notizie correlate (7)
+## Notizie correlate (11)
+
+### [Matteo Bassetti - BRONCHITE NON SIGNIFICA ANTIBIOTICO! (15.12.26)](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTkJ4bHJnNEZzRjJDNF9sR2ZkVl9UWU1TY1I5cDQ2MnNLWm83R3hDYUxmRzJCX0ROdWFZU05mU3JJY2RkZVdUVDVuVlFOeXVPbjMtdzdoTzVtMzBiZl9ZejJfZFpMWjJ3SjFNSmFGelNTZkV1VnFiVWY0bFF1MXpoRF91NXpDbW00Z1RqMndaalJ5Z0VuQUxkbGI3dU0?oc=5)
+
+2026-12-16
+
+Fonte: [Pupia.tv](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTkJ4bHJnNEZzRjJDNF9sR2ZkVl9UWU1TY1I5cDQ2MnNLWm83R3hDYUxmRzJCX0ROdWFZU05mU3JJY2RkZVdUVDVuVlFOeXVPbjMtdzdoTzVtMzBiZl9ZejJfZFpMWjJ3SjFNSmFGelNTZkV1VnFiVWY0bFF1MXpoRF91NXpDbW00Z1RqMndaalJ5Z0VuQUxkbGI3dU0?oc=5)
+
+---
+
+### [Due dipendenti con la bronchite cronica per aver respirato guano di piccione: condannato il datore di lavoro - La Stampa](https://news.google.com/rss/articles/CBMiugFBVV95cUxNMm1ERHp2WkpRSW95a1hNN3ZGSUhJdkZRWC1EZkNVRlRxUmRpcElHODkzb1FYeHlBYS1ta3BXVVp4TXUtbUhhdzV6QTBScU92WHRxM05MX1pYcWZ3d0k0X3NmX0VMOVh0b3FXMC1QNUVyUzVkOVc4SG1rVGZfLXYtZDJCTUNQMWFYTFlMNGl4T1JJUEdUMnJDcjdXVjFJWlJLX0UxeFRVdkFFY3ZrM2NBa19HTzJLZTJneWc?oc=5)
+
+2026-12-14
+
+Fonte: [La Stampa](https://news.google.com/rss/articles/CBMiugFBVV95cUxNMm1ERHp2WkpRSW95a1hNN3ZGSUhJdkZRWC1EZkNVRlRxUmRpcElHODkzb1FYeHlBYS1ta3BXVVp4TXUtbUhhdzV6QTBScU92WHRxM05MX1pYcWZ3d0k0X3NmX0VMOVh0b3FXMC1QNUVyUzVkOVc4SG1rVGZfLXYtZDJCTUNQMWFYTFlMNGl4T1JJUEdUMnJDcjdXVjFJWlJLX0UxeFRVdkFFY3ZrM2NBa19HTzJLZTJneWc?oc=5)
+
+---
+
+### [Matteo Bassetti - 🫁 BRONCHITE NON SIGNIFICA ANTIBIOTICO!(14.12.26)](https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHFocTMyV1lPMW5FYzRLMVJVV2dlUFh6Q0FoejJMc2hoTmJjWHh4V011dUtPQWwyRnMwUmNtazJDVW4xVGZDckxRT0NsdHdzYWs5QnlicHQ0ZmV1bFR1R1VoazdMdEJHTmlHMXlJbXBfYkItYUNBY0ItZ1N6WHNneHZZdkxlMFpWelV2by1uT3ExY0taTkdYUkpwSGpNWFlEdHVNQ1VYUDVCU1Jx?oc=5)
+
+2026-12-14
+
+Fonte: [Pupia.tv](https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHFocTMyV1lPMW5FYzRLMVJVV2dlUFh6Q0FoejJMc2hoTmJjWHh4V011dUtPQWwyRnMwUmNtazJDVW4xVGZDckxRT0NsdHdzYWs5QnlicHQ0ZmV1bFR1R1VoazdMdEJHTmlHMXlJbXBfYkItYUNBY0ItZ1N6WHNneHZZdkxlMFpWelV2by1uT3ExY0taTkdYUkpwSGpNWFlEdHVNQ1VYUDVCU1Jx?oc=5)
+
+---
+
+### [Enrico Brignano al gelo allo show di Ancona la moglie Flora Canto | Pubblico morto di freddo lui con la bronchite Il consorzio | Guasto imprevisto ci dispiace - Zazoom Social News](https://news.google.com/rss/articles/CBMiowJBVV95cUxQLXdEMEJ3c0FwUjJHQ2ZhVlVBSFItdHd0UnZjU3hfUWhoQ3JMQU1RQTJZdlQxcnp5ODRSSGFmSW9pOG15TGFXR1hGU3JTRWluWWkwVDVCeVJqaWF3b0dzQW5vNXpCU3FYWEVDWFVnTi16VnJQZzIxU0dTQU9RdkpwWUhfVmhuR3lUbWxjLVdUMG5EM0RWeFlRUUxXYUZCaTJOVDJjbzByeVZQenNwX2QyZnRwNUpzWTZFam1QYXh2OS1walZ3WjJYeEpfNGVvWGRmNGtzcmxLVjdKRDAzSk81SEh6ajM0X3htZExFdTlnS2ZsZlpOcU9FcmptU3RRbEZPRTZERDN5YjUxakRXM1NGVWgxNFlvbUZJZ1QwVFdDdWhwZWs?oc=5)
+
+2026-12-11
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiowJBVV95cUxQLXdEMEJ3c0FwUjJHQ2ZhVlVBSFItdHd0UnZjU3hfUWhoQ3JMQU1RQTJZdlQxcnp5ODRSSGFmSW9pOG15TGFXR1hGU3JTRWluWWkwVDVCeVJqaWF3b0dzQW5vNXpCU3FYWEVDWFVnTi16VnJQZzIxU0dTQU9RdkpwWUhfVmhuR3lUbWxjLVdUMG5EM0RWeFlRUUxXYUZCaTJOVDJjbzByeVZQenNwX2QyZnRwNUpzWTZFam1QYXh2OS1walZ3WjJYeEpfNGVvWGRmNGtzcmxLVjdKRDAzSk81SEh6ajM0X3htZExFdTlnS2ZsZlpOcU9FcmptU3RRbEZPRTZERDN5YjUxakRXM1NGVWgxNFlvbUZJZ1QwVFdDdWhwZWs?oc=5) · [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMisAJBVV95cUxQU21fdm9EdjlvXzlBRzRTWktWVllrUGpZdjBKQm4xdVBSVWZMOUVyb21kM3c3Mlg5THo4XzdRbUtVdVh6N3JGemNYMHFRVWt1NDdNR0R0RDkzMko1X2RUR2ZndmhUVm5iN05rUGkwVS1rQlBrNzYtc3dBVV9tTWVkRERhaWt5NGd0VGhXSGV4akk5Z0xJaFp0NXUxWDhFS3pGMG9Wc2xsXzJQWUxJeTNpLW9QVUY0SEc1MGFMX0RyWEFKNEpocFNZOU9Zcy1kVFBfLTdhVFZLNzRtdTBLWm9OWVc1RlktNnNydHJGYlVhbndQOU4zMFQteElVOEU0RWxOX2ZfaU8yVDlzcGk5SVJWUXRtbmZjekRmaDlrZm9uX2l4ZGI2cnJxa2lOZlFGR2Vr?oc=5)
+
+---
 
 ### [La tosse che non passa dopo influenza e bronchite anche quando l’infezione è finita? Un disturbo che può durare settimane](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUHNrajByekRNVDYxYi1pRFZDVm53dFZLT1lYZlBzU044MldyNlpGSlplaDczTTFmWHJrZ3BtNmtxT1M0N0RtdExOVEp2VFB0SGQ3MjNNenIxVEhhYlhnczJpNVJPVWhKa29ZVVdudkMzbW5aS0JLYk9LcTQtTFNfcG53b0VYdUl6a3JQTTdaaEhJMFZtZlBteDkxXzA3Wk10S29jbTIyY2gtbXdBX3ZZbWFhXzNCX0xLM2pSekhTa1JPNTc3SlhEWmlYaTdXYVludEZfSEpUTEh6eTlxSVVWMGlXQV92d2toYTFLbw?oc=5)
 

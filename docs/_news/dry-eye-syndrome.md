@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su occhio secco (dry eye syndrome)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su occhio secco (dry eye syndrome). 2 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su occhio secco (dry eye syndrome). 3 notizie, 2 farmaci correlati."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su occhio secco (dry eye syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano occhio secco (dry eye syndrome)?">
-<strong>occhio secco (dry eye syndrome)</strong> conta attualmente <strong>2 notizie</strong> e 2 farmaci correlati.
+<strong>occhio secco (dry eye syndrome)</strong> conta attualmente <strong>3 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «occhio secc
 </ul>
 </div>
 
-## Notizie correlate (2)
+## Notizie correlate (3)
+
+### [Un farmaco per l’occhio secco e i comportamenti legati all’autismo: cosa emerge dai test sui topi adulti - Cronache della Campania](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOFVnYUdzVENIN0N6LUZTdDBfaVQ5QnVsbXNfVkV5VEFEaWk3bTlPMG1JdTY0Vm5HMUVGRmt0Z0wwdUxOV25hX0ZlMkR1cE9PaGV3bDI1dGJfWURObmdCcTdPNUplcFJkQ0F0ZEE0bTRsSTFFU1ZGYjdNV1NMTGZDVWVQQlpuTkNYWVpTNmh1ZEZxUU5IWGluV0FtQk50dlZHc3pNcloyY0tSSHYtMHdqbG02MzZRbFN1dUhoREdnQ01VWDRFNDl1T1VQNV9ySzVlNEl6LWowLTBseHg3WVQ40gHkAUFVX3lxTFBTZmRFQnZscThndEVuZk1sUmswZmxNRDRPbXNRcHptOUI2dGt0ajY0Qm1rZkZPblNJMXVST3EycmJIeEpPREtMdkVFQUhaaWQ0YTZLYXBGSlR5SGxwQVRnS09lRFdSdWw1R3NCMzFQcmtQLUQ0RnBxT2dfWDlmYTBoclpic2RvcFVpUUcwdlQ3UjV5UC1QTzlUWVJKWE1FT1RwcEd6Y3JPMkhQaS1BVnlQQl81aEZGWjZQWXhfdkRqYVZCTTc0VGZ6Y3V4cm12YWg1SjI4SHpPWWtmZkZ1MmZJbkxkRg?oc=5)
+
+2026-12-16
+
+Fonte: [Cronache della Campania](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOFVnYUdzVENIN0N6LUZTdDBfaVQ5QnVsbXNfVkV5VEFEaWk3bTlPMG1JdTY0Vm5HMUVGRmt0Z0wwdUxOV25hX0ZlMkR1cE9PaGV3bDI1dGJfWURObmdCcTdPNUplcFJkQ0F0ZEE0bTRsSTFFU1ZGYjdNV1NMTGZDVWVQQlpuTkNYWVpTNmh1ZEZxUU5IWGluV0FtQk50dlZHc3pNcloyY0tSSHYtMHdqbG02MzZRbFN1dUhoREdnQ01VWDRFNDl1T1VQNV9ySzVlNEl6LWowLTBseHg3WVQ40gHkAUFVX3lxTFBTZmRFQnZscThndEVuZk1sUmswZmxNRDRPbXNRcHptOUI2dGt0ajY0Qm1rZkZPblNJMXVST3EycmJIeEpPREtMdkVFQUhaaWQ0YTZLYXBGSlR5SGxwQVRnS09lRFdSdWw1R3NCMzFQcmtQLUQ0RnBxT2dfWDlmYTBoclpic2RvcFVpUUcwdlQ3UjV5UC1QTzlUWVJKWE1FT1RwcEd6Y3JPMkhQaS1BVnlQQl81aEZGWjZQWXhfdkRqYVZCTTc0VGZ6Y3V4cm12YWg1SjI4SHpPWWtmZkZ1MmZJbkxkRg?oc=5)
+
+---
 
 ### [Perché gli occhi lacrimano quando fa freddo? Il paradosso dell’occhio secco in inverno - L'Urlo | News e Lifestyle](https://news.google.com/rss/articles/CBMicEFVX3lxTE5GRFRTTTk2VVMyTmxlZG1WSUpGbGg2RnFzLTVlZzBEenZxc21pTmVKTDZIbjBsOGtrV2E3THBKMlJuTW9fMkJSSGNOUmswWEE4VU1ldEh2UmZ3VW5vb2FDU0s5Y0VPV29rRTE3d0ZTX04?oc=5)
 

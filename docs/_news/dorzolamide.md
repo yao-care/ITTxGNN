@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Dorzolamide. 7 indicazioni previste."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Dorzolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Dorzolamide?">
-<strong>Dorzolamide</strong> conta attualmente <strong>7 notizie</strong> e 7 indicazioni previste.
+<strong>Dorzolamide</strong> conta attualmente <strong>9 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Questa pagina combina le indicazioni previste dall’IA per Dorzolamide con le u
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (7)
+## Notizie correlate (9)
+
+### [Alopecia, perché lo stesso trattamento con il plasma non dà sempre gli stessi risultati](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXBfMkdXaHRNQ2FzX2loN0xGWWhxc1p6LTdDdFIxNkJfYUltd2hKSUdEQjFUQnR6Vkw3ZXRidE1sd0RRMlgtSFJVaGJkVEdVa190dlBVTDFwWUtFS0JSMm1OQW4zLTFOalVNaWx2OGd3YmxrVXd6R1RuTjkzOUI1UmZWMXhJNnE3NTdEbUVTQ1F4Rms1VEhVOVoxY2NhT3hWQW9RZnpGM3Rndi1PM3FHcFl0ZV9FcnN3eS1Ld0FMQnBTWE5JaWs4UEJ0WXlqZ2dfcHBkdEVZM1JSU1lrc3Vr?oc=5)
+
+2026-12-19 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Collegamento: “alopecia” → indicazione prevista «alopecia» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXBfMkdXaHRNQ2FzX2loN0xGWWhxc1p6LTdDdFIxNkJfYUltd2hKSUdEQjFUQnR6Vkw3ZXRidE1sd0RRMlgtSFJVaGJkVEdVa190dlBVTDFwWUtFS0JSMm1OQW4zLTFOalVNaWx2OGd3YmxrVXd6R1RuTjkzOUI1UmZWMXhJNnE3NTdEbUVTQ1F4Rms1VEhVOVoxY2NhT3hWQW9RZnpGM3Rndi1PM3FHcFl0ZV9FcnN3eS1Ld0FMQnBTWE5JaWs4UEJ0WXlqZ2dfcHBkdEVZM1JSU1lrc3Vr?oc=5)
+
+---
+
+### [A lungo tabù, l’alopecia femminile è diventata una preoccupazione estetica di primo piano - Le Temps](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Collegamento: “alopecia” → indicazione prevista «alopecia» (L5)</span>
+
+Fonte: [Le Temps](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5)
+
+---
 
 ### [Una donna di 63 anni è in condizioni critiche a causa di insufficienza respiratoria dopo essere entrata in contatto con il nipote affetto da influenza A.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOc25IZ0IzNi1hRm9EOXlxRGJlbHVHRlRicUpkdDVNUXZzN2RVQXYxendCT19ScTFJXzFxaVh0UkF0cjFpaXJBb0Exc2NtWHRvRjVld29NS04wY3pfaWhIR3lObzVwblV0WDdCeVhrSW9LRE1wYW5ET2R6dXJJN3p4a0xjRmx0dXJjV0NBeUZVTjJRTWtvT1FaTW1DVXFETW8?oc=5)
 

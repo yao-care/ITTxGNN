@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Glimepiride. 9 indicazioni previste."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-20
 ---
 
 # Notizie su Glimepiride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Glimepiride?">
-<strong>Glimepiride</strong> conta attualmente <strong>11 notizie</strong> e 9 indicazioni previste.
+<strong>Glimepiride</strong> conta attualmente <strong>30 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,187 @@ Questa pagina combina le indicazioni previste dall’IA per Glimepiride con le u
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (11)
+## Notizie correlate (30)
+
+### [Ictus, il dato dei reni che ha pesato più di glicemia e grassi nel sangue](https://news.google.com/rss/articles/CBMizAFBVV95cUxPblZYcldEYjJPWWI3MTVKOEdITGY3dkE2M00zLVZvMVFRb2hWQ3E1bWRpRzY3YWJoYUkyb01WeFNMeExUa05acEhVTUljMHhHeG9odUhjZ1U0MU11X283RGNVR0xZeHhxOG5LRmlsMmlWa1Q3OFAzTEd3Y29GNDhEd000SG9SR1VWbWhlTDhJSHM1Tnl2QVlZUGw4dEhVOVlTZloyYndGYjI4UFFjc3NFRk1YckdyRVNOTjlzQTRfWVVieFpnVFNxaEREZVI?oc=5)
+
+2026-12-19 <span class="news-indication-tag">glicemia</span> <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “glicemia” → indicazione originale</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMizAFBVV95cUxPblZYcldEYjJPWWI3MTVKOEdITGY3dkE2M00zLVZvMVFRb2hWQ3E1bWRpRzY3YWJoYUkyb01WeFNMeExUa05acEhVTUljMHhHeG9odUhjZ1U0MU11X283RGNVR0xZeHhxOG5LRmlsMmlWa1Q3OFAzTEd3Y29GNDhEd000SG9SR1VWbWhlTDhJSHM1Tnl2QVlZUGw4dEhVOVlTZloyYndGYjI4UFFjc3NFRk1YckdyRVNOTjlzQTRfWVVieFpnVFNxaEREZVI?oc=5)
+
+---
+
+### [Disturbo del sonno REM e diabete dopo i 65 anni: due classi di farmaci legate a meno Parkinson - The Wom Healthy](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZzU5RE9FN0puMUhUT3FWTUw4VHBmZTNPVXJwVTNlR1hreUFZZk9kd1NEMkZKUHN2UUl5bEczVGxnN2QyaHpvLWtQRUUwdWM1b0w0MUhNMHlxNU9kUTdrT3hVYmpnSjc4X0lZWW1YZGdyWEp0MkdNWnhTUnhPTDlNSm5DbW5HWml0ZXdYQXJMQkdBRnA3VjFJRkxYZ1ZPMHRURHlPTw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [The Wom Healthy](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZzU5RE9FN0puMUhUT3FWTUw4VHBmZTNPVXJwVTNlR1hreUFZZk9kd1NEMkZKUHN2UUl5bEczVGxnN2QyaHpvLWtQRUUwdWM1b0w0MUhNMHlxNU9kUTdrT3hVYmpnSjc4X0lZWW1YZGdyWEp0MkdNWnhTUnhPTDlNSm5DbW5HWml0ZXdYQXJMQkdBRnA3VjFJRkxYZ1ZPMHRURHlPTw?oc=5)
+
+---
+
+### [Salute, in Europa la prima pillola Glp-1 per diabete e obesità - Il Messaggero](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcXk4Q1hXemF0UGpwWmktZnVqUTh1NXZGbmJ2LVMzZUpTOWlKenRfNjU3Q1lMVzk3RWRDbTZFLXBPS2NMaFYyVHJSamxscmxMTlhkY2w3c0NpRlBZRU1aZkYzNWJLUV9DSEt0YWZGdGRGMjN3WS1ydnlwTng2SnkzU0xiRXIwVENy0gGEAUFVX3lxTE5ZVXpMRnBQYXhYRDI4VDlqa0dMSkN1eGMxQ3ZkS1VEMU5Jc243Z0dmT0FCT2w3akI0V1lqazRBLW5TRHlrNUg5RUNGbUgxcHlJU3VTYWR4dmdVa1RQeU9qZlh1UHlEamFPOGtWTDc4UV91ckhITXJ6NkNKZWszVkxHZ25fVw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcXk4Q1hXemF0UGpwWmktZnVqUTh1NXZGbmJ2LVMzZUpTOWlKenRfNjU3Q1lMVzk3RWRDbTZFLXBPS2NMaFYyVHJSamxscmxMTlhkY2w3c0NpRlBZRU1aZkYzNWJLUV9DSEt0YWZGdGRGMjN3WS1ydnlwTng2SnkzU0xiRXIwVENy0gGEAUFVX3lxTE5ZVXpMRnBQYXhYRDI4VDlqa0dMSkN1eGMxQ3ZkS1VEMU5Jc243Z0dmT0FCT2w3akI0V1lqazRBLW5TRHlrNUg5RUNGbUgxcHlJU3VTYWR4dmdVa1RQeU9qZlh1UHlEamFPOGtWTDc4UV91ckhITXJ6NkNKZWszVkxHZ25fVw?oc=5)
+
+---
+
+### [Diabete e depressione: la ricerca che svela perchè aumenta il rischio di complicanze - Libero Quotidiano](https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTVFT2JyLUdULWh4N3pHc3R1Z3FCNkE2ai1ERUhVNC03LW1fUmg1NlpfMFVRQmRIOVdIWmotelJTeC1HaUpYMmYwMTVESWtKYzBZcThHdE9zcmpsUjNLR1NQMmJHMVB6Zkg2QzU4TG5DVGFZaXNLNXEyVngxMWJzemRxeUZlYnlRTkwwS3d0MV8wWmF3YVFIWjBoeDdVbkp6YWVYdE1rOU1YOWR0TUUzNVBnaEE4Y2dRTGFKdllXY3ByWWg3ZnU0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">depressione</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Libero Quotidiano](https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTVFT2JyLUdULWh4N3pHc3R1Z3FCNkE2ai1ERUhVNC03LW1fUmg1NlpfMFVRQmRIOVdIWmotelJTeC1HaUpYMmYwMTVESWtKYzBZcThHdE9zcmpsUjNLR1NQMmJHMVB6Zkg2QzU4TG5DVGFZaXNLNXEyVngxMWJzemRxeUZlYnlRTkwwS3d0MV8wWmF3YVFIWjBoeDdVbkp6YWVYdE1rOU1YOWR0TUUzNVBnaEE4Y2dRTGFKdllXY3ByWWg3ZnU0?oc=5)
+
+---
+
+### [Ictus, infarto, diabete e obesità: il ruolo degli zuccheri che beviamo ogni giorno](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQb0lhSUdBODBxUUZUVmszZGYzVFE1ektiSUMxY3NDSGFURFkyVmF5ZjNVMklIX1lrOXRBRUxlX0JoS3l6NzRzdThnOXNROVZ1dERqR1ZWOGxuYl9SY3A5S1lFVVBxZHY5VzVnZ3ZpbEhIaV9jVnR5Z1RnRlhRRnhnejBRdlE5Yk95UU5EYUU3Q0ZwSnlVd01Wd3RMNDRlLWc2R094alY5dGRyalQtSTBlOGZNUGNPeUdZQmV4Z0x1OXNVY3NiSE02OTY2RzhOanJlcWRtUE1JczdsaHpHT3FJZjNn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQb0lhSUdBODBxUUZUVmszZGYzVFE1ektiSUMxY3NDSGFURFkyVmF5ZjNVMklIX1lrOXRBRUxlX0JoS3l6NzRzdThnOXNROVZ1dERqR1ZWOGxuYl9SY3A5S1lFVVBxZHY5VzVnZ3ZpbEhIaV9jVnR5Z1RnRlhRRnhnejBRdlE5Yk95UU5EYUU3Q0ZwSnlVd01Wd3RMNDRlLWc2R094alY5dGRyalQtSTBlOGZNUGNPeUdZQmV4Z0x1OXNVY3NiSE02OTY2RzhOanJlcWRtUE1JczdsaHpHT3FJZjNn?oc=5)
+
+---
+
+### [Diabete e obesità, via libera europeo alla nuova terapia in pillole: quando arriverà in Italia](https://news.google.com/rss/articles/CBMizgFBVV95cUxOYnJ4VFdYN1NQY2pEN2tPYUZ2aGZrdmJFNGNoSkR2dVBPNHNDZkt6QmQzTDE1d3RkRDVXVE5QcjZmTjJVekNwQ19ackUzMmdaVjZoMEs0ZWZ1bVh0Q19DQUI1MVdBN3YwblFVd0JvbElfZnktX0ZHcktSYVBKdkxSZGNLYmRRZVpjWnBqT1hzV2VfWjhHcjB4ckxvU0htaENzOWhkSFl5b2NFWTVBR1pGejZtNWNDRWNkS2twRjRIaGdRVHYwbzFhT2pRdVJzQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Panorama](https://news.google.com/rss/articles/CBMizgFBVV95cUxOYnJ4VFdYN1NQY2pEN2tPYUZ2aGZrdmJFNGNoSkR2dVBPNHNDZkt6QmQzTDE1d3RkRDVXVE5QcjZmTjJVekNwQ19ackUzMmdaVjZoMEs0ZWZ1bVh0Q19DQUI1MVdBN3YwblFVd0JvbElfZnktX0ZHcktSYVBKdkxSZGNLYmRRZVpjWnBqT1hzV2VfWjhHcjB4ckxvU0htaENzOWhkSFl5b2NFWTVBR1pGejZtNWNDRWNkS2twRjRIaGdRVHYwbzFhT2pRdVJzQQ?oc=5)
+
+---
+
+### [Ictus, infarto, diabete e obesità: il ruolo degli zuccheri che beviamo ogni giorno](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeF9DaE94RjFTN1FLaVVmMG5aMDl0VHpLZV9ZLUdoWmx5ZGQyUEo4aW94ZGs0eDNOeGVXb3BROFRkUnRnM2k2TnV4VlloMXdsdjVBVVA5eS1nTmNIWU5RZ0hMbHBqYU5fRGlSeVBuczNlWGRwdzZkRUN2cXJrek5vV25HM0s4azZvV3QzeXA5cllDdGNmOTBmRHAyc1A3amloN1QyeXA5MVZDSjhoaEE5Tk5mQTNpU1ZBTjByS1pqWXhkRWxpY1VpZFV2TEtzWC1nOXZnbThR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeF9DaE94RjFTN1FLaVVmMG5aMDl0VHpLZV9ZLUdoWmx5ZGQyUEo4aW94ZGs0eDNOeGVXb3BROFRkUnRnM2k2TnV4VlloMXdsdjVBVVA5eS1nTmNIWU5RZ0hMbHBqYU5fRGlSeVBuczNlWGRwdzZkRUN2cXJrek5vV25HM0s4azZvV3QzeXA5cllDdGNmOTBmRHAyc1A3amloN1QyeXA5MVZDSjhoaEE5Tk5mQTNpU1ZBTjByS1pqWXhkRWxpY1VpZFV2TEtzWC1nOXZnbThR?oc=5)
+
+---
+
+### [Diabete tipo 2: quando la pancia conta più dei chili sulla bilancia](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDJxQi1MNVlrd19VbEN4VXVmQS1kNEpwbHZnWU1PdHZhRWRnbmgyTmktaXBsZkpJRmhWUDF3NjNHMmxQbEliNHc0SEhVYUNnbGxlXzlhbGIwVjQ3QWtBWERhbHVDMkxyblhYNU9yc054WXJGcm9MMkJmakc0aTV4UjN0TU5MV0VuN08xN2w0V3lpLTRMM1RtOUFRMkYwcnVWMlEtVzBVYkh0V2tPTVkwRUtVMFlrVEdiMDlyUUpBS1ZlQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Okmedicina](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDJxQi1MNVlrd19VbEN4VXVmQS1kNEpwbHZnWU1PdHZhRWRnbmgyTmktaXBsZkpJRmhWUDF3NjNHMmxQbEliNHc0SEhVYUNnbGxlXzlhbGIwVjQ3QWtBWERhbHVDMkxyblhYNU9yc054WXJGcm9MMkJmakc0aTV4UjN0TU5MV0VuN08xN2w0V3lpLTRMM1RtOUFRMkYwcnVWMlEtVzBVYkh0V2tPTVkwRUtVMFlrVEdiMDlyUUpBS1ZlQQ?oc=5)
+
+---
+
+### [L’Europa approva Foundayo, la prima pillola quotidiana contro diabete e obesità. Come funziona e quando arriverà in Italia - Quotidiano Nazionale](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFBtRWZ4WlFRSnNybXlHZU1MQjhLVE80U0JqZmtMaVUyNExYQy1UVEFEbi04T0EtTExKVjNaR0JsWHVEcENEejRneE82ZVpJT1gyYnVNNzJFVUIzM08zOTV2NWIwV1lPS1NNNHZEcXFlelNzd2JvQUd2Q2RGREs1ZlZ5U1B2ZnFqS1l3dVcwRDE0VWZ3RHh5cnVwYmZuTEdXMkhrNm5WMjBYVG1Rb2RpTWFrUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFBtRWZ4WlFRSnNybXlHZU1MQjhLVE80U0JqZmtMaVUyNExYQy1UVEFEbi04T0EtTExKVjNaR0JsWHVEcENEejRneE82ZVpJT1gyYnVNNzJFVUIzM08zOTV2NWIwV1lPS1NNNHZEcXFlelNzd2JvQUd2Q2RGREs1ZlZ5U1B2ZnFqS1l3dVcwRDE0VWZ3RHh5cnVwYmZuTEdXMkhrNm5WMjBYVG1Rb2RpTWFrUQ?oc=5)
+
+---
+
+### [Dormire meno di 6 ore aumenta il rischio di diabete, infarto e ictus: i dati emersi al Congresso Nazionale SIMI](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcjBJbjNaZnhtUEtRQnBFczA5T1Z0M3NTb0VUaEhFZFNqcVZlb21GV3VMeW1RSjdRbWdJQ1ktazVYYzB2QXZ4RG03MEUxNTUtS0hkY0szM2s3MzFKbjBvaVRPd3RDbXRxXy12NFBCMy1ZeDVkSV9HZHhsTW44azJLSjFmYUx5dlo4ejZOcjBvQnZMdHlGd212eEN1VFJQRlJMTnhReEVVRkowQWltWWRJUW82YWJZTVpfODI0Z1pDSlRZaWVKcnUzbEQ0VExlNVVnQU1nWnAzUHljZWRDT3VVOWlBRU1EWjI50gHwAUFVX3lxTE1uUnJZbWUxU2RZeFhkYm1OdzFHZERCcUlNZU8ycFg2Q2ZsRVhXa2QtWGIyTnNzbjVwM09wTzlrYzFxNERhZXdWRjExMjB2WDJ0UFltWXRHS29selk2RjVBVmp4UDRtRC1mWkdhVDQwMy1fekVvMi1vOV9vdkhGalRPNnQxZjJORkxDTnFUcE1hVUt3eTc5NHZzNmJlaG5TemRhUm5QQ0lOMDlhMXhLdjBYT1hSVl9WRzM5T0RDMUJyQXFMMUltRG1lUVd4N1o1ekNLOHhheFE5bHNabER2R19sMTFOeUktZHFrdzliSXJyOQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [MeteoWeb](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcjBJbjNaZnhtUEtRQnBFczA5T1Z0M3NTb0VUaEhFZFNqcVZlb21GV3VMeW1RSjdRbWdJQ1ktazVYYzB2QXZ4RG03MEUxNTUtS0hkY0szM2s3MzFKbjBvaVRPd3RDbXRxXy12NFBCMy1ZeDVkSV9HZHhsTW44azJLSjFmYUx5dlo4ejZOcjBvQnZMdHlGd212eEN1VFJQRlJMTnhReEVVRkowQWltWWRJUW82YWJZTVpfODI0Z1pDSlRZaWVKcnUzbEQ0VExlNVVnQU1nWnAzUHljZWRDT3VVOWlBRU1EWjI50gHwAUFVX3lxTE1uUnJZbWUxU2RZeFhkYm1OdzFHZERCcUlNZU8ycFg2Q2ZsRVhXa2QtWGIyTnNzbjVwM09wTzlrYzFxNERhZXdWRjExMjB2WDJ0UFltWXRHS29selk2RjVBVmp4UDRtRC1mWkdhVDQwMy1fekVvMi1vOV9vdkhGalRPNnQxZjJORkxDTnFUcE1hVUt3eTc5NHZzNmJlaG5TemRhUm5QQ0lOMDlhMXhLdjBYT1hSVl9WRzM5T0RDMUJyQXFMMUltRG1lUVd4N1o1ekNLOHhheFE5bHNabER2R19sMTFOeUktZHFrdzliSXJyOQ?oc=5)
+
+---
+
+### [Diabete: mangiare frutta secca aiuta a ridurne il rischio](https://news.google.com/rss/articles/CBMingFBVV95cUxPN2ZhOEtnc3lteDFmZDh5MjdsaVJwbVlRcGJka0x4a3FKTDNtOWhWVnpDUFp5cE9WOXVEVTg2eUhPbkdWWm04SEtvaEpoakkwcmNNUk5tMUN3QVRfbld2aHdHM0pudDk1djAxU25LZnJjcHZCVFdTRzM2SmJTMEpSclJFQmtCRll5czJ1UUd1eGJESDdPSllQSF9kc3dZUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Metropolisweb](https://news.google.com/rss/articles/CBMingFBVV95cUxPN2ZhOEtnc3lteDFmZDh5MjdsaVJwbVlRcGJka0x4a3FKTDNtOWhWVnpDUFp5cE9WOXVEVTg2eUhPbkdWWm04SEtvaEpoakkwcmNNUk5tMUN3QVRfbld2aHdHM0pudDk1djAxU25LZnJjcHZCVFdTRzM2SmJTMEpSclJFQmtCRll5czJ1UUd1eGJESDdPSllQSF9kc3dZUQ?oc=5)
+
+---
+
+### [Pillola per obesità e diabete: via libera Ue a orforglipron - Dossier Salute](https://news.google.com/rss/articles/CBMiekFVX3lxTFBLWkNKSFVscFJoMVQwS3p4b1prcm5jQnlacDktNzdxQWh6R25tNTk5cy0ybHhDZFB5c2JrQU1ZcU5vdGUtQnJVTU43LVRILTM1WXFxYjdRUXljZFM1TUhzenNBSmhDRFN0MHFOSXJqUXd3cV91eWhTdE1R?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Dossier Salute](https://news.google.com/rss/articles/CBMiekFVX3lxTFBLWkNKSFVscFJoMVQwS3p4b1prcm5jQnlacDktNzdxQWh6R25tNTk5cy0ybHhDZFB5c2JrQU1ZcU5vdGUtQnJVTU43LVRILTM1WXFxYjdRUXljZFM1TUhzenNBSmhDRFN0MHFOSXJqUXd3cV91eWhTdE1R?oc=5)
+
+---
+
+### [Via libera in Europa alla pillola contro obesità e diabete - la Repubblica](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcU1vWjRES1prNGNfWkxHb2ZkakFKejdZMTlmTnZPSkhWYklKeWZndHloWXYxLWVuRXZEbUZaVk9XTGZaUzNIdUFudWNYc0FSRW41VjhjaVotSVFlOHZEWDBIakpKVm4wNE93TG9sM0llVTExTGZxVjIwN3dteTJtR2dPWkM2TklWanItb2ZaeWFGZFNrd24wbUpTaHVnUTUwREhUMFYzNkFaZEtILVRKU3FHWnRlOHB4TmJaMWhBQjlBTkpKZDBIWHZKYXU0aE5h?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcU1vWjRES1prNGNfWkxHb2ZkakFKejdZMTlmTnZPSkhWYklKeWZndHloWXYxLWVuRXZEbUZaVk9XTGZaUzNIdUFudWNYc0FSRW41VjhjaVotSVFlOHZEWDBIakpKVm4wNE93TG9sM0llVTExTGZxVjIwN3dteTJtR2dPWkM2TklWanItb2ZaeWFGZFNrd24wbUpTaHVnUTUwREhUMFYzNkFaZEtILVRKU3FHWnRlOHB4TmJaMWhBQjlBTkpKZDBIWHZKYXU0aE5h?oc=5)
+
+---
+
+### [A Can Tho, i pazienti affetti da ipertensione e diabete saranno assistiti presso le strutture sanitarie locali.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNG93OVdGWE5oclltZ3ZRVng1blB4UWdvY3ZjQjVHVEk1RjNSeGF1bDl3Y1pIQlVIb1lCcHN0OHRDVE1FTHk5eEpQYXZFWkI0WVdHMi1MXzV3a3k2aThLMi1Td01NWTFtTldNVm5ETUt1RTV1dWwtb2FVVXd5d3J6UVlmN0F1WFY3MGJweUppY0ZsQklKendNUDhtc0VDcl92RE1yYi1reFQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">ipertensione</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNG93OVdGWE5oclltZ3ZRVng1blB4UWdvY3ZjQjVHVEk1RjNSeGF1bDl3Y1pIQlVIb1lCcHN0OHRDVE1FTHk5eEpQYXZFWkI0WVdHMi1MXzV3a3k2aThLMi1Td01NWTFtTldNVm5ETUt1RTV1dWwtb2FVVXd5d3J6UVlmN0F1WFY3MGJweUppY0ZsQklKendNUDhtc0VDcl92RE1yYi1reFQ?oc=5)
+
+---
+
+### [Obesità e diabete, una compressa al posto delle iniezioni: c'è l'ok dell'Europa](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGROc3dlOVBKWWdqVU9lV213OGVjbG54N1ZETDBqelFydXE2V2tCNmdiWTNQckpaeHo5N3NOQ1N6LU85QWhlcjgtbGtTZUlWdmZFR0M4d3R3MWpNbG8xNFBmVWptWEJrODhTMUF2c2lDUG5MbmpfbWxOb2U3ZlRmUUJJaU5PTzY3ZE02YWU3SFc5eGJyQUV2TFhvU2RGcnJpVWZMN3Vlc3BVSnF5bWpJQ1hEZTZ0d1YtX3hJbF9FSnh3NU8xa2Zn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGROc3dlOVBKWWdqVU9lV213OGVjbG54N1ZETDBqelFydXE2V2tCNmdiWTNQckpaeHo5N3NOQ1N6LU85QWhlcjgtbGtTZUlWdmZFR0M4d3R3MWpNbG8xNFBmVWptWEJrODhTMUF2c2lDUG5MbmpfbWxOb2U3ZlRmUUJJaU5PTzY3ZE02YWU3SFc5eGJyQUV2TFhvU2RGcnJpVWZMN3Vlc3BVSnF5bWpJQ1hEZTZ0d1YtX3hJbF9FSnh3NU8xa2Zn?oc=5)
+
+---
+
+### [Ictus prima dei 45 anni, a Shenzhen crescono i casi con ipertensione o diabete. Ma la curva non è uguale per tutti](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMG9WTWdoU1RjUGF5ckRPME9QMk43d0diRVFaeEdRNFVpY2lyVUtoNzhtSzNiN2FvQ1NsUHhPX2JlVW04MW9Xd3BKTnk1UTBOVGczVC1RNG9MenlzYml5YmsxWjhncEtOTTdlN3I5TW9oalM1bGk2aXBnMmtScGRfQUtLbDYxVzFDbVdGTHlqNVRoUmlLeURBMk1IMTBDcTVLMXNqd3VzVzAzVnV0eVMtaFBGVk4yc3RjNndwRFZWaTZSQmlaSjFJbExKLXhRYWFpMUk1R1NEaW15SXNOSTNxM28weHZqU3hjTTB3THYyUGlLUzVJTEdoOFR1RnU3NkpUZWc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMG9WTWdoU1RjUGF5ckRPME9QMk43d0diRVFaeEdRNFVpY2lyVUtoNzhtSzNiN2FvQ1NsUHhPX2JlVW04MW9Xd3BKTnk1UTBOVGczVC1RNG9MenlzYml5YmsxWjhncEtOTTdlN3I5TW9oalM1bGk2aXBnMmtScGRfQUtLbDYxVzFDbVdGTHlqNVRoUmlLeURBMk1IMTBDcTVLMXNqd3VzVzAzVnV0eVMtaFBGVk4yc3RjNndwRFZWaTZSQmlaSjFJbExKLXhRYWFpMUk1R1NEaW15SXNOSTNxM28weHZqU3hjTTB3THYyUGlLUzVJTEdoOFR1RnU3NkpUZWc?oc=5)
+
+---
+
+### [La prima pillola Glp-1 per obesità e diabete arriva in Europa, come funziona](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmhZUVRLM2tmVDZHSlBZNktGcDk3aVdPcXZrdmwwTE56M2xMb1M4bEw2djRxRzd4cW9aME9EcTJoeVhDQVNaU25haTY0MktoM1dXZDJCS0o2aGxlOFdlczNvemFtLUhIRlZBel9oYXRGZ2hYajNaOXd4b29HQUhWaHcxRFZZd0Nod0RfN1hRSlBzaUhkREExeFNnV29QWE1FVkpLR0l0VndSMXNWWXpxMHpCZkp6bVlsVXpHZ1p3cm8wcjZJ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [LaPresse](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmhZUVRLM2tmVDZHSlBZNktGcDk3aVdPcXZrdmwwTE56M2xMb1M4bEw2djRxRzd4cW9aME9EcTJoeVhDQVNaU25haTY0MktoM1dXZDJCS0o2aGxlOFdlczNvemFtLUhIRlZBel9oYXRGZ2hYajNaOXd4b29HQUhWaHcxRFZZd0Nod0RfN1hRSlBzaUhkREExeFNnV29QWE1FVkpLR0l0VndSMXNWWXpxMHpCZkp6bVlsVXpHZ1p3cm8wcjZJ?oc=5)
+
+---
+
+### [La prima pillola Glp-1 per peso e diabete arriva in Europa, come funziona](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRVBNa2ZCdE00UER1UFVtbC1Mc0pySUM0d3ZXRXJaSGwwUnZ0ODlreEVHOVFNLWhtak1XRFd6QjdtQnBTZWRaYmYtLWVsMWdJTDdINFNvUFJjbGstWmdwUld4YTBnN1BzZUNvTVNKYUIyZ0h2LXZQMHhsSkVYeGZTOGVEc1ItVXNOd045dndRSXJQRDdnamdJU3dmbWEzdVdLN3FrSG9HVGNsY2dTeEhHZTVsVlJ5R08yeWFvMUtzNlU?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [LaPresse](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRVBNa2ZCdE00UER1UFVtbC1Mc0pySUM0d3ZXRXJaSGwwUnZ0ODlreEVHOVFNLWhtak1XRFd6QjdtQnBTZWRaYmYtLWVsMWdJTDdINFNvUFJjbGstWmdwUld4YTBnN1BzZUNvTVNKYUIyZ0h2LXZQMHhsSkVYeGZTOGVEc1ItVXNOd045dndRSXJQRDdnamdJU3dmbWEzdVdLN3FrSG9HVGNsY2dTeEhHZTVsVlJ5R08yeWFvMUtzNlU?oc=5)
+
+---
 
 ### [Novo Nordisk punta sul Regno Unito e investe oltre 200 mln di sterline per la ricerca su obesità e diabete - Fortune Italia](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYW9OR3V3MC1ZMHUzWTdMaURaQlJPeFhoUHYwdWtJSzUwQXZYUkhsVUN3OTZoanItbzdmQWFXdnBzcVdYSmNwc2x2VVRkRW5vNWlpNU9vOEVFNmVPZnp2c0ZxZmo4WmtCQml3eE03Tjc2MG9NRkRzZnFRQXZRWmxMT1BhYnZ5SVpsNTNEQ3pQR1A5dTRUTVJsTk5ZMVNIUFJ5dHFzNEUwV2Z3YVJVNUJCb3JPVzlmLTZIQnJfa1p0N2RiQzJUbzBTcjNDWnNyRnhFcDB1UV9HZG50TEJndWc?oc=5)
 
@@ -60,6 +240,16 @@ Fonte: [Fortune Italia](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYW9
 <span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
 
 Fonte: [QuiFinanza](https://news.google.com/rss/articles/CBMidEFVX3lxTE1CYnI0dlYxTkoxRndGRGJKOHZPeV9Hel9XQXFNY241NGJsMWppVHFDeVFvWVg4Tm4yWGlSekZuUUQzUXNnQWZ2X2FMNXNfQWV3SF9iblZqRXZBUW9EWnNBLTFiSEV0LUtkbVptRzY0NFN2eHRn0gF6QVVfeXFMTnljV3EyQXlHUkt0QW5KRmc0Z3hxdDc0RE1xMEVNSTVUYUNtaHVOQ0lfbkZXVVNHQ2pTeHhlN2hqT2R3aFROeHpqOGhYeXFjS1dBOUZVUVcycWxIQ2NKd1ppQkxwcFRnVVlNLTg1MXBWc3dxRU9jWEJNYlE?oc=5)
+
+---
+
+### [Con il diabete vacciniamoci: appuntamento il 13 novembre al Civile](https://news.google.com/rss/articles/CBMimwFBVV95cUxNd0o2WVdvd2xYSUxpRVotY1l6TlE4QjM4Q1RBenhLWW16ckE1Ty1pamJCRmpjT01jVDNrTGViUE52T2xXYTB2Q1pYY0Z0SjdEb1YyczVlWVc0SnU5NjB3MUQwRlA0c1kzZGZHc09BNkczbGZ0U3VQVFdXMURXQnZQY1FRdF93R092UnBOMjhhRjVSVmQ2VHh2THZOd9IBogFBVV95cUxQLTJSN2NBZWtEMXNTZFpHejFETmJBeHFGNWxaUGhUaUVGZGQ4ckNOVmVTenJPVmgwTi1yTUxPRGNVSjVzNFkwSWEzaElvVTFnNzBZcWxmaVhoTVl2VXFCdTg0bzlQbHVhNWJ3VkJuYWJiUUlaVkpLQ3BCQ09kcV9BdmQ5dXc2eWhiZ0MxTVVYRmktcnlsRElBejRkaldqcGxpLXc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [BsNews.it](https://news.google.com/rss/articles/CBMimwFBVV95cUxNd0o2WVdvd2xYSUxpRVotY1l6TlE4QjM4Q1RBenhLWW16ckE1Ty1pamJCRmpjT01jVDNrTGViUE52T2xXYTB2Q1pYY0Z0SjdEb1YyczVlWVc0SnU5NjB3MUQwRlA0c1kzZGZHc09BNkczbGZ0U3VQVFdXMURXQnZQY1FRdF93R092UnBOMjhhRjVSVmQ2VHh2THZOd9IBogFBVV95cUxQLTJSN2NBZWtEMXNTZFpHejFETmJBeHFGNWxaUGhUaUVGZGQ4ckNOVmVTenJPVmgwTi1yTUxPRGNVSjVzNFkwSWEzaElvVTFnNzBZcWxmaVhoTVl2VXFCdTg0bzlQbHVhNWJ3VkJuYWJiUUlaVkpLQ3BCQ09kcV9BdmQ5dXc2eWhiZ0MxTVVYRmktcnlsRElBejRkaldqcGxpLXc?oc=5)
 
 ---
 

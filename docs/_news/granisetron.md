@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Granisetron. 10 indicazioni previste."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Granisetron
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Granisetron?">
-<strong>Granisetron</strong> conta attualmente <strong>15 notizie</strong> e 10 indicazioni previste.
+<strong>Granisetron</strong> conta attualmente <strong>33 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Questa pagina combina le indicazioni previste dall’IA per Granisetron con le u
 <li>Disturbo bipolare affettivo maniacale (manic bipolar affective disorder)</li>
 <li>Sindrome di Tourette (Tourette syndrome)</li>
 <li>Congiuntivite contagiosa acuta (acute contagious conjunctivitis)</li>
-<li>angioedema</li>
+<li class="indication-matched">angioedema<span class="indication-tag">📰 angioedema</span></li>
 <li>allergic urticaria</li>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 <li>Tricotillomania (trichotillomania)</li>
@@ -42,7 +42,187 @@ Questa pagina combina le indicazioni previste dall’IA per Granisetron con le u
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (15)
+## Notizie correlate (33)
+
+### [Il premio contro la Tourette](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Internazionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5)
+
+---
+
+### [Angioedema ereditario, il farmaco che riduce dell’81% gli attacchi arriva in Italia - la Repubblica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTzg3OHdGbXBMZmlEOXVSektpWXJFVU9PcTVFOXRSY2R3bFQyRGFNX3NISllDZjVOSW01Y0VOcHlsd1hZczRPT0VSSFMxS1FCWVVNX1ZEUmhnd0F3NFZhakRqdnZVMkVDc01QWHZuMU5QbHlyWnNfM0N5TTNVR0pVSmhocWo2TlNXeGgwNU9mUThoODJyNDVRRk5VVHpyZlhXaDJGaEFjUlVFYlRvc2VZTGlxNHdtOUxfaVV2SzZrUDZhOHY4MG9RaEkwRGZiS254MEh6ZEtJdjdKVFo3UU5jTkEtWWJoUHJVa2tiTlpwRTg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">angioedema</span>
+
+<span class="news-basis">Collegamento: “angioedema” → indicazione prevista «angioedema» (L5)</span>
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTzg3OHdGbXBMZmlEOXVSektpWXJFVU9PcTVFOXRSY2R3bFQyRGFNX3NISllDZjVOSW01Y0VOcHlsd1hZczRPT0VSSFMxS1FCWVVNX1ZEUmhnd0F3NFZhakRqdnZVMkVDc01QWHZuMU5QbHlyWnNfM0N5TTNVR0pVSmhocWo2TlNXeGgwNU9mUThoODJyNDVRRk5VVHpyZlhXaDJGaEFjUlVFYlRvc2VZTGlxNHdtOUxfaVV2SzZrUDZhOHY4MG9RaEkwRGZiS254MEh6ZEtJdjdKVFo3UU5jTkEtWWJoUHJVa2tiTlpwRTg?oc=5)
+
+---
+
+### [“I SWEAR – È PIÙ FORTE DI ME”, IL RACCONTO SENZA FILTRI E DRAMMATIZZAZIONI DELLA SINDROME DI TOURETTE - Cinemonitor -](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Cinemonitor -](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5)
+
+---
+
+### [Matteo Bassetti - BRONCHITE NON SIGNIFICA ANTIBIOTICO! (15.12.26)](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTkJ4bHJnNEZzRjJDNF9sR2ZkVl9UWU1TY1I5cDQ2MnNLWm83R3hDYUxmRzJCX0ROdWFZU05mU3JJY2RkZVdUVDVuVlFOeXVPbjMtdzdoTzVtMzBiZl9ZejJfZFpMWjJ3SjFNSmFGelNTZkV1VnFiVWY0bFF1MXpoRF91NXpDbW00Z1RqMndaalJ5Z0VuQUxkbGI3dU0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Pupia.tv](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTkJ4bHJnNEZzRjJDNF9sR2ZkVl9UWU1TY1I5cDQ2MnNLWm83R3hDYUxmRzJCX0ROdWFZU05mU3JJY2RkZVdUVDVuVlFOeXVPbjMtdzdoTzVtMzBiZl9ZejJfZFpMWjJ3SjFNSmFGelNTZkV1VnFiVWY0bFF1MXpoRF91NXpDbW00Z1RqMndaalJ5Z0VuQUxkbGI3dU0?oc=5)
+
+---
+
+### [I Swear, la storia di John Davidson affetto dalla sindrome di Tourette dimostra che solo affetto e comprensione aiutano a vivere (Donatella Rosetti)](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHZaTWExOWktUmVidGVmN2xTSzV1WXB5WTFySnBuRndxNlNobE8xWEVENXpuVHEtTHpDangzX09GRG11REdQWGFEemhHS2NRQkk0am93czFyMVEwMmU4azVSeVg4VmpCVS1ibG9EQWw2YjNyUmQ2b3hYbDhVRThsczZqMHNZcmpsYndIelpnSXA1N3dCWTVmajlZVW9XOU52OFV3QUZGXzBSUS1Jb2JiOGRybE91ZFlSZ1N4SnZRdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [FarodiRoma](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHZaTWExOWktUmVidGVmN2xTSzV1WXB5WTFySnBuRndxNlNobE8xWEVENXpuVHEtTHpDangzX09GRG11REdQWGFEemhHS2NRQkk0am93czFyMVEwMmU4azVSeVg4VmpCVS1ibG9EQWw2YjNyUmQ2b3hYbDhVRThsczZqMHNZcmpsYndIelpnSXA1N3dCWTVmajlZVW9XOU52OFV3QUZGXzBSUS1Jb2JiOGRybE91ZFlSZ1N4SnZRdw?oc=5)
+
+---
+
+### [Due dipendenti con la bronchite cronica per aver respirato guano di piccione: condannato il datore di lavoro - La Stampa](https://news.google.com/rss/articles/CBMiugFBVV95cUxNMm1ERHp2WkpRSW95a1hNN3ZGSUhJdkZRWC1EZkNVRlRxUmRpcElHODkzb1FYeHlBYS1ta3BXVVp4TXUtbUhhdzV6QTBScU92WHRxM05MX1pYcWZ3d0k0X3NmX0VMOVh0b3FXMC1QNUVyUzVkOVc4SG1rVGZfLXYtZDJCTUNQMWFYTFlMNGl4T1JJUEdUMnJDcjdXVjFJWlJLX0UxeFRVdkFFY3ZrM2NBa19HTzJLZTJneWc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [La Stampa](https://news.google.com/rss/articles/CBMiugFBVV95cUxNMm1ERHp2WkpRSW95a1hNN3ZGSUhJdkZRWC1EZkNVRlRxUmRpcElHODkzb1FYeHlBYS1ta3BXVVp4TXUtbUhhdzV6QTBScU92WHRxM05MX1pYcWZ3d0k0X3NmX0VMOVh0b3FXMC1QNUVyUzVkOVc4SG1rVGZfLXYtZDJCTUNQMWFYTFlMNGl4T1JJUEdUMnJDcjdXVjFJWlJLX0UxeFRVdkFFY3ZrM2NBa19HTzJLZTJneWc?oc=5)
+
+---
+
+### [Matteo Bassetti - 🫁 BRONCHITE NON SIGNIFICA ANTIBIOTICO!(14.12.26)](https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHFocTMyV1lPMW5FYzRLMVJVV2dlUFh6Q0FoejJMc2hoTmJjWHh4V011dUtPQWwyRnMwUmNtazJDVW4xVGZDckxRT0NsdHdzYWs5QnlicHQ0ZmV1bFR1R1VoazdMdEJHTmlHMXlJbXBfYkItYUNBY0ItZ1N6WHNneHZZdkxlMFpWelV2by1uT3ExY0taTkdYUkpwSGpNWFlEdHVNQ1VYUDVCU1Jx?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Pupia.tv](https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHFocTMyV1lPMW5FYzRLMVJVV2dlUFh6Q0FoejJMc2hoTmJjWHh4V011dUtPQWwyRnMwUmNtazJDVW4xVGZDckxRT0NsdHdzYWs5QnlicHQ0ZmV1bFR1R1VoazdMdEJHTmlHMXlJbXBfYkItYUNBY0ItZ1N6WHNneHZZdkxlMFpWelV2by1uT3ExY0taTkdYUkpwSGpNWFlEdHVNQ1VYUDVCU1Jx?oc=5)
+
+---
+
+### [In pratica è Ken Loach, ma più leggero e con la Tourette. “VECCHIO DI MERDA!”](https://news.google.com/rss/articles/CBMib0FVX3lxTE1HOHJNa2dBYlpncy1lalpCSEt2QzZwWmtuWUx5VTd5d0ROYi1Ma2FSa1JKSjl4aEF2UE1Hd2l0dU1lZkJtZ3B2ZEh0bXFIT2NmTVRGX2d2ajY4X0kyVjZkUWhtSG5NaklfeTFWSjVYWQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [MYmovies](https://news.google.com/rss/articles/CBMib0FVX3lxTE1HOHJNa2dBYlpncy1lalpCSEt2QzZwWmtuWUx5VTd5d0ROYi1Ma2FSa1JKSjl4aEF2UE1Hd2l0dU1lZkJtZ3B2ZEh0bXFIT2NmTVRGX2d2ajY4X0kyVjZkUWhtSG5NaklfeTFWSjVYWQ?oc=5)
+
+---
+
+### [Robert Aramayo, un fuoriclasse ai Bafta: “Capire che cos’è davvero la Tourette aiuterebbe tutti” - la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN3diYTVZSzFsTTBtaE1NX3dhamtud29DM0lHeGJHRnltcHB4VXh3RlRZN1k3YWkxZzlxOE9faFl4c05Vd1R0QWhVdVFUQTBQcEJCQUZwc2l5a1BnM1Fab1dlR2tYMWRvcnFPQmFYbjk4UW9Nc1BWd2ZmZzhfMmdWQUgtVjl3RmdHMmNTcV9MbEhvX1dXd2hpNEFIYnlsZDl0dVZqOW4yOTd4MFN5aFg5U1NBS3dHNGswRks3eTMyRW5PWlNfbXc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN3diYTVZSzFsTTBtaE1NX3dhamtud29DM0lHeGJHRnltcHB4VXh3RlRZN1k3YWkxZzlxOE9faFl4c05Vd1R0QWhVdVFUQTBQcEJCQUZwc2l5a1BnM1Fab1dlR2tYMWRvcnFPQmFYbjk4UW9Nc1BWd2ZmZzhfMmdWQUgtVjl3RmdHMmNTcV9MbEhvX1dXd2hpNEFIYnlsZDl0dVZqOW4yOTd4MFN5aFg5U1NBS3dHNGswRks3eTMyRW5PWlNfbXc?oc=5)
+
+---
+
+### [Quando è... più forte di me è la sindrome di Tourette. Adrenalina con detective Conan - Il Resto del Carlino](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTTQtaHNkUU1RWmpqM1piR0w4R1RiRlYtR1lubnRUcURUaFlKaUhYNzdrbnVEcUVFcTVYdTRRQVZNOUJ1SXFVbkJVd21scWg5VGdVTnEwY1FhSzdGUXR4NS1yd08tdXFlVWF5RnhWamZnNTJzdy1UTmxBZFBDTlVpSTlhU3U?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Adrenalina</span> <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Il Resto del Carlino](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTTQtaHNkUU1RWmpqM1piR0w4R1RiRlYtR1lubnRUcURUaFlKaUhYNzdrbnVEcUVFcTVYdTRRQVZNOUJ1SXFVbkJVd21scWg5VGdVTnEwY1FhSzdGUXR4NS1yd08tdXFlVWF5RnhWamZnNTJzdy1UTmxBZFBDTlVpSTlhU3U?oc=5)
+
+---
+
+### [John Davidson adolescente scozzese deve imparare a convivere con la sindrome di Tourette - Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPb1Z0QnpZQjRvdWxVSS1VSXJ3QllPVDR2czBvSFYzWGYwWThWRXpUTTZWdXU5MGZsNjBVWktPa3BtYkd2akpvTmh2RHlldmNSbEgtNTdiX1JRMUdKV0NtVHJJOWVSbVFHSjJLcXZ2UW1iUVpaam9ORUN3UlB4NHJIVlBJZnRKTjlNOG02aWxyUFhWb0lPZWc1NmFzdGtZWGtRa1I4RTNpX3lzclpQU0pOTGNhNGJTSDlxdGxOUGE5VEg0RHBhNGl5SnVXNA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPb1Z0QnpZQjRvdWxVSS1VSXJ3QllPVDR2czBvSFYzWGYwWThWRXpUTTZWdXU5MGZsNjBVWktPa3BtYkd2akpvTmh2RHlldmNSbEgtNTdiX1JRMUdKV0NtVHJJOWVSbVFHSjJLcXZ2UW1iUVpaam9ORUN3UlB4NHJIVlBJZnRKTjlNOG02aWxyUFhWb0lPZWc1NmFzdGtZWGtRa1I4RTNpX3lzclpQU0pOTGNhNGJTSDlxdGxOUGE5VEg0RHBhNGl5SnVXNA?oc=5)
+
+---
+
+### [Charlotte Gainsbourg lotta per l'aborto, l'anti Downton Abbey, Fabio Volo papà, la sindrome di Tourette del giovane portiere e altri 6 film al cinema o in digitale - Corriere della Sera](https://news.google.com/rss/articles/CBMixgJBVV95cUxNMnN3NkdVeFlna04zZHJOYkllY3hKN3pFYmRNYm1TOEdWWWt2V1RfQnJPSmFEczc3TjRTVGxqUG82S1NIUDdOTEtxZFZCZ2ptUm9xNlo3cndnVEJ6Y3kzekI1M3l2azhQY0swdnVWQW9PdEdXMjhNVXVfNnhXa0VCemJLdHV1Ui1uZlloU0ROUGsyYkk0M2hmMkRSUVVndHAtcVViLUx2Z2dUUmVaSDZNbFZTODgyN2RhNVlPZldqeFgwRHo1NjgwaERfc3JxVV9MbldoOW5fYzJ4TFk5am9SWXFtSGhLZXA0d3FfazZ3dV81bzF1VTBkQkxpYTQ2NzVWY1lhYWl4S0NiaDVfWXVJSkhyUXVTMjFDVTZtWnNyQ051VlQ3aFhoa2dzUG5hV2YtWjBYWTBoRmZCekNrbmhGVFJfenBMZ9IB0wJBVV95cUxPTHdCSWE4ekMzRkZmM2hfME5sMHZmckxYd0YzbjZxMERZY21rYW0zVVlJT2EzWUlwejYwSkRpd2VnS1VkMFBpLXVrMFk2T0NTSFczbzBsazFsay03MDBEcGxLWlE2cFdseDZ0VUg0SjdmN1BLY3VSWHE2dTFTUXZWTFc1VFRNMGI0TjktZVFyNDktclFOQnRWb3dHS3BqT1dkOU02Z0s4WTc1ZERrSjhKNWJ2elZGZ0xvUS16eXkxNXVYd0VNdFM1cTVyV3MxSTdQY0RqakxwWnBnZ3hsR1ppY1hPU0NqbEY5M2t2am1KTjRMZWs2RnJHcFJpcTlneTJnaXRneUpQbTlWajlQV05hY3huYkNSMkVRakZHaUUzeUZ6RS1TenNmaUh4NWlNaFp4TUhCZmE2T3V3Z3JPenExakkxYTBMT1VrNUt3SjR5MG45OGM?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMixgJBVV95cUxNMnN3NkdVeFlna04zZHJOYkllY3hKN3pFYmRNYm1TOEdWWWt2V1RfQnJPSmFEczc3TjRTVGxqUG82S1NIUDdOTEtxZFZCZ2ptUm9xNlo3cndnVEJ6Y3kzekI1M3l2azhQY0swdnVWQW9PdEdXMjhNVXVfNnhXa0VCemJLdHV1Ui1uZlloU0ROUGsyYkk0M2hmMkRSUVVndHAtcVViLUx2Z2dUUmVaSDZNbFZTODgyN2RhNVlPZldqeFgwRHo1NjgwaERfc3JxVV9MbldoOW5fYzJ4TFk5am9SWXFtSGhLZXA0d3FfazZ3dV81bzF1VTBkQkxpYTQ2NzVWY1lhYWl4S0NiaDVfWXVJSkhyUXVTMjFDVTZtWnNyQ051VlQ3aFhoa2dzUG5hV2YtWjBYWTBoRmZCekNrbmhGVFJfenBMZ9IB0wJBVV95cUxPTHdCSWE4ekMzRkZmM2hfME5sMHZmckxYd0YzbjZxMERZY21rYW0zVVlJT2EzWUlwejYwSkRpd2VnS1VkMFBpLXVrMFk2T0NTSFczbzBsazFsay03MDBEcGxLWlE2cFdseDZ0VUg0SjdmN1BLY3VSWHE2dTFTUXZWTFc1VFRNMGI0TjktZVFyNDktclFOQnRWb3dHS3BqT1dkOU02Z0s4WTc1ZERrSjhKNWJ2elZGZ0xvUS16eXkxNXVYd0VNdFM1cTVyV3MxSTdQY0RqakxwWnBnZ3hsR1ppY1hPU0NqbEY5M2t2am1KTjRMZWs2RnJHcFJpcTlneTJnaXRneUpQbTlWajlQV05hY3huYkNSMkVRakZHaUUzeUZ6RS1TenNmaUh4NWlNaFp4TUhCZmE2T3V3Z3JPenExakkxYTBMT1VrNUt3SjR5MG45OGM?oc=5)
+
+---
+
+### [Simona Ventura risponde a D’Urso: Il mio occhio? Solo congiuntivite](https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3ZJUUpkdzVYTV9naklZUjRMazVPTmZ4TzNockpnNVpZT2l3TDBUR2lBRnY3ZEtWQUFWc1BNeEMzdGxrX2xRYXozTUJMREVobVdBS0VYZ3FZVzQzWE9ZU2RkMHNrX1NsZEhJaU9odGY4MnAySlhhQWJpZm16QXh4NlY3eVpRX1VkZjh5UE8tdEE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Congiuntivite</span>
+
+<span class="news-basis">Collegamento: “Congiuntivite” → indicazione prevista «Congiuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [V-news.it](https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3ZJUUpkdzVYTV9naklZUjRMazVPTmZ4TzNockpnNVpZT2l3TDBUR2lBRnY3ZEtWQUFWc1BNeEMzdGxrX2xRYXozTUJMREVobVdBS0VYZ3FZVzQzWE9ZU2RkMHNrX1NsZEhJaU9odGY4MnAySlhhQWJpZm16QXh4NlY3eVpRX1VkZjh5UE8tdEE?oc=5)
+
+---
+
+### [Simona Ventura con gli occhiali in tv: "Ho la congiuntivite, spero che la situazione migliori"](https://news.google.com/rss/articles/CBMifkFVX3lxTE5zYlljVkxRUXdKZnRvQnZnTjM2ZWJ1TEZqT2ZjM3p1R0l5WGNXandlckJpcUpJREgwY2p6RWdDYmhCX2l5WGZ0bkdhLUhQVWFIMm9SUFlhRy1iSjdJQmZhS3c2eXVPa283Qm56VDlkbE94aUJKb3dTWFcxR1RTUdIBfkFVX3lxTFBEOFh2bzB4NVlDckR4SjhkaDlCNG40Qi1yY2VJdm5lTEhIS1V3Q0JpX3pYMzlQWVhDS2lBWXFJakVrcjRVUk9zSDMxRC12ZzN4UlU0OHhBcEY1UVYxZnZZU0szZlg2Q3JMVzZVTXYtWmhxU1p6bHNNVEtibklFUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Congiuntivite</span>
+
+<span class="news-basis">Collegamento: “Congiuntivite” → indicazione prevista «Congiuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [Today](https://news.google.com/rss/articles/CBMifkFVX3lxTE5zYlljVkxRUXdKZnRvQnZnTjM2ZWJ1TEZqT2ZjM3p1R0l5WGNXandlckJpcUpJREgwY2p6RWdDYmhCX2l5WGZ0bkdhLUhQVWFIMm9SUFlhRy1iSjdJQmZhS3c2eXVPa283Qm56VDlkbE94aUJKb3dTWFcxR1RTUdIBfkFVX3lxTFBEOFh2bzB4NVlDckR4SjhkaDlCNG40Qi1yY2VJdm5lTEhIS1V3Q0JpX3pYMzlQWVhDS2lBWXFJakVrcjRVUk9zSDMxRC12ZzN4UlU0OHhBcEY1UVYxZnZZU0szZlg2Q3JMVzZVTXYtWmhxU1p6bHNNVEtibklFUQ?oc=5)
+
+---
+
+### [Simona Ventura con gli occhiali in tv: "Ho la congiuntivite, spero che la situazione migliori"](https://news.google.com/rss/articles/CBMifkFVX3lxTFBEOFh2bzB4NVlDckR4SjhkaDlCNG40Qi1yY2VJdm5lTEhIS1V3Q0JpX3pYMzlQWVhDS2lBWXFJakVrcjRVUk9zSDMxRC12ZzN4UlU0OHhBcEY1UVYxZnZZU0szZlg2Q3JMVzZVTXYtWmhxU1p6bHNNVEtibklFUdIBfkFVX3lxTFBEOFh2bzB4NVlDckR4SjhkaDlCNG40Qi1yY2VJdm5lTEhIS1V3Q0JpX3pYMzlQWVhDS2lBWXFJakVrcjRVUk9zSDMxRC12ZzN4UlU0OHhBcEY1UVYxZnZZU0szZlg2Q3JMVzZVTXYtWmhxU1p6bHNNVEtibklFUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Congiuntivite</span>
+
+<span class="news-basis">Collegamento: “Congiuntivite” → indicazione prevista «Congiuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [Today](https://news.google.com/rss/articles/CBMifkFVX3lxTFBEOFh2bzB4NVlDckR4SjhkaDlCNG40Qi1yY2VJdm5lTEhIS1V3Q0JpX3pYMzlQWVhDS2lBWXFJakVrcjRVUk9zSDMxRC12ZzN4UlU0OHhBcEY1UVYxZnZZU0szZlg2Q3JMVzZVTXYtWmhxU1p6bHNNVEtibklFUdIBfkFVX3lxTFBEOFh2bzB4NVlDckR4SjhkaDlCNG40Qi1yY2VJdm5lTEhIS1V3Q0JpX3pYMzlQWVhDS2lBWXFJakVrcjRVUk9zSDMxRC12ZzN4UlU0OHhBcEY1UVYxZnZZU0szZlg2Q3JMVzZVTXYtWmhxU1p6bHNNVEtibklFUQ?oc=5)
+
+---
+
+### [Simona Ventura punge D'Urso a La volta buona. E sull'occhio 'malconcio': "Avevo la congiuntivite"](https://news.google.com/rss/articles/CBMixAFBVV95cUxQUkdjM2lsYnExTEQ3dm1iZF9NZGJGWkxuN0h4UkRMa09VRTBMTnJQczg4SmxvWjltaFBOMG52c19mWHNyTWZEOUFuX3V0bk1PT01kLUI4TlFQYVV0ajFja3NmWnJKM0Qzc2RGUGhXYTZFR1NlVTVJY3lLMjFaLUpEaERQcGl5S1BqejRONkc2TEJJRTlRVEpkTHNGM2ZTTGpqcm0tZ1lqQmoyeDRPUFZseHhMbHpoYjhNNGphazhCNzhBRFcw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Congiuntivite</span>
+
+<span class="news-basis">Collegamento: “Congiuntivite” → indicazione prevista «Congiuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [Cremaoggi](https://news.google.com/rss/articles/CBMixAFBVV95cUxQUkdjM2lsYnExTEQ3dm1iZF9NZGJGWkxuN0h4UkRMa09VRTBMTnJQczg4SmxvWjltaFBOMG52c19mWHNyTWZEOUFuX3V0bk1PT01kLUI4TlFQYVV0ajFja3NmWnJKM0Qzc2RGUGhXYTZFR1NlVTVJY3lLMjFaLUpEaERQcGl5S1BqejRONkc2TEJJRTlRVEpkTHNGM2ZTTGpqcm0tZ1lqQmoyeDRPUFZseHhMbHpoYjhNNGphazhCNzhBRFcw?oc=5) · [Cremonaoggi](https://news.google.com/rss/articles/CBMixwFBVV95cUxPMXFGaVBQWEFrNDVUUWlpa19OWFF6RU11NHJ0TDlodkFMeGFuOTdRdV9vZzktM1g5R2JNRnpkNzJaQW00Rzh4dXJ2RkJwc2JCWnZGUmpORmc2TW11SFAta1BleDQtRTFvSHhJMzBLeEJia1ZTcTcydlQybHdqLWNOMWwwdnlqN3UybDVCNkY4aEo4YmJpckVOejkzeFZKUVJyaXl2TTUtLWR1TGxqdUV4SUllM2pLWmxiZlVUTlp6VldpbnhaMUpv?oc=5) · [Zazoom Social News](https://news.google.com/rss/articles/CBMizAFBVV95cUxQeEpjZjlBN1ZGbndGa0ZTd2kzZWtWTFR6c2JuNmdWUmpsZzluaXZURDdwTXRaSXQ0WF84Z0Y5OTZsckpqeVBoZzhPeVp6VlExXzVpOHpONzNpLVZQcU9BRGtJTnIwejFid2dUb1dFeWhxT2JLM3ZROUFpU3FwWExYWWY3S2FCNkVram9MSXRvRmJpd29mY0Qtb2trdFUzYlRWRFJXSmRLWnhzaGtVeTFVQndmZnJLRnJpaUF1UkItbGREVEZqX2JRazhISjY?oc=5) · [Adnkronos](https://news.google.com/rss/articles/CBMipAFBVV95cUxQMEgydERtMWRWNVJuWFdreHQzdWZmNUhabW9fUmRnNzUyazJDeG4zdXdKWUVZVDZhYWh6UnYyYWR4bjYwMzZIT1VfSzBkM1lGdmNkaUZCb1VOb1BxVnFSSG4ycjJ2UGJ5a3hJZWVBNFpwMHJ6aWpTNmhRZDlBZDQwa2IxY0VORGVjN1pFLVB5eTYzSVdUZjFib3NBbFI5dG9NV0FpNw?oc=5)
+
+---
+
+### [Ventura a La Volta Buona: su D’Urso «una battuta», e l’occhio è congiuntivite](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXo5R21uaEJaWnhSNDFtVElVa2tmVnQ2TktQZk5yZnBWX01Ra09NS0lQVktRS2hfaVQwYkJLS3lmemRYZlYtWXZnODM0a2Vrb29sMVFHS2lpckE2M05VMjRxVGpzaVJrQ1JJOWplTFZZckxXQjFZd3Y0cGxfOVpfU0lpZ2tKeWFkem9wVlF2b1FET0N0bXZIUnZ3Nnc0WDh0aktUWEJSSTRCY0E?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Congiuntivite</span>
+
+<span class="news-basis">Collegamento: “Congiuntivite” → indicazione prevista «Congiuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [Vicenzareport](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXo5R21uaEJaWnhSNDFtVElVa2tmVnQ2TktQZk5yZnBWX01Ra09NS0lQVktRS2hfaVQwYkJLS3lmemRYZlYtWXZnODM0a2Vrb29sMVFHS2lpckE2M05VMjRxVGpzaVJrQ1JJOWplTFZZckxXQjFZd3Y0cGxfOVpfU0lpZ2tKeWFkem9wVlF2b1FET0N0bXZIUnZ3Nnc0WDh0aktUWEJSSTRCY0E?oc=5)
+
+---
+
+### [Enrico Brignano al gelo allo show di Ancona la moglie Flora Canto | Pubblico morto di freddo lui con la bronchite Il consorzio | Guasto imprevisto ci dispiace - Zazoom Social News](https://news.google.com/rss/articles/CBMiowJBVV95cUxQLXdEMEJ3c0FwUjJHQ2ZhVlVBSFItdHd0UnZjU3hfUWhoQ3JMQU1RQTJZdlQxcnp5ODRSSGFmSW9pOG15TGFXR1hGU3JTRWluWWkwVDVCeVJqaWF3b0dzQW5vNXpCU3FYWEVDWFVnTi16VnJQZzIxU0dTQU9RdkpwWUhfVmhuR3lUbWxjLVdUMG5EM0RWeFlRUUxXYUZCaTJOVDJjbzByeVZQenNwX2QyZnRwNUpzWTZFam1QYXh2OS1walZ3WjJYeEpfNGVvWGRmNGtzcmxLVjdKRDAzSk81SEh6ajM0X3htZExFdTlnS2ZsZlpOcU9FcmptU3RRbEZPRTZERDN5YjUxakRXM1NGVWgxNFlvbUZJZ1QwVFdDdWhwZWs?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiowJBVV95cUxQLXdEMEJ3c0FwUjJHQ2ZhVlVBSFItdHd0UnZjU3hfUWhoQ3JMQU1RQTJZdlQxcnp5ODRSSGFmSW9pOG15TGFXR1hGU3JTRWluWWkwVDVCeVJqaWF3b0dzQW5vNXpCU3FYWEVDWFVnTi16VnJQZzIxU0dTQU9RdkpwWUhfVmhuR3lUbWxjLVdUMG5EM0RWeFlRUUxXYUZCaTJOVDJjbzByeVZQenNwX2QyZnRwNUpzWTZFam1QYXh2OS1walZ3WjJYeEpfNGVvWGRmNGtzcmxLVjdKRDAzSk81SEh6ajM0X3htZExFdTlnS2ZsZlpOcU9FcmptU3RRbEZPRTZERDN5YjUxakRXM1NGVWgxNFlvbUZJZ1QwVFdDdWhwZWs?oc=5) · [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMisAJBVV95cUxQU21fdm9EdjlvXzlBRzRTWktWVllrUGpZdjBKQm4xdVBSVWZMOUVyb21kM3c3Mlg5THo4XzdRbUtVdVh6N3JGemNYMHFRVWt1NDdNR0R0RDkzMko1X2RUR2ZndmhUVm5iN05rUGkwVS1rQlBrNzYtc3dBVV9tTWVkRERhaWt5NGd0VGhXSGV4akk5Z0xJaFp0NXUxWDhFS3pGMG9Wc2xsXzJQWUxJeTNpLW9QVUY0SEc1MGFMX0RyWEFKNEpocFNZOU9Zcy1kVFBfLTdhVFZLNzRtdTBLWm9OWVc1RlktNnNydHJGYlVhbndQOU4zMFQteElVOEU0RWxOX2ZfaU8yVDlzcGk5SVJWUXRtbmZjekRmaDlrZm9uX2l4ZGI2cnJxa2lOZlFGR2Vr?oc=5)
+
+---
 
 ### [Robert Aramayo, protagonista di 'I Swear': "La sindrome di Tourette non significa soltanto dire parolacce. Dobbiamo imparare a capire chi è diverso da noi"](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUxCSFMzNUY1SWhlS2wwWTBvVDNtZWZNUHpneGsxaXRQQjE3MHM2ay1ZaU84Q3gzV1JpLXlNaWEzQTJIeFJUcTc1Rmx2WGxSM2hULU5wOTJzV3RqNzFrRzdsOV9MajFzTVdOQ2dCWU94dDA2YkFDVmNsSHFpSUpqSUtWYUZCb2dBVmtMNGpSZllEbzI0ZmfSAZYBQVVfeXFMTkk2U2FSY20tUTV5ZzdlT01hTktPbVVQSkFTSE1sTGpPRWFlUlVua3BOQS0ydzFoeGhtelBYVWxnTTB3X0dOTUM1Mko5TlF1QjJReGJQM2JXdmVCNzc5dF9EQl90Mk13TElHaTZWUHVfRzYxNmtzTVZGekhrMkhLQ1Q0ZjUyVjExV0VLbDBycFJ5aDN5cW9n?oc=5)
 

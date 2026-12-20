@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Methadone. 7 indicazioni previste."
 permalink: /news/methadone/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Methadone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Methadone?">
-<strong>Methadone</strong> conta attualmente <strong>14 notizie</strong> e 7 indicazioni previste.
+<strong>Methadone</strong> conta attualmente <strong>30 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,173 @@ Questa pagina combina le indicazioni previste dall’IA per Methadone con le ult
 <li>Cefalea (headache disorder)</li>
 <li>Disturbo bipolare affettivo maniacale (manic bipolar affective disorder)</li>
 <li>trigeminal autonomic cephalalgia</li>
-<li>common cold</li>
+<li class="indication-matched">common cold<span class="indication-tag">📰 raffreddore comune</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (14)
+## Notizie correlate (30)
+
+### [Il premio contro la Tourette](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L4)</span>
+
+Fonte: [Internazionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5)
+
+---
+
+### [Una vita col mal di testa. Incontro sull'emicrania domani al Circolo di Cultura - Autore: Redazione | Attualità - Tele Monte Kronio](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOUhYOF95U0Jjcm9abmlVNTVDNlVaSmpBcFh1Z0pWcWY1OXJxZWFLd1dVdnNScnRmaGtCLUhqWThGbzFwUUhXMXlzZnpOeFU3UmJvUDFWNC12ZWxrNXlDa0JoRXNpcjV4bm1HVV9xUFV4SmtLRWNDMEdEazlLYVlvUUxwaTVVLUI5SXlNMGtNdXB6bERFOE9XbGFmdUlrUUNoTHRscW1QYjIwZnR4aGttRkpEdHRvRExLWWNxbnU4eXZfUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Emicrania</span> <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Tele Monte Kronio](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOUhYOF95U0Jjcm9abmlVNTVDNlVaSmpBcFh1Z0pWcWY1OXJxZWFLd1dVdnNScnRmaGtCLUhqWThGbzFwUUhXMXlzZnpOeFU3UmJvUDFWNC12ZWxrNXlDa0JoRXNpcjV4bm1HVV9xUFV4SmtLRWNDMEdEazlLYVlvUUxwaTVVLUI5SXlNMGtNdXB6bERFOE9XbGFmdUlrUUNoTHRscW1QYjIwZnR4aGttRkpEdHRvRExLWWNxbnU4eXZfUQ?oc=5)
+
+---
+
+### [Smartphone, 4 ore al giorno aumentano mal di schiena e cefalea - Italia Report USA](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGZHVGhFb2dlc2ZwczRIMDUzb1paSTNZd3llQUFBSHJKWW91WVJHWWs4VmhEaFppZnhBNlIyU0FDQUtFM1M1bzJIa2t0eUJLTU1OR3hiWWVMRlpjcDd6dmdRbEFmVzFsX01yYmJlM2ZweEtPZ3JFRGgwbmduUEExYWFxb1hiV2pjaldnWnNONGZlR0dFYlBWalY2dnVCYTVMalFuMUV4ZGtYd9IBrwFBVV95cUxPUUlBYlhLWExQRnNDazNFQlg5aGl1aFVYZUpxSE1RUXBYM1JPSmVTelA3bHYzY0g5dERSMHB1QThFSUt3MjN6ZnM0UmNFS2JGNk1MdE9GbU4tY1JValhHLXpLTmNoZFhjeFY4a3hNREhEaGE2VHVHQ09xbHpHUllpTTRIcldiR25nbldpVmFXYmhLYUVhRGdlR0Fwa1l6Y2ZwOGR4WTNPS21SZUo5dThF?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Cefalea</span>
+
+<span class="news-basis">Collegamento: “Cefalea” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Italia Report USA](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGZHVGhFb2dlc2ZwczRIMDUzb1paSTNZd3llQUFBSHJKWW91WVJHWWs4VmhEaFppZnhBNlIyU0FDQUtFM1M1bzJIa2t0eUJLTU1OR3hiWWVMRlpjcDd6dmdRbEFmVzFsX01yYmJlM2ZweEtPZ3JFRGgwbmduUEExYWFxb1hiV2pjaldnWnNONGZlR0dFYlBWalY2dnVCYTVMalFuMUV4ZGtYd9IBrwFBVV95cUxPUUlBYlhLWExQRnNDazNFQlg5aGl1aFVYZUpxSE1RUXBYM1JPSmVTelA3bHYzY0g5dERSMHB1QThFSUt3MjN6ZnM0UmNFS2JGNk1MdE9GbU4tY1JValhHLXpLTmNoZFhjeFY4a3hNREhEaGE2VHVHQ09xbHpHUllpTTRIcldiR25nbldpVmFXYmhLYUVhRGdlR0Fwa1l6Y2ZwOGR4WTNPS21SZUo5dThF?oc=5)
+
+---
+
+### [“I SWEAR – È PIÙ FORTE DI ME”, IL RACCONTO SENZA FILTRI E DRAMMATIZZAZIONI DELLA SINDROME DI TOURETTE - Cinemonitor -](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L4)</span>
+
+Fonte: [Cinemonitor -](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5)
+
+---
+
+### [Dalla cefalea alla prevenzione dell’ictus: un polo multidisciplinare lancia un percorso di neurologia per le donne](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmt6QzgtcFFjWF9SaUU0a2x1WjFKcmI2SzhPRmlpcTczRjZhRWdKNGh6ZnRwZWpNNkQzb2Jndy1YSUpRMjhEbTVEdG9URTUtQnNFSHViRHpfejJkS3Y4MTlnSlJXeWZrR3g5eW0xLUNxNWtxeldYR2FfU0p6M0J1NVJyekw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">Cefalea</span>
+
+<span class="news-basis">Collegamento: “Cefalea” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [RomaToday](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmt6QzgtcFFjWF9SaUU0a2x1WjFKcmI2SzhPRmlpcTczRjZhRWdKNGh6ZnRwZWpNNkQzb2Jndy1YSUpRMjhEbTVEdG9URTUtQnNFSHViRHpfejJkS3Y4MTlnSlJXeWZrR3g5eW0xLUNxNWtxeldYR2FfU0p6M0J1NVJyekw?oc=5)
+
+---
+
+### [I Swear, la storia di John Davidson affetto dalla sindrome di Tourette dimostra che solo affetto e comprensione aiutano a vivere (Donatella Rosetti)](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHZaTWExOWktUmVidGVmN2xTSzV1WXB5WTFySnBuRndxNlNobE8xWEVENXpuVHEtTHpDangzX09GRG11REdQWGFEemhHS2NRQkk0am93czFyMVEwMmU4azVSeVg4VmpCVS1ibG9EQWw2YjNyUmQ2b3hYbDhVRThsczZqMHNZcmpsYndIelpnSXA1N3dCWTVmajlZVW9XOU52OFV3QUZGXzBSUS1Jb2JiOGRybE91ZFlSZ1N4SnZRdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L4)</span>
+
+Fonte: [FarodiRoma](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHZaTWExOWktUmVidGVmN2xTSzV1WXB5WTFySnBuRndxNlNobE8xWEVENXpuVHEtTHpDangzX09GRG11REdQWGFEemhHS2NRQkk0am93czFyMVEwMmU4azVSeVg4VmpCVS1ibG9EQWw2YjNyUmQ2b3hYbDhVRThsczZqMHNZcmpsYndIelpnSXA1N3dCWTVmajlZVW9XOU52OFV3QUZGXzBSUS1Jb2JiOGRybE91ZFlSZ1N4SnZRdw?oc=5)
+
+---
+
+### [Smartphone, usarlo per oltre quattro ore al giorno può aumentare il rischio di mal di schiena e cefalea - Sanità Informazione](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdnNmQ2NsbS0tcGNTb2FBLXhoOTVwM3I2LWhoR0pESThtcmJaZGEyY2c5RGFJWDhwSTJBdXNEYXMzT19wS3VWZEhaSHdVaUU1RjFJXzZ5U0JvU0lJWjQzYmlGY0F4NUdzSXBRWTdSRTJUZGdkZF8yU0oyQ25TaWhIZEZoNFpoQXdzV3JVdFRGYXkzZ2dGUEt2YURUSlRWSDYwaWZ3WTVmUnNFRER6QVVyNzdOa3FXbW9fSXBIdF9rTXc0Y2FmZ0Y4YTFidFJTX09iNnVj?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Cefalea</span>
+
+<span class="news-basis">Collegamento: “Cefalea” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Sanità Informazione](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdnNmQ2NsbS0tcGNTb2FBLXhoOTVwM3I2LWhoR0pESThtcmJaZGEyY2c5RGFJWDhwSTJBdXNEYXMzT19wS3VWZEhaSHdVaUU1RjFJXzZ5U0JvU0lJWjQzYmlGY0F4NUdzSXBRWTdSRTJUZGdkZF8yU0oyQ25TaWhIZEZoNFpoQXdzV3JVdFRGYXkzZ2dGUEt2YURUSlRWSDYwaWZ3WTVmUnNFRER6QVVyNzdOa3FXbW9fSXBIdF9rTXc0Y2FmZ0Y4YTFidFJTX09iNnVj?oc=5)
+
+---
+
+### [In pratica è Ken Loach, ma più leggero e con la Tourette. “VECCHIO DI MERDA!”](https://news.google.com/rss/articles/CBMib0FVX3lxTE1HOHJNa2dBYlpncy1lalpCSEt2QzZwWmtuWUx5VTd5d0ROYi1Ma2FSa1JKSjl4aEF2UE1Hd2l0dU1lZkJtZ3B2ZEh0bXFIT2NmTVRGX2d2ajY4X0kyVjZkUWhtSG5NaklfeTFWSjVYWQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L4)</span>
+
+Fonte: [MYmovies](https://news.google.com/rss/articles/CBMib0FVX3lxTE1HOHJNa2dBYlpncy1lalpCSEt2QzZwWmtuWUx5VTd5d0ROYi1Ma2FSa1JKSjl4aEF2UE1Hd2l0dU1lZkJtZ3B2ZEh0bXFIT2NmTVRGX2d2ajY4X0kyVjZkUWhtSG5NaklfeTFWSjVYWQ?oc=5)
+
+---
+
+### [Robert Aramayo, un fuoriclasse ai Bafta: “Capire che cos’è davvero la Tourette aiuterebbe tutti” - la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN3diYTVZSzFsTTBtaE1NX3dhamtud29DM0lHeGJHRnltcHB4VXh3RlRZN1k3YWkxZzlxOE9faFl4c05Vd1R0QWhVdVFUQTBQcEJCQUZwc2l5a1BnM1Fab1dlR2tYMWRvcnFPQmFYbjk4UW9Nc1BWd2ZmZzhfMmdWQUgtVjl3RmdHMmNTcV9MbEhvX1dXd2hpNEFIYnlsZDl0dVZqOW4yOTd4MFN5aFg5U1NBS3dHNGswRks3eTMyRW5PWlNfbXc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L4)</span>
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN3diYTVZSzFsTTBtaE1NX3dhamtud29DM0lHeGJHRnltcHB4VXh3RlRZN1k3YWkxZzlxOE9faFl4c05Vd1R0QWhVdVFUQTBQcEJCQUZwc2l5a1BnM1Fab1dlR2tYMWRvcnFPQmFYbjk4UW9Nc1BWd2ZmZzhfMmdWQUgtVjl3RmdHMmNTcV9MbEhvX1dXd2hpNEFIYnlsZDl0dVZqOW4yOTd4MFN5aFg5U1NBS3dHNGswRks3eTMyRW5PWlNfbXc?oc=5)
+
+---
+
+### [Quando è... più forte di me è la sindrome di Tourette. Adrenalina con detective Conan - Il Resto del Carlino](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTTQtaHNkUU1RWmpqM1piR0w4R1RiRlYtR1lubnRUcURUaFlKaUhYNzdrbnVEcUVFcTVYdTRRQVZNOUJ1SXFVbkJVd21scWg5VGdVTnEwY1FhSzdGUXR4NS1yd08tdXFlVWF5RnhWamZnNTJzdy1UTmxBZFBDTlVpSTlhU3U?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Adrenalina</span> <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L4)</span>
+
+Fonte: [Il Resto del Carlino](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTTQtaHNkUU1RWmpqM1piR0w4R1RiRlYtR1lubnRUcURUaFlKaUhYNzdrbnVEcUVFcTVYdTRRQVZNOUJ1SXFVbkJVd21scWg5VGdVTnEwY1FhSzdGUXR4NS1yd08tdXFlVWF5RnhWamZnNTJzdy1UTmxBZFBDTlVpSTlhU3U?oc=5)
+
+---
+
+### [Smartphone per più di 4 ore al giorno, perché aumentano mal di schiena e mal di testa? Cosa dice uno studio su quasi 14mila persone](https://news.google.com/rss/articles/CBMimAJBVV95cUxNYzNMQ053MTZaWXVybXBITExIM09iVGpOS3Noa25oVEFIWDR6SkNxYVYwYUxYbGROWFdGcWFRQ21HWGt4OC1Ec3pyRll4ZkNmRS1pRXI5eVYzNFF4MW56cktwZE1DbUNNY251QlhTcTZhWmlvbUFScXVvakVMQ3Eya3BrcmZVLU9pMmZVNTVMZ2FSUk9ZRjVOTGtjU0FCcUg3N2hudUpPcFdoaEVmbDlKTWI4ZS1qSkwwV0hDSzJzWkptM1JDM3JsaW5JbkZyYTJDeDJQQkZlV3BEV3ByTFdtV05rM0JkSmEzd3k2aFJ6dXBvVUJ5SUlIR3pNdnVCTlRtdEZDdXJ6WjZSTUNEOGV3RURBeTJhdzh2?oc=5)
+
+2026-12-12 <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMimAJBVV95cUxNYzNMQ053MTZaWXVybXBITExIM09iVGpOS3Noa25oVEFIWDR6SkNxYVYwYUxYbGROWFdGcWFRQ21HWGt4OC1Ec3pyRll4ZkNmRS1pRXI5eVYzNFF4MW56cktwZE1DbUNNY251QlhTcTZhWmlvbUFScXVvakVMQ3Eya3BrcmZVLU9pMmZVNTVMZ2FSUk9ZRjVOTGtjU0FCcUg3N2hudUpPcFdoaEVmbDlKTWI4ZS1qSkwwV0hDSzJzWkptM1JDM3JsaW5JbkZyYTJDeDJQQkZlV3BEV3ByTFdtV05rM0JkSmEzd3k2aFJ6dXBvVUJ5SUlIR3pNdnVCTlRtdEZDdXJ6WjZSTUNEOGV3RURBeTJhdzh2?oc=5)
+
+---
+
+### [John Davidson adolescente scozzese deve imparare a convivere con la sindrome di Tourette - Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPb1Z0QnpZQjRvdWxVSS1VSXJ3QllPVDR2czBvSFYzWGYwWThWRXpUTTZWdXU5MGZsNjBVWktPa3BtYkd2akpvTmh2RHlldmNSbEgtNTdiX1JRMUdKV0NtVHJJOWVSbVFHSjJLcXZ2UW1iUVpaam9ORUN3UlB4NHJIVlBJZnRKTjlNOG02aWxyUFhWb0lPZWc1NmFzdGtZWGtRa1I4RTNpX3lzclpQU0pOTGNhNGJTSDlxdGxOUGE5VEg0RHBhNGl5SnVXNA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L4)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPb1Z0QnpZQjRvdWxVSS1VSXJ3QllPVDR2czBvSFYzWGYwWThWRXpUTTZWdXU5MGZsNjBVWktPa3BtYkd2akpvTmh2RHlldmNSbEgtNTdiX1JRMUdKV0NtVHJJOWVSbVFHSjJLcXZ2UW1iUVpaam9ORUN3UlB4NHJIVlBJZnRKTjlNOG02aWxyUFhWb0lPZWc1NmFzdGtZWGtRa1I4RTNpX3lzclpQU0pOTGNhNGJTSDlxdGxOUGE5VEg0RHBhNGl5SnVXNA?oc=5)
+
+---
+
+### [Charlotte Gainsbourg lotta per l'aborto, l'anti Downton Abbey, Fabio Volo papà, la sindrome di Tourette del giovane portiere e altri 6 film al cinema o in digitale - Corriere della Sera](https://news.google.com/rss/articles/CBMixgJBVV95cUxNMnN3NkdVeFlna04zZHJOYkllY3hKN3pFYmRNYm1TOEdWWWt2V1RfQnJPSmFEczc3TjRTVGxqUG82S1NIUDdOTEtxZFZCZ2ptUm9xNlo3cndnVEJ6Y3kzekI1M3l2azhQY0swdnVWQW9PdEdXMjhNVXVfNnhXa0VCemJLdHV1Ui1uZlloU0ROUGsyYkk0M2hmMkRSUVVndHAtcVViLUx2Z2dUUmVaSDZNbFZTODgyN2RhNVlPZldqeFgwRHo1NjgwaERfc3JxVV9MbldoOW5fYzJ4TFk5am9SWXFtSGhLZXA0d3FfazZ3dV81bzF1VTBkQkxpYTQ2NzVWY1lhYWl4S0NiaDVfWXVJSkhyUXVTMjFDVTZtWnNyQ051VlQ3aFhoa2dzUG5hV2YtWjBYWTBoRmZCekNrbmhGVFJfenBMZ9IB0wJBVV95cUxPTHdCSWE4ekMzRkZmM2hfME5sMHZmckxYd0YzbjZxMERZY21rYW0zVVlJT2EzWUlwejYwSkRpd2VnS1VkMFBpLXVrMFk2T0NTSFczbzBsazFsay03MDBEcGxLWlE2cFdseDZ0VUg0SjdmN1BLY3VSWHE2dTFTUXZWTFc1VFRNMGI0TjktZVFyNDktclFOQnRWb3dHS3BqT1dkOU02Z0s4WTc1ZERrSjhKNWJ2elZGZ0xvUS16eXkxNXVYd0VNdFM1cTVyV3MxSTdQY0RqakxwWnBnZ3hsR1ppY1hPU0NqbEY5M2t2am1KTjRMZWs2RnJHcFJpcTlneTJnaXRneUpQbTlWajlQV05hY3huYkNSMkVRakZHaUUzeUZ6RS1TenNmaUh4NWlNaFp4TUhCZmE2T3V3Z3JPenExakkxYTBMT1VrNUt3SjR5MG45OGM?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L4)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMixgJBVV95cUxNMnN3NkdVeFlna04zZHJOYkllY3hKN3pFYmRNYm1TOEdWWWt2V1RfQnJPSmFEczc3TjRTVGxqUG82S1NIUDdOTEtxZFZCZ2ptUm9xNlo3cndnVEJ6Y3kzekI1M3l2azhQY0swdnVWQW9PdEdXMjhNVXVfNnhXa0VCemJLdHV1Ui1uZlloU0ROUGsyYkk0M2hmMkRSUVVndHAtcVViLUx2Z2dUUmVaSDZNbFZTODgyN2RhNVlPZldqeFgwRHo1NjgwaERfc3JxVV9MbldoOW5fYzJ4TFk5am9SWXFtSGhLZXA0d3FfazZ3dV81bzF1VTBkQkxpYTQ2NzVWY1lhYWl4S0NiaDVfWXVJSkhyUXVTMjFDVTZtWnNyQ051VlQ3aFhoa2dzUG5hV2YtWjBYWTBoRmZCekNrbmhGVFJfenBMZ9IB0wJBVV95cUxPTHdCSWE4ekMzRkZmM2hfME5sMHZmckxYd0YzbjZxMERZY21rYW0zVVlJT2EzWUlwejYwSkRpd2VnS1VkMFBpLXVrMFk2T0NTSFczbzBsazFsay03MDBEcGxLWlE2cFdseDZ0VUg0SjdmN1BLY3VSWHE2dTFTUXZWTFc1VFRNMGI0TjktZVFyNDktclFOQnRWb3dHS3BqT1dkOU02Z0s4WTc1ZERrSjhKNWJ2elZGZ0xvUS16eXkxNXVYd0VNdFM1cTVyV3MxSTdQY0RqakxwWnBnZ3hsR1ppY1hPU0NqbEY5M2t2am1KTjRMZWs2RnJHcFJpcTlneTJnaXRneUpQbTlWajlQV05hY3huYkNSMkVRakZHaUUzeUZ6RS1TenNmaUh4NWlNaFp4TUhCZmE2T3V3Z3JPenExakkxYTBMT1VrNUt3SjR5MG45OGM?oc=5)
+
+---
+
+### [Il rinovirus causa il raffreddore comune: nemmeno i bambini sani sono immuni al rischio di ammalarsi.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPLU5xV3NmZGMzTHk2ZDRMYWM2UnprdFE5TnZ2bVBGd3BhazAySVJwR1JDV0hEMnJrTzJrMXdWSFV3NUczZUgxbnpMWXkyd0hPSkszV3NBNDljeDJkVU1ZV2lVZjByNm5ZRURBNzg5dnNVOUQwc0hQR01vSEVjVllkVm1fVUpYN1lraFBJTC1BOGNtVzVkTmRERk95ZjJBa1Jsa3hwQQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">raffreddore comune</span>
+
+<span class="news-basis">Collegamento: “raffreddore comune” → indicazione prevista «common cold» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPLU5xV3NmZGMzTHk2ZDRMYWM2UnprdFE5TnZ2bVBGd3BhazAySVJwR1JDV0hEMnJrTzJrMXdWSFV3NUczZUgxbnpMWXkyd0hPSkszV3NBNDljeDJkVU1ZV2lVZjByNm5ZRURBNzg5dnNVOUQwc0hQR01vSEVjVllkVm1fVUpYN1lraFBJTC1BOGNtVzVkTmRERk95ZjJBa1Jsa3hwQQ?oc=5)
+
+---
+
+### [Il mal di testa di una ragazza di 25 anni: quando un sintomo comune nasconde altro](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd09Oblh6UDhjUUZ3T29Canc3b3lKTTRLdVBodUk3ZktBU3FfQVVzX25KeERKRkJUb0Zfdk8zVUlTekRWYl9jb042MTlxSS1yY045empmMXVLaGJucUZOMFZqQ3ZadnhLNEFmdllOQ0lVeGpBSlp1eGFucGV2MUlyVG4tczRfaElWZV90MzRUWV8zNk43R1pCMm0tbnBqaURrRXl5WW5yc1A1bnMzcU5vT1J0ZUhYSDNUbGthQVNwc1ZxZkXSAcgBQVVfeXFMTmUzVFpabElhdmh4RXg4LUE4QlBTRS1peWZUdElDSzI0TEl3ZnJHeTFrLURoclJjQ0hqQ2ZHbDFFWmZ5c2tlbDN0RnM3bXJHMUhVWHdGekZLVWxUWUVxV05xY2ZiWmRJSEJOdnVMdlJXeTRtdmM2dWw3OEhiU1dfYW9oLUp2M2NFQ2Z6NjVxZ0VWVU5ZZWcyaTZaWk1XMHFha2pUR0xoNGhuQmV3U05hVGUtMGNuel9rT3FvZTBLWWNPaVhSVEFNQzU?oc=5)
+
+2026-12-11 <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [StrettoWeb](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd09Oblh6UDhjUUZ3T29Canc3b3lKTTRLdVBodUk3ZktBU3FfQVVzX25KeERKRkJUb0Zfdk8zVUlTekRWYl9jb042MTlxSS1yY045empmMXVLaGJucUZOMFZqQ3ZadnhLNEFmdllOQ0lVeGpBSlp1eGFucGV2MUlyVG4tczRfaElWZV90MzRUWV8zNk43R1pCMm0tbnBqaURrRXl5WW5yc1A1bnMzcU5vT1J0ZUhYSDNUbGthQVNwc1ZxZkXSAcgBQVVfeXFMTmUzVFpabElhdmh4RXg4LUE4QlBTRS1peWZUdElDSzI0TEl3ZnJHeTFrLURoclJjQ0hqQ2ZHbDFFWmZ5c2tlbDN0RnM3bXJHMUhVWHdGekZLVWxUWUVxV05xY2ZiWmRJSEJOdnVMdlJXeTRtdmM2dWw3OEhiU1dfYW9oLUp2M2NFQ2Z6NjVxZ0VWVU5ZZWcyaTZaWk1XMHFha2pUR0xoNGhuQmV3U05hVGUtMGNuel9rT3FvZTBLWWNPaVhSVEFNQzU?oc=5)
+
+---
+
+### [Ti viene mal di testa prima che cambi il tempo? La spiegazione potrebbe nascondersi nella pressione atmosferica](https://news.google.com/rss/articles/CBMi8wFBVV95cUxObTlLdUpZSGNQUUVhcEF1VEYwWC1NQVJwZFJfaEhsV05jdkhINWJab0ZiMk92ZEpCV242alFKWGhIMjNKTzdIeXBhMDl3V204bjFzeDMzZVpqQzl2TlNRY0ROU0lVZzJtY1dVVFh4NlpzLWhIVXlIaGk5Qm9tenVVN094eXNLcnliM2thdi1LWko2cHhGMDhQQUpVakJQVng3a1JzZTVpVjRMVEVMOXRxQ09YM2V5WG9kX184cFN4MWZCbWdVaGRKdVNGdFpYRGpLMEpLRXR4N3NXemlhR1h6V2JUQk95bkR5LVVmVjZUSHZpRWs?oc=5)
+
+2026-12-11 <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi8wFBVV95cUxObTlLdUpZSGNQUUVhcEF1VEYwWC1NQVJwZFJfaEhsV05jdkhINWJab0ZiMk92ZEpCV242alFKWGhIMjNKTzdIeXBhMDl3V204bjFzeDMzZVpqQzl2TlNRY0ROU0lVZzJtY1dVVFh4NlpzLWhIVXlIaGk5Qm9tenVVN094eXNLcnliM2thdi1LWko2cHhGMDhQQUpVakJQVng3a1JzZTVpVjRMVEVMOXRxQ09YM2V5WG9kX184cFN4MWZCbWdVaGRKdVNGdFpYRGpLMEpLRXR4N3NXemlhR1h6V2JUQk95bkR5LVVmVjZUSHZpRWs?oc=5)
+
+---
 
 ### [Robert Aramayo, protagonista di 'I Swear': "La sindrome di Tourette non significa soltanto dire parolacce. Dobbiamo imparare a capire chi è diverso da noi"](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUxCSFMzNUY1SWhlS2wwWTBvVDNtZWZNUHpneGsxaXRQQjE3MHM2ay1ZaU84Q3gzV1JpLXlNaWEzQTJIeFJUcTc1Rmx2WGxSM2hULU5wOTJzV3RqNzFrRzdsOV9MajFzTVdOQ2dCWU94dDA2YkFDVmNsSHFpSUpqSUtWYUZCb2dBVmtMNGpSZllEbzI0ZmfSAZYBQVVfeXFMTkk2U2FSY20tUTV5ZzdlT01hTktPbVVQSkFTSE1sTGpPRWFlUlVua3BOQS0ydzFoeGhtelBYVWxnTTB3X0dOTUM1Mko5TlF1QjJReGJQM2JXdmVCNzc5dF9EQl90Mk13TElHaTZWUHVfRzYxNmtzTVZGekhrMkhLQ1Q0ZjUyVjExV0VLbDBycFJ5aDN5cW9n?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su schizofrenia (schizophrenia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su schizofrenia (schizophrenia). 9 notizie, 8 farmaci correlati."
+description: "Notizie sulla salute su schizofrenia (schizophrenia). 11 notizie, 8 farmaci correlati."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su schizofrenia (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano schizofrenia (schizophrenia)?">
-<strong>schizofrenia (schizophrenia)</strong> conta attualmente <strong>9 notizie</strong> e 8 farmaci correlati.
+<strong>schizofrenia (schizophrenia)</strong> conta attualmente <strong>11 notizie</strong> e 8 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «schizofreni
 </ul>
 </div>
 
-## Notizie correlate (9)
+## Notizie correlate (11)
+
+### [Consorzio FG/4, Sgarro, «Una schizofrenia amministrativa che rischia di costare cara»](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPXzNEWFVPS29LVkxUVTJILVg1dGlIVnBzaU41RkJZMXU3QUhRdVhMa3JPRjlCTVBZZHM2U3pjNFEzeXVrRDdYdFo5MFl1WV9oR1JqUUlkYU8xeUpwWGFjSlpmSTIwRFpoZG1ZOVAycmJDajJkT1hRbzRxbnl5S2hDeEdkcVFBSXdYNXpDV3dYMHZpUEtKQnBUS1dKR0xsa3RaaEZSWm1RVVQ5eC1oWUVVZUFzUUFVNll6UGI1b0w4VmM?oc=5)
+
+2026-12-16
+
+Fonte: [StatoQuotidiano](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPXzNEWFVPS29LVkxUVTJILVg1dGlIVnBzaU41RkJZMXU3QUhRdVhMa3JPRjlCTVBZZHM2U3pjNFEzeXVrRDdYdFo5MFl1WV9oR1JqUUlkYU8xeUpwWGFjSlpmSTIwRFpoZG1ZOVAycmJDajJkT1hRbzRxbnl5S2hDeEdkcVFBSXdYNXpDV3dYMHZpUEtKQnBUS1dKR0xsa3RaaEZSWm1RVVQ5eC1oWUVVZUFzUUFVNll6UGI1b0w4VmM?oc=5)
+
+---
+
+### [Cerignola, Consorzio rifiuti FG/4 nel mirino della Corte dei conti: atti in Procura. Sgarro: “Schizofrenia amministrativa”](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNa3FZYmVJNmxfaEhiU0puajlsVDNGNTdWTEFXNXV1cmprNnAxc1QzLURKZ1I3RDV1MTJuWFJDUGRkUno1NVE1dFpiZnI0My1kZ0otUmhQOVcyTHp5Z2tfMUlqekRqT2pMbVAyMjhTN0p2RE1uNVd5Q0o0RFhUMW42elVWdlFtQ2N1UUtvcFYwbjMzQ1MtUTVmVXhCXzJrSGh6S2NDakhld24tSUMtXzZXV1RPWHhDaThHWWNzUVNCVFM2X0htSkVkMXg3UWRQZDJJY2ZhR3NkR2ZwSDJUX1B1TFpFbnhnV3cwUkE?oc=5)
+
+2026-12-16
+
+Fonte: [l'Immediato](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNa3FZYmVJNmxfaEhiU0puajlsVDNGNTdWTEFXNXV1cmprNnAxc1QzLURKZ1I3RDV1MTJuWFJDUGRkUno1NVE1dFpiZnI0My1kZ0otUmhQOVcyTHp5Z2tfMUlqekRqT2pMbVAyMjhTN0p2RE1uNVd5Q0o0RFhUMW42elVWdlFtQ2N1UUtvcFYwbjMzQ1MtUTVmVXhCXzJrSGh6S2NDakhld24tSUMtXzZXV1RPWHhDaThHWWNzUVNCVFM2X0htSkVkMXg3UWRQZDJJY2ZhR3NkR2ZwSDJUX1B1TFpFbnhnV3cwUkE?oc=5)
+
+---
 
 ### [Bolojan accusa il PSD di schizofrenia politica / Quando si trova davanti a qualcosa di difficile, il PSD scappa. È quello che ha fatto ogni volta finora](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWkQ2bWtiZ0lvTW0xVTVwMzV1N0dQRW14N2I4elk2WDViMVpmdEZmUEdLXzdXZEtZSnI5QXduUDJ5cHlaSlFmZTdfcXRBMEZqV01Ua2I5RnE2aEdHY2k3aEVhNndoQ0dnVTFZZVNVRlluRlRFcnRvXy15dlVvRmd6MGJsUzhDYVItUmgxLW5ZUGtGQWdSc21V?oc=5)
 

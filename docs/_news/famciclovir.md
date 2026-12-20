@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Famciclovir. 9 indicazioni previste."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Famciclovir?">
-<strong>Famciclovir</strong> conta attualmente <strong>6 notizie</strong> e 9 indicazioni previste.
+<strong>Famciclovir</strong> conta attualmente <strong>8 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Questa pagina combina le indicazioni previste dall’IA per Famciclovir con le u
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (6)
+## Notizie correlate (8)
+
+### [Mattino Cinque: Herpes Zoster, virus della varicella e fuoco di Sant'Antonio Video - Mediaset Infinity](https://news.google.com/rss/articles/CBMizAFBVV95cUxNeU1Hd1ZESzVndHc1bjgzM1ItT0NaNjFsajJpYWhyRDRXZmZueEZfbUVyZ2Rqd2NmbnE1VVIxdkFUbTNzNFBzNkFkZllJMjBVektqcE9nQ3JzbTlUaUxzd0hjakJqZ1dKUzhDYWh4TTdEelNKanFiZ2pZdVk2WXRzN3hQVXB5Ti1lRlZ6c0J4OF9kU281TllWNzZjSFlnWEJMa09FbzFmZFBteGFkd2FoczhrMl9WWEs3aS04VnFxQ203R2hBRkppektUU0s?oc=5)
+
+2026-12-15 <span class="news-indication-tag">varicella</span>
+
+<span class="news-basis">Collegamento: “varicella” → indicazione prevista «chickenpox» (L5)</span>
+
+Fonte: [Mediaset Infinity](https://news.google.com/rss/articles/CBMizAFBVV95cUxNeU1Hd1ZESzVndHc1bjgzM1ItT0NaNjFsajJpYWhyRDRXZmZueEZfbUVyZ2Rqd2NmbnE1VVIxdkFUbTNzNFBzNkFkZllJMjBVektqcE9nQ3JzbTlUaUxzd0hjakJqZ1dKUzhDYWh4TTdEelNKanFiZ2pZdVk2WXRzN3hQVXB5Ti1lRlZ6c0J4OF9kU281TllWNzZjSFlnWEJMa09FbzFmZFBteGFkd2FoczhrMl9WWEs3aS04VnFxQ203R2hBRkppektUU0s?oc=5)
+
+---
+
+### [Long Covid, Novo e Nih Usa testeranno semaglutide come terapia contro la sindrome](https://news.google.com/rss/articles/CBMitAFBVV95cUxOYzhaZllzNHRhekhZbS1oNS15aVJjclVyMXF2eURsNGNXdnNUOE5JY1lIZnY3c19oWFdTbldoZVVnbDgtY0g5aGJ1TFVac3VJbmhyTmJqVHVmeFNXUTM3Z3ZhM0w1ZHlwLTJfd1hHVFdkMlk4cTVvZlRoak1ITTJaNTRuV3U4Y0lRS1U3X0c1UGVoWEZiUENBOWs0R1dRd1RvQko3NV8zRWd2bDd1V1Y4VGp6Mkg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Collegamento: “long covid” → indicazione prevista «sequela of COVID-19» (L5)</span>
+
+Fonte: [RIFday](https://news.google.com/rss/articles/CBMitAFBVV95cUxOYzhaZllzNHRhekhZbS1oNS15aVJjclVyMXF2eURsNGNXdnNUOE5JY1lIZnY3c19oWFdTbldoZVVnbDgtY0g5aGJ1TFVac3VJbmhyTmJqVHVmeFNXUTM3Z3ZhM0w1ZHlwLTJfd1hHVFdkMlk4cTVvZlRoak1ITTJaNTRuV3U4Y0lRS1U3X0c1UGVoWEZiUENBOWs0R1dRd1RvQko3NV8zRWd2bDd1V1Y4VGp6Mkg?oc=5)
+
+---
 
 ### [Novo Nordisk e i National Institutes of Health statunitensi studieranno il semaglutide per il long COVID - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb1B6V1RMbHF6dHR2b0VBaTRnTFdLTzdlV085VXF0eVgwT0NmWGpwc09venZUQWc3dmp3Q2RubEI2a0dKcXd1SzY3YVpzMjVNZWZXM1lzODRKRzhXMmdjXy1aTm1weWtoR0pSYm9uaTd6cWFzY2lIa1hDekVQX2NIblZ3d0ZmT3hzbmhScEtSbnVReEpNZUs3U1pkZ1hpMTJHOHJ2RHlmWE9WbXRPLTA4OW9qZ2lydUdXdmpielFkZFU5R2ctbHdlRFRlVDV6b2wxSVQ3Y1NtMHlJMzlCbDF0V2pLRE5kU294VUE?oc=5)
 

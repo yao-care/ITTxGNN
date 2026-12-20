@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Zonisamide. 9 indicazioni previste."
 permalink: /news/zonisamide/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Zonisamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Zonisamide?">
-<strong>Zonisamide</strong> conta attualmente <strong>15 notizie</strong> e 9 indicazioni previste.
+<strong>Zonisamide</strong> conta attualmente <strong>36 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,217 @@ Questa pagina combina le indicazioni previste dall’IA per Zonisamide con le ul
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (15)
+## Notizie correlate (36)
+
+### [Fibromialgia e dolore cronico: esperti a confronto - La Sicilia](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEVHdnB5dnpZT2RZVHBrLUVFWUZfTUQwRnZ2ZEtGLVptVXRJMlZZbzJ5VENSNHdpUVR2enVEZzZ4ZXJTbm9KQWcxaXk0Z3VWVTY2blZKdFE2NHB2QUpMMnFpU2FRTTJZc3JoMGlBMExyR2tScnVxaTVOOGxiVF9fMXFybHlZWnI5MTdsMkl1ZzMyaDhRVHNZSjVKSVVlSWIxT2c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [La Sicilia](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEVHdnB5dnpZT2RZVHBrLUVFWUZfTUQwRnZ2ZEtGLVptVXRJMlZZbzJ5VENSNHdpUVR2enVEZzZ4ZXJTbm9KQWcxaXk0Z3VWVTY2blZKdFE2NHB2QUpMMnFpU2FRTTJZc3JoMGlBMExyR2tScnVxaTVOOGxiVF9fMXFybHlZWnI5MTdsMkl1ZzMyaDhRVHNZSjVKSVVlSWIxT2c?oc=5)
+
+---
+
+### [Fibromialgia, quando muoversi fa paura: ripartire con Tai Chi e Qigong](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQWV6UjQ3TVhUVHg0UVdxUFNSVlBkNnRMSkNZTGlaektrUkkzVUh1M3UwUHhucWR1SU1CdUhnemlWbV9Na0tDOEVFVFFvMjl5aU52WmZUWmRJb0I3VG1tVm1qcndiLVdaejFEUmxDMWMxQ05ZaU1YaTRqeWxLbnB5ZExDYzFvVll2YldaUzlzcGFPMXRwQURkNXFkTkxfS0F0Y2pycmQ5UzhQclBkb1pEQ3VwNHkwX0EzTHlrRXlnVUpfaE5OSVVj?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQWV6UjQ3TVhUVHg0UVdxUFNSVlBkNnRMSkNZTGlaektrUkkzVUh1M3UwUHhucWR1SU1CdUhnemlWbV9Na0tDOEVFVFFvMjl5aU52WmZUWmRJb0I3VG1tVm1qcndiLVdaejFEUmxDMWMxQ05ZaU1YaTRqeWxLbnB5ZExDYzFvVll2YldaUzlzcGFPMXRwQURkNXFkTkxfS0F0Y2pycmQ5UzhQclBkb1pEQ3VwNHkwX0EzTHlrRXlnVUpfaE5OSVVj?oc=5)
+
+---
+
+### [Via libera in Sicilia a un contributo per i soggetti affetti dalla sindrome fibromialgica - in sanitas](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSFJWSXVuQjVEaFRSZWp5aXlrbVE2RkI4dGhwb3dvY21oOEREa0hOWDBfTHZ5Qnk2b1lURTlXekkzUEVEX1hXQ0JxV1pPVXluMHhINVN0M2QtcG82MW9Wc016X3NlRmtFMnhHZTNoYVh5Z3pla01nNVBRQkRLV2lBcy02LXNOd0owT1BNVm1fVWk4N0JDWi05RnFMWmhxRFh2QVVpQmVBSmNCZ3Q0cnVUcEpiV0NKNFpYU25OX043cjI2cWMzZF9Qc2J6TGRMT29QcW9fYUpQWEppMjZIcXR3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">sindrome fibromialgica</span>
+
+<span class="news-basis">Collegamento: “sindrome fibromialgica” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [in sanitas](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSFJWSXVuQjVEaFRSZWp5aXlrbVE2RkI4dGhwb3dvY21oOEREa0hOWDBfTHZ5Qnk2b1lURTlXekkzUEVEX1hXQ0JxV1pPVXluMHhINVN0M2QtcG82MW9Wc016X3NlRmtFMnhHZTNoYVh5Z3pla01nNVBRQkRLV2lBcy02LXNOd0owT1BNVm1fVWk4N0JDWi05RnFMWmhxRFh2QVVpQmVBSmNCZ3Q0cnVUcEpiV0NKNFpYU25OX043cjI2cWMzZF9Qc2J6TGRMT29QcW9fYUpQWEppMjZIcXR3?oc=5)
+
+---
+
+### [Convegno gratuito “Fibromialgia: ascolto, cura e movimento” a cura dell'Aisf Aprilia. Appuntamento a Sonnino. - Radio Studio 93](https://news.google.com/rss/articles/CBMixAFBVV95cUxNbnBfTnFHbDV4OGZyci0tZnRrd1JQRG40cVFSR1hPNXpfWlI5d1RfWndWMzRpZEtJeGxTMEozTW0yUEEzMnRmR1IyNWZRQmtkN3Zva3EwZW5OeHZpUlBLYWhKRnF5U1dGTW9LWjBXdGd3aHhaRW5tZjltX2ttb3pGaVhZOHljQVpYaHhBRnVqaWl2elpITDZ3U3JjSF9IZ3RLd1pfRlR5TGljQWd3SmMxQUtJOEd1bkVqcTRXYVc5VldlZ2tV?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Radio Studio 93](https://news.google.com/rss/articles/CBMixAFBVV95cUxNbnBfTnFHbDV4OGZyci0tZnRrd1JQRG40cVFSR1hPNXpfWlI5d1RfWndWMzRpZEtJeGxTMEozTW0yUEEzMnRmR1IyNWZRQmtkN3Zva3EwZW5OeHZpUlBLYWhKRnF5U1dGTW9LWjBXdGd3aHhaRW5tZjltX2ttb3pGaVhZOHljQVpYaHhBRnVqaWl2elpITDZ3U3JjSF9IZ3RLd1pfRlR5TGljQWd3SmMxQUtJOEd1bkVqcTRXYVc5VldlZ2tV?oc=5)
+
+---
+
+### [Fibromialgia: pubblicate per la prima volta le linee guida](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMlpUZTk1TlA5TVNVcFZqUWhzdTlRM1NkVDIxdWRwLUxjdzlVOFpHcHluLTJBWGw4ZEFHSnJQdVZZQmZkS1d4Q284NlQ3VjB5cjdrejZSS3ZFQ2tGZE5xOWVVQW56dFNuUi01cjhVX3lubXNyNWdWaVRzZmt3MnZ1V2Y0azM5QQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [ReWriters](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMlpUZTk1TlA5TVNVcFZqUWhzdTlRM1NkVDIxdWRwLUxjdzlVOFpHcHluLTJBWGw4ZEFHSnJQdVZZQmZkS1d4Q284NlQ3VjB5cjdrejZSS3ZFQ2tGZE5xOWVVQW56dFNuUi01cjhVX3lubXNyNWdWaVRzZmt3MnZ1V2Y0azM5QQ?oc=5)
+
+---
+
+### [Il premio contro la Tourette](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Internazionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5)
+
+---
+
+### [La Società italiana di reumatologia presenta le nuove linee guida sulla fibromialgia](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkVLRW8zWDdyejZjY0NCUzJHOC0wczhkcmNWWjE2NDZlQ0FKcFl0VEJjSjBDeno2NGNwMlhiMF9Bb0lDUXZ1UnZJWnBZcUdfM2Rvb2lYc0VETHEtSEt6YU1rb3I5V21sTmJCVS02dzU2S1lhM3pmMzRzbXVzZTVyZDZTbkY1TWNkaGNQQjJkRVhReU0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [OrthoAcademy](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkVLRW8zWDdyejZjY0NCUzJHOC0wczhkcmNWWjE2NDZlQ0FKcFl0VEJjSjBDeno2NGNwMlhiMF9Bb0lDUXZ1UnZJWnBZcUdfM2Rvb2lYc0VETHEtSEt6YU1rb3I5V21sTmJCVS02dzU2S1lhM3pmMzRzbXVzZTVyZDZTbkY1TWNkaGNQQjJkRVhReU0?oc=5)
+
+---
+
+### [“I SWEAR – È PIÙ FORTE DI ME”, IL RACCONTO SENZA FILTRI E DRAMMATIZZAZIONI DELLA SINDROME DI TOURETTE - Cinemonitor -](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Cinemonitor -](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5)
+
+---
+
+### [San Teodoro, rendicontare le spese per la fibromialgia entro il 15 gennaio](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeGFqc1QtMUw5WFlValBEUTZydHhxelEtR1JxLUFLa05feTFULUcwemhKNWRGSG9EU0g0RHppWXN5M3hVVDN1anplclR1UzZxVnNMODF5RHVOZmdUMUtFQm1TbmJ3NF9qcmV0WXB3OE91bTVGWFN5cWdZdUh1dnhPT0MtMTBXdkhmNG53Q3ktUXFrNjJHYU9tZ3h3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Olbia.it](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeGFqc1QtMUw5WFlValBEUTZydHhxelEtR1JxLUFLa05feTFULUcwemhKNWRGSG9EU0g0RHppWXN5M3hVVDN1anplclR1UzZxVnNMODF5RHVOZmdUMUtFQm1TbmJ3NF9qcmV0WXB3OE91bTVGWFN5cWdZdUh1dnhPT0MtMTBXdkhmNG53Q3ktUXFrNjJHYU9tZ3h3?oc=5)
+
+---
+
+### [I Swear, la storia di John Davidson affetto dalla sindrome di Tourette dimostra che solo affetto e comprensione aiutano a vivere (Donatella Rosetti)](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHZaTWExOWktUmVidGVmN2xTSzV1WXB5WTFySnBuRndxNlNobE8xWEVENXpuVHEtTHpDangzX09GRG11REdQWGFEemhHS2NRQkk0am93czFyMVEwMmU4azVSeVg4VmpCVS1ibG9EQWw2YjNyUmQ2b3hYbDhVRThsczZqMHNZcmpsYndIelpnSXA1N3dCWTVmajlZVW9XOU52OFV3QUZGXzBSUS1Jb2JiOGRybE91ZFlSZ1N4SnZRdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [FarodiRoma](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHZaTWExOWktUmVidGVmN2xTSzV1WXB5WTFySnBuRndxNlNobE8xWEVENXpuVHEtTHpDangzX09GRG11REdQWGFEemhHS2NRQkk0am93czFyMVEwMmU4azVSeVg4VmpCVS1ibG9EQWw2YjNyUmQ2b3hYbDhVRThsczZqMHNZcmpsYndIelpnSXA1N3dCWTVmajlZVW9XOU52OFV3QUZGXzBSUS1Jb2JiOGRybE91ZFlSZ1N4SnZRdw?oc=5)
+
+---
+
+### [In pratica è Ken Loach, ma più leggero e con la Tourette. “VECCHIO DI MERDA!”](https://news.google.com/rss/articles/CBMib0FVX3lxTE1HOHJNa2dBYlpncy1lalpCSEt2QzZwWmtuWUx5VTd5d0ROYi1Ma2FSa1JKSjl4aEF2UE1Hd2l0dU1lZkJtZ3B2ZEh0bXFIT2NmTVRGX2d2ajY4X0kyVjZkUWhtSG5NaklfeTFWSjVYWQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [MYmovies](https://news.google.com/rss/articles/CBMib0FVX3lxTE1HOHJNa2dBYlpncy1lalpCSEt2QzZwWmtuWUx5VTd5d0ROYi1Ma2FSa1JKSjl4aEF2UE1Hd2l0dU1lZkJtZ3B2ZEh0bXFIT2NmTVRGX2d2ajY4X0kyVjZkUWhtSG5NaklfeTFWSjVYWQ?oc=5)
+
+---
+
+### [Robert Aramayo, un fuoriclasse ai Bafta: “Capire che cos’è davvero la Tourette aiuterebbe tutti” - la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN3diYTVZSzFsTTBtaE1NX3dhamtud29DM0lHeGJHRnltcHB4VXh3RlRZN1k3YWkxZzlxOE9faFl4c05Vd1R0QWhVdVFUQTBQcEJCQUZwc2l5a1BnM1Fab1dlR2tYMWRvcnFPQmFYbjk4UW9Nc1BWd2ZmZzhfMmdWQUgtVjl3RmdHMmNTcV9MbEhvX1dXd2hpNEFIYnlsZDl0dVZqOW4yOTd4MFN5aFg5U1NBS3dHNGswRks3eTMyRW5PWlNfbXc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN3diYTVZSzFsTTBtaE1NX3dhamtud29DM0lHeGJHRnltcHB4VXh3RlRZN1k3YWkxZzlxOE9faFl4c05Vd1R0QWhVdVFUQTBQcEJCQUZwc2l5a1BnM1Fab1dlR2tYMWRvcnFPQmFYbjk4UW9Nc1BWd2ZmZzhfMmdWQUgtVjl3RmdHMmNTcV9MbEhvX1dXd2hpNEFIYnlsZDl0dVZqOW4yOTd4MFN5aFg5U1NBS3dHNGswRks3eTMyRW5PWlNfbXc?oc=5)
+
+---
+
+### [Quando è... più forte di me è la sindrome di Tourette. Adrenalina con detective Conan - Il Resto del Carlino](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTTQtaHNkUU1RWmpqM1piR0w4R1RiRlYtR1lubnRUcURUaFlKaUhYNzdrbnVEcUVFcTVYdTRRQVZNOUJ1SXFVbkJVd21scWg5VGdVTnEwY1FhSzdGUXR4NS1yd08tdXFlVWF5RnhWamZnNTJzdy1UTmxBZFBDTlVpSTlhU3U?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Adrenalina</span> <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Il Resto del Carlino](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTTQtaHNkUU1RWmpqM1piR0w4R1RiRlYtR1lubnRUcURUaFlKaUhYNzdrbnVEcUVFcTVYdTRRQVZNOUJ1SXFVbkJVd21scWg5VGdVTnEwY1FhSzdGUXR4NS1yd08tdXFlVWF5RnhWamZnNTJzdy1UTmxBZFBDTlVpSTlhU3U?oc=5)
+
+---
+
+### [John Davidson adolescente scozzese deve imparare a convivere con la sindrome di Tourette - Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPb1Z0QnpZQjRvdWxVSS1VSXJ3QllPVDR2czBvSFYzWGYwWThWRXpUTTZWdXU5MGZsNjBVWktPa3BtYkd2akpvTmh2RHlldmNSbEgtNTdiX1JRMUdKV0NtVHJJOWVSbVFHSjJLcXZ2UW1iUVpaam9ORUN3UlB4NHJIVlBJZnRKTjlNOG02aWxyUFhWb0lPZWc1NmFzdGtZWGtRa1I4RTNpX3lzclpQU0pOTGNhNGJTSDlxdGxOUGE5VEg0RHBhNGl5SnVXNA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPb1Z0QnpZQjRvdWxVSS1VSXJ3QllPVDR2czBvSFYzWGYwWThWRXpUTTZWdXU5MGZsNjBVWktPa3BtYkd2akpvTmh2RHlldmNSbEgtNTdiX1JRMUdKV0NtVHJJOWVSbVFHSjJLcXZ2UW1iUVpaam9ORUN3UlB4NHJIVlBJZnRKTjlNOG02aWxyUFhWb0lPZWc1NmFzdGtZWGtRa1I4RTNpX3lzclpQU0pOTGNhNGJTSDlxdGxOUGE5VEg0RHBhNGl5SnVXNA?oc=5)
+
+---
+
+### [Petizione · Abolite la rendicontazione delle spese per il bonus fibromialgia in Sardegna - Italia](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdXlRalBhRHk5Zzc2eERfempTQnFPSDhMSTdGZGF4aW1sVS1aVXFXdEJGZWFaZ3RXTTJPWm1yNDRzSHJfd0wwYjhJN2ZseUdMWkdoZ3k4ZVVPVUVDNjJQVExWamU3bVdESHluMm5OMlNHRmVZS21TVEZyYm05WDZlSzRLbzVZQkp2cGFCQkllWXRHYk5WbnhhZjVoRklEeDJMOVc3enpwM0hWdUcySFhEemd5dXRhcC1XbDFXX3RkQm9tQlQ5dXZOOA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Change.org](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdXlRalBhRHk5Zzc2eERfempTQnFPSDhMSTdGZGF4aW1sVS1aVXFXdEJGZWFaZ3RXTTJPWm1yNDRzSHJfd0wwYjhJN2ZseUdMWkdoZ3k4ZVVPVUVDNjJQVExWamU3bVdESHluMm5OMlNHRmVZS21TVEZyYm05WDZlSzRLbzVZQkp2cGFCQkllWXRHYk5WbnhhZjVoRklEeDJMOVc3enpwM0hWdUcySFhEemd5dXRhcC1XbDFXX3RkQm9tQlQ5dXZOOA?oc=5)
+
+---
+
+### [Charlotte Gainsbourg lotta per l'aborto, l'anti Downton Abbey, Fabio Volo papà, la sindrome di Tourette del giovane portiere e altri 6 film al cinema o in digitale - Corriere della Sera](https://news.google.com/rss/articles/CBMixgJBVV95cUxNMnN3NkdVeFlna04zZHJOYkllY3hKN3pFYmRNYm1TOEdWWWt2V1RfQnJPSmFEczc3TjRTVGxqUG82S1NIUDdOTEtxZFZCZ2ptUm9xNlo3cndnVEJ6Y3kzekI1M3l2azhQY0swdnVWQW9PdEdXMjhNVXVfNnhXa0VCemJLdHV1Ui1uZlloU0ROUGsyYkk0M2hmMkRSUVVndHAtcVViLUx2Z2dUUmVaSDZNbFZTODgyN2RhNVlPZldqeFgwRHo1NjgwaERfc3JxVV9MbldoOW5fYzJ4TFk5am9SWXFtSGhLZXA0d3FfazZ3dV81bzF1VTBkQkxpYTQ2NzVWY1lhYWl4S0NiaDVfWXVJSkhyUXVTMjFDVTZtWnNyQ051VlQ3aFhoa2dzUG5hV2YtWjBYWTBoRmZCekNrbmhGVFJfenBMZ9IB0wJBVV95cUxPTHdCSWE4ekMzRkZmM2hfME5sMHZmckxYd0YzbjZxMERZY21rYW0zVVlJT2EzWUlwejYwSkRpd2VnS1VkMFBpLXVrMFk2T0NTSFczbzBsazFsay03MDBEcGxLWlE2cFdseDZ0VUg0SjdmN1BLY3VSWHE2dTFTUXZWTFc1VFRNMGI0TjktZVFyNDktclFOQnRWb3dHS3BqT1dkOU02Z0s4WTc1ZERrSjhKNWJ2elZGZ0xvUS16eXkxNXVYd0VNdFM1cTVyV3MxSTdQY0RqakxwWnBnZ3hsR1ppY1hPU0NqbEY5M2t2am1KTjRMZWs2RnJHcFJpcTlneTJnaXRneUpQbTlWajlQV05hY3huYkNSMkVRakZHaUUzeUZ6RS1TenNmaUh4NWlNaFp4TUhCZmE2T3V3Z3JPenExakkxYTBMT1VrNUt3SjR5MG45OGM?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMixgJBVV95cUxNMnN3NkdVeFlna04zZHJOYkllY3hKN3pFYmRNYm1TOEdWWWt2V1RfQnJPSmFEczc3TjRTVGxqUG82S1NIUDdOTEtxZFZCZ2ptUm9xNlo3cndnVEJ6Y3kzekI1M3l2azhQY0swdnVWQW9PdEdXMjhNVXVfNnhXa0VCemJLdHV1Ui1uZlloU0ROUGsyYkk0M2hmMkRSUVVndHAtcVViLUx2Z2dUUmVaSDZNbFZTODgyN2RhNVlPZldqeFgwRHo1NjgwaERfc3JxVV9MbldoOW5fYzJ4TFk5am9SWXFtSGhLZXA0d3FfazZ3dV81bzF1VTBkQkxpYTQ2NzVWY1lhYWl4S0NiaDVfWXVJSkhyUXVTMjFDVTZtWnNyQ051VlQ3aFhoa2dzUG5hV2YtWjBYWTBoRmZCekNrbmhGVFJfenBMZ9IB0wJBVV95cUxPTHdCSWE4ekMzRkZmM2hfME5sMHZmckxYd0YzbjZxMERZY21rYW0zVVlJT2EzWUlwejYwSkRpd2VnS1VkMFBpLXVrMFk2T0NTSFczbzBsazFsay03MDBEcGxLWlE2cFdseDZ0VUg0SjdmN1BLY3VSWHE2dTFTUXZWTFc1VFRNMGI0TjktZVFyNDktclFOQnRWb3dHS3BqT1dkOU02Z0s4WTc1ZERrSjhKNWJ2elZGZ0xvUS16eXkxNXVYd0VNdFM1cTVyV3MxSTdQY0RqakxwWnBnZ3hsR1ppY1hPU0NqbEY5M2t2am1KTjRMZWs2RnJHcFJpcTlneTJnaXRneUpQbTlWajlQV05hY3huYkNSMkVRakZHaUUzeUZ6RS1TenNmaUh4NWlNaFp4TUhCZmE2T3V3Z3JPenExakkxYTBMT1VrNUt3SjR5MG45OGM?oc=5)
+
+---
+
+### [Simona Ventura risponde a D’Urso: Il mio occhio? Solo congiuntivite](https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3ZJUUpkdzVYTV9naklZUjRMazVPTmZ4TzNockpnNVpZT2l3TDBUR2lBRnY3ZEtWQUFWc1BNeEMzdGxrX2xRYXozTUJMREVobVdBS0VYZ3FZVzQzWE9ZU2RkMHNrX1NsZEhJaU9odGY4MnAySlhhQWJpZm16QXh4NlY3eVpRX1VkZjh5UE8tdEE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Congiuntivite</span>
+
+<span class="news-basis">Collegamento: “Congiuntivite” → indicazione prevista «Congiuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [V-news.it](https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3ZJUUpkdzVYTV9naklZUjRMazVPTmZ4TzNockpnNVpZT2l3TDBUR2lBRnY3ZEtWQUFWc1BNeEMzdGxrX2xRYXozTUJMREVobVdBS0VYZ3FZVzQzWE9ZU2RkMHNrX1NsZEhJaU9odGY4MnAySlhhQWJpZm16QXh4NlY3eVpRX1VkZjh5UE8tdEE?oc=5)
+
+---
+
+### [Simona Ventura con gli occhiali in tv: "Ho la congiuntivite, spero che la situazione migliori"](https://news.google.com/rss/articles/CBMifkFVX3lxTE5zYlljVkxRUXdKZnRvQnZnTjM2ZWJ1TEZqT2ZjM3p1R0l5WGNXandlckJpcUpJREgwY2p6RWdDYmhCX2l5WGZ0bkdhLUhQVWFIMm9SUFlhRy1iSjdJQmZhS3c2eXVPa283Qm56VDlkbE94aUJKb3dTWFcxR1RTUdIBfkFVX3lxTFBEOFh2bzB4NVlDckR4SjhkaDlCNG40Qi1yY2VJdm5lTEhIS1V3Q0JpX3pYMzlQWVhDS2lBWXFJakVrcjRVUk9zSDMxRC12ZzN4UlU0OHhBcEY1UVYxZnZZU0szZlg2Q3JMVzZVTXYtWmhxU1p6bHNNVEtibklFUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Congiuntivite</span>
+
+<span class="news-basis">Collegamento: “Congiuntivite” → indicazione prevista «Congiuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [Today](https://news.google.com/rss/articles/CBMifkFVX3lxTE5zYlljVkxRUXdKZnRvQnZnTjM2ZWJ1TEZqT2ZjM3p1R0l5WGNXandlckJpcUpJREgwY2p6RWdDYmhCX2l5WGZ0bkdhLUhQVWFIMm9SUFlhRy1iSjdJQmZhS3c2eXVPa283Qm56VDlkbE94aUJKb3dTWFcxR1RTUdIBfkFVX3lxTFBEOFh2bzB4NVlDckR4SjhkaDlCNG40Qi1yY2VJdm5lTEhIS1V3Q0JpX3pYMzlQWVhDS2lBWXFJakVrcjRVUk9zSDMxRC12ZzN4UlU0OHhBcEY1UVYxZnZZU0szZlg2Q3JMVzZVTXYtWmhxU1p6bHNNVEtibklFUQ?oc=5)
+
+---
+
+### [Simona Ventura con gli occhiali in tv: "Ho la congiuntivite, spero che la situazione migliori"](https://news.google.com/rss/articles/CBMifkFVX3lxTFBEOFh2bzB4NVlDckR4SjhkaDlCNG40Qi1yY2VJdm5lTEhIS1V3Q0JpX3pYMzlQWVhDS2lBWXFJakVrcjRVUk9zSDMxRC12ZzN4UlU0OHhBcEY1UVYxZnZZU0szZlg2Q3JMVzZVTXYtWmhxU1p6bHNNVEtibklFUdIBfkFVX3lxTFBEOFh2bzB4NVlDckR4SjhkaDlCNG40Qi1yY2VJdm5lTEhIS1V3Q0JpX3pYMzlQWVhDS2lBWXFJakVrcjRVUk9zSDMxRC12ZzN4UlU0OHhBcEY1UVYxZnZZU0szZlg2Q3JMVzZVTXYtWmhxU1p6bHNNVEtibklFUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Congiuntivite</span>
+
+<span class="news-basis">Collegamento: “Congiuntivite” → indicazione prevista «Congiuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [Today](https://news.google.com/rss/articles/CBMifkFVX3lxTFBEOFh2bzB4NVlDckR4SjhkaDlCNG40Qi1yY2VJdm5lTEhIS1V3Q0JpX3pYMzlQWVhDS2lBWXFJakVrcjRVUk9zSDMxRC12ZzN4UlU0OHhBcEY1UVYxZnZZU0szZlg2Q3JMVzZVTXYtWmhxU1p6bHNNVEtibklFUdIBfkFVX3lxTFBEOFh2bzB4NVlDckR4SjhkaDlCNG40Qi1yY2VJdm5lTEhIS1V3Q0JpX3pYMzlQWVhDS2lBWXFJakVrcjRVUk9zSDMxRC12ZzN4UlU0OHhBcEY1UVYxZnZZU0szZlg2Q3JMVzZVTXYtWmhxU1p6bHNNVEtibklFUQ?oc=5)
+
+---
+
+### [Simona Ventura punge D'Urso a La volta buona. E sull'occhio 'malconcio': "Avevo la congiuntivite"](https://news.google.com/rss/articles/CBMixAFBVV95cUxQUkdjM2lsYnExTEQ3dm1iZF9NZGJGWkxuN0h4UkRMa09VRTBMTnJQczg4SmxvWjltaFBOMG52c19mWHNyTWZEOUFuX3V0bk1PT01kLUI4TlFQYVV0ajFja3NmWnJKM0Qzc2RGUGhXYTZFR1NlVTVJY3lLMjFaLUpEaERQcGl5S1BqejRONkc2TEJJRTlRVEpkTHNGM2ZTTGpqcm0tZ1lqQmoyeDRPUFZseHhMbHpoYjhNNGphazhCNzhBRFcw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Congiuntivite</span>
+
+<span class="news-basis">Collegamento: “Congiuntivite” → indicazione prevista «Congiuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [Cremaoggi](https://news.google.com/rss/articles/CBMixAFBVV95cUxQUkdjM2lsYnExTEQ3dm1iZF9NZGJGWkxuN0h4UkRMa09VRTBMTnJQczg4SmxvWjltaFBOMG52c19mWHNyTWZEOUFuX3V0bk1PT01kLUI4TlFQYVV0ajFja3NmWnJKM0Qzc2RGUGhXYTZFR1NlVTVJY3lLMjFaLUpEaERQcGl5S1BqejRONkc2TEJJRTlRVEpkTHNGM2ZTTGpqcm0tZ1lqQmoyeDRPUFZseHhMbHpoYjhNNGphazhCNzhBRFcw?oc=5) · [Cremonaoggi](https://news.google.com/rss/articles/CBMixwFBVV95cUxPMXFGaVBQWEFrNDVUUWlpa19OWFF6RU11NHJ0TDlodkFMeGFuOTdRdV9vZzktM1g5R2JNRnpkNzJaQW00Rzh4dXJ2RkJwc2JCWnZGUmpORmc2TW11SFAta1BleDQtRTFvSHhJMzBLeEJia1ZTcTcydlQybHdqLWNOMWwwdnlqN3UybDVCNkY4aEo4YmJpckVOejkzeFZKUVJyaXl2TTUtLWR1TGxqdUV4SUllM2pLWmxiZlVUTlp6VldpbnhaMUpv?oc=5) · [Zazoom Social News](https://news.google.com/rss/articles/CBMizAFBVV95cUxQeEpjZjlBN1ZGbndGa0ZTd2kzZWtWTFR6c2JuNmdWUmpsZzluaXZURDdwTXRaSXQ0WF84Z0Y5OTZsckpqeVBoZzhPeVp6VlExXzVpOHpONzNpLVZQcU9BRGtJTnIwejFid2dUb1dFeWhxT2JLM3ZROUFpU3FwWExYWWY3S2FCNkVram9MSXRvRmJpd29mY0Qtb2trdFUzYlRWRFJXSmRLWnhzaGtVeTFVQndmZnJLRnJpaUF1UkItbGREVEZqX2JRazhISjY?oc=5) · [Adnkronos](https://news.google.com/rss/articles/CBMipAFBVV95cUxQMEgydERtMWRWNVJuWFdreHQzdWZmNUhabW9fUmRnNzUyazJDeG4zdXdKWUVZVDZhYWh6UnYyYWR4bjYwMzZIT1VfSzBkM1lGdmNkaUZCb1VOb1BxVnFSSG4ycjJ2UGJ5a3hJZWVBNFpwMHJ6aWpTNmhRZDlBZDQwa2IxY0VORGVjN1pFLVB5eTYzSVdUZjFib3NBbFI5dG9NV0FpNw?oc=5)
+
+---
+
+### [Ventura a La Volta Buona: su D’Urso «una battuta», e l’occhio è congiuntivite](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXo5R21uaEJaWnhSNDFtVElVa2tmVnQ2TktQZk5yZnBWX01Ra09NS0lQVktRS2hfaVQwYkJLS3lmemRYZlYtWXZnODM0a2Vrb29sMVFHS2lpckE2M05VMjRxVGpzaVJrQ1JJOWplTFZZckxXQjFZd3Y0cGxfOVpfU0lpZ2tKeWFkem9wVlF2b1FET0N0bXZIUnZ3Nnc0WDh0aktUWEJSSTRCY0E?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Congiuntivite</span>
+
+<span class="news-basis">Collegamento: “Congiuntivite” → indicazione prevista «Congiuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [Vicenzareport](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXo5R21uaEJaWnhSNDFtVElVa2tmVnQ2TktQZk5yZnBWX01Ra09NS0lQVktRS2hfaVQwYkJLS3lmemRYZlYtWXZnODM0a2Vrb29sMVFHS2lpckE2M05VMjRxVGpzaVJrQ1JJOWplTFZZckxXQjFZd3Y0cGxfOVpfU0lpZ2tKeWFkem9wVlF2b1FET0N0bXZIUnZ3Nnc0WDh0aktUWEJSSTRCY0E?oc=5)
+
+---
 
 ### [Robert Aramayo, protagonista di 'I Swear': "La sindrome di Tourette non significa soltanto dire parolacce. Dobbiamo imparare a capire chi è diverso da noi"](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUxCSFMzNUY1SWhlS2wwWTBvVDNtZWZNUHpneGsxaXRQQjE3MHM2ay1ZaU84Q3gzV1JpLXlNaWEzQTJIeFJUcTc1Rmx2WGxSM2hULU5wOTJzV3RqNzFrRzdsOV9MajFzTVdOQ2dCWU94dDA2YkFDVmNsSHFpSUpqSUtWYUZCb2dBVmtMNGpSZllEbzI0ZmfSAZYBQVVfeXFMTkk2U2FSY20tUTV5ZzdlT01hTktPbVVQSkFTSE1sTGpPRWFlUlVua3BOQS0ydzFoeGhtelBYVWxnTTB3X0dOTUM1Mko5TlF1QjJReGJQM2JXdmVCNzc5dF9EQl90Mk13TElHaTZWUHVfRzYxNmtzTVZGekhrMkhLQ1Q0ZjUyVjExV0VLbDBycFJ5aDN5cW9n?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clobazam. 10 indicazioni previste."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-17
 ---
 
 # Notizie su Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Clobazam?">
-<strong>Clobazam</strong> conta attualmente <strong>6 notizie</strong> e 10 indicazioni previste.
+<strong>Clobazam</strong> conta attualmente <strong>13 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ Questa pagina combina le indicazioni previste dall’IA per Clobazam con le ulti
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (6)
+## Notizie correlate (13)
+
+### [‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts”](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GNFprUXNpT19jbVkwcURVWXZmXzROMHdFU2V6OUJON2FUQjVvRHNVb2RoeFNCNkpzQ0lKUkF4UEpNS1lyMGRwY05vUmswU1ZRbXE4Y3pCNXdQZG9NUTQyM0hUa1k3QUFOOHc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Collegamento: “FIRES” → indicazione prevista «sindrome epilettica correlata a infezione febbrile (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fonte: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GNFprUXNpT19jbVkwcURVWXZmXzROMHdFU2V6OUJON2FUQjVvRHNVb2RoeFNCNkpzQ0lKUkF4UEpNS1lyMGRwY05vUmswU1ZRbXE4Y3pCNXdQZG9NUTQyM0hUa1k3QUFOOHc?oc=5)
+
+---
+
+### [Jason Kelce Fires Back at Viral ‘Hot Mic’ Clip, Denies Trash-Talking Troy Aikman on ESPN](https://news.google.com/rss/articles/CBMiakFVX3lxTE0wN2V3NExMRnp3WTZjd2FkcFZ1WTVkeE0tdTNfUnR4V2txTHo4QnRBUHJMdGt3NmYtdGpnX0NGSV9XY0w2OE1JRVQ0YU82TWdWQ09MVnJXQmVRU0lzTUNiV3JGX1RJNmUyMlE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Collegamento: “FIRES” → indicazione prevista «sindrome epilettica correlata a infezione febbrile (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fonte: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE0wN2V3NExMRnp3WTZjd2FkcFZ1WTVkeE0tdTNfUnR4V2txTHo4QnRBUHJMdGt3NmYtdGpnX0NGSV9XY0w2OE1JRVQ0YU82TWdWQ09MVnJXQmVRU0lzTUNiV3JGX1RJNmUyMlE?oc=5)
+
+---
+
+### [Jeremie Boga fires in fourth goal against Udinese, Juventus Football Club - Forza Football](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWXQ3UlZ6cXNhMGxpZnZBd1RMOFVocEQ5SzlyWWtzQ19XZTdlejdNZ0pBVUs4TzUzQVdYSVgzWDNxek82ZU82U25zQXpjVTlJc18zbHRYMnlCd0MxOWtnQXUxOXZVdWwtR2tCSFMxMGRjVms5NXZ4VENVcEhqWnZSamt6NzFFYUdYV3l3a2VhSVBnakhyX2ZrZA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Collegamento: “FIRES” → indicazione prevista «sindrome epilettica correlata a infezione febbrile (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fonte: [Forza Football](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWXQ3UlZ6cXNhMGxpZnZBd1RMOFVocEQ5SzlyWWtzQ19XZTdlejdNZ0pBVUs4TzUzQVdYSVgzWDNxek82ZU82U25zQXpjVTlJc18zbHRYMnlCd0MxOWtnQXUxOXZVdWwtR2tCSFMxMGRjVms5NXZ4VENVcEhqWnZSamt6NzFFYUdYV3l3a2VhSVBnakhyX2ZrZA?oc=5)
+
+---
+
+### [Jeremie Boga fires in fourth goal against Udinese](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXRMSmc0OFRfdGVmOVluc1VEblRUQ0hWc1M3QWd2SlloYTV3LWlfWTJYOTEyQW1RaXdHTVo5SHlfUWl0NUdzUTAxcXFXdExmNTVLQ3Zudjl6eGo4dnFiQ1BGZ1N0b2g3cGNhY05EeTdfdU9rUlBvRlNSZllQLUtMNjVFdURpelJrQzZSQ2NPVUhHQ2pFZGc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Collegamento: “FIRES” → indicazione prevista «sindrome epilettica correlata a infezione febbrile (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fonte: [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXRMSmc0OFRfdGVmOVluc1VEblRUQ0hWc1M3QWd2SlloYTV3LWlfWTJYOTEyQW1RaXdHTVo5SHlfUWl0NUdzUTAxcXFXdExmNTVLQ3Zudjl6eGo4dnFiQ1BGZ1N0b2g3cGNhY05EeTdfdU9rUlBvRlNSZllQLUtMNjVFdURpelJrQzZSQ2NPVUhHQ2pFZGc?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxPa0ZMNGVRelVkYzlqbGtkdEo5R2FwR3lGWGFiVE9lSHA5WVdST0QzX3FYbGJFQU1NWi1tUDAxRE1TVFZ5Q01TcEZWZTFkal9tdmlueThhOHBMM0x6b3l1WkZkTzZVNHhHdzc4RXBtUms3SXJJbHZWVE9ycWh0VGVWa0tiaGZkc0pTZFFWTVZISFB1S0syRFE?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0VtbzB5VWFSVHphS2trQWpJOGtlVXBIWmpiSTJlbzZ5R2JzOHR0aFlFWllabWZWM3p1N2s3eHhXZjdmWTU4S0EtMHZWT1I3VFp5QjlIRWRoWWoyMFF5NUhHeVhVbHA1Y1dzbHpXWWtKT2RhanV0N2JmQnRlM2xZQWQzdWhiRzlHbHY4YnBZV3NaZEZ4M1E?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzl1dUlhbzN6TC1ndmpmMXFtYXkxVEpnWUE2WmRudkExaDZTcTRDT19jUGZaNERNNE4wNnFxM3ZqX0o4RWkxRW5aQkJleWF5UkFuT0tUQWt6Tnp6VFRoaVNMbVN5ZzMxdjBfcVQwRWFfS3R6Qmk0YzhtSUZyVVFURzQ3dnZZczFVci0yRWx2RC1wLWVBeWkwdXAwSU9wNUdGUlBtbEljM2t5TDE0OU9z?oc=5)
+
+---
+
+### [Sullivan fires on the rebound in Jamaica friendly](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeHBLcmowYnpuMW9LYWlQREtGRy1BUGJqXzl4Qlk5WkgyTG1pazhwUC1TTFo4c0FEZHp2UFhMTjhEVWFrNXA3MWxBVjJWR09pWU1kUVgwbUo4MmdCcWtpM3U4RmhkMUloNWZnZ043cU9jVDZNSXVmQlJFaUtrWGpURnBaV2tZZWVIOEZBU3oxWkFmYzJSMGc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Collegamento: “FIRES” → indicazione prevista «sindrome epilettica correlata a infezione febbrile (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fonte: [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeHBLcmowYnpuMW9LYWlQREtGRy1BUGJqXzl4Qlk5WkgyTG1pazhwUC1TTFo4c0FEZHp2UFhMTjhEVWFrNXA3MWxBVjJWR09pWU1kUVgwbUo4MmdCcWtpM3U4RmhkMUloNWZnZ043cU9jVDZNSXVmQlJFaUtrWGpURnBaV2tZZWVIOEZBU3oxWkFmYzJSMGc?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlVYNGgtbVotdnVwUVNKN2h0M21mREtLM2JJWklTUmlZSzF0VnN5bDZlcTNoOHNPZ2Y5QW5IZVhQQzhKMGxzTV95UUxyOFZJaS16N1ZkdFZfb0w1R2tIM2tpWHRpRGxsV3NGanBXcDFpeTZZNlJpSUpJZzNuMV9scVdpX3FrbnJQUWpiN0czWTIwQ09tY3A0VFQtaVNRenkxN1hGSE9NbGY1SUMwN0tR?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTUFvWlk0VkNPQTBZM0luNkJKZjdJZ2cxWHNNUDRPb3ZEczBKRlpNRnRQbXlLUzRxWUpEWmt3aUxfVXBHcVdSNVJZV0xKMFRSY0tIZXlsZEtBMmg5YzhYZmxhUVJDWUtxbDlObk9CemxZazNOMWF1UkhPaklqb3ZZd1pmb3BBeU9JMWw4RmRsQmlsSXh3TkRiYVdkalhfRTY0MWYzTmFDbTZieEY4Z2tr?oc=5)
+
+---
+
+### [NuScale Fires Back at Romania Over “Substantial Risk.” Its Stock Is Down 83% in 2026](https://news.google.com/rss/articles/CBMirgFBVV95cUxNU1hhdEw1TnFnYWQxS3RvYjZhSEdOeHNEUWtZY0l0NUJweWJBYmpWQ2lEVnlnN2Jva2RMeVd1S2tqTWlXd2xjcVBTQnQxcy1YR0ZPZmpKYUh1bHJBOGh2MEwyV2ttaGxJUmhvdnJGV3FpaUJUREx5dXBSaUF4aTFVZ3RHeUFud0xTSWU1TEZlaldUQmdHYnBaTEhQMEx5ZDlvcld3b0RIUEtuMldmRXc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Collegamento: “FIRES” → indicazione prevista «sindrome epilettica correlata a infezione febbrile (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxNU1hhdEw1TnFnYWQxS3RvYjZhSEdOeHNEUWtZY0l0NUJweWJBYmpWQ2lEVnlnN2Jva2RMeVd1S2tqTWlXd2xjcVBTQnQxcy1YR0ZPZmpKYUh1bHJBOGh2MEwyV2ttaGxJUmhvdnJGV3FpaUJUREx5dXBSaUF4aTFVZ3RHeUFud0xTSWU1TEZlaldUQmdHYnBaTEhQMEx5ZDlvcld3b0RIUEtuMldmRXc?oc=5)
+
+---
+
+### [Pitchside: Alicia Cervantes fires Chivas Femenil in front against Rayadas](https://news.google.com/rss/articles/CBMizgFBVV95cUxOeXBGNWptQmF4R3VJZlpjM0FCQUFGczIwWERFdDR1WmJDcTFQZEROQlRrRHRDTUd3UG5ZWTNvTGNXOG1tYlFkVkdOWENkVnlHYXhkb05vdU1JYmZzTFJnQ1hiMmZEcXhBTTN3Z2RLWW5xWXE0QU5YQnFEbXJ2ZlNGLUNsMnlrREs0Q09uQVRXOHRiQVJEYlo1SVlCOXJELWpuUllGczlDc0RBZkRjTWxHdS16Y1VFNGZ3TTZ0bEdGYkxlUGNfNk1jd0ptME95Zw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Collegamento: “FIRES” → indicazione prevista «sindrome epilettica correlata a infezione febbrile (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fonte: [OneFootball](https://news.google.com/rss/articles/CBMizgFBVV95cUxOeXBGNWptQmF4R3VJZlpjM0FCQUFGczIwWERFdDR1WmJDcTFQZEROQlRrRHRDTUd3UG5ZWTNvTGNXOG1tYlFkVkdOWENkVnlHYXhkb05vdU1JYmZzTFJnQ1hiMmZEcXhBTTN3Z2RLWW5xWXE0QU5YQnFEbXJ2ZlNGLUNsMnlrREs0Q09uQVRXOHRiQVJEYlo1SVlCOXJELWpuUllGczlDc0RBZkRjTWxHdS16Y1VFNGZ3TTZ0bEdGYkxlUGNfNk1jd0ptME95Zw?oc=5)
+
+---
 
 ### [Pitchside Angle: José Castillo fires Chivas into Apertura 2026 final](https://news.google.com/rss/articles/CBMirgFBVV95cUxQbDlRRHBicTZBS0c2cUpTeS1xN3pOUnlGUV9zZUN0emZkb0I5V3BIMDBqcS15bmZmVWs1aHFscFFJZ29XczVrRWNOYVY2cHNYUGN0UTB0endKaTJ1SEJUeVVKajhmVDhVcXdRM09WSWUxSVhyS0V3OVRpMmZzVzdiTG1EVTlwMjhWR3pxSTlzQl96MHZUcTJvOFY5YURGUmxEcXJfMHhCVDdES2JlT3c?oc=5)
 

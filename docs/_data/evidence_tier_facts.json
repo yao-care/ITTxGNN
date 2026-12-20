@@ -94,7 +94,7 @@
     "l": "L2",
     "i": "Infezione da HIV",
     "lt": 0,
-    "lv": 17,
+    "lv": 16,
     "r": 0,
     "rs": "",
     "x": 0
@@ -946,17 +946,6 @@
     "x": 0
    },
    {
-    "t": "Lansoprazole",
-    "u": "/drugs/lansoprazole/",
-    "l": "L5",
-    "i": "duodenal obstruction",
-    "lt": 0,
-    "lv": 20,
-    "r": 4,
-    "rs": "Rimosso: «(le 20 autorizzazioni risultano cancellate)»",
-    "x": 0
-   },
-   {
     "t": "Letrozole",
     "u": "/drugs/letrozole/",
     "l": "L5",
@@ -1375,6 +1364,17 @@
     "x": 0
    },
    {
+    "t": "Lansoprazole",
+    "u": "/drugs/lansoprazole/",
+    "l": "L5",
+    "i": "duodenal obstruction",
+    "lt": 0,
+    "lv": 19,
+    "r": 4,
+    "rs": "Rimosso: «(le 20 autorizzazioni risultano cancellate)»",
+    "x": 0
+   },
+   {
     "t": "Latanoprost",
     "u": "/drugs/latanoprost/",
     "l": "L5",
@@ -1482,17 +1482,6 @@
     "lv": 18,
     "r": 1,
     "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
-    "x": 0
-   },
-   {
-    "t": "Cetirizine",
-    "u": "/drugs/cetirizine/",
-    "l": "L5",
-    "i": "Malattia della cavità nasale",
-    "lt": 0,
-    "lv": 18,
-    "r": 0,
-    "rs": "",
     "x": 0
    },
    {
@@ -1614,6 +1603,17 @@
     "lv": 17,
     "r": 1,
     "rs": "„Secondo i dati locali, tutte le 17 autorizzazioni registrate risultano valide e riferite a…“ → „Secondo i…",
+    "x": 0
+   },
+   {
+    "t": "Cetirizine",
+    "u": "/drugs/cetirizine/",
+    "l": "L5",
+    "i": "Malattia della cavità nasale",
+    "lt": 0,
+    "lv": 17,
+    "r": 0,
+    "rs": "",
     "x": 0
    },
    {

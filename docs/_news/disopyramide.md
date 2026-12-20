@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Disopyramide. 10 indicazioni previste."
 permalink: /news/disopyramide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Disopyramide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Disopyramide?">
-<strong>Disopyramide</strong> conta attualmente <strong>19 notizie</strong> e 10 indicazioni previste.
+<strong>Disopyramide</strong> conta attualmente <strong>39 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,207 @@ Questa pagina combina le indicazioni previste dall’IA per Disopyramide con le 
 <p><a href="{{ '/drugs/disopyramide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (19)
+## Notizie correlate (39)
+
+### [Adhd, via libera dell'Ars a un fondo regionale da 3 milioni per pazienti e famiglie](https://news.google.com/rss/articles/CBMifkFVX3lxTFBUcFpXLThFazJLazQ2cHhUQXdyNktjMmhGNjBFdlNzejhVYldTZk9uLVRhSTlJTGw0elUyLTU5TElLTnNjcjBpcmNhdUN4QXNqSzVsbHRabW1xTGlYWFJGR1VFenM1OTJiV3MtN0tXYWZINlRLMjVwWG9DN2ZWQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [CataniaToday](https://news.google.com/rss/articles/CBMifkFVX3lxTFBUcFpXLThFazJLazQ2cHhUQXdyNktjMmhGNjBFdlNzejhVYldTZk9uLVRhSTlJTGw0elUyLTU5TElLTnNjcjBpcmNhdUN4QXNqSzVsbHRabW1xTGlYWFJGR1VFenM1OTJiV3MtN0tXYWZINlRLMjVwWG9DN2ZWQQ?oc=5)
+
+---
+
+### [Il premio contro la Tourette](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Internazionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5)
+
+---
+
+### [Adhd, dalla diagnosi alle terapie in bambini e adulti. Le evidenze dalla revisione di Jama](https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3FmZEtnbnZVN0huaXdHcmluVDlwaERXSjlqUUdBMlZkT2FXM2ZYb0dQeWlmQ0NuZTJGZjh5dG83Y1prWF9vS0dDX2w4ejdCOUlMNzhWMGZRb1Vrdkx3c2pKWFpqWTZ3YWhqN3o4ajhmTW5mSXRtU0dPVWUxU0FKUGE4U0JhbVpZM1M3RHdxWWw1dHdveXEyTWJLNDVSX29WUE5PWFpTT084WkRYckJIN2ZHcl9tWnJUVFFOTU5xcTRVaHNBNlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Doctor33](https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3FmZEtnbnZVN0huaXdHcmluVDlwaERXSjlqUUdBMlZkT2FXM2ZYb0dQeWlmQ0NuZTJGZjh5dG83Y1prWF9vS0dDX2w4ejdCOUlMNzhWMGZRb1Vrdkx3c2pKWFpqWTZ3YWhqN3o4ajhmTW5mSXRtU0dPVWUxU0FKUGE4U0JhbVpZM1M3RHdxWWw1dHdveXEyTWJLNDVSX29WUE5PWFpTT084WkRYckJIN2ZHcl9tWnJUVFFOTU5xcTRVaHNBNlE?oc=5)
+
+---
+
+### [Scuola, 500mila euro per formare i docenti sull’ADHD: via libera dalla Regione](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGlTTTFuUDhPNFZKS2J6NVlubFBpcU15bV9ESWhFUDI0QU9FODZkYUtVWUpKRUJHcG5ESUhKaC1uS1M0czVrRnJqOXE4NS1RdmVEMVQ1bE8yWkN4d1BFM0NKYTgxcjZqWGVnaElLcWFhcENDNW5iV2UxbmdvT3NmZzNFdmlxSDc2dDg1Ry0wQ09UbGl4M0lScG1YaV9pMlBFUHBkMEZMME1jbm8zcjRyVUVEQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [StartNews](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGlTTTFuUDhPNFZKS2J6NVlubFBpcU15bV9ESWhFUDI0QU9FODZkYUtVWUpKRUJHcG5ESUhKaC1uS1M0czVrRnJqOXE4NS1RdmVEMVQ1bE8yWkN4d1BFM0NKYTgxcjZqWGVnaElLcWFhcENDNW5iV2UxbmdvT3NmZzNFdmlxSDc2dDg1Ry0wQ09UbGl4M0lScG1YaV9pMlBFUHBkMEZMME1jbm8zcjRyVUVEQQ?oc=5)
+
+---
+
+### [“I SWEAR – È PIÙ FORTE DI ME”, IL RACCONTO SENZA FILTRI E DRAMMATIZZAZIONI DELLA SINDROME DI TOURETTE - Cinemonitor -](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Cinemonitor -](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5)
+
+---
+
+### [Scuola: Chinnici (PD Sicilia), approvato stanziamento fondi per formazione docenti sull’ADHD](https://news.google.com/rss/articles/CBMixwFBVV95cUxOTEdvVUlMSlRaLURma2x4QWE3WVpFY2EzRzJfUEFmRDNYeUZkRnVkQ2Z6dVIwRzloVExCMTZnZDR1Y3cyaVR1VWd0b2FKN3BtaFVoWkJ5aDRwOVZmcXhCQldJalNBLUlkOUpIMHhFZVppZnRjZm1zT1MxdmdydjNBa2FxQUNqbFZVdVRZR2t6LTFCMHFqT2V5YU1zSUYyNUdjbWFNTHZQUG1KUlFZeVFZUllfWVR2QWRKeUFfY1dqalJMbHB0dUhV?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [lavalledeitempli.net](https://news.google.com/rss/articles/CBMixwFBVV95cUxOTEdvVUlMSlRaLURma2x4QWE3WVpFY2EzRzJfUEFmRDNYeUZkRnVkQ2Z6dVIwRzloVExCMTZnZDR1Y3cyaVR1VWd0b2FKN3BtaFVoWkJ5aDRwOVZmcXhCQldJalNBLUlkOUpIMHhFZVppZnRjZm1zT1MxdmdydjNBa2FxQUNqbFZVdVRZR2t6LTFCMHFqT2V5YU1zSUYyNUdjbWFNTHZQUG1KUlFZeVFZUllfWVR2QWRKeUFfY1dqalJMbHB0dUhV?oc=5)
+
+---
+
+### [Bianca Balti racconta come la diagnosi di ADHD le abbia permesso di perdonare il passato e svela il sogno di un altro figlio - Zazoom Social News](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVmZwYXdjSDUydFBuR21FVEdhUkNvNFhGbjVRTHpkcTdKeWh3eGNqTng5cGVUb01kVTdhVEdqRzNidWg0MF9wQzBVY0k2aTBNamFoWmFxd29sdTMtUmJnRjU5RE1XUTMyeGhSd2JLeW9OX3lRTG9fc1JsejcxaUZ0cGkwZTF1ZjB5OGxmamtTUnZmMkNfSWhWM2Mya3p1THB6NDd4WFBYY1Q0Uk1jN3VDWWN0X1ExeTZ6WVE1YU9DYVRmTGtOMkpfSnhlTnFSOFBuUkNrQVZvWjJVX00xS3d0M0gtOVhfMEwyN0lMeHd0TGZ6cHFLQzV2Q0tGcw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVmZwYXdjSDUydFBuR21FVEdhUkNvNFhGbjVRTHpkcTdKeWh3eGNqTng5cGVUb01kVTdhVEdqRzNidWg0MF9wQzBVY0k2aTBNamFoWmFxd29sdTMtUmJnRjU5RE1XUTMyeGhSd2JLeW9OX3lRTG9fc1JsejcxaUZ0cGkwZTF1ZjB5OGxmamtTUnZmMkNfSWhWM2Mya3p1THB6NDd4WFBYY1Q0Uk1jN3VDWWN0X1ExeTZ6WVE1YU9DYVRmTGtOMkpfSnhlTnFSOFBuUkNrQVZvWjJVX00xS3d0M0gtOVhfMEwyN0lMeHd0TGZ6cHFLQzV2Q0tGcw?oc=5) · [ScreenWorld.it](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQS3hQWXdVM2lZWVRoRE5JZk96UVVpLVczZVI2OGs5dFdYbVByNlhVUlhHekFicVNRbnM0b3Y3end5RFJEVWN2V3NkR3pNUjdEWmN4b2IydGZ4UVdUeGgwRkxhREtFS3pzNHFtdzBZUG5JekNBVVFLMjVLVGU5bUU1bmNQT0E3dVFJdlF3MndDM0E2cjdjT2xqcWF5TndfNTA5alJaNGhvdWVQY0VzWlZjTGEzU01JSk1yM25INzExd0JKVWdoeE9fU2c5bjZBSzJYbDU0WDJybDJMV29YZmpubmF6TzJPMmR5dFd3YUY4ZE4?oc=5)
+
+---
+
+### [Bianca Balti e l’ADHD ‘da grandi’, che cos’è e come riconoscere il problema](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzQzLWtIdjFRaVdvb0pQUHUzXzNGOVV6Z0RlYThhMUVnbGJFc3NHWDM2UWtEMmtNN3VtaVFoSXEtajZBRGE1NVdmWWtQN0lveFBfcUJ3ZGZfSWF6cTgwb0h0aFNnN3pMSFM5R1FNZHdqdWVWTGl3U2FYd2dtVEpMMHpUMkRkN3F2UTJyUVp3WVB0SHFpVUtXODhxZEpGXzZ4MnBUNnhSODROUjFtcUJSMHMwWQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [LaPresse](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzQzLWtIdjFRaVdvb0pQUHUzXzNGOVV6Z0RlYThhMUVnbGJFc3NHWDM2UWtEMmtNN3VtaVFoSXEtajZBRGE1NVdmWWtQN0lveFBfcUJ3ZGZfSWF6cTgwb0h0aFNnN3pMSFM5R1FNZHdqdWVWTGl3U2FYd2dtVEpMMHpUMkRkN3F2UTJyUVp3WVB0SHFpVUtXODhxZEpGXzZ4MnBUNnhSODROUjFtcUJSMHMwWQ?oc=5)
+
+---
+
+### [Bianca Balti si racconta | Ho l' ADHD; con Alessandro pensiamo a un altro figlio - Zazoom Social News](https://news.google.com/rss/articles/CBMiugFBVV95cUxNa3ZNZGh6dVFja1pDWU9mVHhGR19ONnZFcndnQUVFU0lPODU1a3gwOUk1eDRYbWVQakY2RlBYbWJNTW4xZkhEOXFWXy1PV3ZsQ0REOS1jRmR5NThibVNkNXVYcU94Sm55SksyNmpJNE1JaUcyMzdRNGg2UFhDXzVoVnJpVzhMQmgwbllCdHBKQVRneHNxTVQxU1FuYWRJZnZzMXlSdzZvUkRjTHJRV3d5SExRXzJZc1dMUXc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiugFBVV95cUxNa3ZNZGh6dVFja1pDWU9mVHhGR19ONnZFcndnQUVFU0lPODU1a3gwOUk1eDRYbWVQakY2RlBYbWJNTW4xZkhEOXFWXy1PV3ZsQ0REOS1jRmR5NThibVNkNXVYcU94Sm55SksyNmpJNE1JaUcyMzdRNGg2UFhDXzVoVnJpVzhMQmgwbllCdHBKQVRneHNxTVQxU1FuYWRJZnZzMXlSdzZvUkRjTHJRV3d5SExRXzJZc1dMUXc?oc=5) · [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMiywFBVV95cUxOOTQxSkVBX3YtV212VzJ4RW1OelRWVDBDR0dyRjY3YWJMbjIwbjFPX1dsQWdGRzNlaTNVVUhkV1R4aWwyaV9jLUFaZk5ONDF5NjdRTFhXZ2xESThuejBiRUVnWUNGMGY3aXRhSzBBWi1WMWVtUmFFaWczWTIwU2VodEZZaHZqSS1fY29fUVBMRHRGS3BlTkVheEcxUlVlRUlReURfNWthS0NNcUk0SnczWGVhLTI3Y08zaEw3ZzJaQkI5LUtPR2ZnQTdvNNIB0AFBVV95cUxNVE1rb2xSSTlnLTVNLXhLcnIyLWlQeFJlVE9zYXUtb1Jzak5jV0NHTWg5RDNUNk9qNTBoZ3dQU1NqTHB3N0k0ZGJTd1U0aUFXN0N6ODdQaFgzUDdIZ3lWVWtlRlB5M1lFSHVkWS1HY0xhNVdiSnhodVlCYzNLcmxKODRvOVk2aHg5WmhsV1gydmo1RDhwbTlvV252STk0bXYyeE5zQ3RXQ2gzOWJkQ1RWcjJPdnltNlQxQTdLY1h0Mjg2d0dPV2ZobTBJd3JTakpl?oc=5)
+
+---
+
+### [Bianca Balti: «La menopausa fa schifo, l'ADHD l'ho ereditato anch'io» - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMiyAJBVV95cUxObVM0a2hWZm1CMWhJQnpkcVd3TDlrZkY0SnpOb0w3d3lEQkw5aHVDeVNxSXVWWjZiUFRCS3VndTNyaGJRWEY5cm1Mclh1aXFSUXlnWklOMGJsNDJhTlhtbHRXUFVzeU5PV0NIT1c3NzRSMFRvTWZtOU9ESlY1eFU4dk1ETDNQSGVCZWF0b0NwcHRqcFRfNFdNOXMtVlBFV3NZVjFqbkU3WXd6WVFHOENKLW94R1VoU2RpbVVDZndpU00yQ3ZpeHBnMzY4bjFMcEZrbTVLelh1LTFiYUZWSFJaam1qLVhGTDhjUmdmR2RtY0kxd3Z6ZFVKcUFpNDcxR3VmdnFDNzR1dGVtamxJVmZ4TjFIeU9iX1VtSmhQS3QzMzluSFVpYzlkY2JPa0hOM3lEOExhNzczTG9vY0w5cE94V05tejMyN25k?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMiyAJBVV95cUxObVM0a2hWZm1CMWhJQnpkcVd3TDlrZkY0SnpOb0w3d3lEQkw5aHVDeVNxSXVWWjZiUFRCS3VndTNyaGJRWEY5cm1Mclh1aXFSUXlnWklOMGJsNDJhTlhtbHRXUFVzeU5PV0NIT1c3NzRSMFRvTWZtOU9ESlY1eFU4dk1ETDNQSGVCZWF0b0NwcHRqcFRfNFdNOXMtVlBFV3NZVjFqbkU3WXd6WVFHOENKLW94R1VoU2RpbVVDZndpU00yQ3ZpeHBnMzY4bjFMcEZrbTVLelh1LTFiYUZWSFJaam1qLVhGTDhjUmdmR2RtY0kxd3Z6ZFVKcUFpNDcxR3VmdnFDNzR1dGVtamxJVmZ4TjFIeU9iX1VtSmhQS3QzMzluSFVpYzlkY2JPa0hOM3lEOExhNzczTG9vY0w5cE94V05tejMyN25k?oc=5) · [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMiywJBVV95cUxNSkNaM19QVlNUbXVtS1NSM0ZHaVZSLWxhSUFXaE9ZN0ZoLVVYM1JnbERvRWhWSzMzZzRaRnBvWGNxSjFvdXY1TEd3cm1DSWRYd0VTcW9aQ3I2eS1YVndVY3ZHZVpSWkQtdzZ0M3RqYmZ2NTJibjVybTY4cUJkSURTM0twcGxvUU1zUHEySXZIN3kxd2xLRFRvMVE5M0lNUWthR2FtQnN3enREMGFSVFgtbjJ5RHpPQlBOajFNempxdTlZdUJFSlh1QjJ3bTdrY1JFMTY1aHNwNmpkclVpaFVyMXJiY1RfWEtEeGtMMWNLSlFVWkRXS3pOWldXd3JwQWVuLUVsYlFSc0ZQNS03aFZOZ2xLajhfUTZoWFFOeDhOT0h3SkxTcTE4MlVoS1JfX01ERnBURVNVT19BM01uUG9mdTJjcUF3alAteFhZ?oc=5)
+
+---
+
+### [CALTANISSETTA, GRANDE PARTECIPAZIONE PER IL WORKSHOP SULL’ADHD - la voce del nisseno](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGdqLXhhdkppd2RMa1pmR3JIMVN6YW9QQUpHVklMWmVldjZaV0JhQzV4XzFLUU1UNFV3dURqbE8tdkd3SVlRYjZNSU9PYkM3cXMzMlNKeUFuUUE2ZG5VSWtlVVQxc2U2WlNTOGY5X29ueHZ5X3pXU3o4ZllhRl8tM2RTaG1oYVVSUTBFd09SSE1GM1IxT1hlbQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [la voce del nisseno](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGdqLXhhdkppd2RMa1pmR3JIMVN6YW9QQUpHVklMWmVldjZaV0JhQzV4XzFLUU1UNFV3dURqbE8tdkd3SVlRYjZNSU9PYkM3cXMzMlNKeUFuUUE2ZG5VSWtlVVQxc2U2WlNTOGY5X29ueHZ5X3pXU3o4ZllhRl8tM2RTaG1oYVVSUTBFd09SSE1GM1IxT1hlbQ?oc=5)
+
+---
+
+### [I Swear, la storia di John Davidson affetto dalla sindrome di Tourette dimostra che solo affetto e comprensione aiutano a vivere (Donatella Rosetti)](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHZaTWExOWktUmVidGVmN2xTSzV1WXB5WTFySnBuRndxNlNobE8xWEVENXpuVHEtTHpDangzX09GRG11REdQWGFEemhHS2NRQkk0am93czFyMVEwMmU4azVSeVg4VmpCVS1ibG9EQWw2YjNyUmQ2b3hYbDhVRThsczZqMHNZcmpsYndIelpnSXA1N3dCWTVmajlZVW9XOU52OFV3QUZGXzBSUS1Jb2JiOGRybE91ZFlSZ1N4SnZRdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [FarodiRoma](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHZaTWExOWktUmVidGVmN2xTSzV1WXB5WTFySnBuRndxNlNobE8xWEVENXpuVHEtTHpDangzX09GRG11REdQWGFEemhHS2NRQkk0am93czFyMVEwMmU4azVSeVg4VmpCVS1ibG9EQWw2YjNyUmQ2b3hYbDhVRThsczZqMHNZcmpsYndIelpnSXA1N3dCWTVmajlZVW9XOU52OFV3QUZGXzBSUS1Jb2JiOGRybE91ZFlSZ1N4SnZRdw?oc=5)
+
+---
+
+### [ADHD in Veneto, emendamento sui percorsi per le famiglie](https://news.google.com/rss/articles/CBMid0FVX3lxTE9sYmhLM0VoUHZQR0hTNm5PQ1ZvTmVoOTczUlZhb2Y1cjgtQnZmLWJmZGdCR2FpN1Q3ejFGNU5oUmduNHlEWWVZSHFrckZpc09ESVcxS3F0T0RxRmJxNHloZFpDSVdOejQ2MkJsZzAyQjdzUTJjX05B?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [ViPiù](https://news.google.com/rss/articles/CBMid0FVX3lxTE9sYmhLM0VoUHZQR0hTNm5PQ1ZvTmVoOTczUlZhb2Y1cjgtQnZmLWJmZGdCR2FpN1Q3ejFGNU5oUmduNHlEWWVZSHFrckZpc09ESVcxS3F0T0RxRmJxNHloZFpDSVdOejQ2MkJsZzAyQjdzUTJjX05B?oc=5)
+
+---
+
+### [In pratica è Ken Loach, ma più leggero e con la Tourette. “VECCHIO DI MERDA!”](https://news.google.com/rss/articles/CBMib0FVX3lxTE1HOHJNa2dBYlpncy1lalpCSEt2QzZwWmtuWUx5VTd5d0ROYi1Ma2FSa1JKSjl4aEF2UE1Hd2l0dU1lZkJtZ3B2ZEh0bXFIT2NmTVRGX2d2ajY4X0kyVjZkUWhtSG5NaklfeTFWSjVYWQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [MYmovies](https://news.google.com/rss/articles/CBMib0FVX3lxTE1HOHJNa2dBYlpncy1lalpCSEt2QzZwWmtuWUx5VTd5d0ROYi1Ma2FSa1JKSjl4aEF2UE1Hd2l0dU1lZkJtZ3B2ZEh0bXFIT2NmTVRGX2d2ajY4X0kyVjZkUWhtSG5NaklfeTFWSjVYWQ?oc=5)
+
+---
+
+### [Robert Aramayo, un fuoriclasse ai Bafta: “Capire che cos’è davvero la Tourette aiuterebbe tutti” - la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN3diYTVZSzFsTTBtaE1NX3dhamtud29DM0lHeGJHRnltcHB4VXh3RlRZN1k3YWkxZzlxOE9faFl4c05Vd1R0QWhVdVFUQTBQcEJCQUZwc2l5a1BnM1Fab1dlR2tYMWRvcnFPQmFYbjk4UW9Nc1BWd2ZmZzhfMmdWQUgtVjl3RmdHMmNTcV9MbEhvX1dXd2hpNEFIYnlsZDl0dVZqOW4yOTd4MFN5aFg5U1NBS3dHNGswRks3eTMyRW5PWlNfbXc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN3diYTVZSzFsTTBtaE1NX3dhamtud29DM0lHeGJHRnltcHB4VXh3RlRZN1k3YWkxZzlxOE9faFl4c05Vd1R0QWhVdVFUQTBQcEJCQUZwc2l5a1BnM1Fab1dlR2tYMWRvcnFPQmFYbjk4UW9Nc1BWd2ZmZzhfMmdWQUgtVjl3RmdHMmNTcV9MbEhvX1dXd2hpNEFIYnlsZDl0dVZqOW4yOTd4MFN5aFg5U1NBS3dHNGswRks3eTMyRW5PWlNfbXc?oc=5)
+
+---
+
+### [Quando è... più forte di me è la sindrome di Tourette. Adrenalina con detective Conan - Il Resto del Carlino](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTTQtaHNkUU1RWmpqM1piR0w4R1RiRlYtR1lubnRUcURUaFlKaUhYNzdrbnVEcUVFcTVYdTRRQVZNOUJ1SXFVbkJVd21scWg5VGdVTnEwY1FhSzdGUXR4NS1yd08tdXFlVWF5RnhWamZnNTJzdy1UTmxBZFBDTlVpSTlhU3U?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Adrenalina</span> <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Il Resto del Carlino](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTTQtaHNkUU1RWmpqM1piR0w4R1RiRlYtR1lubnRUcURUaFlKaUhYNzdrbnVEcUVFcTVYdTRRQVZNOUJ1SXFVbkJVd21scWg5VGdVTnEwY1FhSzdGUXR4NS1yd08tdXFlVWF5RnhWamZnNTJzdy1UTmxBZFBDTlVpSTlhU3U?oc=5)
+
+---
+
+### [John Davidson adolescente scozzese deve imparare a convivere con la sindrome di Tourette - Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPb1Z0QnpZQjRvdWxVSS1VSXJ3QllPVDR2czBvSFYzWGYwWThWRXpUTTZWdXU5MGZsNjBVWktPa3BtYkd2akpvTmh2RHlldmNSbEgtNTdiX1JRMUdKV0NtVHJJOWVSbVFHSjJLcXZ2UW1iUVpaam9ORUN3UlB4NHJIVlBJZnRKTjlNOG02aWxyUFhWb0lPZWc1NmFzdGtZWGtRa1I4RTNpX3lzclpQU0pOTGNhNGJTSDlxdGxOUGE5VEg0RHBhNGl5SnVXNA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPb1Z0QnpZQjRvdWxVSS1VSXJ3QllPVDR2czBvSFYzWGYwWThWRXpUTTZWdXU5MGZsNjBVWktPa3BtYkd2akpvTmh2RHlldmNSbEgtNTdiX1JRMUdKV0NtVHJJOWVSbVFHSjJLcXZ2UW1iUVpaam9ORUN3UlB4NHJIVlBJZnRKTjlNOG02aWxyUFhWb0lPZWc1NmFzdGtZWGtRa1I4RTNpX3lzclpQU0pOTGNhNGJTSDlxdGxOUGE5VEg0RHBhNGl5SnVXNA?oc=5)
+
+---
+
+### [Lezioni di scacchi neurodivertenti: “Alleniamo i bimbi con Adhd a concentrarsi e a gestire emozioni” - la Repubblica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVU3c0NGcUJ2RnhfUGM1bkJiY1VCQ3BNcXRwQjZJc2dfQTZ2dXVGUVVmZzFKWlM4V3VVOHhVSkY2RVJqRjhhV2FtVUlEQ0NvRzViYnZwcnJmYndrS3gwUkNQZHA3T1kweVlxcVgteW9tQkNudlZrdExkQjdoc1VVUkg0aEM5UTk5SUxMdlRYcmY1ek1rX25DM0hCMXh3cDVsOVV3OHpFZUNTRXB6ZmZuNGVSMFBrVjN6aHZaeXNHOS13SkE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVU3c0NGcUJ2RnhfUGM1bkJiY1VCQ3BNcXRwQjZJc2dfQTZ2dXVGUVVmZzFKWlM4V3VVOHhVSkY2RVJqRjhhV2FtVUlEQ0NvRzViYnZwcnJmYndrS3gwUkNQZHA3T1kweVlxcVgteW9tQkNudlZrdExkQjdoc1VVUkg0aEM5UTk5SUxMdlRYcmY1ek1rX25DM0hCMXh3cDVsOVV3OHpFZUNTRXB6ZmZuNGVSMFBrVjN6aHZaeXNHOS13SkE?oc=5)
+
+---
+
+### [Charlotte Gainsbourg lotta per l'aborto, l'anti Downton Abbey, Fabio Volo papà, la sindrome di Tourette del giovane portiere e altri 6 film al cinema o in digitale - Corriere della Sera](https://news.google.com/rss/articles/CBMixgJBVV95cUxNMnN3NkdVeFlna04zZHJOYkllY3hKN3pFYmRNYm1TOEdWWWt2V1RfQnJPSmFEczc3TjRTVGxqUG82S1NIUDdOTEtxZFZCZ2ptUm9xNlo3cndnVEJ6Y3kzekI1M3l2azhQY0swdnVWQW9PdEdXMjhNVXVfNnhXa0VCemJLdHV1Ui1uZlloU0ROUGsyYkk0M2hmMkRSUVVndHAtcVViLUx2Z2dUUmVaSDZNbFZTODgyN2RhNVlPZldqeFgwRHo1NjgwaERfc3JxVV9MbldoOW5fYzJ4TFk5am9SWXFtSGhLZXA0d3FfazZ3dV81bzF1VTBkQkxpYTQ2NzVWY1lhYWl4S0NiaDVfWXVJSkhyUXVTMjFDVTZtWnNyQ051VlQ3aFhoa2dzUG5hV2YtWjBYWTBoRmZCekNrbmhGVFJfenBMZ9IB0wJBVV95cUxPTHdCSWE4ekMzRkZmM2hfME5sMHZmckxYd0YzbjZxMERZY21rYW0zVVlJT2EzWUlwejYwSkRpd2VnS1VkMFBpLXVrMFk2T0NTSFczbzBsazFsay03MDBEcGxLWlE2cFdseDZ0VUg0SjdmN1BLY3VSWHE2dTFTUXZWTFc1VFRNMGI0TjktZVFyNDktclFOQnRWb3dHS3BqT1dkOU02Z0s4WTc1ZERrSjhKNWJ2elZGZ0xvUS16eXkxNXVYd0VNdFM1cTVyV3MxSTdQY0RqakxwWnBnZ3hsR1ppY1hPU0NqbEY5M2t2am1KTjRMZWs2RnJHcFJpcTlneTJnaXRneUpQbTlWajlQV05hY3huYkNSMkVRakZHaUUzeUZ6RS1TenNmaUh4NWlNaFp4TUhCZmE2T3V3Z3JPenExakkxYTBMT1VrNUt3SjR5MG45OGM?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMixgJBVV95cUxNMnN3NkdVeFlna04zZHJOYkllY3hKN3pFYmRNYm1TOEdWWWt2V1RfQnJPSmFEczc3TjRTVGxqUG82S1NIUDdOTEtxZFZCZ2ptUm9xNlo3cndnVEJ6Y3kzekI1M3l2azhQY0swdnVWQW9PdEdXMjhNVXVfNnhXa0VCemJLdHV1Ui1uZlloU0ROUGsyYkk0M2hmMkRSUVVndHAtcVViLUx2Z2dUUmVaSDZNbFZTODgyN2RhNVlPZldqeFgwRHo1NjgwaERfc3JxVV9MbldoOW5fYzJ4TFk5am9SWXFtSGhLZXA0d3FfazZ3dV81bzF1VTBkQkxpYTQ2NzVWY1lhYWl4S0NiaDVfWXVJSkhyUXVTMjFDVTZtWnNyQ051VlQ3aFhoa2dzUG5hV2YtWjBYWTBoRmZCekNrbmhGVFJfenBMZ9IB0wJBVV95cUxPTHdCSWE4ekMzRkZmM2hfME5sMHZmckxYd0YzbjZxMERZY21rYW0zVVlJT2EzWUlwejYwSkRpd2VnS1VkMFBpLXVrMFk2T0NTSFczbzBsazFsay03MDBEcGxLWlE2cFdseDZ0VUg0SjdmN1BLY3VSWHE2dTFTUXZWTFc1VFRNMGI0TjktZVFyNDktclFOQnRWb3dHS3BqT1dkOU02Z0s4WTc1ZERrSjhKNWJ2elZGZ0xvUS16eXkxNXVYd0VNdFM1cTVyV3MxSTdQY0RqakxwWnBnZ3hsR1ppY1hPU0NqbEY5M2t2am1KTjRMZWs2RnJHcFJpcTlneTJnaXRneUpQbTlWajlQV05hY3huYkNSMkVRakZHaUUzeUZ6RS1TenNmaUh4NWlNaFp4TUhCZmE2T3V3Z3JPenExakkxYTBMT1VrNUt3SjR5MG45OGM?oc=5)
+
+---
+
+### [Il QB dei Giants J.J. McCarthy tra geloni, ADHD e la sua rivincita](https://news.google.com/rss/articles/CBMizgFBVV95cUxPV05rRmx1dXROc2l2TUJBZzJrS2IwaEg4cUhwSzBGbl9EVllrVEJ0Yk00WGlQZWlaN25YaDZ2S1ViMG9oT3hXRHNCaV9ZM3dPU1FlXzhnVDVxVmlVVzh3cmw3STlRZ0ZxXzN4VHlWTlBIMHJRb05Xa3FKd0dOdjZyRDREVjJkNEV3RFd5MUtvN0VnRkhxeGhlMGRILUY3b1FsX3NnQWYxeU1JbVBZbGllWTFtRnl4M3F5ZWRZQ2pmTWRnaWVQYUVRNUVBMG9fQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [DAZN](https://news.google.com/rss/articles/CBMizgFBVV95cUxPV05rRmx1dXROc2l2TUJBZzJrS2IwaEg4cUhwSzBGbl9EVllrVEJ0Yk00WGlQZWlaN25YaDZ2S1ViMG9oT3hXRHNCaV9ZM3dPU1FlXzhnVDVxVmlVVzh3cmw3STlRZ0ZxXzN4VHlWTlBIMHJRb05Xa3FKd0dOdjZyRDREVjJkNEV3RFd5MUtvN0VnRkhxeGhlMGRILUY3b1FsX3NnQWYxeU1JbVBZbGllWTFtRnl4M3F5ZWRZQ2pmTWRnaWVQYUVRNUVBMG9fQQ?oc=5)
+
+---
 
 ### [ADHD, la grande revisione su JAMA: in 2 casi su 3 continua da adulti - Dossier Salute](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRHl3Qml3TXdKOWxrcmZRdk1hWlFKVjNReHFEWTVVcmtnb2JKaEdaTFRPS3FGLVBCbjJZWG5GZER5S1VwdUxKREV6MVpNVWpwVkFiY2xQclFZaHY4alVaMEh3Z09pcDdHVkJ0OVN1eEw2SW0wRE42dlUzWXBoY2s?oc=5)
 

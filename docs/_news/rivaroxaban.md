@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Rivaroxaban. 4 indicazioni previste."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Rivaroxaban?">
-<strong>Rivaroxaban</strong> conta attualmente <strong>2 notizie</strong> e 4 indicazioni previste.
+<strong>Rivaroxaban</strong> conta attualmente <strong>16 notizie</strong> e 4 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,147 @@ Questa pagina combina le indicazioni previste dall’IA per Rivaroxaban con le u
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (2)
+## Notizie correlate (16)
+
+### [Crisi di maggioranza ad Acqui, Gotta nuova assessora al Bilancio - La Stampa](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVVFmMjhRQ1FSSkN5ZWZhWExVX01nS1hqbjJIeHpyaUJaSGRLNmFfWVhyWXdzZ2RWeDVPSlFPQlJYM0tfeUNDdUFXUU1Ra2owRWczckJ1V0RpZ0hYTE9zYzlKUG1jUVV5VjFNcVliUEpSckxNeVktTDd0Rkk0S2FlRE8ybDJ5SnRnakEyVFdub2dmVGNaQkMxR1lKUElfcVpjQng3RGFMR2JEQkpGR3ltUG53Wl9VVGs?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
+
+Fonte: [La Stampa](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVVFmMjhRQ1FSSkN5ZWZhWExVX01nS1hqbjJIeHpyaUJaSGRLNmFfWVhyWXdzZ2RWeDVPSlFPQlJYM0tfeUNDdUFXUU1Ra2owRWczckJ1V0RpZ0hYTE9zYzlKUG1jUVV5VjFNcVliUEpSckxNeVktTDd0Rkk0S2FlRE8ybDJ5SnRnakEyVFdub2dmVGNaQkMxR1lKUElfcVpjQng3RGFMR2JEQkpGR3ltUG53Wl9VVGs?oc=5)
+
+---
+
+### [Acqui Terme: a Elena Gotta la delega al Bilancio, Bonicelli e Bianco entrano in Consiglio - Settimanale LAncora](https://news.google.com/rss/articles/CBMizgFBVV95cUxQQUdlcGw3bWgyVHFmZG03NU9uNEJDUHlwMVYwVnRuTXV3UURzZzFvaHZDQ0QzaEE2Y1dvR0o2ODBJRklYOFpHellXelFDODNmVW01aUE4dXRJWmhZVVlwajlfaUFnQ2t5Sk1MQ1hqQWpxNlJVbHlobzVVRlE3ci1aVkc3QVl4VlN4Tmw5M2wwVmZlVmpsdnlWc2h3NWhiSVpmRnZZVjVfYjNFcVR2bTdkZGFrVWtsdzJIZFY0TFZlUnZFSXNWVGwwWGwwLWwtdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
+
+Fonte: [Settimanale LAncora](https://news.google.com/rss/articles/CBMizgFBVV95cUxQQUdlcGw3bWgyVHFmZG03NU9uNEJDUHlwMVYwVnRuTXV3UURzZzFvaHZDQ0QzaEE2Y1dvR0o2ODBJRklYOFpHellXelFDODNmVW01aUE4dXRJWmhZVVlwajlfaUFnQ2t5Sk1MQ1hqQWpxNlJVbHlobzVVRlE3ci1aVkc3QVl4VlN4Tmw5M2wwVmZlVmpsdnlWc2h3NWhiSVpmRnZZVjVfYjNFcVR2bTdkZGFrVWtsdzJIZFY0TFZlUnZFSXNWVGwwWGwwLWwtdw?oc=5)
+
+---
+
+### [Acqui Terme, le deleghe di Pasqualino ad Elena Gotta](https://news.google.com/rss/articles/CBMimwFBVV95cUxOcUlDWUZkQ0lWck1jTEh4TlZNQXNranY1UkZTa21sMWwtcGdGdHJENnBDR2hRODB0TV9SR2NxcVM5b3EtS2IzRzZxMVNTcHJKcTRPcFJ6LTJkb0JmZzJGNlptX0xHZ2V5MzVydlhJS1FldUNBemU3X0Rwd1Z1MGNucDR6ZmVld1hXb2N4NjhZb0toa25VV1JCeDNjMA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
+
+Fonte: [AcquiNews](https://news.google.com/rss/articles/CBMimwFBVV95cUxOcUlDWUZkQ0lWck1jTEh4TlZNQXNranY1UkZTa21sMWwtcGdGdHJENnBDR2hRODB0TV9SR2NxcVM5b3EtS2IzRzZxMVNTcHJKcTRPcFJ6LTJkb0JmZzJGNlptX0xHZ2V5MzVydlhJS1FldUNBemU3X0Rwd1Z1MGNucDR6ZmVld1hXb2N4NjhZb0toa25VV1JCeDNjMA?oc=5)
+
+---
+
+### [Gotta Love Victoria's Secret](https://news.google.com/rss/articles/CBMic0FVX3lxTE1WYkM2WV9qdkNramZjVkF6U2lmbjRKU1JpRXQwMk9HSDlkUnJISGwyME1DT3VoQmlBRUJaNnFwOFctemNJcF9GSmxBSThpZk1yX1JOZXdtZ3FjYUw5bXhVR1NZQjg4cjhwcnF3MzdCMkRDTFU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
+
+Fonte: [IMDb](https://news.google.com/rss/articles/CBMic0FVX3lxTE1WYkM2WV9qdkNramZjVkF6U2lmbjRKU1JpRXQwMk9HSDlkUnJISGwyME1DT3VoQmlBRUJaNnFwOFctemNJcF9GSmxBSThpZk1yX1JOZXdtZ3FjYUw5bXhVR1NZQjg4cjhwcnF3MzdCMkRDTFU?oc=5)
+
+---
+
+### [Combinazione di medicina tradizionale e moderna nel trattamento della gotta e dell'ictus.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOThNck4xcWFBY1VhVVpSS1FRajB5bWZqV285N2dnOW56ZVVYX3k3MlFpeGNXWFA4a2ZvNkJVTDRJd05MRjRfRzNuMXF6d3g2ZnZoWEdyYXZLeUtHYTQxcXFyeHJMcjdzc05PcUJ1SUNaN2pxSklmUndLemlRbUNHeXR0QndyWmNTVDhsSmcwZ0ZpNUU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOThNck4xcWFBY1VhVVpSS1FRajB5bWZqV285N2dnOW56ZVVYX3k3MlFpeGNXWFA4a2ZvNkJVTDRJd05MRjRfRzNuMXF6d3g2ZnZoWEdyYXZLeUtHYTQxcXFyeHJMcjdzc05PcUJ1SUNaN2pxSklmUndLemlRbUNHeXR0QndyWmNTVDhsSmcwZ0ZpNUU?oc=5)
+
+---
+
+### [I pazienti affetti da gotta sviluppano deformità articolari e insufficienza surrenalica a causa dell'uso di farmaci non regolamentati.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOanJSdkEzOHRvaGRqdkJ5eWpidEwySHNndFl2RFk3VWVNMGJCbjZVc1pMTFdaZlVReF9xTF92U2h0RnkybmgyRi03OTFoX1JnQ3dQWHh2cVE0WW52OGFiZ01VQ2VwYVFsYklMcXY5ZFkxQmp4V3cwU0hKMUVkM1FTMDdWSzljcVIyRElvandMXzZvck0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOanJSdkEzOHRvaGRqdkJ5eWpidEwySHNndFl2RFk3VWVNMGJCbjZVc1pMTFdaZlVReF9xTF92U2h0RnkybmgyRi03OTFoX1JnQ3dQWHh2cVE0WW52OGFiZ01VQ2VwYVFsYklMcXY5ZFkxQmp4V3cwU0hKMUVkM1FTMDdWSzljcVIyRElvandMXzZvck0?oc=5)
+
+---
+
+### [Henry Winkler ricoverato in Irlanda per un attacco di gotta](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZFBVdzZPUUthNlU3dGpTRjVDdVVSUExMVHM5NkxiZkxUX1lZYUpUMWRKMmVXb0JBMV95U0RYeVdWLUc2U3VSUy1EaHNYVmx1eGFxdnRlNDNkM3h4NHlLZU1TRnY5bUlVTTNDMDdrekZISTJtRndPZVpZdjNBaDM4ODh3eTFidDRFaFZCWTlqM1h6NUZRTGNybXJNVm9KZUNULWUwMWlUOUZ6MlRUaU1GdG1FeXo3TVExdk41WQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
+
+Fonte: [Sanihelp.it](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZFBVdzZPUUthNlU3dGpTRjVDdVVSUExMVHM5NkxiZkxUX1lZYUpUMWRKMmVXb0JBMV95U0RYeVdWLUc2U3VSUy1EaHNYVmx1eGFxdnRlNDNkM3h4NHlLZU1TRnY5bUlVTTNDMDdrekZISTJtRndPZVpZdjNBaDM4ODh3eTFidDRFaFZCWTlqM1h6NUZRTGNybXJNVm9KZUNULWUwMWlUOUZ6MlRUaU1GdG1FeXo3TVExdk41WQ?oc=5)
+
+---
+
+### [Gotta, perché le feste possono scatenare il dolore - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUzNfc3RhNEpub3BXNHoxaC1HNTJoMmNFRWQ2bjNKMnZ5bFdxY0FWQVlkSUktQlFLdkdyR0xiQkNrY2pGOGVBYnBVMjhSZmE2SXJaeXI1R0M5d0ZOVTNNWmNjaFhyRmdMNzZjVm8tZEt4UDc2N1dRYXhSWUxWaFdtOTR6TTRiV0FjQVZuQjJjUDB0QTkwcE1BTjBGcnJpTnAwSjhCTlo1Yk5LZlhxNDNKVnM4bUHSAcABQVVfeXFMT3RHWnFwNE1DbjF5R1k3X1FtUXJyVXdIVER4WnFYTUpwOFdxVXpuQkZ0OE5OYkJXVHhkSmlUMWdqQ2dhQ1g5OWZlZGpOczVVWkxRZFhzUnAwLUg4R0pXOFV1anlkSW1CT3hkWThIRVRqeXNvaDJRRXp5TGpaU211ajYxUTNxOE1DNVBlbW1NbXhyb21DSXNabkRaWU95YnE4UTJaVlFMVm42ckdaR05JSDNCcXM3MGxUMEV3bkQ5ZjA1?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
+
+Fonte: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUzNfc3RhNEpub3BXNHoxaC1HNTJoMmNFRWQ2bjNKMnZ5bFdxY0FWQVlkSUktQlFLdkdyR0xiQkNrY2pGOGVBYnBVMjhSZmE2SXJaeXI1R0M5d0ZOVTNNWmNjaFhyRmdMNzZjVm8tZEt4UDc2N1dRYXhSWUxWaFdtOTR6TTRiV0FjQVZuQjJjUDB0QTkwcE1BTjBGcnJpTnAwSjhCTlo1Yk5LZlhxNDNKVnM4bUHSAcABQVVfeXFMT3RHWnFwNE1DbjF5R1k3X1FtUXJyVXdIVER4WnFYTUpwOFdxVXpuQkZ0OE5OYkJXVHhkSmlUMWdqQ2dhQ1g5OWZlZGpOczVVWkxRZFhzUnAwLUg4R0pXOFV1anlkSW1CT3hkWThIRVRqeXNvaDJRRXp5TGpaU211ajYxUTNxOE1DNVBlbW1NbXhyb21DSXNabkRaWU95YnE4UTJaVlFMVm42ckdaR05JSDNCcXM3MGxUMEV3bkQ5ZjA1?oc=5)
+
+---
+
+### [Mourinho gotta give Carlos Espi a chance!](https://news.google.com/rss/articles/CBMiigFBVV95cUxPYzJBQjkycTBzZk1YN3dDbTJMQWRNV3RheFFid1dXbWpBVTFfRU5fZVZrSU16WjctczNmTjVsT1ZJN1lYVTVxRDhoN3NTT3JJS1loX0NUNHUwLXlIMFRtQkg2Yktlb0o5a29GdnlLNzc3cFZiYjRUTXZial9kYkhpUTRpd25wS1JzcWc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
+
+Fonte: [OneFootball](https://news.google.com/rss/articles/CBMiigFBVV95cUxPYzJBQjkycTBzZk1YN3dDbTJMQWRNV3RheFFid1dXbWpBVTFfRU5fZVZrSU16WjctczNmTjVsT1ZJN1lYVTVxRDhoN3NTT3JJS1loX0NUNHUwLXlIMFRtQkg2Yktlb0o5a29GdnlLNzc3cFZiYjRUTXZial9kYkhpUTRpd25wS1JzcWc?oc=5)
+
+---
+
+### [Mezzo secolo d'arte racchiuso in un segno: Franco Gotta presenta il suo nuovo logo](https://news.google.com/rss/articles/CBMihAJBVV95cUxPM3dBdld2d2FpM0Y2Y3I0bjJNcEh2RWJKOTJOQTBiNXE4NTBsT2h5OEdSaTViN0tSbHE1NnZUdXZOdVNUVTdQLWEtV1pMOEp6MlFZWXlsWVZsM2tqczhMdm5acEJLSm5XUktkbWNiVE9ydnRrcC0waHFtajYyaDJYUGRma2w4ZF9KREVDMUxKYmdqNFUxNVBKUHpIZWhvZkh1MUVRQkZiR1RIaHU1M3NieW53TmlGWE5mTTZsMnNZbGZHaEZ2RkFxWjRxUHZWRTVydkxna1B1OVdfQmFsVVl0NXNoVFV4VXZUZ1BJakpYT2dFMlI1SVNSX2NqYTlTTHBWNXlsNtIB7gFBVV95cUxOazNCd0VDZnJWSWMxUWJ2amd0cmU0ZUd4N0ZCRDBHcXZwVmtiNGZtVEFZVlQzYjFUWklreW9MV2VtRnkzVXgtZER2U0J0R05iSGFiRlYtYnNFNkFFM3dDckFLZGQ4OE9rYU04VVZLYjNuMk9aQllmSVFKbkNVZHRGaTNTeGszOTAzanY4T0daUmppZC1PbHBIUThiMDVmYXVxN1I3XzM1ekhCRENtbWZCMmlhVVRiQ0lDZjNMT2FIMFVyYU9BTThTUDBfX1U1WjdWSlBDenBsSVNpT2xwNmk0emxZTmVEWWZQUHlVNGF3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
+
+Fonte: [TargatoCN](https://news.google.com/rss/articles/CBMihAJBVV95cUxPM3dBdld2d2FpM0Y2Y3I0bjJNcEh2RWJKOTJOQTBiNXE4NTBsT2h5OEdSaTViN0tSbHE1NnZUdXZOdVNUVTdQLWEtV1pMOEp6MlFZWXlsWVZsM2tqczhMdm5acEJLSm5XUktkbWNiVE9ydnRrcC0waHFtajYyaDJYUGRma2w4ZF9KREVDMUxKYmdqNFUxNVBKUHpIZWhvZkh1MUVRQkZiR1RIaHU1M3NieW53TmlGWE5mTTZsMnNZbGZHaEZ2RkFxWjRxUHZWRTVydkxna1B1OVdfQmFsVVl0NXNoVFV4VXZUZ1BJakpYT2dFMlI1SVNSX2NqYTlTTHBWNXlsNtIB7gFBVV95cUxOazNCd0VDZnJWSWMxUWJ2amd0cmU0ZUd4N0ZCRDBHcXZwVmtiNGZtVEFZVlQzYjFUWklreW9MV2VtRnkzVXgtZER2U0J0R05iSGFiRlYtYnNFNkFFM3dDckFLZGQ4OE9rYU04VVZLYjNuMk9aQllmSVFKbkNVZHRGaTNTeGszOTAzanY4T0daUmppZC1PbHBIUThiMDVmYXVxN1I3XzM1ekhCRENtbWZCMmlhVVRiQ0lDZjNMT2FIMFVyYU9BTThTUDBfX1U1WjdWSlBDenBsSVNpT2xwNmk0emxZTmVEWWZQUHlVNGF3?oc=5)
+
+---
+
+### [Mezzo secolo d'arte racchiuso in un segno: Franco Gotta presenta il suo nuovo logo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOazNCd0VDZnJWSWMxUWJ2amd0cmU0ZUd4N0ZCRDBHcXZwVmtiNGZtVEFZVlQzYjFUWklreW9MV2VtRnkzVXgtZER2U0J0R05iSGFiRlYtYnNFNkFFM3dDckFLZGQ4OE9rYU04VVZLYjNuMk9aQllmSVFKbkNVZHRGaTNTeGszOTAzanY4T0daUmppZC1PbHBIUThiMDVmYXVxN1I3XzM1ekhCRENtbWZCMmlhVVRiQ0lDZjNMT2FIMFVyYU9BTThTUDBfX1U1WjdWSlBDenBsSVNpT2xwNmk0emxZTmVEWWZQUHlVNGF30gHuAUFVX3lxTE5rM0J3RUNmclZJYzFRYnZqZ3RyZTRlR3g3RkJEMEdxdnBWa2I0Zm1UQVlWVDNiMVRaSWt5b0xXZW1GeTNVeC1kRHZTQnRHTmJIYWJGVi1ic0U2QUUzd0NyQUtkZDg4T2thTThVVktiM24yT1pCWWZJUUpuQ1VkdEZpM1N4azM5MDNqdjhPR1pSamlkLU9scEhROGIwNWZhdXE3UjdfMzV6SEJEQ21tZkIyaWFVVGJDSUNmM0xPYUgwVXJhT0FNOFNQMF9fVTVaN1ZKUEN6cGxJU2lPbHA2aTR6bFlOZURZZlBQeVU0YXc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
+
+Fonte: [TargatoCN](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOazNCd0VDZnJWSWMxUWJ2amd0cmU0ZUd4N0ZCRDBHcXZwVmtiNGZtVEFZVlQzYjFUWklreW9MV2VtRnkzVXgtZER2U0J0R05iSGFiRlYtYnNFNkFFM3dDckFLZGQ4OE9rYU04VVZLYjNuMk9aQllmSVFKbkNVZHRGaTNTeGszOTAzanY4T0daUmppZC1PbHBIUThiMDVmYXVxN1I3XzM1ekhCRENtbWZCMmlhVVRiQ0lDZjNMT2FIMFVyYU9BTThTUDBfX1U1WjdWSlBDenBsSVNpT2xwNmk0emxZTmVEWWZQUHlVNGF30gHuAUFVX3lxTE5rM0J3RUNmclZJYzFRYnZqZ3RyZTRlR3g3RkJEMEdxdnBWa2I0Zm1UQVlWVDNiMVRaSWt5b0xXZW1GeTNVeC1kRHZTQnRHTmJIYWJGVi1ic0U2QUUzd0NyQUtkZDg4T2thTThVVktiM24yT1pCWWZJUUpuQ1VkdEZpM1N4azM5MDNqdjhPR1pSamlkLU9scEhROGIwNWZhdXE3UjdfMzV6SEJEQ21tZkIyaWFVVGJDSUNmM0xPYUgwVXJhT0FNOFNQMF9fVTVaN1ZKUEN6cGxJU2lPbHA2aTR6bFlOZURZZlBQeVU0YXc?oc=5)
+
+---
+
+### [Kit diagnostici per l'acido urico al 2035: gotta e controllo qualità nel bioprocessing alimentano la crescita - Notizie e Statistiche](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMDE0dExYcVZSWnFlNXJ0OFlfbVNaU1VyYjJEUzNBS1VGLVNEZV9veDlHVlo1bk1KOVNDUWJUdzdlY01rdlhOSEFtc2dUNGNueG5zaW1VeFNWekNZNl9nT0NhRHZVRTVuVTBVeTlyNk9WXzlkTUx5OU5YLTlhZ2x4R1hDM21SN0I1VDRHd2h6bEptZERpMzI1eWNYNlBkSXZCaGM5YURSNWZ5cU1Mcko3MkNfalJlQVZ0djlEaGdiZG50Yk5rb3dJVUdwTXExZ3lteXY1dw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
+
+Fonte: [IndexBox](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMDE0dExYcVZSWnFlNXJ0OFlfbVNaU1VyYjJEUzNBS1VGLVNEZV9veDlHVlo1bk1KOVNDUWJUdzdlY01rdlhOSEFtc2dUNGNueG5zaW1VeFNWekNZNl9nT0NhRHZVRTVuVTBVeTlyNk9WXzlkTUx5OU5YLTlhZ2x4R1hDM21SN0I1VDRHd2h6bEptZERpMzI1eWNYNlBkSXZCaGM5YURSNWZ5cU1Mcko3MkNfalJlQVZ0djlEaGdiZG50Yk5rb3dJVUdwTXExZ3lteXY1dw?oc=5)
+
+---
+
+### [Henry Winkler, il Fonzie di Happy Days finisce in ospedale per la gotta: perché l’acido urico può scatenare dolori insopportabili](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZnZzaEJRWlhyNkk0NkVoUjdpRmQwdGJ1akc0djhZeVkzWnN3QkpIc3ZlRVB2UVBYU3F0R0J4UVpUbFRwdDRCWGM3aDBmREY2eE5BQUppZzBWLURNSzlfdEtGbzhJeXhDZmF0bThQUDU2X1AzNzBZRXdfdkZTRWhDcDdoYkM3UU9mS0JRa0xocVZveDZCUHl3NFVVX0RFWnVDNl9CT1hHR3F6dHhSN004d3lnSUpROXNFaWhOSEt2Nk5sVTZBSWdpbndYWFVqTVlYRnNIam1hdENMMHlvQ000dDFxWFA3S21NaG15Ml8tUHRPbVM3bDBSa3l5bGdqb21QZFhOa3JhMTdseTgtNFFEM2xHTQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZnZzaEJRWlhyNkk0NkVoUjdpRmQwdGJ1akc0djhZeVkzWnN3QkpIc3ZlRVB2UVBYU3F0R0J4UVpUbFRwdDRCWGM3aDBmREY2eE5BQUppZzBWLURNSzlfdEtGbzhJeXhDZmF0bThQUDU2X1AzNzBZRXdfdkZTRWhDcDdoYkM3UU9mS0JRa0xocVZveDZCUHl3NFVVX0RFWnVDNl9CT1hHR3F6dHhSN004d3lnSUpROXNFaWhOSEt2Nk5sVTZBSWdpbndYWFVqTVlYRnNIam1hdENMMHlvQ000dDFxWFA3S21NaG15Ml8tUHRPbVM3bDBSa3l5bGdqb21QZFhOa3JhMTdseTgtNFFEM2xHTQ?oc=5)
+
+---
+
+### [I medici avvertono: un uomo ha riportato una deformità articolare a causa dell'automedicazione per la gotta.](https://news.google.com/rss/articles/CBMinAFBVV95cUxQM2J2Y0xBWjRSaG1reTVQeWVLbklSLWNYcFN6NUFTWmVGM1VJSkpJcFJ6dG95Y2ZfaGk1UXVta0xkZzhwUU1qdVFQLU9TY2J1UEV4djhCcERvUVRtanBnVzlENHh5RkZpRnhJVTlZb2xvZkdLdEJmM2s4NUdtTDZIck1vdHVqcmtQSkEweWQ3UlpGcVduZ1RTQzQwSVo?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQM2J2Y0xBWjRSaG1reTVQeWVLbklSLWNYcFN6NUFTWmVGM1VJSkpJcFJ6dG95Y2ZfaGk1UXVta0xkZzhwUU1qdVFQLU9TY2J1UEV4djhCcERvUVRtanBnVzlENHh5RkZpRnhJVTlZb2xvZkdLdEJmM2s4NUdtTDZIck1vdHVqcmtQSkEweWQ3UlpGcVduZ1RTQzQwSVo?oc=5)
+
+---
 
 ### [Monte Rosa arruola i primi pazienti nel trial di Fase 2 per la gotta - Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc1VjemN5RU5SY3NvUURyUmJhZnRtc0VpYnFPZ09manY0cXlGaEpneV9NWFRWdy10VHJVLTVFWEs0cC1VU1ZlN01VVWZ2TERHVU1rMUtiSlBhUWl1RU1Ea3BaUHhYaTBWSzRUdHowZVlQSHhuUWNCR0pHUW9SSG5zUUo4R0k1WG5abnZXMXBrZzJLZllvRFdIbEFlRExJY2xSZ0Vua3JvYnQzVGFBNGI5OUpxUTFkT3d5VVl5S05qSnpmdw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Tenoxicam. 8 indicazioni previste."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Tenoxicam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Tenoxicam?">
-<strong>Tenoxicam</strong> conta attualmente <strong>10 notizie</strong> e 8 indicazioni previste.
+<strong>Tenoxicam</strong> conta attualmente <strong>19 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,97 @@ Questa pagina combina le indicazioni previste dall’IA per Tenoxicam con le ult
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (10)
+## Notizie correlate (19)
+
+### [Alopecia, perché lo stesso trattamento con il plasma non dà sempre gli stessi risultati](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXBfMkdXaHRNQ2FzX2loN0xGWWhxc1p6LTdDdFIxNkJfYUltd2hKSUdEQjFUQnR6Vkw3ZXRidE1sd0RRMlgtSFJVaGJkVEdVa190dlBVTDFwWUtFS0JSMm1OQW4zLTFOalVNaWx2OGd3YmxrVXd6R1RuTjkzOUI1UmZWMXhJNnE3NTdEbUVTQ1F4Rms1VEhVOVoxY2NhT3hWQW9RZnpGM3Rndi1PM3FHcFl0ZV9FcnN3eS1Ld0FMQnBTWE5JaWs4UEJ0WXlqZ2dfcHBkdEVZM1JSU1lrc3Vr?oc=5)
+
+2026-12-19 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Collegamento: “alopecia” → indicazione prevista «alopecia» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXBfMkdXaHRNQ2FzX2loN0xGWWhxc1p6LTdDdFIxNkJfYUltd2hKSUdEQjFUQnR6Vkw3ZXRidE1sd0RRMlgtSFJVaGJkVEdVa190dlBVTDFwWUtFS0JSMm1OQW4zLTFOalVNaWx2OGd3YmxrVXd6R1RuTjkzOUI1UmZWMXhJNnE3NTdEbUVTQ1F4Rms1VEhVOVoxY2NhT3hWQW9RZnpGM3Rndi1PM3FHcFl0ZV9FcnN3eS1Ld0FMQnBTWE5JaWs4UEJ0WXlqZ2dfcHBkdEVZM1JSU1lrc3Vr?oc=5)
+
+---
+
+### [Una vita col mal di testa. Incontro sull'emicrania domani al Circolo di Cultura - Autore: Redazione | Attualità - Tele Monte Kronio](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOUhYOF95U0Jjcm9abmlVNTVDNlVaSmpBcFh1Z0pWcWY1OXJxZWFLd1dVdnNScnRmaGtCLUhqWThGbzFwUUhXMXlzZnpOeFU3UmJvUDFWNC12ZWxrNXlDa0JoRXNpcjV4bm1HVV9xUFV4SmtLRWNDMEdEazlLYVlvUUxwaTVVLUI5SXlNMGtNdXB6bERFOE9XbGFmdUlrUUNoTHRscW1QYjIwZnR4aGttRkpEdHRvRExLWWNxbnU4eXZfUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Emicrania</span> <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Tele Monte Kronio](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOUhYOF95U0Jjcm9abmlVNTVDNlVaSmpBcFh1Z0pWcWY1OXJxZWFLd1dVdnNScnRmaGtCLUhqWThGbzFwUUhXMXlzZnpOeFU3UmJvUDFWNC12ZWxrNXlDa0JoRXNpcjV4bm1HVV9xUFV4SmtLRWNDMEdEazlLYVlvUUxwaTVVLUI5SXlNMGtNdXB6bERFOE9XbGFmdUlrUUNoTHRscW1QYjIwZnR4aGttRkpEdHRvRExLWWNxbnU4eXZfUQ?oc=5)
+
+---
+
+### [Smartphone, 4 ore al giorno aumentano mal di schiena e cefalea - Italia Report USA](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGZHVGhFb2dlc2ZwczRIMDUzb1paSTNZd3llQUFBSHJKWW91WVJHWWs4VmhEaFppZnhBNlIyU0FDQUtFM1M1bzJIa2t0eUJLTU1OR3hiWWVMRlpjcDd6dmdRbEFmVzFsX01yYmJlM2ZweEtPZ3JFRGgwbmduUEExYWFxb1hiV2pjaldnWnNONGZlR0dFYlBWalY2dnVCYTVMalFuMUV4ZGtYd9IBrwFBVV95cUxPUUlBYlhLWExQRnNDazNFQlg5aGl1aFVYZUpxSE1RUXBYM1JPSmVTelA3bHYzY0g5dERSMHB1QThFSUt3MjN6ZnM0UmNFS2JGNk1MdE9GbU4tY1JValhHLXpLTmNoZFhjeFY4a3hNREhEaGE2VHVHQ09xbHpHUllpTTRIcldiR25nbldpVmFXYmhLYUVhRGdlR0Fwa1l6Y2ZwOGR4WTNPS21SZUo5dThF?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Cefalea</span>
+
+<span class="news-basis">Collegamento: “Cefalea” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Italia Report USA](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGZHVGhFb2dlc2ZwczRIMDUzb1paSTNZd3llQUFBSHJKWW91WVJHWWs4VmhEaFppZnhBNlIyU0FDQUtFM1M1bzJIa2t0eUJLTU1OR3hiWWVMRlpjcDd6dmdRbEFmVzFsX01yYmJlM2ZweEtPZ3JFRGgwbmduUEExYWFxb1hiV2pjaldnWnNONGZlR0dFYlBWalY2dnVCYTVMalFuMUV4ZGtYd9IBrwFBVV95cUxPUUlBYlhLWExQRnNDazNFQlg5aGl1aFVYZUpxSE1RUXBYM1JPSmVTelA3bHYzY0g5dERSMHB1QThFSUt3MjN6ZnM0UmNFS2JGNk1MdE9GbU4tY1JValhHLXpLTmNoZFhjeFY4a3hNREhEaGE2VHVHQ09xbHpHUllpTTRIcldiR25nbldpVmFXYmhLYUVhRGdlR0Fwa1l6Y2ZwOGR4WTNPS21SZUo5dThF?oc=5)
+
+---
+
+### [Dalla cefalea alla prevenzione dell’ictus: un polo multidisciplinare lancia un percorso di neurologia per le donne](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmt6QzgtcFFjWF9SaUU0a2x1WjFKcmI2SzhPRmlpcTczRjZhRWdKNGh6ZnRwZWpNNkQzb2Jndy1YSUpRMjhEbTVEdG9URTUtQnNFSHViRHpfejJkS3Y4MTlnSlJXeWZrR3g5eW0xLUNxNWtxeldYR2FfU0p6M0J1NVJyekw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">Cefalea</span>
+
+<span class="news-basis">Collegamento: “Cefalea” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [RomaToday](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmt6QzgtcFFjWF9SaUU0a2x1WjFKcmI2SzhPRmlpcTczRjZhRWdKNGh6ZnRwZWpNNkQzb2Jndy1YSUpRMjhEbTVEdG9URTUtQnNFSHViRHpfejJkS3Y4MTlnSlJXeWZrR3g5eW0xLUNxNWtxeldYR2FfU0p6M0J1NVJyekw?oc=5)
+
+---
+
+### [Smartphone, usarlo per oltre quattro ore al giorno può aumentare il rischio di mal di schiena e cefalea - Sanità Informazione](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdnNmQ2NsbS0tcGNTb2FBLXhoOTVwM3I2LWhoR0pESThtcmJaZGEyY2c5RGFJWDhwSTJBdXNEYXMzT19wS3VWZEhaSHdVaUU1RjFJXzZ5U0JvU0lJWjQzYmlGY0F4NUdzSXBRWTdSRTJUZGdkZF8yU0oyQ25TaWhIZEZoNFpoQXdzV3JVdFRGYXkzZ2dGUEt2YURUSlRWSDYwaWZ3WTVmUnNFRER6QVVyNzdOa3FXbW9fSXBIdF9rTXc0Y2FmZ0Y4YTFidFJTX09iNnVj?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Cefalea</span>
+
+<span class="news-basis">Collegamento: “Cefalea” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Sanità Informazione](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdnNmQ2NsbS0tcGNTb2FBLXhoOTVwM3I2LWhoR0pESThtcmJaZGEyY2c5RGFJWDhwSTJBdXNEYXMzT19wS3VWZEhaSHdVaUU1RjFJXzZ5U0JvU0lJWjQzYmlGY0F4NUdzSXBRWTdSRTJUZGdkZF8yU0oyQ25TaWhIZEZoNFpoQXdzV3JVdFRGYXkzZ2dGUEt2YURUSlRWSDYwaWZ3WTVmUnNFRER6QVVyNzdOa3FXbW9fSXBIdF9rTXc0Y2FmZ0Y4YTFidFJTX09iNnVj?oc=5)
+
+---
+
+### [A lungo tabù, l’alopecia femminile è diventata una preoccupazione estetica di primo piano - Le Temps](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Collegamento: “alopecia” → indicazione prevista «alopecia» (L5)</span>
+
+Fonte: [Le Temps](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5)
+
+---
+
+### [Smartphone per più di 4 ore al giorno, perché aumentano mal di schiena e mal di testa? Cosa dice uno studio su quasi 14mila persone](https://news.google.com/rss/articles/CBMimAJBVV95cUxNYzNMQ053MTZaWXVybXBITExIM09iVGpOS3Noa25oVEFIWDR6SkNxYVYwYUxYbGROWFdGcWFRQ21HWGt4OC1Ec3pyRll4ZkNmRS1pRXI5eVYzNFF4MW56cktwZE1DbUNNY251QlhTcTZhWmlvbUFScXVvakVMQ3Eya3BrcmZVLU9pMmZVNTVMZ2FSUk9ZRjVOTGtjU0FCcUg3N2hudUpPcFdoaEVmbDlKTWI4ZS1qSkwwV0hDSzJzWkptM1JDM3JsaW5JbkZyYTJDeDJQQkZlV3BEV3ByTFdtV05rM0JkSmEzd3k2aFJ6dXBvVUJ5SUlIR3pNdnVCTlRtdEZDdXJ6WjZSTUNEOGV3RURBeTJhdzh2?oc=5)
+
+2026-12-12 <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMimAJBVV95cUxNYzNMQ053MTZaWXVybXBITExIM09iVGpOS3Noa25oVEFIWDR6SkNxYVYwYUxYbGROWFdGcWFRQ21HWGt4OC1Ec3pyRll4ZkNmRS1pRXI5eVYzNFF4MW56cktwZE1DbUNNY251QlhTcTZhWmlvbUFScXVvakVMQ3Eya3BrcmZVLU9pMmZVNTVMZ2FSUk9ZRjVOTGtjU0FCcUg3N2hudUpPcFdoaEVmbDlKTWI4ZS1qSkwwV0hDSzJzWkptM1JDM3JsaW5JbkZyYTJDeDJQQkZlV3BEV3ByTFdtV05rM0JkSmEzd3k2aFJ6dXBvVUJ5SUlIR3pNdnVCTlRtdEZDdXJ6WjZSTUNEOGV3RURBeTJhdzh2?oc=5)
+
+---
+
+### [Il mal di testa di una ragazza di 25 anni: quando un sintomo comune nasconde altro](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd09Oblh6UDhjUUZ3T29Canc3b3lKTTRLdVBodUk3ZktBU3FfQVVzX25KeERKRkJUb0Zfdk8zVUlTekRWYl9jb042MTlxSS1yY045empmMXVLaGJucUZOMFZqQ3ZadnhLNEFmdllOQ0lVeGpBSlp1eGFucGV2MUlyVG4tczRfaElWZV90MzRUWV8zNk43R1pCMm0tbnBqaURrRXl5WW5yc1A1bnMzcU5vT1J0ZUhYSDNUbGthQVNwc1ZxZkXSAcgBQVVfeXFMTmUzVFpabElhdmh4RXg4LUE4QlBTRS1peWZUdElDSzI0TEl3ZnJHeTFrLURoclJjQ0hqQ2ZHbDFFWmZ5c2tlbDN0RnM3bXJHMUhVWHdGekZLVWxUWUVxV05xY2ZiWmRJSEJOdnVMdlJXeTRtdmM2dWw3OEhiU1dfYW9oLUp2M2NFQ2Z6NjVxZ0VWVU5ZZWcyaTZaWk1XMHFha2pUR0xoNGhuQmV3U05hVGUtMGNuel9rT3FvZTBLWWNPaVhSVEFNQzU?oc=5)
+
+2026-12-11 <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [StrettoWeb](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd09Oblh6UDhjUUZ3T29Canc3b3lKTTRLdVBodUk3ZktBU3FfQVVzX25KeERKRkJUb0Zfdk8zVUlTekRWYl9jb042MTlxSS1yY045empmMXVLaGJucUZOMFZqQ3ZadnhLNEFmdllOQ0lVeGpBSlp1eGFucGV2MUlyVG4tczRfaElWZV90MzRUWV8zNk43R1pCMm0tbnBqaURrRXl5WW5yc1A1bnMzcU5vT1J0ZUhYSDNUbGthQVNwc1ZxZkXSAcgBQVVfeXFMTmUzVFpabElhdmh4RXg4LUE4QlBTRS1peWZUdElDSzI0TEl3ZnJHeTFrLURoclJjQ0hqQ2ZHbDFFWmZ5c2tlbDN0RnM3bXJHMUhVWHdGekZLVWxUWUVxV05xY2ZiWmRJSEJOdnVMdlJXeTRtdmM2dWw3OEhiU1dfYW9oLUp2M2NFQ2Z6NjVxZ0VWVU5ZZWcyaTZaWk1XMHFha2pUR0xoNGhuQmV3U05hVGUtMGNuel9rT3FvZTBLWWNPaVhSVEFNQzU?oc=5)
+
+---
+
+### [Ti viene mal di testa prima che cambi il tempo? La spiegazione potrebbe nascondersi nella pressione atmosferica](https://news.google.com/rss/articles/CBMi8wFBVV95cUxObTlLdUpZSGNQUUVhcEF1VEYwWC1NQVJwZFJfaEhsV05jdkhINWJab0ZiMk92ZEpCV242alFKWGhIMjNKTzdIeXBhMDl3V204bjFzeDMzZVpqQzl2TlNRY0ROU0lVZzJtY1dVVFh4NlpzLWhIVXlIaGk5Qm9tenVVN094eXNLcnliM2thdi1LWko2cHhGMDhQQUpVakJQVng3a1JzZTVpVjRMVEVMOXRxQ09YM2V5WG9kX184cFN4MWZCbWdVaGRKdVNGdFpYRGpLMEpLRXR4N3NXemlhR1h6V2JUQk95bkR5LVVmVjZUSHZpRWs?oc=5)
+
+2026-12-11 <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi8wFBVV95cUxObTlLdUpZSGNQUUVhcEF1VEYwWC1NQVJwZFJfaEhsV05jdkhINWJab0ZiMk92ZEpCV242alFKWGhIMjNKTzdIeXBhMDl3V204bjFzeDMzZVpqQzl2TlNRY0ROU0lVZzJtY1dVVFh4NlpzLWhIVXlIaGk5Qm9tenVVN094eXNLcnliM2thdi1LWko2cHhGMDhQQUpVakJQVng3a1JzZTVpVjRMVEVMOXRxQ09YM2V5WG9kX184cFN4MWZCbWdVaGRKdVNGdFpYRGpLMEpLRXR4N3NXemlhR1h6V2JUQk95bkR5LVVmVjZUSHZpRWs?oc=5)
+
+---
 
 ### [CALVIZIE E RICRESCITA DEI CAPELLI, LE STORIE DEI PAZIENTI](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRzVHQ29wMjZqMmN0OERqYVhkSXQybmh2MDQ5dHk1OWsyQkc3NGVxX21Fc3ZFTDB3Ny1GSEc5dUtLQjREVU9oQlQ0bTZFWXJsNFNYVzBxaVppMkduOFViOV9Nb1d1MEJhb09OdnZvZVFaWGJpcnVkSXdIN0ozMVlLS3dnejQ2V1NTSkhSczZHeHhtV2dnMUE?oc=5)
 

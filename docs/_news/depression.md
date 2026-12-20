@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su depressione (depression)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su depressione (depression). 1 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su depressione (depression). 4 notizie, 2 farmaci correlati."
 permalink: /news/depression/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su depressione (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano depressione (depression)?">
-<strong>depressione (depression)</strong> conta attualmente <strong>1 notizie</strong> e 2 farmaci correlati.
+<strong>depressione (depression)</strong> conta attualmente <strong>4 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «depressione
 </ul>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (4)
+
+### [Diabete e depressione: la ricerca che svela perchè aumenta il rischio di complicanze - Libero Quotidiano](https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTVFT2JyLUdULWh4N3pHc3R1Z3FCNkE2ai1ERUhVNC03LW1fUmg1NlpfMFVRQmRIOVdIWmotelJTeC1HaUpYMmYwMTVESWtKYzBZcThHdE9zcmpsUjNLR1NQMmJHMVB6Zkg2QzU4TG5DVGFZaXNLNXEyVngxMWJzemRxeUZlYnlRTkwwS3d0MV8wWmF3YVFIWjBoeDdVbkp6YWVYdE1rOU1YOWR0TUUzNVBnaEE4Y2dRTGFKdllXY3ByWWg3ZnU0?oc=5)
+
+2026-12-18
+
+Fonte: [Libero Quotidiano](https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTVFT2JyLUdULWh4N3pHc3R1Z3FCNkE2ai1ERUhVNC03LW1fUmg1NlpfMFVRQmRIOVdIWmotelJTeC1HaUpYMmYwMTVESWtKYzBZcThHdE9zcmpsUjNLR1NQMmJHMVB6Zkg2QzU4TG5DVGFZaXNLNXEyVngxMWJzemRxeUZlYnlRTkwwS3d0MV8wWmF3YVFIWjBoeDdVbkp6YWVYdE1rOU1YOWR0TUUzNVBnaEE4Y2dRTGFKdllXY3ByWWg3ZnU0?oc=5)
+
+---
+
+### [Depressione, la luce può diventare una terapia? La lampada che imita il sole e aiuta a regolare l'umore](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdUFWdGZnMVkwRW5MX0hNWE82OEJ2dWlHRVhnT3dXeThqU2F4cGpPT3E0V1lCZnhzTUNjc25uejNGdjJmVHJqY25IVXNRVHpMVnF1U1hkSjRIaTBLYWtVUlNBYlgtMk1hVFZIX0RXRUZOT2pEUWx2emNpUTc4NW1qTFZRN3lYREN5OGpwSGVuSzJTeU9HcmllcEwzbTViVXltZld5QlYwczgyM2Qza3pOc0xfbVkzVGppSkpaOVljU1pZQ3c1eTFqWlRmR1pmSGItUk91cE1MMU41VlhySTE4bndyaXQweE0?oc=5)
+
+2026-12-17
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdUFWdGZnMVkwRW5MX0hNWE82OEJ2dWlHRVhnT3dXeThqU2F4cGpPT3E0V1lCZnhzTUNjc25uejNGdjJmVHJqY25IVXNRVHpMVnF1U1hkSjRIaTBLYWtVUlNBYlgtMk1hVFZIX0RXRUZOT2pEUWx2emNpUTc4NW1qTFZRN3lYREN5OGpwSGVuSzJTeU9HcmllcEwzbTViVXltZld5QlYwczgyM2Qza3pOc0xfbVkzVGppSkpaOVljU1pZQ3c1eTFqWlRmR1pmSGItUk91cE1MMU41VlhySTE4bndyaXQweE0?oc=5)
+
+---
+
+### [Depressione maggiore, bretisilocin di Abbvie verso la fase III - Corriere Nazionale](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWG5oZ2ozYjEtbXNLN2FzMG8wc2Z5VnlHcnoyazZjS2VhaDQ1b2dBb2RaN1E3SklKRnoyaFkxUDB2Z3BYb1hqcmxRQ3F4VGVWaXJFc2M4WEk0LWpTdjM5ajBxbVZ3TmFCYW83WDJGSWwtQmdkWEtyNzdoc3VzVFdZcmFqZXZwR3Jma1F4QjBraFg1azY1QnUtWDY1NE10U1BuYWtjUDB3aUJFdw?oc=5)
+
+2026-12-12
+
+Fonte: [Corriere Nazionale](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWG5oZ2ozYjEtbXNLN2FzMG8wc2Z5VnlHcnoyazZjS2VhaDQ1b2dBb2RaN1E3SklKRnoyaFkxUDB2Z3BYb1hqcmxRQ3F4VGVWaXJFc2M4WEk0LWpTdjM5ajBxbVZ3TmFCYW83WDJGSWwtQmdkWEtyNzdoc3VzVFdZcmFqZXZwR3Jma1F4QjBraFg1azY1QnUtWDY1NE10U1BuYWtjUDB3aUJFdw?oc=5)
+
+---
 
 ### [Insonnia, il rischio di depressione raddoppia: perché le donne devono fare più attenzione](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSGtXQWNYZWNsVDJWUW5WYnBJdnVick1ScFpwSjgtY1U5UURIRmZ3NmJrZjlsRlU3WDdKRFM1Z0FaSUFqamdPX3E3WUJIajE3N3BCakI5MjB6RzZybUZXekRGTHNyMm5TN1QxQXFSRzhYWTFBaUpGUFBxN081TjlrWmd2TnUzOGVkR1Uwaks2dktidXdPeEFRVGtMYWtKSUdWdU9OdkY2Rmt6TDhQZTNFUm1ZS1NIWEJFS0NzUVpzVnFDWDJtVGxhV0NFcUdCWWJ6UUJ6RA?oc=5)
 

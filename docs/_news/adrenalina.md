@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Adrenalina. 3 indicazioni previste."
 permalink: /news/adrenalina/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Notizie su Adrenalina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Adrenalina?">
-<strong>Adrenalina</strong> conta attualmente <strong>19 notizie</strong> e 3 indicazioni previste.
+<strong>Adrenalina</strong> conta attualmente <strong>29 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,57 @@ Questa pagina combina le indicazioni previste dall’IA per Adrenalina con le ul
 <p><a href="{{ '/drugs/adrenalina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (19)
+## Notizie correlate (29)
+
+### [Il tabacco è la principale causa di broncopneumopatia cronica ostruttiva (BPCO).](https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3hwZkJENjZzcnNybjFrMkk0UllNWXlWRkxPUWYwVWNHQVgwYmZibWtwbkUzRUdrT0swTXdnbHk0RTNqemJadGxudnQ2bXY4Vk9NR0ZzSUtaX0NrM2liZGlqVU44aEN6S21WbnBSSGFDQWtkS01tcV9iUTNZU20zdWhLNEpMTXU2MzdGWjln?oc=5)
+
+2026-12-19 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3hwZkJENjZzcnNybjFrMkk0UllNWXlWRkxPUWYwVWNHQVgwYmZibWtwbkUzRUdrT0swTXdnbHk0RTNqemJadGxudnQ2bXY4Vk9NR0ZzSUtaX0NrM2liZGlqVU44aEN6S21WbnBSSGFDQWtkS01tcV9iUTNZU20zdWhLNEpMTXU2MzdGWjln?oc=5)
+
+---
+
+### [Asma e Bpco, revisione dell’uso dei farmaci (Mur) nelle farmacie siciliane: i risultati dello studio](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQUxJZ3p0NkRTSllOVnpkY0xIV0tZTTRLYUhmVjBZeTJNWWJWY3QzZmVIek9jNUpuUFZOQnJzeUx1WVNQTF8xYklIb1RQazBhbUlVTTlLNVBNamFueE9qY0w4Z01DR2YzRkJraVFKM3N1ZXN5Ym5tUzFLTkhnTGFpdHZ3SlBSdF9qMWt3WEc4MGw1ektrV3J0RDdwV3Zwbkl6NnpscFhrQ09teWJMUGx4MmlOcWY1UVZjVWNKX0NlYkdEMDdvWVNHU2hPMGpTRmVWZklDMDFJN2Eya3EwXzdqVmVBdDFtVEtMZWxrQmZaQ1ZlekJMRFE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [Farmacista33](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQUxJZ3p0NkRTSllOVnpkY0xIV0tZTTRLYUhmVjBZeTJNWWJWY3QzZmVIek9jNUpuUFZOQnJzeUx1WVNQTF8xYklIb1RQazBhbUlVTTlLNVBNamFueE9qY0w4Z01DR2YzRkJraVFKM3N1ZXN5Ym5tUzFLTkhnTGFpdHZ3SlBSdF9qMWt3WEc4MGw1ektrV3J0RDdwV3Zwbkl6NnpscFhrQ09teWJMUGx4MmlOcWY1UVZjVWNKX0NlYkdEMDdvWVNHU2hPMGpTRmVWZklDMDFJN2Eya3EwXzdqVmVBdDFtVEtMZWxrQmZaQ1ZlekJMRFE?oc=5)
+
+---
+
+### [Mitigare gli impatti della BPCO sulla salute e sul Ssn superando l’inerzia terapeutica](https://news.google.com/rss/articles/CBMizAFBVV95cUxNU1BiZHVtOXlQWjNLNDhLQnZMOUlMLUhNeEZLQ2xqTHhBeGF2RlN4bjVEamsxLUpkNWxIS1M0TENYdjhtZGx0dkFvWFdabEduUG5laGpuMlJyeFBLQ0UwUG1ldGliZ0g3Tlk3UUstdzRxc0ZOc3N3V0xvd1gxa0dSM0x6dFNOb1F5T3R4b3BySmlwWTdlWXVMbEROcEcwajFrUHVZTE5NZVkzbTN1VU9KdWN4RUl6ci10WUJFM3lDd05jV2lzak1MRDRJd20?oc=5)
+
+2026-12-17 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [AboutPharma](https://news.google.com/rss/articles/CBMizAFBVV95cUxNU1BiZHVtOXlQWjNLNDhLQnZMOUlMLUhNeEZLQ2xqTHhBeGF2RlN4bjVEamsxLUpkNWxIS1M0TENYdjhtZGx0dkFvWFdabEduUG5laGpuMlJyeFBLQ0UwUG1ldGliZ0g3Tlk3UUstdzRxc0ZOc3N3V0xvd1gxa0dSM0x6dFNOb1F5T3R4b3BySmlwWTdlWXVMbEROcEcwajFrUHVZTE5NZVkzbTN1VU9KdWN4RUl6ci10WUJFM3lDd05jV2lzak1MRDRJd20?oc=5)
+
+---
+
+### [BPCO, proteine del siero del latte e ginnastica respiratoria: perché recuperare i muscoli può aiutare anche chi ha il fiato corto](https://news.google.com/rss/articles/CBMilgJBVV95cUxNNHF2N3NITEdxU0tMLWNQcnZUMVlKbjE1aGJCMkJxa3NyOWF1QjVfVlVydEJQVUIzTXFON2hONG1sWUd0dkRjME9XX1FsX0hIV2Y4S1dzV0lFUUNpX3BKX2NHTnpGM0Q4aHR5UjF1M1o1bGJvbW9Qb19xSlJuR0ZXS0Q0bW1VOWo4WWZTQ3ByOGV2SFljR3pvQU1iZnVHaDdfNlRLSUVFTDZRSi11VGxrTGg4QkRJWnFkMkZYamViMF96eDd5MDYxaFFKOW5RYzNUcTJSejRLOVQydkJVQzlrc1E5QVM3bm5aRlk0YXROTmltbGZaTG0wcFFqbW1uZTFKQWFrbDRCbTdFTDNfSkdpTXMxYmI2Zw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMilgJBVV95cUxNNHF2N3NITEdxU0tMLWNQcnZUMVlKbjE1aGJCMkJxa3NyOWF1QjVfVlVydEJQVUIzTXFON2hONG1sWUd0dkRjME9XX1FsX0hIV2Y4S1dzV0lFUUNpX3BKX2NHTnpGM0Q4aHR5UjF1M1o1bGJvbW9Qb19xSlJuR0ZXS0Q0bW1VOWo4WWZTQ3ByOGV2SFljR3pvQU1iZnVHaDdfNlRLSUVFTDZRSi11VGxrTGg4QkRJWnFkMkZYamViMF96eDd5MDYxaFFKOW5RYzNUcTJSejRLOVQydkJVQzlrc1E5QVM3bm5aRlk0YXROTmltbGZaTG0wcFFqbW1uZTFKQWFrbDRCbTdFTDNfSkdpTXMxYmI2Zw?oc=5)
+
+---
+
+### [Promuovere politiche per la gestione della broncopneumopatia cronica ostruttiva (BPCO) ed estendere il trattamento precoce per ridurre il peso di 2,6 trilioni di VND.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdF9rZ2JYbDJNWVNhSmUzMFVUYVJjYXBLMUxnOU9nRXdVNVBUVDAtSXVLZDYtVUJSYmd2Y3pjYjUydDVoOEowMDhWLXprRXJRNXlPRUMxU2NWakUtcGJrNFlkMlMzQk5fMVFtVGNEb1c0YTBKaXhzQ1AtUm01VGNoUjM4ZndzcTIwYmliRVpuWDhRcWtyV1pwU1NiaEtjZDRIRElCSkUtMlBmQ2ZaWnlZZktmZlIxWmNVaGlaZngtMG1FT2hFSDZNTTRmcVRYM1R5aHJ5a1hR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdF9rZ2JYbDJNWVNhSmUzMFVUYVJjYXBLMUxnOU9nRXdVNVBUVDAtSXVLZDYtVUJSYmd2Y3pjYjUydDVoOEowMDhWLXprRXJRNXlPRUMxU2NWakUtcGJrNFlkMlMzQk5fMVFtVGNEb1c0YTBKaXhzQ1AtUm01VGNoUjM4ZndzcTIwYmliRVpuWDhRcWtyV1pwU1NiaEtjZDRIRElCSkUtMlBmQ2ZaWnlZZktmZlIxWmNVaGlaZngtMG1FT2hFSDZNTTRmcVRYM1R5aHJ5a1hR?oc=5)
+
+---
 
 ### [Asma e BPCO, arrivano gli inalatori a basso impatto ambientale: fino al 90% di emissioni in meno - Qui Salute Magazine](https://news.google.com/rss/articles/CBMibkFVX3lxTE9za2FiU3ZQR2xsSXRocHpoSElGUWpibmpZdEVwS2ZfZFhVclAzdXJhZmFRTWhVdmN3RHl6SjJNMFFFdjlieWpTancyM0E4VFAwYmZkUEdnOFRrNEFTOFBQNGFfRlZfMUNFUU5ILU53?oc=5)
 
@@ -47,6 +97,46 @@ Fonte: [Qui Salute Magazine](https://news.google.com/rss/articles/CBMibkFVX3lxTE
 
 ---
 
+### [Quando è... più forte di me è la sindrome di Tourette. Adrenalina con detective Conan - Il Resto del Carlino](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTTQtaHNkUU1RWmpqM1piR0w4R1RiRlYtR1lubnRUcURUaFlKaUhYNzdrbnVEcUVFcTVYdTRRQVZNOUJ1SXFVbkJVd21scWg5VGdVTnEwY1FhSzdGUXR4NS1yd08tdXFlVWF5RnhWamZnNTJzdy1UTmxBZFBDTlVpSTlhU3U?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Adrenalina</span> <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “adrenalina” → la notizia menziona questo farmaco</span>
+
+Fonte: [Il Resto del Carlino](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTTQtaHNkUU1RWmpqM1piR0w4R1RiRlYtR1lubnRUcURUaFlKaUhYNzdrbnVEcUVFcTVYdTRRQVZNOUJ1SXFVbkJVd21scWg5VGdVTnEwY1FhSzdGUXR4NS1yd08tdXFlVWF5RnhWamZnNTJzdy1UTmxBZFBDTlVpSTlhU3U?oc=5)
+
+---
+
+### [BPCO: nuovo punteggio predice il rischio di insorgenza della malattia - Corriere Nazionale](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOUNQbWxmdjVrUTNjX2xPUDNMX2JsYkxuRkZ5MUdBNnFDUVJMd2ZySlo0d0dwenJuMXYyYXVXQWI0Q25ib01kRkM2T3VBWFFFVWJBS3YzalBHS1pqQ1VfVlhuVTZfLW9BdGE5b0FQQThxQTI1Wl81VlRWYVVjUFgtWUFxaGtxSTZOOUdMV0o2R2NGd21mdXdKMHFsejBiR0JZNE50QnpYUEl3ZEQ3ZlVVVUE2UQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [Corriere Nazionale](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOUNQbWxmdjVrUTNjX2xPUDNMX2JsYkxuRkZ5MUdBNnFDUVJMd2ZySlo0d0dwenJuMXYyYXVXQWI0Q25ib01kRkM2T3VBWFFFVWJBS3YzalBHS1pqQ1VfVlhuVTZfLW9BdGE5b0FQQThxQTI1Wl81VlRWYVVjUFgtWUFxaGtxSTZOOUdMV0o2R2NGd21mdXdKMHFsejBiR0JZNE50QnpYUEl3ZEQ3ZlVVVUE2UQ?oc=5)
+
+---
+
+### [Mercato dei dispositivi inalatori a dose calibrata al 2035: asma e BPCO sostengono la crescita - Notizie e Statistiche](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSUY5UU8wQnd4bzhZb3V5aS1BdWVHTUgtaGVOTlVHQnJnbF93eXZYYlI2QlN6eGlvbHpFVUdZVnRqVTVwdmpuUFhmUU53WlB1OGFad1dBVlBYNWtNTTZhN2NkbXJyb2xVM1N1Rng1NXJFc0I5TFFwM1hMNFNWaEJVa3ZKWU9UbUtYUV8tbVZVblF5RzdleWdLc2hrMW1hWDhaNTZJMloyc2JQYjZnNmpxeWxqNUtYRXVZYk9Ja0RIVkhPMDQ0THV2Nw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [IndexBox](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSUY5UU8wQnd4bzhZb3V5aS1BdWVHTUgtaGVOTlVHQnJnbF93eXZYYlI2QlN6eGlvbHpFVUdZVnRqVTVwdmpuUFhmUU53WlB1OGFad1dBVlBYNWtNTTZhN2NkbXJyb2xVM1N1Rng1NXJFc0I5TFFwM1hMNFNWaEJVa3ZKWU9UbUtYUV8tbVZVblF5RzdleWdLc2hrMW1hWDhaNTZJMloyc2JQYjZnNmpxeWxqNUtYRXVZYk9Ja0RIVkhPMDQ0THV2Nw?oc=5)
+
+---
+
+### [Cuore e polmoni nuovi a vent’anni: dall’adrenalina continua ai primi passi](https://news.google.com/rss/articles/CBMivwFBVV95cUxPdWtaUks0bHVBWHFkTlVvUk51SWc1Z3FRQjEwSS0wYTVaYnhjZWViUVdDUWxNaDA1RFphcjFUUEM0cFh5Ujl4dlk2TmJkaEZCRmF6UW5vQXFvLWZ0NGEyUDhyOWNRS2pNRTBqdmtZeXBFanRlQlNZTjMxaUI4emYwc0RVMUVLRzBlWTlfRkRrNFhFYWk5RU9GTTNjTlZwMjB1NzB1Wi1EZTJLZ3VSa0ZyRlVrTkpoYmE1THR0djJLMA?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Adrenalina</span>
+
+<span class="news-basis">Collegamento: “adrenalina” → la notizia menziona questo farmaco</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMivwFBVV95cUxPdWtaUks0bHVBWHFkTlVvUk51SWc1Z3FRQjEwSS0wYTVaYnhjZWViUVdDUWxNaDA1RFphcjFUUEM0cFh5Ujl4dlk2TmJkaEZCRmF6UW5vQXFvLWZ0NGEyUDhyOWNRS2pNRTBqdmtZeXBFanRlQlNZTjMxaUI4emYwc0RVMUVLRzBlWTlfRkRrNFhFYWk5RU9GTTNjTlZwMjB1NzB1Wi1EZTJLZ3VSa0ZyRlVrTkpoYmE1THR0djJLMA?oc=5)
+
+---
+
 ### [Quattordicenne morta dopo aver mangiato una pizza, gli allergologi: "Portare sempre con se l'adrenalina"](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY1pIZHBUekMwbnYtWkVSS05wMmExd0lCVFFzbmNNNTZYQ0ZFOTFZNENBMUR2QTdEQmhCZjBkUll3VTd3TzQzOUhMVllrV3dhZHlqdWJiRFJmUUxCaDZZWG5IcktBellydlFqaWtPWExMa05HVHdVNVVjOHdMMkVLS0NhankwVnZkUGtVbnBrbk45Qm0tMjJnYW5pcXZnNG95WEJDdWdmbkFaSThsaDBEUnNGX2hPbDdRM3AxaDVWZURXdS1IWlhaV19DOVFfSWctU1dQSEs4TQ?oc=5)
 
 2026-12-11 <span class="news-drug-tag">Adrenalina</span>
@@ -54,6 +144,16 @@ Fonte: [Qui Salute Magazine](https://news.google.com/rss/articles/CBMibkFVX3lxTE
 <span class="news-basis">Collegamento: “adrenalina” → la notizia menziona questo farmaco</span>
 
 Fonte: [Borderline24.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY1pIZHBUekMwbnYtWkVSS05wMmExd0lCVFFzbmNNNTZYQ0ZFOTFZNENBMUR2QTdEQmhCZjBkUll3VTd3TzQzOUhMVllrV3dhZHlqdWJiRFJmUUxCaDZZWG5IcktBellydlFqaWtPWExMa05HVHdVNVVjOHdMMkVLS0NhankwVnZkUGtVbnBrbk45Qm0tMjJnYW5pcXZnNG95WEJDdWdmbkFaSThsaDBEUnNGX2hPbDdRM3AxaDVWZURXdS1IWlhaV19DOVFfSWctU1dQSEs4TQ?oc=5)
+
+---
+
+### [BPCO, dalle linee guida GOLD 2025 alla terapia personalizzata. Scarica la nuova Intelligence Review - Quotidiano Sanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxORlBlUVRILUNyS3A3UHpwZl9FTWhsMkxSM3hLaHhQb2xZbVo5Q2t4SVlaTmJkaDVVS2Q1anV0Y050ejFVU0xLN1p6QWJCOWpGbmlNQTFSMzV3SjZSN0RRSThRNWU4bi1RTGs0UmVveWdRWS1BUW80bXRjVEdxazhoQnhsQzZRMHBDOXJfcFdHYWZxM0M5OFU4Z1l4WTFxa3diSWs0T2FnUjI1OF9zMlQzODB6UXpFUFRKTTE0UDEtUXA4RkJYZU9aUVc1S0NfWUk2emVZSGZQUnBLc0Zt?oc=5)
+
+2026-12-10 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMi3AFBVV95cUxORlBlUVRILUNyS3A3UHpwZl9FTWhsMkxSM3hLaHhQb2xZbVo5Q2t4SVlaTmJkaDVVS2Q1anV0Y050ejFVU0xLN1p6QWJCOWpGbmlNQTFSMzV3SjZSN0RRSThRNWU4bi1RTGs0UmVveWdRWS1BUW80bXRjVEdxazhoQnhsQzZRMHBDOXJfcFdHYWZxM0M5OFU4Z1l4WTFxa3diSWs0T2FnUjI1OF9zMlQzODB6UXpFUFRKTTE0UDEtUXA4RkJYZU9aUVc1S0NfWUk2emVZSGZQUnBLc0Zt?oc=5)
 
 ---
 

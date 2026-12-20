@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su cardiopatia (heart disease)"
+title: "Notizie su insufficienza cardiaca (heart disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su cardiopatia (heart disease). 8 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su insufficienza cardiaca (heart disease). 15 notizie, 3 farmaci correlati."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
-# Notizie su cardiopatia (heart disease)
+# Notizie su insufficienza cardiaca (heart disease)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano cardiopatia (heart disease)?">
-<strong>cardiopatia (heart disease)</strong> conta attualmente <strong>8 notizie</strong> e 3 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano insufficienza cardiaca (heart disease)?">
+<strong>insufficienza cardiaca (heart disease)</strong> conta attualmente <strong>15 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiopatia» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «insufficienza cardiaca» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,63 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiopatia
 </ul>
 </div>
 
-## Notizie correlate (8)
+## Notizie correlate (15)
+
+### [La gestione dell’iperkaliemia nelle linee guida ESC 2026 sull’insufficienza cardiaca](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRVBSQlluSGx3TkxyNElieUpRQ1hmdVNpaWExYWt3N01lMk1CWHI3UUM4NTlRSmZUUjE0TFdIVTVwVkt1STVHbTYyQWowOGt0NWhsNmhveTdzVklFN0hfMmlzeUQteXBzTEtfQ3VMTVpPMlp1UHhEQXpzZG9hTUc4ZmxOT0w3bXJtdUx2S3g4Y2l1VURpV0pXQnh2ZWhpem9xYTBEb3ljU0ZsbHF0d19vU3d5QXlMZTA?oc=5)
+
+2026-12-18
+
+Fonte: [CardioInfo](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRVBSQlluSGx3TkxyNElieUpRQ1hmdVNpaWExYWt3N01lMk1CWHI3UUM4NTlRSmZUUjE0TFdIVTVwVkt1STVHbTYyQWowOGt0NWhsNmhveTdzVklFN0hfMmlzeUQteXBzTEtfQ3VMTVpPMlp1UHhEQXpzZG9hTUc4ZmxOT0w3bXJtdUx2S3g4Y2l1VURpV0pXQnh2ZWhpem9xYTBEb3ljU0ZsbHF0d19vU3d5QXlMZTA?oc=5)
+
+---
+
+### [Il ruolo degli ARNI nelle linee guida ESC 2026 sull’insufficienza cardiaca](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMW9Gc29mRDduTWpQRm5sN1RMMURQaWpFSmlWbVF1TnF3NzIxT1l5Y1RidVBnSTVfRndtd2Y0cXZBWjYxZW4xY0RGRmhINlp0RUhYbFRybkpIbzNlYWhkc0lRYklVUWFDLS14MjFPeVZqOHZfWWNUOGtZcEo0VTg3WTUzcDhPTWtQNW1ybmFSUkdid1RTMGE5ek5wcTV3dFhMNVdUVDF5R013WFk?oc=5)
+
+2026-12-18
+
+Fonte: [CardioInfo](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMW9Gc29mRDduTWpQRm5sN1RMMURQaWpFSmlWbVF1TnF3NzIxT1l5Y1RidVBnSTVfRndtd2Y0cXZBWjYxZW4xY0RGRmhINlp0RUhYbFRybkpIbzNlYWhkc0lRYklVUWFDLS14MjFPeVZqOHZfWWNUOGtZcEo0VTg3WTUzcDhPTWtQNW1ybmFSUkdid1RTMGE5ek5wcTV3dFhMNVdUVDF5R013WFk?oc=5)
+
+---
+
+### [Obesità e malattie cardiovascolari: a Matera prevenzione tra i banchi e in piazza. Il progetto - Matera News](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlBPcHo4cHV2YW1WcE51UHAtM0VLOFFwTjVrVS14UXhFWC00ZlZGR19fUGhEWUhGd3Y3U1NzMXR3V19JRmQ1ZUdWSi1yZkJQMktfMVdzTVJrTURtVkgwdjRUT2Z2bXhNU0k1Ql9GMWlwTHFsOG05d1dnWlVvYWpyVXVmUGFRU2FqdHc0NDlXa3pKcVJYMFNGU2VLVk1UcGFBWWU4SHFBajFCdU5rUHBkN3RDcUFJRC15QTFwVw?oc=5)
+
+2026-12-17
+
+Fonte: [Matera News](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlBPcHo4cHV2YW1WcE51UHAtM0VLOFFwTjVrVS14UXhFWC00ZlZGR19fUGhEWUhGd3Y3U1NzMXR3V19JRmQ1ZUdWSi1yZkJQMktfMVdzTVJrTURtVkgwdjRUT2Z2bXhNU0k1Ql9GMWlwTHFsOG05d1dnWlVvYWpyVXVmUGFRU2FqdHc0NDlXa3pKcVJYMFNGU2VLVk1UcGFBWWU4SHFBajFCdU5rUHBkN3RDcUFJRC15QTFwVw?oc=5)
+
+---
+
+### [Sono stati offerti screening e consulenze gratuite per le malattie cardiovascolari a quasi 2.200 persone.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNUUZRZXJFNWlzUURIUGlnYktaQWVDUWtsRldER2hGQnEzTElTMHQzRWJFQVlsR2hRT1VzaUJtWW5mVnB5a09nRktiT1hzVmJEZEJqMVB2d3RvQjJHQ1BINlFuYnF0SjBaTGIyWDhTOWdKUGwybzdZMzFSTk1Xay1OUzhDNVdLaHJ2ODdhS1p2ZVd1MDg?oc=5)
+
+2026-12-16
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNUUZRZXJFNWlzUURIUGlnYktaQWVDUWtsRldER2hGQnEzTElTMHQzRWJFQVlsR2hRT1VzaUJtWW5mVnB5a09nRktiT1hzVmJEZEJqMVB2d3RvQjJHQ1BINlFuYnF0SjBaTGIyWDhTOWdKUGwybzdZMzFSTk1Xay1OUzhDNVdLaHJ2ODdhS1p2ZVd1MDg?oc=5)
+
+---
+
+### [Insufficienza cardiaca e cibi ultraprocessati: ogni porzione al giorno in più, +5% di rischio - The Wom Healthy](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmxoeFJSZnR2b0tFV3U0R1BUM0Uzc2E4R1F2N2hpSTZHZzdhY2J6Z2VJU1ZPbG9jYmpack9oelZOVm9DaHQxODVuZWhBQ0RTcTBKZ2YyTmx1U0dmR1hDSzdJaS1LZ1oxYTNVTERmclYzbXZOaXlKQWVsd3dObnJlUUxfb1FYZDZYUW9KVFNSbk1NMjVpV2FnRHRoRmNLNnJ4a092WDcwaHBsTGNnc0xQVmhFR2ZCUUZMdkdv?oc=5)
+
+2026-12-16
+
+Fonte: [The Wom Healthy](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmxoeFJSZnR2b0tFV3U0R1BUM0Uzc2E4R1F2N2hpSTZHZzdhY2J6Z2VJU1ZPbG9jYmpack9oelZOVm9DaHQxODVuZWhBQ0RTcTBKZ2YyTmx1U0dmR1hDSzdJaS1LZ1oxYTNVTERmclYzbXZOaXlKQWVsd3dObnJlUUxfb1FYZDZYUW9KVFNSbk1NMjVpV2FnRHRoRmNLNnJ4a092WDcwaHBsTGNnc0xQVmhFR2ZCUUZMdkdv?oc=5)
+
+---
+
+### [La sostituzione valvolare cardiaca transcatetere ha salvato la vita a un uomo di 73 anni affetto da una grave cardiopatia.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZEp1Vm1vbUxSZ19VSFRMZHFyXzRLY1dYWXd0Uk82ZTcyclZpc1RxdWhSWk1JUnpDMVpIdkNEYThvTEpHcTBFaUh3RjRQWmRiYUJsUVM4LVljMmVBWmJsVFBlOUFLcGJpOGkxOUhfSWU3eDNoQVFxRmttMURDU1QtdDNYMklKQ0FYalE?oc=5)
+
+2026-12-14
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZEp1Vm1vbUxSZ19VSFRMZHFyXzRLY1dYWXd0Uk82ZTcyclZpc1RxdWhSWk1JUnpDMVpIdkNEYThvTEpHcTBFaUh3RjRQWmRiYUJsUVM4LVljMmVBWmJsVFBlOUFLcGJpOGkxOUhfSWU3eDNoQVFxRmttMURDU1QtdDNYMklKQ0FYalE?oc=5)
+
+---
+
+### [Dopo soli due giorni di febbre e tosse, la donna ha sviluppato una grave insufficienza cardiaca, con una prognosi infausta.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSmxSX3Y4dWs5M2Nka2o4OER2R0Rqam9CUXhiOXF2UGdpV2YxNUlLVmxVRXYtUVoxcHNMOFYyYWlGU2dCUktaTDNHNEVlbHVueWdlVmtENFl6eDMydWNmb2k3RGR2MHlIekVUdUhqVFdKcDRQMlgzQ2FuR3FvbzZiUzN6SVZfSXpxRDVWWWd3UWdqeEloZDJV?oc=5)
+
+2026-12-13
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSmxSX3Y4dWs5M2Nka2o4OER2R0Rqam9CUXhiOXF2UGdpV2YxNUlLVmxVRXYtUVoxcHNMOFYyYWlGU2dCUktaTDNHNEVlbHVueWdlVmtENFl6eDMydWNmb2k3RGR2MHlIekVUdUhqVFdKcDRQMlgzQ2FuR3FvbzZiUzN6SVZfSXpxRDVWWWd3UWdqeEloZDJV?oc=5)
+
+---
 
 ### [Un bambino è sopravvissuto a una grave cardiopatia scoperta durante un programma di controlli sanitari a livello nazionale.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQOXEwVmhMZll3dEZiaXpzSVVJNDBZTnplVWttMlpjSUhneWZaaHp0MEJGLTI4b1JWNFY5UkdzbEgtOWdmSTM4QlZ6bmdXUHduQVh0Wm5LNk8wZ041OElnSUtvVm95TDNudHppN0ZZVzlCc1lydnJHeFJKMjJtNjF3UHlFSVQxNVFpYzd4UU0xMHFWQ3JXUWZITjNPRWpXR2pX?oc=5)
 

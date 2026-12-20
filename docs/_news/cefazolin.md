@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cefazolin. 8 indicazioni previste."
 permalink: /news/cefazolin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-18
 ---
 
 # Notizie su Cefazolin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cefazolin?">
-<strong>Cefazolin</strong> conta attualmente <strong>18 notizie</strong> e 8 indicazioni previste.
+<strong>Cefazolin</strong> conta attualmente <strong>29 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,107 @@ Questa pagina combina le indicazioni previste dall’IA per Cefazolin con le ult
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (18)
+## Notizie correlate (29)
+
+### [Michael Durrell morto di polmonite Tori Spelling ricorda l' attore di Beverly Hills 90210 | Era incredibile - Zazoom Social News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUHRxRkxPMVRSdVNoSkF5Ym95NmYtYUs0NjltemEtTTB6eG56bUxNWFE0WDNXUzh2T2ROSFY1UGk2OUU3NURRdkwtX1I1V2VyTlNEWDBIbzc5UnR1aW15YmpZOFNFVkpCcUk5SDJzTWhnT281RGR0SXp3M01Xa1BIVG1XcWlIV2JpbnFPVENQSTVVck10V3h4YlJaZjhUU0lRTHp6NHVGUGozR0hGR2JnS2k4UURDQlQ2RDJzbjYzaEktaS1sZXUtcS1BWlE2TUNvdE9kWWN1TnBEOHBTY3Nv?oc=5)
+
+2026-12-18 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUHRxRkxPMVRSdVNoSkF5Ym95NmYtYUs0NjltemEtTTB6eG56bUxNWFE0WDNXUzh2T2ROSFY1UGk2OUU3NURRdkwtX1I1V2VyTlNEWDBIbzc5UnR1aW15YmpZOFNFVkpCcUk5SDJzTWhnT281RGR0SXp3M01Xa1BIVG1XcWlIV2JpbnFPVENQSTVVck10V3h4YlJaZjhUU0lRTHp6NHVGUGozR0hGR2JnS2k4UURDQlQ2RDJzbjYzaEktaS1sZXUtcS1BWlE2TUNvdE9kWWN1TnBEOHBTY3Nv?oc=5)
+
+---
+
+### [Addio a Michael Durrell, morto a 87 anni per una polmonite l'attore di Beverly Hills 90210, interpretò il papà di Donna Martin - Il Giornale d'Italia](https://news.google.com/rss/articles/CBMijgJBVV95cUxQeUZ2UFZRcXRQeFRTSnZvVjdMX0lLYmlPTVNBdkZuRWdZT3hQS0dETGQ3c3IxeTdieXVsczMtaGJxQzN6MXlqUl9GZXN1MTZzT19XSVZ5eVpqZnNXTXpLM3Z4UTlmMl9vZnZFVGFUNVVuOF81VGQ3dmh1WERFUXczS2psVmlfSFJvSWxPajc0TldSekhMMG9MbXBTSUpPQWhUN1dYSzFpZDFQV3Utbk1jZTQzOVhJQmNkS3QwQXdnWTVVVzN2cEF4bE42MnBXZWpvZ1NhS29KRlRxTndaazFVLVVGdkhDckNrTU5NaWJNQ0Q3UkdaSVl2VzBYTzJ5NWVuZ0Zmc0pWdTg4SWRvN3c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Il Giornale d'Italia](https://news.google.com/rss/articles/CBMijgJBVV95cUxQeUZ2UFZRcXRQeFRTSnZvVjdMX0lLYmlPTVNBdkZuRWdZT3hQS0dETGQ3c3IxeTdieXVsczMtaGJxQzN6MXlqUl9GZXN1MTZzT19XSVZ5eVpqZnNXTXpLM3Z4UTlmMl9vZnZFVGFUNVVuOF81VGQ3dmh1WERFUXczS2psVmlfSFJvSWxPajc0TldSekhMMG9MbXBTSUpPQWhUN1dYSzFpZDFQV3Utbk1jZTQzOVhJQmNkS3QwQXdnWTVVVzN2cEF4bE42MnBXZWpvZ1NhS29KRlRxTndaazFVLVVGdkhDckNrTU5NaWJNQ0Q3UkdaSVl2VzBYTzJ5NWVuZ0Zmc0pWdTg4SWRvN3c?oc=5)
+
+---
+
+### [Michael Durrell morto a Los Angeles per una polmonite: addio al dottor John Martin, il papà di Donna in Beverly Hills 90210](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcW9PajByakZVY0xMcEhsU3VkaGMzcmtwdUJENXZjWUZHOExhaEcxTndIQXVZLUt0VU11MDBfcVhJZ1dna3h1alhaWjBkeFFISXdYZkRiTzM4QTlxVWs5bDdORXhORHlVNl9xLWowMlhBd3ljQlBKRlVaUG1vejdidlEwRmJLVUdSeGNPdWhDZW8xTzltbC1GaXVaWHF4d2ZvT2p3NWZmX2dabHZRb3ZuLVBRYU04eUxVcWtOcFRxck5XUTJRM1dIcl9RYWxMNWdfZzd1aF9DY2M2RVlKNmxyTGh5LUVPWk8tTGNQd2JR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [AlphabetCity](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcW9PajByakZVY0xMcEhsU3VkaGMzcmtwdUJENXZjWUZHOExhaEcxTndIQXVZLUt0VU11MDBfcVhJZ1dna3h1alhaWjBkeFFISXdYZkRiTzM4QTlxVWs5bDdORXhORHlVNl9xLWowMlhBd3ljQlBKRlVaUG1vejdidlEwRmJLVUdSeGNPdWhDZW8xTzltbC1GaXVaWHF4d2ZvT2p3NWZmX2dabHZRb3ZuLVBRYU04eUxVcWtOcFRxck5XUTJRM1dIcl9RYWxMNWdfZzd1aF9DY2M2RVlKNmxyTGh5LUVPWk8tTGNQd2JR?oc=5)
+
+---
+
+### [Christoph Blocher è stato ricoverato d'urgenza in ospedale per una polmonite - blue News](https://news.google.com/rss/articles/CBMizAFBVV95cUxPSzRKdmJLYXVGTjZCN3JCQ05UdDIwTVhkNnYzS0trREN1VzBBRnc5SFBVd3VNaHQ3aDNMdEF3NXd0QnJNVUxZcDNwOF93V2xRaFI2eE1oWWxzbS14b1ZPRkcyWVhVaGNRemljOFh4VUJRZXFnbDlPM2pKS1otczRxb1RFbzhZNUtxSG5YNDBjdWJKekZKajE2VklVdF9DRUZ6QmNjU2p1OW5pYldFYUNQcGpFczVPMk5lUFVPeDBZV0h2UXpmUlJLV3FJLWM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [blue News](https://news.google.com/rss/articles/CBMizAFBVV95cUxPSzRKdmJLYXVGTjZCN3JCQ05UdDIwTVhkNnYzS0trREN1VzBBRnc5SFBVd3VNaHQ3aDNMdEF3NXd0QnJNVUxZcDNwOF93V2xRaFI2eE1oWWxzbS14b1ZPRkcyWVhVaGNRemljOFh4VUJRZXFnbDlPM2pKS1otczRxb1RFbzhZNUtxSG5YNDBjdWJKekZKajE2VklVdF9DRUZ6QmNjU2p1OW5pYldFYUNQcGpFczVPMk5lUFVPeDBZV0h2UXpmUlJLV3FJLWM?oc=5)
+
+---
+
+### [È morto Michael Durrell, celebre attore di Beverly Hills 90210’: aveva 87 anni | Fatale una polmonite](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ0pyR3BHY29sQjRIS1RDNy1tUTUtNWNJQlByOUd3VHc2WUt5MnFIYXU4bVBxa25QWHdMdTUtNEhyOWpCLVpsU3JwaUdsY3dKOEdMdllBT2prcnN0LTdFTDdMcmk1OHB1WE1jSklHdWp1eVNJTEZOY2MtblFRWUdUN3pFQjlKamlMNVFlUW1BMzFiOUN0QWhNSkxUalBtMVp0blpsOTVJV0I4ei04MWFQemlmcFJQT3ZZRjd5UWhybVhZbTIwVnhWdTE4NUJzazI4QTQ1YXhEd9IB3AFBVV95cUxNTG9jRDgxRGJ2SlVHTktJZWsyRG9UbTEzdldjSTFjTTRHUVRMUlhIeS00MVF4MW93dGNldzVkRFpKb1hZZ2pIV1g4X0twWUFIeFA1ZExIZ3hoYzNvNFN0QTlCd2RfNTNZTlVFMGlsdHViV0tUZjdTSWRkZzJNanBVbUxibG9xaGhZOXJ6YUJ0aVZWNjdlaXVpRTdwMXJVUWNXNVNEaW9sSWdKbTNnb2VQY3laYmNCRXZHOUJweTk4cUxScFFJdy0tUTdrdWVDSU10cXpzdVFXdndyV3JT?oc=5)
+
+2026-12-18 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [IlSussidiario.net](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ0pyR3BHY29sQjRIS1RDNy1tUTUtNWNJQlByOUd3VHc2WUt5MnFIYXU4bVBxa25QWHdMdTUtNEhyOWpCLVpsU3JwaUdsY3dKOEdMdllBT2prcnN0LTdFTDdMcmk1OHB1WE1jSklHdWp1eVNJTEZOY2MtblFRWUdUN3pFQjlKamlMNVFlUW1BMzFiOUN0QWhNSkxUalBtMVp0blpsOTVJV0I4ei04MWFQemlmcFJQT3ZZRjd5UWhybVhZbTIwVnhWdTE4NUJzazI4QTQ1YXhEd9IB3AFBVV95cUxNTG9jRDgxRGJ2SlVHTktJZWsyRG9UbTEzdldjSTFjTTRHUVRMUlhIeS00MVF4MW93dGNldzVkRFpKb1hZZ2pIV1g4X0twWUFIeFA1ZExIZ3hoYzNvNFN0QTlCd2RfNTNZTlVFMGlsdHViV0tUZjdTSWRkZzJNanBVbUxibG9xaGhZOXJ6YUJ0aVZWNjdlaXVpRTdwMXJVUWNXNVNEaW9sSWdKbTNnb2VQY3laYmNCRXZHOUJweTk4cUxScFFJdy0tUTdrdWVDSU10cXpzdVFXdndyV3JT?oc=5)
+
+---
+
+### [Matteo Bassetti - BRONCHITE NON SIGNIFICA ANTIBIOTICO! (15.12.26)](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTkJ4bHJnNEZzRjJDNF9sR2ZkVl9UWU1TY1I5cDQ2MnNLWm83R3hDYUxmRzJCX0ROdWFZU05mU3JJY2RkZVdUVDVuVlFOeXVPbjMtdzdoTzVtMzBiZl9ZejJfZFpMWjJ3SjFNSmFGelNTZkV1VnFiVWY0bFF1MXpoRF91NXpDbW00Z1RqMndaalJ5Z0VuQUxkbGI3dU0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Pupia.tv](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTkJ4bHJnNEZzRjJDNF9sR2ZkVl9UWU1TY1I5cDQ2MnNLWm83R3hDYUxmRzJCX0ROdWFZU05mU3JJY2RkZVdUVDVuVlFOeXVPbjMtdzdoTzVtMzBiZl9ZejJfZFpMWjJ3SjFNSmFGelNTZkV1VnFiVWY0bFF1MXpoRF91NXpDbW00Z1RqMndaalJ5Z0VuQUxkbGI3dU0?oc=5)
+
+---
+
+### [Due dipendenti con la bronchite cronica per aver respirato guano di piccione: condannato il datore di lavoro - La Stampa](https://news.google.com/rss/articles/CBMiugFBVV95cUxNMm1ERHp2WkpRSW95a1hNN3ZGSUhJdkZRWC1EZkNVRlRxUmRpcElHODkzb1FYeHlBYS1ta3BXVVp4TXUtbUhhdzV6QTBScU92WHRxM05MX1pYcWZ3d0k0X3NmX0VMOVh0b3FXMC1QNUVyUzVkOVc4SG1rVGZfLXYtZDJCTUNQMWFYTFlMNGl4T1JJUEdUMnJDcjdXVjFJWlJLX0UxeFRVdkFFY3ZrM2NBa19HTzJLZTJneWc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [La Stampa](https://news.google.com/rss/articles/CBMiugFBVV95cUxNMm1ERHp2WkpRSW95a1hNN3ZGSUhJdkZRWC1EZkNVRlRxUmRpcElHODkzb1FYeHlBYS1ta3BXVVp4TXUtbUhhdzV6QTBScU92WHRxM05MX1pYcWZ3d0k0X3NmX0VMOVh0b3FXMC1QNUVyUzVkOVc4SG1rVGZfLXYtZDJCTUNQMWFYTFlMNGl4T1JJUEdUMnJDcjdXVjFJWlJLX0UxeFRVdkFFY3ZrM2NBa19HTzJLZTJneWc?oc=5)
+
+---
+
+### [Sanremo, una donna di 75 anni dimessa dal Pronto soccorso scopre di avere una polmonite: il racconto del figlio](https://news.google.com/rss/articles/CBMimAJBVV95cUxOLXcyV21HTWc4OHpWM2pPalRsSDRsOGtaSkNhTEp0blMzZzFXOVlKVE1CaXp2UEYzbEsxNTJ0dWhNcXo4LUpKVldNczVlbHJpdWRROTlkRkRnZEVZby1KRHJwS2piNFNlT1E2T1RNRlpoNUNhZWVaUnp5SkNLbkg3R3JiSmYxdnljMkpoamtIQTE1VFk3UDZCOF9PXzlCTGlxOWRJX0JJV0p0QTJwb0VvX01qR1dkczBScFhrTEhmQS1jdXJlTjgtTUJjUnVmZEFKT0FKU25zdHQyVDZsMThPNU93VXhBZ2g0ZnJqOHpZNzg5ZzdTQXdteWhTanJhb2VIUXlJV01BWUtZbkxHMzJpcGhIVFFCWTR30gGLAkFVX3lxTE9MbTdlLUxpNVVELWlITGxSNC1uUHZkVk1KNElzRGRSWmVkZlJkaXo3Z0FEZWQ1QWQ2UDV3dEhTRXFodFRxWXR4VjNaMDVPZ2lIOHVvc1VmY1N3V0hUY2tUbkhoWndMMVY3czVlaGdGY1hMYzhxQTlOLW5QNS1pV3R2NEZjUk1EM1F6NnR6NFd0TUdWMG9JSk1VTkZMMDBIckpKMGJTVWJvTGhRY09HbmROOUxOTllmSzRiMnhWYV9UckdrT0ZTWF9jV1d6b1V4VGxrM2tfTXlDMVdTSGFvbnI5RzFEVDA5VzVaYXI5RjRBb0tzSVlnRXl4bHhCVUdfelpuaGtwQXZBdnk1MA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Sanremonews](https://news.google.com/rss/articles/CBMimAJBVV95cUxOLXcyV21HTWc4OHpWM2pPalRsSDRsOGtaSkNhTEp0blMzZzFXOVlKVE1CaXp2UEYzbEsxNTJ0dWhNcXo4LUpKVldNczVlbHJpdWRROTlkRkRnZEVZby1KRHJwS2piNFNlT1E2T1RNRlpoNUNhZWVaUnp5SkNLbkg3R3JiSmYxdnljMkpoamtIQTE1VFk3UDZCOF9PXzlCTGlxOWRJX0JJV0p0QTJwb0VvX01qR1dkczBScFhrTEhmQS1jdXJlTjgtTUJjUnVmZEFKT0FKU25zdHQyVDZsMThPNU93VXhBZ2g0ZnJqOHpZNzg5ZzdTQXdteWhTanJhb2VIUXlJV01BWUtZbkxHMzJpcGhIVFFCWTR30gGLAkFVX3lxTE9MbTdlLUxpNVVELWlITGxSNC1uUHZkVk1KNElzRGRSWmVkZlJkaXo3Z0FEZWQ1QWQ2UDV3dEhTRXFodFRxWXR4VjNaMDVPZ2lIOHVvc1VmY1N3V0hUY2tUbkhoWndMMVY3czVlaGdGY1hMYzhxQTlOLW5QNS1pV3R2NEZjUk1EM1F6NnR6NFd0TUdWMG9JSk1VTkZMMDBIckpKMGJTVWJvTGhRY09HbmROOUxOTllmSzRiMnhWYV9UckdrT0ZTWF9jV1d6b1V4VGxrM2tfTXlDMVdTSGFvbnI5RzFEVDA5VzVaYXI5RjRBb0tzSVlnRXl4bHhCVUdfelpuaGtwQXZBdnk1MA?oc=5)
+
+---
+
+### [Sanremo, una donna di 75 anni dimessa dal Pronto soccorso scopre di avere una polmonite: il racconto del figlio](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTG03ZS1MaTVVRC1pSExsUjQtblB2ZFZNSjRJc0RkUlplZGZSZGl6N2dBRGVkNUFkNlA1d3RIU0VxaHRUcVl0eFYzWjA1T2dpSDh1b3NVZmNTd1dIVGNrVG5IaFp3TDFWN3M1ZWhnRmNYTGM4cUE5Ti1uUDUtaVd0djRGY1JNRDNRejZ0ejRXdE1HVjBvSUpNVU5GTDAwSHJKSjBiU1Vib0xoUWNPR25kTjlMTk5ZZks0YjJ4VmFfVHJHa09GU1hfY1dXem9VeFRsazNrX015QzFXU0hhb25yOUcxRFQwOVc1WmFyOUY0QW9Lc0lZZ0V5eGx4QlVHX3pabmhrcEF2QXZ5NTDSAYsCQVVfeXFMT0xtN2UtTGk1VUQtaUhMbFI0LW5QdmRWTUo0SXNEZFJaZWRmUmRpejdnQURlZDVBZDZQNXd0SFNFcWh0VHFZdHhWM1owNU9naUg4dW9zVWZjU3dXSFRja1RuSGhad0wxVjdzNWVoZ0ZjWExjOHFBOU4tblA1LWlXdHY0RmNSTUQzUXo2dHo0V3RNR1Ywb0lKTVVORkwwMEhySkowYlNVYm9MaFFjT0duZE45TE5OWWZLNGIyeFZhX1RyR2tPRlNYX2NXV3pvVXhUbGsza19NeUMxV1NIYW9ucjlHMURUMDlXNVphcjlGNEFvS3NJWWdFeXhseEJVR196Wm5oa3BBdkF2eTUw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Sanremonews](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTG03ZS1MaTVVRC1pSExsUjQtblB2ZFZNSjRJc0RkUlplZGZSZGl6N2dBRGVkNUFkNlA1d3RIU0VxaHRUcVl0eFYzWjA1T2dpSDh1b3NVZmNTd1dIVGNrVG5IaFp3TDFWN3M1ZWhnRmNYTGM4cUE5Ti1uUDUtaVd0djRGY1JNRDNRejZ0ejRXdE1HVjBvSUpNVU5GTDAwSHJKSjBiU1Vib0xoUWNPR25kTjlMTk5ZZks0YjJ4VmFfVHJHa09GU1hfY1dXem9VeFRsazNrX015QzFXU0hhb25yOUcxRFQwOVc1WmFyOUY0QW9Lc0lZZ0V5eGx4QlVHX3pabmhrcEF2QXZ5NTDSAYsCQVVfeXFMT0xtN2UtTGk1VUQtaUhMbFI0LW5QdmRWTUo0SXNEZFJaZWRmUmRpejdnQURlZDVBZDZQNXd0SFNFcWh0VHFZdHhWM1owNU9naUg4dW9zVWZjU3dXSFRja1RuSGhad0wxVjdzNWVoZ0ZjWExjOHFBOU4tblA1LWlXdHY0RmNSTUQzUXo2dHo0V3RNR1Ywb0lKTVVORkwwMEhySkowYlNVYm9MaFFjT0duZE45TE5OWWZLNGIyeFZhX1RyR2tPRlNYX2NXV3pvVXhUbGsza19NeUMxV1NIYW9ucjlHMURUMDlXNVphcjlGNEFvS3NJWWdFeXhseEJVR196Wm5oa3BBdkF2eTUw?oc=5)
+
+---
+
+### [Matteo Bassetti - 🫁 BRONCHITE NON SIGNIFICA ANTIBIOTICO!(14.12.26)](https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHFocTMyV1lPMW5FYzRLMVJVV2dlUFh6Q0FoejJMc2hoTmJjWHh4V011dUtPQWwyRnMwUmNtazJDVW4xVGZDckxRT0NsdHdzYWs5QnlicHQ0ZmV1bFR1R1VoazdMdEJHTmlHMXlJbXBfYkItYUNBY0ItZ1N6WHNneHZZdkxlMFpWelV2by1uT3ExY0taTkdYUkpwSGpNWFlEdHVNQ1VYUDVCU1Jx?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Pupia.tv](https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHFocTMyV1lPMW5FYzRLMVJVV2dlUFh6Q0FoejJMc2hoTmJjWHh4V011dUtPQWwyRnMwUmNtazJDVW4xVGZDckxRT0NsdHdzYWs5QnlicHQ0ZmV1bFR1R1VoazdMdEJHTmlHMXlJbXBfYkItYUNBY0ItZ1N6WHNneHZZdkxlMFpWelV2by1uT3ExY0taTkdYUkpwSGpNWFlEdHVNQ1VYUDVCU1Jx?oc=5)
+
+---
 
 ### [Ho vinto una scommessa con il sindaco di Mosca ingurgitando 23 shot di vodka Poi sono finito a rotolarmi nudo nella neve facendo sesso con David Mi è costato una polmonite con tre mesi di ricovero | così Guillermo Mariotto - Zazoom Social News](https://news.google.com/rss/articles/CBMizwJBVV95cUxQSVZEMzVXUi1PbFo3QWV5RTNVLXdjZG5iSFk5cl9tOXhhTVBsTEIxWXVxTDhqN3RwdElYRUVsek9Ob0Ntd2Z4Yzc4aHJ1R0lMb25uQWlsNjF2SmpqTlZwbWhCb242Z1k4Yno3NkpoZDAwOEdPYk1vdVE2UGFZNmZyRVdzdk92VEF5NXpYSEZMcTMxQlBVODhrSUFTZnc4S19rQVo1T0pWaXhKSWR1emxiZV9CMlVJQWE0M2pkeVNjR2RTaHB2OFZQU25SN25mUGh4QnhSOWpMZjQ1N1c1c2x2amFOWmh3blZGdnY4Q1QtTmktUnFTeGluMlFUTFBNbzdfWjM1V0hUcHE3N3Z2ZVNma2dhTGw5STNwampkNkRmTTRQMlU5d3VlbmFBNUlaZzIwb0g3MmZScTZLWHlPRmJtQzF6RXUwa3k0bHB1aVFuZw?oc=5)
 
@@ -49,6 +149,16 @@ Questa pagina combina le indicazioni previste dall’IA per Cefazolin con le ult
 <span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
 
 Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMizwJBVV95cUxQSVZEMzVXUi1PbFo3QWV5RTNVLXdjZG5iSFk5cl9tOXhhTVBsTEIxWXVxTDhqN3RwdElYRUVsek9Ob0Ntd2Z4Yzc4aHJ1R0lMb25uQWlsNjF2SmpqTlZwbWhCb242Z1k4Yno3NkpoZDAwOEdPYk1vdVE2UGFZNmZyRVdzdk92VEF5NXpYSEZMcTMxQlBVODhrSUFTZnc4S19rQVo1T0pWaXhKSWR1emxiZV9CMlVJQWE0M2pkeVNjR2RTaHB2OFZQU25SN25mUGh4QnhSOWpMZjQ1N1c1c2x2amFOWmh3blZGdnY4Q1QtTmktUnFTeGluMlFUTFBNbzdfWjM1V0hUcHE3N3Z2ZVNma2dhTGw5STNwampkNkRmTTRQMlU5d3VlbmFBNUlaZzIwb0g3MmZScTZLWHlPRmJtQzF6RXUwa3k0bHB1aVFuZw?oc=5)
+
+---
+
+### [Enrico Brignano al gelo allo show di Ancona la moglie Flora Canto | Pubblico morto di freddo lui con la bronchite Il consorzio | Guasto imprevisto ci dispiace - Zazoom Social News](https://news.google.com/rss/articles/CBMiowJBVV95cUxQLXdEMEJ3c0FwUjJHQ2ZhVlVBSFItdHd0UnZjU3hfUWhoQ3JMQU1RQTJZdlQxcnp5ODRSSGFmSW9pOG15TGFXR1hGU3JTRWluWWkwVDVCeVJqaWF3b0dzQW5vNXpCU3FYWEVDWFVnTi16VnJQZzIxU0dTQU9RdkpwWUhfVmhuR3lUbWxjLVdUMG5EM0RWeFlRUUxXYUZCaTJOVDJjbzByeVZQenNwX2QyZnRwNUpzWTZFam1QYXh2OS1walZ3WjJYeEpfNGVvWGRmNGtzcmxLVjdKRDAzSk81SEh6ajM0X3htZExFdTlnS2ZsZlpOcU9FcmptU3RRbEZPRTZERDN5YjUxakRXM1NGVWgxNFlvbUZJZ1QwVFdDdWhwZWs?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiowJBVV95cUxQLXdEMEJ3c0FwUjJHQ2ZhVlVBSFItdHd0UnZjU3hfUWhoQ3JMQU1RQTJZdlQxcnp5ODRSSGFmSW9pOG15TGFXR1hGU3JTRWluWWkwVDVCeVJqaWF3b0dzQW5vNXpCU3FYWEVDWFVnTi16VnJQZzIxU0dTQU9RdkpwWUhfVmhuR3lUbWxjLVdUMG5EM0RWeFlRUUxXYUZCaTJOVDJjbzByeVZQenNwX2QyZnRwNUpzWTZFam1QYXh2OS1walZ3WjJYeEpfNGVvWGRmNGtzcmxLVjdKRDAzSk81SEh6ajM0X3htZExFdTlnS2ZsZlpOcU9FcmptU3RRbEZPRTZERDN5YjUxakRXM1NGVWgxNFlvbUZJZ1QwVFdDdWhwZWs?oc=5) · [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMisAJBVV95cUxQU21fdm9EdjlvXzlBRzRTWktWVllrUGpZdjBKQm4xdVBSVWZMOUVyb21kM3c3Mlg5THo4XzdRbUtVdVh6N3JGemNYMHFRVWt1NDdNR0R0RDkzMko1X2RUR2ZndmhUVm5iN05rUGkwVS1rQlBrNzYtc3dBVV9tTWVkRERhaWt5NGd0VGhXSGV4akk5Z0xJaFp0NXUxWDhFS3pGMG9Wc2xsXzJQWUxJeTNpLW9QVUY0SEc1MGFMX0RyWEFKNEpocFNZOU9Zcy1kVFBfLTdhVFZLNzRtdTBLWm9OWVc1RlktNnNydHJGYlVhbndQOU4zMFQteElVOEU0RWxOX2ZfaU8yVDlzcGk5SVJWUXRtbmZjekRmaDlrZm9uX2l4ZGI2cnJxa2lOZlFGR2Vr?oc=5)
 
 ---
 

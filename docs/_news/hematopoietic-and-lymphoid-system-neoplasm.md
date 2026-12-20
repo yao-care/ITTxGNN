@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su tumori del sangue (hematopoietic and lymphoid system neoplasm)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su tumori del sangue (hematopoietic and lymphoid system neoplasm). 12 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su tumori del sangue (hematopoietic and lymphoid system neoplasm). 21 notizie, 1 farmaci correlati."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-20
 ---
 
 # Notizie su tumori del sangue (hematopoietic and lymphoid system neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano tumori del sangue (hematopoietic and lymphoid system neoplasm)?">
-<strong>tumori del sangue (hematopoietic and lymphoid system neoplasm)</strong> conta attualmente <strong>12 notizie</strong> e 1 farmaci correlati.
+<strong>tumori del sangue (hematopoietic and lymphoid system neoplasm)</strong> conta attualmente <strong>21 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,79 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tumori del 
 </ul>
 </div>
 
-## Notizie correlate (12)
+## Notizie correlate (21)
+
+### [Tumori del sangue: riconoscere i segni e le cause della malattia.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnlpVzh1bXhLVFlJXy16UWZKNjVTSmg4eTkxRjRCY0VNSFRZU000Q1Y3aEdwUTRFYVowX21fcXpxbUluN3c0OG4zV3V3dTUzS09VSUVvU2lwdTBVeDh1TzFTb2RaM1d6cF9WdEplc2lERDY3eERoU2wwSGhQelc3RDF5N3FUMWM?oc=5)
+
+2026-12-19
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnlpVzh1bXhLVFlJXy16UWZKNjVTSmg4eTkxRjRCY0VNSFRZU000Q1Y3aEdwUTRFYVowX21fcXpxbUluN3c0OG4zV3V3dTUzS09VSUVvU2lwdTBVeDh1TzFTb2RaM1d6cF9WdEplc2lERDY3eERoU2wwSGhQelc3RDF5N3FUMWM?oc=5)
+
+---
+
+### [Terapia CAR-T: una rivoluzione nella lotta contro i tumori del sangue - Vita Casalese](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUDk2Vk5XRnJhQ250T2NXc21NRXpIc215dXFoU3N4ZHpRM1ZRNzVCWjN3aEpuSW9fUERGcUhsZXlFZDBuSENweWZfOVNFeDluRDc1U2dxYmZfaGJDZ0ZtaVE5QlZVcXpEbzl1UkdabDc2R3laMFpYd1YzaHlsbUNscGNaQUdIMUFTX1ZOTV9tOTRtMTFsTUdJSnN4b2psNmxGUGQzTldmX3pENm15T3gwNC1pMmNrcG5vT0E?oc=5)
+
+2026-12-18
+
+Fonte: [Vita Casalese](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUDk2Vk5XRnJhQ250T2NXc21NRXpIc215dXFoU3N4ZHpRM1ZRNzVCWjN3aEpuSW9fUERGcUhsZXlFZDBuSENweWZfOVNFeDluRDc1U2dxYmZfaGJDZ0ZtaVE5QlZVcXpEbzl1UkdabDc2R3laMFpYd1YzaHlsbUNscGNaQUdIMUFTX1ZOTV9tOTRtMTFsTUdJSnN4b2psNmxGUGQzTldmX3pENm15T3gwNC1pMmNrcG5vT0E?oc=5)
+
+---
+
+### [Tumori del sangue: effetti positivi del vaccino anti covid in pazienti affetti da leucemia - Sanità in Sicilia](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXEwdTMxckNoMU9SVXZ4Zjlmd1Uyc1pIeWNsdmZtNVdhNGFoSV9VZmg1Yi1pRFNmNzhsQ0daRHREa3U0QnAyM3l1X0VDbVk1ZVVTWG12VWFJRmFzT2ZyV3FfWVFwUkxmRXB1Z0J2TXVrb3NqeEozRWZmTHFDbzJOQ0piMFVXY0FqS1ZHRk5tV1RfWXRCZDl6UElkN3lSeDhjUDN1eGxqT2dxMWlwWVNXa2pUWVczalpL?oc=5)
+
+2026-12-17
+
+Fonte: [Sanità in Sicilia](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXEwdTMxckNoMU9SVXZ4Zjlmd1Uyc1pIeWNsdmZtNVdhNGFoSV9VZmg1Yi1pRFNmNzhsQ0daRHREa3U0QnAyM3l1X0VDbVk1ZVVTWG12VWFJRmFzT2ZyV3FfWVFwUkxmRXB1Z0J2TXVrb3NqeEozRWZmTHFDbzJOQ0piMFVXY0FqS1ZHRk5tV1RfWXRCZDl6UElkN3lSeDhjUDN1eGxqT2dxMWlwWVNXa2pUWVczalpL?oc=5)
+
+---
+
+### [Tumori del sangue nuove frontiere | Seguiamo fino a mille pazienti - Zazoom Social News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVXllbFFRYWFvUU4wYmhaMFVTUTRwVUtoV2Nlem5ENk9CQzR1SnVxZXdvdWdBLXJuczk0RUlfNHVXYVpHMmZVc1dJX3dBekZPRFRUbVRVSE0zd0FIM1NpTm9DQVlzM2VlWTktWUU4dGJFWVAzRnVkTkw1U1VUUWVMb19ZVXY1bHFFOWdvelNIczlRZVhwdWVaVWhTU2pSZkJwV3RFck5LbFBpZm8?oc=5)
+
+2026-12-16
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVXllbFFRYWFvUU4wYmhaMFVTUTRwVUtoV2Nlem5ENk9CQzR1SnVxZXdvdWdBLXJuczk0RUlfNHVXYVpHMmZVc1dJX3dBekZPRFRUbVRVSE0zd0FIM1NpTm9DQVlzM2VlWTktWUU4dGJFWVAzRnVkTkw1U1VUUWVMb19ZVXY1bHFFOWdvelNIczlRZVhwdWVaVWhTU2pSZkJwV3RFck5LbFBpZm8?oc=5)
+
+---
+
+### [Tumori del sangue, nuove frontiere: "Seguiamo fino a mille pazienti" - Il Resto del Carlino](https://news.google.com/rss/articles/CBMikwFBVV95cUxNajhXVlRDR09pbGs2eGl1M2RRS09nUmZLWnd6aWdBZnZNVjY3TTc5aWthdEsxR1ZpSk1UMUZDdUtZTHJrMWVOMW1mNktscGkzSEtNRlZRQUpTWmpHYlJkc2hVREE1YVZBOXA0MzFZUWxUNFdJcnBDVVMxenhVVXpQZ2xuZDN3WE1iYVc3UjRyYmZWUDg?oc=5)
+
+2026-12-16
+
+Fonte: [Il Resto del Carlino](https://news.google.com/rss/articles/CBMikwFBVV95cUxNajhXVlRDR09pbGs2eGl1M2RRS09nUmZLWnd6aWdBZnZNVjY3TTc5aWthdEsxR1ZpSk1UMUZDdUtZTHJrMWVOMW1mNktscGkzSEtNRlZRQUpTWmpHYlJkc2hVREE1YVZBOXA0MzFZUWxUNFdJcnBDVVMxenhVVXpQZ2xuZDN3WE1iYVc3UjRyYmZWUDg?oc=5)
+
+---
+
+### [Tumori del sangue, le terapie CAR-T conquistano nuovi centri negli Usa](https://news.google.com/rss/articles/CBMipwFBVV95cUxPVjZhVkdFMDRrLUVOcHVmc2tDZm9vU3pBOXNBd1pFRTA5c2g0QVNNLWVfZ2JWUTNiLXFoQjUwT2ZFdnlRYjI4R3NXWEFyS2Jrak8tdVlsRm1uczlSTWxHYkVZZEFZcG1mVnVpSDF6Yl8wcE05d0o3dk9RMFg2QjF1QVpmbmdlSUFKQmlrRGNqMjdsUnBzNUgtNXFfZXVZVHFHdXY0dDFicw?oc=5)
+
+2026-12-15
+
+Fonte: [Dazebaonews](https://news.google.com/rss/articles/CBMipwFBVV95cUxPVjZhVkdFMDRrLUVOcHVmc2tDZm9vU3pBOXNBd1pFRTA5c2g0QVNNLWVfZ2JWUTNiLXFoQjUwT2ZFdnlRYjI4R3NXWEFyS2Jrak8tdVlsRm1uczlSTWxHYkVZZEFZcG1mVnVpSDF6Yl8wcE05d0o3dk9RMFg2QjF1QVpmbmdlSUFKQmlrRGNqMjdsUnBzNUgtNXFfZXVZVHFHdXY0dDFicw?oc=5)
+
+---
+
+### [Tumori del sangue, nuove prospettive di cura senza chemio per il linfoma mantellare - la Repubblica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMFI3MDVSSEtUdDYwdDlaM1FlV29kZ3BVYWx3R1FQTU40VWdBV1l0QmFPRUVWWkxNSGZmbkxsdzdPc0w3ZFpsWHBVa05zVXJWWEtoeHloNGZQLUFuQ3ppXzlsUHVDelo4M0ZjYUVMdWFSeTU4Wmg2VUVOcGtsQ2ZMRWZ1eFlyNzlTX3liMXFxQUFKeE8tRnU3dThmZkcwMGp6VzhZeHV6YS0zc09mZG01aC1lNTEtUGIwMVV0cU4zT1ZUTXMwelpLNDhpSHdmdUk5TmY5cTgyazF3SFdYVWxlY1Z2MURuc1RlZ2tzMXJMSnQ?oc=5)
+
+2026-12-14
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMFI3MDVSSEtUdDYwdDlaM1FlV29kZ3BVYWx3R1FQTU40VWdBV1l0QmFPRUVWWkxNSGZmbkxsdzdPc0w3ZFpsWHBVa05zVXJWWEtoeHloNGZQLUFuQ3ppXzlsUHVDelo4M0ZjYUVMdWFSeTU4Wmg2VUVOcGtsQ2ZMRWZ1eFlyNzlTX3liMXFxQUFKeE8tRnU3dThmZkcwMGp6VzhZeHV6YS0zc09mZG01aC1lNTEtUGIwMVV0cU4zT1ZUTXMwelpLNDhpSHdmdUk5TmY5cTgyazF3SFdYVWxlY1Z2MURuc1RlZ2tzMXJMSnQ?oc=5)
+
+---
+
+### [TScan presenta dati di fase 1 per TSC-101 nei pazienti con tumori del sangue - Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMiywFBVV95cUxNYy12Mnh5X1FEMjcwNXNUbEdsRmZ4RkQyQ0tYQl9HMVBjdFNjUEpOWVpfV01HV3BWQUZFZXZCSEh4OC02UVRMQWVHLVdhQzhzMms2S2lvaHRpMExYcWpkNlFMMVNnNHNRd2c5Ni1UbnphR0tvcTlSeENmUDBjWEpUeTlxc25Belo0dzk4QTNYcVNFS0JxSGdYODV6N0lzcWhCRE1sdXhvaVJWSngwbGJENjJlZHJIb19HeUFYNWhiMzdERTEwaTllNG1rdw?oc=5)
+
+2026-12-14
+
+Fonte: [Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMiywFBVV95cUxNYy12Mnh5X1FEMjcwNXNUbEdsRmZ4RkQyQ0tYQl9HMVBjdFNjUEpOWVpfV01HV3BWQUZFZXZCSEh4OC02UVRMQWVHLVdhQzhzMms2S2lvaHRpMExYcWpkNlFMMVNnNHNRd2c5Ni1UbnphR0tvcTlSeENmUDBjWEpUeTlxc25Belo0dzk4QTNYcVNFS0JxSGdYODV6N0lzcWhCRE1sdXhvaVJWSngwbGJENjJlZHJIb19HeUFYNWhiMzdERTEwaTllNG1rdw?oc=5)
+
+---
+
+### [Tumori del sangue, nel reparto di Ematologia di Alessandria cento infusioni di cellule Car-T - La Stampa](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTE1La1lhcGZHQVJHZHh6YU5xT0J6T0NKME54N29DQ1Z3b2lqbXRnd1N0R29faG5DakljS3BCZGVrcmFPVURGV3N3am5oTXlwNUl3X2w1bEgtN216NUNLdlBQczBRM0pEQ1l6TjZOd2dsSk1kajFDVFVYNjJWaU5ZZUVKdl9XYjZNektlbWhKSjFmN0E1TU85dkJhNGM2bDlXLTRMOTNZaHVpZTZHSlY1WEF4enBFMVU5Ym1LeW1wYXJ2dTV6MXo0d2xhcXd4N0x5N1Vlc0dfdEpuS1QzSFIzd2JoRVVSZVNQ?oc=5)
+
+2026-12-11
+
+Fonte: [La Stampa](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTE1La1lhcGZHQVJHZHh6YU5xT0J6T0NKME54N29DQ1Z3b2lqbXRnd1N0R29faG5DakljS3BCZGVrcmFPVURGV3N3am5oTXlwNUl3X2w1bEgtN216NUNLdlBQczBRM0pEQ1l6TjZOd2dsSk1kajFDVFVYNjJWaU5ZZUVKdl9XYjZNektlbWhKSjFmN0E1TU85dkJhNGM2bDlXLTRMOTNZaHVpZTZHSlY1WEF4enBFMVU5Ym1LeW1wYXJ2dTV6MXo0d2xhcXd4N0x5N1Vlc0dfdEpuS1QzSFIzd2JoRVVSZVNQ?oc=5)
+
+---
 
 ### [Tumori del sangue: l'importanza della ricerca](https://news.google.com/rss/articles/CBMizgFBVV95cUxOcjN5d0pWY29CWDFBODJJQm5GT0N0ZkowVndyamxIbEhPYXY5aklFdHRDUEFFMXBSZDNCZzE0M1VKSXZ6TmNJZmhhRnotVU02U01QTlY5Q1VQZFg1NE0xMVdwcFZ2aFVBVWZGSDZBWXI5aTNLeWhvZ2RQaFZQQnFPVDBOUmx5VHh5X25ZMXBOWi1JZHhaRnFxRXRLQWZkOTI4UDhwTGFScWdNUHFldkJhTHd0YlZSSHFGMHIxRzkzTWZ4TXcwYURnd2U0aEUyZ9IB0wFBVV95cUxOdUFHeFhuTVJyN19oYUJKdXFLZzYzX0lwLWZ6THBCWjFBM3N4ZVNVMHBieUZnQnFJNWJqZWFFLXhYUzZuTlhoWTRqN1Q2YVBqN3QwV2UtbUNlWngwOEdoUFlfNTZTZDdqWjZHeXRQLWkzU05YMmRmRmhITFFMWEhIWnJjZkJFYmRjSGVMMTRyc1loVkNWbUo2ZVVZR09NMHRhaGN0bWNvQUg4OG9xNm90cUlLdE0xOUNKcDczYWNJZTYyUjhaZ1VBd2NBYjJFX2laRjhv?oc=5)
 
