@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute su ictus (stroke). 50 notizie, 2 farmaci correlati."
 permalink: /news/stroke/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Notizie su ictus (stroke)
@@ -33,6 +33,14 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ictus» ed 
 
 ## Notizie correlate (50)
 
+### [Johnson & Johnson Is Up 22.6% in 2026 Despite Milvexian’s Stroke Miss: Take Profits, or Buy More?](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZkx5em52a2xxLTcwTUZzcHNfVlRJWVY3bVdpSm1Da2g2TDBpQm82WXJpQkdjVWRKMHJ3NlQ3TDJmVlg4elZwbTY5aVNfNWZwSnNIdnVIZ3IwZEdESHlCdTMxekNZNENCaE0yQ1U1ZThlUEV2ZzRpTllOUHN2UlR1QnlyUjNNMTkwRXZzblBrR3NKN0lUTTZNNUZELUs3dFRPMWlCSlZUQjd0RzRPOF9NMEhWQ29RSzJneExN?oc=5)
+
+2026-12-19
+
+Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZkx5em52a2xxLTcwTUZzcHNfVlRJWVY3bVdpSm1Da2g2TDBpQm82WXJpQkdjVWRKMHJ3NlQ3TDJmVlg4elZwbTY5aVNfNWZwSnNIdnVIZ3IwZEdESHlCdTMxekNZNENCaE0yQ1U1ZThlUEV2ZzRpTllOUHN2UlR1QnlyUjNNMTkwRXZzblBrR3NKN0lUTTZNNUZELUs3dFRPMWlCSlZUQjd0RzRPOF9NMEhWQ29RSzJneExN?oc=5)
+
+---
+
 ### [Ictus, quel segnale improvviso che sembra sparire in 5 minuti: perché non bisogna mai aspettare e l'errore da non commettere](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQaHFUMDZSeUwzYlRfSHlSU0R6cjFoY29PeHVZSlZvVWc1Q2RvUlAwWXUwZ1pINzh4OFk3bU1UMkZKUGpsMlhLbWF1X1FIVlNKRGFVZTN3S002N2lRZHFONHk3N0U3WFVUbWVOcVdJdy15MHB6ZW1oSDB0d1JqMUphM0dJMHRaRW1Kd0dSSEwyTEZ6dlE1am1JMjl2YlRuSWFNOHhQdzlwczZWZEljNUJMa2xPbUx2RDlqa2ViZ21WNVJrd2tDQmVEQzMyMmxWR0o4eUtXcW5lWFZ2djBMT0tFalZzVWZ5WV81bTNXRU9wUE5CUmQ2VUEzWDR3?oc=5)
 
 2026-12-19
@@ -54,6 +62,14 @@ Fonte: [Ravenna Web Tv](https://news.google.com/rss/articles/CBMipwFBVV95cUxObmR
 2026-12-19
 
 Fonte: [Cuneocronaca.it](https://news.google.com/rss/articles/CBMitgFBVV95cUxPZkFDQWRzNlFHMzhzM3JUcWFjdVZaYXZtYm16eHoxNFI2U05qOHZNb0hBWlQ4bHBTREJ3YU4wNHJtODVvbFozYUFYRE1DVjBSX09tVldTdFpJeGc0VllLNEhfSGRGVkxWZG1uVXZDZEtFOHBIYlp6QklGT1B0MlNhczRic18xUkdYQnhzT2h5MmtjRGNwWUNTOTY3NVR4XzlGeFBrTWVweGdQb1h2N281TVpNUnV5QQ?oc=5)
+
+---
+
+### [Il trattamento dell'ictus e gli interventi neurovascolari presso SIS Vietnam stanno raggiungendo gli standard mondiali.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2wydkNJVHJkV2FQOFo3QmZkTFBWc3o5WjBMQ0VTeURaRTdhRVJPZmx0b21wS3g5cE43ak5PNENQTkFqOWtHeVRKSnlYSG04eFl5WXJFSGFsOTQ4RE1vcDNBcmNueVhEVHBvdXFDc3RDNC1FeF9ReGc5NTZWWk9nbE1yZzBLZ0JYMG4wS2NqMEFlbjAxWHg3UDl6a1pOYkNEV1pHam51Mjd3Rmc?oc=5)
+
+2026-12-19
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2wydkNJVHJkV2FQOFo3QmZkTFBWc3o5WjBMQ0VTeURaRTdhRVJPZmx0b21wS3g5cE43ak5PNENQTkFqOWtHeVRKSnlYSG04eFl5WXJFSGFsOTQ4RE1vcDNBcmNueVhEVHBvdXFDc3RDNC1FeF9ReGc5NTZWWk9nbE1yZzBLZ0JYMG4wS2NqMEFlbjAxWHg3UDl6a1pOYkNEV1pHam51Mjd3Rmc?oc=5)
 
 ---
 
@@ -414,22 +430,6 @@ Fonte: [Il Giornale di Chieti](https://news.google.com/rss/articles/CBMi9gFBVV95
 2026-12-11
 
 Fonte: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5HcTVDdGtiVG9Jd244LUNRWEFvcExQbHJiZVBmdTZ1Q2N3dFhuM3M5R2FNSy1Jc3Q3SW1z?oc=5)
-
----
-
-### [Vasto, riconoscimento internazionale alla Stroke Unit per l’assistenza ai pazienti con ictus - Notizie d'Abruzzo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdHI1RVFYZGd6VVEwejR0RTV2RXkwLTEwYXBVOGpzTUFUT2FxX2NvdmdneTZzSEVuQmdWSnpXaWIyT21pQXRxOUNDLS1mUFVPd1NVQWY2SlBRYWs0Q2pYN3BoeDJ3bDJWU1hfM2xCYTlhWWFGSGVoRzN2ZVFnX2pMTzVjdGFqQnpvenRQR0lyZElYVElvX1ZUdjItUzBMb2l6SThIVlZKc2FpcTdHVHpvNUx0NXBtdEE2enJ6c2YyaVp1M3hIZkNVOHZNaWVJRXZJWk1yTUZ6UTlCQQ?oc=5)
-
-2026-12-10
-
-Fonte: [Notizie d'Abruzzo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdHI1RVFYZGd6VVEwejR0RTV2RXkwLTEwYXBVOGpzTUFUT2FxX2NvdmdneTZzSEVuQmdWSnpXaWIyT21pQXRxOUNDLS1mUFVPd1NVQWY2SlBRYWs0Q2pYN3BoeDJ3bDJWU1hfM2xCYTlhWWFGSGVoRzN2ZVFnX2pMTzVjdGFqQnpvenRQR0lyZElYVElvX1ZUdjItUzBMb2l6SThIVlZKc2FpcTdHVHpvNUx0NXBtdEE2enJ6c2YyaVp1M3hIZkNVOHZNaWVJRXZJWk1yTUZ6UTlCQQ?oc=5)
-
----
-
-### [Colesterolo Ldl, una persona su due a rischio infarto e ictus non lo controlla o non lo cura bene - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMivwFBVV95cUxQaU9MRVZSSGVJT0o0SmRLOG40NXl6THJROVlSaFo1SlVabmNaeWhGTnZGOENpVGphb2FjdXJKWEEzbzN3ajFrX2lFN1YtYk55R0Y0S2ZDekdQbzVfUFpYNXd4QjJLc1RSTHRQMUd5eUN5TmRuajNBQ214QU9tMzRYcFdTcWZWQ0ZxZWtzNnBCMUpzWGEtanpjWDZWSXR0VUFTMXl5eHdaQ3NhRmZyS24xVXRCakpjaWd2WHBvVEgtMA?oc=5)
-
-2026-12-10
-
-Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMivwFBVV95cUxQaU9MRVZSSGVJT0o0SmRLOG40NXl6THJROVlSaFo1SlVabmNaeWhGTnZGOENpVGphb2FjdXJKWEEzbzN3ajFrX2lFN1YtYk55R0Y0S2ZDekdQbzVfUFpYNXd4QjJLc1RSTHRQMUd5eUN5TmRuajNBQ214QU9tMzRYcFdTcWZWQ0ZxZWtzNnBCMUpzWGEtanpjWDZWSXR0VUFTMXl5eHdaQ3NhRmZyS24xVXRCakpjaWd2WHBvVEgtMA?oc=5)
 
 ---
 
