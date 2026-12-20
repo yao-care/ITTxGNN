@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Glimepiride. 9 indicazioni previste."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Notizie su Glimepiride
@@ -69,7 +69,7 @@ Fonte: [The Wom Healthy](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZz
 
 <span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
 
-Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcXk4Q1hXemF0UGpwWmktZnVqUTh1NXZGbmJ2LVMzZUpTOWlKenRfNjU3Q1lMVzk3RWRDbTZFLXBPS2NMaFYyVHJSamxscmxMTlhkY2w3c0NpRlBZRU1aZkYzNWJLUV9DSEt0YWZGdGRGMjN3WS1ydnlwTng2SnkzU0xiRXIwVENy0gGEAUFVX3lxTE5ZVXpMRnBQYXhYRDI4VDlqa0dMSkN1eGMxQ3ZkS1VEMU5Jc243Z0dmT0FCT2w3akI0V1lqazRBLW5TRHlrNUg5RUNGbUgxcHlJU3VTYWR4dmdVa1RQeU9qZlh1UHlEamFPOGtWTDc4UV91ckhITXJ6NkNKZWszVkxHZ25fVw?oc=5) · [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeDZvcjRFVWp5di1LRUFZLXptbG9INl8xc1RLSHNlR2hyU1hISFplbHFqdllxUGdKcWdWMnFucDlWRmdYcXRhaWYxM3NUbl80bTlfT2YtbG42MVg2MGVWVlk5aVE5UlpuRWh4SHBiUS1uT2oxRjRTbFBYUi13NTAzZ0pkcmdINTJrTzJPbi1adjlEaFFwb09NSUhZcWkyYjF6cFUwa2NuN0NWY2wtNkZnMTVqcw?oc=5)
+Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcXk4Q1hXemF0UGpwWmktZnVqUTh1NXZGbmJ2LVMzZUpTOWlKenRfNjU3Q1lMVzk3RWRDbTZFLXBPS2NMaFYyVHJSamxscmxMTlhkY2w3c0NpRlBZRU1aZkYzNWJLUV9DSEt0YWZGdGRGMjN3WS1ydnlwTng2SnkzU0xiRXIwVENy0gGEAUFVX3lxTE5ZVXpMRnBQYXhYRDI4VDlqa0dMSkN1eGMxQ3ZkS1VEMU5Jc243Z0dmT0FCT2w3akI0V1lqazRBLW5TRHlrNUg5RUNGbUgxcHlJU3VTYWR4dmdVa1RQeU9qZlh1UHlEamFPOGtWTDc4UV91ckhITXJ6NkNKZWszVkxHZ25fVw?oc=5)
 
 ---
 

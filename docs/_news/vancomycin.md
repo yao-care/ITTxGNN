@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Vancomycin. 10 indicazioni previste."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Notizie su Vancomycin
@@ -43,6 +43,106 @@ Questa pagina combina le indicazioni previste dall’IA per Vancomycin con le ul
 </div>
 
 ## Notizie correlate (50)
+
+### [Woltemade da record in Europa: raggiunti Haaland e Raphinha - Tifo Juventus](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUZ2a3l0YzlqVktiQXJDMFRicWdYOG83Z1JiRllfcmlnN2ZHSll5cHZva3JYYUkzc2VaVVRtMjJ2LU9pSTBZdlUzN2N2eW1GTVdJZjJlNnRnekhVTVE0Z19ZRnFWanpYZEUtVVk1ZEdXTDl1Szl4aWV4bUwxWUJMNUVQYW1ieXQtVUJlX0huZnVlTjh3dWk5TXpudWhSYkE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Juventus](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUZ2a3l0YzlqVktiQXJDMFRicWdYOG83Z1JiRllfcmlnN2ZHSll5cHZva3JYYUkzc2VaVVRtMjJ2LU9pSTBZdlUzN2N2eW1GTVdJZjJlNnRnekhVTVE0Z19ZRnFWanpYZEUtVVk1ZEdXTDl1Szl4aWV4bUwxWUJMNUVQYW1ieXQtVUJlX0huZnVlTjh3dWk5TXpudWhSYkE?oc=5)
+
+---
+
+### [MasterChef, Lucca fa il tifo per Mia. La ventenne ufficialmente in gara - La Nazione](https://news.google.com/rss/articles/CBMigAFBVV95cUxOQzA2d0hHRGJvNGsyYkQ4S3ktVm1pYlE0WGlFTFpwS05yeUdZQzRMa09zUk5TdGJIVVBWUTM1bGZlSXdyb3pZSTVpN3VtVGdSN3ZYTE5rb2hTbXlNYTgyTE9vNmt2S251dHBZaFQzbXlDZFRaZ0Z3d2MtNlJldVRFRg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [La Nazione](https://news.google.com/rss/articles/CBMigAFBVV95cUxOQzA2d0hHRGJvNGsyYkQ4S3ktVm1pYlE0WGlFTFpwS05yeUdZQzRMa09zUk5TdGJIVVBWUTM1bGZlSXdyb3pZSTVpN3VtVGdSN3ZYTE5rb2hTbXlNYTgyTE9vNmt2S251dHBZaFQzbXlDZFRaZ0Z3d2MtNlJldVRFRg?oc=5)
+
+---
+
+### [Pd, l’assemblea ancora congelata. Manetti, tessera e "tifo Matteo" - La Nazione](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ0dMWUJTNVBwcVhxeXZnbGZlN19xSFVOOGVKUVl4bWVjeXNYbEZ6dmlCSTIzRnVqclZBM2ktNEdYRGUzaWlFXzBWUFpoMVc2V1hJSGY3bU9FcDBhX1FqZ3F3ZS0wMnk4RFR4SUVrQWFMQzF6M0N1NjNQQkxUT19hREdDRWhCS0pPUUFkQ3pIcw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [La Nazione](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ0dMWUJTNVBwcVhxeXZnbGZlN19xSFVOOGVKUVl4bWVjeXNYbEZ6dmlCSTIzRnVqclZBM2ktNEdYRGUzaWlFXzBWUFpoMVc2V1hJSGY3bU9FcDBhX1FqZ3F3ZS0wMnk4RFR4SUVrQWFMQzF6M0N1NjNQQkxUT19hREdDRWhCS0pPUUFkQ3pIcw?oc=5)
+
+---
+
+### [Roma, Gritti: “Abbiamo perso un po’ di solidità” - Tifo Juventus](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYnlqODlBTHZBa1l0djdUT05JeUV3RzhMdHNieU16dEJsNjdHbFZ3N3ZFeHpqdVBORjFtVUJ1bUdiU0xvSzdNdDk1MTZXMGR4dWF6eFBSTEdzVzFhVDBJWkNxamJXeWhkcENIcXMtVlRvTUMtalZTMFpaR2hrbzluS2FUX3h2YnFya0p3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Juventus](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYnlqODlBTHZBa1l0djdUT05JeUV3RzhMdHNieU16dEJsNjdHbFZ3N3ZFeHpqdVBORjFtVUJ1bUdiU0xvSzdNdDk1MTZXMGR4dWF6eFBSTEdzVzFhVDBJWkNxamJXeWhkcENIcXMtVlRvTUMtalZTMFpaR2hrbzluS2FUX3h2YnFya0p3?oc=5)
+
+---
+
+### [Juventus, Bremer: “Episodi? Non vogliamo avere alibi” - Tifo Juventus](https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXZwd01IOHlnaGZFY1pqTG1LT1ptcl9lNEZUYVkwbEhCR05OMzBWNjlUTU5FZ09sM21ZYndHblBvcmV3MjR2LTI5cFp5ajJ5OS1LM0ZyOHNnSzYzZTExUldQNV81QzlHSGg5Y3Q0OFVfQ0RuZEdfS0RpRU9MLUswREgyTWQ3MDNkUFlybXRNUURDZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Juventus](https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXZwd01IOHlnaGZFY1pqTG1LT1ptcl9lNEZUYVkwbEhCR05OMzBWNjlUTU5FZ09sM21ZYndHblBvcmV3MjR2LTI5cFp5ajJ5OS1LM0ZyOHNnSzYzZTExUldQNV81QzlHSGg5Y3Q0OFVfQ0RuZEdfS0RpRU9MLUswREgyTWQ3MDNkUFlybXRNUURDZw?oc=5)
+
+---
+
+### [Juventus, Woltemade: “Abbiamo dimostrato che lottiamo” - Tifo Juventus](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcmsyenhmWXVZb0taR3JxNXlrMGQ3MlRSLWR2bzBWVm1taThrajdlZ1NaZ3gzMW1hVVpxbnFKQjE4WTU0Y0VDS0pwRWVEd0FIbThIbUpralpvaHp6NEtnbXZSaEJ3WkZMVjFNRHowbWZheDFPVUZnVEZHUHcwS2VRc1RmYk8wVFZfcGZiMVo4aTl2SENf?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Juventus](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcmsyenhmWXVZb0taR3JxNXlrMGQ3MlRSLWR2bzBWVm1taThrajdlZ1NaZ3gzMW1hVVpxbnFKQjE4WTU0Y0VDS0pwRWVEd0FIbThIbUpralpvaHp6NEtnbXZSaEJ3WkZMVjFNRHowbWZheDFPVUZnVEZHUHcwS2VRc1RmYk8wVFZfcGZiMVo4aTl2SENf?oc=5)
+
+---
+
+### [Cairese-Carcarese: tifo e sfottò sugli spalti, la gallery](https://news.google.com/rss/articles/CBMikAFBVV95cUxNUkxxY09Qbk91ZFhDaWczN2xFcFhCNlpTUGRHS3FDb1ZoNWZrSDFwb3V2MjA5QXp1UWFEcE9OMVJSWW5JNjRweHZPbXJiUmVKUUQyX3IwZkNLWG1XSk9FR1cxa2hJdi1idmZtRXRnZkZuSmM3Sk1UcGlFVnp6MHdWOTlxZDc2OGNzUjBHa0RZQ1M?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [IVG.it](https://news.google.com/rss/articles/CBMikAFBVV95cUxNUkxxY09Qbk91ZFhDaWczN2xFcFhCNlpTUGRHS3FDb1ZoNWZrSDFwb3V2MjA5QXp1UWFEcE9OMVJSWW5JNjRweHZPbXJiUmVKUUQyX3IwZkNLWG1XSk9FR1cxa2hJdi1idmZtRXRnZkZuSmM3Sk1UcGlFVnp6MHdWOTlxZDc2OGNzUjBHa0RZQ1M?oc=5)
+
+---
+
+### [Cosenza, crollo inatteso: la sosta arriva al momento giusto - Tifo Cosenza](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZkd0UjFJYXY4a1dTbkZ1TmtaQkpvMUhnckNNTmVDYmhfU01pVUN0d0hFYWw0cW4zOWFfZ3I5QW5ZdHp6UGdrVGZNUllWMXlabEwyM1R2cE85S2F3UWVwSm55WldHeXBjZ2xveTVCR2taUmpiX25YUnFHWk1xa01iVkNhaHJKZ21ESWRGSjV5MEg5YlU1WkFDMGc0bTc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZkd0UjFJYXY4a1dTbkZ1TmtaQkpvMUhnckNNTmVDYmhfU01pVUN0d0hFYWw0cW4zOWFfZ3I5QW5ZdHp6UGdrVGZNUllWMXlabEwyM1R2cE85S2F3UWVwSm55WldHeXBjZ2xveTVCR2taUmpiX25YUnFHWk1xa01iVkNhaHJKZ21ESWRGSjV5MEg5YlU1WkFDMGc0bTc?oc=5)
+
+---
+
+### [Cosenza-Barletta, vota le Pagelle dei Tifosi - Tifo Cosenza](https://news.google.com/rss/articles/CBMiigFBVV95cUxOeFdVaE5xZXBJS0IwRFhyM0M2enpyaXptU0xWc1dSMzVETkNzTExJY1VKX1ViTi1UTVdMdFE1ZTUxd2Mtc0U2X1VMOUQxdDBqWlBseDEzaWVDU2VsakllMmZ5Qm94NkhiX0hlTm5TTkE3MDJfTkdTNWc1Z1pjVTM1Qmw1dDBvdVRhVEE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMiigFBVV95cUxOeFdVaE5xZXBJS0IwRFhyM0M2enpyaXptU0xWc1dSMzVETkNzTExJY1VKX1ViTi1UTVdMdFE1ZTUxd2Mtc0U2X1VMOUQxdDBqWlBseDEzaWVDU2VsakllMmZ5Qm94NkhiX0hlTm5TTkE3MDJfTkdTNWc1Z1pjVTM1Qmw1dDBvdVRhVEE?oc=5)
+
+---
+
+### [Cosenza già in vacanza, all’intervallo il Barletta vince 3-0 - Tifo Cosenza](https://news.google.com/rss/articles/CBMingFBVV95cUxQdlhmYnEwN2tzNWJoWEVjd1RoYkJZdXVGSGF0VnVnREFGRXBOVWFUM1YtYV96OE5mak9jOGM3dFBaelRubUtsRTFiNUs2MEZ3MDBxNUVleXRUTXNEd19mcTlqcWRHbnQzQTN5dENOdk5hdFdxQzh2SExqT1JJZ2JKUmZQN3lQY3NlU1NPdXlwMkVFci0tOFNpWGQ4WmxGdw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMingFBVV95cUxQdlhmYnEwN2tzNWJoWEVjd1RoYkJZdXVGSGF0VnVnREFGRXBOVWFUM1YtYV96OE5mak9jOGM3dFBaelRubUtsRTFiNUs2MEZ3MDBxNUVleXRUTXNEd19mcTlqcWRHbnQzQTN5dENOdk5hdFdxQzh2SExqT1JJZ2JKUmZQN3lQY3NlU1NPdXlwMkVFci0tOFNpWGQ4WmxGdw?oc=5)
+
+---
 
 ### [Alvini punge l’Inter e incorona la Lazio: "La miglior squadra che ho visto finora" - Io Tifo Inter](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSzQzTmVneEtkNTIySGtFa2ZoTWRjaFhEand0WENaWW5MSHBMNGM0U296QXU0ZWhodGFFMHBvVXdpd1gzTEx3REtuYXhQRlp3OFhISXBtOE9YR0l1NEpCWU5DblFQZVU5cnBhOGVBenlyRjdvQlFhbjFCbVhhMGlFSUF1X3gweVZQWmRIT3h5TUJlY1ozMGdlU0V3ZEZ4eS02SEhjWnFVbEM4RTd5TjRQYkhzWQ?oc=5)
 
@@ -441,106 +541,6 @@ Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFllQ
 <span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
 
 Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM2RKcTF6TWFiRmljeXF0cFRfLTBYVEFVdjRpZmpuU19QWlNDSWZuS0MwWmtHbUVzNV9YR1p5Slk3bEF0MkZzNk5ST0pqV05rblhrMGNfbVNBd1puaEd4N1djb3NKa01PaXF6YU9Ob1ZIRFdKOTdqYlJSTUFYb0t1bVl0R1gxRWNPQU43dHR0MTNXWnpkT3ZOYllISkx3WmNOTW5HWldkWmxTZE0?oc=5)
-
----
-
-### [Chiesa in corsa per il Consiglio federale: i lettori tra tifo, tattica e la “maledizione” di essere ticinese](https://news.google.com/rss/articles/CBMirgFBVV95cUxNX3A5MWxWQzg1cjRIRHJwQXJILVJSTHJuc040b3RKbGtDaEVHUU5QOTB4NURZZVAwQjA3MTctblQzZERfRjl4R2hsQlBacy1uZnlQYzlGQmZjT1l6VXVDb0ZfRkJ0NXRpTnJCRkNoeUJsNGFsUkpHWGpuNzRlVEUyNEhSenVmV3JtaHJ3U2tsT0JpZ2R5dHBuWXRrMGtKdnRzTzF3Y0ZQMXRsdUpiamc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [Ticinonline](https://news.google.com/rss/articles/CBMirgFBVV95cUxNX3A5MWxWQzg1cjRIRHJwQXJILVJSTHJuc040b3RKbGtDaEVHUU5QOTB4NURZZVAwQjA3MTctblQzZERfRjl4R2hsQlBacy1uZnlQYzlGQmZjT1l6VXVDb0ZfRkJ0NXRpTnJCRkNoeUJsNGFsUkpHWGpuNzRlVEUyNEhSenVmV3JtaHJ3U2tsT0JpZ2R5dHBuWXRrMGtKdnRzTzF3Y0ZQMXRsdUpiamc?oc=5)
-
----
-
-### [La partita del tifo (Entella)](https://news.google.com/rss/articles/CBMia0FVX3lxTE9QZW1nMHVLaGpFd3Z6T2s5RVdVeXJ2bDRybmxRckFNS3R4a3duNFgyeGloaUY2cTZzanB1ak1kdy1GVm9ydW4wTU8zcVBhNG5JVXJpNVhJYVZsMnlzVG9XV1hIbno0dF9iVWcw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [PianetaEmpoli](https://news.google.com/rss/articles/CBMia0FVX3lxTE9QZW1nMHVLaGpFd3Z6T2s5RVdVeXJ2bDRybmxRckFNS3R4a3duNFgyeGloaUY2cTZzanB1ak1kdy1GVm9ydW4wTU8zcVBhNG5JVXJpNVhJYVZsMnlzVG9XV1hIbno0dF9iVWcw?oc=5)
-
----
-
-### [Samp-Modena, in campo e sulle gradinate D'Angelo cerca entusiasmo: "Spinti da tifo incredibile" - Il Secolo XIX](https://news.google.com/rss/articles/CBMijAFBVV95cUxQc29TWDRGM2pyRzJ4ektENDVqVGlkV3ZSTVdRUTJUb0RiYjBCM3ZmRTRFUmFHUVJtY1Rod3BlQ2ZzZGtveEg2dTZ2UzV4aGdXN1djSUh5R0Q5bF9udE15LUhuaTFQUExIbnNJR3RUcFM1R1gwbkdQUlVXWXBiMlVYRDZkSVpNU0xXY1YtaQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [Il Secolo XIX](https://news.google.com/rss/articles/CBMijAFBVV95cUxQc29TWDRGM2pyRzJ4ektENDVqVGlkV3ZSTVdRUTJUb0RiYjBCM3ZmRTRFUmFHUVJtY1Rod3BlQ2ZzZGtveEg2dTZ2UzV4aGdXN1djSUh5R0Q5bF9udE15LUhuaTFQUExIbnNJR3RUcFM1R1gwbkdQUlVXWXBiMlVYRDZkSVpNU0xXY1YtaQ?oc=5)
-
----
-
-### [La crisi spacca-Napoli, e sul futuro di Allegri sulla panchina azzurra il tifo si divide: «Brugge ultima spiaggia» - Il Mattino](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbUlKMTl3UXJaaXRIRWNDTjVKRmxXOGY1SjVId25kNU5RT09SaE1NcFl1SXhNcU9kcDFhR2dJcVhHYVJDRUtfTTY4dloyRUlUZWViU3lUWTBFQW5pQk9KZjdaRkw3X3FER2VYdFdUM01JcHdPOENGZzR2OVJpQzQxT2tZZTd4N29DWHNnTzQtcVpHY21JUEhVYUI3T2ZyU3V3NEJkZVhUeGV4SVVEN3Q3STRoZnFDYXpnWXFINERjZ0JGSlNNdmxtWGoxa1p0OThMNk9DbFlyMzZPanlzeXgzTGtqbS1qZUFvdXJfMXVYblNxSTNQQXlJ0gHvAUFVX3lxTE5FeTZINFFLODNjbXNhM2NBdWpMaVI5cEJVeGYtWWxxa3gtT1BHR0tELXZiR2Z1b2NiaDVXLWtncHpXVmhlbWk0SEZBb0dKYzFhWElNcVU0Y21TZ084eno3aGFENWl0blY0ZVVtVDhHMThxSzU0cDRQd3RTS1d5UEhrNE1KY090MzF2ZXdjaGlEYV8tZnBUWm9PV1lWSnVxQWtwS0d1X2hsMUh5aTFoaXd1TFVHeXEtNy1TcGR5YlJiaUx6S2Z4dlJSQ3N2UkpXZ2hLNHBqRGRpdnVPLTEtN21LRDQ4Y1JKTTdmUnJWcmRN?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [Il Mattino](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbUlKMTl3UXJaaXRIRWNDTjVKRmxXOGY1SjVId25kNU5RT09SaE1NcFl1SXhNcU9kcDFhR2dJcVhHYVJDRUtfTTY4dloyRUlUZWViU3lUWTBFQW5pQk9KZjdaRkw3X3FER2VYdFdUM01JcHdPOENGZzR2OVJpQzQxT2tZZTd4N29DWHNnTzQtcVpHY21JUEhVYUI3T2ZyU3V3NEJkZVhUeGV4SVVEN3Q3STRoZnFDYXpnWXFINERjZ0JGSlNNdmxtWGoxa1p0OThMNk9DbFlyMzZPanlzeXgzTGtqbS1qZUFvdXJfMXVYblNxSTNQQXlJ0gHvAUFVX3lxTE5FeTZINFFLODNjbXNhM2NBdWpMaVI5cEJVeGYtWWxxa3gtT1BHR0tELXZiR2Z1b2NiaDVXLWtncHpXVmhlbWk0SEZBb0dKYzFhWElNcVU0Y21TZ084eno3aGFENWl0blY0ZVVtVDhHMThxSzU0cDRQd3RTS1d5UEhrNE1KY090MzF2ZXdjaGlEYV8tZnBUWm9PV1lWSnVxQWtwS0d1X2hsMUh5aTFoaXd1TFVHeXEtNy1TcGR5YlJiaUx6S2Z4dlJSQ3N2UkpXZ2hLNHBqRGRpdnVPLTEtN21LRDQ4Y1JKTTdmUnJWcmRN?oc=5)
-
----
-
-### [Lazio, il tifo organizzato ricorda Maestrelli: lo striscione celebrativo - FOTO - La Lazio Siamo Noi](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMnZzTTVLOWhBT0JtbFdCbWVOQUd0VzJsVmthMTVtUWhfdHl1dlRVWGllYWJTQ05ic3pLWklUaTFwWTZBRC0yTUpOWE8zYlRBUDJQY0sxeWd5dzZmU3JOakVnTUhOeWp3VU1YbFdSNVFLbHFXUlB6bk1KcUVMLWQtc3pWaTFHUEJnbm4zZ0hVSmh4T3ptblR0VGNZeE9vSU9wY0NTcVV3ejNHcjEwdktkZXpn?oc=5)
-
-2026-12-06 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [La Lazio Siamo Noi](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMnZzTTVLOWhBT0JtbFdCbWVOQUd0VzJsVmthMTVtUWhfdHl1dlRVWGllYWJTQ05ic3pLWklUaTFwWTZBRC0yTUpOWE8zYlRBUDJQY0sxeWd5dzZmU3JOakVnTUhOeWp3VU1YbFdSNVFLbHFXUlB6bk1KcUVMLWQtc3pWaTFHUEJnbm4zZ0hVSmh4T3ptblR0VGNZeE9vSU9wY0NTcVV3ejNHcjEwdktkZXpn?oc=5)
-
----
-
-### [Tajani: “Non tifo Le Pen, spero abbandoni posizioni anti-Ue”. E insiste sul voto a fine legislatura - la Repubblica](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYnNRRlFrR20tWWZoUzlrWDJCcnhmUXN5SnhpaW03Wi1nTm9IeGxsbmI3clJ1U3pOVjYyejR5djE1U1hTRHhnSjdVc0EzVVF2ZnBMREdGanVPM29jby11LTQydEpiQWRmSTAzWURSczByLXJwX0dNbnZnY256QnotMC1Zb1RBSXQxMUxMVzU1RzFJWUs0SERRcGNGRENvWTRZT2lHZTFNSDk?oc=5)
-
-2026-12-06 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYnNRRlFrR20tWWZoUzlrWDJCcnhmUXN5SnhpaW03Wi1nTm9IeGxsbmI3clJ1U3pOVjYyejR5djE1U1hTRHhnSjdVc0EzVVF2ZnBMREdGanVPM29jby11LTQydEpiQWRmSTAzWURSczByLXJwX0dNbnZnY256QnotMC1Zb1RBSXQxMUxMVzU1RzFJWUs0SERRcGNGRENvWTRZT2lHZTFNSDk?oc=5)
-
----
-
-### [Milazzo-Igea Virtus, derby senza il cuore del tifo. Catalano cerca il riscatto, Modica vuole dare una spallata al campionato - Goal Sicilia](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNEQ1TzlxT2hyUUM1VVcxbGh0NU5NWnZRS1JXTW9CbXBGX2kycGRUelF1WHl5UGcyVUxOZlV5UXgzazhadk9kUjVnRHZDOHBoTDFIMGNjRmNrXzVKa1Z1SVFLdEI1SmJ4ZGV5b1RaenRXeTBaZHZ6TmFITW5RRlFtTDFzcGh4ZHg2Tmhla253U2VTR2pQbGN6cTJkVFhsdFdXdnBMaE1Cdy1sZ2VKTk45eFZUajZPRjB5ME9TdlZQaGhoY2thVHNSVG5zc2dlLWgzTGdqU3kzSQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [Goal Sicilia](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNEQ1TzlxT2hyUUM1VVcxbGh0NU5NWnZRS1JXTW9CbXBGX2kycGRUelF1WHl5UGcyVUxOZlV5UXgzazhadk9kUjVnRHZDOHBoTDFIMGNjRmNrXzVKa1Z1SVFLdEI1SmJ4ZGV5b1RaenRXeTBaZHZ6TmFITW5RRlFtTDFzcGh4ZHg2Tmhla253U2VTR2pQbGN6cTJkVFhsdFdXdnBMaE1Cdy1sZ2VKTk45eFZUajZPRjB5ME9TdlZQaGhoY2thVHNSVG5zc2dlLWgzTGdqU3kzSQ?oc=5)
-
----
-
-### [TRIBUNA.COM * SERIE A: «JUVENTUS-UDINESE SENZA TIFO OSPITE: GLI ULTRAS FRIULANI DISERTANO LA TRASFERTA DELLO STADIUM, IL MOTIVO - agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQa3pmN2UtakdZN2NPTEFiNk51azRfeGhEaXJYLTF4MnhuR0FxOTJZU09RVE9WWkwxVWc3OG9ma1pPMjBhcWdja0xJVnJ1U1ctQ2dSSExqRVJhMkRrUUJySFpGNl9CakVnSXEtWnBXUmRabXhnenBTci1vNXRSZklNY1EtdlpPWXhwOW93S09LWHdFa241SUNXZ2h2VTJrVks3akYxZ1NaYjk1S0c4UXl0NGZtaVZyaHNxbEkxU3JPVDFrRWRsSnIyWmZOUFk2TkxsdmpraVg3Z1o1dFBxeHU5QjNuRU1SVFNOcDB2bVJkaEQwNlRvQ3VudTh2RXVSQnFNT2pjcVppaEw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQa3pmN2UtakdZN2NPTEFiNk51azRfeGhEaXJYLTF4MnhuR0FxOTJZU09RVE9WWkwxVWc3OG9ma1pPMjBhcWdja0xJVnJ1U1ctQ2dSSExqRVJhMkRrUUJySFpGNl9CakVnSXEtWnBXUmRabXhnenBTci1vNXRSZklNY1EtdlpPWXhwOW93S09LWHdFa241SUNXZ2h2VTJrVks3akYxZ1NaYjk1S0c4UXl0NGZtaVZyaHNxbEkxU3JPVDFrRWRsSnIyWmZOUFk2TkxsdmpraVg3Z1o1dFBxeHU5QjNuRU1SVFNOcDB2bVJkaEQwNlRvQ3VudTh2RXVSQnFNT2pjcVppaEw?oc=5)
-
----
-
-### [Okon junior e il tifo per Gattuso: il calcio comincia anche a casa](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZlhMNDFWTDFLaTNLRkRhY0N3VWFnbzFfU3RLRnJoVzgtWHhhU0hXRlU4Q3NHUGc4WlRiRXBBaFdxUm5qQjNhTUxYekJ0VmdRZHc2dlVXTVFsb0FEdE4zdC1ZQTQ4TExKUnVxaHpkSFJ0WmxPWDlJWU1RcGNXVUc1WA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [Laziochannel.it](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZlhMNDFWTDFLaTNLRkRhY0N3VWFnbzFfU3RLRnJoVzgtWHhhU0hXRlU4Q3NHUGc4WlRiRXBBaFdxUm5qQjNhTUxYekJ0VmdRZHc2dlVXTVFsb0FEdE4zdC1ZQTQ4TExKUnVxaHpkSFJ0WmxPWDlJWU1RcGNXVUc1WA?oc=5)
-
----
-
-### [Tifosi della Roma, dal romanistone al tuttaposter: il tifo giallorosso ai tempi del Fair Play Finanziario - Roma Giallorossa](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcVFGR0EzOWJ5UUlIa0J0TUd4aFdoNE1lTDhTNVJQRHBfMjVXd1h3cktQMEpPZmllRjdSUEtOWnRSU3B3UUNidk1Xb0V3Nkd1Z1VlSktSNUJ1YW1QbW5KNXBEZmREeUdNRlYyLThRNG5EOERsN1pwUnZCVXpNYjMxYW9YZXZJVUZ6OG5RY3hTQ0ZYV0Jqa3B5Y0RNckVzM0w4U0dkbWpCWEhrUkZnNzVsX1RfQUM1VTV1MFItNC1hQ2pxY2FPR2JWN3I4UGdnQVluZTdoNm1Ub3ZFYzR5OWtWV3ZwbkhNTnRPdUMw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [Roma Giallorossa](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcVFGR0EzOWJ5UUlIa0J0TUd4aFdoNE1lTDhTNVJQRHBfMjVXd1h3cktQMEpPZmllRjdSUEtOWnRSU3B3UUNidk1Xb0V3Nkd1Z1VlSktSNUJ1YW1QbW5KNXBEZmREeUdNRlYyLThRNG5EOERsN1pwUnZCVXpNYjMxYW9YZXZJVUZ6OG5RY3hTQ0ZYV0Jqa3B5Y0RNckVzM0w4U0dkbWpCWEhrUkZnNzVsX1RfQUM1VTV1MFItNC1hQ2pxY2FPR2JWN3I4UGdnQVluZTdoNm1Ub3ZFYzR5OWtWV3ZwbkhNTnRPdUMw?oc=5)
 
 ---
 

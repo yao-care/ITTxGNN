@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su tumori del sangue (hematopoietic and lymphoid system neoplasm)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su tumori del sangue (hematopoietic and lymphoid system neoplasm). 19 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su tumori del sangue (hematopoietic and lymphoid system neoplasm). 21 notizie, 1 farmaci correlati."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Notizie su tumori del sangue (hematopoietic and lymphoid system neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano tumori del sangue (hematopoietic and lymphoid system neoplasm)?">
-<strong>tumori del sangue (hematopoietic and lymphoid system neoplasm)</strong> conta attualmente <strong>19 notizie</strong> e 1 farmaci correlati.
+<strong>tumori del sangue (hematopoietic and lymphoid system neoplasm)</strong> conta attualmente <strong>21 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tumori del 
 </ul>
 </div>
 
-## Notizie correlate (19)
+## Notizie correlate (21)
+
+### [Tumori del sangue: riconoscere i segni e le cause della malattia.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnlpVzh1bXhLVFlJXy16UWZKNjVTSmg4eTkxRjRCY0VNSFRZU000Q1Y3aEdwUTRFYVowX21fcXpxbUluN3c0OG4zV3V3dTUzS09VSUVvU2lwdTBVeDh1TzFTb2RaM1d6cF9WdEplc2lERDY3eERoU2wwSGhQelc3RDF5N3FUMWM?oc=5)
+
+2026-12-19
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnlpVzh1bXhLVFlJXy16UWZKNjVTSmg4eTkxRjRCY0VNSFRZU000Q1Y3aEdwUTRFYVowX21fcXpxbUluN3c0OG4zV3V3dTUzS09VSUVvU2lwdTBVeDh1TzFTb2RaM1d6cF9WdEplc2lERDY3eERoU2wwSGhQelc3RDF5N3FUMWM?oc=5)
+
+---
 
 ### [Terapia CAR-T: una rivoluzione nella lotta contro i tumori del sangue - Vita Casalese](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUDk2Vk5XRnJhQ250T2NXc21NRXpIc215dXFoU3N4ZHpRM1ZRNzVCWjN3aEpuSW9fUERGcUhsZXlFZDBuSENweWZfOVNFeDluRDc1U2dxYmZfaGJDZ0ZtaVE5QlZVcXpEbzl1UkdabDc2R3laMFpYd1YzaHlsbUNscGNaQUdIMUFTX1ZOTV9tOTRtMTFsTUdJSnN4b2psNmxGUGQzTldmX3pENm15T3gwNC1pMmNrcG5vT0E?oc=5)
 
 2026-12-18
 
 Fonte: [Vita Casalese](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUDk2Vk5XRnJhQ250T2NXc21NRXpIc215dXFoU3N4ZHpRM1ZRNzVCWjN3aEpuSW9fUERGcUhsZXlFZDBuSENweWZfOVNFeDluRDc1U2dxYmZfaGJDZ0ZtaVE5QlZVcXpEbzl1UkdabDc2R3laMFpYd1YzaHlsbUNscGNaQUdIMUFTX1ZOTV9tOTRtMTFsTUdJSnN4b2psNmxGUGQzTldmX3pENm15T3gwNC1pMmNrcG5vT0E?oc=5)
+
+---
+
+### [Tumori del sangue: effetti positivi del vaccino anti covid in pazienti affetti da leucemia - Sanità in Sicilia](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXEwdTMxckNoMU9SVXZ4Zjlmd1Uyc1pIeWNsdmZtNVdhNGFoSV9VZmg1Yi1pRFNmNzhsQ0daRHREa3U0QnAyM3l1X0VDbVk1ZVVTWG12VWFJRmFzT2ZyV3FfWVFwUkxmRXB1Z0J2TXVrb3NqeEozRWZmTHFDbzJOQ0piMFVXY0FqS1ZHRk5tV1RfWXRCZDl6UElkN3lSeDhjUDN1eGxqT2dxMWlwWVNXa2pUWVczalpL?oc=5)
+
+2026-12-17
+
+Fonte: [Sanità in Sicilia](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXEwdTMxckNoMU9SVXZ4Zjlmd1Uyc1pIeWNsdmZtNVdhNGFoSV9VZmg1Yi1pRFNmNzhsQ0daRHREa3U0QnAyM3l1X0VDbVk1ZVVTWG12VWFJRmFzT2ZyV3FfWVFwUkxmRXB1Z0J2TXVrb3NqeEozRWZmTHFDbzJOQ0piMFVXY0FqS1ZHRk5tV1RfWXRCZDl6UElkN3lSeDhjUDN1eGxqT2dxMWlwWVNXa2pUWVczalpL?oc=5)
 
 ---
 
