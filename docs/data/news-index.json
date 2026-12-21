@@ -1,7 +1,1499 @@
 {
-  "generated": "2026-12-20T22:49:59.698195+00:00",
-  "count": 985,
+  "generated": "2026-12-21T02:41:30.783991+00:00",
+  "count": 995,
   "news": [
+    {
+      "id": "2f4f5bee6066",
+      "title": "Dal sintomo alla Neuro Tac – Ictus, tumori, emorragie: formazione per 120 Medici",
+      "published": "2026-12-20T19:16:17+00:00",
+      "sources": [
+        {
+          "name": "VercelliOggi.it",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONFR4alNpRWctdGMxZ056NGlSZTFCX2tsZE1wUENnY2lhRmdKSzBFbkpmQXoyLUVBOTVTUnlUajhvWTQ5TjBKM1NqajVkdGlYVjAteDFHcFJzXzlxNDA1WmR5VFFuWkd0a0dCVGFhUnJPRlVBU2hoQ3QtaGZtT0dqMm5lOXozWFFwSHU0SE04Ymt4c05VczR6SXoyQkI5cjUzR1B4cU81cjIwYVFyV2xnV2RFdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2d6835f9dc8e",
+      "title": "«Mi hanno licenziato perché pensavano fossi andato allo stadio mentre ero in malattia dopo un ictus, ma le foto erano dei miei amici»:...",
+      "published": "2026-12-20T18:54:17+00:00",
+      "sources": [
+        {
+          "name": "Leggo.it",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeElySUhSQUdZVU9oTlFLM2pmYzNjZi0tekV1ODFMUkpTSWpDQzl3ajFsVG9XNGpCWk14dURkUjlJVHMzSm1MNFhObkdBUDhjQkUwdmRPRnhpWXEwYXJXMVZUUElUWjF6eW1LUjBpMlh2clFrdFRDcWhXcGMxeGpjcGxiSVQ5eUlTSEpZZExmX2pWekF6WjA1RUt2Q3F5N0lDVTRILURnMS1KOWFuQk5XTmgwRURmeEhUVzV1RmZYODcxYXBLREdNRXZNdXJFV0p1WXfSAbQBQVVfeXFMTWFWSUptRjZvMTI2TWxtUDg1TmxRZHhXdVhGSmEzMURvaGVXd1RoNF9BZUJKdFBLT3hXZWRwMlJBVEoydkxiMUNPb3FXZWhjS0VmNDZYMFBhUjc2Z2wzNmd4Z05wdEpYSkxvbW9DUXZSTElMX3lkY2ZJN0xUWEljc3hLeVRSUGV4TkU5QTJWQ3RsRXZacjlIN09pMHc4cmJUdkRzX0hoNjF1Z1hCUDd1N0hMWEhv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6f96cda9ab79",
+      "title": "Diagnosi inaspettata di cancro al fegato nonostante la funzionalità epatica fosse nella norma.",
+      "published": "2026-12-20T13:11:20+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTE14enFLeTI3MlN2ZkJ3OXZWRVZDci1haFdtTkxjZXZCM2s5SjNuMUFCZlJKNVR3MU9OeWVQN0FRbVphX0VLTDdFa2dJeWtRLTNNQWxST0cyeDBlbzE1S21ZUEZsLXBYLVM4bTFfQnZwZ3JNUEx2b3NHc0lKcmhfVFo3VlowT3U3T3czdXNJWTlnQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancro",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6e6e03450476",
+      "title": "Vieste, la battaglia di Cristina contro il tumore al pancreas prosegue: iniziata la terapia con il Daraxonrasib - FoggiaToday - cronaca e notizie da Foggia",
+      "published": "2026-12-20T11:03:00+00:00",
+      "sources": [
+        {
+          "name": "FoggiaToday - cronaca e notizie da Foggia",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZHdqLXFnNEVjcVVDLVJxQ0c2UGJpRUdSazdRckU5Mzh0VWc4eEJFS0JxVW44X2R4LVVsS21fdHRmc0N3YUdlREUyaGRHOFZHRVBvaWFnNnZWYW4tSEZIUXFPeWszLVVpaUo0dEFRd2I5QXR3SDktcHh1U3E0ckE2RjloaUIyRmJWMi1zSzlyT1ZlVFpjZ2dIMmxvQ0hKZEpPLU4tTE9CcUhsbTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7fcfeda18935",
+      "title": "USA: Il proprietario viene colpito da un ictus, il cane rimane intrappolato in auto per 5 giorni, finale commovente.",
+      "published": "2026-12-20T10:33:53+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONG56alFLNXZGNzJpVUdHb0M2QVRER1RGRTdQRXhoNjFWQW12NlpzSmtHc2d4QUFhRFlVdzMwaTM4MWFxWmVqc1hZaFZCZVVpZG14eWZxdUo0SWI2djVHWjN5X085N2gxRHZ5Mm5KWk1wMlNkamQtUVItaHRiZjQ3MlhWQ2FESGd3eDlfUGVodkN5UG9ERmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4e37930ce3d",
+      "title": "Con l'abbassamento delle temperature, i medici mettono in guardia su 5 principi per proteggere la salute cardiovascolare e prevenire l'ictus.",
+      "published": "2026-12-20T07:17:49+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZjJYejJnX2w2RV8tUk9jeWVfOWpUV3VPZ2dyUVhIYUdhRkpfdS10X21TanVIMlVPQlVyR1VsXzRQdHN2dTNETDlFYlA0V3VsbEtWcHppWVRkcHVUR2pSWjFGUVo3VEdZNmUxbW9RenVhRnJHZnJjOWV1QlNDbnRDelBiWTg0blNBcElNN3g0ZFY3eng5R0JoNWlIVkJIWFhweUYwLQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e9a0fa530d0f",
+      "title": "Attenzione: il virus RSV causa polmonite e grave insufficienza respiratoria: oltre l'80% dei bambini è suscettibile.",
+      "published": "2026-12-19T23:43:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM05MZnBZNjN2eTlfWEppWVEzSmhQSmM3TVNVTzB1LUVUdUhCd0d4Z2pnWFNjV0VQbDQyUXNzT0R2OWZJUW91TFM1aTBGT05XQURNWnZLLUx2TWhlenFjVm1BTzBvWUhRcjk0TENkRmNSakFXbW9lQ0k4S2JmZDd4dGpZcW1pUFA1MjRHQU9JQzFTRFlVR29j?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "polmonite",
+          "related_drugs": [
+            {
+              "slug": "cefprozil",
+              "name": "Cefprozil",
+              "url": "/drugs/cefprozil/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "insufficienza respiratoria",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08212a47e4d0",
+      "title": "Ipertiroidismo: cause, sintomi, cure - Corriere della Sera",
+      "published": "2026-12-19T18:30:02+00:00",
+      "sources": [
+        {
+          "name": "Corriere della Sera",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa2IxV1VKRGFVOXZneVEtV0pPWHlBRzJFQTdGNGk3aHJ4T3RSX3poZnlwam5GdExKS0ViX09sWlFaVlpFa0pjaWhWUWFaYXk1S0g5cXdUS2lnQVJFMHVVemdQWnB5aTBXcUNxYWdSY01tal9YMHg3LVlKNmlBZFg0MFNJamN1cUtxWXFqRndR0gGTAUFVX3lxTE5PQ1J2MWxyd1J5LXVwSGYwOGx1MjdZajJIWEk3NWJ6RU1QaE9YeW5xenl1SExmNmtfQ0plZkJ3S3puR2pIRXdVQ0JnOElTSnJqNVMyMXFUOXcxTkVJZnFBTl9iUlk2QlRuamZ5VEZFazJXeS1OMkRZSEtkWFFObUZCaEgxRFRhTHRpOVhFMkx1ckpPSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hyperthyroidism",
+          "keyword": "ipertiroidismo",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "674b136c8028",
+      "title": "Tumore del pancreas, un nuovo farmaco e un’Europa che finalmente lavora insieme",
+      "published": "2026-12-19T17:30:01+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQakZzZjZFVVFmZTRreFpCMGdGekV5aWlUZEN4aXZwNzFrd2tzTlh1NHM4NGNUbnVzckZfMFNXRjBES053UkZSX3U2UDdOcGJVNXphOW5fZHp4WWo0S3JYS09LVUx5TG1hRnRzV3RybzRSbVgtV1MxblJjTzFUbGZCZFItT1VITVNXWlJDQVpoallzb21td1hoUTNKR0FiQldzMXpUSWNJTG1aV3RmN1M2MS1sd1lXWnFSN2liNHk2MVNVZTloVEtz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d54c16a6f030",
+      "title": "Johnson & Johnson Is Up 22.6% in 2026 Despite Milvexian’s Stroke Miss: Take Profits, or Buy More?",
+      "published": "2026-12-19T16:31:40+00:00",
+      "sources": [
+        {
+          "name": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZkx5em52a2xxLTcwTUZzcHNfVlRJWVY3bVdpSm1Da2g2TDBpQm82WXJpQkdjVWRKMHJ3NlQ3TDJmVlg4elZwbTY5aVNfNWZwSnNIdnVIZ3IwZEdESHlCdTMxekNZNENCaE0yQ1U1ZThlUEV2ZzRpTllOUHN2UlR1QnlyUjNNMTkwRXZzblBrR3NKN0lUTTZNNUZELUs3dFRPMWlCSlZUQjd0RzRPOF9NMEhWQ29RSzJneExN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "36b70ca02a30",
+      "title": "L'ospedale generale provinciale di Thanh Hoa ha ricevuto il Diamond Award dalla World Stroke Organization.",
+      "published": "2026-12-19T16:04:47+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ2p5QkpsSGY0MzJfTnBKSW5zYlJWWURhNXJHWG5ScjFya0psd0w5Y29XVkRsZ2Vhelh3VnVlY2pNUHJVX2J5em9sZDd6YmN4Q1V1N2xWd1FuS3J4blphVnJZNzg0b01sSTh1ZDhWanpPeWtSeVNyT2VKTnlNeDZ5VC0wNjVHWV85M0lOUWNqRkRmVzdmblluM2hhaEJTRDlsR1ZrOVJ6N0djTE52dTc4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd6fc4dc7cc9",
+      "title": "Leucemia mieloide cronica, in Toscana confronto su innovazione e qualità delle cure - Maremma News",
+      "published": "2026-12-19T14:15:00+00:00",
+      "sources": [
+        {
+          "name": "Maremma News",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdXhDSjY4LTJ5TThOWGk3Wlo2UEF4QWtOZTRPTW50YlA2Rjh3ZFVqNm9DM3VZUERGbFNqcjlQbTlabGlqbXVUdm5ia3hRREcycTQ0cEdWQkw0OFdleXpRbmw1VlRsRHNPN2FHT3JnSjJSeG1Bb1dlbXpFR1V2RmMzWExtMzhKWTRVVzlsRXEyQUdxVVJVUTRLU2ZzTmVFYlN1TTVnamc1TUEwMUI3QVBaNnJ2OGZ6UVNnb1c0UjJoOFhyREE2SnBmM1h3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia mieloide",
+          "related_drugs": [
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1123d8400cd",
+      "title": "Ictus, quel segnale improvviso che sembra sparire in 5 minuti: perché non bisogna mai aspettare e l'errore da non commettere",
+      "published": "2026-12-19T13:19:00+00:00",
+      "sources": [
+        {
+          "name": "My-personaltrainer",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQaHFUMDZSeUwzYlRfSHlSU0R6cjFoY29PeHVZSlZvVWc1Q2RvUlAwWXUwZ1pINzh4OFk3bU1UMkZKUGpsMlhLbWF1X1FIVlNKRGFVZTN3S002N2lRZHFONHk3N0U3WFVUbWVOcVdJdy15MHB6ZW1oSDB0d1JqMUphM0dJMHRaRW1Kd0dSSEwyTEZ6dlE1am1JMjl2YlRuSWFNOHhQdzlwczZWZEljNUJMa2xPbUx2RDlqa2ViZ21WNVJrd2tDQmVEQzMyMmxWR0o4eUtXcW5lWFZ2djBMT0tFalZzVWZ5WV81bTNXRU9wUE5CUmQ2VUEzWDR3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eee527d3ba83",
+      "title": "A.L.I.Ce. Ravenna, vent’anni contro l’ictus e un encomio a Maria Giuliana Bruni - Ravenna Web Tv",
+      "published": "2026-12-19T11:09:31+00:00",
+      "sources": [
+        {
+          "name": "Ravenna Web Tv",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmRudTJMbmxOMjB4TG5mVjBsZDVremkzeTluTmx2UEpLTUgwbFR4THB1TUFSeDgtQjdLLW83cDFhWTRVS1Nta2pxUVRvZG9DWDRNdjRialg4R0xTVlhTWkZvN1l1LVF6bzlVU1hBaU96bWl4eWFZWjdTVExnWkozQ3I4OU1SRTN2a1FUajNaMVZXc2R0aVh2aFhQVGxFekY5a29NdEttZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4e70fa0ccfdd",
+      "title": "Molte persone necessitano di un trapianto di fegato perché sottovalutano i rischi dell'epatite B.",
+      "published": "2026-12-19T08:39:44+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkUybFpTTmk0VUFsU2p3R0pnVnN4ekQ5RmltZVVnRjVmVERRWHdzeGY3SVB2UUJjOTRLa0RhZ2xvb01SZFFzSV9keWFvNUxVVlBZbmRvQ2pJSVJGNUg1OGJGS3pWdmViME83bXpKQmNhN1VZZ19TNFhuajZ2eXpYam9ZekQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "epatite B",
+          "related_drugs": [
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e536db7bfc1d",
+      "title": "Il tabacco è la principale causa di broncopneumopatia cronica ostruttiva (BPCO).",
+      "published": "2026-12-19T04:58:06+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3hwZkJENjZzcnNybjFrMkk0UllNWXlWRkxPUWYwVWNHQVgwYmZibWtwbkUzRUdrT0swTXdnbHk0RTNqemJadGxudnQ2bXY4Vk9NR0ZzSUtaX0NrM2liZGlqVU44aEN6S21WbnBSSGFDQWtkS01tcV9iUTNZU20zdWhLNEpMTXU2MzdGWjln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "BPCO",
+          "related_drugs": [
+            {
+              "slug": "adrenalina",
+              "name": "Adrenalina",
+              "url": "/drugs/adrenalina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "44521c47a656",
+      "title": "Ictus, formaggi, muesli e frutta essiccata: cosa rivela lo studio genetico su 32 abitudini alimentari",
+      "published": "2026-12-19T03:53:22+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOR0dra2lsYnlBVlQ3MVotaTNlZGNNeWxIWnRhNVpQZ1FZU3RYVVByVkU2d0FNMk1FTHJJTWdHR1JYd2MyU0dCbEQ5YU1YVXJlLUNrQldlaV9aOGpoWjNtQzRIaVcteUtybWpxZ0FPVFNsaXBza3ZXR0UtVFEtWEs0b2c5QjRnd2NnQUFhc21HX0gwTXZxTHBpZWs3NVh4MEVMVGJhcnJmM3BkSlBJeUp6d1NCR01YVVQ2cjh1R1czUkU1TEQ1UGR5WEtDWUd4WURDMHRDN1pWcnJLVXdJb3lzSGtuOFVRNHd1TXctbUVoTHBiOXZPcDhvYlotRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f8be1c77d7e9",
+      "title": "Addio a Michael Durrell, morto a 87 anni per una polmonite l'attore di Beverly Hills 90210, interpretò il papà di Donna Martin - Il Giornale d'Italia",
+      "published": "2026-12-18T13:29:27+00:00",
+      "sources": [
+        {
+          "name": "Il Giornale d'Italia",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQeUZ2UFZRcXRQeFRTSnZvVjdMX0lLYmlPTVNBdkZuRWdZT3hQS0dETGQ3c3IxeTdieXVsczMtaGJxQzN6MXlqUl9GZXN1MTZzT19XSVZ5eVpqZnNXTXpLM3Z4UTlmMl9vZnZFVGFUNVVuOF81VGQ3dmh1WERFUXczS2psVmlfSFJvSWxPajc0TldSekhMMG9MbXBTSUpPQWhUN1dYSzFpZDFQV3Utbk1jZTQzOVhJQmNkS3QwQXdnWTVVVzN2cEF4bE42MnBXZWpvZ1NhS29KRlRxTndaazFVLVVGdkhDckNrTU5NaWJNQ0Q3UkdaSVl2VzBYTzJ5NWVuZ0Zmc0pWdTg4SWRvN3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "polmonite",
+          "related_drugs": [
+            {
+              "slug": "cefprozil",
+              "name": "Cefprozil",
+              "url": "/drugs/cefprozil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "562f0553396f",
+      "title": "Ictus e fibrillazione atriale: il legame silenzioso che pochi conoscono - Microbiologia Italia",
+      "published": "2026-12-18T12:40:00+00:00",
+      "sources": [
+        {
+          "name": "Microbiologia Italia",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLXhDUDdzdVVhLWd6elQ2VVdrTlJQOE1hdW5sdWJHeVYwdklyRloteWM4dGJmbUpndEJSRkZwRnFTc1NIMkFrdVYtSjh1Y0hQSlRwU0tCRXJnNWdMTWRmRlBfU0RiTjJvcnpKLU1neFgxU3Q5Mi1yT1ZKcjNmR256RGxIQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "726f79ca3c81",
+      "title": "Il ruolo degli ARNI nelle linee guida ESC 2026 sull’insufficienza cardiaca",
+      "published": "2026-12-18T09:09:47+00:00",
+      "sources": [
+        {
+          "name": "CardioInfo",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMW9Gc29mRDduTWpQRm5sN1RMMURQaWpFSmlWbVF1TnF3NzIxT1l5Y1RidVBnSTVfRndtd2Y0cXZBWjYxZW4xY0RGRmhINlp0RUhYbFRybkpIbzNlYWhkc0lRYklVUWFDLS14MjFPeVZqOHZfWWNUOGtZcEo0VTg3WTUzcDhPTWtQNW1ybmFSUkdid1RTMGE5ek5wcTV3dFhMNVdUVDF5R013WFk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "insufficienza cardiaca",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            },
+            {
+              "slug": "prulifloxacin",
+              "name": "Prulifloxacin",
+              "url": "/drugs/prulifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef4f53543d31",
+      "title": "Vampate e disturbi del sonno, disponibile in Italia un nuovo farmaco anche per le donne in menopausa con cancro al seno - Corriere della Sera",
+      "published": "2026-12-18T05:40:02+00:00",
+      "sources": [
+        {
+          "name": "Corriere della Sera",
+          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPcUdTYlZZcE0zQ2xBRHljdzd4eWRnTWFWMldlQm5VTk02dTZkX0xYTVdEQmFNRXF0SkJwZ3JXTFpXWi1HVjd2UlJ2emJQUUhwNHBhTE9yQnpIZXh5Yzl3bEpnMUQtN1NGdWNqQzc1OGowa01ZcHNsdTZIaG1BUFY1Q1BjQkJtMDVMYnRXMjhPNERKTUVpYlVRRDFRdVJyWkNVSVBQekxQWDJxOGliYlNRWTNGYmFZYlA2Wm9aNzUwc0Z5R2NYSldldmdzQnFIOWFfbFk3UWNpVEN5NkJEQWgtcURZbmdWZUwwUEdNU21Db3VYMEtaeGcwRWFHWUJYSUNCQmNzZi1kR083WGVWWjdqVENyRGRrMm9uQmNDTlhYQklFdkMtUzliam5icWhoYjZ4V19qaEpmb1M2d0h6cEVpb1I0VEp2UkXSAcwCQVVfeXFMTUJzSktSeVZva0lRRTF2dGxkbnlYZnFkRk5nOTB3VDBlTWlSVlJTY0hiV0w5UDJLTWQyeXAxY2ZzZWhvb2h4R1RxX2RKT1dBTnhJbXkxZUxKR04zT3EtcWR1clE4MzcwbE1XaE05OXpCeC1TNjI4WGtNdk9mbkVSelM3U3FZbWlZMUVBY1VnOHdfSXVrOTVaOE5uOWpLUGEtVzB0TEg2eHN6dlRNcEM0SlBraWUxUkp2Q3BISF9seDZ3eVVlUF92d0oyN0N5WGpobko2VWhjdzRWSkpEaGZOTWdXR0dKRmRKYVJxZE5kVk1IVk96QmFKdHJVVDkyNW9pYkI2bFJmM2xmSktsSXdwQ1ZRdVRLNjB6OUFmeFEwYjhnWnpocGlPd3hYYmZVOFFmMXBXUU9Kd1YzeTV0ZVVQTldPbFlsSE85Vkt1Qmg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancro",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b80a52398d0a",
+      "title": "Il cancro del sangue può progredire rapidamente, quindi perché viene spesso diagnosticato in fase avanzata?",
+      "published": "2026-12-18T02:31:28+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkw2YUIwMk5MT2Q3NFA4Zkp1dnB1aWx2NzlwM1k1YVczZWVaeEwxU3I0cm8zUV8xeTdyeHFkd1VoMDlSWWJEeWFlVmxuYjNCb3ljLVJ2M2s4c1lvOU9rN3FmNFBhYWlFSGl6bmNfalY3Nk1UazhLUk1CLXh2a2pUZjYwM18ybFktTTU1cVJZOHRTUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancro",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d72dc6f24443",
+      "title": "Il cancro al fegato può svilupparsi anche in assenza di cirrosi; non sottovalutate il problema se siete portatori del virus dell'epatite B.",
+      "published": "2026-12-18T00:41:01+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjNEQUd0eGd3SGRrVlh0TFVzNm9uLXdxbjN3ZEF0Ym9naDRQTHpqNlMwcmJ6N2xtLTFGc0tyX012RXZWRG15ejBJUDFhOWw4TTlEcHVZamlKYkhoUXRybkFxblE5QWFLSlo3OVI4Z0t1cHQ3NUVGMk5heVUwbmpQYVRMb2JaaUJjcWFqdjloY09fSU5wTzI4d0s2VHFLMWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancro",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "epatite B",
+          "related_drugs": [
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02dd8157c1e5",
+      "title": "Asma e Bpco, revisione dell’uso dei farmaci (Mur) nelle farmacie siciliane: i risultati dello studio",
+      "published": "2026-12-18T00:00:00+00:00",
+      "sources": [
+        {
+          "name": "Farmacista33",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQUxJZ3p0NkRTSllOVnpkY0xIV0tZTTRLYUhmVjBZeTJNWWJWY3QzZmVIek9jNUpuUFZOQnJzeUx1WVNQTF8xYklIb1RQazBhbUlVTTlLNVBNamFueE9qY0w4Z01DR2YzRkJraVFKM3N1ZXN5Ym5tUzFLTkhnTGFpdHZ3SlBSdF9qMWt3WEc4MGw1ektrV3J0RDdwV3Zwbkl6NnpscFhrQ09teWJMUGx4MmlOcWY1UVZjVWNKX0NlYkdEMDdvWVNHU2hPMGpTRmVWZklDMDFJN2Eya3EwXzdqVmVBdDFtVEtMZWxrQmZaQ1ZlekJMRFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "BPCO",
+          "related_drugs": [
+            {
+              "slug": "adrenalina",
+              "name": "Adrenalina",
+              "url": "/drugs/adrenalina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "584478b969f7",
+      "title": "Tumore al pancreas, al Brotzu e all'Aou di Sassari arriva il nuovo farmaco",
+      "published": "2026-12-17T16:27:20+00:00",
+      "sources": [
+        {
+          "name": "RaiNews",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb1l2UUQ5QXhwcXZtX2Q5YVVUNEVjRU42SjY2cXQ1QlBHYmVCUGxuV2J5ZXFpZ3RTc1NPcnpMQ0thdzJZY01xekg0ZTRoQTYtUVFJVFotRGc2RkwzUF94a1pSWkx6LUk3NG04T3VOcmFOUjNISEo3WXhBR0Y3TXhSTUlHMzMyUEIzOFlNWlZldjVOTmF1ckZDNUxpMGhVSFlseWdoR3JFemlPalNDaV96WHNwbW1QemR3R1FaNmd5Y2p0ZUJuY0hGaENTUzFBVVRBQ3BBRUlhTXVtRkpyRHZUU1NyY1RiV24xOVZfcHliSmdKZXd6WThfVnV1Z9IBgAJBVV95cUxOZXFRMDh3RTU3cFNCUnZuTXc3ZUNtbUM0dXp2UGg3THpfeHRPOUFLYVp2djRNYzBGcmh3V090WlJmZ3FnZy15QTZaN3k3YlVfVmN0LUxONC1Rei1ESkRpcV9FSnJ5OTlud2xPWmE0X19ob2xTY2FPSEZ1MTNMSThxckU4eGZxd25Cd1dVTzVMZEhQeDYzSGphQ29fVUpGbExHNF9pTW5fVVhSMng4UVZhT0U3UHo0OUZTdXBOcnhZY0lVQUlTVEFDWFN6ZUg1b29YUVY1XzJ3T19PSG5nSmw4MDI3T1FXWXpCWjRNTk9IUG5uUUNiQTVDbnBNUl84Y010?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8657496fc66b",
+      "title": "Mitigare gli impatti della BPCO sulla salute e sul Ssn superando l’inerzia terapeutica",
+      "published": "2026-12-17T08:35:52+00:00",
+      "sources": [
+        {
+          "name": "AboutPharma",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU1BiZHVtOXlQWjNLNDhLQnZMOUlMLUhNeEZLQ2xqTHhBeGF2RlN4bjVEamsxLUpkNWxIS1M0TENYdjhtZGx0dkFvWFdabEduUG5laGpuMlJyeFBLQ0UwUG1ldGliZ0g3Tlk3UUstdzRxc0ZOc3N3V0xvd1gxa0dSM0x6dFNOb1F5T3R4b3BySmlwWTdlWXVMbEROcEcwajFrUHVZTE5NZVkzbTN1VU9KdWN4RUl6ci10WUJFM3lDd05jV2lzak1MRDRJd20?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "BPCO",
+          "related_drugs": [
+            {
+              "slug": "adrenalina",
+              "name": "Adrenalina",
+              "url": "/drugs/adrenalina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "86bad55f8f2b",
+      "title": "Mille ictus all’anno L’80% sono ischemie | Prevenire è cruciale - Zazoom Social News",
+      "published": "2026-12-17T06:28:34+00:00",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSnZqOTJoWHhFQVlpTjhzaVNBeVZQaFFNZVVXLWhrYy1Lb2txTlhlNlZzOGFWb01JRjl4aDJmVWNGajNsYnNueTZxS0xpc09oWnpDblRBZFMxd2ROV3kxS25UR0xTS1NsVXpibS1yYmVKdWR5Y3VYbW04dlVOMkFaeWpXbFd0SldpMVRiYkNST0xIZDZ4WW5TdHhvZmFoQkk2VHd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7f89558523c7",
+      "title": "Mille ictus all’anno. L’80% sono ischemie: \"Prevenire è cruciale\" - Il Resto del Carlino",
+      "published": "2026-12-17T06:14:52+00:00",
+      "sources": [
+        {
+          "name": "Il Resto del Carlino",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTFrNGhlM00tdVdfaXNoY0xHWXF5X3BNdVFxUlFJUEpWdlE4Y1UtdzE3akZ1N1RtZ2Y0UnJ1MUJ6VUdFXzkySWJxZmRvdFNab0YtanFrenNfV250UzVYOGlILTJWaEEtWlBjelBTNWNlMmxwbFhmQUxVeUZTcm4yYTB5bFZjTHcxZDBkNjBJZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d0fca7eb4a2c",
+      "title": "L'aggiunta di un farmaco al trattamento della leucemia mieloide acuta migliora significativamente gli esiti: la scoperta",
+      "published": "2026-12-16T18:30:35+00:00",
+      "sources": [
+        {
+          "name": "Brevenews",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOazdmR21weG04N1lZdzYwUFhoQzFmSnBEZ3lZb0x0ckhqQm5JWnA3RHlpV2FNdE9WLW92WGV5OXZIWUY1NTRiNk9ldzFwSVFDMHFaN0poQlQtRUI0d3AzNjJVUnZPMlAwVzgyc3ROdzhsd0JSVEdod3RoMlZBcmNXVlhjT0ZGRmdFQW1XZnNrWWNFSXNQNlB3MXhjcld4bXhtMUtrWEw2Y0hqS3lVdDhuWHVoM3JYQXdvZTVJRnlxT3ZNN2g1dmJCSENUU1R3NlEyQjZ0YUpReEpZVDAyRHdldENTaXQtQkFlazdlVg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia mieloide",
+          "related_drugs": [
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7a3c907f638e",
+      "title": "Leucemia mieloide acuta speranze da una nuova immunoterapia di precisione - Zazoom Social News",
+      "published": "2026-12-16T16:55:04+00:00",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRExUdF94T1B0djJfN2t3Y2p4UFhLbmM3SVloWXpMblVtRklmN085U0pBVGZjQnlSWXcwRWU5TWZodXR1OUpzVTFwdVFOSDRabUhrNGJjcFZHNE9mUlBLSUVWMkVFOFFfN0JwUEhucFBnYUk1aEpNNUFrZGF0UWQ1S3EzWVV0bVF2d3ZxcGNvRDlReHhXb3I4WkN6VWZOQmJVQTk2SFJ5Q3hxa0M1U3pQTmdrTnhIaUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia mieloide",
+          "related_drugs": [
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c4f6fc89f1e",
+      "title": "Nuovi posti letto per l'emergenza ictus all'ospedale Grassi di Ostia",
+      "published": "2026-12-16T15:04:00+00:00",
+      "sources": [
+        {
+          "name": "RaiNews",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQd1RmUy1fMDJCM19NbW50S0lXcmpab0hlcnU4TEtMTERET3VXZjFGZWk2RXVudmRPTzM5Q1NuMUNRdGNnaVRKbHZhQWIxaTNxR0JaS3g4X1lwMDZBS29OM3AzNXppNFpJTUFDZ1BPRHpMYmR5M3lVaEE0Z1p2MXY2bkNXYmFnYnQzY0N3aG1uSE9EVDBaM2RSLUJvam56ajhMR2J2VUJiVkVQM1ZseWxBUnJlYWVaUDFGV25vRGs2Umt5TEp6dmpRVXNqU2pRT2dLaVNQUGhCODF1dEN0TkQ1MExsTGdHREN6VE84MFh4Z9IB9AFBVV95cUxOb2ttSGljeFYzYlZnYjlhbE80dGEtVVM5dkluRDI4a1JjQ2tfYnVlNEIwc3hKUndjQmxoR2JPM1paY2d0eWtYRE5mM0tocXBaNFRxR2JXNkd4V1ZkQXNUcVNrMjI1RUVyYWxpenFPeDNJLVV5RzRsc2Q5NXY5eWNVQkxrNHFLNUJjdnZuZGRIVkRUOGp3Y0FvYzNzQmk1MEdxUkthZVFjYV9wWmRxUENpNzNSSTRmTDdpQl9uLV90TWlTSEFCaWN1UXF2SU1RQ0tpUzBUdW5CMERCanpDM0JTak42N0JZc1JUSWJ4RVBJeGRtZ2ts?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4dfb8298ecc5",
+      "title": "Via allo screening in Piemonte per la leucodistrofia metacromatica - Gazzetta d'Alba",
+      "published": "2026-12-16T10:32:49+00:00",
+      "sources": [
+        {
+          "name": "Gazzetta d'Alba",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYi1faW1qNWtTMEhLeHpJeDEyVVVwMmcyeWtNMHNzSWRzcWlSc2M1WkhfM2w2R1R6X3N3NVdLX1Fsc2c5QjZCdDN6VEphQ3dabDNDUWthWDFNRjktSlhGdkszTktmc0JBbUVYbjhtR19lWkNaSG9yTFBNazI2RWlkRHZ0VzVnYkdzS2M3bGxOblJQM09EblRNYnMyRVYybGdITlNDcHdCZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "metachromatic leukodystrophy",
+          "keyword": "leucodistrofia metacromatica",
+          "related_drugs": [
+            {
+              "slug": "miglustat",
+              "name": "Miglustat",
+              "url": "/drugs/miglustat/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bdbb9ad3f3ac",
+      "title": "Nuove prospettive di cura per i bambini con leucemia mieloide acuta: risultati promettenti dalla prima sperimentazione clinica con cellule CAR-T - Corriere della Sera",
+      "published": "2026-12-15T16:51:58+00:00",
+      "sources": [
+        {
+          "name": "Corriere della Sera",
+          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPS3F3QjhOZGV4dmd0dWl5UDFwczhLNmk1WDh2T0IyenZmYVRRUjFKWEdjSGltTldUTEE5MUEwSTJVTVgxMzZUY1BsY0hIdzBQSGFrWFhmUXJ4b014c25JN3UwZVpncGJqUEhIcVlpWWtLcHhBTy1JVmtldzhtUkNKVlFvRGhFWkVDMEp4M2ZXczFhbG11ZE8xeHd1Tnpjb1lLNEVCY1ZjYUphRDRzdjlPWWw3TEFCWXJEYm9zbEI1SHREaFNmWENWVjd0QnF3aC02Z0h3NGdmNTFqU3J1YzNQVDlfWThqQXpBNk9kVmtvMHZQMEFGU2dJdkQ4Z19hbXRadWRQS3JxdF9pVWFrSVZDZlRHaS1WMTJ0a01PYnJkUm5iQU50dnNwRUVYVEstRy1VUy1GZmJ1T3MwTHdLVm1nbHlVWHE0Skk4bXdCenlWZk7SAdYCQVVfeXFMTlRETVJTTFJpOGxVTXplQUd2Q0NXUnJ3dzJZRHFNLXhpcmQ3LThmM0RyWElpN29nMklGeUhrNVRaTG03cFRlOEQtbWdCbFVUNXpuZDRNUWJQX3RhNEY4ZVpVUUNXdkNzeUtzNzVMVVRvRjlheEJBdVIyWVo1SFpGZXQtQlJtWm9BMUxGLWRJeDFnNVRySkxjbXNaeC1zdktOT0J2UjZlZkNIX2FBZENRNzFuQmtJbXVNWm1aZ1RxT3k2V1N6dkc4RWhBWTVScnpBc2FmdWNjdk5iYVcxd1RXWDhkOFYycDJHVF9wMmFJQzYzMlY5YlRQVEVvbC1Jbm1IVXozbmdyaFVidFdnVVVYMkF3QzBoX3VXWVItQjdWdVB0MXRyOUFSX1RWTmNRSmNEX3ktN3pIUEJxOU5EQ2xMdnFZd2dQN1NJeXF3OFc3OWZNZVVtbkdB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia mieloide",
+          "related_drugs": [
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "28435fa5c4de",
+      "title": "Ospedali Grassi di Ostia, apre la Stroke Unit - Quotidiano Sanità",
+      "published": "2026-12-15T12:23:03+00:00",
+      "sources": [
+        {
+          "name": "Quotidiano Sanità",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR0w4eERaQ2FlZTU2QXV3TjNmenFlNWNJd0Q0RGFnejZoSnZ2b0R5T3lGZFFreE13WnlLYnB4SHF6OUdleUVtSExVU3ducjZnQU9nSHpfb2d2QjgwRlBZaUtPM1VzUDFXV1dpeXp5TmxNWFFSUDNBeUFKZEtacUdOQi1wR1FqeXlmbDF0R1gtSUt4RGN4Ync?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "272d7a07473f",
+      "title": "Ospedale Grassi di Ostia attivati 4 posti letto nella Stroke unit - Zazoom Social News",
+      "published": "2026-12-15T10:09:27+00:00",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUcxdHc3Z0J0bU92dnRFSFgwMUVPUV9vZlpjUmhXTk9FMTdaSU9YNlBSZlQya19ieEVSX3ZERTdwdzlCaVctd05oRlFZaFdCSzExdS1CaGdwcFRnQk5JTnZtS182WmtOLV81SjRlWEN6MFpob0dycUV4TlR2enBMNkowUnFuTk5XVl80aGQzSmdXcXloS0N6YmFCZ3g3eXlRcGprMms5ZkpQcERB?oc=5"
+        },
+        {
+          "name": "Corriere Roma",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQci1jVzlRbTN0V1R4OHVpTGU2ekxMTHJiRThUTHlEMm5vc3ROWGFkUm00OGpBZFM0dlYwVEE0U3cwQmJJWjlyYWtnWFB5RHdZd3Z0RzJsNW5zSXM4RGFLMkI4czVwV3hjZ19OdGZpdU9KaGQ2YWNKNmdnUGRuWDdmdEY5eUxSbnFBTmlsR3hYZndwX2Y3TE1qWHhDaThoc3VnbU5jMC1BRERHd0V0SU9KQ0lfX2hGUVRvU2paUGRxSkMyWU5idkVUS1dRZkl3cjhwVGtMUWI5b2tMSl8xaVpFN3VRalZ1U1RRYXJUanFndmI2aUY1aVJn0gH8AUFVX3lxTFAxRUt6LVhPSE1xdy1mYW9lYXM2QWctc1ZiTHdhYzY3cWFodEdBVVBDclI5YlY3V24teWpDVEZXRmtMTEhqUHF4emUyTEZSa0llOXNTTDZXOTByX3RhS0ZlZFpIejB4WkZpWnQ4STNWU203MnNzZVQ4c2hXVEFXbWJUSEdJRmpCdHhxWmtCNVJmQ2c4dV8xU1hJOWFNV3pJYmNOS05sWDBqSWJwbzlDMFdra3ZOOXFfY2dFMC15MkJPaTVfWV83clVSNlZmT1YwU0U1TFV5eS1yWExULWhFRE5MN21fWjFvT3dEUWFyWXlpSkpIMEdvaU4yU2JUTw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc2d4d9cac9f",
+      "title": "Leucemia mieloide acuta, la terapia mirata aggiunta alla chemio dimezza il rischio di morte",
+      "published": "2026-12-15T09:45:01+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdTRyeGJWUHBBZlQ2enk0Vm5UTkhOaTNCeVozbldlUHpiMnF1UGR4aTlobG1xcXVBNnJ6c0dSQndTUlB6VVJQZUFKYzRtNm81TGdrejBQN2VrN29rdFZHNVpvT3VqaWtjWHV4NlVfRW1ldjJHc19adzRESDBoeUxTaGxBandMTmtWcGVjQTZTNmJGeGowT2hWZUplaWc5WnQ4ZTNON19ZU1k3SlZUN1h1bjNqM1VUa3VQczBiRlBHM1d0by02N09BTmEtM2tncjJJVVR2UHlqVDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia mieloide",
+          "related_drugs": [
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0c445155a5a2",
+      "title": "Leucemia mieloide acuta pediatrica: prime remissioni con le CAR-T - Fondazione Umberto Veronesi",
+      "published": "2026-12-15T08:13:27+00:00",
+      "sources": [
+        {
+          "name": "Fondazione Umberto Veronesi",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlVVWjVIQlhyOW9HRk9GOWpzNkZGUjhSLTFfaV82MUlLaDRQbUx2NHNiNTRnS1JXUTBTRS00dlR2el8tMktuOUpwUlJ4NHF1c1JHcGg3TmhJZTcybU9JdHZqUm1uZDN6MVZfY0lzaTJrd1NyUENudEpEOUFPYk4tWDQ4dVlqLWhOdzR0NENTTkpZTGNWaEQ2VDZPaXQ5TklIeG9wT2x6UHRlQzhrV3I1dFZDa0NaSVAz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia mieloide",
+          "related_drugs": [
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c38dc3b057b",
+      "title": "Leucemia mieloide acuta: con ivosidenib migliorano le possibilità di sopravvivenza - Fondazione Umberto Veronesi",
+      "published": "2026-12-14T13:27:59+00:00",
+      "sources": [
+        {
+          "name": "Fondazione Umberto Veronesi",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa3JtNW5WNlo2NmtGUXF5bGVFRDJkNWExNW9fcGNsSUVzclFfZ3I3aUM0Qm01SGE5b3BwcWFCaWpDYWtKTlZuQkVWaEl2QS1Jb0hkYTZjemgtdWlIRTVHbmRFeGJ4MDB0a1JGZFZldFJ2NnEtaXA2dHlycml4QWVjQU9fTDJmMEwwNVBzWE1FOGVjXzdVbExtTGU5alUwVnd2NGUzamV6b0NSN3RiQlA5SER2NU8ybmJzb1Fmb18yc0JNQmUtLVNmOHA5Z0tNQ3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia mieloide",
+          "related_drugs": [
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd252aae9351",
+      "title": "Oryzon sale del 4,9% in Borsa dopo aver presentato dati su iadademstat per la leucemia mieloide",
+      "published": "2026-12-14T08:50:26+00:00",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZTZYNkNDSFRIbG4wdmpsNmRxQktDSkt2Z2JFOVVkOVgxTmpiTHd0ZW9NRlJLR0VjWGFlT3duSkViZktObTZHYWNHQ082aVhPMHlpSU9hTEZnWXI2QzZ1b0NLTFBGWXB3Q0NFSkNVMUxVYldWVjV1Y05jbHhEa2xmNFFFR3kxdk9oU1FBV2NreHU3azFqdkp2RlJNY1FrVmRvVnRaUGNiRExKbkVnTHdmdExYOFNsdkM4Y0ZJaFZVY0lsR1BaMzZGaGt2dXLSAdIBQVVfeXFMTXFuSVQ2eHFxQ0FNZllnOW9ETzFhdGNrM3N0NVlmYWo0VWtxRHpGeFZXdG10UXNvdUlQWERUYkY4ZWtxZWRGQ193RlNoZll4c3ZnZEY5VUhBRFMxd1c5WkR4elg2ZGU4cE53U0dKUzN1ZHRCUkdQbWtKc1hldTlXV2djb3RHUUhQN2NFbVBlVkFOOUMzZk5pMXlYQ1BzQjVCTHk4eDl4Zk9UbTdMekhDUWdhakE0a1hhZUFPQjhkNy1kMjNsejc3SExHMk1KRWR3Q3Rn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "leucemia mieloide",
+          "related_drugs": [
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3c11c59e24dc",
+      "title": "Daniela Corrado, 48 anni e tre figli: dimessa dall’ospedale, poi l’ischemia e la morte. L’ultimo gesto è la donazione degli organi - Cosenza 2.0",
+      "published": "2026-12-14T08:45:00+00:00",
+      "sources": [
+        {
+          "name": "Cosenza 2.0",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQzBhYVJXNHo3SERZOUIzb1NudTgyZ3pyMEhBRlFPMkJmMFQ0UzlpX0RrbGxKYXVYR25pUUMyRzY5eWpOVU4ybVlHdHlGMnotWENiVkdFalk4a2tFalhaVUdZekRaN0txVFF1c2ZBenhlMDFEcUVzMGVhbkU4R0dEN0FqU1cyTVh6YU9ib09xUU11UFhpV2VMbEtIMmpCNzF6cThkWEk3SFVuQ290VjFEQVVVT0JYUDRTWUVlNzZqS09UNUNJUFVYUEQ2NkJuTGxwck9kWkNmM21pald1NHNMbXA4dUgyYXFaV1d1VWJsNk8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ischemic disease",
+          "keyword": "ischemia",
+          "related_drugs": [
+            {
+              "slug": "ticagrelor",
+              "name": "Ticagrelor",
+              "url": "/drugs/ticagrelor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "048cc5aa62d6",
+      "title": "Daniela Corrado, morta a 48 anni dopo un'ischemia - Calabria News 24",
+      "published": "2026-12-14T06:50:00+00:00",
+      "sources": [
+        {
+          "name": "Calabria News 24",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeW9LQjI1d0NFMVFZWW1Gc2hmQks1U0RwUTB1R0MyOTRZLUwwcFppWER1bUZFUHhONWpvZUFYaktsWlMweDNTd1hkY2ZFZWNQYXpwUWZORks0ME1NbmFsc0xSeXFmV0wwOUVUVjR4WTB5RnVwaGZjYXZsc1FZZ1pvcXZTVEN4amJEVlg5S2F5NE5IaVpxcVZQSGxldUtQNVc2bFRBaUlyMC0xdDVXS3RXTk1ra2wxRU41WWozbldVeTRRUDE0TThEQnI3OTNyeThzMmFHazZqYzR0Q0V6dnY2ZEJmalIzOVNaYmlBd0prNll6VmdNOUNqWXotdUlyZFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ischemic disease",
+          "keyword": "ischemia",
+          "related_drugs": [
+            {
+              "slug": "ticagrelor",
+              "name": "Ticagrelor",
+              "url": "/drugs/ticagrelor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "662395424988",
+      "title": "SALUTE: via libera dell'Aifa a nuovo farmaco per cura del tumore al pancreas",
+      "published": "2026-12-05T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "L'Azione",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTd0Ykx0MnkySndrcmlmLWlRUnpqSVJrQUhPVEFqZ3ZVR244Z2paZTdXb3NzaTVYOVZNaFhqZi01N3lVWUpwUG1felhhTXd6MnNZWkRMMmxkVWhBbzlaWTh3Yzd4cmhTQU4xRFBSVzVITmxkUW8xMXZjU2RCQ05sc3dmb1B0WFlaT3E3VXk3MWJlUjNIRGN6R1ZXSXB6VE80eUVPVUZIZ2ZCa2FEWHVCaHRQUE9uSEhjc0hsYlczYlQ5NTNPdjBv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8c8bd0cc567",
+      "title": "Tumore al pancreas, Aifa approva l'erogazione del farmaco daraxonrasib - Regione Emilia",
+      "published": "2026-12-04T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Regione Emilia-Romagna",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYlZScnN5bE1fQm9iZXpkS3NncW9QX1I2elJLY1JUcVJ2Y01fc19qV3JmRzlKM3p4NzkySVZIeUJOWWh5NjZGdF93MmxwU3luVTFiSW1SdWhkVlhybWlXTWRSeFVfYmpTeDBIN1FibWtxYXFuQWJKZFZGcDF2ek5BN05ON1NuOUN0VUdEZ3dBcDdrV3FjU0ZiOEsxUXd1NWgxa2lSOUdlaFhlVWlDTEF6UUludGdlN1F4QzBmUHJueW1QdlBVZmtzQ3JRVlB4ZVg0QkdPZHRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c94749d2ca0",
+      "title": "Farmaci per diabete e obesità: dopo un anno migliora la qualità degli spermatozoi, cosa rivela lo studio",
+      "published": "2026-12-02T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "2634dd4b65a7",
       "title": "Verissimo Samantha De Grenet racconta l’artrite settica | Salva per miracolo ho creduto di morire - Zazoom Social News",
@@ -71,106 +1563,6 @@
               "slug": "sulbactam",
               "name": "Sulbactam",
               "url": "/drugs/sulbactam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6e6e03450476",
-      "title": "Vieste, la battaglia di Cristina contro il tumore al pancreas prosegue: iniziata la terapia con il Daraxonrasib - FoggiaToday - cronaca e notizie da Foggia",
-      "published": "2026-12-20T11:03:00+00:00",
-      "sources": [
-        {
-          "name": "FoggiaToday - cronaca e notizie da Foggia",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZHdqLXFnNEVjcVVDLVJxQ0c2UGJpRUdSazdRckU5Mzh0VWc4eEJFS0JxVW44X2R4LVVsS21fdHRmc0N3YUdlREUyaGRHOFZHRVBvaWFnNnZWYW4tSEZIUXFPeWszLVVpaUo0dEFRd2I5QXR3SDktcHh1U3E0ckE2RjloaUIyRmJWMi1zSzlyT1ZlVFpjZ2dIMmxvQ0hKZEpPLU4tTE9CcUhsbTA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "674b136c8028",
-      "title": "Tumore del pancreas, un nuovo farmaco e un’Europa che finalmente lavora insieme",
-      "published": "2026-12-19T17:30:01+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQakZzZjZFVVFmZTRreFpCMGdGekV5aWlUZEN4aXZwNzFrd2tzTlh1NHM4NGNUbnVzckZfMFNXRjBES053UkZSX3U2UDdOcGJVNXphOW5fZHp4WWo0S3JYS09LVUx5TG1hRnRzV3RybzRSbVgtV1MxblJjTzFUbGZCZFItT1VITVNXWlJDQVpoallzb21td1hoUTNKR0FiQldzMXpUSWNJTG1aV3RmN1M2MS1sd1lXWnFSN2liNHk2MVNVZTloVEtz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -251,131 +1643,6 @@
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ef4f53543d31",
-      "title": "Vampate e disturbi del sonno, disponibile in Italia un nuovo farmaco anche per le donne in menopausa con cancro al seno - Corriere della Sera",
-      "published": "2026-12-18T05:40:02+00:00",
-      "sources": [
-        {
-          "name": "Corriere della Sera",
-          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPcUdTYlZZcE0zQ2xBRHljdzd4eWRnTWFWMldlQm5VTk02dTZkX0xYTVdEQmFNRXF0SkJwZ3JXTFpXWi1HVjd2UlJ2emJQUUhwNHBhTE9yQnpIZXh5Yzl3bEpnMUQtN1NGdWNqQzc1OGowa01ZcHNsdTZIaG1BUFY1Q1BjQkJtMDVMYnRXMjhPNERKTUVpYlVRRDFRdVJyWkNVSVBQekxQWDJxOGliYlNRWTNGYmFZYlA2Wm9aNzUwc0Z5R2NYSldldmdzQnFIOWFfbFk3UWNpVEN5NkJEQWgtcURZbmdWZUwwUEdNU21Db3VYMEtaeGcwRWFHWUJYSUNCQmNzZi1kR083WGVWWjdqVENyRGRrMm9uQmNDTlhYQklFdkMtUzliam5icWhoYjZ4V19qaEpmb1M2d0h6cEVpb1I0VEp2UkXSAcwCQVVfeXFMTUJzSktSeVZva0lRRTF2dGxkbnlYZnFkRk5nOTB3VDBlTWlSVlJTY0hiV0w5UDJLTWQyeXAxY2ZzZWhvb2h4R1RxX2RKT1dBTnhJbXkxZUxKR04zT3EtcWR1clE4MzcwbE1XaE05OXpCeC1TNjI4WGtNdk9mbkVSelM3U3FZbWlZMUVBY1VnOHdfSXVrOTVaOE5uOWpLUGEtVzB0TEg2eHN6dlRNcEM0SlBraWUxUkp2Q3BISF9seDZ3eVVlUF92d0oyN0N5WGpobko2VWhjdzRWSkpEaGZOTWdXR0dKRmRKYVJxZE5kVk1IVk96QmFKdHJVVDkyNW9pYkI2bFJmM2xmSktsSXdwQ1ZRdVRLNjB6OUFmeFEwYjhnWnpocGlPd3hYYmZVOFFmMXBXUU9Kd1YzeTV0ZVVQTldPbFlsSE85Vkt1Qmg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancro",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "02dd8157c1e5",
-      "title": "Asma e Bpco, revisione dell’uso dei farmaci (Mur) nelle farmacie siciliane: i risultati dello studio",
-      "published": "2026-12-18T00:00:00+00:00",
-      "sources": [
-        {
-          "name": "Farmacista33",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQUxJZ3p0NkRTSllOVnpkY0xIV0tZTTRLYUhmVjBZeTJNWWJWY3QzZmVIek9jNUpuUFZOQnJzeUx1WVNQTF8xYklIb1RQazBhbUlVTTlLNVBNamFueE9qY0w4Z01DR2YzRkJraVFKM3N1ZXN5Ym5tUzFLTkhnTGFpdHZ3SlBSdF9qMWt3WEc4MGw1ektrV3J0RDdwV3Zwbkl6NnpscFhrQ09teWJMUGx4MmlOcWY1UVZjVWNKX0NlYkdEMDdvWVNHU2hPMGpTRmVWZklDMDFJN2Eya3EwXzdqVmVBdDFtVEtMZWxrQmZaQ1ZlekJMRFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "BPCO",
-          "related_drugs": [
-            {
-              "slug": "adrenalina",
-              "name": "Adrenalina",
-              "url": "/drugs/adrenalina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "584478b969f7",
-      "title": "Tumore al pancreas, al Brotzu e all'Aou di Sassari arriva il nuovo farmaco",
-      "published": "2026-12-17T16:27:20+00:00",
-      "sources": [
-        {
-          "name": "RaiNews",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb1l2UUQ5QXhwcXZtX2Q5YVVUNEVjRU42SjY2cXQ1QlBHYmVCUGxuV2J5ZXFpZ3RTc1NPcnpMQ0thdzJZY01xekg0ZTRoQTYtUVFJVFotRGc2RkwzUF94a1pSWkx6LUk3NG04T3VOcmFOUjNISEo3WXhBR0Y3TXhSTUlHMzMyUEIzOFlNWlZldjVOTmF1ckZDNUxpMGhVSFlseWdoR3JFemlPalNDaV96WHNwbW1QemR3R1FaNmd5Y2p0ZUJuY0hGaENTUzFBVVRBQ3BBRUlhTXVtRkpyRHZUU1NyY1RiV24xOVZfcHliSmdKZXd6WThfVnV1Z9IBgAJBVV95cUxOZXFRMDh3RTU3cFNCUnZuTXc3ZUNtbUM0dXp2UGg3THpfeHRPOUFLYVp2djRNYzBGcmh3V090WlJmZ3FnZy15QTZaN3k3YlVfVmN0LUxONC1Rei1ESkRpcV9FSnJ5OTlud2xPWmE0X19ob2xTY2FPSEZ1MTNMSThxckU4eGZxd25Cd1dVTzVMZEhQeDYzSGphQ29fVUpGbExHNF9pTW5fVVhSMng4UVZhT0U3UHo0OUZTdXBOcnhZY0lVQUlTVEFDWFN6ZUg1b29YUVY1XzJ3T19PSG5nSmw4MDI3T1FXWXpCWjRNTk9IUG5uUUNiQTVDbnBNUl84Y010?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -782,125 +2049,6 @@
       ]
     },
     {
-      "id": "662395424988",
-      "title": "SALUTE: via libera dell'Aifa a nuovo farmaco per cura del tumore al pancreas",
-      "published": "2026-12-05T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "L'Azione",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTd0Ykx0MnkySndrcmlmLWlRUnpqSVJrQUhPVEFqZ3ZVR244Z2paZTdXb3NzaTVYOVZNaFhqZi01N3lVWUpwUG1felhhTXd6MnNZWkRMMmxkVWhBbzlaWTh3Yzd4cmhTQU4xRFBSVzVITmxkUW8xMXZjU2RCQ05sc3dmb1B0WFlaT3E3VXk3MWJlUjNIRGN6R1ZXSXB6VE80eUVPVUZIZ2ZCa2FEWHVCaHRQUE9uSEhjc0hsYlczYlQ5NTNPdjBv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b8c8bd0cc567",
-      "title": "Tumore al pancreas, Aifa approva l'erogazione del farmaco daraxonrasib - Regione Emilia",
-      "published": "2026-12-04T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Regione Emilia-Romagna",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYlZScnN5bE1fQm9iZXpkS3NncW9QX1I2elJLY1JUcVJ2Y01fc19qV3JmRzlKM3p4NzkySVZIeUJOWWh5NjZGdF93MmxwU3luVTFiSW1SdWhkVlhybWlXTWRSeFVfYmpTeDBIN1FibWtxYXFuQWJKZFZGcDF2ek5BN05ON1NuOUN0VUdEZ3dBcDdrV3FjU0ZiOEsxUXd1NWgxa2lSOUdlaFhlVWlDTEF6UUludGdlN1F4QzBmUHJueW1QdlBVZmtzQ3JRVlB4ZVg0QkdPZHRB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9c94749d2ca0",
-      "title": "Farmaci per diabete e obesità: dopo un anno migliora la qualità degli spermatozoi, cosa rivela lo studio",
-      "published": "2026-12-02T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "6a0a62e3b1e1",
       "title": "Non sottovalutate il prurito dopo l'assunzione di farmaci; il rischio di shock anafilattico è potenzialmente letale.",
       "published": "2026-12-18T11:22:32+00:00",
@@ -1091,66 +2239,6 @@
       ]
     },
     {
-      "id": "7fcfeda18935",
-      "title": "USA: Il proprietario viene colpito da un ictus, il cane rimane intrappolato in auto per 5 giorni, finale commovente.",
-      "published": "2026-12-20T10:33:53+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONG56alFLNXZGNzJpVUdHb0M2QVRER1RGRTdQRXhoNjFWQW12NlpzSmtHc2d4QUFhRFlVdzMwaTM4MWFxWmVqc1hZaFZCZVVpZG14eWZxdUo0SWI2djVHWjN5X085N2gxRHZ5Mm5KWk1wMlNkamQtUVItaHRiZjQ3MlhWQ2FESGd3eDlfUGVodkN5UG9ERmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b4e37930ce3d",
-      "title": "Con l'abbassamento delle temperature, i medici mettono in guardia su 5 principi per proteggere la salute cardiovascolare e prevenire l'ictus.",
-      "published": "2026-12-20T07:17:49+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZjJYejJnX2w2RV8tUk9jeWVfOWpUV3VPZ2dyUVhIYUdhRkpfdS10X21TanVIMlVPQlVyR1VsXzRQdHN2dTNETDlFYlA0V3VsbEtWcHppWVRkcHVUR2pSWjFGUVo3VEdZNmUxbW9RenVhRnJHZnJjOWV1QlNDbnRDelBiWTg0blNBcElNN3g0ZFY3eng5R0JoNWlIVkJIWFhweUYwLQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a73255b13136",
       "title": "Con l'arrivo del freddo che ha bloccato il numero di pazienti ricoverati in ospedale, si lancia un allarme sulle gravi complicazioni dell'influenza e sul rischio incombente di ictus.",
       "published": "2026-12-20T06:41:34+00:00",
@@ -1158,126 +2246,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3lNeGFyMzUxT2ViTXprTF91RC1CeEpUU2FfOFBvcGd1eWpuNzF3R1NMRGlRdzRELXpNTDhUTngxdWt3ZVBkRmhuOHdaWngzQUVONmhLdzl3bm01T2lPMkdDSFBEdXVkb0toakJDc2pDY0NpUVRqcGpOcmNhdWtoeUd2Y0QtQlZCRkxsd2dsY2FlSTVjYW5fdi05cFhqU2N6d0l2eU9xR2tkWkppaUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d54c16a6f030",
-      "title": "Johnson & Johnson Is Up 22.6% in 2026 Despite Milvexian’s Stroke Miss: Take Profits, or Buy More?",
-      "published": "2026-12-19T16:31:40+00:00",
-      "sources": [
-        {
-          "name": "TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZkx5em52a2xxLTcwTUZzcHNfVlRJWVY3bVdpSm1Da2g2TDBpQm82WXJpQkdjVWRKMHJ3NlQ3TDJmVlg4elZwbTY5aVNfNWZwSnNIdnVIZ3IwZEdESHlCdTMxekNZNENCaE0yQ1U1ZThlUEV2ZzRpTllOUHN2UlR1QnlyUjNNMTkwRXZzblBrR3NKN0lUTTZNNUZELUs3dFRPMWlCSlZUQjd0RzRPOF9NMEhWQ29RSzJneExN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "36b70ca02a30",
-      "title": "L'ospedale generale provinciale di Thanh Hoa ha ricevuto il Diamond Award dalla World Stroke Organization.",
-      "published": "2026-12-19T16:04:47+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ2p5QkpsSGY0MzJfTnBKSW5zYlJWWURhNXJHWG5ScjFya0psd0w5Y29XVkRsZ2Vhelh3VnVlY2pNUHJVX2J5em9sZDd6YmN4Q1V1N2xWd1FuS3J4blphVnJZNzg0b01sSTh1ZDhWanpPeWtSeVNyT2VKTnlNeDZ5VC0wNjVHWV85M0lOUWNqRkRmVzdmblluM2hhaEJTRDlsR1ZrOVJ6N0djTE52dTc4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a1123d8400cd",
-      "title": "Ictus, quel segnale improvviso che sembra sparire in 5 minuti: perché non bisogna mai aspettare e l'errore da non commettere",
-      "published": "2026-12-19T13:19:00+00:00",
-      "sources": [
-        {
-          "name": "My-personaltrainer",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQaHFUMDZSeUwzYlRfSHlSU0R6cjFoY29PeHVZSlZvVWc1Q2RvUlAwWXUwZ1pINzh4OFk3bU1UMkZKUGpsMlhLbWF1X1FIVlNKRGFVZTN3S002N2lRZHFONHk3N0U3WFVUbWVOcVdJdy15MHB6ZW1oSDB0d1JqMUphM0dJMHRaRW1Kd0dSSEwyTEZ6dlE1am1JMjl2YlRuSWFNOHhQdzlwczZWZEljNUJMa2xPbUx2RDlqa2ViZ21WNVJrd2tDQmVEQzMyMmxWR0o4eUtXcW5lWFZ2djBMT0tFalZzVWZ5WV81bTNXRU9wUE5CUmQ2VUEzWDR3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "eee527d3ba83",
-      "title": "A.L.I.Ce. Ravenna, vent’anni contro l’ictus e un encomio a Maria Giuliana Bruni - Ravenna Web Tv",
-      "published": "2026-12-19T11:09:31+00:00",
-      "sources": [
-        {
-          "name": "Ravenna Web Tv",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmRudTJMbmxOMjB4TG5mVjBsZDVremkzeTluTmx2UEpLTUgwbFR4THB1TUFSeDgtQjdLLW83cDFhWTRVS1Nta2pxUVRvZG9DWDRNdjRialg4R0xTVlhTWkZvN1l1LVF6bzlVU1hBaU96bWl4eWFZWjdTVExnWkozQ3I4OU1SRTN2a1FUajNaMVZXc2R0aVh2aFhQVGxFekY5a29NdEttZw?oc=5"
         }
       ],
       "keywords": [
@@ -1355,61 +2323,6 @@
               "slug": "flecainide",
               "name": "Flecainide",
               "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4e70fa0ccfdd",
-      "title": "Molte persone necessitano di un trapianto di fegato perché sottovalutano i rischi dell'epatite B.",
-      "published": "2026-12-19T08:39:44+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkUybFpTTmk0VUFsU2p3R0pnVnN4ekQ5RmltZVVnRjVmVERRWHdzeGY3SVB2UUJjOTRLa0RhZ2xvb01SZFFzSV9keWFvNUxVVlBZbmRvQ2pJSVJGNUg1OGJGS3pWdmViME83bXpKQmNhN1VZZ19TNFhuajZ2eXpYam9ZekQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "epatite B",
-          "related_drugs": [
-            {
-              "slug": "elbasvir",
-              "name": "Elbasvir",
-              "url": "/drugs/elbasvir/"
-            },
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "grazoprevir",
-              "name": "Grazoprevir",
-              "url": "/drugs/grazoprevir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            },
-            {
-              "slug": "voxilaprevir",
-              "name": "Voxilaprevir",
-              "url": "/drugs/voxilaprevir/"
             }
           ]
         }
@@ -1521,36 +2434,6 @@
               "slug": "zonisamide",
               "name": "Zonisamide",
               "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "562f0553396f",
-      "title": "Ictus e fibrillazione atriale: il legame silenzioso che pochi conoscono - Microbiologia Italia",
-      "published": "2026-12-18T12:40:00+00:00",
-      "sources": [
-        {
-          "name": "Microbiologia Italia",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLXhDUDdzdVVhLWd6elQ2VVdrTlJQOE1hdW5sdWJHeVYwdklyRloteWM4dGJmbUpndEJSRkZwRnFTc1NIMkFrdVYtSjh1Y0hQSlRwU0tCRXJnNWdMTWRmRlBfU0RiTjJvcnpKLU1neFgxU3Q5Mi1yT1ZKcjNmR256RGxIQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
             }
           ]
         }
@@ -1719,98 +2602,6 @@
       ]
     },
     {
-      "id": "d72dc6f24443",
-      "title": "Il cancro al fegato può svilupparsi anche in assenza di cirrosi; non sottovalutate il problema se siete portatori del virus dell'epatite B.",
-      "published": "2026-12-18T00:41:01+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjNEQUd0eGd3SGRrVlh0TFVzNm9uLXdxbjN3ZEF0Ym9naDRQTHpqNlMwcmJ6N2xtLTFGc0tyX012RXZWRG15ejBJUDFhOWw4TTlEcHVZamlKYkhoUXRybkFxblE5QWFLSlo3OVI4Z0t1cHQ3NUVGMk5heVUwbmpQYVRMb2JaaUJjcWFqdjloY09fSU5wTzI4d0s2VHFLMWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancro",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "epatite B",
-          "related_drugs": [
-            {
-              "slug": "elbasvir",
-              "name": "Elbasvir",
-              "url": "/drugs/elbasvir/"
-            },
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "grazoprevir",
-              "name": "Grazoprevir",
-              "url": "/drugs/grazoprevir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            },
-            {
-              "slug": "voxilaprevir",
-              "name": "Voxilaprevir",
-              "url": "/drugs/voxilaprevir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "567c473dd6c0",
       "title": "Fibromialgia: pubblicate per la prima volta le linee guida",
       "published": "2026-12-18T00:12:53+00:00",
@@ -1947,96 +2738,6 @@
       ]
     },
     {
-      "id": "86bad55f8f2b",
-      "title": "Mille ictus all’anno L’80% sono ischemie | Prevenire è cruciale - Zazoom Social News",
-      "published": "2026-12-17T06:28:34+00:00",
-      "sources": [
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSnZqOTJoWHhFQVlpTjhzaVNBeVZQaFFNZVVXLWhrYy1Lb2txTlhlNlZzOGFWb01JRjl4aDJmVWNGajNsYnNueTZxS0xpc09oWnpDblRBZFMxd2ROV3kxS25UR0xTS1NsVXpibS1yYmVKdWR5Y3VYbW04dlVOMkFaeWpXbFd0SldpMVRiYkNST0xIZDZ4WW5TdHhvZmFoQkk2VHd3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7f89558523c7",
-      "title": "Mille ictus all’anno. L’80% sono ischemie: \"Prevenire è cruciale\" - Il Resto del Carlino",
-      "published": "2026-12-17T06:14:52+00:00",
-      "sources": [
-        {
-          "name": "Il Resto del Carlino",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTFrNGhlM00tdVdfaXNoY0xHWXF5X3BNdVFxUlFJUEpWdlE4Y1UtdzE3akZ1N1RtZ2Y0UnJ1MUJ6VUdFXzkySWJxZmRvdFNab0YtanFrenNfV250UzVYOGlILTJWaEEtWlBjelBTNWNlMmxwbFhmQUxVeUZTcm4yYTB5bFZjTHcxZDBkNjBJZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6c4f6fc89f1e",
-      "title": "Nuovi posti letto per l'emergenza ictus all'ospedale Grassi di Ostia",
-      "published": "2026-12-16T15:04:00+00:00",
-      "sources": [
-        {
-          "name": "RaiNews",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQd1RmUy1fMDJCM19NbW50S0lXcmpab0hlcnU4TEtMTERET3VXZjFGZWk2RXVudmRPTzM5Q1NuMUNRdGNnaVRKbHZhQWIxaTNxR0JaS3g4X1lwMDZBS29OM3AzNXppNFpJTUFDZ1BPRHpMYmR5M3lVaEE0Z1p2MXY2bkNXYmFnYnQzY0N3aG1uSE9EVDBaM2RSLUJvam56ajhMR2J2VUJiVkVQM1ZseWxBUnJlYWVaUDFGV25vRGs2Umt5TEp6dmpRVXNqU2pRT2dLaVNQUGhCODF1dEN0TkQ1MExsTGdHREN6VE84MFh4Z9IB9AFBVV95cUxOb2ttSGljeFYzYlZnYjlhbE80dGEtVVM5dkluRDI4a1JjQ2tfYnVlNEIwc3hKUndjQmxoR2JPM1paY2d0eWtYRE5mM0tocXBaNFRxR2JXNkd4V1ZkQXNUcVNrMjI1RUVyYWxpenFPeDNJLVV5RzRsc2Q5NXY5eWNVQkxrNHFLNUJjdnZuZGRIVkRUOGp3Y0FvYzNzQmk1MEdxUkthZVFjYV9wWmRxUENpNzNSSTRmTDdpQl9uLV90TWlTSEFCaWN1UXF2SU1RQ0tpUzBUdW5CMERCanpDM0JTak42N0JZc1JUSWJ4RVBJeGRtZ2ts?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "bb0953ccf2bb",
       "title": "San Teodoro, rendicontare le spese per la fibromialgia entro il 15 gennaio",
       "published": "2026-12-16T06:00:00+00:00",
@@ -2077,66 +2778,6 @@
           "name": "diabetes mellitus",
           "keyword": "diabete",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "28435fa5c4de",
-      "title": "Ospedali Grassi di Ostia, apre la Stroke Unit - Quotidiano Sanità",
-      "published": "2026-12-15T12:23:03+00:00",
-      "sources": [
-        {
-          "name": "Quotidiano Sanità",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR0w4eERaQ2FlZTU2QXV3TjNmenFlNWNJd0Q0RGFnejZoSnZ2b0R5T3lGZFFreE13WnlLYnB4SHF6OUdleUVtSExVU3ducjZnQU9nSHpfb2d2QjgwRlBZaUtPM1VzUDFXV1dpeXp5TmxNWFFSUDNBeUFKZEtacUdOQi1wR1FqeXlmbDF0R1gtSUt4RGN4Ync?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "272d7a07473f",
-      "title": "Ospedale Grassi di Ostia attivati 4 posti letto nella Stroke unit - Zazoom Social News",
-      "published": "2026-12-15T10:29:42+00:00",
-      "sources": [
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUcxdHc3Z0J0bU92dnRFSFgwMUVPUV9vZlpjUmhXTk9FMTdaSU9YNlBSZlQya19ieEVSX3ZERTdwdzlCaVctd05oRlFZaFdCSzExdS1CaGdwcFRnQk5JTnZtS182WmtOLV81SjRlWEN6MFpob0dycUV4TlR2enBMNkowUnFuTk5XVl80aGQzSmdXcXloS0N6YmFCZ3g3eXlRcGprMms5ZkpQcERB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
         }
       ]
     },
@@ -3114,31 +3755,6 @@
       ]
     },
     {
-      "id": "8657496fc66b",
-      "title": "Mitigare gli impatti della BPCO sulla salute e sul Ssn superando l’inerzia terapeutica",
-      "published": "2026-12-17T08:35:52+00:00",
-      "sources": [
-        {
-          "name": "AboutPharma",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU1BiZHVtOXlQWjNLNDhLQnZMOUlMLUhNeEZLQ2xqTHhBeGF2RlN4bjVEamsxLUpkNWxIS1M0TENYdjhtZGx0dkFvWFdabEduUG5laGpuMlJyeFBLQ0UwUG1ldGliZ0g3Tlk3UUstdzRxc0ZOc3N3V0xvd1gxa0dSM0x6dFNOb1F5T3R4b3BySmlwWTdlWXVMbEROcEcwajFrUHVZTE5NZVkzbTN1VU9KdWN4RUl6ci10WUJFM3lDd05jV2lzak1MRDRJd20?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "BPCO",
-          "related_drugs": [
-            {
-              "slug": "adrenalina",
-              "name": "Adrenalina",
-              "url": "/drugs/adrenalina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "56c2cf3b076f",
       "title": "Fuoco di Sant’Antonio: più rischio di infarto e ictus, nuovi studi sui vaccini",
       "published": "2026-12-15T14:32:01+00:00",
@@ -3192,31 +3808,6 @@
               "slug": "famciclovir",
               "name": "Famciclovir",
               "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e536db7bfc1d",
-      "title": "Il tabacco è la principale causa di broncopneumopatia cronica ostruttiva (BPCO).",
-      "published": "2026-12-19T04:58:06+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3hwZkJENjZzcnNybjFrMkk0UllNWXlWRkxPUWYwVWNHQVgwYmZibWtwbkUzRUdrT0swTXdnbHk0RTNqemJadGxudnQ2bXY4Vk9NR0ZzSUtaX0NrM2liZGlqVU44aEN6S21WbnBSSGFDQWtkS01tcV9iUTNZU20zdWhLNEpMTXU2MzdGWjln?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "BPCO",
-          "related_drugs": [
-            {
-              "slug": "adrenalina",
-              "name": "Adrenalina",
-              "url": "/drugs/adrenalina/"
             }
           ]
         }
@@ -3375,41 +3966,6 @@
         {
           "name": "CardioInfo",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRVBSQlluSGx3TkxyNElieUpRQ1hmdVNpaWExYWt3N01lMk1CWHI3UUM4NTlRSmZUUjE0TFdIVTVwVkt1STVHbTYyQWowOGt0NWhsNmhveTdzVklFN0hfMmlzeUQteXBzTEtfQ3VMTVpPMlp1UHhEQXpzZG9hTUc4ZmxOT0w3bXJtdUx2S3g4Y2l1VURpV0pXQnh2ZWhpem9xYTBEb3ljU0ZsbHF0d19vU3d5QXlMZTA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "insufficienza cardiaca",
-          "related_drugs": [
-            {
-              "slug": "doxofylline",
-              "name": "Doxofylline",
-              "url": "/drugs/doxofylline/"
-            },
-            {
-              "slug": "niclosamide",
-              "name": "Niclosamide",
-              "url": "/drugs/niclosamide/"
-            },
-            {
-              "slug": "prulifloxacin",
-              "name": "Prulifloxacin",
-              "url": "/drugs/prulifloxacin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "726f79ca3c81",
-      "title": "Il ruolo degli ARNI nelle linee guida ESC 2026 sull’insufficienza cardiaca",
-      "published": "2026-12-18T09:09:47+00:00",
-      "sources": [
-        {
-          "name": "CardioInfo",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMW9Gc29mRDduTWpQRm5sN1RMMURQaWpFSmlWbVF1TnF3NzIxT1l5Y1RidVBnSTVfRndtd2Y0cXZBWjYxZW4xY0RGRmhINlp0RUhYbFRybkpIbzNlYWhkc0lRYklVUWFDLS14MjFPeVZqOHZfWWNUOGtZcEo0VTg3WTUzcDhPTWtQNW1ybmFSUkdid1RTMGE5ek5wcTV3dFhMNVdUVDF5R013WFk?oc=5"
         }
       ],
       "keywords": [
@@ -5362,56 +5918,6 @@
       ]
     },
     {
-      "id": "3c11c59e24dc",
-      "title": "Daniela Corrado, 48 anni e tre figli: dimessa dall’ospedale, poi l’ischemia e la morte. L’ultimo gesto è la donazione degli organi - Cosenza 2.0",
-      "published": "2026-12-14T08:45:00+00:00",
-      "sources": [
-        {
-          "name": "Cosenza 2.0",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQzBhYVJXNHo3SERZOUIzb1NudTgyZ3pyMEhBRlFPMkJmMFQ0UzlpX0RrbGxKYXVYR25pUUMyRzY5eWpOVU4ybVlHdHlGMnotWENiVkdFalk4a2tFalhaVUdZekRaN0txVFF1c2ZBenhlMDFEcUVzMGVhbkU4R0dEN0FqU1cyTVh6YU9ib09xUU11UFhpV2VMbEtIMmpCNzF6cThkWEk3SFVuQ290VjFEQVVVT0JYUDRTWUVlNzZqS09UNUNJUFVYUEQ2NkJuTGxwck9kWkNmM21pald1NHNMbXA4dUgyYXFaV1d1VWJsNk8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "ischemic disease",
-          "keyword": "ischemia",
-          "related_drugs": [
-            {
-              "slug": "ticagrelor",
-              "name": "Ticagrelor",
-              "url": "/drugs/ticagrelor/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "048cc5aa62d6",
-      "title": "Daniela Corrado, morta a 48 anni dopo un'ischemia - Calabria News 24",
-      "published": "2026-12-14T06:50:00+00:00",
-      "sources": [
-        {
-          "name": "Calabria News 24",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeW9LQjI1d0NFMVFZWW1Gc2hmQks1U0RwUTB1R0MyOTRZLUwwcFppWER1bUZFUHhONWpvZUFYaktsWlMweDNTd1hkY2ZFZWNQYXpwUWZORks0ME1NbmFsc0xSeXFmV0wwOUVUVjR4WTB5RnVwaGZjYXZsc1FZZ1pvcXZTVEN4amJEVlg5S2F5NE5IaVpxcVZQSGxldUtQNVc2bFRBaUlyMC0xdDVXS3RXTk1ra2wxRU41WWozbldVeTRRUDE0TThEQnI3OTNyeThzMmFHazZqYzR0Q0V6dnY2ZEJmalIzOVNaYmlBd0prNll6VmdNOUNqWXotdUlyZFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "ischemic disease",
-          "keyword": "ischemia",
-          "related_drugs": [
-            {
-              "slug": "ticagrelor",
-              "name": "Ticagrelor",
-              "url": "/drugs/ticagrelor/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "34e61ecaadda",
       "title": "Alvini punge l’Inter e incorona la Lazio: \"La miglior squadra che ho visto finora\" - Io Tifo Inter",
       "published": "2026-12-19T02:03:25+00:00",
@@ -6193,31 +6699,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dc2d4d9cac9f",
-      "title": "Leucemia mieloide acuta, la terapia mirata aggiunta alla chemio dimezza il rischio di morte",
-      "published": "2026-12-15T09:45:01+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdTRyeGJWUHBBZlQ2enk0Vm5UTkhOaTNCeVozbldlUHpiMnF1UGR4aTlobG1xcXVBNnJ6c0dSQndTUlB6VVJQZUFKYzRtNm81TGdrejBQN2VrN29rdFZHNVpvT3VqaWtjWHV4NlVfRW1ldjJHc19adzRESDBoeUxTaGxBandMTmtWcGVjQTZTNmJGeGowT2hWZUplaWc5WnQ4ZTNON19ZU1k3SlZUN1h1bjNqM1VUa3VQczBiRlBHM1d0by02N09BTmEtM2tncjJJVVR2UHlqVDQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "leucemia mieloide",
-          "related_drugs": [
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
             }
           ]
         }
@@ -7877,31 +8358,6 @@
         {
           "name": "Zazoom Social News",
           "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUHRxRkxPMVRSdVNoSkF5Ym95NmYtYUs0NjltemEtTTB6eG56bUxNWFE0WDNXUzh2T2ROSFY1UGk2OUU3NURRdkwtX1I1V2VyTlNEWDBIbzc5UnR1aW15YmpZOFNFVkpCcUk5SDJzTWhnT281RGR0SXp3M01Xa1BIVG1XcWlIV2JpbnFPVENQSTVVck10V3h4YlJaZjhUU0lRTHp6NHVGUGozR0hGR2JnS2k4UURDQlQ2RDJzbjYzaEktaS1sZXUtcS1BWlE2TUNvdE9kWWN1TnBEOHBTY3Nv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pneumonia",
-          "keyword": "polmonite",
-          "related_drugs": [
-            {
-              "slug": "cefprozil",
-              "name": "Cefprozil",
-              "url": "/drugs/cefprozil/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f8be1c77d7e9",
-      "title": "Addio a Michael Durrell, morto a 87 anni per una polmonite l'attore di Beverly Hills 90210, interpretò il papà di Donna Martin - Il Giornale d'Italia",
-      "published": "2026-12-18T13:29:27+00:00",
-      "sources": [
-        {
-          "name": "Il Giornale d'Italia",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQeUZ2UFZRcXRQeFRTSnZvVjdMX0lLYmlPTVNBdkZuRWdZT3hQS0dETGQ3c3IxeTdieXVsczMtaGJxQzN6MXlqUl9GZXN1MTZzT19XSVZ5eVpqZnNXTXpLM3Z4UTlmMl9vZnZFVGFUNVVuOF81VGQ3dmh1WERFUXczS2psVmlfSFJvSWxPajc0TldSekhMMG9MbXBTSUpPQWhUN1dYSzFpZDFQV3Utbk1jZTQzOVhJQmNkS3QwQXdnWTVVVzN2cEF4bE42MnBXZWpvZ1NhS29KRlRxTndaazFVLVVGdkhDckNrTU5NaWJNQ0Q3UkdaSVl2VzBYTzJ5NWVuZ0Zmc0pWdTg4SWRvN3c?oc=5"
         }
       ],
       "keywords": [
@@ -14245,60 +14701,6 @@
       ]
     },
     {
-      "id": "d0fca7eb4a2c",
-      "title": "L'aggiunta di un farmaco al trattamento della leucemia mieloide acuta migliora significativamente gli esiti: la scoperta",
-      "published": "2026-12-16T18:30:35+00:00",
-      "sources": [
-        {
-          "name": "Brevenews",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOazdmR21weG04N1lZdzYwUFhoQzFmSnBEZ3lZb0x0ckhqQm5JWnA3RHlpV2FNdE9WLW92WGV5OXZIWUY1NTRiNk9ldzFwSVFDMHFaN0poQlQtRUI0d3AzNjJVUnZPMlAwVzgyc3ROdzhsd0JSVEdod3RoMlZBcmNXVlhjT0ZGRmdFQW1XZnNrWWNFSXNQNlB3MXhjcld4bXhtMUtrWEw2Y0hqS3lVdDhuWHVoM3JYQXdvZTVJRnlxT3ZNN2g1dmJCSENUU1R3NlEyQjZ0YUpReEpZVDAyRHdldENTaXQtQkFlazdlVg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "leucemia mieloide",
-          "related_drugs": [
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7a3c907f638e",
-      "title": "Leucemia mieloide acuta speranze da una nuova immunoterapia di precisione - Zazoom Social News",
-      "published": "2026-12-16T16:42:59+00:00",
-      "sources": [
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRExUdF94T1B0djJfN2t3Y2p4UFhLbmM3SVloWXpMblVtRklmN085U0pBVGZjQnlSWXcwRWU5TWZodXR1OUpzVTFwdVFOSDRabUhrNGJjcFZHNE9mUlBLSUVWMkVFOFFfN0JwUEhucFBnYUk1aEpNNUFrZGF0UWQ1S3EzWVV0bVF2d3ZxcGNvRDlReHhXb3I4WkN6VWZOQmJVQTk2SFJ5Q3hxa0M1U3pQTmdrTnhIaUE?oc=5"
-        },
-        {
-          "name": "LaPresse",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQellBc0Jfdk5xQ2w0UC1zYTduc3Bqb0xXLWN3UTBHQ24ydG5UOEloUDc5d0pMRUs4bUVfdEtxX1JDV0tkSW5tUHExbUJlZDRWYVpvdWc0LXRDMmV2R1h4QW91cVJTLWp5aWhLdDlCcXZvM3VnSDlqaV9HYWxYSFdoZjgtTnJPRTRXeVY0UFJLcEtIODJLVG55dFc0VWV6YjN1eFZqeXIwMlBfMUsxdUxpMm1UZElIOG5rYWNlcXZMVGhXQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "leucemia mieloide",
-          "related_drugs": [
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "97bc37a0ff44",
       "title": "Sanremo, al Palasalute un mini appartamento per recuperare l’autonomia dopo ictus e malattie degenerative",
       "published": "2026-12-16T15:19:00+00:00",
@@ -14383,31 +14785,6 @@
               "slug": "flecainide",
               "name": "Flecainide",
               "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4dfb8298ecc5",
-      "title": "Via allo screening in Piemonte per la leucodistrofia metacromatica - Gazzetta d'Alba",
-      "published": "2026-12-16T10:32:49+00:00",
-      "sources": [
-        {
-          "name": "Gazzetta d'Alba",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYi1faW1qNWtTMEhLeHpJeDEyVVVwMmcyeWtNMHNzSWRzcWlSc2M1WkhfM2w2R1R6X3N3NVdLX1Fsc2c5QjZCdDN6VEphQ3dabDNDUWthWDFNRjktSlhGdkszTktmc0JBbUVYbjhtR19lWkNaSG9yTFBNazI2RWlkRHZ0VzVnYkdzS2M3bGxOblJQM09EblRNYnMyRVYybGdITlNDcHdCZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "metachromatic leukodystrophy",
-          "keyword": "leucodistrofia metacromatica",
-          "related_drugs": [
-            {
-              "slug": "miglustat",
-              "name": "Miglustat",
-              "url": "/drugs/miglustat/"
             }
           ]
         }
@@ -14611,31 +14988,6 @@
       ]
     },
     {
-      "id": "0c445155a5a2",
-      "title": "Leucemia mieloide acuta pediatrica: prime remissioni con le CAR-T - Fondazione Umberto Veronesi",
-      "published": "2026-12-15T08:13:27+00:00",
-      "sources": [
-        {
-          "name": "Fondazione Umberto Veronesi",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlVVWjVIQlhyOW9HRk9GOWpzNkZGUjhSLTFfaV82MUlLaDRQbUx2NHNiNTRnS1JXUTBTRS00dlR2el8tMktuOUpwUlJ4NHF1c1JHcGg3TmhJZTcybU9JdHZqUm1uZDN6MVZfY0lzaTJrd1NyUENudEpEOUFPYk4tWDQ4dVlqLWhOdzR0NENTTkpZTGNWaEQ2VDZPaXQ5TklIeG9wT2x6UHRlQzhrV3I1dFZDa0NaSVAz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "leucemia mieloide",
-          "related_drugs": [
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c65228287c74",
       "title": "ASL Roma 3: apre la ‘Stroke Unit’ dell’ospedale Grassi di Ostia - Radio Roma",
       "published": "2026-12-14T20:58:43+00:00",
@@ -14694,31 +15046,6 @@
               "slug": "flecainide",
               "name": "Flecainide",
               "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5c38dc3b057b",
-      "title": "Leucemia mieloide acuta: con ivosidenib migliorano le possibilità di sopravvivenza - Fondazione Umberto Veronesi",
-      "published": "2026-12-14T13:27:59+00:00",
-      "sources": [
-        {
-          "name": "Fondazione Umberto Veronesi",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa3JtNW5WNlo2NmtGUXF5bGVFRDJkNWExNW9fcGNsSUVzclFfZ3I3aUM0Qm01SGE5b3BwcWFCaWpDYWtKTlZuQkVWaEl2QS1Jb0hkYTZjemgtdWlIRTVHbmRFeGJ4MDB0a1JGZFZldFJ2NnEtaXA2dHlycml4QWVjQU9fTDJmMEwwNVBzWE1FOGVjXzdVbExtTGU5alUwVnd2NGUzamV6b0NSN3RiQlA5SER2NU8ybmJzb1Fmb18yc0JNQmUtLVNmOHA5Z0tNQ3M?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "leucemia mieloide",
-          "related_drugs": [
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
             }
           ]
         }

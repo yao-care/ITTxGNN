@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su polmonite (pneumonia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su polmonite (pneumonia). 18 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su polmonite (pneumonia). 19 notizie, 3 farmaci correlati."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Notizie su polmonite (pneumonia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano polmonite (pneumonia)?">
-<strong>polmonite (pneumonia)</strong> conta attualmente <strong>18 notizie</strong> e 3 farmaci correlati.
+<strong>polmonite (pneumonia)</strong> conta attualmente <strong>19 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «polmonite»
 </ul>
 </div>
 
-## Notizie correlate (18)
+## Notizie correlate (19)
+
+### [Attenzione: il virus RSV causa polmonite e grave insufficienza respiratoria: oltre l'80% dei bambini è suscettibile.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNM05MZnBZNjN2eTlfWEppWVEzSmhQSmM3TVNVTzB1LUVUdUhCd0d4Z2pnWFNjV0VQbDQyUXNzT0R2OWZJUW91TFM1aTBGT05XQURNWnZLLUx2TWhlenFjVm1BTzBvWUhRcjk0TENkRmNSakFXbW9lQ0k4S2JmZDd4dGpZcW1pUFA1MjRHQU9JQzFTRFlVR29j?oc=5)
+
+2026-12-19
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNM05MZnBZNjN2eTlfWEppWVEzSmhQSmM3TVNVTzB1LUVUdUhCd0d4Z2pnWFNjV0VQbDQyUXNzT0R2OWZJUW91TFM1aTBGT05XQURNWnZLLUx2TWhlenFjVm1BTzBvWUhRcjk0TENkRmNSakFXbW9lQ0k4S2JmZDd4dGpZcW1pUFA1MjRHQU9JQzFTRFlVR29j?oc=5)
+
+---
 
 ### [Michael Durrell morto di polmonite Tori Spelling ricorda l' attore di Beverly Hills 90210 | Era incredibile - Zazoom Social News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUHRxRkxPMVRSdVNoSkF5Ym95NmYtYUs0NjltemEtTTB6eG56bUxNWFE0WDNXUzh2T2ROSFY1UGk2OUU3NURRdkwtX1I1V2VyTlNEWDBIbzc5UnR1aW15YmpZOFNFVkpCcUk5SDJzTWhnT281RGR0SXp3M01Xa1BIVG1XcWlIV2JpbnFPVENQSTVVck10V3h4YlJaZjhUU0lRTHp6NHVGUGozR0hGR2JnS2k4UURDQlQ2RDJzbjYzaEktaS1sZXUtcS1BWlE2TUNvdE9kWWN1TnBEOHBTY3Nv?oc=5)
 

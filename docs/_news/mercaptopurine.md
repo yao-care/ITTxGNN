@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Mercaptopurine. 8 indicazioni previste."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Notizie su Mercaptopurine
@@ -41,6 +41,16 @@ Questa pagina combina le indicazioni previste dall’IA per Mercaptopurine con l
 </div>
 
 ## Notizie correlate (50)
+
+### [Diagnosi inaspettata di cancro al fegato nonostante la funzionalità epatica fosse nella norma.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPTE14enFLeTI3MlN2ZkJ3OXZWRVZDci1haFdtTkxjZXZCM2s5SjNuMUFCZlJKNVR3MU9OeWVQN0FRbVphX0VLTDdFa2dJeWtRLTNNQWxST0cyeDBlbzE1S21ZUEZsLXBYLVM4bTFfQnZwZ3JNUEx2b3NHc0lKcmhfVFo3VlowT3U3T3czdXNJWTlnQQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPTE14enFLeTI3MlN2ZkJ3OXZWRVZDci1haFdtTkxjZXZCM2s5SjNuMUFCZlJKNVR3MU9OeWVQN0FRbVphX0VLTDdFa2dJeWtRLTNNQWxST0cyeDBlbzE1S21ZUEZsLXBYLVM4bTFfQnZwZ3JNUEx2b3NHc0lKcmhfVFo3VlowT3U3T3czdXNJWTlnQQ?oc=5)
+
+---
 
 ### [Vieste, la battaglia di Cristina contro il tumore al pancreas prosegue: iniziata la terapia con il Daraxonrasib - FoggiaToday - cronaca e notizie da Foggia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZHdqLXFnNEVjcVVDLVJxQ0c2UGJpRUdSazdRckU5Mzh0VWc4eEJFS0JxVW44X2R4LVVsS21fdHRmc0N3YUdlREUyaGRHOFZHRVBvaWFnNnZWYW4tSEZIUXFPeWszLVVpaUo0dEFRd2I5QXR3SDktcHh1U3E0ckE2RjloaUIyRmJWMi1zSzlyT1ZlVFpjZ2dIMmxvQ0hKZEpPLU4tTE9CcUhsbTA?oc=5)
 
@@ -109,6 +119,16 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMixwFBVV95cUxQakZzZ
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTTdIMGFtaktsOUtmSVhiN0I5c1lJOXNHakd3c09DQ0hPRllEVHl6T3JPLTd4eUJPOFBTVVJnZ2VNMmdtUHl0RWpRUkFIb2w2N3ZFZkVpMGFaWnpSUVFROF9FSmVET2JBM2RBc25odnlxcDJlbHdwRGVDblJZYUN6TjRHUXZsclJnWmZRTXBRYlFSSlpBaktRVjlaU2MtT2xQRzBWS2hBQk5lZ3ZqRGxLNEpXZzk1X3lvc3RFbU9uNldlT3BmSml3d1JhOEFpUG95UnRpSGZlLWI5WGdJclZWWTRxc2lvZFpmaWljNUhR?oc=5)
+
+---
+
+### [Leucemia mieloide cronica, in Toscana confronto su innovazione e qualità delle cure - Maremma News](https://news.google.com/rss/articles/CBMiygFBVV95cUxPdXhDSjY4LTJ5TThOWGk3Wlo2UEF4QWtOZTRPTW50YlA2Rjh3ZFVqNm9DM3VZUERGbFNqcjlQbTlabGlqbXVUdm5ia3hRREcycTQ0cEdWQkw0OFdleXpRbmw1VlRsRHNPN2FHT3JnSjJSeG1Bb1dlbXpFR1V2RmMzWExtMzhKWTRVVzlsRXEyQUdxVVJVUTRLU2ZzTmVFYlN1TTVnamc1TUEwMUI3QVBaNnJ2OGZ6UVNnb1c0UjJoOFhyREE2SnBmM1h3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">leucemia mieloide</span>
+
+<span class="news-basis">Collegamento: “leucemia mieloide” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [Maremma News](https://news.google.com/rss/articles/CBMiygFBVV95cUxPdXhDSjY4LTJ5TThOWGk3Wlo2UEF4QWtOZTRPTW50YlA2Rjh3ZFVqNm9DM3VZUERGbFNqcjlQbTlabGlqbXVUdm5ia3hRREcycTQ0cEdWQkw0OFdleXpRbmw1VlRsRHNPN2FHT3JnSjJSeG1Bb1dlbXpFR1V2RmMzWExtMzhKWTRVVzlsRXEyQUdxVVJVUTRLU2ZzTmVFYlN1TTVnamc1TUEwMUI3QVBaNnJ2OGZ6UVNnb1c0UjJoOFhyREE2SnBmM1h3?oc=5)
 
 ---
 
@@ -289,6 +309,16 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMigAJBVV95cUxQY0xQb
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnp5Z2pHTHhudnlJWXpqUGVhdF9VbVBQcEp1MkdvcEIyanBCN1JFM1JvOUk2VDc2aEJfVFFLWm9JbHgxVGhyNzhPeVlmbDF3MHVvRTBzOFdPMzdiTWFQbDh4TFJIUWUyNVA2aTBPSVVRMUtma05uNTJiZHhucUtSUFdyeDlvTnNEbFRBb1N3UkpjTkNEY181UDlTQ29sanZYOV9XUkk3TXJLd0E?oc=5)
+
+---
+
+### [Il cancro del sangue può progredire rapidamente, quindi perché viene spesso diagnosticato in fase avanzata?](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkw2YUIwMk5MT2Q3NFA4Zkp1dnB1aWx2NzlwM1k1YVczZWVaeEwxU3I0cm8zUV8xeTdyeHFkd1VoMDlSWWJEeWFlVmxuYjNCb3ljLVJ2M2s4c1lvOU9rN3FmNFBhYWlFSGl6bmNfalY3Nk1UazhLUk1CLXh2a2pUZjYwM18ybFktTTU1cVJZOHRTUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkw2YUIwMk5MT2Q3NFA4Zkp1dnB1aWx2NzlwM1k1YVczZWVaeEwxU3I0cm8zUV8xeTdyeHFkd1VoMDlSWWJEeWFlVmxuYjNCb3ljLVJ2M2s4c1lvOU9rN3FmNFBhYWlFSGl6bmNfalY3Nk1UazhLUk1CLXh2a2pUZjYwM18ybFktTTU1cVJZOHRTUQ?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMigwJBVV95cUxNLWtOc
 <span class="news-basis">Collegamento: “leucemia mieloide” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
 
 Fonte: [Brevenews](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOazdmR21weG04N1lZdzYwUFhoQzFmSnBEZ3lZb0x0ckhqQm5JWnA3RHlpV2FNdE9WLW92WGV5OXZIWUY1NTRiNk9ldzFwSVFDMHFaN0poQlQtRUI0d3AzNjJVUnZPMlAwVzgyc3ROdzhsd0JSVEdod3RoMlZBcmNXVlhjT0ZGRmdFQW1XZnNrWWNFSXNQNlB3MXhjcld4bXhtMUtrWEw2Y0hqS3lVdDhuWHVoM3JYQXdvZTVJRnlxT3ZNN2g1dmJCSENUU1R3NlEyQjZ0YUpReEpZVDAyRHdldENTaXQtQkFlazdlVg?oc=5)
-
----
-
-### [In Italia quasi 400mila casi di cancro all'anno. Ma sempre più sopravvissuti](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWGtmSDFSSHlKVXJpd1NGeXBJRXVick1taDNfMEtnOU5GUkxEV2E0WHNLZVRzYnprNGVCZ0pqMTVHRkhyVkVXZlRoM19BWmhIZUdUcjVTTWxHSTBmdlRtenNkeVJQQ3hwVXZCcWJBOTFWRVZlVFRuV2FrYmtna3h2QzczZHN5bWRXLXFKZ3ZuQ2FKSW9kSDd1UjVjTmRjaS1FRzh0NkE4dWxWNGh3TFVGUXNNb19iUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Avvenire](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWGtmSDFSSHlKVXJpd1NGeXBJRXVick1taDNfMEtnOU5GUkxEV2E0WHNLZVRzYnprNGVCZ0pqMTVHRkhyVkVXZlRoM19BWmhIZUdUcjVTTWxHSTBmdlRtenNkeVJQQ3hwVXZCcWJBOTFWRVZlVFRuV2FrYmtna3h2QzczZHN5bWRXLXFKZ3ZuQ2FKSW9kSDd1UjVjTmRjaS1FRzh0NkE4dWxWNGh3TFVGUXNNb19iUQ?oc=5)
-
----
-
-### [Tumori, presentato ‘I numeri del cancro in Italia 2026’](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDamFyaTQ0OXlkZGtfSWhOUnhBaUxYTk1hSHdnYVRuTTJTdjltclBSRERibXY0blp6c0JLMFVLeHREbUdOR0xlVWJRaHN4Y3hETEMtaWdkRHE5M3UzWkcxRFJid0FLbzFyLXF4Xw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Adnkronos](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDamFyaTQ0OXlkZGtfSWhOUnhBaUxYTk1hSHdnYVRuTTJTdjltclBSRERibXY0blp6c0JLMFVLeHREbUdOR0xlVWJRaHN4Y3hETEMtaWdkRHE5M3UzWkcxRFJid0FLbzFyLXF4Xw?oc=5)
-
----
-
-### [Leucemia mieloide acuta speranze da una nuova immunoterapia di precisione - Zazoom Social News](https://news.google.com/rss/articles/CBMitwFBVV95cUxNRExUdF94T1B0djJfN2t3Y2p4UFhLbmM3SVloWXpMblVtRklmN085U0pBVGZjQnlSWXcwRWU5TWZodXR1OUpzVTFwdVFOSDRabUhrNGJjcFZHNE9mUlBLSUVWMkVFOFFfN0JwUEhucFBnYUk1aEpNNUFrZGF0UWQ1S3EzWVV0bVF2d3ZxcGNvRDlReHhXb3I4WkN6VWZOQmJVQTk2SFJ5Q3hxa0M1U3pQTmdrTnhIaUE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">leucemia mieloide</span>
-
-<span class="news-basis">Collegamento: “leucemia mieloide” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMitwFBVV95cUxNRExUdF94T1B0djJfN2t3Y2p4UFhLbmM3SVloWXpMblVtRklmN085U0pBVGZjQnlSWXcwRWU5TWZodXR1OUpzVTFwdVFOSDRabUhrNGJjcFZHNE9mUlBLSUVWMkVFOFFfN0JwUEhucFBnYUk1aEpNNUFrZGF0UWQ1S3EzWVV0bVF2d3ZxcGNvRDlReHhXb3I4WkN6VWZOQmJVQTk2SFJ5Q3hxa0M1U3pQTmdrTnhIaUE?oc=5) · [LaPresse](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQellBc0Jfdk5xQ2w0UC1zYTduc3Bqb0xXLWN3UTBHQ24ydG5UOEloUDc5d0pMRUs4bUVfdEtxX1JDV0tkSW5tUHExbUJlZDRWYVpvdWc0LXRDMmV2R1h4QW91cVJTLWp5aWhLdDlCcXZvM3VnSDlqaV9HYWxYSFdoZjgtTnJPRTRXeVY0UFJLcEtIODJLVG55dFc0VWV6YjN1eFZqeXIwMlBfMUsxdUxpMm1UZElIOG5rYWNlcXZMVGhXQQ?oc=5)
 
 ---
 

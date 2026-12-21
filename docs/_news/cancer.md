@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su tumore (cancer)"
+title: "Notizie su cancro (cancer)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su tumore (cancer). 50 notizie, 6 farmaci correlati."
+description: "Notizie sulla salute su cancro (cancer). 50 notizie, 6 farmaci correlati."
 permalink: /news/cancer/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
-# Notizie su tumore (cancer)
+# Notizie su cancro (cancer)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano tumore (cancer)?">
-<strong>tumore (cancer)</strong> conta attualmente <strong>50 notizie</strong> e 6 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano cancro (cancer)?">
+<strong>cancro (cancer)</strong> conta attualmente <strong>50 notizie</strong> e 6 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tumore» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cancro» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -36,6 +36,14 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tumore» ed
 </div>
 
 ## Notizie correlate (50)
+
+### [Diagnosi inaspettata di cancro al fegato nonostante la funzionalità epatica fosse nella norma.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPTE14enFLeTI3MlN2ZkJ3OXZWRVZDci1haFdtTkxjZXZCM2s5SjNuMUFCZlJKNVR3MU9OeWVQN0FRbVphX0VLTDdFa2dJeWtRLTNNQWxST0cyeDBlbzE1S21ZUEZsLXBYLVM4bTFfQnZwZ3JNUEx2b3NHc0lKcmhfVFo3VlowT3U3T3czdXNJWTlnQQ?oc=5)
+
+2026-12-20
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPTE14enFLeTI3MlN2ZkJ3OXZWRVZDci1haFdtTkxjZXZCM2s5SjNuMUFCZlJKNVR3MU9OeWVQN0FRbVphX0VLTDdFa2dJeWtRLTNNQWxST0cyeDBlbzE1S21ZUEZsLXBYLVM4bTFfQnZwZ3JNUEx2b3NHc0lKcmhfVFo3VlowT3U3T3czdXNJWTlnQQ?oc=5)
+
+---
 
 ### [Vieste, la battaglia di Cristina contro il tumore al pancreas prosegue: iniziata la terapia con il Daraxonrasib - FoggiaToday - cronaca e notizie da Foggia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZHdqLXFnNEVjcVVDLVJxQ0c2UGJpRUdSazdRckU5Mzh0VWc4eEJFS0JxVW44X2R4LVVsS21fdHRmc0N3YUdlREUyaGRHOFZHRVBvaWFnNnZWYW4tSEZIUXFPeWszLVVpaUo0dEFRd2I5QXR3SDktcHh1U3E0ckE2RjloaUIyRmJWMi1zSzlyT1ZlVFpjZ2dIMmxvQ0hKZEpPLU4tTE9CcUhsbTA?oc=5)
 
@@ -237,6 +245,14 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnp5Z2p
 
 ---
 
+### [Il cancro del sangue può progredire rapidamente, quindi perché viene spesso diagnosticato in fase avanzata?](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkw2YUIwMk5MT2Q3NFA4Zkp1dnB1aWx2NzlwM1k1YVczZWVaeEwxU3I0cm8zUV8xeTdyeHFkd1VoMDlSWWJEeWFlVmxuYjNCb3ljLVJ2M2s4c1lvOU9rN3FmNFBhYWlFSGl6bmNfalY3Nk1UazhLUk1CLXh2a2pUZjYwM18ybFktTTU1cVJZOHRTUQ?oc=5)
+
+2026-12-18
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkw2YUIwMk5MT2Q3NFA4Zkp1dnB1aWx2NzlwM1k1YVczZWVaeEwxU3I0cm8zUV8xeTdyeHFkd1VoMDlSWWJEeWFlVmxuYjNCb3ljLVJ2M2s4c1lvOU9rN3FmNFBhYWlFSGl6bmNfalY3Nk1UazhLUk1CLXh2a2pUZjYwM18ybFktTTU1cVJZOHRTUQ?oc=5)
+
+---
+
 ### [Il cancro al fegato può svilupparsi anche in assenza di cirrosi; non sottovalutate il problema se siete portatori del virus dell'epatite B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjNEQUd0eGd3SGRrVlh0TFVzNm9uLXdxbjN3ZEF0Ym9naDRQTHpqNlMwcmJ6N2xtLTFGc0tyX012RXZWRG15ejBJUDFhOWw4TTlEcHVZamlKYkhoUXRybkFxblE5QWFLSlo3OVI4Z0t1cHQ3NUVGMk5heVUwbmpQYVRMb2JaaUJjcWFqdjloY09fSU5wTzI4d0s2VHFLMWc?oc=5)
 
 2026-12-18
@@ -418,22 +434,6 @@ Fonte: [Avvenire](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWGtmSDFSS
 2026-12-16
 
 Fonte: [Adnkronos](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDamFyaTQ0OXlkZGtfSWhOUnhBaUxYTk1hSHdnYVRuTTJTdjltclBSRERibXY0blp6c0JLMFVLeHREbUdOR0xlVWJRaHN4Y3hETEMtaWdkRHE5M3UzWkcxRFJid0FLbzFyLXF4Xw?oc=5)
-
----
-
-### [Sanità: tumore al seno, continuano i viaggi delle donne del Sud in cerca di cure](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3lWTzNIY1lSaU5jci1pZzBJMVVOZGdUZmRxbTVwZ19OeklLZkhxd1FaSjhPLTZHNVc1WER2NVVUdHNDX2JnRkpscExrQ2ZXNy1yV0FXdUMzQ3dJdFVJUkUyLUVzQmNTclZLZ1o5dGZ1SV9VeDZFMjJOa2tic0xvZDhFVWpXXzQ1VFRnRzJ1MjRrMEFEYjU3TDk0ZzhjcGpZUjMw?oc=5)
-
-2026-12-16
-
-Fonte: [Ore12](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3lWTzNIY1lSaU5jci1pZzBJMVVOZGdUZmRxbTVwZ19OeklLZkhxd1FaSjhPLTZHNVc1WER2NVVUdHNDX2JnRkpscExrQ2ZXNy1yV0FXdUMzQ3dJdFVJUkUyLUVzQmNTclZLZ1o5dGZ1SV9VeDZFMjJOa2tic0xvZDhFVWpXXzQ1VFRnRzJ1MjRrMEFEYjU3TDk0ZzhjcGpZUjMw?oc=5)
-
----
-
-### [Oncologia, la sfida dell’accesso: dalle terapie innovative alle nuove regole del sistema](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelRsRnVtYUFnWnQ4cG01TGxhX2tVVlp3VW9QaENzcC1TZ2prblZFX253TG0ycVpaX1VjVTFMWkVmWThuTXZSN2pNVnhIWkVpVUZFLW5fblRRT05LVkJPNTFPZkt2LXRpcy0zOHZhMW1LS2YzUDFCMVJyQWx5ajFRUjgxN1BTUFJYZTg4VVRSMmM3U3BxTjZ1OGFEWmxKb2VRX0p5cG4teGp2OU5oYXRGSnZPcmRaME5KRHk3RVRFZnRHOFRSLUJDQm9pWUlCZw?oc=5)
-
-2026-12-16
-
-Fonte: [AboutPharma](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelRsRnVtYUFnWnQ4cG01TGxhX2tVVlp3VW9QaENzcC1TZ2prblZFX253TG0ycVpaX1VjVTFMWkVmWThuTXZSN2pNVnhIWkVpVUZFLW5fblRRT05LVkJPNTFPZkt2LXRpcy0zOHZhMW1LS2YzUDFCMVJyQWx5ajFRUjgxN1BTUFJYZTg4VVRSMmM3U3BxTjZ1OGFEWmxKb2VRX0p5cG4teGp2OU5oYXRGSnZPcmRaME5KRHk3RVRFZnRHOFRSLUJDQm9pWUlCZw?oc=5)
 
 ---
 

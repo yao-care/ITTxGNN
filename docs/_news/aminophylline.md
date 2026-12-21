@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Aminophylline. 9 indicazioni previste."
 permalink: /news/aminophylline/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Notizie su Aminophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Aminophylline?">
-<strong>Aminophylline</strong> conta attualmente <strong>40 notizie</strong> e 9 indicazioni previste.
+<strong>Aminophylline</strong> conta attualmente <strong>41 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Aminophylline con le
 <p><a href="{{ '/drugs/aminophylline/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (40)
+## Notizie correlate (41)
+
+### [Ipertiroidismo: cause, sintomi, cure - Corriere della Sera](https://news.google.com/rss/articles/CBMijgFBVV95cUxPa2IxV1VKRGFVOXZneVEtV0pPWHlBRzJFQTdGNGk3aHJ4T3RSX3poZnlwam5GdExKS0ViX09sWlFaVlpFa0pjaWhWUWFaYXk1S0g5cXdUS2lnQVJFMHVVemdQWnB5aTBXcUNxYWdSY01tal9YMHg3LVlKNmlBZFg0MFNJamN1cUtxWXFqRndR0gGTAUFVX3lxTE5PQ1J2MWxyd1J5LXVwSGYwOGx1MjdZajJIWEk3NWJ6RU1QaE9YeW5xenl1SExmNmtfQ0plZkJ3S3puR2pIRXdVQ0JnOElTSnJqNVMyMXFUOXcxTkVJZnFBTl9iUlk2QlRuamZ5VEZFazJXeS1OMkRZSEtkWFFObUZCaEgxRFRhTHRpOVhFMkx1ckpPSQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ipertiroidismo</span>
+
+<span class="news-basis">Collegamento: “ipertiroidismo” → indicazione prevista «ipertiroidismo (hyperthyroidism)» (L5)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMijgFBVV95cUxPa2IxV1VKRGFVOXZneVEtV0pPWHlBRzJFQTdGNGk3aHJ4T3RSX3poZnlwam5GdExKS0ViX09sWlFaVlpFa0pjaWhWUWFaYXk1S0g5cXdUS2lnQVJFMHVVemdQWnB5aTBXcUNxYWdSY01tal9YMHg3LVlKNmlBZFg0MFNJamN1cUtxWXFqRndR0gGTAUFVX3lxTE5PQ1J2MWxyd1J5LXVwSGYwOGx1MjdZajJIWEk3NWJ6RU1QaE9YeW5xenl1SExmNmtfQ0plZkJ3S3puR2pIRXdVQ0JnOElTSnJqNVMyMXFUOXcxTkVJZnFBTl9iUlk2QlRuamZ5VEZFazJXeS1OMkRZSEtkWFFObUZCaEgxRFRhTHRpOVhFMkx1ckpPSQ?oc=5)
+
+---
 
 ### [Dolore cronico ed emicrania: una “infiammazione nascosta” nel cervello è la nuova frontiera della ricerca - Il Messaggero](https://news.google.com/rss/articles/CBMingFBVV95cUxOeG4yT2lVb1d3VUdETTUxbFo2WnZTSkR5TmhPRUZDQzRKRFktT2doQUF6azVwMTU5VlA4MDFsR2xqR3dfcDFtUFZyLW1PWk15QVhzeFgtamZCVjZLcWFlRGJoVC1WRFE4b2ZXTHVNaF9xeURXLVZBVlp4TnBxb2VpT1M3UWdWT2E1QVRDNUVBUzZQYks1anhEQ2Y4REYzUdIBlwFBVV95cUxNRndORWowdENLeUF1ZnoteHlfaks5bW03TERja3F5ZmRfTDVSNkRHNXRuTXlMRjdJbVlQMV9vdThGbDdtVFFjdTRRWWt6R09JdTE3cmtYZXpCRlJkd0RVTGZxTlRHZjFQalZlV1ZhUTZ0R1VuSVRkOWRXVkhuM1FfczZaMnFPS2FsOERJc1N6TWtXeF9qVFVJ?oc=5)
 

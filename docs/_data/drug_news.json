@@ -90,7 +90,7 @@
     {
       "url": "/news/aminophylline/",
       "title": "Notizie su Aminophylline",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/migraine-disorder/",
@@ -101,6 +101,11 @@
       "url": "/news/pulmonary-hypertension/",
       "title": "Notizie su Ipertensione polmonare (pulmonary hypertension)",
       "count": 11
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "Notizie su ipertiroidismo (hyperthyroidism)",
+      "count": 1
     }
   ],
   "/drugs/amiodarone/": [
@@ -368,12 +373,12 @@
     {
       "url": "/news/cefazolin/",
       "title": "Notizie su Cefazolin",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/pneumonia/",
       "title": "Notizie su polmonite (pneumonia)",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/bronchitis/",
@@ -385,12 +390,12 @@
     {
       "url": "/news/cefprozil/",
       "title": "Notizie su Cefprozil",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/pneumonia/",
       "title": "Notizie su polmonite (pneumonia)",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/urinary-tract-infection/",
@@ -430,7 +435,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     }
   ],
@@ -617,7 +622,7 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Notizie su Dorzolamide",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/alopecia/",
@@ -627,7 +632,7 @@
     {
       "url": "/news/respiratory-failure/",
       "title": "Notizie su insufficienza respiratoria (respiratory failure)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/doxazosina/": [
@@ -802,7 +807,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     }
   ],
@@ -1238,13 +1243,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notizie su leucemia mieloide (myeloid leukemia)",
-      "count": 11
+      "count": 14
     }
   ],
   "/drugs/methadone/": [
@@ -1403,7 +1408,7 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Notizie su Moxifloxacin",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
@@ -1413,7 +1418,7 @@
     {
       "url": "/news/pneumonia/",
       "title": "Notizie su polmonite (pneumonia)",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/peritonitis/",
@@ -1680,7 +1685,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     },
     {
@@ -1750,7 +1755,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     }
   ],
@@ -2308,7 +2313,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     }
   ],
