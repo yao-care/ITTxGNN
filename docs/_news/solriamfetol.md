@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Solriamfetol. 10 indicazioni previste."
 permalink: /news/solriamfetol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Notizie su Solriamfetol
@@ -43,6 +43,66 @@ Questa pagina combina le indicazioni previste dall’IA per Solriamfetol con le 
 </div>
 
 ## Notizie correlate (50)
+
+### [ADHD, autismo e disturbi cognitivi: la ASL Roma 3 apre un nuovo servizio per gli adulti - Abitare A Roma](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmpYNW5FekZQMXdjNnZGcTlaR2ZJMHlmS2tKWjlHSll2RFlnS293UTRicEY3NnYybDlhazlhVTgzaFl3dnlhQlRwdGlLMlEySUw1TE56YVBmb1M2TzFjOHFwQnB1M3N5bm01ZndVRGtyb2o0WVJmWGIxai11dk9PTkc3bmFpTUtrWHJiNjNMMnFvSmJUSFBuZFRueXRNTEpKbklqVVpGdkRYRGFWd3Bv?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fonte: [Abitare A Roma](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmpYNW5FekZQMXdjNnZGcTlaR2ZJMHlmS2tKWjlHSll2RFlnS293UTRicEY3NnYybDlhazlhVTgzaFl3dnlhQlRwdGlLMlEySUw1TE56YVBmb1M2TzFjOHFwQnB1M3N5bm01ZndVRGtyb2o0WVJmWGIxai11dk9PTkc3bmFpTUtrWHJiNjNMMnFvSmJUSFBuZFRueXRNTEpKbklqVVpGdkRYRGFWd3Bv?oc=5)
+
+---
+
+### [Asl Roma 3, inaugurata oggi nuova Unità di neuropsicologia e neurodivergenze per adulti: percorsi di cura per Adhd, Dsa, autismo (livelli 1 e 2) - Eventi e News](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQX2lDT1Z4V2IydFhWaVFKcVI1MTBXSjBEbG1Oak1GckpWd3p0VVpnaTdaajgyNXdUMUVzNWc5azFKMUVCNmVHb0lOYXBhbS0wYlhGdTRqdEVCbUpueXFLOUR4Rzd5c0sydldTSUlmOS1Pa2EzVEZtcGpzLW9zRHBvd21TWWtGSDFqRXRWdzRvR2ZqaE1fZE1TTEUtN21DN2hKdDRLcnZCa1dRdUtsSDBRRzVnWmpScUlFSkhKSFJ6Y1VwbzRPTzlCXzJOaVZIQ1hTOXNOdGN1RUNyRW9TNy1ZczVuRmU0b29ZQjFXWlhkZDBoWUFf?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fonte: [Eventi e News](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQX2lDT1Z4V2IydFhWaVFKcVI1MTBXSjBEbG1Oak1GckpWd3p0VVpnaTdaajgyNXdUMUVzNWc5azFKMUVCNmVHb0lOYXBhbS0wYlhGdTRqdEVCbUpueXFLOUR4Rzd5c0sydldTSUlmOS1Pa2EzVEZtcGpzLW9zRHBvd21TWWtGSDFqRXRWdzRvR2ZqaE1fZE1TTEUtN21DN2hKdDRLcnZCa1dRdUtsSDBRRzVnWmpScUlFSkhKSFJ6Y1VwbzRPTzlCXzJOaVZIQ1hTOXNOdGN1RUNyRW9TNy1ZczVuRmU0b29ZQjFXWlhkZDBoWUFf?oc=5) · [Corriere Roma](https://news.google.com/rss/articles/CBMixgJBVV95cUxOelNDZTBOY013dk85X3doUGNyLU9EOWNLQ29VY3Y5bVBFR0Mzd20tVXJPZUdGdUVRNEcxdUdQOElTb2N4WUhvaGkwbWw0M1hsRHVudEdPWXUyVFhwSXhZXzNEMkV5ejBqdFc2QTFBWk13bmMzd1NuTUNmZjdKeUY0VXhfUUd2Q1BVTWQ5MWwxZmhuQ29rQmpyTld3M01HTFRxSnJvLThHeHB0OXRVTWhVc2Zkb2JkNTlyNFViN1BqbnZkWUF6bXhhV1Y4R3AtOTRrMVZqRDE3eGVXYlE1THpNMkh2NmN1dEZmNkpLdDBTSnItOVZiSWNMeXhtN29BblA0UU1kVE9qTEk3V240UFZ1WTk5a2lNQmFPazNwZzBYbC03ZUc3dGlPVWpCQ0lBVkM2OUpIZ2lkVTF6LWNOdEpqeDc1elZBUdIBywJBVV95cUxPb09jQmZHSkV6cGhTalhsRzBab1cwWUo5SjhibEZYblA1OTFkZzNJcmMxREdoeUh1STRNdnRCRDNCX3VQQW5nR0lzV2J4Tk5IYzF2VE1WUHlCZzI5SUhPbmQteTJ3a052TFlBRlV2THZyREpES3BTYzFpaEVmSmUzeEdtMHp5V0s2cnZlbFVXVHlXTXB1N05vRmFsY3hYT3BPaUZnc3ozcG55VlhCS2hqWTlzX1VQRkRrOFZ2X0phWnpMaUdnTi1DOWZ1NGtCQVh4eWZ4TldYZ3J4aWVBLXJxNWZfdlROdXZUTjcwcC1rNXlOb0FEaXhQNU5PTjF3NENJTk05T3FVZERlb3hPdDB0aEhvd004WkJjalZWa0xJc0NlVVZLOGZPY2QxNXEzLWt6ZUozMW14Rnd5SFA4UEE2ZDhaZjdYSk5MSHhV?oc=5)
+
+---
+
+### [ADHD e autismo: neurodiversità e social media - SuperAbile](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbF9xWURJRW92SFYxOFJCT2Npd0FHbmZMVGJmeVFCQlZ0RENIcWc4aFNJV0dHME9idDAxY2NzZ3J3aF9zUUNqQTdwaGV6MHZraVdtZWc3UVp1di1qR3h0ZnZaUkVXR2N4YUJUZjlPVVFCLVdiSUM3dU9CeXA1SjJjelRBSmtoclNTb3JpTzRZVDlOaUh0d21pNnlMR1YwOGxOZFpCUWZtalM3QlJJN0gzcDFYUjVqbHdNRzU1WjY5UzVNVE9xR0JnWEZ0REVRY2dkcnhUYU9jQjgxUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fonte: [SuperAbile - Inail](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbF9xWURJRW92SFYxOFJCT2Npd0FHbmZMVGJmeVFCQlZ0RENIcWc4aFNJV0dHME9idDAxY2NzZ3J3aF9zUUNqQTdwaGV6MHZraVdtZWc3UVp1di1qR3h0ZnZaUkVXR2N4YUJUZjlPVVFCLVdiSUM3dU9CeXA1SjJjelRBSmtoclNTb3JpTzRZVDlOaUh0d21pNnlMR1YwOGxOZFpCUWZtalM3QlJJN0gzcDFYUjVqbHdNRzU1WjY5UzVNVE9xR0JnWEZ0REVRY2dkcnhUYU9jQjgxUQ?oc=5)
+
+---
+
+### [ADHD, quando la diagnosi arriva a 40 anni: il caso di Bianca Balti e i segnali da non sottovalutare](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV29IRWFQdGNaWnBERVJ0TzBZcmphRFotUlFRQnFXRUpfUUFSU2k0NWxaYzVXQzhyZTRwVmhNZXd6NGtfaS03aGZENFlJeTFiMDdVVTF4RldwdHMxZk4xc2JDQ25GNXBMRl9kR3BSNmJLSUY0clFiWUdQSWk4MkxnUF9WcUQyeGhYRkRnSTRQQnVnNmVIZDJOS08xN2NDZUMzT0dIcjVCZkZlQU9fY2p6TjdCWHdCcVpZV1NKVm0zZUI4UC1RUUZWSE1IRmU1bzJiRU1WQXVwdUktWktwVXNDc3h1Z1NmVDRYVUdBeg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV29IRWFQdGNaWnBERVJ0TzBZcmphRFotUlFRQnFXRUpfUUFSU2k0NWxaYzVXQzhyZTRwVmhNZXd6NGtfaS03aGZENFlJeTFiMDdVVTF4RldwdHMxZk4xc2JDQ25GNXBMRl9kR3BSNmJLSUY0clFiWUdQSWk4MkxnUF9WcUQyeGhYRkRnSTRQQnVnNmVIZDJOS08xN2NDZUMzT0dIcjVCZkZlQU9fY2p6TjdCWHdCcVpZV1NKVm0zZUI4UC1RUUZWSE1IRmU1bzJiRU1WQXVwdUktWktwVXNDc3h1Z1NmVDRYVUdBeg?oc=5)
+
+---
+
+### [Eleonora, la diagnosi di ADHD a 27 anni: "Pensavo solo di avere dei difetti. Un segnale è il fumo"](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNU42SWtiOFJoNXlxQVcyc2lfbTBWcTdhQnFyckgxVmxGUWRNeTFtQmN1alh0cjg0Rkxua3FQRmR1aWdXTHJDS3hOdlNzTUZhUjFYS1JYN0ZRUnQ4QXp5enFfTWJ4YVl1OWhQOVdua0dlUjUtb09RUldPRzNyTG1jRDBRaWJ4ZzY2MDFKY0VpTEtjV293VVMtUUMwS2NDdnp5bWhoN0Q5ZGc4ODhqaXZPRWdYLW1MWXF3Nno5dG5ITEFGa1hVcDQ3OU9vUDRrMDlaNUtj?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fonte: [Fanpage](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNU42SWtiOFJoNXlxQVcyc2lfbTBWcTdhQnFyckgxVmxGUWRNeTFtQmN1alh0cjg0Rkxua3FQRmR1aWdXTHJDS3hOdlNzTUZhUjFYS1JYN0ZRUnQ4QXp5enFfTWJ4YVl1OWhQOVdua0dlUjUtb09RUldPRzNyTG1jRDBRaWJ4ZzY2MDFKY0VpTEtjV293VVMtUUMwS2NDdnp5bWhoN0Q5ZGc4ODhqaXZPRWdYLW1MWXF3Nno5dG5ITEFGa1hVcDQ3OU9vUDRrMDlaNUtj?oc=5)
+
+---
+
+### [ADHD nelle donne: perché la diagnosi arriva in ritardo - Dossier Salute](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQlJiZDdnMjA5MjBFMU4zbkp6amF1UDExSnBKMF9VQUJGaWtsRm5ydkFtcTcyMzJyZmpNNl9pa2RLdGpYTUZyV2FIZkZVcGc2LTRfRk5fVjVURkdXNXJWdGhjSEwxbXMyRTB4d3k4NjZrR2ppSnhJbzlyQ0NSOGFBNTdacw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fonte: [Dossier Salute](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQlJiZDdnMjA5MjBFMU4zbkp6amF1UDExSnBKMF9VQUJGaWtsRm5ydkFtcTcyMzJyZmpNNl9pa2RLdGpYTUZyV2FIZkZVcGc2LTRfRk5fVjVURkdXNXJWdGhjSEwxbXMyRTB4d3k4NjZrR2ppSnhJbzlyQ0NSOGFBNTdacw?oc=5)
+
+---
 
 ### [Farmaco per l’asma nei bambini: più rischio di insonnia e incubi con montelukast - OK Salute e Benessere](https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0VMbG1UdVA5eUhBYVJQc2hTWENYSnQ3MFRPclBtR2JNZ3RuOTZ2b0l0YnBtYms2VmdxX2xWQmFPZDVOZ3JmbkhVamtMWDJfQmEzQVBVWU16aGE2dkJFYzNMbGxHdDRKeWN3MVFzZnBwZU5RMmJTRVBwLUljQUxLeU0zZHZ3QzNYQXUtSTd5VDhCQVNlMVBYc2lGbjRydDdEbTNJSDhzaUZudzlfM3FxTmNn?oc=5)
 
@@ -481,66 +541,6 @@ Fonte: [ANSA](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTHpLN0JBMnBWM
 <span class="news-basis">Collegamento: “POTS” → indicazione prevista «postural orthostatic tachycardia syndrome» (L5)</span>
 
 Fonte: [Incrypted](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS21XVTNZalc2NEswcG4tMXhaM1JFZjJURzNjUTNmSGVuNzFna3BFUENnSnZWYzEzN09Wc0p0U21aSHlVS2daalgxNGw2MzVuQng3eTNrTGxiYWwtMkFzWnlfc3dQc0xjS0VzWDhrT3VZX19ETGIxQjFCb3BxbjB2cU9oMDJ5RzJkY1IzUUhWWG5NNDhEMFBBUVRpclRleEcyUWQ3NkpQZjdQUWw5Nnc0eXhJN2ZVTXly?oc=5)
-
----
-
-### [Integratori per l'insonnia al 2035: la crescita passa dalla consapevolezza del sonno e dall'invecchiamento della popolazione - Notizie e Statistiche](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONzBoNjduZ1I0UldjQTdUUzVGTWp4MW9QZVZFdklmRGx2aFM5T21jcThPM3VUa0RaaHRPbnAtOXJ3Q2VOTFM3ZnNNTFJpVm5CUW9TYTYyQU9YdWtHZjhNLU94aFprYXphS3djM29lNFBHMU9wdWRwcFhrVzFKNG1YcVZTOUdycFRZZjAxbFZVcmZEdFhvd0Z4QXhjNmhwcmdacXdjQ1NreUV2WkNIVnlnTE0tNS1QUHlyTkpxY0o0R3ZLLThEMGRHVkVSUTB1YmpzS0VELWlIYmp6MEVKSHliQWNLQVVhUDQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [IndexBox](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONzBoNjduZ1I0UldjQTdUUzVGTWp4MW9QZVZFdklmRGx2aFM5T21jcThPM3VUa0RaaHRPbnAtOXJ3Q2VOTFM3ZnNNTFJpVm5CUW9TYTYyQU9YdWtHZjhNLU94aFprYXphS3djM29lNFBHMU9wdWRwcFhrVzFKNG1YcVZTOUdycFRZZjAxbFZVcmZEdFhvd0Z4QXhjNmhwcmdacXdjQ1NreUV2WkNIVnlnTE0tNS1QUHlyTkpxY0o0R3ZLLThEMGRHVkVSUTB1YmpzS0VELWlIYmp6MEVKSHliQWNLQVVhUDQ?oc=5)
-
----
-
-### [Il token IBS di Pots Money crolla del 100% dopo exploit da 5,71 milioni di dollari su BNB Chain](https://news.google.com/rss/articles/CBMikgFBVV95cUxPamdBaUFwQTR1MzQ1aUJ2UHlGRTBreTFxbm0wRExTZXA3SmxZQml6NjFWX0tyVzN3T2FRUHM3WG0zMDVUUUdnSDZWYXhHLXBaVlFIVFJ0Wm5lT003YkZ6WU02N2hnT3J6c216eWFHYTZhdGdJa0E0MjQtR0lQS2dvOGpaOGw3cDRlakpDbnlsSmIxZw?oc=5)
-
-2026-11-29 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Collegamento: “POTS” → indicazione prevista «postural orthostatic tachycardia syndrome» (L5)</span>
-
-Fonte: [FinanceFeeds](https://news.google.com/rss/articles/CBMikgFBVV95cUxPamdBaUFwQTR1MzQ1aUJ2UHlGRTBreTFxbm0wRExTZXA3SmxZQml6NjFWX0tyVzN3T2FRUHM3WG0zMDVUUUdnSDZWYXhHLXBaVlFIVFJ0Wm5lT003YkZ6WU02N2hnT3J6c216eWFHYTZhdGdJa0E0MjQtR0lQS2dvOGpaOGw3cDRlakpDbnlsSmIxZw?oc=5)
-
----
-
-### [L’exploit di Pots Money IBS prosciuga 5,71 milioni di dollari in USDT sulla BNB Chain](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMzZmNC0tUUE4Q25QY0t1YmpEbS1Qekl6RU9OTzhqLXotMVJmTHBuSVBvclg1ODJ6S1BtRVNDeklkd053akN6dWhweEFqeTBTYklQRGJTXzlZa2hjUjlMR1JUVG90azl2NXVNbXYxWERDWVphX2pGdUNwVzJrd2lRM19Ja1pPZE81d3c?oc=5)
-
-2026-11-29 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Collegamento: “POTS” → indicazione prevista «postural orthostatic tachycardia syndrome» (L5)</span>
-
-Fonte: [TradingView](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMzZmNC0tUUE4Q25QY0t1YmpEbS1Qekl6RU9OTzhqLXotMVJmTHBuSVBvclg1ODJ6S1BtRVNDeklkd053akN6dWhweEFqeTBTYklQRGJTXzlZa2hjUjlMR1JUVG90azl2NXVNbXYxWERDWVphX2pGdUNwVzJrd2lRM19Ja1pPZE81d3c?oc=5)
-
----
-
-### [L’exploit di Pots Money IBS prosciuga 5,71 milioni di dollari in USDT sulla BNB Chain](https://news.google.com/rss/articles/CBMib0FVX3lxTE9LTmFCSEtkOXkzamJlRmw2YkNvYW9oY3diQzQ2dmM3VnJiNXhPSGZTM3NLbUV0SGVWTi1ld2E2QVc2MWdWakhfR0N6QUh2UDBSNGRZaXcwTU5xd081NGFiSjFGUG44bEhiYjItRVVXOA?oc=5)
-
-2026-11-29 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Collegamento: “POTS” → indicazione prevista «postural orthostatic tachycardia syndrome» (L5)</span>
-
-Fonte: [TradingView](https://news.google.com/rss/articles/CBMib0FVX3lxTE9LTmFCSEtkOXkzamJlRmw2YkNvYW9oY3diQzQ2dmM3VnJiNXhPSGZTM3NLbUV0SGVWTi1ld2E2QVc2MWdWakhfR0N6QUh2UDBSNGRZaXcwTU5xd081NGFiSjFGUG44bEhiYjItRVVXOA?oc=5)
-
----
-
-### [Pots Money IBS exploit drains $5.71M in USDT on BNB Chain](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzRpV0FHT2JPY3VPSFl0LWgxZ1dnbG5NUVNwLTJqYlNxMGJVNW03Rk5pZ0lfWXhCXy1zc0tDcUNmNTBMNklOUDlPcU1lVlFmVHNua0ZDSEd4SUpwNTgzWEFNZDB2X3JRdWN5VVBrcm9Zb0k1bERSM1N2YVJOUndZMnFTc3FPdTFfOU5RUTFRLXhnNEVKRW5SNllPTF9EaUlpU2FMVGVKcVJ0VUMwTkdEYUdnSF9ReW5ZU0w0?oc=5)
-
-2026-11-29 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Collegamento: “POTS” → indicazione prevista «postural orthostatic tachycardia syndrome» (L5)</span>
-
-Fonte: [TradingView](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzRpV0FHT2JPY3VPSFl0LWgxZ1dnbG5NUVNwLTJqYlNxMGJVNW03Rk5pZ0lfWXhCXy1zc0tDcUNmNTBMNklOUDlPcU1lVlFmVHNua0ZDSEd4SUpwNTgzWEFNZDB2X3JRdWN5VVBrcm9Zb0k1bERSM1N2YVJOUndZMnFTc3FPdTFfOU5RUTFRLXhnNEVKRW5SNllPTF9EaUlpU2FMVGVKcVJ0VUMwTkdEYUdnSF9ReW5ZU0w0?oc=5)
-
----
-
-### [I pazienti considerano il magnesio una "cura miracolosa" per l'insonnia; un medico lancia un avvertimento urgente.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjRIS3BRdWZzSE9BT3BoazJ0N1FWWWc2NGV0dUVXU1dEX2Iyd3pPb05wTW9pNXU1Nk02U0VlTDUxTjZod29hZmpJNDNQQm83YlpfV3gzVzBFZGdTOWVNRWp1a2pPS293c2h5QXBKanNlbzBLV01ldXBBaFBMTl9BSWFyQUtJSW1FX3ZsU0pvUTJ6NTBFTG5B?oc=5)
-
-2026-11-28 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjRIS3BRdWZzSE9BT3BoazJ0N1FWWWc2NGV0dUVXU1dEX2Iyd3pPb05wTW9pNXU1Nk02U0VlTDUxTjZod29hZmpJNDNQQm83YlpfV3gzVzBFZGdTOWVNRWp1a2pPS293c2h5QXBKanNlbzBLV01ldXBBaFBMTl9BSWFyQUtJSW1FX3ZsU0pvUTJ6NTBFTG5B?oc=5)
 
 ---
 

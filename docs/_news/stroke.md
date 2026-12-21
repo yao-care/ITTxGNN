@@ -305,11 +305,11 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMG9WT
 
 ---
 
-### [Fuoco di Sant’Antonio: più rischio di infarto e ictus, nuovi studi sui vaccini](https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXUwYWFRU2gxN0E0SHFVVzludWZuNVBfMFkzdFpGOXctSGRtV3h2UU8wb0hPSnJ0MkcwUGxYLXZYTXBZTG9Ddm4yT1hyalNoWWlhRlB0WWl0M1c2czRiY1BnanRVeEsxOHkzWWdIMlItZkdURkw0VEN1QUdySklUa2kyVXhrX085NmNrMDU0b1ZSLUZBTUJMZERlUkNxLXd0Ny1NaQ?oc=5)
+### [Fuoco di Sant’Antonio: più rischio di infarto e ictus, nuovi studi sui vaccini - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWjZlQzZpUnFhQmoyNk84cTR2SzN4d25oODdMaGVaWXBmUms1V2lRcE5LZG1zUTFIeEthdVcyaTVLYjY5bGQ5RDlJUllTSDgyMXZUMUFSb0xQVkhRNGlod2tNRkxXV0pNak5SX2F5YVhXcHVtTm9EYjRvT0REZndIX1ZXR3Y2bzRJUWJzVWVub1pGWEZ5R0RNT0FnNVNpU2JtaEpMRG5ha2pZZFU?oc=5)
 
 2026-12-15
 
-Fonte: [lmservizi.it](https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXUwYWFRU2gxN0E0SHFVVzludWZuNVBfMFkzdFpGOXctSGRtV3h2UU8wb0hPSnJ0MkcwUGxYLXZYTXBZTG9Ddm4yT1hyalNoWWlhRlB0WWl0M1c2czRiY1BnanRVeEsxOHkzWWdIMlItZkdURkw0VEN1QUdySklUa2kyVXhrX085NmNrMDU0b1ZSLUZBTUJMZERlUkNxLXd0Ny1NaQ?oc=5) · [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWjZlQzZpUnFhQmoyNk84cTR2SzN4d25oODdMaGVaWXBmUms1V2lRcE5LZG1zUTFIeEthdVcyaTVLYjY5bGQ5RDlJUllTSDgyMXZUMUFSb0xQVkhRNGlod2tNRkxXV0pNak5SX2F5YVhXcHVtTm9EYjRvT0REZndIX1ZXR3Y2bzRJUWJzVWVub1pGWEZ5R0RNT0FnNVNpU2JtaEpMRG5ha2pZZFU?oc=5)
+Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWjZlQzZpUnFhQmoyNk84cTR2SzN4d25oODdMaGVaWXBmUms1V2lRcE5LZG1zUTFIeEthdVcyaTVLYjY5bGQ5RDlJUllTSDgyMXZUMUFSb0xQVkhRNGlod2tNRkxXV0pNak5SX2F5YVhXcHVtTm9EYjRvT0REZndIX1ZXR3Y2bzRJUWJzVWVub1pGWEZ5R0RNT0FnNVNpU2JtaEpMRG5ha2pZZFU?oc=5)
 
 ---
 

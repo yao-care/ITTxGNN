@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Amikacin. 10 indicazioni previste."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Notizie su Amikacin
@@ -32,7 +32,7 @@ Questa pagina combina le indicazioni previste dall’IA per Amikacin con le ulti
 <li>Cheratocongiuntivite epiteliale puntata (punctate epithelial keratoconjunctivitis)</li>
 <li class="indication-matched">typhoid fever<span class="indication-tag">📰 tifo</span></li>
 <li>Epiglottite (epiglottitis)</li>
-<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonellosi</span></li>
+<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonella</span></li>
 <li>congenital analbuminemia</li>
 <li>iperamilasemia (hyperamylasemia)</li>
 <li>sindrome da iperviscosità policlonale (polyclonal hyperviscosity syndrome)</li>
@@ -43,6 +43,106 @@ Questa pagina combina le indicazioni previste dall’IA per Amikacin con le ulti
 </div>
 
 ## Notizie correlate (50)
+
+### [Da Montesilvano ad Amatrice, gli amici di Matteo Di Giulio fanno il tifo a bordo ring - Terre Marsicane](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUXlGTmxxLW5PZjV3OUxkVUZVMU04ekZjMFYyWFZkUS1uLUFEaHhDVENENUFCODR0LUdzbnh1S1ZYZzNGNFBVYWZyM0FuaHlUYVlqVFY1azZDdGFuOEx3ODV6YVJGYllSVklnN2puSjVrd2hIOTVxekVOYzVHeE8wUlB3bjlZQjM3THFybnd6X09OVi04bmc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Terre Marsicane](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUXlGTmxxLW5PZjV3OUxkVUZVMU04ekZjMFYyWFZkUS1uLUFEaHhDVENENUFCODR0LUdzbnh1S1ZYZzNGNFBVYWZyM0FuaHlUYVlqVFY1azZDdGFuOEx3ODV6YVJGYllSVklnN2puSjVrd2hIOTVxekVOYzVHeE8wUlB3bjlZQjM3THFybnd6X09OVi04bmc?oc=5)
+
+---
+
+### [Cosenza, nel girone di ritorno la priorità saranno i gol - Tifo Cosenza](https://news.google.com/rss/articles/CBMimgFBVV95cUxOMW5oQkVPZjgyWnZoSEpOUzU4S1hpMHpBRkU3UXVZZzh6S2VBWWhtVk5BRVp2eDRZSGJUcG9yR1o4UWQtQ194MmxyRXN6OXBZN2xyLWNTSkRjQmtrYVdFNnJ6TllOT2dtcUhwU0s1U25SVG9EN2k5R3lDTWJFdzdSSUpzeHQ4dW9JMTFfNlgyOHJMaDMxbmh6N1dB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMimgFBVV95cUxOMW5oQkVPZjgyWnZoSEpOUzU4S1hpMHpBRkU3UXVZZzh6S2VBWWhtVk5BRVp2eDRZSGJUcG9yR1o4UWQtQ194MmxyRXN6OXBZN2xyLWNTSkRjQmtrYVdFNnJ6TllOT2dtcUhwU0s1U25SVG9EN2k5R3lDTWJFdzdSSUpzeHQ4dW9JMTFfNlgyOHJMaDMxbmh6N1dB?oc=5)
+
+---
+
+### [Girone C, il quadro dopo la 19ª giornata - Tifo Cosenza](https://news.google.com/rss/articles/CBMihAFBVV95cUxQaDNIcWRXeXRyVHdzaGhxZklwLVV4dk5COFpEVnczNXp2bnhSV0ZnSEp2UUE5R1BZSDlzUXg0aXhQMkJzb09jcVB1T29XZms0WktJT1RjMmZkQ2hzMmFJRDhyTHp4NzJPYk5KLWV0Q0ZxamRRaWZlbHVybGc1Y0I1OEo2dEI?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMihAFBVV95cUxQaDNIcWRXeXRyVHdzaGhxZklwLVV4dk5COFpEVnczNXp2bnhSV0ZnSEp2UUE5R1BZSDlzUXg0aXhQMkJzb09jcVB1T29XZms0WktJT1RjMmZkQ2hzMmFJRDhyTHp4NzJPYk5KLWV0Q0ZxamRRaWZlbHVybGc1Y0I1OEo2dEI?oc=5)
+
+---
+
+### [Sianese-Terzigno: la determinante presenza del tifo - Sport People](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FS3R4dWVoRmdGUkZQZ0ZMMHdtUlpaSVB4VlVENHVqSmRGQWRwUzFnMG1iUUNjaTdDRTZNX0g3QzI2c0VWUUpTWjEyN182c2lIeE0tR1B6U2N6d3JrYW5uN3RmZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Sport People](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FS3R4dWVoRmdGUkZQZ0ZMMHdtUlpaSVB4VlVENHVqSmRGQWRwUzFnMG1iUUNjaTdDRTZNX0g3QzI2c0VWUUpTWjEyN182c2lIeE0tR1B6U2N6d3JrYW5uN3RmZw?oc=5)
+
+---
+
+### [David, rilancio madrileno. La Juventus osserva l’Atletico - Tifo Juventus](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQm45bGlUWnpzdnVQRWZvUlVqdzV3M3hta0IzOUx3eHNlVkUwYnMwWjhHWFN1QlhHYWkxa014czA3c0xVNEZtM1RqaWNRRXRlTnFEU21aQi1BaUVnVnk1RVJDWU5pRmhCWlQ0eW9aNEJYY0I5Y0RXRERRRzEtZ2RpQ204SnY1cWQ0U2Q1YTBOVDZid2pPN1hvQkRR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Juventus](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQm45bGlUWnpzdnVQRWZvUlVqdzV3M3hta0IzOUx3eHNlVkUwYnMwWjhHWFN1QlhHYWkxa014czA3c0xVNEZtM1RqaWNRRXRlTnFEU21aQi1BaUVnVnk1RVJDWU5pRmhCWlQ0eW9aNEJYY0I5Y0RXRERRRzEtZ2RpQ204SnY1cWQ0U2Q1YTBOVDZid2pPN1hvQkRR?oc=5)
+
+---
+
+### [Primavera sprecona, esulta di misura la Pro Vercelli - Tifo Brescia](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZnlsWWxnMk9qNjBGb2NIQTFidHgtVDRNNklpM3hhMHNDTXRoSXJpSEl5dlZPeXJaQXlVMmZDc3RjWWhyYUtfZVhuSk44V0ZienRfVVBiLWpxcWVlc0gtNWtKWWdLODBPZlhkZjBaaGMtVUF3UVN2eU1uWWlRb0VpYU01dWdSVml3QjdpTDZkbDlOUEhf?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Brescia](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZnlsWWxnMk9qNjBGb2NIQTFidHgtVDRNNklpM3hhMHNDTXRoSXJpSEl5dlZPeXJaQXlVMmZDc3RjWWhyYUtfZVhuSk44V0ZienRfVVBiLWpxcWVlc0gtNWtKWWdLODBPZlhkZjBaaGMtVUF3UVN2eU1uWWlRb0VpYU01dWdSVml3QjdpTDZkbDlOUEhf?oc=5)
+
+---
+
+### [Christmas Special: Napoli, ragione e passione. Bruno Siciliano tra stadio, tifo e xG - PODCAST](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOREhTaktNaXd2ZHF6c0c5eUNTb0lTMFJKcE83Y3ZEb0VGLUV3SkI4SGt5dWg5R0dPV3V6a3djNG9yMk44eGI1NUZUY1lIRzhtZWhYWE56UnBiOGNkRTFpb0ZEZEZxMml4YXQxRUt2V280NnJSTUJlbHpjSEVwYTN2OWdDcWkxcWp0ci00RHBTWUJfUDRNSG0tNGdHeExNS1ZObFU2eU1WX3pveDRvcmpIOVFWZVd6SC1zYTBCc1dVME5MQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [ilNapolista](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOREhTaktNaXd2ZHF6c0c5eUNTb0lTMFJKcE83Y3ZEb0VGLUV3SkI4SGt5dWg5R0dPV3V6a3djNG9yMk44eGI1NUZUY1lIRzhtZWhYWE56UnBiOGNkRTFpb0ZEZEZxMml4YXQxRUt2V280NnJSTUJlbHpjSEVwYTN2OWdDcWkxcWp0ci00RHBTWUJfUDRNSG0tNGdHeExNS1ZObFU2eU1WX3pveDRvcmpIOVFWZVd6SC1zYTBCc1dVME5MQQ?oc=5)
+
+---
+
+### [Cuore in campo e voce in curva e il Siena vince. Foto tifo di Siena-Follonica Gavorrano a cura di Nicola Natili - Siena Club Fedelissimi 1970](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVUJZdmlCMWdlVXkydHhmS0ZNbWE4d2RyQUdoQnVJR2lMNm9IVEZpcnpIY0J6emNlcDY2TUwzMjhTU29Kc0FnT1NhU2hnQlJuTTZzZXRBb0NGcF85WnNnbnVLSDFkenhRMFd4SHlScDJvR2h3RU02aUc2bDdSb19Ka3B5MzJGRTJHQVNyRVBGSlcyS3hydXBOUmpHdTRxejlmWlpYSjd6S3hyaWxYUkdtbDRYYVo3M082amNHLTUtdC1lR09sRW5VUU5yQjBMNmxTMVBWZFFQaG15OWFieEtNMGtOT256QQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Siena Club Fedelissimi 1970](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVUJZdmlCMWdlVXkydHhmS0ZNbWE4d2RyQUdoQnVJR2lMNm9IVEZpcnpIY0J6emNlcDY2TUwzMjhTU29Kc0FnT1NhU2hnQlJuTTZzZXRBb0NGcF85WnNnbnVLSDFkenhRMFd4SHlScDJvR2h3RU02aUc2bDdSb19Ka3B5MzJGRTJHQVNyRVBGSlcyS3hydXBOUmpHdTRxejlmWlpYSjd6S3hyaWxYUkdtbDRYYVo3M082amNHLTUtdC1lR09sRW5VUU5yQjBMNmxTMVBWZFFQaG15OWFieEtNMGtOT256QQ?oc=5)
+
+---
+
+### [La partita del tifo (Sampdoria)](https://news.google.com/rss/articles/CBMibkFVX3lxTE5WekdTRnU5Zkt0WG5OVlhsS1IydEhPSWNQdDNTVVFQMzJ2MVpZVWFDeFlWbmdQWFNzSmxxSGpZbHZjYnpybUhfcVJ3TU1kMW1qMmFzbnJMaFVqSVhheWhvaUg0OE5USE5fX1R0a3VB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [PianetaEmpoli](https://news.google.com/rss/articles/CBMibkFVX3lxTE5WekdTRnU5Zkt0WG5OVlhsS1IydEhPSWNQdDNTVVFQMzJ2MVpZVWFDeFlWbmdQWFNzSmxxSGpZbHZjYnpybUhfcVJ3TU1kMW1qMmFzbnJMaFVqSVhheWhvaUg0OE5USE5fX1R0a3VB?oc=5)
+
+---
+
+### [Fiori e preghiere per le vittime di Carignano: “Adesso facciamo tutti il tifo per Lorenzo” - La Stampa](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdDNqWWhYZUgxRk92VkxHVVQwcFVSWEwwWGwtei1vOEFWcDMzTk9LUEhmcU13NXJTTGRVWS1PSDUwamMzZkhHRENPRmFVWlRxek9tUnFaTVdpcy12eFFFTFBsS0NtRWhTeVJGa1o3RnhFbjhlaWczYjBVRzJGZGRYbGR1WkM1QWdhQjE5Sm1qYVc1Zjg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [La Stampa](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdDNqWWhYZUgxRk92VkxHVVQwcFVSWEwwWGwtei1vOEFWcDMzTk9LUEhmcU13NXJTTGRVWS1PSDUwamMzZkhHRENPRmFVWlRxek9tUnFaTVdpcy12eFFFTFBsS0NtRWhTeVJGa1o3RnhFbjhlaWczYjBVRzJGZGRYbGR1WkM1QWdhQjE5Sm1qYVc1Zjg?oc=5)
+
+---
 
 ### [Woltemade da record in Europa: raggiunti Haaland e Raphinha - Tifo Juventus](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUZ2a3l0YzlqVktiQXJDMFRicWdYOG83Z1JiRllfcmlnN2ZHSll5cHZva3JYYUkzc2VaVVRtMjJ2LU9pSTBZdlUzN2N2eW1GTVdJZjJlNnRnekhVTVE0Z19ZRnFWanpYZEUtVVk1ZEdXTDl1Szl4aWV4bUwxWUJMNUVQYW1ieXQtVUJlX0huZnVlTjh3dWk5TXpudWhSYkE?oc=5)
 
@@ -441,106 +541,6 @@ Fonte: [Help Consumatori](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT
 <span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
 
 Fonte: [La Sicilia](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeXFLeEpzaFRVRE1QbTd3TmpkUGVlUXVBQnFSRkhmU2J6cDhia1VZd1U4ckZNRGFrb3JIMTh4RVlOaHlXa2plN3hTLUpWZzJpdTJROHRvcWo5aWlaRkQ0TmJfclp5OFI0MEJsNjJJNTRvdnRnTFZQZUttOHVnTk9RTDB6MmV1LVItbnVhbm9sMVZlZzRPLVZPaHNNWHFJemJPSHU0QkUtWEgzNzBNXzd0LWFtV2QzTmhtLTV6OWhmVUowUldzUkp5M0Z0SHZld1E?oc=5)
-
----
-
-### [Vittoria, allarme acqua: salmonella alla centrale di Molinello](https://news.google.com/rss/articles/CBMingFBVV95cUxPSW1mRGlTN1BGTHhrZDJ5YktMOVBLbVFwRGNlSG1scUxRMEQ3T21ZWGtQakNqYklPWWJ2b2pqTlF0Nnl2QktvMXp6VkxKYTRxRmZoallfT2Z6MGYyblhNSElvSDVuWU9GeEZ0MV9GNzhQRGZjLUJvazByTDhUYXBCUlh6QzJmU2RHTXNlZnJHTHRCdVctUzJ1RmMzWGZUdw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [Ragusah24.it](https://news.google.com/rss/articles/CBMingFBVV95cUxPSW1mRGlTN1BGTHhrZDJ5YktMOVBLbVFwRGNlSG1scUxRMEQ3T21ZWGtQakNqYklPWWJ2b2pqTlF0Nnl2QktvMXp6VkxKYTRxRmZoallfT2Z6MGYyblhNSElvSDVuWU9GeEZ0MV9GNzhQRGZjLUJvazByTDhUYXBCUlh6QzJmU2RHTXNlZnJHTHRCdVctUzJ1RmMzWGZUdw?oc=5)
-
----
-
-### [Salmonella nelle uova, Efsa: Una delle principali cause di focolai di malattie di origine alimentare in Ue](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb1pOcVl0a05RdVlhei14MXM0bXdfYkJzSkNaenpFMkxHUW55SXlFaGtyblFzVHVGenZ2bUM2dHhOUzhEWkd0elNBTnVnVVFzYjZnVl8tMDRrdkZiUTlBTkdIVmxaVmFzTmxRZUFpNS1fTXRkRnpzeGw2LXZEb1ZjSFY3SzBnbDVYSGI1dGJWSDA1eDBjNkJlRTRRZ3JUS0xDZE9iT3hQWWFaYW1GQ1BZd1JVUzhhYjhsOXg4RVRoZDNhaWI0bm8teXZmS3JzUS1xTnZNUmdkUC1reHM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [Agricultura.it](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb1pOcVl0a05RdVlhei14MXM0bXdfYkJzSkNaenpFMkxHUW55SXlFaGtyblFzVHVGenZ2bUM2dHhOUzhEWkd0elNBTnVnVVFzYjZnVl8tMDRrdkZiUTlBTkdIVmxaVmFzTmxRZUFpNS1fTXRkRnpzeGw2LXZEb1ZjSFY3SzBnbDVYSGI1dGJWSDA1eDBjNkJlRTRRZ3JUS0xDZE9iT3hQWWFaYW1GQ1BZd1JVUzhhYjhsOXg4RVRoZDNhaWI0bm8teXZmS3JzUS1xTnZNUmdkUC1reHM?oc=5)
-
----
-
-### [IL SOLE 24 ORE * FOOD: «SALMONELLA: CRESCE IL NUMERO DI PAESI UE IN LINEA CON I TARGET DI RIDUZIONE - agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQT3d0X1BjSU9EWDluQWNoV0RqZXdHTEM2Tm5VTEx6X1BmdU1JRzkxelN0YnVZRVpEMmgta0dBMHFWQ1hoX05nU0RsU2ZEZ2F5LXFsVlliOUFteFcwR3FuX0VuNEswcUlZLU52Tk96S0ROYlNYOU03YnRaX2ZFdlBMWFM2eWpBaEItYzJuUGJsZ0pPWnZkbHQ5RTAzU0QyUzc5bXRiUUo4eUlKOERsVlBXTk04UXNhQ3RjOEk0RzZVZDFibWcyZm9vb3h6ZUtvX2Uwb2FVcXpsREU0TmxBbS1UVUg1T24yS2xfdmtQZnFn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQT3d0X1BjSU9EWDluQWNoV0RqZXdHTEM2Tm5VTEx6X1BmdU1JRzkxelN0YnVZRVpEMmgta0dBMHFWQ1hoX05nU0RsU2ZEZ2F5LXFsVlliOUFteFcwR3FuX0VuNEswcUlZLU52Tk96S0ROYlNYOU03YnRaX2ZFdlBMWFM2eWpBaEItYzJuUGJsZ0pPWnZkbHQ5RTAzU0QyUzc5bXRiUUo4eUlKOERsVlBXTk04UXNhQ3RjOEk0RzZVZDFibWcyZm9vb3h6ZUtvX2Uwb2FVcXpsREU0TmxBbS1UVUg1T24yS2xfdmtQZnFn?oc=5)
-
----
-
-### [Zoonosi. In Italia aumentano i casi di campilobatteriosi, stabile la salmonellosi. Focolai alimentari ai massimi degli ultimi dieci anni. Il rapporto Efsa-Ecdc - Quotidiano Sanità](https://news.google.com/rss/articles/CBMirAJBVV95cUxQRDV2SnJDdTB2Sm15a2pVSXI3eHRGRnZMVng2QU54YmFOb2pNNVQyQ0E5YUNFbGNUTjhGNXp1SWkyLWZXbFF6bk9oMmhXbi12YkNIc1E4bXBsUjVmcEM0ekhPeDl5RU0ySjVJNjdPY0VRZGV2b3FaSlAzSTB3RkhGdUVTRXc1RmoybkNiekNTcWZWbzJ6VF9EeVlzR1N6THFGZGloR2ItR1JaNW1wVlZ2LUs5dk1RWFFHREV4eDRSMGFJM1p0emxOVFZ4b1ZuSGZaZTVfSjg0SUIxYThXMHdCZFhDZGJsbHgyZ0dBVUlWeDF1cXRHSG4zZW9QTlU3S2hNcE5ZcldnWWpoNFdHQUpQWkxwZXJCYWg2WG0yWDROV2FobVlHT2otRmNWWm8?oc=5)
-
-2026-12-10 <span class="news-indication-tag">salmonellosi</span>
-
-<span class="news-basis">Collegamento: “salmonellosi” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMirAJBVV95cUxQRDV2SnJDdTB2Sm15a2pVSXI3eHRGRnZMVng2QU54YmFOb2pNNVQyQ0E5YUNFbGNUTjhGNXp1SWkyLWZXbFF6bk9oMmhXbi12YkNIc1E4bXBsUjVmcEM0ekhPeDl5RU0ySjVJNjdPY0VRZGV2b3FaSlAzSTB3RkhGdUVTRXc1RmoybkNiekNTcWZWbzJ6VF9EeVlzR1N6THFGZGloR2ItR1JaNW1wVlZ2LUs5dk1RWFFHREV4eDRSMGFJM1p0emxOVFZ4b1ZuSGZaZTVfSjg0SUIxYThXMHdCZFhDZGJsbHgyZ0dBVUlWeDF1cXRHSG4zZW9QTlU3S2hNcE5ZcldnWWpoNFdHQUpQWkxwZXJCYWg2WG0yWDROV2FobVlHT2otRmNWWm8?oc=5)
-
----
-
-### [Serie C, gli squalificati per il prossimo turno - Tifo Brescia](https://news.google.com/rss/articles/CBMijgFBVV95cUxQQlpXd2ZCcGRCNzBnMkRaME00MkZyZ29NZWdsaTAwa3BTM1ltTTdodnJvS2RnVTJtWFh4b3d5cm5QcVV2SFNYb1QyVTdyYzcyRGRXX2dGNU1ZYzVCS2J1cVprdjBUUXl4T1M5RC1fOTkzRXh0ZkFSaVlxNUVRREFxejNWdjI3MlFXbHlSYzFB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [Tifo Brescia](https://news.google.com/rss/articles/CBMijgFBVV95cUxQQlpXd2ZCcGRCNzBnMkRaME00MkZyZ29NZWdsaTAwa3BTM1ltTTdodnJvS2RnVTJtWFh4b3d5cm5QcVV2SFNYb1QyVTdyYzcyRGRXX2dGNU1ZYzVCS2J1cVprdjBUUXl4T1M5RC1fOTkzRXh0ZkFSaVlxNUVRREFxejNWdjI3MlFXbHlSYzFB?oc=5)
-
----
-
-### [Tutti contro Chivu? Cassano lo difende: "La partita di Frosinone l’ha cambiata lui" - Io Tifo Inter](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHVXUER3QVU2aUhKbUVZYjF3bUVKOENpSmM0Sl9lS1hXbVROb216WWkzQmJ2dDBkcWlXenl1ZFd6ODdSNHpCaVdTbkYyT29CUHRucWxQNVBtQ0RsQXljSy1LS2pFcWxzelVqeUd3cmNKTE5MaWthZldIdXV2Rk5hYlFUVGtybXZXMUNCT1J1a0kxREhHbVlQWFplRGVmU251aEp0RE5ucG5lN3RUQ1NlZ2p4NA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [Io Tifo Inter](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHVXUER3QVU2aUhKbUVZYjF3bUVKOENpSmM0Sl9lS1hXbVROb216WWkzQmJ2dDBkcWlXenl1ZFd6ODdSNHpCaVdTbkYyT29CUHRucWxQNVBtQ0RsQXljSy1LS2pFcWxzelVqeUd3cmNKTE5MaWthZldIdXV2Rk5hYlFUVGtybXZXMUNCT1J1a0kxREhHbVlQWFplRGVmU251aEp0RE5ucG5lN3RUQ1NlZ2p4NA?oc=5)
-
----
-
-### [Inter, a gennaio serve un centrale pronto subito: la mossa di Marotta per Chivu - Io Tifo Inter](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3B4dUNZc0J0RXdqeURLb3A2UktuV0RYc3paTXU4SzJ1N1licjF2RXN0VDUwejYwYjhkOWQ1Q2xFcmVfRGJzQkFKTEZxOG1Va0x3aXY1YVI1UnkyRTBwNFVwclM5ZzkycWNfTFB2ZVZkeDQ3OF9SdE1RLWtZZXdzOVdZZTVKRGhxUWNjYmRGN191bmh1cUdXU2pNdlN2a0kxY1FDbm05YTU?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [Io Tifo Inter](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3B4dUNZc0J0RXdqeURLb3A2UktuV0RYc3paTXU4SzJ1N1licjF2RXN0VDUwejYwYjhkOWQ1Q2xFcmVfRGJzQkFKTEZxOG1Va0x3aXY1YVI1UnkyRTBwNFVwclM5ZzkycWNfTFB2ZVZkeDQ3OF9SdE1RLWtZZXdzOVdZZTVKRGhxUWNjYmRGN191bmh1cUdXU2pNdlN2a0kxY1FDbm05YTU?oc=5)
-
----
-
-### [Giro del mondo in solitaria in bici con il tifo di Eros Ramazzotti: “Bravo, dì pure che siamo amici” - la Repubblica](https://news.google.com/rss/articles/CBMisgFBVV95cUxONy1XZEdfT1EtaHVSRGpKMGlfSzdEZWNwY3dGRGUyV19CMTFUWjlGTzg5aG9iSTJMR0RqaDJNck1JN1BBTDFacjdWeUN1elNlRENrTm13czJxVmlkb1ZkQ0tNb1RuQ2JpVXh0aTFmVEtWOGR5dkd5czh1RFhfYTgyMHVldEVwTkczVm1hQ1NycUVqcHVzWjNfd2FnWXVEUl9wekdOVXo3S1JjUXh6c3Z0eEhn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMisgFBVV95cUxONy1XZEdfT1EtaHVSRGpKMGlfSzdEZWNwY3dGRGUyV19CMTFUWjlGTzg5aG9iSTJMR0RqaDJNck1JN1BBTDFacjdWeUN1elNlRENrTm13czJxVmlkb1ZkQ0tNb1RuQ2JpVXh0aTFmVEtWOGR5dkd5czh1RFhfYTgyMHVldEVwTkczVm1hQ1NycUVqcHVzWjNfd2FnWXVEUl9wekdOVXo3S1JjUXh6c3Z0eEhn?oc=5)
-
----
-
-### [Petrone: "Cosenza, un ottimo pari contro una squadra forte" - Tifo Cosenza](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFllQkdCR0R0RFpCSlFDbDBDYmhKSUVUUTl1Q2N1UTJuYmpNZThTRkJpVUd5RzdWQ2RxNTNoVE1oUzhCSEJ3alJQVGVIUk5SUmNGOUYtZTFsQW5Ga3h0c2ZLMDNGMHVLV3hELTdlRkdfM0Y0dHRFX2xIcHJuNTg3WEhLeTVOVVNlYzdHbDdVNE1KcTRtQjE1MjZ3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFllQkdCR0R0RFpCSlFDbDBDYmhKSUVUUTl1Q2N1UTJuYmpNZThTRkJpVUd5RzdWQ2RxNTNoVE1oUzhCSEJ3alJQVGVIUk5SUmNGOUYtZTFsQW5Ga3h0c2ZLMDNGMHVLV3hELTdlRkdfM0Y0dHRFX2xIcHJuNTg3WEhLeTVOVVNlYzdHbDdVNE1KcTRtQjE1MjZ3?oc=5)
-
----
-
-### [Cosenza, Coppitelli eguaglia Alvini con 7 risultati utili consecutivi - Tifo Cosenza](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM2RKcTF6TWFiRmljeXF0cFRfLTBYVEFVdjRpZmpuU19QWlNDSWZuS0MwWmtHbUVzNV9YR1p5Slk3bEF0MkZzNk5ST0pqV05rblhrMGNfbVNBd1puaEd4N1djb3NKa01PaXF6YU9Ob1ZIRFdKOTdqYlJSTUFYb0t1bVl0R1gxRWNPQU43dHR0MTNXWnpkT3ZOYllISkx3WmNOTW5HWldkWmxTZE0?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tifo</span>
-
-<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
-
-Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM2RKcTF6TWFiRmljeXF0cFRfLTBYVEFVdjRpZmpuU19QWlNDSWZuS0MwWmtHbUVzNV9YR1p5Slk3bEF0MkZzNk5ST0pqV05rblhrMGNfbVNBd1puaEd4N1djb3NKa01PaXF6YU9Ob1ZIRFdKOTdqYlJSTUFYb0t1bVl0R1gxRWNPQU43dHR0MTNXWnpkT3ZOYllISkx3WmNOTW5HWldkWmxTZE0?oc=5)
 
 ---
 

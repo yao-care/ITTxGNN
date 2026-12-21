@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Biperiden. 10 indicazioni previste."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Notizie su Biperiden
@@ -43,6 +43,66 @@ Questa pagina combina le indicazioni previste dall’IA per Biperiden con le ult
 </div>
 
 ## Notizie correlate (50)
+
+### [ADHD, autismo e disturbi cognitivi: la ASL Roma 3 apre un nuovo servizio per gli adulti - Abitare A Roma](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmpYNW5FekZQMXdjNnZGcTlaR2ZJMHlmS2tKWjlHSll2RFlnS293UTRicEY3NnYybDlhazlhVTgzaFl3dnlhQlRwdGlLMlEySUw1TE56YVBmb1M2TzFjOHFwQnB1M3N5bm01ZndVRGtyb2o0WVJmWGIxai11dk9PTkc3bmFpTUtrWHJiNjNMMnFvSmJUSFBuZFRueXRNTEpKbklqVVpGdkRYRGFWd3Bv?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Abitare A Roma](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmpYNW5FekZQMXdjNnZGcTlaR2ZJMHlmS2tKWjlHSll2RFlnS293UTRicEY3NnYybDlhazlhVTgzaFl3dnlhQlRwdGlLMlEySUw1TE56YVBmb1M2TzFjOHFwQnB1M3N5bm01ZndVRGtyb2o0WVJmWGIxai11dk9PTkc3bmFpTUtrWHJiNjNMMnFvSmJUSFBuZFRueXRNTEpKbklqVVpGdkRYRGFWd3Bv?oc=5)
+
+---
+
+### [Asl Roma 3, inaugurata oggi nuova Unità di neuropsicologia e neurodivergenze per adulti: percorsi di cura per Adhd, Dsa, autismo (livelli 1 e 2) - Eventi e News](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQX2lDT1Z4V2IydFhWaVFKcVI1MTBXSjBEbG1Oak1GckpWd3p0VVpnaTdaajgyNXdUMUVzNWc5azFKMUVCNmVHb0lOYXBhbS0wYlhGdTRqdEVCbUpueXFLOUR4Rzd5c0sydldTSUlmOS1Pa2EzVEZtcGpzLW9zRHBvd21TWWtGSDFqRXRWdzRvR2ZqaE1fZE1TTEUtN21DN2hKdDRLcnZCa1dRdUtsSDBRRzVnWmpScUlFSkhKSFJ6Y1VwbzRPTzlCXzJOaVZIQ1hTOXNOdGN1RUNyRW9TNy1ZczVuRmU0b29ZQjFXWlhkZDBoWUFf?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Eventi e News](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQX2lDT1Z4V2IydFhWaVFKcVI1MTBXSjBEbG1Oak1GckpWd3p0VVpnaTdaajgyNXdUMUVzNWc5azFKMUVCNmVHb0lOYXBhbS0wYlhGdTRqdEVCbUpueXFLOUR4Rzd5c0sydldTSUlmOS1Pa2EzVEZtcGpzLW9zRHBvd21TWWtGSDFqRXRWdzRvR2ZqaE1fZE1TTEUtN21DN2hKdDRLcnZCa1dRdUtsSDBRRzVnWmpScUlFSkhKSFJ6Y1VwbzRPTzlCXzJOaVZIQ1hTOXNOdGN1RUNyRW9TNy1ZczVuRmU0b29ZQjFXWlhkZDBoWUFf?oc=5) · [Corriere Roma](https://news.google.com/rss/articles/CBMixgJBVV95cUxOelNDZTBOY013dk85X3doUGNyLU9EOWNLQ29VY3Y5bVBFR0Mzd20tVXJPZUdGdUVRNEcxdUdQOElTb2N4WUhvaGkwbWw0M1hsRHVudEdPWXUyVFhwSXhZXzNEMkV5ejBqdFc2QTFBWk13bmMzd1NuTUNmZjdKeUY0VXhfUUd2Q1BVTWQ5MWwxZmhuQ29rQmpyTld3M01HTFRxSnJvLThHeHB0OXRVTWhVc2Zkb2JkNTlyNFViN1BqbnZkWUF6bXhhV1Y4R3AtOTRrMVZqRDE3eGVXYlE1THpNMkh2NmN1dEZmNkpLdDBTSnItOVZiSWNMeXhtN29BblA0UU1kVE9qTEk3V240UFZ1WTk5a2lNQmFPazNwZzBYbC03ZUc3dGlPVWpCQ0lBVkM2OUpIZ2lkVTF6LWNOdEpqeDc1elZBUdIBywJBVV95cUxPb09jQmZHSkV6cGhTalhsRzBab1cwWUo5SjhibEZYblA1OTFkZzNJcmMxREdoeUh1STRNdnRCRDNCX3VQQW5nR0lzV2J4Tk5IYzF2VE1WUHlCZzI5SUhPbmQteTJ3a052TFlBRlV2THZyREpES3BTYzFpaEVmSmUzeEdtMHp5V0s2cnZlbFVXVHlXTXB1N05vRmFsY3hYT3BPaUZnc3ozcG55VlhCS2hqWTlzX1VQRkRrOFZ2X0phWnpMaUdnTi1DOWZ1NGtCQVh4eWZ4TldYZ3J4aWVBLXJxNWZfdlROdXZUTjcwcC1rNXlOb0FEaXhQNU5PTjF3NENJTk05T3FVZERlb3hPdDB0aEhvd004WkJjalZWa0xJc0NlVVZLOGZPY2QxNXEzLWt6ZUozMW14Rnd5SFA4UEE2ZDhaZjdYSk5MSHhV?oc=5)
+
+---
+
+### [ADHD e autismo: neurodiversità e social media - SuperAbile](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbF9xWURJRW92SFYxOFJCT2Npd0FHbmZMVGJmeVFCQlZ0RENIcWc4aFNJV0dHME9idDAxY2NzZ3J3aF9zUUNqQTdwaGV6MHZraVdtZWc3UVp1di1qR3h0ZnZaUkVXR2N4YUJUZjlPVVFCLVdiSUM3dU9CeXA1SjJjelRBSmtoclNTb3JpTzRZVDlOaUh0d21pNnlMR1YwOGxOZFpCUWZtalM3QlJJN0gzcDFYUjVqbHdNRzU1WjY5UzVNVE9xR0JnWEZ0REVRY2dkcnhUYU9jQjgxUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [SuperAbile - Inail](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbF9xWURJRW92SFYxOFJCT2Npd0FHbmZMVGJmeVFCQlZ0RENIcWc4aFNJV0dHME9idDAxY2NzZ3J3aF9zUUNqQTdwaGV6MHZraVdtZWc3UVp1di1qR3h0ZnZaUkVXR2N4YUJUZjlPVVFCLVdiSUM3dU9CeXA1SjJjelRBSmtoclNTb3JpTzRZVDlOaUh0d21pNnlMR1YwOGxOZFpCUWZtalM3QlJJN0gzcDFYUjVqbHdNRzU1WjY5UzVNVE9xR0JnWEZ0REVRY2dkcnhUYU9jQjgxUQ?oc=5)
+
+---
+
+### [ADHD, quando la diagnosi arriva a 40 anni: il caso di Bianca Balti e i segnali da non sottovalutare](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV29IRWFQdGNaWnBERVJ0TzBZcmphRFotUlFRQnFXRUpfUUFSU2k0NWxaYzVXQzhyZTRwVmhNZXd6NGtfaS03aGZENFlJeTFiMDdVVTF4RldwdHMxZk4xc2JDQ25GNXBMRl9kR3BSNmJLSUY0clFiWUdQSWk4MkxnUF9WcUQyeGhYRkRnSTRQQnVnNmVIZDJOS08xN2NDZUMzT0dIcjVCZkZlQU9fY2p6TjdCWHdCcVpZV1NKVm0zZUI4UC1RUUZWSE1IRmU1bzJiRU1WQXVwdUktWktwVXNDc3h1Z1NmVDRYVUdBeg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV29IRWFQdGNaWnBERVJ0TzBZcmphRFotUlFRQnFXRUpfUUFSU2k0NWxaYzVXQzhyZTRwVmhNZXd6NGtfaS03aGZENFlJeTFiMDdVVTF4RldwdHMxZk4xc2JDQ25GNXBMRl9kR3BSNmJLSUY0clFiWUdQSWk4MkxnUF9WcUQyeGhYRkRnSTRQQnVnNmVIZDJOS08xN2NDZUMzT0dIcjVCZkZlQU9fY2p6TjdCWHdCcVpZV1NKVm0zZUI4UC1RUUZWSE1IRmU1bzJiRU1WQXVwdUktWktwVXNDc3h1Z1NmVDRYVUdBeg?oc=5)
+
+---
+
+### [Eleonora, la diagnosi di ADHD a 27 anni: "Pensavo solo di avere dei difetti. Un segnale è il fumo"](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNU42SWtiOFJoNXlxQVcyc2lfbTBWcTdhQnFyckgxVmxGUWRNeTFtQmN1alh0cjg0Rkxua3FQRmR1aWdXTHJDS3hOdlNzTUZhUjFYS1JYN0ZRUnQ4QXp5enFfTWJ4YVl1OWhQOVdua0dlUjUtb09RUldPRzNyTG1jRDBRaWJ4ZzY2MDFKY0VpTEtjV293VVMtUUMwS2NDdnp5bWhoN0Q5ZGc4ODhqaXZPRWdYLW1MWXF3Nno5dG5ITEFGa1hVcDQ3OU9vUDRrMDlaNUtj?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Fanpage](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNU42SWtiOFJoNXlxQVcyc2lfbTBWcTdhQnFyckgxVmxGUWRNeTFtQmN1alh0cjg0Rkxua3FQRmR1aWdXTHJDS3hOdlNzTUZhUjFYS1JYN0ZRUnQ4QXp5enFfTWJ4YVl1OWhQOVdua0dlUjUtb09RUldPRzNyTG1jRDBRaWJ4ZzY2MDFKY0VpTEtjV293VVMtUUMwS2NDdnp5bWhoN0Q5ZGc4ODhqaXZPRWdYLW1MWXF3Nno5dG5ITEFGa1hVcDQ3OU9vUDRrMDlaNUtj?oc=5)
+
+---
+
+### [ADHD nelle donne: perché la diagnosi arriva in ritardo - Dossier Salute](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQlJiZDdnMjA5MjBFMU4zbkp6amF1UDExSnBKMF9VQUJGaWtsRm5ydkFtcTcyMzJyZmpNNl9pa2RLdGpYTUZyV2FIZkZVcGc2LTRfRk5fVjVURkdXNXJWdGhjSEwxbXMyRTB4d3k4NjZrR2ppSnhJbzlyQ0NSOGFBNTdacw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Dossier Salute](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQlJiZDdnMjA5MjBFMU4zbkp6amF1UDExSnBKMF9VQUJGaWtsRm5ydkFtcTcyMzJyZmpNNl9pa2RLdGpYTUZyV2FIZkZVcGc2LTRfRk5fVjVURkdXNXJWdGhjSEwxbXMyRTB4d3k4NjZrR2ppSnhJbzlyQ0NSOGFBNTdacw?oc=5)
+
+---
 
 ### [From car sharing to electric bikes: Cagliari's plan to ban private cars - L'Unione Sarda](https://news.google.com/rss/articles/CBMivAFBVV95cUxPUHhmczRmV2lrakxPUVJFVjRRRHR4RWFUWm92N0EtdFBrMUpWUFc0VDVzOGtwRVJHQXgyTk5jNmF1SFpfYjliNVphMy1MeVBUbXo3Q1JISXZGS3FlYTJzZlhrZlpWT21DSHhsVFZhSGw5b2hJbllFX1l4cTJlMXc5VVZzcXMwQUQtT3RIMGkyMWtaa2szMXFBRmtiLTNJWmVob2dwTkcwaVZZNlBCUDJqUVlyS0FxQllGZDFrbtIBxAFBVV95cUxQOEwyT1VGd1ExdTRmQ2dfX3NPVGw3Wk1OTHlZT2xIOFlVaDNWRFN2c0ViaXFWUkIyQnpUb1JDcGh5NFFsMjl3NGd4Z3ZvTU5QTmFSb1pmQkJ3MllrSzEtNjE1cGM5YVgzNE9Dcjg5NnVrekVOWFFlX3BSZUt3dHFKSTJncVMxMzllSzVfdk5ncHBhLWRLOVlTbDREbXhkNWQySkZmeEoxejRaVURIei1vRmdnQUNyRG5XaEVTUHp2QV9ITTBU?oc=5)
 
@@ -481,66 +541,6 @@ Fonte: [www.latitudeslife.com](https://news.google.com/rss/articles/CBMi6AFBVV95
 <span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb0RxbDMzakl1dDU1SUtBcDZLZnhfWnEwdnZ2WWNzTFhoTTFRWEFzWEsta2JyZWNOT3h1N28zN1ZMemFUSkxCRTNfUFI5NF9OOGxuQlpFWDNucE1hWmVTaTByUENUQVBpMV9qT0g4dEJXRU1EdDZyT3NvdjJjYnE5N1ZwZU0yVlkzVVZ6M0ExWGpRejJhVFVaaS1VbkY4eVVicU5kVG1zYndtcHBHOEluVjZ2S2NaTnZFQXd3TA?oc=5)
-
----
-
-### [‘Phony’ Boss Unpacks That Finale Twist and Reveals His 3-Season Plan](https://news.google.com/rss/articles/CBMiakFVX3lxTFBVMVhMT09KUTM2Qlp2a00yN0ZoWFhTZExkcjRrZ3pjdmJQckJNY2hUbTcta2xUaDY0bFgyaTc2b2dZUVBXYzU2S2duaGk3RTlqQUJRTUM2c29WRHNxQ25MWTQ2V0VpTFhzX1E?oc=5)
-
-2026-12-09 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTFBVMVhMT09KUTM2Qlp2a00yN0ZoWFhTZExkcjRrZ3pjdmJQckJNY2hUbTcta2xUaDY0bFgyaTc2b2dZUVBXYzU2S2duaGk3RTlqQUJRTUM2c29WRHNxQ25MWTQ2V0VpTFhzX1E?oc=5)
-
----
-
-### [General Hospital Spoilers Monday, November 16: Brook Lynn’s Plan to Protect Phoebe Hits a Roadblock, Drew and Ava Have One Last-Ditch Trick Up Their Sleeve](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUNVVZdzNwLURXUmlJa1pIWXBGdHRwWTVxTGxQZXRuTHJ0WWFVRENhaUdKN21nc2haQjEza0tvbkpVUnlPRjlZSjl0RWM5WS0zMkg3YUNPaVFha054LXdfVnBrVEk?oc=5)
-
-2026-12-08 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [IMDb](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUNVVZdzNwLURXUmlJa1pIWXBGdHRwWTVxTGxQZXRuTHJ0WWFVRENhaUdKN21nc2haQjEza0tvbkpVUnlPRjlZSjl0RWM5WS0zMkg3YUNPaVFha054LXdfVnBrVEk?oc=5)
-
----
-
-### [Erste Gespräche laufen: Insider enthüllt Bayerns Wintertransfer-Plan](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUllCeUhORmFnYllkQl92YW5DVXQySk9EVWNqaFlhZGpsaDhCMVVMeW02eXRBQ2M3LWJRWHpDVFNTSUxST1UyWGlLbFlTNnpaYzE5Sjk0UG1TVkQyaVJVb1l4SExDaUZ5b2s3aFk0d1NWLUlidFIzQldsYld4Rk10UWRjbThqT1dFbTRpSzJtUkpPQXhoUVdSbWQwQ0J2ZlJXa2daVW5Lc2JjNEFaamZPVw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [OneFootball](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUllCeUhORmFnYllkQl92YW5DVXQySk9EVWNqaFlhZGpsaDhCMVVMeW02eXRBQ2M3LWJRWHpDVFNTSUxST1UyWGlLbFlTNnpaYzE5Sjk0UG1TVkQyaVJVb1l4SExDaUZ5b2s3aFk0d1NWLUlidFIzQldsYld4Rk10UWRjbThqT1dFbTRpSzJtUkpPQXhoUVdSbWQwQ0J2ZlJXa2daVW5Lc2JjNEFaamZPVw?oc=5)
-
----
-
-### [Anthropic’s Usage Caps Are “Literally a Cell Phone Data Plan.” Is It Becoming the Verizon of AI?](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUHB2T3dpc01FX09sYW91UGYxMExjQnlJUnNhdFV5ekwyTVQ4RUYwUFMwR0RBVnU1UmtvcG1BdlowVkNTQzhKaXRwdjhHYUdPeDJCYWdnTjllSGVBWXp5SFBTWUdrZk5qS19vRXRkM3UzYXFmV3gwbWNNci01Nld3dWNsLWNwelIwejJscjVrQzBoUE9SQnNUWE9qdm9JT3JUUm9VeGxJbzRsLUdHUi1HSEhqM1ZLRmpQdlBkVTl3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUHB2T3dpc01FX09sYW91UGYxMExjQnlJUnNhdFV5ekwyTVQ4RUYwUFMwR0RBVnU1UmtvcG1BdlowVkNTQzhKaXRwdjhHYUdPeDJCYWdnTjllSGVBWXp5SFBTWUdrZk5qS19vRXRkM3UzYXFmV3gwbWNNci01Nld3dWNsLWNwelIwejJscjVrQzBoUE9SQnNUWE9qdm9JT3JUUm9VeGxJbzRsLUdHUi1HSEhqM1ZLRmpQdlBkVTl3?oc=5)
-
----
-
-### [ADHD a scuola, la denuncia di un genitore reggino: "I nostri figli non sono indisciplinati, hanno bisogno di essere compresi"](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNemZMSGMtcUFjM0NBY0IyejFXZzJ6dUVLZDVWRVlucWpXNzR6all3ZmtsdG1LTndGZmJoM0IyTW1fd2VIeTFla18zWGhpb3hsajdjUEtHS25KdTJzNDY3dngybUE0WjVFd0h5WTRfV3J3THFjU2lyTHZDY0Y5b2UyVzRvdUNvYWhnUlhISGpIT3UtWmlhaVF1cUlGRmJKMlNGVTFLdE9CazBnRUxWSUhWRFp2WFJMd1hoQWZ3bGdpMjBNMnhYNXFkaVhfWjFydFYzSVJHYlJCakVnVWdQQVdoU0t0a1ZYVTVXV2JaNWw1YzA0MHZBS25KcnotZkNpQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fonte: [ReggioTV](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNemZMSGMtcUFjM0NBY0IyejFXZzJ6dUVLZDVWRVlucWpXNzR6all3ZmtsdG1LTndGZmJoM0IyTW1fd2VIeTFla18zWGhpb3hsajdjUEtHS25KdTJzNDY3dngybUE0WjVFd0h5WTRfV3J3THFjU2lyTHZDY0Y5b2UyVzRvdUNvYWhnUlhISGpIT3UtWmlhaVF1cUlGRmJKMlNGVTFLdE9CazBnRUxWSUhWRFp2WFJMd1hoQWZ3bGdpMjBNMnhYNXFkaVhfWjFydFYzSVJHYlJCakVnVWdQQVdoU0t0a1ZYVTVXV2JaNWw1YzA0MHZBS25KcnotZkNpQQ?oc=5)
-
----
-
-### [Universal patent: rides that switch to a backup plan on their own](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wUzRGLVg1emZ1c2xHMFBuZVZOVGozdWJ0MGNkM2xYYWprdXJIMWR5LUpxN2tYZ1A2OEN0aHB6eXVPbUZ0Z3J6QTN6b2xzYmNwN05DYTBwOUl0bXlSd0ZoTzY1R0w?oc=5)
-
-2026-12-08 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [IMDb](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wUzRGLVg1emZ1c2xHMFBuZVZOVGozdWJ0MGNkM2xYYWprdXJIMWR5LUpxN2tYZ1A2OEN0aHB6eXVPbUZ0Z3J6QTN6b2xzYmNwN05DYTBwOUl0bXlSd0ZoTzY1R0w?oc=5)
 
 ---
 

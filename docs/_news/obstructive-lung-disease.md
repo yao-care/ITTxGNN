@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su BPCO (obstructive lung disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su BPCO (obstructive lung disease). 23 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su BPCO (obstructive lung disease). 25 notizie, 1 farmaci correlati."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Notizie su BPCO (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano BPCO (obstructive lung disease)?">
-<strong>BPCO (obstructive lung disease)</strong> conta attualmente <strong>23 notizie</strong> e 1 farmaci correlati.
+<strong>BPCO (obstructive lung disease)</strong> conta attualmente <strong>25 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «BPCO» ed e
 </ul>
 </div>
 
-## Notizie correlate (23)
+## Notizie correlate (25)
+
+### [SALUTE: BPCO, ORTOPEDIA E MEDICINA DI PRECISIONE - Radio Più](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWNoam9CUV9Lc1Nfd1ZWWjlYM2lEZ3VhQk1qcGppSnBhXzdtcFV0LS1VOS0zaTEzdlRiXzFLVmU4TTZQOVE5UWN2dTE1SWxibnVGRjVRZGhVeUtTUjhyOWVUUlRQdk1IN0t1Q3M4REY4RFFkMDNCVnIxbjFnZGp2R3Zad2RhQVRER1E?oc=5)
+
+2026-12-21
+
+Fonte: [Radio Più](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWNoam9CUV9Lc1Nfd1ZWWjlYM2lEZ3VhQk1qcGppSnBhXzdtcFV0LS1VOS0zaTEzdlRiXzFLVmU4TTZQOVE5UWN2dTE1SWxibnVGRjVRZGhVeUtTUjhyOWVUUlRQdk1IN0t1Q3M4REY4RFFkMDNCVnIxbjFnZGp2R3Zad2RhQVRER1E?oc=5)
+
+---
 
 ### [Il tabacco è la principale causa di broncopneumopatia cronica ostruttiva (BPCO).](https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3hwZkJENjZzcnNybjFrMkk0UllNWXlWRkxPUWYwVWNHQVgwYmZibWtwbkUzRUdrT0swTXdnbHk0RTNqemJadGxudnQ2bXY4Vk9NR0ZzSUtaX0NrM2liZGlqVU44aEN6S21WbnBSSGFDQWtkS01tcV9iUTNZU20zdWhLNEpMTXU2MzdGWjln?oc=5)
 
 2026-12-19
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3hwZkJENjZzcnNybjFrMkk0UllNWXlWRkxPUWYwVWNHQVgwYmZibWtwbkUzRUdrT0swTXdnbHk0RTNqemJadGxudnQ2bXY4Vk9NR0ZzSUtaX0NrM2liZGlqVU44aEN6S21WbnBSSGFDQWtkS01tcV9iUTNZU20zdWhLNEpMTXU2MzdGWjln?oc=5)
+
+---
+
+### [Trapianti di polmone, cambia il profilo dei pazienti. Cala la fibrosi cistica, cresce la Bpco](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTnNCOHE5NlpIUV9QeXk0Qm5FZFprUTE2amtLeEZOVmtGUmQtV1hRdVc0ZnhUVDJ5V0Q2eHZOX1V6S0tjWEQzM1dwbi1teDJVRWk5Sm9OcEhjR1dGUFQ0bWpBbE5TZ25zNHR2NGJrTHRFbjVjQ1ZGNHdjNS1SRzBLbFNFZHhFOHQ3MDMwNW91Ry1weXhVbnpmeGUxWkNlUEVCM0phMnlTQkI5bW16ajFWZ004d1d2Q1FOaFRTSnotYnpnSWgyWWtBaw?oc=5)
+
+2026-12-18
+
+Fonte: [Doctor33](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTnNCOHE5NlpIUV9QeXk0Qm5FZFprUTE2amtLeEZOVmtGUmQtV1hRdVc0ZnhUVDJ5V0Q2eHZOX1V6S0tjWEQzM1dwbi1teDJVRWk5Sm9OcEhjR1dGUFQ0bWpBbE5TZ25zNHR2NGJrTHRFbjVjQ1ZGNHdjNS1SRzBLbFNFZHhFOHQ3MDMwNW91Ry1weXhVbnpmeGUxWkNlUEVCM0phMnlTQkI5bW16ajFWZ004d1d2Q1FOaFRTSnotYnpnSWgyWWtBaw?oc=5)
 
 ---
 

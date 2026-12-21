@@ -42,6 +42,126 @@ Questa pagina combina le indicazioni previste dall’IA per Mercaptopurine con l
 
 ## Notizie correlate (50)
 
+### [Tumore del pancreas. Daraxonrasib senza test Ras preliminare, Aiom: "Soddisfatti del chiarimento di Aifa" - Quotidiano Sanità](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMnNTdTM0WHk3S09ObWJEWE45ZTBqVjczSDVtb0I0ckYxM2xRQXpGaDFVMmgycGxxM2FvOWFVNlRnUzNkVFJBMGhTRmM5TnpzNUc0MlR6akt0d3BBNWRZSi1NaG1TbkNqdTl4WGhseHh2VXVXUEhXa21nWFhWeEtlQ1NlWnF3X2hoT0RlOWkzbTJoN3VlSGExZU5SdUU0WHJXTy1UTjhETkJPbEVBSXdiMjMzaGZlSmFRVHZUQkJTRVZDZFRkVi1lZjFUdnlNNlJFTnRCYU9iUjhPcXNTZGJOVkdrdjhYdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMnNTdTM0WHk3S09ObWJEWE45ZTBqVjczSDVtb0I0ckYxM2xRQXpGaDFVMmgycGxxM2FvOWFVNlRnUzNkVFJBMGhTRmM5TnpzNUc0MlR6akt0d3BBNWRZSi1NaG1TbkNqdTl4WGhseHh2VXVXUEhXa21nWFhWeEtlQ1NlWnF3X2hoT0RlOWkzbTJoN3VlSGExZU5SdUU0WHJXTy1UTjhETkJPbEVBSXdiMjMzaGZlSmFRVHZUQkJTRVZDZFRkVi1lZjFUdnlNNlJFTnRCYU9iUjhPcXNTZGJOVkdrdjhYdw?oc=5)
+
+---
+
+### [Aiom, 'tumore pancreas, nessun vincolo al test molecolare per l'avvio al farmaco daraxonrasib'](https://news.google.com/rss/articles/CBMimwJBVV95cUxNbkt5a2lIb0FIR2MzQ3Y2SGJaT25Gb05YXzBwVElCZDF2S01yOGdIOUVHck8tNFpoTlZXMHVLX05rR2ZnTkNXR2d0b1h1VTZFSXV3NElLb1NCb00tdGN2cy02a2xVR0ZPamxMTEZhWXZXMUdLZ3V3c1JoMS1qOE03TV8tUzF0NHhtQzgzWDhsc0taZHIzZjJFVmtoNjcwTmhBNkcxb1lQZzd4Y1RQXzkwNkZseWRrcW9MS1RwVUwwYnBCYU5DSUxMc1lmRG5LemJON1diVDc0eW5iRHZhZ1h1ZFJYZ3p1X1dRYm10bmRPaVdLaFU4dDVuZlFQSzVsRkZsTDV3eGpiem92eW9WMFlMdHM5d2s2N2dfaV800gGgAkFVX3lxTE0wMkNsMWJkSERHcTQ3REtDUzdJSEJVMVFRZzZWZi1JQTlpT2xVaXlBYlB1TDhONkV5WDFaTmhfeTRVaTBGZDF1c2tZUi1iMlJqLWdSSFpLNmx0UWV4Ym1NeVFacXZzZjA1el9YXzhjRUlWV04yLUNROC14ZnhZSmhVUXJlVk0tR1ZzekY5aFBPemdmRWVZU1JDTFIxTF9kLWZfYURhLWlmZ2pFbHJVeTNEbHljT0REUnFDS3VoREJfdmowdVl6djFxd25IRTh5SGoxNmZzU2czS2lYYmpOc0lmNTNyc2RoS25sRUFldXlCN0dKSUZiS1d2Z1U1V0tKNm9BazlMU0duNTBmR2JlWnVBbkY4N2VjdkFUV2xuTmhmYg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [ANSA](https://news.google.com/rss/articles/CBMimwJBVV95cUxNbkt5a2lIb0FIR2MzQ3Y2SGJaT25Gb05YXzBwVElCZDF2S01yOGdIOUVHck8tNFpoTlZXMHVLX05rR2ZnTkNXR2d0b1h1VTZFSXV3NElLb1NCb00tdGN2cy02a2xVR0ZPamxMTEZhWXZXMUdLZ3V3c1JoMS1qOE03TV8tUzF0NHhtQzgzWDhsc0taZHIzZjJFVmtoNjcwTmhBNkcxb1lQZzd4Y1RQXzkwNkZseWRrcW9MS1RwVUwwYnBCYU5DSUxMc1lmRG5LemJON1diVDc0eW5iRHZhZ1h1ZFJYZ3p1X1dRYm10bmRPaVdLaFU4dDVuZlFQSzVsRkZsTDV3eGpiem92eW9WMFlMdHM5d2s2N2dfaV800gGgAkFVX3lxTE0wMkNsMWJkSERHcTQ3REtDUzdJSEJVMVFRZzZWZi1JQTlpT2xVaXlBYlB1TDhONkV5WDFaTmhfeTRVaTBGZDF1c2tZUi1iMlJqLWdSSFpLNmx0UWV4Ym1NeVFacXZzZjA1el9YXzhjRUlWV04yLUNROC14ZnhZSmhVUXJlVk0tR1ZzekY5aFBPemdmRWVZU1JDTFIxTF9kLWZfYURhLWlmZ2pFbHJVeTNEbHljT0REUnFDS3VoREJfdmowdVl6djFxd25IRTh5SGoxNmZzU2czS2lYYmpOc0lmNTNyc2RoS25sRUFldXlCN0dKSUZiS1d2Z1U1V0tKNm9BazlMU0duNTBmR2JlWnVBbkY4N2VjdkFUV2xuTmhmYg?oc=5)
+
+---
+
+### [Tumore pancreas, così nasce dolore quando cellule cancerose invadono nervi](https://news.google.com/rss/articles/CBMimwJBVV95cUxQTmxVc3lHdDFtWkpiOERYZFU4dXNhYkxONzR2U2RDWURxRmUtWkRYNHFIS0dPb0dOSlk1U0hNSURNNGF6bUpUUjR5MC1tdUFkOFBBNkQzN1paS2I0bS1BbDdJanBEakkwQUxyS0N2U25oVzdyYmRPUmZEajJDR2ZEQ2oyVXFleTdUMW9IRHl2dkJPWGFZUFB6MEE3TVFXTjhpVXpWT08tVjhKTDBBRWVfNFdoVjUtaW1Udkg3OGZhQl85ZUdwVE9yQUJZTnU4dm9NdTBhTENPRWtPSzRRUmluTnVZVkVBQ2hPMThGNDZJMi1uVlZhX1lNMlpyejB4Q1NCYk5tQmdSVjFpTW10SGl2engwNVJUa2VWMjR30gGbAkFVX3lxTFBObFVzeUd0MW1aSmI4RFhkVTh1c2FiTE43NHZTZENZRHFGZS1aRFg0cUhLR09vR05KWTVTSE1JRE00YXptSlRSNHkwLW11QWQ4UEE2RDM3WlpLYjRtLUFsN0lqcERqSTBBTHJLQ3ZTbmhXN3JiZE9SZkRqMkNHZkRDajJVcWV5N1Qxb0hEeXZ2Qk9YYVlQUHowQTdNUVdOOGlVelZPTy1WOEpMMEFFZV80V2hWNS1pbVR2SDc4ZmFCXzllR3BUT3JBQllOdTh2b011MGFMQ09Fa09LNFFSaW5OdVlWRUFDaE8xOEY0NkkyLW5WVmFfWU0yWnJ6MHhDU0JiTm1CZ1JWMWlNbXRIaXZ6eDA1UlRrZVYyNHc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [ANSA](https://news.google.com/rss/articles/CBMimwJBVV95cUxQTmxVc3lHdDFtWkpiOERYZFU4dXNhYkxONzR2U2RDWURxRmUtWkRYNHFIS0dPb0dOSlk1U0hNSURNNGF6bUpUUjR5MC1tdUFkOFBBNkQzN1paS2I0bS1BbDdJanBEakkwQUxyS0N2U25oVzdyYmRPUmZEajJDR2ZEQ2oyVXFleTdUMW9IRHl2dkJPWGFZUFB6MEE3TVFXTjhpVXpWT08tVjhKTDBBRWVfNFdoVjUtaW1Udkg3OGZhQl85ZUdwVE9yQUJZTnU4dm9NdTBhTENPRWtPSzRRUmluTnVZVkVBQ2hPMThGNDZJMi1uVlZhX1lNMlpyejB4Q1NCYk5tQmdSVjFpTW10SGl2engwNVJUa2VWMjR30gGbAkFVX3lxTFBObFVzeUd0MW1aSmI4RFhkVTh1c2FiTE43NHZTZENZRHFGZS1aRFg0cUhLR09vR05KWTVTSE1JRE00YXptSlRSNHkwLW11QWQ4UEE2RDM3WlpLYjRtLUFsN0lqcERqSTBBTHJLQ3ZTbmhXN3JiZE9SZkRqMkNHZkRDajJVcWV5N1Qxb0hEeXZ2Qk9YYVlQUHowQTdNUVdOOGlVelZPTy1WOEpMMEFFZV80V2hWNS1pbVR2SDc4ZmFCXzllR3BUT3JBQllOdTh2b011MGFMQ09Fa09LNFFSaW5OdVlWRUFDaE8xOEY0NkkyLW5WVmFfWU0yWnJ6MHhDU0JiTm1CZ1JWMWlNbXRIaXZ6eDA1UlRrZVYyNHc?oc=5)
+
+---
+
+### [Tumore al pancreas e daraxonrasib, il chiarimento sul test molecolare](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSDNSMVluUVhjcnhac2J6bEYxMnBfUDRvRFRHNVpTMFJINmhmZ3p5R25MQ1JwYUhWcEE5dXM2VXEtaF8ydElURHF3TEhnWGNxV1E4dE1JRHN5dDRCTDJFZVhzd0t3RDRNLWhKMnE4YnA0SjJMU3V3NTNoRnEzMHl6Y3JTOC1xX1ZUeEN5NlEyZzNiN0ViRmtWTnp2OW1PZlZteDUxV2hGdlMzWS1JYWc4dDVyb3VDNlVWRmQw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [LaPresse](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSDNSMVluUVhjcnhac2J6bEYxMnBfUDRvRFRHNVpTMFJINmhmZ3p5R25MQ1JwYUhWcEE5dXM2VXEtaF8ydElURHF3TEhnWGNxV1E4dE1JRHN5dDRCTDJFZVhzd0t3RDRNLWhKMnE4YnA0SjJMU3V3NTNoRnEzMHl6Y3JTOC1xX1ZUeEN5NlEyZzNiN0ViRmtWTnp2OW1PZlZteDUxV2hGdlMzWS1JYWc4dDVyb3VDNlVWRmQw?oc=5)
+
+---
+
+### [Tumore al pancreas, scoperto il meccanismo che scatena il dolore: “Studiamo come dare sollievo ai pazienti” - La Nazione](https://news.google.com/rss/articles/CBMiowFBVV95cUxOOXdVMHlxdjBDME42YmMxV3VJenQtaXFIMXljVmtMdFFFR0lTM3J3NS1lT0h6RWpEMWNmSFhxVVJ3TnBvS2ZackdzTWhPVHpFQ0I5R2JuWmRlY0l5SUxleGZNNmV1SWIzcTR5QTNweEtNX3hjWmtCX1lJaV91MDU1N25FMFJmQ3JUcGQ3RlIwYVNHWGVQamIyNlRVREROUmFRcDhN?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [La Nazione](https://news.google.com/rss/articles/CBMiowFBVV95cUxOOXdVMHlxdjBDME42YmMxV3VJenQtaXFIMXljVmtMdFFFR0lTM3J3NS1lT0h6RWpEMWNmSFhxVVJ3TnBvS2ZackdzTWhPVHpFQ0I5R2JuWmRlY0l5SUxleGZNNmV1SWIzcTR5QTNweEtNX3hjWmtCX1lJaV91MDU1N25FMFJmQ3JUcGQ3RlIwYVNHWGVQamIyNlRVREROUmFRcDhN?oc=5)
+
+---
+
+### [Tumore al seno, quando è possibile contrastarlo con la crioablazione - la Repubblica](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFFjdUdNY1dEX3hKNVpacjVuaDZDemN6YnJ6TXF6Qnl3WGx3UDBTWFNXR0VvRnlfbnRYWkJlTFBsd3FBV21BaWYtRFZ1RVJkYmR2V3UyMnU0akowcXo3OVZETFE1T0tmVW5KelBJV25ILUlqajIwTWtWSHNFck1fY3lsZ2FoRk1Kd3k5WmY5UTJVNEN1VjBtM0pQWXJKQ2kyLUJsdktDOHo2LXdnRjNEek9FdUI?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFFjdUdNY1dEX3hKNVpacjVuaDZDemN6YnJ6TXF6Qnl3WGx3UDBTWFNXR0VvRnlfbnRYWkJlTFBsd3FBV21BaWYtRFZ1RVJkYmR2V3UyMnU0akowcXo3OVZETFE1T0tmVW5KelBJV25ILUlqajIwTWtWSHNFck1fY3lsZ2FoRk1Kd3k5WmY5UTJVNEN1VjBtM0pQWXJKQ2kyLUJsdktDOHo2LXdnRjNEek9FdUI?oc=5)
+
+---
+
+### [Tumore al seno. Crioablazione come alternativa alla chirurgia, successo tecnico nel 100% dei casi: lo studio - Quotidiano Sanità](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYjNvNU5rbHVmM25ZWlNlLURDVEJhUElBT2EtNzQtSTRVZXlibDR0dFcwb3UxNlhpeEowbk00bHFrMFgtSlJwY0N6TU1OM0tWc2RGcUJ3Y1N1UERXaGdyZnpWREFyUE5vSWZybFpINXhQazZXOGpTdmg0VmYxdlhqX2d0Q1RIVGJLU2xqU1k5S3pHcHpEOUMxYVFpcURFa3JiZWthcGxiQ2xiRkwyZ1dSbGstWk14YmNKNkxVWHlYMW5iYWY4b244YUtKNTdveHd0dzdic29mX2lvVmRCM2lwNzh0UzNyZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYjNvNU5rbHVmM25ZWlNlLURDVEJhUElBT2EtNzQtSTRVZXlibDR0dFcwb3UxNlhpeEowbk00bHFrMFgtSlJwY0N6TU1OM0tWc2RGcUJ3Y1N1UERXaGdyZnpWREFyUE5vSWZybFpINXhQazZXOGpTdmg0VmYxdlhqX2d0Q1RIVGJLU2xqU1k5S3pHcHpEOUMxYVFpcURFa3JiZWthcGxiQ2xiRkwyZ1dSbGstWk14YmNKNkxVWHlYMW5iYWY4b244YUtKNTdveHd0dzdic29mX2lvVmRCM2lwNzh0UzNyZw?oc=5)
+
+---
+
+### [Tumore del seno, evitare la chemio quando non serve: i test genomici entrano nei Lea - la Repubblica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQS1zUWwzdWR0M1M2LVlrRlVCWUQyQ05Ldm9vZDBLaHcwWkxIMWVlNjZmUkdyNE9DN0htRTVJalRXT2hfSklfOUNlcUdBUTJzMmJzTHoxWnJEVG1UUWNyaWNhZ0daeVQ2cHdjeWI1d1NhMEJiVFh3THJYS0pyUGpBVFJSWWI4b0dnS2l4WC1jZE1TR3JnMkRhRDlUd0lHS3ZISnIwWkJodGxMQTd5TDFVX0g1b1hDVzlvcm80c3BGZi04RVNGOGhCWHU1a2lBNFBTYWF4VGNXLWhtNXhaaVZqbExCOTNRRjFLWG5qS3JsZWg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQS1zUWwzdWR0M1M2LVlrRlVCWUQyQ05Ldm9vZDBLaHcwWkxIMWVlNjZmUkdyNE9DN0htRTVJalRXT2hfSklfOUNlcUdBUTJzMmJzTHoxWnJEVG1UUWNyaWNhZ0daeVQ2cHdjeWI1d1NhMEJiVFh3THJYS0pyUGpBVFJSWWI4b0dnS2l4WC1jZE1TR3JnMkRhRDlUd0lHS3ZISnIwWkJodGxMQTd5TDFVX0g1b1hDVzlvcm80c3BGZi04RVNGOGhCWHU1a2lBNFBTYWF4VGNXLWhtNXhaaVZqbExCOTNRRjFLWG5qS3JsZWg?oc=5)
+
+---
+
+### [Guarire dal tumore e non ammalarsi di cuore. La sfida della cardio-oncologia](https://news.google.com/rss/articles/CBMixAFBVV95cUxNYjE2elE3aERVZm93d3NKeFVwMnhGS3pSVzR4NFdfb0hlNDVRUHJmTlFvZGJJRmVMWVhCRzRmbzJWeEdqOHhCblRmSVdycF9JV1pZbHlTZGsydDZRRktESUtWTy1UcnYtN1pKd080QW0wUk43b002WjBtd2FKTVd6dTA3RGRZVmFsWUVWdERuQzRfMUcwdFpRU3JaUzBWSElReDJJVUJNM2toMmFKMjY2UzFaT3E5MTIxWndYQW90cWJHeER4?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMixAFBVV95cUxNYjE2elE3aERVZm93d3NKeFVwMnhGS3pSVzR4NFdfb0hlNDVRUHJmTlFvZGJJRmVMWVhCRzRmbzJWeEdqOHhCblRmSVdycF9JV1pZbHlTZGsydDZRRktESUtWTy1UcnYtN1pKd080QW0wUk43b002WjBtd2FKTVd6dTA3RGRZVmFsWUVWdERuQzRfMUcwdFpRU3JaUzBWSElReDJJVUJNM2toMmFKMjY2UzFaT3E5MTIxWndYQW90cWJHeER4?oc=5)
+
+---
+
+### [Tumore al seno, quando il «freddo» evita il bisturi: niente cicatrici e meno stress con la crioablazione - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMixwFBVV95cUxORUJKcS0taW1qYjFfQzJub0VZMEdOZUc5d2RsMDFfMkV1dVRPN3hTZ2RuZVZzQU1xX3pXNnF5bW9kSEM3OVpyMXZQaGNuMWpSWVdrQVdBNVFXVC00cjVUbks3NUkyRi1QN3dUazg2NTlaQmkzTW1oUzkyWGhraTA2aF9RSEdteWljUEN6ajZoaTUxM2ttTE9peVhvdG51TEJ3YnNNS2J6aVQ4NEh2Y1Z1Z3hzSXBfR1RQSG9wTmlZRUsxM0V6a01n?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMixwFBVV95cUxORUJKcS0taW1qYjFfQzJub0VZMEdOZUc5d2RsMDFfMkV1dVRPN3hTZ2RuZVZzQU1xX3pXNnF5bW9kSEM3OVpyMXZQaGNuMWpSWVdrQVdBNVFXVC00cjVUbks3NUkyRi1QN3dUazg2NTlaQmkzTW1oUzkyWGhraTA2aF9RSEdteWljUEN6ajZoaTUxM2ttTE9peVhvdG51TEJ3YnNNS2J6aVQ4NEh2Y1Z1Z3hzSXBfR1RQSG9wTmlZRUsxM0V6a01n?oc=5)
+
+---
+
+### [Tumore al pancreas, ecco i 13 centri in Piemonte autorizzati al nuovo farmaco Daraxonrasib - Quotidiano Piemontese](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa0R2bEFUY3NvSXNTUi1HcUlnd3J2M0g4MzBZU24wYWdkTXJVTUVhOHpLTWd6TlNZdkszUWE2Y2twTGhTUUdRMFNRVTlrU1QyUTBDT1dSQ2lqb1NhRGNSVDJOaVA0aktydUFEaHE3aUJuRUxkbEhNRGFta0pEVDVCN09WY292NlJWUzctOTlRMWJpQkdOT1hReFBOazAyQllNVS1qNVpZSHJZVlU3ZjRrYWlIX29SeDBpSzBfNjJrYXd6ZFAyaDlJSTVhV1EzZ3hnaDNj?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [Quotidiano Piemontese](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa0R2bEFUY3NvSXNTUi1HcUlnd3J2M0g4MzBZU24wYWdkTXJVTUVhOHpLTWd6TlNZdkszUWE2Y2twTGhTUUdRMFNRVTlrU1QyUTBDT1dSQ2lqb1NhRGNSVDJOaVA0aktydUFEaHE3aUJuRUxkbEhNRGFta0pEVDVCN09WY292NlJWUzctOTlRMWJpQkdOT1hReFBOazAyQllNVS1qNVpZSHJZVlU3ZjRrYWlIX29SeDBpSzBfNjJrYXd6ZFAyaDlJSTVhV1EzZ3hnaDNj?oc=5)
+
+---
+
+### [Tumore al pancreas, i centri in Piemonte dove ricevere il nuovo farmaco. Storia di Simona, la malata che lo chiedeva dal web, morta poco prima del via libera - Corriere Torino](https://news.google.com/rss/articles/CBMiywJBVV95cUxQajNVNVYxS3dDbjZkbC1KTi1HbDlrNE5BdzdDNTZIU1hSZDVNTzFQS2ZtVmdseTluajZXbkZFb2xNUDdhdDJWSDF4X05jeUZnWnlaODRQa1JubXN0ZFpBdWEwMXN6QjJFYVJqNjluZ1VnNG1obTFoUUlxSVg0SXhPVDBsNnpPc1FxbzB1MF9WWm9GTi1FdjhUT0ItLWwzU09zWDJLMTM3TExlc1RxNzY4ZmF3YTNDODZ0ZW9EeldmWjlLSzdsQjNjQ24tbjc2RHRRQm9QSHIwQXR4VEEtOUgtUExabU02OC1valJXUEt3dEVMaWpVTWZNRXFCaVhmdmc0QkVxbGNEbTNqN2c1VWs3T1MwWkQ2Zmt2bE1nRFlPcmxJNnVEU3hSdTNRQ1lWTV91UjBTYlFaOXJuYWl6eXk0cGM2OG5UZVkxMXBV0gHQAkFVX3lxTE4tcGk2XzdfZ1ZfYUNrOE5ycm43WTdkaHZ6RGNfT1lrVEh4dWwtS1RHdUUxNjhJV1pmSFZ0MkdzOTUyOG1aNjQzM3VkTFR3RWVvcjdTTDdCTWFiWVlXVHZSb21PWHBMX1ZBUElxWHk5ZlpVOUNHQU1za21xZWVXV2F3Z20tY19pR1RXWnJVV0RaNHJzc0pCQVBadUlFSDBhMTRYZC1BWXNZWHR1T2J3dzFjQk44Nkk5ZnFqaVhoR2ZkM1lRT2NYdHhFQjA4dmZfaXpqWFNoYmI5MGsxaThKeEladGFsVFFuaWFONU0wOEsyQ1ZsNkthR2NyU0RLWjhvM3k1ME1weFVMd3ZnQnVOeU90R2lkeWlLZ2lPd2loRlhsbVNKNVhHU2NUdjBuZDRFeXpaUDYwQjctYXlWb09QRGpmVnY3WV9oUEt1X1dkdENlXw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [Corriere Torino](https://news.google.com/rss/articles/CBMiywJBVV95cUxQajNVNVYxS3dDbjZkbC1KTi1HbDlrNE5BdzdDNTZIU1hSZDVNTzFQS2ZtVmdseTluajZXbkZFb2xNUDdhdDJWSDF4X05jeUZnWnlaODRQa1JubXN0ZFpBdWEwMXN6QjJFYVJqNjluZ1VnNG1obTFoUUlxSVg0SXhPVDBsNnpPc1FxbzB1MF9WWm9GTi1FdjhUT0ItLWwzU09zWDJLMTM3TExlc1RxNzY4ZmF3YTNDODZ0ZW9EeldmWjlLSzdsQjNjQ24tbjc2RHRRQm9QSHIwQXR4VEEtOUgtUExabU02OC1valJXUEt3dEVMaWpVTWZNRXFCaVhmdmc0QkVxbGNEbTNqN2c1VWs3T1MwWkQ2Zmt2bE1nRFlPcmxJNnVEU3hSdTNRQ1lWTV91UjBTYlFaOXJuYWl6eXk0cGM2OG5UZVkxMXBV0gHQAkFVX3lxTE4tcGk2XzdfZ1ZfYUNrOE5ycm43WTdkaHZ6RGNfT1lrVEh4dWwtS1RHdUUxNjhJV1pmSFZ0MkdzOTUyOG1aNjQzM3VkTFR3RWVvcjdTTDdCTWFiWVlXVHZSb21PWHBMX1ZBUElxWHk5ZlpVOUNHQU1za21xZWVXV2F3Z20tY19pR1RXWnJVV0RaNHJzc0pCQVBadUlFSDBhMTRYZC1BWXNZWHR1T2J3dzFjQk44Nkk5ZnFqaVhoR2ZkM1lRT2NYdHhFQjA4dmZfaXpqWFNoYmI5MGsxaThKeEladGFsVFFuaWFONU0wOEsyQ1ZsNkthR2NyU0RLWjhvM3k1ME1weFVMd3ZnQnVOeU90R2lkeWlLZ2lPd2loRlhsbVNKNVhHU2NUdjBuZDRFeXpaUDYwQjctYXlWb09QRGpmVnY3WV9oUEt1X1dkdENlXw?oc=5)
+
+---
+
 ### [Claudia Calderaio, da Pompei, sul tumore mammario: il lavoro premiato in Texas](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQN0Q5YWozQmNOMWZ5R3JWTkRzS2YydzA3LU50U1pRYlFteE1qTjZBX1phS05FTXZZNUtTRzBoSTVFSHAtNkg3VVFrdk1FbVFHX0lDTGlKbjE5dkxwZnB6NFVrNjFMY3ZDNlI3TFVqRzU5RVlseFo2RU1CVVhJWUJkQ01idm45UkgxVjlZSGgxRlhwdU5JVXItSTFHenR0RnNVTlZkTm5XQjZ0azNMaDVuUVBmNXJyeHdwUkllNUFIWktVVXRNcmFkU0ZUamVvalNOcTYtQV9MN3pRbHJhMkJESw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">tumore</span>
@@ -419,126 +539,6 @@ Fonte: [- Umbria 24](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLWx0Qz
 <span class="news-basis">Collegamento: “oncologia” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
 
 Fonte: [Doctor33](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTDJLUnJTT1Z3bGdTWl9aTTg2cTYyZ1lKT1JBRWZjeHh0UDZTdHUzY080N3FzLWhqeUdnTDBiZzFMcDZKLUpNLVpOa1AwdGp5NmI1Zy1mcWJTdXlKWm5pVE9vM3FKR3VQZExzWnc3OGRDM2JlUTJ2N1F6WDNXOWRMTXBrSHM3cXAyaUxWMVFWOVhISndZLVQtUng4ZVdFekNJelJwV1B5bWY4X3hUUFhfeFBQdnBwNUF0SnNZOWRzaTJ3czJoYzFF?oc=5)
-
----
-
-### [Anche dopo aver ricevuto tutte le vaccinazioni contro l'HPV, è comunque necessario sottoporsi a regolari screening per il tumore del collo dell'utero.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPNlpoX1M2UGRiTm1RN19Rem9ueEl6WHJqV3Z3THF0bkx1ZDIwaVV3UU82SktzQjg5TlI0RVp6RkV6NnNGOTVBdWRZYWJQZWtvVEtHVnUySGNHXzNDcU5pRnFnMUoydENuNmh1bVR3VzR0cDQ5cVJvY2EydllBT1VHeUJlZWVBWm9ZeW9HdXlzNjdnRUU?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPNlpoX1M2UGRiTm1RN19Rem9ueEl6WHJqV3Z3THF0bkx1ZDIwaVV3UU82SktzQjg5TlI0RVp6RkV6NnNGOTVBdWRZYWJQZWtvVEtHVnUySGNHXzNDcU5pRnFnMUoydENuNmh1bVR3VzR0cDQ5cVJvY2EydllBT1VHeUJlZWVBWm9ZeW9HdXlzNjdnRUU?oc=5)
-
----
-
-### [Cancro, Ocse: Solo il 44% dei pazienti giudica buona la propria salute - Panorama della Sanità](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdmpPc3oyWXJXX0d1Q2JrNW9GOENWLVJjTnRHZW9OMUpmNkN6NmxhWkFDSkFmT2VmVG5BeXNYSUdmM1AwQ0pYbUR0bDVtRVdpN0ZKYkx0eDlCRzlpWEt0R09Ha0pEWGQ4U0x6eHhCM2hjbWVITVU0dHJob2pPV3VNejFyLW9VVTZ3Y0FTWlJyb0U3Ym9PNTdqa014SHQtOGZqUlVLU1R5NA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Panorama della Sanità](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdmpPc3oyWXJXX0d1Q2JrNW9GOENWLVJjTnRHZW9OMUpmNkN6NmxhWkFDSkFmT2VmVG5BeXNYSUdmM1AwQ0pYbUR0bDVtRVdpN0ZKYkx0eDlCRzlpWEt0R09Ha0pEWGQ4U0x6eHhCM2hjbWVITVU0dHJob2pPV3VNejFyLW9VVTZ3Y0FTWlJyb0U3Ym9PNTdqa014SHQtOGZqUlVLU1R5NA?oc=5)
-
----
-
-### [Vampate e disturbi del sonno, disponibile in Italia un nuovo farmaco anche per le donne in menopausa con cancro al seno - Corriere della Sera](https://news.google.com/rss/articles/CBMixwJBVV95cUxPcUdTYlZZcE0zQ2xBRHljdzd4eWRnTWFWMldlQm5VTk02dTZkX0xYTVdEQmFNRXF0SkJwZ3JXTFpXWi1HVjd2UlJ2emJQUUhwNHBhTE9yQnpIZXh5Yzl3bEpnMUQtN1NGdWNqQzc1OGowa01ZcHNsdTZIaG1BUFY1Q1BjQkJtMDVMYnRXMjhPNERKTUVpYlVRRDFRdVJyWkNVSVBQekxQWDJxOGliYlNRWTNGYmFZYlA2Wm9aNzUwc0Z5R2NYSldldmdzQnFIOWFfbFk3UWNpVEN5NkJEQWgtcURZbmdWZUwwUEdNU21Db3VYMEtaeGcwRWFHWUJYSUNCQmNzZi1kR083WGVWWjdqVENyRGRrMm9uQmNDTlhYQklFdkMtUzliam5icWhoYjZ4V19qaEpmb1M2d0h6cEVpb1I0VEp2UkXSAcwCQVVfeXFMTUJzSktSeVZva0lRRTF2dGxkbnlYZnFkRk5nOTB3VDBlTWlSVlJTY0hiV0w5UDJLTWQyeXAxY2ZzZWhvb2h4R1RxX2RKT1dBTnhJbXkxZUxKR04zT3EtcWR1clE4MzcwbE1XaE05OXpCeC1TNjI4WGtNdk9mbkVSelM3U3FZbWlZMUVBY1VnOHdfSXVrOTVaOE5uOWpLUGEtVzB0TEg2eHN6dlRNcEM0SlBraWUxUkp2Q3BISF9seDZ3eVVlUF92d0oyN0N5WGpobko2VWhjdzRWSkpEaGZOTWdXR0dKRmRKYVJxZE5kVk1IVk96QmFKdHJVVDkyNW9pYkI2bFJmM2xmSktsSXdwQ1ZRdVRLNjB6OUFmeFEwYjhnWnpocGlPd3hYYmZVOFFmMXBXUU9Kd1YzeTV0ZVVQTldPbFlsSE85Vkt1Qmg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMixwJBVV95cUxPcUdTYlZZcE0zQ2xBRHljdzd4eWRnTWFWMldlQm5VTk02dTZkX0xYTVdEQmFNRXF0SkJwZ3JXTFpXWi1HVjd2UlJ2emJQUUhwNHBhTE9yQnpIZXh5Yzl3bEpnMUQtN1NGdWNqQzc1OGowa01ZcHNsdTZIaG1BUFY1Q1BjQkJtMDVMYnRXMjhPNERKTUVpYlVRRDFRdVJyWkNVSVBQekxQWDJxOGliYlNRWTNGYmFZYlA2Wm9aNzUwc0Z5R2NYSldldmdzQnFIOWFfbFk3UWNpVEN5NkJEQWgtcURZbmdWZUwwUEdNU21Db3VYMEtaeGcwRWFHWUJYSUNCQmNzZi1kR083WGVWWjdqVENyRGRrMm9uQmNDTlhYQklFdkMtUzliam5icWhoYjZ4V19qaEpmb1M2d0h6cEVpb1I0VEp2UkXSAcwCQVVfeXFMTUJzSktSeVZva0lRRTF2dGxkbnlYZnFkRk5nOTB3VDBlTWlSVlJTY0hiV0w5UDJLTWQyeXAxY2ZzZWhvb2h4R1RxX2RKT1dBTnhJbXkxZUxKR04zT3EtcWR1clE4MzcwbE1XaE05OXpCeC1TNjI4WGtNdk9mbkVSelM3U3FZbWlZMUVBY1VnOHdfSXVrOTVaOE5uOWpLUGEtVzB0TEg2eHN6dlRNcEM0SlBraWUxUkp2Q3BISF9seDZ3eVVlUF92d0oyN0N5WGpobko2VWhjdzRWSkpEaGZOTWdXR0dKRmRKYVJxZE5kVk1IVk96QmFKdHJVVDkyNW9pYkI2bFJmM2xmSktsSXdwQ1ZRdVRLNjB6OUFmeFEwYjhnWnpocGlPd3hYYmZVOFFmMXBXUU9Kd1YzeTV0ZVVQTldPbFlsSE85Vkt1Qmg?oc=5)
-
----
-
-### [Elinzanetant rimborsato AIFA per vampate da tumore al seno - Sbircia la Notizia Magazine](https://news.google.com/rss/articles/CBMirgFBVV95cUxOa1VVTllCR0Rpc2JQMXNYOHFIMmYwSV9mV1RSYUxzMXR0c0VkdTFMN2RMOS1zdWhpaGFUeFYweVFmQkp4U1JRd29VVGhyaWRGVC1YbmplVjZKTy1STXBGM2FidlNieDZRZ0U1a3REd1pWa3BYdWdtSjU3VTc0N0FVWTNoMEVlMGlkNWstYkhUdXYwRmw0TGNJVU1LcmlQRmJJMVVoSlNxUFM1SlJOM0E?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Sbircia la Notizia Magazine](https://news.google.com/rss/articles/CBMirgFBVV95cUxOa1VVTllCR0Rpc2JQMXNYOHFIMmYwSV9mV1RSYUxzMXR0c0VkdTFMN2RMOS1zdWhpaGFUeFYweVFmQkp4U1JRd29VVGhyaWRGVC1YbmplVjZKTy1STXBGM2FidlNieDZRZ0U1a3REd1pWa3BYdWdtSjU3VTc0N0FVWTNoMEVlMGlkNWstYkhUdXYwRmw0TGNJVU1LcmlQRmJJMVVoSlNxUFM1SlJOM0E?oc=5)
-
----
-
-### [Endocardite, perché le percentuali di mortalità cambiano quando si tiene conto del tumore e delle altre malattie](https://news.google.com/rss/articles/CBMigAJBVV95cUxQY0xQbTR1bXMzX0M4SnEtZlliblFvZXVuRHhsbm9tT0dkUld4S1B5eEtjUWlBaFd6UkdkS25jVlVjUXdsU1VENFF6Zk9CZ1ZxUHFpRU1LeTdCcU9JSUJZNGtTRzk5cTgtYkdrNDR3amhTTW04SHppa3dPeGUzSGVtLVFTNXl3YzV3VE5lYmxUZ3hNelNkTkozYmlDVHFVMWpWWUZ0eFFOX2FnZS1yelU4RFdGcUNWQ1ZwQkZzRUxTVEU2ejJxZkhjb0xQTThCZTlaaGQ0RkRoenMyNnJqZk55WTFHWGxRQmpMZ2dFemg3dTZ6dThSY2l3MXJlWmxYekpN?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">endocardite</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMigAJBVV95cUxQY0xQbTR1bXMzX0M4SnEtZlliblFvZXVuRHhsbm9tT0dkUld4S1B5eEtjUWlBaFd6UkdkS25jVlVjUXdsU1VENFF6Zk9CZ1ZxUHFpRU1LeTdCcU9JSUJZNGtTRzk5cTgtYkdrNDR3amhTTW04SHppa3dPeGUzSGVtLVFTNXl3YzV3VE5lYmxUZ3hNelNkTkozYmlDVHFVMWpWWUZ0eFFOX2FnZS1yelU4RFdGcUNWQ1ZwQkZzRUxTVEU2ejJxZkhjb0xQTThCZTlaaGQ0RkRoenMyNnJqZk55WTFHWGxRQmpMZ2dFemg3dTZ6dThSY2l3MXJlWmxYekpN?oc=5)
-
----
-
-### [Il primario di oncologia dell'ospedale Bach Mai illustra le categorie di persone che necessitano di uno screening per il tumore al fegato.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnp5Z2pHTHhudnlJWXpqUGVhdF9VbVBQcEp1MkdvcEIyanBCN1JFM1JvOUk2VDc2aEJfVFFLWm9JbHgxVGhyNzhPeVlmbDF3MHVvRTBzOFdPMzdiTWFQbDh4TFJIUWUyNVA2aTBPSVVRMUtma05uNTJiZHhucUtSUFdyeDlvTnNEbFRBb1N3UkpjTkNEY181UDlTQ29sanZYOV9XUkk3TXJLd0E?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnp5Z2pHTHhudnlJWXpqUGVhdF9VbVBQcEp1MkdvcEIyanBCN1JFM1JvOUk2VDc2aEJfVFFLWm9JbHgxVGhyNzhPeVlmbDF3MHVvRTBzOFdPMzdiTWFQbDh4TFJIUWUyNVA2aTBPSVVRMUtma05uNTJiZHhucUtSUFdyeDlvTnNEbFRBb1N3UkpjTkNEY181UDlTQ29sanZYOV9XUkk3TXJLd0E?oc=5)
-
----
-
-### [Il cancro del sangue può progredire rapidamente, quindi perché viene spesso diagnosticato in fase avanzata?](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkw2YUIwMk5MT2Q3NFA4Zkp1dnB1aWx2NzlwM1k1YVczZWVaeEwxU3I0cm8zUV8xeTdyeHFkd1VoMDlSWWJEeWFlVmxuYjNCb3ljLVJ2M2s4c1lvOU9rN3FmNFBhYWlFSGl6bmNfalY3Nk1UazhLUk1CLXh2a2pUZjYwM18ybFktTTU1cVJZOHRTUQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkw2YUIwMk5MT2Q3NFA4Zkp1dnB1aWx2NzlwM1k1YVczZWVaeEwxU3I0cm8zUV8xeTdyeHFkd1VoMDlSWWJEeWFlVmxuYjNCb3ljLVJ2M2s4c1lvOU9rN3FmNFBhYWlFSGl6bmNfalY3Nk1UazhLUk1CLXh2a2pUZjYwM18ybFktTTU1cVJZOHRTUQ?oc=5)
-
----
-
-### [Il cancro al fegato può svilupparsi anche in assenza di cirrosi; non sottovalutate il problema se siete portatori del virus dell'epatite B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjNEQUd0eGd3SGRrVlh0TFVzNm9uLXdxbjN3ZEF0Ym9naDRQTHpqNlMwcmJ6N2xtLTFGc0tyX012RXZWRG15ejBJUDFhOWw4TTlEcHVZamlKYkhoUXRybkFxblE5QWFLSlo3OVI4Z0t1cHQ3NUVGMk5heVUwbmpQYVRMb2JaaUJjcWFqdjloY09fSU5wTzI4d0s2VHFLMWc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancro</span> <span class="news-indication-tag">epatite B</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjNEQUd0eGd3SGRrVlh0TFVzNm9uLXdxbjN3ZEF0Ym9naDRQTHpqNlMwcmJ6N2xtLTFGc0tyX012RXZWRG15ejBJUDFhOWw4TTlEcHVZamlKYkhoUXRybkFxblE5QWFLSlo3OVI4Z0t1cHQ3NUVGMk5heVUwbmpQYVRMb2JaaUJjcWFqdjloY09fSU5wTzI4d0s2VHFLMWc?oc=5)
-
----
-
-### [Fumo, un paziente su due continua a fumare anche dopo un infarto o un tumore. Montemurro: «Occorre ripensare le strategie di prevenzione](https://news.google.com/rss/articles/CBMikAJBVV95cUxOajFFM2ZQd0w1Z21RYjVRVGhwSjk3UTNlYXF5anphekRINkprSm1EV2tEVFVhZG9HNnJWYlBNZ1l2bWFsVEFzUDRzOHd1bkZLdFN0Nk9heUtFNWE4aEtFc1BmSVdpR1A0ampSTGd0ekc1cC1RZUE1NU5zWXZ5QUFVRnppU2N2TkNRcFlrU1RKUGQ0MnpfekpMZjgybVFMV3ZFclRqX3ZGd3BJUEQtcWc5c1BOb1JIUXRidXAxNjkzU3IwbnVyQl94QWVCRGo2d280RDRzbWpDYXRvY0ZWMFlVbXJZMkpDeUtMNl8zMENZa2o4b3Z5UjVYX004TnBmRUphQ2MtTkF6emUzVW1laUZDbQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMikAJBVV95cUxOajFFM2ZQd0w1Z21RYjVRVGhwSjk3UTNlYXF5anphekRINkprSm1EV2tEVFVhZG9HNnJWYlBNZ1l2bWFsVEFzUDRzOHd1bkZLdFN0Nk9heUtFNWE4aEtFc1BmSVdpR1A0ampSTGd0ekc1cC1RZUE1NU5zWXZ5QUFVRnppU2N2TkNRcFlrU1RKUGQ0MnpfekpMZjgybVFMV3ZFclRqX3ZGd3BJUEQtcWc5c1BOb1JIUXRidXAxNjkzU3IwbnVyQl94QWVCRGo2d280RDRzbWpDYXRvY0ZWMFlVbXJZMkpDeUtMNl8zMENZa2o4b3Z5UjVYX004TnBmRUphQ2MtTkF6emUzVW1laUZDbQ?oc=5)
-
----
-
-### [Epatite C non diagnosticata: 280mila italiani rischiano il tumore al fegato - Microbiologia Italia](https://news.google.com/rss/articles/CBMifkFVX3lxTE12WUd0OHZYdEM3NHRPbUZ5eVJibHA5Qkx0NUNkN3lWaGVnSi1iMTVjUjJWU3NwZWw2ZFF2TV9pc2FaMG5IWUxHd3lOMHdWSnZOLUpqZ1BEdS1pbjFFdnlsRGw1QU5oU1ljWVQ5bjY4ZGRWbzJ1R01XMExOZndXdw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Microbiologia Italia](https://news.google.com/rss/articles/CBMifkFVX3lxTE12WUd0OHZYdEM3NHRPbUZ5eVJibHA5Qkx0NUNkN3lWaGVnSi1iMTVjUjJWU3NwZWw2ZFF2TV9pc2FaMG5IWUxHd3lOMHdWSnZOLUpqZ1BEdS1pbjFFdnlsRGw1QU5oU1ljWVQ5bjY4ZGRWbzJ1R01XMExOZndXdw?oc=5)
-
----
-
-### [Il CdA AIFA approva la rimborsabilità di tre farmaci orfani, due equivalenti e nuove estensioni di indicazione terapeutica in oncologia e in diverse aree specialistiche - Agenzia Italiana del Farmaco](https://news.google.com/rss/articles/CBMie0FVX3lxTFBaLTN5R1U5NVZOZ0Zhams0a3d2MzZ6V05YdmdiaGZuMnRmNUdtQVR0YnlVQlBQbEZ4eVV2NXlyX0lBT2xOLXhuRDhsRjVZNHM5NHhyc3lJckxsY0Fwb3JPbEZFMlJ1MWQzZmdGR3ZEVjZVX2dVSkM1TDJFOA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">oncologia</span>
-
-<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Agenzia Italiana del Farmaco](https://news.google.com/rss/articles/CBMie0FVX3lxTFBaLTN5R1U5NVZOZ0Zhams0a3d2MzZ6V05YdmdiaGZuMnRmNUdtQVR0YnlVQlBQbEZ4eVV2NXlyX0lBT2xOLXhuRDhsRjVZNHM5NHhyc3lJckxsY0Fwb3JPbEZFMlJ1MWQzZmdGR3ZEVjZVX2dVSkM1TDJFOA?oc=5)
-
----
-
-### [Al via in Sardegna il piano transitorio per garantire l'accesso al farmaco per il tumore al pancreas](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYzNOb2wtZExRUUxBODl0MTl0Zk1rWV9QSkJZZ1d0R0N4N3pGd2VsZzJzWS1HNnRJYkVYZ05jUW1vQ0xCdWNMNlhqTVY3dnpYXzFTRnZkcDhQMFQ5Q1Q0Njh2XzFwZE9DTlZmNTBnVFk1SGZIQ1BNZnYzdDl3SWtGdGtydldScDVnYk1OSFNiYjFjWmN2M19EcWp1Sm5xRlBtc1h1SUpoX0k5WmhFTFpYMEtRMWlZVjJUS1ZmMWt1aEl3eHNybmVOZTNfUHEyaTRWanNUZE1Nd285ZmtC?oc=5)
-
-2026-12-17 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Sardiniapost.it](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYzNOb2wtZExRUUxBODl0MTl0Zk1rWV9QSkJZZ1d0R0N4N3pGd2VsZzJzWS1HNnRJYkVYZ05jUW1vQ0xCdWNMNlhqTVY3dnpYXzFTRnZkcDhQMFQ5Q1Q0Njh2XzFwZE9DTlZmNTBnVFk1SGZIQ1BNZnYzdDl3SWtGdGtydldScDVnYk1OSFNiYjFjWmN2M19EcWp1Sm5xRlBtc1h1SUpoX0k5WmhFTFpYMEtRMWlZVjJUS1ZmMWt1aEl3eHNybmVOZTNfUHEyaTRWanNUZE1Nd285ZmtC?oc=5)
 
 ---
 
