@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Doxofylline. 10 indicazioni previste."
 permalink: /news/doxofylline/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Notizie su Doxofylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Doxofylline?">
-<strong>Doxofylline</strong> conta attualmente <strong>15 notizie</strong> e 10 indicazioni previste.
+<strong>Doxofylline</strong> conta attualmente <strong>17 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Questa pagina combina le indicazioni previste dall’IA per Doxofylline con le u
 <p><a href="{{ '/drugs/doxofylline/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (15)
+## Notizie correlate (17)
+
+### [Esposoma ambientale e cardiopatia ischemica: uno studio europeo su oltre 29 milioni di persone](https://news.google.com/rss/articles/CBMivgFBVV95cUxPVGV1aWNheFhXYmdzV0pYT09mbG9EalRJR1ByNThIM2lrUkQxUmxtSTE5bDBFZmV3SUJzSGJsc2VUMG5oU2VxZHNxRk5YWWZRTUFDSU0yWGxCMG1YRGc5ODd3eVRLcEhuZ3FHRDI0R1gwb1BmOXRFNkZxM3lLV2o3clB1SzVwSThsU2dZTkxvZGpZZ1VDenE2LTlhOUJTQll4a0R2Y1ZDcktzUklPNFpMOFBvSWEyMHljNXIzazJB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cardiopatia</span> <span class="news-indication-tag">cardiopatia ischemica</span>
+
+<span class="news-basis">Collegamento: “cardiopatia” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
+
+Fonte: [CardioInfo](https://news.google.com/rss/articles/CBMivgFBVV95cUxPVGV1aWNheFhXYmdzV0pYT09mbG9EalRJR1ByNThIM2lrUkQxUmxtSTE5bDBFZmV3SUJzSGJsc2VUMG5oU2VxZHNxRk5YWWZRTUFDSU0yWGxCMG1YRGc5ODd3eVRLcEhuZ3FHRDI0R1gwb1BmOXRFNkZxM3lLV2o3clB1SzVwSThsU2dZTkxvZGpZZ1VDenE2LTlhOUJTQll4a0R2Y1ZDcktzUklPNFpMOFBvSWEyMHljNXIzazJB?oc=5)
+
+---
+
+### [Psicoterapia online e depressione dopo una cardiopatia ischemica: in 198 pazienti sintomi ridotti più che con le sole cure abituali, ma serve cautela](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZEJLc1h2dGhUT2ZNWWk0dVhWbjZ2N29qTVd2UGg5dGoxRUNicVpYbldjcGxOemtmdkJCenJ4NUVtX3lyQW9NdHhsTEJCQkFfczJFZzdNNGxuRF9mZkljdFgweTlQTFBzaHpqWldlalRDYlNzdndGMnl0dTdoWEU4MnB6ajNWRS1YelYzT2VZS00tdjQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cardiopatia</span> <span class="news-indication-tag">depressione</span> <span class="news-indication-tag">cardiopatia ischemica</span>
+
+<span class="news-basis">Collegamento: “cardiopatia” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
+
+Fonte: [salute33](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZEJLc1h2dGhUT2ZNWWk0dVhWbjZ2N29qTVd2UGg5dGoxRUNicVpYbldjcGxOemtmdkJCenJ4NUVtX3lyQW9NdHhsTEJCQkFfczJFZzdNNGxuRF9mZkljdFgweTlQTFBzaHpqWldlalRDYlNzdndGMnl0dTdoWEU4MnB6ajNWRS1YelYzT2VZS00tdjQ?oc=5)
+
+---
 
 ### [La gestione dell’iperkaliemia nelle linee guida ESC 2026 sull’insufficienza cardiaca](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRVBSQlluSGx3TkxyNElieUpRQ1hmdVNpaWExYWt3N01lMk1CWHI3UUM4NTlRSmZUUjE0TFdIVTVwVkt1STVHbTYyQWowOGt0NWhsNmhveTdzVklFN0hfMmlzeUQteXBzTEtfQ3VMTVpPMlp1UHhEQXpzZG9hTUc4ZmxOT0w3bXJtdUx2S3g4Y2l1VURpV0pXQnh2ZWhpem9xYTBEb3ljU0ZsbHF0d19vU3d5QXlMZTA?oc=5)
 

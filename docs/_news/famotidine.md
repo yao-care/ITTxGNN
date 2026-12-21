@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Famotidine. 4 indicazioni previste."
 permalink: /news/famotidine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-21
 ---
 
 # Notizie su Famotidine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Famotidine?">
-<strong>Famotidine</strong> conta attualmente <strong>1 notizie</strong> e 4 indicazioni previste.
+<strong>Famotidine</strong> conta attualmente <strong>4 notizie</strong> e 4 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,37 @@ Questa pagina combina le indicazioni previste dall’IA per Famotidine con le ul
 <p><a href="{{ '/drugs/famotidine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (4)
+
+### [Dentifricio sui brufoli: perché non funziona (e cosa usare davvero)](https://news.google.com/rss/articles/CBMickFVX3lxTFB1bXJkYjJrUkkwdXlnR0VnUzlrUkhKUXJUMG5icEdyTC1kb2FvZVZnMEU4NnVHQjM2bkN0Qk13STAwSHZ0RmhPbkxjYVNsU2NGNFg2eXYyZWNSZHJjRUV3U1FBbW1WcnM5VEJsY0x0X2Rrdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">brufoli</span>
+
+<span class="news-basis">Collegamento: “brufoli” → indicazione prevista «Acne (acne (disease))» (L5)</span>
+
+Fonte: [Webboh](https://news.google.com/rss/articles/CBMickFVX3lxTFB1bXJkYjJrUkkwdXlnR0VnUzlrUkhKUXJUMG5icEdyTC1kb2FvZVZnMEU4NnVHQjM2bkN0Qk13STAwSHZ0RmhPbkxjYVNsU2NGNFg2eXYyZWNSZHJjRUV3U1FBbW1WcnM5VEJsY0x0X2Rrdw?oc=5)
+
+---
+
+### [Acne, la conosciamo davvero? - iO Donna](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcUZMcE4xMUVBaWNyU1h2OVBpemNhSVVJZUZHZHZRR0dMT0lUdmpySS04VVFiLS1tMXJLbmk5bktEV21uV1J3bjRxUjZhVEoyUEF1cUZqWFNNODc5NVJKek5odG4zQVlWc1BteTZMdk9ScGIyN1J4TURuZ3ZrNE0zcUJja2hqT3pjNnYtZ3FJQXJ5UV9ZVTYzY2xVOTFwMnhKX0pCRDQzWHEwbmtTdkFJLVRWOU1EWnBoYWxtQ1ZrdG9JdkI1dXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Collegamento: “acne” → indicazione prevista «Acne (acne (disease))» (L5)</span>
+
+Fonte: [iO Donna](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcUZMcE4xMUVBaWNyU1h2OVBpemNhSVVJZUZHZHZRR0dMT0lUdmpySS04VVFiLS1tMXJLbmk5bktEV21uV1J3bjRxUjZhVEoyUEF1cUZqWFNNODc5NVJKek5odG4zQVlWc1BteTZMdk9ScGIyN1J4TURuZ3ZrNE0zcUJja2hqT3pjNnYtZ3FJQXJ5UV9ZVTYzY2xVOTFwMnhKX0pCRDQzWHEwbmtTdkFJLVRWOU1EWnBoYWxtQ1ZrdG9JdkI1dXc?oc=5)
+
+---
+
+### [Mangiare cioccolato e patatine fa uscire i brufoli? Cosa dice davvero la scienza (e qual è il vero colpevole)](https://news.google.com/rss/articles/CBMiakFVX3lxTE56QVYzcmRSd0o0MlFCSzhZdVk2UVlTQlR1TUdseEpLUENxSm9tdldMVFlrdkthTmJoNkJwLWJIYWFnM0hsSVk2T0w5SFh0Wi1EUHlDZjJWVDlTYmFCbHNZeEwzTlZzeU4wYlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">brufoli</span>
+
+<span class="news-basis">Collegamento: “brufoli” → indicazione prevista «Acne (acne (disease))» (L5)</span>
+
+Fonte: [Webboh](https://news.google.com/rss/articles/CBMiakFVX3lxTE56QVYzcmRSd0o0MlFCSzhZdVk2UVlTQlR1TUdseEpLUENxSm9tdldMVFlrdkthTmJoNkJwLWJIYWFnM0hsSVk2T0w5SFh0Wi1EUHlDZjJWVDlTYmFCbHNZeEwzTlZzeU4wYlE?oc=5)
+
+---
 
 ### [Starface trasforma i suoi patch anti-brufoli di culto in stelline cromate](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ2kwa3RSMUtLZ2wzNk85UUJpUm5XenpTN0xpVnAybDFnMkF2dm92aTlUeFNhQUg3a0ltNjdLamdFdHRJYzliRy1IQ2dUbXBROEZaTHZBcFNTV3RJbnRIbzlUVnB5U2tIclpEYWg5el9RTlRqWVd1Wm9WdkFnRTVrSVJlTGJOSG9idkRicGQ4VGlFT3VPeng4?oc=5)
 

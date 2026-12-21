@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Rifampicin. 10 indicazioni previste."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-21
 ---
 
 # Notizie su Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Rifampicin?">
-<strong>Rifampicin</strong> conta attualmente <strong>6 notizie</strong> e 10 indicazioni previste.
+<strong>Rifampicin</strong> conta attualmente <strong>9 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Questa pagina combina le indicazioni previste dall’IA per Rifampicin con le ul
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (6)
+## Notizie correlate (9)
+
+### [Dentifricio sui brufoli: perché non funziona (e cosa usare davvero)](https://news.google.com/rss/articles/CBMickFVX3lxTFB1bXJkYjJrUkkwdXlnR0VnUzlrUkhKUXJUMG5icEdyTC1kb2FvZVZnMEU4NnVHQjM2bkN0Qk13STAwSHZ0RmhPbkxjYVNsU2NGNFg2eXYyZWNSZHJjRUV3U1FBbW1WcnM5VEJsY0x0X2Rrdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">brufoli</span>
+
+<span class="news-basis">Collegamento: “brufoli” → indicazione prevista «Acne (acne (disease))» (L4)</span>
+
+Fonte: [Webboh](https://news.google.com/rss/articles/CBMickFVX3lxTFB1bXJkYjJrUkkwdXlnR0VnUzlrUkhKUXJUMG5icEdyTC1kb2FvZVZnMEU4NnVHQjM2bkN0Qk13STAwSHZ0RmhPbkxjYVNsU2NGNFg2eXYyZWNSZHJjRUV3U1FBbW1WcnM5VEJsY0x0X2Rrdw?oc=5)
+
+---
+
+### [Acne, la conosciamo davvero? - iO Donna](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcUZMcE4xMUVBaWNyU1h2OVBpemNhSVVJZUZHZHZRR0dMT0lUdmpySS04VVFiLS1tMXJLbmk5bktEV21uV1J3bjRxUjZhVEoyUEF1cUZqWFNNODc5NVJKek5odG4zQVlWc1BteTZMdk9ScGIyN1J4TURuZ3ZrNE0zcUJja2hqT3pjNnYtZ3FJQXJ5UV9ZVTYzY2xVOTFwMnhKX0pCRDQzWHEwbmtTdkFJLVRWOU1EWnBoYWxtQ1ZrdG9JdkI1dXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Collegamento: “acne” → indicazione prevista «Acne (acne (disease))» (L4)</span>
+
+Fonte: [iO Donna](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcUZMcE4xMUVBaWNyU1h2OVBpemNhSVVJZUZHZHZRR0dMT0lUdmpySS04VVFiLS1tMXJLbmk5bktEV21uV1J3bjRxUjZhVEoyUEF1cUZqWFNNODc5NVJKek5odG4zQVlWc1BteTZMdk9ScGIyN1J4TURuZ3ZrNE0zcUJja2hqT3pjNnYtZ3FJQXJ5UV9ZVTYzY2xVOTFwMnhKX0pCRDQzWHEwbmtTdkFJLVRWOU1EWnBoYWxtQ1ZrdG9JdkI1dXc?oc=5)
+
+---
+
+### [Mangiare cioccolato e patatine fa uscire i brufoli? Cosa dice davvero la scienza (e qual è il vero colpevole)](https://news.google.com/rss/articles/CBMiakFVX3lxTE56QVYzcmRSd0o0MlFCSzhZdVk2UVlTQlR1TUdseEpLUENxSm9tdldMVFlrdkthTmJoNkJwLWJIYWFnM0hsSVk2T0w5SFh0Wi1EUHlDZjJWVDlTYmFCbHNZeEwzTlZzeU4wYlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">brufoli</span>
+
+<span class="news-basis">Collegamento: “brufoli” → indicazione prevista «Acne (acne (disease))» (L4)</span>
+
+Fonte: [Webboh](https://news.google.com/rss/articles/CBMiakFVX3lxTE56QVYzcmRSd0o0MlFCSzhZdVk2UVlTQlR1TUdseEpLUENxSm9tdldMVFlrdkthTmJoNkJwLWJIYWFnM0hsSVk2T0w5SFh0Wi1EUHlDZjJWVDlTYmFCbHNZeEwzTlZzeU4wYlE?oc=5)
+
+---
 
 ### [Simona Ventura risponde a D’Urso: Il mio occhio? Solo congiuntivite](https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3ZJUUpkdzVYTV9naklZUjRMazVPTmZ4TzNockpnNVpZT2l3TDBUR2lBRnY3ZEtWQUFWc1BNeEMzdGxrX2xRYXozTUJMREVobVdBS0VYZ3FZVzQzWE9ZU2RkMHNrX1NsZEhJaU9odGY4MnAySlhhQWJpZm16QXh4NlY3eVpRX1VkZjh5UE8tdEE?oc=5)
 

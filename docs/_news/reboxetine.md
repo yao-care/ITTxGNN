@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Reboxetine. 7 indicazioni previste."
 permalink: /news/reboxetine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Notizie su Reboxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Reboxetine?">
-<strong>Reboxetine</strong> conta attualmente <strong>7 notizie</strong> e 7 indicazioni previste.
+<strong>Reboxetine</strong> conta attualmente <strong>8 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Questa pagina combina le indicazioni previste dall’IA per Reboxetine con le ul
 <p><a href="{{ '/drugs/reboxetine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (7)
+## Notizie correlate (8)
+
+### [Psicoterapia online e depressione dopo una cardiopatia ischemica: in 198 pazienti sintomi ridotti più che con le sole cure abituali, ma serve cautela](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZEJLc1h2dGhUT2ZNWWk0dVhWbjZ2N29qTVd2UGg5dGoxRUNicVpYbldjcGxOemtmdkJCenJ4NUVtX3lyQW9NdHhsTEJCQkFfczJFZzdNNGxuRF9mZkljdFgweTlQTFBzaHpqWldlalRDYlNzdndGMnl0dTdoWEU4MnB6ajNWRS1YelYzT2VZS00tdjQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cardiopatia</span> <span class="news-indication-tag">depressione</span> <span class="news-indication-tag">cardiopatia ischemica</span>
+
+<span class="news-basis">Collegamento: “depressione” → indicazione originale</span>
+
+Fonte: [salute33](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZEJLc1h2dGhUT2ZNWWk0dVhWbjZ2N29qTVd2UGg5dGoxRUNicVpYbldjcGxOemtmdkJCenJ4NUVtX3lyQW9NdHhsTEJCQkFfczJFZzdNNGxuRF9mZkljdFgweTlQTFBzaHpqWldlalRDYlNzdndGMnl0dTdoWEU4MnB6ajNWRS1YelYzT2VZS00tdjQ?oc=5)
+
+---
 
 ### [Diabete e depressione: la ricerca che svela perchè aumenta il rischio di complicanze - Libero Quotidiano](https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTVFT2JyLUdULWh4N3pHc3R1Z3FCNkE2ai1ERUhVNC03LW1fUmg1NlpfMFVRQmRIOVdIWmotelJTeC1HaUpYMmYwMTVESWtKYzBZcThHdE9zcmpsUjNLR1NQMmJHMVB6Zkg2QzU4TG5DVGFZaXNLNXEyVngxMWJzemRxeUZlYnlRTkwwS3d0MV8wWmF3YVFIWjBoeDdVbkp6YWVYdE1rOU1YOWR0TUUzNVBnaEE4Y2dRTGFKdllXY3ByWWg3ZnU0?oc=5)
 

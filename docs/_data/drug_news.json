@@ -15,12 +15,12 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Notizie su Acetazolamide",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cardiomyopathy/",
-      "title": "Notizie su cardiomiopatie (cardiomyopathy)",
-      "count": 6
+      "title": "Notizie su cardiomiopatia (cardiomyopathy)",
+      "count": 7
     },
     {
       "url": "/news/intestinal-obstruction/",
@@ -32,12 +32,12 @@
     {
       "url": "/news/acitretin/",
       "title": "Notizie su Acitretin",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/acyclovir/": [
@@ -136,17 +136,17 @@
     {
       "url": "/news/ampicillin/",
       "title": "Notizie su Ampicillin",
-      "count": 11
+      "count": 12
+    },
+    {
+      "url": "/news/bacterial-arthritis/",
+      "title": "Notizie su artrite settica (bacterial arthritis)",
+      "count": 5
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Notizie su Congiuntivite (conjunctivitis)",
       "count": 5
-    },
-    {
-      "url": "/news/bacterial-arthritis/",
-      "title": "Notizie su artrite settica (bacterial arthritis)",
-      "count": 4
     },
     {
       "url": "/news/gingivitis/",
@@ -435,7 +435,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su cancro (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     }
   ],
@@ -535,12 +535,12 @@
     {
       "url": "/news/cortisone/",
       "title": "Notizie su Cortisone",
-      "count": 30
+      "count": 40
     },
     {
       "url": "/news/candidiasis/",
       "title": "Notizie su candida (candidiasis)",
-      "count": 28
+      "count": 38
     },
     {
       "url": "/news/myelodysplastic-syndrome/",
@@ -651,12 +651,12 @@
     {
       "url": "/news/doxofylline/",
       "title": "Notizie su Doxofylline",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Notizie su insufficienza cardiaca (heart disease)",
-      "count": 15
+      "title": "Notizie su cardiopatia (heart disease)",
+      "count": 17
     }
   ],
   "/drugs/doxycycline/": [
@@ -704,12 +704,12 @@
     {
       "url": "/news/ebastina/",
       "title": "Notizie su Ebastina",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/coronary-artery-disease/",
-      "title": "Notizie su Coronaropatia (coronary artery disease)",
-      "count": 1
+      "title": "Notizie su cardiopatia ischemica (coronary artery disease)",
+      "count": 3
     }
   ],
   "/drugs/elbasvir/": [
@@ -807,7 +807,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su cancro (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     }
   ],
@@ -849,12 +849,12 @@
     {
       "url": "/news/famotidine/",
       "title": "Notizie su Famotidine",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/felbamate/": [
@@ -1061,7 +1061,7 @@
     {
       "url": "/news/inclisiran/",
       "title": "Notizie su Inclisiran",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1102,12 +1102,12 @@
     {
       "url": "/news/ketoconazole/",
       "title": "Notizie su Ketoconazole",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/ketorolac/": [
@@ -1172,12 +1172,12 @@
     {
       "url": "/news/levonorgestrel/",
       "title": "Notizie su Levonorgestrel",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/lipegfilgrastim/": [
@@ -1220,12 +1220,12 @@
     {
       "url": "/news/mebendazole/",
       "title": "Notizie su Mebendazole",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/mepolizumab/": [
@@ -1243,7 +1243,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su cancro (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     },
     {
@@ -1319,12 +1319,12 @@
     {
       "url": "/news/miconazole/",
       "title": "Notizie su Miconazole",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/midazolam/": [
@@ -1442,12 +1442,12 @@
     {
       "url": "/news/niclosamide/",
       "title": "Notizie su Niclosamide",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Notizie su insufficienza cardiaca (heart disease)",
-      "count": 15
+      "title": "Notizie su cardiopatia (heart disease)",
+      "count": 17
     }
   ],
   "/drugs/nortriptyline/": [
@@ -1495,12 +1495,12 @@
     {
       "url": "/news/oxacillin/",
       "title": "Notizie su Oxacillin",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/bacterial-arthritis/",
       "title": "Notizie su artrite settica (bacterial arthritis)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/urinary-tract-infection/",
@@ -1685,7 +1685,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su cancro (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     },
     {
@@ -1698,12 +1698,12 @@
     {
       "url": "/news/prulifloxacin/",
       "title": "Notizie su Prulifloxacin",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Notizie su insufficienza cardiaca (heart disease)",
-      "count": 15
+      "title": "Notizie su cardiopatia (heart disease)",
+      "count": 17
     }
   ],
   "/drugs/ramipril/": [
@@ -1734,12 +1734,12 @@
     {
       "url": "/news/reboxetine/",
       "title": "Notizie su Reboxetine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/depression/",
       "title": "Notizie su depressione (depression)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/neurotic-disorder/",
@@ -1755,7 +1755,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su cancro (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     }
   ],
@@ -1802,7 +1802,7 @@
     {
       "url": "/news/rifampicin/",
       "title": "Notizie su Rifampicin",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/conjunctivitis/",
@@ -1812,19 +1812,19 @@
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/rifaximin/": [
     {
       "url": "/news/rifaximin/",
       "title": "Notizie su Rifaximin",
-      "count": 28
+      "count": 38
     },
     {
       "url": "/news/candidiasis/",
       "title": "Notizie su candida (candidiasis)",
-      "count": 28
+      "count": 38
     }
   ],
   "/drugs/rivaroxaban/": [
@@ -2020,12 +2020,12 @@
     {
       "url": "/news/sulbactam/",
       "title": "Notizie su Sulbactam",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/bacterial-arthritis/",
       "title": "Notizie su artrite settica (bacterial arthritis)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/tamsulosin/": [
@@ -2203,12 +2203,12 @@
     {
       "url": "/news/trazodone/",
       "title": "Notizie su Trazodone",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/depression/",
       "title": "Notizie su depressione (depression)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/trifluoperazine/": [
@@ -2313,7 +2313,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su cancro (cancer)",
+      "title": "Notizie su tumore (cancer)",
       "count": 50
     }
   ],
