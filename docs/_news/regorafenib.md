@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Regorafenib. 8 indicazioni previste."
 permalink: /news/regorafenib/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su Regorafenib
@@ -41,6 +41,16 @@ Questa pagina combina le indicazioni previste dall’IA per Regorafenib con le u
 </div>
 
 ## Notizie correlate (50)
+
+### [TUMORE AL PANCREAS, IL FARMACO NON ARRIVA: L'APPELLO SUI SOCIAL DI UNA GIOVANE MARSICANA PER SALVARE SUO PADRE](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYXBlR202YjZIeGZ2WnRwMXpYVnNNbWJLNW9FMnU2NXZpTG9TbFlNUzJQYU8xS0lWZ1BHNWhBeTVrWTkzXzBnLWVuci1sSkprY3lSQ2RZQ1FINHE1b2lDVl9MRnZ3S281dHo1c1haNVFmTGdXc0p2WXpFSktmOE9URkRDbGc1dUFtcWZOTjVrLUh0SjlrSDMzQWhKV0t6MlgtM0pORGRIYkJ6Um9OdW96THhSV0g5ZkU3UmtvOXNncmtOU2ZxSkFGYkdzQW0zZnpCenZWMUp2Z3E5LUsyOXhv?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Marsica-Web](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYXBlR202YjZIeGZ2WnRwMXpYVnNNbWJLNW9FMnU2NXZpTG9TbFlNUzJQYU8xS0lWZ1BHNWhBeTVrWTkzXzBnLWVuci1sSkprY3lSQ2RZQ1FINHE1b2lDVl9MRnZ3S281dHo1c1haNVFmTGdXc0p2WXpFSktmOE9URkRDbGc1dUFtcWZOTjVrLUh0SjlrSDMzQWhKV0t6MlgtM0pORGRIYkJ6Um9OdW96THhSV0g5ZkU3UmtvOXNncmtOU2ZxSkFGYkdzQW0zZnpCenZWMUp2Z3E5LUsyOXhv?oc=5)
+
+---
 
 ### [Tumore del pancreas. Daraxonrasib senza test Ras preliminare, Aiom: "Soddisfatti del chiarimento di Aifa" - Quotidiano Sanità](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMnNTdTM0WHk3S09ObWJEWE45ZTBqVjczSDVtb0I0ckYxM2xRQXpGaDFVMmgycGxxM2FvOWFVNlRnUzNkVFJBMGhTRmM5TnpzNUc0MlR6akt0d3BBNWRZSi1NaG1TbkNqdTl4WGhseHh2VXVXUEhXa21nWFhWeEtlQ1NlWnF3X2hoT0RlOWkzbTJoN3VlSGExZU5SdUU0WHJXTy1UTjhETkJPbEVBSXdiMjMzaGZlSmFRVHZUQkJTRVZDZFRkVi1lZjFUdnlNNlJFTnRCYU9iUjhPcXNTZGJOVkdrdjhYdw?oc=5)
 
@@ -529,16 +539,6 @@ Fonte: [- Umbria 24](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLWx0Qz
 <span class="news-basis">Collegamento: “oncologia” → indicazione prevista «liposarcoma» (L2)</span>
 
 Fonte: [Doctor33](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTDJLUnJTT1Z3bGdTWl9aTTg2cTYyZ1lKT1JBRWZjeHh0UDZTdHUzY080N3FzLWhqeUdnTDBiZzFMcDZKLUpNLVpOa1AwdGp5NmI1Zy1mcWJTdXlKWm5pVE9vM3FKR3VQZExzWnc3OGRDM2JlUTJ2N1F6WDNXOWRMTXBrSHM3cXAyaUxWMVFWOVhISndZLVQtUng4ZVdFekNJelJwV1B5bWY4X3hUUFhfeFBQdnBwNUF0SnNZOWRzaTJ3czJoYzFF?oc=5)
-
----
-
-### [Anche dopo aver ricevuto tutte le vaccinazioni contro l'HPV, è comunque necessario sottoporsi a regolari screening per il tumore del collo dell'utero.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPNlpoX1M2UGRiTm1RN19Rem9ueEl6WHJqV3Z3THF0bkx1ZDIwaVV3UU82SktzQjg5TlI0RVp6RkV6NnNGOTVBdWRZYWJQZWtvVEtHVnUySGNHXzNDcU5pRnFnMUoydENuNmh1bVR3VzR0cDQ5cVJvY2EydllBT1VHeUJlZWVBWm9ZeW9HdXlzNjdnRUU?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPNlpoX1M2UGRiTm1RN19Rem9ueEl6WHJqV3Z3THF0bkx1ZDIwaVV3UU82SktzQjg5TlI0RVp6RkV6NnNGOTVBdWRZYWJQZWtvVEtHVnUySGNHXzNDcU5pRnFnMUoydENuNmh1bVR3VzR0cDQ5cVJvY2EydllBT1VHeUJlZWVBWm9ZeW9HdXlzNjdnRUU?oc=5)
 
 ---
 

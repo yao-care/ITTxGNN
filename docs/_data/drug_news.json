@@ -61,12 +61,12 @@
     {
       "url": "/news/adrenalina/",
       "title": "Notizie su Adrenalina",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Notizie su BPCO (obstructive lung disease)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/amikacin/": [
@@ -124,12 +124,12 @@
     {
       "url": "/news/amlodipina/",
       "title": "Notizie su Amlodipina",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Notizie su emorragia cerebrale (intracerebral hemorrhage)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ampicillin/": [
@@ -622,7 +622,7 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Notizie su Dorzolamide",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/alopecia/",
@@ -632,7 +632,7 @@
     {
       "url": "/news/respiratory-failure/",
       "title": "Notizie su insufficienza respiratoria (respiratory failure)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/doxazosina/": [
@@ -1722,12 +1722,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Notizie su Ramipril",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Notizie su emorragia cerebrale (intracerebral hemorrhage)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/rasagiline/": [
@@ -2068,12 +2068,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Notizie su Telmisartan",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Notizie su emorragia cerebrale (intracerebral hemorrhage)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/tenoxicam/": [
@@ -2374,17 +2374,17 @@
     {
       "url": "/news/zonisamide/",
       "title": "Notizie su Zonisamide",
-      "count": 36
+      "count": 37
+    },
+    {
+      "url": "/news/fibromyalgia/",
+      "title": "Notizie su fibromialgia (fibromyalgia)",
+      "count": 16
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Notizie su Tourette (tourette syndrome)",
       "count": 16
-    },
-    {
-      "url": "/news/fibromyalgia/",
-      "title": "Notizie su fibromialgia (fibromyalgia)",
-      "count": 15
     },
     {
       "url": "/news/conjunctivitis/",

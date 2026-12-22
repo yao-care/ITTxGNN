@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Adrenalina. 3 indicazioni previste."
 permalink: /news/adrenalina/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su Adrenalina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Adrenalina?">
-<strong>Adrenalina</strong> conta attualmente <strong>31 notizie</strong> e 3 indicazioni previste.
+<strong>Adrenalina</strong> conta attualmente <strong>32 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Questa pagina combina le indicazioni previste dall’IA per Adrenalina con le ul
 <p><a href="{{ '/drugs/adrenalina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (31)
+## Notizie correlate (32)
 
 ### [SALUTE: BPCO, ORTOPEDIA E MEDICINA DI PRECISIONE - Radio Più](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWNoam9CUV9Lc1Nfd1ZWWjlYM2lEZ3VhQk1qcGppSnBhXzdtcFV0LS1VOS0zaTEzdlRiXzFLVmU4TTZQOVE5UWN2dTE1SWxibnVGRjVRZGhVeUtTUjhyOWVUUlRQdk1IN0t1Q3M4REY4RFFkMDNCVnIxbjFnZGp2R3Zad2RhQVRER1E?oc=5)
 
@@ -44,6 +44,16 @@ Questa pagina combina le indicazioni previste dall’IA per Adrenalina con le ul
 <span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
 
 Fonte: [Radio Più](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWNoam9CUV9Lc1Nfd1ZWWjlYM2lEZ3VhQk1qcGppSnBhXzdtcFV0LS1VOS0zaTEzdlRiXzFLVmU4TTZQOVE5UWN2dTE1SWxibnVGRjVRZGhVeUtTUjhyOWVUUlRQdk1IN0t1Q3M4REY4RFFkMDNCVnIxbjFnZGp2R3Zad2RhQVRER1E?oc=5)
+
+---
+
+### [In caso di freddo intenso, le persone affette da broncopneumopatia cronica ostruttiva (BPCO) corrono il rischio di insufficienza respiratoria e morte.](https://news.google.com/rss/articles/CBMipAFBVV95cUxOc1ZEZUZObllWSjBsZWFEd2Y0LVhKUVY2dm1oT2lMYXBnYXVBMG5kSmtoZkJFZW52WGxRRzNYd1ZZUVJiT2c5c3hIUS15dGpOaWQzNXJEQUhIVmNNTm9fRTRXQWVtT2lqVWN0czZOVzdVc2VneDhpY05kbGwyZmdaRU1RYllnSVZLSDM5cmZtdW0xc1FVWFdILTVnZmc2OUJHRi1OUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">BPCO</span> <span class="news-indication-tag">insufficienza respiratoria</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOc1ZEZUZObllWSjBsZWFEd2Y0LVhKUVY2dm1oT2lMYXBnYXVBMG5kSmtoZkJFZW52WGxRRzNYd1ZZUVJiT2c5c3hIUS15dGpOaWQzNXJEQUhIVmNNTm9fRTRXQWVtT2lqVWN0czZOVzdVc2VneDhpY05kbGwyZmdaRU1RYllnSVZLSDM5cmZtdW0xc1FVWFdILTVnZmc2OUJHRi1OUQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Dronedarone. 9 indicazioni previste."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su Dronedarone
@@ -42,6 +42,56 @@ Questa pagina combina le indicazioni previste dall’IA per Dronedarone con le u
 </div>
 
 ## Notizie correlate (50)
+
+### [Con il freddo, gli esperti forniscono indicazioni su come riconoscere i primi segnali di ictus.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjJTWnVldnhrWWx5cFJPSmREdmZpcnhhTjgtd3FUVVhDQ3c0MVhBY1FZOFRyTWRGb213bTJJTVItUVl6YXdESHFfem41MXVUQVhuNnZ0N0k5U2V1TVItcm9GbXR1ZnZSX1pHWVg2bmh4RVVQbzFOaXBfVU1wYWh1TEpuWnhVUWtQekZj?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjJTWnVldnhrWWx5cFJPSmREdmZpcnhhTjgtd3FUVVhDQ3c0MVhBY1FZOFRyTWRGb213bTJJTVItUVl6YXdESHFfem41MXVUQVhuNnZ0N0k5U2V1TVItcm9GbXR1ZnZSX1pHWVg2bmh4RVVQbzFOaXBfVU1wYWh1TEpuWnhVUWtQekZj?oc=5)
+
+---
+
+### [GeNI avverte che la stanchezza o l’alcol possono nascondere i sintomi di un ictus a Natale](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRXhRNTIzaVE2bl9ZUllfY2Y0SmNXRktwS2lUZnlteWNjWkI3SThDSEY0Y2QzMFVuWjAwLXgtS0lpcm96ZGMyTWZZTTFneGhHOE8xWWozVGROb1U5bktRbHpoVF8zUy0ydHJJZUNlOFdqUDJDUy1BaFdubDFmU0ZWSFlwUWdJelBlUUdGdXVIdlZMYUJDeC1MOV9mUkxEV1NWSXZVaFhGYkZZZThVVEx5TVVwNV8yRnNRc2k1UWtjczNtdWlw0gHKAUFVX3lxTFBEN19adkFUZTJvdXlIajU0c3FLS1UxczEtYzZEWjluc3NmWlRaVjJKQVhsVkg5N21fSVNMS3RhLTVXVUdtY05Id1pSSi1DUWI3aFpLNzFqRTdMM2xPaTBWX0FFMHJyeEN4ODNsVmVGQ0cxaFNwaTdtN0RuOGJMYVcwRkRaR3ZvVldrYWtSQVZTNW4xODJFNUJ1ejZGXzBzMDV3dGJ5U3NCOXFpMnNhNVdMSjIxMmlsb045RDMyRGYxTWRZYklrNGFlY0E?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRXhRNTIzaVE2bl9ZUllfY2Y0SmNXRktwS2lUZnlteWNjWkI3SThDSEY0Y2QzMFVuWjAwLXgtS0lpcm96ZGMyTWZZTTFneGhHOE8xWWozVGROb1U5bktRbHpoVF8zUy0ydHJJZUNlOFdqUDJDUy1BaFdubDFmU0ZWSFlwUWdJelBlUUdGdXVIdlZMYUJDeC1MOV9mUkxEV1NWSXZVaFhGYkZZZThVVEx5TVVwNV8yRnNRc2k1UWtjczNtdWlw0gHKAUFVX3lxTFBEN19adkFUZTJvdXlIajU0c3FLS1UxczEtYzZEWjluc3NmWlRaVjJKQVhsVkg5N21fSVNMS3RhLTVXVUdtY05Id1pSSi1DUWI3aFpLNzFqRTdMM2xPaTBWX0FFMHJyeEN4ODNsVmVGQ0cxaFNwaTdtN0RuOGJMYVcwRkRaR3ZvVldrYWtSQVZTNW4xODJFNUJ1ejZGXzBzMDV3dGJ5U3NCOXFpMnNhNVdMSjIxMmlsb045RDMyRGYxTWRZYklrNGFlY0E?oc=5)
+
+---
+
+### [Sette principi per prevenire l'ictus quando arriva il freddo.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSXhpa2VvTkRoUnF0YVlSNDBLXy1YRXJwamU3MWN3b1BYSVVHXzFRcHAzMV9mSjBBb0tnOU8wRUFmU3RuTkRZdXhPaGFZc1V2dmdaQTFZSU01bVZ5NHdXREFBckNQMUFEOTlGMGJzVm04bExYcWtrbjNfNjlRNm5xLVhBNk44cmMzaU0wdg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSXhpa2VvTkRoUnF0YVlSNDBLXy1YRXJwamU3MWN3b1BYSVVHXzFRcHAzMV9mSjBBb0tnOU8wRUFmU3RuTkRZdXhPaGFZc1V2dmdaQTFZSU01bVZ5NHdXREFBckNQMUFEOTlGMGJzVm04bExYcWtrbjNfNjlRNm5xLVhBNk44cmMzaU0wdg?oc=5)
+
+---
+
+### [“…dica 34” di e con Simona Carisi ICTUS: 4 ore per salvare il cervello Non perdere tempo su Google!](https://news.google.com/rss/articles/CBMiSEFVX3lxTE92Z19fNGJxNHlFY3NUYTJ1N094TWk5cmVUdVpGRkpZNnBUa3hIVFEwRTZtYUxBSlRvTWlqbU5WMEFjdmtPNlJhVQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [in3minuti.it](https://news.google.com/rss/articles/CBMiSEFVX3lxTE92Z19fNGJxNHlFY3NUYTJ1N094TWk5cmVUdVpGRkpZNnBUa3hIVFEwRTZtYUxBSlRvTWlqbU5WMEFjdmtPNlJhVQ?oc=5)
+
+---
+
+### [Freddo intenso: aumenta il rischio di ictus.](https://news.google.com/rss/articles/CBMidEFVX3lxTE81Ymlra0VTbDdFNkRFT3pqOF9Za29sSGk4QW03TDZ5TGY2U0ZYT0Z6UHkzai1uN25BVGJJLTBPNFBLQVRzNkFacE0xa19RMUx2MVFOekUwUzFaRmdYLTVXS0tmSUVwYVA1d3hTRGtmR2lMYkVx?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTE81Ymlra0VTbDdFNkRFT3pqOF9Za29sSGk4QW03TDZ5TGY2U0ZYT0Z6UHkzai1uN25BVGJJLTBPNFBLQVRzNkFacE0xa19RMUx2MVFOekUwUzFaRmdYLTVXS0tmSUVwYVA1d3hTRGtmR2lMYkVx?oc=5)
+
+---
 
 ### [Dal sintomo alla Neuro Tac – Ictus, tumori, emorragie: formazione per 120 Medici](https://news.google.com/rss/articles/CBMiswFBVV95cUxONFR4alNpRWctdGMxZ056NGlSZTFCX2tsZE1wUENnY2lhRmdKSzBFbkpmQXoyLUVBOTVTUnlUajhvWTQ5TjBKM1NqajVkdGlYVjAteDFHcFJzXzlxNDA1WmR5VFFuWkd0a0dCVGFhUnJPRlVBU2hoQ3QtaGZtT0dqMm5lOXozWFFwSHU0SE04Ymt4c05VczR6SXoyQkI5cjUzR1B4cU81cjIwYVFyV2xnV2RFdw?oc=5)
 
@@ -490,56 +540,6 @@ Fonte: [il Giornale](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX1hNdm
 <span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
 
 Fonte: [Leggo.it](https://news.google.com/rss/articles/CBMinAFBVV95cUxOclRoU3VURGhjUkhsYTNyWThsSXZJV0E1MkJhYzl2cE1BdkZneGhTQ3VuLVlENVJqMk9lUjFkRDdXVlBTY2FtZjRpRjdRRFdBMUV1T2NZUzF1Z1VjVmthd0x5a04yYWlNeWlKWnBqQ3QzTEZXX0dnSi1ZVzVhb1R0YTc0TllHR0JyWDM2Z0otRU90MzJrMXdGVkFBNljSAYQBQVVfeXFMTjBpcnduMmxYS0J1UldLRVl3V09ZVU05Y1FSVHJKT2RHZWdJZGFXUFkxV2ZiRE1FUGR5OUdGX2UzajREaExOcEQ1MnVKMW1EclFHcHd3R1l4OWFfM3ZEdVRvNmJDMEtSSzhZVjIyTktJUjY3Ymd2QW40U0F4RnhhLWtyY3Jm?oc=5)
-
----
-
-### [Al Leong è morto a 74 anni / L’attore di „Die Hard” ha avuto complicazioni dopo un ictus](https://news.google.com/rss/articles/CBMimwFBVV95cUxPc19Ja0owN3Bzam56VzltUGhpcnhvZEN3SHExTlktZkZDMXFpeGlEVm1rWnc3d1lKeENZeHRtRzR6NndDVGZHZ0dXTGZxZnVyVng3ZkhIcWRnMVhtWUJSM0EyX01zREZKeWttaUx2b0NfcnFyWm1BczE3MmFDeUluR1owWGc5MlhYY3RCVG13RmM4bU03WExaNmRvSQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
-
-Fonte: [Informat.ro](https://news.google.com/rss/articles/CBMimwFBVV95cUxPc19Ja0owN3Bzam56VzltUGhpcnhvZEN3SHExTlktZkZDMXFpeGlEVm1rWnc3d1lKeENZeHRtRzR6NndDVGZHZ0dXTGZxZnVyVng3ZkhIcWRnMVhtWUJSM0EyX01zREZKeWttaUx2b0NfcnFyWm1BczE3MmFDeUluR1owWGc5MlhYY3RCVG13RmM4bU03WExaNmRvSQ?oc=5)
-
----
-
-### [Ictus dei piccoli vasi, un indizio nella carotide si associa alle tracce che la risonanza trova nel cervello](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPR3FZRzU0d19lYkNtWFBRYkNTS3BPd05ydXdwNlU0M1VqZ3Joek9GMjlPb2lPZEhjekthLUVPaE1qMjZ2NEV5dHBjM1V2VmNncjBqcmNiRmdFbzdVcl8tdHVFaU03SXlwTkNJaGxHbGg4ZG85bW9qTmd0MW9YYzV4b0lwRmFrSUhFSDVkcGpRNnRvb2JlVjA4T3I0U19GVnViY015ejk5YmRkNnlQT2ZfVHhuOHpKamh6dE5UdWhOcWVNSlgyRTUtV29VenBkQkNZa0NidHIyalFSWDVNcEFPX053TEt2QkZ0MWV2UHk5MkUyZm1ucHpOb0ZTaw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPR3FZRzU0d19lYkNtWFBRYkNTS3BPd05ydXdwNlU0M1VqZ3Joek9GMjlPb2lPZEhjekthLUVPaE1qMjZ2NEV5dHBjM1V2VmNncjBqcmNiRmdFbzdVcl8tdHVFaU03SXlwTkNJaGxHbGg4ZG85bW9qTmd0MW9YYzV4b0lwRmFrSUhFSDVkcGpRNnRvb2JlVjA4T3I0U19GVnViY015ejk5YmRkNnlQT2ZfVHhuOHpKamh6dE5UdWhOcWVNSlgyRTUtV29VenBkQkNZa0NidHIyalFSWDVNcEFPX053TEt2QkZ0MWV2UHk5MkUyZm1ucHpOb0ZTaw?oc=5)
-
----
-
-### [Ictus, il San Pio di Vasto premiato con il Gold ESO Angels Award -](https://news.google.com/rss/articles/CBMidEFVX3lxTE92cFFJRUhGb29JZTRXMnVkU3hUVVZNQzg1ZkxwY1hZYVRlMWxZTm1xbmxFbjFxNUpvX0JTQ1ZiN1RyN2EzQmsyaUhuV2VBSmNQcC1yYlJyUGF4TS1iX01xcDhTYjY2c3lHcHc1cjREbTUtQW9k?oc=5)
-
-2026-12-13 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
-
-Fonte: [Zonalocale](https://news.google.com/rss/articles/CBMidEFVX3lxTE92cFFJRUhGb29JZTRXMnVkU3hUVVZNQzg1ZkxwY1hZYVRlMWxZTm1xbmxFbjFxNUpvX0JTQ1ZiN1RyN2EzQmsyaUhuV2VBSmNQcC1yYlJyUGF4TS1iX01xcDhTYjY2c3lHcHc1cjREbTUtQW9k?oc=5)
-
----
-
-### [Aggiornamento medico del 13 dicembre: Ridurre il divario nel trattamento dell'ictus, rafforzare la prevenzione precoce.](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVDRSZFVnQW9DUW1HWW9rM3hzeVVOUkVMbnJ4bFlRQ1EyQ1NiMndSZnZzVk1KQnpBa2llWUNfbG85VGJrM2hPNjJ4RU9Wc3k5U05mY2lyOUZLMVlXM0xsaXJkR2R5bVkyUDBIcFBWTC1SQWdXb3VuYk41alJydG9IT3FCVlVCa0hCVXQwTXhsSjJ5Sjd0ZEFCR2N4d1NheTFaMHVpUlV5YU1NbWxTM2JWOC1abw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVDRSZFVnQW9DUW1HWW9rM3hzeVVOUkVMbnJ4bFlRQ1EyQ1NiMndSZnZzVk1KQnpBa2llWUNfbG85VGJrM2hPNjJ4RU9Wc3k5U05mY2lyOUZLMVlXM0xsaXJkR2R5bVkyUDBIcFBWTC1SQWdXb3VuYk41alJydG9IT3FCVlVCa0hCVXQwTXhsSjJ5Sjd0ZEFCR2N4d1NheTFaMHVpUlV5YU1NbWxTM2JWOC1abw?oc=5)
-
----
-
-### [Morto Al Leong, il volto di «Arma letale» e «Trappola di cristallo»: perché un ictus può essere fatale anche dopo settimane](https://news.google.com/rss/articles/CBMihwJBVV95cUxOWEJBMnFldXd6ZTZQVG82WVZ6bHpJMGdLSHd4SmdPVUlwcDAwT2RzQmMzdzR5cWJoUWJtZ1VYdkVLWkpPRVMxamdzRzRJcFBfaFV1SXJ2MktwS3o5c1BhQV92bnoxM2xLYVFMYU43Q25FY1RXSmxaQXplM09DVF9HMHdZck5WZ3hBU0FocGNNUW1xQUZqSHdVbXVIUXl6T25oVnFBbkV2OEE5cDZYdE1abDRMUDB3VFRoeXhpNFl3TlVMQzFLNW1TdVJKVUpJdzRTNHNZWU11TFo3ZHNZNHJDQU1ZSU56Rk42clVxVWRBZDUzV2czZXBmVE83R3VxQ1BTWGd0UUhfNA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMihwJBVV95cUxOWEJBMnFldXd6ZTZQVG82WVZ6bHpJMGdLSHd4SmdPVUlwcDAwT2RzQmMzdzR5cWJoUWJtZ1VYdkVLWkpPRVMxamdzRzRJcFBfaFV1SXJ2MktwS3o5c1BhQV92bnoxM2xLYVFMYU43Q25FY1RXSmxaQXplM09DVF9HMHdZck5WZ3hBU0FocGNNUW1xQUZqSHdVbXVIUXl6T25oVnFBbkV2OEE5cDZYdE1abDRMUDB3VFRoeXhpNFl3TlVMQzFLNW1TdVJKVUpJdzRTNHNZWU11TFo3ZHNZNHJDQU1ZSU56Rk42clVxVWRBZDUzV2czZXBmVE83R3VxQ1BTWGd0UUhfNA?oc=5)
 
 ---
 

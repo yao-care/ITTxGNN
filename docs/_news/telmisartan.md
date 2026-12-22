@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Telmisartan. 9 indicazioni previste."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Telmisartan?">
-<strong>Telmisartan</strong> conta attualmente <strong>1 notizie</strong> e 9 indicazioni previste.
+<strong>Telmisartan</strong> conta attualmente <strong>2 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Telmisartan con le u
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (2)
+
+### [Con una pressione sanguigna di 200/100 mmHg, l'uomo di 56 anni ha subito una grave emorragia cerebrale.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSktNWm1VTjRQbEVqWDA3VERZTDJQdW4zSlZtVE9yRmt6Yk5nM1I1NDFFTzVDc2VCWk1WZTgwdC1wWk5pZGUwY3dwNWlDYkJQSlluekJvQVFOdTRLMEVvd3pDaTYzYk1tZEo2MWFINUlIVE5PYjNLMXBwd1F1T09MRWxYOEtzZGVuQkdxbmh4T1dtUGduUVh5Y1Jn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">emorragia cerebrale</span>
+
+<span class="news-basis">Collegamento: “emorragia cerebrale” → indicazione prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSktNWm1VTjRQbEVqWDA3VERZTDJQdW4zSlZtVE9yRmt6Yk5nM1I1NDFFTzVDc2VCWk1WZTgwdC1wWk5pZGUwY3dwNWlDYkJQSlluekJvQVFOdTRLMEVvd3pDaTYzYk1tZEo2MWFINUlIVE5PYjNLMXBwd1F1T09MRWxYOEtzZGVuQkdxbmh4T1dtUGduUVh5Y1Jn?oc=5)
+
+---
 
 ### [Non risponde al telefono e sfondano la porta di casa: 53 enne di AVERSA colpita da emorragia cerebrale](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcXV2Z05Fel9QQklVYi1hdWd6aHlMWUpZSUs4eF8yb1Nuc3BTZW1TYXRVdTd1Q3R2bDFLZFVLSGNmeUlwSWRNR3kwZXc4TVlKbUhwRUpyX2ZpRzQtQ1NnUndXcUtUS19CYXZNOVJ6Yk5wbUxMRE9MbmtTaUtFRzktYXdIYW9MaURJbHpBR3lEY0xJMlRKN0RoNThWMGc2RkpPUXFWTXpQejBIZkNHZ0dNQjNibG9xU3NPajBNN1JFNndwdw?oc=5)
 
