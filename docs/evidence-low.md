@@ -3,7 +3,7 @@ layout: default
 title: Solo previsione del modello (L5)
 nav_order: 23
 permalink: /evidence-low/
-description: "454 medicinali con livello di evidenza L5 su questo sito (Italia), ad es. Anastrozole, Aripiprazole, Bisoprolol, con indicazione principale prevista, confezioni AIFA (AIC) e verifiche per ciascuno."
+description: "453 medicinali con livello di evidenza L5 su questo sito (Italia), ad es. Anastrozole, Aripiprazole, Bisoprolol, con indicazione principale prevista, confezioni AIFA (AIC) e verifiche per ciascuno."
 ---
 
 # Solo previsione del modello (L5)

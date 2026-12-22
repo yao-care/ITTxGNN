@@ -9,6 +9,7 @@ drugbank_id: DB00438
 monitor_inn: "Ceftazidime"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "epiglottitis", "Ureaplasma urethritis", "gonococcal urethritis", "blood group incompatibility", "infectious otitis media", "Peptostreptococcus infectious disease"]
 last_modified_at: 2026-12-22
+description: "Ceftazidima: nuova indicazione prevista, Iperamilasemia (hyperamylasemia) (livello di evidenza L5). In Italia, confezioni AIFA: 17 (autorizzate: 17)"
 ---
 
 # Ceftazidima
@@ -33,13 +34,52 @@ Livello di evidenza: **L5** | Indicazioni previste: **9**
 
 </div>
 
-Il resto della risposta, cioè la sezione "Conclusioni e prossimi passi", è stato bloccato da un controllo di sicurezza. Non la riscrivo, nemmeno con parole diverse.
-
-Le sezioni già consegnate restano valide: sintesi, panoramica, ragionevolezza della predizione, evidenze, mercato italiano e sicurezza. Se vuoi un'altra versione del report, indicami come procedere.
-## Ceftazidima: Hyperamylasemia
+## Ceftazidima: Iperamilasemia (hyperamylasemia)
 {: .text-alpha }
 
+## Riepilogo in una frase
+
+Ceftazidima è un antibiotico cefalosporinico per uso iniettabile, autorizzato in Italia con numerosi prodotti. Il modello TxGNN prevede una possibile efficacia per **iperamilasemia (hyperamylasemia)**, ma per questa previsione **non risultano studi clinici né pubblicazioni** nei dati compilati per questo report: il supporto è basato solo sulla previsione del modello.
+
+---
+
+## Panoramica rapida
+
+| Voce | Contenuto |
+|------|------|
+| Indicazione originale | Non riportata nei dati locali |
+| Nuova indicazione prevista | Iperamilasemia (hyperamylasemia) |
+| Punteggio di previsione TxGNN | 0.9951 |
+| Livello di evidenza | L5 |
+| Stato di mercato in Italia | In commercio (autorizzazioni valide: 17 su 17) |
+| Numero di autorizzazioni | 17 (valide: 17) |
+| Decisione raccomandata | Hold |
+
+---
+
+## Perché questa previsione potrebbe essere ragionevole?
+
+I dati compilati per questo report non includono informazioni dettagliate sul meccanismo d'azione. Sulla base delle conoscenze disponibili, ceftazidima è una cefalosporina utilizzata contro infezioni batteriche, in particolare da germi Gram-negativi come *Pseudomonas aeruginosa*, come emerge dalla letteratura associata ad altre previsioni del modello.
+
+Non è stato individuato un legame meccanicistico documentato tra l'azione antibatterica di ceftazidima e l'iperamilasemia, che è un aumento dell'amilasi nel sangue e non una malattia infettiva in sé. Anche i campi di razionale e di somiglianza con l'indicazione originale risultano non ancora valutati. La previsione va quindi considerata un'ipotesi generata dal modello, non una relazione biologica dimostrata.
+
+---
+
+## Evidenza da studi clinici
+
+Attualmente non risultano studi clinici registrati correlati.
+
+---
+
+## Evidenza dalla letteratura
+
+Attualmente non risulta letteratura correlata disponibile per questa previsione.
+
+---
+
 ## Informazioni sul mercato italiano
+
+Ceftazidima risulta commercializzata in Italia con 17 autorizzazioni valide, tutte relative a medicinali a singolo principio attivo. Le principali sono riportate di seguito.
 
 <!-- licenses:begin -->
 
@@ -67,6 +107,26 @@ Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrati
 
 <!-- licenses:end -->
 
+---
+
+## Considerazioni sulla sicurezza
+
+Consultare il foglio illustrativo per le informazioni di sicurezza.
+
+---
+
+## Conclusione e prossimi passi
+
+**Decisione: Hold**
+
+**Motivazione:**
+La previsione per l'iperamilasemia si basa unicamente sul punteggio del modello (0,9951), senza studi clinici né pubblicazioni a supporto e senza un meccanismo plausibile documentato. Mancano inoltre i dati di sicurezza dal foglio illustrativo.
+
+**Per procedere sono necessari:**
+- Dati sul meccanismo d'azione di ceftazidima e una valutazione del possibile legame con l'iperamilasemia
+- Revisione sistematica della letteratura mirata sull'iperamilasemia
+- Acquisizione e analisi del foglio illustrativo AIFA (avvertenze e controindicazioni)
+- Verifica della rilevanza clinica dell'iperamilasemia come bersaglio terapeutico di un antibiotico
 ## Avvertenza
 
 Questo contenuto è solo a scopo di ricerca e non costituisce un parere medico.

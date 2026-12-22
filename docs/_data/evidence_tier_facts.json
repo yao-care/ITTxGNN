@@ -298,14 +298,14 @@
   }
  },
  "medium": {
-  "count": 46,
+  "count": 47,
   "by_level": {
-   "L3": 21,
+   "L3": 22,
    "L4": 25
   },
-  "with_current": 46,
+  "with_current": 47,
   "none_current": 0,
-  "without_data": 11,
+  "without_data": 12,
   "with_reviews": 40,
   "rows": [
    {
@@ -394,6 +394,17 @@
     "lv": 1,
     "r": 1,
     "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
+    "t": "Fluoxetina",
+    "u": "/drugs/fluoxetina/",
+    "l": "L3",
+    "i": "Disturbo schizotipico di personalità",
+    "lt": 0,
+    "lv": 19,
+    "r": 0,
+    "rs": "",
     "x": null
    },
    {
@@ -826,13 +837,13 @@
   }
  },
  "low": {
-  "count": 454,
+  "count": 453,
   "by_level": {
-   "L5": 454
+   "L5": 453
   },
-  "with_current": 451,
+  "with_current": 450,
   "none_current": 3,
-  "without_data": 100,
+  "without_data": 99,
   "with_reviews": 353,
   "rows": [
    {
@@ -1705,17 +1716,6 @@
     "x": 0
    },
    {
-    "t": "Fluoxetina",
-    "u": "/drugs/fluoxetina/",
-    "l": "L5",
-    "i": "schizotypal personality disorder",
-    "lt": 0,
-    "lv": 19,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Fluoxetine",
     "u": "/drugs/fluoxetine/",
     "l": "L5",
@@ -2005,7 +2005,7 @@
     "t": "Ceftazidima",
     "u": "/drugs/ceftazidima/",
     "l": "L5",
-    "i": "hyperamylasemia",
+    "i": "Iperamilasemia",
     "lt": 17,
     "lv": 17,
     "r": 0,
@@ -2027,7 +2027,7 @@
     "t": "Cetirizina",
     "u": "/drugs/cetirizina/",
     "l": "L5",
-    "i": "nasal cavity disease",
+    "i": "Malattia della cavità nasale",
     "lt": 0,
     "lv": 17,
     "r": 0,

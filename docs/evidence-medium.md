@@ -3,7 +3,7 @@ layout: default
 title: Prove moderate (L3-L4)
 nav_order: 22
 permalink: /evidence-medium/
-description: "46 medicinali con livello di evidenza L3–L4 su questo sito (Italia), ad es. Calcipotriol, Citalopram, Clobetasol, con indicazione principale prevista, confezioni AIFA (AIC) e verifiche per ciascuno."
+description: "47 medicinali con livello di evidenza L3–L4 su questo sito (Italia), ad es. Calcipotriol, Citalopram, Clobetasol, con indicazione principale prevista, confezioni AIFA (AIC) e verifiche per ciascuno."
 ---
 
 # Prove moderate (L3-L4)
