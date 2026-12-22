@@ -606,6 +606,11 @@
       "original": "Indicazione originale: Non riportata nei dati locali",
       "date": "2026-11-19"
     },
+    "fluvoxamina": {
+      "tail": "In Italia, confezioni AIFA: 2 (autorizzate: 2)",
+      "original": "Indicazione originale: Non riportata nei dati locali",
+      "date": "2026-12-22"
+    },
     "fluvoxamine": {
       "tail": "In Italia, confezioni AIFA: 2 (autorizzate: 2)",
       "original": "Indicazione originale: Non riportata nei dati locali",
@@ -5180,6 +5185,13 @@
       "date": "2026-12-22",
       "from": "\"Fluoxetina: nuova indicazione prevista, Disturbo schizotipico di personalità (schizotypal personality disorder) (livello di evidenza L3). Indicazione originale: Non riportata nei dati locali\"",
       "to": "\"Fluoxetina: nuova indicazione prevista, Disturbo schizotipico di personalità (schizotypal personality disorder) (livello di evidenza L3). In Italia, confezioni AIFA: almeno 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fluvoxamina.md",
+      "date": "2026-12-22",
+      "from": "\"Fluvoxamina: nuova indicazione prevista, Disturbo schizotipico di personalità (schizotypal personality disorder) (livello di evidenza L5). Indicazione originale: Non riportata nei dati locali\"",
+      "to": "\"Fluvoxamina: nuova indicazione prevista, Disturbo schizotipico di personalità (schizotypal personality disorder) (livello di evidenza L5). In Italia, confezioni AIFA: 2 (autorizzate: 2)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
