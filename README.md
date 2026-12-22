@@ -24,18 +24,18 @@ Previsioni di riposizionamento di farmaci per i farmaci di classe A e H delle li
 | **Farmaci unici** | 596 |
 | **Indicazioni uniche** | 16,996 |
 | **Dati DDI** | 160,235 |
-| **Risorse FHIR** | 437 MK / 2,485 CUD |
+| **Risorse FHIR** | 454 MK / 2,600 CUD |
 
 ### Distribuzione dei livelli di evidenza
 
 | Livello di evidenza | Numero di rapporti | Descrizione |
 |---------|-------|------|
-| **L1** | 7 | Multipli RCT di Fase 3 |
-| **L2** | 13 | RCT singolo o multipli Fase 2 |
-| **L3** | 17 | Studi osservazionali |
-| **L4** | 24 | Studi preclinici / meccanicistici |
-| **L5** | 358 | Solo previsione computazionale |
-| **N/A** | 18 | Solo usi noti (nessuna nuova previsione) |
+| **L1** | 8 | Multipli RCT di Fase 3 |
+| **L2** | 17 | RCT singolo o multipli Fase 2 |
+| **L3** | 21 | Studi osservazionali |
+| **L4** | 25 | Studi preclinici / meccanicistici |
+| **L5** | 454 | Solo previsione computazionale |
+| **N/A** | 21 | Solo usi noti (nessuna nuova previsione) |
 
 ### Per fonte
 
