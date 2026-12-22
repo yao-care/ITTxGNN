@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su salmonella (salmonellosis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su salmonella (salmonellosis). 31 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su salmonella (salmonellosis). 34 notizie, 3 farmaci correlati."
 permalink: /news/salmonellosis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>31 notizie</strong> e 3 farmaci correlati.
+<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>34 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,31 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «salmonella�
 </ul>
 </div>
 
-## Notizie correlate (31)
+## Notizie correlate (34)
+
+### [Mango pre-tagliato sospettato in un'epidemia di Salmonella nel Regno Unito](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0VQQjFiMWYwVjFwSmR2MVphXzJtaEs1blZxSW9uWU5KQm92elNOYVFuR2Exd1B5bFpfTEJVUW9jOE1Vel9XU2RrNG93STRfaXp5ZjU0eDJMUUctNjlFZVdQR0lCRjhkZENnWGR5bVlzM2Q4WDg1Z2s3RW15aUVaSUM4cWdyeFp5XzY2Z1ZyR1VSVDFaRDNDUTZRZGJNM0dsb1hVck02YnpVblRpanlocDZsMmpnWkwz?oc=5)
+
+2026-12-22
+
+Fonte: [FreshPlaza](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0VQQjFiMWYwVjFwSmR2MVphXzJtaEs1blZxSW9uWU5KQm92elNOYVFuR2Exd1B5bFpfTEJVUW9jOE1Vel9XU2RrNG93STRfaXp5ZjU0eDJMUUctNjlFZVdQR0lCRjhkZENnWGR5bVlzM2Q4WDg1Z2s3RW15aUVaSUM4cWdyeFp5XzY2Z1ZyR1VSVDFaRDNDUTZRZGJNM0dsb1hVck02YnpVblRpanlocDZsMmpnWkwz?oc=5)
+
+---
+
+### [Salmonella nelle uova tra le principali cause di focolai alimentari nell’Ue](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMkFhWVBJdWlpVHgwVlhyVFJ5Znh0a0x1bVhCT1h5STAzX1hHYlVRamtRSkhlN2U4ZXU1Z2FSd3V2N3hOU3YtMVNwNTFBSkhia3pSYV9EeUN1djVmaUVVd3huOE5wN2NFeE1SYkxJdFJnZ1RqN3RmcmJqdG41RFE0R0JHMVloeTVMRDJvWUpCaVNXWm5ybHdwOHJ3RGpzSzNWQU1zb0R3?oc=5)
+
+2026-12-22
+
+Fonte: [FarmaciaVirtuale.it](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMkFhWVBJdWlpVHgwVlhyVFJ5Znh0a0x1bVhCT1h5STAzX1hHYlVRamtRSkhlN2U4ZXU1Z2FSd3V2N3hOU3YtMVNwNTFBSkhia3pSYV9EeUN1djVmaUVVd3huOE5wN2NFeE1SYkxJdFJnZ1RqN3RmcmJqdG41RFE0R0JHMVloeTVMRDJvWUpCaVNXWm5ybHdwOHJ3RGpzSzNWQU1zb0R3?oc=5)
+
+---
+
+### [Criptosporidiosi, legionellosi e salmonellosi con 1 °C in più: 5 gesti quotidiani per proteggersi a casa e a tavola](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOek80U3RYNURhdE1rYU1JOTlLUENkemFVYnQtaGJkcG53eGI4QzhKVHR3aWs2ZzBSclFoX245cjVBSHpzVU1YTzFzZlZiOWlmVTR3Q0hyZkZtS2M3Y2oxakpMSjcycjVSNGxyb3lyZWNROFczZGEtbkZBbjVDRVZQVW9YV042aE9hU3F2OWVLVkktQ2NKdzhJbmZXNlZURUVRZ0U3YlVfazNpcFMtMzM1U1VVeXpGMEFxSlFyeXh1UDhqcUN6R1lQRllGYk5ocGJKY2piamtmZ1ppSWRGd0JNejBlVVRNcnFVTXAzaw?oc=5)
+
+2026-12-21
+
+Fonte: [My-personaltrainer](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOek80U3RYNURhdE1rYU1JOTlLUENkemFVYnQtaGJkcG53eGI4QzhKVHR3aWs2ZzBSclFoX245cjVBSHpzVU1YTzFzZlZiOWlmVTR3Q0hyZkZtS2M3Y2oxakpMSjcycjVSNGxyb3lyZWNROFczZGEtbkZBbjVDRVZQVW9YV042aE9hU3F2OWVLVkktQ2NKdzhJbmZXNlZURUVRZ0U3YlVfazNpcFMtMzM1U1VVeXpGMEFxSlFyeXh1UDhqcUN6R1lQRllGYk5ocGJKY2piamtmZ1ppSWRGd0JNejBlVVRNcnFVTXAzaw?oc=5)
+
+---
 
 ### [Maxi intossicazione dopo congresso a Turi, 4 ricoverati: ipotesi salmonella e escherichia coli. Sospetti su mozzarella - Quinto Potere](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcVluSjU3ZHo1ZFpyZ3p5TGZCSkRuZlE3cEpxNjZBRzBUb1BGLTNKeHF1TG42bFMzcVNTbTdGQVVNZjVtQ3ctdjlqNzVTQkJMaGdRY1VmbkpvOEluS1ZheHBEYWkycXpBYzlXVjBhMUpUenZjQkNpalc4dDZYTTRBVmVyTjZZbnFSU2NMYkhuSWJhVUdwZ1lhcXlrOTNvYmZVVS1iWjdmSVUyanprVWE2SXdJWVhvZ2h2dkh4OVhBSTc3RVlaRjZSNEhMMHRuNGF2bS15SlRtUUJwTDRR?oc=5)
 

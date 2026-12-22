@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Amikacin. 10 indicazioni previste."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su Amikacin
@@ -43,6 +43,26 @@ Questa pagina combina le indicazioni previste dall’IA per Amikacin con le ulti
 </div>
 
 ## Notizie correlate (50)
+
+### [Mango pre-tagliato sospettato in un'epidemia di Salmonella nel Regno Unito](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0VQQjFiMWYwVjFwSmR2MVphXzJtaEs1blZxSW9uWU5KQm92elNOYVFuR2Exd1B5bFpfTEJVUW9jOE1Vel9XU2RrNG93STRfaXp5ZjU0eDJMUUctNjlFZVdQR0lCRjhkZENnWGR5bVlzM2Q4WDg1Z2s3RW15aUVaSUM4cWdyeFp5XzY2Z1ZyR1VSVDFaRDNDUTZRZGJNM0dsb1hVck02YnpVblRpanlocDZsMmpnWkwz?oc=5)
+
+2026-12-22 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
+
+Fonte: [FreshPlaza](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0VQQjFiMWYwVjFwSmR2MVphXzJtaEs1blZxSW9uWU5KQm92elNOYVFuR2Exd1B5bFpfTEJVUW9jOE1Vel9XU2RrNG93STRfaXp5ZjU0eDJMUUctNjlFZVdQR0lCRjhkZENnWGR5bVlzM2Q4WDg1Z2s3RW15aUVaSUM4cWdyeFp5XzY2Z1ZyR1VSVDFaRDNDUTZRZGJNM0dsb1hVck02YnpVblRpanlocDZsMmpnWkwz?oc=5)
+
+---
+
+### [Salmonella nelle uova tra le principali cause di focolai alimentari nell’Ue](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMkFhWVBJdWlpVHgwVlhyVFJ5Znh0a0x1bVhCT1h5STAzX1hHYlVRamtRSkhlN2U4ZXU1Z2FSd3V2N3hOU3YtMVNwNTFBSkhia3pSYV9EeUN1djVmaUVVd3huOE5wN2NFeE1SYkxJdFJnZ1RqN3RmcmJqdG41RFE0R0JHMVloeTVMRDJvWUpCaVNXWm5ybHdwOHJ3RGpzSzNWQU1zb0R3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
+
+Fonte: [FarmaciaVirtuale.it](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMkFhWVBJdWlpVHgwVlhyVFJ5Znh0a0x1bVhCT1h5STAzX1hHYlVRamtRSkhlN2U4ZXU1Z2FSd3V2N3hOU3YtMVNwNTFBSkhia3pSYV9EeUN1djVmaUVVd3huOE5wN2NFeE1SYkxJdFJnZ1RqN3RmcmJqdG41RFE0R0JHMVloeTVMRDJvWUpCaVNXWm5ybHdwOHJ3RGpzSzNWQU1zb0R3?oc=5)
+
+---
 
 ### [Da Montesilvano ad Amatrice, gli amici di Matteo Di Giulio fanno il tifo a bordo ring - Terre Marsicane](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUXlGTmxxLW5PZjV3OUxkVUZVMU04ekZjMFYyWFZkUS1uLUFEaHhDVENENUFCODR0LUdzbnh1S1ZYZzNGNFBVYWZyM0FuaHlUYVlqVFY1azZDdGFuOEx3ODV6YVJGYllSVklnN2puSjVrd2hIOTVxekVOYzVHeE8wUlB3bjlZQjM3THFybnd6X09OVi04bmc?oc=5)
 
@@ -131,6 +151,16 @@ Fonte: [Siena Club Fedelissimi 1970](https://news.google.com/rss/articles/CBMi5g
 <span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
 
 Fonte: [PianetaEmpoli](https://news.google.com/rss/articles/CBMibkFVX3lxTE5WekdTRnU5Zkt0WG5OVlhsS1IydEhPSWNQdDNTVVFQMzJ2MVpZVWFDeFlWbmdQWFNzSmxxSGpZbHZjYnpybUhfcVJ3TU1kMW1qMmFzbnJMaFVqSVhheWhvaUg0OE5USE5fX1R0a3VB?oc=5)
+
+---
+
+### [Criptosporidiosi, legionellosi e salmonellosi con 1 °C in più: 5 gesti quotidiani per proteggersi a casa e a tavola](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOek80U3RYNURhdE1rYU1JOTlLUENkemFVYnQtaGJkcG53eGI4QzhKVHR3aWs2ZzBSclFoX245cjVBSHpzVU1YTzFzZlZiOWlmVTR3Q0hyZkZtS2M3Y2oxakpMSjcycjVSNGxyb3lyZWNROFczZGEtbkZBbjVDRVZQVW9YV042aE9hU3F2OWVLVkktQ2NKdzhJbmZXNlZURUVRZ0U3YlVfazNpcFMtMzM1U1VVeXpGMEFxSlFyeXh1UDhqcUN6R1lQRllGYk5ocGJKY2piamtmZ1ppSWRGd0JNejBlVVRNcnFVTXAzaw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">salmonellosi</span>
+
+<span class="news-basis">Collegamento: “salmonellosi” → indicazione prevista «salmonellosis» (L5)</span>
+
+Fonte: [My-personaltrainer](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOek80U3RYNURhdE1rYU1JOTlLUENkemFVYnQtaGJkcG53eGI4QzhKVHR3aWs2ZzBSclFoX245cjVBSHpzVU1YTzFzZlZiOWlmVTR3Q0hyZkZtS2M3Y2oxakpMSjcycjVSNGxyb3lyZWNROFczZGEtbkZBbjVDRVZQVW9YV042aE9hU3F2OWVLVkktQ2NKdzhJbmZXNlZURUVRZ0U3YlVfazNpcFMtMzM1U1VVeXpGMEFxSlFyeXh1UDhqcUN6R1lQRllGYk5ocGJKY2piamtmZ1ppSWRGd0JNejBlVVRNcnFVTXAzaw?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Fonte: [Corriere di Ragusa](https://news.google.com/rss/articles/CBMigwJBVV95cUx
 <span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
 
 Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMioAFBVV95cUxOTTlJT2RiUWx1RTZ1ajA0TEt3cUtEUFhqcDUyT3JIUnFnbXNIT2Fvc2UyUktiNTJYbmxRT0tWdTY1bVJxU3ZhYlpDOVRGSDVKZDItdlhGRnBWOUJoZVFyWGszaHJEZEZUYU9BeXRpOTR5VnBubkZlOE9hSFVQOUtXZFF2cWpXdnQ3UDJCM3JEeXFzTDVFdnpjeF8xd0FKQ2h2?oc=5)
-
----
-
-### [Ragusa: salmonella nella rete idrica di Vittoria, il sindaco vieta l’uso dell’acqua - la Repubblica](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdC1SdFl2aGJQbjVVM2N0S3pRLVZuUFkzRmJOTXQ5dDZiZ0QwTF9HNWhkWUVYS1NiQmg5UEhDLS1IX2k4MTlwNnRnNG1oZUpJQXNzcUVZZjk0S3dhN1JzZEQtRVpZbFBhUVBGRWtMaGN4VTluTFlsZkRsbHUwQWdnRFhfeTZSYWk2S2tDSDh1MmFYVFpwQldLS1lGUUxYYkVQdV9HRXo5ZW9ORGtFSG1kZDU1LVRlLVNBSWRkc0RNS29BSWtNSjRTS3BIckhqMW5qdmd6Q3MybV9JZEExQkJPVmRR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdC1SdFl2aGJQbjVVM2N0S3pRLVZuUFkzRmJOTXQ5dDZiZ0QwTF9HNWhkWUVYS1NiQmg5UEhDLS1IX2k4MTlwNnRnNG1oZUpJQXNzcUVZZjk0S3dhN1JzZEQtRVpZbFBhUVBGRWtMaGN4VTluTFlsZkRsbHUwQWdnRFhfeTZSYWk2S2tDSDh1MmFYVFpwQldLS1lGUUxYYkVQdV9HRXo5ZW9ORGtFSG1kZDU1LVRlLVNBSWRkc0RNS29BSWtNSjRTS3BIckhqMW5qdmd6Q3MybV9JZEExQkJPVmRR?oc=5)
-
----
-
-### [Salmonella nelle uova, EFSA: è la causa più frequente di infezioni alimentari - Help Consumatori](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTG5OUW1SYmxaQkdWcXBIc1gwUk9qdkxmR3pPdDExell2N0RnLUpmb19kdmF3aWN3YnBPTThkWlAtb011amhsTVZYZGlTUjdhWFBISW9VMXdJRWIwNUtndS05RFJkNnA3Uzlpek84bEsyNVlkWUVQZ25qejFtSW1SNC1reHYtTkRKMnVZTkhlVmdSUURla2tlMUwzZlJPSnFjaHdkbER5TlJDM3c?oc=5)
-
-2026-12-10 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [Help Consumatori](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTG5OUW1SYmxaQkdWcXBIc1gwUk9qdkxmR3pPdDExell2N0RnLUpmb19kdmF3aWN3YnBPTThkWlAtb011amhsTVZYZGlTUjdhWFBISW9VMXdJRWIwNUtndS05RFJkNnA3Uzlpek84bEsyNVlkWUVQZ25qejFtSW1SNC1reHYtTkRKMnVZTkhlVmdSUURla2tlMUwzZlJPSnFjaHdkbER5TlJDM3c?oc=5)
-
----
-
-### [Vittoria, allarme salmonella nell’acqua: scatta l’obbligo di bollitura prima di berla - La Sicilia](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeXFLeEpzaFRVRE1QbTd3TmpkUGVlUXVBQnFSRkhmU2J6cDhia1VZd1U4ckZNRGFrb3JIMTh4RVlOaHlXa2plN3hTLUpWZzJpdTJROHRvcWo5aWlaRkQ0TmJfclp5OFI0MEJsNjJJNTRvdnRnTFZQZUttOHVnTk9RTDB6MmV1LVItbnVhbm9sMVZlZzRPLVZPaHNNWHFJemJPSHU0QkUtWEgzNzBNXzd0LWFtV2QzTmhtLTV6OWhmVUowUldzUkp5M0Z0SHZld1E?oc=5)
-
-2026-12-10 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [La Sicilia](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeXFLeEpzaFRVRE1QbTd3TmpkUGVlUXVBQnFSRkhmU2J6cDhia1VZd1U4ckZNRGFrb3JIMTh4RVlOaHlXa2plN3hTLUpWZzJpdTJROHRvcWo5aWlaRkQ0TmJfclp5OFI0MEJsNjJJNTRvdnRnTFZQZUttOHVnTk9RTDB6MmV1LVItbnVhbm9sMVZlZzRPLVZPaHNNWHFJemJPSHU0QkUtWEgzNzBNXzd0LWFtV2QzTmhtLTV6OWhmVUowUldzUkp5M0Z0SHZld1E?oc=5)
 
 ---
 
