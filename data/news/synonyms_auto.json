@@ -1,6 +1,6 @@
 {
   "description": "新聞比對用的預測適應症在地同義詞，由 scripts/build_news_synonyms.py 產生（頁面中文名＋claude CLI，過程式檢查）；人工維護的在 synonyms.json。",
-  "generated": "2026-12-02",
+  "generated": "2026-12-22",
   "synonyms": {
     "abdominal cystic lymphangioma": {
       "terms": [
@@ -284,6 +284,14 @@
         "Malformazione aortica": "page"
       }
     },
+    "aromatase excess syndrome": {
+      "terms": [
+        "sindrome da eccesso di aromatasi"
+      ],
+      "sources": {
+        "sindrome da eccesso di aromatasi": "llm"
+      }
+    },
     "arrhythmogenic right ventricular cardiomyopathy": {
       "terms": [
         "cardiomiopatia aritmogena",
@@ -328,6 +336,14 @@
       "sources": {
         "ADHD": "llm",
         "deficit di attenzione e iperattività": "llm"
+      }
+    },
+    "autoimmune disease of peripheral nervous system": {
+      "terms": [
+        "Malattia autoimmune del sistema nervoso periferico"
+      ],
+      "sources": {
+        "Malattia autoimmune del sistema nervoso periferico": "page"
       }
     },
     "autoimmune oophoritis": {
@@ -430,10 +446,12 @@
     },
     "biotin metabolic disease": {
       "terms": [
-        "Malattia metabolica della biotina"
+        "Malattia metabolica della biotina",
+        "Malattia del metabolismo della biotina"
       ],
       "sources": {
-        "Malattia metabolica della biotina": "page"
+        "Malattia metabolica della biotina": "page",
+        "Malattia del metabolismo della biotina": "page"
       }
     },
     "bipolar disorder": {
@@ -938,6 +956,14 @@
         "analbuminemia congenita": "llm"
       }
     },
+    "congenital hypotrichosis with juvenile macular dystrophy": {
+      "terms": [
+        "ipotricosi congenita con distrofia maculare giovanile"
+      ],
+      "sources": {
+        "ipotricosi congenita con distrofia maculare giovanile": "page"
+      }
+    },
     "congenital ichthyosiform erythroderma": {
       "terms": [
         "eritrodermia ittiosiforme congenita"
@@ -1113,7 +1139,9 @@
         "histrionic personality disorder",
         "hypersplenism",
         "benign prostatic hyperplasia",
-        "tricuspid valve prolapse"
+        "tricuspid valve prolapse",
+        "insomnia",
+        "hypertrichosis"
       ],
       "sources": {
         "rhabdomyosarcoma": "page",
@@ -1131,15 +1159,19 @@
         "histrionic personality disorder": "page",
         "hypersplenism": "page",
         "benign prostatic hyperplasia": "page",
-        "tricuspid valve prolapse": "page"
+        "tricuspid valve prolapse": "page",
+        "insomnia": "page",
+        "hypertrichosis": "page"
       }
     },
     "disease of orbital region": {
       "terms": [
-        "malattia della regione orbitale"
+        "malattia della regione orbitale",
+        "Malattia della regione orbitaria"
       ],
       "sources": {
-        "malattia della regione orbitale": "page"
+        "malattia della regione orbitale": "page",
+        "Malattia della regione orbitaria": "page"
       }
     },
     "disorder of tyrosine metabolism": {
@@ -1369,11 +1401,13 @@
     "feline acquired immunodeficiency syndrome": {
       "terms": [
         "AIDS felina",
-        "AIDS del gatto"
+        "AIDS del gatto",
+        "Sindrome da immunodeficienza acquisita felina"
       ],
       "sources": {
         "AIDS felina": "llm",
-        "AIDS del gatto": "llm"
+        "AIDS del gatto": "llm",
+        "Sindrome da immunodeficienza acquisita felina": "page"
       }
     },
     "female breast carcinoma": {
@@ -1470,10 +1504,12 @@
     },
     "gastric adenocarcinoma and proximal polyposis of the stomach": {
       "terms": [
-        "GAPPS"
+        "GAPPS",
+        "Adenocarcinoma gastrico e poliposi gastrica prossimale"
       ],
       "sources": {
-        "GAPPS": "llm"
+        "GAPPS": "llm",
+        "Adenocarcinoma gastrico e poliposi gastrica prossimale": "page"
       }
     },
     "gastroduodenitis": {
@@ -1556,6 +1592,14 @@
       "sources": {
         "Gotta": "page",
         "artrite gottosa": "llm"
+      }
+    },
+    "granulomatous disease, chronic, autosomal recessive": {
+      "terms": [
+        "Malattia granulomatosa cronica autosomica recessiva"
+      ],
+      "sources": {
+        "Malattia granulomatosa cronica autosomica recessiva": "page"
       }
     },
     "griscelli syndrome": {
@@ -1880,6 +1924,20 @@
       ],
       "sources": {
         "miosite da corpi inclusi": "llm"
+      }
+    },
+    "indolent plasma cell myeloma": {
+      "terms": [
+        "mieloma smoldering",
+        "mieloma multiplo smoldering",
+        "mieloma indolente",
+        "mieloma multiplo asintomatico"
+      ],
+      "sources": {
+        "mieloma smoldering": "llm",
+        "mieloma multiplo smoldering": "llm",
+        "mieloma indolente": "llm",
+        "mieloma multiplo asintomatico": "llm"
       }
     },
     "infection-related hemolytic uremic syndrome": {
@@ -2261,11 +2319,13 @@
     "malignant hypertensive renal disease": {
       "terms": [
         "nefropatia ipertensiva maligna",
-        "nefrosclerosi maligna"
+        "nefrosclerosi maligna",
+        "Malattia renale ipertensiva maligna"
       ],
       "sources": {
         "nefropatia ipertensiva maligna": "page",
-        "nefrosclerosi maligna": "llm"
+        "nefrosclerosi maligna": "llm",
+        "Malattia renale ipertensiva maligna": "page"
       }
     },
     "malignant hyperthermia of anesthesia": {
@@ -2378,10 +2438,12 @@
     },
     "migraine disorder": {
       "terms": [
-        "Emicrania"
+        "Emicrania",
+        "disturbo emicranico"
       ],
       "sources": {
-        "Emicrania": "page"
+        "Emicrania": "page",
+        "disturbo emicranico": "page"
       }
     },
     "migraine with brainstem aura": {
@@ -2498,10 +2560,12 @@
     },
     "myiasis": {
       "terms": [
-        "miasi"
+        "miasi",
+        "Miiasi"
       ],
       "sources": {
-        "miasi": "llm"
+        "miasi": "llm",
+        "Miiasi": "page"
       }
     },
     "myocardial ischemia": {
@@ -2590,6 +2654,14 @@
       ],
       "sources": {
         "tumore delle ghiandole salivari maggiori": "llm"
+      }
+    },
+    "nephrogenic syndrome of inappropriate antidiuresis": {
+      "terms": [
+        "Sindrome nefrogenica da inappropriata antidiuresi"
+      ],
+      "sources": {
+        "Sindrome nefrogenica da inappropriata antidiuresi": "page"
       }
     },
     "nephrotic syndrome": {
@@ -3032,6 +3104,16 @@
         "distrofia neuroassonale infantile": "llm"
       }
     },
+    "plasma cell myeloma": {
+      "terms": [
+        "Mieloma plasmacellulare",
+        "mieloma multiplo"
+      ],
+      "sources": {
+        "Mieloma plasmacellulare": "page",
+        "mieloma multiplo": "llm"
+      }
+    },
     "plasmodium falciparum malaria": {
       "terms": [
         "Malaria da Plasmodium falciparum",
@@ -3310,6 +3392,16 @@
         "disturbi del movimento funzionali": "llm"
       }
     },
+    "pulmonary arterial hypertension": {
+      "terms": [
+        "ipertensione arteriosa polmonare",
+        "ipertensione polmonare arteriosa"
+      ],
+      "sources": {
+        "ipertensione arteriosa polmonare": "llm",
+        "ipertensione polmonare arteriosa": "llm"
+      }
+    },
     "pulmonary arteriovenous malformation": {
       "terms": [
         "malformazione arterovenosa polmonare",
@@ -3535,11 +3627,13 @@
     "rheumatoid nodulosis": {
       "terms": [
         "Noduolosi reumatoide",
-        "nodulosi reumatoide"
+        "nodulosi reumatoide",
+        "Noduli reumatoidi"
       ],
       "sources": {
         "Noduolosi reumatoide": "page",
-        "nodulosi reumatoide": "llm"
+        "nodulosi reumatoide": "llm",
+        "Noduli reumatoidi": "page"
       }
     },
     "rheumatoid vasculitis": {
@@ -3552,10 +3646,12 @@
     },
     "rosacea conjunctivitis": {
       "terms": [
-        "Congiuntivite da rosacea"
+        "Congiuntivite da rosacea",
+        "Congiuntivite rosacea"
       ],
       "sources": {
-        "Congiuntivite da rosacea": "page"
+        "Congiuntivite da rosacea": "page",
+        "Congiuntivite rosacea": "page"
       }
     },
     "sacrum chordoma": {
@@ -3830,6 +3926,14 @@
         "tendiniti": "llm"
       }
     },
+    "thiamine-responsive dysfunction syndrome": {
+      "terms": [
+        "Sindrome da disfunzione tiamino-responsiva"
+      ],
+      "sources": {
+        "Sindrome da disfunzione tiamino-responsiva": "page"
+      }
+    },
     "thrombocytopenia": {
       "terms": [
         "trombocitopenia",
@@ -3958,10 +4062,12 @@
     },
     "trigeminal nerve neoplasm": {
       "terms": [
-        "tumore del nervo trigemino"
+        "tumore del nervo trigemino",
+        "Neoplasia del nervo trigemino"
       ],
       "sources": {
-        "tumore del nervo trigemino": "page"
+        "tumore del nervo trigemino": "page",
+        "Neoplasia del nervo trigemino": "page"
       }
     },
     "trigeminal neuralgia": {
@@ -4170,7 +4276,7 @@
       "Disturbo dello sviluppo sessuale 46,XY da difetto della steroidogenesi testicolare": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）"
     },
     "acne": {
-      "acne": "跟英文標準名相同（已是比對鍵）"
+      "acne": "跟英文標準名相同（已是比對鍵）；同一個詞指到 2 個預測病名（['acne', 'disease']）"
     },
     "acromesomelic dysplasia, campailla martinelli type": {
       "displasia acromesomelica, tipo Campailla Martinelli": "含標點（不是單一說法）"
@@ -4217,11 +4323,16 @@
     "c1 inhibitor deficiency": {
       "angioedema ereditario": "同一個詞指到 3 個預測病名（['angioedema', 'c1 inhibitor deficiency', 'hereditary angioedema with c1inh deficiency']）"
     },
+    "cholesterol-ester transfer protein deficiency": {
+      "Deficit della proteina di trasferimento degli esteri del colesterolo": "長度不在 4～60 字或超過 6 個詞",
+      "Deficit di proteina di trasferimento degli esteri del colesterolo": "長度不在 4～60 字或超過 6 個詞"
+    },
     "cholesteryl ester storage disease": {
       "malattia da accumulo di esteri del colesterolo": "長度不在 4～60 字或超過 6 個詞"
     },
     "congenital disorder of glycosylation with defective fucosylation": {
-      "Malattia congenita della glicosilazione con difetto di fucosilazione": "長度不在 4～60 字或超過 6 個詞"
+      "Malattia congenita della glicosilazione con difetto di fucosilazione": "長度不在 4～60 字或超過 6 個詞",
+      "Disturbo congenito della glicosilazione con fucosilazione difettosa": "長度不在 4～60 字或超過 6 個詞"
     },
     "cytomegalovirus infection": {
       "CMV": "長度不在 4～60 字或超過 6 個詞"
@@ -4232,6 +4343,9 @@
     },
     "dermatofibrosarcoma protuberans": {
       "dermatofibrosarcoma protuberans": "跟英文標準名相同（已是比對鍵）"
+    },
+    "disease": {
+      "acne": "同一個詞指到 2 個預測病名（['acne', 'disease']）"
     },
     "feline acquired immunodeficiency syndrome": {
       "FIV": "長度不在 4～60 字或超過 6 個詞"
@@ -4291,6 +4405,9 @@
     "mammary paget disease": {
       "malattia di Paget del capezzolo": "同一個詞指到 2 個預測病名（['mammary paget disease', 'nipple carcinoma']）"
     },
+    "manic bipolar affective disorder": {
+      "Disturbo affettivo bipolare, fase maniacale": "含標點（不是單一說法）"
+    },
     "meningococcemia": {
       "meningococcemia": "跟英文標準名相同（已是比對鍵）"
     },
@@ -4325,10 +4442,16 @@
       "Ipertensione polmonare da malattia polmonare e/o ipossia": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）"
     },
     "pulmonary hypertension with unclear multifactorial mechanism": {
-      "Ipertensione polmonare con meccanismo multifattoriale poco chiaro": "長度不在 4～60 字或超過 6 個詞"
+      "Ipertensione polmonare con meccanismo multifattoriale poco chiaro": "長度不在 4～60 字或超過 6 個詞",
+      "Ipertensione polmonare con meccanismo multifattoriale non chiaro": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "renal hypodysplasia/aplasia": {
+      "Displasia/aplasia renale": "含標點（不是單一說法）",
+      "Ipodisplasia/aplasia renale": "含標點（不是單一說法）"
     },
     "retinal dystrophy with or without extraocular anomalies": {
-      "Distrofia retinica con o senza anomalie extraoculari": "長度不在 4～60 字或超過 6 個詞"
+      "Distrofia retinica con o senza anomalie extraoculari": "長度不在 4～60 字或超過 6 個詞",
+      "Retinopatia distrofica con o senza anomalie extraoculari": "長度不在 4～60 字或超過 6 個詞"
     },
     "rheumatoid arthritis": {
       "Artrite reumatoide": "人工同義詞表已把這個詞給「arthritis」"
@@ -5114,6 +5237,10 @@
     "osteoarthritis": "2026-12-02",
     "osteogenesis imperfecta-retinopathy-seizures-intellectual disability syndrome": "2026-12-02",
     "osteoradionecrosis of the mandible": "2026-12-02",
-    "otitis externa": "2026-12-02"
+    "otitis externa": "2026-12-02",
+    "aromatase excess syndrome": "2026-12-21",
+    "indolent plasma cell myeloma": "2026-12-21",
+    "plasma cell myeloma": "2026-12-21",
+    "pulmonary arterial hypertension": "2026-12-21"
   }
 }

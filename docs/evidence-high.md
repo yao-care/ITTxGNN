@@ -3,7 +3,7 @@ layout: default
 title: Prove elevate (L1-L2)
 nav_order: 21
 permalink: /evidence-high/
-description: "20 medicinali con livello di evidenza L1–L2 su questo sito (Italia), ad es. Bupropion, Cefprozil, Clomipramine, con indicazione principale prevista, confezioni AIFA (AIC) e verifiche per ciascuno."
+description: "25 medicinali con livello di evidenza L1–L2 su questo sito (Italia), ad es. Bupropion, Cefprozil, Clomipramine, con indicazione principale prevista, confezioni AIFA (AIC) e verifiche per ciascuno."
 ---
 
 # Prove elevate (L1-L2)

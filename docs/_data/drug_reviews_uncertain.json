@@ -466,6 +466,19 @@
    "note": "市場段落的表已改成程式表（列出證據包全部紀錄），這句講「表上列出的許可」的狀態或劑型；2026-11-24 對照證據包與事實層仍成立，但沒有數字可由程式改寫，事實變動時不會自動跟著改（checker M3 會擋）。",
    "resolution": "2026-11-24 第二輪：程式表列出的 20 張（證據包收錄的全部紀錄）都是 cpr rivestite（口服錠），句子只講「列出的」許可，成立，不改頁面。",
    "resolved": "2026-11-24"
+  },
+  {
+   "file": "levocarnitina.md",
+   "drug": "levocarnitina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'levocarnitine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1149 has no mechanism entry"
   }
  ]
 }

@@ -14,17 +14,17 @@ I livelli di evidenza vanno da L1 (evidenza clinica più solida) a L5 (solo prev
 ## Dati del sito
 
 - Set di dati dei farmaci: AIFA, liste dei farmaci di classe A e di classe H per principio attivo (30/09/2025) — https://www.aifa.gov.it/documents/20142/3442801/Classe_A_per_principio_attivo_30-09-2025.csv, https://www.aifa.gov.it/documents/20142/3442801/Classe_H_per_principio_attivo_30-09-2025.csv; stato amministrativo dell'AIC: AIFA open data confezioni.csv — https://drive.aifa.gov.it/farmaci/confezioni.csv
-- Livelli di evidenza dei 437 report sui farmaci: L1 7 · L2 13 · L3 17 · L4 24 · L5 358 · N/A 18 (N/A = Solo usi noti (nessuna nuova previsione))
+- Livelli di evidenza dei 546 report sui farmaci: L1 8 · L2 17 · L3 21 · L4 25 · L5 454 · N/A 21 (N/A = Solo usi noti (nessuna nuova previsione))
 <!-- site-data:end -->
 
 ## Contenuti principali
 
 - `/` Previsioni di Riposizionamento dei Farmaci — Previsioni di riposizionamento dei farmaci basate sull'IA per l'Italia. Analisi basata sulle evidenze di possibili nuove indicazioni terapeutiche dei farmaci autorizzati.
 - `/drugs/` Tutti i farmaci — Tutte le schede di validazione dei farmaci e le statistiche sui livelli di prova in ITTxGNN.
-- `/evidence-high/` Prove elevate (L1-L2) — Candidati al riposizionamento dei farmaci di livello L1-L2 in ITTxGNN, supportati da studi clinici o revisioni sistematiche.
+- `/evidence-high/` Prove elevate (L1-L2) — 25 medicinali con livello di evidenza L1–L2 su questo sito (Italia), ad es. Bupropion, Cefprozil, Clomipramine, con indicazione principale prevista, confezioni AIFA (AIC) e verifiche per ciascuno.
 - `/clinical-trial-evidence/` Farmaci con evidenze da studi per una nuova indicazione — Farmaci di classe A e H (liste AIFA) la cui nuova indicazione prevista da TxGNN ha evidenze da studi clinici (L1-L2): indicazione, livello, studi.
-- `/evidence-medium/` Prove moderate (L3-L4) — Candidati al riposizionamento dei farmaci di livello L3-L4 in ITTxGNN, sostenuti da prove osservazionali o precliniche.
-- `/evidence-low/` Solo previsione del modello (L5) — Candidati di livello L5 in ITTxGNN: solo previsione del modello, ancora senza prove cliniche o di letteratura.
+- `/evidence-medium/` Prove moderate (L3-L4) — 46 medicinali con livello di evidenza L3–L4 su questo sito (Italia), ad es. Calcipotriol, Citalopram, Clobetasol, con indicazione principale prevista, confezioni AIFA (AIC) e verifiche per ciascuno.
+- `/evidence-low/` Solo previsione del modello (L5) — 440 medicinali con livello di evidenza L5 su questo sito (Italia), ad es. Anastrozole, Aripiprazole, Bisoprolol, con indicazione principale prevista, confezioni AIFA (AIC) e verifiche per ciascuno.
 - `/methodology/` Metodologia — Come ITTxGNN genera e valida le previsioni: previsione tramite il modello TxGNN (apprendimento profondo), raccolta delle prove, classificazione L1-L5 e raccomandazioni decisionali.
 - `/guide/` Guida per l'utente — Guida per l'utente di ITTxGNN: come cercare i farmaci, leggere i livelli di prova e interpretare le raccomandazioni.
 - `/sources/` Fonti dei dati — Le fonti dei dati alla base di ITTxGNN: liste AIFA dei farmaci di classe A e H e stato delle AIC (confezioni.csv), TxGNN, ClinicalTrials.gov, PubMed e DrugBank.

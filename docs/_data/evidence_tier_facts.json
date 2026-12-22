@@ -1,15 +1,15 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
  "high": {
-  "count": 20,
+  "count": 25,
   "by_level": {
-   "L1": 7,
-   "L2": 13
+   "L1": 8,
+   "L2": 17
   },
-  "with_current": 20,
+  "with_current": 25,
   "none_current": 0,
-  "without_data": 4,
-  "with_reviews": 18,
+  "without_data": 5,
+  "with_reviews": 20,
   "rows": [
    {
     "t": "Bupropion",
@@ -78,6 +78,17 @@
     "x": 0
    },
    {
+    "t": "Ribavirina",
+    "u": "/drugs/ribavirina/",
+    "l": "L1",
+    "i": "Infezione cronica da virus dell'epatite B",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Tacrolimus",
     "u": "/drugs/tacrolimus/",
     "l": "L1",
@@ -100,6 +111,17 @@
     "x": 0
    },
    {
+    "t": "Atorvastatina",
+    "u": "/drugs/atorvastatina/",
+    "l": "L2",
+    "i": "Infezione da HIV",
+    "lt": 0,
+    "lv": 16,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Clozapina",
     "u": "/drugs/clozapina/",
     "l": "L2",
@@ -109,6 +131,17 @@
     "r": 3,
     "rs": "„Tutte le autorizzazioni registrate sono valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è…",
     "x": 0
+   },
+   {
+    "t": "Eslicarbazepina",
+    "u": "/drugs/eslicarbazepina/",
+    "l": "L2",
+    "i": "Disturbo emicranico",
+    "lt": 4,
+    "lv": 4,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Everolimus",
@@ -221,6 +254,28 @@
     "x": 0
    },
    {
+    "t": "Sucralfato",
+    "u": "/drugs/sucralfato/",
+    "l": "L2",
+    "i": "Reflusso duodeno-gastrico",
+    "lt": 7,
+    "lv": 6,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Vinorelbina",
+    "u": "/drugs/vinorelbina/",
+    "l": "L2",
+    "i": "Sarcoma di Ewing",
+    "lt": 6,
+    "lv": 6,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Vinorelbine",
     "u": "/drugs/vinorelbine/",
     "l": "L2",
@@ -243,15 +298,15 @@
   }
  },
  "medium": {
-  "count": 41,
+  "count": 46,
   "by_level": {
-   "L3": 17,
-   "L4": 24
+   "L3": 21,
+   "L4": 25
   },
-  "with_current": 41,
+  "with_current": 46,
   "none_current": 0,
-  "without_data": 10,
-  "with_reviews": 36,
+  "without_data": 11,
+  "with_reviews": 40,
   "rows": [
    {
     "t": "Calcipotriol",
@@ -287,6 +342,17 @@
     "x": 0
    },
    {
+    "t": "Clomipramina",
+    "u": "/drugs/clomipramina/",
+    "l": "L3",
+    "i": "Disturbo d'ansia",
+    "lt": 4,
+    "lv": 4,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Clonazepam",
     "u": "/drugs/clonazepam/",
     "l": "L3",
@@ -318,6 +384,17 @@
     "r": 2,
     "rs": "Rimosso: «ma le due autorizzazioni risultano oggi tutte revocate»",
     "x": 0
+   },
+   {
+    "t": "Fludarabina",
+    "u": "/drugs/fludarabina/",
+    "l": "L3",
+    "i": "Mieloma plasmacellulare",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Goserelin",
@@ -362,6 +439,28 @@
     "r": 2,
     "rs": "Le confezioni BUCCOLAM risultano autorizzate, non cancellate",
     "x": 0
+   },
+   {
+    "t": "Nitroglicerina",
+    "u": "/drugs/nitroglicerina/",
+    "l": "L3",
+    "i": "Ipertensione polmonare",
+    "lt": 0,
+    "lv": 20,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Nortriptilina",
+    "u": "/drugs/nortriptilina/",
+    "l": "L3",
+    "i": "Disturbo da deficit di attenzione e iperattività",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Pimozide",
@@ -483,6 +582,17 @@
     "r": 0,
     "rs": "",
     "x": 0
+   },
+   {
+    "t": "Cefazolina",
+    "u": "/drugs/cefazolina/",
+    "l": "L4",
+    "i": "Otite media infettiva",
+    "lt": 5,
+    "lv": 5,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Dronedarone",
@@ -716,14 +826,14 @@
   }
  },
  "low": {
-  "count": 358,
+  "count": 454,
   "by_level": {
-   "L5": 358
+   "L5": 454
   },
-  "with_current": 356,
-  "none_current": 2,
-  "without_data": 76,
-  "with_reviews": 311,
+  "with_current": 451,
+  "none_current": 3,
+  "without_data": 100,
+  "with_reviews": 353,
   "rows": [
    {
     "t": "Anastrozole",
@@ -790,6 +900,17 @@
     "r": 1,
     "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
     "x": 0
+   },
+   {
+    "t": "Ciprofloxacina",
+    "u": "/drugs/ciprofloxacina/",
+    "l": "L5",
+    "i": "Sclerodermia diffusa",
+    "lt": 0,
+    "lv": 20,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Deferasirox",
@@ -869,6 +990,17 @@
     "x": 0
    },
    {
+    "t": "Fentanil",
+    "u": "/drugs/fentanil/",
+    "l": "L5",
+    "i": "Sindrome nefrogenica da inappropriata antidiuresi",
+    "lt": 0,
+    "lv": 20,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Finasteride",
     "u": "/drugs/finasteride/",
     "l": "L5",
@@ -935,6 +1067,39 @@
     "x": 0
    },
    {
+    "t": "Isosorbide Mononitrato",
+    "u": "/drugs/isosorbide-mononitrato/",
+    "l": "L5",
+    "i": "Ipertricosi",
+    "lt": 0,
+    "lv": 20,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Ivabradina",
+    "u": "/drugs/ivabradina/",
+    "l": "L5",
+    "i": "Ipertricosi",
+    "lt": 0,
+    "lv": 20,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Lamotrigina",
+    "u": "/drugs/lamotrigina/",
+    "l": "L5",
+    "i": "Tumore del nervo trigemino",
+    "lt": 0,
+    "lv": 20,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Lamotrigine",
     "u": "/drugs/lamotrigine/",
     "l": "L5",
@@ -979,6 +1144,17 @@
     "x": 0
    },
    {
+    "t": "Levotiroxina",
+    "u": "/drugs/levotiroxina/",
+    "l": "L5",
+    "i": "Ipodisplasia/aplasia renale",
+    "lt": 0,
+    "lv": 20,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Lisinopril",
     "u": "/drugs/lisinopril/",
     "l": "L5",
@@ -988,6 +1164,28 @@
     "r": 1,
     "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
     "x": 0
+   },
+   {
+    "t": "Memantina",
+    "u": "/drugs/memantina/",
+    "l": "L5",
+    "i": "Ipertensione polmonare",
+    "lt": 20,
+    "lv": 20,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Mesalazina",
+    "u": "/drugs/mesalazina/",
+    "l": "L5",
+    "i": "ipotricosi congenita con distrofia maculare giovanile",
+    "lt": 0,
+    "lv": 20,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Mesalazine",
@@ -1012,6 +1210,17 @@
     "x": 0
    },
    {
+    "t": "Metformina",
+    "u": "/drugs/metformina/",
+    "l": "L5",
+    "i": "Sindrome dell'arto rigido focale",
+    "lt": 0,
+    "lv": 20,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Methotrexate",
     "u": "/drugs/methotrexate/",
     "l": "L5",
@@ -1023,6 +1232,28 @@
     "x": 0
    },
    {
+    "t": "Metotrexato",
+    "u": "/drugs/metotrexato/",
+    "l": "L5",
+    "i": "Blastoma polmonare",
+    "lt": 0,
+    "lv": 20,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Olanzapina",
+    "u": "/drugs/olanzapina/",
+    "l": "L5",
+    "i": "Torcicollo parossistico benigno dell'infanzia",
+    "lt": 0,
+    "lv": 20,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Olanzapine",
     "u": "/drugs/olanzapine/",
     "l": "L5",
@@ -1032,6 +1263,17 @@
     "r": 3,
     "rs": "Rimosso: «Inoltre, in Italia tutte le autorizzazioni sono attualmente cancellate»",
     "x": 0
+   },
+   {
+    "t": "Olmesartan Medoxomil",
+    "u": "/drugs/olmesartan-medoxomil/",
+    "l": "L5",
+    "i": "Angina di Prinzmetal",
+    "lt": 0,
+    "lv": 20,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Omeprazole",
@@ -1056,6 +1298,17 @@
     "x": 0
    },
    {
+    "t": "Paroxetina",
+    "u": "/drugs/paroxetina/",
+    "l": "L5",
+    "i": "Sindrome di Ohdo e varianti",
+    "lt": 0,
+    "lv": 20,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Paroxetine",
     "u": "/drugs/paroxetine/",
     "l": "L5",
@@ -1076,6 +1329,39 @@
     "r": 2,
     "rs": "„- Verifica della possibilità di riammissione in commercio di prodotti a base di perindopri…“ → „- Verifica…",
     "x": 0
+   },
+   {
+    "t": "Pravastatina",
+    "u": "/drugs/pravastatina/",
+    "l": "L5",
+    "i": "Infezione da HIV",
+    "lt": 0,
+    "lv": 20,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
+    "t": "Ranolazina",
+    "u": "/drugs/ranolazina/",
+    "l": "L5",
+    "i": "Sindrome nefrogenica da inappropriata antidiuresi",
+    "lt": 20,
+    "lv": 20,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
+    "t": "Rasagilina",
+    "u": "/drugs/rasagilina/",
+    "l": "L5",
+    "i": "PLA2G6-associated neurodegeneration",
+    "lt": 20,
+    "lv": 20,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Rasagiline",
@@ -1111,6 +1397,17 @@
     "x": 0
    },
    {
+    "t": "Rivastigmina",
+    "u": "/drugs/rivastigmina/",
+    "l": "L5",
+    "i": "glaucoma",
+    "lt": 0,
+    "lv": 20,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Rivastigmine",
     "u": "/drugs/rivastigmine/",
     "l": "L5",
@@ -1144,6 +1441,17 @@
     "x": 0
    },
    {
+    "t": "Rosuvastatina",
+    "u": "/drugs/rosuvastatina/",
+    "l": "L5",
+    "i": "Deficit della proteina di trasferimento degli esteri del colesterolo",
+    "lt": 0,
+    "lv": 20,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Salmeterol",
     "u": "/drugs/salmeterol/",
     "l": "L5",
@@ -1153,6 +1461,17 @@
     "r": 1,
     "rs": "Tabella: la frase «solo prodotti a singolo principio attivo» non vale per la nuova tabella",
     "x": 0
+   },
+   {
+    "t": "Sertralina",
+    "u": "/drugs/sertralina/",
+    "l": "L5",
+    "i": "Disturbo schizoide di personalità",
+    "lt": 0,
+    "lv": 20,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Sertraline",
@@ -1175,6 +1494,17 @@
     "r": 4,
     "rs": "Le altre confezioni di silodosina risultano autorizzate",
     "x": 0
+   },
+   {
+    "t": "Silodosina",
+    "u": "/drugs/silodosina/",
+    "l": "L5",
+    "i": "Ipertricosi universale congenita di tipo Ambras",
+    "lt": 0,
+    "lv": 20,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Simvastatin",
@@ -1232,6 +1562,17 @@
     "x": 0
    },
    {
+    "t": "Topiramato",
+    "u": "/drugs/topiramato/",
+    "l": "L5",
+    "i": "Neoplasia del nervo trigemino",
+    "lt": 0,
+    "lv": 20,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Tramadol",
     "u": "/drugs/tramadol/",
     "l": "L5",
@@ -1265,6 +1606,17 @@
     "x": 0
    },
    {
+    "t": "Azitromicina",
+    "u": "/drugs/azitromicina/",
+    "l": "L5",
+    "i": "Sindrome da iperviscosità policlonale",
+    "lt": 0,
+    "lv": 19,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Budesonide",
     "u": "/drugs/budesonide/",
     "l": "L5",
@@ -1296,6 +1648,17 @@
     "r": 0,
     "rs": "",
     "x": 0
+   },
+   {
+    "t": "Claritromicina",
+    "u": "/drugs/claritromicina/",
+    "l": "L5",
+    "i": "Iperamilasemia",
+    "lt": 0,
+    "lv": 19,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Clavulanic Acid",
@@ -1340,6 +1703,17 @@
     "r": 0,
     "rs": "",
     "x": 0
+   },
+   {
+    "t": "Fluoxetina",
+    "u": "/drugs/fluoxetina/",
+    "l": "L5",
+    "i": "schizotypal personality disorder",
+    "lt": 0,
+    "lv": 19,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Fluoxetine",
@@ -1397,6 +1771,17 @@
     "x": 0
    },
    {
+    "t": "Levofloxacina",
+    "u": "/drugs/levofloxacina/",
+    "l": "L5",
+    "i": "Cheratocongiuntivite epiteliale puntata",
+    "lt": 0,
+    "lv": 19,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Nebivolol",
     "u": "/drugs/nebivolol/",
     "l": "L5",
@@ -1406,6 +1791,17 @@
     "r": 4,
     "rs": "Nebiscon e Nobistar risultano autorizzate",
     "x": 0
+   },
+   {
+    "t": "Quetiapina",
+    "u": "/drugs/quetiapina/",
+    "l": "L5",
+    "i": "Retinopatia distrofica con o senza anomalie extraoculari",
+    "lt": 0,
+    "lv": 19,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Quetiapine",
@@ -1472,6 +1868,17 @@
     "r": 2,
     "rs": "„L'elenco delle autorizzazioni è parziale: sono presenti almeno 20 autorizzazioni valide, t…“ → „L'elenco…",
     "x": 0
+   },
+   {
+    "t": "Buprenorfina",
+    "u": "/drugs/buprenorfina/",
+    "l": "L5",
+    "i": "Porfiria acuta intermittente",
+    "lt": 18,
+    "lv": 18,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Buprenorphine",
@@ -1595,6 +2002,17 @@
     "x": 0
    },
    {
+    "t": "Ceftazidima",
+    "u": "/drugs/ceftazidima/",
+    "l": "L5",
+    "i": "hyperamylasemia",
+    "lt": 17,
+    "lv": 17,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Ceftazidime",
     "u": "/drugs/ceftazidime/",
     "l": "L5",
@@ -1604,6 +2022,17 @@
     "r": 1,
     "rs": "„Secondo i dati locali, tutte le 17 autorizzazioni registrate risultano valide e riferite a…“ → „Secondo i…",
     "x": 0
+   },
+   {
+    "t": "Cetirizina",
+    "u": "/drugs/cetirizina/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 0,
+    "lv": 17,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Cetirizine",
@@ -1626,6 +2055,17 @@
     "r": 0,
     "rs": "",
     "x": 0
+   },
+   {
+    "t": "Mirtazapina",
+    "u": "/drugs/mirtazapina/",
+    "l": "L5",
+    "i": "Sindrome di Ohdo e varianti",
+    "lt": 17,
+    "lv": 17,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Mirtazapine",
@@ -1705,6 +2145,17 @@
     "x": 0
    },
    {
+    "t": "Levocetirizina",
+    "u": "/drugs/levocetirizina/",
+    "l": "L5",
+    "i": "artrite reumatoide",
+    "lt": 16,
+    "lv": 16,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Levocetirizine",
     "u": "/drugs/levocetirizine/",
     "l": "L5",
@@ -1749,6 +2200,17 @@
     "x": 0
    },
    {
+    "t": "Ciclosporina",
+    "u": "/drugs/ciclosporina/",
+    "l": "L5",
+    "i": "Malattia granulomatosa cronica autosomica recessiva",
+    "lt": 15,
+    "lv": 15,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Cyclosporine",
     "u": "/drugs/cyclosporine/",
     "l": "L5",
@@ -1791,6 +2253,17 @@
     "r": 2,
     "rs": "Rimosso: «Tutte le 15 autorizzazioni risultano cancellate; il testo delle indicazioni approvate e la forma…",
     "x": 0
+   },
+   {
+    "t": "Isotretinoina",
+    "u": "/drugs/isotretinoina/",
+    "l": "L5",
+    "i": "Malattia renale ipertensiva maligna",
+    "lt": 15,
+    "lv": 15,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Methylprednisolone",
@@ -1892,6 +2365,17 @@
     "x": 0
    },
    {
+    "t": "Lovastatina",
+    "u": "/drugs/lovastatina/",
+    "l": "L5",
+    "i": "Deficit della proteina di trasferimento degli esteri del colesterolo",
+    "lt": 14,
+    "lv": 14,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Propafenone",
     "u": "/drugs/propafenone/",
     "l": "L5",
@@ -1923,6 +2407,17 @@
     "r": 2,
     "rs": "„Secondo i dati locali, 12 autorizzazioni risultano valide.“ → „Secondo i dati locali, numero e stato…",
     "x": 0
+   },
+   {
+    "t": "Cefuroxima",
+    "u": "/drugs/cefuroxima/",
+    "l": "L5",
+    "i": "Sindrome da iperviscosità policlonale",
+    "lt": 14,
+    "lv": 12,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Cefuroxime",
@@ -1958,6 +2453,17 @@
     "x": 0
    },
    {
+    "t": "Felodipina",
+    "u": "/drugs/felodipina/",
+    "l": "L5",
+    "i": "Ipertensione polmonare con meccanismo multifattoriale non chiaro",
+    "lt": 12,
+    "lv": 12,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Felodipine",
     "u": "/drugs/felodipine/",
     "l": "L5",
@@ -1978,6 +2484,17 @@
     "r": 2,
     "rs": "„Sono presenti 12 autorizzazioni valide, tutte per il principio attivo singolo.“ → „Le autorizzazioni…",
     "x": 0
+   },
+   {
+    "t": "Fenofibrato",
+    "u": "/drugs/fenofibrato/",
+    "l": "L5",
+    "i": "Deficit di proteina di trasferimento degli esteri del colesterolo",
+    "lt": 12,
+    "lv": 12,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Paliperidone",
@@ -2022,6 +2539,17 @@
     "r": 1,
     "rs": "„Sono presenti 11 autorizzazioni, tutte valide e tutte per il medicinale a singolo principi…“ → „Le…",
     "x": 0
+   },
+   {
+    "t": "Manidipina",
+    "u": "/drugs/manidipina/",
+    "l": "L5",
+    "i": "Disturbo emicranico",
+    "lt": 11,
+    "lv": 11,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Piroxicam",
@@ -2112,6 +2640,17 @@
     "x": 2
    },
    {
+    "t": "Fexofenadina",
+    "u": "/drugs/fexofenadina/",
+    "l": "L5",
+    "i": "Congiuntivite rosacea",
+    "lt": 10,
+    "lv": 10,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto della banca dati ChEMBL",
+    "x": null
+   },
+   {
     "t": "Fexofenadine",
     "u": "/drugs/fexofenadine/",
     "l": "L5",
@@ -2178,6 +2717,17 @@
     "x": 0
    },
    {
+    "t": "Capecitabina",
+    "u": "/drugs/capecitabina/",
+    "l": "L5",
+    "i": "Adenocarcinoma gastrico e poliposi gastrica prossimale",
+    "lt": 9,
+    "lv": 9,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Capecitabine",
     "u": "/drugs/capecitabine/",
     "l": "L5",
@@ -2242,6 +2792,17 @@
     "r": 3,
     "rs": "Rimosso: «(autorizzazioni cancellate)»",
     "x": 0
+   },
+   {
+    "t": "Morfina Cloridrato",
+    "u": "/drugs/morfina-cloridrato/",
+    "l": "L5",
+    "i": "Sindrome miofasciale dolorosa",
+    "lt": 9,
+    "lv": 9,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Morphine",
@@ -2365,6 +2926,17 @@
     "x": 0
    },
    {
+    "t": "Rotigotina",
+    "u": "/drugs/rotigotina/",
+    "l": "L5",
+    "i": "Disturbo da deficit di attenzione e iperattività",
+    "lt": 8,
+    "lv": 8,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Rotigotine",
     "u": "/drugs/rotigotine/",
     "l": "L5",
@@ -2418,6 +2990,17 @@
     "r": 2,
     "rs": "„Tutte e 8 le autorizzazioni registrate risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione…",
     "x": 0
+   },
+   {
+    "t": "Carbamazepina",
+    "u": "/drugs/carbamazepina/",
+    "l": "L5",
+    "i": "tumore del nervo trigemino",
+    "lt": 9,
+    "lv": 7,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Carbamazepine",
@@ -2530,6 +3113,17 @@
     "x": 0
    },
    {
+    "t": "Cabergolina",
+    "u": "/drugs/cabergolina/",
+    "l": "L5",
+    "i": "Sindrome progeria-bassa statura-nevi pigmentati",
+    "lt": 7,
+    "lv": 6,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Cabergoline",
     "u": "/drugs/cabergoline/",
     "l": "L5",
@@ -2561,6 +3155,28 @@
     "r": 2,
     "rs": "«8 autorizzazioni valide» → 8 autorizzazioni, di cui 6 valide",
     "x": 0
+   },
+   {
+    "t": "Fluvastatina",
+    "u": "/drugs/fluvastatina/",
+    "l": "L5",
+    "i": "Infezione da HIV",
+    "lt": 8,
+    "lv": 6,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Galantamina",
+    "u": "/drugs/galantamina/",
+    "l": "L5",
+    "i": "Disturbi del movimento psicogeni",
+    "lt": 6,
+    "lv": 6,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Galantamine",
@@ -2607,6 +3223,17 @@
     "x": 0
    },
    {
+    "t": "Moxonidina",
+    "u": "/drugs/moxonidina/",
+    "l": "L5",
+    "i": "Ipotricosi semplice del cuoio capelluto",
+    "lt": 6,
+    "lv": 6,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto della banca dati ChEMBL",
+    "x": null
+   },
+   {
     "t": "Moxonidine",
     "u": "/drugs/moxonidine/",
     "l": "L5",
@@ -2616,6 +3243,17 @@
     "r": 3,
     "rs": "Rimosso: «poiché tutte le autorizzazioni italiane risultano cancellate»",
     "x": 0
+   },
+   {
+    "t": "Oxcarbazepina",
+    "u": "/drugs/oxcarbazepina/",
+    "l": "L5",
+    "i": "Sindrome delle gambe senza riposo",
+    "lt": 6,
+    "lv": 6,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Riluzole",
@@ -2638,6 +3276,17 @@
     "r": 2,
     "rs": "Rimosso: «Esiste anche una sesta autorizzazione (044558245, granulato in capsule da 15 mg + 16 mg), anch'essa…",
     "x": 0
+   },
+   {
+    "t": "Tobramicina",
+    "u": "/drugs/tobramicina/",
+    "l": "L5",
+    "i": "Cheratite da esposizione",
+    "lt": 9,
+    "lv": 6,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Tranexamic Acid",
@@ -2772,6 +3421,17 @@
     "x": 0
    },
    {
+    "t": "Lamivudina",
+    "u": "/drugs/lamivudina/",
+    "l": "L5",
+    "i": "Sindrome da immunodeficienza acquisita felina",
+    "lt": 5,
+    "lv": 5,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Lamivudine",
     "u": "/drugs/lamivudine/",
     "l": "L5",
@@ -2825,6 +3485,17 @@
     "r": 2,
     "rs": "Rimosso: «(autorizzazioni cancellate)»",
     "x": 0
+   },
+   {
+    "t": "Moxifloxacina",
+    "u": "/drugs/moxifloxacina/",
+    "l": "L5",
+    "i": "Sindrome da iperviscosità policlonale",
+    "lt": 5,
+    "lv": 5,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Pegfilgrastim",
@@ -2937,6 +3608,17 @@
     "x": 0
    },
    {
+    "t": "Fenobarbital",
+    "u": "/drugs/fenobarbital/",
+    "l": "L5",
+    "i": "Neoplasia del nervo trigemino",
+    "lt": 4,
+    "lv": 4,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Glatiramer",
     "u": "/drugs/glatiramer/",
     "l": "L5",
@@ -2981,6 +3663,17 @@
     "x": 0
    },
    {
+    "t": "Liotironina",
+    "u": "/drugs/liotironina/",
+    "l": "L5",
+    "i": "Displasia/aplasia renale",
+    "lt": 4,
+    "lv": 4,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Lumacaftor",
     "u": "/drugs/lumacaftor/",
     "l": "L5",
@@ -2990,6 +3683,17 @@
     "r": 4,
     "rs": "Rimosso: «dato che tutte le autorizzazioni sono cancellate»",
     "x": 0
+   },
+   {
+    "t": "Nitrofurantoina",
+    "u": "/drugs/nitrofurantoina/",
+    "l": "L5",
+    "i": "Artrite reumatoide",
+    "lt": 4,
+    "lv": 4,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Parnaparin",
@@ -3069,6 +3773,17 @@
     "x": 0
    },
    {
+    "t": "Triptorelina",
+    "u": "/drugs/triptorelina/",
+    "l": "L5",
+    "i": "ipertricosi",
+    "lt": 4,
+    "lv": 4,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Albutrepenonacog Alfa",
     "u": "/drugs/albutrepenonacog-alfa/",
     "l": "L5",
@@ -3102,6 +3817,17 @@
     "x": 0
    },
    {
+    "t": "Bromocriptina",
+    "u": "/drugs/bromocriptina/",
+    "l": "L5",
+    "i": "Disturbo congenito della glicosilazione con fucosilazione difettosa",
+    "lt": 3,
+    "lv": 3,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Bromocriptine",
     "u": "/drugs/bromocriptine/",
     "l": "L5",
@@ -3124,6 +3850,17 @@
     "x": 0
    },
    {
+    "t": "Cladribina",
+    "u": "/drugs/cladribina/",
+    "l": "L5",
+    "i": "Rabdomiosarcoma embrionale parameningeo",
+    "lt": 3,
+    "lv": 3,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Cladribine",
     "u": "/drugs/cladribine/",
     "l": "L5",
@@ -3133,6 +3870,17 @@
     "r": 1,
     "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
     "x": 0
+   },
+   {
+    "t": "Clindamicina",
+    "u": "/drugs/clindamicina/",
+    "l": "L5",
+    "i": "Cheratocongiuntivite epiteliale puntata",
+    "lt": 3,
+    "lv": 3,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Clindamycin",
@@ -3179,6 +3927,17 @@
     "x": 0
    },
    {
+    "t": "Indometacina",
+    "u": "/drugs/indometacina/",
+    "l": "L5",
+    "i": "Sindrome brachidattilia-sindattilia",
+    "lt": 3,
+    "lv": 3,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Indomethacin",
     "u": "/drugs/indomethacin/",
     "l": "L5",
@@ -3199,6 +3958,17 @@
     "r": 4,
     "rs": "„Titolare di tutte e tre le autorizzazioni: Sanofi Aventis Deutschland GmbH.“ → „Titolare delle…",
     "x": 0
+   },
+   {
+    "t": "Insulina Glulisina",
+    "u": "/drugs/insulina-glulisina/",
+    "l": "L5",
+    "i": "Sindrome da disfunzione tiamino-responsiva",
+    "lt": 3,
+    "lv": 3,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Lomitapide",
@@ -3245,6 +4015,17 @@
     "x": 0
    },
    {
+    "t": "Norfloxacina",
+    "u": "/drugs/norfloxacina/",
+    "l": "L5",
+    "i": "Sindrome da iperviscosità policlonale",
+    "lt": 3,
+    "lv": 3,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto della banca dati ChEMBL",
+    "x": null
+   },
+   {
     "t": "Quinapril",
     "u": "/drugs/quinapril/",
     "l": "L5",
@@ -3278,6 +4059,17 @@
     "x": 0
    },
    {
+    "t": "Selegilina",
+    "u": "/drugs/selegilina/",
+    "l": "L5",
+    "i": "Polimicrogiria perisilviana con ipoplasia cerebellare e artrogriposi",
+    "lt": 3,
+    "lv": 3,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Selegiline",
     "u": "/drugs/selegiline/",
     "l": "L5",
@@ -3300,6 +4092,17 @@
     "x": 0
    },
    {
+    "t": "Tetrabenazina",
+    "u": "/drugs/tetrabenazina/",
+    "l": "L5",
+    "i": "polycystic kidney disease 3 with or without polycystic liver disease",
+    "lt": 3,
+    "lv": 3,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Tetrabenazine",
     "u": "/drugs/tetrabenazine/",
     "l": "L5",
@@ -3309,6 +4112,28 @@
     "r": 2,
     "rs": "Rimosso: «Inoltre, in Italia non esistono autorizzazioni valide e il profilo di sicurezza è gravato da…",
     "x": 0
+   },
+   {
+    "t": "Vareniclina",
+    "u": "/drugs/vareniclina/",
+    "l": "L5",
+    "i": "disturbo emicranico",
+    "lt": 3,
+    "lv": 3,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Vortioxetina",
+    "u": "/drugs/vortioxetina/",
+    "l": "L5",
+    "i": "disturbo nevrotico",
+    "lt": 3,
+    "lv": 3,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Vortioxetine",
@@ -3366,6 +4191,17 @@
     "x": 0
    },
    {
+    "t": "Asenapina",
+    "u": "/drugs/asenapina/",
+    "l": "L5",
+    "i": "Distrofia retinica con o senza anomalie extraoculari",
+    "lt": 2,
+    "lv": 2,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Asenapine",
     "u": "/drugs/asenapine/",
     "l": "L5",
@@ -3397,6 +4233,17 @@
     "r": 1,
     "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
     "x": 0
+   },
+   {
+    "t": "Cianocobalamina",
+    "u": "/drugs/cianocobalamina/",
+    "l": "L5",
+    "i": "Malattia del metabolismo della biotina",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Ciclesonide",
@@ -3542,6 +4389,17 @@
     "x": 0
    },
    {
+    "t": "Famotidina",
+    "u": "/drugs/famotidina/",
+    "l": "L5",
+    "i": "ostruzione duodenale",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Famotidine",
     "u": "/drugs/famotidine/",
     "l": "L5",
@@ -3562,6 +4420,28 @@
     "r": 3,
     "rs": "Rimosso: «dato lo stato di autorizzazioni revocate»",
     "x": 0
+   },
+   {
+    "t": "Felbamato",
+    "u": "/drugs/felbamato/",
+    "l": "L5",
+    "i": "Neoplasia del nervo trigemino",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Fenfluramina",
+    "u": "/drugs/fenfluramina/",
+    "l": "L5",
+    "i": "proximal 16p11.2 microdeletion syndrome",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Fenfluramine",
@@ -3595,6 +4475,17 @@
     "r": 2,
     "rs": "„Entrambe le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato…",
     "x": 0
+   },
+   {
+    "t": "Fluvoxamina",
+    "u": "/drugs/fluvoxamina/",
+    "l": "L5",
+    "i": "schizotypal personality disorder",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Fluvoxamine",
@@ -3663,6 +4554,17 @@
     "x": 0
    },
    {
+    "t": "Griseofulvina",
+    "u": "/drugs/griseofulvina/",
+    "l": "L5",
+    "i": "Miiasi",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Insulin Degludec",
     "u": "/drugs/insulin-degludec/",
     "l": "L5",
@@ -3672,6 +4574,17 @@
     "r": 4,
     "rs": "Premessa sullo stato delle autorizzazioni non corrispondente ai dati AIFA",
     "x": 0
+   },
+   {
+    "t": "Isosorbide Dinitrato",
+    "u": "/drugs/isosorbide-dinitrato/",
+    "l": "L5",
+    "i": "alopecia",
+    "lt": 2,
+    "lv": 2,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Labetalol",
@@ -3705,6 +4618,28 @@
     "r": 3,
     "rs": "Rimosso: «e in Italia le autorizzazioni sono attualmente cancellate»",
     "x": 0
+   },
+   {
+    "t": "Levocarnitina",
+    "u": "/drugs/levocarnitina/",
+    "l": "L5",
+    "i": "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Lidocaina",
+    "u": "/drugs/lidocaina/",
+    "l": "L5",
+    "i": "Cheratocongiuntivite epiteliale puntata",
+    "lt": 2,
+    "lv": 2,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Lidocaine",
@@ -3749,6 +4684,17 @@
     "r": 3,
     "rs": "Rimosso: «Inoltre le autorizzazioni italiane sono tutte annullate e m»",
     "x": 0
+   },
+   {
+    "t": "Mercaptopurina",
+    "u": "/drugs/mercaptopurina/",
+    "l": "L5",
+    "i": "Leucemia mieloide",
+    "lt": 2,
+    "lv": 2,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Methylergometrine",
@@ -3817,6 +4763,17 @@
     "x": 0
    },
    {
+    "t": "Oxibutinina",
+    "u": "/drugs/oxibutinina/",
+    "l": "L5",
+    "i": "Sindrome delle gambe senza riposo",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Oxybutynin",
     "u": "/drugs/oxybutynin/",
     "l": "L5",
@@ -3861,6 +4818,17 @@
     "x": 0
    },
    {
+    "t": "Periciazina",
+    "u": "/drugs/periciazina/",
+    "l": "L5",
+    "i": "Emicrania",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Pibrentasvir",
     "u": "/drugs/pibrentasvir/",
     "l": "L5",
@@ -3870,6 +4838,17 @@
     "r": 2,
     "rs": "Rimosso: «Inoltre, le autorizzazioni italiane risultano tutte cancellate»",
     "x": 0
+   },
+   {
+    "t": "Piridostigmina",
+    "u": "/drugs/piridostigmina/",
+    "l": "L5",
+    "i": "Malattia autoimmune del sistema nervoso periferico",
+    "lt": 2,
+    "lv": 2,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Propranolol",
@@ -3903,6 +4882,17 @@
     "r": 4,
     "rs": "Rimosso: «dato che tutte le autorizzazioni italiane sono cancellate»",
     "x": 0
+   },
+   {
+    "t": "Reboxetina",
+    "u": "/drugs/reboxetina/",
+    "l": "L5",
+    "i": "Torcicollo parossistico benigno dell'infanzia",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto della banca dati ChEMBL",
+    "x": null
    },
    {
     "t": "Reboxetine",
@@ -3993,6 +4983,17 @@
     "x": 0
    },
    {
+    "t": "Trifluoperazina",
+    "u": "/drugs/trifluoperazina/",
+    "l": "L5",
+    "i": "fase maniacale",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Trifluoperazine",
     "u": "/drugs/trifluoperazine/",
     "l": "L5",
@@ -4013,6 +5014,17 @@
     "r": 1,
     "rs": "Rimosso: «Tutte le autorizzazioni italiane sono cancellate, il che limita la disponibilità pratica»",
     "x": 0
+   },
+   {
+    "t": "Vancomicina",
+    "u": "/drugs/vancomicina/",
+    "l": "L5",
+    "i": "Sclerodermia diffusa",
+    "lt": 2,
+    "lv": 2,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Vancomycin",
@@ -4125,6 +5137,17 @@
     "x": 0
    },
    {
+    "t": "Bornaprina",
+    "u": "/drugs/bornaprina/",
+    "l": "L5",
+    "i": "Insonnia",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Catridecacog",
     "u": "/drugs/catridecacog/",
     "l": "L5",
@@ -4202,6 +5225,17 @@
     "x": 0
    },
    {
+    "t": "Eritromicina",
+    "u": "/drugs/eritromicina/",
+    "l": "L5",
+    "i": "Cheratocongiuntivite epiteliale puntata",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Erythromycin",
     "u": "/drugs/erythromycin/",
     "l": "L5",
@@ -4222,6 +5256,17 @@
     "r": 0,
     "rs": "",
     "x": 0
+   },
+   {
+    "t": "Fenitoina",
+    "u": "/drugs/fenitoina/",
+    "l": "L5",
+    "i": "Tumore del nervo trigemino",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Flucloxacillin",
@@ -4334,6 +5379,17 @@
     "x": 0
    },
    {
+    "t": "Insulina Detemir",
+    "u": "/drugs/insulina-detemir/",
+    "l": "L5",
+    "i": "Ooforite autoimmune",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Melphalan",
     "u": "/drugs/melphalan/",
     "l": "L5",
@@ -4378,6 +5434,17 @@
     "x": 0
    },
    {
+    "t": "Mizolastina",
+    "u": "/drugs/mizolastina/",
+    "l": "L5",
+    "i": "Porfiria acuta intermittente",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Mizolastine",
     "u": "/drugs/mizolastine/",
     "l": "L5",
@@ -4400,6 +5467,17 @@
     "x": 0
    },
    {
+    "t": "Nicardipina",
+    "u": "/drugs/nicardipina/",
+    "l": "L5",
+    "i": "Ipertensione polmonare con meccanismo multifattoriale non chiaro",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Nicardipine",
     "u": "/drugs/nicardipine/",
     "l": "L5",
@@ -4411,6 +5489,17 @@
     "x": 0
    },
    {
+    "t": "Nistatina",
+    "u": "/drugs/nistatina/",
+    "l": "L5",
+    "i": "Malattia della regione orbitaria",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Nystatin",
     "u": "/drugs/nystatin/",
     "l": "L5",
@@ -4420,6 +5509,17 @@
     "r": 2,
     "rs": "„Il titolare indicato è SUBSTIPHARM; l'autorizzazione risulta valida.“ → „Il titolare indicato è SUBSTIPHARM…",
     "x": 0
+   },
+   {
+    "t": "Orfenadrina",
+    "u": "/drugs/orfenadrina/",
+    "l": "L5",
+    "i": "Distrofia retinica con o senza anomalie extraoculari",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Orphenadrine",
@@ -4442,6 +5542,17 @@
     "r": 4,
     "rs": "Rimosso: «dato lo stato di autorizzazione revocata»",
     "x": 0
+   },
+   {
+    "t": "Pentamidina",
+    "u": "/drugs/pentamidina/",
+    "l": "L5",
+    "i": "Cheratocongiuntivite epiteliale puntata",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Pentamidine",
@@ -4477,6 +5588,17 @@
     "x": 0
    },
    {
+    "t": "Procarbazina",
+    "u": "/drugs/procarbazina/",
+    "l": "L5",
+    "i": "Linfoma follicolare",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Rifabutin",
     "u": "/drugs/rifabutin/",
     "l": "L5",
@@ -4488,6 +5610,17 @@
     "x": 0
    },
    {
+    "t": "Scopolamina",
+    "u": "/drugs/scopolamina/",
+    "l": "L5",
+    "i": "Sindrome della cauda equina",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Scopolamine",
     "u": "/drugs/scopolamine/",
     "l": "L5",
@@ -4497,6 +5630,17 @@
     "r": 2,
     "rs": "Rimosso: «Inoltre l'unica autorizzazione italiana è revocata»",
     "x": 0
+   },
+   {
+    "t": "Sulfasalazina",
+    "u": "/drugs/sulfasalazina/",
+    "l": "L5",
+    "i": "Sindrome brachidattilia-sindattilia",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
    },
    {
     "t": "Sulfasalazine",
@@ -4587,6 +5731,17 @@
     "x": 0
    },
    {
+    "t": "Tretinoina",
+    "u": "/drugs/tretinoina/",
+    "l": "L5",
+    "i": "Noduli reumatoidi",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Triamterene",
     "u": "/drugs/triamterene/",
     "l": "L5",
@@ -4642,6 +5797,17 @@
     "x": 0
    },
    {
+    "t": "Atomoxetina",
+    "u": "/drugs/atomoxetina/",
+    "l": "L5",
+    "i": "Disturbo specifico dello sviluppo",
+    "lt": 5,
+    "lv": 0,
+    "r": 2,
+    "rs": "Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto del foglietto statunitense",
+    "x": null
+   },
+   {
     "t": "Atomoxetine",
     "u": "/drugs/atomoxetine/",
     "l": "L5",
@@ -4665,6 +5831,10 @@
    }
   ],
   "none_current_list": [
+   {
+    "t": "Atomoxetina",
+    "u": "/drugs/atomoxetina/"
+   },
    {
     "t": "Atomoxetine",
     "u": "/drugs/atomoxetine/"

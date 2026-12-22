@@ -1,38 +1,38 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 437,
+ "drugs_total": 546,
  "level_counts": {
-  "L1": 7,
-  "L2": 13,
-  "L3": 17,
-  "L4": 24,
-  "L5": 358
+  "L1": 8,
+  "L2": 17,
+  "L3": 21,
+  "L4": 25,
+  "L5": 454
  },
- "level_na": 18,
- "public_pages": 437,
+ "level_na": 21,
+ "public_pages": 546,
  "licence_snapshot": "it_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 344,
-  "drugs_with_current": 342,
-  "drugs_none_current": 2,
-  "drugs_without_data": 93,
+  "drugs_with_data": 427,
+  "drugs_with_current": 424,
+  "drugs_none_current": 3,
+  "drugs_without_data": 119,
   "drugs_partial": 0,
-  "items_total": 1871,
-  "items_current": 1820
+  "items_total": 2323,
+  "items_current": 2256
  },
  "reviews": {
-  "records": 859,
-  "pages": 370,
-  "public_pages_with_records": 365,
+  "records": 928,
+  "pages": 418,
+  "public_pages_with_records": 413,
   "by_action": {
    "annotate": 3,
    "correct": 609,
-   "mechanism": 247
+   "mechanism": 316
   }
  },
  "fhir": {
-  "medication_knowledge": 437,
-  "clinical_use_definition": 2485
+  "medication_knowledge": 454,
+  "clinical_use_definition": 2600
  },
  "top_licensed": [
   {
@@ -43,6 +43,33 @@
    "lv": 20,
    "r": 3,
    "i": "Emicrania"
+  },
+  {
+   "t": "Memantina",
+   "u": "/drugs/memantina/",
+   "l": "L5",
+   "lt": 20,
+   "lv": 20,
+   "r": 0,
+   "i": "Ipertensione polmonare"
+  },
+  {
+   "t": "Ranolazina",
+   "u": "/drugs/ranolazina/",
+   "l": "L5",
+   "lt": 20,
+   "lv": 20,
+   "r": 1,
+   "i": "Sindrome nefrogenica da inappropriata antidiuresi"
+  },
+  {
+   "t": "Rasagilina",
+   "u": "/drugs/rasagilina/",
+   "l": "L5",
+   "lt": 20,
+   "lv": 20,
+   "r": 0,
+   "i": "PLA2G6-associated neurodegeneration"
   },
   {
    "t": "Rasagiline",
@@ -63,6 +90,15 @@
    "i": "Disturbo emicranico"
   },
   {
+   "t": "Buprenorfina",
+   "u": "/drugs/buprenorfina/",
+   "l": "L5",
+   "lt": 18,
+   "lv": 18,
+   "r": 0,
+   "i": "Porfiria acuta intermittente"
+  },
+  {
    "t": "Buprenorphine",
    "u": "/drugs/buprenorphine/",
    "l": "L5",
@@ -70,45 +106,18 @@
    "lv": 18,
    "r": 1,
    "i": "porfiria acuta intermittente"
-  },
-  {
-   "t": "Entecavir",
-   "u": "/drugs/entecavir/",
-   "l": "L5",
-   "lt": 20,
-   "lv": 18,
-   "r": 1,
-   "i": "Infezione cronica da virus dell'epatite C"
-  },
-  {
-   "t": "Flecainide",
-   "u": "/drugs/flecainide/",
-   "l": "L2",
-   "lt": 18,
-   "lv": 18,
-   "r": 3,
-   "i": "Ictus"
-  },
-  {
-   "t": "Piperacillin",
-   "u": "/drugs/piperacillin/",
-   "l": "L5",
-   "lt": 18,
-   "lv": 18,
-   "r": 4,
-   "i": "rheumatoid arthritis"
-  },
-  {
-   "t": "Tadalafil",
-   "u": "/drugs/tadalafil/",
-   "l": "L5",
-   "lt": 19,
-   "lv": 18,
-   "r": 4,
-   "i": "Ipertricosi universale congenita di tipo Ambras"
   }
  ],
  "no_current": [
+  {
+   "t": "Atomoxetina",
+   "u": "/drugs/atomoxetina/",
+   "l": "L5",
+   "lt": 5,
+   "lv": 0,
+   "r": 2,
+   "i": "Disturbo specifico dello sviluppo"
+  },
   {
    "t": "Atomoxetine",
    "u": "/drugs/atomoxetine/",
@@ -391,29 +400,29 @@
   }
  ],
  "files": {
-  "search_index": 437,
-  "drugs_json": 437
+  "search_index": 546,
+  "drugs_json": 546
  },
  "by_level": {
   "L1": {
-   "n": 7,
-   "current": 7
+   "n": 8,
+   "current": 8
   },
   "L2": {
-   "n": 13,
-   "current": 13
-  },
-  "L3": {
    "n": 17,
    "current": 17
   },
+  "L3": {
+   "n": 21,
+   "current": 21
+  },
   "L4": {
-   "n": 24,
-   "current": 24
+   "n": 25,
+   "current": 25
   },
   "L5": {
-   "n": 358,
-   "current": 356
+   "n": 454,
+   "current": 451
   }
  },
  "cross": {
