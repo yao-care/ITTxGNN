@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su tumori del sangue (hematopoietic and lymphoid system neoplasm)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su tumori del sangue (hematopoietic and lymphoid system neoplasm). 21 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su tumori del sangue (hematopoietic and lymphoid system neoplasm). 21 notizie, 2 farmaci correlati."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su tumori del sangue (hematopoietic and lymphoid system neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano tumori del sangue (hematopoietic and lymphoid system neoplasm)?">
-<strong>tumori del sangue (hematopoietic and lymphoid system neoplasm)</strong> conta attualmente <strong>21 notizie</strong> e 1 farmaci correlati.
+<strong>tumori del sangue (hematopoietic and lymphoid system neoplasm)</strong> conta attualmente <strong>21 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tumori del 
 <p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Moxifloxacin</a></li>
+<li><a href="{{ '/drugs/moxifloxacina/' | relative_url }}">Moxifloxacina</a></li>
 </ul>
 </div>
 

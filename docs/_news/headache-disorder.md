@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su mal di testa (headache disorder)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su mal di testa (headache disorder). 13 notizie, 5 farmaci correlati."
+description: "Notizie sulla salute su mal di testa (headache disorder). 13 notizie, 6 farmaci correlati."
 permalink: /news/headache-disorder/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su mal di testa (headache disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano mal di testa (headache disorder)?">
-<strong>mal di testa (headache disorder)</strong> conta attualmente <strong>13 notizie</strong> e 5 farmaci correlati.
+<strong>mal di testa (headache disorder)</strong> conta attualmente <strong>13 notizie</strong> e 6 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,6 +31,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «mal di test
 <li><a href="{{ '/drugs/ketorolac/' | relative_url }}">Ketorolac</a></li>
 <li><a href="{{ '/drugs/methadone/' | relative_url }}">Methadone</a></li>
 <li><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Tenoxicam</a></li>
+<li><a href="{{ '/drugs/vareniclina/' | relative_url }}">Vareniclina</a></li>
 </ul>
 </div>
 

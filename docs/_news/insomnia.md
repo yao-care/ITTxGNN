@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Insonnia (insomnia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Insonnia (insomnia). 24 notizie, 9 farmaci correlati."
+description: "Notizie sulla salute su Insonnia (insomnia). 24 notizie, 10 farmaci correlati."
 permalink: /news/insomnia/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su Insonnia (insomnia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Insonnia (insomnia)?">
-<strong>Insonnia (insomnia)</strong> conta attualmente <strong>24 notizie</strong> e 9 farmaci correlati.
+<strong>Insonnia (insomnia)</strong> conta attualmente <strong>24 notizie</strong> e 10 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Insonnia» 
 <strong>Farmaci con un'indicazione prevista correlata</strong>
 <p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/bornaprina/' | relative_url }}">Bornaprina</a></li>
 <li><a href="{{ '/drugs/clonazepam/' | relative_url }}">Clonazepam</a></li>
 <li><a href="{{ '/drugs/clothiapine/' | relative_url }}">Clothiapine</a></li>
 <li><a href="{{ '/drugs/lacosamide/' | relative_url }}">Lacosamide</a></li>

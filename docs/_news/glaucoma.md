@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su glaucoma"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su glaucoma. 6 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su glaucoma. 6 notizie, 4 farmaci correlati."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su glaucoma
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano glaucoma?">
-<strong>glaucoma</strong> conta attualmente <strong>6 notizie</strong> e 2 farmaci correlati.
+<strong>glaucoma</strong> conta attualmente <strong>6 notizie</strong> e 4 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -26,7 +26,9 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «glaucoma» 
 <strong>Farmaci con un'indicazione prevista correlata</strong>
 <p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/cabergolina/' | relative_url }}">Cabergolina</a></li>
 <li><a href="{{ '/drugs/cabergoline/' | relative_url }}">Cabergoline</a></li>
+<li><a href="{{ '/drugs/rivastigmina/' | relative_url }}">Rivastigmina</a></li>
 <li><a href="{{ '/drugs/rivastigmine/' | relative_url }}">Rivastigmine</a></li>
 </ul>
 </div>

@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su nevrosi (neurotic disorder)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su nevrosi (neurotic disorder). 3 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su nevrosi (neurotic disorder). 3 notizie, 5 farmaci correlati."
 permalink: /news/neurotic-disorder/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su nevrosi (neurotic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano nevrosi (neurotic disorder)?">
-<strong>nevrosi (neurotic disorder)</strong> conta attualmente <strong>3 notizie</strong> e 3 farmaci correlati.
+<strong>nevrosi (neurotic disorder)</strong> conta attualmente <strong>3 notizie</strong> e 5 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,9 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «nevrosi» e
 <p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/mianserin/' | relative_url }}">Mianserin</a></li>
+<li><a href="{{ '/drugs/reboxetina/' | relative_url }}">Reboxetina</a></li>
 <li><a href="{{ '/drugs/reboxetine/' | relative_url }}">Reboxetine</a></li>
+<li><a href="{{ '/drugs/vortioxetina/' | relative_url }}">Vortioxetina</a></li>
 <li><a href="{{ '/drugs/vortioxetine/' | relative_url }}">Vortioxetine</a></li>
 </ul>
 </div>

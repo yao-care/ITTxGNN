@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su disturbi d'ansia (anxiety disorder)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su disturbi d'ansia (anxiety disorder). 1 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su disturbi d'ansia (anxiety disorder). 1 notizie, 4 farmaci correlati."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su disturbi d'ansia (anxiety disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano disturbi d'ansia (anxiety disorder)?">
-<strong>disturbi d'ansia (anxiety disorder)</strong> conta attualmente <strong>1 notizie</strong> e 2 farmaci correlati.
+<strong>disturbi d'ansia (anxiety disorder)</strong> conta attualmente <strong>1 notizie</strong> e 4 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -26,7 +26,9 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «disturbi d'
 <strong>Farmaci con un'indicazione prevista correlata</strong>
 <p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/clomipramina/' | relative_url }}">Clomipramina</a></li>
 <li><a href="{{ '/drugs/clomipramine/' | relative_url }}">Clomipramine</a></li>
+<li><a href="{{ '/drugs/fluvoxamina/' | relative_url }}">Fluvoxamina</a></li>
 <li><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">Fluvoxamine</a></li>
 </ul>
 </div>

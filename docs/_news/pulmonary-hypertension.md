@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Ipertensione polmonare (pulmonary hypertension)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Ipertensione polmonare (pulmonary hypertension). 11 notizie, 8 farmaci correlati."
+description: "Notizie sulla salute su Ipertensione polmonare (pulmonary hypertension). 11 notizie, 14 farmaci correlati."
 permalink: /news/pulmonary-hypertension/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su Ipertensione polmonare (pulmonary hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Ipertensione polmonare (pulmonary hypertension)?">
-<strong>Ipertensione polmonare (pulmonary hypertension)</strong> conta attualmente <strong>11 notizie</strong> e 8 farmaci correlati.
+<strong>Ipertensione polmonare (pulmonary hypertension)</strong> conta attualmente <strong>11 notizie</strong> e 14 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -29,10 +29,14 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Ipertension
 <li><a href="{{ '/drugs/aminophylline/' | relative_url }}">Aminophylline</a></li>
 <li><a href="{{ '/drugs/bicalutamide/' | relative_url }}">Bicalutamide</a></li>
 <li><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Etoricoxib</a></li>
+<li><a href="{{ '/drugs/manidipina/' | relative_url }}">Manidipina</a></li>
+<li><a href="{{ '/drugs/memantina/' | relative_url }}">Memantina</a></li>
 <li><a href="{{ '/drugs/methylergometrine/' | relative_url }}">Methylergometrine</a></li>
+<li><a href="{{ '/drugs/nitroglicerina/' | relative_url }}">Nitroglicerina</a></li>
 <li><a href="{{ '/drugs/prasugrel/' | relative_url }}">Prasugrel</a></li>
 <li><a href="{{ '/drugs/roxithromycin/' | relative_url }}">Roxithromycin</a></li>
 <li><a href="{{ '/drugs/siponimod/' | relative_url }}">Siponimod</a></li>
+<li><a href="{{ '/drugs/vareniclina/' | relative_url }}">Vareniclina</a></li>
 </ul>
 </div>
 

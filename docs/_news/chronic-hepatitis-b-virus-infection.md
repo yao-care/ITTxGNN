@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su epatite B cronica (chronic hepatitis b virus infection)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su epatite B cronica (chronic hepatitis b virus infection). 1 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su epatite B cronica (chronic hepatitis b virus infection). 1 notizie, 4 farmaci correlati."
 permalink: /news/chronic-hepatitis-b-virus-infection/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su epatite B cronica (chronic hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano epatite B cronica (chronic hepatitis b virus infection)?">
-<strong>epatite B cronica (chronic hepatitis b virus infection)</strong> conta attualmente <strong>1 notizie</strong> e 3 farmaci correlati.
+<strong>epatite B cronica (chronic hepatitis b virus infection)</strong> conta attualmente <strong>1 notizie</strong> e 4 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «epatite B c
 <p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/ribavirin/' | relative_url }}">Ribavirin</a></li>
+<li><a href="{{ '/drugs/ribavirina/' | relative_url }}">Ribavirina</a></li>
 <li><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">Sofosbuvir</a></li>
 <li><a href="{{ '/drugs/voxilaprevir/' | relative_url }}">Voxilaprevir</a></li>
 </ul>

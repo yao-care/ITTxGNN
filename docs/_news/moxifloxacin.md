@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Moxifloxacin. 9 indicazioni previste."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su Moxifloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Moxifloxacin?">
-<strong>Moxifloxacin</strong> conta attualmente <strong>41 notizie</strong> e 9 indicazioni previste.
+<strong>Moxifloxacin</strong> conta attualmente <strong>43 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Questa pagina combina le indicazioni previste dall’IA per Moxifloxacin con le 
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (41)
+## Notizie correlate (43)
+
+### [Piombino, in Rianimazione a 37 anni per la polmonite: «Visita a casa negata, segnalerò la guardia medica - Il Tirreno](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZndJakhnUF8zWGlnQlFvaWxmLU1WMV9qWWJlZkpZOEZzbXVoY2t4M2hIeDNWWUVnajk0SncwWW1wa1hUV0xDSlhkMUxpTjVrekJVMm5TMTBrNlRXVXQ1VjE0UnAtVGFMOXVHSzdRY1o2T2pEQWFGRmR5SVFyYkJ0dnJ0Q25GZmd4WFpQcklxVC1fSXZiYk9VbFNNZy0xblRiX25kbWJnc2puaGNiN3o5UmNSRWk2SngzSlhoYndhYS1NbjI1ZHJXMFhNQTJuaXVqYWY3ckFxb24wbDVCQXRFc2RsdU5NcnVTQnBUejAtQlNHazBsdmc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Il Tirreno](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZndJakhnUF8zWGlnQlFvaWxmLU1WMV9qWWJlZkpZOEZzbXVoY2t4M2hIeDNWWUVnajk0SncwWW1wa1hUV0xDSlhkMUxpTjVrekJVMm5TMTBrNlRXVXQ1VjE0UnAtVGFMOXVHSzdRY1o2T2pEQWFGRmR5SVFyYkJ0dnJ0Q25GZmd4WFpQcklxVC1fSXZiYk9VbFNNZy0xblRiX25kbWJnc2puaGNiN3o5UmNSRWk2SngzSlhoYndhYS1NbjI1ZHJXMFhNQTJuaXVqYWY3ckFxb24wbDVCQXRFc2RsdU5NcnVTQnBUejAtQlNHazBsdmc?oc=5)
+
+---
+
+### [I bambini piccoli corrono il rischio di contrarre la polmonite a causa di questo virus altamente contagioso.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSGluZ0xjZnJQMEdjYldmRXVHTWFMblMyeXpUcDRrc3pJa3ozVmRLaGNUTVNDeUpGNlV6MTZUYUpKb2kzanJYQU9ITVVmeERpNWNRSUVocWljSl9CU1ZzYmVlalRVZ0hWNTRhV0wxWjZBUmxmV0ZBN1JsVWRhSXdCYnJXU296OEU3Mlo2MQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSGluZ0xjZnJQMEdjYldmRXVHTWFMblMyeXpUcDRrc3pJa3ozVmRLaGNUTVNDeUpGNlV6MTZUYUpKb2kzanJYQU9ITVVmeERpNWNRSUVocWljSl9CU1ZzYmVlalRVZ0hWNTRhV0wxWjZBUmxmV0ZBN1JsVWRhSXdCYnJXU296OEU3Mlo2MQ?oc=5)
+
+---
 
 ### [Attenzione: il virus RSV causa polmonite e grave insufficienza respiratoria: oltre l'80% dei bambini è suscettibile.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNM05MZnBZNjN2eTlfWEppWVEzSmhQSmM3TVNVTzB1LUVUdUhCd0d4Z2pnWFNjV0VQbDQyUXNzT0R2OWZJUW91TFM1aTBGT05XQURNWnZLLUx2TWhlenFjVm1BTzBvWUhRcjk0TENkRmNSakFXbW9lQ0k4S2JmZDd4dGpZcW1pUFA1MjRHQU9JQzFTRFlVR29j?oc=5)
 

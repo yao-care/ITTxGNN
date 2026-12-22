@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su orecchio del nuotatore (otitis externa)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su orecchio del nuotatore (otitis externa). 1 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su orecchio del nuotatore (otitis externa). 1 notizie, 3 farmaci correlati."
 permalink: /news/otitis-externa/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su orecchio del nuotatore (otitis externa)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano orecchio del nuotatore (otitis externa)?">
-<strong>orecchio del nuotatore (otitis externa)</strong> conta attualmente <strong>1 notizie</strong> e 2 farmaci correlati.
+<strong>orecchio del nuotatore (otitis externa)</strong> conta attualmente <strong>1 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «orecchio de
 <p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/doxycycline/' | relative_url }}">Doxycycline</a></li>
+<li><a href="{{ '/drugs/tobramicina/' | relative_url }}">Tobramicina</a></li>
 <li><a href="{{ '/drugs/tobramycin/' | relative_url }}">Tobramycin</a></li>
 </ul>
 </div>

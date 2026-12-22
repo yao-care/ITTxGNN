@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su salmonella (salmonellosis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su salmonella (salmonellosis). 31 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su salmonella (salmonellosis). 31 notizie, 3 farmaci correlati."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su salmonella (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>31 notizie</strong> e 2 farmaci correlati.
+<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>31 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti Â«salmonellaÂ
 <p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/amikacin/' | relative_url }}">Amikacin</a></li>
+<li><a href="{{ '/drugs/vancomicina/' | relative_url }}">Vancomicina</a></li>
 <li><a href="{{ '/drugs/vancomycin/' | relative_url }}">Vancomycin</a></li>
 </ul>
 </div>
