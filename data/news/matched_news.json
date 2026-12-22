@@ -1,78 +1,97 @@
 {
-  "last_updated": "2026-12-22T17:17:16.313937+00:00",
-  "total_count": 1209,
-  "matched_count": 1111,
+  "last_updated": "2026-12-22T22:29:12.502134+00:00",
+  "total_count": 1215,
+  "matched_count": 1117,
   "news": [
     {
-      "id": "d6ff44e1d3cb",
-      "title": "Morte Maradona, arriva la sentenza: 10 anni per il neurochirurgo Luque - La Provincia di Cremona",
-      "published": "2026-12-22T16:53:09+00:00",
-      "summary": "Morte Maradona, arriva la sentenza: 10 anni per il neurochirurgo Luque&nbsp;&nbsp;La Provincia di Cremona",
+      "id": "c914fb85ccf5",
+      "title": "Tumore del pancreas, il test RAS non può ritardare la cura: AIFA sblocca l’accesso al nuovo farmaco",
+      "published": "2026-12-22T19:33:00+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "La Provincia di Cremona",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNW8wQzBKaUNEdVY4ZWhIU042bFFkUXlJWDRvSVJKdjNLMEFZLU0yLXhkWW1MaEFlVHNhYk93RjFxZm9sS0owREhZd2hiSXM4Mi1zZnVyRWdiSnBiYXBJTkRGandWc3hVbGxpb2JrWEdKWmVDUTd5eVktZnpDSmtnR0U4S2ljSi1udmFUNFhSSnBSWGVRMDhJUXRYXy1JcVcyU3pYT0VKUmpOeXBqQnp5TXNka1RvbURUaFVMa2xDYnRBN2Q1NUlKVQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "82524f81f839",
-      "title": "Variabilità della pressione: perché predice ictus e morte - Dossier Salute",
-      "published": "2026-12-22T16:41:04+00:00",
-      "summary": "Variabilità della pressione: perché predice ictus e morte&nbsp;&nbsp;Dossier Salute",
-      "sources": [
-        {
-          "name": "Dossier Salute",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVd6dTgtUUVTQ01sVUNCUU5MN0U2SW1JdVh5UHd0R0JESnhGQTBDbHRwRlNUZVhmSFdfX1QtZkl1cnpZeVYtZU1RNlo1OEFNTHBWRFdlWE53MGlHaWpOc3BPZ2RJVlN2bjZKMklMN1dqTlI4VFROcFlpMmZtTzZGd3dUeHh6TXk1TlhNUw?oc=5"
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaGRSa0duTENYMTItQ0w2SHQzYUJBbFFZRkNzbGNHVHNOcnJmcDhXRlRCZEZOQ282Q3BPb3VYZmk5VVFlSzJual93WG1JVHZNR0N5NXdBQkNZVFZkNkV3TGhRc2gyaFE0ZDhmdFQwdElHMDBjY2dMOG11bXl6MUhJakhYZWt6T085Q3BzM0wxXzE1eWJRZWI4RVRrZ3BpNFZxTVo1cGlWc0MtR21nc0JobXlsNE80YlZhRFRxd19QTExyMXVXUFd2RllyR09Fa1RqUFRKTE5RczFhdm9VSG5tMQ?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus"
+          "name": "cancer",
+          "keyword": "tumore"
         }
       ]
     },
     {
-      "id": "8f834617cc9a",
-      "title": "Maradona, condannati i sei imputati per la sua morte - Il Difforme",
-      "published": "2026-12-22T16:27:02+00:00",
-      "summary": "Maradona, condannati i sei imputati per la sua morte&nbsp;&nbsp;Il Difforme",
+      "id": "203d676583bc",
+      "title": "La Salute Vien Mangiando - I farmaci sono sempre più innovativi e mirati - La Gazzetta del Mezzogiorno",
+      "published": "2026-12-22T19:15:38+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "Il Difforme",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5URWVxd1Rwc1BBRUxmc3pPTkx0alJ4ZlBXT3RLZnM2OEhXRTdJRVByTkhWUWt0VE5vQWl2ZUF5clhzeGw3VDFnZXc2bVI2VkVtbFhaSGJEdzJoT2k0c0dPZmJZajRDUVh5VGFFZWdXYzN6WmFSQi00aUI0VVNpazQ?oc=5"
+          "name": "La Gazzetta del Mezzogiorno",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdk5ja2lrM0swSjh6TkJBSTUzcU52YnNFdzkzdFJnTUVKX21NM1JFcXdHbmtaaWxybmFhUVEwb2lyc2RkU2FuSV9OZ2x3ZDlSZEFIZ1dJQVdwRHJMWGo5Z1FXcks2enlOWmNRR000SDNHbFRtR3hJUFlwSllaSl9Da21Gd0s1QlFNMkFNckQ1Y1BVNnJNR0hVT3FaUFhHWURabHFFX1lMWGZZWWJIWkg5dlU3dTdFcm40S3BiRXp1SWIyLTk3SE9wX3g2Ql9IT0hFU1JTR1lR?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "79edee42d3e6",
-      "title": "Maradona, sei sanitari condannati per la morte: la ricostruzione delle ultime ore - Corriere del Ticino",
-      "published": "2026-12-22T16:16:00+00:00",
-      "summary": "Maradona, sei sanitari condannati per la morte: la ricostruzione delle ultime ore&nbsp;&nbsp;Corriere del Ticino",
+      "id": "69130726707a",
+      "title": "Prima terapia genica per l'emofilia B in Abruzzo: trattato un 29enne a Pescara",
+      "published": "2026-12-22T18:13:15+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "Corriere del Ticino",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOODZybXRVZ3hlTUZobmhhcGNTWVhJZnEtWGpyR01Jal9FVkwwU3Y5TndBZ0VyM2xaS0ZyLXVqN0l4eDJLMGdZcEd0akxKMzNjdS1UT2dUamJrRDdveF9JQ3V4SmduS0ZOYXRWMmNTbW1NN1c2cWs1ZlBDRGpERllZWnYydDdvYnlDZTNkbVBxTjNYYXo4cWxyREdGZWhOMFNaZFJRTzRETm54U1FYcDhtdTRLdi1Nc2ZSTXc?oc=5"
+          "name": "IlPescara",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObHZ3WkllZWlhVm91M3VTTllkWmNPSjN3YTA2cDcwTWR3Z3pGT3ZaTHF3TXFUQkNpZEFqSldFdnhxTG1ZTlAxWmhfMVhSaVVNVmxKR2QySjZwelEybzVrbmlGc2lid2xWd1FpbFJ4dlJBa0R4T2JSeXozNTVHSVdnUHJB?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "c585f8e6b9a9",
-      "title": "Cuore, scoperto un sistema energetico di riserva contro lo stress",
-      "published": "2026-12-22T15:46:13+00:00",
-      "summary": "Cuore, scoperto un sistema energetico di riserva contro lo stress&nbsp;&nbsp;FocusTECH",
+      "id": "6e0b581f0b65",
+      "title": "Medico assente durante le feste? Dai farmaci alle visite, ecco a chi rivolgersi",
+      "published": "2026-12-22T18:00:02+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "FocusTECH",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wRDFxTGlhelFIaVdpcHRlM0ZFR1Bqa2ZGZlhxRVg2TUlGOG9CVlQ3QVFPVnZqcDUyelRJWTBFcHNmdG13RkswLWRhRUdGNGEya0FTWGM3cDhlVXVfS2pZWC1LYkt2cXc3cXc2bWxucXdFUFNBU2FN?oc=5"
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb0hzN1ZUa3FiS0RHTWxzcDhxY1ZQaGZrVDVUVThQT3RTLXhXbFFTQUdpbTlPTHpIVzdkRWRsMTl5NXBxX1c4b0Mwdm1PVmk4NHdjV2QxeGpzXzVfUlZaVERtTlFqVkFlUUVVTTl5Yllra2hoaTVZV3NJQ25STlVLMXRhN3FENGMyN1BibER5c0hjT1prWkctaGhNU0FBWk16ZE5ScjVQYnNISlM3ekFJMGVHZ3RIY1QwTURUZDBsWTJVaWFPMFpoQk9oNy1uREhscVE?oc=5"
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "125fe2a36228",
+      "title": "Emofilia B, in Abruzzo la prima terapia genica con farmaco da 2 milioni - Alto Adige",
+      "published": "2026-12-22T17:34:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Alto Adige",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWjVGWnRCU2JkZ1FoaVJSQXJxXzcwZUZEeE15T2lQd1gwcVRpTlA5cFZXMXdJRmo5MUxHa0NxY0dCUFcxalZrNVE1WGZMam5yOFRjeno0XzlPRmxqaWRxSDZoc1R2enpmdm8xUENHVFVsSzlWWkRVOVVsblQ4OVdZZTZuYmNMMmhXb3dwNjZoS1NyMUNxZHo0bnBZQ012UzA0T3hkeTdWNjFPSFlHNnc1bGhkMUNBMWxnbkl4U21WMzA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1ebef1efb3ee",
+      "title": "Long Covid nei bambini, dagli USA il primo grande studio su un farmaco contro la stanchezza cronica",
+      "published": "2026-12-22T15:37:42+00:00",
+      "summary": "Long Covid nei bambini, dagli USA il primo grande studio su un farmaco contro la stanchezza cronica&nbsp;&nbsp;MeteoWeb",
+      "sources": [
+        {
+          "name": "MeteoWeb",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeXdEWGw5SHE3WXNmaVMxaUdWdVU3WXFvSHYyaDQtSHJsekFocDNVYXptcVduREV4NnJFNGIzdFZKaXo4amhnR0dIVGFfeDdsT0lMY1lJc2VaTjc4dmV0c2lQUFVFeDJ2c0xyMXA5REIzQnAwQUYzWTRkUGRLZ1J3UUN6ZF83aFRLY3FWdjlkeDVUbjh4TFo2NHJySDJ2cWhkaFhRdGdwei15VDlKTGt1OGxDYVRkcTZVZ0VCYXNDTjk2SlhweXMwWmo3dDBsNjZqU3h1NEQzOGxFQdIB4gFBVV95cUxNTWd6a2dGOElIUEpEbk5aU2V5OGN3ckl2RVpnaEFMQ1hQU2JmbDZpbGlwMW9aeWhWNFplVGxpRGIwN3MtRnIydE4yYkstcGlCM29VeXhWTVQ3dFZZMmZTZHh3aWtEZ2FEQjk4RXpnZmlrM29pWEFOajQxUVQtWkMxSVVCWlVLU0tNcFhxOTRJWFI1Y3JNRXZ3WHQ2YkFMbXBWalkyam5KcnU5bF96MHY1Um14c1M3dXBFS3lKTmRwWFQxQWlMVFNGaXMxVDFoUFdrd3hSWExXcm9FWmM0WEU5NWxR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long covid"
+        }
+      ]
     },
     {
       "id": "62f9ffd24f28",
@@ -101,6 +120,19 @@
       "matched_keywords": []
     },
     {
+      "id": "b657b726b7b9",
+      "title": "In Un posto al sole va in scena il mistero della comanda scomparsa - Il Foglio",
+      "published": "2026-12-22T15:02:00+00:00",
+      "summary": "In Un posto al sole va in scena il mistero della comanda scomparsa&nbsp;&nbsp;Il Foglio",
+      "sources": [
+        {
+          "name": "Il Foglio",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNXzJXalpBclVxeHZmMTNEVEpZX2lBLWJFWDlfU0phT0pEZ2dQRUZFMXZHeDZReFRqQWpBb1BQUkV6bWxEZUFkWjBxY1ZYU0g2d01sZG95X25yWDJxdk9xdGhONmFKMzJIZnpYU2h2MklTS0diRVB1MWk5YUd5N01pMkVYYlBkY1lnVXdudEV3SFhrYzJYUEtfSDRsZFE3Tk1xbThXWDdhSXpwT0R4UjlUcGJUYkhBb2licGQ1TDRsajJMUUhD?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "3d4aa09246ed",
       "title": "Viceministro della Salute: L'assistenza sanitaria di base deve avere \"medici, medicinali e qualità\".",
       "published": "2026-12-22T14:57:33+00:00",
@@ -117,7 +149,7 @@
       "id": "80cb61ffcf67",
       "title": "Ictus: arriva un farmaco innovativo per scongiurare il rischio di un secondo attacco - Il Sole 24 ORE",
       "published": "2026-12-22T14:44:54+00:00",
-      "summary": "Ictus: arriva un farmaco innovativo per scongiurare il rischio di un secondo attacco&nbsp;&nbsp;Il Sole 24 ORE",
+      "summary": "",
       "sources": [
         {
           "name": "Il Sole 24 ORE",
@@ -131,32 +163,6 @@
           "keyword": "ictus"
         }
       ]
-    },
-    {
-      "id": "7adbf6fe7f29",
-      "title": "L’Aquila, donato un nuovo capillaroscopio alla Reumatologia del San Salvatore per la diagnosi precoce delle malattie del connettivo - Terre Marsicane",
-      "published": "2026-12-22T14:40:43+00:00",
-      "summary": "L’Aquila, donato un nuovo capillaroscopio alla Reumatologia del San Salvatore per la diagnosi precoce delle malattie del connettivo&nbsp;&nbsp;Terre Marsicane",
-      "sources": [
-        {
-          "name": "Terre Marsicane",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaVNMeXhOZlA4MFJtamxuejU1R21Qb3loUUllRmh4WFlUUzFkUFUzRUp3R0NPMTFHbmVuNEgwTTlPbDFWY3FFQlVkZmFrR1J2RW5FZW1KUWRINTZoQ1Btd1Vkbkg5NF8wSlo4WXd6cS03VmpHSHE4djlRTWlBS3AwZXp5QUpPVHZpSGFUVm02Zk8tRVpfaEE3cXZnYnA3dmswY2w2YTEydTI?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "16ab198bd2e6",
-      "title": "Emer Cooke si congeda dall’EMA dopo sei anni prima dell’arrivo di María Jesús Lamas",
-      "published": "2026-12-22T14:38:55+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Demócrata",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaDBldkpzSHZ1TzdSYU9BSUpDUVUydklsSGJUajRZUDFqOEFLQ1ZmelVyR2JTaXZ0djdwNERJQXJSRWFXeGM5TXR5TF9PQWVVVkpuZm1WcEh6Q0ZOZFR1NTdlMGp0bklfOFg4ZmRfblF0TFZfVEdsaGxHSjFQejhiNlE0S201NlZzLXJ3VTlMQ081QThUWjgtelJTSHExLVdsejZyOGhjSWx3VUZjT3FRSHYxM3VMZEVsWGtj0gHAAUFVX3lxTE0tVXdBUVJjSzVrcmFTd3dTOGZRQ18zRVUxWFFQdmxIREtiLW5RTmZhYjlPYk4wT2RZM2ZPUVJZRnpZallfVWVwNWtZMzZZaWNCTVNhMURCVlpueUhJZ21sN1VhbGRFZUNobmRIbjhOZGh3Q3FWNDhfN3J4aDlSV0VkeWlrTUNnRzhGdVE4cVd0MElwNnRLalRzMVkxc2FybDBWT0tfUHVTNFJHM2NZVlAtVzlqbFQ2eXAxVHhyVHY3Rg?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "deafdc9928cc",
@@ -175,7 +181,7 @@
       "id": "8549f2479ed3",
       "title": "Pressione alta nonostante i farmaci: come capire se la cura funziona davvero",
       "published": "2026-12-22T13:45:00+00:00",
-      "summary": "Pressione alta nonostante i farmaci: come capire se la cura funziona davvero&nbsp;&nbsp;Mondosanità",
+      "summary": "",
       "sources": [
         {
           "name": "Mondosanità",
@@ -189,38 +195,6 @@
           "keyword": "pressione alta"
         }
       ]
-    },
-    {
-      "id": "64b0c874a049",
-      "title": "Con temperature molto basse, aumenta il rischio di ictus.",
-      "published": "2026-12-22T13:40:15+00:00",
-      "summary": "Con temperature molto basse, aumenta il rischio di ictus.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RdGVPcnFZb0kwVHg2TE91NEVCQl9heVBjVG1LeUhXRTgxeTVrSXFwYjZ4Z19rYk9YV01EbWY2eFJQejI5bl8tY29tVkQtaHNjdVpxR3hoRjctd1VHUlZOek9PdldNNDlYQmg0aGFVVFpiZw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus"
-        }
-      ]
-    },
-    {
-      "id": "b6d8ff2bd007",
-      "title": "Ospedale San Salvatore, nuovo capillaroscopio per la Reumatologia - Il Capoluogo",
-      "published": "2026-12-22T13:32:00+00:00",
-      "summary": "Ospedale San Salvatore, nuovo capillaroscopio per la Reumatologia&nbsp;&nbsp;Il Capoluogo",
-      "sources": [
-        {
-          "name": "Il Capoluogo",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNHhrWndUbUtMbVdVSXoyWHQwQ3k3a1RSVEtQZ3Y3SE83NTAxaDVNRU9KUVFUN2tKNnFqdTZnY19HVkRQdjMyMmFiSXh6ZVN6bGpUR1hYbldoT0tycDVOM1BFU2JyTnFGOWlvQUZYWUJBNVFEaFRhSlp1QnRrX2xabGlRZzNLaGs0d0ZZVjJBRDNFRzMxZ2FFQXhyX0RRemZtcVlfUlBB?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "1abdd18d8cd4",
@@ -242,73 +216,21 @@
       ]
     },
     {
-      "id": "d45e4d4d36b3",
-      "title": "La Salute Vien Mangiando - I farmaci sono sempre più innovativi e mirati - La Gazzetta del Mezzogiorno",
-      "published": "2026-12-22T13:16:01+00:00",
-      "summary": "",
+      "id": "b1a768f8eb2f",
+      "title": "Tumori del sangue, così le cellule malate ingannano il sistema immunitario - Libero Quotidiano",
+      "published": "2026-12-22T12:34:00+00:00",
+      "summary": "Tumori del sangue, così le cellule malate ingannano il sistema immunitario&nbsp;&nbsp;Libero Quotidiano",
       "sources": [
         {
-          "name": "La Gazzetta del Mezzogiorno",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbGU0TmNad3p0bE9BU3dKd2xYbk44eTNzRlAwdGdkdHpQSGhGRmFnMUxSdnBtY0xCOUZUYzcxbFZpZU1EdXBMYU1rSkxQcWxKdjdkOFN4RmZsM291cG44YndDUUFQWERfTTVTaEEwZEl1bXhiNlZ1dXY4T3dGQ1FpRGZvbEZWVlZuLTZPRjEzOUpZOElmM0lPZWkzdzEzZEswYk1ZeFBSd0VGRG02TkZyX0p0WmpRQ3JGb3dHejROSzNqOTJUb3ZOWlVLQjBGdnZyZWplS0ZR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6fd879a77ed0",
-      "title": "Scompenso cardiaco: 7 segnali che il cuore può inviare",
-      "published": "2026-12-22T13:16:00+00:00",
-      "summary": "Scompenso cardiaco: 7 segnali che il cuore può inviare&nbsp;&nbsp;Pazienti.it",
-      "sources": [
-        {
-          "name": "Pazienti.it",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLW5ub3JQbFZFTTlySXFpLUJRbGlNLXJPdUlsWnYycXdMRTVvNlJYNG9kVEdpc1hYZ2pKeWQ3cHhQNE5iMWZEdlB1V1Y2US1pckNZUWVSQUNTTXNwUEhEb0ZiSkF2cUVROGNYWW9FdmVqUXFrWHhac3FSV0E2U0xjMDhob2ZEamp2V3FRbjJhcHZBdlRxQ2Zib1lsUDR1cGdPazVr?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "02a57da50228",
-      "title": "Bastano tre giorni di cibi grassi per alterare il sistema immunitario (anche senza ingrassare)",
-      "published": "2026-12-22T12:36:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Today",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWJKTEtiV1dVcXhSZ0l3VGRWeU9SUXVPU3pnbDAxLTYyZUs0bnJCQkYweVRLMTZTM1VZOTA5aHl3TkhzeDRLRzZVaFZwVWdWOTFqWEJPUEFSMTMzbFVISzlLVGgyRU1FV2k0U3Z1TUo2WTVVYkM5NzJYenlSaHBDRdIBgAFBVV95cUxOTGduNkIxaEc5VWt6eHVINm1tQjRRVDFxNFprT3R3XzBKczdpdFFVNzZFYmQ3OFJwNUhOQy1zZnY2R2NCU2U5V2tmVE5JUk5WS196WEtVaDdEbERpZG00N2VBbHlkRkNTdzFRZlIweEs2TWlNU3A1ZUZWUEZmVDFaVw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "31ff313e0ebb",
-      "title": "Donato un capillaroscopio alla Reumatologia dell'ospedale dell'Aquila",
-      "published": "2026-12-22T12:24:00+00:00",
-      "summary": "Donato un capillaroscopio alla Reumatologia dell'ospedale dell'Aquila&nbsp;&nbsp;ANSA",
-      "sources": [
-        {
-          "name": "ANSA",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxORDdUNS1PeGxsTEtKYTRIM1A4WHVMUTVxWXU1SWVydVBEX191Nm1BOG53TUNFdkJpcU55eVI3S2I3WFd4SlU0bGpmNXBuMVlBS3F2RVNnd1Qya1d6UnhPcVlQdkFPMFJ4a0Q0dDdzTXBFdktDdDl4VWpDalNUYkE5Mk1lNFpVN0taWmhJQS1tUFBVMWFqUkQzdW9XTTI1bzFSdnQwQU9mamxBU3pRWFJPVDViRGZXZnh3NHUtTWdwMFNOVUUwQ3JaRWNwVG9pT1dVMi1iYzMxd05sMnl2Z2s4ZFVIV2xhY21nTEdZaF9jdm9tNUlaSlo2ZTJ4bUJDVEnSAYQCQVVfeXFMT0V1N3R4cE9GT2Q3QUota3ZPeXBJcF9CWU9fZ2JBQ1Y4aEFuS0NfT1V5VHEyUGVfaC12U2dnbUNBZkpXdnBkYUxVLXQ3cG5vQjhVaTEtbXpZV0NZRlJjc0FOMjRzQkRNTnVzZDE1QUs1NVBVaGstZkJVdXdqUEdzc3pUVnFtbTl5RHEybzlmUUlBLVExRDBYNGlPdnBnVVdCMGtkY0IwMU83XzBCYVdNUGotWUppU05vZXNsZURxZGRMV29oZnpCSVJQTHdXWmZ1NUFCbTR0TXZmNVBCVGtURGNxVTY4MHE2NENfNXJxNU5JN3l6N0ZPUlMySURXUjFRM3l4X1E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4da5d2be4887",
-      "title": "Infarto e ictus: chi si sente solo vede davvero crescere il rischio (anche tra i giovani) - la Repubblica",
-      "published": "2026-12-22T12:02:33+00:00",
-      "summary": "Infarto e ictus: chi si sente solo vede davvero crescere il rischio (anche tra i giovani)&nbsp;&nbsp;la Repubblica",
-      "sources": [
-        {
-          "name": "la Repubblica",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbElfZ0VDNEVCLTFIWmhLdVpJNnY0amdqcEJsaVdicVpCM1JuT0hFT09RRS1mMjlhTFE1TlJ6NFZOX1RITVc1NVV0dHVnNzhxUTRyYXVydDRwWEc4R0ZWRGZGQWMyQ0wyb2pVTEhITF9wRk1RTF8xZ1BjOXFodU5rRVY1NlFjRDR6dzR1MmZ4T3VEeHllYTg5akhadkhiUTRoYnM4S1ZuUks3cmpzclZTQ1BFcmplRW8?oc=5"
+          "name": "Libero Quotidiano",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVV4em1OTDdNRElobFNXUHNMUVpvR3JtcWlKMGlwRE00SHNydFFkRnVpamdZN0tjWF9aZzNHdWhRV2tkOWNSanRjTFpoQTM2dy1YQS1mT0xNQ2xBajdyLUozeDRpTjdOc2g2dF9zY1hrc1gzSkNqTTNDMmtlbXZYS1gwYmppSWtaTTZGb05NY1B2aVRnenF3bU1jUjRuRk9ESzdtQ2thYnBvVVZScXdING16QU9LTVV6OHc?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus"
+          "name": "hematopoietic and lymphoid system neoplasm",
+          "keyword": "tumori del sangue"
         }
       ]
     },
@@ -324,6 +246,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "9a88176d9703",
+      "title": "Long Covid nei giovani: il farmaco testato su 1.300 pazienti",
+      "published": "2026-12-22T11:32:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Pazienti.it",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemFMWXl4b0Nqck1pRW80R2t5dnR1QkNoNG84NkZQa080SzdrNmxQRjlGTTZDQ3JkZ016TkZkSzU2RmFiRWhsSHgtT0RoYllFOWhmTVdsQkxyUzhVY1hzTEhGUDZhU2RYeXBOenlWaGhtUWRXekRmTTZvbDFZMmxsYTFnYlB4b1h6Wm9UZ2dRNzFEM21hcndQaDFlWlFpOXlpWlhKMzR6Vndjdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long covid"
+        }
+      ]
     },
     {
       "id": "7ee0f29fcc88",
@@ -365,17 +306,23 @@
       "matched_keywords": []
     },
     {
-      "id": "fd51ddb8eccc",
-      "title": "Il tribunale argentino annuncerà il verdetto del processo sulla morte di Maradona nel 2020 - Oltre la Linea",
-      "published": "2026-12-22T10:30:50+00:00",
-      "summary": "Il tribunale argentino annuncerà il verdetto del processo sulla morte di Maradona nel 2020&nbsp;&nbsp;Oltre la Linea",
+      "id": "88f7f7ba0f3e",
+      "title": "Long Covid, gli Usa puntano su un farmaco per aiutare bambini e giovani: al via uno studio su 1.300 pazienti - il Giornale",
+      "published": "2026-12-22T10:28:38+00:00",
+      "summary": "Long Covid, gli Usa puntano su un farmaco per aiutare bambini e giovani: al via uno studio su 1.300 pazienti&nbsp;&nbsp;il Giornale",
       "sources": [
         {
-          "name": "Oltre la Linea",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcU13UHg4Tm9ZYUh3ZDZaaWstb0JFSExRdFFPZVE0c1d2TjRZclB6SEZzYVhlOGhMdWRERUI3Vy15SU9PeVc2UTBWS3RDVF9tMGRBY2dscUpOZi1aR2lCbVZXMFlSNjhnMk1oOTJocU82enphbHNJd3hrbWFtdkJKYlRLQ2xHU1JsYnBfT01GaTl4TlN6SEhxS0Y5Z3BiVE81bG5weGd4Y3l4X0IxOWFJTWF2UndHVjA3?oc=5"
+          "name": "il Giornale",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb3g0Vnk1VTZIZmRPTnFXWTBjejBRTDJpZUIxdnNTV0FqV20xOUoxWnB6NEVNS2tLeURkeEJ5Y3laRTFUZXpjYVlTdzJjMFJBRVBEb09NTUxrNWhyMzdDd1NfVUZIQkFsdm9WSFVWbGFsSXpTVVg0aEotOFZFSXNuR0Y0bEdnaldoYVZhZVZwY0NuS3RNOTNqbWU0X0dKVU9fTjJ0UHI1djdNSFNJZ3ZfS2FMREdRV01EQWVlWXh3QVJYYnVuN055QlVLdDNNeWdIMEhYZkt3N0tfU05MOExPNnZrNVdsSzZsN05B?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long covid"
+        }
+      ]
     },
     {
       "id": "03101bd1d494",
@@ -391,38 +338,6 @@
       "matched_keywords": []
     },
     {
-      "id": "e5f911985b67",
-      "title": "La sesta edizione del \"Manuale di terapia cardiovascolare\"",
-      "published": "2026-12-22T09:43:23+00:00",
-      "summary": "La sesta edizione del \"Manuale di terapia cardiovascolare\"&nbsp;&nbsp;CardioInfo",
-      "sources": [
-        {
-          "name": "CardioInfo",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX1RsZUI4TGNSQUVMQjNmWDRZYTZkb0ZSMV8xUUFVYmJqdm9KU0Y1NnJ0amRZbUZrRXNwdE1hdldNRk5CODFIaXpRTlBTOE50TGt6ZFlfUk8wZkRTR3UwV0lhQkRLa1lidkdwekozbi13c29LamJ2VnBJMGhQRFpLM3dhTkNMbUNUb19PX0t6RE52MTJE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c94da8120f98",
-      "title": "Diabete: non basta camminare. Perché allenare la forza muscolare protegge le arterie anche contro la genetica",
-      "published": "2026-12-22T09:15:00+00:00",
-      "summary": "Diabete: non basta camminare. Perché allenare la forza muscolare protegge le arterie anche contro la genetica&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbjFtQWdERVhtR0hkcXVHRmpRMThZVzlTZllxWWhlMFFuNGxGd0p5OWxKX3BYbU9yTzUzWVI3VTNrZEZYUGxlUm9TSDBDZmsxQlNrZ1YtRVhSYXpDMmNFN0lEVmVuRGxpdXBoMUNUb3BXRnctTFhmZHppR3kxR1pyVmpoRjdMVFA3bWdmOW9pQUNQQklhRnFSQ0hhYjdNZEVvTmxfMWZnb1ZpRV9WaElYRWpjSmpnM3VEbTNNdFBYcW9vWXpQemxnbm1sZVNyblN4QzZmUW9XYm9COEdQd3ZUN0VNN3VJVXAtWUtsMzRrcE1aXy01SVFhbjJYQQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete"
-        }
-      ]
-    },
-    {
       "id": "8812bdd6c356",
       "title": "Farmaci, la spesa pubblica supera i 16 miliardi nei primi sette mesi del 2026 - Fortune Italia",
       "published": "2026-12-22T08:56:33+00:00",
@@ -436,59 +351,27 @@
       "matched_keywords": []
     },
     {
-      "id": "4035a9aa8a51",
-      "title": "Linda Rea presenta \"Fibromialgia: insieme per stare meglio\". Il 29 gennaio grande manifestazione di solidarietà a Caserta",
-      "published": "2026-12-22T08:53:44+00:00",
-      "summary": "Linda Rea presenta \"Fibromialgia: insieme per stare meglio\". Il 29 gennaio grande manifestazione di solidarietà a Caserta&nbsp;&nbsp;BelvedereNews",
+      "id": "440c3c020895",
+      "title": "Le megattere usano le pinne come radiatori per evitare il surriscaldamento - Federazione Nazionale degli Ordini dei Biologi",
+      "published": "2026-12-22T08:00:11+00:00",
+      "summary": "Le megattere usano le pinne come radiatori per evitare il surriscaldamento&nbsp;&nbsp;Federazione Nazionale degli Ordini dei Biologi",
       "sources": [
         {
-          "name": "BelvedereNews",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY1g2Y2JiWDNGY3ZxS2tSM1V5aTFHRDJ4bjFkS0tvd1ZCX1pQcHppZGZJeXc1ZUdHUkplVUFleXdGMzlxTW9QT1NpUmRFVFZ2LW8wRnVoVW9RN2dqMGhGWVVDd1pNUUltMXBuQlNnZVlPaVFaMlotdEczWWEyTmpHMzdiYWpnUWdwUUpWeGdmMk5TdWs4UEVCNDlmdWVMa1pKelpqY0FwUF8tS2VZdzUxcGdJY2ItODFXXzFmYldKVHp6M0N4QVJfUXJKTjJ5bnhsSGdlX3gzOWpwM0hiQ2UzNzF3?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia"
-        }
-      ]
-    },
-    {
-      "id": "0beb4ad73c5e",
-      "title": "Frankie Valli, svelata la causa della morte del cantante - Sky TG24",
-      "published": "2026-12-22T08:32:38+00:00",
-      "summary": "Frankie Valli, svelata la causa della morte del cantante&nbsp;&nbsp;Sky TG24",
-      "sources": [
-        {
-          "name": "Sky TG24",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CdW9GZ0tqNXlXaWVOd1dfeDVtQkVKNTBtU3I0bDJWR19DNVdONXZnUlExSmxQUVZSaEw4MUJLSkc5RW9nbnJEMlVuVlJnd29XV3FyTWt3dzZmSDlieTJWTHFnVFNKUDE4QUdZMzN2ZTNaeGhvYjVfU1pQUWZCSm8?oc=5"
+          "name": "Federazione Nazionale degli Ordini dei Biologi",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPam5tR2pPLURGakpHOFVBc3JvTGlFakhUV3l1TkZGWjJqQ3RPbE90ZWVncmdvdVg0WHMwVVBxWE9wdUZyOGhXMEhodVRueWpFSjRMVFQ4bjNHR1JzaWhsODRlVlFnTXpwTzZ0SVVHSFhMTVNtRUx2TEJFS1AtTDF3eDhLOU9Qamstc0FzejBieDJSYkNPNUxlTTNDMUN5Wjc4bERucTRpbXVaQQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "40976e1d6abc",
-      "title": "Stipendi arretrati sotto l’albero dei lavoratori del Policlinico",
-      "published": "2026-12-22T07:10:59+00:00",
-      "summary": "Stipendi arretrati sotto l’albero dei lavoratori del Policlinico&nbsp;&nbsp;BelvedereNews",
+      "id": "394fb867514a",
+      "title": "I genitori del piccolo Elia a \"Nuovi eroi\" su Rai 3: dove rivedere la puntata",
+      "published": "2026-12-22T07:23:07+00:00",
+      "summary": "I genitori del piccolo Elia a \"Nuovi eroi\" su Rai 3: dove rivedere la puntata&nbsp;&nbsp;GenovaToday",
       "sources": [
         {
-          "name": "BelvedereNews",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0hCczVfOHFieGlXQkx0MTM3MUxOX21FTlUxYllLVDZaWkIzT0x4OERPcjlJMUR1R1pGZ0JwWlRJc28xcTFHTzdoUHhVU3hzaGdjSDlnczBLdDluY0RFMFgxdnNaQlJrUUJpRmJJeGFRMTI3SS1XaWlxQTE4MTlnTlZFNnV4alAwYUZLS2ItOUZVWlI2aVVJZTdn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "207f71450a9a",
-      "title": "Palestina: oltre 24mila flaconi di plasmaderivati inviati, laboratori, formazione di personale - Panorama della Sanità",
-      "published": "2026-12-22T07:09:50+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Panorama della Sanità",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRE81dmZ6OXVVOXF3R1ZWN0lIWlNubHlBZ3dwUUlHZjhzSWtmU1g3OXVqUW01RTB4V0J1YTN0aW5IcWdjWTROYzdXWHR3clVuRWVHNU1Pd3l0M1FQUmtvS2x5MzZKX3FhWGFJZzg3bGFuZW9KQUdnRjNTNTZIQ1FyQm83SmlzbC1lVkEzVHZxLWFhcnZ1Nl9EVU9tYXliUEwtcmVSMEFvNW94OGR1Q2JtQklVeUxxNTgyeVBFa3ZsWnhqRUY3VFZR?oc=5"
+          "name": "GenovaToday",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xY2U3aFVCZlpTTVJ1V0lvTWEzVU5tSXVqWkh2TUNkRmdwMHJXZjZEN0doZzljNmlCZ0ZZYV9wbFdSNXpRSWVVV1RZM3NicDF4OFZwSEQwMGpsYVBwdl9ROG1nS1p6bzdMUTJJVHFxd2tnZmdwRTV1UjF3dno4Zw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -505,83 +388,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "d597bba7355c",
-      "title": "Licenziato in malattia per le foto allo stadio: quando si rischia - Il Politico Web",
-      "published": "2026-12-22T06:39:00+00:00",
-      "summary": "Licenziato in malattia per le foto allo stadio: quando si rischia&nbsp;&nbsp;Il Politico Web",
-      "sources": [
-        {
-          "name": "Il Politico Web",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MYmRSWnNndkVaeU1DeWJYLW5HdkVFdW5nNDJyd0o3ZGxnVEp5eHVPSDFRdGZjYjhNVUE3SGtCNHZyckN0RzdDMDZlSTFXTkRTQTVrcm5ULW1heUhnMW9fT0dDVjRzbTJhZ3N6ZDBUV0d3Zw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7ea6e3302a05",
-      "title": "La cannabis terapeutica arriva in farmacia - La Stampa",
-      "published": "2026-12-22T06:31:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "La Stampa",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMXU4SlJRQk4tVEVvMEJ6MkhXNWw0UmE2dUs1c0IwaUNVSndMZ2FGSXp6VldtY3hRc0pZNV9nTTlIV2JGbzNSZHRGZF9iRXl1bEFMNlp3SEFwV1k3Nlh2ekcxeW9BSzZBQy1TU2szUUplOE15X3dlOG01MmNiZ1F5X2J1STRKQ2NNZWFQRlk3SUpOaUxaMVlQVkYwZTdsek9fb1MzVnlRaG9xWDBwZWJ2X2N1NFdSNi1DOVRpdG5DREdLRVN4b2UyNGtSR3h2VUs0Wnl1eGZ6cGFqcFdYWjdmNmV2UlR6eVZh?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b17b3e25f9d4",
-      "title": "3 momenti della giornata in cui il freddo aumenta il rischio di ictus.",
-      "published": "2026-12-22T05:31:13+00:00",
-      "summary": "3 momenti della giornata in cui il freddo aumenta il rischio di ictus.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qY2ZNbmo3UVp6X0IzcDB6WXJfR3NnUVNNdWE2aWZibUNPMW0wZlc1bllDUVgwRTdMcTloTVJ5MjVhemswZ2hQYWh0NXhic2xaa3AtTzdBczZCaXpLYkVaYTY5TXhxc0kxQTNSN2hFcjVieUlCdG4wMnFwdlNnRXM?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus"
-        }
-      ]
-    },
-    {
-      "id": "632c4818260f",
-      "title": "L’Aquila, nuovo capillaroscopio per la Reumatologia - Abruzzo Sera",
-      "published": "2026-12-22T05:00:05+00:00",
-      "summary": "L’Aquila, nuovo capillaroscopio per la Reumatologia&nbsp;&nbsp;Abruzzo Sera",
-      "sources": [
-        {
-          "name": "Abruzzo Sera",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYTVRVHIxX0tMb3h3Z0xJZnRjNGttM0ZYR0lzeXg3MkhrdVZYdW1aV3h3OEhaSDdzbzEwQVVJVC1tc3RreklpbzZDQjY1enBtalB6M29HajZXSWI2VjJmNnhZOU1QaUJidVRqVGJvb1J4Szd6SVo2ZlBmY2lUeHJaOXBFOW1pbFJ4?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a4c1c8fa53ec",
-      "title": "I medici dell'ospedale Bach Mai mettono in guardia dal rischio di ictus con il freddo e suggeriscono 7 modi per prevenirlo.",
-      "published": "2026-12-22T04:53:17+00:00",
-      "summary": "I medici dell'ospedale Bach Mai mettono in guardia dal rischio di ictus con il freddo e suggeriscono 7 modi per prevenirlo.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVW1QOGVZd1pEYUJUbno1dFVMR3hyVElYWnpONkY2RXBfQmV2UEUyNXNVNVViRDVPSFlXV0tQenVBREFPVFVraHBKZG9kR29UTENVTDBiRm9zcFM1aC15OHhGdWsxbjNFLXdTVnNSVGNGbkdOb1lqaHVTRTBUNE5IWmVVVnJfZlZHUjRFNTZmZksyUUNMZXk3UmFSYnVJUQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus"
-        }
-      ]
     },
     {
       "id": "d5a448e1c528",
@@ -603,73 +409,61 @@
       ]
     },
     {
-      "id": "bd0fa357ebd1",
-      "title": "Farmacia territoriale chiusa oggi, apertura straordinaria il 24",
-      "published": "2026-12-22T04:11:00+00:00",
-      "summary": "",
+      "id": "665615bd21d4",
+      "title": "Delitti in Paradiso 10-Mistero in ospedale su Rai 4 - Quotidiano Nazionale",
+      "published": "2026-12-22T03:41:42+00:00",
+      "summary": "Delitti in Paradiso 10-Mistero in ospedale su Rai 4&nbsp;&nbsp;Quotidiano Nazionale",
       "sources": [
         {
-          "name": "GazzettaSarda.com",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZVBBYmZNamxjMzl6dDVKb3lxTDAtdmhUdlBrRE5pR1JCem94bUdjV1hiN1U1TXAyQXJqbWk2cVNyMlNuVk5lLTBET3R2NTZtem1SZ2FQMkF6SVoyUnBGOWJ0YXFwUVp6WmJCdmlrS0ZxWi1IVE5qTXZfS0VjNnRoWFlwWmVhN3J3bzBNc3ZYUFc2ZndUM1NCdlhSZDhTMkhybG5SWkFFMjAyczNSajhUd0NzUQ?oc=5"
+          "name": "Quotidiano Nazionale",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMXNsQ053NWxocC0zdW1pVk1YNzVPMkZ1RnNpcDhYUW5zZ3d5V2hCYnJVR1JJZ3hzajE0M3B5MTNVdzc5Ny1rbWJDaDZUWTlpbU4tTVY0dmlmaXQ5UWt4MDZDbjVCTzJ1eTEzSnpmQUJmZElPY1FyS1k0OEFwblA1OHktandGTHcyakxsb2VycFEzQzdHNzdsbkZoRDMxTFVlbnc?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "56675e116d22",
-      "title": "Identificare i disturbi pericolosi del ritmo cardiaco e prevenire in modo proattivo l'ictus.",
-      "published": "2026-12-22T01:26:59+00:00",
-      "summary": "Identificare i disturbi pericolosi del ritmo cardiaco e prevenire in modo proattivo l'ictus.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f7ce9225b955",
+      "title": "Israele scopre una rara mutazione genetica che danneggia le cellule nervose.",
+      "published": "2026-12-22T00:19:55+00:00",
+      "summary": "Israele scopre una rara mutazione genetica che danneggia le cellule nervose.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV3NxU0ItbkllaHlHVFNvQnRUS3lFcXJ6YVJfLUZDZUtHZVhyTlB5QTlaU0F5c09PNnRQVUZTOHoxNVh1LXN6R0Znd1hFZ2lsbXkyVTNtTndVV193SnE0U2ZaYmVwUzFZYkVTa1JnX1F5R25Pai1KZTA1c0lJdkdzMEVpZWJsRFNsUWxHbEk3cWEyYjVkU0E?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus"
-        }
-      ]
-    },
-    {
-      "id": "5a2a5187ba87",
-      "title": "La Cina segnala tre casi di MERS in oltre un decennio, con un decesso.",
-      "published": "2026-12-22T00:59:11+00:00",
-      "summary": "La Cina segnala tre casi di MERS in oltre un decennio, con un decesso.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV21fOHJqTUpXX0JqNlpuRTM5dktFYXlFTUVCQmYzbFVzT2lkWkRfek9LYXdydXlidjc5RTM0TnB6TXFMWW9tOTB2QUkxMENIc21FYnBBUkZsUDJBOFBZWVhZZGdDamRXSmJQQ1VrbW5acUtaVWFhczd6bHQtLXhfeEFvT0NMMTJCVFJSdXFtb3FfeDVadWhFdGhWTQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUZjaFhfOEZucjRXNXhZY3Y4TmtsektBUjNaYmpyM1lsc1lFZm53RmlFQVV5d2tDdFlMOTZ0S1dGRFk4Zm9wWWlleUFtcmtKcEtRcTI2V1MtMUNsVnJDVE1qYWlucm1uYWdBZ2xYdjhXd1d4MFBuTXJ1YmxuY1JtZ3g2WVRHdnYyNHBWaDJkQ0xWamo0Wnc?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "0233e3aa80d5",
-      "title": "TUMORE AL PANCREAS, IL FARMACO NON ARRIVA: L'APPELLO SUI SOCIAL DI UNA GIOVANE MARSICANA PER SALVARE SUO PADRE",
-      "published": "2026-12-21T22:31:11+00:00",
+      "id": "ade0dbe727d7",
+      "title": "Buone pratiche di distribuzione dei farmaci, Liphe: rivedere il limite per il deposito temporaneo",
+      "published": "2026-12-22T00:00:00+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "Marsica-Web",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYXBlR202YjZIeGZ2WnRwMXpYVnNNbWJLNW9FMnU2NXZpTG9TbFlNUzJQYU8xS0lWZ1BHNWhBeTVrWTkzXzBnLWVuci1sSkprY3lSQ2RZQ1FINHE1b2lDVl9MRnZ3S281dHo1c1haNVFmTGdXc0p2WXpFSktmOE9URkRDbGc1dUFtcWZOTjVrLUh0SjlrSDMzQWhKV0t6MlgtM0pORGRIYkJ6Um9OdW96THhSV0g5ZkU3UmtvOXNncmtOU2ZxSkFGYkdzQW0zZnpCenZWMUp2Z3E5LUsyOXhv?oc=5"
+          "name": "Farmacista33",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYXpnYUxxWXFpMVpYb3ZCTXpfc0xXOWZ4SnFTM2F5VGgxZ05zZDF5UGtPYldxYU1ybE94YWxlSHQ0dDF0Y0hYVnVfc1BPVWJ0TzBJX2ZIdjFkZjQ1bkFyTkJHcDhIS2cwbWZ4bi1hOE45WDRKcThDOVVUVDJFVjR5M1dOWmJlSHRwSHFSV0NFMjFKWGYxbmNaZjl6NzV6X0h3MjdQQkFkaDRDc3dfMFpSbzBUQVdXMXBUSThqTl9TR2VHamRRckVSbWJKNTV5Y0o5bHFIMlhUZjFtMXJwaC1sYUowRXZ0ZVFlNHc?oc=5"
         }
       ],
-      "matched_keywords": [
+      "matched_keywords": []
+    },
+    {
+      "id": "2a5cfdaca8af",
+      "title": "Obesità, accordo Novo-Viatris per valorizzare gestione sul territorio",
+      "published": "2026-12-22T00:00:00+00:00",
+      "summary": "",
+      "sources": [
         {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore"
+          "name": "Farmacista33",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY1k2UUFFTnZfczVtS1BVZU1OV3ZvVzdaaVlRSGNadXI0Ul9PR1JwNExKRzgzZTBKYXJFMkpiUXQ2NmpNOTUwWnRJU0liMHMyME5rZFlCdGdDS0FVcVBKMTVfekFsZklYR0ZMLWtzWVZOQU5iN2laVW1fRFFpeThkOWlBcXlFQWhlR1F0d3loX0tzUDdfR0djNFpON2VRRjd2dTlpN0FsM2huaXpjTjNqMHo2eHlJb1RvM05jSDVLdmlKMzJoUmc?oc=5"
         }
-      ]
+      ],
+      "matched_keywords": []
     },
     {
       "id": "c4f3f5b6a23f",
       "title": "Farmaci salvavita, l’Italia prova ad accelerare l’accesso alle cure: per alcuni malati aspettare è un lusso",
-      "published": "2026-12-21T22:04:01+00:00",
+      "published": "2026-12-21T22:04:00+00:00",
       "summary": "",
       "sources": [
         {
@@ -680,49 +474,17 @@
       "matched_keywords": []
     },
     {
-      "id": "62965d0c1f86",
-      "title": "Oristano, farmaci e ambulatori: gli orari delle feste",
-      "published": "2026-12-21T20:13:00+00:00",
-      "summary": "",
+      "id": "90e42629af57",
+      "title": "Céline Dion omaggia il marito René Angélil nell’anniversario di nozze con un dolce messaggio",
+      "published": "2026-12-21T19:39:17+00:00",
+      "summary": "Céline Dion omaggia il marito René Angélil nell’anniversario di nozze con un dolce messaggio&nbsp;&nbsp;ELLE",
       "sources": [
         {
-          "name": "BuongiornoAlghero.it",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVFZLbU05engxejVWNF9lX2NzMFFXXzQ4a2cyR3pHSjlKN3pVcU5EVGROcHFqNlZsWHh0VjR1RGxMV0NqYTFmOGdlaGstcFE0UThrbUZGUFNvV1ZUR3VzbUhvaDRIZTZydnAybDNWYjAzUkVod0hPMk1EUFppVWk0UEFmOThCSWpPQkY4dVdNUEg5R3A2TTdhbWdkcHZqZWpLb1hXaGR3?oc=5"
+          "name": "ELLE",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmlOanpMTXo4TFVPWDFNTnZCRXo2THdCdVlKM0RwQjVWUkRRcXdBQklfVGxOQWwxWnJQUmVubUhmOGNEZWFqejNwQjRIalNoRC1fOTV6YlNCNG5oRnNhRkNuVERHMzlBR1ctY0ptRHQ4QW1ZRUppYWN6SXJoYXFMdVhLQTZ5S3RGZmZmZnNWeGRXUUREMGp5WnctODVlQ2RMb094bmRwSm9KMlBtdkwxM3lB?oc=5"
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "5ea39dc70f10",
-      "title": "Nuoro e Siniscola, farmaci: anticipati i turni della vigilia",
-      "published": "2026-12-21T20:12:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "GazzettaSarda.com",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFUyUWlRM0RzbkwtWmtfQ1V4MDNpdl9qa3AtTmw2MUtXY3pINlV2QThfWDdmTHBKNHh0OGVVUm1vRDlUMVhBdlY4N1JzMEJiMkhTOS1GVEpEU005T0YzYmQzbHNseUdOYjQwVnVIY0RnYkZlNHZpa0JpcV9HcjlJbk9GVFhzbUY3cGk2SjdsVTVGYmQxd1Rwd0RVdkl6Q1JBUy02WWVaY3NMWDFyOFE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1afb8527bf4d",
-      "title": "Indennità Regionale Fibromialgia (IRF) – Annualità 2026. Rideterminazione dell'importo massimo rimborsabile e nuove modalità e termini per la presentazione della rendicontazione per l’annualità 2026. - Comune di Ittiri",
-      "published": "2026-12-21T18:54:21+00:00",
-      "summary": "Indennità Regionale Fibromialgia (IRF) – Annualità 2026. Rideterminazione dell'importo massimo rimborsabile e nuove modalità e termini per la presentazione della rendicontazione per l’annualità 2026.&nbsp;&nbsp;Comune di Ittiri",
-      "sources": [
-        {
-          "name": "Comune di Ittiri",
-          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOYTlFb1pTOFpJM1JCV2tiQVRsY1FMamlaMHJCdXRCazlqMjFZeEsxcmowcGNFZ2NxRmtObmZmRXFwUmZidUwzVnRLNHZBaUd0SHoxNWpBdEJKTGNqa0Z0Nms0MFdISnIyazROQ21yRURpUzV6TkNaT2xicGV5NklURXRQNUg1ZkRGM0dpbG5VbmRGWC1ueW5wNHVqQ2dCRnhMdlNQTEZ6MGw4TFpmS0QxVmVlejRTR05YRjA5ZTJJX2ljeW43MWxVZlZnSElEYzRmelZWbGhxbXB5X2NDNmQyT28yRDF0cjQ3eDJISWQ1aVVjcmszQ0U0c3pMaXI0V3BObFVaWFFZcGlNVzZlQlZnQTJKMnlHY1JhajA3ZU5qQ3ZwVExXclBPdzNkZzdwckNmMVRkTGl2bkEyQlMtSjlkWHBRYkJzQVhyY2RJYzE5dnRwUQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia"
-        }
-      ]
     },
     {
       "id": "a2eaf2ec3413",
@@ -815,6 +577,25 @@
       "matched_keywords": []
     },
     {
+      "id": "2e54f6715c1a",
+      "title": "Sindromi mielodisplastiche: nel DNA gli indizi per una terapia personalizzata - Federazione Nazionale degli Ordini dei Biologi",
+      "published": "2026-12-21T13:00:46+00:00",
+      "summary": "Sindromi mielodisplastiche: nel DNA gli indizi per una terapia personalizzata&nbsp;&nbsp;Federazione Nazionale degli Ordini dei Biologi",
+      "sources": [
+        {
+          "name": "Federazione Nazionale degli Ordini dei Biologi",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPenNZMm1YNFdKR3p5Rjh6dVBWQ3NUd09jaExPdkR1a09TYUoyZzdJRkpocDhFUVp2OWttZVJEUnB3bXg3THVuVjNDMVlIU0wwY0VMZ3hnSkMyYTExdHFCV1loSHFvUkVLR3hmZ2hhS3pSOGZTQmp5QmJ0VHA0NHRRVXp3MjFrRWpDazh3OVRHVDdBdnlKaEZHaUR0cHVyMlFmX2F6Z3RUWDJWNUtx?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "myelodysplastic syndrome",
+          "keyword": "sindromi mielodisplastiche"
+        }
+      ]
+    },
+    {
       "id": "ff44e2aaa1d6",
       "title": "Tumore al pancreas, ecco i 13 centri in Piemonte autorizzati al nuovo farmaco Daraxonrasib - Quotidiano Piemontese",
       "published": "2026-12-21T12:51:29+00:00",
@@ -830,25 +611,6 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "tumore"
-        }
-      ]
-    },
-    {
-      "id": "3f4947e73322",
-      "title": "Senza bisogno di intervento chirurgico a cielo aperto, un paziente di 73 anni affetto da una grave cardiopatia si è ripreso rapidamente dopo una procedura durata 3 ore.",
-      "published": "2026-12-21T12:45:52+00:00",
-      "summary": "Senza bisogno di intervento chirurgico a cielo aperto, un paziente di 73 anni affetto da una grave cardiopatia si è ripreso rapidamente dopo una procedura durata 3 ore.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc1lRQVY5a0xNYzRxTnZpYlg0WHIzSjNqTUdHclRTUnNHVjdXNjN3OTBURnhJQ3BHMUt0akQxSWxwd0JldVBMU0NDMms2aTBGSUhJVGF0VlVWbWRFMHo2aHZSR0JjRnJHRTZHaFFnUUFmLVZaZXZPZ05iZUQzSGEydXl2NXo1WkJRQ0c3a2tadnlsWlFTRlFaSEo3VEhHV1hMTVBObzhoSTl0dEtoV01LYkZZTHZWOWp5bTV4Qmp0UVhGUDdoSUprXw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "cardiopatia"
         }
       ]
     },
@@ -885,6 +647,32 @@
       ]
     },
     {
+      "id": "12d4055f2470",
+      "title": "Il gene NF1 rafforza l’efficacia delle terapie antitumorali con anticorpi coniugati - Federazione Nazionale degli Ordini dei Biologi",
+      "published": "2026-12-21T12:00:19+00:00",
+      "summary": "Il gene NF1 rafforza l’efficacia delle terapie antitumorali con anticorpi coniugati&nbsp;&nbsp;Federazione Nazionale degli Ordini dei Biologi",
+      "sources": [
+        {
+          "name": "Federazione Nazionale degli Ordini dei Biologi",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU2xBRXZ2Mm5oSDZrRnRIN09XZzk2X2lod2hCMGtSVmR5Qy1SVEg5T2xrNnBJRFJlLWtRUlJuNWVDUnpNUEpud2U1OW0zUjNSR1VQcjItdTluWkVMWGZIaXJMZnptYmlEeHpnaDdxTnE3WTJ5allFcldJUWkyNU9ySU5WNkQtN3l6UVcwb2F2b2VWUVlDYXdVRGlEMGNOaFItYkVpUnFlODhxOXg5TzBkMXo4MDM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3b38605c42a0",
+      "title": "Nuovi Eroi su RaiTre - Quotidiano Nazionale",
+      "published": "2026-12-21T11:46:13+00:00",
+      "summary": "Nuovi Eroi su RaiTre&nbsp;&nbsp;Quotidiano Nazionale",
+      "sources": [
+        {
+          "name": "Quotidiano Nazionale",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tYmpHODlTelBiQnV1NEhxanRRM0lmQW9ZdUx5c18tem8xY0dIWVV5bFZJWWJLd091NXdPc25qUTdhcWlYc3BpMlJLR3FSSDhYSXU3ZGxFcDAyRjY0Nk9yYndzbjVNc3RheW1Ic1dsQXdMZkRkWklF?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "1e3440c7a896",
       "title": "Influenza, virus e paracetamolo: i rischi per la salute degli adolescenti",
       "published": "2026-12-21T11:16:02+00:00",
@@ -898,19 +686,6 @@
       "matched_keywords": []
     },
     {
-      "id": "d35ffee599c7",
-      "title": "Shock settico critico in seguito a intervento chirurgico per perforazione del colon.",
-      "published": "2026-12-21T09:52:52+00:00",
-      "summary": "Shock settico critico in seguito a intervento chirurgico per perforazione del colon.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSVRudk0wd3pkbXFXQ19rOVREUTVvWkRXSmlIMFFwWThrVzlXTHdEWXlNQ1VjMVk0SkRzSkpUV1ppcW0wMmY2T2sxazA0aEFGR1VfanNQdzdTOE1Xc050eXo3LXpqOGg4Q083MnZTa1h2d1FITDVRZUdDbWZXWV9KV0dMOVFqcXFOZUE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "a996f5ca42c9",
       "title": "Farmaci. Nuove regole per la distribuzione all’ingrosso: controlli sulla temperatura e procedure per i richiami - Quotidiano Sanità",
       "published": "2026-12-21T09:09:58+00:00",
@@ -919,19 +694,6 @@
         {
           "name": "Quotidiano Sanità",
           "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNb1JVV2c1Z1VXcWx3VkthYkdXMmdPd1lUQ0VrLTllX0UyVm5HNVBGbUNJRklzd0tTYTh2Wm9mNklNTkNNcTlyZkZmaWpUUnMzdUVjRXdVTmtIbFF6d2ZhX1VJek9RWGNwcUdMQW12OE5IWE1VamJLTHhZSXAwSWsyNW5kWFk1YnVraHpYM3VoOEpnTFdMd3NQaU00aWZNWnM2ODRqWXBCbmdNaTFMNEFpUnEwbGVZcDJIRXM2N201NkdPTF9TNlZyTmdRTGJvYVlpMTR0LXBqNUZYbkJQc3hXSzJ0UFR3UFNmckk4?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "26117950d5d4",
-      "title": "Manovra, Gadda (Iv): «Legge antispreco estesa ai farmaci per la salute mentale»",
-      "published": "2026-12-21T08:50:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Lavocedigenova.it",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNlZPRVJHZ0c5MjRKYk95TGxhZnBseEVTcUgzQWE4Y3ZLd2R4ZmhPUUVmaWxvMkpUaHVtcU1OSl80WUdORkF4eHl3QkhxQUdvRHZackpsU2lSQklfZ0NiQzhtNTNhaUxBaDBTcmVGTE0ydlphRzNkbHVkS2htWmp3LWF4R015TFQwSFVYeEh1c3pGSk1VWDM5eUg5Zm5xMkVsblRhWldDaVNUSDBBcUlieGk4NWpkQi0yRm5oRlZYNmRaZk5oTjIyMGpJeXBpQnBGa0xWT2tndnM5N0VBdnB2b2hVMHRyLUtaeHVVcmF5bzBmSEJOR1HSAegBQVVfeXFMTVNIZk1CQXhOZTZqXzNiU19DazB5dG9UZ1dxWVRsbUZ2OUhCMTBGYkViWXAzR0pFamxaWTZWQldtY2FEYXc5bGkxckNpdFlnOEgtTlYtOG5NWFU2OFdhTlRoSzk1U2kxeEtzV3FEZm1sZjljb0JNN2NZY1JwWjNJT0FvWXBSRDNKOEdYbjZKZjlXeUJMYXdZZkdVYzFodDRrTXhMVVRzWnNBZll4WVhqd1pPT1VsOXI0UEFHQkdudkVnVHlDX2ozbDlFWWNGUm5WWGV1LTZOdWV4R09tZUpWNUtRU00tWU0tLQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -989,81 +751,17 @@
       "matched_keywords": []
     },
     {
-      "id": "898948b4b33a",
-      "title": "Febbre persistente, insufficienza respiratoria dovuta a setticemia da Strongyloides e insufficienza multiorgano.",
-      "published": "2026-12-21T07:38:32+00:00",
-      "summary": "Febbre persistente, insufficienza respiratoria dovuta a setticemia da Strongyloides e insufficienza multiorgano.&nbsp;&nbsp;Vietnam.vn",
+      "id": "639e488248f3",
+      "title": "Abracadabra al Teatro Ghione, magia dal 26 dicembre - Vivere Roma",
+      "published": "2026-12-21T06:14:01+00:00",
+      "summary": "Abracadabra al Teatro Ghione, magia dal 26 dicembre&nbsp;&nbsp;Vivere Roma",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDR3TVA1YVcxVXdCbnZaZFJjak44NUdLUjZyNTRHWnZzdENVdFlJTi1uVS1OT01OLVVVOHJsMEhJems0T3Zjc21FZWY1WW9wbnNDTDAwNFF4dUp4S2pTeVBtdmlSNVpWWmtsbXJsOGZ6alRpZVFwMGlIUEh2ZGJsYkJPSE42VnFJMzhfWnh5MjZiMzdCX05kc2tPM1E?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "insufficienza respiratoria"
-        }
-      ]
-    },
-    {
-      "id": "5ed7ee992ec9",
-      "title": "Attenzione: esiste il rischio di infezione permanente da vermi Strongyloides.",
-      "published": "2026-12-21T07:16:04+00:00",
-      "summary": "Attenzione: esiste il rischio di infezione permanente da vermi Strongyloides.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRlNOVWtRdUdzNE9rcmVWdFo1d2RhcVJMT09ESEc4dmJnZ082cUtPMlRPNVdQX21INWhHU1JObkVncDVHU25SNFI0YWZGZ2NRRWVuYWFfWEZXRWJXRjBSblJ0VDhReWxfMXJYV3FxWFFIby1JUXNUZVoxQ3dVUi1FRHB0dDZDX1F1a1lxNTVfcTR3UQ?oc=5"
+          "name": "Vivere Roma",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkZ0ZDVsdW81ZWpvbWpBcy1FLTFENGNaX0hjSVdRdUtQZUdJSFFaUC1FTVMyRXdTYjhBSDhFSzNfMjFCNEFBZlRTUDF4QklrQUJiRmZDbU5JSEZzRE12dnJDSEltQUtJQWs0QXlMRUg5b2lJX3lKTkdJWlVmbWNSRW13MzhnekdZSmdkVkkwUGFwTGpFWlJwVnRGMnE?oc=5"
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "646c8dcff2e0",
-      "title": "Questo tipo di verme si riproduce all'interno del corpo e può sopravvivere per tutta la vita.",
-      "published": "2026-12-21T07:14:19+00:00",
-      "summary": "Questo tipo di verme si riproduce all'interno del corpo e può sopravvivere per tutta la vita.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNmQ3NXhQU3lZZ3dGazJOY2FCRHhJRVZKLVZlNXJ4UXpNdk9NTm5aNFR5MUFWYU5QbTlyazN0V1hpS2xVLXFna1JJOUk2RlFHV0c0RDRjQUJoaVJ6Rmh6Zmx2anZja3ZJeU9KN0ttRjFHbFJwdE9uVFFzQ1NYUXNMRVlHb3VZX3N3cHkyYw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a0a0396c1be9",
-      "title": "Il neonato smette di respirare a causa del virus respiratorio sinciziale (RSV), un segnale di allarme per gravi complicazioni.",
-      "published": "2026-12-21T04:19:56+00:00",
-      "summary": "Il neonato smette di respirare a causa del virus respiratorio sinciziale (RSV), un segnale di allarme per gravi complicazioni.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOElUdzJJLVZETGZfZjc0R2ktRTd4aHFIWFNubXk5TjdxMnprVTRXblVVTy1rZlREUlRaLVlad3c5UVZWM09UelA2QUZuX2Ixc1lWcTlRbDNPb0RMOF9PYzRwT1JZd3RORDMxa2FyTXNhMEFtbzFEaW5Cd0VTNVVKaF9Md2I1aXhjbWRRclpTdGg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d7437320e7a9",
-      "title": "Insufficienza renale, insufficienza cardiaca: un pover'uomo spera di ricevere aiuto.",
-      "published": "2026-12-21T03:55:41+00:00",
-      "summary": "Insufficienza renale, insufficienza cardiaca: un pover'uomo spera di ricevere aiuto.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcE01VU5hdG94Y214RWVZZGdHdG0yUWVmaDIwMEFZYXA0d243SGhpSWlBTklJU1BvbnBMU2tVSUE5Z1VwZnlwc0dtQ2t4NTZMdHo0ZEZGdEljbmNaSGpWc3pKV3U0S0JkTUk4V21yc244NUxfVWFjTDh2ZWUzWVBxREExNGRCRzA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "insufficienza cardiaca"
-        }
-      ]
     },
     {
       "id": "c4be1a045cc1",
@@ -1079,28 +777,17 @@
       "matched_keywords": []
     },
     {
-      "id": "e4576c43a486",
-      "title": "In caso di freddo intenso, le persone affette da broncopneumopatia cronica ostruttiva (BPCO) corrono il rischio di insufficienza respiratoria e morte.",
-      "published": "2026-12-21T02:25:29+00:00",
-      "summary": "In caso di freddo intenso, le persone affette da broncopneumopatia cronica ostruttiva (BPCO) corrono il rischio di insufficienza respiratoria e morte.&nbsp;&nbsp;Vietnam.vn",
+      "id": "1443eece52a1",
+      "title": "Larve del coleottero del cocco, una strana prelibatezza, ma attenzione ai potenziali rischi per la salute.",
+      "published": "2026-12-21T02:04:38+00:00",
+      "summary": "Larve del coleottero del cocco, una strana prelibatezza, ma attenzione ai potenziali rischi per la salute.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc1ZEZUZObllWSjBsZWFEd2Y0LVhKUVY2dm1oT2lMYXBnYXVBMG5kSmtoZkJFZW52WGxRRzNYd1ZZUVJiT2c5c3hIUS15dGpOaWQzNXJEQUhIVmNNTm9fRTRXQWVtT2lqVWN0czZOVzdVc2VneDhpY05kbGwyZmdaRU1RYllnSVZLSDM5cmZtdW0xc1FVWFdILTVnZmc2OUJHRi1OUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0JxN1FJUHJ3UUhXdHFvbkxkaFdGb2JDV2J3RTFENnpZLUo0R2EwUDhhTTVVNVFKWUpxSXQzN05uVi1BT1ZHdWkwanUzem83VmhGU1AwUm9OTS1pbVNaZDBNWTVnM1c0aEJ6MVh4SjdZdEdYQzRUYUZKSVBYaWFnVDZHZTNLcVpXWDBmMzR5WC0?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "BPCO"
-        },
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "insufficienza respiratoria"
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "3cab08362239",
@@ -1142,59 +829,27 @@
       "matched_keywords": []
     },
     {
-      "id": "f17e745f6282",
-      "title": "Scompenso cardiaco: una nuova scoperta apre la strada a possibili terapie",
-      "published": "2026-12-20T14:30:00+00:00",
-      "summary": "Scompenso cardiaco: una nuova scoperta apre la strada a possibili terapie&nbsp;&nbsp;Pazienti.it",
+      "id": "0e6cc0be2730",
+      "title": "Commissione Covid dalle reazioni avverse del vaccino alle conseguenze delle sospensioni dal lavoro | serve un cambio di passo - Zazoom Social News",
+      "published": "2026-12-20T16:09:34+00:00",
+      "summary": "Commissione Covid dalle reazioni avverse del vaccino alle conseguenze delle sospensioni dal lavoro | serve un cambio di passo&nbsp;&nbsp;Zazoom Social News",
       "sources": [
         {
-          "name": "Pazienti.it",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlB3aWl4bHFmVTE1cUE2cEpJT2xZZWtUbV9DTEJGOFFFZ3RONmNHN0JJbXctNHFRZHB0bTJYVC1mdzBrMWRfYzcxbkFBdVRIaU5DTVltX0NneEZ5NDNoblB4QW4xNWlhWGlmUGc0djdaXy1kOENPYXhIdE9taUlUcVpFQXpCNjF5MmUwajQxblBYYWlPOW5aelpleDFmUkhRY3VqV3VLaGVCVG5tcFVfY3NqOXZvdy1NdG0tQQ?oc=5"
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQb3VOVkFZOUdQQ0FSdEYxUDlfYWVVNkxjUHFKaUJYa2M4am9Ud2x4amItbjNGSlRlU0kzVkRJSWkzQl9RNGcyUXVkdFJIai1YazAtblY1NzNOUUVWRmRMUWVsQ1JIeXhWTDYwSEVBX1R3aHprUE9iQkZXTWhfXzZPZG1NLURKUlFFRm5PUlBMTUNmMDRtb3J6T0pqRU10ZThUNEVpa3FRQ2djM3dkdHBXbGozYlk0WFVROEhudEtqeUI1N01nV0lMYTVuWEZvYjNYNHR1c0pzWk9DVVNfODRESWVtb3ZtV1RyR19OMzFjdURJMHMzTWYxVWlB?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "6f96cda9ab79",
-      "title": "Diagnosi inaspettata di cancro al fegato nonostante la funzionalità epatica fosse nella norma.",
-      "published": "2026-12-20T13:11:20+00:00",
-      "summary": "Diagnosi inaspettata di cancro al fegato nonostante la funzionalità epatica fosse nella norma.&nbsp;&nbsp;Vietnam.vn",
+      "id": "a185c2e1588c",
+      "title": "Coleottero del cocco: non solo danneggia le piantagioni di cocco, ma rappresenta anche un potenziale rischio per la salute.",
+      "published": "2026-12-20T10:45:25+00:00",
+      "summary": "Coleottero del cocco: non solo danneggia le piantagioni di cocco, ma rappresenta anche un potenziale rischio per la salute.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTE14enFLeTI3MlN2ZkJ3OXZWRVZDci1haFdtTkxjZXZCM2s5SjNuMUFCZlJKNVR3MU9OeWVQN0FRbVphX0VLTDdFa2dJeWtRLTNNQWxST0cyeDBlbzE1S21ZUEZsLXBYLVM4bTFfQnZwZ3JNUEx2b3NHc0lKcmhfVFo3VlowT3U3T3czdXNJWTlnQQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancro"
-        }
-      ]
-    },
-    {
-      "id": "4c2eea6f1984",
-      "title": "Ospedale Generale Hoa Hao – Medic Can Tho: Affermare la forza interiore, connettere le conoscenze, sviluppare un'assistenza sanitaria di alta qualità.",
-      "published": "2026-12-20T09:27:37+00:00",
-      "summary": "Ospedale Generale Hoa Hao – Medic Can Tho: Affermare la forza interiore, connettere le conoscenze, sviluppare un'assistenza sanitaria di alta qualità.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWwyeWdzZnNpTVNWX1hDQzhXNFl0UzVBcDBDeHFob2xhZHloUW1lX2ZUMy1lOWVqbUlnNVNUdDYtb0IxTXhMUzJ5UmZFMlJpdkpZS1NlMUUxeWluc0JJWmpGbnhDSjNLUXVKRkZjUVkzQmM3VFBDZXdzYnNxWndZS1lKVnlFR0pMbnh0aWVVMDU4ZjNJX3I3Q0xEM3AwUzB6THMtVGxwM3FQbktyZ2pubDY0QmRqd3A2SkFHTFZiYTVDRVY5YVZTeXMyV3o?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "af7acbdf3724",
-      "title": "\"Mio figlio è entrato in ospedale per una crisi respiratoria ed è uscito con le gambe fratturate \": 13 indagati - Corriere Salentino",
-      "published": "2026-12-20T07:49:16+00:00",
-      "summary": "\"Mio figlio è entrato in ospedale per una crisi respiratoria ed è uscito con le gambe fratturate \": 13 indagati&nbsp;&nbsp;Corriere Salentino",
-      "sources": [
-        {
-          "name": "Corriere Salentino",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMGl0dDI3dnNWQUVCYTVIZ0hMNHNOT3dfV0sxaUV1VFpZSDBodVdBWG1PMTVYMWNuY1VKNFZxa0V6Mk9idXBoTWZLcS1McFJLVmdqMk5FUEkweEhEcmJmNXMwcHFDdlpXeVMzSWJnTmlZSXhldnF3cjdFYUtLU2FuZi1aNXVHalNhX1JSQlFSNjhWdXpiaXFIN2x2aWgzTnUtZUlQaXBnMk5haWJDd05YbmJUaTc4aWJoVUxQSl9oekZNM0RLTDh0aWpQMTNzcjVOX3hCR3BzSXFsajQ2dVhPSmFXdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWVhNR21tLXAwMUlObFlKZERxeHR3QnJGUXNpdmp0MkZKNUZ4M1BCRDBURUVDSHUxaTdvUU5PWHpfN2hJcUo1MjlyVlhzenFnbjZYQ1VjclBIWVdMWkI5Sjl2d0k2VzNvTUNFaXBKZE8wc0drOHp1UnZEaGhhdi00X09vY2tPT2djcHpRYnQ1X2VmWmdoNmVOeW5uaw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1213,28 +868,17 @@
       "matched_keywords": []
     },
     {
-      "id": "e9a0fa530d0f",
-      "title": "Attenzione: il virus RSV causa polmonite e grave insufficienza respiratoria: oltre l'80% dei bambini è suscettibile.",
-      "published": "2026-12-19T23:43:23+00:00",
-      "summary": "Attenzione: il virus RSV causa polmonite e grave insufficienza respiratoria: oltre l'80% dei bambini è suscettibile.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f8bb18ff7b20",
+      "title": "PROTEGGERSI DAL FREDDO? GUANTI E CALZE DI LANA.",
+      "published": "2026-12-19T23:09:19+00:00",
+      "summary": "PROTEGGERSI DAL FREDDO? GUANTI E CALZE DI LANA.&nbsp;&nbsp;Tagmedicina.it",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM05MZnBZNjN2eTlfWEppWVEzSmhQSmM3TVNVTzB1LUVUdUhCd0d4Z2pnWFNjV0VQbDQyUXNzT0R2OWZJUW91TFM1aTBGT05XQURNWnZLLUx2TWhlenFjVm1BTzBvWUhRcjk0TENkRmNSakFXbW9lQ0k4S2JmZDd4dGpZcW1pUFA1MjRHQU9JQzFTRFlVR29j?oc=5"
+          "name": "Tagmedicina.it",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVNnbnFNeTdBdllvemFrWTQzTjdaTm1RRncxU0ZYcnFOUTB0bDR0bzk1ZUUzTzV4UjdjU0tkVDExRGJuV2pnbFdPcUpqbFJfODZTNWNueXRaQ1E2bjFZWkFCblA3dnFvRVBmdnlPYmtYdXI2X1daQkpLa0c2RVhSVk5RYVBCNFUwR3psNQ?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "pneumonia",
-          "keyword": "polmonite"
-        },
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "insufficienza respiratoria"
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "3bc64cf03f3c",
@@ -1245,6 +889,19 @@
         {
           "name": "Mondosanità",
           "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOLWFGUVJMdW1UMWVwNV9TQkVNaU5VSEJqN1JpeUY4T25PdVVGOENPZEZPTHdfRElEMzNfM2l5SkZYanRkeGxUTk9hYzdqTjJqTThDcTVLbU5QM3B4N1BtUDNFQ29Gd2VsU0hZNGZSR3B4aGJRcE9GWXl0M1NNeGNVMmF3NkVueDVXZkFicVUxOGhqaXp6T29iNVRjbFd5Qkg5Uzl5Ymx0aEtKYW9uYUpLdHZjXzVxLWZPaEZLamdwMHN1Q3pYRjZteXl5a3lLWnE0V0NZR3RHUGhPLVhGQ3hLYm9QYWlmZnhqZXZFb09fWkhVdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a9dff16836f4",
+      "title": "Gazyvaro, ok EMA: prima terapia per nefropatia membranosa - Sbircia la Notizia Magazine",
+      "published": "2026-12-19T19:35:00+00:00",
+      "summary": "Gazyvaro, ok EMA: prima terapia per nefropatia membranosa&nbsp;&nbsp;Sbircia la Notizia Magazine",
+      "sources": [
+        {
+          "name": "Sbircia la Notizia Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZy1wLTZqaEp4cEUySEV6NWswY0ZjeElzWEZQLXFIUF8zekI5d1dtY1JTX3IxVURYSXFJYWNsR2loSmhCcUt2TFp3NjBleFhRMlpSNW1uckhaazBMRnFWc0hrZFQ2NkxhT0NOdUdDeUROcWxCQVpOdUpETVlFQld4TE5PMENnSGlINHZjTW54VktwWW1Sb3VQSDNIN1V2dTNBWmgxc05kUmpqUQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1267,6 +924,19 @@
           "keyword": "tumore"
         }
       ]
+    },
+    {
+      "id": "50a8008dd208",
+      "title": "Su Prime Video il cult sottovalutato di Oliver Stone che riscrive il genere | la guerra senza eroi né gloria - Zazoom Social News",
+      "published": "2026-12-19T16:09:50+00:00",
+      "summary": "Su Prime Video il cult sottovalutato di Oliver Stone che riscrive il genere | la guerra senza eroi né gloria&nbsp;&nbsp;Zazoom Social News",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONzUtbWh6aDhIYzdwN1NkVnBVSXhnZV9HRXJhczJmb3lhclEwNWttSHBJUHFXVHEwTU5NZU5sYTd0TGhtaGJVWVdwTl9hY1RNRlhqdS1oS3ljZTN4TExIb1NEeTlMa2J5M2FzbHdzTEJWM2lRUGJYM2JhUzNrUlVDUi1KYkg3MUVjcGhVOGJsN0xKenRMRzg5X2hmU3hORW1XaWUtQVpOX1cya0hHSUZwRzhGYVZKVmZwbGFFcFlPOGVUdnN3REZGWkZpQ1ZTOE1DNUxTeTNsVlVRblF4OGMyY3BZaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "a5c366b9e296",
@@ -1295,78 +965,27 @@
       "matched_keywords": []
     },
     {
-      "id": "ab22f43e8bf9",
-      "title": "La sifilide rappresenta un pericolo per i bambini fin dal grembo materno.",
-      "published": "2026-12-19T13:13:34+00:00",
-      "summary": "La sifilide rappresenta un pericolo per i bambini fin dal grembo materno.&nbsp;&nbsp;Vietnam.vn",
+      "id": "2b5cb3c94e5e",
+      "title": "Batteri di Escherichia coli in vasca il sindaco ordina la chiusura della piscina del Molinello - Zazoom Social News",
+      "published": "2026-12-19T04:58:18+00:00",
+      "summary": "Batteri di Escherichia coli in vasca il sindaco ordina la chiusura della piscina del Molinello&nbsp;&nbsp;Zazoom Social News",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUjhzNTZ3bkNqY0dFYkJSNlZ4b3Vla0NmQk1NYWRqWjl2SUU0X2prMlViTFZjT2ZVSW5VSzl0S044TTNKdmlLQnJDTk1zOXFDeGVqMy1wMTh3dWRaM0pRSEh0cUVTWkRFaXJ1VmFRY21EYXZyRlRpSlkwZ1FjV0RCRmJNak9TUQ?oc=5"
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNblRSSjBkRDZhdG4yYUFaalo1Z29UelhzMFRfYVFGUGhyR1o0MVAtaW51clFfZ1pUMTdPRlYzS0FUX1NEb2ZQM0hjR1dsMnh3bnhNRWtHM2szdExQRTdHSHZvZ0hMRy11TzlYYjVsbmR0dWhVR1Zrc1FzRnhOZGhVa1BhWmtjTHp2alk5Q2RESEM4MjR5TVhSRExkYkZkeDJLd092WFBwdVlOZDB0bThla1ppQWtMMEVOYnBheThwaHVmVElaQkFnODFzcVNWZmVSMDlR?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "eee527d3ba83",
-      "title": "A.L.I.Ce. Ravenna, vent’anni contro l’ictus e un encomio a Maria Giuliana Bruni - Ravenna Web Tv",
-      "published": "2026-12-19T11:09:31+00:00",
-      "summary": "A.L.I.Ce. Ravenna, vent’anni contro l’ictus e un encomio a Maria Giuliana Bruni&nbsp;&nbsp;Ravenna Web Tv",
+      "id": "023b9e57af83",
+      "title": "Per il “Magic Show” artisti internazionali regaleranno lo stupore - Il Resto del Carlino",
+      "published": "2026-12-19T04:28:03+00:00",
+      "summary": "Per il “Magic Show” artisti internazionali regaleranno lo stupore&nbsp;&nbsp;Il Resto del Carlino",
       "sources": [
         {
-          "name": "Ravenna Web Tv",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmRudTJMbmxOMjB4TG5mVjBsZDVremkzeTluTmx2UEpLTUgwbFR4THB1TUFSeDgtQjdLLW83cDFhWTRVS1Nta2pxUVRvZG9DWDRNdjRialg4R0xTVlhTWkZvN1l1LVF6bzlVU1hBaU96bWl4eWFZWjdTVExnWkozQ3I4OU1SRTN2a1FUajNaMVZXc2R0aVh2aFhQVGxFekY5a29NdEttZw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus"
-        }
-      ]
-    },
-    {
-      "id": "4e70fa0ccfdd",
-      "title": "Molte persone necessitano di un trapianto di fegato perché sottovalutano i rischi dell'epatite B.",
-      "published": "2026-12-19T08:39:44+00:00",
-      "summary": "Molte persone necessitano di un trapianto di fegato perché sottovalutano i rischi dell'epatite B.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkUybFpTTmk0VUFsU2p3R0pnVnN4ekQ5RmltZVVnRjVmVERRWHdzeGY3SVB2UUJjOTRLa0RhZ2xvb01SZFFzSV9keWFvNUxVVlBZbmRvQ2pJSVJGNUg1OGJGS3pWdmViME83bXpKQmNhN1VZZ19TNFhuajZ2eXpYam9ZekQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "epatite B"
-        }
-      ]
-    },
-    {
-      "id": "62e55d09de1e",
-      "title": "Influenza, nuovo vaccino a mRNA: cosa cambia dopo i 50 anni",
-      "published": "2026-12-19T08:31:00+00:00",
-      "summary": "Influenza, nuovo vaccino a mRNA: cosa cambia dopo i 50 anni&nbsp;&nbsp;Pazienti.it",
-      "sources": [
-        {
-          "name": "Pazienti.it",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOWgxeGdLOFhMeTk2Z1ZKZEZkc3JZQ1pEeHdoVWR5eXp2SjRSQTJJOG1hd29IVXEyMVFBaVJCbngzSGNqSm9qX3l4NG1URHUxcjNac2UtejhUcUY1SUVXaW5seWxJRmFFdmRpUzNKZ01ZamMyTDh3b2RqM3d3TWNWalZURmotUVoyMXhJTjdUM1MyVU1abWlleVYwVk1TZFFzYThFYjBXV2Q?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7ab416544834",
-      "title": "Aggiornamento medico del 19 dicembre: i medici militari padroneggiano tecniche avanzate, ampliando le possibilità di sopravvivenza per i pazienti.",
-      "published": "2026-12-19T04:53:38+00:00",
-      "summary": "Aggiornamento medico del 19 dicembre: i medici militari padroneggiano tecniche avanzate, ampliando le possibilità di sopravvivenza per i pazienti.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTVVHOTBfRG50SG5yZDBGQXZ5WFgyX0xVckdfQUV3WnN0XzJHMmp4TDhxREx4LUJwenRYM2tSUHlJaW9scU5Mc0c2R0R1aUpVb25rNWVXQ19uUHJWVWYwYnpWTEtfVHZRNUhjamh4ak1HYzRIQ0hHd2VKSGpWZWRsYUozM3dpb1MwOXBtMUhvXzBBeWtTd2RYTXdPMGhzdlBlaWUtbXJ4ZDVZa2o0UUExd0F4Njk3U2w4MTB0MDFDd0RRaEVl?oc=5"
+          "name": "Il Resto del Carlino",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZEQ4YXlQUDB2TlRsTkNiMDhUa3V3cmt3dlFGQjZHVEk2cl91czNTMlkwMGd1b3k3NHVpajlfSHlqM1lLNVl5Z0ZNcjh1c0IwSktqd2NmX0dnQjFZREhCY3d5Z1ZIZjFZTFRTYUF1LXJ5QzE3d3lOXzVaSTh4c3RDT2h5SXBYdlh0a0E?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1375,7 +994,7 @@
       "id": "abcf2892c95d",
       "title": "Sjögren, negli Usa arriva il primo farmaco mirato. Ma i risultati impongono cautela",
       "published": "2026-12-18T20:06:00+00:00",
-      "summary": "Sjögren, negli Usa arriva il primo farmaco mirato. Ma i risultati impongono cautela&nbsp;&nbsp;Mondosanità",
+      "summary": "",
       "sources": [
         {
           "name": "Mondosanità",
@@ -1385,252 +1004,231 @@
       "matched_keywords": []
     },
     {
-      "id": "717f0e68144c",
-      "title": "Una piattaforma di sperimentazione per i futuri trattamenti antitumorali - myScience Switzerland",
-      "published": "2026-12-18T18:56:22+00:00",
-      "summary": "Una piattaforma di sperimentazione per i futuri trattamenti antitumorali&nbsp;&nbsp;myScience Switzerland",
+      "id": "591f453b499f",
+      "title": "ABRACADABRA, torna a Roma la Notte dei miracoli - Monolite Notizie",
+      "published": "2026-12-18T18:15:43+00:00",
+      "summary": "ABRACADABRA, torna a Roma la Notte dei miracoli&nbsp;&nbsp;Monolite Notizie",
       "sources": [
         {
-          "name": "myScience Switzerland",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSWVvcWRHZHRuRTRvUjl2eG9nVUlFVFdRX0hyTXlXMzF3cEUyc24ySVFCcTJrcjNOQk5KZ3VYcDEzUE9GLUd1bzQ4R3JQZ280bDM1d0NiUjZtZ3BQRTNtbzMyWnJzQnZPSXl1SktGVTFKU1RFU2JGbUJ2NEJOYldiaXFhM1FxQmR5cFF6VlplSUZXaEk?oc=5"
+          "name": "Monolite Notizie",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOGp0by1KZnhraGZFejY2U2MzU2lCUlZWclBPMVBqOFBDbTAzZllDdGthR2lsUnc0UEE5VXEzNVVQNlZIZGU0ZHFLRThTRHpxaGIzMFBMNlQxVUVkRjcybF92ZWF2bmhDTEJMWUNiR3YzYlpTcXctTFhScV9hSHExMVEzM3l0Y0RkTjFKVm5oek5yYUVURjB4aDhKZnYwTmVP?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "eee3f325ec99",
-      "title": "Fibromialgia e dolore cronico: esperti a confronto - La Sicilia",
-      "published": "2026-12-18T13:02:40+00:00",
-      "summary": "Fibromialgia e dolore cronico: esperti a confronto&nbsp;&nbsp;La Sicilia",
+      "id": "6a0a62e3b1e1",
+      "title": "Non sottovalutate il prurito dopo l'assunzione di farmaci; il rischio di shock anafilattico è potenzialmente letale.",
+      "published": "2026-12-18T11:22:32+00:00",
+      "summary": "Non sottovalutate il prurito dopo l'assunzione di farmaci; il rischio di shock anafilattico è potenzialmente letale.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "La Sicilia",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEVHdnB5dnpZT2RZVHBrLUVFWUZfTUQwRnZ2ZEtGLVptVXRJMlZZbzJ5VENSNHdpUVR2enVEZzZ4ZXJTbm9KQWcxaXk0Z3VWVTY2blZKdFE2NHB2QUpMMnFpU2FRTTJZc3JoMGlBMExyR2tScnVxaTVOOGxiVF9fMXFybHlZWnI5MTdsMkl1ZzMyaDhRVHNZSjVKSVVlSWIxT2c?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNkFYQVpFYUJGN0lycWFsekpGaDJ3eDNfTE9TNHRKUlRVMXlaRFpMeEU3ekdDYi0tS2FzVnJNSzFZY19DUlBQU3hBMW1SN3JHZEdkajlXX3h3U24wR2QxLWJfaGZKWFhQak9MOUw1eFJDekQ1NHNaRGN5TG1NS0dMZzJRZDQ2NktzS2l5UGhKT051YmJuN1U0VElEMzljOG1P?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia"
+          "name": "anaphylaxis",
+          "keyword": "shock anafilattico"
         }
       ]
     },
     {
-      "id": "6dc46c35447e",
-      "title": "Infezioni ospedaliere. In terapia intensiva colpito il 7,4% dei pazienti ricoverati per più di due giorni. Calano le infezioni dopo la pandemia, ma resta alta l’antibiotico-resistenza. Il report Ecdc - Quotidiano Sanità",
-      "published": "2026-12-18T11:59:03+00:00",
-      "summary": "Infezioni ospedaliere. In terapia intensiva colpito il 7,4% dei pazienti ricoverati per più di due giorni. Calano le infezioni dopo la pandemia, ma resta alta l’antibiotico-resistenza. Il report Ecdc&nbsp;&nbsp;Quotidiano Sanità",
-      "sources": [
-        {
-          "name": "Quotidiano Sanità",
-          "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQeWc4T0lkbjFuX21GVVRVVFQ3WUJoQnZySHUtQk1RZng3dEh6NEhYMnNvZTVwNUo4S29NcHBlOGRaemhXZXI0X21lbWp1U09MVF9MUDNNN3UyRXJ1eUFKc3lKR0w4NTFyd0R3aXREbnBOQmNEY2tYaElBWlNDUUVkbDVsN3d2dDBWd3FqM0FMT3JlWkNrdkNwQ3RZYm1jcG1sTE4yZThqaTNfbnlCd00tNzhvd29Qc3pmWVg4V1J3UmhVZERmQW5nZVNfSW5penZoSTctMzQ5Z2hHSk1pN19OQXJWbXJ3eHRRX0VDYTFWTl9VS3Z1a1VkUjRDeWxBTG9EbWFGNWk4NC15a0ZVRHZrWGliYk4zaWV3ZWR0VnN4dmtnLWJGV3NwOWUwUk1Cd2VyWkhOQmR3d1c1N0RpR1AzTlpnaDhOcXRwVUNESm5ZbDA1M3pYQXc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "298467b35847",
-      "title": "Fibromialgia, quando muoversi fa paura: ripartire con Tai Chi e Qigong",
+      "id": "ce966ece1836",
+      "title": "Oltre le CAR-T: una nuova terapia \"multi-bersaglio\" contro i tumori solidi",
       "published": "2026-12-18T11:00:00+00:00",
-      "summary": "Fibromialgia, quando muoversi fa paura: ripartire con Tai Chi e Qigong&nbsp;&nbsp;Mondosanità",
+      "summary": "Oltre le CAR-T: una nuova terapia \"multi-bersaglio\" contro i tumori solidi&nbsp;&nbsp;Focus.it",
       "sources": [
         {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQWV6UjQ3TVhUVHg0UVdxUFNSVlBkNnRMSkNZTGlaektrUkkzVUh1M3UwUHhucWR1SU1CdUhnemlWbV9Na0tDOEVFVFFvMjl5aU52WmZUWmRJb0I3VG1tVm1qcndiLVdaejFEUmxDMWMxQ05ZaU1YaTRqeWxLbnB5ZExDYzFvVll2YldaUzlzcGFPMXRwQURkNXFkTkxfS0F0Y2pycmQ5UzhQclBkb1pEQ3VwNHkwX0EzTHlrRXlnVUpfaE5OSVVj?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia"
-        }
-      ]
-    },
-    {
-      "id": "9a3e7a6349e2",
-      "title": "Sanità Lazio: apre la Stroke Unit del Grassi, svolta per la cura dell’ictus cerebrale - Frosinone News",
-      "published": "2026-12-18T10:00:00+00:00",
-      "summary": "Sanità Lazio: apre la Stroke Unit del Grassi, svolta per la cura dell’ictus cerebrale&nbsp;&nbsp;Frosinone News",
-      "sources": [
-        {
-          "name": "Frosinone News",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTU9rUE5yZXpWNWwzWXktMFRkbTF5NXdxaTJsUmFkV2J2aW5jYXJKSHZoM3RVNi12SUs0Wmo1azNnQ2R6YVdnSzRHS2lra3VuMUhXR2t3MUFvdFlCbHpWRnYtQlJfaWpwSXBUUWtkZEdyZWhUeHRqR3JMOWIyOVc1b2pNSHBqZXA4Vnpoblh3V3d5UHBMYVBGdDNjRTZvRFBhX25kQVdEcV9BeGRTbDJhNTFR0gG6AUFVX3lxTFA4R0Z3Sk1tVWJMU0JnX0dzV09kSWVJa2kwcVAxUk5zZ3N5bVJTeTZVQnUzdlVWRlpPbjhuOEJIYlNvX2dfcGNNVlUtVDN5UXdLVmNBdGViOF9Wd0IyVnFtZ1YtMlJsTm5fbVMwZ1h2NE5NZVhLUEtFc0lSRWtMQnExbmdWX0xlbG1yY0tHMi1XSnVTU3lsdWVLSmtubno1NkFyaEw3ZHM0WGlMY2xqdnU4MUpwTlFIY1VUQQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke"
-        }
-      ]
-    },
-    {
-      "id": "df5a0f3d91c0",
-      "title": "Convegno gratuito “Fibromialgia: ascolto, cura e movimento” a cura dell'Aisf Aprilia. Appuntamento a Sonnino. - Radio Studio 93",
-      "published": "2026-12-18T09:27:21+00:00",
-      "summary": "Convegno gratuito “Fibromialgia: ascolto, cura e movimento” a cura dell'Aisf Aprilia. Appuntamento a Sonnino.&nbsp;&nbsp;Radio Studio 93",
-      "sources": [
-        {
-          "name": "Radio Studio 93",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbnBfTnFHbDV4OGZyci0tZnRrd1JQRG40cVFSR1hPNXpfWlI5d1RfWndWMzRpZEtJeGxTMEozTW0yUEEzMnRmR1IyNWZRQmtkN3Zva3EwZW5OeHZpUlBLYWhKRnF5U1dGTW9LWjBXdGd3aHhaRW5tZjltX2ttb3pGaVhZOHljQVpYaHhBRnVqaWl2elpITDZ3U3JjSF9IZ3RLd1pfRlR5TGljQWd3SmMxQUtJOEd1bkVqcTRXYVc5VldlZ2tV?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia"
-        }
-      ]
-    },
-    {
-      "id": "823f6c44c483",
-      "title": "Terapie intensive, Ecdc: nel 2023 infezioni ospedaliere per il 7,4% dei pazienti - Panorama della Sanità",
-      "published": "2026-12-18T07:23:45+00:00",
-      "summary": "Terapie intensive, Ecdc: nel 2023 infezioni ospedaliere per il 7,4% dei pazienti&nbsp;&nbsp;Panorama della Sanità",
-      "sources": [
-        {
-          "name": "Panorama della Sanità",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbDN2RG80QUdiTHRzdXM2N3pyTDlJUWNNSGljcXIzbzNmM0JIMElZRmM5bXlDMXZFbEFUeVZqUEQzamJOV00tZkN0N3JKSUJSdWZhZnR0ZzFEM3ViY0xwZjZiQWlSSW81NC1ELU9DUUNNeFNwa1JPVXJPSmlISkF4N2hOMENzZHVScHczanIzNE9rTE4xc1lFUTZiTkx1b2t2a1lRM0U3Z0hIZHlZZUJYTWZsUQ?oc=5"
+          "name": "Focus.it",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeW5fdmhpTUZXMDJlU3ZuREU0TFo4MTdTYUVVTXVRcXh1QW1zcnNmQXhXVkpnZWN3V28tYVFud0VEc0JRSVlTLTRmakR1RDZFaG01WktCeDVHWlpUZzVielVhblNJbWhPS3dqM3RKaDA2MHV4U3dYdzZkN2o4UTU5MUlfWUdzRTZrekhYUTJFRWlyUHhMNEhJUGktQTg4NFhZZE55TDdHdkxwcXM?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "da17730113c5",
-      "title": "Gestione delle emergenze meteo sul porto",
-      "published": "2026-12-18T05:54:54+00:00",
-      "summary": "Gestione delle emergenze meteo sul porto&nbsp;&nbsp;Elbapress",
+      "id": "a1a0ca9632b5",
+      "title": "Abracadabra, la notte dei miracoli al Teatro Ghione: otto campioni della magia nel centenario di Houdini",
+      "published": "2026-12-18T09:43:00+00:00",
+      "summary": "Abracadabra, la notte dei miracoli al Teatro Ghione: otto campioni della magia nel centenario di Houdini&nbsp;&nbsp;RomaWeekend.it",
       "sources": [
         {
-          "name": "Elbapress",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb1htX1B0RGIzVndNWTh5R1p1ODl2WHpURGVNZ0x0NWMyUGRXbWlvbHEtQnplcm1keGJQa3lBWUttdTRGTG1hS0twUWZ2VWRMb3Bhek8tVTdFZUZWaXRrdzkxUUVhMDZVYlEydHZPU0ZfMlpqWGlxcVFVS2lJMEoxM0Uxcw?oc=5"
+          "name": "RomaWeekend.it",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeDBMNU1mNmdQR1Q2eEQzZk5Za3R0YjNVa1FldlBoMFdTakFrTjNzV3hoNUNMTi1QbWlTRk05QVI3RVJFRDMtQnFTX0dkWWpvVUpGSUZWNmdSNHBZWUFkaHlVVGhISjlMdlJKQVVrVVcyWkNRQ0o3TGpwb3N4UUpGc0wwM1VZUHZq?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "d72dc6f24443",
-      "title": "Il cancro al fegato può svilupparsi anche in assenza di cirrosi; non sottovalutate il problema se siete portatori del virus dell'epatite B.",
-      "published": "2026-12-18T00:41:01+00:00",
-      "summary": "Il cancro al fegato può svilupparsi anche in assenza di cirrosi; non sottovalutate il problema se siete portatori del virus dell'epatite B.&nbsp;&nbsp;Vietnam.vn",
+      "id": "dbddb290166a",
+      "title": "Roma, Abracadabra torna al Teatro Ghione: 21 repliche e biglietti da 29 euro",
+      "published": "2026-12-18T08:26:57+00:00",
+      "summary": "Roma, Abracadabra torna al Teatro Ghione: 21 repliche e biglietti da 29 euro&nbsp;&nbsp;Gaeta.it",
+      "sources": [
+        {
+          "name": "Gaeta.it",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMnMzU19JaDI4VWJoaWFuVS05WHdLZGxEbGJRX095SUR6UXlKMGlGU0pqNFBLNmtEbF9LQWl5UG9zUkJpR1ROTEtnVVMxRVAwdjJnXzk2TTNIcUFXOHpDNEN1aXJjUklDcnFwM1V1em1wT1VYSlNBcGh0NHp4SElKdE9neXBrMUtsSDZwdVFMdDRlRlpkZklqRzFuTQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fdf6a9cd4561",
+      "title": "A \"L'ultima Traccia\", il mistero di Francesca Moretti",
+      "published": "2026-12-18T08:00:00+00:00",
+      "summary": "A \"L'ultima Traccia\", il mistero di Francesca Moretti&nbsp;&nbsp;Rai.it",
+      "sources": [
+        {
+          "name": "Rai.it",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTFBERVpuOTF4UVF5UFpKZVBvMVhoTTV0VUpNMTZNQms1M2c3UWZFaHppNC1KSG9acXJLSWRKajkyWmlTYl9TeUlpS19Bck5NRFVtUUZJd0EtOFZXQ1hEU3ZiUEpjNGs2V3V3ZlBtMi1GNV9UVHBzY3VCcV9iUlo1THI4SnVQbTB6T1p1b3BGSWxiQlgtdjdHUXI2eHV5X3VIWmZydGhIY19jZUQtLXZ1eXZibmlYLWF1dGZneVlDOHNRTWVvSjkxQ0Z3OGJGMkJGdVVMQU81aWg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "90123818f68e",
+      "title": "Abracadabra, la notte dei miracoli al Teatro Ghione | 26 dicembre 2026 - 10 gennaio 2027",
+      "published": "2026-12-18T07:24:41+00:00",
+      "summary": "Abracadabra, la notte dei miracoli al Teatro Ghione | 26 dicembre 2026 - 10 gennaio 2027&nbsp;&nbsp;RomaToday",
+      "sources": [
+        {
+          "name": "RomaToday",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1kyRXJWeWdmNjZ3Y2tjWW5sRkZHaWU2azRBd21YcU1qTDlZY1N1MksyTFI5LXc5WUF6OUxWT3RwSGthSlRfeExkNjNjdkhmTlJzTi13T0NpcEJ5Rm9wOVJSbmVmODJaazh0WjBtQ1h3ZklYSlEydFcwZ0ZCX2FibHAydUd3LXExc0tLVnluOUc4QWctUlRQVHktcjJKSTQtS1JJUF9rVnE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ae69afea6265",
+      "title": "Il quotidiano Khanh Hoa e la radio e televisione hanno donato congiuntamente 40,5 milioni di dong vietnamiti per sostenere le famiglie in condizioni di estrema difficoltà nel comune di Phuoc Dinh.",
+      "published": "2026-12-18T07:14:58+00:00",
+      "summary": "Il quotidiano Khanh Hoa e la radio e televisione hanno donato congiuntamente 40,5 milioni di dong vietnamiti per sostenere le famiglie in condizioni di estrema difficoltà nel comune di Phuoc Dinh.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjNEQUd0eGd3SGRrVlh0TFVzNm9uLXdxbjN3ZEF0Ym9naDRQTHpqNlMwcmJ6N2xtLTFGc0tyX012RXZWRG15ejBJUDFhOWw4TTlEcHVZamlKYkhoUXRybkFxblE5QWFLSlo3OVI4Z0t1cHQ3NUVGMk5heVUwbmpQYVRMb2JaaUJjcWFqdjloY09fSU5wTzI4d0s2VHFLMWc?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancro"
-        },
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "epatite B"
-        }
-      ]
-    },
-    {
-      "id": "567c473dd6c0",
-      "title": "Fibromialgia: pubblicate per la prima volta le linee guida",
-      "published": "2026-12-18T00:12:53+00:00",
-      "summary": "Fibromialgia: pubblicate per la prima volta le linee guida&nbsp;&nbsp;ReWriters",
-      "sources": [
-        {
-          "name": "ReWriters",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMlpUZTk1TlA5TVNVcFZqUWhzdTlRM1NkVDIxdWRwLUxjdzlVOFpHcHluLTJBWGw4ZEFHSnJQdVZZQmZkS1d4Q284NlQ3VjB5cjdrejZSS3ZFQ2tGZE5xOWVVQW56dFNuUi01cjhVX3lubXNyNWdWaVRzZmt3MnZ1V2Y0azM5QQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia"
-        }
-      ]
-    },
-    {
-      "id": "5d27d0e7c108",
-      "title": "Fumo, un paziente su due continua a fumare anche dopo un infarto o un tumore. Montemurro: «Occorre ripensare le strategie di prevenzione",
-      "published": "2026-12-17T19:49:09+00:00",
-      "summary": "Fumo, un paziente su due continua a fumare anche dopo un infarto o un tumore. Montemurro: «Occorre ripensare le strategie di prevenzione&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOajFFM2ZQd0w1Z21RYjVRVGhwSjk3UTNlYXF5anphekRINkprSm1EV2tEVFVhZG9HNnJWYlBNZ1l2bWFsVEFzUDRzOHd1bkZLdFN0Nk9heUtFNWE4aEtFc1BmSVdpR1A0ampSTGd0ekc1cC1RZUE1NU5zWXZ5QUFVRnppU2N2TkNRcFlrU1RKUGQ0MnpfekpMZjgybVFMV3ZFclRqX3ZGd3BJUEQtcWc5c1BOb1JIUXRidXAxNjkzU3IwbnVyQl94QWVCRGo2d280RDRzbWpDYXRvY0ZWMFlVbXJZMkpDeUtMNl8zMENZa2o4b3Z5UjVYX004TnBmRUphQ2MtTkF6emUzVW1laUZDbQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore"
-        }
-      ]
-    },
-    {
-      "id": "dd0b67759e5c",
-      "title": "Il sistema nervoso si sviluppa anche sotto l’effetto delle forze fisiche - myScience Switzerland",
-      "published": "2026-12-17T13:38:19+00:00",
-      "summary": "Il sistema nervoso si sviluppa anche sotto l’effetto delle forze fisiche&nbsp;&nbsp;myScience Switzerland",
-      "sources": [
-        {
-          "name": "myScience Switzerland",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYnFsakhWel8teTBpWjBpLTBmZHBfcGQxSmJPN0dTOWwta0tkUGlHb1NVanVzcDZRc2F6NTd1US1WQ1c5WE00d3ZSc1V6NEpHTTM4RjdTbW43QW10ejNOVXJ0Skw4NEptTF9lS1FickFweUFhMUlfTVBQajlwc1dmS0NUTU5QR2Jkd3U1TVlEdlAyZk1nOHhTal80aG1xcFRMUUVValRzOFVPZjZJQU93UlNCVFlwNGdPWG9r?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTWJDTk9yS3dyMVBiLUloclNBcENscW1nUHYtUi1aVUhPdTRqZXBTbC13cDdlT1dXNDRvc3ZXTDZpR2pkaVFsTzhFVEJXVkZqb3huelFJcjRGU1JyRDRIOTUtVXJoNi1UX1VNREFHX1lWM3NQUDNfVHY3aDc2T05VRTB0b0ZmaXhZUHVJSmhLRktldHZkZXRUUEoyc3NzOGhBVllzM0p5ZV9CVXBHNVllT0E1THhBeXBXYUY0OGh4cWN6RXp1WnAwcVB2X2NMNVZONHB4TVI2UUt1VnRpd283bUJSaWZSVjcwT3dHSXRGZw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "da92c82a970d",
-      "title": "La donazione: un regalo che non si scarta... - La Fedeltà",
-      "published": "2026-12-17T12:11:36+00:00",
-      "summary": "La donazione: un regalo che non si scarta...&nbsp;&nbsp;La Fedeltà",
+      "id": "e7422718bf7e",
+      "title": "Abracadabra al Teatro Ghione, otto maghi per il centenario di Houdini - UniversiNet Magazine",
+      "published": "2026-12-17T20:41:12+00:00",
+      "summary": "Abracadabra al Teatro Ghione, otto maghi per il centenario di Houdini&nbsp;&nbsp;UniversiNet Magazine",
       "sources": [
         {
-          "name": "La Fedeltà",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR19yeU5oYlZDYmVWdWhvNlFkQTBhTUxZZ1BZbW1yYTR5T3k5RmNiT2xfTEtudnlmeGFHM2FULXA2aEI3NUlFbE9DbmhjbnU0WFd3dVU1QXVYWHJKaWtYLUV2VURDMnA1c0g5dXRpSHpheEd3aGw5VnV6U0E2bDVfbDZiQVdrVlktSUNfVWRYRFNpaXlXcExj?oc=5"
+          "name": "UniversiNet Magazine",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdVNZc3NjR0p3aG4tMzl6WEZnVm5sdTlYOFBGcUhzRHNWODVYT0pHdV82OGN1OERBLVFMdEtmNExyaUJuRWpCOThZYU56N2F4VFFDM3U5VWFnQzdoaWpsU1NueTQtNHlvcWV5eF9wbzJZVWZIQTlwZ25mbkRGMEN5dUNDangtVHhQd1Zub3pmRExET2pmYmh6bGktR0U?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "ec4af97eabf7",
-      "title": "Una nuova prospettiva sull’Helveticosaurus, la lucertola marina ticinese - myScience Switzerland",
-      "published": "2026-12-17T10:56:02+00:00",
-      "summary": "Una nuova prospettiva sull’Helveticosaurus, la lucertola marina ticinese&nbsp;&nbsp;myScience Switzerland",
+      "id": "bc1600785977",
+      "title": "Céline Dion torna su Prime Video con un nuovo documentario",
+      "published": "2026-12-17T18:59:06+00:00",
+      "summary": "Céline Dion torna su Prime Video con un nuovo documentario&nbsp;&nbsp;Music-News.com",
       "sources": [
         {
-          "name": "myScience Switzerland",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOFNJOHByNW1pZG93VEtHQmxWMElmSGRKa3JjbHU0VWJyajV5ZmIzZjd5QTJtRkNDZXllRlRuM2I3alVoRWZ6aEJTYUduTC14SGI1QWtuZksyaC1JM2NDSHNtQ09OV3hWR2hQOE1WZXlXT1I0WGN5OG5yUHE5azBUclZoTXNPUjdCRG1IbUtTSWNndzdSbWdJQzJsM0RlYjRKdDEwbjJn?oc=5"
+          "name": "Music-News.com",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTGVYc092Wk1jSG9aRUxWYW5zZ1p2THJpTFh3OTNxNFB1LWg3MVozTnMyQkVpNnBhZ1FqRW1QNkRwUFJaa1hVSXQ4QThzbmE2c2FlYURKbjJrTDVkM1kzZDRpTWpHOGZyZEVuT3RlemhaWkNfQTRxOWMwQWlZQ1p2MUJreFRweVZnVkYzRkFiR3YydUxfTzVHN0VwX1c1ZUNZaXRGa2NXWDMtNmIx?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "7b5630d567f7",
-      "title": "Raucedine persistente: un segnale d'allarme per il cancro alla laringe.",
-      "published": "2026-12-17T09:43:19+00:00",
-      "summary": "Raucedine persistente: un segnale d'allarme per il cancro alla laringe.&nbsp;&nbsp;Vietnam.vn",
+      "id": "42a5b4c5fa46",
+      "title": "ESENZIONI EXTRA LEA PER I PAZIENTI FIBROMIALGICI RESIDENTI IN FRIULI VENEZIA GIULIA: IL VALORE FIQR SCENDE DA 82 A 63 - NordestNews |",
+      "published": "2026-12-17T15:33:06+00:00",
+      "summary": "ESENZIONI EXTRA LEA PER I PAZIENTI FIBROMIALGICI RESIDENTI IN FRIULI VENEZIA GIULIA: IL VALORE FIQR SCENDE DA 82 A 63&nbsp;&nbsp;NordestNews |",
+      "sources": [
+        {
+          "name": "NordestNews |",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOFVBVWJkbHM5UVFaTVVyVHdYVkZOc1RaQnlDZjEyOVdvTEpHX1ZBcHRFQmRQWExBeTI5M3BHVV9kM3ItbGJZYVdVa0FNejFjLXdBREx1M0ZkSUxQMnJDSEJpSXgxdVYzU0E3amVaLWszQ3lzWUlVVDhKQ05aeENmUTBkblBSelY4d3RuWnpKZnBQRjY2cEtxSHVoUU95bGR4V2U0N19TQkZZR2hmUkJydzRmRVF5c2NVZExnTXBIdUJ3eklzLWVTS2FVeXRHNERGQVRaNnk4bm9aZUstLTRYanNRM1FleWR3bWdR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fa6b0a467f5e",
+      "title": "\"Nuovi Eroi\"",
+      "published": "2026-12-17T15:00:00+00:00",
+      "summary": "\"Nuovi Eroi\"&nbsp;&nbsp;Rai.it",
+      "sources": [
+        {
+          "name": "Rai.it",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzdkWE82bGpqZm1UZjNkajNCcmg4MmNGb3lfREFoMXJDeWFXMk9GNThoUC1UNzZFOHYyNWRnbFNCM1pYc04zYmpNamNWNkRjV2pmVVhxZThNS3RicU5zdjZtRTI4aHdOLXZLTTRtc3Rxb0NkTDlSUml2VE9EaWVLajIwelVGblByN2hLbU8xWW8xU3JuQVpZMlNNT3JIR1JRZG5Uag?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "146bd11e1b84",
+      "title": "Céline Dion: un film ispirato alla sua rinascita dopo la malattia - Radio Monte Carlo",
+      "published": "2026-12-17T13:29:57+00:00",
+      "summary": "Céline Dion: un film ispirato alla sua rinascita dopo la malattia&nbsp;&nbsp;Radio Monte Carlo",
+      "sources": [
+        {
+          "name": "Radio Monte Carlo",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMVlQNUdfYnNoc092aXp6b1NzVjBpVjEzY3Zra3pEbTBhYmRKeXFmVXR6VlNIa1RkZTdDNGdXcWVBc2ZJWExnX2gycHBEQ1dhWGlfclF4MVkzd3FNVkJhY2otVGNITC11Z2ZXY2w4R3dDQXlYYWRJWmR0d2Q2SXhaWDhkWmVRUDJtaFRHellJazFQYjY5TTBxWVBQQl9xZ9IBpgFBVV95cUxPLXhuZGlWSHh2azdEcVZxSW9kVFlIZWt1SElndXNCWDRBWW9fR1o2bVpFUFFXbzdPaWZQMURud214WFdlMy15bzg4S3lwbWotMW1FWmY0VVdXU1IxdFVkRkw0RnY4UG1hR3RqaWlzc0txeFVPQ0JERG1BWUZKVjJCYWYtc19mUU1Ba1VXVjJNWlFsRjJDR2NRd0NIVHpqZ0xRTUlJVjhB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2fa94e7e9a53",
+      "title": "Céline Dion, il ritorno ai concerti di Parigi diventa un nuovo documentario su Prime Video - Zazoom Social News",
+      "published": "2026-12-17T12:40:27+00:00",
+      "summary": "Céline Dion, il ritorno ai concerti di Parigi diventa un nuovo documentario su Prime Video&nbsp;&nbsp;Zazoom Social News",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOEJLdlVmT0xxOXJMZkNRMXBlUVJkSXhPd2VoQmJmQWxsS1lmVk9CZ0stSlhjM0FQSW9XbUxKbFo3bTdIV1J5NEZQamNNTnVUaVVrYnM0UzFOMEZFdTMyS09BU0tBYlZCYnhKNFZ5RFhRNkFQZTZ1S2NxcHkxQmxJTkVla2h6OE1kV3diREhCU1ljQXVUV04xZ2hqbDctYXVLWTg1dmh3MnJMSDFRbXZIbm9jX1YxRUFJSUxYUlc4OTlNWm1PS0Nhb2V0cHRncWE1MU9qdnJmMA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2a5aa3a901ed",
+      "title": "Celine Dion: I Will Go On, in arrivo su Prime Video il documentario sul ritorno di Dion - Sky TG24",
+      "published": "2026-12-17T11:04:28+00:00",
+      "summary": "Celine Dion: I Will Go On, in arrivo su Prime Video il documentario sul ritorno di Dion&nbsp;&nbsp;Sky TG24",
+      "sources": [
+        {
+          "name": "Sky TG24",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON09CWmI5dlZmWkxSakhydGxsU0xaTWoxRHBnaXFxRUpNN1N1NVh3cjM3bU9UWmJXeVdWaDV2NjhMWGdpOWw4dU80dFluTXVBT1JhUGhoLVpWV2MzdzZ5aVFnWjFJMlpHSjc4M2RZcDNqTkpVSmxnVEYxckVqS2Z6d0t2WVdHVHdiR1B1b3FKSQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "73bd265f433f",
+      "title": "Una giovane ragazza, affetta da dolore addominale ed edema generalizzato, ha ricevuto una diagnosi di trombosi della vena renale dovuta al lupus.",
+      "published": "2026-12-17T10:21:55+00:00",
+      "summary": "Una giovane ragazza, affetta da dolore addominale ed edema generalizzato, ha ricevuto una diagnosi di trombosi della vena renale dovuta al lupus.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT3FSVWVfY1FKei12V2FOb3J3S1FaSzdqRjJ2dWU3YmFWam4zSW03OS1JNmxjc296aTh1am9MQUs3WmRjMnpJanRFQV9za2xOaExIOW5XX1lRV0l5Y2VUNG5iclE2NF9SNXNYTENJdEFVdVlGMy1IZWZrVmdneTlvZHhmRTJxSWRL?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLWl5ajZnRWsyd1BLcG1fbXdTeGZyb2tZNjN6U01JTVp5TEsyYkhTMjFVdUNhVFU1d3VFSE9vaFRLVVFJYlVYcm51amFsWnF0MXIzOWhsYm5YTlFETjlWNVl0aU5TTXNMaG5oWWctSEp0OE9EMXlaaHJEenQ2TUFGNjlOM3ZlSUs3Tlc5STVkdTJyQkRHREZoYlBwMWJGeEZfelE?oc=5"
         }
       ],
-      "matched_keywords": [
+      "matched_keywords": []
+    },
+    {
+      "id": "9c8f171ac405",
+      "title": "SUEM 118, NOVITÀ - Il Veronese Magazine",
+      "published": "2026-12-17T09:56:37+00:00",
+      "summary": "SUEM 118, NOVITÀ&nbsp;&nbsp;Il Veronese Magazine",
+      "sources": [
         {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancro"
+          "name": "Il Veronese Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LVmQyYVVHWXlueGloVm1xaWo0LTUzLUxqMzFTcldYX0VtSU5mcmtiZEZCcFdURUlnM00tQmNuNnl1OVY1cVoyaDRxblhrUDNSU2lkNXlGcllTaXVxZjlV?oc=5"
         }
-      ]
+      ],
+      "matched_keywords": []
     },
     {
       "id": "0747cc9cfddc",
@@ -1646,142 +1244,105 @@
       "matched_keywords": []
     },
     {
-      "id": "de1a763da204",
-      "title": "Amusnet lancia Santa Run, introducendo una nuova era creativa con la modalità Insomnia",
-      "published": "2026-12-17T08:15:19+00:00",
-      "summary": "Amusnet lancia Santa Run, introducendo una nuova era creativa con la modalità Insomnia&nbsp;&nbsp;JAMMA",
+      "id": "7ef306c0acec",
+      "title": "Celine Dion, il documentario sul ritorno dopo la malattia arriva su Prime Video",
+      "published": "2026-12-17T08:24:45+00:00",
+      "summary": "Celine Dion, il documentario sul ritorno dopo la malattia arriva su Prime Video&nbsp;&nbsp;Tutto.TV",
       "sources": [
         {
-          "name": "JAMMA",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVTZVVzg1V3B5S1pxWUFyOFB4UnNNSXotZC1SZGpSanNHZXVQd0c1UTZWeWU4bXQ1N091aEotcUczZW1Jay1SMTRhWDk5RWtxQ294R1R0Tk4tQWduck0xSHBSM0ZMU1E2aDZtR0M5Z0FiNlNIVldqU2ZWeEZQMGptMjZOWGZGS0NsT29Gb2dnZ1BsZzdhT3psMFlfLTQtUWZtM1JlTkRJSVdpalFvVFVfTF9WRzVPRjQyT05LWW5tT0Q?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "disease",
-          "keyword": "insomnia"
-        }
-      ]
-    },
-    {
-      "id": "5e91c30f4ff5",
-      "title": "La Società italiana di reumatologia presenta le nuove linee guida sulla fibromialgia",
-      "published": "2026-12-17T08:13:34+00:00",
-      "summary": "La Società italiana di reumatologia presenta le nuove linee guida sulla fibromialgia&nbsp;&nbsp;OrthoAcademy",
-      "sources": [
-        {
-          "name": "OrthoAcademy",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkVLRW8zWDdyejZjY0NCUzJHOC0wczhkcmNWWjE2NDZlQ0FKcFl0VEJjSjBDeno2NGNwMlhiMF9Bb0lDUXZ1UnZJWnBZcUdfM2Rvb2lYc0VETHEtSEt6YU1rb3I5V21sTmJCVS02dzU2S1lhM3pmMzRzbXVzZTVyZDZTbkY1TWNkaGNQQjJkRVhReU0?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia"
-        }
-      ]
-    },
-    {
-      "id": "124aee0436ca",
-      "title": "Chi era Gorila Albino, il bodybuilder morto a 28 anni: la sua storia, dall'incidente al podio al Mr. Olympia - Men's Health",
-      "published": "2026-12-17T08:02:38+00:00",
-      "summary": "Chi era Gorila Albino, il bodybuilder morto a 28 anni: la sua storia, dall'incidente al podio al Mr. Olympia&nbsp;&nbsp;Men's Health",
-      "sources": [
-        {
-          "name": "Men's Health",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1obHEwYUNDeXZZVWhaaTlLYVl1c2hjMU5obUxkZlpGMk9jSFRvWHdEcVdyb0Z1SkgwRXpTQWdtTXZhT0tQRWRhRmVqb1I4YW1HT080VUdhSGRjLTR0XzJEUDd3cGtpek53WmQ5WldCQjdSdGZqSlJDM1lRbWtHUlU?oc=5"
+          "name": "Tutto.TV",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRlJqWUNLdEJLRDhUeUNDTmpWS1AzakdVdUhNOFhGaVM1ZXpTRGJ2NGI1U1BBM2gzVkVUazJLckN4ZUF1cmhoWXcyZEpqaEZ0a0cxV29ueWN0TDFkQk5pSjYwcVE0U0xfMEhybGdTMzRwRmZuOEVzS2MzN1ZNWVFZemV0cWw1MEQzb1dyTlV2UQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "2a044834fc8c",
-      "title": "\"Alba di una nuova voce\" con il coro degli Afasici - La Fedeltà",
-      "published": "2026-12-17T08:00:00+00:00",
-      "summary": "\"Alba di una nuova voce\" con il coro degli Afasici&nbsp;&nbsp;La Fedeltà",
+      "id": "88c632abf390",
+      "title": "Autismo genetico, la terapia genica del MIT dà risultati nei primati - Tom's Hardware",
+      "published": "2026-12-17T07:40:00+00:00",
+      "summary": "Autismo genetico, la terapia genica del MIT dà risultati nei primati&nbsp;&nbsp;Tom's Hardware",
       "sources": [
         {
-          "name": "La Fedeltà",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbU1FUGsta1VVMDlCM3AzT1g5SjMzNDRGS0tWRTVyQmtBdXVuMnVxRDR6X1FMOEZhMWlsVHBwSDQweXZhMTNZRUxqV0M2czhMREhHSXJRa28tbVE0R2Y1cjVPeTFiY25RM1VNQ1BDS0tzWmZ1WW05OFZSOXZ2ME9xSENBVzdsNnBseWZQejIwS1pSaWxQZHN4VHNObzlfUkt3?oc=5"
+          "name": "Tom's Hardware",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSTNuV0dwTy0tSjhmMEx2UDJNRy0tbFV6NEQ3Q2VOMlZhUEkxQlZTbnF6WUJTX3pXbllVdkhzaTFWNkxGOFl0UkJMaGRUYV8yNXNaSGNDbWpzQm9GblRoR2VXYlIzVWR1emV1OHdFbWpYTWRaYTE2NUNKel9vNm1ZaGxnbEhKUG5jeXZWT2Jwc0dwTUotOThQb2xZZU52RGNQdmc?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "86bad55f8f2b",
-      "title": "Mille ictus all’anno L’80% sono ischemie | Prevenire è cruciale - Zazoom Social News",
-      "published": "2026-12-17T06:28:34+00:00",
-      "summary": "Mille ictus all’anno L’80% sono ischemie | Prevenire è cruciale&nbsp;&nbsp;Zazoom Social News",
+      "id": "eab376f026f2",
+      "title": "Nuovi protocolli del 118 aprono a interventi salvavita degli infermieri delle ambulanze",
+      "published": "2026-12-17T05:37:00+00:00",
+      "summary": "Nuovi protocolli del 118 aprono a interventi salvavita degli infermieri delle ambulanze&nbsp;&nbsp;VeronaSera",
       "sources": [
         {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSnZqOTJoWHhFQVlpTjhzaVNBeVZQaFFNZVVXLWhrYy1Lb2txTlhlNlZzOGFWb01JRjl4aDJmVWNGajNsYnNueTZxS0xpc09oWnpDblRBZFMxd2ROV3kxS25UR0xTS1NsVXpibS1yYmVKdWR5Y3VYbW04dlVOMkFaeWpXbFd0SldpMVRiYkNST0xIZDZ4WW5TdHhvZmFoQkk2VHd3?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus"
-        }
-      ]
-    },
-    {
-      "id": "7f89558523c7",
-      "title": "Mille ictus all’anno. L’80% sono ischemie: \"Prevenire è cruciale\" - Il Resto del Carlino",
-      "published": "2026-12-17T06:14:52+00:00",
-      "summary": "Mille ictus all’anno. L’80% sono ischemie: \"Prevenire è cruciale\"&nbsp;&nbsp;Il Resto del Carlino",
-      "sources": [
-        {
-          "name": "Il Resto del Carlino",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTFrNGhlM00tdVdfaXNoY0xHWXF5X3BNdVFxUlFJUEpWdlE4Y1UtdzE3akZ1N1RtZ2Y0UnJ1MUJ6VUdFXzkySWJxZmRvdFNab0YtanFrenNfV250UzVYOGlILTJWaEEtWlBjelBTNWNlMmxwbFhmQUxVeUZTcm4yYTB5bFZjTHcxZDBkNjBJZw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus"
-        }
-      ]
-    },
-    {
-      "id": "acc0543b1f59",
-      "title": "CHATGPT vs IPOCONDRIA",
-      "published": "2026-12-16T16:55:33+00:00",
-      "summary": "CHATGPT vs IPOCONDRIA&nbsp;&nbsp;AppiaPolis",
-      "sources": [
-        {
-          "name": "AppiaPolis",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyMERXQ0VzRlNfRzlWSlBJWWMzV3JwQUUzQmRZNjU3bkNRd0JkSF9WY1dRWl9LRGllZ003X1FKVmZVbGxZYzRxRDktUk44M0NKb0dLSkhOZk93R0dWQ25xNVdDckNKQ2V6VjQw?oc=5"
+          "name": "VeronaSera",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QMUk5YkZJSEg5c01selNUMWlHaU1qNjRwU1lQMml3RXUwZWZnNjBHdzBZdFF1SEs1elBBTHlfTHREb0FSUTdhMlR6TFlEMXI4UTlXTDg1YmF0MzdaSHRTbUw1c2MyanYweGRad3J3?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "3c36eb95be5d",
-      "title": "Non battere le palpebre: Amusnet svela un nuovo e audace capitolo all’ICE Barcelona 2027",
-      "published": "2026-12-16T12:56:15+00:00",
-      "summary": "Non battere le palpebre: Amusnet svela un nuovo e audace capitolo all’ICE Barcelona 2027&nbsp;&nbsp;JAMMA",
+      "id": "08b94cade864",
+      "title": "Céline Dion: un film sul ritorno (e la ristampa del live del '96)",
+      "published": "2026-12-16T19:21:52+00:00",
+      "summary": "Céline Dion: un film sul ritorno (e la ristampa del live del '96)&nbsp;&nbsp;Rockol",
       "sources": [
         {
-          "name": "JAMMA",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRFRvNXE1emFKOFBYbXhFYWtpcjlYMlQ3dVFhNVdxVFFjLTc1ZDhmQy01QUlhRDBYdW5FdllUREFiYU1odGR3dE5pWE8tT1A2akVDdVAyQ2hsM3FGbWpURmRESno0dWd2N3hIVV9vdEd1eVJsakwzRTVnMF92b3pseEdmSHVTNjd4c1VwZjlrN0d1LVpKaUlRNmQxcFV1SkdsS0xtbWw5bGJTcHFfYUh2dEthWGtKX1pwdkhaZmphNmlMUQ?oc=5"
+          "name": "Rockol",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb3FSb19tQXlnNlRPWHg1SkJqcW5qUXNrSGdmRXlKbWZON2tTd3hxcWN5YXdaQTVvRDRQdFpmdEE1T3V0NU9UNnpxdXdMWXBtZHB5TzM1bUhnNjVXZkRVN3g1QWdOOW1vbFhramNtYmoyN09VZ0RVbzhxMzR2SmlVdkRGellMQi1RaEZ3UUUxVWdMNXpiRmppbHc0MNIBowFBVV95cUxQaTRoVFlvOTRRVXI3ZzRnTkh4UVE0LWROeU90SXZwZ1JsbWFDd3dMRUxZUWI5UE5tdFloeEdJR3dQTHFybmZJa2FPcnNzZjQ3THowSmxkWFRGcHgzbjhJMTRNVGNMMERjMEk0NU5YSzgzR2VfWlNiNGk2N3l4ZmdxbnVONGZTMXlod2hseEtOWTI5Tk4zLWstcXZkaVpmRndNQkQ4?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "c69adc911f90",
-      "title": "Christmas party con Drago dj set a Pontedera",
-      "published": "2026-12-16T09:51:00+00:00",
-      "summary": "Christmas party con Drago dj set a Pontedera&nbsp;&nbsp;PisaToday",
+      "id": "60c10cfcd8b3",
+      "title": "In salute, Allergia alle proteine del latte: il pericolo nascosto anche in una semplice traccia",
+      "published": "2026-12-16T16:42:37+00:00",
+      "summary": "In salute, Allergia alle proteine del latte: il pericolo nascosto anche in una semplice traccia&nbsp;&nbsp;BelvedereNews",
       "sources": [
         {
-          "name": "PisaToday",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjb0pjVmYtYkRHUW1maTBkLXNBYXNfMDZsTHdGU1NNZkpJa3Nnd1BndENBa2VjMTlGZTBWTVFyUnk2SjZEVXNaY3FnNmxXdF8tdGpOa2x5QklUdXlxc1pXdU1MT3VmbGY4bjRmSk4taUk3QTZrNTNoQkl6MTJzdw?oc=5"
+          "name": "BelvedereNews",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUmlTaWItdTRUbF9kbl81QWJnTnlvVXVCSGJCWk9OdVFGX24zbVgwVlhCM2c4OVJUdGREbWtwcmpTVWplTkNnYVVrWnVmN3dDOVZDTndvc2dwQzBKaEx4TFJ2cjRZQWEwUDRsZ3BQaEt1b2Y4YlVydFNaNlpOY1lDQWJJRDFnaWtYM0lCOWFCLW5vNHdEc0FBeXE3TEZUVUgyY09YYjU5dGRTSnNHZjN2NUR6VU1kVm9haUl4cFVZQ0lOZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "501c9d305bda",
+      "title": "Farmaci e manovre salvavita: cosa cambia per gli infermieri del Suem 118 a Verona - Verona Oggi",
+      "published": "2026-12-16T15:47:33+00:00",
+      "summary": "Farmaci e manovre salvavita: cosa cambia per gli infermieri del Suem 118 a Verona&nbsp;&nbsp;Verona Oggi",
+      "sources": [
+        {
+          "name": "Verona Oggi",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSmxUcHlySDdlWWlPZzN3bURROWpPbGVGT192MXNVRF9YRjBmanBQcG9IZFc3aV9yVGh6Y1U5bjU1R3E1dVdqd3FTTi0wOGFHeHFTX2VNMm5MMUh5R1o4TXBRcGN4dGtLUkY1YXFlQzFNN2pBb050MnpmQ0RJTGNNY0RsdEM1WC11UW5FWmN4TDd3bFRHbDhLOFZkNUt2ZWh6THNtM09aOGozaDJpUFl6MF9nTW9xbXpmMGpwbkFVRTVDR1BfOU9pSzkzejY?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a9e473fa0bba",
+      "title": "Malattie a trasmissione alimentare più mortali in Europa: aumentano del 55% i decessi - Il Fatto Alimentare",
+      "published": "2026-12-16T09:57:21+00:00",
+      "summary": "Malattie a trasmissione alimentare più mortali in Europa: aumentano del 55% i decessi&nbsp;&nbsp;Il Fatto Alimentare",
+      "sources": [
+        {
+          "name": "Il Fatto Alimentare",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeURsQ0Q0cGhfTEdiVFNUUy1nTVRZeFNnd0w1Um83UnlTaTF2bUh3QlNOVEhOVHpCa1d3eHZpRzNOTmVVUEFuMjBGYjRKOC1wNm5CZHFEOG9iWHV4UkRib2w1RDM5eUZqdEF4ekRybGRudVk0NWtPTHJGb0Z4RHMxM1V0LU5SLWVaMHpvOXNR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "caf65b9b8261",
+      "title": "Morbo di Crohn e colite ulcerosa: i 4 approcci alimentari validati dalla gastroenterologia per ridurre l'infiammazione intestinale",
+      "published": "2026-12-16T09:44:00+00:00",
+      "summary": "Morbo di Crohn e colite ulcerosa: i 4 approcci alimentari validati dalla gastroenterologia per ridurre l'infiammazione intestinale&nbsp;&nbsp;My-personaltrainer",
+      "sources": [
+        {
+          "name": "My-personaltrainer",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOa19rWVRUb2lfVEdTTFBrV3VWdHQ3eWVreEFmajF3Rk1PekV2M1FFYTFJbVpJYUR2Zm5aYkdXd2RYUW10N2dMbGJuMHV0NzFrWEZYUldvWUphUzFocDBabUc5VjVMaG43NFlqb3B5OUw2ZDAtLVhPUGRwOFMzRmhHZHJscmhCZ0c2OThuTE5jbDNTWUxkdmpTSi1CaE9wbU9Wd3ZHclNPbURWLXh0UXVKRnMzMUNqUkdUaTFtVFRSb1RzaDQxRzJJS25xUUtZVWJiSWZvVVZYamUwc1NYamhGRktSSFFMcFMzRmNyaDk2TmI1dnMwX1JscFJNdlp0YkZjZFFFbWhxZzlmNm9KcjY4?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1800,36 +1361,17 @@
       "matched_keywords": []
     },
     {
-      "id": "de0fe1b7e96e",
-      "title": "Test del Gap Gamma: Significato e Passaggi Successivi - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-16T08:00:00+00:00",
-      "summary": "Test del Gap Gamma: Significato e Passaggi Successivi&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "id": "48734f3a5260",
+      "title": "QUANDO LA PAROLA “PROBIOTICO” E’ MANGIME PER LE BUFALE",
+      "published": "2026-12-16T06:12:20+00:00",
+      "summary": "QUANDO LA PAROLA “PROBIOTICO” E’ MANGIME PER LE BUFALE&nbsp;&nbsp;ReteAbruzzo.com",
       "sources": [
         {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS0gyQ210Y0JCLXlmRkc5OUcyaWczc1pCWkhJRDM0cmlJcnR2aUdDTzFwWi1tYjZrWjA4SkhnUHVhNjZidHI3aUdTNE1sQVBPVThYRVdoYXVuNzk0NzdhQzJGZzc5bVRUNGx3NEtYVmJlSm4wMlNRZzVRRkRCYnpYeVpzMVRkV1N6XzM1bQ?oc=5"
+          "name": "ReteAbruzzo.com",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWEptQzBwTjNpb2VaSHVnbXVDT3NHNnAyc1lKSWR1QVBFOVdub0V3dE9kaktiaFpialdDWG0wYWduNG1FU2NpSjYxUUtfLWZlcXRsTVd6TGhVX0doSzRQakJFUmpkZm5ZUHBmRm50Y2ZGVTNldkZXTlFhaWpyMWpMZzVtVmhCWjBlaklVQjhZZjE2OFFMN1E?oc=5"
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "bb0953ccf2bb",
-      "title": "San Teodoro, rendicontare le spese per la fibromialgia entro il 15 gennaio",
-      "published": "2026-12-16T06:00:00+00:00",
-      "summary": "San Teodoro, rendicontare le spese per la fibromialgia entro il 15 gennaio&nbsp;&nbsp;Olbia.it",
-      "sources": [
-        {
-          "name": "Olbia.it",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeGFqc1QtMUw5WFlValBEUTZydHhxelEtR1JxLUFLa05feTFULUcwemhKNWRGSG9EU0g0RHppWXN5M3hVVDN1anplclR1UzZxVnNMODF5RHVOZmdUMUtFQm1TbmJ3NF9qcmV0WXB3OE91bTVGWFN5cWdZdUh1dnhPT0MtMTBXdkhmNG53Q3ktUXFrNjJHYU9tZ3h3?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia"
-        }
-      ]
     },
     {
       "id": "df28038aeb04",
@@ -1845,14 +1387,14 @@
       "matched_keywords": []
     },
     {
-      "id": "a1e3c1a289c0",
-      "title": "Partorisce un feto senza vita all'ospedale di Agrigento: la famiglia chiede i danni",
-      "published": "2026-12-15T18:00:00+00:00",
-      "summary": "Partorisce un feto senza vita all'ospedale di Agrigento: la famiglia chiede i danni&nbsp;&nbsp;AgrigentoNotizie",
+      "id": "84b33b97f9d2",
+      "title": "Pesaro, Ematologia a livelli internazionali: cinque studi acclamati in America. «Primeggia in ricerca per leucemie acute, mieloidi e... - Corriere Adriatico",
+      "published": "2026-12-16T02:35:02+00:00",
+      "summary": "Pesaro, Ematologia a livelli internazionali: cinque studi acclamati in America. «Primeggia in ricerca per leucemie acute, mieloidi e...&nbsp;&nbsp;Corriere Adriatico",
       "sources": [
         {
-          "name": "AgrigentoNotizie",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcm9qRzJqVTlGb2x2X2gyVXNJMlN0VlFZcVREVE1OODV1Q1NZZ1ljVmZoU01lRnlzbFlFMUgwUnRfd1B6NEhwenRCaERzaGwzaVlOaTcwcGlRTDVvaHhCMnR3SGhJcmVET2JObmROTnk4c18zMnNiQ1hTcnZ6X2t2N3BrU2ttUm1qbEo5ck9UNFNhRjQ?oc=5"
+          "name": "Corriere Adriatico",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOUhqdlFHbkJwT21IRzlTNUtSQ0ZTbDhhMkU3LXhWcVVCMzlEZGVUT0ZtME4wMU5Yc0pZLWFQMVV0dDNwRnRvQzM2cElXeTN4VjdRMHNPOS1jQVd3WjBaUDJGeG94V2lSNFRGVm1iTFdPU1plckhObDhVMlJmcGZYMmg4NGFpX2dUN1RiNXRCOXNjMzFCVmg0MGpUNFdnRl82c3BRS1A1MjhIVWZCdWVJbXZuMlItWW1sRFQxSUJDcjRaaUJ0MUxQck1jY3BaYlNYRHNkbkZJanhMR29qVnVXVWtrY180dmNXTFRkVU5lUdIB9AFBVV95cUxNYkR3Z09EWnhqR2ZPOWZBM0l0NTV3MHVFdHd0Q2c3RnZDdk12UldFOE1OakhERUg0R2lIa1ZHTm9MclZwRUw4bUlseWFsME4zYWZOZDNKc3RoXzh5NFF5amJTNmdsOTBOTDRHcUtyNHJ6V2FkQUhSeV9FLTNaUXFUZmNHSXIzZHVGdzFYMjROcERPOGJwU1JOZ0ptbXFfdFdGMk1EYkhCeWZEV1NucDJFamhueHVuT1ZvM3RHME1NUWllS2Y4NFdMbW4yWncyS3hPX1RhdHlncTg2Sk11MVVoR3J2UnJjcFZXbHFRMFdQMXU5MUN6?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1879,19 +1421,6 @@
         {
           "name": "Il Secolo XIX",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ2xKSUFVX0hnek1JeVYzNWYyMzh4dmNNcUI2UXdzZzJrQXowZ0NhZm5ZSmpsX0tBU25pOEVvSDg1Zk9Ca0l0eXNEanRvcHRWVW1OeTA1UDFFVnMxdEtHdnN0cExfTXBRNXNXSUZCOUI2alpSaHBJSVZFbm94UF9EMUQzWkVMb19wdUFSSjFYUzVaUFd0VkdEMTF3djVDZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "eea65fb61318",
-      "title": "Natale in salute. Dall’Iss le tre regole della dieta mediterranea: varietà, vicinanza e vita attiva - Quotidiano Sanità",
-      "published": "2026-12-11T15:49:06+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Quotidiano Sanità",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQk91WUhKNzZEblBONTVmV2NrNVVsa0JMZVdabFYtSG91ajA2ZldNZ09UdjFUQVJIN0Z0X3RJdGFqSmVCMndtMExna0lhWFBfNC10anp2N1B5UnlBbmpSbFFrQzV5OTliUkNyeThFQWFPR0hCYUttQkR0Rjh5aW53MzJLWWRpYlVKREZkUnlFY2daSU5LUXlwc052SlVFd2JBTXJPeE4wVFB2U2pZNi00Tm12YVJmR3hiVGJEOWZJNVFhNENOeGRNZnZpWXdBZWg3dzVIQS1KZGRVZw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -2089,6 +1618,610 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "82524f81f839",
+      "title": "Variabilità della pressione: perché predice ictus e morte - Dossier Salute",
+      "published": "2026-12-22T16:41:04+00:00",
+      "summary": "Variabilità della pressione: perché predice ictus e morte&nbsp;&nbsp;Dossier Salute",
+      "sources": [
+        {
+          "name": "Dossier Salute",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVd6dTgtUUVTQ01sVUNCUU5MN0U2SW1JdVh5UHd0R0JESnhGQTBDbHRwRlNUZVhmSFdfX1QtZkl1cnpZeVYtZU1RNlo1OEFNTHBWRFdlWE53MGlHaWpOc3BPZ2RJVlN2bjZKMklMN1dqTlI4VFROcFlpMmZtTzZGd3dUeHh6TXk1TlhNUw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus"
+        }
+      ]
+    },
+    {
+      "id": "64b0c874a049",
+      "title": "Con temperature molto basse, aumenta il rischio di ictus.",
+      "published": "2026-12-22T13:40:15+00:00",
+      "summary": "Con temperature molto basse, aumenta il rischio di ictus.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RdGVPcnFZb0kwVHg2TE91NEVCQl9heVBjVG1LeUhXRTgxeTVrSXFwYjZ4Z19rYk9YV01EbWY2eFJQejI5bl8tY29tVkQtaHNjdVpxR3hoRjctd1VHUlZOek9PdldNNDlYQmg0aGFVVFpiZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus"
+        }
+      ]
+    },
+    {
+      "id": "4da5d2be4887",
+      "title": "Infarto e ictus: chi si sente solo vede davvero crescere il rischio (anche tra i giovani) - la Repubblica",
+      "published": "2026-12-22T12:02:33+00:00",
+      "summary": "Infarto e ictus: chi si sente solo vede davvero crescere il rischio (anche tra i giovani)&nbsp;&nbsp;la Repubblica",
+      "sources": [
+        {
+          "name": "la Repubblica",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbElfZ0VDNEVCLTFIWmhLdVpJNnY0amdqcEJsaVdicVpCM1JuT0hFT09RRS1mMjlhTFE1TlJ6NFZOX1RITVc1NVV0dHVnNzhxUTRyYXVydDRwWEc4R0ZWRGZGQWMyQ0wyb2pVTEhITF9wRk1RTF8xZ1BjOXFodU5rRVY1NlFjRDR6dzR1MmZ4T3VEeHllYTg5akhadkhiUTRoYnM4S1ZuUks3cmpzclZTQ1BFcmplRW8?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus"
+        }
+      ]
+    },
+    {
+      "id": "c94da8120f98",
+      "title": "Diabete: non basta camminare. Perché allenare la forza muscolare protegge le arterie anche contro la genetica",
+      "published": "2026-12-22T09:15:00+00:00",
+      "summary": "Diabete: non basta camminare. Perché allenare la forza muscolare protegge le arterie anche contro la genetica&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbjFtQWdERVhtR0hkcXVHRmpRMThZVzlTZllxWWhlMFFuNGxGd0p5OWxKX3BYbU9yTzUzWVI3VTNrZEZYUGxlUm9TSDBDZmsxQlNrZ1YtRVhSYXpDMmNFN0lEVmVuRGxpdXBoMUNUb3BXRnctTFhmZHppR3kxR1pyVmpoRjdMVFA3bWdmOW9pQUNQQklhRnFSQ0hhYjdNZEVvTmxfMWZnb1ZpRV9WaElYRWpjSmpnM3VEbTNNdFBYcW9vWXpQemxnbm1sZVNyblN4QzZmUW9XYm9COEdQd3ZUN0VNN3VJVXAtWUtsMzRrcE1aXy01SVFhbjJYQQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete"
+        }
+      ]
+    },
+    {
+      "id": "4035a9aa8a51",
+      "title": "Linda Rea presenta \"Fibromialgia: insieme per stare meglio\". Il 29 gennaio grande manifestazione di solidarietà a Caserta",
+      "published": "2026-12-22T08:53:44+00:00",
+      "summary": "Linda Rea presenta \"Fibromialgia: insieme per stare meglio\". Il 29 gennaio grande manifestazione di solidarietà a Caserta&nbsp;&nbsp;BelvedereNews",
+      "sources": [
+        {
+          "name": "BelvedereNews",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY1g2Y2JiWDNGY3ZxS2tSM1V5aTFHRDJ4bjFkS0tvd1ZCX1pQcHppZGZJeXc1ZUdHUkplVUFleXdGMzlxTW9QT1NpUmRFVFZ2LW8wRnVoVW9RN2dqMGhGWVVDd1pNUUltMXBuQlNnZVlPaVFaMlotdEczWWEyTmpHMzdiYWpnUWdwUUpWeGdmMk5TdWs4UEVCNDlmdWVMa1pKelpqY0FwUF8tS2VZdzUxcGdJY2ItODFXXzFmYldKVHp6M0N4QVJfUXJKTjJ5bnhsSGdlX3gzOWpwM0hiQ2UzNzF3?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia"
+        }
+      ]
+    },
+    {
+      "id": "b17b3e25f9d4",
+      "title": "3 momenti della giornata in cui il freddo aumenta il rischio di ictus.",
+      "published": "2026-12-22T05:31:13+00:00",
+      "summary": "3 momenti della giornata in cui il freddo aumenta il rischio di ictus.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qY2ZNbmo3UVp6X0IzcDB6WXJfR3NnUVNNdWE2aWZibUNPMW0wZlc1bllDUVgwRTdMcTloTVJ5MjVhemswZ2hQYWh0NXhic2xaa3AtTzdBczZCaXpLYkVaYTY5TXhxc0kxQTNSN2hFcjVieUlCdG4wMnFwdlNnRXM?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus"
+        }
+      ]
+    },
+    {
+      "id": "a4c1c8fa53ec",
+      "title": "I medici dell'ospedale Bach Mai mettono in guardia dal rischio di ictus con il freddo e suggeriscono 7 modi per prevenirlo.",
+      "published": "2026-12-22T04:53:17+00:00",
+      "summary": "I medici dell'ospedale Bach Mai mettono in guardia dal rischio di ictus con il freddo e suggeriscono 7 modi per prevenirlo.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVW1QOGVZd1pEYUJUbno1dFVMR3hyVElYWnpONkY2RXBfQmV2UEUyNXNVNVViRDVPSFlXV0tQenVBREFPVFVraHBKZG9kR29UTENVTDBiRm9zcFM1aC15OHhGdWsxbjNFLXdTVnNSVGNGbkdOb1lqaHVTRTBUNE5IWmVVVnJfZlZHUjRFNTZmZksyUUNMZXk3UmFSYnVJUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus"
+        }
+      ]
+    },
+    {
+      "id": "56675e116d22",
+      "title": "Identificare i disturbi pericolosi del ritmo cardiaco e prevenire in modo proattivo l'ictus.",
+      "published": "2026-12-22T01:26:59+00:00",
+      "summary": "Identificare i disturbi pericolosi del ritmo cardiaco e prevenire in modo proattivo l'ictus.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV3NxU0ItbkllaHlHVFNvQnRUS3lFcXJ6YVJfLUZDZUtHZVhyTlB5QTlaU0F5c09PNnRQVUZTOHoxNVh1LXN6R0Znd1hFZ2lsbXkyVTNtTndVV193SnE0U2ZaYmVwUzFZYkVTa1JnX1F5R25Pai1KZTA1c0lJdkdzMEVpZWJsRFNsUWxHbEk3cWEyYjVkU0E?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus"
+        }
+      ]
+    },
+    {
+      "id": "0233e3aa80d5",
+      "title": "TUMORE AL PANCREAS, IL FARMACO NON ARRIVA: L'APPELLO SUI SOCIAL DI UNA GIOVANE MARSICANA PER SALVARE SUO PADRE",
+      "published": "2026-12-21T22:31:11+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Marsica-Web",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYXBlR202YjZIeGZ2WnRwMXpYVnNNbWJLNW9FMnU2NXZpTG9TbFlNUzJQYU8xS0lWZ1BHNWhBeTVrWTkzXzBnLWVuci1sSkprY3lSQ2RZQ1FINHE1b2lDVl9MRnZ3S281dHo1c1haNVFmTGdXc0p2WXpFSktmOE9URkRDbGc1dUFtcWZOTjVrLUh0SjlrSDMzQWhKV0t6MlgtM0pORGRIYkJ6Um9OdW96THhSV0g5ZkU3UmtvOXNncmtOU2ZxSkFGYkdzQW0zZnpCenZWMUp2Z3E5LUsyOXhv?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore"
+        }
+      ]
+    },
+    {
+      "id": "1afb8527bf4d",
+      "title": "Indennità Regionale Fibromialgia (IRF) – Annualità 2026. Rideterminazione dell'importo massimo rimborsabile e nuove modalità e termini per la presentazione della rendicontazione per l’annualità 2026. - Comune di Ittiri",
+      "published": "2026-12-21T18:54:21+00:00",
+      "summary": "Indennità Regionale Fibromialgia (IRF) – Annualità 2026. Rideterminazione dell'importo massimo rimborsabile e nuove modalità e termini per la presentazione della rendicontazione per l’annualità 2026.&nbsp;&nbsp;Comune di Ittiri",
+      "sources": [
+        {
+          "name": "Comune di Ittiri",
+          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOYTlFb1pTOFpJM1JCV2tiQVRsY1FMamlaMHJCdXRCazlqMjFZeEsxcmowcGNFZ2NxRmtObmZmRXFwUmZidUwzVnRLNHZBaUd0SHoxNWpBdEJKTGNqa0Z0Nms0MFdISnIyazROQ21yRURpUzV6TkNaT2xicGV5NklURXRQNUg1ZkRGM0dpbG5VbmRGWC1ueW5wNHVqQ2dCRnhMdlNQTEZ6MGw4TFpmS0QxVmVlejRTR05YRjA5ZTJJX2ljeW43MWxVZlZnSElEYzRmelZWbGhxbXB5X2NDNmQyT28yRDF0cjQ3eDJISWQ1aVVjcmszQ0U0c3pMaXI0V3BObFVaWFFZcGlNVzZlQlZnQTJKMnlHY1JhajA3ZU5qQ3ZwVExXclBPdzNkZzdwckNmMVRkTGl2bkEyQlMtSjlkWHBRYkJzQVhyY2RJYzE5dnRwUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia"
+        }
+      ]
+    },
+    {
+      "id": "3f4947e73322",
+      "title": "Senza bisogno di intervento chirurgico a cielo aperto, un paziente di 73 anni affetto da una grave cardiopatia si è ripreso rapidamente dopo una procedura durata 3 ore.",
+      "published": "2026-12-21T12:45:52+00:00",
+      "summary": "Senza bisogno di intervento chirurgico a cielo aperto, un paziente di 73 anni affetto da una grave cardiopatia si è ripreso rapidamente dopo una procedura durata 3 ore.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc1lRQVY5a0xNYzRxTnZpYlg0WHIzSjNqTUdHclRTUnNHVjdXNjN3OTBURnhJQ3BHMUt0akQxSWxwd0JldVBMU0NDMms2aTBGSUhJVGF0VlVWbWRFMHo2aHZSR0JjRnJHRTZHaFFnUUFmLVZaZXZPZ05iZUQzSGEydXl2NXo1WkJRQ0c3a2tadnlsWlFTRlFaSEo3VEhHV1hMTVBObzhoSTl0dEtoV01LYkZZTHZWOWp5bTV4Qmp0UVhGUDdoSUprXw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "cardiopatia"
+        }
+      ]
+    },
+    {
+      "id": "898948b4b33a",
+      "title": "Febbre persistente, insufficienza respiratoria dovuta a setticemia da Strongyloides e insufficienza multiorgano.",
+      "published": "2026-12-21T07:38:32+00:00",
+      "summary": "Febbre persistente, insufficienza respiratoria dovuta a setticemia da Strongyloides e insufficienza multiorgano.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDR3TVA1YVcxVXdCbnZaZFJjak44NUdLUjZyNTRHWnZzdENVdFlJTi1uVS1OT01OLVVVOHJsMEhJems0T3Zjc21FZWY1WW9wbnNDTDAwNFF4dUp4S2pTeVBtdmlSNVpWWmtsbXJsOGZ6alRpZVFwMGlIUEh2ZGJsYkJPSE42VnFJMzhfWnh5MjZiMzdCX05kc2tPM1E?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "insufficienza respiratoria"
+        }
+      ]
+    },
+    {
+      "id": "d7437320e7a9",
+      "title": "Insufficienza renale, insufficienza cardiaca: un pover'uomo spera di ricevere aiuto.",
+      "published": "2026-12-21T03:55:41+00:00",
+      "summary": "Insufficienza renale, insufficienza cardiaca: un pover'uomo spera di ricevere aiuto.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcE01VU5hdG94Y214RWVZZGdHdG0yUWVmaDIwMEFZYXA0d243SGhpSWlBTklJU1BvbnBMU2tVSUE5Z1VwZnlwc0dtQ2t4NTZMdHo0ZEZGdEljbmNaSGpWc3pKV3U0S0JkTUk4V21yc244NUxfVWFjTDh2ZWUzWVBxREExNGRCRzA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "insufficienza cardiaca"
+        }
+      ]
+    },
+    {
+      "id": "e4576c43a486",
+      "title": "In caso di freddo intenso, le persone affette da broncopneumopatia cronica ostruttiva (BPCO) corrono il rischio di insufficienza respiratoria e morte.",
+      "published": "2026-12-21T02:25:29+00:00",
+      "summary": "In caso di freddo intenso, le persone affette da broncopneumopatia cronica ostruttiva (BPCO) corrono il rischio di insufficienza respiratoria e morte.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc1ZEZUZObllWSjBsZWFEd2Y0LVhKUVY2dm1oT2lMYXBnYXVBMG5kSmtoZkJFZW52WGxRRzNYd1ZZUVJiT2c5c3hIUS15dGpOaWQzNXJEQUhIVmNNTm9fRTRXQWVtT2lqVWN0czZOVzdVc2VneDhpY05kbGwyZmdaRU1RYllnSVZLSDM5cmZtdW0xc1FVWFdILTVnZmc2OUJHRi1OUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "BPCO"
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "insufficienza respiratoria"
+        }
+      ]
+    },
+    {
+      "id": "6f96cda9ab79",
+      "title": "Diagnosi inaspettata di cancro al fegato nonostante la funzionalità epatica fosse nella norma.",
+      "published": "2026-12-20T13:11:20+00:00",
+      "summary": "Diagnosi inaspettata di cancro al fegato nonostante la funzionalità epatica fosse nella norma.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTE14enFLeTI3MlN2ZkJ3OXZWRVZDci1haFdtTkxjZXZCM2s5SjNuMUFCZlJKNVR3MU9OeWVQN0FRbVphX0VLTDdFa2dJeWtRLTNNQWxST0cyeDBlbzE1S21ZUEZsLXBYLVM4bTFfQnZwZ3JNUEx2b3NHc0lKcmhfVFo3VlowT3U3T3czdXNJWTlnQQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancro"
+        }
+      ]
+    },
+    {
+      "id": "e9a0fa530d0f",
+      "title": "Attenzione: il virus RSV causa polmonite e grave insufficienza respiratoria: oltre l'80% dei bambini è suscettibile.",
+      "published": "2026-12-19T23:43:23+00:00",
+      "summary": "Attenzione: il virus RSV causa polmonite e grave insufficienza respiratoria: oltre l'80% dei bambini è suscettibile.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM05MZnBZNjN2eTlfWEppWVEzSmhQSmM3TVNVTzB1LUVUdUhCd0d4Z2pnWFNjV0VQbDQyUXNzT0R2OWZJUW91TFM1aTBGT05XQURNWnZLLUx2TWhlenFjVm1BTzBvWUhRcjk0TENkRmNSakFXbW9lQ0k4S2JmZDd4dGpZcW1pUFA1MjRHQU9JQzFTRFlVR29j?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "polmonite"
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "insufficienza respiratoria"
+        }
+      ]
+    },
+    {
+      "id": "eee527d3ba83",
+      "title": "A.L.I.Ce. Ravenna, vent’anni contro l’ictus e un encomio a Maria Giuliana Bruni - Ravenna Web Tv",
+      "published": "2026-12-19T11:09:31+00:00",
+      "summary": "A.L.I.Ce. Ravenna, vent’anni contro l’ictus e un encomio a Maria Giuliana Bruni&nbsp;&nbsp;Ravenna Web Tv",
+      "sources": [
+        {
+          "name": "Ravenna Web Tv",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmRudTJMbmxOMjB4TG5mVjBsZDVremkzeTluTmx2UEpLTUgwbFR4THB1TUFSeDgtQjdLLW83cDFhWTRVS1Nta2pxUVRvZG9DWDRNdjRialg4R0xTVlhTWkZvN1l1LVF6bzlVU1hBaU96bWl4eWFZWjdTVExnWkozQ3I4OU1SRTN2a1FUajNaMVZXc2R0aVh2aFhQVGxFekY5a29NdEttZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus"
+        }
+      ]
+    },
+    {
+      "id": "4e70fa0ccfdd",
+      "title": "Molte persone necessitano di un trapianto di fegato perché sottovalutano i rischi dell'epatite B.",
+      "published": "2026-12-19T08:39:44+00:00",
+      "summary": "Molte persone necessitano di un trapianto di fegato perché sottovalutano i rischi dell'epatite B.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkUybFpTTmk0VUFsU2p3R0pnVnN4ekQ5RmltZVVnRjVmVERRWHdzeGY3SVB2UUJjOTRLa0RhZ2xvb01SZFFzSV9keWFvNUxVVlBZbmRvQ2pJSVJGNUg1OGJGS3pWdmViME83bXpKQmNhN1VZZ19TNFhuajZ2eXpYam9ZekQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "epatite B"
+        }
+      ]
+    },
+    {
+      "id": "eee3f325ec99",
+      "title": "Fibromialgia e dolore cronico: esperti a confronto - La Sicilia",
+      "published": "2026-12-18T13:02:40+00:00",
+      "summary": "Fibromialgia e dolore cronico: esperti a confronto&nbsp;&nbsp;La Sicilia",
+      "sources": [
+        {
+          "name": "La Sicilia",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEVHdnB5dnpZT2RZVHBrLUVFWUZfTUQwRnZ2ZEtGLVptVXRJMlZZbzJ5VENSNHdpUVR2enVEZzZ4ZXJTbm9KQWcxaXk0Z3VWVTY2blZKdFE2NHB2QUpMMnFpU2FRTTJZc3JoMGlBMExyR2tScnVxaTVOOGxiVF9fMXFybHlZWnI5MTdsMkl1ZzMyaDhRVHNZSjVKSVVlSWIxT2c?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia"
+        }
+      ]
+    },
+    {
+      "id": "298467b35847",
+      "title": "Fibromialgia, quando muoversi fa paura: ripartire con Tai Chi e Qigong",
+      "published": "2026-12-18T11:00:00+00:00",
+      "summary": "Fibromialgia, quando muoversi fa paura: ripartire con Tai Chi e Qigong&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQWV6UjQ3TVhUVHg0UVdxUFNSVlBkNnRMSkNZTGlaektrUkkzVUh1M3UwUHhucWR1SU1CdUhnemlWbV9Na0tDOEVFVFFvMjl5aU52WmZUWmRJb0I3VG1tVm1qcndiLVdaejFEUmxDMWMxQ05ZaU1YaTRqeWxLbnB5ZExDYzFvVll2YldaUzlzcGFPMXRwQURkNXFkTkxfS0F0Y2pycmQ5UzhQclBkb1pEQ3VwNHkwX0EzTHlrRXlnVUpfaE5OSVVj?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia"
+        }
+      ]
+    },
+    {
+      "id": "9a3e7a6349e2",
+      "title": "Sanità Lazio: apre la Stroke Unit del Grassi, svolta per la cura dell’ictus cerebrale - Frosinone News",
+      "published": "2026-12-18T10:00:00+00:00",
+      "summary": "Sanità Lazio: apre la Stroke Unit del Grassi, svolta per la cura dell’ictus cerebrale&nbsp;&nbsp;Frosinone News",
+      "sources": [
+        {
+          "name": "Frosinone News",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTU9rUE5yZXpWNWwzWXktMFRkbTF5NXdxaTJsUmFkV2J2aW5jYXJKSHZoM3RVNi12SUs0Wmo1azNnQ2R6YVdnSzRHS2lra3VuMUhXR2t3MUFvdFlCbHpWRnYtQlJfaWpwSXBUUWtkZEdyZWhUeHRqR3JMOWIyOVc1b2pNSHBqZXA4Vnpoblh3V3d5UHBMYVBGdDNjRTZvRFBhX25kQVdEcV9BeGRTbDJhNTFR0gG6AUFVX3lxTFA4R0Z3Sk1tVWJMU0JnX0dzV09kSWVJa2kwcVAxUk5zZ3N5bVJTeTZVQnUzdlVWRlpPbjhuOEJIYlNvX2dfcGNNVlUtVDN5UXdLVmNBdGViOF9Wd0IyVnFtZ1YtMlJsTm5fbVMwZ1h2NE5NZVhLUEtFc0lSRWtMQnExbmdWX0xlbG1yY0tHMi1XSnVTU3lsdWVLSmtubno1NkFyaEw3ZHM0WGlMY2xqdnU4MUpwTlFIY1VUQQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke"
+        }
+      ]
+    },
+    {
+      "id": "df5a0f3d91c0",
+      "title": "Convegno gratuito “Fibromialgia: ascolto, cura e movimento” a cura dell'Aisf Aprilia. Appuntamento a Sonnino. - Radio Studio 93",
+      "published": "2026-12-18T09:27:21+00:00",
+      "summary": "Convegno gratuito “Fibromialgia: ascolto, cura e movimento” a cura dell'Aisf Aprilia. Appuntamento a Sonnino.&nbsp;&nbsp;Radio Studio 93",
+      "sources": [
+        {
+          "name": "Radio Studio 93",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbnBfTnFHbDV4OGZyci0tZnRrd1JQRG40cVFSR1hPNXpfWlI5d1RfWndWMzRpZEtJeGxTMEozTW0yUEEzMnRmR1IyNWZRQmtkN3Zva3EwZW5OeHZpUlBLYWhKRnF5U1dGTW9LWjBXdGd3aHhaRW5tZjltX2ttb3pGaVhZOHljQVpYaHhBRnVqaWl2elpITDZ3U3JjSF9IZ3RLd1pfRlR5TGljQWd3SmMxQUtJOEd1bkVqcTRXYVc5VldlZ2tV?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia"
+        }
+      ]
+    },
+    {
+      "id": "d72dc6f24443",
+      "title": "Il cancro al fegato può svilupparsi anche in assenza di cirrosi; non sottovalutate il problema se siete portatori del virus dell'epatite B.",
+      "published": "2026-12-18T00:41:01+00:00",
+      "summary": "Il cancro al fegato può svilupparsi anche in assenza di cirrosi; non sottovalutate il problema se siete portatori del virus dell'epatite B.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjNEQUd0eGd3SGRrVlh0TFVzNm9uLXdxbjN3ZEF0Ym9naDRQTHpqNlMwcmJ6N2xtLTFGc0tyX012RXZWRG15ejBJUDFhOWw4TTlEcHVZamlKYkhoUXRybkFxblE5QWFLSlo3OVI4Z0t1cHQ3NUVGMk5heVUwbmpQYVRMb2JaaUJjcWFqdjloY09fSU5wTzI4d0s2VHFLMWc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancro"
+        },
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "epatite B"
+        }
+      ]
+    },
+    {
+      "id": "567c473dd6c0",
+      "title": "Fibromialgia: pubblicate per la prima volta le linee guida",
+      "published": "2026-12-18T00:12:53+00:00",
+      "summary": "Fibromialgia: pubblicate per la prima volta le linee guida&nbsp;&nbsp;ReWriters",
+      "sources": [
+        {
+          "name": "ReWriters",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMlpUZTk1TlA5TVNVcFZqUWhzdTlRM1NkVDIxdWRwLUxjdzlVOFpHcHluLTJBWGw4ZEFHSnJQdVZZQmZkS1d4Q284NlQ3VjB5cjdrejZSS3ZFQ2tGZE5xOWVVQW56dFNuUi01cjhVX3lubXNyNWdWaVRzZmt3MnZ1V2Y0azM5QQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia"
+        }
+      ]
+    },
+    {
+      "id": "5d27d0e7c108",
+      "title": "Fumo, un paziente su due continua a fumare anche dopo un infarto o un tumore. Montemurro: «Occorre ripensare le strategie di prevenzione",
+      "published": "2026-12-17T19:49:09+00:00",
+      "summary": "Fumo, un paziente su due continua a fumare anche dopo un infarto o un tumore. Montemurro: «Occorre ripensare le strategie di prevenzione&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOajFFM2ZQd0w1Z21RYjVRVGhwSjk3UTNlYXF5anphekRINkprSm1EV2tEVFVhZG9HNnJWYlBNZ1l2bWFsVEFzUDRzOHd1bkZLdFN0Nk9heUtFNWE4aEtFc1BmSVdpR1A0ampSTGd0ekc1cC1RZUE1NU5zWXZ5QUFVRnppU2N2TkNRcFlrU1RKUGQ0MnpfekpMZjgybVFMV3ZFclRqX3ZGd3BJUEQtcWc5c1BOb1JIUXRidXAxNjkzU3IwbnVyQl94QWVCRGo2d280RDRzbWpDYXRvY0ZWMFlVbXJZMkpDeUtMNl8zMENZa2o4b3Z5UjVYX004TnBmRUphQ2MtTkF6emUzVW1laUZDbQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore"
+        }
+      ]
+    },
+    {
+      "id": "7b5630d567f7",
+      "title": "Raucedine persistente: un segnale d'allarme per il cancro alla laringe.",
+      "published": "2026-12-17T09:43:19+00:00",
+      "summary": "Raucedine persistente: un segnale d'allarme per il cancro alla laringe.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT3FSVWVfY1FKei12V2FOb3J3S1FaSzdqRjJ2dWU3YmFWam4zSW03OS1JNmxjc296aTh1am9MQUs3WmRjMnpJanRFQV9za2xOaExIOW5XX1lRV0l5Y2VUNG5iclE2NF9SNXNYTENJdEFVdVlGMy1IZWZrVmdneTlvZHhmRTJxSWRL?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancro"
+        }
+      ]
+    },
+    {
+      "id": "de1a763da204",
+      "title": "Amusnet lancia Santa Run, introducendo una nuova era creativa con la modalità Insomnia",
+      "published": "2026-12-17T08:15:19+00:00",
+      "summary": "Amusnet lancia Santa Run, introducendo una nuova era creativa con la modalità Insomnia&nbsp;&nbsp;JAMMA",
+      "sources": [
+        {
+          "name": "JAMMA",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVTZVVzg1V3B5S1pxWUFyOFB4UnNNSXotZC1SZGpSanNHZXVQd0c1UTZWeWU4bXQ1N091aEotcUczZW1Jay1SMTRhWDk5RWtxQ294R1R0Tk4tQWduck0xSHBSM0ZMU1E2aDZtR0M5Z0FiNlNIVldqU2ZWeEZQMGptMjZOWGZGS0NsT29Gb2dnZ1BsZzdhT3psMFlfLTQtUWZtM1JlTkRJSVdpalFvVFVfTF9WRzVPRjQyT05LWW5tT0Q?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "disease",
+          "keyword": "insomnia"
+        }
+      ]
+    },
+    {
+      "id": "5e91c30f4ff5",
+      "title": "La Società italiana di reumatologia presenta le nuove linee guida sulla fibromialgia",
+      "published": "2026-12-17T08:13:34+00:00",
+      "summary": "La Società italiana di reumatologia presenta le nuove linee guida sulla fibromialgia&nbsp;&nbsp;OrthoAcademy",
+      "sources": [
+        {
+          "name": "OrthoAcademy",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkVLRW8zWDdyejZjY0NCUzJHOC0wczhkcmNWWjE2NDZlQ0FKcFl0VEJjSjBDeno2NGNwMlhiMF9Bb0lDUXZ1UnZJWnBZcUdfM2Rvb2lYc0VETHEtSEt6YU1rb3I5V21sTmJCVS02dzU2S1lhM3pmMzRzbXVzZTVyZDZTbkY1TWNkaGNQQjJkRVhReU0?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia"
+        }
+      ]
+    },
+    {
+      "id": "86bad55f8f2b",
+      "title": "Mille ictus all’anno L’80% sono ischemie | Prevenire è cruciale - Zazoom Social News",
+      "published": "2026-12-17T06:28:34+00:00",
+      "summary": "Mille ictus all’anno L’80% sono ischemie | Prevenire è cruciale&nbsp;&nbsp;Zazoom Social News",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSnZqOTJoWHhFQVlpTjhzaVNBeVZQaFFNZVVXLWhrYy1Lb2txTlhlNlZzOGFWb01JRjl4aDJmVWNGajNsYnNueTZxS0xpc09oWnpDblRBZFMxd2ROV3kxS25UR0xTS1NsVXpibS1yYmVKdWR5Y3VYbW04dlVOMkFaeWpXbFd0SldpMVRiYkNST0xIZDZ4WW5TdHhvZmFoQkk2VHd3?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus"
+        }
+      ]
+    },
+    {
+      "id": "7f89558523c7",
+      "title": "Mille ictus all’anno. L’80% sono ischemie: \"Prevenire è cruciale\" - Il Resto del Carlino",
+      "published": "2026-12-17T06:14:52+00:00",
+      "summary": "Mille ictus all’anno. L’80% sono ischemie: \"Prevenire è cruciale\"&nbsp;&nbsp;Il Resto del Carlino",
+      "sources": [
+        {
+          "name": "Il Resto del Carlino",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTFrNGhlM00tdVdfaXNoY0xHWXF5X3BNdVFxUlFJUEpWdlE4Y1UtdzE3akZ1N1RtZ2Y0UnJ1MUJ6VUdFXzkySWJxZmRvdFNab0YtanFrenNfV250UzVYOGlILTJWaEEtWlBjelBTNWNlMmxwbFhmQUxVeUZTcm4yYTB5bFZjTHcxZDBkNjBJZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus"
+        }
+      ]
+    },
+    {
+      "id": "bb0953ccf2bb",
+      "title": "San Teodoro, rendicontare le spese per la fibromialgia entro il 15 gennaio",
+      "published": "2026-12-16T06:00:00+00:00",
+      "summary": "San Teodoro, rendicontare le spese per la fibromialgia entro il 15 gennaio&nbsp;&nbsp;Olbia.it",
+      "sources": [
+        {
+          "name": "Olbia.it",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeGFqc1QtMUw5WFlValBEUTZydHhxelEtR1JxLUFLa05feTFULUcwemhKNWRGSG9EU0g0RHppWXN5M3hVVDN1anplclR1UzZxVnNMODF5RHVOZmdUMUtFQm1TbmJ3NF9qcmV0WXB3OE91bTVGWFN5cWdZdUh1dnhPT0MtMTBXdkhmNG53Q3ktUXFrNjJHYU9tZ3h3?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia"
+        }
+      ]
     },
     {
       "id": "bb7823ec28e8",
@@ -5418,25 +5551,6 @@
           "type": "indication",
           "name": "alopecia",
           "keyword": "alopecia"
-        }
-      ]
-    },
-    {
-      "id": "6a0a62e3b1e1",
-      "title": "Non sottovalutate il prurito dopo l'assunzione di farmaci; il rischio di shock anafilattico è potenzialmente letale.",
-      "published": "2026-12-18T11:22:32+00:00",
-      "summary": "Non sottovalutate il prurito dopo l'assunzione di farmaci; il rischio di shock anafilattico è potenzialmente letale.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNkFYQVpFYUJGN0lycWFsekpGaDJ3eDNfTE9TNHRKUlRVMXlaRFpMeEU3ekdDYi0tS2FzVnJNSzFZY19DUlBQU3hBMW1SN3JHZEdkajlXX3h3U24wR2QxLWJfaGZKWFhQak9MOUw1eFJDekQ1NHNaRGN5TG1NS0dMZzJRZDQ2NktzS2l5UGhKT051YmJuN1U0VElEMzljOG1P?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "shock anafilattico"
         }
       ]
     },

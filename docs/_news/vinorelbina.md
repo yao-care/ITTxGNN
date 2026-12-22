@@ -42,6 +42,16 @@ Questa pagina combina le indicazioni previste dall’IA per Vinorelbina con le u
 
 ## Notizie correlate (50)
 
+### [Tumore del pancreas, il test RAS non può ritardare la cura: AIFA sblocca l’accesso al nuovo farmaco](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaGRSa0duTENYMTItQ0w2SHQzYUJBbFFZRkNzbGNHVHNOcnJmcDhXRlRCZEZOQ282Q3BPb3VYZmk5VVFlSzJual93WG1JVHZNR0N5NXdBQkNZVFZkNkV3TGhRc2gyaFE0ZDhmdFQwdElHMDBjY2dMOG11bXl6MUhJakhYZWt6T085Q3BzM0wxXzE1eWJRZWI4RVRrZ3BpNFZxTVo1cGlWc0MtR21nc0JobXlsNE80YlZhRFRxd19QTExyMXVXUFd2RllyR09Fa1RqUFRKTE5RczFhdm9VSG5tMQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaGRSa0duTENYMTItQ0w2SHQzYUJBbFFZRkNzbGNHVHNOcnJmcDhXRlRCZEZOQ282Q3BPb3VYZmk5VVFlSzJual93WG1JVHZNR0N5NXdBQkNZVFZkNkV3TGhRc2gyaFE0ZDhmdFQwdElHMDBjY2dMOG11bXl6MUhJakhYZWt6T085Q3BzM0wxXzE1eWJRZWI4RVRrZ3BpNFZxTVo1cGlWc0MtR21nc0JobXlsNE80YlZhRFRxd19QTExyMXVXUFd2RllyR09Fa1RqUFRKTE5RczFhdm9VSG5tMQ?oc=5)
+
+---
+
 ### [TUMORE AL PANCREAS, IL FARMACO NON ARRIVA: L'APPELLO SUI SOCIAL DI UNA GIOVANE MARSICANA PER SALVARE SUO PADRE](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYXBlR202YjZIeGZ2WnRwMXpYVnNNbWJLNW9FMnU2NXZpTG9TbFlNUzJQYU8xS0lWZ1BHNWhBeTVrWTkzXzBnLWVuci1sSkprY3lSQ2RZQ1FINHE1b2lDVl9MRnZ3S281dHo1c1haNVFmTGdXc0p2WXpFSktmOE9URkRDbGc1dUFtcWZOTjVrLUh0SjlrSDMzQWhKV0t6MlgtM0pORGRIYkJ6Um9OdW96THhSV0g5ZkU3UmtvOXNncmtOU2ZxSkFGYkdzQW0zZnpCenZWMUp2Z3E5LUsyOXhv?oc=5)
 
 2026-12-21 <span class="news-indication-tag">tumore</span>
@@ -529,16 +539,6 @@ Fonte: [INNLIFES](https://news.google.com/rss/articles/CBMib0FVX3lxTFB6MVRJSkk5a
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [- Umbria 24](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLWx0QzhjcElyOHc3T3BlSkhLUXFMLUlLN21rLTc0azZTVHIxOXBVa3dfRzRDQ1kxM1ZmV18wam9fZU5vWlJVUEstVGVxVXpmVFNVM0d0TnR1QmRoTFFLTEw3TjVJejhkcVlSZXJLbFRGajBOTFJUcVhXNm0yTFhyVGtGdnNBM2NQd09EcE5DSjNFajY0Zld4TGs2d1lvcTlmazhOWGVtdlNKMzV6Y1I1Q3ltX2pkbGxNQXo3U0RsVVE2bGZTWXNydUxTSlN6NXZyWUNDNFFyVEFyRFFyN21ndmFROGlRdw?oc=5)
-
----
-
-### [Farmaci, nuove rimborsabilità Aifa in oncologia, cardiologia e malattie rare. Ecco le novità](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTDJLUnJTT1Z3bGdTWl9aTTg2cTYyZ1lKT1JBRWZjeHh0UDZTdHUzY080N3FzLWhqeUdnTDBiZzFMcDZKLUpNLVpOa1AwdGp5NmI1Zy1mcWJTdXlKWm5pVE9vM3FKR3VQZExzWnc3OGRDM2JlUTJ2N1F6WDNXOWRMTXBrSHM3cXAyaUxWMVFWOVhISndZLVQtUng4ZVdFekNJelJwV1B5bWY4X3hUUFhfeFBQdnBwNUF0SnNZOWRzaTJ3czJoYzFF?oc=5)
-
-2026-12-18 <span class="news-indication-tag">oncologia</span>
-
-<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Doctor33](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTDJLUnJTT1Z3bGdTWl9aTTg2cTYyZ1lKT1JBRWZjeHh0UDZTdHUzY080N3FzLWhqeUdnTDBiZzFMcDZKLUpNLVpOa1AwdGp5NmI1Zy1mcWJTdXlKWm5pVE9vM3FKR3VQZExzWnc3OGRDM2JlUTJ2N1F6WDNXOWRMTXBrSHM3cXAyaUxWMVFWOVhISndZLVQtUng4ZVdFekNJelJwV1B5bWY4X3hUUFhfeFBQdnBwNUF0SnNZOWRzaTJ3czJoYzFF?oc=5)
 
 ---
 

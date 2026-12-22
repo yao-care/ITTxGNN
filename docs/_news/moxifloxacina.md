@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Moxifloxacina?">
-<strong>Moxifloxacina</strong> conta attualmente <strong>21 notizie</strong> e 9 indicazioni previste.
+<strong>Moxifloxacina</strong> conta attualmente <strong>22 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Moxifloxacina con le
 <p><a href="{{ '/drugs/moxifloxacina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (21)
+## Notizie correlate (22)
+
+### [Tumori del sangue, così le cellule malate ingannano il sistema immunitario - Libero Quotidiano](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVV4em1OTDdNRElobFNXUHNMUVpvR3JtcWlKMGlwRE00SHNydFFkRnVpamdZN0tjWF9aZzNHdWhRV2tkOWNSanRjTFpoQTM2dy1YQS1mT0xNQ2xBajdyLUozeDRpTjdOc2g2dF9zY1hrc1gzSkNqTTNDMmtlbXZYS1gwYmppSWtaTTZGb05NY1B2aVRnenF3bU1jUjRuRk9ESzdtQ2thYnBvVVZScXdING16QU9LTVV6OHc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tumori del sangue</span>
+
+<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fonte: [Libero Quotidiano](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVV4em1OTDdNRElobFNXUHNMUVpvR3JtcWlKMGlwRE00SHNydFFkRnVpamdZN0tjWF9aZzNHdWhRV2tkOWNSanRjTFpoQTM2dy1YQS1mT0xNQ2xBajdyLUozeDRpTjdOc2g2dF9zY1hrc1gzSkNqTTNDMmtlbXZYS1gwYmppSWtaTTZGb05NY1B2aVRnenF3bU1jUjRuRk9ESzdtQ2thYnBvVVZScXdING16QU9LTVV6OHc?oc=5)
+
+---
 
 ### [Tumori del sangue: riconoscere i segni e le cause della malattia.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnlpVzh1bXhLVFlJXy16UWZKNjVTSmg4eTkxRjRCY0VNSFRZU000Q1Y3aEdwUTRFYVowX21fcXpxbUluN3c0OG4zV3V3dTUzS09VSUVvU2lwdTBVeDh1TzFTb2RaM1d6cF9WdEplc2lERDY3eERoU2wwSGhQelc3RDF5N3FUMWM?oc=5)
 

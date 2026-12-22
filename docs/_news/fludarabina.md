@@ -33,7 +33,7 @@ Questa pagina combina le indicazioni previste dall’IA per Fludarabina con le u
 <li>indolent plasma cell myeloma</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
 <li>brain small vessel disease 1 with or without ocular anomalies</li>
-<li>myelodysplastic syndrome</li>
+<li class="indication-matched">myelodysplastic syndrome<span class="indication-tag">📰 sindromi mielodisplastiche</span></li>
 <li>unclassified myelodysplastic syndrome</li>
 <li>partial deletion of the long arm of chromosome 5</li>
 <li>diabetic nephropathy</li>
@@ -43,6 +43,16 @@ Questa pagina combina le indicazioni previste dall’IA per Fludarabina con le u
 </div>
 
 ## Notizie correlate (50)
+
+### [Tumore del pancreas, il test RAS non può ritardare la cura: AIFA sblocca l’accesso al nuovo farmaco](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaGRSa0duTENYMTItQ0w2SHQzYUJBbFFZRkNzbGNHVHNOcnJmcDhXRlRCZEZOQ282Q3BPb3VYZmk5VVFlSzJual93WG1JVHZNR0N5NXdBQkNZVFZkNkV3TGhRc2gyaFE0ZDhmdFQwdElHMDBjY2dMOG11bXl6MUhJakhYZWt6T085Q3BzM0wxXzE1eWJRZWI4RVRrZ3BpNFZxTVo1cGlWc0MtR21nc0JobXlsNE80YlZhRFRxd19QTExyMXVXUFd2RllyR09Fa1RqUFRKTE5RczFhdm9VSG5tMQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaGRSa0duTENYMTItQ0w2SHQzYUJBbFFZRkNzbGNHVHNOcnJmcDhXRlRCZEZOQ282Q3BPb3VYZmk5VVFlSzJual93WG1JVHZNR0N5NXdBQkNZVFZkNkV3TGhRc2gyaFE0ZDhmdFQwdElHMDBjY2dMOG11bXl6MUhJakhYZWt6T085Q3BzM0wxXzE1eWJRZWI4RVRrZ3BpNFZxTVo1cGlWc0MtR21nc0JobXlsNE80YlZhRFRxd19QTExyMXVXUFd2RllyR09Fa1RqUFRKTE5RczFhdm9VSG5tMQ?oc=5)
+
+---
 
 ### [TUMORE AL PANCREAS, IL FARMACO NON ARRIVA: L'APPELLO SUI SOCIAL DI UNA GIOVANE MARSICANA PER SALVARE SUO PADRE](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYXBlR202YjZIeGZ2WnRwMXpYVnNNbWJLNW9FMnU2NXZpTG9TbFlNUzJQYU8xS0lWZ1BHNWhBeTVrWTkzXzBnLWVuci1sSkprY3lSQ2RZQ1FINHE1b2lDVl9MRnZ3S281dHo1c1haNVFmTGdXc0p2WXpFSktmOE9URkRDbGc1dUFtcWZOTjVrLUh0SjlrSDMzQWhKV0t6MlgtM0pORGRIYkJ6Um9OdW96THhSV0g5ZkU3UmtvOXNncmtOU2ZxSkFGYkdzQW0zZnpCenZWMUp2Z3E5LUsyOXhv?oc=5)
 
@@ -141,6 +151,16 @@ Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQS1z
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMixAFBVV95cUxNYjE2elE3aERVZm93d3NKeFVwMnhGS3pSVzR4NFdfb0hlNDVRUHJmTlFvZGJJRmVMWVhCRzRmbzJWeEdqOHhCblRmSVdycF9JV1pZbHlTZGsydDZRRktESUtWTy1UcnYtN1pKd080QW0wUk43b002WjBtd2FKTVd6dTA3RGRZVmFsWUVWdERuQzRfMUcwdFpRU3JaUzBWSElReDJJVUJNM2toMmFKMjY2UzFaT3E5MTIxWndYQW90cWJHeER4?oc=5)
+
+---
+
+### [Sindromi mielodisplastiche: nel DNA gli indizi per una terapia personalizzata - Federazione Nazionale degli Ordini dei Biologi](https://news.google.com/rss/articles/CBMirAFBVV95cUxPenNZMm1YNFdKR3p5Rjh6dVBWQ3NUd09jaExPdkR1a09TYUoyZzdJRkpocDhFUVp2OWttZVJEUnB3bXg3THVuVjNDMVlIU0wwY0VMZ3hnSkMyYTExdHFCV1loSHFvUkVLR3hmZ2hhS3pSOGZTQmp5QmJ0VHA0NHRRVXp3MjFrRWpDazh3OVRHVDdBdnlKaEZHaUR0cHVyMlFmX2F6Z3RUWDJWNUtx?oc=5)
+
+2026-12-21 <span class="news-indication-tag">sindromi mielodisplastiche</span>
+
+<span class="news-basis">Collegamento: “sindromi mielodisplastiche” → indicazione prevista «myelodysplastic syndrome» (L5)</span>
+
+Fonte: [Federazione Nazionale degli Ordini dei Biologi](https://news.google.com/rss/articles/CBMirAFBVV95cUxPenNZMm1YNFdKR3p5Rjh6dVBWQ3NUd09jaExPdkR1a09TYUoyZzdJRkpocDhFUVp2OWttZVJEUnB3bXg3THVuVjNDMVlIU0wwY0VMZ3hnSkMyYTExdHFCV1loSHFvUkVLR3hmZ2hhS3pSOGZTQmp5QmJ0VHA0NHRRVXp3MjFrRWpDazh3OVRHVDdBdnlKaEZHaUR0cHVyMlFmX2F6Z3RUWDJWNUtx?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fonte: [ANSA](https://news.google.com/rss/articles/CBMimgJBVV95cUxNeV9OMmdsWGQ0R
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
 
 Fonte: [LeccoToday](https://news.google.com/rss/articles/CBMijwFBVV95cUxPb0xvcVViem5jenJJM1pVekdXcHFvM083SllVSTNpeVhST0lOWkg3dTRIVUtSZ3JQbmRoaTdoQ1pmcllmVzg4SEdJakxJQ0otR0k4SzFEWEZjOVRQajZqdnROY0VneElfT094QVJjYTcxTjA1cWRWNF9IelVnd3d2MzlraThyaGZxMGQyalh5NA?oc=5)
-
----
-
-### [Epatite B, tumore pancreas: le scoperte del 2026 per Science](https://news.google.com/rss/articles/CBMib0FVX3lxTFB6MVRJSkk5aUh3ZF9QdWhYWktMV2ZpdGhOVGFSaHhDR2Q2VDRkLXJJcXU3cDVzQkZ0ZzdOTC0tcVNuRUZoRGNvWHhVQTVBR0NXUUREbEp6X1VxUlZjSzFpTWpwQ3FZUGJKWm5FeVFfWQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
-
-Fonte: [INNLIFES](https://news.google.com/rss/articles/CBMib0FVX3lxTFB6MVRJSkk5aUh3ZF9QdWhYWktMV2ZpdGhOVGFSaHhDR2Q2VDRkLXJJcXU3cDVzQkZ0ZzdOTC0tcVNuRUZoRGNvWHhVQTVBR0NXUUREbEp6X1VxUlZjSzFpTWpwQ3FZUGJKWm5FeVFfWQ?oc=5)
-
----
-
-### [Tumore alla vescica, vaccino personalizzato a mRna supera il test. L'annuncio negli Usa. Cosa si sta studiando in Umbria - - Umbria 24](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLWx0QzhjcElyOHc3T3BlSkhLUXFMLUlLN21rLTc0azZTVHIxOXBVa3dfRzRDQ1kxM1ZmV18wam9fZU5vWlJVUEstVGVxVXpmVFNVM0d0TnR1QmRoTFFLTEw3TjVJejhkcVlSZXJLbFRGajBOTFJUcVhXNm0yTFhyVGtGdnNBM2NQd09EcE5DSjNFajY0Zld4TGs2d1lvcTlmazhOWGVtdlNKMzV6Y1I1Q3ltX2pkbGxNQXo3U0RsVVE2bGZTWXNydUxTSlN6NXZyWUNDNFFyVEFyRFFyN21ndmFROGlRdw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
-
-Fonte: [- Umbria 24](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLWx0QzhjcElyOHc3T3BlSkhLUXFMLUlLN21rLTc0azZTVHIxOXBVa3dfRzRDQ1kxM1ZmV18wam9fZU5vWlJVUEstVGVxVXpmVFNVM0d0TnR1QmRoTFFLTEw3TjVJejhkcVlSZXJLbFRGajBOTFJUcVhXNm0yTFhyVGtGdnNBM2NQd09EcE5DSjNFajY0Zld4TGs2d1lvcTlmazhOWGVtdlNKMzV6Y1I1Q3ltX2pkbGxNQXo3U0RsVVE2bGZTWXNydUxTSlN6NXZyWUNDNFFyVEFyRFFyN21ndmFROGlRdw?oc=5)
 
 ---
 

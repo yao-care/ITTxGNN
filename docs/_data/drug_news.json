@@ -44,12 +44,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Notizie su Acyclovir",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Notizie su long covid (sequela of covid-19)",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/common-wart/",
@@ -629,7 +629,7 @@
     {
       "url": "/news/cortisone/",
       "title": "Notizie su Cortisone",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/candidiasis/",
@@ -639,7 +639,7 @@
     {
       "url": "/news/myelodysplastic-syndrome/",
       "title": "Notizie su sindromi mielodisplastiche (myelodysplastic syndrome)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cyclosporine/": [
@@ -950,17 +950,17 @@
     {
       "url": "/news/famciclovir/",
       "title": "Notizie su Famciclovir",
-      "count": 8
+      "count": 11
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "Notizie su long covid (sequela of covid-19)",
+      "count": 6
     },
     {
       "url": "/news/chickenpox/",
       "title": "Notizie su varicella (chickenpox)",
       "count": 5
-    },
-    {
-      "url": "/news/sequela-of-covid-19/",
-      "title": "Notizie su long covid (sequela of covid-19)",
-      "count": 3
     }
   ],
   "/drugs/famotidine/": [
@@ -1076,13 +1076,13 @@
       "count": 50
     },
     {
-      "url": "/news/hyperthyroidism/",
-      "title": "Notizie su ipertiroidismo (hyperthyroidism)",
-      "count": 1
-    },
-    {
       "url": "/news/myelodysplastic-syndrome/",
       "title": "Notizie su sindromi mielodisplastiche (myelodysplastic syndrome)",
+      "count": 2
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "Notizie su ipertiroidismo (hyperthyroidism)",
       "count": 1
     }
   ],
@@ -1726,16 +1726,16 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Notizie su Moxifloxacin",
-      "count": 43
-    },
-    {
-      "url": "/news/pneumonia/",
-      "title": "Notizie su polmonite (pneumonia)",
-      "count": 21
+      "count": 44
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "Notizie su tumori del sangue (hematopoietic and lymphoid system neoplasm)",
+      "count": 22
+    },
+    {
+      "url": "/news/pneumonia/",
+      "title": "Notizie su polmonite (pneumonia)",
       "count": 21
     },
     {
@@ -1748,12 +1748,12 @@
     {
       "url": "/news/moxifloxacina/",
       "title": "Notizie su Moxifloxacina",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "Notizie su tumori del sangue (hematopoietic and lymphoid system neoplasm)",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/moxonidina/": [

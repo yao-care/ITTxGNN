@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cortisone. 7 indicazioni previste."
 permalink: /news/cortisone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su Cortisone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cortisone?">
-<strong>Cortisone</strong> conta attualmente <strong>40 notizie</strong> e 7 indicazioni previste.
+<strong>Cortisone</strong> conta attualmente <strong>41 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Questa pagina combina le indicazioni previste dall’IA per Cortisone con le ult
 <p><a href="{{ '/drugs/cortisone/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (40)
+## Notizie correlate (41)
+
+### [Sindromi mielodisplastiche: nel DNA gli indizi per una terapia personalizzata - Federazione Nazionale degli Ordini dei Biologi](https://news.google.com/rss/articles/CBMirAFBVV95cUxPenNZMm1YNFdKR3p5Rjh6dVBWQ3NUd09jaExPdkR1a09TYUoyZzdJRkpocDhFUVp2OWttZVJEUnB3bXg3THVuVjNDMVlIU0wwY0VMZ3hnSkMyYTExdHFCV1loSHFvUkVLR3hmZ2hhS3pSOGZTQmp5QmJ0VHA0NHRRVXp3MjFrRWpDazh3OVRHVDdBdnlKaEZHaUR0cHVyMlFmX2F6Z3RUWDJWNUtx?oc=5)
+
+2026-12-21 <span class="news-indication-tag">sindromi mielodisplastiche</span>
+
+<span class="news-basis">Collegamento: “sindromi mielodisplastiche” → indicazione prevista «myelodysplastic syndrome» (L5)</span>
+
+Fonte: [Federazione Nazionale degli Ordini dei Biologi](https://news.google.com/rss/articles/CBMirAFBVV95cUxPenNZMm1YNFdKR3p5Rjh6dVBWQ3NUd09jaExPdkR1a09TYUoyZzdJRkpocDhFUVp2OWttZVJEUnB3bXg3THVuVjNDMVlIU0wwY0VMZ3hnSkMyYTExdHFCV1loSHFvUkVLR3hmZ2hhS3pSOGZTQmp5QmJ0VHA0NHRRVXp3MjFrRWpDazh3OVRHVDdBdnlKaEZHaUR0cHVyMlFmX2F6Z3RUWDJWNUtx?oc=5)
+
+---
 
 ### [Ladispoli, Ascani si candida e stringe un patto elettorale con Paolacci per Cerveteri](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX21zWjRydFQxRFRqX2pNLVd2czZ3ZkF4YjhpenJMTEhDcVlFTGZ5X3YtdnZkck5KbGJWYnpaOXZUczhObDIwVUFVS0gtbUlnZG9TRFlyODF4azd3cWYtTG9fYWJjcGdTbWpmQ0xIal9aeXhCaUZ5MWZrWkY2MW10czA4azl4Qk0zbF8xQVFRUGNZYWhqX25hNkhkREVFeEM2RWNNdU1WM0E?oc=5)
 
