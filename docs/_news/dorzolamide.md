@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Dorzolamide?">
-<strong>Dorzolamide</strong> conta attualmente <strong>11 notizie</strong> e 7 indicazioni previste.
+<strong>Dorzolamide</strong> conta attualmente <strong>12 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Questa pagina combina le indicazioni previste dall’IA per Dorzolamide con le u
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (11)
+## Notizie correlate (12)
+
+### [Febbre persistente, insufficienza respiratoria dovuta a setticemia da Strongyloides e insufficienza multiorgano.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDR3TVA1YVcxVXdCbnZaZFJjak44NUdLUjZyNTRHWnZzdENVdFlJTi1uVS1OT01OLVVVOHJsMEhJems0T3Zjc21FZWY1WW9wbnNDTDAwNFF4dUp4S2pTeVBtdmlSNVpWWmtsbXJsOGZ6alRpZVFwMGlIUEh2ZGJsYkJPSE42VnFJMzhfWnh5MjZiMzdCX05kc2tPM1E?oc=5)
+
+2026-12-21 <span class="news-indication-tag">insufficienza respiratoria</span>
+
+<span class="news-basis">Collegamento: “insufficienza respiratoria” → indicazione prevista «respiratory failure» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDR3TVA1YVcxVXdCbnZaZFJjak44NUdLUjZyNTRHWnZzdENVdFlJTi1uVS1OT01OLVVVOHJsMEhJems0T3Zjc21FZWY1WW9wbnNDTDAwNFF4dUp4S2pTeVBtdmlSNVpWWmtsbXJsOGZ6alRpZVFwMGlIUEh2ZGJsYkJPSE42VnFJMzhfWnh5MjZiMzdCX05kc2tPM1E?oc=5)
+
+---
 
 ### [In caso di freddo intenso, le persone affette da broncopneumopatia cronica ostruttiva (BPCO) corrono il rischio di insufficienza respiratoria e morte.](https://news.google.com/rss/articles/CBMipAFBVV95cUxOc1ZEZUZObllWSjBsZWFEd2Y0LVhKUVY2dm1oT2lMYXBnYXVBMG5kSmtoZkJFZW52WGxRRzNYd1ZZUVJiT2c5c3hIUS15dGpOaWQzNXJEQUhIVmNNTm9fRTRXQWVtT2lqVWN0czZOVzdVc2VneDhpY05kbGwyZmdaRU1RYllnSVZLSDM5cmZtdW0xc1FVWFdILTVnZmc2OUJHRi1OUQ?oc=5)
 

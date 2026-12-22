@@ -716,17 +716,17 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Notizie su Dorzolamide",
-      "count": 11
+      "count": 12
+    },
+    {
+      "url": "/news/respiratory-failure/",
+      "title": "Notizie su insufficienza respiratoria (respiratory failure)",
+      "count": 6
     },
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
       "count": 6
-    },
-    {
-      "url": "/news/respiratory-failure/",
-      "title": "Notizie su insufficienza respiratoria (respiratory failure)",
-      "count": 5
     }
   ],
   "/drugs/doxazosina/": [
@@ -745,12 +745,12 @@
     {
       "url": "/news/doxofylline/",
       "title": "Notizie su Doxofylline",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/heart-disease/",
       "title": "Notizie su cardiopatia (heart disease)",
-      "count": 17
+      "count": 19
     }
   ],
   "/drugs/doxycycline/": [
@@ -880,6 +880,18 @@
     {
       "url": "/news/peritonitis/",
       "title": "Notizie su peritonite (peritonitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/etoposide/": [
+    {
+      "url": "/news/etoposide/",
+      "title": "Notizie su Etoposide",
+      "count": 1
+    },
+    {
+      "url": "/news/disease/",
+      "title": "Notizie su insomnia (disease)",
       "count": 1
     }
   ],
@@ -1174,12 +1186,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Notizie su Glimepiride",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 33
+      "count": 34
     }
   ],
   "/drugs/glucagon/": [
@@ -1772,12 +1784,12 @@
     {
       "url": "/news/niclosamide/",
       "title": "Notizie su Niclosamide",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/heart-disease/",
       "title": "Notizie su cardiopatia (heart disease)",
-      "count": 17
+      "count": 19
     }
   ],
   "/drugs/nitrofurantoina/": [
@@ -2105,12 +2117,12 @@
     {
       "url": "/news/prulifloxacin/",
       "title": "Notizie su Prulifloxacin",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/heart-disease/",
       "title": "Notizie su cardiopatia (heart disease)",
-      "count": 17
+      "count": 19
     }
   ],
   "/drugs/ramipril/": [
@@ -2849,12 +2861,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Notizie su Vildagliptin",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 33
+      "count": 34
     }
   ],
   "/drugs/vinorelbina/": [
@@ -2938,12 +2950,12 @@
     {
       "url": "/news/zonisamide/",
       "title": "Notizie su Zonisamide",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Notizie su fibromialgia (fibromyalgia)",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/tourette-syndrome/",

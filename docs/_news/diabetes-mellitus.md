@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su diabete (diabetes mellitus)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su diabete (diabetes mellitus). 33 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su diabete (diabetes mellitus). 34 notizie, 2 farmaci correlati."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano diabete (diabetes mellitus)?">
-<strong>diabete (diabetes mellitus)</strong> conta attualmente <strong>33 notizie</strong> e 2 farmaci correlati.
+<strong>diabete (diabetes mellitus)</strong> conta attualmente <strong>34 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «diabete» e
 </ul>
 </div>
 
-## Notizie correlate (33)
+## Notizie correlate (34)
 
 ### [Nuova pillola contro obesità e diabete: chi può prenderla](https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3I2ZW1UUHdZUHB1dUhsOFg3STFnQUdXUWl5ZkkyTmYxb1NyT1Q1Y2J1c0lSRkRhTDlYSHE4UTNNalRuWUJEaTkzZDZHRzdNZ29LdC14cWpma0oycm5aMmE1Ny1jOFZnM2VqMUdmSGd2XzdSdmd3ODNSUkZEY0J2N2hpTmk4bXhEdWVya0p0alBXNFl2MDRvUDk1b0JYc2w4TTZSdlFnRHItdWVtTHA4?oc=5)
 
 2026-12-22
 
 Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3I2ZW1UUHdZUHB1dUhsOFg3STFnQUdXUWl5ZkkyTmYxb1NyT1Q1Y2J1c0lSRkRhTDlYSHE4UTNNalRuWUJEaTkzZDZHRzdNZ29LdC14cWpma0oycm5aMmE1Ny1jOFZnM2VqMUdmSGd2XzdSdmd3ODNSUkZEY0J2N2hpTmk4bXhEdWVya0p0alBXNFl2MDRvUDk1b0JYc2w4TTZSdlFnRHItdWVtTHA4?oc=5)
+
+---
+
+### [Diabete: non basta camminare. Perché allenare la forza muscolare protegge le arterie anche contro la genetica](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbjFtQWdERVhtR0hkcXVHRmpRMThZVzlTZllxWWhlMFFuNGxGd0p5OWxKX3BYbU9yTzUzWVI3VTNrZEZYUGxlUm9TSDBDZmsxQlNrZ1YtRVhSYXpDMmNFN0lEVmVuRGxpdXBoMUNUb3BXRnctTFhmZHppR3kxR1pyVmpoRjdMVFA3bWdmOW9pQUNQQklhRnFSQ0hhYjdNZEVvTmxfMWZnb1ZpRV9WaElYRWpjSmpnM3VEbTNNdFBYcW9vWXpQemxnbm1sZVNyblN4QzZmUW9XYm9COEdQd3ZUN0VNN3VJVXAtWUtsMzRrcE1aXy01SVFhbjJYQQ?oc=5)
+
+2026-12-22
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbjFtQWdERVhtR0hkcXVHRmpRMThZVzlTZllxWWhlMFFuNGxGd0p5OWxKX3BYbU9yTzUzWVI3VTNrZEZYUGxlUm9TSDBDZmsxQlNrZ1YtRVhSYXpDMmNFN0lEVmVuRGxpdXBoMUNUb3BXRnctTFhmZHppR3kxR1pyVmpoRjdMVFA3bWdmOW9pQUNQQklhRnFSQ0hhYjdNZEVvTmxfMWZnb1ZpRV9WaElYRWpjSmpnM3VEbTNNdFBYcW9vWXpQemxnbm1sZVNyblN4QzZmUW9XYm9COEdQd3ZUN0VNN3VJVXAtWUtsMzRrcE1aXy01SVFhbjJYQQ?oc=5)
 
 ---
 

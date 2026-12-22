@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Zonisamide?">
-<strong>Zonisamide</strong> conta attualmente <strong>37 notizie</strong> e 9 indicazioni previste.
+<strong>Zonisamide</strong> conta attualmente <strong>38 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Zonisamide con le ul
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (37)
+## Notizie correlate (38)
+
+### [Linda Rea presenta "Fibromialgia: insieme per stare meglio". Il 29 gennaio grande manifestazione di solidarietà a Caserta](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY1g2Y2JiWDNGY3ZxS2tSM1V5aTFHRDJ4bjFkS0tvd1ZCX1pQcHppZGZJeXc1ZUdHUkplVUFleXdGMzlxTW9QT1NpUmRFVFZ2LW8wRnVoVW9RN2dqMGhGWVVDd1pNUUltMXBuQlNnZVlPaVFaMlotdEczWWEyTmpHMzdiYWpnUWdwUUpWeGdmMk5TdWs4UEVCNDlmdWVMa1pKelpqY0FwUF8tS2VZdzUxcGdJY2ItODFXXzFmYldKVHp6M0N4QVJfUXJKTjJ5bnhsSGdlX3gzOWpwM0hiQ2UzNzF3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [BelvedereNews](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY1g2Y2JiWDNGY3ZxS2tSM1V5aTFHRDJ4bjFkS0tvd1ZCX1pQcHppZGZJeXc1ZUdHUkplVUFleXdGMzlxTW9QT1NpUmRFVFZ2LW8wRnVoVW9RN2dqMGhGWVVDd1pNUUltMXBuQlNnZVlPaVFaMlotdEczWWEyTmpHMzdiYWpnUWdwUUpWeGdmMk5TdWs4UEVCNDlmdWVMa1pKelpqY0FwUF8tS2VZdzUxcGdJY2ItODFXXzFmYldKVHp6M0N4QVJfUXJKTjJ5bnhsSGdlX3gzOWpwM0hiQ2UzNzF3?oc=5)
+
+---
 
 ### [Indennità Regionale Fibromialgia (IRF) – Annualità 2026. Rideterminazione dell'importo massimo rimborsabile e nuove modalità e termini per la presentazione della rendicontazione per l’annualità 2026. - Comune di Ittiri](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOYTlFb1pTOFpJM1JCV2tiQVRsY1FMamlaMHJCdXRCazlqMjFZeEsxcmowcGNFZ2NxRmtObmZmRXFwUmZidUwzVnRLNHZBaUd0SHoxNWpBdEJKTGNqa0Z0Nms0MFdISnIyazROQ21yRURpUzV6TkNaT2xicGV5NklURXRQNUg1ZkRGM0dpbG5VbmRGWC1ueW5wNHVqQ2dCRnhMdlNQTEZ6MGw4TFpmS0QxVmVlejRTR05YRjA5ZTJJX2ljeW43MWxVZlZnSElEYzRmelZWbGhxbXB5X2NDNmQyT28yRDF0cjQ3eDJISWQ1aVVjcmszQ0U0c3pMaXI0V3BObFVaWFFZcGlNVzZlQlZnQTJKMnlHY1JhajA3ZU5qQ3ZwVExXclBPdzNkZzdwckNmMVRkTGl2bkEyQlMtSjlkWHBRYkJzQVhyY2RJYzE5dnRwUQ?oc=5)
 

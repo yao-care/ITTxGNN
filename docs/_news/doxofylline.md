@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Doxofylline. 10 indicazioni previste."
 permalink: /news/doxofylline/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su Doxofylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Doxofylline?">
-<strong>Doxofylline</strong> conta attualmente <strong>17 notizie</strong> e 10 indicazioni previste.
+<strong>Doxofylline</strong> conta attualmente <strong>19 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Doxofylline con le u
 <p><a href="{{ '/drugs/doxofylline/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (17)
+## Notizie correlate (19)
+
+### [Senza bisogno di intervento chirurgico a cielo aperto, un paziente di 73 anni affetto da una grave cardiopatia si è ripreso rapidamente dopo una procedura durata 3 ore.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc1lRQVY5a0xNYzRxTnZpYlg0WHIzSjNqTUdHclRTUnNHVjdXNjN3OTBURnhJQ3BHMUt0akQxSWxwd0JldVBMU0NDMms2aTBGSUhJVGF0VlVWbWRFMHo2aHZSR0JjRnJHRTZHaFFnUUFmLVZaZXZPZ05iZUQzSGEydXl2NXo1WkJRQ0c3a2tadnlsWlFTRlFaSEo3VEhHV1hMTVBObzhoSTl0dEtoV01LYkZZTHZWOWp5bTV4Qmp0UVhGUDdoSUprXw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cardiopatia</span>
+
+<span class="news-basis">Collegamento: “cardiopatia” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc1lRQVY5a0xNYzRxTnZpYlg0WHIzSjNqTUdHclRTUnNHVjdXNjN3OTBURnhJQ3BHMUt0akQxSWxwd0JldVBMU0NDMms2aTBGSUhJVGF0VlVWbWRFMHo2aHZSR0JjRnJHRTZHaFFnUUFmLVZaZXZPZ05iZUQzSGEydXl2NXo1WkJRQ0c3a2tadnlsWlFTRlFaSEo3VEhHV1hMTVBObzhoSTl0dEtoV01LYkZZTHZWOWp5bTV4Qmp0UVhGUDdoSUprXw?oc=5)
+
+---
 
 ### [Esposoma ambientale e cardiopatia ischemica: uno studio europeo su oltre 29 milioni di persone](https://news.google.com/rss/articles/CBMivgFBVV95cUxPVGV1aWNheFhXYmdzV0pYT09mbG9EalRJR1ByNThIM2lrUkQxUmxtSTE5bDBFZmV3SUJzSGJsc2VUMG5oU2VxZHNxRk5YWWZRTUFDSU0yWGxCMG1YRGc5ODd3eVRLcEhuZ3FHRDI0R1gwb1BmOXRFNkZxM3lLV2o3clB1SzVwSThsU2dZTkxvZGpZZ1VDenE2LTlhOUJTQll4a0R2Y1ZDcktzUklPNFpMOFBvSWEyMHljNXIzazJB?oc=5)
 
@@ -51,6 +61,16 @@ Questa pagina combina le indicazioni previste dall’IA per Doxofylline con le u
 <span class="news-basis">Collegamento: “cardiopatia” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
 
 Fonte: [CardioInfo](https://news.google.com/rss/articles/CBMivgFBVV95cUxPVGV1aWNheFhXYmdzV0pYT09mbG9EalRJR1ByNThIM2lrUkQxUmxtSTE5bDBFZmV3SUJzSGJsc2VUMG5oU2VxZHNxRk5YWWZRTUFDSU0yWGxCMG1YRGc5ODd3eVRLcEhuZ3FHRDI0R1gwb1BmOXRFNkZxM3lLV2o3clB1SzVwSThsU2dZTkxvZGpZZ1VDenE2LTlhOUJTQll4a0R2Y1ZDcktzUklPNFpMOFBvSWEyMHljNXIzazJB?oc=5)
+
+---
+
+### [Insufficienza renale, insufficienza cardiaca: un pover'uomo spera di ricevere aiuto.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOcE01VU5hdG94Y214RWVZZGdHdG0yUWVmaDIwMEFZYXA0d243SGhpSWlBTklJU1BvbnBMU2tVSUE5Z1VwZnlwc0dtQ2t4NTZMdHo0ZEZGdEljbmNaSGpWc3pKV3U0S0JkTUk4V21yc244NUxfVWFjTDh2ZWUzWVBxREExNGRCRzA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">insufficienza cardiaca</span>
+
+<span class="news-basis">Collegamento: “insufficienza cardiaca” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOcE01VU5hdG94Y214RWVZZGdHdG0yUWVmaDIwMEFZYXA0d243SGhpSWlBTklJU1BvbnBMU2tVSUE5Z1VwZnlwc0dtQ2t4NTZMdHo0ZEZGdEljbmNaSGpWc3pKV3U0S0JkTUk4V21yc244NUxfVWFjTDh2ZWUzWVBxREExNGRCRzA?oc=5)
 
 ---
 

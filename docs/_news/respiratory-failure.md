@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su insufficienza respiratoria (respiratory failure)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su insufficienza respiratoria (respiratory failure). 5 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su insufficienza respiratoria (respiratory failure). 6 notizie, 1 farmaci correlati."
 permalink: /news/respiratory-failure/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano insufficienza respiratoria (respiratory failure)?">
-<strong>insufficienza respiratoria (respiratory failure)</strong> conta attualmente <strong>5 notizie</strong> e 1 farmaci correlati.
+<strong>insufficienza respiratoria (respiratory failure)</strong> conta attualmente <strong>6 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «insufficien
 </ul>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (6)
+
+### [Febbre persistente, insufficienza respiratoria dovuta a setticemia da Strongyloides e insufficienza multiorgano.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDR3TVA1YVcxVXdCbnZaZFJjak44NUdLUjZyNTRHWnZzdENVdFlJTi1uVS1OT01OLVVVOHJsMEhJems0T3Zjc21FZWY1WW9wbnNDTDAwNFF4dUp4S2pTeVBtdmlSNVpWWmtsbXJsOGZ6alRpZVFwMGlIUEh2ZGJsYkJPSE42VnFJMzhfWnh5MjZiMzdCX05kc2tPM1E?oc=5)
+
+2026-12-21
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDR3TVA1YVcxVXdCbnZaZFJjak44NUdLUjZyNTRHWnZzdENVdFlJTi1uVS1OT01OLVVVOHJsMEhJems0T3Zjc21FZWY1WW9wbnNDTDAwNFF4dUp4S2pTeVBtdmlSNVpWWmtsbXJsOGZ6alRpZVFwMGlIUEh2ZGJsYkJPSE42VnFJMzhfWnh5MjZiMzdCX05kc2tPM1E?oc=5)
+
+---
 
 ### [In caso di freddo intenso, le persone affette da broncopneumopatia cronica ostruttiva (BPCO) corrono il rischio di insufficienza respiratoria e morte.](https://news.google.com/rss/articles/CBMipAFBVV95cUxOc1ZEZUZObllWSjBsZWFEd2Y0LVhKUVY2dm1oT2lMYXBnYXVBMG5kSmtoZkJFZW52WGxRRzNYd1ZZUVJiT2c5c3hIUS15dGpOaWQzNXJEQUhIVmNNTm9fRTRXQWVtT2lqVWN0czZOVzdVc2VneDhpY05kbGwyZmdaRU1RYllnSVZLSDM5cmZtdW0xc1FVWFdILTVnZmc2OUJHRi1OUQ?oc=5)
 

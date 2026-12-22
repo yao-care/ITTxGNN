@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Glimepiride?">
-<strong>Glimepiride</strong> conta attualmente <strong>33 notizie</strong> e 9 indicazioni previste.
+<strong>Glimepiride</strong> conta attualmente <strong>34 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Glimepiride con le u
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (33)
+## Notizie correlate (34)
 
 ### [Nuova pillola contro obesità e diabete: chi può prenderla](https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3I2ZW1UUHdZUHB1dUhsOFg3STFnQUdXUWl5ZkkyTmYxb1NyT1Q1Y2J1c0lSRkRhTDlYSHE4UTNNalRuWUJEaTkzZDZHRzdNZ29LdC14cWpma0oycm5aMmE1Ny1jOFZnM2VqMUdmSGd2XzdSdmd3ODNSUkZEY0J2N2hpTmk4bXhEdWVya0p0alBXNFl2MDRvUDk1b0JYc2w4TTZSdlFnRHItdWVtTHA4?oc=5)
 
@@ -50,6 +50,16 @@ Questa pagina combina le indicazioni previste dall’IA per Glimepiride con le u
 <span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
 
 Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3I2ZW1UUHdZUHB1dUhsOFg3STFnQUdXUWl5ZkkyTmYxb1NyT1Q1Y2J1c0lSRkRhTDlYSHE4UTNNalRuWUJEaTkzZDZHRzdNZ29LdC14cWpma0oycm5aMmE1Ny1jOFZnM2VqMUdmSGd2XzdSdmd3ODNSUkZEY0J2N2hpTmk4bXhEdWVya0p0alBXNFl2MDRvUDk1b0JYc2w4TTZSdlFnRHItdWVtTHA4?oc=5)
+
+---
+
+### [Diabete: non basta camminare. Perché allenare la forza muscolare protegge le arterie anche contro la genetica](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbjFtQWdERVhtR0hkcXVHRmpRMThZVzlTZllxWWhlMFFuNGxGd0p5OWxKX3BYbU9yTzUzWVI3VTNrZEZYUGxlUm9TSDBDZmsxQlNrZ1YtRVhSYXpDMmNFN0lEVmVuRGxpdXBoMUNUb3BXRnctTFhmZHppR3kxR1pyVmpoRjdMVFA3bWdmOW9pQUNQQklhRnFSQ0hhYjdNZEVvTmxfMWZnb1ZpRV9WaElYRWpjSmpnM3VEbTNNdFBYcW9vWXpQemxnbm1sZVNyblN4QzZmUW9XYm9COEdQd3ZUN0VNN3VJVXAtWUtsMzRrcE1aXy01SVFhbjJYQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbjFtQWdERVhtR0hkcXVHRmpRMThZVzlTZllxWWhlMFFuNGxGd0p5OWxKX3BYbU9yTzUzWVI3VTNrZEZYUGxlUm9TSDBDZmsxQlNrZ1YtRVhSYXpDMmNFN0lEVmVuRGxpdXBoMUNUb3BXRnctTFhmZHppR3kxR1pyVmpoRjdMVFA3bWdmOW9pQUNQQklhRnFSQ0hhYjdNZEVvTmxfMWZnb1ZpRV9WaElYRWpjSmpnM3VEbTNNdFBYcW9vWXpQemxnbm1sZVNyblN4QzZmUW9XYm9COEdQd3ZUN0VNN3VJVXAtWUtsMzRrcE1aXy01SVFhbjJYQQ?oc=5)
 
 ---
 

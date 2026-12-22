@@ -33,11 +33,59 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ictus» ed 
 
 ## Notizie correlate (50)
 
+### [Variabilità della pressione: perché predice ictus e morte - Dossier Salute](https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVd6dTgtUUVTQ01sVUNCUU5MN0U2SW1JdVh5UHd0R0JESnhGQTBDbHRwRlNUZVhmSFdfX1QtZkl1cnpZeVYtZU1RNlo1OEFNTHBWRFdlWE53MGlHaWpOc3BPZ2RJVlN2bjZKMklMN1dqTlI4VFROcFlpMmZtTzZGd3dUeHh6TXk1TlhNUw?oc=5)
+
+2026-12-22
+
+Fonte: [Dossier Salute](https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVd6dTgtUUVTQ01sVUNCUU5MN0U2SW1JdVh5UHd0R0JESnhGQTBDbHRwRlNUZVhmSFdfX1QtZkl1cnpZeVYtZU1RNlo1OEFNTHBWRFdlWE53MGlHaWpOc3BPZ2RJVlN2bjZKMklMN1dqTlI4VFROcFlpMmZtTzZGd3dUeHh6TXk1TlhNUw?oc=5)
+
+---
+
 ### [Ictus: arriva un farmaco innovativo per scongiurare il rischio di un secondo attacco - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdnlNRHZrc2l1YTVzM1VOWThZLXVXOVgtNy1GOUpFc1R0ZEMwcVJEbmlKcjBlS2habDg2a3VTcndpa2VhOWw1azdwVWdIUVFWOWl6OWR2UWJyWTBfOUV0OUpfQ2JOMFZiclB5dnFMU2MyTVFRLWNBMnNkaUFudFhZUjk2STljX29pOUNMU1ZPSzN5clZBZHJic1EyXzBHWjdkelNmd0NBZTZsejY2NjBVTA?oc=5)
 
 2026-12-22
 
 Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdnlNRHZrc2l1YTVzM1VOWThZLXVXOVgtNy1GOUpFc1R0ZEMwcVJEbmlKcjBlS2habDg2a3VTcndpa2VhOWw1azdwVWdIUVFWOWl6OWR2UWJyWTBfOUV0OUpfQ2JOMFZiclB5dnFMU2MyTVFRLWNBMnNkaUFudFhZUjk2STljX29pOUNMU1ZPSzN5clZBZHJic1EyXzBHWjdkelNmd0NBZTZsejY2NjBVTA?oc=5)
+
+---
+
+### [Con temperature molto basse, aumenta il rischio di ictus.](https://news.google.com/rss/articles/CBMickFVX3lxTE9RdGVPcnFZb0kwVHg2TE91NEVCQl9heVBjVG1LeUhXRTgxeTVrSXFwYjZ4Z19rYk9YV01EbWY2eFJQejI5bl8tY29tVkQtaHNjdVpxR3hoRjctd1VHUlZOek9PdldNNDlYQmg0aGFVVFpiZw?oc=5)
+
+2026-12-22
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMickFVX3lxTE9RdGVPcnFZb0kwVHg2TE91NEVCQl9heVBjVG1LeUhXRTgxeTVrSXFwYjZ4Z19rYk9YV01EbWY2eFJQejI5bl8tY29tVkQtaHNjdVpxR3hoRjctd1VHUlZOek9PdldNNDlYQmg0aGFVVFpiZw?oc=5)
+
+---
+
+### [Infarto e ictus: chi si sente solo vede davvero crescere il rischio (anche tra i giovani) - la Repubblica](https://news.google.com/rss/articles/CBMitwFBVV95cUxPbElfZ0VDNEVCLTFIWmhLdVpJNnY0amdqcEJsaVdicVpCM1JuT0hFT09RRS1mMjlhTFE1TlJ6NFZOX1RITVc1NVV0dHVnNzhxUTRyYXVydDRwWEc4R0ZWRGZGQWMyQ0wyb2pVTEhITF9wRk1RTF8xZ1BjOXFodU5rRVY1NlFjRDR6dzR1MmZ4T3VEeHllYTg5akhadkhiUTRoYnM4S1ZuUks3cmpzclZTQ1BFcmplRW8?oc=5)
+
+2026-12-22
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMitwFBVV95cUxPbElfZ0VDNEVCLTFIWmhLdVpJNnY0amdqcEJsaVdicVpCM1JuT0hFT09RRS1mMjlhTFE1TlJ6NFZOX1RITVc1NVV0dHVnNzhxUTRyYXVydDRwWEc4R0ZWRGZGQWMyQ0wyb2pVTEhITF9wRk1RTF8xZ1BjOXFodU5rRVY1NlFjRDR6dzR1MmZ4T3VEeHllYTg5akhadkhiUTRoYnM4S1ZuUks3cmpzclZTQ1BFcmplRW8?oc=5)
+
+---
+
+### [3 momenti della giornata in cui il freddo aumenta il rischio di ictus.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5qY2ZNbmo3UVp6X0IzcDB6WXJfR3NnUVNNdWE2aWZibUNPMW0wZlc1bllDUVgwRTdMcTloTVJ5MjVhemswZ2hQYWh0NXhic2xaa3AtTzdBczZCaXpLYkVaYTY5TXhxc0kxQTNSN2hFcjVieUlCdG4wMnFwdlNnRXM?oc=5)
+
+2026-12-22
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5qY2ZNbmo3UVp6X0IzcDB6WXJfR3NnUVNNdWE2aWZibUNPMW0wZlc1bllDUVgwRTdMcTloTVJ5MjVhemswZ2hQYWh0NXhic2xaa3AtTzdBczZCaXpLYkVaYTY5TXhxc0kxQTNSN2hFcjVieUlCdG4wMnFwdlNnRXM?oc=5)
+
+---
+
+### [I medici dell'ospedale Bach Mai mettono in guardia dal rischio di ictus con il freddo e suggeriscono 7 modi per prevenirlo.](https://news.google.com/rss/articles/CBMingFBVV95cUxOVW1QOGVZd1pEYUJUbno1dFVMR3hyVElYWnpONkY2RXBfQmV2UEUyNXNVNVViRDVPSFlXV0tQenVBREFPVFVraHBKZG9kR29UTENVTDBiRm9zcFM1aC15OHhGdWsxbjNFLXdTVnNSVGNGbkdOb1lqaHVTRTBUNE5IWmVVVnJfZlZHUjRFNTZmZksyUUNMZXk3UmFSYnVJUQ?oc=5)
+
+2026-12-22
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOVW1QOGVZd1pEYUJUbno1dFVMR3hyVElYWnpONkY2RXBfQmV2UEUyNXNVNVViRDVPSFlXV0tQenVBREFPVFVraHBKZG9kR29UTENVTDBiRm9zcFM1aC15OHhGdWsxbjNFLXdTVnNSVGNGbkdOb1lqaHVTRTBUNE5IWmVVVnJfZlZHUjRFNTZmZksyUUNMZXk3UmFSYnVJUQ?oc=5)
+
+---
+
+### [Identificare i disturbi pericolosi del ritmo cardiaco e prevenire in modo proattivo l'ictus.](https://news.google.com/rss/articles/CBMilgFBVV95cUxQV3NxU0ItbkllaHlHVFNvQnRUS3lFcXJ6YVJfLUZDZUtHZVhyTlB5QTlaU0F5c09PNnRQVUZTOHoxNVh1LXN6R0Znd1hFZ2lsbXkyVTNtTndVV193SnE0U2ZaYmVwUzFZYkVTa1JnX1F5R25Pai1KZTA1c0lJdkdzMEVpZWJsRFNsUWxHbEk3cWEyYjVkU0E?oc=5)
+
+2026-12-22
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxQV3NxU0ItbkllaHlHVFNvQnRUS3lFcXJ6YVJfLUZDZUtHZVhyTlB5QTlaU0F5c09PNnRQVUZTOHoxNVh1LXN6R0Znd1hFZ2lsbXkyVTNtTndVV193SnE0U2ZaYmVwUzFZYkVTa1JnX1F5R25Pai1KZTA1c0lJdkdzMEVpZWJsRFNsUWxHbEk3cWEyYjVkU0E?oc=5)
 
 ---
 
@@ -233,6 +281,14 @@ Fonte: [Ravenna Notizie](https://news.google.com/rss/articles/CBMiigJBVV95cUxPRn
 
 ---
 
+### [Sanità Lazio: apre la Stroke Unit del Grassi, svolta per la cura dell’ictus cerebrale - Frosinone News](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTU9rUE5yZXpWNWwzWXktMFRkbTF5NXdxaTJsUmFkV2J2aW5jYXJKSHZoM3RVNi12SUs0Wmo1azNnQ2R6YVdnSzRHS2lra3VuMUhXR2t3MUFvdFlCbHpWRnYtQlJfaWpwSXBUUWtkZEdyZWhUeHRqR3JMOWIyOVc1b2pNSHBqZXA4Vnpoblh3V3d5UHBMYVBGdDNjRTZvRFBhX25kQVdEcV9BeGRTbDJhNTFR0gG6AUFVX3lxTFA4R0Z3Sk1tVWJMU0JnX0dzV09kSWVJa2kwcVAxUk5zZ3N5bVJTeTZVQnUzdlVWRlpPbjhuOEJIYlNvX2dfcGNNVlUtVDN5UXdLVmNBdGViOF9Wd0IyVnFtZ1YtMlJsTm5fbVMwZ1h2NE5NZVhLUEtFc0lSRWtMQnExbmdWX0xlbG1yY0tHMi1XSnVTU3lsdWVLSmtubno1NkFyaEw3ZHM0WGlMY2xqdnU4MUpwTlFIY1VUQQ?oc=5)
+
+2026-12-18
+
+Fonte: [Frosinone News](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTU9rUE5yZXpWNWwzWXktMFRkbTF5NXdxaTJsUmFkV2J2aW5jYXJKSHZoM3RVNi12SUs0Wmo1azNnQ2R6YVdnSzRHS2lra3VuMUhXR2t3MUFvdFlCbHpWRnYtQlJfaWpwSXBUUWtkZEdyZWhUeHRqR3JMOWIyOVc1b2pNSHBqZXA4Vnpoblh3V3d5UHBMYVBGdDNjRTZvRFBhX25kQVdEcV9BeGRTbDJhNTFR0gG6AUFVX3lxTFA4R0Z3Sk1tVWJMU0JnX0dzV09kSWVJa2kwcVAxUk5zZ3N5bVJTeTZVQnUzdlVWRlpPbjhuOEJIYlNvX2dfcGNNVlUtVDN5UXdLVmNBdGViOF9Wd0IyVnFtZ1YtMlJsTm5fbVMwZ1h2NE5NZVhLUEtFc0lSRWtMQnExbmdWX0xlbG1yY0tHMi1XSnVTU3lsdWVLSmtubno1NkFyaEw3ZHM0WGlMY2xqdnU4MUpwTlFIY1VUQQ?oc=5)
+
+---
+
 ### [Dopo aver subito un ictus a causa del freddo, l'uomo è rimasto a casa per 3 giorni e si è spalmato addosso un balsamo al mentolo.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWHdWei05WmVUc2JHTkdRMnpjajh6aXZJa2FDeHd3NFE0UXpDanRKMlZXQWRELV9WQ3pEZzZxWnVXNUh1YXBTTG1pRGRSQmU0SDcwWmw5UTBQUnBQSU9HUmNDTUVKSW53YTFGdEM1dWF3OXNjal9MSTgyUDRiUHdFLUNwem9nYTYwQmE4NzU0YTF1UQ?oc=5)
 
 2026-12-18
@@ -374,62 +430,6 @@ Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMilgFBVV95cUx
 2026-12-15
 
 Fonte: [Vivere Roma](https://news.google.com/rss/articles/CBMipwFBVV95cUxNbjlEcUJyX1JKQzd1YUFWc2k2RkxmZFpRY05Jd3p4UWFTZGlnNTVydzItMU00ak9Ra1FuMmpyelNkLVN6MlZ0ZlpBOFU2V202RTJiSGp0dlBWYnZ4WThsNEIxTmtvQ3o2ZU92T0FrMl9QTHdNN0RMZ1NKbmhLaVVmNlIyUmdkYkNFckZtTTNwSDZfWXZvVFJYdFdQc0pXQ0VzX3lHeUxOZw?oc=5)
-
----
-
-### [Ospedale Grassi di Ostia attivati 4 posti letto nella Stroke unit - Zazoom Social News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUcxdHc3Z0J0bU92dnRFSFgwMUVPUV9vZlpjUmhXTk9FMTdaSU9YNlBSZlQya19ieEVSX3ZERTdwdzlCaVctd05oRlFZaFdCSzExdS1CaGdwcFRnQk5JTnZtS182WmtOLV81SjRlWEN6MFpob0dycUV4TlR2enBMNkowUnFuTk5XVl80aGQzSmdXcXloS0N6YmFCZ3g3eXlRcGprMms5ZkpQcERB?oc=5)
-
-2026-12-15
-
-Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUcxdHc3Z0J0bU92dnRFSFgwMUVPUV9vZlpjUmhXTk9FMTdaSU9YNlBSZlQya19ieEVSX3ZERTdwdzlCaVctd05oRlFZaFdCSzExdS1CaGdwcFRnQk5JTnZtS182WmtOLV81SjRlWEN6MFpob0dycUV4TlR2enBMNkowUnFuTk5XVl80aGQzSmdXcXloS0N6YmFCZ3g3eXlRcGprMms5ZkpQcERB?oc=5) · [Corriere Roma](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQci1jVzlRbTN0V1R4OHVpTGU2ekxMTHJiRThUTHlEMm5vc3ROWGFkUm00OGpBZFM0dlYwVEE0U3cwQmJJWjlyYWtnWFB5RHdZd3Z0RzJsNW5zSXM4RGFLMkI4czVwV3hjZ19OdGZpdU9KaGQ2YWNKNmdnUGRuWDdmdEY5eUxSbnFBTmlsR3hYZndwX2Y3TE1qWHhDaThoc3VnbU5jMC1BRERHd0V0SU9KQ0lfX2hGUVRvU2paUGRxSkMyWU5idkVUS1dRZkl3cjhwVGtMUWI5b2tMSl8xaVpFN3VRalZ1U1RRYXJUanFndmI2aUY1aVJn0gH8AUFVX3lxTFAxRUt6LVhPSE1xdy1mYW9lYXM2QWctc1ZiTHdhYzY3cWFodEdBVVBDclI5YlY3V24teWpDVEZXRmtMTEhqUHF4emUyTEZSa0llOXNTTDZXOTByX3RhS0ZlZFpIejB4WkZpWnQ4STNWU203MnNzZVQ4c2hXVEFXbWJUSEdJRmpCdHhxWmtCNVJmQ2c4dV8xU1hJOWFNV3pJYmNOS05sWDBqSWJwbzlDMFdra3ZOOXFfY2dFMC15MkJPaTVfWV83clVSNlZmT1YwU0U1TFV5eS1yWExULWhFRE5MN21fWjFvT3dEUWFyWXlpSkpIMEdvaU4yU2JUTw?oc=5)
-
----
-
-### [ASL Roma 3: apre la ‘Stroke Unit’ dell’ospedale Grassi di Ostia - Radio Roma](https://news.google.com/rss/articles/CBMimgFBVV95cUxONmpPT3QzTktEUmNWTW5KNG1VLW5nZFpHR0k4NmxlWVhidU5MN0xKTnhMcm5aazhQNDNKdklHM2U2R0NFN3YzUUdBcXp5ejNxWE8wVkFlTVJjUGN0SVJsTDFjV3ctN3BZR3ZzSmpHczFzUGJnZU5VdVFyd3FCdHBLdjhCWXFkWnBYbkZoaE5BN05UVnIzTTkyNmNB?oc=5)
-
-2026-12-14
-
-Fonte: [Radio Roma](https://news.google.com/rss/articles/CBMimgFBVV95cUxONmpPT3QzTktEUmNWTW5KNG1VLW5nZFpHR0k4NmxlWVhidU5MN0xKTnhMcm5aazhQNDNKdklHM2U2R0NFN3YzUUdBcXp5ejNxWE8wVkFlTVJjUGN0SVJsTDFjV3ctN3BZR3ZzSmpHczFzUGJnZU5VdVFyd3FCdHBLdjhCWXFkWnBYbkZoaE5BN05UVnIzTTkyNmNB?oc=5)
-
----
-
-### [Nuova Stroke Unit all’Ospedale Grassi di Ostia | ASL Roma 3 potenzia l’emergenza - Zazoom Social News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3pINmVDSGZONENvc3BFYVlPUTZNZHZod0h0QXQwYmt2NWtVWWE4S2R6Z3I3TU81QmZaUWlkRk1PR2RfRzBiTkoxaVhUQWNrMVA1ZFpWYkpOZ2hvY055Tm5PcDJHcEhzNHBlTFk0WU54MzFZWW5nYTE3ZkIwMkNDRVdDNExsSWRuZjJmUWc0Qk1kRXFQVHBzUS1qMmhSOXRCMElXR2I3NDdneW1tcXZLZ1pZY2JFRDRXcmx3?oc=5)
-
-2026-12-14
-
-Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3pINmVDSGZONENvc3BFYVlPUTZNZHZod0h0QXQwYmt2NWtVWWE4S2R6Z3I3TU81QmZaUWlkRk1PR2RfRzBiTkoxaVhUQWNrMVA1ZFpWYkpOZ2hvY055Tm5PcDJHcEhzNHBlTFk0WU54MzFZWW5nYTE3ZkIwMkNDRVdDNExsSWRuZjJmUWc0Qk1kRXFQVHBzUS1qMmhSOXRCMElXR2I3NDdneW1tcXZLZ1pZY2JFRDRXcmx3?oc=5) · [EZ Rome](https://news.google.com/rss/articles/CBMizgFBVV95cUxNMUFVa2ZFU0d6bGRYX1k5VEw2eC0xd0pyeUczc1E1OV9Od0hKRlc4VmUwcGdGNWU0TlAwZ3lpUXZPbjVjcEFNa29xZENPZlhyNTVRSDdYUzIxRzJIWDg4UkFGODFOTUJJZDNVY0FqN1Y5VlY3cy11UG9iRDF1Tl9FNk9rcUhheUdBODNnSl8wS1p0bW1ybTJmdkhyTm1aSHkxd0l3cUVHRFRmdnFkN1ExaFJtR3d3SWxMTmlvazdjQnhmQ3hzdmo4NmpXbkJOZw?oc=5)
-
----
-
-### [Alla Stroke Unit dell’Ospedale G.B. Grassi di Ostia quattro nuovi posti letto - Radio Roma Capitale](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTW1SM1VSQzN6WUUwYy1LNllLZGR4NHpoVDB1Z19xWms2bmQ1cFpfam5XUDBYRnR2QU1vQV80YnZieXZtU0lFVTJyWFYzR0xsa2RRQ2JWWXFSZE95eWxWcld3aWFtR1VsTkhoNzNkSDVjS1Y3dW5MUUYtX3NsREZPNTVmWTZNWFVJRl9rdkRrU0RBa2p1eXFNY1BiRWplVDBtR2FpQlM3SlN0OTBxZGdHenNNQmVyaGp5cHc?oc=5)
-
-2026-12-14
-
-Fonte: [Radio Roma Capitale](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTW1SM1VSQzN6WUUwYy1LNllLZGR4NHpoVDB1Z19xWms2bmQ1cFpfam5XUDBYRnR2QU1vQV80YnZieXZtU0lFVTJyWFYzR0xsa2RRQ2JWWXFSZE95eWxWcld3aWFtR1VsTkhoNzNkSDVjS1Y3dW5MUUYtX3NsREZPNTVmWTZNWFVJRl9rdkRrU0RBa2p1eXFNY1BiRWplVDBtR2FpQlM3SlN0OTBxZGdHenNNQmVyaGp5cHc?oc=5)
-
----
-
-### [Il vaccino contro l'herpes zoster contribuisce a ridurre il rischio di infarto e ictus?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ1N3WWlKZHhLU2xWTUFPS1M0ODc2b3dBTEhCdGRpSGE4QXpRTDFvR2p4TmtSei0zOHRXRmVTSU9UT1pQUXU1RUNGTnYwUGFSYjh2X0FyTEYzZzhVdmlLT3BTbXRiMkZXWV93b3JxY2hPaUtVMnVwMHZsYmFMMy0zNjY1YjJ3aE9oaGNXY1VaVkZTVFI2VDNKNEJ3?oc=5)
-
-2026-12-13
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ1N3WWlKZHhLU2xWTUFPS1M0ODc2b3dBTEhCdGRpSGE4QXpRTDFvR2p4TmtSei0zOHRXRmVTSU9UT1pQUXU1RUNGTnYwUGFSYjh2X0FyTEYzZzhVdmlLT3BTbXRiMkZXWV93b3JxY2hPaUtVMnVwMHZsYmFMMy0zNjY1YjJ3aE9oaGNXY1VaVkZTVFI2VDNKNEJ3?oc=5)
-
----
-
-### [Emicrania e sigarette, il rischio ictus cresce nelle donne](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV21uUkFGU2xqOUNZYTh6eGVPaVJCclNiWFoxN2lVcXI1WGZWdEhNUkxsVDFSZkJGQm91a0dpbEZNRjZaM2s1ZGpndkZ6a0ktNmgyMmhSN2ZLZ0VwazlDRmt1Y1BVWEgtMGJRNGlqUkZvUTQyRVdGRl9UZi00cG5abThmTkd0c1E?oc=5)
-
-2026-12-13
-
-Fonte: [MetroToday](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV21uUkFGU2xqOUNZYTh6eGVPaVJCclNiWFoxN2lVcXI1WGZWdEhNUkxsVDFSZkJGQm91a0dpbEZNRjZaM2s1ZGpndkZ6a0ktNmgyMmhSN2ZLZ0VwazlDRmt1Y1BVWEgtMGJRNGlqUkZvUTQyRVdGRl9UZi00cG5abThmTkd0c1E?oc=5)
-
----
-
-### [ChatGPT salva un israeliano da un mini-ictus. Io, a darle retta, sarei finito 155 volte al pronto soccorso - il Giornale](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX1hNdmdfWnhFQnZ5OUs5Y3dRLVNTNVdoTkloN3A4a29HVVFnQzE0OGpjM1d4VjVxcDRPN29iVzg2U1RTbTNTMWtFNXE4NVRUWmlKaHg0ZnRpZVl6NVF4QUZmTzJQQzY3TktyM013YmY4OW5ibVZQVnc1blRJdUV4ZHhPOWctMFNFNGMzd3FIbkhkanFBZVN4ejRnUmxWVHdnbi1KWlVldXREWnBHdVdpYVZiYjBhOG9sR0RmT2FiMkZkYVZHbmtyTHBqWXp0Q2k5QWtoTm1LNFIzUjNSTkZIMVNjbFF0dw?oc=5)
-
-2026-12-13
-
-Fonte: [il Giornale](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX1hNdmdfWnhFQnZ5OUs5Y3dRLVNTNVdoTkloN3A4a29HVVFnQzE0OGpjM1d4VjVxcDRPN29iVzg2U1RTbTNTMWtFNXE4NVRUWmlKaHg0ZnRpZVl6NVF4QUZmTzJQQzY3TktyM013YmY4OW5ibVZQVnc1blRJdUV4ZHhPOWctMFNFNGMzd3FIbkhkanFBZVN4ejRnUmxWVHdnbi1KWlVldXREWnBHdVdpYVZiYjBhOG9sR0RmT2FiMkZkYVZHbmtyTHBqWXp0Q2k5QWtoTm1LNFIzUjNSTkZIMVNjbFF0dw?oc=5)
 
 ---
 
