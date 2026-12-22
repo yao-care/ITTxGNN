@@ -4,9 +4,9 @@
   "level_counts": {
     "L1": 8,
     "L2": 17,
-    "L3": 21,
+    "L3": 22,
     "L4": 25,
-    "L5": 454
+    "L5": 453
   },
   "all_drugs": [
     {
@@ -1230,7 +1230,7 @@
     {
       "name": "Fluoxetina",
       "slug": "fluoxetina",
-      "level": "L5",
+      "level": "L3",
       "indication_count": 8
     },
     {
