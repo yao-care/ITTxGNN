@@ -15,12 +15,12 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Notizie su Acetazolamide",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cardiomyopathy/",
-      "title": "Notizie su cardiomiopatie (cardiomyopathy)",
-      "count": 6
+      "title": "Notizie su cardiomiopatia (cardiomyopathy)",
+      "count": 7
     },
     {
       "url": "/news/intestinal-obstruction/",
@@ -32,12 +32,12 @@
     {
       "url": "/news/acitretin/",
       "title": "Notizie su Acitretin",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/acyclovir/": [
@@ -61,12 +61,12 @@
     {
       "url": "/news/adrenalina/",
       "title": "Notizie su Adrenalina",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Notizie su BPCO (obstructive lung disease)",
-      "count": 23
+      "count": 26
     }
   ],
   "/drugs/amikacin/": [
@@ -78,7 +78,7 @@
     {
       "url": "/news/typhoid-fever/",
       "title": "Notizie su tifo (typhoid fever)",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/salmonellosis/",
@@ -90,7 +90,7 @@
     {
       "url": "/news/aminophylline/",
       "title": "Notizie su Aminophylline",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/migraine-disorder/",
@@ -101,6 +101,11 @@
       "url": "/news/pulmonary-hypertension/",
       "title": "Notizie su Ipertensione polmonare (pulmonary hypertension)",
       "count": 11
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "Notizie su ipertiroidismo (hyperthyroidism)",
+      "count": 1
     }
   ],
   "/drugs/amiodarone/": [
@@ -119,29 +124,29 @@
     {
       "url": "/news/amlodipina/",
       "title": "Notizie su Amlodipina",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Notizie su emorragia cerebrale (intracerebral hemorrhage)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ampicillin/": [
     {
       "url": "/news/ampicillin/",
       "title": "Notizie su Ampicillin",
-      "count": 9
+      "count": 12
+    },
+    {
+      "url": "/news/bacterial-arthritis/",
+      "title": "Notizie su artrite settica (bacterial arthritis)",
+      "count": 5
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Notizie su Congiuntivite (conjunctivitis)",
       "count": 5
-    },
-    {
-      "url": "/news/bacterial-arthritis/",
-      "title": "Notizie su artrite settica (bacterial arthritis)",
-      "count": 2
     },
     {
       "url": "/news/gingivitis/",
@@ -194,12 +199,12 @@
     {
       "url": "/news/baclofen/",
       "title": "Notizie su Baclofen",
-      "count": 26
+      "count": 32
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 29
     },
     {
       "url": "/news/nicotine-dependence/",
@@ -284,7 +289,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 29
     }
   ],
   "/drugs/bosentan/": [
@@ -327,12 +332,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Notizie su Bupropion",
-      "count": 23
+      "count": 29
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 29
     }
   ],
   "/drugs/cabergoline/": [
@@ -368,12 +373,12 @@
     {
       "url": "/news/cefazolin/",
       "title": "Notizie su Cefazolin",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/pneumonia/",
       "title": "Notizie su polmonite (pneumonia)",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/bronchitis/",
@@ -385,12 +390,12 @@
     {
       "url": "/news/cefprozil/",
       "title": "Notizie su Cefprozil",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/pneumonia/",
       "title": "Notizie su polmonite (pneumonia)",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/urinary-tract-infection/",
@@ -438,12 +443,12 @@
     {
       "url": "/news/clomipramine/",
       "title": "Notizie su Clomipramine",
-      "count": 24
+      "count": 30
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 29
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -508,12 +513,12 @@
     {
       "url": "/news/clozapina/",
       "title": "Notizie su Clozapina",
-      "count": 41
+      "count": 47
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 29
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -530,12 +535,12 @@
     {
       "url": "/news/cortisone/",
       "title": "Notizie su Cortisone",
-      "count": 30
+      "count": 40
     },
     {
       "url": "/news/candidiasis/",
       "title": "Notizie su candida (candidiasis)",
-      "count": 28
+      "count": 38
     },
     {
       "url": "/news/myelodysplastic-syndrome/",
@@ -600,12 +605,12 @@
     {
       "url": "/news/disopyramide/",
       "title": "Notizie su Disopyramide",
-      "count": 39
+      "count": 45
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 29
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -617,7 +622,7 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Notizie su Dorzolamide",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/alopecia/",
@@ -627,7 +632,7 @@
     {
       "url": "/news/respiratory-failure/",
       "title": "Notizie su insufficienza respiratoria (respiratory failure)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/doxazosina/": [
@@ -646,12 +651,12 @@
     {
       "url": "/news/doxofylline/",
       "title": "Notizie su Doxofylline",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Notizie su insufficienza cardiaca (heart disease)",
-      "count": 15
+      "title": "Notizie su cardiopatia (heart disease)",
+      "count": 17
     }
   ],
   "/drugs/doxycycline/": [
@@ -699,24 +704,24 @@
     {
       "url": "/news/ebastina/",
       "title": "Notizie su Ebastina",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/coronary-artery-disease/",
-      "title": "Notizie su Coronaropatia (coronary artery disease)",
-      "count": 1
+      "title": "Notizie su cardiopatia ischemica (coronary artery disease)",
+      "count": 3
     }
   ],
   "/drugs/elbasvir/": [
     {
       "url": "/news/elbasvir/",
       "title": "Notizie su Elbasvir",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/entacapone/": [
@@ -844,12 +849,12 @@
     {
       "url": "/news/famotidine/",
       "title": "Notizie su Famotidine",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/felbamate/": [
@@ -957,12 +962,12 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Notizie su Glecaprevir",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/glimepiride/": [
@@ -1032,12 +1037,12 @@
     {
       "url": "/news/grazoprevir/",
       "title": "Notizie su Grazoprevir",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/griseofulvin/": [
@@ -1056,7 +1061,7 @@
     {
       "url": "/news/inclisiran/",
       "title": "Notizie su Inclisiran",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1068,12 +1073,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Notizie su Indacaterol",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Notizie su shock anafilattico (anaphylaxis)",
-      "count": 16
+      "title": "Notizie su anafilassi (anaphylaxis)",
+      "count": 18
     },
     {
       "url": "/news/headache-disorder/",
@@ -1097,12 +1102,12 @@
     {
       "url": "/news/ketoconazole/",
       "title": "Notizie su Ketoconazole",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/ketorolac/": [
@@ -1167,12 +1172,12 @@
     {
       "url": "/news/levonorgestrel/",
       "title": "Notizie su Levonorgestrel",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/lipegfilgrastim/": [
@@ -1185,6 +1190,18 @@
       "url": "/news/diabetic-retinopathy/",
       "title": "Notizie su retinopatia diabetica (diabetic retinopathy)",
       "count": 12
+    }
+  ],
+  "/drugs/lomitapide/": [
+    {
+      "url": "/news/lomitapide/",
+      "title": "Notizie su Lomitapide",
+      "count": 1
+    },
+    {
+      "url": "/news/thrombocytopenia/",
+      "title": "Notizie su trombocitopenia (thrombocytopenia)",
+      "count": 1
     }
   ],
   "/drugs/lonafarnib/": [
@@ -1215,12 +1232,12 @@
     {
       "url": "/news/mebendazole/",
       "title": "Notizie su Mebendazole",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/mepolizumab/": [
@@ -1244,7 +1261,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notizie su leucemia mieloide (myeloid leukemia)",
-      "count": 10
+      "count": 14
     }
   ],
   "/drugs/methadone/": [
@@ -1314,12 +1331,12 @@
     {
       "url": "/news/miconazole/",
       "title": "Notizie su Miconazole",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/midazolam/": [
@@ -1403,7 +1420,7 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Notizie su Moxifloxacin",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
@@ -1413,7 +1430,7 @@
     {
       "url": "/news/pneumonia/",
       "title": "Notizie su polmonite (pneumonia)",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/peritonitis/",
@@ -1437,24 +1454,24 @@
     {
       "url": "/news/niclosamide/",
       "title": "Notizie su Niclosamide",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Notizie su insufficienza cardiaca (heart disease)",
-      "count": 15
+      "title": "Notizie su cardiopatia (heart disease)",
+      "count": 17
     }
   ],
   "/drugs/nortriptyline/": [
     {
       "url": "/news/nortriptyline/",
       "title": "Notizie su Nortriptyline",
-      "count": 23
+      "count": 29
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 29
     }
   ],
   "/drugs/omalizumab/": [
@@ -1490,17 +1507,17 @@
     {
       "url": "/news/oxacillin/",
       "title": "Notizie su Oxacillin",
+      "count": 8
+    },
+    {
+      "url": "/news/bacterial-arthritis/",
+      "title": "Notizie su artrite settica (bacterial arthritis)",
       "count": 5
     },
     {
       "url": "/news/urinary-tract-infection/",
       "title": "Notizie su cistite (urinary tract infection)",
       "count": 3
-    },
-    {
-      "url": "/news/bacterial-arthritis/",
-      "title": "Notizie su artrite settica (bacterial arthritis)",
-      "count": 2
     }
   ],
   "/drugs/paromomycin/": [
@@ -1555,29 +1572,29 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Notizie su Pibrentasvir",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/pimozide/": [
     {
       "url": "/news/pimozide/",
       "title": "Notizie su Pimozide",
-      "count": 47
+      "count": 50
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
+      "count": 29
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
       "count": 24
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
     }
   ],
   "/drugs/piperacillin/": [
@@ -1596,29 +1613,29 @@
     {
       "url": "/news/pitolisant/",
       "title": "Notizie su Pitolisant",
-      "count": 47
+      "count": 50
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
+      "count": 29
     },
     {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
       "count": 24
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
     }
   ],
   "/drugs/pramipexole/": [
     {
       "url": "/news/pramipexole/",
       "title": "Notizie su Pramipexole",
-      "count": 34
+      "count": 40
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 29
     },
     {
       "url": "/news/schizophrenia/",
@@ -1693,24 +1710,24 @@
     {
       "url": "/news/prulifloxacin/",
       "title": "Notizie su Prulifloxacin",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Notizie su insufficienza cardiaca (heart disease)",
-      "count": 15
+      "title": "Notizie su cardiopatia (heart disease)",
+      "count": 17
     }
   ],
   "/drugs/ramipril/": [
     {
       "url": "/news/ramipril/",
       "title": "Notizie su Ramipril",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Notizie su emorragia cerebrale (intracerebral hemorrhage)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/rasagiline/": [
@@ -1729,12 +1746,12 @@
     {
       "url": "/news/reboxetine/",
       "title": "Notizie su Reboxetine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/depression/",
       "title": "Notizie su depressione (depression)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/neurotic-disorder/",
@@ -1797,7 +1814,7 @@
     {
       "url": "/news/rifampicin/",
       "title": "Notizie su Rifampicin",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/conjunctivitis/",
@@ -1807,19 +1824,19 @@
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/rifaximin/": [
     {
       "url": "/news/rifaximin/",
       "title": "Notizie su Rifaximin",
-      "count": 28
+      "count": 38
     },
     {
       "url": "/news/candidiasis/",
       "title": "Notizie su candida (candidiasis)",
-      "count": 28
+      "count": 38
     }
   ],
   "/drugs/rivaroxaban/": [
@@ -1850,12 +1867,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Notizie su Ropinirole",
-      "count": 34
+      "count": 40
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 29
     },
     {
       "url": "/news/schizophrenia/",
@@ -1867,12 +1884,12 @@
     {
       "url": "/news/rotigotine/",
       "title": "Notizie su Rotigotine",
-      "count": 34
+      "count": 40
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 29
     },
     {
       "url": "/news/schizophrenia/",
@@ -1930,12 +1947,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Notizie su Salbutamol",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Notizie su shock anafilattico (anaphylaxis)",
-      "count": 16
+      "title": "Notizie su anafilassi (anaphylaxis)",
+      "count": 18
     },
     {
       "url": "/news/common-cold/",
@@ -1976,12 +1993,12 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Notizie su Sofosbuvir",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -1996,14 +2013,14 @@
       "count": 50
     },
     {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
+      "count": 29
+    },
+    {
       "url": "/news/insomnia/",
       "title": "Notizie su Insonnia (insomnia)",
       "count": 24
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Notizie su ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
@@ -2015,12 +2032,12 @@
     {
       "url": "/news/sulbactam/",
       "title": "Notizie su Sulbactam",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/bacterial-arthritis/",
       "title": "Notizie su artrite settica (bacterial arthritis)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/tamsulosin/": [
@@ -2051,12 +2068,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Notizie su Telmisartan",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Notizie su emorragia cerebrale (intracerebral hemorrhage)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/tenoxicam/": [
@@ -2198,12 +2215,12 @@
     {
       "url": "/news/trazodone/",
       "title": "Notizie su Trazodone",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/depression/",
       "title": "Notizie su depressione (depression)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/trifluoperazine/": [
@@ -2268,7 +2285,7 @@
     {
       "url": "/news/typhoid-fever/",
       "title": "Notizie su tifo (typhoid fever)",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/salmonellosis/",
@@ -2280,12 +2297,12 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Notizie su Velpatasvir",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/vildagliptin/": [
@@ -2328,12 +2345,12 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Notizie su Voxilaprevir",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -2357,17 +2374,17 @@
     {
       "url": "/news/zonisamide/",
       "title": "Notizie su Zonisamide",
-      "count": 36
+      "count": 37
+    },
+    {
+      "url": "/news/fibromyalgia/",
+      "title": "Notizie su fibromialgia (fibromyalgia)",
+      "count": 16
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Notizie su Tourette (tourette syndrome)",
       "count": 16
-    },
-    {
-      "url": "/news/fibromyalgia/",
-      "title": "Notizie su fibromialgia (fibromyalgia)",
-      "count": 15
     },
     {
       "url": "/news/conjunctivitis/",

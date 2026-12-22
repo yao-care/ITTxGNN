@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Terazosin. 10 indicazioni previste."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Notizie su Terazosin
@@ -94,6 +94,16 @@ Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMi4AFBVV95cU
 
 ---
 
+### [A lungo tabù, l’alopecia femminile è diventata una preoccupazione estetica di primo piano - Le Temps](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Collegamento: “alopecia” → indicazione prevista «alopecia» (L5)</span>
+
+Fonte: [Le Temps](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5)
+
+---
+
 ### [Emicrania ed endometriosi, cosa svela il DNA su due dolori che spesso si incontrano](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeUNjNHY0bGNBQzlDX05pRkpsS1lucy1xVTBacHowTWI1Q1EtckFXR01WSjNRdnFOZS1CemtDSkFOOW9uTmhQT1ozREc3SldLRjNWLXpCYXdCby1QbVN1R200WC04b1NFZHdnRjJhQThMQU4wUG55TlRuYVBvNnhYV09Tb3AzVHBrRG1JLW5ETUxJVUtlY2FJM0lucDFSckJHMUNyYjR2V0tHWk1qSUdMQk1LbFhQa1YwVmgtTU42UU5MV1JCcTI2X3ZUUXByMEw0V1hucmY2WVFEZw?oc=5)
 
 2026-12-14 <span class="news-indication-tag">Emicrania</span>
@@ -111,16 +121,6 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeUNjN
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L4)</span>
 
 Fonte: [in sanitas](https://news.google.com/rss/articles/CBMiygFBVV95cUxQT2xQUjM4X2RrU0d6N0ZBck0xZmRQcjUtRWpaMUhYQ3AzbnEtQkVGSjQzRjE1VmlHTmg3SWxxN0NnU1d4UlUybVgyZ0hJcGJlZEx1S1JZeUxWN0RzdjlKMWNYRGdNVzk1MDdnRGJoYzFObDI3YkE2YjhGTlQxRmtTc1BSTWFMVU1tWHJJTURxR2d1eW9BV2VQVE9PVnZ0dHBPLUxpMUI5Z2U3YTVRd25ncllSMU9MUHF2dWdEVXV5X1pHQ1R0Ti0wNldR?oc=5)
-
----
-
-### [A lungo tabù, l’alopecia femminile è diventata una preoccupazione estetica di primo piano - Le Temps](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5)
-
-2026-12-14 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Collegamento: “alopecia” → indicazione prevista «alopecia» (L5)</span>
-
-Fonte: [Le Temps](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5)
 
 ---
 

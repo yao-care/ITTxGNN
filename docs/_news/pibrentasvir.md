@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Pibrentasvir. 10 indicazioni previste."
 permalink: /news/pibrentasvir/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Notizie su Pibrentasvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Pibrentasvir?">
-<strong>Pibrentasvir</strong> conta attualmente <strong>5 notizie</strong> e 10 indicazioni previste.
+<strong>Pibrentasvir</strong> conta attualmente <strong>6 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Pibrentasvir con le 
 <p><a href="{{ '/drugs/pibrentasvir/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (6)
+
+### [Molte persone necessitano di un trapianto di fegato perché sottovalutano i rischi dell'epatite B.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkUybFpTTmk0VUFsU2p3R0pnVnN4ekQ5RmltZVVnRjVmVERRWHdzeGY3SVB2UUJjOTRLa0RhZ2xvb01SZFFzSV9keWFvNUxVVlBZbmRvQ2pJSVJGNUg1OGJGS3pWdmViME83bXpKQmNhN1VZZ19TNFhuajZ2eXpYam9ZekQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">epatite B</span>
+
+<span class="news-basis">Collegamento: “epatite B” → indicazione prevista «infezione da virus dell'epatite B (hepatitis B virus infection)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkUybFpTTmk0VUFsU2p3R0pnVnN4ekQ5RmltZVVnRjVmVERRWHdzeGY3SVB2UUJjOTRLa0RhZ2xvb01SZFFzSV9keWFvNUxVVlBZbmRvQ2pJSVJGNUg1OGJGS3pWdmViME83bXpKQmNhN1VZZ19TNFhuajZ2eXpYam9ZekQ?oc=5)
+
+---
 
 ### [Il cancro al fegato può svilupparsi anche in assenza di cirrosi; non sottovalutate il problema se siete portatori del virus dell'epatite B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjNEQUd0eGd3SGRrVlh0TFVzNm9uLXdxbjN3ZEF0Ym9naDRQTHpqNlMwcmJ6N2xtLTFGc0tyX012RXZWRG15ejBJUDFhOWw4TTlEcHVZamlKYkhoUXRybkFxblE5QWFLSlo3OVI4Z0t1cHQ3NUVGMk5heVUwbmpQYVRMb2JaaUJjcWFqdjloY09fSU5wTzI4d0s2VHFLMWc?oc=5)
 

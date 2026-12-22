@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su insufficienza cardiaca (heart disease)"
+title: "Notizie su cardiopatia (heart disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su insufficienza cardiaca (heart disease). 15 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su cardiopatia (heart disease). 17 notizie, 3 farmaci correlati."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
-# Notizie su insufficienza cardiaca (heart disease)
+# Notizie su cardiopatia (heart disease)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano insufficienza cardiaca (heart disease)?">
-<strong>insufficienza cardiaca (heart disease)</strong> conta attualmente <strong>15 notizie</strong> e 3 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano cardiopatia (heart disease)?">
+<strong>cardiopatia (heart disease)</strong> conta attualmente <strong>17 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «insufficienza cardiaca» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiopatia» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «insufficien
 </ul>
 </div>
 
-## Notizie correlate (15)
+## Notizie correlate (17)
+
+### [Esposoma ambientale e cardiopatia ischemica: uno studio europeo su oltre 29 milioni di persone](https://news.google.com/rss/articles/CBMivgFBVV95cUxPVGV1aWNheFhXYmdzV0pYT09mbG9EalRJR1ByNThIM2lrUkQxUmxtSTE5bDBFZmV3SUJzSGJsc2VUMG5oU2VxZHNxRk5YWWZRTUFDSU0yWGxCMG1YRGc5ODd3eVRLcEhuZ3FHRDI0R1gwb1BmOXRFNkZxM3lLV2o3clB1SzVwSThsU2dZTkxvZGpZZ1VDenE2LTlhOUJTQll4a0R2Y1ZDcktzUklPNFpMOFBvSWEyMHljNXIzazJB?oc=5)
+
+2026-12-21
+
+Fonte: [CardioInfo](https://news.google.com/rss/articles/CBMivgFBVV95cUxPVGV1aWNheFhXYmdzV0pYT09mbG9EalRJR1ByNThIM2lrUkQxUmxtSTE5bDBFZmV3SUJzSGJsc2VUMG5oU2VxZHNxRk5YWWZRTUFDSU0yWGxCMG1YRGc5ODd3eVRLcEhuZ3FHRDI0R1gwb1BmOXRFNkZxM3lLV2o3clB1SzVwSThsU2dZTkxvZGpZZ1VDenE2LTlhOUJTQll4a0R2Y1ZDcktzUklPNFpMOFBvSWEyMHljNXIzazJB?oc=5)
+
+---
+
+### [Psicoterapia online e depressione dopo una cardiopatia ischemica: in 198 pazienti sintomi ridotti più che con le sole cure abituali, ma serve cautela](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZEJLc1h2dGhUT2ZNWWk0dVhWbjZ2N29qTVd2UGg5dGoxRUNicVpYbldjcGxOemtmdkJCenJ4NUVtX3lyQW9NdHhsTEJCQkFfczJFZzdNNGxuRF9mZkljdFgweTlQTFBzaHpqWldlalRDYlNzdndGMnl0dTdoWEU4MnB6ajNWRS1YelYzT2VZS00tdjQ?oc=5)
+
+2026-12-20
+
+Fonte: [salute33](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZEJLc1h2dGhUT2ZNWWk0dVhWbjZ2N29qTVd2UGg5dGoxRUNicVpYbldjcGxOemtmdkJCenJ4NUVtX3lyQW9NdHhsTEJCQkFfczJFZzdNNGxuRF9mZkljdFgweTlQTFBzaHpqWldlalRDYlNzdndGMnl0dTdoWEU4MnB6ajNWRS1YelYzT2VZS00tdjQ?oc=5)
+
+---
 
 ### [La gestione dell’iperkaliemia nelle linee guida ESC 2026 sull’insufficienza cardiaca](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRVBSQlluSGx3TkxyNElieUpRQ1hmdVNpaWExYWt3N01lMk1CWHI3UUM4NTlRSmZUUjE0TFdIVTVwVkt1STVHbTYyQWowOGt0NWhsNmhveTdzVklFN0hfMmlzeUQteXBzTEtfQ3VMTVpPMlp1UHhEQXpzZG9hTUc4ZmxOT0w3bXJtdUx2S3g4Y2l1VURpV0pXQnh2ZWhpem9xYTBEb3ljU0ZsbHF0d19vU3d5QXlMZTA?oc=5)
 

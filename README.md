@@ -19,7 +19,7 @@ Previsioni di riposizionamento di farmaci per i farmaci di classe A e H delle li
 
 | Elemento | Quantita |
 |------|------|
-| **Rapporti sui farmaci** | 437 |
+| **Rapporti sui farmaci** | 546 |
 | **Previsioni totali** | 14,239,352 |
 | **Farmaci unici** | 596 |
 | **Indicazioni uniche** | 16,996 |

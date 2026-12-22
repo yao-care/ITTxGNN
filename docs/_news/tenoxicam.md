@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Tenoxicam. 8 indicazioni previste."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Notizie su Tenoxicam
@@ -82,6 +82,16 @@ Fonte: [RomaToday](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmt6Qzgt
 
 ---
 
+### [A lungo tabù, l’alopecia femminile è diventata una preoccupazione estetica di primo piano - Le Temps](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Collegamento: “alopecia” → indicazione prevista «alopecia» (L5)</span>
+
+Fonte: [Le Temps](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5)
+
+---
+
 ### [Smartphone, usarlo per oltre quattro ore al giorno può aumentare il rischio di mal di schiena e cefalea - Sanità Informazione](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdnNmQ2NsbS0tcGNTb2FBLXhoOTVwM3I2LWhoR0pESThtcmJaZGEyY2c5RGFJWDhwSTJBdXNEYXMzT19wS3VWZEhaSHdVaUU1RjFJXzZ5U0JvU0lJWjQzYmlGY0F4NUdzSXBRWTdSRTJUZGdkZF8yU0oyQ25TaWhIZEZoNFpoQXdzV3JVdFRGYXkzZ2dGUEt2YURUSlRWSDYwaWZ3WTVmUnNFRER6QVVyNzdOa3FXbW9fSXBIdF9rTXc0Y2FmZ0Y4YTFidFJTX09iNnVj?oc=5)
 
 2026-12-14 <span class="news-indication-tag">Cefalea</span>
@@ -89,16 +99,6 @@ Fonte: [RomaToday](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmt6Qzgt
 <span class="news-basis">Collegamento: “Cefalea” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
 
 Fonte: [Sanità Informazione](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdnNmQ2NsbS0tcGNTb2FBLXhoOTVwM3I2LWhoR0pESThtcmJaZGEyY2c5RGFJWDhwSTJBdXNEYXMzT19wS3VWZEhaSHdVaUU1RjFJXzZ5U0JvU0lJWjQzYmlGY0F4NUdzSXBRWTdSRTJUZGdkZF8yU0oyQ25TaWhIZEZoNFpoQXdzV3JVdFRGYXkzZ2dGUEt2YURUSlRWSDYwaWZ3WTVmUnNFRER6QVVyNzdOa3FXbW9fSXBIdF9rTXc0Y2FmZ0Y4YTFidFJTX09iNnVj?oc=5)
-
----
-
-### [A lungo tabù, l’alopecia femminile è diventata una preoccupazione estetica di primo piano - Le Temps](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5)
-
-2026-12-14 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Collegamento: “alopecia” → indicazione prevista «alopecia» (L5)</span>
-
-Fonte: [Le Temps](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0wtTGtQVkNmMERMNS15Ry1TX182RzlTRGMxcnZwaXBLaTN2V3RwOUpSeU0ycnZYYjdJTUJRYS1ON01YMWZLZ203b25UT1d2NkQ4aVJnTE5MWkNNTTdyMGxvd1JXb1ViS1RNTHVsclVJNjFUTGhYblZIX3g4bTZPUHJhenRValZrU2J6dUpjaVRiaXNFYWlFekxOclA1YmliSzl4RGowckxwVEJTQ0dEN0N0Z3ByNWlWXzVlSFlibXMwNTFDUTRkeg?oc=5)
 
 ---
 

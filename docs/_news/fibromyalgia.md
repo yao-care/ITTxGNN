@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su fibromialgia (fibromyalgia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su fibromialgia (fibromyalgia). 15 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su fibromialgia (fibromyalgia). 16 notizie, 1 farmaci correlati."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su fibromialgia (fibromyalgia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano fibromialgia (fibromyalgia)?">
-<strong>fibromialgia (fibromyalgia)</strong> conta attualmente <strong>15 notizie</strong> e 1 farmaci correlati.
+<strong>fibromialgia (fibromyalgia)</strong> conta attualmente <strong>16 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «fibromialgi
 </ul>
 </div>
 
-## Notizie correlate (15)
+## Notizie correlate (16)
+
+### [Indennità Regionale Fibromialgia (IRF) – Annualità 2026. Rideterminazione dell'importo massimo rimborsabile e nuove modalità e termini per la presentazione della rendicontazione per l’annualità 2026. - Comune di Ittiri](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOYTlFb1pTOFpJM1JCV2tiQVRsY1FMamlaMHJCdXRCazlqMjFZeEsxcmowcGNFZ2NxRmtObmZmRXFwUmZidUwzVnRLNHZBaUd0SHoxNWpBdEJKTGNqa0Z0Nms0MFdISnIyazROQ21yRURpUzV6TkNaT2xicGV5NklURXRQNUg1ZkRGM0dpbG5VbmRGWC1ueW5wNHVqQ2dCRnhMdlNQTEZ6MGw4TFpmS0QxVmVlejRTR05YRjA5ZTJJX2ljeW43MWxVZlZnSElEYzRmelZWbGhxbXB5X2NDNmQyT28yRDF0cjQ3eDJISWQ1aVVjcmszQ0U0c3pMaXI0V3BObFVaWFFZcGlNVzZlQlZnQTJKMnlHY1JhajA3ZU5qQ3ZwVExXclBPdzNkZzdwckNmMVRkTGl2bkEyQlMtSjlkWHBRYkJzQVhyY2RJYzE5dnRwUQ?oc=5)
+
+2026-12-21
+
+Fonte: [Comune di Ittiri](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOYTlFb1pTOFpJM1JCV2tiQVRsY1FMamlaMHJCdXRCazlqMjFZeEsxcmowcGNFZ2NxRmtObmZmRXFwUmZidUwzVnRLNHZBaUd0SHoxNWpBdEJKTGNqa0Z0Nms0MFdISnIyazROQ21yRURpUzV6TkNaT2xicGV5NklURXRQNUg1ZkRGM0dpbG5VbmRGWC1ueW5wNHVqQ2dCRnhMdlNQTEZ6MGw4TFpmS0QxVmVlejRTR05YRjA5ZTJJX2ljeW43MWxVZlZnSElEYzRmelZWbGhxbXB5X2NDNmQyT28yRDF0cjQ3eDJISWQ1aVVjcmszQ0U0c3pMaXI0V3BObFVaWFFZcGlNVzZlQlZnQTJKMnlHY1JhajA3ZU5qQ3ZwVExXclBPdzNkZzdwckNmMVRkTGl2bkEyQlMtSjlkWHBRYkJzQVhyY2RJYzE5dnRwUQ?oc=5)
+
+---
 
 ### [Fibromialgia e dolore cronico: esperti a confronto - La Sicilia](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEVHdnB5dnpZT2RZVHBrLUVFWUZfTUQwRnZ2ZEtGLVptVXRJMlZZbzJ5VENSNHdpUVR2enVEZzZ4ZXJTbm9KQWcxaXk0Z3VWVTY2blZKdFE2NHB2QUpMMnFpU2FRTTJZc3JoMGlBMExyR2tScnVxaTVOOGxiVF9fMXFybHlZWnI5MTdsMkl1ZzMyaDhRVHNZSjVKSVVlSWIxT2c?oc=5)
 

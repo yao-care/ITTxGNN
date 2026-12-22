@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Moxifloxacin. 9 indicazioni previste."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Notizie su Moxifloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Moxifloxacin?">
-<strong>Moxifloxacin</strong> conta attualmente <strong>40 notizie</strong> e 9 indicazioni previste.
+<strong>Moxifloxacin</strong> conta attualmente <strong>41 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Moxifloxacin con le 
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (40)
+## Notizie correlate (41)
+
+### [Attenzione: il virus RSV causa polmonite e grave insufficienza respiratoria: oltre l'80% dei bambini è suscettibile.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNM05MZnBZNjN2eTlfWEppWVEzSmhQSmM3TVNVTzB1LUVUdUhCd0d4Z2pnWFNjV0VQbDQyUXNzT0R2OWZJUW91TFM1aTBGT05XQURNWnZLLUx2TWhlenFjVm1BTzBvWUhRcjk0TENkRmNSakFXbW9lQ0k4S2JmZDd4dGpZcW1pUFA1MjRHQU9JQzFTRFlVR29j?oc=5)
+
+2026-12-19 <span class="news-indication-tag">polmonite</span> <span class="news-indication-tag">insufficienza respiratoria</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNM05MZnBZNjN2eTlfWEppWVEzSmhQSmM3TVNVTzB1LUVUdUhCd0d4Z2pnWFNjV0VQbDQyUXNzT0R2OWZJUW91TFM1aTBGT05XQURNWnZLLUx2TWhlenFjVm1BTzBvWUhRcjk0TENkRmNSakFXbW9lQ0k4S2JmZDd4dGpZcW1pUFA1MjRHQU9JQzFTRFlVR29j?oc=5)
+
+---
 
 ### [Tumori del sangue: riconoscere i segni e le cause della malattia.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnlpVzh1bXhLVFlJXy16UWZKNjVTSmg4eTkxRjRCY0VNSFRZU000Q1Y3aEdwUTRFYVowX21fcXpxbUluN3c0OG4zV3V3dTUzS09VSUVvU2lwdTBVeDh1TzFTb2RaM1d6cF9WdEplc2lERDY3eERoU2wwSGhQelc3RDF5N3FUMWM?oc=5)
 

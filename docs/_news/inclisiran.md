@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Inclisiran. 9 indicazioni previste."
 permalink: /news/inclisiran/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Notizie su Inclisiran
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Inclisiran?">
-<strong>Inclisiran</strong> conta attualmente <strong>29 notizie</strong> e 9 indicazioni previste.
+<strong>Inclisiran</strong> conta attualmente <strong>30 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Inclisiran con le ul
 <p><a href="{{ '/drugs/inclisiran/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (29)
+## Notizie correlate (30)
 
 ### [Dolore cronico ed emicrania: una “infiammazione nascosta” nel cervello è la nuova frontiera della ricerca - Il Messaggero](https://news.google.com/rss/articles/CBMingFBVV95cUxOeG4yT2lVb1d3VUdETTUxbFo2WnZTSkR5TmhPRUZDQzRKRFktT2doQUF6azVwMTU5VlA4MDFsR2xqR3dfcDFtUFZyLW1PWk15QVhzeFgtamZCVjZLcWFlRGJoVC1WRFE4b2ZXTHVNaF9xeURXLVZBVlp4TnBxb2VpT1M3UWdWT2E1QVRDNUVBUzZQYks1anhEQ2Y4REYzUdIBlwFBVV95cUxNRndORWowdENLeUF1ZnoteHlfaks5bW03TERja3F5ZmRfTDVSNkRHNXRuTXlMRjdJbVlQMV9vdThGbDdtVFFjdTRRWWt6R09JdTE3cmtYZXpCRlJkd0RVTGZxTlRHZjFQalZlV1ZhUTZ0R1VuSVRkOWRXVkhuM1FfczZaMnFPS2FsOERJc1N6TWtXeF9qVFVJ?oc=5)
 
@@ -80,6 +80,16 @@ Fonte: [Sanità Oggi](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE9FT
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdWl3Y2NVaWVuOHBXVjlPVFJCanFELVd6UWh4WjlJdTZTYzB2eXhocTBNRmF3am9vZTV4cHlTcEg5aERWbGdVMDNwamcxLWpaYUdYaENUMnl0c3lPbEJ4UGJjQ2VzUEttRUttbFEzVE8zdU8yRFhRVGFmaElLaEpob3M5SjJEWFF1dU0yc1pSY3NPNjVUMDlMRWxjUklLZlRKdUNJYXZrcEpISlZEY2taVFctVWhYeFJtY1preTE3cjdhdmgwc19IZjFMb0NKVUxXUDVZN0ZxcG1wSHVFQnFpTdIB5gFBVV95cUxQQkxKaEdpNEFoa2cwR2JQZzZ4cU5Kck81VmdVSXdEVUR5SGhiZWdVaVhpQlI3M1BTbTQ1dVVJUWxuY0hiY1ZpLTlDRUwzTHd6SndtTHhFd2lKaEFOWi1kX2JzNDk4Zk15eGQydWJWVnp6dkJpSkVKZkZHa3Bva2ZiTWk5Yjc2QUFrdE5LVDltN3g1VDBoQXVhdUF4ak9XNmZqTU1WZzhGc2wwQWgzU3pnWGU2WFE5Sm1aUENPdE5CRTJGNWxXRVpXb2wwOXpheXhpQmNYX25WRXFKd2RGc0pyMXhCdVBadw?oc=5)
+
+---
+
+### [Inclisiran riduce il rischio di eventi cardiovascolari maggiori: i risultati preliminari del trial ORION-4](https://news.google.com/rss/articles/CBMizgFBVV95cUxOUlFmTzJwS0puc2VWZkhIYVN5dFI1NDNtbkl4VkkyamltbVBreFFxeThDZFRaX2JzakI4U0R1MjNvVGExbGpTSzhINDRIbUI4UVd0WTRXdUllaXdpU3ZERTdpaWl4dlVhWHFxYjVXT2JvR1dzY2J4MnNvakVya2p4WkhBc2xkNXZRd2dxdXBIRDEyRFZDN0V0T3RtLVI3dThCNktHNW1jNm1rMjN3VUNwTnJydEhqTG1fZjJ5WFlZUUVnYWo1djA4Z2x4WmcyUQ?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Inclisiran</span>
+
+<span class="news-basis">Collegamento: “inclisiran” → la notizia menziona questo farmaco</span>
+
+Fonte: [CardioInfo](https://news.google.com/rss/articles/CBMizgFBVV95cUxOUlFmTzJwS0puc2VWZkhIYVN5dFI1NDNtbkl4VkkyamltbVBreFFxeThDZFRaX2JzakI4U0R1MjNvVGExbGpTSzhINDRIbUI4UVd0WTRXdUllaXdpU3ZERTdpaWl4dlVhWHFxYjVXT2JvR1dzY2J4MnNvakVya2p4WkhBc2xkNXZRd2dxdXBIRDEyRFZDN0V0T3RtLVI3dThCNktHNW1jNm1rMjN3VUNwTnJydEhqTG1fZjJ5WFlZUUVnYWo1djA4Z2x4WmcyUQ?oc=5)
 
 ---
 

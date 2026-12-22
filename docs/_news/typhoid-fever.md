@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su tifo (typhoid fever)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su tifo (typhoid fever). 42 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su tifo (typhoid fever). 50 notizie, 2 farmaci correlati."
 permalink: /news/typhoid-fever/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Notizie su tifo (typhoid fever)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano tifo (typhoid fever)?">
-<strong>tifo (typhoid fever)</strong> conta attualmente <strong>42 notizie</strong> e 2 farmaci correlati.
+<strong>tifo (typhoid fever)</strong> conta attualmente <strong>50 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,87 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tifo» ed e
 </ul>
 </div>
 
-## Notizie correlate (42)
+## Notizie correlate (50)
+
+### [Da Montesilvano ad Amatrice, gli amici di Matteo Di Giulio fanno il tifo a bordo ring - Terre Marsicane](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUXlGTmxxLW5PZjV3OUxkVUZVMU04ekZjMFYyWFZkUS1uLUFEaHhDVENENUFCODR0LUdzbnh1S1ZYZzNGNFBVYWZyM0FuaHlUYVlqVFY1azZDdGFuOEx3ODV6YVJGYllSVklnN2puSjVrd2hIOTVxekVOYzVHeE8wUlB3bjlZQjM3THFybnd6X09OVi04bmc?oc=5)
+
+2026-12-21
+
+Fonte: [Terre Marsicane](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUXlGTmxxLW5PZjV3OUxkVUZVMU04ekZjMFYyWFZkUS1uLUFEaHhDVENENUFCODR0LUdzbnh1S1ZYZzNGNFBVYWZyM0FuaHlUYVlqVFY1azZDdGFuOEx3ODV6YVJGYllSVklnN2puSjVrd2hIOTVxekVOYzVHeE8wUlB3bjlZQjM3THFybnd6X09OVi04bmc?oc=5)
+
+---
+
+### [Cosenza, nel girone di ritorno la priorità saranno i gol - Tifo Cosenza](https://news.google.com/rss/articles/CBMimgFBVV95cUxOMW5oQkVPZjgyWnZoSEpOUzU4S1hpMHpBRkU3UXVZZzh6S2VBWWhtVk5BRVp2eDRZSGJUcG9yR1o4UWQtQ194MmxyRXN6OXBZN2xyLWNTSkRjQmtrYVdFNnJ6TllOT2dtcUhwU0s1U25SVG9EN2k5R3lDTWJFdzdSSUpzeHQ4dW9JMTFfNlgyOHJMaDMxbmh6N1dB?oc=5)
+
+2026-12-21
+
+Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMimgFBVV95cUxOMW5oQkVPZjgyWnZoSEpOUzU4S1hpMHpBRkU3UXVZZzh6S2VBWWhtVk5BRVp2eDRZSGJUcG9yR1o4UWQtQ194MmxyRXN6OXBZN2xyLWNTSkRjQmtrYVdFNnJ6TllOT2dtcUhwU0s1U25SVG9EN2k5R3lDTWJFdzdSSUpzeHQ4dW9JMTFfNlgyOHJMaDMxbmh6N1dB?oc=5)
+
+---
+
+### [Girone C, il quadro dopo la 19ª giornata - Tifo Cosenza](https://news.google.com/rss/articles/CBMihAFBVV95cUxQaDNIcWRXeXRyVHdzaGhxZklwLVV4dk5COFpEVnczNXp2bnhSV0ZnSEp2UUE5R1BZSDlzUXg0aXhQMkJzb09jcVB1T29XZms0WktJT1RjMmZkQ2hzMmFJRDhyTHp4NzJPYk5KLWV0Q0ZxamRRaWZlbHVybGc1Y0I1OEo2dEI?oc=5)
+
+2026-12-21
+
+Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMihAFBVV95cUxQaDNIcWRXeXRyVHdzaGhxZklwLVV4dk5COFpEVnczNXp2bnhSV0ZnSEp2UUE5R1BZSDlzUXg0aXhQMkJzb09jcVB1T29XZms0WktJT1RjMmZkQ2hzMmFJRDhyTHp4NzJPYk5KLWV0Q0ZxamRRaWZlbHVybGc1Y0I1OEo2dEI?oc=5)
+
+---
+
+### [Sianese-Terzigno: la determinante presenza del tifo - Sport People](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FS3R4dWVoRmdGUkZQZ0ZMMHdtUlpaSVB4VlVENHVqSmRGQWRwUzFnMG1iUUNjaTdDRTZNX0g3QzI2c0VWUUpTWjEyN182c2lIeE0tR1B6U2N6d3JrYW5uN3RmZw?oc=5)
+
+2026-12-21
+
+Fonte: [Sport People](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FS3R4dWVoRmdGUkZQZ0ZMMHdtUlpaSVB4VlVENHVqSmRGQWRwUzFnMG1iUUNjaTdDRTZNX0g3QzI2c0VWUUpTWjEyN182c2lIeE0tR1B6U2N6d3JrYW5uN3RmZw?oc=5)
+
+---
+
+### [David, rilancio madrileno. La Juventus osserva l’Atletico - Tifo Juventus](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQm45bGlUWnpzdnVQRWZvUlVqdzV3M3hta0IzOUx3eHNlVkUwYnMwWjhHWFN1QlhHYWkxa014czA3c0xVNEZtM1RqaWNRRXRlTnFEU21aQi1BaUVnVnk1RVJDWU5pRmhCWlQ0eW9aNEJYY0I5Y0RXRERRRzEtZ2RpQ204SnY1cWQ0U2Q1YTBOVDZid2pPN1hvQkRR?oc=5)
+
+2026-12-21
+
+Fonte: [Tifo Juventus](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQm45bGlUWnpzdnVQRWZvUlVqdzV3M3hta0IzOUx3eHNlVkUwYnMwWjhHWFN1QlhHYWkxa014czA3c0xVNEZtM1RqaWNRRXRlTnFEU21aQi1BaUVnVnk1RVJDWU5pRmhCWlQ0eW9aNEJYY0I5Y0RXRERRRzEtZ2RpQ204SnY1cWQ0U2Q1YTBOVDZid2pPN1hvQkRR?oc=5)
+
+---
+
+### [Primavera sprecona, esulta di misura la Pro Vercelli - Tifo Brescia](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZnlsWWxnMk9qNjBGb2NIQTFidHgtVDRNNklpM3hhMHNDTXRoSXJpSEl5dlZPeXJaQXlVMmZDc3RjWWhyYUtfZVhuSk44V0ZienRfVVBiLWpxcWVlc0gtNWtKWWdLODBPZlhkZjBaaGMtVUF3UVN2eU1uWWlRb0VpYU01dWdSVml3QjdpTDZkbDlOUEhf?oc=5)
+
+2026-12-21
+
+Fonte: [Tifo Brescia](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZnlsWWxnMk9qNjBGb2NIQTFidHgtVDRNNklpM3hhMHNDTXRoSXJpSEl5dlZPeXJaQXlVMmZDc3RjWWhyYUtfZVhuSk44V0ZienRfVVBiLWpxcWVlc0gtNWtKWWdLODBPZlhkZjBaaGMtVUF3UVN2eU1uWWlRb0VpYU01dWdSVml3QjdpTDZkbDlOUEhf?oc=5)
+
+---
+
+### [Christmas Special: Napoli, ragione e passione. Bruno Siciliano tra stadio, tifo e xG - PODCAST](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOREhTaktNaXd2ZHF6c0c5eUNTb0lTMFJKcE83Y3ZEb0VGLUV3SkI4SGt5dWg5R0dPV3V6a3djNG9yMk44eGI1NUZUY1lIRzhtZWhYWE56UnBiOGNkRTFpb0ZEZEZxMml4YXQxRUt2V280NnJSTUJlbHpjSEVwYTN2OWdDcWkxcWp0ci00RHBTWUJfUDRNSG0tNGdHeExNS1ZObFU2eU1WX3pveDRvcmpIOVFWZVd6SC1zYTBCc1dVME5MQQ?oc=5)
+
+2026-12-21
+
+Fonte: [ilNapolista](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOREhTaktNaXd2ZHF6c0c5eUNTb0lTMFJKcE83Y3ZEb0VGLUV3SkI4SGt5dWg5R0dPV3V6a3djNG9yMk44eGI1NUZUY1lIRzhtZWhYWE56UnBiOGNkRTFpb0ZEZEZxMml4YXQxRUt2V280NnJSTUJlbHpjSEVwYTN2OWdDcWkxcWp0ci00RHBTWUJfUDRNSG0tNGdHeExNS1ZObFU2eU1WX3pveDRvcmpIOVFWZVd6SC1zYTBCc1dVME5MQQ?oc=5)
+
+---
+
+### [Cuore in campo e voce in curva e il Siena vince. Foto tifo di Siena-Follonica Gavorrano a cura di Nicola Natili - Siena Club Fedelissimi 1970](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVUJZdmlCMWdlVXkydHhmS0ZNbWE4d2RyQUdoQnVJR2lMNm9IVEZpcnpIY0J6emNlcDY2TUwzMjhTU29Kc0FnT1NhU2hnQlJuTTZzZXRBb0NGcF85WnNnbnVLSDFkenhRMFd4SHlScDJvR2h3RU02aUc2bDdSb19Ka3B5MzJGRTJHQVNyRVBGSlcyS3hydXBOUmpHdTRxejlmWlpYSjd6S3hyaWxYUkdtbDRYYVo3M082amNHLTUtdC1lR09sRW5VUU5yQjBMNmxTMVBWZFFQaG15OWFieEtNMGtOT256QQ?oc=5)
+
+2026-12-21
+
+Fonte: [Siena Club Fedelissimi 1970](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVUJZdmlCMWdlVXkydHhmS0ZNbWE4d2RyQUdoQnVJR2lMNm9IVEZpcnpIY0J6emNlcDY2TUwzMjhTU29Kc0FnT1NhU2hnQlJuTTZzZXRBb0NGcF85WnNnbnVLSDFkenhRMFd4SHlScDJvR2h3RU02aUc2bDdSb19Ka3B5MzJGRTJHQVNyRVBGSlcyS3hydXBOUmpHdTRxejlmWlpYSjd6S3hyaWxYUkdtbDRYYVo3M082amNHLTUtdC1lR09sRW5VUU5yQjBMNmxTMVBWZFFQaG15OWFieEtNMGtOT256QQ?oc=5)
+
+---
+
+### [La partita del tifo (Sampdoria)](https://news.google.com/rss/articles/CBMibkFVX3lxTE5WekdTRnU5Zkt0WG5OVlhsS1IydEhPSWNQdDNTVVFQMzJ2MVpZVWFDeFlWbmdQWFNzSmxxSGpZbHZjYnpybUhfcVJ3TU1kMW1qMmFzbnJMaFVqSVhheWhvaUg0OE5USE5fX1R0a3VB?oc=5)
+
+2026-12-21
+
+Fonte: [PianetaEmpoli](https://news.google.com/rss/articles/CBMibkFVX3lxTE5WekdTRnU5Zkt0WG5OVlhsS1IydEhPSWNQdDNTVVFQMzJ2MVpZVWFDeFlWbmdQWFNzSmxxSGpZbHZjYnpybUhfcVJ3TU1kMW1qMmFzbnJMaFVqSVhheWhvaUg0OE5USE5fX1R0a3VB?oc=5)
+
+---
+
+### [Fiori e preghiere per le vittime di Carignano: “Adesso facciamo tutti il tifo per Lorenzo” - La Stampa](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdDNqWWhYZUgxRk92VkxHVVQwcFVSWEwwWGwtei1vOEFWcDMzTk9LUEhmcU13NXJTTGRVWS1PSDUwamMzZkhHRENPRmFVWlRxek9tUnFaTVdpcy12eFFFTFBsS0NtRWhTeVJGa1o3RnhFbjhlaWczYjBVRzJGZGRYbGR1WkM1QWdhQjE5Sm1qYVc1Zjg?oc=5)
+
+2026-12-21
+
+Fonte: [La Stampa](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdDNqWWhYZUgxRk92VkxHVVQwcFVSWEwwWGwtei1vOEFWcDMzTk9LUEhmcU13NXJTTGRVWS1PSDUwamMzZkhHRENPRmFVWlRxek9tUnFaTVdpcy12eFFFTFBsS0NtRWhTeVJGa1o3RnhFbjhlaWczYjBVRzJGZGRYbGR1WkM1QWdhQjE5Sm1qYVc1Zjg?oc=5)
+
+---
 
 ### [Woltemade da record in Europa: raggiunti Haaland e Raphinha - Tifo Juventus](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUZ2a3l0YzlqVktiQXJDMFRicWdYOG83Z1JiRllfcmlnN2ZHSll5cHZva3JYYUkzc2VaVVRtMjJ2LU9pSTBZdlUzN2N2eW1GTVdJZjJlNnRnekhVTVE0Z19ZRnFWanpYZEUtVVk1ZEdXTDl1Szl4aWV4bUwxWUJMNUVQYW1ieXQtVUJlX0huZnVlTjh3dWk5TXpudWhSYkE?oc=5)
 
@@ -350,22 +430,6 @@ Fonte: [Tutto C](https://news.google.com/rss/articles/CBMinwFBVV95cUxQS1k0VVA0V2
 2026-12-05
 
 Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMilwFBVV95cUxPOFRQM0Z6djRlYWxEWkswQkp2d1lscDd1ZzA4SzRKQmtKVDgwNEZnYVpzY05vZk02NzQ1aTV0YnF3Q29ERmtOY01TUllTemdaWTNGUG1uOEp4TW5pMXF6R3hDRGhsNHJib2JFSDdxVEZFdk9JbXZQNjRyNmRmRFZxSmFWRHdkUThGc0ZqQkJhSDBBeWh1VXo4?oc=5)
-
----
-
-### [Dumfries, malumore al Real Madrid. L’ex Inter ha giocato solo 10 minuti in cinque partite - Io Tifo Inter](https://news.google.com/rss/articles/CBMivgFBVV95cUxQeE43TXBRVmdCS1d1QkhxbHlGdDFHTTd0cjVVSjk0eEVQbWVKQjVraHJ0QmROcEdZcXpYTzNpei1BbVdJWDlDclZtSTdFV2UzQkhwbTcyZmlmQ1ktd29pOUEzSzV5SlRxMWhpWFVnLUhJNGFmdlRmNTFrOTh6Mk8tVGpmaWFKUUc0MU1fcXduWldGY1YtOUJDYTNpNHAyemFaVDZHYUFZbEVyYW05UVJRSVNPZHliQzRtRjF1OG5n?oc=5)
-
-2026-12-05
-
-Fonte: [Io Tifo Inter](https://news.google.com/rss/articles/CBMivgFBVV95cUxQeE43TXBRVmdCS1d1QkhxbHlGdDFHTTd0cjVVSjk0eEVQbWVKQjVraHJ0QmROcEdZcXpYTzNpei1BbVdJWDlDclZtSTdFV2UzQkhwbTcyZmlmQ1ktd29pOUEzSzV5SlRxMWhpWFVnLUhJNGFmdlRmNTFrOTh6Mk8tVGpmaWFKUUc0MU1fcXduWldGY1YtOUJDYTNpNHAyemFaVDZHYUFZbEVyYW05UVJRSVNPZHliQzRtRjF1OG5n?oc=5)
-
----
-
-### [Febbre tifoide, il batterio resiste sempre più agli antibiotici](https://news.google.com/rss/articles/CBMirwFBVV95cUxQOEp6S3N2cktxQnlNV3dOQnZTeU00RHlDc1o1cEgweHN3TVdRc1RkMVhsSUdBY1dEeWZRNENxXzZiX2g5U1RxeW5jMWlkY2pLamlHdDh1NVBJbUc3N0t3WC1RWmUtY0NVejh5dGdhc2ZIRnp4UUZtYkRBYlZmb1NQODVXY3FpSnA2Z19tT3NldTdtUHJJaDJqdkxvMllEX0V4c3NDMUdocGRmLTBzemFv?oc=5)
-
-2026-11-28
-
-Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMirwFBVV95cUxQOEp6S3N2cktxQnlNV3dOQnZTeU00RHlDc1o1cEgweHN3TVdRc1RkMVhsSUdBY1dEeWZRNENxXzZiX2g5U1RxeW5jMWlkY2pLamlHdDh1NVBJbUc3N0t3WC1RWmUtY0NVejh5dGdhc2ZIRnp4UUZtYkRBYlZmb1NQODVXY3FpSnA2Z19tT3NldTdtUHJJaDJqdkxvMllEX0V4c3NDMUdocGRmLTBzemFv?oc=5)
 
 ---
 

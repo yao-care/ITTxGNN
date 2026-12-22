@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Oxacillin. 4 indicazioni previste."
 permalink: /news/oxacillin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Notizie su Oxacillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Oxacillin?">
-<strong>Oxacillin</strong> conta attualmente <strong>5 notizie</strong> e 4 indicazioni previste.
+<strong>Oxacillin</strong> conta attualmente <strong>8 notizie</strong> e 4 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,37 @@ Questa pagina combina le indicazioni previste dall’IA per Oxacillin con le ult
 <p><a href="{{ '/drugs/oxacillin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (8)
+
+### [“Non passava neanche con la morfina”: Samantha De Grenet in tv torna sull’intervento d’urgenza per un’artrite settica](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaDVod08weUpRM1JUbzF0cXR5aXRwYXBDcUtaeHhHVEo2UElranVhMnlXM2JLaEQ0eVJveTVyY01yd0phTFo3X01TMGJxeXZGLVJ0MEIxOGhOYlRkeVFxSy03MEQzR3ZRNzZhUnEtNjVpckh5VFBjMmdLUWJpb2ExRkplN0F4NFJZ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">artrite settica</span>
+
+<span class="news-basis">Collegamento: “artrite settica” → indicazione prevista «Artrite batterica (bacterial arthritis)» (L5)</span>
+
+Fonte: [Gossip.it](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaDVod08weUpRM1JUbzF0cXR5aXRwYXBDcUtaeHhHVEo2UElranVhMnlXM2JLaEQ0eVJveTVyY01yd0phTFo3X01TMGJxeXZGLVJ0MEIxOGhOYlRkeVFxSy03MEQzR3ZRNzZhUnEtNjVpckh5VFBjMmdLUWJpb2ExRkplN0F4NFJZ?oc=5)
+
+---
+
+### [Verissimo Samantha De Grenet racconta l’artrite settica | Salva per miracolo ho creduto di morire - Zazoom Social News](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRS04WnNQanh3WEFPWmZNMUhhdklpNUUzeV9NYzR4RlVmVjd3V0o4Z3Z1M0RMN3RGUk5CWWJibWM2UjdoQ3hYdnJkWUdBaGFzMWhHNFI4X1NNTTBuWDNhWjM1cktUSmpIZVdyak1uODFaMEZaMUg5UnhXaDRRNUNpS0JTUmFGYlNKS3l5Z2E4WUZpTzUxRFNhbVdVVkVVNUFxQk91OVNscXJPTk5LdGhhSmZOM2o2bnRjTDVwS0dzWlRVdjJabmdKMFVPZDd4ZWhVc0x3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">artrite settica</span>
+
+<span class="news-basis">Collegamento: “artrite settica” → indicazione prevista «Artrite batterica (bacterial arthritis)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRS04WnNQanh3WEFPWmZNMUhhdklpNUUzeV9NYzR4RlVmVjd3V0o4Z3Z1M0RMN3RGUk5CWWJibWM2UjdoQ3hYdnJkWUdBaGFzMWhHNFI4X1NNTTBuWDNhWjM1cktUSmpIZVdyak1uODFaMEZaMUg5UnhXaDRRNUNpS0JTUmFGYlNKS3l5Z2E4WUZpTzUxRFNhbVdVVkVVNUFxQk91OVNscXJPTk5LdGhhSmZOM2o2bnRjTDVwS0dzWlRVdjJabmdKMFVPZDd4ZWhVc0x3?oc=5) · [Il Difforme](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNWRxV1E3a19qZm1ZcUVNMXptR2NlTGRvQi1uOFJZMGdnQzhOUE1wRzI4TnRISHE4SXFuQl85dXQ2UlZSeTdmYTNpS2ZuTElxNm0yb3RNR2dBZzRsQUZqZFBMQmljRXhVWFE1RUxzOGVnMl9YOTE4dUUwOXFHZHdhTlYtRWE?oc=5)
+
+---
+
+### [Samantha De Grenet: “Sono stata operata per artrite settica, ho pensato di morire” - Spot and Web](https://news.google.com/rss/articles/CBMiqgJBVV95cUxPdHpuUVVhVXNnT3JJU2hJX1lDSkVJVTNBUGwtSFZMQnhOLVN1X21CV0ZJRjI5czJYbXVRbjNBSmZmM3ZfMTNQZUdCSG5LTU5zdkM0dnhRdXg0SkQ0ZUZqamM3Q09ZUUxfNmZhSFlmQnBLc25sQzZtR2d3MU9MZ2ZNbVYySm9Ic01NNXFSZGZkeWZQdVFXN3R0ckw1M1l3bVNZQTZ1OHdCRW5MRzh6S0phRTRVYlB2bEJ6clhHNUZqOUpNMGhvdnpHQ0ZEOXFkaVAwdmk1eFphcmZ1bkRfMHBkS014eGloTkVHRmhxY1dScTN1Mnl3UExVZnFsOWNrUnJnZnlOY2kwd25Wdm9JMzJ1MWFQZ1pPdnJTdnd0TUNuTjhpQ1ZVVmx3UlRn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">artrite settica</span>
+
+<span class="news-basis">Collegamento: “artrite settica” → indicazione prevista «Artrite batterica (bacterial arthritis)» (L5)</span>
+
+Fonte: [Spot and Web](https://news.google.com/rss/articles/CBMiqgJBVV95cUxPdHpuUVVhVXNnT3JJU2hJX1lDSkVJVTNBUGwtSFZMQnhOLVN1X21CV0ZJRjI5czJYbXVRbjNBSmZmM3ZfMTNQZUdCSG5LTU5zdkM0dnhRdXg0SkQ0ZUZqamM3Q09ZUUxfNmZhSFlmQnBLc25sQzZtR2d3MU9MZ2ZNbVYySm9Ic01NNXFSZGZkeWZQdVFXN3R0ckw1M1l3bVNZQTZ1OHdCRW5MRzh6S0phRTRVYlB2bEJ6clhHNUZqOUpNMGhvdnpHQ0ZEOXFkaVAwdmk1eFphcmZ1bkRfMHBkS014eGloTkVHRmhxY1dScTN1Mnl3UExVZnFsOWNrUnJnZnlOY2kwd25Wdm9JMzJ1MWFQZ1pPdnJTdnd0TUNuTjhpQ1ZVVmx3UlRn?oc=5) · [Zazoom Social News](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdWk5bUhvVXZNNFEyMS1KYUdiWERXTkprYU1Nam5UVlcyRkQySEM1VG5aaUU4MzNfdU9mNFYyal9ZSUhvdk4xcnpLRnh0RG9mSDI1dDRsQzZWdjhVUnBscS1IakdkQm11OENaWXRUcHlaUjJYMmZZSHNzNnl0bXNmOC1KbnU4TVN3dnpkWThkNkl4ZHA2NEFtZktrMDY2RmI5YUxTMzRMTExWZlA1cmRzckJCY3ZMbmZTc0dzbnNR?oc=5)
+
+---
 
 ### [Dalla pressione alla cistite: 5 benefici dei mirtilli rossi per la salute - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaEpteDJISGpfeWRXWUZJN2hHdkdjMXJpWk1YVTNkTUw4b0psemVIQS1xVGVROEdsUGNRTjlhY3V0X3pWZDJfQy1naUhzSFJNNzhUcFB5cHJaR1p4c0E4Q1V0bHFoTGlBM1Y2bzB5OW9ta2JwTWFIa0ZnSmFuR2gzY0ZhZWtTMXJHNS1SMmlsYWlHSVJMa0xoZGxjVEdRUVYyVDl2eUd6U2pHSUtISy0tZ0lSdVNLQTVxaFhZWGpEbGlPTHhPb1hicDBBejNLa05HMUxJc2VxZ1d2YjFSVmtnbkFlVEs?oc=5)
 

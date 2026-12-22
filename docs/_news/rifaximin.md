@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Rifaximin. 6 indicazioni previste."
 permalink: /news/rifaximin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-21
 ---
 
 # Notizie su Rifaximin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Rifaximin?">
-<strong>Rifaximin</strong> conta attualmente <strong>28 notizie</strong> e 6 indicazioni previste.
+<strong>Rifaximin</strong> conta attualmente <strong>38 notizie</strong> e 6 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,107 @@ Questa pagina combina le indicazioni previste dall’IA per Rifaximin con le ult
 <p><a href="{{ '/drugs/rifaximin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (28)
+## Notizie correlate (38)
+
+### [Ladispoli, Ascani si candida e stringe un patto elettorale con Paolacci per Cerveteri](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX21zWjRydFQxRFRqX2pNLVd2czZ3ZkF4YjhpenJMTEhDcVlFTGZ5X3YtdnZkck5KbGJWYnpaOXZUczhObDIwVUFVS0gtbUlnZG9TRFlyODF4azd3cWYtTG9fYWJjcGdTbWpmQ0xIal9aeXhCaUZ5MWZrWkY2MW10czA4azl4Qk0zbF8xQVFRUGNZYWhqX25hNkhkREVFeEM2RWNNdU1WM0E?oc=5)
+
+2026-12-21 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [TalkCity.it](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX21zWjRydFQxRFRqX2pNLVd2czZ3ZkF4YjhpenJMTEhDcVlFTGZ5X3YtdnZkck5KbGJWYnpaOXZUczhObDIwVUFVS0gtbUlnZG9TRFlyODF4azd3cWYtTG9fYWJjcGdTbWpmQ0xIal9aeXhCaUZ5MWZrWkY2MW10czA4azl4Qk0zbF8xQVFRUGNZYWhqX25hNkhkREVFeEM2RWNNdU1WM0E?oc=5)
+
+---
+
+### [Fano guarda Pesaro: serve un nuovo palas, Torrette si candida: «All’ex Fantasy World è perfetto». Opera da 15 milioni - Corriere Adriatico](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcjRMSTZIVUlxQWllb3NoRXRpVTNlbU94a0p1M3J2VFA4QnEtS25xWjhRS1N3UEFNSnJOWFhVWTI2eXg3alRHWjhKQjJpeml3SFU3VWJPUjRyT3VEaWZUUlFXeUVMVFB5OGNjdGF3YThCR0NMTjRDaGNHMzBrTWZBUkl4M1V2eU5SOVIzanNlNEFmZmdjTFFGanRzM3V1VmNLTkR4blBIYXdHbzBQSEpXNGNUS0RqT0Fxek9sbEpTMUZQZlZ0WTh1M3NMUmhZOG1PWjRKdWdISdIB3AFBVV95cUxQdGJoZUtBQWhkX0N5MWVWenQzRkpFdTJJbURQYXBZUUFmSVZWTnBLMnROeVpteWhTWnpUNWtqRDZ2TnhTbUNwUzA2UFkyVVFUamhoN1U2WHBZQ19FOVVKU25JWHBEUTE1dW1pdTA5Q3pBLTZfQ1g1aDR1OXVnOVVobTdLcDVpTW52QVJyR2V5N2QxQ2RwRnU2WWY0cWlzc3czUTkzeVRaeXJ1eFU1OE1lN3AzemlLWnY4WXFrenFzcUZXckJ1V1NaWDRwcHVRakJ5RU41dG96elVGLXlL?oc=5)
+
+2026-12-21 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [Corriere Adriatico](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcjRMSTZIVUlxQWllb3NoRXRpVTNlbU94a0p1M3J2VFA4QnEtS25xWjhRS1N3UEFNSnJOWFhVWTI2eXg3alRHWjhKQjJpeml3SFU3VWJPUjRyT3VEaWZUUlFXeUVMVFB5OGNjdGF3YThCR0NMTjRDaGNHMzBrTWZBUkl4M1V2eU5SOVIzanNlNEFmZmdjTFFGanRzM3V1VmNLTkR4blBIYXdHbzBQSEpXNGNUS0RqT0Fxek9sbEpTMUZQZlZ0WTh1M3NMUmhZOG1PWjRKdWdISdIB3AFBVV95cUxQdGJoZUtBQWhkX0N5MWVWenQzRkpFdTJJbURQYXBZUUFmSVZWTnBLMnROeVpteWhTWnpUNWtqRDZ2TnhTbUNwUzA2UFkyVVFUamhoN1U2WHBZQ19FOVVKU25JWHBEUTE1dW1pdTA5Q3pBLTZfQ1g1aDR1OXVnOVVobTdLcDVpTW52QVJyR2V5N2QxQ2RwRnU2WWY0cWlzc3czUTkzeVRaeXJ1eFU1OE1lN3AzemlLWnY4WXFrenFzcUZXckJ1V1NaWDRwcHVRakJ5RU41dG96elVGLXlL?oc=5)
+
+---
+
+### [Monte Amiata, Giacomo Bisconti si candida alla presidenza FISI: «Oltre il traguardo» - Maremma News](https://news.google.com/rss/articles/CBMivAFBVV95cUxOV0Vvclh6NzBOd2RJU1pKak53Y1NRLUMyMk1rLTJZeW56czFWbnpTLUY5YlFnSGxfdF9WYW8tYVBIN19YQnNQbWlwLWRMQWVWaDNQXzNYalZCOW1VT2E2NjdDVWRFdS0yVkl1MnNyeWVEZi1zNzBuOVgwbHVRbjlyWGxaanNqZlpuOXR0eWdiUUg1R280Vzc0NHFoWGpxZDBGTTNyTUNuZEwyX3EtMHowUmFKMWtOSlZ0dFo4Xw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [Maremma News](https://news.google.com/rss/articles/CBMivAFBVV95cUxOV0Vvclh6NzBOd2RJU1pKak53Y1NRLUMyMk1rLTJZeW56czFWbnpTLUY5YlFnSGxfdF9WYW8tYVBIN19YQnNQbWlwLWRMQWVWaDNQXzNYalZCOW1VT2E2NjdDVWRFdS0yVkl1MnNyeWVEZi1zNzBuOVgwbHVRbjlyWGxaanNqZlpuOXR0eWdiUUg1R280Vzc0NHFoWGpxZDBGTTNyTUNuZEwyX3EtMHowUmFKMWtOSlZ0dFo4Xw?oc=5)
+
+---
+
+### [Roberto Vannacci “si candida contro di noi. Auguri”: chi gli chiude la porta in faccia - Libero Quotidiano](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZHNaN0RueE1vSHZLTWswYXlDNmZWX1pqLU1xazJqckJNZ0preWN3UzM5a2otQU1jOF9WQmRfaDd4bFdHZTJTZmh5cjZPUjJfWmhBVDN4U0dlbnhySEtCVlZpUk9mVWUzZEZ3ZWFfZHhsdUI1amI3cUQ5YlhQbkw0emdNeTdiVUxHRDFvLVh1ZXh1eGFVZUxjSVVKQ1hKYkw1amRNWWQzaHRkelh2VHNraHA3ckdyMk1odGxFb2l6SnlaaUR4SlBjVw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [Libero Quotidiano](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZHNaN0RueE1vSHZLTWswYXlDNmZWX1pqLU1xazJqckJNZ0preWN3UzM5a2otQU1jOF9WQmRfaDd4bFdHZTJTZmh5cjZPUjJfWmhBVDN4U0dlbnhySEtCVlZpUk9mVWUzZEZ3ZWFfZHhsdUI1amI3cUQ5YlhQbkw0emdNeTdiVUxHRDFvLVh1ZXh1eGFVZUxjSVVKQ1hKYkw1amRNWWQzaHRkelh2VHNraHA3ckdyMk1odGxFb2l6SnlaaUR4SlBjVw?oc=5)
+
+---
+
+### [Elezioni a Cosenza, De Cicco rompe gli indugi e si candida a sindaco - Gazzetta del Sud](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWmc3ZlpkZ21kb2lzVG96cGVsazRvOGtlNEZDcnNWTW9xbEpDdlc5TVdhcTI4OVFNMVFMT0s2aGpXUi1fU0E1ZHkxOF93ZUxRYU11V2E5MWxZdTluak5TTXh2RG5kb2hyMm1ibDhzWVNRRVRpTkJkNS1pQkdGNmxkUUVfazhTM3hILVFRaHhIX3hJR3l1aG9HR1poanp5QWtqaFlhNlRCd2g1MnlqVXFCUUhUVGJ6M051dVJmMDd0UTN6eHN0NGVHeG44dmVfcUF5ckRXcDNuSVJGLVVuX0lvRE9sN2FDTDNvZ25EUnpnNjFqM21PTl8zVF9hTUw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [Gazzetta del Sud](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWmc3ZlpkZ21kb2lzVG96cGVsazRvOGtlNEZDcnNWTW9xbEpDdlc5TVdhcTI4OVFNMVFMT0s2aGpXUi1fU0E1ZHkxOF93ZUxRYU11V2E5MWxZdTluak5TTXh2RG5kb2hyMm1ibDhzWVNRRVRpTkJkNS1pQkdGNmxkUUVfazhTM3hILVFRaHhIX3hJR3l1aG9HR1poanp5QWtqaFlhNlRCd2g1MnlqVXFCUUhUVGJ6M051dVJmMDd0UTN6eHN0NGVHeG44dmVfcUF5ckRXcDNuSVJGLVVuX0lvRE9sN2FDTDNvZ25EUnpnNjFqM21PTl8zVF9hTUw?oc=5)
+
+---
+
+### [Sylla si candida: "Mi piacerebbe giocare in un grande club come il Milan. Forse arrivo già a gennaio" - Pianeta Milan](https://news.google.com/rss/articles/CBMi4gFBVV95cUxORzgwUFZnSkJVTXZZa0ZXNkItbXdkUFJtblhFVzRYRVdvMHhub2NGTzh0aGFWbXJiTnJyOXZUOTJnTE9aN2FSbEE2WThwb29oYlRjeUdENkZvR0ZleG5lbjRJdWV6bVVLWXUxbEp0aWhaTU5wem04MnBVVTNvWDFOTUtiRjcycG9LUF96akF2S2c3dk9oMktBVlhLel9HMnB2ZDZwT2JMRHRLMTVjWGM3NzNuWkYtSWNCXzVmZW5lVV80Nl9KdDRWdGhzVThjWWxQYjhyclRJWEdXRmxjdTVocXlB0gHnAUFVX3lxTE5EakdaV1NxTUMtb216c2ZXbW9pMjdvX1d3cWhYeThPbEE5akhoMS1DdjBtZlpjOURJVldEZWp3UjJ1T3ZaQzdkc0d6ek9LWmNlUWloZWFVbW51dm92eGFobldKSTV3T3ZJVmNVUkJSNGxmbTBmSldqOHFlRUtYeWhfOGpueDJXR21RVW9NN2R1NFJsMUR1UWcxa3hnWkt1N2dPUHBRVHhHUDEwcVN0akN1M0E5Nmt0RExYYjJ6NF9SZXJuUHdsaWhUaU1SaUxiOEVYR2lHb255N2JYMUZuOVF0REJNREVNYw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [Pianeta Milan](https://news.google.com/rss/articles/CBMi4gFBVV95cUxORzgwUFZnSkJVTXZZa0ZXNkItbXdkUFJtblhFVzRYRVdvMHhub2NGTzh0aGFWbXJiTnJyOXZUOTJnTE9aN2FSbEE2WThwb29oYlRjeUdENkZvR0ZleG5lbjRJdWV6bVVLWXUxbEp0aWhaTU5wem04MnBVVTNvWDFOTUtiRjcycG9LUF96akF2S2c3dk9oMktBVlhLel9HMnB2ZDZwT2JMRHRLMTVjWGM3NzNuWkYtSWNCXzVmZW5lVV80Nl9KdDRWdGhzVThjWWxQYjhyclRJWEdXRmxjdTVocXlB0gHnAUFVX3lxTE5EakdaV1NxTUMtb216c2ZXbW9pMjdvX1d3cWhYeThPbEE5akhoMS1DdjBtZlpjOURJVldEZWp3UjJ1T3ZaQzdkc0d6ek9LWmNlUWloZWFVbW51dm92eGFobldKSTV3T3ZJVmNVUkJSNGxmbTBmSldqOHFlRUtYeWhfOGpueDJXR21RVW9NN2R1NFJsMUR1UWcxa3hnWkt1N2dPUHBRVHhHUDEwcVN0akN1M0E5Nmt0RExYYjJ6NF9SZXJuUHdsaWhUaU1SaUxiOEVYR2lHb255N2JYMUZuOVF0REJNREVNYw?oc=5)
+
+---
+
+### [Pamini si candida al Consiglio degli Stati](https://news.google.com/rss/articles/CBMitgFBVV95cUxQRjB6V2ZmQTBZWVlMYWNLQmpwc0NYYnlXSFdCMGhZMWFDeUdybXpQQ2g3Z3lXV0hfdDVSQlZmZGIyVy1Gd3FnbFlob2I1RnRXNlU0S2ZtbGNZdDY0dV9fdFJWWGoyWUF2ZTlNUlhyT2NDSGZVTlpDSnBVOEsyejREM3NEaFJvYmlmWlVmU3Z2YVJyMEFXanBtazQ2Rks5MnNtSW5wdUw4SW5wVER0cXVEX0xuM3pWZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [RSI](https://news.google.com/rss/articles/CBMitgFBVV95cUxQRjB6V2ZmQTBZWVlMYWNLQmpwc0NYYnlXSFdCMGhZMWFDeUdybXpQQ2g3Z3lXV0hfdDVSQlZmZGIyVy1Gd3FnbFlob2I1RnRXNlU0S2ZtbGNZdDY0dV9fdFJWWGoyWUF2ZTlNUlhyT2NDSGZVTlpDSnBVOEsyejREM3NEaFJvYmlmWlVmU3Z2YVJyMEFXanBtazQ2Rks5MnNtSW5wdUw4SW5wVER0cXVEX0xuM3pWZw?oc=5)
+
+---
+
+### [De Cicco si candida a sindaco di Cosenza: “È una scelta presa insieme a un gruppo coeso”](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa0ZqTG5aMGlMRl9SZ1lmLUhJU016R0xONmU3a1RSSnVBcGE3ZU1GaGhZTldsWWViWHNNczZ4aTNuaEtHc29hQ2VDaTI5aF9sVmhLUW9Eb1dPci1vaVdZQktzTlk2dC0yMEFPNzlGMWQ1YmxuU3pYb213Y2sxTU9jaVBMeEFCeGRFS2s4Y3h6SlE4a0paSmwwdkZHcWYwSnFjNW9GZnBUTGw1OC1BaTlQYWlIU2Z2T29XQl9vZ1pFUkVrVlloM3UyeVczaGp4ZmZPZlpB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [IlDispaccio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa0ZqTG5aMGlMRl9SZ1lmLUhJU016R0xONmU3a1RSSnVBcGE3ZU1GaGhZTldsWWViWHNNczZ4aTNuaEtHc29hQ2VDaTI5aF9sVmhLUW9Eb1dPci1vaVdZQktzTlk2dC0yMEFPNzlGMWQ1YmxuU3pYb213Y2sxTU9jaVBMeEFCeGRFS2s4Y3h6SlE4a0paSmwwdkZHcWYwSnFjNW9GZnBUTGw1OC1BaTlQYWlIU2Z2T29XQl9vZ1pFUkVrVlloM3UyeVczaGp4ZmZPZlpB?oc=5)
+
+---
+
+### [Fabrizio De Santis si candida a sindaco: l'annuncio durante il brindisi natalizio - Ciociaria Oggi](https://news.google.com/rss/articles/CBMizwFBVV95cUxPaTRTdzRpR2hJeVF0SnpUellveFRJdjhmQzQ1T3g0azdtZG5rNGlER2lFZVY0XzZyVFJXclRSSzdFbXJvS1Nwc2p1OE1GU1ROcG8zSE9HUy00X0RBOWtTSGRSclZ6ZVFjRlFPOFF2cTFwdkcyM185RFRyTFZrSnVmaFFCcHBGM09sZ0N1RlNSZzVNN0U4eUdnTjNqdzhzUlRyY3VvTFAxVnF0YmtBZFZIMkFNUGtuVmlmRjRxa1ZkaW1PS2V5S2lReXFjMk9MdHc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [Ciociaria Oggi](https://news.google.com/rss/articles/CBMizwFBVV95cUxPaTRTdzRpR2hJeVF0SnpUellveFRJdjhmQzQ1T3g0azdtZG5rNGlER2lFZVY0XzZyVFJXclRSSzdFbXJvS1Nwc2p1OE1GU1ROcG8zSE9HUy00X0RBOWtTSGRSclZ6ZVFjRlFPOFF2cTFwdkcyM185RFRyTFZrSnVmaFFCcHBGM09sZ0N1RlNSZzVNN0U4eUdnTjNqdzhzUlRyY3VvTFAxVnF0YmtBZFZIMkFNUGtuVmlmRjRxa1ZkaW1PS2V5S2lReXFjMk9MdHc?oc=5)
+
+---
+
+### [Francesco De Cicco si candida a sindaco: "Cosenza ce l’ho nell’anima" - il Dot](https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1daYzFLWmc4WEVVbTkwb1c3Sk9VVDlleEs2U0IyVDR5bmVwb3NTLXAxdGJpUWRJTTl1Qkl4UnJjenNyRVZGOVZ1VW1ISjdqZDMxWEpwd3lKbmc5VW5Pa0tYQS1IYWRIcTdnRC13QnpPUTVGUFo0VkotVGFXcU5wQXp3U1JqS1NmZnlnVnBoNXNQeTRLaW5NVFQ5bw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [il Dot](https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1daYzFLWmc4WEVVbTkwb1c3Sk9VVDlleEs2U0IyVDR5bmVwb3NTLXAxdGJpUWRJTTl1Qkl4UnJjenNyRVZGOVZ1VW1ISjdqZDMxWEpwd3lKbmc5VW5Pa0tYQS1IYWRIcTdnRC13QnpPUTVGUFo0VkotVGFXcU5wQXp3U1JqS1NmZnlnVnBoNXNQeTRLaW5NVFQ5bw?oc=5)
+
+---
 
 ### [Best Buy candida il CTO di Starbucks Anand Varadarajan a un seggio nel consiglio di amministrazione - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTVBOZW43VnhFNzJDdlVPdGJISDVza3JzSGtvV0lqWUZDTWx6UnVqVmdxNG50OUN0WE9TWkx0MGNNSnBzRk1BM0plMktGT1c1dXdOSG1rOUswSTRibGxmUl9PWjRfcUlOcExBSXROcGV0THl1ZGIyNzZQbWYwOEl6VG4zUGtLTjMyOV9DQnp5NkZHY2laVFI0TW5Rbmk0QVczSDlYanFkVEJEM3YwRGlRa3FGVEdYeXVFbDRHNFJ0WkwtZkdBdVVuOXc2cE5HVmw5N1RyM2xYNGhTX25UdE9BOENsSGFxWkRIN1E?oc=5)
 
