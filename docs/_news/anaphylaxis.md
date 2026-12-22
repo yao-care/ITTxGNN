@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su anafilassi (anaphylaxis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su anafilassi (anaphylaxis). 18 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su anafilassi (anaphylaxis). 19 notizie, 2 farmaci correlati."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su anafilassi (anaphylaxis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano anafilassi (anaphylaxis)?">
-<strong>anafilassi (anaphylaxis)</strong> conta attualmente <strong>18 notizie</strong> e 2 farmaci correlati.
+<strong>anafilassi (anaphylaxis)</strong> conta attualmente <strong>19 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «anafilassi�
 </ul>
 </div>
 
-## Notizie correlate (18)
+## Notizie correlate (19)
 
 ### [Anafilassi, fondamentale riconoscere i segnali e sapere come intervenire - Milano Finanza](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMjVNWUQzRjg1dUhGNmp1bko0alJrMEFoc1dtUnNvUHU3c0ZWVk9LZmw3NTQteTdiaWZ2TGdaNnZ2Z0xnV0sta2U3WUdkbTJyYW5vQXpsX0VzQVJvSWlLUmNoaXV0bmNJdWNfSlNlNl9nYk85dXJVbnE2VGI3S0RkWTJOVV9ValI1NnpNLThWS1NkVGVqUlVpZ2x3RnBaenNlVTMtbG9ILTZWdHdhTXhKemhYZjhZRFloMmZDSmVyNjZZUQ?oc=5)
 
@@ -46,6 +46,14 @@ Fonte: [Milano Finanza](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMjV
 2026-12-18
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNkFYQVpFYUJGN0lycWFsekpGaDJ3eDNfTE9TNHRKUlRVMXlaRFpMeEU3ekdDYi0tS2FzVnJNSzFZY19DUlBQU3hBMW1SN3JHZEdkajlXX3h3U24wR2QxLWJfaGZKWFhQak9MOUw1eFJDekQ1NHNaRGN5TG1NS0dMZzJRZDQ2NktzS2l5UGhKT051YmJuN1U0VElEMzljOG1P?oc=5)
+
+---
+
+### [Il danno nello strato protettivo dei vasi sanguigni apre vie di fronte all’anafilassi](https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTBzMmFSQWJielNic3U3V1U2LUt2NmZ2UjhTR05WZG5xYjdoSWhVVDlTUUpmMUptTWVuZ1ZtQ2drZUo4R0E3RllOTzhRbVcwazdIX3hPakVLa3ZCbDRCcHY1cW50UU1mVldEemFXT0lidllzWkVWbEF2M3k0Y3RuNDNIbk5hOENsUjBrRU8xWmxZVFZSYy1jOWlxTEJUQ2REc3JQWV9mYWlZYl9fSFh6X2o2eEFwNWlzV1NhQmtR0gHDAUFVX3lxTE8wNGpQZ2QwMWpkbnYweVNWY1hsVnV5N3A1NjlDNktFb01nbHJ5OW5CaGVGaERuUzN4RlJoUy13X1hpUC1rWXNGSUV0VElUR1hXeldQM1RmTW5rdG10LVVZemFvSjAyV25QNWlac3lWR3l0N1k5dURUZl9OZ3VROWxOUlN2c050VDRyemtycHZBOUYwSkNqUVdzQkVZMl9ieHFaRHI5dUJsbVFaOEJzbF8xTmpXcHpJVld6N21jMGdlTzRHNA?oc=5)
+
+2026-12-17
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTBzMmFSQWJielNic3U3V1U2LUt2NmZ2UjhTR05WZG5xYjdoSWhVVDlTUUpmMUptTWVuZ1ZtQ2drZUo4R0E3RllOTzhRbVcwazdIX3hPakVLa3ZCbDRCcHY1cW50UU1mVldEemFXT0lidllzWkVWbEF2M3k0Y3RuNDNIbk5hOENsUjBrRU8xWmxZVFZSYy1jOWlxTEJUQ2REc3JQWV9mYWlZYl9fSFh6X2o2eEFwNWlzV1NhQmtR0gHDAUFVX3lxTE8wNGpQZ2QwMWpkbnYweVNWY1hsVnV5N3A1NjlDNktFb01nbHJ5OW5CaGVGaERuUzN4RlJoUy13X1hpUC1rWXNGSUV0VElUR1hXeldQM1RmTW5rdG10LVVZemFvSjAyV25QNWlac3lWR3l0N1k5dURUZl9OZ3VROWxOUlN2c050VDRyemtycHZBOUYwSkNqUVdzQkVZMl9ieHFaRHI5dUJsbVFaOEJzbF8xTmpXcHpJVld6N21jMGdlTzRHNA?oc=5)
 
 ---
 

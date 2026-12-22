@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su sindromi mielodisplastiche (myelodysplastic syndrome)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su sindromi mielodisplastiche (myelodysplastic syndrome). 1 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su sindromi mielodisplastiche (myelodysplastic syndrome). 1 notizie, 2 farmaci correlati."
 permalink: /news/myelodysplastic-syndrome/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su sindromi mielodisplastiche (myelodysplastic syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano sindromi mielodisplastiche (myelodysplastic syndrome)?">
-<strong>sindromi mielodisplastiche (myelodysplastic syndrome)</strong> conta attualmente <strong>1 notizie</strong> e 1 farmaci correlati.
+<strong>sindromi mielodisplastiche (myelodysplastic syndrome)</strong> conta attualmente <strong>1 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «sindromi mi
 <p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/cortisone/' | relative_url }}">Cortisone</a></li>
+<li><a href="{{ '/drugs/fludarabina/' | relative_url }}">Fludarabina</a></li>
 </ul>
 </div>
 

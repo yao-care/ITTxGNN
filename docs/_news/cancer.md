@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su tumore (cancer)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su tumore (cancer). 50 notizie, 6 farmaci correlati."
+description: "Notizie sulla salute su tumore (cancer). 50 notizie, 8 farmaci correlati."
 permalink: /news/cancer/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano tumore (cancer)?">
-<strong>tumore (cancer)</strong> conta attualmente <strong>50 notizie</strong> e 6 farmaci correlati.
+<strong>tumore (cancer)</strong> conta attualmente <strong>50 notizie</strong> e 8 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -28,9 +28,11 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tumore» ed
 <ul>
 <li><a href="{{ '/drugs/clobetasol/' | relative_url }}">Clobetasol</a></li>
 <li><a href="{{ '/drugs/everolimus/' | relative_url }}">Everolimus</a></li>
+<li><a href="{{ '/drugs/fludarabina/' | relative_url }}">Fludarabina</a></li>
 <li><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">Mercaptopurine</a></li>
 <li><a href="{{ '/drugs/procarbazine/' | relative_url }}">Procarbazine</a></li>
 <li><a href="{{ '/drugs/regorafenib/' | relative_url }}">Regorafenib</a></li>
+<li><a href="{{ '/drugs/vinorelbina/' | relative_url }}">Vinorelbina</a></li>
 <li><a href="{{ '/drugs/vinorelbine/' | relative_url }}">Vinorelbine</a></li>
 </ul>
 </div>

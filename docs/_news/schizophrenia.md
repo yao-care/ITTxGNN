@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su schizofrenia (schizophrenia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su schizofrenia (schizophrenia). 11 notizie, 8 farmaci correlati."
+description: "Notizie sulla salute su schizofrenia (schizophrenia). 11 notizie, 12 farmaci correlati."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su schizofrenia (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano schizofrenia (schizophrenia)?">
-<strong>schizofrenia (schizophrenia)</strong> conta attualmente <strong>11 notizie</strong> e 8 farmaci correlati.
+<strong>schizofrenia (schizophrenia)</strong> conta attualmente <strong>11 notizie</strong> e 12 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -27,11 +27,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «schizofreni
 <p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/apomorphine/' | relative_url }}">Apomorphine</a></li>
+<li><a href="{{ '/drugs/bromocriptina/' | relative_url }}">Bromocriptina</a></li>
 <li><a href="{{ '/drugs/bromocriptine/' | relative_url }}">Bromocriptine</a></li>
+<li><a href="{{ '/drugs/orfenadrina/' | relative_url }}">Orfenadrina</a></li>
 <li><a href="{{ '/drugs/orphenadrine/' | relative_url }}">Orphenadrine</a></li>
 <li><a href="{{ '/drugs/pramipexole/' | relative_url }}">Pramipexole</a></li>
 <li><a href="{{ '/drugs/ropinirole/' | relative_url }}">Ropinirole</a></li>
+<li><a href="{{ '/drugs/rotigotina/' | relative_url }}">Rotigotina</a></li>
 <li><a href="{{ '/drugs/rotigotine/' | relative_url }}">Rotigotine</a></li>
+<li><a href="{{ '/drugs/selegilina/' | relative_url }}">Selegilina</a></li>
 <li><a href="{{ '/drugs/selegiline/' | relative_url }}">Selegiline</a></li>
 </ul>
 </div>

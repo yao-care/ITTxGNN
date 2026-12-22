@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Tourette (tourette syndrome)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Tourette (tourette syndrome). 16 notizie, 10 farmaci correlati."
+description: "Notizie sulla salute su Tourette (tourette syndrome). 16 notizie, 13 farmaci correlati."
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su Tourette (tourette syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Tourette (tourette syndrome)?">
-<strong>Tourette (tourette syndrome)</strong> conta attualmente <strong>16 notizie</strong> e 10 farmaci correlati.
+<strong>Tourette (tourette syndrome)</strong> conta attualmente <strong>16 notizie</strong> e 13 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -26,10 +26,12 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Tourette» 
 <strong>Farmaci con un'indicazione prevista correlata</strong>
 <p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/atomoxetina/' | relative_url }}">Atomoxetina</a></li>
 <li><a href="{{ '/drugs/atomoxetine/' | relative_url }}">Atomoxetine</a></li>
 <li><a href="{{ '/drugs/clonidine/' | relative_url }}">Clonidine</a></li>
 <li><a href="{{ '/drugs/clozapina/' | relative_url }}">Clozapina</a></li>
 <li><a href="{{ '/drugs/disopyramide/' | relative_url }}">Disopyramide</a></li>
+<li><a href="{{ '/drugs/fentanil/' | relative_url }}">Fentanil</a></li>
 <li><a href="{{ '/drugs/granisetron/' | relative_url }}">Granisetron</a></li>
 <li><a href="{{ '/drugs/lacosamide/' | relative_url }}">Lacosamide</a></li>
 <li><a href="{{ '/drugs/methadone/' | relative_url }}">Methadone</a></li>

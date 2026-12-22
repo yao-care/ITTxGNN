@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Gotta (gout)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Gotta (gout). 16 notizie, 4 farmaci correlati."
+description: "Notizie sulla salute su Gotta (gout). 16 notizie, 6 farmaci correlati."
 permalink: /news/gout/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su Gotta (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Gotta (gout)?">
-<strong>Gotta (gout)</strong> conta attualmente <strong>16 notizie</strong> e 4 farmaci correlati.
+<strong>Gotta (gout)</strong> conta attualmente <strong>16 notizie</strong> e 6 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -29,6 +29,8 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Gotta» ed 
 <li><a href="{{ '/drugs/amiodarone/' | relative_url }}">Amiodarone</a></li>
 <li><a href="{{ '/drugs/balsalazide/' | relative_url }}">Balsalazide</a></li>
 <li><a href="{{ '/drugs/bosentan/' | relative_url }}">Bosentan</a></li>
+<li><a href="{{ '/drugs/levocarnitina/' | relative_url }}">Levocarnitina</a></li>
+<li><a href="{{ '/drugs/nitrofurantoina/' | relative_url }}">Nitrofurantoina</a></li>
 <li><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Rivaroxaban</a></li>
 </ul>
 </div>

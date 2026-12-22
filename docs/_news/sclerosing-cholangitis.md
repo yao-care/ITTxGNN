@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su colangite sclerosante (sclerosing cholangitis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su colangite sclerosante (sclerosing cholangitis). 2 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su colangite sclerosante (sclerosing cholangitis). 2 notizie, 5 farmaci correlati."
 permalink: /news/sclerosing-cholangitis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su colangite sclerosante (sclerosing cholangitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano colangite sclerosante (sclerosing cholangitis)?">
-<strong>colangite sclerosante (sclerosing cholangitis)</strong> conta attualmente <strong>2 notizie</strong> e 3 farmaci correlati.
+<strong>colangite sclerosante (sclerosing cholangitis)</strong> conta attualmente <strong>2 notizie</strong> e 5 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,8 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «colangite s
 <p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/gemfibrozil/' | relative_url }}">Gemfibrozil</a></li>
+<li><a href="{{ '/drugs/levocarnitina/' | relative_url }}">Levocarnitina</a></li>
+<li><a href="{{ '/drugs/nitrofurantoina/' | relative_url }}">Nitrofurantoina</a></li>
 <li><a href="{{ '/drugs/piperacillin/' | relative_url }}">Piperacillin</a></li>
 <li><a href="{{ '/drugs/rifabutin/' | relative_url }}">Rifabutin</a></li>
 </ul>

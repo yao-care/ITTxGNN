@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su tifo (typhoid fever)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su tifo (typhoid fever). 50 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su tifo (typhoid fever). 50 notizie, 3 farmaci correlati."
 permalink: /news/typhoid-fever/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su tifo (typhoid fever)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano tifo (typhoid fever)?">
-<strong>tifo (typhoid fever)</strong> conta attualmente <strong>50 notizie</strong> e 2 farmaci correlati.
+<strong>tifo (typhoid fever)</strong> conta attualmente <strong>50 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tifo» ed e
 <p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/amikacin/' | relative_url }}">Amikacin</a></li>
+<li><a href="{{ '/drugs/vancomicina/' | relative_url }}">Vancomicina</a></li>
 <li><a href="{{ '/drugs/vancomycin/' | relative_url }}">Vancomycin</a></li>
 </ul>
 </div>

@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su ipertiroidismo (hyperthyroidism)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su ipertiroidismo (hyperthyroidism). 1 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su ipertiroidismo (hyperthyroidism). 1 notizie, 3 farmaci correlati."
 permalink: /news/hyperthyroidism/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su ipertiroidismo (hyperthyroidism)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano ipertiroidismo (hyperthyroidism)?">
-<strong>ipertiroidismo (hyperthyroidism)</strong> conta attualmente <strong>1 notizie</strong> e 2 farmaci correlati.
+<strong>ipertiroidismo (hyperthyroidism)</strong> conta attualmente <strong>1 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ipertiroidi
 <p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/aminophylline/' | relative_url }}">Aminophylline</a></li>
+<li><a href="{{ '/drugs/fludarabina/' | relative_url }}">Fludarabina</a></li>
 </ul>
 </div>
 

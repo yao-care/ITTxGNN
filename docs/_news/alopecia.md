@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su calvizie (alopecia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su calvizie (alopecia). 6 notizie, 6 farmaci correlati."
+description: "Notizie sulla salute su calvizie (alopecia). 6 notizie, 11 farmaci correlati."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su calvizie (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano calvizie (alopecia)?">
-<strong>calvizie (alopecia)</strong> conta attualmente <strong>6 notizie</strong> e 6 farmaci correlati.
+<strong>calvizie (alopecia)</strong> conta attualmente <strong>6 notizie</strong> e 11 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -28,10 +28,12 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «calvizie» 
 <ul>
 <li><a href="{{ '/drugs/bimatoprost/' | relative_url }}">Bimatoprost</a></li>
 <li><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Dorzolamide</a></li>
+<li><a href="{{ '/drugs/moxonidina/' | relative_url }}">Moxonidina</a></li>
 <li><a href="{{ '/drugs/moxonidine/' | relative_url }}">Moxonidine</a></li>
 <li><a href="{{ '/drugs/tamsulosin/' | relative_url }}">Tamsulosin</a></li>
 <li><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Tenoxicam</a></li>
 <li><a href="{{ '/drugs/terazosin/' | relative_url }}">Terazosin</a></li>
+<li><a href="{{ '/drugs/vareniclina/' | relative_url }}">Vareniclina</a></li>
 </ul>
 </div>
 

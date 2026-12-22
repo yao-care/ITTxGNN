@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su aneurisma cerebrale (brain aneurysm)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su aneurisma cerebrale (brain aneurysm). 7 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su aneurisma cerebrale (brain aneurysm). 7 notizie, 2 farmaci correlati."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su aneurisma cerebrale (brain aneurysm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano aneurisma cerebrale (brain aneurysm)?">
-<strong>aneurisma cerebrale (brain aneurysm)</strong> conta attualmente <strong>7 notizie</strong> e 1 farmaci correlati.
+<strong>aneurisma cerebrale (brain aneurysm)</strong> conta attualmente <strong>7 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «aneurisma c
 <strong>Farmaci con un'indicazione prevista correlata</strong>
 <p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/ciclosporina/' | relative_url }}">Ciclosporina</a></li>
 <li><a href="{{ '/drugs/cyclosporine/' | relative_url }}">Cyclosporine</a></li>
 </ul>
 </div>

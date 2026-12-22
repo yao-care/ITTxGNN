@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Valsartan. 6 indicazioni previste."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Valsartan?">
-<strong>Valsartan</strong> conta attualmente <strong>23 notizie</strong> e 6 indicazioni previste.
+<strong>Valsartan</strong> conta attualmente <strong>24 notizie</strong> e 6 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Questa pagina combina le indicazioni previste dall’IA per Valsartan con le ult
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (23)
+## Notizie correlate (24)
+
+### [Pressione alta, meno sale, più potassio o succo di barbabietola: cosa funziona davvero?](https://news.google.com/rss/articles/CBMizwFBVV95cUxNRmZLaGxzWVJWUXdlZFVzclpsQWpsVS01UjlYZWcwNkFJcE85ZWJhc3pkcXlHcE1Gdll1WXJxYl8tWGFucnZ0dDhwc3RnckdIWnh6YkZLVTEyekNQclU4UEhfYUU5ZG5TTzZJek5iQXNVdUI3NllrZUllanplSlBTZVdtZ3hTUXJlYVhSa3dpbUxZMmhoUmVsalU4VkhaQWkwOUlKMElWelE0UHNvdFpXbjY5X21XVk9pYjJGNDhvdU5qMmQ2N29WS2JvSTFvajg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pressione alta</span>
+
+<span class="news-basis">Collegamento: “pressione alta” → indicazione originale</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMizwFBVV95cUxNRmZLaGxzWVJWUXdlZFVzclpsQWpsVS01UjlYZWcwNkFJcE85ZWJhc3pkcXlHcE1Gdll1WXJxYl8tWGFucnZ0dDhwc3RnckdIWnh6YkZLVTEyekNQclU4UEhfYUU5ZG5TTzZJek5iQXNVdUI3NllrZUllanplSlBTZVdtZ3hTUXJlYVhSa3dpbUxZMmhoUmVsalU4VkhaQWkwOUlKMElWelE0UHNvdFpXbjY5X21XVk9pYjJGNDhvdU5qMmQ2N29WS2JvSTFvajg?oc=5)
+
+---
 
 ### [A Can Tho, i pazienti affetti da ipertensione e diabete saranno assistiti presso le strutture sanitarie locali.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNG93OVdGWE5oclltZ3ZRVng1blB4UWdvY3ZjQjVHVEk1RjNSeGF1bDl3Y1pIQlVIb1lCcHN0OHRDVE1FTHk5eEpQYXZFWkI0WVdHMi1MXzV3a3k2aThLMi1Td01NWTFtTldNVm5ETUt1RTV1dWwtb2FVVXd5d3J6UVlmN0F1WFY3MGJweUppY0ZsQklKendNUDhtc0VDcl92RE1yYi1reFQ?oc=5)
 

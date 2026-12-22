@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su ADHD (attention deficit-hyperactivity disorder)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su ADHD (attention deficit-hyperactivity disorder). 29 notizie, 13 farmaci correlati."
+description: "Notizie sulla salute su ADHD (attention deficit-hyperactivity disorder). 29 notizie, 16 farmaci correlati."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su ADHD (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> conta attualmente <strong>29 notizie</strong> e 13 farmaci correlati.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> conta attualmente <strong>29 notizie</strong> e 16 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -29,14 +29,17 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ADHD» ed e
 <li><a href="{{ '/drugs/baclofen/' | relative_url }}">Baclofen</a></li>
 <li><a href="{{ '/drugs/biperiden/' | relative_url }}">Biperiden</a></li>
 <li><a href="{{ '/drugs/bupropion/' | relative_url }}">Bupropion</a></li>
+<li><a href="{{ '/drugs/clomipramina/' | relative_url }}">Clomipramina</a></li>
 <li><a href="{{ '/drugs/clomipramine/' | relative_url }}">Clomipramine</a></li>
 <li><a href="{{ '/drugs/clozapina/' | relative_url }}">Clozapina</a></li>
 <li><a href="{{ '/drugs/disopyramide/' | relative_url }}">Disopyramide</a></li>
+<li><a href="{{ '/drugs/nortriptilina/' | relative_url }}">Nortriptilina</a></li>
 <li><a href="{{ '/drugs/nortriptyline/' | relative_url }}">Nortriptyline</a></li>
 <li><a href="{{ '/drugs/pimozide/' | relative_url }}">Pimozide</a></li>
 <li><a href="{{ '/drugs/pitolisant/' | relative_url }}">Pitolisant</a></li>
 <li><a href="{{ '/drugs/pramipexole/' | relative_url }}">Pramipexole</a></li>
 <li><a href="{{ '/drugs/ropinirole/' | relative_url }}">Ropinirole</a></li>
+<li><a href="{{ '/drugs/rotigotina/' | relative_url }}">Rotigotina</a></li>
 <li><a href="{{ '/drugs/rotigotine/' | relative_url }}">Rotigotine</a></li>
 <li><a href="{{ '/drugs/solriamfetol/' | relative_url }}">Solriamfetol</a></li>
 </ul>

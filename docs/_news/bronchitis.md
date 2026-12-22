@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Bronchite (bronchitis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Bronchite (bronchitis). 11 notizie, 9 farmaci correlati."
+description: "Notizie sulla salute su Bronchite (bronchitis). 11 notizie, 10 farmaci correlati."
 permalink: /news/bronchitis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su Bronchite (bronchitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Bronchite (bronchitis)?">
-<strong>Bronchite (bronchitis)</strong> conta attualmente <strong>11 notizie</strong> e 9 farmaci correlati.
+<strong>Bronchite (bronchitis)</strong> conta attualmente <strong>11 notizie</strong> e 10 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Bronchite»
 <ul>
 <li><a href="{{ '/drugs/budesonide/' | relative_url }}">Budesonide</a></li>
 <li><a href="{{ '/drugs/cefazolin/' | relative_url }}">Cefazolin</a></li>
+<li><a href="{{ '/drugs/cefazolina/' | relative_url }}">Cefazolina</a></li>
 <li><a href="{{ '/drugs/ciclesonide/' | relative_url }}">Ciclesonide</a></li>
 <li><a href="{{ '/drugs/dupilumab/' | relative_url }}">Dupilumab</a></li>
 <li><a href="{{ '/drugs/flunisolide/' | relative_url }}">Flunisolide</a></li>

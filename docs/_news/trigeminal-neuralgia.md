@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su nevralgia del trigemino (trigeminal neuralgia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su nevralgia del trigemino (trigeminal neuralgia). 1 notizie, 6 farmaci correlati."
+description: "Notizie sulla salute su nevralgia del trigemino (trigeminal neuralgia). 1 notizie, 10 farmaci correlati."
 permalink: /news/trigeminal-neuralgia/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su nevralgia del trigemino (trigeminal neuralgia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano nevralgia del trigemino (trigeminal neuralgia)?">
-<strong>nevralgia del trigemino (trigeminal neuralgia)</strong> conta attualmente <strong>1 notizie</strong> e 6 farmaci correlati.
+<strong>nevralgia del trigemino (trigeminal neuralgia)</strong> conta attualmente <strong>1 notizie</strong> e 10 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,10 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «nevralgia d
 <p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/felbamate/' | relative_url }}">Felbamate</a></li>
+<li><a href="{{ '/drugs/felbamato/' | relative_url }}">Felbamato</a></li>
+<li><a href="{{ '/drugs/fenitoina/' | relative_url }}">Fenitoina</a></li>
+<li><a href="{{ '/drugs/fenobarbital/' | relative_url }}">Fenobarbital</a></li>
+<li><a href="{{ '/drugs/lamotrigina/' | relative_url }}">Lamotrigina</a></li>
 <li><a href="{{ '/drugs/lamotrigine/' | relative_url }}">Lamotrigine</a></li>
 <li><a href="{{ '/drugs/phenobarbital/' | relative_url }}">Phenobarbital</a></li>
 <li><a href="{{ '/drugs/phenytoin/' | relative_url }}">Phenytoin</a></li>

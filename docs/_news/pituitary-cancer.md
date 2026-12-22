@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su tumore ipofisario (pituitary cancer)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su tumore ipofisario (pituitary cancer). 1 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su tumore ipofisario (pituitary cancer). 1 notizie, 2 farmaci correlati."
 permalink: /news/pituitary-cancer/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su tumore ipofisario (pituitary cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano tumore ipofisario (pituitary cancer)?">
-<strong>tumore ipofisario (pituitary cancer)</strong> conta attualmente <strong>1 notizie</strong> e 1 farmaci correlati.
+<strong>tumore ipofisario (pituitary cancer)</strong> conta attualmente <strong>1 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tumore ipof
 <strong>Farmaci con un'indicazione prevista correlata</strong>
 <p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/cabergolina/' | relative_url }}">Cabergolina</a></li>
 <li><a href="{{ '/drugs/cabergoline/' | relative_url }}">Cabergoline</a></li>
 </ul>
 </div>

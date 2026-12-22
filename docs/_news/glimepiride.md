@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Glimepiride. 9 indicazioni previste."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su Glimepiride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Glimepiride?">
-<strong>Glimepiride</strong> conta attualmente <strong>30 notizie</strong> e 9 indicazioni previste.
+<strong>Glimepiride</strong> conta attualmente <strong>32 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Glimepiride con le u
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (30)
+## Notizie correlate (32)
+
+### [Salute, arriva in Europa la prima pillola Glp-1 per diabete e obesità LaPresse - Quotidiano La Voce - Quotidiano La Voce](https://news.google.com/rss/articles/CBMivgFBVV95cUxPbi1WNWJWYzlNWkw4cnBKUEszdUJ4SDI0emVYVGFocDdMVUN1aWdKLTN4RGhBTVkyUkpjNjZ1Yml2b0tTUVgyYndRRGd2ckRjYkJEVGhvZndBRkNHZ2pqV1RONVhsTnVVMG8zNTkwcXdGMV8yaG5ObUV3VW91MUJJMTdqcDZXQ3RXcGdETXZLYWoxN09BY0M2ZGI3Z0pKVDk2bkI4NDZ5bjZWLUJIUWhOV3NVSERidFBSTTF0dll30gHDAUFVX3lxTE1iVGZXdlRWemV4b0RGVVIzY291RV9OdnN6bmFWVXQwRVl4UVZ6OW1GRW5rTUt0ZlNjejVKajB4aDVDNWdTMFpuX2RpcS1lT0ZUcEZDekszb1YtbGV2TmUwNUJiQnJCeWk4OGlDTFVwZndKeTNYQ1h4SVNwakJ6bEJVQ29fekdIeW4xOWVUOVpQUV9WbmFuUEdqWXdSV3FlZDVGN1ZjejBCZ0xqeDQ5VUFiZmxQWExNSjQwMERnOGZyWGJFdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Quotidiano La Voce](https://news.google.com/rss/articles/CBMivgFBVV95cUxPbi1WNWJWYzlNWkw4cnBKUEszdUJ4SDI0emVYVGFocDdMVUN1aWdKLTN4RGhBTVkyUkpjNjZ1Yml2b0tTUVgyYndRRGd2ckRjYkJEVGhvZndBRkNHZ2pqV1RONVhsTnVVMG8zNTkwcXdGMV8yaG5ObUV3VW91MUJJMTdqcDZXQ3RXcGdETXZLYWoxN09BY0M2ZGI3Z0pKVDk2bkI4NDZ5bjZWLUJIUWhOV3NVSERidFBSTTF0dll30gHDAUFVX3lxTE1iVGZXdlRWemV4b0RGVVIzY291RV9OdnN6bmFWVXQwRVl4UVZ6OW1GRW5rTUt0ZlNjejVKajB4aDVDNWdTMFpuX2RpcS1lT0ZUcEZDekszb1YtbGV2TmUwNUJiQnJCeWk4OGlDTFVwZndKeTNYQ1h4SVNwakJ6bEJVQ29fekdIeW4xOWVUOVpQUV9WbmFuUEdqWXdSV3FlZDVGN1ZjejBCZ0xqeDQ5VUFiZmxQWExNSjQwMERnOGZyWGJFdw?oc=5)
+
+---
 
 ### [Ictus, il dato dei reni che ha pesato più di glicemia e grassi nel sangue](https://news.google.com/rss/articles/CBMizAFBVV95cUxPblZYcldEYjJPWWI3MTVKOEdITGY3dkE2M00zLVZvMVFRb2hWQ3E1bWRpRzY3YWJoYUkyb01WeFNMeExUa05acEhVTUljMHhHeG9odUhjZ1U0MU11X283RGNVR0xZeHhxOG5LRmlsMmlWa1Q3OFAzTEd3Y29GNDhEd000SG9SR1VWbWhlTDhJSHM1Tnl2QVlZUGw4dEhVOVlTZloyYndGYjI4UFFjc3NFRk1YckdyRVNOTjlzQTRfWVVieFpnVFNxaEREZVI?oc=5)
 
@@ -110,6 +120,16 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeF9Da
 <span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
 
 Fonte: [Panorama](https://news.google.com/rss/articles/CBMizgFBVV95cUxOYnJ4VFdYN1NQY2pEN2tPYUZ2aGZrdmJFNGNoSkR2dVBPNHNDZkt6QmQzTDE1d3RkRDVXVE5QcjZmTjJVekNwQ19ackUzMmdaVjZoMEs0ZWZ1bVh0Q19DQUI1MVdBN3YwblFVd0JvbElfZnktX0ZHcktSYVBKdkxSZGNLYmRRZVpjWnBqT1hzV2VfWjhHcjB4ckxvU0htaENzOWhkSFl5b2NFWTVBR1pGejZtNWNDRWNkS2twRjRIaGdRVHYwbzFhT2pRdVJzQQ?oc=5)
+
+---
+
+### [Diabete e scarsa attività fisica Meno decessi ma più disabilità - Zazoom Social News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaUFOV0dPZ0NMMWJ3ZFRPZHRhRTFPSnk3RzNRQy0yOHVhcm5Cc0NQZnFnT0g4NUV1eU1yaUFHQkJTR0hfS25EYTAxMVI0aGFQZzhQYUx1Umw3ZVdJcW5NMXFZbGFBbEc2SWJQX2dVbFhkVmRqMnpmTWloZmxEUWFpUTJKdy03N1RSeG8zdWNPS1Btb2poS21scy1PSmFJYlhWSDRNeGJMRFV0QQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaUFOV0dPZ0NMMWJ3ZFRPZHRhRTFPSnk3RzNRQy0yOHVhcm5Cc0NQZnFnT0g4NUV1eU1yaUFHQkJTR0hfS25EYTAxMVI0aGFQZzhQYUx1Umw3ZVdJcW5NMXFZbGFBbEc2SWJQX2dVbFhkVmRqMnpmTWloZmxEUWFpUTJKdy03N1RSeG8zdWNPS1Btb2poS21scy1PSmFJYlhWSDRNeGJMRFV0QQ?oc=5)
 
 ---
 
@@ -255,7 +275,7 @@ Fonte: [BsNews.it](https://news.google.com/rss/articles/CBMimwFBVV95cUxNd0o2WVdv
 
 ### [Dosaggio metformina (09/12/2026) | Forum Diabete | Il Medico Risponde - Corriere della Sera](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdVVlVDNKdmpGMWtZMG1jcWVTbDZ0NzVDZTUtTW5YaHQ3cXpXSFRqR05YbWZ0eU4yeldzOVZNVTR0VTFpeG1hZmtzbzkwaUhrNEIwanlpSWJSd3RuMHByMzBpbWpJQm9ZVk52bFF5RTFsVmhXa1RkWElxNzZlSjNMVVg5Y1NIZ214eUc4RjM3cnhMZGM?oc=5)
 
-2026-12-09 <span class="news-indication-tag">diabete</span>
+2026-12-09 <span class="news-drug-tag">Metformina</span> <span class="news-indication-tag">diabete</span>
 
 <span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
 

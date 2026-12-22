@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su leucemia mieloide (myeloid leukemia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su leucemia mieloide (myeloid leukemia). 14 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su leucemia mieloide (myeloid leukemia). 14 notizie, 2 farmaci correlati."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su leucemia mieloide (myeloid leukemia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano leucemia mieloide (myeloid leukemia)?">
-<strong>leucemia mieloide (myeloid leukemia)</strong> conta attualmente <strong>14 notizie</strong> e 1 farmaci correlati.
+<strong>leucemia mieloide (myeloid leukemia)</strong> conta attualmente <strong>14 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «leucemia mi
 <strong>Farmaci con un'indicazione prevista correlata</strong>
 <p>Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/mercaptopurina/' | relative_url }}">Mercaptopurina</a></li>
 <li><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">Mercaptopurine</a></li>
 </ul>
 </div>

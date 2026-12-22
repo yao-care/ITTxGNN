@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Emicrania (migraine disorder)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Emicrania (migraine disorder). 29 notizie, 21 farmaci correlati."
+description: "Notizie sulla salute su Emicrania (migraine disorder). 29 notizie, 28 farmaci correlati."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su Emicrania (migraine disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Emicrania (migraine disorder)?">
-<strong>Emicrania (migraine disorder)</strong> conta attualmente <strong>29 notizie</strong> e 21 farmaci correlati.
+<strong>Emicrania (migraine disorder)</strong> conta attualmente <strong>29 notizie</strong> e 28 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,17 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Emicrania»
 <li><a href="{{ '/drugs/clonidine/' | relative_url }}">Clonidine</a></li>
 <li><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Clopidogrel</a></li>
 <li><a href="{{ '/drugs/doxazosina/' | relative_url }}">Doxazosina</a></li>
+<li><a href="{{ '/drugs/eslicarbazepina/' | relative_url }}">Eslicarbazepina</a></li>
 <li><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Etoricoxib</a></li>
 <li><a href="{{ '/drugs/exemestane/' | relative_url }}">Exemestane</a></li>
 <li><a href="{{ '/drugs/fluticasone/' | relative_url }}">Fluticasone</a></li>
 <li><a href="{{ '/drugs/inclisiran/' | relative_url }}">Inclisiran</a></li>
 <li><a href="{{ '/drugs/lacosamide/' | relative_url }}">Lacosamide</a></li>
+<li><a href="{{ '/drugs/manidipina/' | relative_url }}">Manidipina</a></li>
+<li><a href="{{ '/drugs/memantina/' | relative_url }}">Memantina</a></li>
 <li><a href="{{ '/drugs/methylergometrine/' | relative_url }}">Methylergometrine</a></li>
 <li><a href="{{ '/drugs/morphine/' | relative_url }}">Morphine</a></li>
+<li><a href="{{ '/drugs/periciazina/' | relative_url }}">Periciazina</a></li>
 <li><a href="{{ '/drugs/prasugrel/' | relative_url }}">Prasugrel</a></li>
 <li><a href="{{ '/drugs/pregabalin/' | relative_url }}">Pregabalin</a></li>
 <li><a href="{{ '/drugs/siponimod/' | relative_url }}">Siponimod</a></li>
@@ -45,6 +49,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Emicrania»
 <li><a href="{{ '/drugs/terazosin/' | relative_url }}">Terazosin</a></li>
 <li><a href="{{ '/drugs/tiapride/' | relative_url }}">Tiapride</a></li>
 <li><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Urofollitropin</a></li>
+<li><a href="{{ '/drugs/vareniclina/' | relative_url }}">Vareniclina</a></li>
 </ul>
 </div>
 
