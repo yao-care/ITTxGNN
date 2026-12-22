@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su diabete (diabetes mellitus)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su diabete (diabetes mellitus). 32 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su diabete (diabetes mellitus). 33 notizie, 2 farmaci correlati."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano diabete (diabetes mellitus)?">
-<strong>diabete (diabetes mellitus)</strong> conta attualmente <strong>32 notizie</strong> e 2 farmaci correlati.
+<strong>diabete (diabetes mellitus)</strong> conta attualmente <strong>33 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «diabete» e
 </ul>
 </div>
 
-## Notizie correlate (32)
+## Notizie correlate (33)
+
+### [Nuova pillola contro obesità e diabete: chi può prenderla](https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3I2ZW1UUHdZUHB1dUhsOFg3STFnQUdXUWl5ZkkyTmYxb1NyT1Q1Y2J1c0lSRkRhTDlYSHE4UTNNalRuWUJEaTkzZDZHRzdNZ29LdC14cWpma0oycm5aMmE1Ny1jOFZnM2VqMUdmSGd2XzdSdmd3ODNSUkZEY0J2N2hpTmk4bXhEdWVya0p0alBXNFl2MDRvUDk1b0JYc2w4TTZSdlFnRHItdWVtTHA4?oc=5)
+
+2026-12-22
+
+Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3I2ZW1UUHdZUHB1dUhsOFg3STFnQUdXUWl5ZkkyTmYxb1NyT1Q1Y2J1c0lSRkRhTDlYSHE4UTNNalRuWUJEaTkzZDZHRzdNZ29LdC14cWpma0oycm5aMmE1Ny1jOFZnM2VqMUdmSGd2XzdSdmd3ODNSUkZEY0J2N2hpTmk4bXhEdWVya0p0alBXNFl2MDRvUDk1b0JYc2w4TTZSdlFnRHItdWVtTHA4?oc=5)
+
+---
 
 ### [Salute, arriva in Europa la prima pillola Glp-1 per diabete e obesità LaPresse - Quotidiano La Voce - Quotidiano La Voce](https://news.google.com/rss/articles/CBMivgFBVV95cUxPbi1WNWJWYzlNWkw4cnBKUEszdUJ4SDI0emVYVGFocDdMVUN1aWdKLTN4RGhBTVkyUkpjNjZ1Yml2b0tTUVgyYndRRGd2ckRjYkJEVGhvZndBRkNHZ2pqV1RONVhsTnVVMG8zNTkwcXdGMV8yaG5ObUV3VW91MUJJMTdqcDZXQ3RXcGdETXZLYWoxN09BY0M2ZGI3Z0pKVDk2bkI4NDZ5bjZWLUJIUWhOV3NVSERidFBSTTF0dll30gHDAUFVX3lxTE1iVGZXdlRWemV4b0RGVVIzY291RV9OdnN6bmFWVXQwRVl4UVZ6OW1GRW5rTUt0ZlNjejVKajB4aDVDNWdTMFpuX2RpcS1lT0ZUcEZDekszb1YtbGV2TmUwNUJiQnJCeWk4OGlDTFVwZndKeTNYQ1h4SVNwakJ6bEJVQ29fekdIeW4xOWVUOVpQUV9WbmFuUEdqWXdSV3FlZDVGN1ZjejBCZ0xqeDQ5VUFiZmxQWExNSjQwMERnOGZyWGJFdw?oc=5)
 

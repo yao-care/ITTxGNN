@@ -43,6 +43,16 @@ Questa pagina combina le indicazioni previste dall’IA per Dronedarone con le u
 
 ## Notizie correlate (50)
 
+### [Ictus: arriva un farmaco innovativo per scongiurare il rischio di un secondo attacco - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdnlNRHZrc2l1YTVzM1VOWThZLXVXOVgtNy1GOUpFc1R0ZEMwcVJEbmlKcjBlS2habDg2a3VTcndpa2VhOWw1azdwVWdIUVFWOWl6OWR2UWJyWTBfOUV0OUpfQ2JOMFZiclB5dnFMU2MyTVFRLWNBMnNkaUFudFhZUjk2STljX29pOUNMU1ZPSzN5clZBZHJic1EyXzBHWjdkelNmd0NBZTZsejY2NjBVTA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdnlNRHZrc2l1YTVzM1VOWThZLXVXOVgtNy1GOUpFc1R0ZEMwcVJEbmlKcjBlS2habDg2a3VTcndpa2VhOWw1azdwVWdIUVFWOWl6OWR2UWJyWTBfOUV0OUpfQ2JOMFZiclB5dnFMU2MyTVFRLWNBMnNkaUFudFhZUjk2STljX29pOUNMU1ZPSzN5clZBZHJic1EyXzBHWjdkelNmd0NBZTZsejY2NjBVTA?oc=5)
+
+---
+
 ### [Con il freddo, gli esperti forniscono indicazioni su come riconoscere i primi segnali di ictus.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjJTWnVldnhrWWx5cFJPSmREdmZpcnhhTjgtd3FUVVhDQ3c0MVhBY1FZOFRyTWRGb213bTJJTVItUVl6YXdESHFfem41MXVUQVhuNnZ0N0k5U2V1TVItcm9GbXR1ZnZSX1pHWVg2bmh4RVVQbzFOaXBfVU1wYWh1TEpuWnhVUWtQekZj?oc=5)
 
 2026-12-22 <span class="news-indication-tag">ictus</span>
@@ -530,16 +540,6 @@ Fonte: [MetroToday](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV21uUkF
 <span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
 
 Fonte: [il Giornale](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX1hNdmdfWnhFQnZ5OUs5Y3dRLVNTNVdoTkloN3A4a29HVVFnQzE0OGpjM1d4VjVxcDRPN29iVzg2U1RTbTNTMWtFNXE4NVRUWmlKaHg0ZnRpZVl6NVF4QUZmTzJQQzY3TktyM013YmY4OW5ibVZQVnc1blRJdUV4ZHhPOWctMFNFNGMzd3FIbkhkanFBZVN4ejRnUmxWVHdnbi1KWlVldXREWnBHdVdpYVZiYjBhOG9sR0RmT2FiMkZkYVZHbmtyTHBqWXp0Q2k5QWtoTm1LNFIzUjNSTkZIMVNjbFF0dw?oc=5)
-
----
-
-### [«Chiama subito l'ambulanza»: così ChatGPT ha salvato un 60enne da un mini-ictus](https://news.google.com/rss/articles/CBMinAFBVV95cUxOclRoU3VURGhjUkhsYTNyWThsSXZJV0E1MkJhYzl2cE1BdkZneGhTQ3VuLVlENVJqMk9lUjFkRDdXVlBTY2FtZjRpRjdRRFdBMUV1T2NZUzF1Z1VjVmthd0x5a04yYWlNeWlKWnBqQ3QzTEZXX0dnSi1ZVzVhb1R0YTc0TllHR0JyWDM2Z0otRU90MzJrMXdGVkFBNljSAYQBQVVfeXFMTjBpcnduMmxYS0J1UldLRVl3V09ZVU05Y1FSVHJKT2RHZWdJZGFXUFkxV2ZiRE1FUGR5OUdGX2UzajREaExOcEQ1MnVKMW1EclFHcHd3R1l4OWFfM3ZEdVRvNmJDMEtSSzhZVjIyTktJUjY3Ymd2QW40U0F4RnhhLWtyY3Jm?oc=5)
-
-2026-12-13 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
-
-Fonte: [Leggo.it](https://news.google.com/rss/articles/CBMinAFBVV95cUxOclRoU3VURGhjUkhsYTNyWThsSXZJV0E1MkJhYzl2cE1BdkZneGhTQ3VuLVlENVJqMk9lUjFkRDdXVlBTY2FtZjRpRjdRRFdBMUV1T2NZUzF1Z1VjVmthd0x5a04yYWlNeWlKWnBqQ3QzTEZXX0dnSi1ZVzVhb1R0YTc0TllHR0JyWDM2Z0otRU90MzJrMXdGVkFBNljSAYQBQVVfeXFMTjBpcnduMmxYS0J1UldLRVl3V09ZVU05Y1FSVHJKT2RHZWdJZGFXUFkxV2ZiRE1FUGR5OUdGX2UzajREaExOcEQ1MnVKMW1EclFHcHd3R1l4OWFfM3ZEdVRvNmJDMEtSSzhZVjIyTktJUjY3Ymd2QW40U0F4RnhhLWtyY3Jm?oc=5)
 
 ---
 

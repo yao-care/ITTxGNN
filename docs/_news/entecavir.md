@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Entecavir. 9 indicazioni previste."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su Entecavir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Entecavir?">
-<strong>Entecavir</strong> conta attualmente <strong>2 notizie</strong> e 9 indicazioni previste.
+<strong>Entecavir</strong> conta attualmente <strong>3 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Entecavir con le ult
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (2)
+## Notizie correlate (3)
+
+### [Trasmissione Epatite B ed epatite C (20/12/2026) | Forum Fegato | Il Medico Risponde - Corriere della Sera](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUEx3QXNPcWhzOVROQkJTU09xTngyZFhJV0ZjN0s3bEQwNWxsd0U2dGs5dTBBd1NYYmsxRDMxaDFFdm4zUmlnUlJiZ2UzOF9jaVAwa2taUHpXNUNheVkzeVhHUm0xdW9XSzk3T001UnN3eFd5NTJCVTdKUVVrSTFKckNVMHJJVGswV1J2Vy1jaTJLdGZzeFBBYnRsdXdfU3cySHNsWQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">epatite C</span>
+
+<span class="news-basis">Collegamento: “epatite C” → indicazione prevista «hepatitis C virus infection» (L5)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUEx3QXNPcWhzOVROQkJTU09xTngyZFhJV0ZjN0s3bEQwNWxsd0U2dGs5dTBBd1NYYmsxRDMxaDFFdm4zUmlnUlJiZ2UzOF9jaVAwa2taUHpXNUNheVkzeVhHUm0xdW9XSzk3T001UnN3eFd5NTJCVTdKUVVrSTFKckNVMHJJVGswV1J2Vy1jaTJLdGZzeFBBYnRsdXdfU3cySHNsWQ?oc=5)
+
+---
 
 ### [Screening gratuiti sabato ad Avellino: mammografia, colon-retto ed epatite C](https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1pPN0tsbWhmV2UtX1M5TzRvVU04WVFwLWpFQXVDNm5tUzhUTkRITTVRLUlZd3pmdHBjUkVoMzFHekR2cUVSQkgyTHhYcXhqUmZyS0o5WUk0aHhNSS1mQ3huc1FyN1hJVXYwX0Z1Y0xLQ1Qyd2dCWnZYRHpqdXY3V1lPcm5OZw?oc=5)
 

@@ -124,12 +124,12 @@
     {
       "url": "/news/amlodipina/",
       "title": "Notizie su Amlodipina",
-      "count": 2
+      "count": 10
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Notizie su emorragia cerebrale (intracerebral hemorrhage)",
-      "count": 2
+      "count": 10
     }
   ],
   "/drugs/ampicillin/": [
@@ -607,7 +607,7 @@
     {
       "url": "/news/clozapina/",
       "title": "Notizie su Clozapina",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -622,7 +622,7 @@
     {
       "url": "/news/bipolar-disorder/",
       "title": "Notizie su disturbo bipolare (bipolar disorder)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/cortisone/": [
@@ -810,12 +810,12 @@
     {
       "url": "/news/elbasvir/",
       "title": "Notizie su Elbasvir",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/entacapone/": [
@@ -834,12 +834,12 @@
     {
       "url": "/news/entecavir/",
       "title": "Notizie su Entecavir",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Notizie su epatite C (hepatitis c virus infection)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/eslicarbazepina/": [
@@ -1146,28 +1146,40 @@
       "count": 2
     }
   ],
+  "/drugs/glatiramer/": [
+    {
+      "url": "/news/glatiramer/",
+      "title": "Notizie su Glatiramer",
+      "count": 1
+    },
+    {
+      "url": "/news/hemoglobinopathy/",
+      "title": "Notizie su emoglobinopatie (hemoglobinopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/glecaprevir/": [
     {
       "url": "/news/glecaprevir/",
       "title": "Notizie su Glecaprevir",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/glimepiride/": [
     {
       "url": "/news/glimepiride/",
       "title": "Notizie su Glimepiride",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 32
+      "count": 33
     }
   ],
   "/drugs/glucagon/": [
@@ -1225,12 +1237,12 @@
     {
       "url": "/news/grazoprevir/",
       "title": "Notizie su Grazoprevir",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/griseofulvin/": [
@@ -1943,12 +1955,12 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Notizie su Pibrentasvir",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/pimozide/": [
@@ -2105,12 +2117,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Notizie su Ramipril",
-      "count": 2
+      "count": 10
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Notizie su emorragia cerebrale (intracerebral hemorrhage)",
-      "count": 2
+      "count": 10
     }
   ],
   "/drugs/rasagilina/": [
@@ -2153,12 +2165,12 @@
     {
       "url": "/news/reboxetine/",
       "title": "Notizie su Reboxetine",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/depression/",
       "title": "Notizie su depressione (depression)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/neurotic-disorder/",
@@ -2379,6 +2391,18 @@
       "count": 2
     }
   ],
+  "/drugs/sacubitril/": [
+    {
+      "url": "/news/sacubitril/",
+      "title": "Notizie su Sacubitril",
+      "count": 1
+    },
+    {
+      "url": "/news/hemoglobinopathy/",
+      "title": "Notizie su emoglobinopatie (hemoglobinopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/safinamide/": [
     {
       "url": "/news/safinamide/",
@@ -2453,12 +2477,12 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Notizie su Sofosbuvir",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -2528,12 +2552,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Notizie su Telmisartan",
-      "count": 2
+      "count": 10
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Notizie su emorragia cerebrale (intracerebral hemorrhage)",
-      "count": 2
+      "count": 10
     }
   ],
   "/drugs/tenoxicam/": [
@@ -2687,12 +2711,12 @@
     {
       "url": "/news/trazodone/",
       "title": "Notizie su Trazodone",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/depression/",
       "title": "Notizie su depressione (depression)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/trifluoperazine/": [
@@ -2740,12 +2764,12 @@
     {
       "url": "/news/valsartan/",
       "title": "Notizie su Valsartan",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/hypertension/",
       "title": "Notizie su pressione alta (hypertension)",
-      "count": 24
+      "count": 25
     }
   ],
   "/drugs/vancomicina/": [
@@ -2813,24 +2837,24 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Notizie su Velpatasvir",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/vildagliptin/": [
     {
       "url": "/news/vildagliptin/",
       "title": "Notizie su Vildagliptin",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 32
+      "count": 33
     }
   ],
   "/drugs/vinorelbina/": [
@@ -2885,12 +2909,12 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Notizie su Voxilaprevir",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Notizie su epatite B (hepatitis b virus infection)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",

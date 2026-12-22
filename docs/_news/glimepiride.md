@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Glimepiride?">
-<strong>Glimepiride</strong> conta attualmente <strong>32 notizie</strong> e 9 indicazioni previste.
+<strong>Glimepiride</strong> conta attualmente <strong>33 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Glimepiride con le u
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (32)
+## Notizie correlate (33)
+
+### [Nuova pillola contro obesità e diabete: chi può prenderla](https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3I2ZW1UUHdZUHB1dUhsOFg3STFnQUdXUWl5ZkkyTmYxb1NyT1Q1Y2J1c0lSRkRhTDlYSHE4UTNNalRuWUJEaTkzZDZHRzdNZ29LdC14cWpma0oycm5aMmE1Ny1jOFZnM2VqMUdmSGd2XzdSdmd3ODNSUkZEY0J2N2hpTmk4bXhEdWVya0p0alBXNFl2MDRvUDk1b0JYc2w4TTZSdlFnRHItdWVtTHA4?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3I2ZW1UUHdZUHB1dUhsOFg3STFnQUdXUWl5ZkkyTmYxb1NyT1Q1Y2J1c0lSRkRhTDlYSHE4UTNNalRuWUJEaTkzZDZHRzdNZ29LdC14cWpma0oycm5aMmE1Ny1jOFZnM2VqMUdmSGd2XzdSdmd3ODNSUkZEY0J2N2hpTmk4bXhEdWVya0p0alBXNFl2MDRvUDk1b0JYc2w4TTZSdlFnRHItdWVtTHA4?oc=5)
+
+---
 
 ### [Salute, arriva in Europa la prima pillola Glp-1 per diabete e obesità LaPresse - Quotidiano La Voce - Quotidiano La Voce](https://news.google.com/rss/articles/CBMivgFBVV95cUxPbi1WNWJWYzlNWkw4cnBKUEszdUJ4SDI0emVYVGFocDdMVUN1aWdKLTN4RGhBTVkyUkpjNjZ1Yml2b0tTUVgyYndRRGd2ckRjYkJEVGhvZndBRkNHZ2pqV1RONVhsTnVVMG8zNTkwcXdGMV8yaG5ObUV3VW91MUJJMTdqcDZXQ3RXcGdETXZLYWoxN09BY0M2ZGI3Z0pKVDk2bkI4NDZ5bjZWLUJIUWhOV3NVSERidFBSTTF0dll30gHDAUFVX3lxTE1iVGZXdlRWemV4b0RGVVIzY291RV9OdnN6bmFWVXQwRVl4UVZ6OW1GRW5rTUt0ZlNjejVKajB4aDVDNWdTMFpuX2RpcS1lT0ZUcEZDekszb1YtbGV2TmUwNUJiQnJCeWk4OGlDTFVwZndKeTNYQ1h4SVNwakJ6bEJVQ29fekdIeW4xOWVUOVpQUV9WbmFuUEdqWXdSV3FlZDVGN1ZjejBCZ0xqeDQ5VUFiZmxQWExNSjQwMERnOGZyWGJFdw?oc=5)
 

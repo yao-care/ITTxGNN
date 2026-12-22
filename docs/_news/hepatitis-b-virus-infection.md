@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su epatite B (hepatitis b virus infection)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su epatite B (hepatitis b virus infection). 6 notizie, 7 farmaci correlati."
+description: "Notizie sulla salute su epatite B (hepatitis b virus infection). 7 notizie, 7 farmaci correlati."
 permalink: /news/hepatitis-b-virus-infection/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su epatite B (hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano epatite B (hepatitis b virus infection)?">
-<strong>epatite B (hepatitis b virus infection)</strong> conta attualmente <strong>6 notizie</strong> e 7 farmaci correlati.
+<strong>epatite B (hepatitis b virus infection)</strong> conta attualmente <strong>7 notizie</strong> e 7 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,21 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «epatite B»
 </ul>
 </div>
 
-## Notizie correlate (6)
+## Notizie correlate (7)
 
 ### [Molte persone necessitano di un trapianto di fegato perché sottovalutano i rischi dell'epatite B.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkUybFpTTmk0VUFsU2p3R0pnVnN4ekQ5RmltZVVnRjVmVERRWHdzeGY3SVB2UUJjOTRLa0RhZ2xvb01SZFFzSV9keWFvNUxVVlBZbmRvQ2pJSVJGNUg1OGJGS3pWdmViME83bXpKQmNhN1VZZ19TNFhuajZ2eXpYam9ZekQ?oc=5)
 
 2026-12-19
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkUybFpTTmk0VUFsU2p3R0pnVnN4ekQ5RmltZVVnRjVmVERRWHdzeGY3SVB2UUJjOTRLa0RhZ2xvb01SZFFzSV9keWFvNUxVVlBZbmRvQ2pJSVJGNUg1OGJGS3pWdmViME83bXpKQmNhN1VZZ19TNFhuajZ2eXpYam9ZekQ?oc=5)
+
+---
+
+### [Portare la gestione e il trattamento dell'epatite B e C a livello di assistenza sanitaria di base: dai progetti pilota all'ampliamento su scala industriale.](https://news.google.com/rss/articles/CBMirgFBVV95cUxPUmt5NnNtS0hkdXZJbko5cXRhRUVjc05uY2kySjloTGdvODFCalI0OVRGOVBZYWV0ZDZNSWhfbU9RdlIwdW93SDlxb0JOcnk3MFJVcllkMTdJREJIakJxY1lBcm4tdExfY0hFQllSSk5hYXdUWW5VUlJTcFlaUWxzVGFubFJWdEVIeFBac0Y1OTZHSEFwS1JiSjZYX1ZXSVRHazVhbHd5aE50Q3VNRWc?oc=5)
+
+2026-12-19
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxPUmt5NnNtS0hkdXZJbko5cXRhRUVjc05uY2kySjloTGdvODFCalI0OVRGOVBZYWV0ZDZNSWhfbU9RdlIwdW93SDlxb0JOcnk3MFJVcllkMTdJREJIakJxY1lBcm4tdExfY0hFQllSSk5hYXdUWW5VUlJTcFlaUWxzVGFubFJWdEVIeFBac0Y1OTZHSEFwS1JiSjZYX1ZXSVRHazVhbHd5aE50Q3VNRWc?oc=5)
 
 ---
 

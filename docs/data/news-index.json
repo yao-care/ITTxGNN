@@ -1,15 +1,83 @@
 {
-  "generated": "2026-12-22T09:34:34.462585+00:00",
-  "count": 1080,
+  "generated": "2026-12-22T16:10:21.822701+00:00",
+  "count": 1098,
   "news": [
     {
-      "id": "a1a143e16a23",
-      "title": "Salute, arriva in Europa la prima pillola Glp-1 per diabete e obesità LaPresse - Quotidiano La Voce - Quotidiano La Voce",
-      "published": "2026-12-22T08:18:17+00:00",
+      "id": "bb7823ec28e8",
+      "title": "Nocera Inferiore, l’arte entra nei percorsi di cura per ansia e depressione - Radio Alfa",
+      "published": "2026-12-22T15:18:55+00:00",
       "sources": [
         {
-          "name": "Quotidiano La Voce",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbi1WNWJWYzlNWkw4cnBKUEszdUJ4SDI0emVYVGFocDdMVUN1aWdKLTN4RGhBTVkyUkpjNjZ1Yml2b0tTUVgyYndRRGd2ckRjYkJEVGhvZndBRkNHZ2pqV1RONVhsTnVVMG8zNTkwcXdGMV8yaG5ObUV3VW91MUJJMTdqcDZXQ3RXcGdETXZLYWoxN09BY0M2ZGI3Z0pKVDk2bkI4NDZ5bjZWLUJIUWhOV3NVSERidFBSTTF0dll30gHDAUFVX3lxTE1iVGZXdlRWemV4b0RGVVIzY291RV9OdnN6bmFWVXQwRVl4UVZ6OW1GRW5rTUt0ZlNjejVKajB4aDVDNWdTMFpuX2RpcS1lT0ZUcEZDekszb1YtbGV2TmUwNUJiQnJCeWk4OGlDTFVwZndKeTNYQ1h4SVNwakJ6bEJVQ29fekdIeW4xOWVUOVpQUV9WbmFuUEdqWXdSV3FlZDVGN1ZjejBCZ0xqeDQ5VUFiZmxQWExNSjQwMERnOGZyWGJFdw?oc=5"
+          "name": "Radio Alfa",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUzNIYUVsZUR3V215RnFEYWIwUTY0R1RJNGluT2tpY012Vk9aUUFZWWRDa0taWW5wTVZIb045M2pJSG50Z1pHSUktRXNERWZXdWZnZlo4REhfbWU2SzZXdER5TDlHdkRwUkxyei1MU3U0ZHBCR0hSZ3lXcVI0VjhHS1VGd280bmh2WTZka0l3NnAwQ0xEX2h5QWx4LTRGYXBz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depressione",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "80cb61ffcf67",
+      "title": "Ictus: arriva un farmaco innovativo per scongiurare il rischio di un secondo attacco - Il Sole 24 ORE",
+      "published": "2026-12-22T14:44:54+00:00",
+      "sources": [
+        {
+          "name": "Il Sole 24 ORE",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdnlNRHZrc2l1YTVzM1VOWThZLXVXOVgtNy1GOUpFc1R0ZEMwcVJEbmlKcjBlS2habDg2a3VTcndpa2VhOWw1azdwVWdIUVFWOWl6OWR2UWJyWTBfOUV0OUpfQ2JOMFZiclB5dnFMU2MyTVFRLWNBMnNkaUFudFhZUjk2STljX29pOUNMU1ZPSzN5clZBZHJic1EyXzBHWjdkelNmd0NBZTZsejY2NjBVTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8549f2479ed3",
+      "title": "Pressione alta nonostante i farmaci: come capire se la cura funziona davvero",
+      "published": "2026-12-22T13:45:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWTB4bGJ5WWlXeFVrUzNfckRoV0RkQXVJZkpDYzdwSWR5UWMwenhqMk90NVQ2XzY1YlVoTjRudG9EZTV0dHpaeS15Y1dDQXNBcC1IWHJ1X3hHVzBLZ0xuYkhRRHNvTU8tZHVaY0dyeG5VamZLMXlXV2dBWGlBR2lxNlFQZUQwWW0zbktVdjZHbjI4aFlxWWxETXdpMjdJMlVWUkZNSnhXWE05d3JDOEF3WWVGQkRxRWhpQmhtTEFEcFNHUWVrRUNKMUtuZHEyV21G?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "pressione alta",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1abdd18d8cd4",
+      "title": "Nuova pillola contro obesità e diabete: chi può prenderla",
+      "published": "2026-12-22T13:28:00+00:00",
+      "sources": [
+        {
+          "name": "Pazienti.it",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3I2ZW1UUHdZUHB1dUhsOFg3STFnQUdXUWl5ZkkyTmYxb1NyT1Q1Y2J1c0lSRkRhTDlYSHE4UTNNalRuWUJEaTkzZDZHRzdNZ29LdC14cWpma0oycm5aMmE1Ny1jOFZnM2VqMUdmSGd2XzdSdmd3ODNSUkZEY0J2N2hpTmk4bXhEdWVya0p0alBXNFl2MDRvUDk1b0JYc2w4TTZSdlFnRHItdWVtTHA4?oc=5"
         }
       ],
       "keywords": [
@@ -22,35 +90,100 @@
       ]
     },
     {
-      "id": "2c03de97c806",
-      "title": "Mango pre-tagliato sospettato in un'epidemia di Salmonella nel Regno Unito",
-      "published": "2026-12-22T05:05:00+00:00",
+      "id": "f260299f2330",
+      "title": "Mazara del Vallo, grave emorragia cerebrale e coma: giovane paziente si risveglia dopo il ricovero in Rianimazione",
+      "published": "2026-12-22T10:58:55+00:00",
       "sources": [
         {
-          "name": "FreshPlaza",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0VQQjFiMWYwVjFwSmR2MVphXzJtaEs1blZxSW9uWU5KQm92elNOYVFuR2Exd1B5bFpfTEJVUW9jOE1Vel9XU2RrNG93STRfaXp5ZjU0eDJMUUctNjlFZVdQR0lCRjhkZENnWGR5bVlzM2Q4WDg1Z2s3RW15aUVaSUM4cWdyeFp5XzY2Z1ZyR1VSVDFaRDNDUTZRZGJNM0dsb1hVck02YnpVblRpanlocDZsMmpnWkwz?oc=5"
+          "name": "Tele8",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zYzM5UGpsZGpNdjk3MDRkYlBUOEhCektlN1pVSzhOTGVjZkJkeElIbnF0Q3I0NkZoUXJpZXdQQW5LM0tLZFdfX1N2dzR3MjNUUzFKdEdDOU9MOXJDeW84bFc5YmplV21BOENxQzllbkMxb2F5UExRNGxiTXk5dw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella",
+          "name": "intracerebral hemorrhage",
+          "keyword": "emorragia cerebrale",
           "related_drugs": [
             {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
             },
             {
-              "slug": "vancomicina",
-              "name": "Vancomicina",
-              "url": "/drugs/vancomicina/"
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
             },
             {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e69937da1d38",
+      "title": "Ospedale di Potenza. Donato il fegato di un paziente morto per emorragia cerebrale, salverà un'altra vita",
+      "published": "2026-12-22T09:40:39+00:00",
+      "sources": [
+        {
+          "name": "Ondanews",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcHFLQ1BKb3UyY1Fwc0labzRNWm5XVThtS3RQMEpxa1ZTc3VHNDlIcTZXcUgxdy1OUDdlZm5JenBtNEthOFRQajJXbjNFcjFLV04xWDdFeTR2TWFnbGY0bS11YWpJeFdZZnJZekplN3h4ZDM0N3h4V19sc0FrUmVZSDJSZzdJUFdleEN1cDVQNVFoN2xxYktwTV9jWm5pamdqMEVaazhyZGl1ckdJUW9ld0VEdTFoMmlPVllYXzdud0VJbDlPVlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "emorragia cerebrale",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "43a2394a6ca6",
+      "title": "Emoglobinopatie e sanità pubblica: la forza del team multidisciplinare - .:Anaao",
+      "published": "2026-12-22T09:04:52+00:00",
+      "sources": [
+        {
+          "name": ".:Anaao - Assomed:.",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CMGxCTkc2ZkhaX3J4ZkowTzlSSHkzSEdzcHVTdUtWWWZZVmtrYXBaSGpid3ZMTU90ckJJbFQ4UDZoNDk3akU2TEtTekJoRHRPdlh0X0RR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemoglobinopathy",
+          "keyword": "emoglobinopatie",
+          "related_drugs": [
+            {
+              "slug": "glatiramer",
+              "name": "Glatiramer",
+              "url": "/drugs/glatiramer/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
             }
           ]
         }
@@ -72,41 +205,6 @@
           "name": "hypertension",
           "keyword": "pressione alta",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "b716263f9ed5",
-      "title": "Salmonella nelle uova tra le principali cause di focolai alimentari nell’Ue",
-      "published": "2026-12-22T03:20:00+00:00",
-      "sources": [
-        {
-          "name": "FarmaciaVirtuale.it",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMkFhWVBJdWlpVHgwVlhyVFJ5Znh0a0x1bVhCT1h5STAzX1hHYlVRamtRSkhlN2U4ZXU1Z2FSd3V2N3hOU3YtMVNwNTFBSkhia3pSYV9EeUN1djVmaUVVd3huOE5wN2NFeE1SYkxJdFJnZ1RqN3RmcmJqdG41RFE0R0JHMVloeTVMRDJvWUpCaVNXWm5ybHdwOHJ3RGpzSzNWQU1zb0R3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "vancomicina",
-              "name": "Vancomicina",
-              "url": "/drugs/vancomicina/"
-            },
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
-            }
-          ]
         }
       ]
     },
@@ -171,8 +269,43 @@
       ]
     },
     {
-      "id": "5582d88d33c0",
-      "title": "Aiom, 'tumore pancreas, nessun vincolo al test molecolare per l'avvio al farmaco daraxonrasib'",
+      "id": "cd3a790de152",
+      "title": "Giovane si risveglia dal coma dopo una grave emorragia cerebrale: il lavoro di squadra dei sanitari dell’ospedale Abele Ajello - Marsala Live",
+      "published": "2026-12-21T17:51:24+00:00",
+      "sources": [
+        {
+          "name": "Marsala Live",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPelN4M1I4ZzU1MjVVR3VSNHV3dzNHTExVYll6amVIRkxNME0wS2JTVkFhYTNXUXNTLTQ5NjJYamtPampFckRwMEdYWVlBNk1iUllkRHUyQ3BHR05qdy1kNWQ5M1JzOHdpMDR5T0kzVGNFOWVZWWZyN2djRmVuc29lb9IBhgFBVV95cUxOMlhfWG94bWdrTEZfai12ckEwWFQ4T1ozOUUxOXJINXlrakdRZldsOUgyQU5VUHFhYjlwR3BDWDVLQjJRbk9WSDZLbVFUVEY4N0k1RDZHMWJVWkdnNm1NemNjNFRreG9xZUFyTUluTGNrdmM1Q0ZqZGhQd20wQTBGTkRTOTVnUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "emorragia cerebrale",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e862ba331ce",
+      "title": "Gli oncologi: 'Tumore al pancreas, nessun vincolo al test molecolare per il farmaco daraxonrasib'",
       "published": "2026-12-21T16:38:00+00:00",
       "sources": [
         {
@@ -291,6 +424,76 @@
       ]
     },
     {
+      "id": "0555f0e4b88c",
+      "title": "Grave emorragia cerebrale, giovane si risveglia dal coma dopo il ricovero in Rianimazione a Mazara del Vallo",
+      "published": "2026-12-21T14:15:45+00:00",
+      "sources": [
+        {
+          "name": "Alqamah",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbnRhc2ZidUpXeGpibzI5ZjFOTVU0WWZGVWFULTNyaU9lRVlTRWNBWEJaQnJKX256bm1Fc3pJVHc1eDhGLWVydl9lbnVmRk1aM3RzaFlqYjd2U2FMVFBQZGJmUTRtbW40ekxLX01XdWVSU1VXcnpiTWwxZkxrUVpfaVVvNWtNUnhhS01wZTBWdGlMWjJVTFk4TDllRnNpU3RJSElZamdzQzBhQmNUNURTem95OFVZU2RlT0dkM005TE1NN25McmJjTXpCWGt1VWw0QkZmRGFJQ29ldw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "emorragia cerebrale",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5099ca24f0a9",
+      "title": "Mazara, in coma per una grave emorragia cerebrale: giovane si risveglia dopo le cure in Rianimazione",
+      "published": "2026-12-21T12:58:58+00:00",
+      "sources": [
+        {
+          "name": "TP24.it",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZHJFQnhHeXEtb1dCM2hYaUJNN3FpUFdRWlFFMktMSUgzMndWRXdLb0Y1c3dPWm12M1h2ZFFVLTFuMWdfU3JFN1RhLUh3SjhpTXdJM2RJcmYwbUNGeWJjb3I1YXVFNFBIWElWYjNSTjF3eDYxaDNDZkdZNXNtdUhZajRHMHJpb051MS0tMkc0bENFR2N3dE50WS1VNHkyeFB4bTViMHZCM2VYYmYtWDFPazZCUEdndG9lMEhfaktVbnJwdWQ3Qm8zZVNwTGtnR2owVDdhQ3M5SVFGUFhT?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "emorragia cerebrale",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "ff44e2aaa1d6",
       "title": "Tumore al pancreas, ecco i 13 centri in Piemonte autorizzati al nuovo farmaco Daraxonrasib - Quotidiano Piemontese",
       "published": "2026-12-21T12:51:29+00:00",
@@ -345,6 +548,45 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3a8a935ecca6",
+      "title": "Giovane paziente si risveglia dopo una grave emorragia cerebrale: decisivo il lavoro dell’équipe dell’Abele Ajello di Mazara",
+      "published": "2026-12-21T09:54:53+00:00",
+      "sources": [
+        {
+          "name": "Castelvetranonews.it",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPcUxTUS1UcUhrN3Q2Y2c3TUI5VGRpQVZFOENnVDVHanh3ejcyMEx0MUpKZVREaVBiSlNUWXp6N3EyVlI5ZWRmdzllcGJJQVhNUnAwNk9SeGNxcENOVzhCellKS2lRbXUwSFB0UHJHcUlQSmVYdHJORXE0UlJRMEhKb1QybmhHbHJ5aERjMUNwWkJvTjJiZGJTb3VJY2V5RFVfNzB2VmlISlpjSFBTa0hPQnU3YUZqM3VRMkhsTzlKYWxXUExZYXQ5QmFrM0RQSEdKR3R1M2pXLU9JTEE2cnNhcU1aOC10UThQNlhjd1BMLS1lOFJuTlVZWUhhNXVOR0RWZXI2NWpB?oc=5"
+        },
+        {
+          "name": "TrapaniOggi.it",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUDlvZ2ZRUVI5ZzRURHhsM0x6NnlPV1UxdlRJR3Jtb2F0X0xDUFpoV3hpbk82LTVCVVpZcGl5R0U4WFFzXzBudDlud3A2a09CRjdrU1BRSFhtaHFESEE3cllERExoSXpGVm1WY25SSUVsRjJILVk4S2toY3JhWEhPNHdPLUVpQmVvVldpTmpUZTlQRnZFQWhkWGxwbU15Y3ZldVd5NlBnb3RJdWZydDBVU0QzZ3FyZTlCWnZFUlVrUkZhVGNCZ1RMb205dGgybnFzUE1PbFVkVDA1OUNxS0lUYmxEM1hrR1lGTkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "emorragia cerebrale",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
             }
           ]
         }
@@ -411,35 +653,280 @@
       ]
     },
     {
-      "id": "dc25a63729a5",
-      "title": "Criptosporidiosi, legionellosi e salmonellosi con 1 °C in più: 5 gesti quotidiani per proteggersi a casa e a tavola",
-      "published": "2026-12-21T07:38:00+00:00",
+      "id": "bc39be62f02f",
+      "title": "Mazara del Vallo, giovane si risveglia dal coma dopo grave emorragia cerebrale",
+      "published": "2026-12-21T12:27:22+00:00",
       "sources": [
         {
-          "name": "My-personaltrainer",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOek80U3RYNURhdE1rYU1JOTlLUENkemFVYnQtaGJkcG53eGI4QzhKVHR3aWs2ZzBSclFoX245cjVBSHpzVU1YTzFzZlZiOWlmVTR3Q0hyZkZtS2M3Y2oxakpMSjcycjVSNGxyb3lyZWNROFczZGEtbkZBbjVDRVZQVW9YV042aE9hU3F2OWVLVkktQ2NKdzhJbmZXNlZURUVRZ0U3YlVfazNpcFMtMzM1U1VVeXpGMEFxSlFyeXh1UDhqcUN6R1lQRllGYk5ocGJKY2piamtmZ1ppSWRGd0JNejBlVVRNcnFVTXAzaw?oc=5"
+          "name": "trapanisi.it",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWU5rYU1JSV9iY0UtX3U3RFpWbDdrRDhheGVDRWFPZlY0QWNMNWh0eG4zQVRRZjh0bWlHQ2pqaW5RRzJGODRhbHlFWW1pSnBPOGhtUktCZ1I4Q2tVTlJlQ0w3NkFZOHFWVWFZbFNMWWduNDVoZkd5Q0dXNWdZMHE5VmV0RklhT2tmVG1HZjRWN21sX0YxbW5xcXYwS2hfdlVyQWJKUnVn?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonellosi",
+          "name": "intracerebral hemorrhage",
+          "keyword": "emorragia cerebrale",
           "related_drugs": [
             {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
             },
             {
-              "slug": "vancomicina",
-              "name": "Vancomicina",
-              "url": "/drugs/vancomicina/"
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
             },
             {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b1bc5c8df02",
+      "title": "Con una pressione sanguigna di 200/100 mmHg, l'uomo di 56 anni ha subito una grave emorragia cerebrale.",
+      "published": "2026-12-21T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSktNWm1VTjRQbEVqWDA3VERZTDJQdW4zSlZtVE9yRmt6Yk5nM1I1NDFFTzVDc2VCWk1WZTgwdC1wWk5pZGUwY3dwNWlDYkJQSlluekJvQVFOdTRLMEVvd3pDaTYzYk1tZEo2MWFINUlIVE5PYjNLMXBwd1F1T09MRWxYOEtzZGVuQkdxbmh4T1dtUGduUVh5Y1Jn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "emorragia cerebrale",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ace60db6af1e",
+      "title": "Mazara, risveglio dal coma dopo un’emorragia cerebrale",
+      "published": "2026-12-21T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "Risoluto",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZmpFRXNvVDlhSmJVaVNYbHhXcmpCaHlsZTdtY0ZmeGtnam14NzRmQjRGbHFqUGFCSGhtSGNiSTcyYk8yTXlzWERXcU5pd2d3VzlJTXMwQ1JQN3lld19nMkhEWGVyak8zV3hPOUdzYURZeHpCc214aGJGdk1ZYVRwT25tbmk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "emorragia cerebrale",
+          "related_drugs": [
+            {
+              "slug": "amlodipina",
+              "name": "Amlodipina",
+              "url": "/drugs/amlodipina/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae7c88c5be99",
+      "title": "ADHD, quando la diagnosi arriva a 40 anni: il caso di Bianca Balti e i segnali da non sottovalutare",
+      "published": "2026-12-20T21:53:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV29IRWFQdGNaWnBERVJ0TzBZcmphRFotUlFRQnFXRUpfUUFSU2k0NWxaYzVXQzhyZTRwVmhNZXd6NGtfaS03aGZENFlJeTFiMDdVVTF4RldwdHMxZk4xc2JDQ25GNXBMRl9kR3BSNmJLSUY0clFiWUdQSWk4MkxnUF9WcUQyeGhYRkRnSTRQQnVnNmVIZDJOS08xN2NDZUMzT0dIcjVCZkZlQU9fY2p6TjdCWHdCcVpZV1NKVm0zZUI4UC1RUUZWSE1IRmU1bzJiRU1WQXVwdUktWktwVXNDc3h1Z1NmVDRYVUdBeg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramina",
+              "name": "Clomipramina",
+              "url": "/drugs/clomipramina/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "nortriptilina",
+              "name": "Nortriptilina",
+              "url": "/drugs/nortriptilina/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54cfe356d27b",
+      "title": "Trasmissione Epatite B ed epatite C (20/12/2026) | Forum Fegato | Il Medico Risponde - Corriere della Sera",
+      "published": "2026-12-20T10:50:14+00:00",
+      "sources": [
+        {
+          "name": "Corriere della Sera",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUEx3QXNPcWhzOVROQkJTU09xTngyZFhJV0ZjN0s3bEQwNWxsd0U2dGs5dTBBd1NYYmsxRDMxaDFFdm4zUmlnUlJiZ2UzOF9jaVAwa2taUHpXNUNheVkzeVhHUm0xdW9XSzk3T001UnN3eFd5NTJCVTdKUVVrSTFKckNVMHJJVGswV1J2Vy1jaTJLdGZzeFBBYnRsdXdfU3cySHNsWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "epatite C",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3de2dd69ea3e",
+      "title": "Disturbo bipolare, il racconto di Nicola e Jessica: \"Siamo persone, non diagnosi\" - L'Eco Vicentino",
+      "published": "2026-12-20T08:30:12+00:00",
+      "sources": [
+        {
+          "name": "L'Eco Vicentino",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQXBSc3FGUmVpc3JDZjBwRlFwYUJTcW5jQm83OHlwWjd2RVNzTXpXQVc3MzlKQWV2RFduM3ZlY09nRnJxXzB2c3h2MFFjT2FFWUpkUzhYSE8yQ21zcWNnX2ZlS0FvWkg0Sm9tVzFpWGdEUURGRWVRbGR6TzNmQjJSMzQ0SlBCS0w5NVNKNkpOcnhHbVBJQWcxZzRqT3FkWTdwSVNTb01QTjhZMmx4WjJfdTR3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "disturbo bipolare",
+          "related_drugs": [
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34444cc7537c",
+      "title": "Fabio Macaluso premiato dall'associazione Peter Pan: \"Volevo un thè al limone\", il libro che racconta il disturbo bipolare con ironia e sensibilità",
+      "published": "2026-12-20T06:50:00+00:00",
+      "sources": [
+        {
+          "name": "ReggioTV",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOTjVJWUc4ZVR6Z3N3Vi0zUHZ1QVVoeXZOQUIxTEsxMmVkdHQtYllvSjRDU1c4eDg0blNQWVlEcUlMTWRoN0ZnblJISzNjbllzUEpnQk1kdmtHQjd1UTd6eFZFdlNVUjE0QTYtUkdlekgzcnRpT1BTMlJrU1g4NnR6UTRHaXZ2UDhIc2JoWlZwMHJET3dzLUExTXlZU0hOU3lWdktEN2tyZk54eEwtdEZmcldBMlBvWG80SFdwSHhWQWRxNWlCRTk4c3VXR29yenphOHEyOVNwNm5jYXUydElXVVpQa29zci1iSnN0QXJXVXBOckl2eW51N3RhRG5ZWkFHcG95VFJSdTBtZ2ZrRVZSWk5Yc1FONGhxajR3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "disturbo bipolare",
+          "related_drugs": [
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
             }
           ]
         }
@@ -500,6 +987,891 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4e70fa0ccfdd",
+      "title": "Molte persone necessitano di un trapianto di fegato perché sottovalutano i rischi dell'epatite B.",
+      "published": "2026-12-19T08:39:44+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkUybFpTTmk0VUFsU2p3R0pnVnN4ekQ5RmltZVVnRjVmVERRWHdzeGY3SVB2UUJjOTRLa0RhZ2xvb01SZFFzSV9keWFvNUxVVlBZbmRvQ2pJSVJGNUg1OGJGS3pWdmViME83bXpKQmNhN1VZZ19TNFhuajZ2eXpYam9ZekQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "epatite B",
+          "related_drugs": [
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b308239b9f98",
+      "title": "Portare la gestione e il trattamento dell'epatite B e C a livello di assistenza sanitaria di base: dai progetti pilota all'ampliamento su scala industriale.",
+      "published": "2026-12-19T05:42:38+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUmt5NnNtS0hkdXZJbko5cXRhRUVjc05uY2kySjloTGdvODFCalI0OVRGOVBZYWV0ZDZNSWhfbU9RdlIwdW93SDlxb0JOcnk3MFJVcllkMTdJREJIakJxY1lBcm4tdExfY0hFQllSSk5hYXdUWW5VUlJTcFlaUWxzVGFubFJWdEVIeFBac0Y1OTZHSEFwS1JiSjZYX1ZXSVRHazVhbHd5aE50Q3VNRWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "epatite B",
+          "related_drugs": [
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a4d257cc611",
+      "title": "Disturbo bipolare, lo smartwatch può anticipare le ricadute? I segnali che cambiano prima dell'umore",
+      "published": "2026-12-18T16:10:17+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcHVDcGpIMTZEY1YwcUdNTlZ2UVBYdE90MlZiTFR3OVRYS2pELVJNcjhsZXltLWdiX3NxMm8yOEU5djBHS0dmWDQ0YUZ5aHRQMHBrRGNpTmJVZzZKWlJ1QU16SnhCVXRpRktTMXRQcGVSbEFHSlpaVVk2Q2dxTUZrS0xQNDc0QXFfWDNFUXFmR3NvWFlGSkZ5SmZjLUxjTWN2S2lVc0lIOEJZbE5IZUJ6cVc2VGdCc2ktQVc4blpOMmlpXy1BenNmZWVSVHdYa3dRT1RmRWpQZlJHSXlvU1oyS3Budw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "disturbo bipolare",
+          "related_drugs": [
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "debd65a28b5d",
+      "title": "Epatite B, tumore pancreas: le scoperte del 2026 per Science",
+      "published": "2026-12-18T13:29:20+00:00",
+      "sources": [
+        {
+          "name": "INNLIFES",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6MVRJSkk5aUh3ZF9QdWhYWktMV2ZpdGhOVGFSaHhDR2Q2VDRkLXJJcXU3cDVzQkZ0ZzdOTC0tcVNuRUZoRGNvWHhVQTVBR0NXUUREbEp6X1VxUlZjSzFpTWpwQ3FZUGJKWm5FeVFfWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabina",
+              "name": "Fludarabina",
+              "url": "/drugs/fludarabina/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbina",
+              "name": "Vinorelbina",
+              "url": "/drugs/vinorelbina/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b7b453300c4e",
+      "title": "Diabete e depressione: la ricerca che svela perchè aumenta il rischio di complicanze - Libero Quotidiano",
+      "published": "2026-12-18T11:35:21+00:00",
+      "sources": [
+        {
+          "name": "Libero Quotidiano",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTVFT2JyLUdULWh4N3pHc3R1Z3FCNkE2ai1ERUhVNC03LW1fUmg1NlpfMFVRQmRIOVdIWmotelJTeC1HaUpYMmYwMTVESWtKYzBZcThHdE9zcmpsUjNLR1NQMmJHMVB6Zkg2QzU4TG5DVGFZaXNLNXEyVngxMWJzemRxeUZlYnlRTkwwS3d0MV8wWmF3YVFIWjBoeDdVbkp6YWVYdE1rOU1YOWR0TUUzNVBnaEE4Y2dRTGFKdllXY3ByWWg3ZnU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depressione",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "78fadd53efe4",
+      "title": "Endocardite, perché le percentuali di mortalità cambiano quando si tiene conto del tumore e delle altre malattie",
+      "published": "2026-12-18T04:15:01+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQY0xQbTR1bXMzX0M4SnEtZlliblFvZXVuRHhsbm9tT0dkUld4S1B5eEtjUWlBaFd6UkdkS25jVlVjUXdsU1VENFF6Zk9CZ1ZxUHFpRU1LeTdCcU9JSUJZNGtTRzk5cTgtYkdrNDR3amhTTW04SHppa3dPeGUzSGVtLVFTNXl3YzV3VE5lYmxUZ3hNelNkTkozYmlDVHFVMWpWWUZ0eFFOX2FnZS1yelU4RFdGcUNWQ1ZwQkZzRUxTVEU2ejJxZkhjb0xQTThCZTlaaGQ0RkRoenMyNnJqZk55WTFHWGxRQmpMZ2dFemg3dTZ6dThSY2l3MXJlWmxYekpN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabina",
+              "name": "Fludarabina",
+              "url": "/drugs/fludarabina/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbina",
+              "name": "Vinorelbina",
+              "url": "/drugs/vinorelbina/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "endocarditis",
+          "keyword": "endocardite",
+          "related_drugs": [
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f951d73e8f6a",
+      "title": "Il primario di oncologia dell'ospedale Bach Mai illustra le categorie di persone che necessitano di uno screening per il tumore al fegato.",
+      "published": "2026-12-18T02:51:38+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnp5Z2pHTHhudnlJWXpqUGVhdF9VbVBQcEp1MkdvcEIyanBCN1JFM1JvOUk2VDc2aEJfVFFLWm9JbHgxVGhyNzhPeVlmbDF3MHVvRTBzOFdPMzdiTWFQbDh4TFJIUWUyNVA2aTBPSVVRMUtma05uNTJiZHhucUtSUFdyeDlvTnNEbFRBb1N3UkpjTkNEY181UDlTQ29sanZYOV9XUkk3TXJLd0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabina",
+              "name": "Fludarabina",
+              "url": "/drugs/fludarabina/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbina",
+              "name": "Vinorelbina",
+              "url": "/drugs/vinorelbina/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d72dc6f24443",
+      "title": "Il cancro al fegato può svilupparsi anche in assenza di cirrosi; non sottovalutate il problema se siete portatori del virus dell'epatite B.",
+      "published": "2026-12-18T00:41:01+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjNEQUd0eGd3SGRrVlh0TFVzNm9uLXdxbjN3ZEF0Ym9naDRQTHpqNlMwcmJ6N2xtLTFGc0tyX012RXZWRG15ejBJUDFhOWw4TTlEcHVZamlKYkhoUXRybkFxblE5QWFLSlo3OVI4Z0t1cHQ3NUVGMk5heVUwbmpQYVRMb2JaaUJjcWFqdjloY09fSU5wTzI4d0s2VHFLMWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancro",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabina",
+              "name": "Fludarabina",
+              "url": "/drugs/fludarabina/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbina",
+              "name": "Vinorelbina",
+              "url": "/drugs/vinorelbina/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "epatite B",
+          "related_drugs": [
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7306c219810",
+      "title": "Le donne incinte affette da HIV, sifilide ed epatite B dovrebbero interrompere la gravidanza?",
+      "published": "2026-12-18T00:26:44+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMG5GWDZzTW5ETk5iaEk3SXJXaW9RLWJScXhydzgyNWFKLTJBSk92NVNPTXNQUElmUWhNb1N6Qzk3bjlsb3BMbEpaLVd0ZUZnSzk2UUprRk5rSGFqWUlaOUVjWjM2SmF4NXVIaFA5d2lkUmh2M2xiZkhNZDFrTGI5Z3JHNFF1MGYydnhrM1Z1ZThwblhs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "epatite B",
+          "related_drugs": [
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fbc232b49ac2",
+      "title": "Disturbo bipolare, i segnali da riconoscere: quando cambiano sonno, energia e umore",
+      "published": "2026-12-17T18:30:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMmNkcXNYemFCMXJNeVNuTVhIQk04UVpIaTVYblcxVHZuTlBTeHRJX3R1M3JYQmJ2cU9wNDZOMDBYajhGNGlrMmowRXVYUVctY2JyZTVuOXN3YkNVQ3R2TTdkV0dyOWlMTUdWR3JTS2tHdkFFT3NCSjRZSWdzVWMwQTVHX3hvR0tSdGpVcEppdkJQLUlNcllHUWxKb0EzaDRXQW5tQ2FFNWQ3MVRiRTNEY2FIcnFHdFAyaEwyMnktNUZSSHA0a25iSHNmUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "disturbo bipolare",
+          "related_drugs": [
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54bc5751ece6",
+      "title": "Ictus, infarto, diabete e obesità: il ruolo degli zuccheri che beviamo ogni giorno",
+      "published": "2026-12-17T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeF9DaE94RjFTN1FLaVVmMG5aMDl0VHpLZV9ZLUdoWmx5ZGQyUEo4aW94ZGs0eDNOeGVXb3BROFRkUnRnM2k2TnV4VlloMXdsdjVBVVA5eS1nTmNIWU5RZ0hMbHBqYU5fRGlSeVBuczNlWGRwdzZkRUN2cXJrek5vV25HM0s4azZvV3QzeXA5cllDdGNmOTBmRHAyc1A3amloN1QyeXA5MVZDSjhoaEE5Tk5mQTNpU1ZBTjByS1pqWXhkRWxpY1VpZFV2TEtzWC1nOXZnbThR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b454bf065ed4",
+      "title": "Avviso sulla salute mentale moderna - Parte 2: Disturbi d'ansia causati da imperfezioni e auto-inflizione di emozioni",
+      "published": "2026-12-17T05:18:35+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYVBhLW4wQ3VWMWw3UmstRDg3cWZYblJibXkyNGNzZDlyZlp6Yzl0N2tZMHdMbG1yZ0FSeks4czhNTXJrY1I1UW1UNFNjZGdFekM2RFhuSDZxYlBMM0hLUlhUcndPRGk2V1V1eVh4bnBsam81dmdkUV8yd0dhazFHTXpEbHkwWHRjU0lHa2d2bnh1RlFTTWE2X2Q4bExiN3hVbTlXbnRVbXp6ei1GaE5pbUNiMl9BZUJESGpGbzhlejNSZ0VHdm1JcVJ3NVh0M0NhaTZmc1J1NGg3YlZuWkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "disturbi d'ansia",
+          "related_drugs": [
+            {
+              "slug": "clomipramina",
+              "name": "Clomipramina",
+              "url": "/drugs/clomipramina/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "fluvoxamina",
+              "name": "Fluvoxamina",
+              "url": "/drugs/fluvoxamina/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f8a9fa0a1996",
+      "title": "Emangioendotelioma kaposiforme: il tumore che ha le sembianze di un ematoma - OMaR – Osservatorio Malattie Rare",
+      "published": "2026-12-15T23:02:09+00:00",
+      "sources": [
+        {
+          "name": "OMaR – Osservatorio Malattie Rare",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOam1oSlJId0xQNm4zaDBwSHg1Z2xoS1VZdUFwVm10SUZJM3ZfWmJQaklHNHFQeldHdmdzY1JGV1dubEJPVFlWSWtYWTZuczBDTDYwdHZjaTQ4VkstOHRsODBsZVlkWW5xN19rR29ZNTlUb1UyQmU3R1ZwTF9vR2F2OWFYM2dhYnFNSFVfdmFHcFhKNTRscVkyYlVOSWNkeWtyaW85SjlRM25JQ2hxX0kwYWw0a1lVTDhYWDI4a1NINm9ackxsVnF5OHpaUWFWQzVMajB5RWtRTEFTNnFSbkJFS0RpS0tjUzQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabina",
+              "name": "Fludarabina",
+              "url": "/drugs/fludarabina/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbina",
+              "name": "Vinorelbina",
+              "url": "/drugs/vinorelbina/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hemangioendothelioma",
+          "keyword": "emangioendotelioma",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8c8bd0cc567",
+      "title": "Tumore al pancreas, Aifa approva l'erogazione del farmaco daraxonrasib - Regione Emilia",
+      "published": "2026-12-04T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Regione Emilia-Romagna",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYlZScnN5bE1fQm9iZXpkS3NncW9QX1I2elJLY1JUcVJ2Y01fc19qV3JmRzlKM3p4NzkySVZIeUJOWWh5NjZGdF93MmxwU3luVTFiSW1SdWhkVlhybWlXTWRSeFVfYmpTeDBIN1FibWtxYXFuQWJKZFZGcDF2ek5BN05ON1NuOUN0VUdEZ3dBcDdrV3FjU0ZiOEsxUXd1NWgxa2lSOUdlaFhlVWlDTEF6UUludGdlN1F4QzBmUHJueW1QdlBVZmtzQ3JRVlB4ZVg0QkdPZHRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabina",
+              "name": "Fludarabina",
+              "url": "/drugs/fludarabina/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "procarbazine",
+              "name": "Procarbazine",
+              "url": "/drugs/procarbazine/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "vinorelbina",
+              "name": "Vinorelbina",
+              "url": "/drugs/vinorelbina/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c94749d2ca0",
+      "title": "Farmaci per diabete e obesità: dopo un anno migliora la qualità degli spermatozoi, cosa rivela lo studio",
+      "published": "2026-12-02T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a1a143e16a23",
+      "title": "Salute, arriva in Europa la prima pillola Glp-1 per diabete e obesità LaPresse - Quotidiano La Voce - Quotidiano La Voce",
+      "published": "2026-12-22T08:18:17+00:00",
+      "sources": [
+        {
+          "name": "Quotidiano La Voce",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbi1WNWJWYzlNWkw4cnBKUEszdUJ4SDI0emVYVGFocDdMVUN1aWdKLTN4RGhBTVkyUkpjNjZ1Yml2b0tTUVgyYndRRGd2ckRjYkJEVGhvZndBRkNHZ2pqV1RONVhsTnVVMG8zNTkwcXdGMV8yaG5ObUV3VW91MUJJMTdqcDZXQ3RXcGdETXZLYWoxN09BY0M2ZGI3Z0pKVDk2bkI4NDZ5bjZWLUJIUWhOV3NVSERidFBSTTF0dll30gHDAUFVX3lxTE1iVGZXdlRWemV4b0RGVVIzY291RV9OdnN6bmFWVXQwRVl4UVZ6OW1GRW5rTUt0ZlNjejVKajB4aDVDNWdTMFpuX2RpcS1lT0ZUcEZDekszb1YtbGV2TmUwNUJiQnJCeWk4OGlDTFVwZndKeTNYQ1h4SVNwakJ6bEJVQ29fekdIeW4xOWVUOVpQUV9WbmFuUEdqWXdSV3FlZDVGN1ZjejBCZ0xqeDQ5VUFiZmxQWExNSjQwMERnOGZyWGJFdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2c03de97c806",
+      "title": "Mango pre-tagliato sospettato in un'epidemia di Salmonella nel Regno Unito",
+      "published": "2026-12-22T05:05:00+00:00",
+      "sources": [
+        {
+          "name": "FreshPlaza",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0VQQjFiMWYwVjFwSmR2MVphXzJtaEs1blZxSW9uWU5KQm92elNOYVFuR2Exd1B5bFpfTEJVUW9jOE1Vel9XU2RrNG93STRfaXp5ZjU0eDJMUUctNjlFZVdQR0lCRjhkZENnWGR5bVlzM2Q4WDg1Z2s3RW15aUVaSUM4cWdyeFp5XzY2Z1ZyR1VSVDFaRDNDUTZRZGJNM0dsb1hVck02YnpVblRpanlocDZsMmpnWkwz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "vancomicina",
+              "name": "Vancomicina",
+              "url": "/drugs/vancomicina/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b716263f9ed5",
+      "title": "Salmonella nelle uova tra le principali cause di focolai alimentari nell’Ue",
+      "published": "2026-12-22T03:20:00+00:00",
+      "sources": [
+        {
+          "name": "FarmaciaVirtuale.it",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMkFhWVBJdWlpVHgwVlhyVFJ5Znh0a0x1bVhCT1h5STAzX1hHYlVRamtRSkhlN2U4ZXU1Z2FSd3V2N3hOU3YtMVNwNTFBSkhia3pSYV9EeUN1djVmaUVVd3huOE5wN2NFeE1SYkxJdFJnZ1RqN3RmcmJqdG41RFE0R0JHMVloeTVMRDJvWUpCaVNXWm5ybHdwOHJ3RGpzSzNWQU1zb0R3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "vancomicina",
+              "name": "Vancomicina",
+              "url": "/drugs/vancomicina/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc25a63729a5",
+      "title": "Criptosporidiosi, legionellosi e salmonellosi con 1 °C in più: 5 gesti quotidiani per proteggersi a casa e a tavola",
+      "published": "2026-12-21T07:38:00+00:00",
+      "sources": [
+        {
+          "name": "My-personaltrainer",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOek80U3RYNURhdE1rYU1JOTlLUENkemFVYnQtaGJkcG53eGI4QzhKVHR3aWs2ZzBSclFoX245cjVBSHpzVU1YTzFzZlZiOWlmVTR3Q0hyZkZtS2M3Y2oxakpMSjcycjVSNGxyb3lyZWNROFczZGEtbkZBbjVDRVZQVW9YV042aE9hU3F2OWVLVkktQ2NKdzhJbmZXNlZURUVRZ0U3YlVfazNpcFMtMzM1U1VVeXpGMEFxSlFyeXh1UDhqcUN6R1lQRllGYk5ocGJKY2piamtmZ1ppSWRGd0JNejBlVVRNcnFVTXAzaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonellosi",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "vancomicina",
+              "name": "Vancomicina",
+              "url": "/drugs/vancomicina/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
             }
           ]
         }
@@ -614,31 +1986,6 @@
               "url": "/drugs/valpromide/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "b7b453300c4e",
-      "title": "Diabete e depressione: la ricerca che svela perchè aumenta il rischio di complicanze - Libero Quotidiano",
-      "published": "2026-12-18T11:35:21+00:00",
-      "sources": [
-        {
-          "name": "Libero Quotidiano",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTVFT2JyLUdULWh4N3pHc3R1Z3FCNkE2ai1ERUhVNC03LW1fUmg1NlpfMFVRQmRIOVdIWmotelJTeC1HaUpYMmYwMTVESWtKYzBZcThHdE9zcmpsUjNLR1NQMmJHMVB6Zkg2QzU4TG5DVGFZaXNLNXEyVngxMWJzemRxeUZlYnlRTkwwS3d0MV8wWmF3YVFIWjBoeDdVbkp6YWVYdE1rOU1YOWR0TUUzNVBnaEE4Y2dRTGFKdllXY3ByWWg3ZnU0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depressione",
-          "related_drugs": []
         }
       ]
     },
@@ -774,85 +2121,6 @@
               "url": "/drugs/vancomycin/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "b8c8bd0cc567",
-      "title": "Tumore al pancreas, Aifa approva l'erogazione del farmaco daraxonrasib - Regione Emilia",
-      "published": "2026-12-04T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Regione Emilia-Romagna",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYlZScnN5bE1fQm9iZXpkS3NncW9QX1I2elJLY1JUcVJ2Y01fc19qV3JmRzlKM3p4NzkySVZIeUJOWWh5NjZGdF93MmxwU3luVTFiSW1SdWhkVlhybWlXTWRSeFVfYmpTeDBIN1FibWtxYXFuQWJKZFZGcDF2ek5BN05ON1NuOUN0VUdEZ3dBcDdrV3FjU0ZiOEsxUXd1NWgxa2lSOUdlaFhlVWlDTEF6UUludGdlN1F4QzBmUHJueW1QdlBVZmtzQ3JRVlB4ZVg0QkdPZHRB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabina",
-              "name": "Fludarabina",
-              "url": "/drugs/fludarabina/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbina",
-              "name": "Vinorelbina",
-              "url": "/drugs/vinorelbina/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9c94749d2ca0",
-      "title": "Farmaci per diabete e obesità: dopo un anno migliora la qualità degli spermatozoi, cosa rivela lo studio",
-      "published": "2026-12-02T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
         }
       ]
     },
@@ -1221,41 +2489,6 @@
       ]
     },
     {
-      "id": "3b1bc5c8df02",
-      "title": "Con una pressione sanguigna di 200/100 mmHg, l'uomo di 56 anni ha subito una grave emorragia cerebrale.",
-      "published": "2026-12-21T10:00:00+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSktNWm1VTjRQbEVqWDA3VERZTDJQdW4zSlZtVE9yRmt6Yk5nM1I1NDFFTzVDc2VCWk1WZTgwdC1wWk5pZGUwY3dwNWlDYkJQSlluekJvQVFOdTRLMEVvd3pDaTYzYk1tZEo2MWFINUlIVE5PYjNLMXBwd1F1T09MRWxYOEtzZGVuQkdxbmh4T1dtUGduUVh5Y1Jn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "emorragia cerebrale",
-          "related_drugs": [
-            {
-              "slug": "amlodipina",
-              "name": "Amlodipina",
-              "url": "/drugs/amlodipina/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e4576c43a486",
       "title": "In caso di freddo intenso, le persone affette da broncopneumopatia cronica ostruttiva (BPCO) corrono il rischio di insufficienza respiratoria e morte.",
       "published": "2026-12-21T02:25:29+00:00",
@@ -1414,61 +2647,6 @@
               "slug": "flecainide",
               "name": "Flecainide",
               "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4e70fa0ccfdd",
-      "title": "Molte persone necessitano di un trapianto di fegato perché sottovalutano i rischi dell'epatite B.",
-      "published": "2026-12-19T08:39:44+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkUybFpTTmk0VUFsU2p3R0pnVnN4ekQ5RmltZVVnRjVmVERRWHdzeGY3SVB2UUJjOTRLa0RhZ2xvb01SZFFzSV9keWFvNUxVVlBZbmRvQ2pJSVJGNUg1OGJGS3pWdmViME83bXpKQmNhN1VZZ19TNFhuajZ2eXpYam9ZekQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "epatite B",
-          "related_drugs": [
-            {
-              "slug": "elbasvir",
-              "name": "Elbasvir",
-              "url": "/drugs/elbasvir/"
-            },
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "grazoprevir",
-              "name": "Grazoprevir",
-              "url": "/drugs/grazoprevir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            },
-            {
-              "slug": "voxilaprevir",
-              "name": "Voxilaprevir",
-              "url": "/drugs/voxilaprevir/"
             }
           ]
         }
@@ -1705,108 +2883,6 @@
       ]
     },
     {
-      "id": "d72dc6f24443",
-      "title": "Il cancro al fegato può svilupparsi anche in assenza di cirrosi; non sottovalutate il problema se siete portatori del virus dell'epatite B.",
-      "published": "2026-12-18T00:41:01+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjNEQUd0eGd3SGRrVlh0TFVzNm9uLXdxbjN3ZEF0Ym9naDRQTHpqNlMwcmJ6N2xtLTFGc0tyX012RXZWRG15ejBJUDFhOWw4TTlEcHVZamlKYkhoUXRybkFxblE5QWFLSlo3OVI4Z0t1cHQ3NUVGMk5heVUwbmpQYVRMb2JaaUJjcWFqdjloY09fSU5wTzI4d0s2VHFLMWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancro",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabina",
-              "name": "Fludarabina",
-              "url": "/drugs/fludarabina/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbina",
-              "name": "Vinorelbina",
-              "url": "/drugs/vinorelbina/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "epatite B",
-          "related_drugs": [
-            {
-              "slug": "elbasvir",
-              "name": "Elbasvir",
-              "url": "/drugs/elbasvir/"
-            },
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "grazoprevir",
-              "name": "Grazoprevir",
-              "url": "/drugs/grazoprevir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            },
-            {
-              "slug": "voxilaprevir",
-              "name": "Voxilaprevir",
-              "url": "/drugs/voxilaprevir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "567c473dd6c0",
       "title": "Fibromialgia: pubblicate per la prima volta le linee guida",
       "published": "2026-12-18T00:12:53+00:00",
@@ -1826,31 +2902,6 @@
               "slug": "zonisamide",
               "name": "Zonisamide",
               "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fbc232b49ac2",
-      "title": "Disturbo bipolare, i segnali da riconoscere: quando cambiano sonno, energia e umore",
-      "published": "2026-12-17T18:30:00+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMmNkcXNYemFCMXJNeVNuTVhIQk04UVpIaTVYblcxVHZuTlBTeHRJX3R1M3JYQmJ2cU9wNDZOMDBYajhGNGlrMmowRXVYUVctY2JyZTVuOXN3YkNVQ3R2TTdkV0dyOWlMTUdWR3JTS2tHdkFFT3NCSjRZSWdzVWMwQTVHX3hvR0tSdGpVcEppdkJQLUlNcllHUWxKb0EzaDRXQW5tQ2FFNWQ3MVRiRTNEY2FIcnFHdFAyaEwyMnktNUZSSHA0a25iSHNmUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "disturbo bipolare",
-          "related_drugs": [
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
             }
           ]
         }
@@ -3247,106 +4298,6 @@
         {
           "name": "SuperAbile - Inail",
           "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbF9xWURJRW92SFYxOFJCT2Npd0FHbmZMVGJmeVFCQlZ0RENIcWc4aFNJV0dHME9idDAxY2NzZ3J3aF9zUUNqQTdwaGV6MHZraVdtZWc3UVp1di1qR3h0ZnZaUkVXR2N4YUJUZjlPVVFCLVdiSUM3dU9CeXA1SjJjelRBSmtoclNTb3JpTzRZVDlOaUh0d21pNnlMR1YwOGxOZFpCUWZtalM3QlJJN0gzcDFYUjVqbHdNRzU1WjY5UzVNVE9xR0JnWEZ0REVRY2dkcnhUYU9jQjgxUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramina",
-              "name": "Clomipramina",
-              "url": "/drugs/clomipramina/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "nortriptilina",
-              "name": "Nortriptilina",
-              "url": "/drugs/nortriptilina/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "pimozide",
-              "name": "Pimozide",
-              "url": "/drugs/pimozide/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotina",
-              "name": "Rotigotina",
-              "url": "/drugs/rotigotina/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ae7c88c5be99",
-      "title": "ADHD, quando la diagnosi arriva a 40 anni: il caso di Bianca Balti e i segnali da non sottovalutare",
-      "published": "2026-12-20T21:53:00+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV29IRWFQdGNaWnBERVJ0TzBZcmphRFotUlFRQnFXRUpfUUFSU2k0NWxaYzVXQzhyZTRwVmhNZXd6NGtfaS03aGZENFlJeTFiMDdVVTF4RldwdHMxZk4xc2JDQ25GNXBMRl9kR3BSNmJLSUY0clFiWUdQSWk4MkxnUF9WcUQyeGhYRkRnSTRQQnVnNmVIZDJOS08xN2NDZUMzT0dIcjVCZkZlQU9fY2p6TjdCWHdCcVpZV1NKVm0zZUI4UC1RUUZWSE1IRmU1bzJiRU1WQXVwdUktWktwVXNDc3h1Z1NmVDRYVUdBeg?oc=5"
         }
       ],
       "keywords": [
@@ -7656,234 +8607,6 @@
       ]
     },
     {
-      "id": "debd65a28b5d",
-      "title": "Epatite B, tumore pancreas: le scoperte del 2026 per Science",
-      "published": "2026-12-18T13:29:20+00:00",
-      "sources": [
-        {
-          "name": "INNLIFES",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6MVRJSkk5aUh3ZF9QdWhYWktMV2ZpdGhOVGFSaHhDR2Q2VDRkLXJJcXU3cDVzQkZ0ZzdOTC0tcVNuRUZoRGNvWHhVQTVBR0NXUUREbEp6X1VxUlZjSzFpTWpwQ3FZUGJKWm5FeVFfWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabina",
-              "name": "Fludarabina",
-              "url": "/drugs/fludarabina/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbina",
-              "name": "Vinorelbina",
-              "url": "/drugs/vinorelbina/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "78fadd53efe4",
-      "title": "Endocardite, perché le percentuali di mortalità cambiano quando si tiene conto del tumore e delle altre malattie",
-      "published": "2026-12-18T04:15:01+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQY0xQbTR1bXMzX0M4SnEtZlliblFvZXVuRHhsbm9tT0dkUld4S1B5eEtjUWlBaFd6UkdkS25jVlVjUXdsU1VENFF6Zk9CZ1ZxUHFpRU1LeTdCcU9JSUJZNGtTRzk5cTgtYkdrNDR3amhTTW04SHppa3dPeGUzSGVtLVFTNXl3YzV3VE5lYmxUZ3hNelNkTkozYmlDVHFVMWpWWUZ0eFFOX2FnZS1yelU4RFdGcUNWQ1ZwQkZzRUxTVEU2ejJxZkhjb0xQTThCZTlaaGQ0RkRoenMyNnJqZk55WTFHWGxRQmpMZ2dFemg3dTZ6dThSY2l3MXJlWmxYekpN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabina",
-              "name": "Fludarabina",
-              "url": "/drugs/fludarabina/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbina",
-              "name": "Vinorelbina",
-              "url": "/drugs/vinorelbina/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "endocarditis",
-          "keyword": "endocardite",
-          "related_drugs": [
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f951d73e8f6a",
-      "title": "Il primario di oncologia dell'ospedale Bach Mai illustra le categorie di persone che necessitano di uno screening per il tumore al fegato.",
-      "published": "2026-12-18T02:51:38+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnp5Z2pHTHhudnlJWXpqUGVhdF9VbVBQcEp1MkdvcEIyanBCN1JFM1JvOUk2VDc2aEJfVFFLWm9JbHgxVGhyNzhPeVlmbDF3MHVvRTBzOFdPMzdiTWFQbDh4TFJIUWUyNVA2aTBPSVVRMUtma05uNTJiZHhucUtSUFdyeDlvTnNEbFRBb1N3UkpjTkNEY181UDlTQ29sanZYOV9XUkk3TXJLd0E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabina",
-              "name": "Fludarabina",
-              "url": "/drugs/fludarabina/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbina",
-              "name": "Vinorelbina",
-              "url": "/drugs/vinorelbina/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "54bc5751ece6",
-      "title": "Ictus, infarto, diabete e obesità: il ruolo degli zuccheri che beviamo ogni giorno",
-      "published": "2026-12-17T15:00:00+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeF9DaE94RjFTN1FLaVVmMG5aMDl0VHpLZV9ZLUdoWmx5ZGQyUEo4aW94ZGs0eDNOeGVXb3BROFRkUnRnM2k2TnV4VlloMXdsdjVBVVA5eS1nTmNIWU5RZ0hMbHBqYU5fRGlSeVBuczNlWGRwdzZkRUN2cXJrek5vV25HM0s4azZvV3QzeXA5cllDdGNmOTBmRHAyc1A3amloN1QyeXA5MVZDSjhoaEE5Tk5mQTNpU1ZBTjByS1pqWXhkRWxpY1VpZFV2TEtzWC1nOXZnbThR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2717740f0a1b",
       "title": "Obesità e diabete, una compressa al posto delle iniezioni: c'è l'ok dell'Europa",
       "published": "2026-12-16T05:44:01+00:00",
@@ -11897,61 +12620,6 @@
       ]
     },
     {
-      "id": "d7306c219810",
-      "title": "Le donne incinte affette da HIV, sifilide ed epatite B dovrebbero interrompere la gravidanza?",
-      "published": "2026-12-18T00:26:44+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMG5GWDZzTW5ETk5iaEk3SXJXaW9RLWJScXhydzgyNWFKLTJBSk92NVNPTXNQUElmUWhNb1N6Qzk3bjlsb3BMbEpaLVd0ZUZnSzk2UUprRk5rSGFqWUlaOUVjWjM2SmF4NXVIaFA5d2lkUmh2M2xiZkhNZDFrTGI5Z3JHNFF1MGYydnhrM1Z1ZThwblhs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "epatite B",
-          "related_drugs": [
-            {
-              "slug": "elbasvir",
-              "name": "Elbasvir",
-              "url": "/drugs/elbasvir/"
-            },
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "grazoprevir",
-              "name": "Grazoprevir",
-              "url": "/drugs/grazoprevir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            },
-            {
-              "slug": "voxilaprevir",
-              "name": "Voxilaprevir",
-              "url": "/drugs/voxilaprevir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "def7cde7f4c3",
       "title": "Epatite C non diagnosticata: 280mila italiani rischiano il tumore al fegato - Microbiologia Italia",
       "published": "2026-12-17T19:20:39+00:00",
@@ -12102,78 +12770,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f8a9fa0a1996",
-      "title": "Emangioendotelioma kaposiforme: il tumore che ha le sembianze di un ematoma - OMaR – Osservatorio Malattie Rare",
-      "published": "2026-12-15T23:02:09+00:00",
-      "sources": [
-        {
-          "name": "OMaR – Osservatorio Malattie Rare",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOam1oSlJId0xQNm4zaDBwSHg1Z2xoS1VZdUFwVm10SUZJM3ZfWmJQaklHNHFQeldHdmdzY1JGV1dubEJPVFlWSWtYWTZuczBDTDYwdHZjaTQ4VkstOHRsODBsZVlkWW5xN19rR29ZNTlUb1UyQmU3R1ZwTF9vR2F2OWFYM2dhYnFNSFVfdmFHcFhKNTRscVkyYlVOSWNkeWtyaW85SjlRM25JQ2hxX0kwYWw0a1lVTDhYWDI4a1NINm9ackxsVnF5OHpaUWFWQzVMajB5RWtRTEFTNnFSbkJFS0RpS0tjUzQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabina",
-              "name": "Fludarabina",
-              "url": "/drugs/fludarabina/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "procarbazine",
-              "name": "Procarbazine",
-              "url": "/drugs/procarbazine/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "vinorelbina",
-              "name": "Vinorelbina",
-              "url": "/drugs/vinorelbina/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hemangioendothelioma",
-          "keyword": "emangioendotelioma",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
             }
           ]
         }
@@ -16796,46 +17392,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b454bf065ed4",
-      "title": "Avviso sulla salute mentale moderna - Parte 2: Disturbi d'ansia causati da imperfezioni e auto-inflizione di emozioni",
-      "published": "2026-12-17T05:18:35+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYVBhLW4wQ3VWMWw3UmstRDg3cWZYblJibXkyNGNzZDlyZlp6Yzl0N2tZMHdMbG1yZ0FSeks4czhNTXJrY1I1UW1UNFNjZGdFekM2RFhuSDZxYlBMM0hLUlhUcndPRGk2V1V1eVh4bnBsam81dmdkUV8yd0dhazFHTXpEbHkwWHRjU0lHa2d2bnh1RlFTTWE2X2Q4bExiN3hVbTlXbnRVbXp6ei1GaE5pbUNiMl9BZUJESGpGbzhlejNSZ0VHdm1JcVJ3NVh0M0NhaTZmc1J1NGg3YlZuWkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "disturbi d'ansia",
-          "related_drugs": [
-            {
-              "slug": "clomipramina",
-              "name": "Clomipramina",
-              "url": "/drugs/clomipramina/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "fluvoxamina",
-              "name": "Fluvoxamina",
-              "url": "/drugs/fluvoxamina/"
-            },
-            {
-              "slug": "fluvoxamine",
-              "name": "Fluvoxamine",
-              "url": "/drugs/fluvoxamine/"
             }
           ]
         }

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Reboxetine. 7 indicazioni previste."
 permalink: /news/reboxetine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su Reboxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Reboxetine?">
-<strong>Reboxetine</strong> conta attualmente <strong>8 notizie</strong> e 7 indicazioni previste.
+<strong>Reboxetine</strong> conta attualmente <strong>9 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Questa pagina combina le indicazioni previste dall’IA per Reboxetine con le ul
 <p><a href="{{ '/drugs/reboxetine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (8)
+## Notizie correlate (9)
+
+### [Nocera Inferiore, l’arte entra nei percorsi di cura per ansia e depressione - Radio Alfa](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUzNIYUVsZUR3V215RnFEYWIwUTY0R1RJNGluT2tpY012Vk9aUUFZWWRDa0taWW5wTVZIb045M2pJSG50Z1pHSUktRXNERWZXdWZnZlo4REhfbWU2SzZXdER5TDlHdkRwUkxyei1MU3U0ZHBCR0hSZ3lXcVI0VjhHS1VGd280bmh2WTZka0l3NnAwQ0xEX2h5QWx4LTRGYXBz?oc=5)
+
+2026-12-22 <span class="news-indication-tag">depressione</span>
+
+<span class="news-basis">Collegamento: “depressione” → indicazione originale</span>
+
+Fonte: [Radio Alfa](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUzNIYUVsZUR3V215RnFEYWIwUTY0R1RJNGluT2tpY012Vk9aUUFZWWRDa0taWW5wTVZIb045M2pJSG50Z1pHSUktRXNERWZXdWZnZlo4REhfbWU2SzZXdER5TDlHdkRwUkxyei1MU3U0ZHBCR0hSZ3lXcVI0VjhHS1VGd280bmh2WTZka0l3NnAwQ0xEX2h5QWx4LTRGYXBz?oc=5)
+
+---
 
 ### [Psicoterapia online e depressione dopo una cardiopatia ischemica: in 198 pazienti sintomi ridotti più che con le sole cure abituali, ma serve cautela](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZEJLc1h2dGhUT2ZNWWk0dVhWbjZ2N29qTVd2UGg5dGoxRUNicVpYbldjcGxOemtmdkJCenJ4NUVtX3lyQW9NdHhsTEJCQkFfczJFZzdNNGxuRF9mZkljdFgweTlQTFBzaHpqWldlalRDYlNzdndGMnl0dTdoWEU4MnB6ajNWRS1YelYzT2VZS00tdjQ?oc=5)
 
