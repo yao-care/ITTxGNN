@@ -1,694 +1,681 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-22T22:26:12.005126+00:00",
-  "count": 48,
+  "fetched_at": "2026-12-23T02:54:30.755972+00:00",
+  "count": 47,
   "queries": [
-    "seno fibrocistico",
-    "sepsi meningococcica",
-    "sequenza di Potter",
-    "setto vaginale longitudinale",
-    "setto vaginale trasverso",
-    "shock anafilattico",
-    "sindrome BPES",
-    "sindrome WHIM",
-    "sindrome antisintetasi",
-    "sindrome bipolare",
-    "sindrome da antisintetasi",
-    "sindrome da eccesso di aromatasi",
-    "sindrome da encefalopatia posteriore reversibile",
-    "sindrome da iperviscosità policlonale",
-    "sindrome da microdelezione 16p11.2",
-    "sindrome da tachicardia posturale ortostatica",
-    "sindrome del dito blu",
-    "sindrome del legamento arcuato mediano",
-    "sindrome dell'arto rigido focale",
-    "sindrome dell'intestino irritabile",
-    "sindrome dell'uomo rigido",
-    "sindrome della bocca che brucia",
-    "sindrome della bocca urente",
-    "sindrome della persona rigida",
-    "sindrome dello stretto toracico neurogena",
-    "sindrome di Aarskog",
-    "sindrome di Ambras",
-    "sindrome di Cockett",
-    "sindrome di Dunbar",
-    "sindrome di Griscelli",
-    "sindrome di Kallmann",
-    "sindrome di Keppen-Lubinsky",
-    "sindrome di King-Denborough",
-    "sindrome di Kohlschütter-Tönz",
-    "sindrome di Lesch-Nyhan",
-    "sindrome di Malan",
-    "sindrome di May-Thurner",
-    "sindrome di Mills",
-    "sindrome di Ohdo",
-    "sindrome di Paget-Schroetter",
-    "sindrome di Pancoast",
-    "sindrome di Phelan-McDermid",
-    "sindrome di Potter",
-    "sindrome di Raynaud",
-    "sindrome di Refetoff",
-    "sindrome di Wildervanck",
-    "sindrome di Willis-Ekbom",
-    "sindrome emolitico uremica",
-    "sindrome epatopolmonare",
-    "sindrome epilettica correlata a infezione febbrile",
-    "sindrome faciodigitogenitale",
-    "sindrome fibromialgica",
-    "sindrome genitourinaria della menopausa",
-    "sindrome mielodisplastica",
-    "sindrome miofasciale",
-    "sindrome miofasciale dolorosa",
-    "sindrome nefrosica",
-    "sindrome post covid",
-    "sindrome progeria-bassa statura-nevi pigmentati",
-    "sindromi mielodisplastiche"
+    "Sclerodermia diffusa",
+    "Sindrome brachidattilia-sindattilia",
+    "Sindrome brachiolmia-amelogenesi imperfetta",
+    "Sindrome da disfunzione tiamino-responsiva",
+    "Sindrome da dolore miofasciale",
+    "Sindrome da immunodeficienza acquisita felina",
+    "Sindrome da microdelezione prossimale 16p11.2",
+    "Sindrome dell'occhio secco",
+    "Sindrome della cauda equina",
+    "Sindrome della persona rigida classica",
+    "Sindrome delle gambe senza riposo",
+    "Sindrome di Ohdo e varianti",
+    "Sindrome di Tourette",
+    "Sindrome nefrogenica da inappropriata antidiuresi",
+    "Spondilopatia infiammatoria",
+    "Tay-Sachs",
+    "Tourette",
+    "Tricotillomania",
+    "Trombocitosi reattiva",
+    "Ulcera duodenale",
+    "Verruca volgare",
+    "Vulvovaginite",
+    "accidente cerebrovascolare",
+    "acne cheloidea",
+    "acne vulgaris",
+    "acrocordone",
+    "acrodermatite cronica atrofica",
+    "acrodisostosi",
+    "adenocarcinoma mucinoso del colon",
+    "adenoma surrenalico",
+    "adenosi mammaria",
+    "agenesia pancreatica",
+    "agenesia renale",
+    "agenesia renale bilaterale",
+    "agorafobia",
+    "alopecia androgenetica",
+    "amartoma polmonare",
+    "amiotrofia monomelica",
+    "anafilassi",
+    "analbuminemia congenita",
+    "aneurisma cerebrale",
+    "aneurisma del setto interventricolare",
+    "aneurisma intracranico",
+    "angina variante",
+    "angina vasospastica",
+    "angiodisplasia",
+    "angiodisplasia gastrica",
+    "angiomixoma",
+    "aplasia renale",
+    "area celsi",
+    "arteriosclerosi di Mönckeberg",
+    "artrite cronica giovanile",
+    "artrite gottosa",
+    "artrite idiopatica giovanile",
+    "artrite idiopatica giovanile poliarticolare",
+    "artrite reumatoide giovanile poliarticolare",
+    "artrite settica",
+    "ascesso al seno",
+    "ascesso mammario",
+    "atassia cerebellare"
   ],
-  "failed": 2,
+  "failed": 0,
   "news": [
     {
-      "id": "b657b726b7b9",
-      "title": "In Un posto al sole va in scena il mistero della comanda scomparsa - Il Foglio",
-      "published": "2026-12-22T15:02:00+00:00",
-      "summary": "In Un posto al sole va in scena il mistero della comanda scomparsa&nbsp;&nbsp;Il Foglio",
-      "sources": [
-        {
-          "name": "Il Foglio",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNXzJXalpBclVxeHZmMTNEVEpZX2lBLWJFWDlfU0phT0pEZ2dQRUZFMXZHeDZReFRqQWpBb1BQUkV6bWxEZUFkWjBxY1ZYU0g2d01sZG95X25yWDJxdk9xdGhONmFKMzJIZnpYU2h2MklTS0diRVB1MWk5YUd5N01pMkVYYlBkY1lnVXdudEV3SFhrYzJYUEtfSDRsZFE3Tk1xbThXWDdhSXpwT0R4UjlUcGJUYkhBb2licGQ1TDRsajJMUUhD?oc=5"
-        }
-      ],
-      "query": "shock anafilattico"
-    },
-    {
-      "id": "665615bd21d4",
-      "title": "Delitti in Paradiso 10-Mistero in ospedale su Rai 4 - Quotidiano Nazionale",
-      "published": "2026-12-22T03:41:42+00:00",
-      "summary": "Delitti in Paradiso 10-Mistero in ospedale su Rai 4&nbsp;&nbsp;Quotidiano Nazionale",
-      "sources": [
-        {
-          "name": "Quotidiano Nazionale",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMXNsQ053NWxocC0zdW1pVk1YNzVPMkZ1RnNpcDhYUW5zZ3d5V2hCYnJVR1JJZ3hzajE0M3B5MTNVdzc5Ny1rbWJDaDZUWTlpbU4tTVY0dmlmaXQ5UWt4MDZDbjVCTzJ1eTEzSnpmQUJmZElPY1FyS1k0OEFwblA1OHktandGTHcyakxsb2VycFEzQzdHNzdsbkZoRDMxTFVlbnc?oc=5"
-        }
-      ],
-      "query": "shock anafilattico"
-    },
-    {
-      "id": "1443eece52a1",
-      "title": "Larve del coleottero del cocco, una strana prelibatezza, ma attenzione ai potenziali rischi per la salute. - Vietnam.vn",
-      "published": "2026-12-21T02:04:38+00:00",
-      "summary": "Larve del coleottero del cocco, una strana prelibatezza, ma attenzione ai potenziali rischi per la salute.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0JxN1FJUHJ3UUhXdHFvbkxkaFdGb2JDV2J3RTFENnpZLUo0R2EwUDhhTTVVNVFKWUpxSXQzN05uVi1BT1ZHdWkwanUzem83VmhGU1AwUm9OTS1pbVNaZDBNWTVnM1c0aEJ6MVh4SjdZdEdYQzRUYUZKSVBYaWFnVDZHZTNLcVpXWDBmMzR5WC0?oc=5"
-        }
-      ],
-      "query": "shock anafilattico"
-    },
-    {
-      "id": "a185c2e1588c",
-      "title": "Coleottero del cocco: non solo danneggia le piantagioni di cocco, ma rappresenta anche un potenziale rischio per la salute. - Vietnam.vn",
-      "published": "2026-12-20T10:45:25+00:00",
-      "summary": "Coleottero del cocco: non solo danneggia le piantagioni di cocco, ma rappresenta anche un potenziale rischio per la salute.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWVhNR21tLXAwMUlObFlKZERxeHR3QnJGUXNpdmp0MkZKNUZ4M1BCRDBURUVDSHUxaTdvUU5PWHpfN2hJcUo1MjlyVlhzenFnbjZYQ1VjclBIWVdMWkI5Sjl2d0k2VzNvTUNFaXBKZE8wc0drOHp1UnZEaGhhdi00X09vY2tPT2djcHpRYnQ1X2VmWmdoNmVOeW5uaw?oc=5"
-        }
-      ],
-      "query": "shock anafilattico"
-    },
-    {
-      "id": "6a0a62e3b1e1",
-      "title": "Non sottovalutate il prurito dopo l'assunzione di farmaci; il rischio di shock anafilattico è potenzialmente letale. - Vietnam.vn",
-      "published": "2026-12-18T11:22:32+00:00",
-      "summary": "Non sottovalutate il prurito dopo l'assunzione di farmaci; il rischio di shock anafilattico è potenzialmente letale.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNkFYQVpFYUJGN0lycWFsekpGaDJ3eDNfTE9TNHRKUlRVMXlaRFpMeEU3ekdDYi0tS2FzVnJNSzFZY19DUlBQU3hBMW1SN3JHZEdkajlXX3h3U24wR2QxLWJfaGZKWFhQak9MOUw1eFJDekQ1NHNaRGN5TG1NS0dMZzJRZDQ2NktzS2l5UGhKT051YmJuN1U0VElEMzljOG1P?oc=5"
-        }
-      ],
-      "query": "shock anafilattico"
-    },
-    {
-      "id": "fdf6a9cd4561",
-      "title": "A \"L'ultima Traccia\", il mistero di Francesca Moretti - Rai.it",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "A \"L'ultima Traccia\", il mistero di Francesca Moretti&nbsp;&nbsp;Rai.it",
-      "sources": [
-        {
-          "name": "Rai.it",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTFBERVpuOTF4UVF5UFpKZVBvMVhoTTV0VUpNMTZNQms1M2c3UWZFaHppNC1KSG9acXJLSWRKajkyWmlTYl9TeUlpS19Bck5NRFVtUUZJd0EtOFZXQ1hEU3ZiUEpjNGs2V3V3ZlBtMi1GNV9UVHBzY3VCcV9iUlo1THI4SnVQbTB6T1p1b3BGSWxiQlgtdjdHUXI2eHV5X3VIWmZydGhIY19jZUQtLXZ1eXZibmlYLWF1dGZneVlDOHNRTWVvSjkxQ0Z3OGJGMkJGdVVMQU81aWg?oc=5"
-        }
-      ],
-      "query": "shock anafilattico"
-    },
-    {
-      "id": "9c8f171ac405",
-      "title": "SUEM 118, NOVITÀ - Il Veronese Magazine",
-      "published": "2026-12-17T09:56:37+00:00",
-      "summary": "SUEM 118, NOVITÀ&nbsp;&nbsp;Il Veronese Magazine",
-      "sources": [
-        {
-          "name": "Il Veronese Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LVmQyYVVHWXlueGloVm1xaWo0LTUzLUxqMzFTcldYX0VtSU5mcmtiZEZCcFdURUlnM00tQmNuNnl1OVY1cVoyaDRxblhrUDNSU2lkNXlGcllTaXVxZjlV?oc=5"
-        }
-      ],
-      "query": "shock anafilattico"
-    },
-    {
-      "id": "eab376f026f2",
-      "title": "Nuovi protocolli del 118 aprono a interventi salvavita degli infermieri delle ambulanze - VeronaSera",
-      "published": "2026-12-17T05:37:00+00:00",
-      "summary": "Nuovi protocolli del 118 aprono a interventi salvavita degli infermieri delle ambulanze&nbsp;&nbsp;VeronaSera",
-      "sources": [
-        {
-          "name": "VeronaSera",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QMUk5YkZJSEg5c01selNUMWlHaU1qNjRwU1lQMml3RXUwZWZnNjBHdzBZdFF1SEs1elBBTHlfTHREb0FSUTdhMlR6TFlEMXI4UTlXTDg1YmF0MzdaSHRTbUw1c2MyanYweGRad3J3?oc=5"
-        }
-      ],
-      "query": "shock anafilattico"
-    },
-    {
-      "id": "60c10cfcd8b3",
-      "title": "In salute, Allergia alle proteine del latte: il pericolo nascosto anche in una semplice traccia - BelvedereNews",
-      "published": "2026-12-16T16:42:37+00:00",
-      "summary": "In salute, Allergia alle proteine del latte: il pericolo nascosto anche in una semplice traccia&nbsp;&nbsp;BelvedereNews",
-      "sources": [
-        {
-          "name": "BelvedereNews",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUmlTaWItdTRUbF9kbl81QWJnTnlvVXVCSGJCWk9OdVFGX24zbVgwVlhCM2c4OVJUdGREbWtwcmpTVWplTkNnYVVrWnVmN3dDOVZDTndvc2dwQzBKaEx4TFJ2cjRZQWEwUDRsZ3BQaEt1b2Y4YlVydFNaNlpOY1lDQWJJRDFnaWtYM0lCOWFCLW5vNHdEc0FBeXE3TEZUVUgyY09YYjU5dGRTSnNHZjN2NUR6VU1kVm9haUl4cFVZQ0lOZw?oc=5"
-        }
-      ],
-      "query": "shock anafilattico"
-    },
-    {
-      "id": "501c9d305bda",
-      "title": "Farmaci e manovre salvavita: cosa cambia per gli infermieri del Suem 118 a Verona - Verona Oggi",
-      "published": "2026-12-16T15:47:33+00:00",
-      "summary": "Farmaci e manovre salvavita: cosa cambia per gli infermieri del Suem 118 a Verona&nbsp;&nbsp;Verona Oggi",
-      "sources": [
-        {
-          "name": "Verona Oggi",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSmxUcHlySDdlWWlPZzN3bURROWpPbGVGT192MXNVRF9YRjBmanBQcG9IZFc3aV9yVGh6Y1U5bjU1R3E1dVdqd3FTTi0wOGFHeHFTX2VNMm5MMUh5R1o4TXBRcGN4dGtLUkY1YXFlQzFNN2pBb050MnpmQ0RJTGNNY0RsdEM1WC11UW5FWmN4TDd3bFRHbDhLOFZkNUt2ZWh6THNtM09aOGozaDJpUFl6MF9nTW9xbXpmMGpwbkFVRTVDR1BfOU9pSzkzejY?oc=5"
-        }
-      ],
-      "query": "shock anafilattico"
-    },
-    {
-      "id": "caf65b9b8261",
-      "title": "Morbo di Crohn e colite ulcerosa: i 4 approcci alimentari validati dalla gastroenterologia per ridurre l'infiammazione intestinale - My-personaltrainer",
-      "published": "2026-12-16T09:44:00+00:00",
-      "summary": "Morbo di Crohn e colite ulcerosa: i 4 approcci alimentari validati dalla gastroenterologia per ridurre l'infiammazione intestinale&nbsp;&nbsp;My-personaltrainer",
-      "sources": [
-        {
-          "name": "My-personaltrainer",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOa19rWVRUb2lfVEdTTFBrV3VWdHQ3eWVreEFmajF3Rk1PekV2M1FFYTFJbVpJYUR2Zm5aYkdXd2RYUW10N2dMbGJuMHV0NzFrWEZYUldvWUphUzFocDBabUc5VjVMaG43NFlqb3B5OUw2ZDAtLVhPUGRwOFMzRmhHZHJscmhCZ0c2OThuTE5jbDNTWUxkdmpTSi1CaE9wbU9Wd3ZHclNPbURWLXh0UXVKRnMzMUNqUkdUaTFtVFRSb1RzaDQxRzJJS25xUUtZVWJiSWZvVVZYamUwc1NYamhGRktSSFFMcFMzRmNyaDk2TmI1dnMwX1JscFJNdlp0YkZjZFFFbWhxZzlmNm9KcjY4?oc=5"
-        }
-      ],
-      "query": "sindrome dell'intestino irritabile"
-    },
-    {
-      "id": "48734f3a5260",
-      "title": "QUANDO LA PAROLA “PROBIOTICO” E’ MANGIME PER LE BUFALE - ReteAbruzzo.com",
-      "published": "2026-12-16T06:12:20+00:00",
-      "summary": "QUANDO LA PAROLA “PROBIOTICO” E’ MANGIME PER LE BUFALE&nbsp;&nbsp;ReteAbruzzo.com",
-      "sources": [
-        {
-          "name": "ReteAbruzzo.com",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWEptQzBwTjNpb2VaSHVnbXVDT3NHNnAyc1lKSWR1QVBFOVdub0V3dE9kaktiaFpialdDWG0wYWduNG1FU2NpSjYxUUtfLWZlcXRsTVd6TGhVX0doSzRQakJFUmpkZm5ZUHBmRm50Y2ZGVTNldkZXTlFhaWpyMWpMZzVtVmhCWjBlaklVQjhZZjE2OFFMN1E?oc=5"
-        }
-      ],
-      "query": "sindrome dell'intestino irritabile"
-    },
-    {
-      "id": "90e42629af57",
-      "title": "Céline Dion omaggia il marito René Angélil nell’anniversario di nozze con un dolce messaggio - ELLE",
-      "published": "2026-12-21T19:39:17+00:00",
-      "summary": "Céline Dion omaggia il marito René Angélil nell’anniversario di nozze con un dolce messaggio&nbsp;&nbsp;ELLE",
-      "sources": [
-        {
-          "name": "ELLE",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmlOanpMTXo4TFVPWDFNTnZCRXo2THdCdVlKM0RwQjVWUkRRcXdBQklfVGxOQWwxWnJQUmVubUhmOGNEZWFqejNwQjRIalNoRC1fOTV6YlNCNG5oRnNhRkNuVERHMzlBR1ctY0ptRHQ4QW1ZRUppYWN6SXJoYXFMdVhLQTZ5S3RGZmZmZnNWeGRXUUREMGp5WnctODVlQ2RMb094bmRwSm9KMlBtdkwxM3lB?oc=5"
-        }
-      ],
-      "query": "sindrome della persona rigida"
-    },
-    {
-      "id": "50a8008dd208",
-      "title": "Su Prime Video il cult sottovalutato di Oliver Stone che riscrive il genere | la guerra senza eroi né gloria - Zazoom Social News",
-      "published": "2026-12-19T16:09:50+00:00",
-      "summary": "Su Prime Video il cult sottovalutato di Oliver Stone che riscrive il genere | la guerra senza eroi né gloria&nbsp;&nbsp;Zazoom Social News",
-      "sources": [
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONzUtbWh6aDhIYzdwN1NkVnBVSXhnZV9HRXJhczJmb3lhclEwNWttSHBJUHFXVHEwTU5NZU5sYTd0TGhtaGJVWVdwTl9hY1RNRlhqdS1oS3ljZTN4TExIb1NEeTlMa2J5M2FzbHdzTEJWM2lRUGJYM2JhUzNrUlVDUi1KYkg3MUVjcGhVOGJsN0xKenRMRzg5X2hmU3hORW1XaWUtQVpOX1cya0hHSUZwRzhGYVZKVmZwbGFFcFlPOGVUdnN3REZGWkZpQ1ZTOE1DNUxTeTNsVlVRblF4OGMyY3BZaw?oc=5"
-        }
-      ],
-      "query": "sindrome della persona rigida"
-    },
-    {
-      "id": "ce966ece1836",
-      "title": "Oltre le CAR-T: una nuova terapia \"multi-bersaglio\" contro i tumori solidi - Focus.it",
-      "published": "2026-12-18T11:00:00+00:00",
-      "summary": "Oltre le CAR-T: una nuova terapia \"multi-bersaglio\" contro i tumori solidi&nbsp;&nbsp;Focus.it",
-      "sources": [
-        {
-          "name": "Focus.it",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeW5fdmhpTUZXMDJlU3ZuREU0TFo4MTdTYUVVTXVRcXh1QW1zcnNmQXhXVkpnZWN3V28tYVFud0VEc0JRSVlTLTRmakR1RDZFaG01WktCeDVHWlpUZzVielVhblNJbWhPS3dqM3RKaDA2MHV4U3dYdzZkN2o4UTU5MUlfWUdzRTZrekhYUTJFRWlyUHhMNEhJUGktQTg4NFhZZE55TDdHdkxwcXM?oc=5"
-        }
-      ],
-      "query": "sindrome della persona rigida"
-    },
-    {
-      "id": "bc1600785977",
-      "title": "Céline Dion torna su Prime Video con un nuovo documentario - Music-News.com",
-      "published": "2026-12-17T18:59:06+00:00",
-      "summary": "Céline Dion torna su Prime Video con un nuovo documentario&nbsp;&nbsp;Music-News.com",
-      "sources": [
-        {
-          "name": "Music-News.com",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTGVYc092Wk1jSG9aRUxWYW5zZ1p2THJpTFh3OTNxNFB1LWg3MVozTnMyQkVpNnBhZ1FqRW1QNkRwUFJaa1hVSXQ4QThzbmE2c2FlYURKbjJrTDVkM1kzZDRpTWpHOGZyZEVuT3RlemhaWkNfQTRxOWMwQWlZQ1p2MUJreFRweVZnVkYzRkFiR3YydUxfTzVHN0VwX1c1ZUNZaXRGa2NXWDMtNmIx?oc=5"
-        }
-      ],
-      "query": "sindrome della persona rigida"
-    },
-    {
-      "id": "146bd11e1b84",
-      "title": "Céline Dion: un film ispirato alla sua rinascita dopo la malattia - Radio Monte Carlo",
-      "published": "2026-12-17T13:29:57+00:00",
-      "summary": "Céline Dion: un film ispirato alla sua rinascita dopo la malattia&nbsp;&nbsp;Radio Monte Carlo",
-      "sources": [
-        {
-          "name": "Radio Monte Carlo",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMVlQNUdfYnNoc092aXp6b1NzVjBpVjEzY3Zra3pEbTBhYmRKeXFmVXR6VlNIa1RkZTdDNGdXcWVBc2ZJWExnX2gycHBEQ1dhWGlfclF4MVkzd3FNVkJhY2otVGNITC11Z2ZXY2w4R3dDQXlYYWRJWmR0d2Q2SXhaWDhkWmVRUDJtaFRHellJazFQYjY5TTBxWVBQQl9xZ9IBpgFBVV95cUxPLXhuZGlWSHh2azdEcVZxSW9kVFlIZWt1SElndXNCWDRBWW9fR1o2bVpFUFFXbzdPaWZQMURud214WFdlMy15bzg4S3lwbWotMW1FWmY0VVdXU1IxdFVkRkw0RnY4UG1hR3RqaWlzc0txeFVPQ0JERG1BWUZKVjJCYWYtc19mUU1Ba1VXVjJNWlFsRjJDR2NRd0NIVHpqZ0xRTUlJVjhB?oc=5"
-        }
-      ],
-      "query": "sindrome della persona rigida"
-    },
-    {
-      "id": "2fa94e7e9a53",
-      "title": "Céline Dion, il ritorno ai concerti di Parigi diventa un nuovo documentario su Prime Video - Zazoom Social News",
-      "published": "2026-12-17T12:40:27+00:00",
-      "summary": "Céline Dion, il ritorno ai concerti di Parigi diventa un nuovo documentario su Prime Video&nbsp;&nbsp;Zazoom Social News",
-      "sources": [
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOEJLdlVmT0xxOXJMZkNRMXBlUVJkSXhPd2VoQmJmQWxsS1lmVk9CZ0stSlhjM0FQSW9XbUxKbFo3bTdIV1J5NEZQamNNTnVUaVVrYnM0UzFOMEZFdTMyS09BU0tBYlZCYnhKNFZ5RFhRNkFQZTZ1S2NxcHkxQmxJTkVla2h6OE1kV3diREhCU1ljQXVUV04xZ2hqbDctYXVLWTg1dmh3MnJMSDFRbXZIbm9jX1YxRUFJSUxYUlc4OTlNWm1PS0Nhb2V0cHRncWE1MU9qdnJmMA?oc=5"
-        }
-      ],
-      "query": "sindrome della persona rigida"
-    },
-    {
-      "id": "2a5aa3a901ed",
-      "title": "Celine Dion: I Will Go On, in arrivo su Prime Video il documentario sul ritorno di Dion - Sky TG24",
-      "published": "2026-12-17T11:04:28+00:00",
-      "summary": "Celine Dion: I Will Go On, in arrivo su Prime Video il documentario sul ritorno di Dion&nbsp;&nbsp;Sky TG24",
-      "sources": [
-        {
-          "name": "Sky TG24",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON09CWmI5dlZmWkxSakhydGxsU0xaTWoxRHBnaXFxRUpNN1N1NVh3cjM3bU9UWmJXeVdWaDV2NjhMWGdpOWw4dU80dFluTXVBT1JhUGhoLVpWV2MzdzZ5aVFnWjFJMlpHSjc4M2RZcDNqTkpVSmxnVEYxckVqS2Z6d0t2WVdHVHdiR1B1b3FKSQ?oc=5"
-        }
-      ],
-      "query": "sindrome della persona rigida"
-    },
-    {
-      "id": "7ef306c0acec",
-      "title": "Celine Dion, il documentario sul ritorno dopo la malattia arriva su Prime Video - Tutto.TV",
-      "published": "2026-12-17T08:24:45+00:00",
-      "summary": "Celine Dion, il documentario sul ritorno dopo la malattia arriva su Prime Video&nbsp;&nbsp;Tutto.TV",
-      "sources": [
-        {
-          "name": "Tutto.TV",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRlJqWUNLdEJLRDhUeUNDTmpWS1AzakdVdUhNOFhGaVM1ZXpTRGJ2NGI1U1BBM2gzVkVUazJLckN4ZUF1cmhoWXcyZEpqaEZ0a0cxV29ueWN0TDFkQk5pSjYwcVE0U0xfMEhybGdTMzRwRmZuOEVzS2MzN1ZNWVFZemV0cWw1MEQzb1dyTlV2UQ?oc=5"
-        }
-      ],
-      "query": "sindrome della persona rigida"
-    },
-    {
-      "id": "08b94cade864",
-      "title": "Céline Dion: un film sul ritorno (e la ristampa del live del '96) - Rockol",
-      "published": "2026-12-16T19:21:52+00:00",
-      "summary": "Céline Dion: un film sul ritorno (e la ristampa del live del '96)&nbsp;&nbsp;Rockol",
-      "sources": [
-        {
-          "name": "Rockol",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb3FSb19tQXlnNlRPWHg1SkJqcW5qUXNrSGdmRXlKbWZON2tTd3hxcWN5YXdaQTVvRDRQdFpmdEE1T3V0NU9UNnpxdXdMWXBtZHB5TzM1bUhnNjVXZkRVN3g1QWdOOW1vbFhramNtYmoyN09VZ0RVbzhxMzR2SmlVdkRGellMQi1RaEZ3UUUxVWdMNXpiRmppbHc0MNIBowFBVV95cUxQaTRoVFlvOTRRVXI3ZzRnTkh4UVE0LWROeU90SXZwZ1JsbWFDd3dMRUxZUWI5UE5tdFloeEdJR3dQTHFybmZJa2FPcnNzZjQ3THowSmxkWFRGcHgzbjhJMTRNVGNMMERjMEk0NU5YSzgzR2VfWlNiNGk2N3l4ZmdxbnVONGZTMXlod2hseEtOWTI5Tk4zLWstcXZkaVpmRndNQkQ4?oc=5"
-        }
-      ],
-      "query": "sindrome della persona rigida"
-    },
-    {
-      "id": "f7ce9225b955",
-      "title": "Israele scopre una rara mutazione genetica che danneggia le cellule nervose. - Vietnam.vn",
-      "published": "2026-12-22T00:19:55+00:00",
-      "summary": "Israele scopre una rara mutazione genetica che danneggia le cellule nervose.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUZjaFhfOEZucjRXNXhZY3Y4TmtsektBUjNaYmpyM1lsc1lFZm53RmlFQVV5d2tDdFlMOTZ0S1dGRFk4Zm9wWWlleUFtcmtKcEtRcTI2V1MtMUNsVnJDVE1qYWlucm1uYWdBZ2xYdjhXd1d4MFBuTXJ1YmxuY1JtZ3g2WVRHdnYyNHBWaDJkQ0xWamo0Wnc?oc=5"
-        }
-      ],
-      "query": "sindrome di Keppen-Lubinsky"
-    },
-    {
-      "id": "639e488248f3",
-      "title": "Abracadabra al Teatro Ghione, magia dal 26 dicembre - Vivere Roma",
-      "published": "2026-12-21T06:14:01+00:00",
-      "summary": "Abracadabra al Teatro Ghione, magia dal 26 dicembre&nbsp;&nbsp;Vivere Roma",
-      "sources": [
-        {
-          "name": "Vivere Roma",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkZ0ZDVsdW81ZWpvbWpBcy1FLTFENGNaX0hjSVdRdUtQZUdJSFFaUC1FTVMyRXdTYjhBSDhFSzNfMjFCNEFBZlRTUDF4QklrQUJiRmZDbU5JSEZzRE12dnJDSEltQUtJQWs0QXlMRUg5b2lJX3lKTkdJWlVmbWNSRW13MzhnekdZSmdkVkkwUGFwTGpFWlJwVnRGMnE?oc=5"
-        }
-      ],
-      "query": "sindrome di Phelan-McDermid"
-    },
-    {
-      "id": "023b9e57af83",
-      "title": "Per il “Magic Show” artisti internazionali regaleranno lo stupore - Il Resto del Carlino",
-      "published": "2026-12-19T04:28:03+00:00",
-      "summary": "Per il “Magic Show” artisti internazionali regaleranno lo stupore&nbsp;&nbsp;Il Resto del Carlino",
-      "sources": [
-        {
-          "name": "Il Resto del Carlino",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZEQ4YXlQUDB2TlRsTkNiMDhUa3V3cmt3dlFGQjZHVEk2cl91czNTMlkwMGd1b3k3NHVpajlfSHlqM1lLNVl5Z0ZNcjh1c0IwSktqd2NmX0dnQjFZREhCY3d5Z1ZIZjFZTFRTYUF1LXJ5QzE3d3lOXzVaSTh4c3RDT2h5SXBYdlh0a0E?oc=5"
-        }
-      ],
-      "query": "sindrome di Phelan-McDermid"
-    },
-    {
-      "id": "591f453b499f",
-      "title": "ABRACADABRA, torna a Roma la Notte dei miracoli - Monolite Notizie",
-      "published": "2026-12-18T18:15:43+00:00",
-      "summary": "ABRACADABRA, torna a Roma la Notte dei miracoli&nbsp;&nbsp;Monolite Notizie",
-      "sources": [
-        {
-          "name": "Monolite Notizie",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOGp0by1KZnhraGZFejY2U2MzU2lCUlZWclBPMVBqOFBDbTAzZllDdGthR2lsUnc0UEE5VXEzNVVQNlZIZGU0ZHFLRThTRHpxaGIzMFBMNlQxVUVkRjcybF92ZWF2bmhDTEJMWUNiR3YzYlpTcXctTFhScV9hSHExMVEzM3l0Y0RkTjFKVm5oek5yYUVURjB4aDhKZnYwTmVP?oc=5"
-        }
-      ],
-      "query": "sindrome di Phelan-McDermid"
-    },
-    {
-      "id": "a1a0ca9632b5",
-      "title": "Abracadabra, la notte dei miracoli al Teatro Ghione: otto campioni della magia nel centenario di Houdini - RomaWeekend.it",
-      "published": "2026-12-18T09:43:00+00:00",
-      "summary": "Abracadabra, la notte dei miracoli al Teatro Ghione: otto campioni della magia nel centenario di Houdini&nbsp;&nbsp;RomaWeekend.it",
-      "sources": [
-        {
-          "name": "RomaWeekend.it",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeDBMNU1mNmdQR1Q2eEQzZk5Za3R0YjNVa1FldlBoMFdTakFrTjNzV3hoNUNMTi1QbWlTRk05QVI3RVJFRDMtQnFTX0dkWWpvVUpGSUZWNmdSNHBZWUFkaHlVVGhISjlMdlJKQVVrVVcyWkNRQ0o3TGpwb3N4UUpGc0wwM1VZUHZq?oc=5"
-        }
-      ],
-      "query": "sindrome di Phelan-McDermid"
-    },
-    {
-      "id": "dbddb290166a",
-      "title": "Roma, Abracadabra torna al Teatro Ghione: 21 repliche e biglietti da 29 euro - Gaeta.it",
-      "published": "2026-12-18T08:26:57+00:00",
-      "summary": "Roma, Abracadabra torna al Teatro Ghione: 21 repliche e biglietti da 29 euro&nbsp;&nbsp;Gaeta.it",
-      "sources": [
-        {
-          "name": "Gaeta.it",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMnMzU19JaDI4VWJoaWFuVS05WHdLZGxEbGJRX095SUR6UXlKMGlGU0pqNFBLNmtEbF9LQWl5UG9zUkJpR1ROTEtnVVMxRVAwdjJnXzk2TTNIcUFXOHpDNEN1aXJjUklDcnFwM1V1em1wT1VYSlNBcGh0NHp4SElKdE9neXBrMUtsSDZwdVFMdDRlRlpkZklqRzFuTQ?oc=5"
-        }
-      ],
-      "query": "sindrome di Phelan-McDermid"
-    },
-    {
-      "id": "90123818f68e",
-      "title": "Abracadabra, la notte dei miracoli al Teatro Ghione | 26 dicembre 2026 - 10 gennaio 2027 - RomaToday",
-      "published": "2026-12-18T07:24:41+00:00",
-      "summary": "Abracadabra, la notte dei miracoli al Teatro Ghione | 26 dicembre 2026 - 10 gennaio 2027&nbsp;&nbsp;RomaToday",
-      "sources": [
-        {
-          "name": "RomaToday",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1kyRXJWeWdmNjZ3Y2tjWW5sRkZHaWU2azRBd21YcU1qTDlZY1N1MksyTFI5LXc5WUF6OUxWT3RwSGthSlRfeExkNjNjdkhmTlJzTi13T0NpcEJ5Rm9wOVJSbmVmODJaazh0WjBtQ1h3ZklYSlEydFcwZ0ZCX2FibHAydUd3LXExc0tLVnluOUc4QWctUlRQVHktcjJKSTQtS1JJUF9rVnE?oc=5"
-        }
-      ],
-      "query": "sindrome di Phelan-McDermid"
-    },
-    {
-      "id": "e7422718bf7e",
-      "title": "Abracadabra al Teatro Ghione, otto maghi per il centenario di Houdini - UniversiNet Magazine",
-      "published": "2026-12-17T20:41:12+00:00",
-      "summary": "Abracadabra al Teatro Ghione, otto maghi per il centenario di Houdini&nbsp;&nbsp;UniversiNet Magazine",
-      "sources": [
-        {
-          "name": "UniversiNet Magazine",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdVNZc3NjR0p3aG4tMzl6WEZnVm5sdTlYOFBGcUhzRHNWODVYT0pHdV82OGN1OERBLVFMdEtmNExyaUJuRWpCOThZYU56N2F4VFFDM3U5VWFnQzdoaWpsU1NueTQtNHlvcWV5eF9wbzJZVWZIQTlwZ25mbkRGMEN5dUNDangtVHhQd1Zub3pmRExET2pmYmh6bGktR0U?oc=5"
-        }
-      ],
-      "query": "sindrome di Phelan-McDermid"
-    },
-    {
-      "id": "88c632abf390",
-      "title": "Autismo genetico, la terapia genica del MIT dà risultati nei primati - Tom's Hardware",
-      "published": "2026-12-17T07:40:00+00:00",
-      "summary": "Autismo genetico, la terapia genica del MIT dà risultati nei primati&nbsp;&nbsp;Tom's Hardware",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSTNuV0dwTy0tSjhmMEx2UDJNRy0tbFV6NEQ3Q2VOMlZhUEkxQlZTbnF6WUJTX3pXbllVdkhzaTFWNkxGOFl0UkJMaGRUYV8yNXNaSGNDbWpzQm9GblRoR2VXYlIzVWR1emV1OHdFbWpYTWRaYTE2NUNKel9vNm1ZaGxnbEhKUG5jeXZWT2Jwc0dwTUotOThQb2xZZU52RGNQdmc?oc=5"
-        }
-      ],
-      "query": "sindrome di Phelan-McDermid"
-    },
-    {
-      "id": "f8bb18ff7b20",
-      "title": "PROTEGGERSI DAL FREDDO? GUANTI E CALZE DI LANA. - Tagmedicina.it",
-      "published": "2026-12-19T23:09:19+00:00",
-      "summary": "PROTEGGERSI DAL FREDDO? GUANTI E CALZE DI LANA.&nbsp;&nbsp;Tagmedicina.it",
-      "sources": [
-        {
-          "name": "Tagmedicina.it",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVNnbnFNeTdBdllvemFrWTQzTjdaTm1RRncxU0ZYcnFOUTB0bDR0bzk1ZUUzTzV4UjdjU0tkVDExRGJuV2pnbFdPcUpqbFJfODZTNWNueXRaQ1E2bjFZWkFCblA3dnFvRVBmdnlPYmtYdXI2X1daQkpLa0c2RVhSVk5RYVBCNFUwR3psNQ?oc=5"
-        }
-      ],
-      "query": "sindrome di Raynaud"
-    },
-    {
-      "id": "394fb867514a",
-      "title": "I genitori del piccolo Elia a \"Nuovi eroi\" su Rai 3: dove rivedere la puntata - GenovaToday",
-      "published": "2026-12-22T07:23:07+00:00",
-      "summary": "I genitori del piccolo Elia a \"Nuovi eroi\" su Rai 3: dove rivedere la puntata&nbsp;&nbsp;GenovaToday",
+      "id": "ae132d6e5156",
+      "title": "All'ospedale Galliera è operativo il da Vinci 5, robot chirurgico di ultima generazione - GenovaToday",
+      "published": "2026-12-22T09:40:35+00:00",
+      "summary": "All'ospedale Galliera è operativo il da Vinci 5, robot chirurgico di ultima generazione&nbsp;&nbsp;GenovaToday",
       "sources": [
         {
           "name": "GenovaToday",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xY2U3aFVCZlpTTVJ1V0lvTWEzVU5tSXVqWkh2TUNkRmdwMHJXZjZEN0doZzljNmlCZ0ZZYV9wbFdSNXpRSWVVV1RZM3NicDF4OFZwSEQwMGpsYVBwdl9ROG1nS1p6bzdMUTJJVHFxd2tnZmdwRTV1UjF3dno4Zw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeGRRamxNM2U1R09WQkJTUEdyUWVMRndpMFJ6Y18tOVlWUnktLWhpQVhKTVF5MjZqUUZCOXdCYVoxdlhhb3dJVVd1RmlRWmRBNFhBNndHeUc5NDRzVGUtMVg3aGlPaVRHUzRKZEx3QzhxUlREY2VXU1dxMS1TUFNkOXdHbWpQaXpPNG1JcEd3?oc=5"
         }
       ],
-      "query": "sindrome emolitico uremica"
+      "query": "Sindrome della cauda equina"
     },
     {
-      "id": "3b38605c42a0",
-      "title": "Nuovi Eroi su RaiTre - Quotidiano Nazionale",
-      "published": "2026-12-21T11:46:13+00:00",
-      "summary": "Nuovi Eroi su RaiTre&nbsp;&nbsp;Quotidiano Nazionale",
+      "id": "5f6b8f571654",
+      "title": "Galliera: 30enne in gravidanza intervento urgente alla colonna - RedazioneNews",
+      "published": "2026-12-21T17:02:30+00:00",
+      "summary": "Galliera: 30enne in gravidanza intervento urgente alla colonna&nbsp;&nbsp;RedazioneNews",
       "sources": [
         {
-          "name": "Quotidiano Nazionale",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tYmpHODlTelBiQnV1NEhxanRRM0lmQW9ZdUx5c18tem8xY0dIWVV5bFZJWWJLd091NXdPc25qUTdhcWlYc3BpMlJLR3FSSDhYSXU3ZGxFcDAyRjY0Nk9yYndzbjVNc3RheW1Ic1dsQXdMZkRkWklF?oc=5"
+          "name": "RedazioneNews",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeXZtVkdnVlZVWjdrd1N6V01Fb2o4UmV4elFoRUpFWW9Hd09VZXhzU0dKTFRLSHJsZ1JQd0ZQb193UU5jb3dvNGtpWTFpeWJLajNZeWtzYTN5V0tibnBSRUFmd1I1d0tTbWNXRENBUEJESG4zRlVucVlIX2locDlPUV9WWjcwNmhfdC1jb1VVN2VyaXpkaXV6Zy1GZkZMb0pNRmdBOFV4c0ZFS1pucndURUhn?oc=5"
         }
       ],
-      "query": "sindrome emolitico uremica"
+      "query": "Sindrome della cauda equina"
     },
     {
-      "id": "2b5cb3c94e5e",
-      "title": "Batteri di Escherichia coli in vasca il sindaco ordina la chiusura della piscina del Molinello - Zazoom Social News",
-      "published": "2026-12-19T04:58:18+00:00",
-      "summary": "Batteri di Escherichia coli in vasca il sindaco ordina la chiusura della piscina del Molinello&nbsp;&nbsp;Zazoom Social News",
+      "id": "4d4b3f5ed759",
+      "title": "Sindrome della cauda equina in gravidanza: donna di 30 anni operata d’urgenza al Galliera - GenovaToday",
+      "published": "2026-12-21T14:45:26+00:00",
+      "summary": "Sindrome della cauda equina in gravidanza: donna di 30 anni operata d’urgenza al Galliera&nbsp;&nbsp;GenovaToday",
       "sources": [
         {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNblRSSjBkRDZhdG4yYUFaalo1Z29UelhzMFRfYVFGUGhyR1o0MVAtaW51clFfZ1pUMTdPRlYzS0FUX1NEb2ZQM0hjR1dsMnh3bnhNRWtHM2szdExQRTdHSHZvZ0hMRy11TzlYYjVsbmR0dWhVR1Zrc1FzRnhOZGhVa1BhWmtjTHp2alk5Q2RESEM4MjR5TVhSRExkYkZkeDJLd092WFBwdVlOZDB0bThla1ppQWtMMEVOYnBheThwaHVmVElaQkFnODFzcVNWZmVSMDlR?oc=5"
+          "name": "GenovaToday",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeUtEOU1tLW1NdkZRem5jOUw0VFRUME5ieXRXUFNKb29aNVRIdVM2Y1JSQ1JEaHNxQ0xva3V4dUtvXzhVclZwVHdRdnNJNm9CeG5HWnRIdS1jUGkyRUs4UjZUY21KZ3FNajNzS01WNE1HQUdCMzFLdnN5Z1NxV0V2SktYTERYYi16RnNjNHhHMzJBcW1FYy1GRU1xdFI?oc=5"
         }
       ],
-      "query": "sindrome emolitico uremica"
+      "query": "Sindrome della cauda equina"
     },
     {
-      "id": "fa6b0a467f5e",
-      "title": "\"Nuovi Eroi\" - Rai.it",
-      "published": "2026-12-17T15:00:00+00:00",
-      "summary": "\"Nuovi Eroi\"&nbsp;&nbsp;Rai.it",
+      "id": "ad4eb55fe42a",
+      "title": "Galliera, intervento d’urgenza alla colonna vertebrale su una donna in gravidanza: - Eventi e News",
+      "published": "2026-12-21T14:15:00+00:00",
+      "summary": "Galliera, intervento d’urgenza alla colonna vertebrale su una donna in gravidanza:&nbsp;&nbsp;Eventi e News",
       "sources": [
         {
-          "name": "Rai.it",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzdkWE82bGpqZm1UZjNkajNCcmg4MmNGb3lfREFoMXJDeWFXMk9GNThoUC1UNzZFOHYyNWRnbFNCM1pYc04zYmpNamNWNkRjV2pmVVhxZThNS3RicU5zdjZtRTI4aHdOLXZLTTRtc3Rxb0NkTDlSUml2VE9EaWVLajIwelVGblByN2hLbU8xWW8xU3JuQVpZMlNNT3JIR1JRZG5Uag?oc=5"
+          "name": "Eventi e News",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGhGYWpVZUE4SzhiNzBnV3d0VE5BOGdoY3dFUGthek9PVmk0NlhHdUk1NnVBRUF3b3ltRTVEeGdHdFUxUTE5NGtyUFRMeWFzVk16TXZnUW1KZ2h4WG5YMGc5MTl1TnlfVnpraWdlVHdIWnlRVHZVQU1OZXVOdWpjUlhrYkdjQVJISElkTmNrRGo2dlRJYVUwYU1vWlh0cmNDSHRZaFFR?oc=5"
         }
       ],
-      "query": "sindrome emolitico uremica"
+      "query": "Sindrome della cauda equina"
     },
     {
-      "id": "a9e473fa0bba",
-      "title": "Malattie a trasmissione alimentare più mortali in Europa: aumentano del 55% i decessi - Il Fatto Alimentare",
-      "published": "2026-12-16T09:57:21+00:00",
-      "summary": "Malattie a trasmissione alimentare più mortali in Europa: aumentano del 55% i decessi&nbsp;&nbsp;Il Fatto Alimentare",
+      "id": "55e33b5d3c5f",
+      "title": "Genova, incinta e colpita da una grave ernia: operata d’urgenza al Galliera - Liguria Notizie",
+      "published": "2026-12-21T13:46:15+00:00",
+      "summary": "Genova, incinta e colpita da una grave ernia: operata d’urgenza al Galliera&nbsp;&nbsp;Liguria Notizie",
       "sources": [
         {
-          "name": "Il Fatto Alimentare",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeURsQ0Q0cGhfTEdiVFNUUy1nTVRZeFNnd0w1Um83UnlTaTF2bUh3QlNOVEhOVHpCa1d3eHZpRzNOTmVVUEFuMjBGYjRKOC1wNm5CZHFEOG9iWHV4UkRib2w1RDM5eUZqdEF4ekRybGRudVk0NWtPTHJGb0Z4RHMxM1V0LU5SLWVaMHpvOXNR?oc=5"
+          "name": "Liguria Notizie",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeXhIZUNTV2VqOVlWNkRoQzFoMkJmeDhLd2dBNEI1ZXRXeDIxbEtQR1BaZE5PTzV2dk1FaHZNVU1ORWExU2lsMFhuNVZhc3BLWE5GeHVLemhCUURqekdXVUxJLTEyQzdGSUNCWHN3WkJIWEVlSkpMTFB3WG5HeDhnZUVmNFhudVRnQU1kWUR6aVJESXVTYVpLZ1A5M0p5VXNZVFB1eDhFc25FUQ?oc=5"
         }
       ],
-      "query": "sindrome emolitico uremica"
+      "query": "Sindrome della cauda equina"
     },
     {
-      "id": "0e6cc0be2730",
-      "title": "Commissione Covid dalle reazioni avverse del vaccino alle conseguenze delle sospensioni dal lavoro | serve un cambio di passo - Zazoom Social News",
-      "published": "2026-12-20T16:09:34+00:00",
-      "summary": "Commissione Covid dalle reazioni avverse del vaccino alle conseguenze delle sospensioni dal lavoro | serve un cambio di passo&nbsp;&nbsp;Zazoom Social News",
+      "id": "1797140608da",
+      "title": "Incinta al secondo trimestre, un’ernia del disco comprime i nervi. Al Galliera operata d’urgenza - - genovaquotidiana.com",
+      "published": "2026-12-21T12:05:21+00:00",
+      "summary": "Incinta al secondo trimestre, un’ernia del disco comprime i nervi. Al Galliera operata d’urgenza&nbsp;&nbsp;- genovaquotidiana.com",
       "sources": [
         {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQb3VOVkFZOUdQQ0FSdEYxUDlfYWVVNkxjUHFKaUJYa2M4am9Ud2x4amItbjNGSlRlU0kzVkRJSWkzQl9RNGcyUXVkdFJIai1YazAtblY1NzNOUUVWRmRMUWVsQ1JIeXhWTDYwSEVBX1R3aHprUE9iQkZXTWhfXzZPZG1NLURKUlFFRm5PUlBMTUNmMDRtb3J6T0pqRU10ZThUNEVpa3FRQ2djM3dkdHBXbGozYlk0WFVROEhudEtqeUI1N01nV0lMYTVuWEZvYjNYNHR1c0pzWk9DVVNfODRESWVtb3ZtV1RyR19OMzFjdURJMHMzTWYxVWlB?oc=5"
+          "name": "- genovaquotidiana.com",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUlJCdFVXZEtydjBzT0F6VDRGb3ZYVTJibW13NDlpdHY2bHdBTzR4UTR2Z1dRSldjLXVDYy10SUQxZlhMZ2JWdkpmdXh6N3dyUGJoMGdLQTNIVjVtbGFRZXBnbTVSTjVzUHRCTTE0RThjaFU2ckpsdVVNS1oxZllCcjJVbDc3X01JSFJtYU1YSmhUOWE0Z3puaVRXWFRseTMxbUZEV2JzVWxTNHE3M1NwMEhIRzlEYzZWeUNLOXRvVGxsV1NJcjMxQU13amowZw?oc=5"
         }
       ],
-      "query": "sindrome fibromialgica"
+      "query": "Sindrome della cauda equina"
     },
     {
-      "id": "42a5b4c5fa46",
-      "title": "ESENZIONI EXTRA LEA PER I PAZIENTI FIBROMIALGICI RESIDENTI IN FRIULI VENEZIA GIULIA: IL VALORE FIQR SCENDE DA 82 A 63 - NordestNews |",
-      "published": "2026-12-17T15:33:06+00:00",
-      "summary": "ESENZIONI EXTRA LEA PER I PAZIENTI FIBROMIALGICI RESIDENTI IN FRIULI VENEZIA GIULIA: IL VALORE FIQR SCENDE DA 82 A 63&nbsp;&nbsp;NordestNews |",
+      "id": "68f52333b0ca",
+      "title": "Galliera, intervento d’urgenza alla colonna vertebrale su una donna in gravidanza: - Genova24",
+      "published": "2026-12-21T11:50:00+00:00",
+      "summary": "Galliera, intervento d’urgenza alla colonna vertebrale su una donna in gravidanza:&nbsp;&nbsp;Genova24",
       "sources": [
         {
-          "name": "NordestNews |",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOFVBVWJkbHM5UVFaTVVyVHdYVkZOc1RaQnlDZjEyOVdvTEpHX1ZBcHRFQmRQWExBeTI5M3BHVV9kM3ItbGJZYVdVa0FNejFjLXdBREx1M0ZkSUxQMnJDSEJpSXgxdVYzU0E3amVaLWszQ3lzWUlVVDhKQ05aeENmUTBkblBSelY4d3RuWnpKZnBQRjY2cEtxSHVoUU95bGR4V2U0N19TQkZZR2hmUkJydzRmRVF5c2NVZExnTXBIdUJ3eklzLWVTS2FVeXRHNERGQVRaNnk4bm9aZUstLTRYanNRM1FleWR3bWdR?oc=5"
+          "name": "Genova24",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTNGVzlNZkprZkowU0lyY1psamx6dUtWZkx1ZDBsRVZZRko3ZWFqX0VhNmEwY2hyWkdQOGw2NDhvaXo3SklwWmREYW83S1VHRkNJMnRvcG9DYU5WVUlTTGtUMmNSWGxZeV9DSHMwRjYtYnlDMUxscC1fUi1LaEdXczRpSlhCSHBNc1pRNg?oc=5"
         }
       ],
-      "query": "sindrome fibromialgica"
+      "query": "Sindrome della cauda equina"
     },
     {
-      "id": "b1a768f8eb2f",
-      "title": "Tumori del sangue, così le cellule malate ingannano il sistema immunitario - Libero Quotidiano",
-      "published": "2026-12-22T12:34:00+00:00",
-      "summary": "Tumori del sangue, così le cellule malate ingannano il sistema immunitario&nbsp;&nbsp;Libero Quotidiano",
+      "id": "6c4bd64a8aba",
+      "title": "Sciatica, perché basta un colpo di tosse per far scendere la fitta lungo la gamba? Cosa osserva il medico durante la visita - Mondosanità",
+      "published": "2026-12-19T18:45:00+00:00",
+      "summary": "Sciatica, perché basta un colpo di tosse per far scendere la fitta lungo la gamba? Cosa osserva il medico durante la visita&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
-          "name": "Libero Quotidiano",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVV4em1OTDdNRElobFNXUHNMUVpvR3JtcWlKMGlwRE00SHNydFFkRnVpamdZN0tjWF9aZzNHdWhRV2tkOWNSanRjTFpoQTM2dy1YQS1mT0xNQ2xBajdyLUozeDRpTjdOc2g2dF9zY1hrc1gzSkNqTTNDMmtlbXZYS1gwYmppSWtaTTZGb05NY1B2aVRnenF3bU1jUjRuRk9ESzdtQ2thYnBvVVZScXdING16QU9LTVV6OHc?oc=5"
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYTFGWTR2V1JBeFExaVk2bnlyWTNrb21CVURmbFEwT21xT1BfczNqTV9XVXM3TVRMN1kxUm1GTGY0TmdHdjJpT3JTZjZqRnQ4NHRIX2ExNExwcXljYXRUMnMtU2tzXzFQWHRuYzRGcUxXNUtyREVmVC0zSzdpSl82Zm90OTg4OWR1MFFtSWtVNTlnaGFPaFlqU083MFRxck5KaXBIVVJkUzk3MHF2WUVTT0ttakhMVWtTVTVUdEk2R0d1dXAwYW5nOGFXWGNJZDRjUVhRczdvZ1RiU2JlWnJDR0FmRVBjcGlsbDd5Z2tlVVVsNTJFdUU5ZjEzTmlpYzQ0SEE?oc=5"
         }
       ],
-      "query": "sindrome mielodisplastica"
+      "query": "Sindrome della cauda equina"
     },
     {
-      "id": "a9dff16836f4",
-      "title": "Gazyvaro, ok EMA: prima terapia per nefropatia membranosa - Sbircia la Notizia Magazine",
-      "published": "2026-12-19T19:35:00+00:00",
-      "summary": "Gazyvaro, ok EMA: prima terapia per nefropatia membranosa&nbsp;&nbsp;Sbircia la Notizia Magazine",
+      "id": "d361e6334ea4",
+      "title": "I Swear – È più forte di me, la storia vera di John Davidson arriva al cinema - IMOVIEZ",
+      "published": "2026-12-23T00:27:31+00:00",
+      "summary": "I Swear – È più forte di me, la storia vera di John Davidson arriva al cinema&nbsp;&nbsp;IMOVIEZ",
       "sources": [
         {
-          "name": "Sbircia la Notizia Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZy1wLTZqaEp4cEUySEV6NWswY0ZjeElzWEZQLXFIUF8zekI5d1dtY1JTX3IxVURYSXFJYWNsR2loSmhCcUt2TFp3NjBleFhRMlpSNW1uckhaazBMRnFWc0hrZFQ2NkxhT0NOdUdDeUROcWxCQVpOdUpETVlFQld4TE5PMENnSGlINHZjTW54VktwWW1Sb3VQSDNIN1V2dTNBWmgxc05kUmpqUQ?oc=5"
+          "name": "IMOVIEZ",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWN0SzNrNzBWd3pYU1hiOXJZZklyenlWZDNtNlFrUDIxVXdfRVNEVlRyYzFKQnhnWUFjalJDeVZiQjdhcTBILWNPTDlXVmllTmRONDRNNUJ1QmhrTXdOdUREa0Z0bW1KNUtkLXVKM0xtX3JWaGx4VWthMUpHalNPYzRxRjZiVjVnajdCSm1WcXZweWxCWktrZkZPc0FZRFU?oc=5"
         }
       ],
-      "query": "sindrome nefrosica"
+      "query": "Sindrome di Tourette"
     },
     {
-      "id": "ae69afea6265",
-      "title": "Il quotidiano Khanh Hoa e la radio e televisione hanno donato congiuntamente 40,5 milioni di dong vietnamiti per sostenere le famiglie in condizioni di estrema difficoltà nel comune di Phuoc Dinh. - Vietnam.vn",
-      "published": "2026-12-18T07:14:58+00:00",
-      "summary": "Il quotidiano Khanh Hoa e la radio e televisione hanno donato congiuntamente 40,5 milioni di dong vietnamiti per sostenere le famiglie in condizioni di estrema difficoltà nel comune di Phuoc Dinh.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c3e43098d50f",
+      "title": "I Swear - È più forte di me - La recensione - IGN Italia",
+      "published": "2026-12-22T16:45:00+00:00",
+      "summary": "I Swear - È più forte di me - La recensione&nbsp;&nbsp;IGN Italia",
+      "sources": [
+        {
+          "name": "IGN Italia",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObGFRZXVEUm5Wb05NLWlWZlZpRmJTSFg2emJ3RllMeTJYbnBIdEF4WHMtNHNwNFBnUmg2LU5STWtjNEN2VmM1cGRkUldhbGRCdzZZNVl5RTNWeUpEMzg5MmExMU1QMFZsQ3E1MV94UWp2a2RvNVdvSVZVUzczSTdkaEpianNIdU1WeEZIWlB4Z2lqZnlOclE?oc=5"
+        }
+      ],
+      "query": "Sindrome di Tourette"
+    },
+    {
+      "id": "5de8b094b08a",
+      "title": "I Swear: chiedi cos’è la Sindrome di Tourette - Reti Solidali",
+      "published": "2026-12-22T14:53:56+00:00",
+      "summary": "I Swear: chiedi cos’è la Sindrome di Tourette&nbsp;&nbsp;Reti Solidali",
+      "sources": [
+        {
+          "name": "Reti Solidali",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTVo5aHd5S25ORFhBdC1NbTJ2WWVxejJua25qSkpmc3BUb1Rkdl94VGlYYVBwQmVUcUJLSF9DbUgzdVJpdzlLbWtyWlhqYVhkTllBUjN3eWNOaVRBUXhaQWY1ZHlRbHFOUm1IVlpDbVBtUlhDbU5Ub2FmTDZWQ1N2aGVmRGVidFBQeE1jWk1vdmw5Zw?oc=5"
+        }
+      ],
+      "query": "Sindrome di Tourette"
+    },
+    {
+      "id": "e5a3209d38d8",
+      "title": "Sindrome di Pans Pandas. Il grido delle famiglie : \"Cure solo a pagamento\" - La Nazione",
+      "published": "2026-12-22T05:34:32+00:00",
+      "summary": "Sindrome di Pans Pandas. Il grido delle famiglie : \"Cure solo a pagamento\"&nbsp;&nbsp;La Nazione",
+      "sources": [
+        {
+          "name": "La Nazione",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQTM2ajJ0SndReHA2a3lvM1Z4Yy1uQXEwRU52cmwtMHVQb2VrZ1hXSlFDeVNVZXlMWEtFV01ZNV9hYTZCQ1I0RFVMekZSZVhjNUZZSXZDU0lST0dQZFhFVE55WHZzeTg5eTlkanQ0dGJFMkdHeFRJRlZ2WVNya0x3NmtB?oc=5"
+        }
+      ],
+      "query": "Sindrome di Tourette"
+    },
+    {
+      "id": "bda25ad05299",
+      "title": "Natale e Capodanno cosa vedere al cinema? AvengersDoomsday, Dune 3 e la coppia Bisio-Siani: tutti i film in uscita - Il Messaggero",
+      "published": "2026-12-21T16:36:15+00:00",
+      "summary": "Natale e Capodanno cosa vedere al cinema? AvengersDoomsday, Dune 3 e la coppia Bisio-Siani: tutti i film in uscita&nbsp;&nbsp;Il Messaggero",
+      "sources": [
+        {
+          "name": "Il Messaggero",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUHU3cUpTaVFWU1BrSUQ3eXIyWFlYSThZMlUzZlNKQ2ZqUkpxS3QyRk1XOVBwTHJRek4tcTZQNE8tSUl2TWZoYWJlcEVXb2wwcndwYnB3MndQNzh2VDByRUZtRWlXYTVad0hBYzAxdVZucmJhNzV1VHEzN1BQdFo5WC1mSWF1TEdMNmVISGJ0WnlRUmVVS0J4TTRjUGdFeTBHXzFTa1dWcFlBODZWT3FUdFJkeVpsWkdRQktGdXEtVEo5RkgzMHcwenc5eG9WczdKYWhyWnREZllyR3B3Qi1CT9IB3AFBVV95cUxNd25uZEZfd3pnYzAzLWpCRzBUTFpqUVQzZE0yNjJRME5BVDlITzhUdWRHMmowZlg0dlBLOVBSSmYyX09MUUJvX0s4T212SS14ak1GczhHcHBzM05TVHdmUEh0aDhqVWdfdk9UQXFmVGNQMFJia1JzRExSSy1faWR1UWFkcnRBeG1Dd3FmNmFmcS01akpEV3RNeFBBRWdKQnJrNEhGNzFTdzEzbXZGUTYwSHBHQjhwaDlnX09qVmZuSUVvTG9Nem9wUGx4ZEM2V1dmRHpWR1hZbVFWRmYy?oc=5"
+        }
+      ],
+      "query": "Sindrome di Tourette"
+    },
+    {
+      "id": "85b77db28a8a",
+      "title": "I Swear - È più forte di me - Centro Pecci",
+      "published": "2026-12-21T11:18:16+00:00",
+      "summary": "I Swear - È più forte di me&nbsp;&nbsp;Centro Pecci",
+      "sources": [
+        {
+          "name": "Centro Pecci",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NME9Da0M5dDJfUVJfa2dUY2lPcnFyNmJCdmxGUExNMzZkVjg3QzNob21jX3NROU03RERMY3NmZURzejVGcE9pMVRIUE9NTEotZFRVeGRRVnVnMUUyeEpfdk4tUzVPNlczNm5vLU5VdHhhSHBpaDdTTFd3?oc=5"
+        }
+      ],
+      "query": "Sindrome di Tourette"
+    },
+    {
+      "id": "c83b80ba9eda",
+      "title": "I Swear – È più forte di me - Spettakolo!",
+      "published": "2026-12-17T14:00:00+00:00",
+      "summary": "I Swear – È più forte di me&nbsp;&nbsp;Spettakolo!",
+      "sources": [
+        {
+          "name": "Spettakolo!",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIOG15cHRzaUxlTHAzei1wNl9jRy1TWG95dXRqelZISXlnY1NWcnFHT0tPLWNJdXhrX2RjT2JSVDVDVGQ2VDB1NjhBNEpvWHdDSWUzSkhPUWp0NmZDdFh1ZmRWS2NzZG1Lb0hFLXk2SnA?oc=5"
+        }
+      ],
+      "query": "Sindrome di Tourette"
+    },
+    {
+      "id": "f3b8846628eb",
+      "title": "Il premio contro la Tourette - Internazionale",
+      "published": "2026-12-17T11:44:19+00:00",
+      "summary": "Il premio contro la Tourette&nbsp;&nbsp;Internazionale",
+      "sources": [
+        {
+          "name": "Internazionale",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5"
+        }
+      ],
+      "query": "Sindrome di Tourette"
+    },
+    {
+      "id": "50de8cdfcf27",
+      "title": "“I SWEAR – È PIÙ FORTE DI ME”, IL RACCONTO SENZA FILTRI E DRAMMATIZZAZIONI DELLA SINDROME DI TOURETTE - Cinemonitor -",
+      "published": "2026-12-16T18:34:23+00:00",
+      "summary": "“I SWEAR – È PIÙ FORTE DI ME”, IL RACCONTO SENZA FILTRI E DRAMMATIZZAZIONI DELLA SINDROME DI TOURETTE&nbsp;&nbsp;Cinemonitor -",
+      "sources": [
+        {
+          "name": "Cinemonitor -",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5"
+        }
+      ],
+      "query": "Sindrome di Tourette"
+    },
+    {
+      "id": "cffbf22f39a9",
+      "title": "Sala Pegasus festeggia 12 anni con un omaggio a Pelechian - Spoletonline",
+      "published": "2026-12-16T10:16:04+00:00",
+      "summary": "Sala Pegasus festeggia 12 anni con un omaggio a Pelechian&nbsp;&nbsp;Spoletonline",
+      "sources": [
+        {
+          "name": "Spoletonline",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaHVyOVFrRm53RjBXOW0weUIzWGtkMmVTdFdfT1BvMzZWekllS0VDRllrbTJ1bm45OU5iS3NMYXZkSVBwbVo3bFBQeG1TWFk4UTlxeUNYUE9wWnZWRUN3YVdxak9laUg5bndZYzFhZjhJV2o5LTlVS2JOYVBfOEJuV213cnQ3RXhCN1dTVld2MHl1V0FuZUM0Vw?oc=5"
+        }
+      ],
+      "query": "Sindrome di Tourette"
+    },
+    {
+      "id": "534b2b3ba43a",
+      "title": "Genova: al Cinema Sivori domani \"I Swear\" per Al cinema con tè - SevenPress",
+      "published": "2026-12-21T14:04:37+00:00",
+      "summary": "Genova: al Cinema Sivori domani \"I Swear\" per Al cinema con tè&nbsp;&nbsp;SevenPress",
+      "sources": [
+        {
+          "name": "SevenPress",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN1dnSzAydTVuUlFUS0hkMXFFVWRLckZFdGdyNkI2TUF2VVJSUFRwTXNYMGF4ZlFaWFhVa2l6SHR2RnpYeWx6SDR4VDNKN2o2Qk9WUUxwNjI2V1pzMlhlS1pqNHEtTmd0QkRmNlJYUTdGVGpFd3E4Q2VrREp0R0EzVnhlcl9UTTBQYmgxRnB2aS1hQWFEM1RJLUxYOTEycmRldWZsSDF5X3M?oc=5"
+        }
+      ],
+      "query": "Tourette"
+    },
+    {
+      "id": "617a0145703a",
+      "title": "«I Swear», un saggio di vera umanità - Bresciaoggi",
+      "published": "2026-12-16T08:55:36+00:00",
+      "summary": "«I Swear», un saggio di vera umanità&nbsp;&nbsp;Bresciaoggi",
+      "sources": [
+        {
+          "name": "Bresciaoggi",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYWVUbmx0SndrOFItWE5lc0RXRGhDcGFzQjBkY0U3LWVuM1NYX2ZaVklGTk0wTkgyeDdsT2tTOHF2dFpzUWV0TEIzaF9uUDNucHNscmRGNHR3ank4d0tHN2Q1WDlzRkhyN0RsNWFQQU1ZOEZXQnBFMWhPMWJWRWNzSG84OHI2OXdXRzZOU2NzeWlObFdOOXdCaG9seXc1bXg3ZmIwa3Q2Z9IBrAFBVV95cUxOdC1xaWhTQ0l6c09KVGVyR2xEZEpQaFExbGIzdUFReG9lQlFqdzE4Y1l3TVc4bEFHVGNZTFU1ZTJ3MVR3d2xDdTNVdVROMnNyVFJCdklCX3doNENqVk1XcC1HS3phS1p6NEtESkI0ZVpJdnVDZl9DRFhYQmE2U0N0MnFlRDdGUXBFUXMxeHNrWE5HemtUbDlXM2cyUlJ0cTRqeHotLWFQLVViUHBn?oc=5"
+        }
+      ],
+      "query": "Tourette"
+    },
+    {
+      "id": "fa47ba029256",
+      "title": "Intervallo di riferimento della conta piastrinica: alto e basso - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "Intervallo di riferimento della conta piastrinica: alto e basso&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcmRlbjdvZFRxb1hJMS1aaF8xeHNxUWh6UnM2SjE1SzJ1M3hVaUw5OG5ZVmRxU1JQWEh6YmFlQmZsSEpRNWxvelFSSDdFRDY0RDFjWWdzYXlTQW5uTzFtbjVvWndTbjMxMVRJTFRXQjAzZWpjNktfR3FpaElfN21HYURRakgtMG4wX1hzbTZsSVpaTVZNV1p3ZkcweGFyMXhOakpxMmZpaUp4VTFFNWc?oc=5"
+        }
+      ],
+      "query": "Trombocitosi reattiva"
+    },
+    {
+      "id": "bdd165f1b4ba",
+      "title": "Doxiciclina per l'acne: i geni di resistenza in gola - Dossier Salute",
+      "published": "2026-12-22T13:20:18+00:00",
+      "summary": "Doxiciclina per l'acne: i geni di resistenza in gola&nbsp;&nbsp;Dossier Salute",
+      "sources": [
+        {
+          "name": "Dossier Salute",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOEdQVF9acW9odFZYMWdISThMQ29hb0lReXV6ZEtTckhnRVdUa0tnU21LdExLR3pZd093NmpidXJ5NE9SaWNZS3Q3by16Q0c2UUMyaGUzLWJTYy13LWtWNDZ2ejkwOE5NQm8wTDY5WDczbmF4YldNY0toXzlUaHh1SHlrU1hxNXhzR0NqX2xUVXFkZWZRYmpCMFFab1ZNNi1aZzRWUw?oc=5"
+        }
+      ],
+      "query": "acne vulgaris"
+    },
+    {
+      "id": "77ff0d9abf49",
+      "title": "Acne, aspettare che passi da sola è un errore: cinque domande tra vero e falso - Sanihelp.it",
+      "published": "2026-12-22T09:48:29+00:00",
+      "summary": "Acne, aspettare che passi da sola è un errore: cinque domande tra vero e falso&nbsp;&nbsp;Sanihelp.it",
+      "sources": [
+        {
+          "name": "Sanihelp.it",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSVpJaUJHNHA5YmVwbVhlWkY4QUpHT0NpN2ItTHBqUkk1cWlmM2I0d2tlZGVCelRNTzhHeUQ5TnBzeE9hbUNlejJsdUNKbUtYX2FELVBBTVU0V1Q5ZTR6OHpQZVktcnJfUkN6cDlEcktuaGxRMUZUTHRYdmdQR0lnZk1ZWC14S1VxcmxoTlo4VXlfaWdaQ3pGSE05aWJlQy03d1ltbWw4Q0NOUk14RmV0anpnVE1IaXQ2V1Y1SHFhQnRwbGRKU3VrRG85SUJrUQ?oc=5"
+        }
+      ],
+      "query": "acne vulgaris"
+    },
+    {
+      "id": "05d268673d80",
+      "title": "Residanza, a Napoli la finale della XIV edizione. Tre progetti in scena per la nuova coreografia italiana - Napoli a Teatro",
+      "published": "2026-12-18T10:11:09+00:00",
+      "summary": "Residanza, a Napoli la finale della XIV edizione. Tre progetti in scena per la nuova coreografia italiana&nbsp;&nbsp;Napoli a Teatro",
+      "sources": [
+        {
+          "name": "Napoli a Teatro",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd1RiSjU0X0ViUEFCamp2aFhQUzB6VEZZRkFQcTROY3c2QzNwODJhQkNuYjc1MkNoOEh1aVpCNzZibXdBd3VqeEtVa1R3QTh2b0FmTEZuMnNDdUVRaGNrZWxFVldxOXo3SzU1LVRyRnM3aEEtTS13VndUQmZFVU5JVVRDTnpNS29YTkZLNkVZcXQxX2wyMGZNWWNtT3JHNUZUakhhWmtmTW4xMGxPUV9fWU5lNnk1VkhsOTM5SUtweFJVWmxyUnE5RzNuRzdpeThwYVZEWjhtbXdlbXBE?oc=5"
+        }
+      ],
+      "query": "agorafobia"
+    },
+    {
+      "id": "69d689c9b8b1",
+      "title": "Trapianto di capelli FUE: come funziona e risultati - Dossier Salute",
+      "published": "2026-12-22T16:16:26+00:00",
+      "summary": "Trapianto di capelli FUE: come funziona e risultati&nbsp;&nbsp;Dossier Salute",
+      "sources": [
+        {
+          "name": "Dossier Salute",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPQlRwLW5zaGJVTEgtWkdsUHZ4cHBGOXZxclVRbWplWjZvTjFNaUo1c3dkSHAzdklzZlZ4TVRhbmxnMllXN2RvUldHaFBNN05FRWZwX2s5UDRMNll6a20waFF3?oc=5"
+        }
+      ],
+      "query": "alopecia androgenetica"
+    },
+    {
+      "id": "7710f7ca3a7f",
+      "title": "Alopecia, perché lo stesso trattamento con il plasma non dà sempre gli stessi risultati - Mondosanità",
+      "published": "2026-12-19T04:32:00+00:00",
+      "summary": "Alopecia, perché lo stesso trattamento con il plasma non dà sempre gli stessi risultati&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXBfMkdXaHRNQ2FzX2loN0xGWWhxc1p6LTdDdFIxNkJfYUltd2hKSUdEQjFUQnR6Vkw3ZXRidE1sd0RRMlgtSFJVaGJkVEdVa190dlBVTDFwWUtFS0JSMm1OQW4zLTFOalVNaWx2OGd3YmxrVXd6R1RuTjkzOUI1UmZWMXhJNnE3NTdEbUVTQ1F4Rms1VEhVOVoxY2NhT3hWQW9RZnpGM3Rndi1PM3FHcFl0ZV9FcnN3eS1Ld0FMQnBTWE5JaWs4UEJ0WXlqZ2dfcHBkdEVZM1JSU1lrc3Vr?oc=5"
+        }
+      ],
+      "query": "alopecia androgenetica"
+    },
+    {
+      "id": "99b70343bf11",
+      "title": "Boom dei trapianti di capelli all’estero ma potrebbe non essere una buona idea - la Repubblica",
+      "published": "2026-12-18T16:04:05+00:00",
+      "summary": "Boom dei trapianti di capelli all’estero ma potrebbe non essere una buona idea&nbsp;&nbsp;la Repubblica",
+      "sources": [
+        {
+          "name": "la Repubblica",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeGtwTWNCTzV3M0M4TTR2dnVTVnQ3U3NsVENhWU8xN3NrME8zUE5EUDVQX1FxQlhXdnVSSE1iWHVJNG1GUVZmNEtVRDJHOVBDTUZiT1JuSnJaNGVpXzhIYWR5ME5ldnlNZnhpRzdrTWYzWGV5U3A0VUUtOTE5QktYQmZ4bkpqY3NzRHZIZEFDcEc5VjZXb3RlN1FsdlY?oc=5"
+        }
+      ],
+      "query": "alopecia androgenetica"
+    },
+    {
+      "id": "c52efbba6a03",
+      "title": "AEPNAA cerca che più comunità approvino misure scolastiche contro l’anafilassi nel 2027 - Demócrata",
+      "published": "2026-12-22T12:24:53+00:00",
+      "summary": "AEPNAA cerca che più comunità approvino misure scolastiche contro l’anafilassi nel 2027&nbsp;&nbsp;Demócrata",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMERwV0YtdVpOY1MxNFBQd1VYbzJuNWs4ei1kZGZCenhJOVhBQ2dYU2NVaUVTV01aUTRMMk5GMHVMdHA3WU51djBadE1fbWJxUXhTcm5JbjhZLWlKanJSOE0ya3V6cGdSSjRVZnRvV3dPdDFmS2M0Z3lQd2otS2ZIUll6bFRKQWo0TDJ6SmY5YnE1XzJKenhuQ1kyNDQ1Mm94VDBnSGYxYmFzSVhwUDhQVkJkbnVyUVFxMFNrVTdiSU_SAcYBQVVfeXFMT0xGU1hjRmZ2dmNjZ1BpUmpCTmF2S2pnR1FqRW9scjJ0Rkswci1LNGxyNEc4NDZRY0RmQTVSM2sycEdYLWpaUWF6VUVnQTlKcE5oTElCd0swR3A2Tm9qYV9rYzFoNmJYVi1CYWVlZGxZQXc4MDl4WjRqdDhNNWZMUnFDMWxSOFdqTjdzQ25kb1ZSaGpvdi12OHdQa1g4OWJHT2pzOUhlMWFHeFZHbnBXRGM4TWltUVdqSXFtd1FRTlNjeTlTSW9n?oc=5"
+        }
+      ],
+      "query": "anafilassi"
+    },
+    {
+      "id": "737b8631984e",
+      "title": "Monitoraggio dell'attuazione della vaccinazione pneumococcica in 4 comuni: Quang Trung, Doai Duong, Dam Thuy e Trung Khanh. - Vietnam.vn",
+      "published": "2026-12-18T13:05:47+00:00",
+      "summary": "Monitoraggio dell'attuazione della vaccinazione pneumococcica in 4 comuni: Quang Trung, Doai Duong, Dam Thuy e Trung Khanh.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTWJDTk9yS3dyMVBiLUloclNBcENscW1nUHYtUi1aVUhPdTRqZXBTbC13cDdlT1dXNDRvc3ZXTDZpR2pkaVFsTzhFVEJXVkZqb3huelFJcjRGU1JyRDRIOTUtVXJoNi1UX1VNREFHX1lWM3NQUDNfVHY3aDc2T05VRTB0b0ZmaXhZUHVJSmhLRktldHZkZXRUUEoyc3NzOGhBVllzM0p5ZV9CVXBHNVllT0E1THhBeXBXYUY0OGh4cWN6RXp1WnAwcVB2X2NMNVZONHB4TVI2UUt1VnRpd283bUJSaWZSVjcwT3dHSXRGZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONDFmNmRIYkphVkdvRjVLTlBHLWFVRndfaXRnWXlaeXpfWVUwSnd6NjBnTERpRmhhbTN4YUF6b1FBNVBoakd5Zk40N0gtSm1rMlA1N2hqWmRlb1ZEMDZfbDJJVHV4emp3SEhfSjFsQnZuY012QUdJRW9SaFNXQ19GcjJ4dzgwLTUzUVU3M1ZDNlRZMFMwbWhYTldsRkxkVDFHZUZYMUd5S0o2V0JkeUFNTVdwcThyUTRkRTJaVEh0QQ?oc=5"
         }
       ],
-      "query": "sindrome nefrosica"
+      "query": "anafilassi"
     },
     {
-      "id": "73bd265f433f",
-      "title": "Una giovane ragazza, affetta da dolore addominale ed edema generalizzato, ha ricevuto una diagnosi di trombosi della vena renale dovuta al lupus. - Vietnam.vn",
-      "published": "2026-12-17T10:21:55+00:00",
-      "summary": "Una giovane ragazza, affetta da dolore addominale ed edema generalizzato, ha ricevuto una diagnosi di trombosi della vena renale dovuta al lupus.&nbsp;&nbsp;Vietnam.vn",
+      "id": "59659664475a",
+      "title": "Anafilassi, fondamentale riconoscere i segnali e sapere come intervenire - Milano Finanza",
+      "published": "2026-12-18T11:35:00+00:00",
+      "summary": "Anafilassi, fondamentale riconoscere i segnali e sapere come intervenire&nbsp;&nbsp;Milano Finanza",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLWl5ajZnRWsyd1BLcG1fbXdTeGZyb2tZNjN6U01JTVp5TEsyYkhTMjFVdUNhVFU1d3VFSE9vaFRLVVFJYlVYcm51amFsWnF0MXIzOWhsYm5YTlFETjlWNVl0aU5TTXNMaG5oWWctSEp0OE9EMXlaaHJEenQ2TUFGNjlOM3ZlSUs3Tlc5STVkdTJyQkRHREZoYlBwMWJGeEZfelE?oc=5"
+          "name": "Milano Finanza",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMjVNWUQzRjg1dUhGNmp1bko0alJrMEFoc1dtUnNvUHU3c0ZWVk9LZmw3NTQteTdiaWZ2TGdaNnZ2Z0xnV0sta2U3WUdkbTJyYW5vQXpsX0VzQVJvSWlLUmNoaXV0bmNJdWNfSlNlNl9nYk85dXJVbnE2VGI3S0RkWTJOVV9ValI1NnpNLThWS1NkVGVqUlVpZ2x3RnBaenNlVTMtbG9ILTZWdHdhTXhKemhYZjhZRFloMmZDSmVyNjZZUQ?oc=5"
         }
       ],
-      "query": "sindrome nefrosica"
+      "query": "anafilassi"
     },
     {
-      "id": "1ebef1efb3ee",
-      "title": "Long Covid nei bambini, dagli USA il primo grande studio su un farmaco contro la stanchezza cronica - MeteoWeb",
-      "published": "2026-12-22T15:37:42+00:00",
-      "summary": "Long Covid nei bambini, dagli USA il primo grande studio su un farmaco contro la stanchezza cronica&nbsp;&nbsp;MeteoWeb",
+      "id": "75b30ae73950",
+      "title": "Il danno nello strato protettivo dei vasi sanguigni apre vie di fronte all’anafilassi - Demócrata",
+      "published": "2026-12-17T12:26:39+00:00",
+      "summary": "Il danno nello strato protettivo dei vasi sanguigni apre vie di fronte all’anafilassi&nbsp;&nbsp;Demócrata",
       "sources": [
         {
-          "name": "MeteoWeb",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeXdEWGw5SHE3WXNmaVMxaUdWdVU3WXFvSHYyaDQtSHJsekFocDNVYXptcVduREV4NnJFNGIzdFZKaXo4amhnR0dIVGFfeDdsT0lMY1lJc2VaTjc4dmV0c2lQUFVFeDJ2c0xyMXA5REIzQnAwQUYzWTRkUGRLZ1J3UUN6ZF83aFRLY3FWdjlkeDVUbjh4TFo2NHJySDJ2cWhkaFhRdGdwei15VDlKTGt1OGxDYVRkcTZVZ0VCYXNDTjk2SlhweXMwWmo3dDBsNjZqU3h1NEQzOGxFQdIB4gFBVV95cUxNTWd6a2dGOElIUEpEbk5aU2V5OGN3ckl2RVpnaEFMQ1hQU2JmbDZpbGlwMW9aeWhWNFplVGxpRGIwN3MtRnIydE4yYkstcGlCM29VeXhWTVQ3dFZZMmZTZHh3aWtEZ2FEQjk4RXpnZmlrM29pWEFOajQxUVQtWkMxSVVCWlVLU0tNcFhxOTRJWFI1Y3JNRXZ3WHQ2YkFMbXBWalkyam5KcnU5bF96MHY1Um14c1M3dXBFS3lKTmRwWFQxQWlMVFNGaXMxVDFoUFdrd3hSWExXcm9FWmM0WEU5NWxR?oc=5"
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTBzMmFSQWJielNic3U3V1U2LUt2NmZ2UjhTR05WZG5xYjdoSWhVVDlTUUpmMUptTWVuZ1ZtQ2drZUo4R0E3RllOTzhRbVcwazdIX3hPakVLa3ZCbDRCcHY1cW50UU1mVldEemFXT0lidllzWkVWbEF2M3k0Y3RuNDNIbk5hOENsUjBrRU8xWmxZVFZSYy1jOWlxTEJUQ2REc3JQWV9mYWlZYl9fSFh6X2o2eEFwNWlzV1NhQmtR0gHDAUFVX3lxTE8wNGpQZ2QwMWpkbnYweVNWY1hsVnV5N3A1NjlDNktFb01nbHJ5OW5CaGVGaERuUzN4RlJoUy13X1hpUC1rWXNGSUV0VElUR1hXeldQM1RmTW5rdG10LVVZemFvSjAyV25QNWlac3lWR3l0N1k5dURUZl9OZ3VROWxOUlN2c050VDRyemtycHZBOUYwSkNqUVdzQkVZMl9ieHFaRHI5dUJsbVFaOEJzbF8xTmpXcHpJVld6N21jMGdlTzRHNA?oc=5"
         }
       ],
-      "query": "sindrome post covid"
+      "query": "anafilassi"
     },
     {
-      "id": "88f7f7ba0f3e",
-      "title": "Long Covid, gli Usa puntano su un farmaco per aiutare bambini e giovani: al via uno studio su 1.300 pazienti - il Giornale",
-      "published": "2026-12-22T10:28:38+00:00",
-      "summary": "Long Covid, gli Usa puntano su un farmaco per aiutare bambini e giovani: al via uno studio su 1.300 pazienti&nbsp;&nbsp;il Giornale",
+      "id": "c2d74bbbd9c3",
+      "title": "Come riconoscere l'anafilassi e che cosa fare (subito) - Corriere della Sera",
+      "published": "2026-12-16T05:38:02+00:00",
+      "summary": "Come riconoscere l'anafilassi e che cosa fare (subito)&nbsp;&nbsp;Corriere della Sera",
       "sources": [
         {
-          "name": "il Giornale",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb3g0Vnk1VTZIZmRPTnFXWTBjejBRTDJpZUIxdnNTV0FqV20xOUoxWnB6NEVNS2tLeURkeEJ5Y3laRTFUZXpjYVlTdzJjMFJBRVBEb09NTUxrNWhyMzdDd1NfVUZIQkFsdm9WSFVWbGFsSXpTVVg0aEotOFZFSXNuR0Y0bEdnaldoYVZhZVZwY0NuS3RNOTNqbWU0X0dKVU9fTjJ0UHI1djdNSFNJZ3ZfS2FMREdRV01EQWVlWXh3QVJYYnVuN055QlVLdDNNeWdIMEhYZkt3N0tfU05MOExPNnZrNVdsSzZsN05B?oc=5"
+          "name": "Corriere della Sera",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMFd2TXcwSmVWSzdCc0YyZ3pOdTJaVGpaODU0dGhGdFdsc3NzTlk4V2RPVkpJVmppLTVhT3hyRnRuckF0eVpGLThtV3dWb2JSTG5Kbm1UczNtb2pwak5ickFOVU5KVmk2TE5JWm9ZdERIWVBGMC1LR1pIdFZEV1VQWUlUdE5NaURCdy1fM3ZfNGpTdGVLMVpTc09qUlAtMjNuMzZCN0lHUGVWel9qTksxQ2ZIRzZ2eVlNWmxzbkhaQThadEFPbkZWZExGbm1KT3NMUTI1Z1BFYXPSAd4BQVVfeXFMUEw0X3drSUpwSWQwMWlCdm5BUS1KSmhiMVlwbjNBUHJoY0J3RUw4ZWRSR1l0TlNJSGpfa2VzLXlGN1FLM2c5Y3JwV0MzaWE4aEJvYWF3WUItcHlnUHREM19vOG5WdG5fczdKRjEtSG9kMm5WclY4eEwxVlFSQlNEWVluX3d2bG8wR1I1MThPMjVnaS10LWIxT0VvbFV0eHpsb0xEbnpZbHIxZnlSU2J1TG4yZE1ZbXhQSlVWM3ZtSXJPSDV3UklxY2Z1dHdURkYtVHNkcWFnbFFUM1RDS0Nn?oc=5"
         }
       ],
-      "query": "sindrome post covid"
+      "query": "anafilassi"
     },
     {
-      "id": "440c3c020895",
-      "title": "Le megattere usano le pinne come radiatori per evitare il surriscaldamento - Federazione Nazionale degli Ordini dei Biologi",
-      "published": "2026-12-22T08:00:11+00:00",
-      "summary": "Le megattere usano le pinne come radiatori per evitare il surriscaldamento&nbsp;&nbsp;Federazione Nazionale degli Ordini dei Biologi",
+      "id": "dfe88a10dde6",
+      "title": "Aneurisma cerebrale gigante, maratona di 12 ore al Civico di Palermo: salva una giovane mamma - TP24.it",
+      "published": "2026-12-17T13:35:48+00:00",
+      "summary": "Aneurisma cerebrale gigante, maratona di 12 ore al Civico di Palermo: salva una giovane mamma&nbsp;&nbsp;TP24.it",
       "sources": [
         {
-          "name": "Federazione Nazionale degli Ordini dei Biologi",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPam5tR2pPLURGakpHOFVBc3JvTGlFakhUV3l1TkZGWjJqQ3RPbE90ZWVncmdvdVg0WHMwVVBxWE9wdUZyOGhXMEhodVRueWpFSjRMVFQ4bjNHR1JzaWhsODRlVlFnTXpwTzZ0SVVHSFhMTVNtRUx2TEJFS1AtTDF3eDhLOU9Qamstc0FzejBieDJSYkNPNUxlTTNDMUN5Wjc4bERucTRpbXVaQQ?oc=5"
+          "name": "TP24.it",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSEltVHpQV0lIQXJiV0dpaXk3VUFIOGF5YWd3a2ZUN0NOZDZYdnIwRU1odThZRjBacF9QVlF1NDFnQVN3QlVXTjJoMVlYYlhRLTBMNjFSM1Q5cXNjQlNOTE5WWFFDVE9wNTU2SHRKaWh5Nno3cmNtNXBkRW01aXZyVmZGS3MybFZfWktHaXlnS1JDOHhfckxOZ2RzSE5QVC1kdmoyTjZMVHNWU1I4TllscThLTVJKU0RZeXpIQ0hpZVdsLWNsUDNud0RhT3VGUUE1ZlE?oc=5"
         }
       ],
-      "query": "sindromi mielodisplastiche"
+      "query": "aneurisma cerebrale"
     },
     {
-      "id": "2e54f6715c1a",
-      "title": "Sindromi mielodisplastiche: nel DNA gli indizi per una terapia personalizzata - Federazione Nazionale degli Ordini dei Biologi",
-      "published": "2026-12-21T13:00:46+00:00",
-      "summary": "Sindromi mielodisplastiche: nel DNA gli indizi per una terapia personalizzata&nbsp;&nbsp;Federazione Nazionale degli Ordini dei Biologi",
+      "id": "016548070ca1",
+      "title": "Aneurisma cerebrale ad altissimo rischio, intervento record al Civico di Palermo salva giovane mamma - insalutenews.it",
+      "published": "2026-12-17T13:20:00+00:00",
+      "summary": "Aneurisma cerebrale ad altissimo rischio, intervento record al Civico di Palermo salva giovane mamma&nbsp;&nbsp;insalutenews.it",
       "sources": [
         {
-          "name": "Federazione Nazionale degli Ordini dei Biologi",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPenNZMm1YNFdKR3p5Rjh6dVBWQ3NUd09jaExPdkR1a09TYUoyZzdJRkpocDhFUVp2OWttZVJEUnB3bXg3THVuVjNDMVlIU0wwY0VMZ3hnSkMyYTExdHFCV1loSHFvUkVLR3hmZ2hhS3pSOGZTQmp5QmJ0VHA0NHRRVXp3MjFrRWpDazh3OVRHVDdBdnlKaEZHaUR0cHVyMlFmX2F6Z3RUWDJWNUtx?oc=5"
+          "name": "insalutenews.it",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcXAzUkVWVW5OWUViXzRGQ3BFaGNSUzBtTmY5ZVBJTl9WSVJpaER0NTNSYllLOXdWZUdPMFlGTmEwejlFWW1ENER4QWNjVUQ5dDRmNnNoeGRCamNVOHVsdjJreWNzTXN4bjNkQkVva3RSN3F4T0dKUGlPbWhZZGNXQlp0Y0RzcnVxbWpDZ3NVLTZZODRrNWItV1hBVWtRWklYWFgyTWNMaHlCVFBkM1NSaWlBRktJVFI5b0x6cXZ5LXZ5d0tWOEpNOEVBbm5xMUFFM1Y0UA?oc=5"
         }
       ],
-      "query": "sindromi mielodisplastiche"
+      "query": "aneurisma cerebrale"
     },
     {
-      "id": "12d4055f2470",
-      "title": "Il gene NF1 rafforza l’efficacia delle terapie antitumorali con anticorpi coniugati - Federazione Nazionale degli Ordini dei Biologi",
-      "published": "2026-12-21T12:00:19+00:00",
-      "summary": "Il gene NF1 rafforza l’efficacia delle terapie antitumorali con anticorpi coniugati&nbsp;&nbsp;Federazione Nazionale degli Ordini dei Biologi",
+      "id": "d2f75482ee6c",
+      "title": "Aneurisma cerebrale gigante, dopo intervento di 12 ore salva una giovane mamma al Civico di Palermo - Quotidiano di Palermo",
+      "published": "2026-12-17T12:20:16+00:00",
+      "summary": "Aneurisma cerebrale gigante, dopo intervento di 12 ore salva una giovane mamma al Civico di Palermo&nbsp;&nbsp;Quotidiano di Palermo",
       "sources": [
         {
-          "name": "Federazione Nazionale degli Ordini dei Biologi",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU2xBRXZ2Mm5oSDZrRnRIN09XZzk2X2lod2hCMGtSVmR5Qy1SVEg5T2xrNnBJRFJlLWtRUlJuNWVDUnpNUEpud2U1OW0zUjNSR1VQcjItdTluWkVMWGZIaXJMZnptYmlEeHpnaDdxTnE3WTJ5allFcldJUWkyNU9ySU5WNkQtN3l6UVcwb2F2b2VWUVlDYXdVRGlEMGNOaFItYkVpUnFlODhxOXg5TzBkMXo4MDM?oc=5"
+          "name": "Quotidiano di Palermo",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRzluTUpDTnhFS0pyRHVrZ0g1WndRbnZGb2VvdUphQW1JczFscjU2MUlWeGxnbFVaMGZXYWVTRVJ5RXAzaWRoUkk5M1ZMMEtCOXpvSU4xcUc2ZGRFODNSSUhZZXJRWkRkZzhETndNWExhTlMzSlc3WDNJNmR1cFFNcUpmeTlYLTRwdVdOc2NZMHkzRlVXcERJRWVjQU1qVDAtS2prZU1PMTF0M1JqaDV3d0FCTFd6YndTaW5fNklXMVR1b0J3eDhpczcwM0FsZ0ljWHZRa2lhZw?oc=5"
         }
       ],
-      "query": "sindromi mielodisplastiche"
+      "query": "aneurisma cerebrale"
     },
     {
-      "id": "84b33b97f9d2",
-      "title": "Pesaro, Ematologia a livelli internazionali: cinque studi acclamati in America. «Primeggia in ricerca per leucemie acute, mieloidi e... - Corriere Adriatico",
-      "published": "2026-12-16T02:35:02+00:00",
-      "summary": "Pesaro, Ematologia a livelli internazionali: cinque studi acclamati in America. «Primeggia in ricerca per leucemie acute, mieloidi e...&nbsp;&nbsp;Corriere Adriatico",
+      "id": "d70cea9a135a",
+      "title": "Aneurisma cerebrale gigante intervento di 12 ore | l’alleanza tra due eccellenze italiane salva una giovane mamma - Zazoom Social News",
+      "published": "2026-12-17T11:32:20+00:00",
+      "summary": "Aneurisma cerebrale gigante intervento di 12 ore | l’alleanza tra due eccellenze italiane salva una giovane mamma&nbsp;&nbsp;Zazoom Social News",
       "sources": [
         {
-          "name": "Corriere Adriatico",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOUhqdlFHbkJwT21IRzlTNUtSQ0ZTbDhhMkU3LXhWcVVCMzlEZGVUT0ZtME4wMU5Yc0pZLWFQMVV0dDNwRnRvQzM2cElXeTN4VjdRMHNPOS1jQVd3WjBaUDJGeG94V2lSNFRGVm1iTFdPU1plckhObDhVMlJmcGZYMmg4NGFpX2dUN1RiNXRCOXNjMzFCVmg0MGpUNFdnRl82c3BRS1A1MjhIVWZCdWVJbXZuMlItWW1sRFQxSUJDcjRaaUJ0MUxQck1jY3BaYlNYRHNkbkZJanhMR29qVnVXVWtrY180dmNXTFRkVU5lUdIB9AFBVV95cUxNYkR3Z09EWnhqR2ZPOWZBM0l0NTV3MHVFdHd0Q2c3RnZDdk12UldFOE1OakhERUg0R2lIa1ZHTm9MclZwRUw4bUlseWFsME4zYWZOZDNKc3RoXzh5NFF5amJTNmdsOTBOTDRHcUtyNHJ6V2FkQUhSeV9FLTNaUXFUZmNHSXIzZHVGdzFYMjROcERPOGJwU1JOZ0ptbXFfdFdGMk1EYkhCeWZEV1NucDJFamhueHVuT1ZvM3RHME1NUWllS2Y4NFdMbW4yWncyS3hPX1RhdHlncTg2Sk11MVVoR3J2UnJjcFZXbHFRMFdQMXU5MUN6?oc=5"
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdDdieTZna2ZQVzVjbVJIUnVRZm4zZ1hMSy02c0huMjdIcEplNHZXekFQSTNYVjVmT2U4ZDhjdkstc0k0ZUJJTlAzTEEtSTNZamZxYlZHa2NCOGJkM2dfQ0VOSW9Ub1R0U2t1WE82Q0JlcnV6TnpkaDZwbzFHRWktYUZ3Ul9OdVZrUmZSMWtHQm9Pd2NqeUpveGwtTHNjQzNJdUlLN0tCOUJEVThpaTg0OU5mQ0NlTTZiMUE4N0QxVmRlRWFTeWh4YllqS01EZHM2N0p3dS05ejRwaDhnZmtudkU5NUN5MzRl?oc=5"
         }
       ],
-      "query": "sindromi mielodisplastiche"
+      "query": "aneurisma cerebrale"
+    },
+    {
+      "id": "177172612ea1",
+      "title": "La finanziaria all'Ars, dal messaggio sui social a una norma di solidarietà - La Sicilia",
+      "published": "2026-12-17T12:03:28+00:00",
+      "summary": "La finanziaria all'Ars, dal messaggio sui social a una norma di solidarietà&nbsp;&nbsp;La Sicilia",
+      "sources": [
+        {
+          "name": "La Sicilia",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUU9IMm13ZHJDbkFfTWZUVUdOTjZNb21aQW5hbUpra0RxQXJkeXpxRFFSZ2trdGIzd3dwdmdDdFRIM0o1dkQ1clRGSVRzS2lIUDVSdVZHaTUyc19fT045UlU2TjJnMXNoWElCaWdOTmtqTmNsc1FyZUVQYmYtQ1hXd3k5LW9DZU5paElhTzR2eGI3UUoxOEI2YU9lQ2EydVdfcWVjNkxUeXowT3pRRTdmLV8ycDg3dnpzRU9wY2dlcVlubW9v?oc=5"
+        }
+      ],
+      "query": "artrite idiopatica giovanile"
+    },
+    {
+      "id": "801f4b607a9f",
+      "title": "Samantha De Grenet operata d’urgenza per artrite settica - Sanihelp.it",
+      "published": "2026-12-22T11:00:12+00:00",
+      "summary": "Samantha De Grenet operata d’urgenza per artrite settica&nbsp;&nbsp;Sanihelp.it",
+      "sources": [
+        {
+          "name": "Sanihelp.it",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeFlFTE82Q1J1X0puVmd3aDRZSl80bGp5VU5oNzZ3ZGxHendXRFFCZ0ZUTUFreTJGdmJ0UjE0RG5oWmt1MDM0ekF2MEJGbFRoR25fN2tMYUdsTDQzWjBfVjRackdDQXd1aG9fQWxmaThWQ1BuQnlPVV9nRm5uWnRHNmpNeUpYeVJJdjhoSEdVMnE0LWI1ZFlSVzd1b2M0VkVpczlnM3J2aGx4OXJzSkRJM0R1WVo5T0U?oc=5"
+        }
+      ],
+      "query": "artrite settica"
+    },
+    {
+      "id": "a3b903cb85ee",
+      "title": "Samantha De Grenet racconta l’artrite settica: «Ho temuto di morire, non ho mai sentito un dolore simile» - bigodino.it",
+      "published": "2026-12-21T17:24:56+00:00",
+      "summary": "Samantha De Grenet racconta l’artrite settica: «Ho temuto di morire, non ho mai sentito un dolore simile»&nbsp;&nbsp;bigodino.it",
+      "sources": [
+        {
+          "name": "bigodino.it",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN1hYVE5XRlh1SWNOdGJVSnRLVkI2YXg5OGlUU0w2UzFTX21ETzdwV2lkVGlFYmlaTEN0WTF4S2ZqNGRuSXRtUVk1VFlMR05wUXZHYmpodWlUOXI3eVpsRFh2S252Y0NqWmZtZXBLY25OeVRtTFJfQ2RNZWtWN012ZWZyUTRlTkFjZ1VjNlBxNDFKRG4tZjBIVw?oc=5"
+        }
+      ],
+      "query": "artrite settica"
+    },
+    {
+      "id": "20fbf4046a4a",
+      "title": "Samantha De Grenet parla dell'artrite settica: \"Ho temuto di morire, non mai sentito un dolore simile\" - Fanpage",
+      "published": "2026-12-21T17:03:12+00:00",
+      "summary": "Samantha De Grenet parla dell'artrite settica: \"Ho temuto di morire, non mai sentito un dolore simile\"&nbsp;&nbsp;Fanpage",
+      "sources": [
+        {
+          "name": "Fanpage",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQzA0ZU1jN1Y4MHdzZGxlcmI0cmFFVTJVN1ItZFNkMDZTdVNHLWVyY3NYMVhuSTNuQkJpRFlJQUhLVk1kWlpkaTZkU2JuVUNuMDFSc29RV3lpS2NtMnV3YUEweGRMTGVCMEN3MTJaS3BvUFNUTDNfYm5MYU5LSzdlWnpoaVNMY0VsLWhBbkxudWJLTll0RzZwbDIxYkdtQmY3YlkyOUtFU0FfNU9oN2xrc2lObVZIRFdwd2NITlBOMmcwcnk2cmhFQ0hrX0prcnl0UklrdGM1TE41SGM?oc=5"
+        }
+      ],
+      "query": "artrite settica"
+    },
+    {
+      "id": "94575cc01387",
+      "title": "Samantha De Grenet ha avuto l’artrite settica: “Pensavo davvero di morire” - LaNostraTv",
+      "published": "2026-12-21T14:07:10+00:00",
+      "summary": "Samantha De Grenet ha avuto l’artrite settica: “Pensavo davvero di morire”&nbsp;&nbsp;LaNostraTv",
+      "sources": [
+        {
+          "name": "LaNostraTv",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWnpFNEVwMmtBLWdXOWVqbEhDckxLYy1kSTZlNTZFTzhXQ0hvaElkeEJocXJfbFZ4VDRZeTAtQ2NVRmpTaHN1MUtEOHBBVWNvZjNNT0dDMXNzaGI1bDNFaThTemhHc0lsTHF4cEZ2NkJMVXcxUHgwQV8xM3RJTjhuLXVCQldfM19JOFZlMVlDck5QSDVURkpUbnRPYTU5RkRla2xPYXVwQUY?oc=5"
+        }
+      ],
+      "query": "artrite settica"
+    },
+    {
+      "id": "64e7b8e7bf5f",
+      "title": "\"Credo di aver provato uno dei dolori fisici più forti della mia vita. Nemmeno la morfina faceva effetto. Avevo l'artrite settica\": così Samantha De Grenet - Il Fatto Quotidiano",
+      "published": "2026-12-21T12:45:11+00:00",
+      "summary": "\"Credo di aver provato uno dei dolori fisici più forti della mia vita. Nemmeno la morfina faceva effetto. Avevo l'artrite settica\": così Samantha De Grenet&nbsp;&nbsp;Il Fatto Quotidiano",
+      "sources": [
+        {
+          "name": "Il Fatto Quotidiano",
+          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOdzZ4M21QMU1lV25FRHBtaUYyT1hXdl9VRTVfcW5kOWtscTdjMEZmWk5tMk4yRFNwWmEtUWxKU0Y1MjJUQW8xQ1lBRjUtVWZXeHdXUXhLNmlGQjhEaEloS0FQbVVqcEpGVUlTOXZ1aWF0a0dESjc4cnlsOUtHR0RtYmdteVV4TmtUcmY5UmxlZEdOZGNRdktmTHFSUk45RGp1by1iOEEyX2puV0ctdXljQzlaQm5ZYlBlYUdaM3ZRUzEzeWxLUUp2eFEwT0VBYzlQNEdUZnZ1c0lIUkVnYldOaWxXZTBjTDZ5OWhvRktrcngxM2hpWEFQaTBxVVVQVWhmWC1KWVNDamJrN2EyTjZWSmI2RUllaVlEX3F6QnNHelhDRFoyQlhNQTB3?oc=5"
+        }
+      ],
+      "query": "artrite settica"
+    },
+    {
+      "id": "eb9557e8687d",
+      "title": "“Non passava neanche con la morfina”: Samantha De Grenet in tv torna sull’intervento d’urgenza per un’artrite settica - Gossip.it",
+      "published": "2026-12-21T10:47:19+00:00",
+      "summary": "“Non passava neanche con la morfina”: Samantha De Grenet in tv torna sull’intervento d’urgenza per un’artrite settica&nbsp;&nbsp;Gossip.it",
+      "sources": [
+        {
+          "name": "Gossip.it",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVDJKekdxLUt2M01RcnpZZHNpSmdnTjdJLWtMOGNoRHJndXdDc1BpYThMREJmVEIxQ1piQlc3ZVpIZVl5WWxncWF3QXBEaW9jMnZHTXBMQUZJN3RteGdCM2RfdlRJcGk1ckl1ZV90RzdObVhmWFJaQ1I0aFB6c01rUzBR?oc=5"
+        }
+      ],
+      "query": "artrite settica"
+    },
+    {
+      "id": "979b643df397",
+      "title": "Samantha De Grenet: \"Ho pensato di morire\". Il racconto spaventoso a Verissimo - Today",
+      "published": "2026-12-21T08:45:00+00:00",
+      "summary": "Samantha De Grenet: \"Ho pensato di morire\". Il racconto spaventoso a Verissimo&nbsp;&nbsp;Today",
+      "sources": [
+        {
+          "name": "Today",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT0RibFhIaDJ5T095UWt2MFFyVkd5U2lPZ0NTR3VrNDZQZDh5dkcyTVpxVGI0QTU5c0xwR0NVQWJycDBzMkhjdzFreW1kdDVFT2JQV293elRwbVNuNVdRQUlXQjd6aEd5NlpNSlJhaHA2aHJRVS0tTmNxcjBVZEMwR2VlUlHSAYQBQVVfeXFMTlFndFpEbUYzdW5hbnVBMjhKQURvMlhFbzVMYTFUNXc3ank4RzR6NzJTbHRhQWJpbzM4Qk5jNi1FcEdPaDloQzJyTmFMZzlJQUhMOVAxY0RfeEFocHJybXBWTkdNWlJHamEyRVBlT001eFJPSFZPOExuY19YNklybjJxT01m?oc=5"
+        }
+      ],
+      "query": "artrite settica"
+    },
+    {
+      "id": "8f3fd5adf8fa",
+      "title": "Samantha De Grenet: “Sono stata operata per artrite settica, ho pensato di morire” - Spot and Web",
+      "published": "2026-12-21T04:46:55+00:00",
+      "summary": "Samantha De Grenet: “Sono stata operata per artrite settica, ho pensato di morire”&nbsp;&nbsp;Spot and Web",
+      "sources": [
+        {
+          "name": "Spot and Web",
+          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPdHpuUVVhVXNnT3JJU2hJX1lDSkVJVTNBUGwtSFZMQnhOLVN1X21CV0ZJRjI5czJYbXVRbjNBSmZmM3ZfMTNQZUdCSG5LTU5zdkM0dnhRdXg0SkQ0ZUZqamM3Q09ZUUxfNmZhSFlmQnBLc25sQzZtR2d3MU9MZ2ZNbVYySm9Ic01NNXFSZGZkeWZQdVFXN3R0ckw1M1l3bVNZQTZ1OHdCRW5MRzh6S0phRTRVYlB2bEJ6clhHNUZqOUpNMGhvdnpHQ0ZEOXFkaVAwdmk1eFphcmZ1bkRfMHBkS014eGloTkVHRmhxY1dScTN1Mnl3UExVZnFsOWNrUnJnZnlOY2kwd25Wdm9JMzJ1MWFQZ1pPdnJTdnd0TUNuTjhpQ1ZVVmx3UlRn?oc=5"
+        }
+      ],
+      "query": "artrite settica"
+    },
+    {
+      "id": "a4e9f2cf6f92",
+      "title": "Samantha De Grenet e il ricovero d’urgenza: cosa ha avuto al ginocchio - bigodino.it",
+      "published": "2026-12-20T19:40:58+00:00",
+      "summary": "Samantha De Grenet e il ricovero d’urgenza: cosa ha avuto al ginocchio&nbsp;&nbsp;bigodino.it",
+      "sources": [
+        {
+          "name": "bigodino.it",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSy1fR2NhcWdtSjR0eFNoUzF0UUwxaUpJOWVBbUhGSmlJOFBJaXAxYmVOTVIxRTdnTE9qdDByS2xrSjNVLTd6dzNWdUJXdGxOLXFrVUhLQjZ2QVNOU3BkZEJvMHdtZEtFTGdxMWFnTWdrV3VKbnJiSnkxbkhhMjFFYVdFdTMxVzJXNjJ3TUNjdlBzaDFRaXBfRmJPSl9Cems?oc=5"
+        }
+      ],
+      "query": "artrite settica"
+    },
+    {
+      "id": "2634dd4b65a7",
+      "title": "Verissimo Samantha De Grenet racconta l’artrite settica | Salva per miracolo ho creduto di morire - Zazoom Social News",
+      "published": "2026-12-20T18:29:02+00:00",
+      "summary": "Verissimo Samantha De Grenet racconta l’artrite settica | Salva per miracolo ho creduto di morire&nbsp;&nbsp;Zazoom Social News",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRS04WnNQanh3WEFPWmZNMUhhdklpNUUzeV9NYzR4RlVmVjd3V0o4Z3Z1M0RMN3RGUk5CWWJibWM2UjdoQ3hYdnJkWUdBaGFzMWhHNFI4X1NNTTBuWDNhWjM1cktUSmpIZVdyak1uODFaMEZaMUg5UnhXaDRRNUNpS0JTUmFGYlNKS3l5Z2E4WUZpTzUxRFNhbVdVVkVVNUFxQk91OVNscXJPTk5LdGhhSmZOM2o2bnRjTDVwS0dzWlRVdjJabmdKMFVPZDd4ZWhVc0x3?oc=5"
+        }
+      ],
+      "query": "artrite settica"
     }
   ]
 }

@@ -1,7 +1,37 @@
 {
-  "generated": "2026-12-22T22:29:12.817394+00:00",
-  "count": 1117,
+  "generated": "2026-12-23T02:57:15.435850+00:00",
+  "count": 1128,
   "news": [
+    {
+      "id": "80cb61ffcf67",
+      "title": "Ictus: arriva un farmaco innovativo per scongiurare il rischio di un secondo attacco - Il Sole 24 ORE",
+      "published": "2026-12-22T21:32:35+00:00",
+      "sources": [
+        {
+          "name": "Il Sole 24 ORE",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdnlNRHZrc2l1YTVzM1VOWThZLXVXOVgtNy1GOUpFc1R0ZEMwcVJEbmlKcjBlS2habDg2a3VTcndpa2VhOWw1azdwVWdIUVFWOWl6OWR2UWJyWTBfOUV0OUpfQ2JOMFZiclB5dnFMU2MyTVFRLWNBMnNkaUFudFhZUjk2STljX29pOUNMU1ZPSzN5clZBZHJic1EyXzBHWjdkelNmd0NBZTZsejY2NjBVTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "c914fb85ccf5",
       "title": "Tumore del pancreas, il test RAS non può ritardare la cura: AIFA sblocca l’accesso al nuovo farmaco",
@@ -63,60 +93,80 @@
       ]
     },
     {
-      "id": "1ebef1efb3ee",
-      "title": "Long Covid nei bambini, dagli USA il primo grande studio su un farmaco contro la stanchezza cronica",
-      "published": "2026-12-22T15:37:42+00:00",
+      "id": "5de8b094b08a",
+      "title": "I Swear: chiedi cos’è la Sindrome di Tourette - Reti Solidali",
+      "published": "2026-12-22T14:53:56+00:00",
       "sources": [
         {
-          "name": "MeteoWeb",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeXdEWGw5SHE3WXNmaVMxaUdWdVU3WXFvSHYyaDQtSHJsekFocDNVYXptcVduREV4NnJFNGIzdFZKaXo4amhnR0dIVGFfeDdsT0lMY1lJc2VaTjc4dmV0c2lQUFVFeDJ2c0xyMXA5REIzQnAwQUYzWTRkUGRLZ1J3UUN6ZF83aFRLY3FWdjlkeDVUbjh4TFo2NHJySDJ2cWhkaFhRdGdwei15VDlKTGt1OGxDYVRkcTZVZ0VCYXNDTjk2SlhweXMwWmo3dDBsNjZqU3h1NEQzOGxFQdIB4gFBVV95cUxNTWd6a2dGOElIUEpEbk5aU2V5OGN3ckl2RVpnaEFMQ1hQU2JmbDZpbGlwMW9aeWhWNFplVGxpRGIwN3MtRnIydE4yYkstcGlCM29VeXhWTVQ3dFZZMmZTZHh3aWtEZ2FEQjk4RXpnZmlrM29pWEFOajQxUVQtWkMxSVVCWlVLU0tNcFhxOTRJWFI1Y3JNRXZ3WHQ2YkFMbXBWalkyam5KcnU5bF96MHY1Um14c1M3dXBFS3lKTmRwWFQxQWlMVFNGaXMxVDFoUFdrd3hSWExXcm9FWmM0WEU5NWxR?oc=5"
+          "name": "Reti Solidali",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTVo5aHd5S25ORFhBdC1NbTJ2WWVxejJua25qSkpmc3BUb1Rkdl94VGlYYVBwQmVUcUJLSF9DbUgzdVJpdzlLbWtyWlhqYVhkTllBUjN3eWNOaVRBUXhaQWY1ZHlRbHFOUm1IVlpDbVBtUlhDbU5Ub2FmTDZWQ1N2aGVmRGVidFBQeE1jWk1vdmw5Zw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "long covid",
+          "name": "tourette syndrome",
+          "keyword": "Sindrome di Tourette",
           "related_drugs": [
             {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
+              "slug": "atomoxetina",
+              "name": "Atomoxetina",
+              "url": "/drugs/atomoxetina/"
             },
             {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "80cb61ffcf67",
-      "title": "Ictus: arriva un farmaco innovativo per scongiurare il rischio di un secondo attacco - Il Sole 24 ORE",
-      "published": "2026-12-22T14:44:54+00:00",
-      "sources": [
-        {
-          "name": "Il Sole 24 ORE",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdnlNRHZrc2l1YTVzM1VOWThZLXVXOVgtNy1GOUpFc1R0ZEMwcVJEbmlKcjBlS2habDg2a3VTcndpa2VhOWw1azdwVWdIUVFWOWl6OWR2UWJyWTBfOUV0OUpfQ2JOMFZiclB5dnFMU2MyTVFRLWNBMnNkaUFudFhZUjk2STljX29pOUNMU1ZPSzN5clZBZHJic1EyXzBHWjdkelNmd0NBZTZsejY2NjBVTA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
             },
             {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "fentanil",
+              "name": "Fentanil",
+              "url": "/drugs/fentanil/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
             }
           ]
         }
@@ -125,7 +175,7 @@
     {
       "id": "8549f2479ed3",
       "title": "Pressione alta nonostante i farmaci: come capire se la cura funziona davvero",
-      "published": "2026-12-22T13:45:00+00:00",
+      "published": "2026-12-22T13:45:01+00:00",
       "sources": [
         {
           "name": "Mondosanità",
@@ -161,30 +211,85 @@
       ]
     },
     {
-      "id": "b1a768f8eb2f",
-      "title": "Tumori del sangue, così le cellule malate ingannano il sistema immunitario - Libero Quotidiano",
-      "published": "2026-12-22T12:34:00+00:00",
+      "id": "bdd165f1b4ba",
+      "title": "Doxiciclina per l'acne: i geni di resistenza in gola - Dossier Salute",
+      "published": "2026-12-22T13:20:18+00:00",
       "sources": [
         {
-          "name": "Libero Quotidiano",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVV4em1OTDdNRElobFNXUHNMUVpvR3JtcWlKMGlwRE00SHNydFFkRnVpamdZN0tjWF9aZzNHdWhRV2tkOWNSanRjTFpoQTM2dy1YQS1mT0xNQ2xBajdyLUozeDRpTjdOc2g2dF9zY1hrc1gzSkNqTTNDMmtlbXZYS1gwYmppSWtaTTZGb05NY1B2aVRnenF3bU1jUjRuRk9ESzdtQ2thYnBvVVZScXdING16QU9LTVV6OHc?oc=5"
+          "name": "Dossier Salute",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOEdQVF9acW9odFZYMWdISThMQ29hb0lReXV6ZEtTckhnRVdUa0tnU21LdExLR3pZd093NmpidXJ5NE9SaWNZS3Q3by16Q0c2UUMyaGUzLWJTYy13LWtWNDZ2ejkwOE5NQm8wTDY5WDczbmF4YldNY0toXzlUaHh1SHlrU1hxNXhzR0NqX2xUVXFkZWZRYmpCMFFab1ZNNi1aZzRWUw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "hematopoietic and lymphoid system neoplasm",
-          "keyword": "tumori del sangue",
+          "name": "acne",
+          "keyword": "acne",
           "related_drugs": [
             {
-              "slug": "moxifloxacin",
-              "name": "Moxifloxacin",
-              "url": "/drugs/moxifloxacin/"
+              "slug": "acitretin",
+              "name": "Acitretin",
+              "url": "/drugs/acitretin/"
             },
             {
-              "slug": "moxifloxacina",
-              "name": "Moxifloxacina",
-              "url": "/drugs/moxifloxacina/"
+              "slug": "famotidine",
+              "name": "Famotidine",
+              "url": "/drugs/famotidine/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "Levonorgestrel",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "mebendazole",
+              "name": "Mebendazole",
+              "url": "/drugs/mebendazole/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c52efbba6a03",
+      "title": "AEPNAA cerca che più comunità approvino misure scolastiche contro l’anafilassi nel 2027",
+      "published": "2026-12-22T12:24:53+00:00",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMERwV0YtdVpOY1MxNFBQd1VYbzJuNWs4ei1kZGZCenhJOVhBQ2dYU2NVaUVTV01aUTRMMk5GMHVMdHA3WU51djBadE1fbWJxUXhTcm5JbjhZLWlKanJSOE0ya3V6cGdSSjRVZnRvV3dPdDFmS2M0Z3lQd2otS2ZIUll6bFRKQWo0TDJ6SmY5YnE1XzJKenhuQ1kyNDQ1Mm94VDBnSGYxYmFzSVhwUDhQVkJkbnVyUVFxMFNrVTdiSU_SAcYBQVVfeXFMT0xGU1hjRmZ2dmNjZ1BpUmpCTmF2S2pnR1FqRW9scjJ0Rkswci1LNGxyNEc4NDZRY0RmQTVSM2sycEdYLWpaUWF6VUVnQTlKcE5oTElCd0swR3A2Tm9qYV9rYzFoNmJYVi1CYWVlZGxZQXc4MDl4WjRqdDhNNWZMUnFDMWxSOFdqTjdzQ25kb1ZSaGpvdi12OHdQa1g4OWJHT2pzOUhlMWFHeFZHbnBXRGM4TWltUVdqSXFtd1FRTlNjeTlTSW9n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilassi",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
             }
           ]
         }
@@ -221,30 +326,90 @@
       ]
     },
     {
-      "id": "88f7f7ba0f3e",
-      "title": "Long Covid, gli Usa puntano su un farmaco per aiutare bambini e giovani: al via uno studio su 1.300 pazienti - il Giornale",
-      "published": "2026-12-22T10:28:38+00:00",
+      "id": "801f4b607a9f",
+      "title": "Samantha De Grenet operata d’urgenza per artrite settica",
+      "published": "2026-12-22T11:00:12+00:00",
       "sources": [
         {
-          "name": "il Giornale",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb3g0Vnk1VTZIZmRPTnFXWTBjejBRTDJpZUIxdnNTV0FqV20xOUoxWnB6NEVNS2tLeURkeEJ5Y3laRTFUZXpjYVlTdzJjMFJBRVBEb09NTUxrNWhyMzdDd1NfVUZIQkFsdm9WSFVWbGFsSXpTVVg0aEotOFZFSXNuR0Y0bEdnaldoYVZhZVZwY0NuS3RNOTNqbWU0X0dKVU9fTjJ0UHI1djdNSFNJZ3ZfS2FMREdRV01EQWVlWXh3QVJYYnVuN055QlVLdDNNeWdIMEhYZkt3N0tfU05MOExPNnZrNVdsSzZsN05B?oc=5"
+          "name": "Sanihelp.it",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeFlFTE82Q1J1X0puVmd3aDRZSl80bGp5VU5oNzZ3ZGxHendXRFFCZ0ZUTUFreTJGdmJ0UjE0RG5oWmt1MDM0ekF2MEJGbFRoR25fN2tMYUdsTDQzWjBfVjRackdDQXd1aG9fQWxmaThWQ1BuQnlPVV9nRm5uWnRHNmpNeUpYeVJJdjhoSEdVMnE0LWI1ZFlSVzd1b2M0VkVpczlnM3J2aGx4OXJzSkRJM0R1WVo5T0U?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "long covid",
+          "name": "bacterial arthritis",
+          "keyword": "artrite settica",
           "related_drugs": [
             {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
             },
             {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
+              "slug": "oxacillin",
+              "name": "Oxacillin",
+              "url": "/drugs/oxacillin/"
+            },
+            {
+              "slug": "sulbactam",
+              "name": "Sulbactam",
+              "url": "/drugs/sulbactam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "77ff0d9abf49",
+      "title": "Acne, aspettare che passi da sola è un errore: cinque domande tra vero e falso",
+      "published": "2026-12-22T09:48:29+00:00",
+      "sources": [
+        {
+          "name": "Sanihelp.it",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSVpJaUJHNHA5YmVwbVhlWkY4QUpHT0NpN2ItTHBqUkk1cWlmM2I0d2tlZGVCelRNTzhHeUQ5TnBzeE9hbUNlejJsdUNKbUtYX2FELVBBTVU0V1Q5ZTR6OHpQZVktcnJfUkN6cDlEcktuaGxRMUZUTHRYdmdQR0lnZk1ZWC14S1VxcmxoTlo4VXlfaWdaQ3pGSE05aWJlQy03d1ltbWw4Q0NOUk14RmV0anpnVE1IaXQ2V1Y1SHFhQnRwbGRKU3VrRG85SUJrUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "acne",
+          "related_drugs": [
+            {
+              "slug": "acitretin",
+              "name": "Acitretin",
+              "url": "/drugs/acitretin/"
+            },
+            {
+              "slug": "famotidine",
+              "name": "Famotidine",
+              "url": "/drugs/famotidine/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "Levonorgestrel",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "mebendazole",
+              "name": "Mebendazole",
+              "url": "/drugs/mebendazole/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
             }
           ]
         }
@@ -266,6 +431,45 @@
           "name": "hypertension",
           "keyword": "pressione alta",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a3b903cb85ee",
+      "title": "Samantha De Grenet racconta l’artrite settica: «Ho temuto di morire, non ho mai sentito un dolore simile»",
+      "published": "2026-12-21T17:03:12+00:00",
+      "sources": [
+        {
+          "name": "bigodino.it",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN1hYVE5XRlh1SWNOdGJVSnRLVkI2YXg5OGlUU0w2UzFTX21ETzdwV2lkVGlFYmlaTEN0WTF4S2ZqNGRuSXRtUVk1VFlMR05wUXZHYmpodWlUOXI3eVpsRFh2S252Y0NqWmZtZXBLY25OeVRtTFJfQ2RNZWtWN012ZWZyUTRlTkFjZ1VjNlBxNDFKRG4tZjBIVw?oc=5"
+        },
+        {
+          "name": "Fanpage",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQzA0ZU1jN1Y4MHdzZGxlcmI0cmFFVTJVN1ItZFNkMDZTdVNHLWVyY3NYMVhuSTNuQkJpRFlJQUhLVk1kWlpkaTZkU2JuVUNuMDFSc29RV3lpS2NtMnV3YUEweGRMTGVCMEN3MTJaS3BvUFNUTDNfYm5MYU5LSzdlWnpoaVNMY0VsLWhBbkxudWJLTll0RzZwbDIxYkdtQmY3YlkyOUtFU0FfNU9oN2xrc2lObVZIRFdwd2NITlBOMmcwcnk2cmhFQ0hrX0prcnl0UklrdGM1TE41SGM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bacterial arthritis",
+          "keyword": "artrite settica",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "oxacillin",
+              "name": "Oxacillin",
+              "url": "/drugs/oxacillin/"
+            },
+            {
+              "slug": "sulbactam",
+              "name": "Sulbactam",
+              "url": "/drugs/sulbactam/"
+            }
+          ]
         }
       ]
     },
@@ -390,30 +594,70 @@
       ]
     },
     {
-      "id": "2e54f6715c1a",
-      "title": "Sindromi mielodisplastiche: nel DNA gli indizi per una terapia personalizzata - Federazione Nazionale degli Ordini dei Biologi",
-      "published": "2026-12-21T13:00:46+00:00",
+      "id": "4d4b3f5ed759",
+      "title": "Sindrome della cauda equina in gravidanza: donna di 30 anni operata d’urgenza al Galliera",
+      "published": "2026-12-21T14:45:26+00:00",
       "sources": [
         {
-          "name": "Federazione Nazionale degli Ordini dei Biologi",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPenNZMm1YNFdKR3p5Rjh6dVBWQ3NUd09jaExPdkR1a09TYUoyZzdJRkpocDhFUVp2OWttZVJEUnB3bXg3THVuVjNDMVlIU0wwY0VMZ3hnSkMyYTExdHFCV1loSHFvUkVLR3hmZ2hhS3pSOGZTQmp5QmJ0VHA0NHRRVXp3MjFrRWpDazh3OVRHVDdBdnlKaEZHaUR0cHVyMlFmX2F6Z3RUWDJWNUtx?oc=5"
+          "name": "GenovaToday",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeUtEOU1tLW1NdkZRem5jOUw0VFRUME5ieXRXUFNKb29aNVRIdVM2Y1JSQ1JEaHNxQ0xva3V4dUtvXzhVclZwVHdRdnNJNm9CeG5HWnRIdS1jUGkyRUs4UjZUY21KZ3FNajNzS01WNE1HQUdCMzFLdnN5Z1NxV0V2SktYTERYYi16RnNjNHhHMzJBcW1FYy1GRU1xdFI?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "myelodysplastic syndrome",
-          "keyword": "sindromi mielodisplastiche",
+          "name": "cauda equina syndrome",
+          "keyword": "Sindrome della cauda equina",
           "related_drugs": [
             {
-              "slug": "cortisone",
-              "name": "Cortisone",
-              "url": "/drugs/cortisone/"
+              "slug": "scopolamina",
+              "name": "Scopolamina",
+              "url": "/drugs/scopolamina/"
             },
             {
-              "slug": "fludarabina",
-              "name": "Fludarabina",
-              "url": "/drugs/fludarabina/"
+              "slug": "scopolamine",
+              "name": "Scopolamine",
+              "url": "/drugs/scopolamine/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "94575cc01387",
+      "title": "Samantha De Grenet ha avuto l’artrite settica: “Pensavo davvero di morire”",
+      "published": "2026-12-21T14:07:10+00:00",
+      "sources": [
+        {
+          "name": "LaNostraTv",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWnpFNEVwMmtBLWdXOWVqbEhDckxLYy1kSTZlNTZFTzhXQ0hvaElkeEJocXJfbFZ4VDRZeTAtQ2NVRmpTaHN1MUtEOHBBVWNvZjNNT0dDMXNzaGI1bDNFaThTemhHc0lsTHF4cEZ2NkJMVXcxUHgwQV8xM3RJTjhuLXVCQldfM19JOFZlMVlDck5QSDVURkpUbnRPYTU5RkRla2xPYXVwQUY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bacterial arthritis",
+          "keyword": "artrite settica",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "oxacillin",
+              "name": "Oxacillin",
+              "url": "/drugs/oxacillin/"
+            },
+            {
+              "slug": "sulbactam",
+              "name": "Sulbactam",
+              "url": "/drugs/sulbactam/"
             }
           ]
         }
@@ -480,6 +724,41 @@
       ]
     },
     {
+      "id": "64e7b8e7bf5f",
+      "title": "\"Credo di aver provato uno dei dolori fisici più forti della mia vita. Nemmeno la morfina faceva effetto. Avevo l'artrite settica\": così Samantha De Grenet - Il Fatto Quotidiano",
+      "published": "2026-12-21T12:45:11+00:00",
+      "sources": [
+        {
+          "name": "Il Fatto Quotidiano",
+          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOdzZ4M21QMU1lV25FRHBtaUYyT1hXdl9VRTVfcW5kOWtscTdjMEZmWk5tMk4yRFNwWmEtUWxKU0Y1MjJUQW8xQ1lBRjUtVWZXeHdXUXhLNmlGQjhEaEloS0FQbVVqcEpGVUlTOXZ1aWF0a0dESjc4cnlsOUtHR0RtYmdteVV4TmtUcmY5UmxlZEdOZGNRdktmTHFSUk45RGp1by1iOEEyX2puV0ctdXljQzlaQm5ZYlBlYUdaM3ZRUzEzeWxLUUp2eFEwT0VBYzlQNEdUZnZ1c0lIUkVnYldOaWxXZTBjTDZ5OWhvRktrcngxM2hpWEFQaTBxVVVQVWhmWC1KWVNDamJrN2EyTjZWSmI2RUllaVlEX3F6QnNHelhDRFoyQlhNQTB3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bacterial arthritis",
+          "keyword": "artrite settica",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "oxacillin",
+              "name": "Oxacillin",
+              "url": "/drugs/oxacillin/"
+            },
+            {
+              "slug": "sulbactam",
+              "name": "Sulbactam",
+              "url": "/drugs/sulbactam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "34695ba1bf7e",
       "title": "Tumore al pancreas, i centri in Piemonte dove ricevere il nuovo farmaco. Storia di Simona, la malata che lo chiedeva dal web, morta poco prima del via libera - Corriere Torino",
       "published": "2026-12-21T12:30:32+00:00",
@@ -534,6 +813,111 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eb9557e8687d",
+      "title": "“Non passava neanche con la morfina”: Samantha De Grenet in tv torna sull’intervento d’urgenza per un’artrite settica",
+      "published": "2026-12-21T10:47:19+00:00",
+      "sources": [
+        {
+          "name": "Gossip.it",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVDJKekdxLUt2M01RcnpZZHNpSmdnTjdJLWtMOGNoRHJndXdDc1BpYThMREJmVEIxQ1piQlc3ZVpIZVl5WWxncWF3QXBEaW9jMnZHTXBMQUZJN3RteGdCM2RfdlRJcGk1ckl1ZV90RzdObVhmWFJaQ1I0aFB6c01rUzBR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bacterial arthritis",
+          "keyword": "artrite settica",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "oxacillin",
+              "name": "Oxacillin",
+              "url": "/drugs/oxacillin/"
+            },
+            {
+              "slug": "sulbactam",
+              "name": "Sulbactam",
+              "url": "/drugs/sulbactam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f3fd5adf8fa",
+      "title": "Samantha De Grenet: “Sono stata operata per artrite settica, ho pensato di morire” - Spot and Web",
+      "published": "2026-12-21T04:46:55+00:00",
+      "sources": [
+        {
+          "name": "Spot and Web",
+          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPdHpuUVVhVXNnT3JJU2hJX1lDSkVJVTNBUGwtSFZMQnhOLVN1X21CV0ZJRjI5czJYbXVRbjNBSmZmM3ZfMTNQZUdCSG5LTU5zdkM0dnhRdXg0SkQ0ZUZqamM3Q09ZUUxfNmZhSFlmQnBLc25sQzZtR2d3MU9MZ2ZNbVYySm9Ic01NNXFSZGZkeWZQdVFXN3R0ckw1M1l3bVNZQTZ1OHdCRW5MRzh6S0phRTRVYlB2bEJ6clhHNUZqOUpNMGhvdnpHQ0ZEOXFkaVAwdmk1eFphcmZ1bkRfMHBkS014eGloTkVHRmhxY1dScTN1Mnl3UExVZnFsOWNrUnJnZnlOY2kwd25Wdm9JMzJ1MWFQZ1pPdnJTdnd0TUNuTjhpQ1ZVVmx3UlRn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bacterial arthritis",
+          "keyword": "artrite settica",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "oxacillin",
+              "name": "Oxacillin",
+              "url": "/drugs/oxacillin/"
+            },
+            {
+              "slug": "sulbactam",
+              "name": "Sulbactam",
+              "url": "/drugs/sulbactam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2634dd4b65a7",
+      "title": "Verissimo Samantha De Grenet racconta l’artrite settica | Salva per miracolo ho creduto di morire - Zazoom Social News",
+      "published": "2026-12-20T18:29:02+00:00",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRS04WnNQanh3WEFPWmZNMUhhdklpNUUzeV9NYzR4RlVmVjd3V0o4Z3Z1M0RMN3RGUk5CWWJibWM2UjdoQ3hYdnJkWUdBaGFzMWhHNFI4X1NNTTBuWDNhWjM1cktUSmpIZVdyak1uODFaMEZaMUg5UnhXaDRRNUNpS0JTUmFGYlNKS3l5Z2E4WUZpTzUxRFNhbVdVVkVVNUFxQk91OVNscXJPTk5LdGhhSmZOM2o2bnRjTDVwS0dzWlRVdjJabmdKMFVPZDd4ZWhVc0x3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bacterial arthritis",
+          "keyword": "artrite settica",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "oxacillin",
+              "name": "Oxacillin",
+              "url": "/drugs/oxacillin/"
+            },
+            {
+              "slug": "sulbactam",
+              "name": "Sulbactam",
+              "url": "/drugs/sulbactam/"
             }
           ]
         }
@@ -600,20 +984,420 @@
       ]
     },
     {
-      "id": "6a0a62e3b1e1",
-      "title": "Non sottovalutate il prurito dopo l'assunzione di farmaci; il rischio di shock anafilattico è potenzialmente letale.",
-      "published": "2026-12-18T11:22:32+00:00",
+      "id": "7710f7ca3a7f",
+      "title": "Alopecia, perché lo stesso trattamento con il plasma non dà sempre gli stessi risultati",
+      "published": "2026-12-19T04:32:00+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNkFYQVpFYUJGN0lycWFsekpGaDJ3eDNfTE9TNHRKUlRVMXlaRFpMeEU3ekdDYi0tS2FzVnJNSzFZY19DUlBQU3hBMW1SN3JHZEdkajlXX3h3U24wR2QxLWJfaGZKWFhQak9MOUw1eFJDekQ1NHNaRGN5TG1NS0dMZzJRZDQ2NktzS2l5UGhKT051YmJuN1U0VElEMzljOG1P?oc=5"
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXBfMkdXaHRNQ2FzX2loN0xGWWhxc1p6LTdDdFIxNkJfYUltd2hKSUdEQjFUQnR6Vkw3ZXRidE1sd0RRMlgtSFJVaGJkVEdVa190dlBVTDFwWUtFS0JSMm1OQW4zLTFOalVNaWx2OGd3YmxrVXd6R1RuTjkzOUI1UmZWMXhJNnE3NTdEbUVTQ1F4Rms1VEhVOVoxY2NhT3hWQW9RZnpGM3Rndi1PM3FHcFl0ZV9FcnN3eS1Ld0FMQnBTWE5JaWs4UEJ0WXlqZ2dfcHBkdEVZM1JSU1lrc3Vr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidina",
+              "name": "Moxonidina",
+              "url": "/drugs/moxonidina/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "vareniclina",
+              "name": "Vareniclina",
+              "url": "/drugs/vareniclina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "59659664475a",
+      "title": "Anafilassi, fondamentale riconoscere i segnali e sapere come intervenire - Milano Finanza",
+      "published": "2026-12-18T11:35:00+00:00",
+      "sources": [
+        {
+          "name": "Milano Finanza",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMjVNWUQzRjg1dUhGNmp1bko0alJrMEFoc1dtUnNvUHU3c0ZWVk9LZmw3NTQteTdiaWZ2TGdaNnZ2Z0xnV0sta2U3WUdkbTJyYW5vQXpsX0VzQVJvSWlLUmNoaXV0bmNJdWNfSlNlNl9nYk85dXJVbnE2VGI3S0RkWTJOVV9ValI1NnpNLThWS1NkVGVqUlVpZ2x3RnBaenNlVTMtbG9ILTZWdHdhTXhKemhYZjhZRFloMmZDSmVyNjZZUQ?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
           "name": "anaphylaxis",
-          "keyword": "shock anafilattico",
+          "keyword": "anafilassi",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dfe88a10dde6",
+      "title": "Aneurisma cerebrale gigante, maratona di 12 ore al Civico di Palermo: salva una giovane mamma",
+      "published": "2026-12-17T13:35:48+00:00",
+      "sources": [
+        {
+          "name": "TP24.it",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSEltVHpQV0lIQXJiV0dpaXk3VUFIOGF5YWd3a2ZUN0NOZDZYdnIwRU1odThZRjBacF9QVlF1NDFnQVN3QlVXTjJoMVlYYlhRLTBMNjFSM1Q5cXNjQlNOTE5WWFFDVE9wNTU2SHRKaWh5Nno3cmNtNXBkRW01aXZyVmZGS3MybFZfWktHaXlnS1JDOHhfckxOZ2RzSE5QVC1kdmoyTjZMVHNWU1I4TllscThLTVJKU0RZeXpIQ0hpZVdsLWNsUDNud0RhT3VGUUE1ZlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebrale",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            },
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "016548070ca1",
+      "title": "Aneurisma cerebrale ad altissimo rischio, intervento record al Civico di Palermo salva giovane mamma",
+      "published": "2026-12-17T13:20:00+00:00",
+      "sources": [
+        {
+          "name": "insalutenews.it",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcXAzUkVWVW5OWUViXzRGQ3BFaGNSUzBtTmY5ZVBJTl9WSVJpaER0NTNSYllLOXdWZUdPMFlGTmEwejlFWW1ENER4QWNjVUQ5dDRmNnNoeGRCamNVOHVsdjJreWNzTXN4bjNkQkVva3RSN3F4T0dKUGlPbWhZZGNXQlp0Y0RzcnVxbWpDZ3NVLTZZODRrNWItV1hBVWtRWklYWFgyTWNMaHlCVFBkM1NSaWlBRktJVFI5b0x6cXZ5LXZ5d0tWOEpNOEVBbm5xMUFFM1Y0UA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebrale",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            },
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "75b30ae73950",
+      "title": "Il danno nello strato protettivo dei vasi sanguigni apre vie di fronte all’anafilassi",
+      "published": "2026-12-17T12:26:39+00:00",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTBzMmFSQWJielNic3U3V1U2LUt2NmZ2UjhTR05WZG5xYjdoSWhVVDlTUUpmMUptTWVuZ1ZtQ2drZUo4R0E3RllOTzhRbVcwazdIX3hPakVLa3ZCbDRCcHY1cW50UU1mVldEemFXT0lidllzWkVWbEF2M3k0Y3RuNDNIbk5hOENsUjBrRU8xWmxZVFZSYy1jOWlxTEJUQ2REc3JQWV9mYWlZYl9fSFh6X2o2eEFwNWlzV1NhQmtR0gHDAUFVX3lxTE8wNGpQZ2QwMWpkbnYweVNWY1hsVnV5N3A1NjlDNktFb01nbHJ5OW5CaGVGaERuUzN4RlJoUy13X1hpUC1rWXNGSUV0VElUR1hXeldQM1RmTW5rdG10LVVZemFvSjAyV25QNWlac3lWR3l0N1k5dURUZl9OZ3VROWxOUlN2c050VDRyemtycHZBOUYwSkNqUVdzQkVZMl9ieHFaRHI5dUJsbVFaOEJzbF8xTmpXcHpJVld6N21jMGdlTzRHNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilassi",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2f75482ee6c",
+      "title": "Aneurisma cerebrale gigante, dopo intervento di 12 ore salva una giovane mamma al Civico di Palermo - Quotidiano di Palermo",
+      "published": "2026-12-17T12:20:16+00:00",
+      "sources": [
+        {
+          "name": "Quotidiano di Palermo",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRzluTUpDTnhFS0pyRHVrZ0g1WndRbnZGb2VvdUphQW1JczFscjU2MUlWeGxnbFVaMGZXYWVTRVJ5RXAzaWRoUkk5M1ZMMEtCOXpvSU4xcUc2ZGRFODNSSUhZZXJRWkRkZzhETndNWExhTlMzSlc3WDNJNmR1cFFNcUpmeTlYLTRwdVdOc2NZMHkzRlVXcERJRWVjQU1qVDAtS2prZU1PMTF0M1JqaDV3d0FCTFd6YndTaW5fNklXMVR1b0J3eDhpczcwM0FsZ0ljWHZRa2lhZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebrale",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            },
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3b8846628eb",
+      "title": "Il premio contro la Tourette",
+      "published": "2026-12-17T11:44:19+00:00",
+      "sources": [
+        {
+          "name": "Internazionale",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "atomoxetina",
+              "name": "Atomoxetina",
+              "url": "/drugs/atomoxetina/"
+            },
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "fentanil",
+              "name": "Fentanil",
+              "url": "/drugs/fentanil/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d70cea9a135a",
+      "title": "Aneurisma cerebrale gigante intervento di 12 ore | l’alleanza tra due eccellenze italiane salva una giovane mamma - Zazoom Social News",
+      "published": "2026-12-17T11:32:20+00:00",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdDdieTZna2ZQVzVjbVJIUnVRZm4zZ1hMSy02c0huMjdIcEplNHZXekFQSTNYVjVmT2U4ZDhjdkstc0k0ZUJJTlAzTEEtSTNZamZxYlZHa2NCOGJkM2dfQ0VOSW9Ub1R0U2t1WE82Q0JlcnV6TnpkaDZwbzFHRWktYUZ3Ul9OdVZrUmZSMWtHQm9Pd2NqeUpveGwtTHNjQzNJdUlLN0tCOUJEVThpaTg0OU5mQ0NlTTZiMUE4N0QxVmRlRWFTeWh4YllqS01EZHM2N0p3dS05ejRwaDhnZmtudkU5NUN5MzRl?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebrale",
+          "related_drugs": [
+            {
+              "slug": "ciclosporina",
+              "name": "Ciclosporina",
+              "url": "/drugs/ciclosporina/"
+            },
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "50de8cdfcf27",
+      "title": "“I SWEAR – È PIÙ FORTE DI ME”, IL RACCONTO SENZA FILTRI E DRAMMATIZZAZIONI DELLA SINDROME DI TOURETTE - Cinemonitor -",
+      "published": "2026-12-16T18:34:23+00:00",
+      "sources": [
+        {
+          "name": "Cinemonitor -",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "atomoxetina",
+              "name": "Atomoxetina",
+              "url": "/drugs/atomoxetina/"
+            },
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "fentanil",
+              "name": "Fentanil",
+              "url": "/drugs/fentanil/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2d74bbbd9c3",
+      "title": "Come riconoscere l'anafilassi e che cosa fare (subito) - Corriere della Sera",
+      "published": "2026-12-16T05:38:02+00:00",
+      "sources": [
+        {
+          "name": "Corriere della Sera",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMFd2TXcwSmVWSzdCc0YyZ3pOdTJaVGpaODU0dGhGdFdsc3NzTlk4V2RPVkpJVmppLTVhT3hyRnRuckF0eVpGLThtV3dWb2JSTG5Kbm1UczNtb2pwak5ickFOVU5KVmk2TE5JWm9ZdERIWVBGMC1LR1pIdFZEV1VQWUlUdE5NaURCdy1fM3ZfNGpTdGVLMVpTc09qUlAtMjNuMzZCN0lHUGVWel9qTksxQ2ZIRzZ2eVlNWmxzbkhaQThadEFPbkZWZExGbm1KT3NMUTI1Z1BFYXPSAd4BQVVfeXFMUEw0X3drSUpwSWQwMWlCdm5BUS1KSmhiMVlwbjNBUHJoY0J3RUw4ZWRSR1l0TlNJSGpfa2VzLXlGN1FLM2c5Y3JwV0MzaWE4aEJvYWF3WUItcHlnUHREM19vOG5WdG5fczdKRjEtSG9kMm5WclY4eEwxVlFSQlNEWVluX3d2bG8wR1I1MThPMjVnaS10LWIxT0VvbFV0eHpsb0xEbnpZbHIxZnlSU2J1TG4yZE1ZbXhQSlVWM3ZtSXJPSDV3UklxY2Z1dHdURkYtVHNkcWFnbFFUM1RDS0Nn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilassi",
           "related_drugs": [
             {
               "slug": "indacaterol",
@@ -705,6 +1489,156 @@
           "name": "diabetes mellitus",
           "keyword": "diabete",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1ebef1efb3ee",
+      "title": "Long Covid nei bambini, dagli USA il primo grande studio su un farmaco contro la stanchezza cronica",
+      "published": "2026-12-22T15:37:42+00:00",
+      "sources": [
+        {
+          "name": "MeteoWeb",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeXdEWGw5SHE3WXNmaVMxaUdWdVU3WXFvSHYyaDQtSHJsekFocDNVYXptcVduREV4NnJFNGIzdFZKaXo4amhnR0dIVGFfeDdsT0lMY1lJc2VaTjc4dmV0c2lQUFVFeDJ2c0xyMXA5REIzQnAwQUYzWTRkUGRLZ1J3UUN6ZF83aFRLY3FWdjlkeDVUbjh4TFo2NHJySDJ2cWhkaFhRdGdwei15VDlKTGt1OGxDYVRkcTZVZ0VCYXNDTjk2SlhweXMwWmo3dDBsNjZqU3h1NEQzOGxFQdIB4gFBVV95cUxNTWd6a2dGOElIUEpEbk5aU2V5OGN3ckl2RVpnaEFMQ1hQU2JmbDZpbGlwMW9aeWhWNFplVGxpRGIwN3MtRnIydE4yYkstcGlCM29VeXhWTVQ3dFZZMmZTZHh3aWtEZ2FEQjk4RXpnZmlrM29pWEFOajQxUVQtWkMxSVVCWlVLU0tNcFhxOTRJWFI1Y3JNRXZ3WHQ2YkFMbXBWalkyam5KcnU5bF96MHY1Um14c1M3dXBFS3lKTmRwWFQxQWlMVFNGaXMxVDFoUFdrd3hSWExXcm9FWmM0WEU5NWxR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long covid",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1a768f8eb2f",
+      "title": "Tumori del sangue, così le cellule malate ingannano il sistema immunitario - Libero Quotidiano",
+      "published": "2026-12-22T12:34:00+00:00",
+      "sources": [
+        {
+          "name": "Libero Quotidiano",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVV4em1OTDdNRElobFNXUHNMUVpvR3JtcWlKMGlwRE00SHNydFFkRnVpamdZN0tjWF9aZzNHdWhRV2tkOWNSanRjTFpoQTM2dy1YQS1mT0xNQ2xBajdyLUozeDRpTjdOc2g2dF9zY1hrc1gzSkNqTTNDMmtlbXZYS1gwYmppSWtaTTZGb05NY1B2aVRnenF3bU1jUjRuRk9ESzdtQ2thYnBvVVZScXdING16QU9LTVV6OHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hematopoietic and lymphoid system neoplasm",
+          "keyword": "tumori del sangue",
+          "related_drugs": [
+            {
+              "slug": "moxifloxacin",
+              "name": "Moxifloxacin",
+              "url": "/drugs/moxifloxacin/"
+            },
+            {
+              "slug": "moxifloxacina",
+              "name": "Moxifloxacina",
+              "url": "/drugs/moxifloxacina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "88f7f7ba0f3e",
+      "title": "Long Covid, gli Usa puntano su un farmaco per aiutare bambini e giovani: al via uno studio su 1.300 pazienti - il Giornale",
+      "published": "2026-12-22T10:28:38+00:00",
+      "sources": [
+        {
+          "name": "il Giornale",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb3g0Vnk1VTZIZmRPTnFXWTBjejBRTDJpZUIxdnNTV0FqV20xOUoxWnB6NEVNS2tLeURkeEJ5Y3laRTFUZXpjYVlTdzJjMFJBRVBEb09NTUxrNWhyMzdDd1NfVUZIQkFsdm9WSFVWbGFsSXpTVVg0aEotOFZFSXNuR0Y0bEdnaldoYVZhZVZwY0NuS3RNOTNqbWU0X0dKVU9fTjJ0UHI1djdNSFNJZ3ZfS2FMREdRV01EQWVlWXh3QVJYYnVuN055QlVLdDNNeWdIMEhYZkt3N0tfU05MOExPNnZrNVdsSzZsN05B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long covid",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e54f6715c1a",
+      "title": "Sindromi mielodisplastiche: nel DNA gli indizi per una terapia personalizzata - Federazione Nazionale degli Ordini dei Biologi",
+      "published": "2026-12-21T13:00:46+00:00",
+      "sources": [
+        {
+          "name": "Federazione Nazionale degli Ordini dei Biologi",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPenNZMm1YNFdKR3p5Rjh6dVBWQ3NUd09jaExPdkR1a09TYUoyZzdJRkpocDhFUVp2OWttZVJEUnB3bXg3THVuVjNDMVlIU0wwY0VMZ3hnSkMyYTExdHFCV1loSHFvUkVLR3hmZ2hhS3pSOGZTQmp5QmJ0VHA0NHRRVXp3MjFrRWpDazh3OVRHVDdBdnlKaEZHaUR0cHVyMlFmX2F6Z3RUWDJWNUtx?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myelodysplastic syndrome",
+          "keyword": "sindromi mielodisplastiche",
+          "related_drugs": [
+            {
+              "slug": "cortisone",
+              "name": "Cortisone",
+              "url": "/drugs/cortisone/"
+            },
+            {
+              "slug": "fludarabina",
+              "name": "Fludarabina",
+              "url": "/drugs/fludarabina/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a0a62e3b1e1",
+      "title": "Non sottovalutate il prurito dopo l'assunzione di farmaci; il rischio di shock anafilattico è potenzialmente letale.",
+      "published": "2026-12-18T11:22:32+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNkFYQVpFYUJGN0lycWFsekpGaDJ3eDNfTE9TNHRKUlRVMXlaRFpMeEU3ekdDYi0tS2FzVnJNSzFZY19DUlBQU3hBMW1SN3JHZEdkajlXX3h3U24wR2QxLWJfaGZKWFhQak9MOUw1eFJDekQ1NHNaRGN5TG1NS0dMZzJRZDQ2NktzS2l5UGhKT051YmJuN1U0VElEMzljOG1P?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "shock anafilattico",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
         }
       ]
     },
@@ -3338,36 +4272,6 @@
       ]
     },
     {
-      "id": "75b30ae73950",
-      "title": "Il danno nello strato protettivo dei vasi sanguigni apre vie di fronte all’anafilassi",
-      "published": "2026-12-17T12:26:39+00:00",
-      "sources": [
-        {
-          "name": "Demócrata",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTBzMmFSQWJielNic3U3V1U2LUt2NmZ2UjhTR05WZG5xYjdoSWhVVDlTUUpmMUptTWVuZ1ZtQ2drZUo4R0E3RllOTzhRbVcwazdIX3hPakVLa3ZCbDRCcHY1cW50UU1mVldEemFXT0lidllzWkVWbEF2M3k0Y3RuNDNIbk5hOENsUjBrRU8xWmxZVFZSYy1jOWlxTEJUQ2REc3JQWV9mYWlZYl9fSFh6X2o2eEFwNWlzV1NhQmtR0gHDAUFVX3lxTE8wNGpQZ2QwMWpkbnYweVNWY1hsVnV5N3A1NjlDNktFb01nbHJ5OW5CaGVGaERuUzN4RlJoUy13X1hpUC1rWXNGSUV0VElUR1hXeldQM1RmTW5rdG10LVVZemFvSjAyV25QNWlac3lWR3l0N1k5dURUZl9OZ3VROWxOUlN2c050VDRyemtycHZBOUYwSkNqUVdzQkVZMl9ieHFaRHI5dUJsbVFaOEJzbF8xTmpXcHpJVld6N21jMGdlTzRHNA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafilassi",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f1a56e115b1c",
       "title": "Farmaci, AIFA amplia la rimborsabilità SSN: novità in oncologia, malattie rare e altre aree terapeutiche",
       "published": "2026-12-17T11:00:00+00:00",
@@ -3443,36 +4347,6 @@
           "name": "diabetes mellitus",
           "keyword": "diabete",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "c2d74bbbd9c3",
-      "title": "Come riconoscere l'anafilassi e che cosa fare (subito) - Corriere della Sera",
-      "published": "2026-12-16T05:38:02+00:00",
-      "sources": [
-        {
-          "name": "Corriere della Sera",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMFd2TXcwSmVWSzdCc0YyZ3pOdTJaVGpaODU0dGhGdFdsc3NzTlk4V2RPVkpJVmppLTVhT3hyRnRuckF0eVpGLThtV3dWb2JSTG5Kbm1UczNtb2pwak5ickFOVU5KVmk2TE5JWm9ZdERIWVBGMC1LR1pIdFZEV1VQWUlUdE5NaURCdy1fM3ZfNGpTdGVLMVpTc09qUlAtMjNuMzZCN0lHUGVWel9qTksxQ2ZIRzZ2eVlNWmxzbkhaQThadEFPbkZWZExGbm1KT3NMUTI1Z1BFYXPSAd4BQVVfeXFMUEw0X3drSUpwSWQwMWlCdm5BUS1KSmhiMVlwbjNBUHJoY0J3RUw4ZWRSR1l0TlNJSGpfa2VzLXlGN1FLM2c5Y3JwV0MzaWE4aEJvYWF3WUItcHlnUHREM19vOG5WdG5fczdKRjEtSG9kMm5WclY4eEwxVlFSQlNEWVluX3d2bG8wR1I1MThPMjVnaS10LWIxT0VvbFV0eHpsb0xEbnpZbHIxZnlSU2J1TG4yZE1ZbXhQSlVWM3ZtSXJPSDV3UklxY2Z1dHdURkYtVHNkcWFnbFFUM1RDS0Nn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafilassi",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
         }
       ]
     },
@@ -6197,45 +7071,6 @@
       ]
     },
     {
-      "id": "8f3fd5adf8fa",
-      "title": "Samantha De Grenet: “Sono stata operata per artrite settica, ho pensato di morire” - Spot and Web",
-      "published": "2026-12-20T18:08:56+00:00",
-      "sources": [
-        {
-          "name": "Spot and Web",
-          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPdHpuUVVhVXNnT3JJU2hJX1lDSkVJVTNBUGwtSFZMQnhOLVN1X21CV0ZJRjI5czJYbXVRbjNBSmZmM3ZfMTNQZUdCSG5LTU5zdkM0dnhRdXg0SkQ0ZUZqamM3Q09ZUUxfNmZhSFlmQnBLc25sQzZtR2d3MU9MZ2ZNbVYySm9Ic01NNXFSZGZkeWZQdVFXN3R0ckw1M1l3bVNZQTZ1OHdCRW5MRzh6S0phRTRVYlB2bEJ6clhHNUZqOUpNMGhvdnpHQ0ZEOXFkaVAwdmk1eFphcmZ1bkRfMHBkS014eGloTkVHRmhxY1dScTN1Mnl3UExVZnFsOWNrUnJnZnlOY2kwd25Wdm9JMzJ1MWFQZ1pPdnJTdnd0TUNuTjhpQ1ZVVmx3UlRn?oc=5"
-        },
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdWk5bUhvVXZNNFEyMS1KYUdiWERXTkprYU1Nam5UVlcyRkQySEM1VG5aaUU4MzNfdU9mNFYyal9ZSUhvdk4xcnpLRnh0RG9mSDI1dDRsQzZWdjhVUnBscS1IakdkQm11OENaWXRUcHlaUjJYMmZZSHNzNnl0bXNmOC1KbnU4TVN3dnpkWThkNkl4ZHA2NEFtZktrMDY2RmI5YUxTMzRMTExWZlA1cmRzckJCY3ZMbmZTc0dzbnNR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bacterial arthritis",
-          "keyword": "artrite settica",
-          "related_drugs": [
-            {
-              "slug": "ampicillin",
-              "name": "Ampicillin",
-              "url": "/drugs/ampicillin/"
-            },
-            {
-              "slug": "oxacillin",
-              "name": "Oxacillin",
-              "url": "/drugs/oxacillin/"
-            },
-            {
-              "slug": "sulbactam",
-              "name": "Sulbactam",
-              "url": "/drugs/sulbactam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6039a1d70f71",
       "title": "Cardiomiopatia ischemica, l’indizio sul rischio che potrebbe arrivare dai mitocondri",
       "published": "2026-12-21T04:18:00+00:00",
@@ -6555,45 +7390,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2634dd4b65a7",
-      "title": "Verissimo Samantha De Grenet racconta l’artrite settica | Salva per miracolo ho creduto di morire - Zazoom Social News",
-      "published": "2026-12-20T18:17:51+00:00",
-      "sources": [
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRS04WnNQanh3WEFPWmZNMUhhdklpNUUzeV9NYzR4RlVmVjd3V0o4Z3Z1M0RMN3RGUk5CWWJibWM2UjdoQ3hYdnJkWUdBaGFzMWhHNFI4X1NNTTBuWDNhWjM1cktUSmpIZVdyak1uODFaMEZaMUg5UnhXaDRRNUNpS0JTUmFGYlNKS3l5Z2E4WUZpTzUxRFNhbVdVVkVVNUFxQk91OVNscXJPTk5LdGhhSmZOM2o2bnRjTDVwS0dzWlRVdjJabmdKMFVPZDd4ZWhVc0x3?oc=5"
-        },
-        {
-          "name": "Il Difforme",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNWRxV1E3a19qZm1ZcUVNMXptR2NlTGRvQi1uOFJZMGdnQzhOUE1wRzI4TnRISHE4SXFuQl85dXQ2UlZSeTdmYTNpS2ZuTElxNm0yb3RNR2dBZzRsQUZqZFBMQmljRXhVWFE1RUxzOGVnMl9YOTE4dUUwOXFHZHdhTlYtRWE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bacterial arthritis",
-          "keyword": "artrite settica",
-          "related_drugs": [
-            {
-              "slug": "ampicillin",
-              "name": "Ampicillin",
-              "url": "/drugs/ampicillin/"
-            },
-            {
-              "slug": "oxacillin",
-              "name": "Oxacillin",
-              "url": "/drugs/oxacillin/"
-            },
-            {
-              "slug": "sulbactam",
-              "name": "Sulbactam",
-              "url": "/drugs/sulbactam/"
             }
           ]
         }
@@ -8545,156 +9341,6 @@
       ]
     },
     {
-      "id": "7710f7ca3a7f",
-      "title": "Alopecia, perché lo stesso trattamento con il plasma non dà sempre gli stessi risultati",
-      "published": "2026-12-19T04:32:00+00:00",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXBfMkdXaHRNQ2FzX2loN0xGWWhxc1p6LTdDdFIxNkJfYUltd2hKSUdEQjFUQnR6Vkw3ZXRidE1sd0RRMlgtSFJVaGJkVEdVa190dlBVTDFwWUtFS0JSMm1OQW4zLTFOalVNaWx2OGd3YmxrVXd6R1RuTjkzOUI1UmZWMXhJNnE3NTdEbUVTQ1F4Rms1VEhVOVoxY2NhT3hWQW9RZnpGM3Rndi1PM3FHcFl0ZV9FcnN3eS1Ld0FMQnBTWE5JaWs4UEJ0WXlqZ2dfcHBkdEVZM1JSU1lrc3Vr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "alopecia",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "moxonidina",
-              "name": "Moxonidina",
-              "url": "/drugs/moxonidina/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "vareniclina",
-              "name": "Vareniclina",
-              "url": "/drugs/vareniclina/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "59659664475a",
-      "title": "Anafilassi, fondamentale riconoscere i segnali e sapere come intervenire - Milano Finanza",
-      "published": "2026-12-18T11:35:00+00:00",
-      "sources": [
-        {
-          "name": "Milano Finanza",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMjVNWUQzRjg1dUhGNmp1bko0alJrMEFoc1dtUnNvUHU3c0ZWVk9LZmw3NTQteTdiaWZ2TGdaNnZ2Z0xnV0sta2U3WUdkbTJyYW5vQXpsX0VzQVJvSWlLUmNoaXV0bmNJdWNfSlNlNl9nYk85dXJVbnE2VGI3S0RkWTJOVV9ValI1NnpNLThWS1NkVGVqUlVpZ2x3RnBaenNlVTMtbG9ILTZWdHdhTXhKemhYZjhZRFloMmZDSmVyNjZZUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafilassi",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dfe88a10dde6",
-      "title": "Aneurisma cerebrale gigante, maratona di 12 ore al Civico di Palermo: salva una giovane mamma",
-      "published": "2026-12-17T13:35:48+00:00",
-      "sources": [
-        {
-          "name": "TP24.it",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSEltVHpQV0lIQXJiV0dpaXk3VUFIOGF5YWd3a2ZUN0NOZDZYdnIwRU1odThZRjBacF9QVlF1NDFnQVN3QlVXTjJoMVlYYlhRLTBMNjFSM1Q5cXNjQlNOTE5WWFFDVE9wNTU2SHRKaWh5Nno3cmNtNXBkRW01aXZyVmZGS3MybFZfWktHaXlnS1JDOHhfckxOZ2RzSE5QVC1kdmoyTjZMVHNWU1I4TllscThLTVJKU0RZeXpIQ0hpZVdsLWNsUDNud0RhT3VGUUE1ZlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebrale",
-          "related_drugs": [
-            {
-              "slug": "ciclosporina",
-              "name": "Ciclosporina",
-              "url": "/drugs/ciclosporina/"
-            },
-            {
-              "slug": "cyclosporine",
-              "name": "Cyclosporine",
-              "url": "/drugs/cyclosporine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "016548070ca1",
-      "title": "Aneurisma cerebrale ad altissimo rischio, intervento record al Civico di Palermo salva giovane mamma",
-      "published": "2026-12-17T13:20:00+00:00",
-      "sources": [
-        {
-          "name": "insalutenews.it",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcXAzUkVWVW5OWUViXzRGQ3BFaGNSUzBtTmY5ZVBJTl9WSVJpaER0NTNSYllLOXdWZUdPMFlGTmEwejlFWW1ENER4QWNjVUQ5dDRmNnNoeGRCamNVOHVsdjJreWNzTXN4bjNkQkVva3RSN3F4T0dKUGlPbWhZZGNXQlp0Y0RzcnVxbWpDZ3NVLTZZODRrNWItV1hBVWtRWklYWFgyTWNMaHlCVFBkM1NSaWlBRktJVFI5b0x6cXZ5LXZ5d0tWOEpNOEVBbm5xMUFFM1Y0UA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebrale",
-          "related_drugs": [
-            {
-              "slug": "ciclosporina",
-              "name": "Ciclosporina",
-              "url": "/drugs/ciclosporina/"
-            },
-            {
-              "slug": "cyclosporine",
-              "name": "Cyclosporine",
-              "url": "/drugs/cyclosporine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a32f2afed7f9",
       "title": "Aneurisma cerebrale gigante, dopo intervento di 12 ore salva una giovane mamma al Civico di Palermo - Quotidiano di Palermo",
       "published": "2026-12-17T12:20:16+00:00",
@@ -8702,116 +9348,6 @@
         {
           "name": "Quotidiano di Palermo",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdXo3dlVMQ2pXVWtLX18zczZmQkgzVW1MM1dRbkhlLXdtMVMycEYwU0l4TEFNd2twdnc1dW8tSm4xZWlJY2E3UUNKcWZZTTJscUR0VnNhT05kWUpxUUU1c3czYlZCV1N3OXE1Y2ptYUtaLU52ZGJoVkp0SnJFTWlrMzVZYzlteGtNMHpZZ1VoZlNNZVdLVklQYV9wTUNXLWZGUWZWSThPYVM5d1c2MF9vaWtkVHBYQzVFYV9JTlZybWttb0lsODVaMVdB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "aneurisma cerebrale",
-          "related_drugs": [
-            {
-              "slug": "ciclosporina",
-              "name": "Ciclosporina",
-              "url": "/drugs/ciclosporina/"
-            },
-            {
-              "slug": "cyclosporine",
-              "name": "Cyclosporine",
-              "url": "/drugs/cyclosporine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f3b8846628eb",
-      "title": "Il premio contro la Tourette",
-      "published": "2026-12-17T11:44:19+00:00",
-      "sources": [
-        {
-          "name": "Internazionale",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette",
-          "related_drugs": [
-            {
-              "slug": "atomoxetina",
-              "name": "Atomoxetina",
-              "url": "/drugs/atomoxetina/"
-            },
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "fentanil",
-              "name": "Fentanil",
-              "url": "/drugs/fentanil/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d70cea9a135a",
-      "title": "Aneurisma cerebrale gigante intervento di 12 ore | l’alleanza tra due eccellenze italiane salva una giovane mamma - Zazoom Social News",
-      "published": "2026-12-17T11:32:20+00:00",
-      "sources": [
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdDdieTZna2ZQVzVjbVJIUnVRZm4zZ1hMSy02c0huMjdIcEplNHZXekFQSTNYVjVmT2U4ZDhjdkstc0k0ZUJJTlAzTEEtSTNZamZxYlZHa2NCOGJkM2dfQ0VOSW9Ub1R0U2t1WE82Q0JlcnV6TnpkaDZwbzFHRWktYUZ3Ul9OdVZrUmZSMWtHQm9Pd2NqeUpveGwtTHNjQzNJdUlLN0tCOUJEVThpaTg0OU5mQ0NlTTZiMUE4N0QxVmRlRWFTeWh4YllqS01EZHM2N0p3dS05ejRwaDhnZmtudkU5NUN5MzRl?oc=5"
         }
       ],
       "keywords": [
@@ -8889,86 +9425,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "50de8cdfcf27",
-      "title": "“I SWEAR – È PIÙ FORTE DI ME”, IL RACCONTO SENZA FILTRI E DRAMMATIZZAZIONI DELLA SINDROME DI TOURETTE - Cinemonitor -",
-      "published": "2026-12-16T18:34:23+00:00",
-      "sources": [
-        {
-          "name": "Cinemonitor -",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW1pTHM1ZXRneXZneHBBT19zbGo0bUVsU19WMTlVdEM0Rmdlb2tOQlZPb0pOUWg0TDNGcWFEajJGX0YtckJoN2pEQlpvTWRIYllqNEhFcXBlV1cxXzMzNWRpclh2RS03OEJMSVVaS2tvM2JkUktyczBSSUEwdXpNTWtCcmE2cVZIMlJMYmk1Z1dwR2ZUdzZuUGlLRjl0ZzVLVWp6NENNM1ZvTEhlTGQ5dXYwY05JZ2dPQ29xWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette",
-          "related_drugs": [
-            {
-              "slug": "atomoxetina",
-              "name": "Atomoxetina",
-              "url": "/drugs/atomoxetina/"
-            },
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "fentanil",
-              "name": "Fentanil",
-              "url": "/drugs/fentanil/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
             }
           ]
         }

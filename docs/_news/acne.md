@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su brufoli (acne)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su brufoli (acne). 4 notizie, 7 farmaci correlati."
+description: "Notizie sulla salute su brufoli (acne). 6 notizie, 7 farmaci correlati."
 permalink: /news/acne/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Notizie su brufoli (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano brufoli (acne)?">
-<strong>brufoli (acne)</strong> conta attualmente <strong>4 notizie</strong> e 7 farmaci correlati.
+<strong>brufoli (acne)</strong> conta attualmente <strong>6 notizie</strong> e 7 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «brufoli» e
 </ul>
 </div>
 
-## Notizie correlate (4)
+## Notizie correlate (6)
+
+### [Doxiciclina per l'acne: i geni di resistenza in gola - Dossier Salute](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOEdQVF9acW9odFZYMWdISThMQ29hb0lReXV6ZEtTckhnRVdUa0tnU21LdExLR3pZd093NmpidXJ5NE9SaWNZS3Q3by16Q0c2UUMyaGUzLWJTYy13LWtWNDZ2ejkwOE5NQm8wTDY5WDczbmF4YldNY0toXzlUaHh1SHlrU1hxNXhzR0NqX2xUVXFkZWZRYmpCMFFab1ZNNi1aZzRWUw?oc=5)
+
+2026-12-22
+
+Fonte: [Dossier Salute](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOEdQVF9acW9odFZYMWdISThMQ29hb0lReXV6ZEtTckhnRVdUa0tnU21LdExLR3pZd093NmpidXJ5NE9SaWNZS3Q3by16Q0c2UUMyaGUzLWJTYy13LWtWNDZ2ejkwOE5NQm8wTDY5WDczbmF4YldNY0toXzlUaHh1SHlrU1hxNXhzR0NqX2xUVXFkZWZRYmpCMFFab1ZNNi1aZzRWUw?oc=5)
+
+---
+
+### [Acne, aspettare che passi da sola è un errore: cinque domande tra vero e falso](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSVpJaUJHNHA5YmVwbVhlWkY4QUpHT0NpN2ItTHBqUkk1cWlmM2I0d2tlZGVCelRNTzhHeUQ5TnBzeE9hbUNlejJsdUNKbUtYX2FELVBBTVU0V1Q5ZTR6OHpQZVktcnJfUkN6cDlEcktuaGxRMUZUTHRYdmdQR0lnZk1ZWC14S1VxcmxoTlo4VXlfaWdaQ3pGSE05aWJlQy03d1ltbWw4Q0NOUk14RmV0anpnVE1IaXQ2V1Y1SHFhQnRwbGRKU3VrRG85SUJrUQ?oc=5)
+
+2026-12-22
+
+Fonte: [Sanihelp.it](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSVpJaUJHNHA5YmVwbVhlWkY4QUpHT0NpN2ItTHBqUkk1cWlmM2I0d2tlZGVCelRNTzhHeUQ5TnBzeE9hbUNlejJsdUNKbUtYX2FELVBBTVU0V1Q5ZTR6OHpQZVktcnJfUkN6cDlEcktuaGxRMUZUTHRYdmdQR0lnZk1ZWC14S1VxcmxoTlo4VXlfaWdaQ3pGSE05aWJlQy03d1ltbWw4Q0NOUk14RmV0anpnVE1IaXQ2V1Y1SHFhQnRwbGRKU3VrRG85SUJrUQ?oc=5)
+
+---
 
 ### [Dentifricio sui brufoli: perché non funziona (e cosa usare davvero)](https://news.google.com/rss/articles/CBMickFVX3lxTFB1bXJkYjJrUkkwdXlnR0VnUzlrUkhKUXJUMG5icEdyTC1kb2FvZVZnMEU4NnVHQjM2bkN0Qk13STAwSHZ0RmhPbkxjYVNsU2NGNFg2eXYyZWNSZHJjRUV3U1FBbW1WcnM5VEJsY0x0X2Rrdw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Methadone. 7 indicazioni previste."
 permalink: /news/methadone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # Notizie su Methadone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Methadone?">
-<strong>Methadone</strong> conta attualmente <strong>30 notizie</strong> e 7 indicazioni previste.
+<strong>Methadone</strong> conta attualmente <strong>31 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Questa pagina combina le indicazioni previste dall’IA per Methadone con le ult
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (30)
+## Notizie correlate (31)
+
+### [I Swear: chiedi cos’è la Sindrome di Tourette - Reti Solidali](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTVo5aHd5S25ORFhBdC1NbTJ2WWVxejJua25qSkpmc3BUb1Rkdl94VGlYYVBwQmVUcUJLSF9DbUgzdVJpdzlLbWtyWlhqYVhkTllBUjN3eWNOaVRBUXhaQWY1ZHlRbHFOUm1IVlpDbVBtUlhDbU5Ub2FmTDZWQ1N2aGVmRGVidFBQeE1jWk1vdmw5Zw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Sindrome di Tourette</span>
+
+<span class="news-basis">Collegamento: “Sindrome di Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L4)</span>
+
+Fonte: [Reti Solidali](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTVo5aHd5S25ORFhBdC1NbTJ2WWVxejJua25qSkpmc3BUb1Rkdl94VGlYYVBwQmVUcUJLSF9DbUgzdVJpdzlLbWtyWlhqYVhkTllBUjN3eWNOaVRBUXhaQWY1ZHlRbHFOUm1IVlpDbVBtUlhDbU5Ub2FmTDZWQ1N2aGVmRGVidFBQeE1jWk1vdmw5Zw?oc=5)
+
+---
 
 ### [Il premio contro la Tourette](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Indacaterol. 10 indicazioni previste."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Notizie su Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Indacaterol?">
-<strong>Indacaterol</strong> conta attualmente <strong>32 notizie</strong> e 10 indicazioni previste.
+<strong>Indacaterol</strong> conta attualmente <strong>33 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Indacaterol con le u
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (32)
+## Notizie correlate (33)
+
+### [AEPNAA cerca che più comunità approvino misure scolastiche contro l’anafilassi nel 2027](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMERwV0YtdVpOY1MxNFBQd1VYbzJuNWs4ei1kZGZCenhJOVhBQ2dYU2NVaUVTV01aUTRMMk5GMHVMdHA3WU51djBadE1fbWJxUXhTcm5JbjhZLWlKanJSOE0ya3V6cGdSSjRVZnRvV3dPdDFmS2M0Z3lQd2otS2ZIUll6bFRKQWo0TDJ6SmY5YnE1XzJKenhuQ1kyNDQ1Mm94VDBnSGYxYmFzSVhwUDhQVkJkbnVyUVFxMFNrVTdiSU_SAcYBQVVfeXFMT0xGU1hjRmZ2dmNjZ1BpUmpCTmF2S2pnR1FqRW9scjJ0Rkswci1LNGxyNEc4NDZRY0RmQTVSM2sycEdYLWpaUWF6VUVnQTlKcE5oTElCd0swR3A2Tm9qYV9rYzFoNmJYVi1CYWVlZGxZQXc4MDl4WjRqdDhNNWZMUnFDMWxSOFdqTjdzQ25kb1ZSaGpvdi12OHdQa1g4OWJHT2pzOUhlMWFHeFZHbnBXRGM4TWltUVdqSXFtd1FRTlNjeTlTSW9n?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anafilassi</span>
+
+<span class="news-basis">Collegamento: “anafilassi” → indicazione prevista «anaphylaxis» (L5)</span>
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMERwV0YtdVpOY1MxNFBQd1VYbzJuNWs4ei1kZGZCenhJOVhBQ2dYU2NVaUVTV01aUTRMMk5GMHVMdHA3WU51djBadE1fbWJxUXhTcm5JbjhZLWlKanJSOE0ya3V6cGdSSjRVZnRvV3dPdDFmS2M0Z3lQd2otS2ZIUll6bFRKQWo0TDJ6SmY5YnE1XzJKenhuQ1kyNDQ1Mm94VDBnSGYxYmFzSVhwUDhQVkJkbnVyUVFxMFNrVTdiSU_SAcYBQVVfeXFMT0xGU1hjRmZ2dmNjZ1BpUmpCTmF2S2pnR1FqRW9scjJ0Rkswci1LNGxyNEc4NDZRY0RmQTVSM2sycEdYLWpaUWF6VUVnQTlKcE5oTElCd0swR3A2Tm9qYV9rYzFoNmJYVi1CYWVlZGxZQXc4MDl4WjRqdDhNNWZMUnFDMWxSOFdqTjdzQ25kb1ZSaGpvdi12OHdQa1g4OWJHT2pzOUhlMWFHeFZHbnBXRGM4TWltUVdqSXFtd1FRTlNjeTlTSW9n?oc=5)
+
+---
 
 ### [Anafilassi, fondamentale riconoscere i segnali e sapere come intervenire - Milano Finanza](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMjVNWUQzRjg1dUhGNmp1bko0alJrMEFoc1dtUnNvUHU3c0ZWVk9LZmw3NTQteTdiaWZ2TGdaNnZ2Z0xnV0sta2U3WUdkbTJyYW5vQXpsX0VzQVJvSWlLUmNoaXV0bmNJdWNfSlNlNl9nYk85dXJVbnE2VGI3S0RkWTJOVV9ValI1NnpNLThWS1NkVGVqUlVpZ2x3RnBaenNlVTMtbG9ILTZWdHdhTXhKemhYZjhZRFloMmZDSmVyNjZZUQ?oc=5)
 

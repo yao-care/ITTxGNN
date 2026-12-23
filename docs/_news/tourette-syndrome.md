@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su Tourette (tourette syndrome)"
+title: "Notizie su Sindrome di Tourette (tourette syndrome)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Tourette (tourette syndrome). 16 notizie, 13 farmaci correlati."
+description: "Notizie sulla salute su Sindrome di Tourette (tourette syndrome). 17 notizie, 13 farmaci correlati."
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
-# Notizie su Tourette (tourette syndrome)
+# Notizie su Sindrome di Tourette (tourette syndrome)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano Tourette (tourette syndrome)?">
-<strong>Tourette (tourette syndrome)</strong> conta attualmente <strong>16 notizie</strong> e 13 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano Sindrome di Tourette (tourette syndrome)?">
+<strong>Sindrome di Tourette (tourette syndrome)</strong> conta attualmente <strong>17 notizie</strong> e 13 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Tourette» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Sindrome di Tourette» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -41,7 +41,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Tourette» 
 </ul>
 </div>
 
-## Notizie correlate (16)
+## Notizie correlate (17)
+
+### [I Swear: chiedi cos’è la Sindrome di Tourette - Reti Solidali](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTVo5aHd5S25ORFhBdC1NbTJ2WWVxejJua25qSkpmc3BUb1Rkdl94VGlYYVBwQmVUcUJLSF9DbUgzdVJpdzlLbWtyWlhqYVhkTllBUjN3eWNOaVRBUXhaQWY1ZHlRbHFOUm1IVlpDbVBtUlhDbU5Ub2FmTDZWQ1N2aGVmRGVidFBQeE1jWk1vdmw5Zw?oc=5)
+
+2026-12-22
+
+Fonte: [Reti Solidali](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTVo5aHd5S25ORFhBdC1NbTJ2WWVxejJua25qSkpmc3BUb1Rkdl94VGlYYVBwQmVUcUJLSF9DbUgzdVJpdzlLbWtyWlhqYVhkTllBUjN3eWNOaVRBUXhaQWY1ZHlRbHFOUm1IVlpDbVBtUlhDbU5Ub2FmTDZWQ1N2aGVmRGVidFBQeE1jWk1vdmw5Zw?oc=5)
+
+---
 
 ### [Il premio contro la Tourette](https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2QzdDMyVTA5QWthdnZOeG9zdjR5MHNlVVg5Tk16YW5rNE1ucTVqWXRKYXpVVkJnblV4dzZaX3UweF9mdlQ1a01pOTdhVzh4bEpYd21BUTlwejBTXzExTTZoM1BlTGk1SmtLaVFuTWpaalFtUlkwWTdaam5hU1h5MkhtUkkyZHNNOHNZc0NsbUlpR29NU2p3?oc=5)
 
