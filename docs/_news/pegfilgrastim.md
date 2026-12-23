@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Pegfilgrastim?">
-<strong>Pegfilgrastim</strong> conta attualmente <strong>13 notizie</strong> e 2 indicazioni previste.
+<strong>Pegfilgrastim</strong> conta attualmente <strong>14 notizie</strong> e 2 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Questa pagina combina le indicazioni previste dall’IA per Pegfilgrastim con le
 <p><a href="{{ '/drugs/pegfilgrastim/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (13)
+## Notizie correlate (14)
+
+### [La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWcxejF2dk5SMERrVnFjVVpiMV9ZYk4ybnZyUmFGeGFYd09FNGFfb1FLOTNLZElYSG1hMzZnTGJSSFhGMERoN2JWS2UzNXZSSGRZVzlxc2R4Q1hRLURYRHl5TDM4M2E3eGZoZE90NEFVanBxMmxYQjQ0d3JOUUVqdll5WElGeTF3VG1Ja1k0bGtLNk16WWRQa1RZTVpQOFZydldLTUQydllXU3pYei04eDAxTHRkSGNWSmc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">retinopatia diabetica</span>
+
+<span class="news-basis">Collegamento: “retinopatia diabetica” → indicazione prevista «diabetic retinopathy» (L5)</span>
+
+Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWcxejF2dk5SMERrVnFjVVpiMV9ZYk4ybnZyUmFGeGFYd09FNGFfb1FLOTNLZElYSG1hMzZnTGJSSFhGMERoN2JWS2UzNXZSSGRZVzlxc2R4Q1hRLURYRHl5TDM4M2E3eGZoZE90NEFVanBxMmxYQjQ0d3JOUUVqdll5WElGeTF3VG1Ja1k0bGtLNk16WWRQa1RZTVpQOFZydldLTUQydllXU3pYei04eDAxTHRkSGNWSmc?oc=5)
+
+---
 
 ### [La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxOc0xpTWk2SUxVbVVKRmhwR2VFZFk4aDk3aEpjNDA1WG9GVXZKdzBxa2JpaVFRUjVOcjl4alJVQmFaWnFCc1p4VF9IbVBwMFhtNVJrVEQ4V0lJTDY2TFMwT0w3VDZueW9CTWtTRnYza0NmSE1vUmFXVm9PNWcxenZlMWhrLUNuYk94MjM5SXBZcEF4czhrajNxdGpUZ2hQM2pxeUxmbENmeWZUQzgzeUFkNFlmOThOakJtQXc?oc=5)
 

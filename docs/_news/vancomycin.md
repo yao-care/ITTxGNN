@@ -44,6 +44,16 @@ Questa pagina combina le indicazioni previste dall’IA per Vancomycin con le ul
 
 ## Notizie correlate (50)
 
+### [Riccio africano in casa, attenzione alla Salmonella: può trasmetterla anche quando sembra perfettamente sano](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZjRKVlVNc0dDdjhVV1RTbksyR1JKZGpwWGdmRGZiVXRCeFJNbnVkRGlHZXdHV2twazNlNVNoTDBkdkJ6WEJWNFd5TFU0eEFEODZMaUtLWkdWYzFxMGg3YWJfSTR5SWEtb1VPaXc2QnZoZER2MjNSZG1sQmVkMHdlU2FHRkM1WkxnRnVqQnE5Wm4zNHp2WWFNOXVxaDJVN2REMVFjME5vUnRDWXRQaTV3cEl2NjViMTItRFZreXc3VTlQX0diTE5tcmIzX0o5YlREOGhjOWtzb3V0aGxPbjUxY1RTQm9oUzNIMFB6dHdn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZjRKVlVNc0dDdjhVV1RTbksyR1JKZGpwWGdmRGZiVXRCeFJNbnVkRGlHZXdHV2twazNlNVNoTDBkdkJ6WEJWNFd5TFU0eEFEODZMaUtLWkdWYzFxMGg3YWJfSTR5SWEtb1VPaXc2QnZoZER2MjNSZG1sQmVkMHdlU2FHRkM1WkxnRnVqQnE5Wm4zNHp2WWFNOXVxaDJVN2REMVFjME5vUnRDWXRQaTV3cEl2NjViMTItRFZreXc3VTlQX0diTE5tcmIzX0o5YlREOGhjOWtzb3V0aGxPbjUxY1RTQm9oUzNIMFB6dHdn?oc=5)
+
+---
+
 ### [Uovo crudo, fa davvero bene? Le proteine sono meno assorbibili e c’è il rischio salmonella](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNDZXanpYTEVVMmFXRzQzTHFvX1B2ZUFKRjdtRm9LdGlRWkdlTXFIR2hxNHFLZXBDdEZzd09rdzcyUWlyUy1HbmFEck8zM2JyYWRybEVjdk56NF82bnBRZHB2eDJ2aWI5NnRSMjF6S21uQUY3TnZFcDZBbU9RNnlrM0tLeVcxSHdudlplVU5pZmhsWVpiSkNuTmJKVWVINnd2Y3VpT01SZzVPUXk5dWlJcUw5V2hfdDBqb29YalVONWV4S0VxdEZYNFVkWWdKU2huRjFtOA?oc=5)
 
 2026-12-22 <span class="news-indication-tag">salmonella</span>
@@ -531,16 +541,6 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUWRZT
 <span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
 
 Fonte: [Bastia.it](https://news.google.com/rss/articles/CBMikgFBVV95cUxOMVVyaUJVdGc4QXZtdVlhWHNHQ3kzUWR1aDlfa0ZIYWs0TXhUeWExZVRhcmItdmdhMW9nSHBzTXNqQ0N1TWh2enRPcHQtMGgtdkctdFdBaDlaQ2t3ZGNRT0FYNlNXWFlUdmpQS29hbkhGRlZDMEZ6UFF0RWVJS1pvTTB0OU9hVmlPVlZ4QTdfSkI2QQ?oc=5)
-
----
-
-### [Allarme salmonella nell'acqua a Vittoria: obbligo di bollitura prima di poterla bere. In corso gli accertamenti degli organismi sanitari - Corriere di Ragusa](https://news.google.com/rss/articles/CBMigwJBVV95cUxOUk4tUkZodlNfX3Z5cGZaMll3a3dpRl9yUzB4SXlORk9HcjJibVlPT1VSSjNxU3FwN1R2V2FLUFZlUzNldEtMOWZVeGprSVpQemtrODE4ZTA1dUR1REdGcTh2LXdvSHFtZGVCR2VWRE9jNk96alk1VEVkQ2NMYlMwNHBzRUYtUFlwNHRJVzM1aVBlU25xOXZKdDZOTXJScUZVZzFfNmhqQ2tZeXNwb1A3YlA3NmNZVk04eGFSa2hMakYxRGFmbU5VNzN6MXNoTlFVeG03UVVVcDgwcFgwRjZKbjZtdThkQVl0aGgtdFZiclpMRkdsQUZGYjFHTGJad0N3bzFJ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [Corriere di Ragusa](https://news.google.com/rss/articles/CBMigwJBVV95cUxOUk4tUkZodlNfX3Z5cGZaMll3a3dpRl9yUzB4SXlORk9HcjJibVlPT1VSSjNxU3FwN1R2V2FLUFZlUzNldEtMOWZVeGprSVpQemtrODE4ZTA1dUR1REdGcTh2LXdvSHFtZGVCR2VWRE9jNk96alk1VEVkQ2NMYlMwNHBzRUYtUFlwNHRJVzM1aVBlU25xOXZKdDZOTXJScUZVZzFfNmhqQ2tZeXNwb1A3YlA3NmNZVk04eGFSa2hMakYxRGFmbU5VNzN6MXNoTlFVeG03UVVVcDgwcFgwRjZKbjZtdThkQVl0aGgtdFZiclpMRkdsQUZGYjFHTGJad0N3bzFJ?oc=5)
 
 ---
 

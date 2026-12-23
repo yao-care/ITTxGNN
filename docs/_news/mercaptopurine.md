@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Mercaptopurine. 8 indicazioni previste."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Notizie su Mercaptopurine
@@ -41,6 +41,26 @@ Questa pagina combina le indicazioni previste dall’IA per Mercaptopurine con l
 </div>
 
 ## Notizie correlate (50)
+
+### [Tumore al pancreas, in Toscana è prescrivibile il daraxonrasib](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdmhhWEg0YVBOUFVzSDQySElYWkpsclQ5U3pmQUdDUHBINm1rUjhqUVgtODN6NHRyZkg1NTBLSTZoUVpvaEhORFBVRHhfXzA2Y21RMlhIdlpTZjNRd2sxdXR2dkJ1cVZPeEJxbF9RUC1sZllBOE0zX0N3U1hkYTRTYWFQbFZ0eHhhdURHNUFMLW5paFUzYmc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [ArezzoNotizie](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdmhhWEg0YVBOUFVzSDQySElYWkpsclQ5U3pmQUdDUHBINm1rUjhqUVgtODN6NHRyZkg1NTBLSTZoUVpvaEhORFBVRHhfXzA2Y21RMlhIdlpTZjNRd2sxdXR2dkJ1cVZPeEJxbF9RUC1sZllBOE0zX0N3U1hkYTRTYWFQbFZ0eHhhdURHNUFMLW5paFUzYmc?oc=5)
+
+---
+
+### [Tumore al seno triplo negativo, da anticorpo farmaco-coniugato in prima linea 'risultati importanti' - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaUd2WS10eVJBVlQtN2JvNktWdFlrd2pvaFgzRG5fREM2dWlqLWhHalJqN2RWTElPeHZhbGd2Yzc5UGNGTWE5c2FzUkNPMDBkY2JlNllhY200SEcya2VHQ0pXS0ZCUjh2SU1tRmFOanRIU01DUE5mREZ2Y2RiUFduMktuUmk0S0RyaVZWcXg4X2EwdUJmZTJHbU5RMTQxZWJRV1VNVUh5bkNoV3JpUFZIUURYNzZtdmVhWVZlbzE4Z0xfYU5aRmw3bDFOZnFKUk9ud1c0U1BEUlJVcngzNWlSZ2FwUVAtaE0xbVpKSVVSVWZUOUd6RXpoatIB9wFBVV95cUxPaFFwVW1HVEZ1S1FmZVdScnlTbndJVl9iMHd6VXI1cWJpd1haRF9MWDZaNG5jNVBWQUhVV0RLOTVKTmZBVVUtcWgxcUFmZ1QtbXRPTEYzS3dpTUpHcGhhcmswOXhjVTJnZ0xUNFR2cVBoWEVvT2lkQmdCUHpUVXR0bzYtdF9yamFQNlVWMUJ0T3RyNEYzVDFYcExzTGRHUFlla1hIb2hseVA1SmFPX3RhTERrYzFkT2QyanB1ZUI5RVlMNGJ2ZlRHaUt4RDBTVTJEWllYbnlReE1WVlFkVUtrM0dybi1TbXl5Qld5MzNpaXZuQVRWYmtF?oc=5)
+
+2026-12-23 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaUd2WS10eVJBVlQtN2JvNktWdFlrd2pvaFgzRG5fREM2dWlqLWhHalJqN2RWTElPeHZhbGd2Yzc5UGNGTWE5c2FzUkNPMDBkY2JlNllhY200SEcya2VHQ0pXS0ZCUjh2SU1tRmFOanRIU01DUE5mREZ2Y2RiUFduMktuUmk0S0RyaVZWcXg4X2EwdUJmZTJHbU5RMTQxZWJRV1VNVUh5bkNoV3JpUFZIUURYNzZtdmVhWVZlbzE4Z0xfYU5aRmw3bDFOZnFKUk9ud1c0U1BEUlJVcngzNWlSZ2FwUVAtaE0xbVpKSVVSVWZUOUd6RXpoatIB9wFBVV95cUxPaFFwVW1HVEZ1S1FmZVdScnlTbndJVl9iMHd6VXI1cWJpd1haRF9MWDZaNG5jNVBWQUhVV0RLOTVKTmZBVVUtcWgxcUFmZ1QtbXRPTEYzS3dpTUpHcGhhcmswOXhjVTJnZ0xUNFR2cVBoWEVvT2lkQmdCUHpUVXR0bzYtdF9yamFQNlVWMUJ0T3RyNEYzVDFYcExzTGRHUFlla1hIb2hseVA1SmFPX3RhTERrYzFkT2QyanB1ZUI5RVlMNGJ2ZlRHaUt4RDBTVTJEWllYbnlReE1WVlFkVUtrM0dybi1TbXl5Qld5MzNpaXZuQVRWYmtF?oc=5)
+
+---
 
 ### [Tumore del pancreas, il test RAS non può ritardare la cura: AIFA sblocca l’accesso al nuovo farmaco](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaGRSa0duTENYMTItQ0w2SHQzYUJBbFFZRkNzbGNHVHNOcnJmcDhXRlRCZEZOQ282Q3BPb3VYZmk5VVFlSzJual93WG1JVHZNR0N5NXdBQkNZVFZkNkV3TGhRc2gyaFE0ZDhmdFQwdElHMDBjY2dMOG11bXl6MUhJakhYZWt6T085Q3BzM0wxXzE1eWJRZWI4RVRrZ3BpNFZxTVo1cGlWc0MtR21nc0JobXlsNE80YlZhRFRxd19QTExyMXVXUFd2RllyR09Fa1RqUFRKTE5RczFhdm9VSG5tMQ?oc=5)
 
@@ -519,26 +539,6 @@ Fonte: [Adnkronos](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckNUM0hC
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
 
 Fonte: [ANSA](https://news.google.com/rss/articles/CBMimgJBVV95cUxNeV9OMmdsWGQ0RXZvR2JzUnVGeHZvSWNFczY5b1lpSzd2VFQ4WVFZb09WX1I0b2dMREY1SHBKLVhzaFI1U1JMVlplU3NveHdXZUxMMm5IMVZ1NnNzYWZ2RXdmYmxlZXgtS3J4RmJFLWpWMk00OFF1WEpDMjVhdU9jTmczVXp0QXdsOEIzd3c0emRvM3RLNjdXUnBkX2czUjhZNm9CbGlINnBuNWtrVzFKOFBVX3ptM2RzV1dSSWl5WXdUTGd4RVRRRXVwZEdlV0czdE9CQzVkbDJyaUhtMXJYNllMQUIxWDE0NHY4WE5ZWG83Q2NBQXhzX0VHc3k1SHhvWjRTVTNJOFUyUnk1YWxBaXY3QUdrWWZHYWfSAZ8CQVVfeXFMTTFxRVJIOXdrTWotTGt6TnctTGthNGh6N0YtalRZTTh2emF5VGdoRWRmZi10Q1dHcWJNalhCZ2kwZk9nc1BPQXRBQ29pb3hpRHViNnJHT3dGYWVRSFIyX0Nva2Rkb21ReGdKelVaUy1nbERrVW5PVFZ2MHFXMHNKOHNrX01KNUlCOGp2YlhXZFVTX29SWXpQREhZdVRVT3I3SEhRWnQ2XzhCcWw1WHQtSk5saHZ6OFBXYzFIUXVxTWl4Z3NCTEMtcWhnaUhWVFZWN0RHRnVOWG1fREtVUk1hdV84LWRuclZUa3pGbGZmMjhnNTdpcjdJUEwtYmJCN3B3ZlJKR1dDdkNnZjVMWnBSTXRjb0hraGttX0ptSVN6aUU?oc=5)
-
----
-
-### [Tumore al rene con trombo neoplastico rimosso con il robot: eccezionale intervento](https://news.google.com/rss/articles/CBMijwFBVV95cUxPb0xvcVViem5jenJJM1pVekdXcHFvM083SllVSTNpeVhST0lOWkg3dTRIVUtSZ3JQbmRoaTdoQ1pmcllmVzg4SEdJakxJQ0otR0k4SzFEWEZjOVRQajZqdnROY0VneElfT094QVJjYTcxTjA1cWRWNF9IelVnd3d2MzlraThyaGZxMGQyalh5NA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [LeccoToday](https://news.google.com/rss/articles/CBMijwFBVV95cUxPb0xvcVViem5jenJJM1pVekdXcHFvM083SllVSTNpeVhST0lOWkg3dTRIVUtSZ3JQbmRoaTdoQ1pmcllmVzg4SEdJakxJQ0otR0k4SzFEWEZjOVRQajZqdnROY0VneElfT094QVJjYTcxTjA1cWRWNF9IelVnd3d2MzlraThyaGZxMGQyalh5NA?oc=5)
-
----
-
-### [Epatite B, tumore pancreas: le scoperte del 2026 per Science](https://news.google.com/rss/articles/CBMib0FVX3lxTFB6MVRJSkk5aUh3ZF9QdWhYWktMV2ZpdGhOVGFSaHhDR2Q2VDRkLXJJcXU3cDVzQkZ0ZzdOTC0tcVNuRUZoRGNvWHhVQTVBR0NXUUREbEp6X1VxUlZjSzFpTWpwQ3FZUGJKWm5FeVFfWQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [INNLIFES](https://news.google.com/rss/articles/CBMib0FVX3lxTFB6MVRJSkk5aUh3ZF9QdWhYWktMV2ZpdGhOVGFSaHhDR2Q2VDRkLXJJcXU3cDVzQkZ0ZzdOTC0tcVNuRUZoRGNvWHhVQTVBR0NXUUREbEp6X1VxUlZjSzFpTWpwQ3FZUGJKWm5FeVFfWQ?oc=5)
 
 ---
 

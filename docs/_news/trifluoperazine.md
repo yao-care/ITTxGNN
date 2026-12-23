@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Trifluoperazine?">
-<strong>Trifluoperazine</strong> conta attualmente <strong>13 notizie</strong> e 1 indicazioni previste.
+<strong>Trifluoperazine</strong> conta attualmente <strong>14 notizie</strong> e 1 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Questa pagina combina le indicazioni previste dall’IA per Trifluoperazine con 
 <p><a href="{{ '/drugs/trifluoperazine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (13)
+## Notizie correlate (14)
+
+### [Brown, campione Nba nei Lakers di Kobe, in preda alla schizofrenia. L'ex moglie: "Rintracciatelo, va aiutato" - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZDRFZjFPRTdsOVBUWjJvcnpJNXJFTHVMR2Fma2xteERTdlNRRE1WUk4wa192SW5ZeUdScFhibWVSTmxjdzVoZ1NSWjZDcTBqOXllR3JwNDdFNlVUMGRyeUNicDBSWlFhUE5oTkRTWGtzQnlPLWk1WlEzdDlfWjVfclV2dHU2SnYyVF91aWhTMVlKVEFjcUHSAZsBQVVfeXFMTTRGZmpMRzRQVzZKU0tDV2hwdlFrTnR1WmJReHU2dHU3cks2REM3cG9GMFd6R0N4WUJTSW1ITkgyQ1BDV0dOczhOb0tmelAxeTlGdWhTdGpZb0Q0dXJDLXpTT2dzUzdlcmROU2VfdlA0aTFTam42VlpPN3R5clZrSE50TEh5aHZ4QXFGbDdUV1RWQTVFY0Z6UDY1VG8?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizofrenia</span>
+
+<span class="news-basis">Collegamento: “schizofrenia” → indicazione originale</span>
+
+Fonte: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZDRFZjFPRTdsOVBUWjJvcnpJNXJFTHVMR2Fma2xteERTdlNRRE1WUk4wa192SW5ZeUdScFhibWVSTmxjdzVoZ1NSWjZDcTBqOXllR3JwNDdFNlVUMGRyeUNicDBSWlFhUE5oTkRTWGtzQnlPLWk1WlEzdDlfWjVfclV2dHU2SnYyVF91aWhTMVlKVEFjcUHSAZsBQVVfeXFMTTRGZmpMRzRQVzZKU0tDV2hwdlFrTnR1WmJReHU2dHU3cks2REM3cG9GMFd6R0N4WUJTSW1ITkgyQ1BDV0dOczhOb0tmelAxeTlGdWhTdGpZb0Q0dXJDLXpTT2dzUzdlcmROU2VfdlA0aTFTam42VlpPN3R5clZrSE50TEh5aHZ4QXFGbDdUV1RWQTVFY0Z6UDY1VG8?oc=5)
+
+---
 
 ### [Roma-Juventus e la schizofrenia giallorossa](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWdpaHRWeVlmVmxacmQ2eno5MVVFS01Cb0Q0bjF5cE9JUmtjb3BCdl9NSXRsTXFKRTFDYk9fUGhWWEFYNDFUOUtpb2dzN2ItdVBFN1JtSk42cWJvNU9NMVh1b3lEUjdjbTJoeUc2RmM1TVpWbVI2djdycXNQS0MwYkU0aWxEbnBhdXRaWlNHUWZVbTR0c21xRjM3NkY5QVE?oc=5)
 

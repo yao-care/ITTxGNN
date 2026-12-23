@@ -1,69 +1,1045 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-23T18:13:35.153581+00:00",
-  "count": 0,
+  "fetched_at": "2026-12-23T23:29:49.118231+00:00",
+  "count": 75,
   "queries": [
-    "dolore miofasciale",
-    "echinococcosi",
-    "edema di Quincke",
-    "effluvio telogen",
-    "emangioendotelioma",
-    "emicrania basilare",
-    "emofilia C",
-    "emoglobinopatie",
-    "emorragia cerebrale",
-    "emorragia da varici esofagee",
-    "emorragia intracerebrale",
-    "encefalite di Rasmussen",
-    "encefalite subacuta di Rasmussen",
-    "encondroma",
-    "endocardite",
-    "epatite A",
-    "epatite B",
-    "epatite B cronica",
-    "epatite C",
-    "epatite C cronica",
-    "epatite E",
-    "epiglottite",
-    "epilessia occipitale benigna",
-    "episodio maniacale",
-    "epulide",
-    "eritroblastosi fetale",
-    "eritrodermia ittiosiforme congenita",
-    "exanthem",
-    "faringite",
-    "febbre catarrale maligna",
-    "febbre emorragica di Omsk",
-    "febbre tifoide",
-    "fenomeno di Raynaud",
-    "fibroma condromixoide",
-    "fibroma penduto",
-    "fibromatosi gengivale",
-    "fibromatosi palmare",
-    "fibromatosi plantare",
-    "fibromialgia",
-    "fistola arterovenosa polmonare",
-    "follicolite decalvante",
-    "follicolite pustolosa eosinofila",
-    "galattosemia",
-    "gambe senza riposo",
-    "gammopatia monoclonale",
-    "ganglioneuroblastoma",
-    "gastroduodenite",
-    "gengivite",
-    "gengivite cronica",
-    "gengivite ulcerativa necrotizzante",
-    "gengivite ulcero-necrotica",
-    "glaucoma ad angolo aperto",
-    "glaucoma cronico ad angolo aperto",
-    "glicogenosi",
-    "glicogenosi di tipo 1",
-    "glicogenosi tipo 1a",
-    "glossodinia",
-    "gozzo endemico",
-    "gravidanza addominale",
-    "gravidanza ectopica addominale"
+    "raffreddore",
+    "raffreddore comune",
+    "reazione anafilattica",
+    "reflusso biliare",
+    "renal hypoplasia",
+    "resistenza agli ormoni tiroidei",
+    "retinopatia diabetica",
+    "retinopatia diabetica non proliferativa grave",
+    "rhabdomyosarcoma",
+    "rinosinusite cronica",
+    "rinotracheite infettiva bovina",
+    "salmonella",
+    "salmonellosi",
+    "sarcoglicanopatia",
+    "sarcoma del fegato",
+    "sarcoma epatico",
+    "sarcoma fibromixoide di basso grado",
+    "sarcoma retroperitoneale",
+    "schizofrenia",
+    "sclerosi di Mönckeberg",
+    "sclerosi epatoportale",
+    "sclerosi sistemica cutanea diffusa",
+    "scompenso cardiaco congestizio",
+    "secchezza oculare",
+    "seno fibrocistico",
+    "sepsi meningococcica",
+    "sequenza di Potter",
+    "setto vaginale longitudinale",
+    "setto vaginale trasverso",
+    "shock anafilattico",
+    "sindrome BPES",
+    "sindrome WHIM",
+    "sindrome antisintetasi",
+    "sindrome bipolare",
+    "sindrome da antisintetasi",
+    "sindrome da eccesso di aromatasi",
+    "sindrome da encefalopatia posteriore reversibile",
+    "sindrome da iperviscosità policlonale",
+    "sindrome da microdelezione 16p11.2",
+    "sindrome da tachicardia posturale ortostatica",
+    "sindrome del dito blu",
+    "sindrome del legamento arcuato mediano",
+    "sindrome dell'arto rigido focale",
+    "sindrome dell'intestino irritabile",
+    "sindrome dell'uomo rigido",
+    "sindrome della bocca che brucia",
+    "sindrome della bocca urente",
+    "sindrome della persona rigida",
+    "sindrome dello stretto toracico neurogena",
+    "sindrome di Aarskog",
+    "sindrome di Ambras",
+    "sindrome di Cockett",
+    "sindrome di Dunbar",
+    "sindrome di Griscelli",
+    "sindrome di Kallmann",
+    "sindrome di Keppen-Lubinsky",
+    "sindrome di King-Denborough",
+    "sindrome di Kohlschütter-Tönz",
+    "sindrome di Lesch-Nyhan",
+    "sindrome di Malan"
   ],
-  "failed": 60,
-  "news": []
+  "failed": 2,
+  "news": [
+    {
+      "id": "87a639d93261",
+      "title": "Influenza: Pregliasco, mix di virus a Natale, ecco i 3 errori da evitare - Ore12",
+      "published": "2026-12-23T14:59:27+00:00",
+      "summary": "Influenza: Pregliasco, mix di virus a Natale, ecco i 3 errori da evitare&nbsp;&nbsp;Ore12",
+      "sources": [
+        {
+          "name": "Ore12",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGdGRzJsOEhXcEI5b00xVjdOeHRRRWRQczhtbXRNUUJQbkxjNk1NcUpPMW9WUXNsWk4zYlFseGVxNUF5dGoyNTF6QWdOVHVrQ01PWWEzUWV0dng1Zlhwal9lX1ZnekMtekl0Tlhqc3FJcXl3RHF3OVNFT0ZQY0tHTXFWM3RlYk1kbERKSXF6WXJRZkctLVlv?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "04a3e9c2ee92",
+      "title": "Vicks VapoRub: usi alternativi, falsi miti e rischi - Tuttogreen",
+      "published": "2026-12-23T10:41:37+00:00",
+      "summary": "Vicks VapoRub: usi alternativi, falsi miti e rischi&nbsp;&nbsp;Tuttogreen",
+      "sources": [
+        {
+          "name": "Tuttogreen",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qQzBxYlRQdm1MSHYteG5kZllLWHVfeTY2bHoxOTAwN216cmpGeDFGZmRCdWVQS3Y3emNjNGdnY0c5Y1otVjQ2YjROZjMxVHd0YWZGMHZlR2hZY25CME95X2IyY3RqQTQ?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "abfdf21d96ca",
+      "title": "Influenza di fine anno: perché i contagi salgono proprio tra Natale e Capodanno - Microbiologia Italia",
+      "published": "2026-12-23T04:10:00+00:00",
+      "summary": "Influenza di fine anno: perché i contagi salgono proprio tra Natale e Capodanno&nbsp;&nbsp;Microbiologia Italia",
+      "sources": [
+        {
+          "name": "Microbiologia Italia",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50LWw1VTRhcVc5a2pOOWYydFU4X1V6bFhqaUpGU0hOR3hNY1hVZnJZemNsakNPWTBwTGhhaFdSMEc2eTdaSFM0TTdtRG1QVWlpZlNCYlNXMjJDNUFRT1VnMF9jQTJzcjdvRGFVOHhvbWpwM0xJYVc0?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "5c3786e0bff5",
+      "title": "Con l'arrivo del freddo, è importante prestare attenzione al virus respiratorio sinciziale (RSV) nei bambini piccoli. - Vietnam.vn",
+      "published": "2026-12-23T03:09:39+00:00",
+      "summary": "Con l'arrivo del freddo, è importante prestare attenzione al virus respiratorio sinciziale (RSV) nei bambini piccoli.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWVNBR3N0bU9JYjhtaDdHV010dkRvUFpud3piNmY1TUQyS3UtMHR3TnlvUy1Yb0hpVHFsaHloSmVGN3pEc2pyamlHd0Z5a3AtUUs0ZldDNWhLd0piaUpWOG9WMU9FRmlkMmJCUl9LSXYtdF9NRVdBYXQxZVhFbVl1Qg?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "c8683fede247",
+      "title": "Gli antibiotici contro il raffreddore non servono: cosa dice la resistenza batterica - Microbiologia Italia",
+      "published": "2026-12-22T18:10:00+00:00",
+      "summary": "Gli antibiotici contro il raffreddore non servono: cosa dice la resistenza batterica&nbsp;&nbsp;Microbiologia Italia",
+      "sources": [
+        {
+          "name": "Microbiologia Italia",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbEpySmpjSjRJem9UbzlfLW9iTWZGSF9kcWJaWm01YWZGQ0tVNWFWVm42dDlvbk1lS2czbDR6OW8yTVZWU2ZSTWFhYV82SlpQOFN4TFJWZHphb1hfS2tMdjk0bjR3ZkVteER3Y01UTmI0U2RvcWx6d19iREdScy0zZFA3UTE4UXlENno3S29aNmE?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "38bec231aef1",
+      "title": "Il virus respiratorio sinciziale adulti: quando non è solo un raffreddore - Microbiologia Italia",
+      "published": "2026-12-22T14:50:00+00:00",
+      "summary": "Il virus respiratorio sinciziale adulti: quando non è solo un raffreddore&nbsp;&nbsp;Microbiologia Italia",
+      "sources": [
+        {
+          "name": "Microbiologia Italia",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTzNNVVlsdzhuSkJiY01peTd5bUxQdjV6d254SVUzZVgzZFN2WFhVNlo2cHZRRGgzc2xwSHNnX0o1VEhTRnF0eEdLZV91Wl9NeE1adk9LanZ6TkREUy1UVVc5ZGJZYk5IUnZYNUZpRXZUbUJmQmF5SkFSY29CaTBQMUQ1U05LZWs2YkE?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "25e59aafaa28",
+      "title": "Raffreddore e mal di gola, attenzione all’umidità in casa: qual è il livello ideale - RDS 100% Grandi Successi",
+      "published": "2026-12-22T13:23:27+00:00",
+      "summary": "Raffreddore e mal di gola, attenzione all’umidità in casa: qual è il livello ideale&nbsp;&nbsp;RDS 100% Grandi Successi",
+      "sources": [
+        {
+          "name": "RDS 100% Grandi Successi",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN3ctUVlDMlN5ZkRCWTNUbG0xVjMyOEl3WFFWaHVsMmNFZTE3WURCUFVEWWVPQmlSRjdzLU5OMEdETXZJOGpPTV9ITDlpTUpybzdENl9yYUpURUVnYlYzQnFtNFdPNHRPQktYc05PRnhrMnEyQS1kcmxvVExwMXBPZWkwR1hpanBQZ1FvZGNIQlVFc1pZVnIwMDgzVDNsRk1Cc2lyLXlvcEk5bWRlWjZwYnlFcFNhU2dEUlBfN0p0bDZFQlk?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "290d71c4d310",
+      "title": "Infezioni respiratorie nei bambini: i consigli del pediatra - socialfarma",
+      "published": "2026-12-22T11:51:44+00:00",
+      "summary": "Infezioni respiratorie nei bambini: i consigli del pediatra&nbsp;&nbsp;socialfarma",
+      "sources": [
+        {
+          "name": "socialfarma",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSExBNFhvNjZDX2lNYzVQQXdnQm5JZUU4YTFhTnRjejFvUzl4eFJNeGprOEhZN2FmV1ROUUFlbVhRM1dHQXIwS2tyT29CV0FLMTRLZVVkQlUtMFpBbFdyRGExQk42U1dNUzJ5ZWxHeWlxQ0RBZDktNzQtbUxCOEJMdUQzdkZQNmhidnhBVHg1S0lhZTlXcGk1YkNPWkZpckVreDl3RHdibU53ekc2U0xQM1BB?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "1a4d08625d66",
+      "title": "È il Covid il guastafeste di questo Natale - Mondosanità",
+      "published": "2026-12-22T09:15:01+00:00",
+      "summary": "È il Covid il guastafeste di questo Natale&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYk81T25HNHM2N3FXd25WWTBfUW5FbzFxWDNCSDlTeXNMYW1UVWNaS0FzUkkyN1hEMmtpdzdWZWRwczRZNTJpaG55SXd4bHJvZTJLVmt6Q2hEYzVEQWRIWVFtQVB2eWVXQk42ajRROHRSSnhRem5hNzlQZlVQUkZ6YVFxUUJHY1RFd3VySmg5MGNRZ3k1UkduREdXMkZlS3c5MXVRYg?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "02e18c1c87e4",
+      "title": "Tranquilli, è solo un raffreddore. E a Natale ce lo passiamo tutti - Mondosanità",
+      "published": "2026-12-22T07:52:00+00:00",
+      "summary": "Tranquilli, è solo un raffreddore. E a Natale ce lo passiamo tutti&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeVgzSnB4cEVxSjR2NHZZc0NvSG5JMGR0Rk1nTlNVc2JHNHU3Z2ZXTEYyR0s4d0lLRDZ1RGJURmtqbmFiM2VRZDJjcWtWTmJEWDZaZk9vTTlEcWNXT3VaSmxtZ2dzaWloN3R2NWpDVEM3TTBKNGpUc3g5V0UzaXQ0V3k2cHFHZmpoMzlCR182Vi1OVzRhTThHSTNfZVJjdDdsRklOSENHUklETVlLZ0Eyc3FmRmpVdw?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "f84e94fbdf90",
+      "title": "Quando arriva il picco dell’influenza, i dati aggiornati sui contagi - Quotidiano Nazionale",
+      "published": "2026-12-21T12:20:32+00:00",
+      "summary": "Quando arriva il picco dell’influenza, i dati aggiornati sui contagi&nbsp;&nbsp;Quotidiano Nazionale",
+      "sources": [
+        {
+          "name": "Quotidiano Nazionale",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqaS03OGZERVlIZWNnS0VrUngyZWdLOGwyVWhUUEU2TGQ3SjlzVXFRdG13Q0RlcUxxNkdLbFN4MERDSUZHeE9pM3U4WmJ4R25jNmJlUmxLUUxoZlhXenJTUVBqSV81MGZZa2lnZ1dZdUxQVTNGVjdVVlVOcGZCUQ?oc=5"
+        }
+      ],
+      "query": "raffreddore comune"
+    },
+    {
+      "id": "5b21574ae8bc",
+      "title": "Influenza, Covid o raffreddore? Come riconoscere i sintomi e non rovinarsi il Natale. Dicembre da incubo - Quotidiano Nazionale",
+      "published": "2026-12-21T10:19:45+00:00",
+      "summary": "Influenza, Covid o raffreddore? Come riconoscere i sintomi e non rovinarsi il Natale. Dicembre da incubo&nbsp;&nbsp;Quotidiano Nazionale",
+      "sources": [
+        {
+          "name": "Quotidiano Nazionale",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZVZGaHlydmhMc1FLRzRDNDVyQ0xPNnFMN0owVVVYbFRuZEFRVjlpTnlnNWZQSTZJcHI5amlHR2s1akV2RnpCVWFoQklIUUYxaGRnQVpjN2U5ZWRXQlktNmdPa1Y0cnNmOXkxRDZiN0s5Mm5KMlRnOVFvMzZHeG42bDBGUmc4SmJqZ2VhRFF5RmN2UHlXMjRVbg?oc=5"
+        }
+      ],
+      "query": "raffreddore comune"
+    },
+    {
+      "id": "889eec8f5846",
+      "title": "Influenza di stagione a Natale: perché i casi aumentano proprio ora - Microbiologia Italia",
+      "published": "2026-12-21T04:10:00+00:00",
+      "summary": "Influenza di stagione a Natale: perché i casi aumentano proprio ora&nbsp;&nbsp;Microbiologia Italia",
+      "sources": [
+        {
+          "name": "Microbiologia Italia",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94Wm52cUdjZVpGMUdHQnhvTDY0MEFUZFVLWnBaOFVqQVFGNTFwb0NuY1dKMzBfTmhtLTkxbTE1M1Fxazl6d2ppS1FYQXBiYTdURFQyMDU3aG5RSWlIemNCWlVFbTZWMDJ1N0pfV2w4bmp3OG5mdUE?oc=5"
+        }
+      ],
+      "query": "raffreddore comune"
+    },
+    {
+      "id": "294cd84aab32",
+      "title": "Neonato in condizioni critiche a causa del virus respiratorio sinciziale (RSV); i medici avvertono del rischio di una malattia grave. - Vietnam.vn",
+      "published": "2026-12-19T08:57:53+00:00",
+      "summary": "Neonato in condizioni critiche a causa del virus respiratorio sinciziale (RSV); i medici avvertono del rischio di una malattia grave.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM01KeXJCY0RKZ3BEZU51RGVaS2tSSXpaVEhFMFYySnBJRndlSXpJSWd0UW5iMDNQNXBpZDliY29FLUFWNzRCNU84bGRkclRSTEc1V0JxSTdLYUx4WUdoMklZSEtBQU9KalhQUkFIenVRQ3EwT0Uwei1nR1Nhd3l0c0tVRHpld0k?oc=5"
+        }
+      ],
+      "query": "raffreddore comune"
+    },
+    {
+      "id": "7fd9d714f01c",
+      "title": "Influenza e Covid, 670 mila casi in 7 giorni: i numeri ISS - Sbircia la Notizia Magazine",
+      "published": "2026-12-18T15:36:00+00:00",
+      "summary": "Influenza e Covid, 670 mila casi in 7 giorni: i numeri ISS&nbsp;&nbsp;Sbircia la Notizia Magazine",
+      "sources": [
+        {
+          "name": "Sbircia la Notizia Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONnhidW95c0dQeGFBTHJILVh5V3NEMkppeUNsSUlwLUplNlh5ZExUQmNHVnFDb1UwWk8yR0xzTEtzR1cteGp5R0pjZlNyM1FWM0RCdTVLNHF3MVRZamtqaUxhQUhvN2NBVWdhcDVVbVhTcE03VG5ZSjlYMmUyT1RhcnFhUFNfOU5ST2NzeWM1UkR2bGVmc2hIX2pjSWJvSDZDMVdrVlNvRGhrbVk?oc=5"
+        }
+      ],
+      "query": "raffreddore comune"
+    },
+    {
+      "id": "36da70f8e1c4",
+      "title": "Farmaci come arma geopolitica: uno studio abruzzese svela la \"Pharmaceutical Chokepoint Coercion\" - IlPescara",
+      "published": "2026-12-17T17:45:26+00:00",
+      "summary": "Farmaci come arma geopolitica: uno studio abruzzese svela la \"Pharmaceutical Chokepoint Coercion\"&nbsp;&nbsp;IlPescara",
+      "sources": [
+        {
+          "name": "IlPescara",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2N1VldPeHFhYWI1WGhuUzRKelAtSVhlVTN0TEMxenlOS2VfVkt4SlpVdk4yVFVGN2JTcHRmaE9TZzR6ZUNPUWliS2F5X1FuVDI4ZnB6bjQwQy0zb3k4WUk4QVlXVVBhTUcwcDNhZEFhTGQwOHdEUEdkZnMxYV9JYUtYNUNTQ0doQzFHUWo0MkJiTU93cS1QcjJ2QXNkY0pxd2ZNSFpoYVIxMFU?oc=5"
+        }
+      ],
+      "query": "raffreddore comune"
+    },
+    {
+      "id": "9fe5814da605",
+      "title": "Feste con l’incognita influenza: il picco fra Natale e Capodanno. Fatte oltre 55mila vaccinazioni - La Nazione",
+      "published": "2026-12-17T02:03:00+00:00",
+      "summary": "Feste con l’incognita influenza: il picco fra Natale e Capodanno. Fatte oltre 55mila vaccinazioni&nbsp;&nbsp;La Nazione",
+      "sources": [
+        {
+          "name": "La Nazione",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iYm5IbFE3Wk13cklmSVZyMjhkQUVBLW5XUlBiSThXaXlnRE5QSDFGZ244ckI1VGhmc1g4dlYzWTh6WkpJTDN0VXE3MF9WZUFjTXA4SDVjOWw3aTVJaHlkODkyX3ZXbTI4VUdYb0FhS2dpSThyaTEtVldUVQ?oc=5"
+        }
+      ],
+      "query": "raffreddore comune"
+    },
+    {
+      "id": "75b30ae73950",
+      "title": "Il danno nello strato protettivo dei vasi sanguigni apre vie di fronte all’anafilassi - Demócrata",
+      "published": "2026-12-17T12:26:39+00:00",
+      "summary": "Il danno nello strato protettivo dei vasi sanguigni apre vie di fronte all’anafilassi&nbsp;&nbsp;Demócrata",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTBzMmFSQWJielNic3U3V1U2LUt2NmZ2UjhTR05WZG5xYjdoSWhVVDlTUUpmMUptTWVuZ1ZtQ2drZUo4R0E3RllOTzhRbVcwazdIX3hPakVLa3ZCbDRCcHY1cW50UU1mVldEemFXT0lidllzWkVWbEF2M3k0Y3RuNDNIbk5hOENsUjBrRU8xWmxZVFZSYy1jOWlxTEJUQ2REc3JQWV9mYWlZYl9fSFh6X2o2eEFwNWlzV1NhQmtR0gHDAUFVX3lxTE8wNGpQZ2QwMWpkbnYweVNWY1hsVnV5N3A1NjlDNktFb01nbHJ5OW5CaGVGaERuUzN4RlJoUy13X1hpUC1rWXNGSUV0VElUR1hXeldQM1RmTW5rdG10LVVZemFvSjAyV25QNWlac3lWR3l0N1k5dURUZl9OZ3VROWxOUlN2c050VDRyemtycHZBOUYwSkNqUVdzQkVZMl9ieHFaRHI5dUJsbVFaOEJzbF8xTmpXcHpJVld6N21jMGdlTzRHNA?oc=5"
+        }
+      ],
+      "query": "reazione anafilattica"
+    },
+    {
+      "id": "6fd3cfeb1ab6",
+      "title": "La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno",
+      "published": "2026-12-23T19:15:55+00:00",
+      "summary": "La Salute Vien Mangiando - La retinopatia diabetica&nbsp;&nbsp;La Gazzetta del Mezzogiorno",
+      "sources": [
+        {
+          "name": "La Gazzetta del Mezzogiorno",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWcxejF2dk5SMERrVnFjVVpiMV9ZYk4ybnZyUmFGeGFYd09FNGFfb1FLOTNLZElYSG1hMzZnTGJSSFhGMERoN2JWS2UzNXZSSGRZVzlxc2R4Q1hRLURYRHl5TDM4M2E3eGZoZE90NEFVanBxMmxYQjQ0d3JOUUVqdll5WElGeTF3VG1Ja1k0bGtLNk16WWRQa1RZTVpQOFZydldLTUQydllXU3pYei04eDAxTHRkSGNWSmc?oc=5"
+        }
+      ],
+      "query": "retinopatia diabetica"
+    },
+    {
+      "id": "9a0b55dc6859",
+      "title": "Dal Medio Oriente al Policlinico di Bari: specialisti stranieri a scuola di cura per la retinopatia diabetica - BariToday",
+      "published": "2026-12-19T09:15:00+00:00",
+      "summary": "Dal Medio Oriente al Policlinico di Bari: specialisti stranieri a scuola di cura per la retinopatia diabetica&nbsp;&nbsp;BariToday",
+      "sources": [
+        {
+          "name": "BariToday",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYVhqdFJsalJHU1MyV2xZcVFnVGZRV01sdk5PWXluZlhNUG04V0J4RjRlLWNmZ1ZMWDQwcEUyQ01MbzVndGFzNFBiSDZQRDlTTnZrS0pfQ05lZVFSOWJyMGdud0FsOEdTRmFuVVhXTG90aXVodzBNa3pBZG9idUFfVzJCRk1RNGVZLWJSa3V0UHB5eVU5dXNVbl9fMjNIZnFnMzRyZTZMamxtOWg1Tmc?oc=5"
+        }
+      ],
+      "query": "retinopatia diabetica"
+    },
+    {
+      "id": "915144369c31",
+      "title": "Oftalmologia, specialisti dal Medio Oriente al Policlinico di Bari per studiare la retinopatia diabetica - La Gazzetta del Mezzogiorno",
+      "published": "2026-12-19T08:47:39+00:00",
+      "summary": "Oftalmologia, specialisti dal Medio Oriente al Policlinico di Bari per studiare la retinopatia diabetica&nbsp;&nbsp;La Gazzetta del Mezzogiorno",
+      "sources": [
+        {
+          "name": "La Gazzetta del Mezzogiorno",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORXg2dEp6YlRiZVpZWTRfWVhYR0J3OTBGQUJ1TW1GTHl2eW5nd3VvYURkWmJsY2UySEJiQUE3M2h4TWVSZkFkTno1X0RlWUR4X2xGN1RLNjRJVUFoTnE5Y0NxOTByTDBUZVYyM3FETHBsZXdPaEVQb0phdDV1bUJSRGNMR3VmRDl5aXFEV1U4M3g2ZUhNcmZfSmpRZU5fQlIwazZMd2sweGw2dXQwUUNQTHFRQnhJWkxkVk8tX0NUSDNYU2pleWtZb3pRUnNNamwwUFhPSU1DOF9lRzU3NXBjMEdNdFhpeWZXRF90SDlQVjNVcXI1MGZXNGpB0gH4AUFVX3lxTFBMNkpROVVuSVlyTlNVMlR5SWdzY2pWeHkzNGs0N0k4Uk40LUw5SER6VFJfQkhULXVzQmgxWjBEVmRtdDFWbUFDb0QyQ0tPQXpkXy1DZHJtUjE5YlBpQkZLNTFMNmpUWndsRWJWcXlnTkZma0lhU0pWSkRlaGhTdzBtbU5qSFdSdVlqUlFTTG9HVlp6azNfUGJ6cEszQ0ZFSmlNR192NW84TngzQ193RUoyOTNXcVNRR2NaTk9yLUJ3Z0J0YzVobjBCWGh1MW56Ukk4Z0VfaHZBSmFTT1BHOHNzSW9OaWhRR3pnRzFjWnBsZlQ5SFJxbGd6?oc=5"
+        }
+      ],
+      "query": "retinopatia diabetica"
+    },
+    {
+      "id": "2d07f0ea1d16",
+      "title": "Eliminare attivamente zanzare e larve di zanzara in ogni abitazione. - Vietnam.vn",
+      "published": "2026-12-23T03:48:09+00:00",
+      "summary": "Eliminare attivamente zanzare e larve di zanzara in ogni abitazione.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZNW1VQ1BWZ0JmZTQxVUxTRlpnRkc3YXg2T3pMZlNmZ2RLSGR3bmVTSE9acHpuVHR0UVpXWm1LUThla0h2SkxKVlZfTHZfMnRPLVg5VXVwZ1NqMWFqdTRwQVlfOG5semtERzNrU1p5ZTAzMFQyOXFrdjVTSkJjZw?oc=5"
+        }
+      ],
+      "query": "rinosinusite cronica"
+    },
+    {
+      "id": "578bf200ad35",
+      "title": "Le donne in gravidanza affette da sifilide rappresentano una minaccia per la salute del loro bambino non ancora nato. - Vietnam.vn",
+      "published": "2026-12-23T01:24:55+00:00",
+      "summary": "Le donne in gravidanza affette da sifilide rappresentano una minaccia per la salute del loro bambino non ancora nato.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jbU95cUI1NVA5YVQ0REQ1cURRbWdfNmh0YXFYMEtadlZTbktzXzRhX3R1YWF1R0xDTm9lWWhpckU2MFpxX2hVcnZBTG5TaGVGeGZzLXA4Wjl6MEdKcHpZVzRxdTJnWlRIU0NuSjNVLXl0NXhRUnpWRHFoR0JvZw?oc=5"
+        }
+      ],
+      "query": "rinosinusite cronica"
+    },
+    {
+      "id": "6f4bd3f8ac37",
+      "title": "Presunto caso di avvelenamento da pane ad Ha Tinh: il numero dei contagiati sale a 159. - Vietnam.vn",
+      "published": "2026-12-22T03:47:43+00:00",
+      "summary": "Presunto caso di avvelenamento da pane ad Ha Tinh: il numero dei contagiati sale a 159.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3drSDVyQUFmOVJXSk5FMV9HWlZhdjYyMl9qRFI1cnVNRFlKZDVUcG80Q2JDOWdKSzN3V3h3SUpmSUwzNFZZZnJERi1ka1FCYkhBaUF2UUdNSjJzS05HRDZhUlJPYTViU2FtVGNPaXVkenExQm1hT3F5akhWQ21PeVNxbmFqNmNjUC03UjNFSW1wc3kxaHc?oc=5"
+        }
+      ],
+      "query": "rinosinusite cronica"
+    },
+    {
+      "id": "79c8d59d95fa",
+      "title": "Fai attenzione alle ulcere corneali causate dall'herpes quando ti automedichi con colliri. - Vietnam.vn",
+      "published": "2026-12-21T11:56:21+00:00",
+      "summary": "Fai attenzione alle ulcere corneali causate dall'herpes quando ti automedichi con colliri.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMzlwUXdhY3d1eFVZSFpURGtjeEN1YXY1N1BISFpWX29wTXEteWFWYlc1VXNmTHEyQXJnUzQxcU4ya0FxMW8tY08wbmNPLTZlaWhCR2NhNHpMNHlOb0kxbFRzcXRiVHNDMm1jMF9tS0k4c0ZSVF9JZkE5YXZFelQxRkpab29fMDh6b2d6Q0NzZWRzYXo1UTBr?oc=5"
+        }
+      ],
+      "query": "rinosinusite cronica"
+    },
+    {
+      "id": "fe348c4b7634",
+      "title": "Asma grave e poliposi nasale, un manifesto per migliorare aderenza e percorsi di cura - Medico e paziente",
+      "published": "2026-12-21T10:58:51+00:00",
+      "summary": "Asma grave e poliposi nasale, un manifesto per migliorare aderenza e percorsi di cura&nbsp;&nbsp;Medico e paziente",
+      "sources": [
+        {
+          "name": "Medico e paziente",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPajZLQWdWSmk4dlBOcHhDOG8tMWdncnFZV2hkT1M4cmtjRzZDdVRqUnFBWkhLdUdUUS1JbDN2UlpJdW8zcGxMRE5qdDdRN1p3TEVOWXlnekpOUWtpUjB2djZzVFhNMFpMcGl6MndUR3N4UEpwZWotVnllMFpYZjRwVkdiVHgwWTVENTNRVHJvVFM2T291OEh3VXhGcExDd05VYkl1N1lzSWgzYkR0M2NfWVY1b0xJWHZS?oc=5"
+        }
+      ],
+      "query": "rinosinusite cronica"
+    },
+    {
+      "id": "d35ffee599c7",
+      "title": "Shock settico critico in seguito a intervento chirurgico per perforazione del colon. - Vietnam.vn",
+      "published": "2026-12-21T09:52:52+00:00",
+      "summary": "Shock settico critico in seguito a intervento chirurgico per perforazione del colon.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSVRudk0wd3pkbXFXQ19rOVREUTVvWkRXSmlIMFFwWThrVzlXTHdEWXlNQ1VjMVk0SkRzSkpUV1ppcW0wMmY2T2sxazA0aEFGR1VfanNQdzdTOE1Xc050eXo3LXpqOGg4Q083MnZTa1h2d1FITDVRZUdDbWZXWV9KV0dMOVFqcXFOZUE?oc=5"
+        }
+      ],
+      "query": "rinosinusite cronica"
+    },
+    {
+      "id": "70882a0d9e66",
+      "title": "Il numero di nuove infezioni da HIV a Hai Phong è diminuito. - Vietnam.vn",
+      "published": "2026-12-19T14:11:39+00:00",
+      "summary": "Il numero di nuove infezioni da HIV a Hai Phong è diminuito.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IOWg5cTF2dVZhb3IzODZUWGZQSDdOZmRfbDZNTEd0MmxjeVZ5UmljaFJVeDFOZk9FLTBGUkN0N3NQZUNKUTVDQ2FvMVhxWVdzNnl0OUk4Y3FiUUdaeVF1QVhhZWs4cHJWUE12N3lIcVR0Zw?oc=5"
+        }
+      ],
+      "query": "rinosinusite cronica"
+    },
+    {
+      "id": "7118de0a314a",
+      "title": "Upstream Bio Inc annuncia risultati positivi dello studio VIBRANT di Fase 2 su verekitug nella rinosinusite cronica con polipi nasali - MarketScreener Italia",
+      "published": "2026-12-17T12:50:32+00:00",
+      "summary": "Upstream Bio Inc annuncia risultati positivi dello studio VIBRANT di Fase 2 su verekitug nella rinosinusite cronica con polipi nasali&nbsp;&nbsp;MarketScreener Italia",
+      "sources": [
+        {
+          "name": "MarketScreener Italia",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSWdGV3FlaWtRczViQ0Mxd1cyWkVZTERFSTQ0cFF3dWRPX2pPTnBEb2VRRTBjLVdKSmNiRklLekxMYWZWTldndDZ2MFJCMWNoRVJ5NVhQazJrdGZWVTgyMkFOZy12aEFRQV9wc0hYejFBZWhEQkl3UHRyZ1U1Y0txRS1FbFlYcTB3ZnRnZGFOWGxlNVNSQ0c5M3FIVDM0TDBzblJiMWt1RFhvZWViNXdSS1o2Wm9uQ2hMaWJPY3lLZDI0SVlWVy1JNGtCS2YtNVZDT2UtSDRmVXQ4TGdaT21CVEtvcDBpOEp6RzhV?oc=5"
+        }
+      ],
+      "query": "rinosinusite cronica"
+    },
+    {
+      "id": "4e810d53996d",
+      "title": "La Junta de Andalucía assegna 7,8 milioni alle ADSG per la sanità zootecnica nel 2027 - Demócrata",
+      "published": "2026-12-18T10:42:24+00:00",
+      "summary": "La Junta de Andalucía assegna 7,8 milioni alle ADSG per la sanità zootecnica nel 2027&nbsp;&nbsp;Demócrata",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLUNhNWdwRkh1UlRDS01BM0NZX0tuSy1kQTZ1SmZza3pOZ2pPdVhwV29RVDg2VG5zNkpzRGZrUm9ZSUJZaEgta3lqTUo3Wm14ejQ5Q1QzbnNBekM5RG45d1YwRThGRXo5Yl9udjFPUXFOREZDOTQwaXhlcnc1cTF6Q2p5U1UwOXNEWEtKb3FEYzRvRmlqdHR0LUhFdmNyRnZfX1VwTTFjNEZONHI5SDl6ZzROOFJFRUlocTU1U2lQX1hPcEtRM1dIYkh0MGtLSFcyZ0otRkRsWdIB3AFBVV95cUxPaTE0LTJYWnZ3WkVJZi1xLXlPbHY5dU9SaFNWNDVQMVdMYXpkbDhURGNYQ2hFV1hQQ1c1LTFOTk8yV2N5dlZWd0IyZTVEVmF5aExQazh5a0hUN3Rtd1dweXk5WWxGcmdPR2laSEJoemJvbjBzaTI3UVBVZkJrZURmbV9RZjhOWjNxWDdZQ0dOQl9iSVBtNnRQM0Qxc0VDVkc1VmxqOURxTUM2N2hTdkpTQjhwakxvNC0weGNsdXlTNVZVUHczM2pwU2wxVE54SFZhelhSS0xIWW1yZHp0?oc=5"
+        }
+      ],
+      "query": "rinotracheite infettiva bovina"
+    },
+    {
+      "id": "bafbda778055",
+      "title": "Riccio africano in casa, attenzione alla Salmonella: può trasmetterla anche quando sembra perfettamente sano - Mondosanità",
+      "published": "2026-12-23T20:31:02+00:00",
+      "summary": "Riccio africano in casa, attenzione alla Salmonella: può trasmetterla anche quando sembra perfettamente sano&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZjRKVlVNc0dDdjhVV1RTbksyR1JKZGpwWGdmRGZiVXRCeFJNbnVkRGlHZXdHV2twazNlNVNoTDBkdkJ6WEJWNFd5TFU0eEFEODZMaUtLWkdWYzFxMGg3YWJfSTR5SWEtb1VPaXc2QnZoZER2MjNSZG1sQmVkMHdlU2FHRkM1WkxnRnVqQnE5Wm4zNHp2WWFNOXVxaDJVN2REMVFjME5vUnRDWXRQaTV3cEl2NjViMTItRFZreXc3VTlQX0diTE5tcmIzX0o5YlREOGhjOWtzb3V0aGxPbjUxY1RTQm9oUzNIMFB6dHdn?oc=5"
+        }
+      ],
+      "query": "salmonellosi"
+    },
+    {
+      "id": "b716263f9ed5",
+      "title": "Salmonella nelle uova tra le principali cause di focolai alimentari nell’Ue - FarmaciaVirtuale.it",
+      "published": "2026-12-22T03:20:00+00:00",
+      "summary": "Salmonella nelle uova tra le principali cause di focolai alimentari nell’Ue&nbsp;&nbsp;FarmaciaVirtuale.it",
+      "sources": [
+        {
+          "name": "FarmaciaVirtuale.it",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMkFhWVBJdWlpVHgwVlhyVFJ5Znh0a0x1bVhCT1h5STAzX1hHYlVRamtRSkhlN2U4ZXU1Z2FSd3V2N3hOU3YtMVNwNTFBSkhia3pSYV9EeUN1djVmaUVVd3huOE5wN2NFeE1SYkxJdFJnZ1RqN3RmcmJqdG41RFE0R0JHMVloeTVMRDJvWUpCaVNXWm5ybHdwOHJ3RGpzSzNWQU1zb0R3?oc=5"
+        }
+      ],
+      "query": "salmonellosi"
+    },
+    {
+      "id": "dc25a63729a5",
+      "title": "Criptosporidiosi, legionellosi e salmonellosi con 1 °C in più: 5 gesti quotidiani per proteggersi a casa e a tavola - My-personaltrainer",
+      "published": "2026-12-21T07:38:00+00:00",
+      "summary": "Criptosporidiosi, legionellosi e salmonellosi con 1 °C in più: 5 gesti quotidiani per proteggersi a casa e a tavola&nbsp;&nbsp;My-personaltrainer",
+      "sources": [
+        {
+          "name": "My-personaltrainer",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOek80U3RYNURhdE1rYU1JOTlLUENkemFVYnQtaGJkcG53eGI4QzhKVHR3aWs2ZzBSclFoX245cjVBSHpzVU1YTzFzZlZiOWlmVTR3Q0hyZkZtS2M3Y2oxakpMSjcycjVSNGxyb3lyZWNROFczZGEtbkZBbjVDRVZQVW9YV042aE9hU3F2OWVLVkktQ2NKdzhJbmZXNlZURUVRZ0U3YlVfazNpcFMtMzM1U1VVeXpGMEFxSlFyeXh1UDhqcUN6R1lQRllGYk5ocGJKY2piamtmZ1ppSWRGd0JNejBlVVRNcnFVTXAzaw?oc=5"
+        }
+      ],
+      "query": "salmonellosi"
+    },
+    {
+      "id": "361c139efe0a",
+      "title": "Clima e salute: aumentano le infezioni legate ad acqua e cibo - TaorminaNews24",
+      "published": "2026-12-19T12:44:51+00:00",
+      "summary": "Clima e salute: aumentano le infezioni legate ad acqua e cibo&nbsp;&nbsp;TaorminaNews24",
+      "sources": [
+        {
+          "name": "TaorminaNews24",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeXJRZlR4UmQ0R3dHNUU2cndiTEszSy1ELWNsU0YxeWdGbWhpcFhwNlkzOGZlQ25HQjBhblNDb0lWTzZ4SkExODhQTDlPckFYOUQ2TkVROG1Pck0zdzZ5YjU4bkNhUHNGVENwRFNBU3hEcFBFSzlVVGxyblJGLUFtaG0wMFpudU5BMTNYWUotaTVaUQ?oc=5"
+        }
+      ],
+      "query": "salmonellosi"
+    },
+    {
+      "id": "b904df1140d6",
+      "title": "Il Mediterraneo si scalda e i microbi ne approfittano: tre infezioni che il cambiamento climatico può favorire - Mondosanità",
+      "published": "2026-12-18T20:34:01+00:00",
+      "summary": "Il Mediterraneo si scalda e i microbi ne approfittano: tre infezioni che il cambiamento climatico può favorire&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPcDhFQlBYbDJ5dWh2Z3ljaTVVcHhIMWZOMENMSGtEMVVEX0NqSVVfa2VQRks5Y3R2WC1hMFc5RHE5b0lqTUhYRVBQckxvbXd5TUEwVHNwaVY5REtqWGdFTG1icF9sOFpJejJFdkpMUGNLcC1YUHc5eF9IOE5LdEJVQ3NKOXRoMXppbldZX2RZTE1yWWdLdEFFV3FERDlkSGYyeDBYOWlWbGxLV3FMZTJBTDdjbGRCb2FwWkRuWTNsT3hGT2ZJSEFwTHBKQmZPNE41UHIwdEEtZC1zckJjdDhYRHZ3OFpGMFppYnVIVmpseTFzcGY1SnRzYm9fYkk?oc=5"
+        }
+      ],
+      "query": "salmonellosi"
+    },
+    {
+      "id": "28c51f58cd91",
+      "title": "“Nutrie e piccioni, situazione fuori controllo”: l'appello di Confagricoltura ai sindaci - Il Giorno",
+      "published": "2026-12-18T12:30:58+00:00",
+      "summary": "“Nutrie e piccioni, situazione fuori controllo”: l'appello di Confagricoltura ai sindaci&nbsp;&nbsp;Il Giorno",
+      "sources": [
+        {
+          "name": "Il Giorno",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jZFIxdDA3MVZYeDBHZS1qSE52NFpyV0FNT0g4eEdMVlowZ2xJUjIwSm9xT0w4clNtU2s0WngwLWNhZDVsY0tqc0RBT2tyRU1sZWx6SnktVk5pVXBpTXUzSk1ocW54RVdvOVAtclFvWUZKZTFPenA0N3g2MA?oc=5"
+        }
+      ],
+      "query": "salmonellosi"
+    },
+    {
+      "id": "6735bbcb89fb",
+      "title": "Gravidanza durante le feste natalizie: a tavola senza troppi no - Mamme Magazine",
+      "published": "2026-12-18T10:03:50+00:00",
+      "summary": "Gravidanza durante le feste natalizie: a tavola senza troppi no&nbsp;&nbsp;Mamme Magazine",
+      "sources": [
+        {
+          "name": "Mamme Magazine",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWFNnQUFEOXQyWUJ3ZjB3R2paNGt0NzkyYUZ3VkI0cWJmT2U5RkUxbkJxdVNIYlVCTnRwYlJJYThlVzJYNU5zUWxEVHlPaU5ueUxDa3dROXh0WE9LVHRWbFZ4aUZHVVJCdFZuU1FEMy0zX09DajExNTljaC1NOENleUh0X0NraC1wMmdaVEQtVDRGSGlINkk2MWJRRmdtSnlBMVo5aXVR?oc=5"
+        }
+      ],
+      "query": "salmonellosi"
+    },
+    {
+      "id": "cb0296cf30cd",
+      "title": "Diarrea e antibiotici: quale relazione? - My-personaltrainer",
+      "published": "2026-12-18T08:00:00+00:00",
+      "summary": "Diarrea e antibiotici: quale relazione?&nbsp;&nbsp;My-personaltrainer",
+      "sources": [
+        {
+          "name": "My-personaltrainer",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqd1JwOWNMbjRSMkVVUnZYc0xUMGs2QVFwM3J5WUhBbUI2bHAxVUJCWmNPaFdHMmo1clhqYWdLNEhHNG1mQmlWYi1pY3JUNEU0ZUJwYTBtOUJWZmtZZ1NGQVI5NEhqMDNjUmJyVUhVeDlyUHc?oc=5"
+        }
+      ],
+      "query": "salmonellosi"
+    },
+    {
+      "id": "94e8b3aa71b5",
+      "title": "Brown, campione Nba nei Lakers di Kobe, in preda alla schizofrenia. L'ex moglie: \"Rintracciatelo, va aiutato\" - La Gazzetta dello Sport",
+      "published": "2026-12-23T19:59:56+00:00",
+      "summary": "Brown, campione Nba nei Lakers di Kobe, in preda alla schizofrenia. L'ex moglie: \"Rintracciatelo, va aiutato\"&nbsp;&nbsp;La Gazzetta dello Sport",
+      "sources": [
+        {
+          "name": "La Gazzetta dello Sport",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZDRFZjFPRTdsOVBUWjJvcnpJNXJFTHVMR2Fma2xteERTdlNRRE1WUk4wa192SW5ZeUdScFhibWVSTmxjdzVoZ1NSWjZDcTBqOXllR3JwNDdFNlVUMGRyeUNicDBSWlFhUE5oTkRTWGtzQnlPLWk1WlEzdDlfWjVfclV2dHU2SnYyVF91aWhTMVlKVEFjcUHSAZsBQVVfeXFMTTRGZmpMRzRQVzZKU0tDV2hwdlFrTnR1WmJReHU2dHU3cks2REM3cG9GMFd6R0N4WUJTSW1ITkgyQ1BDV0dOczhOb0tmelAxeTlGdWhTdGpZb0Q0dXJDLXpTT2dzUzdlcmROU2VfdlA0aTFTam42VlpPN3R5clZrSE50TEh5aHZ4QXFGbDdUV1RWQTVFY0Z6UDY1VG8?oc=5"
+        }
+      ],
+      "query": "schizofrenia"
+    },
+    {
+      "id": "b7ae8c53fb3f",
+      "title": "A Beautiful Mind è una storia vera? La vita di John Nash oltre il film - CronacaPop",
+      "published": "2026-12-23T10:12:57+00:00",
+      "summary": "A Beautiful Mind è una storia vera? La vita di John Nash oltre il film&nbsp;&nbsp;CronacaPop",
+      "sources": [
+        {
+          "name": "CronacaPop",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT2todUtJd1JPOTZadnNaVHBxdk8xVDdKTDZHaWU2bDZJT0N4QlZoTlNPWGJTRXdoNXI5aEtkbnVaQ21ZUk5IZDFPTDVKRlRfNzlGMk1QRlpEUjBUMlpGbFp1UDNSMHdjNXhoVkpFY2hrVUhkZ1h1Y2I5alZYd3Fxa1hzMkFNSDZnZnVNbmhadzRmbjZNRXdSSk1B?oc=5"
+        }
+      ],
+      "query": "schizofrenia"
+    },
+    {
+      "id": "a4b361c7907a",
+      "title": "Roma-Juventus e la schizofrenia giallorossa - IlRomanista.eu",
+      "published": "2026-12-23T06:00:00+00:00",
+      "summary": "Roma-Juventus e la schizofrenia giallorossa&nbsp;&nbsp;IlRomanista.eu",
+      "sources": [
+        {
+          "name": "IlRomanista.eu",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWdpaHRWeVlmVmxacmQ2eno5MVVFS01Cb0Q0bjF5cE9JUmtjb3BCdl9NSXRsTXFKRTFDYk9fUGhWWEFYNDFUOUtpb2dzN2ItdVBFN1JtSk42cWJvNU9NMVh1b3lEUjdjbTJoeUc2RmM1TVpWbVI2djdycXNQS0MwYkU0aWxEbnBhdXRaWlNHUWZVbTR0c21xRjM3NkY5QVE?oc=5"
+        }
+      ],
+      "query": "schizofrenia"
+    },
+    {
+      "id": "957e3167add2",
+      "title": "San Giuliano: i carabinieri trovano un super hascish, spacciatore condannato a 3 anni e 8 mesi - Il Cittadino di Lodi",
+      "published": "2026-12-23T05:30:00+00:00",
+      "summary": "San Giuliano: i carabinieri trovano un super hascish, spacciatore condannato a 3 anni e 8 mesi&nbsp;&nbsp;Il Cittadino di Lodi",
+      "sources": [
+        {
+          "name": "Il Cittadino di Lodi",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMmJrcWJpMHBHRlJsMEo1dE5PN3hRRG1FdlNlUWVnbUtPaDNMN01Ra2hZVUV3STNVa1VkSXRTTnlVa0RYRGFWT2dGNHhCNXRmUlV1UVBSd0k3OGx0MWpHLWh0eGRxcllhTHp3Wi1kTlR6dzNXUGJMcVVSMWFEOG9jX3hVVkF5UkptUUJQcjFoTzZpYnY1a290aE84WGVJMHFobzV2d2l1dFN2eWkzS3BvUEdCVk5xQ1dqZVZhdE1odEROQXllZ2VFQ0szUi1jZjVjMkE?oc=5"
+        }
+      ],
+      "query": "schizofrenia"
+    },
+    {
+      "id": "1960d2111530",
+      "title": "All'ex Lakers Shannon Brown è stata diagnosticata la schizofrenia: il preoccupante video online - BasketUniverso",
+      "published": "2026-12-22T23:57:55+00:00",
+      "summary": "All'ex Lakers Shannon Brown è stata diagnosticata la schizofrenia: il preoccupante video online&nbsp;&nbsp;BasketUniverso",
+      "sources": [
+        {
+          "name": "BasketUniverso",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa01fM0ctajNjTTB4SjQ0WlhKaWVqSXhRa19SSmNtZXRteXJHRk1XdkpXYVJQZGhNQXA1MGhWLU40ZjZZeS11VHk0TlUyUjRCa19zLWpqTndHdHVIdVVkVER2ZHluNVd4TDEtSHRlYWNQaG81aXlBNEg2TjVhV2ZlcEd1Q0JJMWV4SDc1Q25VbkZ0M1lDcm9DZnM4aHN4WF94S0U2OU83aWZGQTdJZm85Q2dPa0RJeHJ2RTR4M3UwcTRsUQ?oc=5"
+        }
+      ],
+      "query": "schizofrenia"
+    },
+    {
+      "id": "c77f525697af",
+      "title": "Dr. House - Medical Division-Il metodo socratico su Sky Serie - Quotidiano Nazionale",
+      "published": "2026-12-22T00:35:00+00:00",
+      "summary": "Dr. House - Medical Division-Il metodo socratico su Sky Serie&nbsp;&nbsp;Quotidiano Nazionale",
+      "sources": [
+        {
+          "name": "Quotidiano Nazionale",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS2gtRGl1TzB5OGpCblRRT0hidEp4Mkx2aVJ0bVNHZUZfb3B6QnRROGlmN2tQaW5DMnE5ZHFTQWhxMGsxbEVjdWs2QkFidVBJWDNUTTN0Mnpxa1hBSzlhejEtbWtNRENCNVhmdnFicFBmdDlQNDVwQ3RqeHB2Yjh3a2NpeXU0blNfWlNIUG42Y0JaWmdiVjJCOGxEN3dWSGhIb0JwSkMySnNvUlk?oc=5"
+        }
+      ],
+      "query": "schizofrenia"
+    },
+    {
+      "id": "7ba69b204767",
+      "title": "An chiarisce perchè si è astenuta sul secondo piano attuativo - Bastia.it",
+      "published": "2026-12-21T04:05:00+00:00",
+      "summary": "An chiarisce perchè si è astenuta sul secondo piano attuativo&nbsp;&nbsp;Bastia.it",
+      "sources": [
+        {
+          "name": "Bastia.it",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUmlUVWlUQm5ueDY2TmRmZDBWQjg1VTlvdWE3emd1MkZuM3pTMTk2LTVfT1AxWXpzOTRfT2ZKVzBHV25fMkZ2YmhNZlZnaVkwcnBuZV95blc2enJUcVZuNXdhem04RDVoc2paZUwwc0RjSS1wNTJhMURPZFE5OHFsMElGWHNGM2pxNWJBXzJxdzQ?oc=5"
+        }
+      ],
+      "query": "schizofrenia"
+    },
+    {
+      "id": "01d7c1a2ff87",
+      "title": "Aveva ucciso il padre e un amico in Italia: giovane condannato a TSO rientra in Olanda - 31mag",
+      "published": "2026-12-20T10:20:19+00:00",
+      "summary": "Aveva ucciso il padre e un amico in Italia: giovane condannato a TSO rientra in Olanda&nbsp;&nbsp;31mag",
+      "sources": [
+        {
+          "name": "31mag",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa21Vdk40aXN5ZGFXRVloZzh0YnhKVzFfNGVFOTJMU0FWOURqdmR1ZXVsUFUwb0VhaF81OHVoU21HM2lHbGRjeUlFSVJIMzdZalRPM1JTVFU0Y0NQZUJvdzRjOXhTbFRQTVF1TXNxX1EyZ3dVOGhiNHZ3WGVkTThFRllJaGE1bEVYbC05ck5OOXo3OTg5czB0LUlRdUcxdzdkejhwNXhDQWQ2WFU?oc=5"
+        }
+      ],
+      "query": "schizofrenia"
+    },
+    {
+      "id": "ad03c5ef0b0b",
+      "title": "Portal Biotech, il premio Nobel Thomas Südhof entra nel comitato scientifico - iMille",
+      "published": "2026-12-19T09:20:00+00:00",
+      "summary": "Portal Biotech, il premio Nobel Thomas Südhof entra nel comitato scientifico&nbsp;&nbsp;iMille",
+      "sources": [
+        {
+          "name": "iMille",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ3JxNm9kaDRqWk5YSTN6bkhCbEFtY0lBbWRaaF9ZMXN5THFobGFIRkVhZVBsWjAxd1FEZG1adUJCdHlHcENISHRHeTM3MzJTX0JHQzZ1Q2NjeHFuNlJfdU5xUU5IclFNZmpnWWp4cmRtcDZrc1RYRFQ3eUlXY0ptSEloSi1pOUxWZHJSak5MV0dVbW1wTDhuQ2ZMZm5aYXBfN3ZKdjdNa2h3WVVzamJv?oc=5"
+        }
+      ],
+      "query": "schizofrenia"
+    },
+    {
+      "id": "b5a64146fcd5",
+      "title": "Ucraina, il botta e risposta tra Giannini e Travaglio sugli aiuti a Kiev - LA7",
+      "published": "2026-12-18T22:28:54+00:00",
+      "summary": "Ucraina, il botta e risposta tra Giannini e Travaglio sugli aiuti a Kiev&nbsp;&nbsp;LA7",
+      "sources": [
+        {
+          "name": "LA7",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdTNDWmhfd2dUNWtnSk1CQ0plWGJ5YVZGeFBEU2NnUzVBQTlzQkY4TVM4cDZ1LXhhZGpZQ0tfa2ZaSmFkckI0YnNITFZZaUlRTlFmM1NzX0tVajlNR3pDOEhWRzl2NlU2SGhfRWpSRWhyUHhwWWpWd0U5b2VWYnNhc1RiS3BhSmV3R3RXYV9IR2FoeVNwaEJSeGtneTZGYmtnTllCNkdGanVDOUVUMUc1NHpBYlBZNUlpWmZqdS1LSk9BR25MdWR5S1ZwZC01R1c5UW5xMDVMX0tveW1OdDhJSXB1cWlZRjhTalBWOTFrUGlVdE0zTGZBZkZTMzRqY1pKUE5YbE91Uml2Q3AxSWNJczJzU3VidWFx?oc=5"
+        }
+      ],
+      "query": "schizofrenia"
+    },
+    {
+      "id": "2e6c77a19d18",
+      "title": "Ipotiroidismo non diagnosticato: morta 72enne. Asl di Frosinone e policlinico di Tor Vergata condannati a maxi risarcimento - RomaToday",
+      "published": "2026-12-18T18:30:00+00:00",
+      "summary": "Ipotiroidismo non diagnosticato: morta 72enne. Asl di Frosinone e policlinico di Tor Vergata condannati a maxi risarcimento&nbsp;&nbsp;RomaToday",
+      "sources": [
+        {
+          "name": "RomaToday",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUU9BNkw4a3hYblhLUENxM2hoNmh1d2pPb0FpMHNrNXBjRzZxYmpQV2xPYzZxNHcxbjJSNExzQ3dJSFZTcDJsQkZMTHZQb3M5VllWOHNVUTNsaXNsZVk4a0dGY3FVWHZnUTBqazd3a3AwR21vMDBDWE0tbm9oVGNieERKSE9jMXM?oc=5"
+        }
+      ],
+      "query": "scompenso cardiaco congestizio"
+    },
+    {
+      "id": "7d94c4f10b53",
+      "title": "Dalla prevenzione alla correzione dei difetti visivi: cosa offre la nuova clinica Vista Vision di Varese - VareseNoi",
+      "published": "2026-12-22T06:00:00+00:00",
+      "summary": "Dalla prevenzione alla correzione dei difetti visivi: cosa offre la nuova clinica Vista Vision di Varese&nbsp;&nbsp;VareseNoi",
+      "sources": [
+        {
+          "name": "VareseNoi",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNa1pVXy1lSzVUbXJmekxpRW8waFg3bjI4bl9KaUpGNW5WU3lORGZobjVDVUprVnhFTHZ2YWRsSGJDTm1VQm9WRzhfYTFzWG5FUEh0SUc1R0ZKZmlpZEdlNVN0dFRxaUM0R2QtaWlmc0ZJYV9VRmN0T2g4WHZhWF8yUzJiTXBNcVVMRzNZeDJ2c3dVbXRxQ1cxMU5GYkpQQnBRLXQ2THdJQUg4bG9MZHFZN3I0RU9jUml5WWU1cS1QNUJ4X1ctU1pnZHlRdC1QVDBvaGdqTktMdm9OWXNXSERwTi1xck1JYlVSMXNfdjIzcUI1S3k5ZXhuazdDX1c1UnBpZ1pGTEdnbGttZzZReDA5V1dvQdIBhgJBVV95cUxOMVYwUk5MUzhta3NXc0tMSXJPLXRmdWcxLU45SkxMN1ZaOUhxd044eEFmWWdpU1dBVUx6V1BfNmFGSVpxb2lqVWlheUI3eHM2T2h1b2JndE1EQnNZVzVERGw2QjdzWE9NUG1ZR1JXT3VYa2tUZXJsejBtREZkdGhCNUdkTG1tWnBVMmhuaVF2WWxzY3NnTk9IUDZra3Y4VnBDNVRWbTlMY2hVVXhVeTNpTVNLSW5QYkFETWR0eUU3ZjBtU0MzQ2xkN0pvYkNpLWFpRlZUdm5uYXpiU2t2OV9Ndk15OW81ekFwMXh0NTZYYTRFM1p1amhsMHYzT2laVU5CTzlBbUdB?oc=5"
+        }
+      ],
+      "query": "secchezza oculare"
+    },
+    {
+      "id": "f3bd9101fcdd",
+      "title": "OPPO Pad 6 F arriva in Italia come compagno ideale per lo studio e l’intrattenimento - TuttoAndroid",
+      "published": "2026-12-21T11:28:13+00:00",
+      "summary": "OPPO Pad 6 F arriva in Italia come compagno ideale per lo studio e l’intrattenimento&nbsp;&nbsp;TuttoAndroid",
+      "sources": [
+        {
+          "name": "TuttoAndroid",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOG5iQWpVbVpmMlozM1hnZUxxM0gtNHdFeXJfYXZwdGhPMEpmcnE4dUtEbW96V3NmbzM2amxwaEdpUTM2eVVGQWI4VmdVVXFlcHJaTlR0cnA4a2dreVdlYVcxQ1JPYVlSUHk0UFRSc0xrUGgzLVdGOHpFVWZJd0Q0dml0b3p5aWo3N25jNkk0VFo2bGVsMVpSTm14azdFRVFHYVRj?oc=5"
+        }
+      ],
+      "query": "secchezza oculare"
+    },
+    {
+      "id": "f1286c3ea892",
+      "title": "Oppo Pad 6 F: 12,6 pollici e 11.000 mAh, in promo lancio - CeoTech",
+      "published": "2026-12-21T09:57:27+00:00",
+      "summary": "Oppo Pad 6 F: 12,6 pollici e 11.000 mAh, in promo lancio&nbsp;&nbsp;CeoTech",
+      "sources": [
+        {
+          "name": "CeoTech",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY0xZRi02VzJTRTctSGVyS25JSE5xRmpOY0JQVlFfcEJ2ZGdNNFZ1b2tlTjFsbEZTNkpQN3VhQXBCY2owMUdRT3l5cW9lOWhTMGpFc3VHWFJsdWFoYTlUTGtRem9OLWhkb056a0EtWHdGNVdUeHRmeXdyNFQyVEh6YlFuUQ?oc=5"
+        }
+      ],
+      "query": "secchezza oculare"
+    },
+    {
+      "id": "9eefa2b3d811",
+      "title": "A causa del prolungato periodo di freddo intenso, sei gruppi di persone devono prestare particolare attenzione. - Vietnam.vn",
+      "published": "2026-12-21T07:39:58+00:00",
+      "summary": "A causa del prolungato periodo di freddo intenso, sei gruppi di persone devono prestare particolare attenzione.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPek1RZTNWaW1GV19mZHc1ZEpwd3dLRFhua29kM1pBMDBuMFFRQThvbnFXby02bTdKWlFMN2hKWGRfVmV4QjY5X3JyOEVEemtDWVZESFBKUDQteFdTNTZMTVpPelVnVnc5TnNrU3ZiU1VVMk5YZGJ2dlNLblBDeDhfcjRrN0pqLXFzaVgwZlln?oc=5"
+        }
+      ],
+      "query": "secchezza oculare"
+    },
+    {
+      "id": "f531b9746226",
+      "title": "Malattia di Sjögren grave, ok FDA alla prima terapia mirata - Sbircia la Notizia Magazine",
+      "published": "2026-12-19T22:02:00+00:00",
+      "summary": "Malattia di Sjögren grave, ok FDA alla prima terapia mirata&nbsp;&nbsp;Sbircia la Notizia Magazine",
+      "sources": [
+        {
+          "name": "Sbircia la Notizia Magazine",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT1VIZzRtNUtGZVVvQkJnRy00WFJwTHRlQ29JZnlNU1k0M2RldVlDSkFfREhuVFhGcFdKN2M5ZFUzQ2pTdGVSU1c0NFk1bXFVVFZFN3NneUEzLW5IWVNFdUVBM0RpQVBrcFA3cGYyanV2cEh6azczdHlZbUhpdHFJc3lXdVhRSUdvcHg3RHBfSk14cGxGTXdCclpqalkzVnNQMm1PaXdscw?oc=5"
+        }
+      ],
+      "query": "secchezza oculare"
+    },
+    {
+      "id": "b010a2e36985",
+      "title": "Affaticamento visivo da schermo, un aiuto dai rimedi naturali secondo la scienza - Tagmedicina.it",
+      "published": "2026-12-17T23:17:00+00:00",
+      "summary": "Affaticamento visivo da schermo, un aiuto dai rimedi naturali secondo la scienza&nbsp;&nbsp;Tagmedicina.it",
+      "sources": [
+        {
+          "name": "Tagmedicina.it",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQmp6cUx0bUpEeldEaXp1dDZFU0N1VEhPYlVxYzg2SUw0NzF5MWpnaE5GNHQ5cVRLbDU2WVFZOXRLYnpVc05JVnAwc1BPUWVDTERFeFZxZEFEM3NJT1UweFRtRVBRcmxZNUN1cDBhQmttN1d6X3c0S3RVSEM1a0pydU1CQjBkODFydmtBWV9Fbm82SDh2X3MtTFpnU0lObDJmclFNTDRoejJiSlFGUWJLZWE0Y1UtVDE3ekE?oc=5"
+        }
+      ],
+      "query": "secchezza oculare"
+    },
+    {
+      "id": "94b36f2c976c",
+      "title": "MADDALONI - Nasce la Soffio Di Vita Foundation – Sofia Di Vico Ets: sport e prevenzione al centro del progetto - CasertaFocus",
+      "published": "2026-12-23T19:36:22+00:00",
+      "summary": "MADDALONI - Nasce la Soffio Di Vita Foundation – Sofia Di Vico Ets: sport e prevenzione al centro del progetto&nbsp;&nbsp;CasertaFocus",
+      "sources": [
+        {
+          "name": "CasertaFocus",
+          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOX1ZTSHU0NERKRUJIOVVDNmpHNDRlQ1pSZ05ISGNkSUpCRHBYVFVHNjlNNS1TdzZZQ2lWNThtdFRiRmJoZUdEOW5ZRUxCTlJ4V3dfMlFvUlVVbUo3Q3RjQWpHUmhPWHowSTRNVnljdHpZWFEya0FSamtkZXdkOVJvc2J2Zm1ld2ZNem1IRXNqUVVrZ2hORWZjRFk4VVIwMURwSmRjd2sxbk5UY1FSZWVuNzVQRzBmVXM1VGhGd3M4bWliS0g1alB3cXZjT09KSWVZend2NWpoRldhSFRtXzJjbk5qMXRTN3NqdHNoSFhFT2p3cEJZb0dZaUdjWld3emR0T3NHMGVpNVJIQm5wUEZUNV9OSlZjbS1YYnc2MkIyWi1zMWN5V2ZmYm5ValVnZWV2SGxR?oc=5"
+        }
+      ],
+      "query": "shock anafilattico"
+    },
+    {
+      "id": "93b1fd292739",
+      "title": "Crescita lenta nei bambini: i genitori si stanno perdendo il \"periodo d'oro\"? - Vietnam.vn",
+      "published": "2026-12-23T11:19:03+00:00",
+      "summary": "Crescita lenta nei bambini: i genitori si stanno perdendo il \"periodo d'oro\"?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWks2ZGowU3VOUzRDTy05MTh0ZjNWV2gzYnM4M0tiUmw3V0lqalY5dF9FRnVWZFhsaU1BMHpTUm1ONjYxS2RCakVSV1BMaXdRaFVLQW9mT3FkX01CRVBfdllvb3dEdTA1XzNTNWFhTjhmZU03TGVNRlVKREJ2YkJaN0JBV3kxWnhCcmFmenFsWm9EYkxlQjMzZWdn?oc=5"
+        }
+      ],
+      "query": "shock anafilattico"
+    },
+    {
+      "id": "665615bd21d4",
+      "title": "Delitti in Paradiso 10-Mistero in ospedale su Rai 4 - Quotidiano Nazionale",
+      "published": "2026-12-23T00:05:54+00:00",
+      "summary": "Delitti in Paradiso 10-Mistero in ospedale su Rai 4&nbsp;&nbsp;Quotidiano Nazionale",
+      "sources": [
+        {
+          "name": "Quotidiano Nazionale",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMXNsQ053NWxocC0zdW1pVk1YNzVPMkZ1RnNpcDhYUW5zZ3d5V2hCYnJVR1JJZ3hzajE0M3B5MTNVdzc5Ny1rbWJDaDZUWTlpbU4tTVY0dmlmaXQ5UWt4MDZDbjVCTzJ1eTEzSnpmQUJmZElPY1FyS1k0OEFwblA1OHktandGTHcyakxsb2VycFEzQzdHNzdsbkZoRDMxTFVlbnc?oc=5"
+        }
+      ],
+      "query": "shock anafilattico"
+    },
+    {
+      "id": "b657b726b7b9",
+      "title": "In Un posto al sole va in scena il mistero della comanda scomparsa - Il Foglio",
+      "published": "2026-12-22T15:02:00+00:00",
+      "summary": "In Un posto al sole va in scena il mistero della comanda scomparsa&nbsp;&nbsp;Il Foglio",
+      "sources": [
+        {
+          "name": "Il Foglio",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNXzJXalpBclVxeHZmMTNEVEpZX2lBLWJFWDlfU0phT0pEZ2dQRUZFMXZHeDZReFRqQWpBb1BQUkV6bWxEZUFkWjBxY1ZYU0g2d01sZG95X25yWDJxdk9xdGhONmFKMzJIZnpYU2h2MklTS0diRVB1MWk5YUd5N01pMkVYYlBkY1lnVXdudEV3SFhrYzJYUEtfSDRsZFE3Tk1xbThXWDdhSXpwT0R4UjlUcGJUYkhBb2licGQ1TDRsajJMUUhD?oc=5"
+        }
+      ],
+      "query": "shock anafilattico"
+    },
+    {
+      "id": "1443eece52a1",
+      "title": "Larve del coleottero del cocco, una strana prelibatezza, ma attenzione ai potenziali rischi per la salute. - Vietnam.vn",
+      "published": "2026-12-21T02:04:38+00:00",
+      "summary": "Larve del coleottero del cocco, una strana prelibatezza, ma attenzione ai potenziali rischi per la salute.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0JxN1FJUHJ3UUhXdHFvbkxkaFdGb2JDV2J3RTFENnpZLUo0R2EwUDhhTTVVNVFKWUpxSXQzN05uVi1BT1ZHdWkwanUzem83VmhGU1AwUm9OTS1pbVNaZDBNWTVnM1c0aEJ6MVh4SjdZdEdYQzRUYUZKSVBYaWFnVDZHZTNLcVpXWDBmMzR5WC0?oc=5"
+        }
+      ],
+      "query": "shock anafilattico"
+    },
+    {
+      "id": "a185c2e1588c",
+      "title": "Coleottero del cocco: non solo danneggia le piantagioni di cocco, ma rappresenta anche un potenziale rischio per la salute. - Vietnam.vn",
+      "published": "2026-12-20T10:45:25+00:00",
+      "summary": "Coleottero del cocco: non solo danneggia le piantagioni di cocco, ma rappresenta anche un potenziale rischio per la salute.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWVhNR21tLXAwMUlObFlKZERxeHR3QnJGUXNpdmp0MkZKNUZ4M1BCRDBURUVDSHUxaTdvUU5PWHpfN2hJcUo1MjlyVlhzenFnbjZYQ1VjclBIWVdMWkI5Sjl2d0k2VzNvTUNFaXBKZE8wc0drOHp1UnZEaGhhdi00X09vY2tPT2djcHpRYnQ1X2VmWmdoNmVOeW5uaw?oc=5"
+        }
+      ],
+      "query": "shock anafilattico"
+    },
+    {
+      "id": "6a0a62e3b1e1",
+      "title": "Non sottovalutate il prurito dopo l'assunzione di farmaci; il rischio di shock anafilattico è potenzialmente letale. - Vietnam.vn",
+      "published": "2026-12-18T11:22:32+00:00",
+      "summary": "Non sottovalutate il prurito dopo l'assunzione di farmaci; il rischio di shock anafilattico è potenzialmente letale.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNkFYQVpFYUJGN0lycWFsekpGaDJ3eDNfTE9TNHRKUlRVMXlaRFpMeEU3ekdDYi0tS2FzVnJNSzFZY19DUlBQU3hBMW1SN3JHZEdkajlXX3h3U24wR2QxLWJfaGZKWFhQak9MOUw1eFJDekQ1NHNaRGN5TG1NS0dMZzJRZDQ2NktzS2l5UGhKT051YmJuN1U0VElEMzljOG1P?oc=5"
+        }
+      ],
+      "query": "shock anafilattico"
+    },
+    {
+      "id": "fdf6a9cd4561",
+      "title": "A \"L'ultima Traccia\", il mistero di Francesca Moretti - Rai.it",
+      "published": "2026-12-18T08:00:00+00:00",
+      "summary": "A \"L'ultima Traccia\", il mistero di Francesca Moretti&nbsp;&nbsp;Rai.it",
+      "sources": [
+        {
+          "name": "Rai.it",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTFBERVpuOTF4UVF5UFpKZVBvMVhoTTV0VUpNMTZNQms1M2c3UWZFaHppNC1KSG9acXJLSWRKajkyWmlTYl9TeUlpS19Bck5NRFVtUUZJd0EtOFZXQ1hEU3ZiUEpjNGs2V3V3ZlBtMi1GNV9UVHBzY3VCcV9iUlo1THI4SnVQbTB6T1p1b3BGSWxiQlgtdjdHUXI2eHV5X3VIWmZydGhIY19jZUQtLXZ1eXZibmlYLWF1dGZneVlDOHNRTWVvSjkxQ0Z3OGJGMkJGdVVMQU81aWg?oc=5"
+        }
+      ],
+      "query": "shock anafilattico"
+    },
+    {
+      "id": "9c8f171ac405",
+      "title": "SUEM 118, NOVITÀ - Il Veronese Magazine",
+      "published": "2026-12-17T09:56:37+00:00",
+      "summary": "SUEM 118, NOVITÀ&nbsp;&nbsp;Il Veronese Magazine",
+      "sources": [
+        {
+          "name": "Il Veronese Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LVmQyYVVHWXlueGloVm1xaWo0LTUzLUxqMzFTcldYX0VtSU5mcmtiZEZCcFdURUlnM00tQmNuNnl1OVY1cVoyaDRxblhrUDNSU2lkNXlGcllTaXVxZjlV?oc=5"
+        }
+      ],
+      "query": "shock anafilattico"
+    },
+    {
+      "id": "1600e6427e3c",
+      "title": "Il secondo cervello: l’incredibile anatomia del sistema nervoso enterico - Microbiologia Italia",
+      "published": "2026-12-23T07:48:33+00:00",
+      "summary": "Il secondo cervello: l’incredibile anatomia del sistema nervoso enterico&nbsp;&nbsp;Microbiologia Italia",
+      "sources": [
+        {
+          "name": "Microbiologia Italia",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUF1aDRGVGNFeUNXQVBRNHgtcV9fQVZWS1JIaVFnRHJ4dW9yV21mZTRfUDhtSjhRc19IeWNsRXNXQVNOcHBJX3lmNUFScVVRb2x3YllrYWxLak9HTnBaaXBvdUZBUEdzYUd5bVkzWEd5cjJWQlJ1anFxQnBFSDZDTS1ES05nc0JhSExWdXMxcnZFN2MybmVZRUV1SUU2dmtpd2c?oc=5"
+        }
+      ],
+      "query": "sindrome dell'intestino irritabile"
+    },
+    {
+      "id": "d4fc1f60cf5f",
+      "title": "Da Jensen Huang a Céline Dion e Katie Zacharia: 10 carriere finite in crisi e 10 seconde possibilità - Forbes Italia",
+      "published": "2026-12-23T13:07:07+00:00",
+      "summary": "Da Jensen Huang a Céline Dion e Katie Zacharia: 10 carriere finite in crisi e 10 seconde possibilità&nbsp;&nbsp;Forbes Italia",
+      "sources": [
+        {
+          "name": "Forbes Italia",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85cEpiODEzdUFKUDNacDI0ZXZtU0FycVJQWkVqeDdNcDR0dE45MzNvblZEYnd1d1Z5RkExazNhempKUjVLT2hyWXRHSjBYb1NWelp3TEFSNVRDYmNUUWhpaTNWUk13X05YeDVRWnMtSXFJRVpH?oc=5"
+        }
+      ],
+      "query": "sindrome della persona rigida"
+    },
+    {
+      "id": "90e42629af57",
+      "title": "Céline Dion omaggia il marito René Angélil nell’anniversario di nozze con un dolce messaggio - ELLE",
+      "published": "2026-12-21T19:39:17+00:00",
+      "summary": "Céline Dion omaggia il marito René Angélil nell’anniversario di nozze con un dolce messaggio&nbsp;&nbsp;ELLE",
+      "sources": [
+        {
+          "name": "ELLE",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmlOanpMTXo4TFVPWDFNTnZCRXo2THdCdVlKM0RwQjVWUkRRcXdBQklfVGxOQWwxWnJQUmVubUhmOGNEZWFqejNwQjRIalNoRC1fOTV6YlNCNG5oRnNhRkNuVERHMzlBR1ctY0ptRHQ4QW1ZRUppYWN6SXJoYXFMdVhLQTZ5S3RGZmZmZnNWeGRXUUREMGp5WnctODVlQ2RMb094bmRwSm9KMlBtdkwxM3lB?oc=5"
+        }
+      ],
+      "query": "sindrome della persona rigida"
+    },
+    {
+      "id": "ce966ece1836",
+      "title": "Oltre le CAR-T: una nuova terapia \"multi-bersaglio\" contro i tumori solidi - Focus.it",
+      "published": "2026-12-18T11:00:00+00:00",
+      "summary": "Oltre le CAR-T: una nuova terapia \"multi-bersaglio\" contro i tumori solidi&nbsp;&nbsp;Focus.it",
+      "sources": [
+        {
+          "name": "Focus.it",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeW5fdmhpTUZXMDJlU3ZuREU0TFo4MTdTYUVVTXVRcXh1QW1zcnNmQXhXVkpnZWN3V28tYVFud0VEc0JRSVlTLTRmakR1RDZFaG01WktCeDVHWlpUZzVielVhblNJbWhPS3dqM3RKaDA2MHV4U3dYdzZkN2o4UTU5MUlfWUdzRTZrekhYUTJFRWlyUHhMNEhJUGktQTg4NFhZZE55TDdHdkxwcXM?oc=5"
+        }
+      ],
+      "query": "sindrome della persona rigida"
+    },
+    {
+      "id": "bc1600785977",
+      "title": "Céline Dion torna su Prime Video con un nuovo documentario - Music-News.com",
+      "published": "2026-12-17T18:59:06+00:00",
+      "summary": "Céline Dion torna su Prime Video con un nuovo documentario&nbsp;&nbsp;Music-News.com",
+      "sources": [
+        {
+          "name": "Music-News.com",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTGVYc092Wk1jSG9aRUxWYW5zZ1p2THJpTFh3OTNxNFB1LWg3MVozTnMyQkVpNnBhZ1FqRW1QNkRwUFJaa1hVSXQ4QThzbmE2c2FlYURKbjJrTDVkM1kzZDRpTWpHOGZyZEVuT3RlemhaWkNfQTRxOWMwQWlZQ1p2MUJreFRweVZnVkYzRkFiR3YydUxfTzVHN0VwX1c1ZUNZaXRGa2NXWDMtNmIx?oc=5"
+        }
+      ],
+      "query": "sindrome della persona rigida"
+    },
+    {
+      "id": "146bd11e1b84",
+      "title": "Céline Dion: un film ispirato alla sua rinascita dopo la malattia - Radio Monte Carlo",
+      "published": "2026-12-17T13:29:57+00:00",
+      "summary": "Céline Dion: un film ispirato alla sua rinascita dopo la malattia&nbsp;&nbsp;Radio Monte Carlo",
+      "sources": [
+        {
+          "name": "Radio Monte Carlo",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMVlQNUdfYnNoc092aXp6b1NzVjBpVjEzY3Zra3pEbTBhYmRKeXFmVXR6VlNIa1RkZTdDNGdXcWVBc2ZJWExnX2gycHBEQ1dhWGlfclF4MVkzd3FNVkJhY2otVGNITC11Z2ZXY2w4R3dDQXlYYWRJWmR0d2Q2SXhaWDhkWmVRUDJtaFRHellJazFQYjY5TTBxWVBQQl9xZ9IBpgFBVV95cUxPLXhuZGlWSHh2azdEcVZxSW9kVFlIZWt1SElndXNCWDRBWW9fR1o2bVpFUFFXbzdPaWZQMURud214WFdlMy15bzg4S3lwbWotMW1FWmY0VVdXU1IxdFVkRkw0RnY4UG1hR3RqaWlzc0txeFVPQ0JERG1BWUZKVjJCYWYtc19mUU1Ba1VXVjJNWlFsRjJDR2NRd0NIVHpqZ0xRTUlJVjhB?oc=5"
+        }
+      ],
+      "query": "sindrome della persona rigida"
+    },
+    {
+      "id": "2fa94e7e9a53",
+      "title": "Céline Dion, il ritorno ai concerti di Parigi diventa un nuovo documentario su Prime Video - Zazoom Social News",
+      "published": "2026-12-17T12:40:27+00:00",
+      "summary": "Céline Dion, il ritorno ai concerti di Parigi diventa un nuovo documentario su Prime Video&nbsp;&nbsp;Zazoom Social News",
+      "sources": [
+        {
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOEJLdlVmT0xxOXJMZkNRMXBlUVJkSXhPd2VoQmJmQWxsS1lmVk9CZ0stSlhjM0FQSW9XbUxKbFo3bTdIV1J5NEZQamNNTnVUaVVrYnM0UzFOMEZFdTMyS09BU0tBYlZCYnhKNFZ5RFhRNkFQZTZ1S2NxcHkxQmxJTkVla2h6OE1kV3diREhCU1ljQXVUV04xZ2hqbDctYXVLWTg1dmh3MnJMSDFRbXZIbm9jX1YxRUFJSUxYUlc4OTlNWm1PS0Nhb2V0cHRncWE1MU9qdnJmMA?oc=5"
+        }
+      ],
+      "query": "sindrome della persona rigida"
+    },
+    {
+      "id": "2a5aa3a901ed",
+      "title": "Celine Dion: I Will Go On, in arrivo su Prime Video il documentario sul ritorno di Dion - Sky TG24",
+      "published": "2026-12-17T11:04:28+00:00",
+      "summary": "Celine Dion: I Will Go On, in arrivo su Prime Video il documentario sul ritorno di Dion&nbsp;&nbsp;Sky TG24",
+      "sources": [
+        {
+          "name": "Sky TG24",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON09CWmI5dlZmWkxSakhydGxsU0xaTWoxRHBnaXFxRUpNN1N1NVh3cjM3bU9UWmJXeVdWaDV2NjhMWGdpOWw4dU80dFluTXVBT1JhUGhoLVpWV2MzdzZ5aVFnWjFJMlpHSjc4M2RZcDNqTkpVSmxnVEYxckVqS2Z6d0t2WVdHVHdiR1B1b3FKSQ?oc=5"
+        }
+      ],
+      "query": "sindrome della persona rigida"
+    },
+    {
+      "id": "8a19fe206c65",
+      "title": "Céline Dion, il ritorno sul palco diventa un documentario: arriva “I Will Go On” - Radio Bruno",
+      "published": "2026-12-17T10:04:34+00:00",
+      "summary": "Céline Dion, il ritorno sul palco diventa un documentario: arriva “I Will Go On”&nbsp;&nbsp;Radio Bruno",
+      "sources": [
+        {
+          "name": "Radio Bruno",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMW5XQnRVYmt0V2hrdmdub3dpNl9kcW9abmk3X09sZGFjM1prb2pfSFlkVV9YMVdrMVJteUJ3UDJPWUVHLW9rQXVYWTkwTVFPUTlxWC02a1RnRWYtTV9PWk96Y1VXWW1MbnhQaFctSmdfT0hKeFpiVW9rMnB3SmVJR3d4aFhpaWV0RmFVY2lLeG9QNlRzYzlUeDM2c3Z3a0ZXdHpDZTh1YTlFaHNtc0FVcUpWSmotdzlWVXhPWTFFVWJlc3BGUTAzNVpn?oc=5"
+        }
+      ],
+      "query": "sindrome della persona rigida"
+    },
+    {
+      "id": "7ef306c0acec",
+      "title": "Celine Dion, il documentario sul ritorno dopo la malattia arriva su Prime Video - Tutto.TV",
+      "published": "2026-12-17T08:24:45+00:00",
+      "summary": "Celine Dion, il documentario sul ritorno dopo la malattia arriva su Prime Video&nbsp;&nbsp;Tutto.TV",
+      "sources": [
+        {
+          "name": "Tutto.TV",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRlJqWUNLdEJLRDhUeUNDTmpWS1AzakdVdUhNOFhGaVM1ZXpTRGJ2NGI1U1BBM2gzVkVUazJLckN4ZUF1cmhoWXcyZEpqaEZ0a0cxV29ueWN0TDFkQk5pSjYwcVE0U0xfMEhybGdTMzRwRmZuOEVzS2MzN1ZNWVFZemV0cWw1MEQzb1dyTlV2UQ?oc=5"
+        }
+      ],
+      "query": "sindrome della persona rigida"
+    },
+    {
+      "id": "f7ce9225b955",
+      "title": "Israele scopre una rara mutazione genetica che danneggia le cellule nervose. - Vietnam.vn",
+      "published": "2026-12-22T00:19:55+00:00",
+      "summary": "Israele scopre una rara mutazione genetica che danneggia le cellule nervose.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUZjaFhfOEZucjRXNXhZY3Y4TmtsektBUjNaYmpyM1lsc1lFZm53RmlFQVV5d2tDdFlMOTZ0S1dGRFk4Zm9wWWlleUFtcmtKcEtRcTI2V1MtMUNsVnJDVE1qYWlucm1uYWdBZ2xYdjhXd1d4MFBuTXJ1YmxuY1JtZ3g2WVRHdnYyNHBWaDJkQ0xWamo0Wnc?oc=5"
+        }
+      ],
+      "query": "sindrome di Keppen-Lubinsky"
+    }
+  ]
 }
