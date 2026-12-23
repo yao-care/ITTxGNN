@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Selegilina. 4 indicazioni previste."
 permalink: /news/selegilina/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Notizie su Selegilina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Selegilina?">
-<strong>Selegilina</strong> conta attualmente <strong>11 notizie</strong> e 4 indicazioni previste.
+<strong>Selegilina</strong> conta attualmente <strong>13 notizie</strong> e 4 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ Questa pagina combina le indicazioni previste dall’IA per Selegilina con le ul
 <p><a href="{{ '/drugs/selegilina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (11)
+## Notizie correlate (13)
+
+### [Roma-Juventus e la schizofrenia giallorossa](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWdpaHRWeVlmVmxacmQ2eno5MVVFS01Cb0Q0bjF5cE9JUmtjb3BCdl9NSXRsTXFKRTFDYk9fUGhWWEFYNDFUOUtpb2dzN2ItdVBFN1JtSk42cWJvNU9NMVh1b3lEUjdjbTJoeUc2RmM1TVpWbVI2djdycXNQS0MwYkU0aWxEbnBhdXRaWlNHUWZVbTR0c21xRjM3NkY5QVE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizofrenia</span>
+
+<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
+
+Fonte: [IlRomanista.eu](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWdpaHRWeVlmVmxacmQ2eno5MVVFS01Cb0Q0bjF5cE9JUmtjb3BCdl9NSXRsTXFKRTFDYk9fUGhWWEFYNDFUOUtpb2dzN2ItdVBFN1JtSk42cWJvNU9NMVh1b3lEUjdjbTJoeUc2RmM1TVpWbVI2djdycXNQS0MwYkU0aWxEbnBhdXRaWlNHUWZVbTR0c21xRjM3NkY5QVE?oc=5)
+
+---
+
+### [All'ex Lakers Shannon Brown è stata diagnosticata la schizofrenia: il preoccupante video online](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa01fM0ctajNjTTB4SjQ0WlhKaWVqSXhRa19SSmNtZXRteXJHRk1XdkpXYVJQZGhNQXA1MGhWLU40ZjZZeS11VHk0TlUyUjRCa19zLWpqTndHdHVIdVVkVER2ZHluNVd4TDEtSHRlYWNQaG81aXlBNEg2TjVhV2ZlcEd1Q0JJMWV4SDc1Q25VbkZ0M1lDcm9DZnM4aHN4WF94S0U2OU83aWZGQTdJZm85Q2dPa0RJeHJ2RTR4M3UwcTRsUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizofrenia</span>
+
+<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
+
+Fonte: [BasketUniverso](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa01fM0ctajNjTTB4SjQ0WlhKaWVqSXhRa19SSmNtZXRteXJHRk1XdkpXYVJQZGhNQXA1MGhWLU40ZjZZeS11VHk0TlUyUjRCa19zLWpqTndHdHVIdVVkVER2ZHluNVd4TDEtSHRlYWNQaG81aXlBNEg2TjVhV2ZlcEd1Q0JJMWV4SDc1Q25VbkZ0M1lDcm9DZnM4aHN4WF94S0U2OU83aWZGQTdJZm85Q2dPa0RJeHJ2RTR4M3UwcTRsUQ?oc=5)
+
+---
 
 ### [Consorzio FG/4, Sgarro, «Una schizofrenia amministrativa che rischia di costare cara»](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPXzNEWFVPS29LVkxUVTJILVg1dGlIVnBzaU41RkJZMXU3QUhRdVhMa3JPRjlCTVBZZHM2U3pjNFEzeXVrRDdYdFo5MFl1WV9oR1JqUUlkYU8xeUpwWGFjSlpmSTIwRFpoZG1ZOVAycmJDajJkT1hRbzRxbnl5S2hDeEdkcVFBSXdYNXpDV3dYMHZpUEtKQnBUS1dKR0xsa3RaaEZSWm1RVVQ5eC1oWUVVZUFzUUFVNll6UGI1b0w4VmM?oc=5)
 

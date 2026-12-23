@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Moxifloxacin. 9 indicazioni previste."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Notizie su Moxifloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Moxifloxacin?">
-<strong>Moxifloxacin</strong> conta attualmente <strong>44 notizie</strong> e 9 indicazioni previste.
+<strong>Moxifloxacin</strong> conta attualmente <strong>48 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Questa pagina combina le indicazioni previste dall’IA per Moxifloxacin con le 
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (44)
+## Notizie correlate (48)
+
+### [Polmonite, riconoscerla in tempo per curarla meglio: il nuovo progetto dello Spallanzani con i medici di famiglia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd2NMUlRDc29oYVQxOHB0Q3VqTWg3bmRGMFp5U2hJV3VlV2EwNFIyUVhsb0E0OHFJemVTUHZyUWgtdWRXXzhCLVRJSmpnQzg0TVdIbkxxTVJyYWpTUnIyWUJ1eEMzNl9fYkxiam9sdmRPcC1nb2VsRjdsNXJ5M3RWSHZVRjdaMUxHQUpnVWhELUhyNHdWdUhTc01uUThRbzdYVHJpNG40Vk4ySmZwZkd2RVVpTEU4ZmQ0YmxUdWdna3prNXRQaVoxUUxaNkx0bVZUc0tWZmJDZGtnN2xaU0tUUk9hRnFwS2hFWkVV0gHzAUFVX3lxTE8zYnBMSXZUVTVjOWNxc1ozUkxlQlktbWpyZS1JRTc0OHo3bWFwLVBKZ2lqZWdaVmdNMW10dWZfMTBpR3NRTHd5Mlg4Sms1alQ5UkRSN0Y5UzlfaVNSdm1TdnZ0WmVnVVVydWNITy13U1NTZlRsR2kwc0pNb0JBY3VodjJzTm90Y2VqUWwwZjVyTTFrMTBoUEVNZkllZ3ZGNFBEd3lTSEZiODY2SDJSSU9jTmt5d0c5anlKclE2UTJ2VTlfeER5X0xYeVZrdGF0ZDY0VFZNRTBqV29hRHRMeUFaYnhoRWtDMFEyeVM4OXEwUWVrUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [MeteoWeb](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd2NMUlRDc29oYVQxOHB0Q3VqTWg3bmRGMFp5U2hJV3VlV2EwNFIyUVhsb0E0OHFJemVTUHZyUWgtdWRXXzhCLVRJSmpnQzg0TVdIbkxxTVJyYWpTUnIyWUJ1eEMzNl9fYkxiam9sdmRPcC1nb2VsRjdsNXJ5M3RWSHZVRjdaMUxHQUpnVWhELUhyNHdWdUhTc01uUThRbzdYVHJpNG40Vk4ySmZwZkd2RVVpTEU4ZmQ0YmxUdWdna3prNXRQaVoxUUxaNkx0bVZUc0tWZmJDZGtnN2xaU0tUUk9hRnFwS2hFWkVV0gHzAUFVX3lxTE8zYnBMSXZUVTVjOWNxc1ozUkxlQlktbWpyZS1JRTc0OHo3bWFwLVBKZ2lqZWdaVmdNMW10dWZfMTBpR3NRTHd5Mlg4Sms1alQ5UkRSN0Y5UzlfaVNSdm1TdnZ0WmVnVVVydWNITy13U1NTZlRsR2kwc0pNb0JBY3VodjJzTm90Y2VqUWwwZjVyTTFrMTBoUEVNZkllZ3ZGNFBEd3lTSEZiODY2SDJSSU9jTmt5d0c5anlKclE2UTJ2VTlfeER5X0xYeVZrdGF0ZDY0VFZNRTBqV29hRHRMeUFaYnhoRWtDMFEyeVM4OXEwUWVrUQ?oc=5)
+
+---
+
+### [Mers in Cina, Bassetti spiega il "coronavirus dei cammelli": "Alta mortalità, dà un quadro di polmonite"](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZGNickRCSWxYLUJiQlJVbGloX2NjRnowU0c5a2M4Y1p4M1dZeGpLMlJGZHZuSkZNcDdrcnc2V25lbmZxdWxoVWkzR2tKUnJoNVJGOXFrUER3alpLMTRFUEVzQlp1Nl9MNm9BOGhPV2Y4TVJ1LVAwaUZUMzRiT2NJSEtZZ2ZBVHg0N1Yza3dWUk83TS1qcmViYzVyaDVPUUszdjJMck0yTXBHNEtGRnl0MjA2bV9wZmo5aXpSUlhYZFI1MWZjblpNN05ERUtqY21reXg40gHYAUFVX3lxTE5UT2ZSeU52aEM1Uy1oallGZF90TlhUNVBHY1ZaN2dlR1JqM21fTDdEa3FMOG1NZndubF90VU9TS0YwTC1kVVhCSVBkeU5VMVFHNmRmX1FkY01HUkIzSklqMmJDZEdVUXM0b1VSOEFEbG85Q3VRQUphN3pBZkp2WjlXb0g0M3ZfUkQ3cHI1cXdkNkNXZnFYYjdRdHJaNlVxMXBZR09zOWIybUdEcjN6WUsxd1E3NmF4dHYtNTdFVWhVeG11bEtTeEM0R29RNXR1VzFXQ1diTDZYRw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Virgilio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZGNickRCSWxYLUJiQlJVbGloX2NjRnowU0c5a2M4Y1p4M1dZeGpLMlJGZHZuSkZNcDdrcnc2V25lbmZxdWxoVWkzR2tKUnJoNVJGOXFrUER3alpLMTRFUEVzQlp1Nl9MNm9BOGhPV2Y4TVJ1LVAwaUZUMzRiT2NJSEtZZ2ZBVHg0N1Yza3dWUk83TS1qcmViYzVyaDVPUUszdjJMck0yTXBHNEtGRnl0MjA2bV9wZmo5aXpSUlhYZFI1MWZjblpNN05ERUtqY21reXg40gHYAUFVX3lxTE5UT2ZSeU52aEM1Uy1oallGZF90TlhUNVBHY1ZaN2dlR1JqM21fTDdEa3FMOG1NZndubF90VU9TS0YwTC1kVVhCSVBkeU5VMVFHNmRmX1FkY01HUkIzSklqMmJDZEdVUXM0b1VSOEFEbG85Q3VRQUphN3pBZkp2WjlXb0g0M3ZfUkQ3cHI1cXdkNkNXZnFYYjdRdHJaNlVxMXBZR09zOWIybUdEcjN6WUsxd1E3NmF4dHYtNTdFVWhVeG11bEtTeEM0R29RNXR1VzFXQ1diTDZYRw?oc=5)
+
+---
 
 ### [Tumori del sangue, così le cellule malate ingannano il sistema immunitario - Libero Quotidiano](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVV4em1OTDdNRElobFNXUHNMUVpvR3JtcWlKMGlwRE00SHNydFFkRnVpamdZN0tjWF9aZzNHdWhRV2tkOWNSanRjTFpoQTM2dy1YQS1mT0xNQ2xBajdyLUozeDRpTjdOc2g2dF9zY1hrc1gzSkNqTTNDMmtlbXZYS1gwYmppSWtaTTZGb05NY1B2aVRnenF3bU1jUjRuRk9ESzdtQ2thYnBvVVZScXdING16QU9LTVV6OHc?oc=5)
 
@@ -50,6 +70,26 @@ Questa pagina combina le indicazioni previste dall’IA per Moxifloxacin con le 
 <span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
 
 Fonte: [Libero Quotidiano](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVV4em1OTDdNRElobFNXUHNMUVpvR3JtcWlKMGlwRE00SHNydFFkRnVpamdZN0tjWF9aZzNHdWhRV2tkOWNSanRjTFpoQTM2dy1YQS1mT0xNQ2xBajdyLUozeDRpTjdOc2g2dF9zY1hrc1gzSkNqTTNDMmtlbXZYS1gwYmppSWtaTTZGb05NY1B2aVRnenF3bU1jUjRuRk9ESzdtQ2thYnBvVVZScXdING16QU9LTVV6OHc?oc=5)
+
+---
+
+### [“Respiro male, non sto bene aiutami”. Antonio d’urgenza in ospedale: “Ha la polmonite” - Quinto Potere](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWRTcHBZYV84alpQLWVlVzc5QWNYcURKU3I1S3JfVGNxZWlRbERialUzLW9pMTRxY1pGbUJLdEEzSWJ6RTdicEVRcm9oYk5JUE5YSGpQcTg2SmNDMHhOVTM2WnktMl8ybjM4cV9jWjNqUXM4MTRuSE9QeFVyYnZVS3FOSGQ3ejQ4WXJ0UFlJMmMyc25NY2ZCVW00OVJVbE5PMTZZMmN4N19WcVk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Quinto Potere](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWRTcHBZYV84alpQLWVlVzc5QWNYcURKU3I1S3JfVGNxZWlRbERialUzLW9pMTRxY1pGbUJLdEEzSWJ6RTdicEVRcm9oYk5JUE5YSGpQcTg2SmNDMHhOVTM2WnktMl8ybjM4cV9jWjNqUXM4MTRuSE9QeFVyYnZVS3FOSGQ3ejQ4WXJ0UFlJMmMyc25NY2ZCVW00OVJVbE5PMTZZMmN4N19WcVk?oc=5)
+
+---
+
+### [Covid, Matteo Bassetti: "In ospedale abbiamo ricoverati con la polmonite esattamente come nel 2020"](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUVhoRzhnS3pzd2VfOGNzVjBoTmROZkpIaEMwbjBfdnZBSTZUZWRCYS0zRWlrTDZkSk5TTF9TTHBMbzY0V2Z5T29FRGw2bEY3aVl5YmItejdpb2JBTURSeWdBWFdqVTBma01CS3lTTFA2RGNPR1N5UjFjaHdqcjZSMm9ZSmM0Vm1zc04yLTVUWUpYUHJmRTFiTUUwN3ZJU3V2VXZVRHI3N3hFNXZLa2MzM1AyQ2lwT2VHZEFYRjQxMWRLbU1yMDBfdUdBTmY?oc=5)
+
+2026-12-22 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Agenpress](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUVhoRzhnS3pzd2VfOGNzVjBoTmROZkpIaEMwbjBfdnZBSTZUZWRCYS0zRWlrTDZkSk5TTF9TTHBMbzY0V2Z5T29FRGw2bEY3aVl5YmItejdpb2JBTURSeWdBWFdqVTBma01CS3lTTFA2RGNPR1N5UjFjaHdqcjZSMm9ZSmM0Vm1zc04yLTVUWUpYUHJmRTFiTUUwN3ZJU3V2VXZVRHI3N3hFNXZLa2MzM1AyQ2lwT2VHZEFYRjQxMWRLbU1yMDBfdUdBTmY?oc=5)
 
 ---
 

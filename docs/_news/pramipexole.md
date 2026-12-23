@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Pramipexole. 10 indicazioni previste."
 permalink: /news/pramipexole/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Notizie su Pramipexole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Pramipexole?">
-<strong>Pramipexole</strong> conta attualmente <strong>40 notizie</strong> e 10 indicazioni previste.
+<strong>Pramipexole</strong> conta attualmente <strong>42 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Questa pagina combina le indicazioni previste dall’IA per Pramipexole con le u
 <p><a href="{{ '/drugs/pramipexole/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (40)
+## Notizie correlate (42)
+
+### [Roma-Juventus e la schizofrenia giallorossa](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWdpaHRWeVlmVmxacmQ2eno5MVVFS01Cb0Q0bjF5cE9JUmtjb3BCdl9NSXRsTXFKRTFDYk9fUGhWWEFYNDFUOUtpb2dzN2ItdVBFN1JtSk42cWJvNU9NMVh1b3lEUjdjbTJoeUc2RmM1TVpWbVI2djdycXNQS0MwYkU0aWxEbnBhdXRaWlNHUWZVbTR0c21xRjM3NkY5QVE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizofrenia</span>
+
+<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
+
+Fonte: [IlRomanista.eu](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWdpaHRWeVlmVmxacmQ2eno5MVVFS01Cb0Q0bjF5cE9JUmtjb3BCdl9NSXRsTXFKRTFDYk9fUGhWWEFYNDFUOUtpb2dzN2ItdVBFN1JtSk42cWJvNU9NMVh1b3lEUjdjbTJoeUc2RmM1TVpWbVI2djdycXNQS0MwYkU0aWxEbnBhdXRaWlNHUWZVbTR0c21xRjM3NkY5QVE?oc=5)
+
+---
+
+### [All'ex Lakers Shannon Brown è stata diagnosticata la schizofrenia: il preoccupante video online](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa01fM0ctajNjTTB4SjQ0WlhKaWVqSXhRa19SSmNtZXRteXJHRk1XdkpXYVJQZGhNQXA1MGhWLU40ZjZZeS11VHk0TlUyUjRCa19zLWpqTndHdHVIdVVkVER2ZHluNVd4TDEtSHRlYWNQaG81aXlBNEg2TjVhV2ZlcEd1Q0JJMWV4SDc1Q25VbkZ0M1lDcm9DZnM4aHN4WF94S0U2OU83aWZGQTdJZm85Q2dPa0RJeHJ2RTR4M3UwcTRsUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizofrenia</span>
+
+<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
+
+Fonte: [BasketUniverso](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa01fM0ctajNjTTB4SjQ0WlhKaWVqSXhRa19SSmNtZXRteXJHRk1XdkpXYVJQZGhNQXA1MGhWLU40ZjZZeS11VHk0TlUyUjRCa19zLWpqTndHdHVIdVVkVER2ZHluNVd4TDEtSHRlYWNQaG81aXlBNEg2TjVhV2ZlcEd1Q0JJMWV4SDc1Q25VbkZ0M1lDcm9DZnM4aHN4WF94S0U2OU83aWZGQTdJZm85Q2dPa0RJeHJ2RTR4M3UwcTRsUQ?oc=5)
+
+---
 
 ### [ADHD, autismo e disturbi cognitivi: la ASL Roma 3 apre un nuovo servizio per gli adulti - Abitare A Roma](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmpYNW5FekZQMXdjNnZGcTlaR2ZJMHlmS2tKWjlHSll2RFlnS293UTRicEY3NnYybDlhazlhVTgzaFl3dnlhQlRwdGlLMlEySUw1TE56YVBmb1M2TzFjOHFwQnB1M3N5bm01ZndVRGtyb2o0WVJmWGIxai11dk9PTkc3bmFpTUtrWHJiNjNMMnFvSmJUSFBuZFRueXRNTEpKbklqVVpGdkRYRGFWd3Bv?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Lipegfilgrastim. 5 indicazioni previste."
 permalink: /news/lipegfilgrastim/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Notizie su Lipegfilgrastim
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Lipegfilgrastim?">
-<strong>Lipegfilgrastim</strong> conta attualmente <strong>12 notizie</strong> e 5 indicazioni previste.
+<strong>Lipegfilgrastim</strong> conta attualmente <strong>13 notizie</strong> e 5 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Questa pagina combina le indicazioni previste dall’IA per Lipegfilgrastim con 
 <p><a href="{{ '/drugs/lipegfilgrastim/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (12)
+## Notizie correlate (13)
+
+### [La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxOc0xpTWk2SUxVbVVKRmhwR2VFZFk4aDk3aEpjNDA1WG9GVXZKdzBxa2JpaVFRUjVOcjl4alJVQmFaWnFCc1p4VF9IbVBwMFhtNVJrVEQ4V0lJTDY2TFMwT0w3VDZueW9CTWtTRnYza0NmSE1vUmFXVm9PNWcxenZlMWhrLUNuYk94MjM5SXBZcEF4czhrajNxdGpUZ2hQM2pxeUxmbENmeWZUQzgzeUFkNFlmOThOakJtQXc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">retinopatia diabetica</span>
+
+<span class="news-basis">Collegamento: “retinopatia diabetica” → indicazione prevista «diabetic retinopathy» (L5)</span>
+
+Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxOc0xpTWk2SUxVbVVKRmhwR2VFZFk4aDk3aEpjNDA1WG9GVXZKdzBxa2JpaVFRUjVOcjl4alJVQmFaWnFCc1p4VF9IbVBwMFhtNVJrVEQ4V0lJTDY2TFMwT0w3VDZueW9CTWtTRnYza0NmSE1vUmFXVm9PNWcxenZlMWhrLUNuYk94MjM5SXBZcEF4czhrajNxdGpUZ2hQM2pxeUxmbENmeWZUQzgzeUFkNFlmOThOakJtQXc?oc=5)
+
+---
 
 ### [La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZEtab1VIY2ZNc01nOEpRUF9VT0Y1LTd4dHdJSUNPWUlBSDFRUXpselA0ZnpWZnlKVTZtTk42aWpCUlZoSndQQzM4OHNHQnZDREdSUDMtd2RaSGZmQ2ZuOFZ1aURDWVl1ZzlRSVZaSndYeEp1WjNHNTc0TzEybTRRb0U1dlc0VF96MVBzdnp2VmNyM3BjVnZnTkN3Y1NWRmNFdmZwOUFPc21kbndZZ0pEbEYySFJNVGc4bFE?oc=5)
 

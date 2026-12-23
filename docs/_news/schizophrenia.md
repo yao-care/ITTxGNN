@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su schizofrenia (schizophrenia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su schizofrenia (schizophrenia). 11 notizie, 12 farmaci correlati."
+description: "Notizie sulla salute su schizofrenia (schizophrenia). 13 notizie, 12 farmaci correlati."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Notizie su schizofrenia (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano schizofrenia (schizophrenia)?">
-<strong>schizofrenia (schizophrenia)</strong> conta attualmente <strong>11 notizie</strong> e 12 farmaci correlati.
+<strong>schizofrenia (schizophrenia)</strong> conta attualmente <strong>13 notizie</strong> e 12 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -48,7 +48,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «schizofreni
 </ul>
 </div>
 
-## Notizie correlate (11)
+## Notizie correlate (13)
+
+### [Roma-Juventus e la schizofrenia giallorossa](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWdpaHRWeVlmVmxacmQ2eno5MVVFS01Cb0Q0bjF5cE9JUmtjb3BCdl9NSXRsTXFKRTFDYk9fUGhWWEFYNDFUOUtpb2dzN2ItdVBFN1JtSk42cWJvNU9NMVh1b3lEUjdjbTJoeUc2RmM1TVpWbVI2djdycXNQS0MwYkU0aWxEbnBhdXRaWlNHUWZVbTR0c21xRjM3NkY5QVE?oc=5)
+
+2026-12-23
+
+Fonte: [IlRomanista.eu](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWdpaHRWeVlmVmxacmQ2eno5MVVFS01Cb0Q0bjF5cE9JUmtjb3BCdl9NSXRsTXFKRTFDYk9fUGhWWEFYNDFUOUtpb2dzN2ItdVBFN1JtSk42cWJvNU9NMVh1b3lEUjdjbTJoeUc2RmM1TVpWbVI2djdycXNQS0MwYkU0aWxEbnBhdXRaWlNHUWZVbTR0c21xRjM3NkY5QVE?oc=5)
+
+---
+
+### [All'ex Lakers Shannon Brown è stata diagnosticata la schizofrenia: il preoccupante video online](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa01fM0ctajNjTTB4SjQ0WlhKaWVqSXhRa19SSmNtZXRteXJHRk1XdkpXYVJQZGhNQXA1MGhWLU40ZjZZeS11VHk0TlUyUjRCa19zLWpqTndHdHVIdVVkVER2ZHluNVd4TDEtSHRlYWNQaG81aXlBNEg2TjVhV2ZlcEd1Q0JJMWV4SDc1Q25VbkZ0M1lDcm9DZnM4aHN4WF94S0U2OU83aWZGQTdJZm85Q2dPa0RJeHJ2RTR4M3UwcTRsUQ?oc=5)
+
+2026-12-22
+
+Fonte: [BasketUniverso](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa01fM0ctajNjTTB4SjQ0WlhKaWVqSXhRa19SSmNtZXRteXJHRk1XdkpXYVJQZGhNQXA1MGhWLU40ZjZZeS11VHk0TlUyUjRCa19zLWpqTndHdHVIdVVkVER2ZHluNVd4TDEtSHRlYWNQaG81aXlBNEg2TjVhV2ZlcEd1Q0JJMWV4SDc1Q25VbkZ0M1lDcm9DZnM4aHN4WF94S0U2OU83aWZGQTdJZm85Q2dPa0RJeHJ2RTR4M3UwcTRsUQ?oc=5)
+
+---
 
 ### [Consorzio FG/4, Sgarro, «Una schizofrenia amministrativa che rischia di costare cara»](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPXzNEWFVPS29LVkxUVTJILVg1dGlIVnBzaU41RkJZMXU3QUhRdVhMa3JPRjlCTVBZZHM2U3pjNFEzeXVrRDdYdFo5MFl1WV9oR1JqUUlkYU8xeUpwWGFjSlpmSTIwRFpoZG1ZOVAycmJDajJkT1hRbzRxbnl5S2hDeEdkcVFBSXdYNXpDV3dYMHZpUEtKQnBUS1dKR0xsa3RaaEZSWm1RVVQ5eC1oWUVVZUFzUUFVNll6UGI1b0w4VmM?oc=5)
 

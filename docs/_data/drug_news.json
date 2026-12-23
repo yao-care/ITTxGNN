@@ -83,7 +83,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "Notizie su salmonella (salmonellosis)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/aminophylline/": [
@@ -175,12 +175,12 @@
     {
       "url": "/news/apomorphine/",
       "title": "Notizie su Apomorphine",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/atomoxetina/": [
@@ -332,24 +332,24 @@
     {
       "url": "/news/bromocriptina/",
       "title": "Notizie su Bromocriptina",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/bromocriptine/": [
     {
       "url": "/news/bromocriptine/",
       "title": "Notizie su Bromocriptine",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/budesonide/": [
@@ -426,12 +426,12 @@
     {
       "url": "/news/cefazolin/",
       "title": "Notizie su Cefazolin",
-      "count": 32
+      "count": 36
     },
     {
       "url": "/news/pneumonia/",
       "title": "Notizie su polmonite (pneumonia)",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/bronchitis/",
@@ -455,12 +455,12 @@
     {
       "url": "/news/cefprozil/",
       "title": "Notizie su Cefprozil",
-      "count": 24
+      "count": 28
     },
     {
       "url": "/news/pneumonia/",
       "title": "Notizie su polmonite (pneumonia)",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/urinary-tract-infection/",
@@ -670,12 +670,12 @@
     {
       "url": "/news/denosumab/",
       "title": "Notizie su Denosumab",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Notizie su retinopatia diabetica (diabetic retinopathy)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/dienogest/": [
@@ -1437,12 +1437,12 @@
     {
       "url": "/news/lipegfilgrastim/",
       "title": "Notizie su Lipegfilgrastim",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Notizie su retinopatia diabetica (diabetic retinopathy)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/lomitapide/": [
@@ -1726,17 +1726,17 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Notizie su Moxifloxacin",
-      "count": 44
+      "count": 48
+    },
+    {
+      "url": "/news/pneumonia/",
+      "title": "Notizie su polmonite (pneumonia)",
+      "count": 25
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "Notizie su tumori del sangue (hematopoietic and lymphoid system neoplasm)",
       "count": 22
-    },
-    {
-      "url": "/news/pneumonia/",
-      "title": "Notizie su polmonite (pneumonia)",
-      "count": 21
     },
     {
       "url": "/news/peritonitis/",
@@ -1866,24 +1866,24 @@
     {
       "url": "/news/orfenadrina/",
       "title": "Notizie su Orfenadrina",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/orphenadrine/": [
     {
       "url": "/news/orphenadrine/",
       "title": "Notizie su Orphenadrine",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/oxacillin/": [
@@ -1919,12 +1919,12 @@
     {
       "url": "/news/pegfilgrastim/",
       "title": "Notizie su Pegfilgrastim",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Notizie su retinopatia diabetica (diabetic retinopathy)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/periciazina/": [
@@ -2025,7 +2025,7 @@
     {
       "url": "/news/pramipexole/",
       "title": "Notizie su Pramipexole",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2035,7 +2035,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/prasugrel/": [
@@ -2322,7 +2322,7 @@
     {
       "url": "/news/ropinirole/",
       "title": "Notizie su Ropinirole",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2332,14 +2332,14 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/rotigotina/": [
     {
       "url": "/news/rotigotina/",
       "title": "Notizie su Rotigotina",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2349,14 +2349,14 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Notizie su Rotigotine",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2366,7 +2366,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/roxadustat/": [
@@ -2472,24 +2472,24 @@
     {
       "url": "/news/selegilina/",
       "title": "Notizie su Selegilina",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/selegiline/": [
     {
       "url": "/news/selegiline/",
       "title": "Notizie su Selegiline",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/siponimod/": [
@@ -2759,12 +2759,12 @@
     {
       "url": "/news/trifluoperazine/",
       "title": "Notizie su Trifluoperazine",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/urofollitropin/": [
@@ -2827,7 +2827,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "Notizie su salmonella (salmonellosis)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/vancomycin/": [
@@ -2844,7 +2844,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "Notizie su salmonella (salmonellosis)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/vareniclina/": [
