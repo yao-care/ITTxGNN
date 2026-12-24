@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Valsartan. 6 indicazioni previste."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Notizie su Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Valsartan?">
-<strong>Valsartan</strong> conta attualmente <strong>25 notizie</strong> e 6 indicazioni previste.
+<strong>Valsartan</strong> conta attualmente <strong>26 notizie</strong> e 6 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Questa pagina combina le indicazioni previste dall’IA per Valsartan con le ult
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (25)
+## Notizie correlate (26)
 
 ### [Pressione alta nonostante i farmaci: come capire se la cura funziona davvero](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWTB4bGJ5WWlXeFVrUzNfckRoV0RkQXVJZkpDYzdwSWR5UWMwenhqMk90NVQ2XzY1YlVoTjRudG9EZTV0dHpaeS15Y1dDQXNBcC1IWHJ1X3hHVzBLZ0xuYkhRRHNvTU8tZHVaY0dyeG5VamZLMXlXV2dBWGlBR2lxNlFQZUQwWW0zbktVdjZHbjI4aFlxWWxETXdpMjdJMlVWUkZNSnhXWE05d3JDOEF3WWVGQkRxRWhpQmhtTEFEcFNHUWVrRUNKMUtuZHEyV21G?oc=5)
 
@@ -57,6 +57,16 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWTB4b
 <span class="news-basis">Collegamento: “pressione alta” → indicazione originale</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMizwFBVV95cUxNRmZLaGxzWVJWUXdlZFVzclpsQWpsVS01UjlYZWcwNkFJcE85ZWJhc3pkcXlHcE1Gdll1WXJxYl8tWGFucnZ0dDhwc3RnckdIWnh6YkZLVTEyekNQclU4UEhfYUU5ZG5TTzZJek5iQXNVdUI3NllrZUllanplSlBTZVdtZ3hTUXJlYVhSa3dpbUxZMmhoUmVsalU4VkhaQWkwOUlKMElWelE0UHNvdFpXbjY5X21XVk9pYjJGNDhvdU5qMmQ2N29WS2JvSTFvajg?oc=5)
+
+---
+
+### [L'ospedale generale della città di Can Tho lancia un programma per il controllo dell'ipertensione e del diabete.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN3E0anF3UlRlbjU0djl6YnFMajZmSGJXa3dxR1Z1STlRTUpFTFN4a09OckUtQnAwdzg4RWhBckllU3JZMmFGdzBVMkJ4TWJnSl9LNWVBc2ZGbGxuU3pCaE53ZllxVWVDOGtsdGJhaEtHOW5xblVrN2NNekNZZTdXLWNJWGdBWTRpMURNcEZYOWloSGFjeGt6UDJYT25SWEtCZUJOTmNucl9Cd3piWnZTa0VXRG0yYkI4Z3A4?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">ipertensione</span>
+
+<span class="news-basis">Collegamento: “ipertensione” → indicazione originale</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN3E0anF3UlRlbjU0djl6YnFMajZmSGJXa3dxR1Z1STlRTUpFTFN4a09OckUtQnAwdzg4RWhBckllU3JZMmFGdzBVMkJ4TWJnSl9LNWVBc2ZGbGxuU3pCaE53ZllxVWVDOGtsdGJhaEtHOW5xblVrN2NNekNZZTdXLWNJWGdBWTRpMURNcEZYOWloSGFjeGt6UDJYT25SWEtCZUJOTmNucl9Cd3piWnZTa0VXRG0yYkI4Z3A4?oc=5)
 
 ---
 

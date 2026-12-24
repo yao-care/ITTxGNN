@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su dermatite (dermatitis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su dermatite (dermatitis). 1 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su dermatite (dermatitis). 2 notizie, 3 farmaci correlati."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-24
 ---
 
 # Notizie su dermatite (dermatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano dermatite (dermatitis)?">
-<strong>dermatite (dermatitis)</strong> conta attualmente <strong>1 notizie</strong> e 3 farmaci correlati.
+<strong>dermatite (dermatitis)</strong> conta attualmente <strong>2 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «dermatite»
 </ul>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (2)
+
+### [Dermatite da freddo: quando la pelle reagisce all’inverno come a un’allergia - Metropolitan Magazine Italia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWTJFWlZKenZqSUdMaG5nT1VqWTMxYmx1NUxlVWVXM18zZXdDb0hGVm1ISENUWE5tNFBZUjBZdEN2TDRFeFRhbnd3bTZ3X1RDSndOdEltUWNFeEFsYWE1YzZSSzFKeXdjVnJhVHlDSlVVaTNEM203MHVGSzZyQ0h0WlF6RFE2SGZlVEEzdnhCNUxZc280RnRxRHd6THdSWHdvaUtkVDhUMXdiZw?oc=5)
+
+2026-12-23
+
+Fonte: [Metropolitan Magazine Italia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWTJFWlZKenZqSUdMaG5nT1VqWTMxYmx1NUxlVWVXM18zZXdDb0hGVm1ISENUWE5tNFBZUjBZdEN2TDRFeFRhbnd3bTZ3X1RDSndOdEltUWNFeEFsYWE1YzZSSzFKeXdjVnJhVHlDSlVVaTNEM203MHVGSzZyQ0h0WlF6RFE2SGZlVEEzdnhCNUxZc280RnRxRHd6THdSWHdvaUtkVDhUMXdiZw?oc=5)
+
+---
 
 ### [La lebbra non è completamente "scomparsa" ed è facilmente confondibile con la dermatite.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjlUcVU1cnVSa1VDMmtjRkJ1ZDl2ekxFdkZlbU9BREVWU0djb0stMEVtRnBfSjJNdlQxeWM2YTZkRU5uekhFU2ZGaDlhX2ZUYlJSVkVKcWdRYmNTd3dnOXktRlZET09WVUIxWDdfTXJDRWlxX2dfSGtBZlUxNDZMNnNxeG96eU0?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su long covid (sequela of covid-19)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su long covid (sequela of covid-19). 3 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su long covid (sequela of covid-19). 6 notizie, 2 farmaci correlati."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Notizie su long covid (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> conta attualmente <strong>3 notizie</strong> e 2 farmaci correlati.
+<strong>long covid (sequela of covid-19)</strong> conta attualmente <strong>6 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti Â«long covidÂ
 </ul>
 </div>
 
-## Notizie correlate (3)
+## Notizie correlate (6)
+
+### [Long Covid nei bambini, dagli USA il primo grande studio su un farmaco contro la stanchezza cronica](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeXdEWGw5SHE3WXNmaVMxaUdWdVU3WXFvSHYyaDQtSHJsekFocDNVYXptcVduREV4NnJFNGIzdFZKaXo4amhnR0dIVGFfeDdsT0lMY1lJc2VaTjc4dmV0c2lQUFVFeDJ2c0xyMXA5REIzQnAwQUYzWTRkUGRLZ1J3UUN6ZF83aFRLY3FWdjlkeDVUbjh4TFo2NHJySDJ2cWhkaFhRdGdwei15VDlKTGt1OGxDYVRkcTZVZ0VCYXNDTjk2SlhweXMwWmo3dDBsNjZqU3h1NEQzOGxFQdIB4gFBVV95cUxNTWd6a2dGOElIUEpEbk5aU2V5OGN3ckl2RVpnaEFMQ1hQU2JmbDZpbGlwMW9aeWhWNFplVGxpRGIwN3MtRnIydE4yYkstcGlCM29VeXhWTVQ3dFZZMmZTZHh3aWtEZ2FEQjk4RXpnZmlrM29pWEFOajQxUVQtWkMxSVVCWlVLU0tNcFhxOTRJWFI1Y3JNRXZ3WHQ2YkFMbXBWalkyam5KcnU5bF96MHY1Um14c1M3dXBFS3lKTmRwWFQxQWlMVFNGaXMxVDFoUFdrd3hSWExXcm9FWmM0WEU5NWxR?oc=5)
+
+2026-12-22
+
+Fonte: [MeteoWeb](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeXdEWGw5SHE3WXNmaVMxaUdWdVU3WXFvSHYyaDQtSHJsekFocDNVYXptcVduREV4NnJFNGIzdFZKaXo4amhnR0dIVGFfeDdsT0lMY1lJc2VaTjc4dmV0c2lQUFVFeDJ2c0xyMXA5REIzQnAwQUYzWTRkUGRLZ1J3UUN6ZF83aFRLY3FWdjlkeDVUbjh4TFo2NHJySDJ2cWhkaFhRdGdwei15VDlKTGt1OGxDYVRkcTZVZ0VCYXNDTjk2SlhweXMwWmo3dDBsNjZqU3h1NEQzOGxFQdIB4gFBVV95cUxNTWd6a2dGOElIUEpEbk5aU2V5OGN3ckl2RVpnaEFMQ1hQU2JmbDZpbGlwMW9aeWhWNFplVGxpRGIwN3MtRnIydE4yYkstcGlCM29VeXhWTVQ3dFZZMmZTZHh3aWtEZ2FEQjk4RXpnZmlrM29pWEFOajQxUVQtWkMxSVVCWlVLU0tNcFhxOTRJWFI1Y3JNRXZ3WHQ2YkFMbXBWalkyam5KcnU5bF96MHY1Um14c1M3dXBFS3lKTmRwWFQxQWlMVFNGaXMxVDFoUFdrd3hSWExXcm9FWmM0WEU5NWxR?oc=5)
+
+---
+
+### [Long Covid nei giovani: il farmaco testato su 1.300 pazienti](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemFMWXl4b0Nqck1pRW80R2t5dnR1QkNoNG84NkZQa080SzdrNmxQRjlGTTZDQ3JkZ016TkZkSzU2RmFiRWhsSHgtT0RoYllFOWhmTVdsQkxyUzhVY1hzTEhGUDZhU2RYeXBOenlWaGhtUWRXekRmTTZvbDFZMmxsYTFnYlB4b1h6Wm9UZ2dRNzFEM21hcndQaDFlWlFpOXlpWlhKMzR6Vndjdw?oc=5)
+
+2026-12-22
+
+Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemFMWXl4b0Nqck1pRW80R2t5dnR1QkNoNG84NkZQa080SzdrNmxQRjlGTTZDQ3JkZ016TkZkSzU2RmFiRWhsSHgtT0RoYllFOWhmTVdsQkxyUzhVY1hzTEhGUDZhU2RYeXBOenlWaGhtUWRXekRmTTZvbDFZMmxsYTFnYlB4b1h6Wm9UZ2dRNzFEM21hcndQaDFlWlFpOXlpWlhKMzR6Vndjdw?oc=5)
+
+---
+
+### [Long Covid, gli Usa puntano su un farmaco per aiutare bambini e giovani: al via uno studio su 1.300 pazienti - il Giornale](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb3g0Vnk1VTZIZmRPTnFXWTBjejBRTDJpZUIxdnNTV0FqV20xOUoxWnB6NEVNS2tLeURkeEJ5Y3laRTFUZXpjYVlTdzJjMFJBRVBEb09NTUxrNWhyMzdDd1NfVUZIQkFsdm9WSFVWbGFsSXpTVVg0aEotOFZFSXNuR0Y0bEdnaldoYVZhZVZwY0NuS3RNOTNqbWU0X0dKVU9fTjJ0UHI1djdNSFNJZ3ZfS2FMREdRV01EQWVlWXh3QVJYYnVuN055QlVLdDNNeWdIMEhYZkt3N0tfU05MOExPNnZrNVdsSzZsN05B?oc=5)
+
+2026-12-22
+
+Fonte: [il Giornale](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb3g0Vnk1VTZIZmRPTnFXWTBjejBRTDJpZUIxdnNTV0FqV20xOUoxWnB6NEVNS2tLeURkeEJ5Y3laRTFUZXpjYVlTdzJjMFJBRVBEb09NTUxrNWhyMzdDd1NfVUZIQkFsdm9WSFVWbGFsSXpTVVg0aEotOFZFSXNuR0Y0bEdnaldoYVZhZVZwY0NuS3RNOTNqbWU0X0dKVU9fTjJ0UHI1djdNSFNJZ3ZfS2FMREdRV01EQWVlWXh3QVJYYnVuN055QlVLdDNNeWdIMEhYZkt3N0tfU05MOExPNnZrNVdsSzZsN05B?oc=5)
+
+---
 
 ### [Long Covid, Novo e Nih Usa testeranno semaglutide come terapia contro la sindrome](https://news.google.com/rss/articles/CBMitAFBVV95cUxOYzhaZllzNHRhekhZbS1oNS15aVJjclVyMXF2eURsNGNXdnNUOE5JY1lIZnY3c19oWFdTbldoZVVnbDgtY0g5aGJ1TFVac3VJbmhyTmJqVHVmeFNXUTM3Z3ZhM0w1ZHlwLTJfd1hHVFdkMlk4cTVvZlRoak1ITTJaNTRuV3U4Y0lRS1U3X0c1UGVoWEZiUENBOWs0R1dRd1RvQko3NV8zRWd2bDd1V1Y4VGp6Mkg?oc=5)
 

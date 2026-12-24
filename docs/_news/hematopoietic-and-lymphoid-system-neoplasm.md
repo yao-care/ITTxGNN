@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su tumori del sangue (hematopoietic and lymphoid system neoplasm)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su tumori del sangue (hematopoietic and lymphoid system neoplasm). 21 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su tumori del sangue (hematopoietic and lymphoid system neoplasm). 22 notizie, 2 farmaci correlati."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano tumori del sangue (hematopoietic and lymphoid system neoplasm)?">
-<strong>tumori del sangue (hematopoietic and lymphoid system neoplasm)</strong> conta attualmente <strong>21 notizie</strong> e 2 farmaci correlati.
+<strong>tumori del sangue (hematopoietic and lymphoid system neoplasm)</strong> conta attualmente <strong>22 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tumori del 
 </ul>
 </div>
 
-## Notizie correlate (21)
+## Notizie correlate (22)
+
+### [Tumori del sangue, così le cellule malate ingannano il sistema immunitario - Libero Quotidiano](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVV4em1OTDdNRElobFNXUHNMUVpvR3JtcWlKMGlwRE00SHNydFFkRnVpamdZN0tjWF9aZzNHdWhRV2tkOWNSanRjTFpoQTM2dy1YQS1mT0xNQ2xBajdyLUozeDRpTjdOc2g2dF9zY1hrc1gzSkNqTTNDMmtlbXZYS1gwYmppSWtaTTZGb05NY1B2aVRnenF3bU1jUjRuRk9ESzdtQ2thYnBvVVZScXdING16QU9LTVV6OHc?oc=5)
+
+2026-12-22
+
+Fonte: [Libero Quotidiano](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVV4em1OTDdNRElobFNXUHNMUVpvR3JtcWlKMGlwRE00SHNydFFkRnVpamdZN0tjWF9aZzNHdWhRV2tkOWNSanRjTFpoQTM2dy1YQS1mT0xNQ2xBajdyLUozeDRpTjdOc2g2dF9zY1hrc1gzSkNqTTNDMmtlbXZYS1gwYmppSWtaTTZGb05NY1B2aVRnenF3bU1jUjRuRk9ESzdtQ2thYnBvVVZScXdING16QU9LTVV6OHc?oc=5)
+
+---
 
 ### [Tumori del sangue: riconoscere i segni e le cause della malattia.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnlpVzh1bXhLVFlJXy16UWZKNjVTSmg4eTkxRjRCY0VNSFRZU000Q1Y3aEdwUTRFYVowX21fcXpxbUluN3c0OG4zV3V3dTUzS09VSUVvU2lwdTBVeDh1TzFTb2RaM1d6cF9WdEplc2lERDY3eERoU2wwSGhQelc3RDF5N3FUMWM?oc=5)
 

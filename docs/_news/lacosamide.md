@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Lacosamide. 10 indicazioni previste."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # Notizie su Lacosamide
@@ -43,6 +43,16 @@ Questa pagina combina le indicazioni previste dall’IA per Lacosamide con le ul
 </div>
 
 ## Notizie correlate (50)
+
+### [I Swear: chiedi cos’è la Sindrome di Tourette - Reti Solidali](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTVo5aHd5S25ORFhBdC1NbTJ2WWVxejJua25qSkpmc3BUb1Rkdl94VGlYYVBwQmVUcUJLSF9DbUgzdVJpdzlLbWtyWlhqYVhkTllBUjN3eWNOaVRBUXhaQWY1ZHlRbHFOUm1IVlpDbVBtUlhDbU5Ub2FmTDZWQ1N2aGVmRGVidFBQeE1jWk1vdmw5Zw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Sindrome di Tourette</span>
+
+<span class="news-basis">Collegamento: “Sindrome di Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Reti Solidali](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTVo5aHd5S25ORFhBdC1NbTJ2WWVxejJua25qSkpmc3BUb1Rkdl94VGlYYVBwQmVUcUJLSF9DbUgzdVJpdzlLbWtyWlhqYVhkTllBUjN3eWNOaVRBUXhaQWY1ZHlRbHFOUm1IVlpDbVBtUlhDbU5Ub2FmTDZWQ1N2aGVmRGVidFBQeE1jWk1vdmw5Zw?oc=5)
+
+---
 
 ### [Farmaco per l’asma nei bambini: più rischio di insonnia e incubi con montelukast - OK Salute e Benessere](https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0VMbG1UdVA5eUhBYVJQc2hTWENYSnQ3MFRPclBtR2JNZ3RuOTZ2b0l0YnBtYms2VmdxX2xWQmFPZDVOZ3JmbkhVamtMWDJfQmEzQVBVWU16aGE2dkJFYzNMbGxHdDRKeWN3MVFzZnBwZU5RMmJTRVBwLUljQUxLeU0zZHZ3QzNYQXUtSTd5VDhCQVNlMVBYc2lGbjRydDdEbTNJSDhzaUZudzlfM3FxTmNn?oc=5)
 
@@ -531,16 +541,6 @@ Fonte: [HuffPost Italia](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ0
 <span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
 
 Fonte: [Nurse Times](https://news.google.com/rss/articles/CBMikwJBVV95cUxPOFJKay1HeTM5bTVSSTEzYU9vR1F1SDMxaUdkc1ZPUXcwbTE2VHVua3ZyVk9fcEtEWVJDbV8tN3F1RjUzTWJpaWRLOUJEY3FrYkpRQW1TM3k1ZVJxXzBYcWZmMlhKWGpRd0xsZ0NLTlBuTDF5dWJVRjREQ2FzNUttMk9TNW1BRHVHeVBjSmQ2cE1jczZFaWhVbnFCTV9iYjJEeEtqWk1tZFk3Y3BWcHJiVnRnWkI3V2tGOVZoQ0ZUVUZCbFdZZURvMGMzWDYwXzBRa3F3STIyS0t3UzFlX1ZnSkNaRkJoR0ZSeFlteWFPaUhjREpXZnBQd25mOEdEVlhwS0E4anhNYVJuVGdvdW16ekZhSQ?oc=5)
-
----
-
-### [Falsi miti sull'emicrania: i 10 errori più comuni su farmaci e crisi - My Personal Trainer](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWlhXM2tkUlZTa0pPWlQ1WWR1VkNsRGRlU2pma1lzT0xmYno1OWRoVEhOUzVqRDFDUnI5a0M4YnVXT01FZ01QdW1TeVJtb3RTaEFkRGFPdkgzTUpkbjd1TlBOVjVOOV9lcVlJdVlXcW9aakFoeWNaN0xQMU9ISzNwaVZ3NV82N19QSG8yRHhCWG8zUXNZdVQyM002Mk1vbzY0ZGhTVHR1WnVpMWNnOFJoZFRGNUFDSG9uU0JrU3BwTWVJS0dMWnNTSHQxSmxhTlVjbG1UbEw1clJOZw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
-
-Fonte: [My Personal Trainer](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWlhXM2tkUlZTa0pPWlQ1WWR1VkNsRGRlU2pma1lzT0xmYno1OWRoVEhOUzVqRDFDUnI5a0M4YnVXT01FZ01QdW1TeVJtb3RTaEFkRGFPdkgzTUpkbjd1TlBOVjVOOV9lcVlJdVlXcW9aakFoeWNaN0xQMU9ISzNwaVZ3NV82N19QSG8yRHhCWG8zUXNZdVQyM002Mk1vbzY0ZGhTVHR1WnVpMWNnOFJoZFRGNUFDSG9uU0JrU3BwTWVJS0dMWnNTSHQxSmxhTlVjbG1UbEw1clJOZw?oc=5)
 
 ---
 

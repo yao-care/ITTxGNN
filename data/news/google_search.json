@@ -1,785 +1,590 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-22T17:13:51.232425+00:00",
-  "count": 72,
+  "fetched_at": "2026-12-24T11:56:18.079919+00:00",
+  "count": 54,
   "queries": [
-    "epulide",
-    "eritroblastosi fetale",
-    "eritrodermia ittiosiforme congenita",
-    "exanthem",
-    "faringite",
-    "febbre catarrale maligna",
-    "febbre emorragica di Omsk",
-    "febbre tifoide",
-    "fenomeno di Raynaud",
-    "fibroma condromixoide",
-    "fibroma penduto",
-    "fibromatosi gengivale",
-    "fibromatosi palmare",
-    "fibromatosi plantare",
-    "fibromialgia",
-    "fistola arterovenosa polmonare",
-    "follicolite decalvante",
-    "follicolite pustolosa eosinofila",
-    "galattosemia",
-    "gambe senza riposo",
-    "gammopatia monoclonale",
-    "ganglioneuroblastoma",
-    "gastroduodenite",
-    "gengivite",
-    "gengivite cronica",
-    "gengivite ulcerativa necrotizzante",
-    "gengivite ulcero-necrotica",
-    "glaucoma ad angolo aperto",
-    "glaucoma cronico ad angolo aperto",
-    "glicogenosi",
-    "glicogenosi di tipo 1",
-    "glicogenosi tipo 1a",
-    "glossodinia",
-    "gozzo endemico",
-    "gravidanza addominale",
-    "gravidanza ectopica addominale",
-    "histrionic personality disorder",
-    "hydranencephaly",
-    "hypersplenism",
-    "hypertrichosis",
-    "ictus",
-    "ictus cerebrale",
-    "ictus del tronco encefalico",
-    "idatidosi",
-    "incidentaloma surrenalico",
-    "incompatibilità Rh",
-    "incompatibilità di gruppo sanguigno",
-    "infarto del tronco encefalico",
-    "infezione da citomegalovirus",
-    "infezione da meningococco",
-    "infezione da virus dell'epatite B",
-    "infezione urinaria",
-    "infezioni delle vie urinarie",
-    "insomnia",
-    "insufficienza cardiaca",
-    "insufficienza cardiaca congestizia",
-    "insufficienza ovarica prematura",
-    "insufficienza ovarica primaria",
-    "insufficienza respiratoria",
-    "iperamilasemia"
+    "paralisi periodica familiare",
+    "paranasal sinus neoplasm",
+    "parapsoriasi",
+    "paratenonite",
+    "paratifo",
+    "pericoronite",
+    "peritonite",
+    "persistenza della circolazione fetale",
+    "peste setticemica",
+    "piastrinopenia",
+    "piastrinopenia alloimmune fetale e neonatale",
+    "piastrinopenia autoimmune",
+    "piastrinopenia immune",
+    "piastrinosi reattiva",
+    "pielite",
+    "pielonefrite xantogranulomatosa",
+    "piropoichilocitosi ereditaria",
+    "polipi endometriali",
+    "polipi uterini",
+    "polipo alle corde vocali",
+    "polipo cordale",
+    "polipo della corda vocale",
+    "polipo endometriale",
+    "polipo uterino",
+    "polmone iperlucente",
+    "polmonite",
+    "polmonite da Pneumocystis",
+    "polmonite da Pneumocystis jirovecii",
+    "polmonite da pneumococco",
+    "polmonite pneumococcica",
+    "polmonite streptococcica",
+    "porfiria acuta intermittente",
+    "porfiria epatica",
+    "porpora trombocitopenica",
+    "porpora trombocitopenica idiopatica",
+    "porpora trombotica trombocitopenica",
+    "priapismo",
+    "proctosigmoidite ulcerosa",
+    "pseudo-malattia di von Willebrand",
+    "pseudoacondroplasia",
+    "punte onde continue nel sonno",
+    "rachitismo ipofosfatemico",
+    "raffreddore",
+    "raffreddore comune",
+    "reazione anafilattica",
+    "reflusso biliare",
+    "renal hypoplasia",
+    "resistenza agli ormoni tiroidei",
+    "retinopatia diabetica",
+    "retinopatia diabetica non proliferativa grave",
+    "rhabdomyosarcoma",
+    "rinosinusite cronica",
+    "rinotracheite infettiva bovina",
+    "salmonella",
+    "salmonellosi",
+    "sarcoglicanopatia",
+    "sarcoma del fegato",
+    "sarcoma epatico",
+    "sarcoma fibromixoide di basso grado",
+    "sarcoma retroperitoneale"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
-      "id": "7b5630d567f7",
-      "title": "Raucedine persistente: un segnale d'allarme per il cancro alla laringe. - Vietnam.vn",
-      "published": "2026-12-17T09:43:19+00:00",
-      "summary": "Raucedine persistente: un segnale d'allarme per il cancro alla laringe.&nbsp;&nbsp;Vietnam.vn",
+      "id": "1c6a8cb91b37",
+      "title": "Uno studente di Ho Chi Minh City ha sopportato forti dolori allo stomaco per prepararsi agli esami, riportando una perforazione gastrica. - Vietnam.vn",
+      "published": "2026-12-24T05:45:27+00:00",
+      "summary": "Uno studente di Ho Chi Minh City ha sopportato forti dolori allo stomaco per prepararsi agli esami, riportando una perforazione gastrica.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT3FSVWVfY1FKei12V2FOb3J3S1FaSzdqRjJ2dWU3YmFWam4zSW03OS1JNmxjc296aTh1am9MQUs3WmRjMnpJanRFQV9za2xOaExIOW5XX1lRV0l5Y2VUNG5iclE2NF9SNXNYTENJdEFVdVlGMy1IZWZrVmdneTlvZHhmRTJxSWRL?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdVJ6ZEZ4YU1iNlkzYkhXM1hYZmVRdUQ3c1hiVGxPdjBzMUNMQWZqR1pURVA3aGRhN3RlODN6SGtWcVdFYnpqOE1YUHBNbzJZQ2g1VWtWNnVqS3hmaWtpS1BGMDI1bWxRbS01WTh2dnE0UGgtZlNNbmp1ek5OOUFlZnQ5R2FvMXQzZDNKMlA3aHM?oc=5"
         }
       ],
-      "query": "faringite"
+      "query": "peritonite"
     },
     {
-      "id": "62e55d09de1e",
-      "title": "Influenza, nuovo vaccino a mRNA: cosa cambia dopo i 50 anni - Pazienti.it",
-      "published": "2026-12-19T08:31:00+00:00",
-      "summary": "Influenza, nuovo vaccino a mRNA: cosa cambia dopo i 50 anni&nbsp;&nbsp;Pazienti.it",
+      "id": "792d17b3b823",
+      "title": "Uno studente maschio, che ha sofferto di mal di stomaco per 3 settimane durante il periodo di studio per gli esami, ha sviluppato una perforazione dello stomaco. - Vietnam.vn",
+      "published": "2026-12-23T15:13:37+00:00",
+      "summary": "Uno studente maschio, che ha sofferto di mal di stomaco per 3 settimane durante il periodo di studio per gli esami, ha sviluppato una perforazione dello stomaco.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Pazienti.it",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOWgxeGdLOFhMeTk2Z1ZKZEZkc3JZQ1pEeHdoVWR5eXp2SjRSQTJJOG1hd29IVXEyMVFBaVJCbngzSGNqSm9qX3l4NG1URHUxcjNac2UtejhUcUY1SUVXaW5seWxJRmFFdmRpUzNKZ01ZamMyTDh3b2RqM3d3TWNWalZURmotUVoyMXhJTjdUM1MyVU1abWlleVYwVk1TZFFzYThFYjBXV2Q?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaWxjNzZUcnRGazAtNVg1eFBfZW9vdWxfMHVZYmxIVlJFVXNRRE56WHpTZmJrOHR4SU1aeW5JZEpjdFd3dlE4SEpOT3JLaFJRVE9LYWhnNG10MXcxa2Jlam5NWndENElaVUlTNE1tY3l0LVJ4VGM4cFZKelV3Zm5DNm9BeGxPQUZmZ2c?oc=5"
         }
       ],
-      "query": "febbre tifoide"
+      "query": "peritonite"
     },
     {
-      "id": "7adbf6fe7f29",
-      "title": "L’Aquila, donato un nuovo capillaroscopio alla Reumatologia del San Salvatore per la diagnosi precoce delle malattie del connettivo - Terre Marsicane",
-      "published": "2026-12-22T14:40:43+00:00",
-      "summary": "L’Aquila, donato un nuovo capillaroscopio alla Reumatologia del San Salvatore per la diagnosi precoce delle malattie del connettivo&nbsp;&nbsp;Terre Marsicane",
+      "id": "a195cfb5fe1c",
+      "title": "Quello che inizialmente pensava fosse un semplice mal di stomaco si è trasformato in un intervento chirurgico d'urgenza per una perforazione gastrica. - Vietnam.vn",
+      "published": "2026-12-23T11:30:25+00:00",
+      "summary": "Quello che inizialmente pensava fosse un semplice mal di stomaco si è trasformato in un intervento chirurgico d'urgenza per una perforazione gastrica.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Terre Marsicane",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaVNMeXhOZlA4MFJtamxuejU1R21Qb3loUUllRmh4WFlUUzFkUFUzRUp3R0NPMTFHbmVuNEgwTTlPbDFWY3FFQlVkZmFrR1J2RW5FZW1KUWRINTZoQ1Btd1Vkbkg5NF8wSlo4WXd6cS03VmpHSHE4djlRTWlBS3AwZXp5QUpPVHZpSGFUVm02Zk8tRVpfaEE3cXZnYnA3dmswY2w2YTEydTI?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWXFzeWZ4R0pjYzVBX3hMbGNJMHFDNldubktpZ3hGbzl1OXZqd1pGTUxJNjhCZkh0Nm9YVEgyalg4UDAwSG5vNkdXN2p6TTJLUVFJa3BxazlDNzlJRkhUZGJsWWx4VmticzR3X1JVODNiWUlBdldlMWd0b1pXYl9lSGJnX1R0RC1leU92YS01QkdNSHNFZ3E5b2FrODNsV3FfOC1acg?oc=5"
         }
       ],
-      "query": "fenomeno di Raynaud"
+      "query": "peritonite"
     },
     {
-      "id": "b6d8ff2bd007",
-      "title": "Ospedale San Salvatore, nuovo capillaroscopio per la Reumatologia - Il Capoluogo",
-      "published": "2026-12-22T13:32:00+00:00",
-      "summary": "Ospedale San Salvatore, nuovo capillaroscopio per la Reumatologia&nbsp;&nbsp;Il Capoluogo",
+      "id": "289c27f3aa28",
+      "title": "Un corpo estraneo lungo 22 cm è stato trovato nel retto di un uomo di 31 anni, che è stato ricoverato in ospedale. - Vietnam.vn",
+      "published": "2026-12-20T08:56:09+00:00",
+      "summary": "Un corpo estraneo lungo 22 cm è stato trovato nel retto di un uomo di 31 anni, che è stato ricoverato in ospedale.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Il Capoluogo",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNHhrWndUbUtMbVdVSXoyWHQwQ3k3a1RSVEtQZ3Y3SE83NTAxaDVNRU9KUVFUN2tKNnFqdTZnY19HVkRQdjMyMmFiSXh6ZVN6bGpUR1hYbldoT0tycDVOM1BFU2JyTnFGOWlvQUZYWUJBNVFEaFRhSlp1QnRrX2xabGlRZzNLaGs0d0ZZVjJBRDNFRzMxZ2FFQXhyX0RRemZtcVlfUlBB?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV3VlUXZIQlBtRThrcGRTdFd6bzlfSHhhd3o3cjduU3Zjd09UVENoMENhYXp5elloa2R6cW1GTHRoRTV1Rm9vUzQ2SkRlZ3RwUjEwazFVRnB1UWdYSzFKaXBpTjVpN05DWW11RkxhQ01yaWNkZ2l1aEpJbkxyV0NXTjV1U2ViaDJncFJDSV9lV05qdGV5aTBRa1k1ZVlpWGNT?oc=5"
         }
       ],
-      "query": "fenomeno di Raynaud"
+      "query": "peritonite"
     },
     {
-      "id": "31ff313e0ebb",
-      "title": "Donato un capillaroscopio alla Reumatologia dell'ospedale dell'Aquila - ANSA",
-      "published": "2026-12-22T12:24:00+00:00",
-      "summary": "Donato un capillaroscopio alla Reumatologia dell'ospedale dell'Aquila&nbsp;&nbsp;ANSA",
+      "id": "511766147721",
+      "title": "Polmonite, lo Spallanzani prepara un progetto con i medici di famiglia - RadioRoma.it",
+      "published": "2026-12-24T09:39:27+00:00",
+      "summary": "Polmonite, lo Spallanzani prepara un progetto con i medici di famiglia&nbsp;&nbsp;RadioRoma.it",
       "sources": [
         {
-          "name": "ANSA",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxORDdUNS1PeGxsTEtKYTRIM1A4WHVMUTVxWXU1SWVydVBEX191Nm1BOG53TUNFdkJpcU55eVI3S2I3WFd4SlU0bGpmNXBuMVlBS3F2RVNnd1Qya1d6UnhPcVlQdkFPMFJ4a0Q0dDdzTXBFdktDdDl4VWpDalNUYkE5Mk1lNFpVN0taWmhJQS1tUFBVMWFqUkQzdW9XTTI1bzFSdnQwQU9mamxBU3pRWFJPVDViRGZXZnh3NHUtTWdwMFNOVUUwQ3JaRWNwVG9pT1dVMi1iYzMxd05sMnl2Z2s4ZFVIV2xhY21nTEdZaF9jdm9tNUlaSlo2ZTJ4bUJDVEnSAYQCQVVfeXFMT0V1N3R4cE9GT2Q3QUota3ZPeXBJcF9CWU9fZ2JBQ1Y4aEFuS0NfT1V5VHEyUGVfaC12U2dnbUNBZkpXdnBkYUxVLXQ3cG5vQjhVaTEtbXpZV0NZRlJjc0FOMjRzQkRNTnVzZDE1QUs1NVBVaGstZkJVdXdqUEdzc3pUVnFtbTl5RHEybzlmUUlBLVExRDBYNGlPdnBnVVdCMGtkY0IwMU83XzBCYVdNUGotWUppU05vZXNsZURxZGRMV29oZnpCSVJQTHdXWmZ1NUFCbTR0TXZmNVBCVGtURGNxVTY4MHE2NENfNXJxNU5JN3l6N0ZPUlMySURXUjFRM3l4X1E?oc=5"
+          "name": "RadioRoma.it",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN2pLVzA3SzBaTmV4VGxteTBGXzdMWGJ3d3dIWmdDRFk2R2tXTDRpZGY2TXM5dDJBZmxLNllzRG5HbVB6OUVDMENEZ3g5Z0RxSFUtaDYxT25YVUU1NjZnZkdpeFlDWWlwZXUtcEFmamZlLThTbnVMRGVRNjJaa2pCQlRWMkE4WFdGbjc1b2RzSTFScjQzWFAwVzNGYnNiRlI1dUd3Wml3?oc=5"
         }
       ],
-      "query": "fenomeno di Raynaud"
+      "query": "polmonite"
     },
     {
-      "id": "632c4818260f",
-      "title": "L’Aquila, nuovo capillaroscopio per la Reumatologia - Abruzzo Sera",
-      "published": "2026-12-22T05:00:05+00:00",
-      "summary": "L’Aquila, nuovo capillaroscopio per la Reumatologia&nbsp;&nbsp;Abruzzo Sera",
-      "sources": [
-        {
-          "name": "Abruzzo Sera",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYTVRVHIxX0tMb3h3Z0xJZnRjNGttM0ZYR0lzeXg3MkhrdVZYdW1aV3h3OEhaSDdzbzEwQVVJVC1tc3RreklpbzZDQjY1enBtalB6M29HajZXSWI2VjJmNnhZOU1QaUJidVRqVGJvb1J4Szd6SVo2ZlBmY2lUeHJaOXBFOW1pbFJ4?oc=5"
-        }
-      ],
-      "query": "fenomeno di Raynaud"
-    },
-    {
-      "id": "4035a9aa8a51",
-      "title": "Linda Rea presenta \"Fibromialgia: insieme per stare meglio\". Il 29 gennaio grande manifestazione di solidarietà a Caserta - BelvedereNews",
-      "published": "2026-12-22T08:53:44+00:00",
-      "summary": "Linda Rea presenta \"Fibromialgia: insieme per stare meglio\". Il 29 gennaio grande manifestazione di solidarietà a Caserta&nbsp;&nbsp;BelvedereNews",
-      "sources": [
-        {
-          "name": "BelvedereNews",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY1g2Y2JiWDNGY3ZxS2tSM1V5aTFHRDJ4bjFkS0tvd1ZCX1pQcHppZGZJeXc1ZUdHUkplVUFleXdGMzlxTW9QT1NpUmRFVFZ2LW8wRnVoVW9RN2dqMGhGWVVDd1pNUUltMXBuQlNnZVlPaVFaMlotdEczWWEyTmpHMzdiYWpnUWdwUUpWeGdmMk5TdWs4UEVCNDlmdWVMa1pKelpqY0FwUF8tS2VZdzUxcGdJY2ItODFXXzFmYldKVHp6M0N4QVJfUXJKTjJ5bnhsSGdlX3gzOWpwM0hiQ2UzNzF3?oc=5"
-        }
-      ],
-      "query": "fibromialgia"
-    },
-    {
-      "id": "40976e1d6abc",
-      "title": "Stipendi arretrati sotto l’albero dei lavoratori del Policlinico - BelvedereNews",
-      "published": "2026-12-22T07:10:59+00:00",
-      "summary": "Stipendi arretrati sotto l’albero dei lavoratori del Policlinico&nbsp;&nbsp;BelvedereNews",
-      "sources": [
-        {
-          "name": "BelvedereNews",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0hCczVfOHFieGlXQkx0MTM3MUxOX21FTlUxYllLVDZaWkIzT0x4OERPcjlJMUR1R1pGZ0JwWlRJc28xcTFHTzdoUHhVU3hzaGdjSDlnczBLdDluY0RFMFgxdnNaQlJrUUJpRmJJeGFRMTI3SS1XaWlxQTE4MTlnTlZFNnV4alAwYUZLS2ItOUZVWlI2aVVJZTdn?oc=5"
-        }
-      ],
-      "query": "fibromialgia"
-    },
-    {
-      "id": "1afb8527bf4d",
-      "title": "Indennità Regionale Fibromialgia (IRF) – Annualità 2026. Rideterminazione dell'importo massimo rimborsabile e nuove modalità e termini per la presentazione della rendicontazione per l’annualità 2026. - Comune di Ittiri",
-      "published": "2026-12-21T18:54:21+00:00",
-      "summary": "Indennità Regionale Fibromialgia (IRF) – Annualità 2026. Rideterminazione dell'importo massimo rimborsabile e nuove modalità e termini per la presentazione della rendicontazione per l’annualità 2026.&nbsp;&nbsp;Comune di Ittiri",
-      "sources": [
-        {
-          "name": "Comune di Ittiri",
-          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOYTlFb1pTOFpJM1JCV2tiQVRsY1FMamlaMHJCdXRCazlqMjFZeEsxcmowcGNFZ2NxRmtObmZmRXFwUmZidUwzVnRLNHZBaUd0SHoxNWpBdEJKTGNqa0Z0Nms0MFdISnIyazROQ21yRURpUzV6TkNaT2xicGV5NklURXRQNUg1ZkRGM0dpbG5VbmRGWC1ueW5wNHVqQ2dCRnhMdlNQTEZ6MGw4TFpmS0QxVmVlejRTR05YRjA5ZTJJX2ljeW43MWxVZlZnSElEYzRmelZWbGhxbXB5X2NDNmQyT28yRDF0cjQ3eDJISWQ1aVVjcmszQ0U0c3pMaXI0V3BObFVaWFFZcGlNVzZlQlZnQTJKMnlHY1JhajA3ZU5qQ3ZwVExXclBPdzNkZzdwckNmMVRkTGl2bkEyQlMtSjlkWHBRYkJzQVhyY2RJYzE5dnRwUQ?oc=5"
-        }
-      ],
-      "query": "fibromialgia"
-    },
-    {
-      "id": "eee3f325ec99",
-      "title": "Fibromialgia e dolore cronico: esperti a confronto - La Sicilia",
-      "published": "2026-12-18T13:02:40+00:00",
-      "summary": "Fibromialgia e dolore cronico: esperti a confronto&nbsp;&nbsp;La Sicilia",
-      "sources": [
-        {
-          "name": "La Sicilia",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEVHdnB5dnpZT2RZVHBrLUVFWUZfTUQwRnZ2ZEtGLVptVXRJMlZZbzJ5VENSNHdpUVR2enVEZzZ4ZXJTbm9KQWcxaXk0Z3VWVTY2blZKdFE2NHB2QUpMMnFpU2FRTTJZc3JoMGlBMExyR2tScnVxaTVOOGxiVF9fMXFybHlZWnI5MTdsMkl1ZzMyaDhRVHNZSjVKSVVlSWIxT2c?oc=5"
-        }
-      ],
-      "query": "fibromialgia"
-    },
-    {
-      "id": "298467b35847",
-      "title": "Fibromialgia, quando muoversi fa paura: ripartire con Tai Chi e Qigong - Mondosanità",
-      "published": "2026-12-18T11:00:00+00:00",
-      "summary": "Fibromialgia, quando muoversi fa paura: ripartire con Tai Chi e Qigong&nbsp;&nbsp;Mondosanità",
+      "id": "5c64bb4fd92e",
+      "title": "Polmonite, dal primo sintomo al ritorno a casa: serve una cura continua - Mondosanità",
+      "published": "2026-12-24T09:00:00+00:00",
+      "summary": "Polmonite, dal primo sintomo al ritorno a casa: serve una cura continua&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
           "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQWV6UjQ3TVhUVHg0UVdxUFNSVlBkNnRMSkNZTGlaektrUkkzVUh1M3UwUHhucWR1SU1CdUhnemlWbV9Na0tDOEVFVFFvMjl5aU52WmZUWmRJb0I3VG1tVm1qcndiLVdaejFEUmxDMWMxQ05ZaU1YaTRqeWxLbnB5ZExDYzFvVll2YldaUzlzcGFPMXRwQURkNXFkTkxfS0F0Y2pycmQ5UzhQclBkb1pEQ3VwNHkwX0EzTHlrRXlnVUpfaE5OSVVj?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNclMzUDZRSE1OX2xENy1IWHBfa2NBU3Zza0puNjAyOVVSeVBKNzBST0YydFU2cHNkaHRaWEE5VG1DX2h5REl6a3JjV3ItVHotcmRrU0hnNzhId0JqYm92RWNKanJKZ3Z5RmFfTDMybWNCTk5hUGpOMUh6a1NzUkRHb3hVd2pveDIyZ09felhTbm1VSXE2VWFhcVlLNmRLc1F6S3NhOTVyNDViUl9iZkpoYUZwOF9TcGNDV2VScg?oc=5"
         }
       ],
-      "query": "fibromialgia"
+      "query": "polmonite"
     },
     {
-      "id": "df5a0f3d91c0",
-      "title": "Convegno gratuito “Fibromialgia: ascolto, cura e movimento” a cura dell'Aisf Aprilia. Appuntamento a Sonnino. - Radio Studio 93",
-      "published": "2026-12-18T09:27:21+00:00",
-      "summary": "Convegno gratuito “Fibromialgia: ascolto, cura e movimento” a cura dell'Aisf Aprilia. Appuntamento a Sonnino.&nbsp;&nbsp;Radio Studio 93",
+      "id": "42ffc7e52e34",
+      "title": "Impennata di contagi di influenza e Covid: «Attenti alle polmoniti» - Il Messaggero",
+      "published": "2026-12-24T06:00:04+00:00",
+      "summary": "Impennata di contagi di influenza e Covid: «Attenti alle polmoniti»&nbsp;&nbsp;Il Messaggero",
       "sources": [
         {
-          "name": "Radio Studio 93",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbnBfTnFHbDV4OGZyci0tZnRrd1JQRG40cVFSR1hPNXpfWlI5d1RfWndWMzRpZEtJeGxTMEozTW0yUEEzMnRmR1IyNWZRQmtkN3Zva3EwZW5OeHZpUlBLYWhKRnF5U1dGTW9LWjBXdGd3aHhaRW5tZjltX2ttb3pGaVhZOHljQVpYaHhBRnVqaWl2elpITDZ3U3JjSF9IZ3RLd1pfRlR5TGljQWd3SmMxQUtJOEd1bkVqcTRXYVc5VldlZ2tV?oc=5"
+          "name": "Il Messaggero",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYXhucEZDbHQzRnlRUWZwbHRBQ2lFYzlVV1Q1OXpkYTZGdGxsOE0xNkpBanJXMGxWWWwzaHhtaGhxTXNSQ0w5RzA2T0tXVzlHeEtGdTRmNm10TnBOemJNSERXVUl1OHNiTjFYYTFOb1llcnhMaW5ZUGxxMV91REVfNWxvTGVlZERueWhsNDBUeXhBQ3pXZTBfaWZVNHJpVk9jVlRuVTd4TGJYX19fYjlvNzNHQnZLQnk5dTJv0gHAAUFVX3lxTE1GNTRwTG9HbXA4a1hVdnVFb3hfMXRqUmZnWmlEeVQySFY5aFgxVFpfTXY2ZWQxR1ZGYUJfOWhvUDVlNG15WHZnbXNjYm9XTHV1SnliYU0yS2FWUnV3OF9TLV9HX2hpV2hXSlY1MHdRSHhZVWFSOXBteHl2TXZUYmlKM3VPTXZ5b3doTGVSUjZmNWxBUnNTMVp0ckZvaUxxNnlHYmlJVzZ3YnExZFlJMEVubFQ0ZnlValZxai01Y3otVw?oc=5"
         }
       ],
-      "query": "fibromialgia"
+      "query": "polmonite"
     },
     {
-      "id": "567c473dd6c0",
-      "title": "Fibromialgia: pubblicate per la prima volta le linee guida - ReWriters",
-      "published": "2026-12-18T00:12:53+00:00",
-      "summary": "Fibromialgia: pubblicate per la prima volta le linee guida&nbsp;&nbsp;ReWriters",
+      "id": "87d7c87cefdf",
+      "title": "Covid e infezioni respiratorie in aumento, dallo Spallanzani un progetto pilota per le polmoniti - RomaToday",
+      "published": "2026-12-23T20:32:00+00:00",
+      "summary": "Covid e infezioni respiratorie in aumento, dallo Spallanzani un progetto pilota per le polmoniti&nbsp;&nbsp;RomaToday",
       "sources": [
         {
-          "name": "ReWriters",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMlpUZTk1TlA5TVNVcFZqUWhzdTlRM1NkVDIxdWRwLUxjdzlVOFpHcHluLTJBWGw4ZEFHSnJQdVZZQmZkS1d4Q284NlQ3VjB5cjdrejZSS3ZFQ2tGZE5xOWVVQW56dFNuUi01cjhVX3lubXNyNWdWaVRzZmt3MnZ1V2Y0azM5QQ?oc=5"
+          "name": "RomaToday",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYThVSE8ySVVrY215Q3BGWDdoMkxWQUlvU2JlQURtU3hRT0VOUDZCTXpGYUpTOWhuRTF5c0hKcVBQOV9NbjJyY1UwUG9FeHk5S2dxYjhKR2FQVUlHRTRZVnA3b1NIQll6NjY1RUJ0OW1fSENIQmg4clBCRzdFc3FaR2hrRFc4MUVmejdHLVpB?oc=5"
         }
       ],
-      "query": "fibromialgia"
+      "query": "polmonite"
     },
     {
-      "id": "5e91c30f4ff5",
-      "title": "La Società italiana di reumatologia presenta le nuove linee guida sulla fibromialgia - OrthoAcademy",
-      "published": "2026-12-17T08:13:34+00:00",
-      "summary": "La Società italiana di reumatologia presenta le nuove linee guida sulla fibromialgia&nbsp;&nbsp;OrthoAcademy",
+      "id": "9734c734ebba",
+      "title": "Influenza e Covid, attenzione alle complicanze: “Riconoscere presto la polmonite” - Radio Colonna",
+      "published": "2026-12-23T15:35:00+00:00",
+      "summary": "Influenza e Covid, attenzione alle complicanze: “Riconoscere presto la polmonite”&nbsp;&nbsp;Radio Colonna",
       "sources": [
         {
-          "name": "OrthoAcademy",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkVLRW8zWDdyejZjY0NCUzJHOC0wczhkcmNWWjE2NDZlQ0FKcFl0VEJjSjBDeno2NGNwMlhiMF9Bb0lDUXZ1UnZJWnBZcUdfM2Rvb2lYc0VETHEtSEt6YU1rb3I5V21sTmJCVS02dzU2S1lhM3pmMzRzbXVzZTVyZDZTbkY1TWNkaGNQQjJkRVhReU0?oc=5"
+          "name": "Radio Colonna",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNE1FUVNNX0E2aUoxQ285eklOVmo3Vm1SSVRJUGx3OXFUX3VnY19FNnRQY2piaFVzcUJfa1FMR2RoTWE0QWZDTDlxQTlsVDZRMFhaQi1yZExlVTJsejhFR0JJSmtNZ1oyeW96NDBiSXJvR3NHRDJndXhTNG9TSDRsTzhvUEdVUTRMb090SzFfNnNxVm5YSk50MFBob3FFMHNFc283ZmliWGxqdFAxdFdUTDNXSVJlN2lnZzJXQlJGQmVJT09lNW5V0gHHAUFVX3lxTFA0TUVRU01fQTZpSjFDbzl6SU5WajdWbVJJVElQbHc5cVRfdWdjX0U2dFBjamJoVXNxQl9rUUxHZGhNYTRBZkNMOXFBOWxUNlEwWFpCLXJkTGVVMmx6OEVHQklKa01nWjJ5b3o0MGJJcm9Hc0dEMmd1eFM0b1NINGxPOG9QR1VRNExvT3RLMV82c3FWblhKTnQwUGhvcUUwc0VzbzdmaWJYbGp0UDF0V1RMM1dJUmU3aWdnMldCUkZCZUlPT2U1blU?oc=5"
         }
       ],
-      "query": "fibromialgia"
+      "query": "polmonite"
     },
     {
-      "id": "bb0953ccf2bb",
-      "title": "San Teodoro, rendicontare le spese per la fibromialgia entro il 15 gennaio - Olbia.it",
-      "published": "2026-12-16T06:00:00+00:00",
-      "summary": "San Teodoro, rendicontare le spese per la fibromialgia entro il 15 gennaio&nbsp;&nbsp;Olbia.it",
+      "id": "6ff5009d2a87",
+      "title": "Episodio 6 di The Sun Never Sets: Khanh An rimane sbalordita nell'incontrare la figlia di Thanh Son e riceve la notizia che suo padre è stato ricoverato d'urgenza in ospedale. - Vietnam.vn",
+      "published": "2026-12-23T13:48:46+00:00",
+      "summary": "Episodio 6 di The Sun Never Sets: Khanh An rimane sbalordita nell'incontrare la figlia di Thanh Son e riceve la notizia che suo padre è stato ricoverato d'urgenza in ospedale.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Olbia.it",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeGFqc1QtMUw5WFlValBEUTZydHhxelEtR1JxLUFLa05feTFULUcwemhKNWRGSG9EU0g0RHppWXN5M3hVVDN1anplclR1UzZxVnNMODF5RHVOZmdUMUtFQm1TbmJ3NF9qcmV0WXB3OE91bTVGWFN5cWdZdUh1dnhPT0MtMTBXdkhmNG53Q3ktUXFrNjJHYU9tZ3h3?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTE9wQkdFajhiV0Z6X1hsenMwQWtrYUdOd1VLZDN3OTMtR3BRdGRVdDZuLTlZWTk0aXFwTDl6OW9IdnI0M1ktMmF1bzRrT19fVVJ1aWY3QzhEYzBXMlo1Z2RzU0VROW80b3hVVVg4QkpRbl9IbVlNVldsdTBrOXI1ZUJBOEFZamhRNXdsSVJrUzhxUU1SdzJpc3BwaVRxeVM1LXRUeWhXcnUtQTYya01UZkxUU3dOWVdXM0pv?oc=5"
         }
       ],
-      "query": "fibromialgia"
+      "query": "polmonite"
     },
     {
-      "id": "de0fe1b7e96e",
-      "title": "Test del Gap Gamma: Significato e Passaggi Successivi - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-16T08:00:00+00:00",
-      "summary": "Test del Gap Gamma: Significato e Passaggi Successivi&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "id": "a849ad29faef",
+      "title": "Polmonite, riconoscerla in tempo per curarla meglio: il nuovo progetto dello Spallanzani con i medici di famiglia - MeteoWeb",
+      "published": "2026-12-23T10:42:00+00:00",
+      "summary": "Polmonite, riconoscerla in tempo per curarla meglio: il nuovo progetto dello Spallanzani con i medici di famiglia&nbsp;&nbsp;MeteoWeb",
       "sources": [
         {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS0gyQ210Y0JCLXlmRkc5OUcyaWczc1pCWkhJRDM0cmlJcnR2aUdDTzFwWi1tYjZrWjA4SkhnUHVhNjZidHI3aUdTNE1sQVBPVThYRVdoYXVuNzk0NzdhQzJGZzc5bVRUNGx3NEtYVmJlSm4wMlNRZzVRRkRCYnpYeVpzMVRkV1N6XzM1bQ?oc=5"
+          "name": "MeteoWeb",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd2NMUlRDc29oYVQxOHB0Q3VqTWg3bmRGMFp5U2hJV3VlV2EwNFIyUVhsb0E0OHFJemVTUHZyUWgtdWRXXzhCLVRJSmpnQzg0TVdIbkxxTVJyYWpTUnIyWUJ1eEMzNl9fYkxiam9sdmRPcC1nb2VsRjdsNXJ5M3RWSHZVRjdaMUxHQUpnVWhELUhyNHdWdUhTc01uUThRbzdYVHJpNG40Vk4ySmZwZkd2RVVpTEU4ZmQ0YmxUdWdna3prNXRQaVoxUUxaNkx0bVZUc0tWZmJDZGtnN2xaU0tUUk9hRnFwS2hFWkVV0gHzAUFVX3lxTE8zYnBMSXZUVTVjOWNxc1ozUkxlQlktbWpyZS1JRTc0OHo3bWFwLVBKZ2lqZWdaVmdNMW10dWZfMTBpR3NRTHd5Mlg4Sms1alQ5UkRSN0Y5UzlfaVNSdm1TdnZ0WmVnVVVydWNITy13U1NTZlRsR2kwc0pNb0JBY3VodjJzTm90Y2VqUWwwZjVyTTFrMTBoUEVNZkllZ3ZGNFBEd3lTSEZiODY2SDJSSU9jTmt5d0c5anlKclE2UTJ2VTlfeER5X0xYeVZrdGF0ZDY0VFZNRTBqV29hRHRMeUFaYnhoRWtDMFEyeVM4OXEwUWVrUQ?oc=5"
         }
       ],
-      "query": "gammopatia monoclonale"
+      "query": "polmonite"
     },
     {
-      "id": "82524f81f839",
-      "title": "Variabilità della pressione: perché predice ictus e morte - Dossier Salute",
-      "published": "2026-12-22T16:41:04+00:00",
-      "summary": "Variabilità della pressione: perché predice ictus e morte&nbsp;&nbsp;Dossier Salute",
+      "id": "21b6fa7c61c5",
+      "title": "Polmonite negli anziani e nei fragili, allo studio un modello condiviso tra Spallanzani e medici di famiglia - insalutenews.it",
+      "published": "2026-12-23T07:00:00+00:00",
+      "summary": "Polmonite negli anziani e nei fragili, allo studio un modello condiviso tra Spallanzani e medici di famiglia&nbsp;&nbsp;insalutenews.it",
       "sources": [
         {
-          "name": "Dossier Salute",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVd6dTgtUUVTQ01sVUNCUU5MN0U2SW1JdVh5UHd0R0JESnhGQTBDbHRwRlNUZVhmSFdfX1QtZkl1cnpZeVYtZU1RNlo1OEFNTHBWRFdlWE53MGlHaWpOc3BPZ2RJVlN2bjZKMklMN1dqTlI4VFROcFlpMmZtTzZGd3dUeHh6TXk1TlhNUw?oc=5"
+          "name": "insalutenews.it",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNU214dHg4YVZGeUQ1Q1J2RmJYTXk1bkdobXQtdkEtNGtDU0F0LUUydnd4dERRM19NZEVxdU5TQllYTXZ0TnVwMW5VYmpBTzVGOGxBS3lROVZMZENWdjE5RlFmcG41NFRWUEVxNmQ0a1BWdXRTdllBcGpfZkpTTHlmeUFkOWU1VEJxMDNrdXo3Q3NMeFVuVk9ja25zckpDZkYyMk9zTkE1WUc2VXE4LXpuM3p0ZnNVbHFQcXp1V3hvQW1JTDljaV91ZzhHcEx1QTlHUE9LX3hwajRZSGF4TzF3?oc=5"
         }
       ],
-      "query": "ictus"
+      "query": "polmonite"
     },
     {
-      "id": "80cb61ffcf67",
-      "title": "Ictus: arriva un farmaco innovativo per scongiurare il rischio di un secondo attacco - Il Sole 24 ORE",
-      "published": "2026-12-22T14:44:54+00:00",
-      "summary": "Ictus: arriva un farmaco innovativo per scongiurare il rischio di un secondo attacco&nbsp;&nbsp;Il Sole 24 ORE",
+      "id": "bfe653d2e550",
+      "title": "Covid. Bassetti a Radio2: \"In ospedale abbiamo ricoverati con la polmonite esattamente come nel 2020. Basta cattiva informazione, vacciniamo subito i nonni e aprite le finestre durante i cenoni\" - Secolo Trentino",
+      "published": "2026-12-23T07:00:00+00:00",
+      "summary": "Covid. Bassetti a Radio2: \"In ospedale abbiamo ricoverati con la polmonite esattamente come nel 2020. Basta cattiva informazione, vacciniamo subito i nonni e aprite le finestre durante i cenoni\"&nbsp;&nbsp;Secolo Trentino",
       "sources": [
         {
-          "name": "Il Sole 24 ORE",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdnlNRHZrc2l1YTVzM1VOWThZLXVXOVgtNy1GOUpFc1R0ZEMwcVJEbmlKcjBlS2habDg2a3VTcndpa2VhOWw1azdwVWdIUVFWOWl6OWR2UWJyWTBfOUV0OUpfQ2JOMFZiclB5dnFMU2MyTVFRLWNBMnNkaUFudFhZUjk2STljX29pOUNMU1ZPSzN5clZBZHJic1EyXzBHWjdkelNmd0NBZTZsejY2NjBVTA?oc=5"
+          "name": "Secolo Trentino",
+          "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQNDVCcFhqWjFlQ29WcUhFN3VVYVJoMmZTYmtyT05ObVJuYjlSNWpQaE05YmhZQmhhRWNOSE1mc2ROdExMOGQxWWt6eWNuR2EwNmhKOGFMbnA4aWtVa0pOYng5dE1qeWNHU1p3OTE3cms1blRFR2s2TkVzS3o1QzA5aDhUT1NLTHNkTDNGdUQtUW41bDlCV3lQZ2dqbXo3REg0OFBXb2M3dkZqdl9uUWkxU2hkY01oX051SXBuRm5wNnB1N1NLd1AwVW9IN2NvenZlSHRnT0xFWnFQMHlmMWFkdTQ5US1ObVRRNnY2RWhMRXVQNkpGZ1BhN2sxQ0t6N3R2S2M4NlUyME8tYmM4RDR4Y3p3eGZTX1JQTm9WdUFCc3NHaHlqcUxncnlZYm9BcVVmRWVqRklhUmw1TG5CMWd0S0FmZEFYWHdxczBFaQ?oc=5"
         }
       ],
-      "query": "ictus"
+      "query": "polmonite"
     },
     {
-      "id": "8549f2479ed3",
-      "title": "Pressione alta nonostante i farmaci: come capire se la cura funziona davvero - Mondosanità",
-      "published": "2026-12-22T13:45:00+00:00",
-      "summary": "Pressione alta nonostante i farmaci: come capire se la cura funziona davvero&nbsp;&nbsp;Mondosanità",
+      "id": "fa2ade1f9245",
+      "title": "Influenza e Covid, l’infettivologo di Modica: cosa circola - Ragusa Oggi",
+      "published": "2026-12-23T05:33:00+00:00",
+      "summary": "Influenza e Covid, l’infettivologo di Modica: cosa circola&nbsp;&nbsp;Ragusa Oggi",
+      "sources": [
+        {
+          "name": "Ragusa Oggi",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMDRvdkhGTnhvY1NQeU1NZVBCR0FmTzhpWEd2TFdIcVMzUzFfNEdyaXhDTUJJcVZ0WjVWUEE0Y04xUFBQN01Wd2ZXb0I0NW5fRnhqMnBkbzZmaFU2RWItY2doa1BLRWpDM1hwT1hsdFNmaWJKbi02bEJkX3dIVHc1eE5ucExub0ktMFQ1V3g2aTVNdEtyWk4wWXlMTVZtR29CZDJPRkhDdlpmbGNNbzBLRDNHcGI3aFlGUmVXazdZdk1fdnlNV1pFUzdXMkw4LVE5NFNKdE1RaThSdWltaUM4eg?oc=5"
+        }
+      ],
+      "query": "polmonite"
+    },
+    {
+      "id": "0fbd7a74aa70",
+      "title": "HIV in Italia: i dati ISS su diagnosi tardive e accesso alle cure - Notizie.it",
+      "published": "2026-12-19T06:03:00+00:00",
+      "summary": "HIV in Italia: i dati ISS su diagnosi tardive e accesso alle cure&nbsp;&nbsp;Notizie.it",
+      "sources": [
+        {
+          "name": "Notizie.it",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUkhvTVpXNjktWFA0bWZkUmh3RVkzLVVXTzZvWlZKWnRrMlYzWE5IWTQyeS1mb3BsNHRkRjRMWGJyNEltU3ZMQkZBbDRrSmNyMFIzOEJoSlcza2tIS0hudFZ1aGVmVGE4cFk5UHpRRDY2d01KVjdMQzNqeDJBU1AxejF2NnJ1TExyN2wtUGZuUTRSUQ?oc=5"
+        }
+      ],
+      "query": "polmonite da Pneumocystis jirovecii"
+    },
+    {
+      "id": "9af63921fad5",
+      "title": "Ipofosfatemia legata all’X, un'avventura a fumetti per spiegare la malattia ai bambini - Osservatorio Malattie Rare",
+      "published": "2026-12-21T23:01:04+00:00",
+      "summary": "Ipofosfatemia legata all’X, un'avventura a fumetti per spiegare la malattia ai bambini&nbsp;&nbsp;Osservatorio Malattie Rare",
+      "sources": [
+        {
+          "name": "Osservatorio Malattie Rare",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaDBpdEpBZmRqUzBxa3p2bHp5NFA0aTVsWkZCcDk1eVJMa093X3hwcmlRQllhME9CdnNJZFBzTFB4TTR4THNHSUdZWVJiYUNNbHB4VUw0NXBfOGczX2FzeUV3M1NaRjBNbHU2UXE3YzdOcGlKQmRkR21QZXBEckVyWjk5anUyWm4tY0U5MURoWXZMd2VZVzdFaWxPRElGWHRMOW9xTGNXN0RUalNyYl9xcjc3NzdaZnFnZ193Mmw1WGhZazRYVTVSOHVlMllaalBvQk5taXQyWVgyQlRMdElxUFgtSUZWYkpJYzMtM3JXM3dmUjVaWDMxNFdUVTNGUQ?oc=5"
+        }
+      ],
+      "query": "rachitismo ipofosfatemico"
+    },
+    {
+      "id": "0e12d84e0d79",
+      "title": "Gli antibiotici servono contro i virus? Gli errori più comuni d’inverno - Microbiologia Italia",
+      "published": "2026-12-24T08:40:00+00:00",
+      "summary": "Gli antibiotici servono contro i virus? Gli errori più comuni d’inverno&nbsp;&nbsp;Microbiologia Italia",
+      "sources": [
+        {
+          "name": "Microbiologia Italia",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXd1eEhaY2dnZDRzWmVUZ1N0RDVXeWNiN2lvczlpQlZkY1hVaHlJM210b19WVHhNVmQyNmRmM1YwZUhsRGZ3cktramtDYkYtTmIzZkF6R1c4akkwNmFuVDk4YzYwTW9KVEFabXptRWJzNTdHOG5QQmpQMllIN2RNaU9taWNOWnRlVzAxaQ?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "89945d72e274",
+      "title": "Natale, influenza e Covid: le cinque regole di Bassetti per proteggersi durante le feste - Primocanale",
+      "published": "2026-12-24T07:55:41+00:00",
+      "summary": "Natale, influenza e Covid: le cinque regole di Bassetti per proteggersi durante le feste&nbsp;&nbsp;Primocanale",
+      "sources": [
+        {
+          "name": "Primocanale",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNWxfd1BQYXVmdWp2UFRWNVNVU2R0ZE5EenI5ZERVcmFKUkcxT1hWZnlycmVpU2NDX3R6X2VfR01jaE9PbkNuaEFfSHBrbWlKWW5zSjV3ZlRhMDBCOEpneFhHcERYWllnU2dmVFRuR2VGWnB0Yno2N2czR0Q0cmZqMlU0MG13Mms4UWZwR1dkM1RMSVdkTTZqcWlQTWZ3eDQwNlp3NWlNUU1GM2I2bDE0OV9yONIBuAFBVV95cUxPdGNQYlNUeXJwa3N5aTFDNGZyYVJNU09fRmUxTmhoZkVLcGhTNUhYbS13YVVUNk9RQ0xIZU5TcmVRTFhhZ0VvM282TlNKX3lkakc2c1RpX0RjQTNKRzV3YzlRY3U0YVBRdXp2ZGIxRUF2YktiUG83clVpeXF2UFBRV1phdllLblBwNlF2M3V0T3M3VUk4N1ZOVUVWc19Gb2Z4NTBLQUhQRzNYaVhRM2F1UHFGaUZ1d0ha?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "b825880316e1",
+      "title": "Covid, influenza e virus intestinali: il decalogo per proteggersi tra cenoni, viaggi e incontri - Vivere Italia",
+      "published": "2026-12-24T05:38:00+00:00",
+      "summary": "Covid, influenza e virus intestinali: il decalogo per proteggersi tra cenoni, viaggi e incontri&nbsp;&nbsp;Vivere Italia",
+      "sources": [
+        {
+          "name": "Vivere Italia",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc0YwLVB3M1pQb2FSUGJITHNDSEZWS1o4SFJQQXdOeFQtLXEwUE1aT2VVU3Q2Y3N0N3RsMUt6elY5ZjIyQW5IUzRQMWJBaHNIUEdvSGRsVzgtWDQtV3hkYks0MEpyUkgydl9NOTVqQS1ZYmVMX3BRN05GME5CY1VzeUJ3cm1jQWVqRW1PS3lUYmtHLVVteS1WS2NETFpPVllmeUl3dXZqZDU0YTVvbUtrZFh4UEJJRjlZN0l5R0VFTUhrQ0lETVJnaHV3SmY3Zw?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "87a639d93261",
+      "title": "Influenza: Pregliasco, mix di virus a Natale, ecco i 3 errori da evitare - Ore12",
+      "published": "2026-12-23T14:59:27+00:00",
+      "summary": "Influenza: Pregliasco, mix di virus a Natale, ecco i 3 errori da evitare&nbsp;&nbsp;Ore12",
+      "sources": [
+        {
+          "name": "Ore12",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGdGRzJsOEhXcEI5b00xVjdOeHRRRWRQczhtbXRNUUJQbkxjNk1NcUpPMW9WUXNsWk4zYlFseGVxNUF5dGoyNTF6QWdOVHVrQ01PWWEzUWV0dng1Zlhwal9lX1ZnekMtekl0Tlhqc3FJcXl3RHF3OVNFT0ZQY0tHTXFWM3RlYk1kbERKSXF6WXJRZkctLVlv?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "04a3e9c2ee92",
+      "title": "Vicks VapoRub: usi alternativi, falsi miti e rischi - Tuttogreen",
+      "published": "2026-12-23T10:41:37+00:00",
+      "summary": "Vicks VapoRub: usi alternativi, falsi miti e rischi&nbsp;&nbsp;Tuttogreen",
+      "sources": [
+        {
+          "name": "Tuttogreen",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qQzBxYlRQdm1MSHYteG5kZllLWHVfeTY2bHoxOTAwN216cmpGeDFGZmRCdWVQS3Y3emNjNGdnY0c5Y1otVjQ2YjROZjMxVHd0YWZGMHZlR2hZY25CME95X2IyY3RqQTQ?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "abfdf21d96ca",
+      "title": "Influenza di fine anno: perché i contagi salgono proprio tra Natale e Capodanno - Microbiologia Italia",
+      "published": "2026-12-23T04:10:00+00:00",
+      "summary": "Influenza di fine anno: perché i contagi salgono proprio tra Natale e Capodanno&nbsp;&nbsp;Microbiologia Italia",
+      "sources": [
+        {
+          "name": "Microbiologia Italia",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50LWw1VTRhcVc5a2pOOWYydFU4X1V6bFhqaUpGU0hOR3hNY1hVZnJZemNsakNPWTBwTGhhaFdSMEc2eTdaSFM0TTdtRG1QVWlpZlNCYlNXMjJDNUFRT1VnMF9jQTJzcjdvRGFVOHhvbWpwM0xJYVc0?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "5c3786e0bff5",
+      "title": "Con l'arrivo del freddo, è importante prestare attenzione al virus respiratorio sinciziale (RSV) nei bambini piccoli. - Vietnam.vn",
+      "published": "2026-12-23T03:09:39+00:00",
+      "summary": "Con l'arrivo del freddo, è importante prestare attenzione al virus respiratorio sinciziale (RSV) nei bambini piccoli.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWVNBR3N0bU9JYjhtaDdHV010dkRvUFpud3piNmY1TUQyS3UtMHR3TnlvUy1Yb0hpVHFsaHloSmVGN3pEc2pyamlHd0Z5a3AtUUs0ZldDNWhLd0piaUpWOG9WMU9FRmlkMmJCUl9LSXYtdF9NRVdBYXQxZVhFbVl1Qg?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "c8683fede247",
+      "title": "Gli antibiotici contro il raffreddore non servono: cosa dice la resistenza batterica - Microbiologia Italia",
+      "published": "2026-12-22T18:10:00+00:00",
+      "summary": "Gli antibiotici contro il raffreddore non servono: cosa dice la resistenza batterica&nbsp;&nbsp;Microbiologia Italia",
+      "sources": [
+        {
+          "name": "Microbiologia Italia",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbEpySmpjSjRJem9UbzlfLW9iTWZGSF9kcWJaWm01YWZGQ0tVNWFWVm42dDlvbk1lS2czbDR6OW8yTVZWU2ZSTWFhYV82SlpQOFN4TFJWZHphb1hfS2tMdjk0bjR3ZkVteER3Y01UTmI0U2RvcWx6d19iREdScy0zZFA3UTE4UXlENno3S29aNmE?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "38bec231aef1",
+      "title": "Il virus respiratorio sinciziale adulti: quando non è solo un raffreddore - Microbiologia Italia",
+      "published": "2026-12-22T14:50:00+00:00",
+      "summary": "Il virus respiratorio sinciziale adulti: quando non è solo un raffreddore&nbsp;&nbsp;Microbiologia Italia",
+      "sources": [
+        {
+          "name": "Microbiologia Italia",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTzNNVVlsdzhuSkJiY01peTd5bUxQdjV6d254SVUzZVgzZFN2WFhVNlo2cHZRRGgzc2xwSHNnX0o1VEhTRnF0eEdLZV91Wl9NeE1adk9LanZ6TkREUy1UVVc5ZGJZYk5IUnZYNUZpRXZUbUJmQmF5SkFSY29CaTBQMUQ1U05LZWs2YkE?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "25e59aafaa28",
+      "title": "Raffreddore e mal di gola, attenzione all’umidità in casa: qual è il livello ideale - RDS 100% Grandi Successi",
+      "published": "2026-12-22T13:23:27+00:00",
+      "summary": "Raffreddore e mal di gola, attenzione all’umidità in casa: qual è il livello ideale&nbsp;&nbsp;RDS 100% Grandi Successi",
+      "sources": [
+        {
+          "name": "RDS 100% Grandi Successi",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN3ctUVlDMlN5ZkRCWTNUbG0xVjMyOEl3WFFWaHVsMmNFZTE3WURCUFVEWWVPQmlSRjdzLU5OMEdETXZJOGpPTV9ITDlpTUpybzdENl9yYUpURUVnYlYzQnFtNFdPNHRPQktYc05PRnhrMnEyQS1kcmxvVExwMXBPZWkwR1hpanBQZ1FvZGNIQlVFc1pZVnIwMDgzVDNsRk1Cc2lyLXlvcEk5bWRlWjZwYnlFcFNhU2dEUlBfN0p0bDZFQlk?oc=5"
+        }
+      ],
+      "query": "raffreddore"
+    },
+    {
+      "id": "02e18c1c87e4",
+      "title": "Tranquilli, è solo un raffreddore. E a Natale ce lo passiamo tutti - Mondosanità",
+      "published": "2026-12-22T07:52:00+00:00",
+      "summary": "Tranquilli, è solo un raffreddore. E a Natale ce lo passiamo tutti&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
           "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWTB4bGJ5WWlXeFVrUzNfckRoV0RkQXVJZkpDYzdwSWR5UWMwenhqMk90NVQ2XzY1YlVoTjRudG9EZTV0dHpaeS15Y1dDQXNBcC1IWHJ1X3hHVzBLZ0xuYkhRRHNvTU8tZHVaY0dyeG5VamZLMXlXV2dBWGlBR2lxNlFQZUQwWW0zbktVdjZHbjI4aFlxWWxETXdpMjdJMlVWUkZNSnhXWE05d3JDOEF3WWVGQkRxRWhpQmhtTEFEcFNHUWVrRUNKMUtuZHEyV21G?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeVgzSnB4cEVxSjR2NHZZc0NvSG5JMGR0Rk1nTlNVc2JHNHU3Z2ZXTEYyR0s4d0lLRDZ1RGJURmtqbmFiM2VRZDJjcWtWTmJEWDZaZk9vTTlEcWNXT3VaSmxtZ2dzaWloN3R2NWpDVEM3TTBKNGpUc3g5V0UzaXQ0V3k2cHFHZmpoMzlCR182Vi1OVzRhTThHSTNfZVJjdDdsRklOSENHUklETVlLZ0Eyc3FmRmpVdw?oc=5"
         }
       ],
-      "query": "ictus"
+      "query": "raffreddore comune"
     },
     {
-      "id": "64b0c874a049",
-      "title": "Con temperature molto basse, aumenta il rischio di ictus. - Vietnam.vn",
-      "published": "2026-12-22T13:40:15+00:00",
-      "summary": "Con temperature molto basse, aumenta il rischio di ictus.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f84e94fbdf90",
+      "title": "Quando arriva il picco dell’influenza, i dati aggiornati sui contagi - Quotidiano Nazionale",
+      "published": "2026-12-21T12:20:32+00:00",
+      "summary": "Quando arriva il picco dell’influenza, i dati aggiornati sui contagi&nbsp;&nbsp;Quotidiano Nazionale",
+      "sources": [
+        {
+          "name": "Quotidiano Nazionale",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqaS03OGZERVlIZWNnS0VrUngyZWdLOGwyVWhUUEU2TGQ3SjlzVXFRdG13Q0RlcUxxNkdLbFN4MERDSUZHeE9pM3U4WmJ4R25jNmJlUmxLUUxoZlhXenJTUVBqSV81MGZZa2lnZ1dZdUxQVTNGVjdVVlVOcGZCUQ?oc=5"
+        }
+      ],
+      "query": "raffreddore comune"
+    },
+    {
+      "id": "5b21574ae8bc",
+      "title": "Influenza, Covid o raffreddore? Come riconoscere i sintomi e non rovinarsi il Natale. Dicembre da incubo - Quotidiano Nazionale",
+      "published": "2026-12-21T10:19:45+00:00",
+      "summary": "Influenza, Covid o raffreddore? Come riconoscere i sintomi e non rovinarsi il Natale. Dicembre da incubo&nbsp;&nbsp;Quotidiano Nazionale",
+      "sources": [
+        {
+          "name": "Quotidiano Nazionale",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZVZGaHlydmhMc1FLRzRDNDVyQ0xPNnFMN0owVVVYbFRuZEFRVjlpTnlnNWZQSTZJcHI5amlHR2s1akV2RnpCVWFoQklIUUYxaGRnQVpjN2U5ZWRXQlktNmdPa1Y0cnNmOXkxRDZiN0s5Mm5KMlRnOVFvMzZHeG42bDBGUmc4SmJqZ2VhRFF5RmN2UHlXMjRVbg?oc=5"
+        }
+      ],
+      "query": "raffreddore comune"
+    },
+    {
+      "id": "889eec8f5846",
+      "title": "Influenza di stagione a Natale: perché i casi aumentano proprio ora - Microbiologia Italia",
+      "published": "2026-12-21T04:10:00+00:00",
+      "summary": "Influenza di stagione a Natale: perché i casi aumentano proprio ora&nbsp;&nbsp;Microbiologia Italia",
+      "sources": [
+        {
+          "name": "Microbiologia Italia",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94Wm52cUdjZVpGMUdHQnhvTDY0MEFUZFVLWnBaOFVqQVFGNTFwb0NuY1dKMzBfTmhtLTkxbTE1M1Fxazl6d2ppS1FYQXBiYTdURFQyMDU3aG5RSWlIemNCWlVFbTZWMDJ1N0pfV2w4bmp3OG5mdUE?oc=5"
+        }
+      ],
+      "query": "raffreddore comune"
+    },
+    {
+      "id": "7fd9d714f01c",
+      "title": "Influenza e Covid, 670 mila casi in 7 giorni: i numeri ISS - Sbircia la Notizia Magazine",
+      "published": "2026-12-18T15:36:00+00:00",
+      "summary": "Influenza e Covid, 670 mila casi in 7 giorni: i numeri ISS&nbsp;&nbsp;Sbircia la Notizia Magazine",
+      "sources": [
+        {
+          "name": "Sbircia la Notizia Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONnhidW95c0dQeGFBTHJILVh5V3NEMkppeUNsSUlwLUplNlh5ZExUQmNHVnFDb1UwWk8yR0xzTEtzR1cteGp5R0pjZlNyM1FWM0RCdTVLNHF3MVRZamtqaUxhQUhvN2NBVWdhcDVVbVhTcE03VG5ZSjlYMmUyT1RhcnFhUFNfOU5ST2NzeWM1UkR2bGVmc2hIX2pjSWJvSDZDMVdrVlNvRGhrbVk?oc=5"
+        }
+      ],
+      "query": "raffreddore comune"
+    },
+    {
+      "id": "36da70f8e1c4",
+      "title": "Farmaci come arma geopolitica: uno studio abruzzese svela la \"Pharmaceutical Chokepoint Coercion\" - IlPescara",
+      "published": "2026-12-17T17:45:26+00:00",
+      "summary": "Farmaci come arma geopolitica: uno studio abruzzese svela la \"Pharmaceutical Chokepoint Coercion\"&nbsp;&nbsp;IlPescara",
+      "sources": [
+        {
+          "name": "IlPescara",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2N1VldPeHFhYWI1WGhuUzRKelAtSVhlVTN0TEMxenlOS2VfVkt4SlpVdk4yVFVGN2JTcHRmaE9TZzR6ZUNPUWliS2F5X1FuVDI4ZnB6bjQwQy0zb3k4WUk4QVlXVVBhTUcwcDNhZEFhTGQwOHdEUEdkZnMxYV9JYUtYNUNTQ0doQzFHUWo0MkJiTU93cS1QcjJ2QXNkY0pxd2ZNSFpoYVIxMFU?oc=5"
+        }
+      ],
+      "query": "raffreddore comune"
+    },
+    {
+      "id": "75b30ae73950",
+      "title": "Il danno nello strato protettivo dei vasi sanguigni apre vie di fronte all’anafilassi - Demócrata",
+      "published": "2026-12-17T12:26:39+00:00",
+      "summary": "Il danno nello strato protettivo dei vasi sanguigni apre vie di fronte all’anafilassi&nbsp;&nbsp;Demócrata",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTBzMmFSQWJielNic3U3V1U2LUt2NmZ2UjhTR05WZG5xYjdoSWhVVDlTUUpmMUptTWVuZ1ZtQ2drZUo4R0E3RllOTzhRbVcwazdIX3hPakVLa3ZCbDRCcHY1cW50UU1mVldEemFXT0lidllzWkVWbEF2M3k0Y3RuNDNIbk5hOENsUjBrRU8xWmxZVFZSYy1jOWlxTEJUQ2REc3JQWV9mYWlZYl9fSFh6X2o2eEFwNWlzV1NhQmtR0gHDAUFVX3lxTE8wNGpQZ2QwMWpkbnYweVNWY1hsVnV5N3A1NjlDNktFb01nbHJ5OW5CaGVGaERuUzN4RlJoUy13X1hpUC1rWXNGSUV0VElUR1hXeldQM1RmTW5rdG10LVVZemFvSjAyV25QNWlac3lWR3l0N1k5dURUZl9OZ3VROWxOUlN2c050VDRyemtycHZBOUYwSkNqUVdzQkVZMl9ieHFaRHI5dUJsbVFaOEJzbF8xTmpXcHpJVld6N21jMGdlTzRHNA?oc=5"
+        }
+      ],
+      "query": "reazione anafilattica"
+    },
+    {
+      "id": "9f6959030da1",
+      "title": "La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno",
+      "published": "2026-12-24T07:16:01+00:00",
+      "summary": "La Salute Vien Mangiando - La retinopatia diabetica&nbsp;&nbsp;La Gazzetta del Mezzogiorno",
+      "sources": [
+        {
+          "name": "La Gazzetta del Mezzogiorno",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOXR1cFpkVk1YRTl1U0kyeGZ3MngyQzFzb0xxOEs5dWJ0MU42QjlQQm5rZHROT1Y3SDgtRDVsMkFkYklrTU83bDN1cndONE5xeFJDbnczdy1wazljeklSOVI5S1NuUzlpcS11S1BmOVR3VXRJMXlrbEhCZmg3REZjZ1NvTEN3cko0eDBqdlF0bXc3cnNjZXhZNWlxbk5pRkhEOHFwRGpuaXNJaU50Q0RHWk5Ca0ZvYm50cHc?oc=5"
+        }
+      ],
+      "query": "retinopatia diabetica"
+    },
+    {
+      "id": "9a0b55dc6859",
+      "title": "Dal Medio Oriente al Policlinico di Bari: specialisti stranieri a scuola di cura per la retinopatia diabetica - BariToday",
+      "published": "2026-12-19T09:15:00+00:00",
+      "summary": "Dal Medio Oriente al Policlinico di Bari: specialisti stranieri a scuola di cura per la retinopatia diabetica&nbsp;&nbsp;BariToday",
+      "sources": [
+        {
+          "name": "BariToday",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYVhqdFJsalJHU1MyV2xZcVFnVGZRV01sdk5PWXluZlhNUG04V0J4RjRlLWNmZ1ZMWDQwcEUyQ01MbzVndGFzNFBiSDZQRDlTTnZrS0pfQ05lZVFSOWJyMGdud0FsOEdTRmFuVVhXTG90aXVodzBNa3pBZG9idUFfVzJCRk1RNGVZLWJSa3V0UHB5eVU5dXNVbl9fMjNIZnFnMzRyZTZMamxtOWg1Tmc?oc=5"
+        }
+      ],
+      "query": "retinopatia diabetica"
+    },
+    {
+      "id": "915144369c31",
+      "title": "Oftalmologia, specialisti dal Medio Oriente al Policlinico di Bari per studiare la retinopatia diabetica - La Gazzetta del Mezzogiorno",
+      "published": "2026-12-19T08:47:39+00:00",
+      "summary": "Oftalmologia, specialisti dal Medio Oriente al Policlinico di Bari per studiare la retinopatia diabetica&nbsp;&nbsp;La Gazzetta del Mezzogiorno",
+      "sources": [
+        {
+          "name": "La Gazzetta del Mezzogiorno",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORXg2dEp6YlRiZVpZWTRfWVhYR0J3OTBGQUJ1TW1GTHl2eW5nd3VvYURkWmJsY2UySEJiQUE3M2h4TWVSZkFkTno1X0RlWUR4X2xGN1RLNjRJVUFoTnE5Y0NxOTByTDBUZVYyM3FETHBsZXdPaEVQb0phdDV1bUJSRGNMR3VmRDl5aXFEV1U4M3g2ZUhNcmZfSmpRZU5fQlIwazZMd2sweGw2dXQwUUNQTHFRQnhJWkxkVk8tX0NUSDNYU2pleWtZb3pRUnNNamwwUFhPSU1DOF9lRzU3NXBjMEdNdFhpeWZXRF90SDlQVjNVcXI1MGZXNGpB0gH4AUFVX3lxTFBMNkpROVVuSVlyTlNVMlR5SWdzY2pWeHkzNGs0N0k4Uk40LUw5SER6VFJfQkhULXVzQmgxWjBEVmRtdDFWbUFDb0QyQ0tPQXpkXy1DZHJtUjE5YlBpQkZLNTFMNmpUWndsRWJWcXlnTkZma0lhU0pWSkRlaGhTdzBtbU5qSFdSdVlqUlFTTG9HVlp6azNfUGJ6cEszQ0ZFSmlNR192NW84TngzQ193RUoyOTNXcVNRR2NaTk9yLUJ3Z0J0YzVobjBCWGh1MW56Ukk4Z0VfaHZBSmFTT1BHOHNzSW9OaWhRR3pnRzFjWnBsZlQ5SFJxbGd6?oc=5"
+        }
+      ],
+      "query": "retinopatia diabetica"
+    },
+    {
+      "id": "2d07f0ea1d16",
+      "title": "Eliminare attivamente zanzare e larve di zanzara in ogni abitazione. - Vietnam.vn",
+      "published": "2026-12-23T03:48:09+00:00",
+      "summary": "Eliminare attivamente zanzare e larve di zanzara in ogni abitazione.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RdGVPcnFZb0kwVHg2TE91NEVCQl9heVBjVG1LeUhXRTgxeTVrSXFwYjZ4Z19rYk9YV01EbWY2eFJQejI5bl8tY29tVkQtaHNjdVpxR3hoRjctd1VHUlZOek9PdldNNDlYQmg0aGFVVFpiZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZNW1VQ1BWZ0JmZTQxVUxTRlpnRkc3YXg2T3pMZlNmZ2RLSGR3bmVTSE9acHpuVHR0UVpXWm1LUThla0h2SkxKVlZfTHZfMnRPLVg5VXVwZ1NqMWFqdTRwQVlfOG5semtERzNrU1p5ZTAzMFQyOXFrdjVTSkJjZw?oc=5"
         }
       ],
-      "query": "ictus"
+      "query": "rinosinusite cronica"
     },
     {
-      "id": "4da5d2be4887",
-      "title": "Infarto e ictus: chi si sente solo vede davvero crescere il rischio (anche tra i giovani) - la Repubblica",
-      "published": "2026-12-22T12:02:33+00:00",
-      "summary": "Infarto e ictus: chi si sente solo vede davvero crescere il rischio (anche tra i giovani)&nbsp;&nbsp;la Repubblica",
-      "sources": [
-        {
-          "name": "la Repubblica",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbElfZ0VDNEVCLTFIWmhLdVpJNnY0amdqcEJsaVdicVpCM1JuT0hFT09RRS1mMjlhTFE1TlJ6NFZOX1RITVc1NVV0dHVnNzhxUTRyYXVydDRwWEc4R0ZWRGZGQWMyQ0wyb2pVTEhITF9wRk1RTF8xZ1BjOXFodU5rRVY1NlFjRDR6dzR1MmZ4T3VEeHllYTg5akhadkhiUTRoYnM4S1ZuUks3cmpzclZTQ1BFcmplRW8?oc=5"
-        }
-      ],
-      "query": "ictus"
-    },
-    {
-      "id": "c94da8120f98",
-      "title": "Diabete: non basta camminare. Perché allenare la forza muscolare protegge le arterie anche contro la genetica - Mondosanità",
-      "published": "2026-12-22T09:15:00+00:00",
-      "summary": "Diabete: non basta camminare. Perché allenare la forza muscolare protegge le arterie anche contro la genetica&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbjFtQWdERVhtR0hkcXVHRmpRMThZVzlTZllxWWhlMFFuNGxGd0p5OWxKX3BYbU9yTzUzWVI3VTNrZEZYUGxlUm9TSDBDZmsxQlNrZ1YtRVhSYXpDMmNFN0lEVmVuRGxpdXBoMUNUb3BXRnctTFhmZHppR3kxR1pyVmpoRjdMVFA3bWdmOW9pQUNQQklhRnFSQ0hhYjdNZEVvTmxfMWZnb1ZpRV9WaElYRWpjSmpnM3VEbTNNdFBYcW9vWXpQemxnbm1sZVNyblN4QzZmUW9XYm9COEdQd3ZUN0VNN3VJVXAtWUtsMzRrcE1aXy01SVFhbjJYQQ?oc=5"
-        }
-      ],
-      "query": "ictus"
-    },
-    {
-      "id": "d597bba7355c",
-      "title": "Licenziato in malattia per le foto allo stadio: quando si rischia - Il Politico Web",
-      "published": "2026-12-22T06:39:00+00:00",
-      "summary": "Licenziato in malattia per le foto allo stadio: quando si rischia&nbsp;&nbsp;Il Politico Web",
-      "sources": [
-        {
-          "name": "Il Politico Web",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MYmRSWnNndkVaeU1DeWJYLW5HdkVFdW5nNDJyd0o3ZGxnVEp5eHVPSDFRdGZjYjhNVUE3SGtCNHZyckN0RzdDMDZlSTFXTkRTQTVrcm5ULW1heUhnMW9fT0dDVjRzbTJhZ3N6ZDBUV0d3Zw?oc=5"
-        }
-      ],
-      "query": "ictus"
-    },
-    {
-      "id": "b17b3e25f9d4",
-      "title": "3 momenti della giornata in cui il freddo aumenta il rischio di ictus. - Vietnam.vn",
-      "published": "2026-12-22T05:31:13+00:00",
-      "summary": "3 momenti della giornata in cui il freddo aumenta il rischio di ictus.&nbsp;&nbsp;Vietnam.vn",
+      "id": "578bf200ad35",
+      "title": "Le donne in gravidanza affette da sifilide rappresentano una minaccia per la salute del loro bambino non ancora nato. - Vietnam.vn",
+      "published": "2026-12-23T01:24:55+00:00",
+      "summary": "Le donne in gravidanza affette da sifilide rappresentano una minaccia per la salute del loro bambino non ancora nato.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qY2ZNbmo3UVp6X0IzcDB6WXJfR3NnUVNNdWE2aWZibUNPMW0wZlc1bllDUVgwRTdMcTloTVJ5MjVhemswZ2hQYWh0NXhic2xaa3AtTzdBczZCaXpLYkVaYTY5TXhxc0kxQTNSN2hFcjVieUlCdG4wMnFwdlNnRXM?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jbU95cUI1NVA5YVQ0REQ1cURRbWdfNmh0YXFYMEtadlZTbktzXzRhX3R1YWF1R0xDTm9lWWhpckU2MFpxX2hVcnZBTG5TaGVGeGZzLXA4Wjl6MEdKcHpZVzRxdTJnWlRIU0NuSjNVLXl0NXhRUnpWRHFoR0JvZw?oc=5"
         }
       ],
-      "query": "ictus"
+      "query": "rinosinusite cronica"
     },
     {
-      "id": "a4c1c8fa53ec",
-      "title": "I medici dell'ospedale Bach Mai mettono in guardia dal rischio di ictus con il freddo e suggeriscono 7 modi per prevenirlo. - Vietnam.vn",
-      "published": "2026-12-22T04:53:17+00:00",
-      "summary": "I medici dell'ospedale Bach Mai mettono in guardia dal rischio di ictus con il freddo e suggeriscono 7 modi per prevenirlo.&nbsp;&nbsp;Vietnam.vn",
+      "id": "6f4bd3f8ac37",
+      "title": "Presunto caso di avvelenamento da pane ad Ha Tinh: il numero dei contagiati sale a 159. - Vietnam.vn",
+      "published": "2026-12-22T03:47:43+00:00",
+      "summary": "Presunto caso di avvelenamento da pane ad Ha Tinh: il numero dei contagiati sale a 159.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVW1QOGVZd1pEYUJUbno1dFVMR3hyVElYWnpONkY2RXBfQmV2UEUyNXNVNVViRDVPSFlXV0tQenVBREFPVFVraHBKZG9kR29UTENVTDBiRm9zcFM1aC15OHhGdWsxbjNFLXdTVnNSVGNGbkdOb1lqaHVTRTBUNE5IWmVVVnJfZlZHUjRFNTZmZksyUUNMZXk3UmFSYnVJUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3drSDVyQUFmOVJXSk5FMV9HWlZhdjYyMl9qRFI1cnVNRFlKZDVUcG80Q2JDOWdKSzN3V3h3SUpmSUwzNFZZZnJERi1ka1FCYkhBaUF2UUdNSjJzS05HRDZhUlJPYTViU2FtVGNPaXVkenExQm1hT3F5akhWQ21PeVNxbmFqNmNjUC03UjNFSW1wc3kxaHc?oc=5"
         }
       ],
-      "query": "ictus"
+      "query": "rinosinusite cronica"
     },
     {
-      "id": "56675e116d22",
-      "title": "Identificare i disturbi pericolosi del ritmo cardiaco e prevenire in modo proattivo l'ictus. - Vietnam.vn",
-      "published": "2026-12-22T01:26:59+00:00",
-      "summary": "Identificare i disturbi pericolosi del ritmo cardiaco e prevenire in modo proattivo l'ictus.&nbsp;&nbsp;Vietnam.vn",
+      "id": "79c8d59d95fa",
+      "title": "Fai attenzione alle ulcere corneali causate dall'herpes quando ti automedichi con colliri. - Vietnam.vn",
+      "published": "2026-12-21T11:56:21+00:00",
+      "summary": "Fai attenzione alle ulcere corneali causate dall'herpes quando ti automedichi con colliri.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV3NxU0ItbkllaHlHVFNvQnRUS3lFcXJ6YVJfLUZDZUtHZVhyTlB5QTlaU0F5c09PNnRQVUZTOHoxNVh1LXN6R0Znd1hFZ2lsbXkyVTNtTndVV193SnE0U2ZaYmVwUzFZYkVTa1JnX1F5R25Pai1KZTA1c0lJdkdzMEVpZWJsRFNsUWxHbEk3cWEyYjVkU0E?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMzlwUXdhY3d1eFVZSFpURGtjeEN1YXY1N1BISFpWX29wTXEteWFWYlc1VXNmTHEyQXJnUzQxcU4ya0FxMW8tY08wbmNPLTZlaWhCR2NhNHpMNHlOb0kxbFRzcXRiVHNDMm1jMF9tS0k4c0ZSVF9JZkE5YXZFelQxRkpab29fMDh6b2d6Q0NzZWRzYXo1UTBr?oc=5"
         }
       ],
-      "query": "ictus"
-    },
-    {
-      "id": "eee527d3ba83",
-      "title": "A.L.I.Ce. Ravenna, vent’anni contro l’ictus e un encomio a Maria Giuliana Bruni - Ravenna Web Tv",
-      "published": "2026-12-19T11:09:31+00:00",
-      "summary": "A.L.I.Ce. Ravenna, vent’anni contro l’ictus e un encomio a Maria Giuliana Bruni&nbsp;&nbsp;Ravenna Web Tv",
-      "sources": [
-        {
-          "name": "Ravenna Web Tv",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmRudTJMbmxOMjB4TG5mVjBsZDVremkzeTluTmx2UEpLTUgwbFR4THB1TUFSeDgtQjdLLW83cDFhWTRVS1Nta2pxUVRvZG9DWDRNdjRialg4R0xTVlhTWkZvN1l1LVF6bzlVU1hBaU96bWl4eWFZWjdTVExnWkozQ3I4OU1SRTN2a1FUajNaMVZXc2R0aVh2aFhQVGxFekY5a29NdEttZw?oc=5"
-        }
-      ],
-      "query": "ictus cerebrale"
-    },
-    {
-      "id": "9a3e7a6349e2",
-      "title": "Sanità Lazio: apre la Stroke Unit del Grassi, svolta per la cura dell’ictus cerebrale - Frosinone News",
-      "published": "2026-12-18T10:00:00+00:00",
-      "summary": "Sanità Lazio: apre la Stroke Unit del Grassi, svolta per la cura dell’ictus cerebrale&nbsp;&nbsp;Frosinone News",
-      "sources": [
-        {
-          "name": "Frosinone News",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTU9rUE5yZXpWNWwzWXktMFRkbTF5NXdxaTJsUmFkV2J2aW5jYXJKSHZoM3RVNi12SUs0Wmo1azNnQ2R6YVdnSzRHS2lra3VuMUhXR2t3MUFvdFlCbHpWRnYtQlJfaWpwSXBUUWtkZEdyZWhUeHRqR3JMOWIyOVc1b2pNSHBqZXA4Vnpoblh3V3d5UHBMYVBGdDNjRTZvRFBhX25kQVdEcV9BeGRTbDJhNTFR0gG6AUFVX3lxTFA4R0Z3Sk1tVWJMU0JnX0dzV09kSWVJa2kwcVAxUk5zZ3N5bVJTeTZVQnUzdlVWRlpPbjhuOEJIYlNvX2dfcGNNVlUtVDN5UXdLVmNBdGViOF9Wd0IyVnFtZ1YtMlJsTm5fbVMwZ1h2NE5NZVhLUEtFc0lSRWtMQnExbmdWX0xlbG1yY0tHMi1XSnVTU3lsdWVLSmtubno1NkFyaEw3ZHM0WGlMY2xqdnU4MUpwTlFIY1VUQQ?oc=5"
-        }
-      ],
-      "query": "ictus cerebrale"
-    },
-    {
-      "id": "da17730113c5",
-      "title": "Gestione delle emergenze meteo sul porto - Elbapress",
-      "published": "2026-12-18T05:54:54+00:00",
-      "summary": "Gestione delle emergenze meteo sul porto&nbsp;&nbsp;Elbapress",
-      "sources": [
-        {
-          "name": "Elbapress",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb1htX1B0RGIzVndNWTh5R1p1ODl2WHpURGVNZ0x0NWMyUGRXbWlvbHEtQnplcm1keGJQa3lBWUttdTRGTG1hS0twUWZ2VWRMb3Bhek8tVTdFZUZWaXRrdzkxUUVhMDZVYlEydHZPU0ZfMlpqWGlxcVFVS2lJMEoxM0Uxcw?oc=5"
-        }
-      ],
-      "query": "ictus cerebrale"
-    },
-    {
-      "id": "5d27d0e7c108",
-      "title": "Fumo, un paziente su due continua a fumare anche dopo un infarto o un tumore. Montemurro: «Occorre ripensare le strategie di prevenzione - Mondosanità",
-      "published": "2026-12-17T19:49:09+00:00",
-      "summary": "Fumo, un paziente su due continua a fumare anche dopo un infarto o un tumore. Montemurro: «Occorre ripensare le strategie di prevenzione&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOajFFM2ZQd0w1Z21RYjVRVGhwSjk3UTNlYXF5anphekRINkprSm1EV2tEVFVhZG9HNnJWYlBNZ1l2bWFsVEFzUDRzOHd1bkZLdFN0Nk9heUtFNWE4aEtFc1BmSVdpR1A0ampSTGd0ekc1cC1RZUE1NU5zWXZ5QUFVRnppU2N2TkNRcFlrU1RKUGQ0MnpfekpMZjgybVFMV3ZFclRqX3ZGd3BJUEQtcWc5c1BOb1JIUXRidXAxNjkzU3IwbnVyQl94QWVCRGo2d280RDRzbWpDYXRvY0ZWMFlVbXJZMkpDeUtMNl8zMENZa2o4b3Z5UjVYX004TnBmRUphQ2MtTkF6emUzVW1laUZDbQ?oc=5"
-        }
-      ],
-      "query": "ictus cerebrale"
-    },
-    {
-      "id": "da92c82a970d",
-      "title": "La donazione: un regalo che non si scarta... - La Fedeltà",
-      "published": "2026-12-17T12:11:36+00:00",
-      "summary": "La donazione: un regalo che non si scarta...&nbsp;&nbsp;La Fedeltà",
-      "sources": [
-        {
-          "name": "La Fedeltà",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR19yeU5oYlZDYmVWdWhvNlFkQTBhTUxZZ1BZbW1yYTR5T3k5RmNiT2xfTEtudnlmeGFHM2FULXA2aEI3NUlFbE9DbmhjbnU0WFd3dVU1QXVYWHJKaWtYLUV2VURDMnA1c0g5dXRpSHpheEd3aGw5VnV6U0E2bDVfbDZiQVdrVlktSUNfVWRYRFNpaXlXcExj?oc=5"
-        }
-      ],
-      "query": "ictus cerebrale"
-    },
-    {
-      "id": "124aee0436ca",
-      "title": "Chi era Gorila Albino, il bodybuilder morto a 28 anni: la sua storia, dall'incidente al podio al Mr. Olympia - Men's Health",
-      "published": "2026-12-17T08:02:38+00:00",
-      "summary": "Chi era Gorila Albino, il bodybuilder morto a 28 anni: la sua storia, dall'incidente al podio al Mr. Olympia&nbsp;&nbsp;Men's Health",
-      "sources": [
-        {
-          "name": "Men's Health",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1obHEwYUNDeXZZVWhaaTlLYVl1c2hjMU5obUxkZlpGMk9jSFRvWHdEcVdyb0Z1SkgwRXpTQWdtTXZhT0tQRWRhRmVqb1I4YW1HT080VUdhSGRjLTR0XzJEUDd3cGtpek53WmQ5WldCQjdSdGZqSlJDM1lRbWtHUlU?oc=5"
-        }
-      ],
-      "query": "ictus cerebrale"
-    },
-    {
-      "id": "2a044834fc8c",
-      "title": "\"Alba di una nuova voce\" con il coro degli Afasici - La Fedeltà",
-      "published": "2026-12-17T08:00:00+00:00",
-      "summary": "\"Alba di una nuova voce\" con il coro degli Afasici&nbsp;&nbsp;La Fedeltà",
-      "sources": [
-        {
-          "name": "La Fedeltà",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbU1FUGsta1VVMDlCM3AzT1g5SjMzNDRGS0tWRTVyQmtBdXVuMnVxRDR6X1FMOEZhMWlsVHBwSDQweXZhMTNZRUxqV0M2czhMREhHSXJRa28tbVE0R2Y1cjVPeTFiY25RM1VNQ1BDS0tzWmZ1WW05OFZSOXZ2ME9xSENBVzdsNnBseWZQejIwS1pSaWxQZHN4VHNObzlfUkt3?oc=5"
-        }
-      ],
-      "query": "ictus cerebrale"
-    },
-    {
-      "id": "86bad55f8f2b",
-      "title": "Mille ictus all’anno L’80% sono ischemie | Prevenire è cruciale - Zazoom Social News",
-      "published": "2026-12-17T06:28:34+00:00",
-      "summary": "Mille ictus all’anno L’80% sono ischemie | Prevenire è cruciale&nbsp;&nbsp;Zazoom Social News",
-      "sources": [
-        {
-          "name": "Zazoom Social News",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSnZqOTJoWHhFQVlpTjhzaVNBeVZQaFFNZVVXLWhrYy1Lb2txTlhlNlZzOGFWb01JRjl4aDJmVWNGajNsYnNueTZxS0xpc09oWnpDblRBZFMxd2ROV3kxS25UR0xTS1NsVXpibS1yYmVKdWR5Y3VYbW04dlVOMkFaeWpXbFd0SldpMVRiYkNST0xIZDZ4WW5TdHhvZmFoQkk2VHd3?oc=5"
-        }
-      ],
-      "query": "ictus cerebrale"
-    },
-    {
-      "id": "7f89558523c7",
-      "title": "Mille ictus all’anno. L’80% sono ischemie: \"Prevenire è cruciale\" - Il Resto del Carlino",
-      "published": "2026-12-17T06:14:52+00:00",
-      "summary": "Mille ictus all’anno. L’80% sono ischemie: \"Prevenire è cruciale\"&nbsp;&nbsp;Il Resto del Carlino",
-      "sources": [
-        {
-          "name": "Il Resto del Carlino",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTFrNGhlM00tdVdfaXNoY0xHWXF5X3BNdVFxUlFJUEpWdlE4Y1UtdzE3akZ1N1RtZ2Y0UnJ1MUJ6VUdFXzkySWJxZmRvdFNab0YtanFrenNfV250UzVYOGlILTJWaEEtWlBjelBTNWNlMmxwbFhmQUxVeUZTcm4yYTB5bFZjTHcxZDBkNjBJZw?oc=5"
-        }
-      ],
-      "query": "ictus cerebrale"
-    },
-    {
-      "id": "acc0543b1f59",
-      "title": "CHATGPT vs IPOCONDRIA - AppiaPolis",
-      "published": "2026-12-16T16:55:33+00:00",
-      "summary": "CHATGPT vs IPOCONDRIA&nbsp;&nbsp;AppiaPolis",
-      "sources": [
-        {
-          "name": "AppiaPolis",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyMERXQ0VzRlNfRzlWSlBJWWMzV3JwQUUzQmRZNjU3bkNRd0JkSF9WY1dRWl9LRGllZ003X1FKVmZVbGxZYzRxRDktUk44M0NKb0dLSkhOZk93R0dWQ25xNVdDckNKQ2V6VjQw?oc=5"
-        }
-      ],
-      "query": "ictus cerebrale"
-    },
-    {
-      "id": "7ab416544834",
-      "title": "Aggiornamento medico del 19 dicembre: i medici militari padroneggiano tecniche avanzate, ampliando le possibilità di sopravvivenza per i pazienti. - Vietnam.vn",
-      "published": "2026-12-19T04:53:38+00:00",
-      "summary": "Aggiornamento medico del 19 dicembre: i medici militari padroneggiano tecniche avanzate, ampliando le possibilità di sopravvivenza per i pazienti.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTVVHOTBfRG50SG5yZDBGQXZ5WFgyX0xVckdfQUV3WnN0XzJHMmp4TDhxREx4LUJwenRYM2tSUHlJaW9scU5Mc0c2R0R1aUpVb25rNWVXQ19uUHJWVWYwYnpWTEtfVHZRNUhjamh4ak1HYzRIQ0hHd2VKSGpWZWRsYUozM3dpb1MwOXBtMUhvXzBBeWtTd2RYTXdPMGhzdlBlaWUtbXJ4ZDVZa2o0UUExd0F4Njk3U2w4MTB0MDFDd0RRaEVl?oc=5"
-        }
-      ],
-      "query": "incompatibilità di gruppo sanguigno"
-    },
-    {
-      "id": "6f96cda9ab79",
-      "title": "Diagnosi inaspettata di cancro al fegato nonostante la funzionalità epatica fosse nella norma. - Vietnam.vn",
-      "published": "2026-12-20T13:11:20+00:00",
-      "summary": "Diagnosi inaspettata di cancro al fegato nonostante la funzionalità epatica fosse nella norma.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTE14enFLeTI3MlN2ZkJ3OXZWRVZDci1haFdtTkxjZXZCM2s5SjNuMUFCZlJKNVR3MU9OeWVQN0FRbVphX0VLTDdFa2dJeWtRLTNNQWxST0cyeDBlbzE1S21ZUEZsLXBYLVM4bTFfQnZwZ3JNUEx2b3NHc0lKcmhfVFo3VlowT3U3T3czdXNJWTlnQQ?oc=5"
-        }
-      ],
-      "query": "infezione da virus dell'epatite B"
-    },
-    {
-      "id": "4e70fa0ccfdd",
-      "title": "Molte persone necessitano di un trapianto di fegato perché sottovalutano i rischi dell'epatite B. - Vietnam.vn",
-      "published": "2026-12-19T08:39:44+00:00",
-      "summary": "Molte persone necessitano di un trapianto di fegato perché sottovalutano i rischi dell'epatite B.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkUybFpTTmk0VUFsU2p3R0pnVnN4ekQ5RmltZVVnRjVmVERRWHdzeGY3SVB2UUJjOTRLa0RhZ2xvb01SZFFzSV9keWFvNUxVVlBZbmRvQ2pJSVJGNUg1OGJGS3pWdmViME83bXpKQmNhN1VZZ19TNFhuajZ2eXpYam9ZekQ?oc=5"
-        }
-      ],
-      "query": "infezione da virus dell'epatite B"
-    },
-    {
-      "id": "abcf2892c95d",
-      "title": "Sjögren, negli Usa arriva il primo farmaco mirato. Ma i risultati impongono cautela - Mondosanità",
-      "published": "2026-12-18T20:06:00+00:00",
-      "summary": "Sjögren, negli Usa arriva il primo farmaco mirato. Ma i risultati impongono cautela&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeVRnTXVyd2xsVy1qOGFIZnJLUXRVcmUzQU9qUkJLanJkWkFiYzFSZE5XS2hwbGxpcUVPcVdNckdfcmcwVjRCUmUwVHpjM21tOEQ5bnMtanFBTTdlVl91eWJfVkhaX2FSTGphUXpUbEQ5elZfT2UyX0gtWFIxRzR0YTJvYXZweGp6ampqclBVME5qbnNSelBNRVJyRldDdW9VMnJIZDZfZzhiTnNsVWFLZl8xLUpHN0UydndUQUFiR0hfNTlOWElQN2JHZmo?oc=5"
-        }
-      ],
-      "query": "infezione da virus dell'epatite B"
-    },
-    {
-      "id": "d72dc6f24443",
-      "title": "Il cancro al fegato può svilupparsi anche in assenza di cirrosi; non sottovalutate il problema se siete portatori del virus dell'epatite B. - Vietnam.vn",
-      "published": "2026-12-18T00:41:01+00:00",
-      "summary": "Il cancro al fegato può svilupparsi anche in assenza di cirrosi; non sottovalutate il problema se siete portatori del virus dell'epatite B.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRjNEQUd0eGd3SGRrVlh0TFVzNm9uLXdxbjN3ZEF0Ym9naDRQTHpqNlMwcmJ6N2xtLTFGc0tyX012RXZWRG15ejBJUDFhOWw4TTlEcHVZamlKYkhoUXRybkFxblE5QWFLSlo3OVI4Z0t1cHQ3NUVGMk5heVUwbmpQYVRMb2JaaUJjcWFqdjloY09fSU5wTzI4d0s2VHFLMWc?oc=5"
-        }
-      ],
-      "query": "infezione da virus dell'epatite B"
-    },
-    {
-      "id": "a1e3c1a289c0",
-      "title": "Partorisce un feto senza vita all'ospedale di Agrigento: la famiglia chiede i danni - AgrigentoNotizie",
-      "published": "2026-12-15T18:00:00+00:00",
-      "summary": "Partorisce un feto senza vita all'ospedale di Agrigento: la famiglia chiede i danni&nbsp;&nbsp;AgrigentoNotizie",
-      "sources": [
-        {
-          "name": "AgrigentoNotizie",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcm9qRzJqVTlGb2x2X2gyVXNJMlN0VlFZcVREVE1OODV1Q1NZZ1ljVmZoU01lRnlzbFlFMUgwUnRfd1B6NEhwenRCaERzaGwzaVlOaTcwcGlRTDVvaHhCMnR3SGhJcmVET2JObmROTnk4c18zMnNiQ1hTcnZ6X2t2N3BrU2ttUm1qbEo5ck9UNFNhRjQ?oc=5"
-        }
-      ],
-      "query": "infezione urinaria"
-    },
-    {
-      "id": "717f0e68144c",
-      "title": "Una piattaforma di sperimentazione per i futuri trattamenti antitumorali - myScience Switzerland",
-      "published": "2026-12-18T18:56:22+00:00",
-      "summary": "Una piattaforma di sperimentazione per i futuri trattamenti antitumorali&nbsp;&nbsp;myScience Switzerland",
-      "sources": [
-        {
-          "name": "myScience Switzerland",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSWVvcWRHZHRuRTRvUjl2eG9nVUlFVFdRX0hyTXlXMzF3cEUyc24ySVFCcTJrcjNOQk5KZ3VYcDEzUE9GLUd1bzQ4R3JQZ280bDM1d0NiUjZtZ3BQRTNtbzMyWnJzQnZPSXl1SktGVTFKU1RFU2JGbUJ2NEJOYldiaXFhM1FxQmR5cFF6VlplSUZXaEk?oc=5"
-        }
-      ],
-      "query": "infezioni delle vie urinarie"
-    },
-    {
-      "id": "6dc46c35447e",
-      "title": "Infezioni ospedaliere. In terapia intensiva colpito il 7,4% dei pazienti ricoverati per più di due giorni. Calano le infezioni dopo la pandemia, ma resta alta l’antibiotico-resistenza. Il report Ecdc - Quotidiano Sanità",
-      "published": "2026-12-18T11:59:03+00:00",
-      "summary": "Infezioni ospedaliere. In terapia intensiva colpito il 7,4% dei pazienti ricoverati per più di due giorni. Calano le infezioni dopo la pandemia, ma resta alta l’antibiotico-resistenza. Il report Ecdc&nbsp;&nbsp;Quotidiano Sanità",
-      "sources": [
-        {
-          "name": "Quotidiano Sanità",
-          "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQeWc4T0lkbjFuX21GVVRVVFQ3WUJoQnZySHUtQk1RZng3dEh6NEhYMnNvZTVwNUo4S29NcHBlOGRaemhXZXI0X21lbWp1U09MVF9MUDNNN3UyRXJ1eUFKc3lKR0w4NTFyd0R3aXREbnBOQmNEY2tYaElBWlNDUUVkbDVsN3d2dDBWd3FqM0FMT3JlWkNrdkNwQ3RZYm1jcG1sTE4yZThqaTNfbnlCd00tNzhvd29Qc3pmWVg4V1J3UmhVZERmQW5nZVNfSW5penZoSTctMzQ5Z2hHSk1pN19OQXJWbXJ3eHRRX0VDYTFWTl9VS3Z1a1VkUjRDeWxBTG9EbWFGNWk4NC15a0ZVRHZrWGliYk4zaWV3ZWR0VnN4dmtnLWJGV3NwOWUwUk1Cd2VyWkhOQmR3d1c1N0RpR1AzTlpnaDhOcXRwVUNESm5ZbDA1M3pYQXc?oc=5"
-        }
-      ],
-      "query": "infezioni delle vie urinarie"
-    },
-    {
-      "id": "823f6c44c483",
-      "title": "Terapie intensive, Ecdc: nel 2023 infezioni ospedaliere per il 7,4% dei pazienti - Panorama della Sanità",
-      "published": "2026-12-18T07:23:45+00:00",
-      "summary": "Terapie intensive, Ecdc: nel 2023 infezioni ospedaliere per il 7,4% dei pazienti&nbsp;&nbsp;Panorama della Sanità",
-      "sources": [
-        {
-          "name": "Panorama della Sanità",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbDN2RG80QUdiTHRzdXM2N3pyTDlJUWNNSGljcXIzbzNmM0JIMElZRmM5bXlDMXZFbEFUeVZqUEQzamJOV00tZkN0N3JKSUJSdWZhZnR0ZzFEM3ViY0xwZjZiQWlSSW81NC1ELU9DUUNNeFNwa1JPVXJPSmlISkF4N2hOMENzZHVScHczanIzNE9rTE4xc1lFUTZiTkx1b2t2a1lRM0U3Z0hIZHlZZUJYTWZsUQ?oc=5"
-        }
-      ],
-      "query": "infezioni delle vie urinarie"
-    },
-    {
-      "id": "dd0b67759e5c",
-      "title": "Il sistema nervoso si sviluppa anche sotto l’effetto delle forze fisiche - myScience Switzerland",
-      "published": "2026-12-17T13:38:19+00:00",
-      "summary": "Il sistema nervoso si sviluppa anche sotto l’effetto delle forze fisiche&nbsp;&nbsp;myScience Switzerland",
-      "sources": [
-        {
-          "name": "myScience Switzerland",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYnFsakhWel8teTBpWjBpLTBmZHBfcGQxSmJPN0dTOWwta0tkUGlHb1NVanVzcDZRc2F6NTd1US1WQ1c5WE00d3ZSc1V6NEpHTTM4RjdTbW43QW10ejNOVXJ0Skw4NEptTF9lS1FickFweUFhMUlfTVBQajlwc1dmS0NUTU5QR2Jkd3U1TVlEdlAyZk1nOHhTal80aG1xcFRMUUVValRzOFVPZjZJQU93UlNCVFlwNGdPWG9r?oc=5"
-        }
-      ],
-      "query": "infezioni delle vie urinarie"
-    },
-    {
-      "id": "ec4af97eabf7",
-      "title": "Una nuova prospettiva sull’Helveticosaurus, la lucertola marina ticinese - myScience Switzerland",
-      "published": "2026-12-17T10:56:02+00:00",
-      "summary": "Una nuova prospettiva sull’Helveticosaurus, la lucertola marina ticinese&nbsp;&nbsp;myScience Switzerland",
-      "sources": [
-        {
-          "name": "myScience Switzerland",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOFNJOHByNW1pZG93VEtHQmxWMElmSGRKa3JjbHU0VWJyajV5ZmIzZjd5QTJtRkNDZXllRlRuM2I3alVoRWZ6aEJTYUduTC14SGI1QWtuZksyaC1JM2NDSHNtQ09OV3hWR2hQOE1WZXlXT1I0WGN5OG5yUHE5azBUclZoTXNPUjdCRG1IbUtTSWNndzdSbWdJQzJsM0RlYjRKdDEwbjJn?oc=5"
-        }
-      ],
-      "query": "infezioni delle vie urinarie"
-    },
-    {
-      "id": "de1a763da204",
-      "title": "Amusnet lancia Santa Run, introducendo una nuova era creativa con la modalità Insomnia - JAMMA",
-      "published": "2026-12-17T08:15:19+00:00",
-      "summary": "Amusnet lancia Santa Run, introducendo una nuova era creativa con la modalità Insomnia&nbsp;&nbsp;JAMMA",
-      "sources": [
-        {
-          "name": "JAMMA",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVTZVVzg1V3B5S1pxWUFyOFB4UnNNSXotZC1SZGpSanNHZXVQd0c1UTZWeWU4bXQ1N091aEotcUczZW1Jay1SMTRhWDk5RWtxQ294R1R0Tk4tQWduck0xSHBSM0ZMU1E2aDZtR0M5Z0FiNlNIVldqU2ZWeEZQMGptMjZOWGZGS0NsT29Gb2dnZ1BsZzdhT3psMFlfLTQtUWZtM1JlTkRJSVdpalFvVFVfTF9WRzVPRjQyT05LWW5tT0Q?oc=5"
-        }
-      ],
-      "query": "insomnia"
-    },
-    {
-      "id": "3c36eb95be5d",
-      "title": "Non battere le palpebre: Amusnet svela un nuovo e audace capitolo all’ICE Barcelona 2027 - JAMMA",
-      "published": "2026-12-16T12:56:15+00:00",
-      "summary": "Non battere le palpebre: Amusnet svela un nuovo e audace capitolo all’ICE Barcelona 2027&nbsp;&nbsp;JAMMA",
-      "sources": [
-        {
-          "name": "JAMMA",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRFRvNXE1emFKOFBYbXhFYWtpcjlYMlQ3dVFhNVdxVFFjLTc1ZDhmQy01QUlhRDBYdW5FdllUREFiYU1odGR3dE5pWE8tT1A2akVDdVAyQ2hsM3FGbWpURmRESno0dWd2N3hIVV9vdEd1eVJsakwzRTVnMF92b3pseEdmSHVTNjd4c1VwZjlrN0d1LVpKaUlRNmQxcFV1SkdsS0xtbWw5bGJTcHFfYUh2dEthWGtKX1pwdkhaZmphNmlMUQ?oc=5"
-        }
-      ],
-      "query": "insomnia"
-    },
-    {
-      "id": "c69adc911f90",
-      "title": "Christmas party con Drago dj set a Pontedera - PisaToday",
-      "published": "2026-12-16T09:51:00+00:00",
-      "summary": "Christmas party con Drago dj set a Pontedera&nbsp;&nbsp;PisaToday",
-      "sources": [
-        {
-          "name": "PisaToday",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjb0pjVmYtYkRHUW1maTBkLXNBYXNfMDZsTHdGU1NNZkpJa3Nnd1BndENBa2VjMTlGZTBWTVFyUnk2SjZEVXNaY3FnNmxXdF8tdGpOa2x5QklUdXlxc1pXdU1MT3VmbGY4bjRmSk4taUk3QTZrNTNoQkl6MTJzdw?oc=5"
-        }
-      ],
-      "query": "insomnia"
-    },
-    {
-      "id": "c585f8e6b9a9",
-      "title": "Cuore, scoperto un sistema energetico di riserva contro lo stress - FocusTECH",
-      "published": "2026-12-22T15:46:13+00:00",
-      "summary": "Cuore, scoperto un sistema energetico di riserva contro lo stress&nbsp;&nbsp;FocusTECH",
-      "sources": [
-        {
-          "name": "FocusTECH",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wRDFxTGlhelFIaVdpcHRlM0ZFR1Bqa2ZGZlhxRVg2TUlGOG9CVlQ3QVFPVnZqcDUyelRJWTBFcHNmdG13RkswLWRhRUdGNGEya0FTWGM3cDhlVXVfS2pZWC1LYkt2cXc3cXc2bWxucXdFUFNBU2FN?oc=5"
-        }
-      ],
-      "query": "insufficienza cardiaca"
-    },
-    {
-      "id": "6fd879a77ed0",
-      "title": "Scompenso cardiaco: 7 segnali che il cuore può inviare - Pazienti.it",
-      "published": "2026-12-22T13:16:00+00:00",
-      "summary": "Scompenso cardiaco: 7 segnali che il cuore può inviare&nbsp;&nbsp;Pazienti.it",
-      "sources": [
-        {
-          "name": "Pazienti.it",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLW5ub3JQbFZFTTlySXFpLUJRbGlNLXJPdUlsWnYycXdMRTVvNlJYNG9kVEdpc1hYZ2pKeWQ3cHhQNE5iMWZEdlB1V1Y2US1pckNZUWVSQUNTTXNwUEhEb0ZiSkF2cUVROGNYWW9FdmVqUXFrWHhac3FSV0E2U0xjMDhob2ZEamp2V3FRbjJhcHZBdlRxQ2Zib1lsUDR1cGdPazVr?oc=5"
-        }
-      ],
-      "query": "insufficienza cardiaca"
-    },
-    {
-      "id": "fd51ddb8eccc",
-      "title": "Il tribunale argentino annuncerà il verdetto del processo sulla morte di Maradona nel 2020 - Oltre la Linea",
-      "published": "2026-12-22T10:30:50+00:00",
-      "summary": "Il tribunale argentino annuncerà il verdetto del processo sulla morte di Maradona nel 2020&nbsp;&nbsp;Oltre la Linea",
-      "sources": [
-        {
-          "name": "Oltre la Linea",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcU13UHg4Tm9ZYUh3ZDZaaWstb0JFSExRdFFPZVE0c1d2TjRZclB6SEZzYVhlOGhMdWRERUI3Vy15SU9PeVc2UTBWS3RDVF9tMGRBY2dscUpOZi1aR2lCbVZXMFlSNjhnMk1oOTJocU82enphbHNJd3hrbWFtdkJKYlRLQ2xHU1JsYnBfT01GaTl4TlN6SEhxS0Y5Z3BiVE81bG5weGd4Y3l4X0IxOWFJTWF2UndHVjA3?oc=5"
-        }
-      ],
-      "query": "insufficienza cardiaca"
-    },
-    {
-      "id": "e5f911985b67",
-      "title": "La sesta edizione del \"Manuale di terapia cardiovascolare\" - CardioInfo",
-      "published": "2026-12-22T09:43:23+00:00",
-      "summary": "La sesta edizione del \"Manuale di terapia cardiovascolare\"&nbsp;&nbsp;CardioInfo",
-      "sources": [
-        {
-          "name": "CardioInfo",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX1RsZUI4TGNSQUVMQjNmWDRZYTZkb0ZSMV8xUUFVYmJqdm9KU0Y1NnJ0amRZbUZrRXNwdE1hdldNRk5CODFIaXpRTlBTOE50TGt6ZFlfUk8wZkRTR3UwV0lhQkRLa1lidkdwekozbi13c29LamJ2VnBJMGhQRFpLM3dhTkNMbUNUb19PX0t6RE52MTJE?oc=5"
-        }
-      ],
-      "query": "insufficienza cardiaca"
-    },
-    {
-      "id": "3f4947e73322",
-      "title": "Senza bisogno di intervento chirurgico a cielo aperto, un paziente di 73 anni affetto da una grave cardiopatia si è ripreso rapidamente dopo una procedura durata 3 ore. - Vietnam.vn",
-      "published": "2026-12-21T12:45:52+00:00",
-      "summary": "Senza bisogno di intervento chirurgico a cielo aperto, un paziente di 73 anni affetto da una grave cardiopatia si è ripreso rapidamente dopo una procedura durata 3 ore.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc1lRQVY5a0xNYzRxTnZpYlg0WHIzSjNqTUdHclRTUnNHVjdXNjN3OTBURnhJQ3BHMUt0akQxSWxwd0JldVBMU0NDMms2aTBGSUhJVGF0VlVWbWRFMHo2aHZSR0JjRnJHRTZHaFFnUUFmLVZaZXZPZ05iZUQzSGEydXl2NXo1WkJRQ0c3a2tadnlsWlFTRlFaSEo3VEhHV1hMTVBObzhoSTl0dEtoV01LYkZZTHZWOWp5bTV4Qmp0UVhGUDdoSUprXw?oc=5"
-        }
-      ],
-      "query": "insufficienza cardiaca"
+      "query": "rinosinusite cronica"
     },
     {
       "id": "d35ffee599c7",
@@ -792,215 +597,176 @@
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSVRudk0wd3pkbXFXQ19rOVREUTVvWkRXSmlIMFFwWThrVzlXTHdEWXlNQ1VjMVk0SkRzSkpUV1ppcW0wMmY2T2sxazA0aEFGR1VfanNQdzdTOE1Xc050eXo3LXpqOGg4Q083MnZTa1h2d1FITDVRZUdDbWZXWV9KV0dMOVFqcXFOZUE?oc=5"
         }
       ],
-      "query": "insufficienza cardiaca"
+      "query": "rinosinusite cronica"
     },
     {
-      "id": "d7437320e7a9",
-      "title": "Insufficienza renale, insufficienza cardiaca: un pover'uomo spera di ricevere aiuto. - Vietnam.vn",
-      "published": "2026-12-21T03:55:41+00:00",
-      "summary": "Insufficienza renale, insufficienza cardiaca: un pover'uomo spera di ricevere aiuto.&nbsp;&nbsp;Vietnam.vn",
+      "id": "e40f97a0c1c0",
+      "title": "Come sta l'uomo rimasto intrappolato sotto un ponte a Ho Chi Minh City per 5 giorni? - Vietnam.vn",
+      "published": "2026-12-21T08:54:56+00:00",
+      "summary": "Come sta l'uomo rimasto intrappolato sotto un ponte a Ho Chi Minh City per 5 giorni?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcE01VU5hdG94Y214RWVZZGdHdG0yUWVmaDIwMEFZYXA0d243SGhpSWlBTklJU1BvbnBMU2tVSUE5Z1VwZnlwc0dtQ2t4NTZMdHo0ZEZGdEljbmNaSGpWc3pKV3U0S0JkTUk4V21yc244NUxfVWFjTDh2ZWUzWVBxREExNGRCRzA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRnRnVC11TmlYS0p2RWlqM2RxN1BFZ0dra2JJaUtuS3RlTmxZMkVLeDJ0aDQteURRQnZQb1ZrVFJPRmUwSGxuNUxDNnhYZlZtNzYyMVYyZ1ctdkZweU56NVBvenVnZ1dtUUFQLURlV2NmVjVWN1dZQXdsdzEwejl5TWNaLXVCVGNETmR3clVoODN2VTNBaW40?oc=5"
         }
       ],
-      "query": "insufficienza cardiaca"
+      "query": "rinosinusite cronica"
     },
     {
-      "id": "f17e745f6282",
-      "title": "Scompenso cardiaco: una nuova scoperta apre la strada a possibili terapie - Pazienti.it",
-      "published": "2026-12-20T14:30:00+00:00",
-      "summary": "Scompenso cardiaco: una nuova scoperta apre la strada a possibili terapie&nbsp;&nbsp;Pazienti.it",
-      "sources": [
-        {
-          "name": "Pazienti.it",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlB3aWl4bHFmVTE1cUE2cEpJT2xZZWtUbV9DTEJGOFFFZ3RONmNHN0JJbXctNHFRZHB0bTJYVC1mdzBrMWRfYzcxbkFBdVRIaU5DTVltX0NneEZ5NDNoblB4QW4xNWlhWGlmUGc0djdaXy1kOENPYXhIdE9taUlUcVpFQXpCNjF5MmUwajQxblBYYWlPOW5aelpleDFmUkhRY3VqV3VLaGVCVG5tcFVfY3NqOXZvdy1NdG0tQQ?oc=5"
-        }
-      ],
-      "query": "insufficienza cardiaca"
-    },
-    {
-      "id": "4c2eea6f1984",
-      "title": "Ospedale Generale Hoa Hao – Medic Can Tho: Affermare la forza interiore, connettere le conoscenze, sviluppare un'assistenza sanitaria di alta qualità. - Vietnam.vn",
-      "published": "2026-12-20T09:27:37+00:00",
-      "summary": "Ospedale Generale Hoa Hao – Medic Can Tho: Affermare la forza interiore, connettere le conoscenze, sviluppare un'assistenza sanitaria di alta qualità.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c8f4271bbb28",
+      "title": "L'ospedale generale della città di Can Tho lancia un programma per il controllo dell'ipertensione e del diabete. - Vietnam.vn",
+      "published": "2026-12-21T01:26:35+00:00",
+      "summary": "L'ospedale generale della città di Can Tho lancia un programma per il controllo dell'ipertensione e del diabete.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWwyeWdzZnNpTVNWX1hDQzhXNFl0UzVBcDBDeHFob2xhZHloUW1lX2ZUMy1lOWVqbUlnNVNUdDYtb0IxTXhMUzJ5UmZFMlJpdkpZS1NlMUUxeWluc0JJWmpGbnhDSjNLUXVKRkZjUVkzQmM3VFBDZXdzYnNxWndZS1lKVnlFR0pMbnh0aWVVMDU4ZjNJX3I3Q0xEM3AwUzB6THMtVGxwM3FQbktyZ2pubDY0QmRqd3A2SkFHTFZiYTVDRVY5YVZTeXMyV3o?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN3E0anF3UlRlbjU0djl6YnFMajZmSGJXa3dxR1Z1STlRTUpFTFN4a09OckUtQnAwdzg4RWhBckllU3JZMmFGdzBVMkJ4TWJnSl9LNWVBc2ZGbGxuU3pCaE53ZllxVWVDOGtsdGJhaEtHOW5xblVrN2NNekNZZTdXLWNJWGdBWTRpMURNcEZYOWloSGFjeGt6UDJYT25SWEtCZUJOTmNucl9Cd3piWnZTa0VXRG0yYkI4Z3A4?oc=5"
         }
       ],
-      "query": "insufficienza cardiaca"
+      "query": "rinosinusite cronica"
     },
     {
-      "id": "d6ff44e1d3cb",
-      "title": "Morte Maradona, arriva la sentenza: 10 anni per il neurochirurgo Luque - La Provincia di Cremona",
-      "published": "2026-12-22T16:53:09+00:00",
-      "summary": "Morte Maradona, arriva la sentenza: 10 anni per il neurochirurgo Luque&nbsp;&nbsp;La Provincia di Cremona",
+      "id": "70882a0d9e66",
+      "title": "Il numero di nuove infezioni da HIV a Hai Phong è diminuito. - Vietnam.vn",
+      "published": "2026-12-19T14:11:39+00:00",
+      "summary": "Il numero di nuove infezioni da HIV a Hai Phong è diminuito.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "La Provincia di Cremona",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNW8wQzBKaUNEdVY4ZWhIU042bFFkUXlJWDRvSVJKdjNLMEFZLU0yLXhkWW1MaEFlVHNhYk93RjFxZm9sS0owREhZd2hiSXM4Mi1zZnVyRWdiSnBiYXBJTkRGandWc3hVbGxpb2JrWEdKWmVDUTd5eVktZnpDSmtnR0U4S2ljSi1udmFUNFhSSnBSWGVRMDhJUXRYXy1JcVcyU3pYT0VKUmpOeXBqQnp5TXNka1RvbURUaFVMa2xDYnRBN2Q1NUlKVQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IOWg5cTF2dVZhb3IzODZUWGZQSDdOZmRfbDZNTEd0MmxjeVZ5UmljaFJVeDFOZk9FLTBGUkN0N3NQZUNKUTVDQ2FvMVhxWVdzNnl0OUk4Y3FiUUdaeVF1QVhhZWs4cHJWUE12N3lIcVR0Zw?oc=5"
         }
       ],
-      "query": "insufficienza cardiaca congestizia"
+      "query": "rinosinusite cronica"
     },
     {
-      "id": "8f834617cc9a",
-      "title": "Maradona, condannati i sei imputati per la sua morte - Il Difforme",
-      "published": "2026-12-22T16:27:02+00:00",
-      "summary": "Maradona, condannati i sei imputati per la sua morte&nbsp;&nbsp;Il Difforme",
+      "id": "7118de0a314a",
+      "title": "Upstream Bio Inc annuncia risultati positivi dello studio VIBRANT di Fase 2 su verekitug nella rinosinusite cronica con polipi nasali - MarketScreener Italia",
+      "published": "2026-12-17T12:50:32+00:00",
+      "summary": "Upstream Bio Inc annuncia risultati positivi dello studio VIBRANT di Fase 2 su verekitug nella rinosinusite cronica con polipi nasali&nbsp;&nbsp;MarketScreener Italia",
       "sources": [
         {
-          "name": "Il Difforme",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5URWVxd1Rwc1BBRUxmc3pPTkx0alJ4ZlBXT3RLZnM2OEhXRTdJRVByTkhWUWt0VE5vQWl2ZUF5clhzeGw3VDFnZXc2bVI2VkVtbFhaSGJEdzJoT2k0c0dPZmJZajRDUVh5VGFFZWdXYzN6WmFSQi00aUI0VVNpazQ?oc=5"
+          "name": "MarketScreener Italia",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSWdGV3FlaWtRczViQ0Mxd1cyWkVZTERFSTQ0cFF3dWRPX2pPTnBEb2VRRTBjLVdKSmNiRklLekxMYWZWTldndDZ2MFJCMWNoRVJ5NVhQazJrdGZWVTgyMkFOZy12aEFRQV9wc0hYejFBZWhEQkl3UHRyZ1U1Y0txRS1FbFlYcTB3ZnRnZGFOWGxlNVNSQ0c5M3FIVDM0TDBzblJiMWt1RFhvZWViNXdSS1o2Wm9uQ2hMaWJPY3lLZDI0SVlWVy1JNGtCS2YtNVZDT2UtSDRmVXQ4TGdaT21CVEtvcDBpOEp6RzhV?oc=5"
         }
       ],
-      "query": "insufficienza cardiaca congestizia"
+      "query": "rinosinusite cronica"
     },
     {
-      "id": "79edee42d3e6",
-      "title": "Maradona, sei sanitari condannati per la morte: la ricostruzione delle ultime ore - Corriere del Ticino",
-      "published": "2026-12-22T16:16:00+00:00",
-      "summary": "Maradona, sei sanitari condannati per la morte: la ricostruzione delle ultime ore&nbsp;&nbsp;Corriere del Ticino",
+      "id": "bafbda778055",
+      "title": "Riccio africano in casa, attenzione alla Salmonella: può trasmetterla anche quando sembra perfettamente sano - Mondosanità",
+      "published": "2026-12-23T20:31:12+00:00",
+      "summary": "Riccio africano in casa, attenzione alla Salmonella: può trasmetterla anche quando sembra perfettamente sano&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZjRKVlVNc0dDdjhVV1RTbksyR1JKZGpwWGdmRGZiVXRCeFJNbnVkRGlHZXdHV2twazNlNVNoTDBkdkJ6WEJWNFd5TFU0eEFEODZMaUtLWkdWYzFxMGg3YWJfSTR5SWEtb1VPaXc2QnZoZER2MjNSZG1sQmVkMHdlU2FHRkM1WkxnRnVqQnE5Wm4zNHp2WWFNOXVxaDJVN2REMVFjME5vUnRDWXRQaTV3cEl2NjViMTItRFZreXc3VTlQX0diTE5tcmIzX0o5YlREOGhjOWtzb3V0aGxPbjUxY1RTQm9oUzNIMFB6dHdn?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "8692c1c666f0",
+      "title": "Uovo crudo, fa davvero bene? Le proteine sono meno assorbibili e c’è il rischio salmonella - Mondosanità",
+      "published": "2026-12-22T15:31:00+00:00",
+      "summary": "Uovo crudo, fa davvero bene? Le proteine sono meno assorbibili e c’è il rischio salmonella&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNDZXanpYTEVVMmFXRzQzTHFvX1B2ZUFKRjdtRm9LdGlRWkdlTXFIR2hxNHFLZXBDdEZzd09rdzcyUWlyUy1HbmFEck8zM2JyYWRybEVjdk56NF82bnBRZHB2eDJ2aWI5NnRSMjF6S21uQUY3TnZFcDZBbU9RNnlrM0tLeVcxSHdudlplVU5pZmhsWVpiSkNuTmJKVWVINnd2Y3VpT01SZzVPUXk5dWlJcUw5V2hfdDBqb29YalVONWV4S0VxdEZYNFVkWWdKU2huRjFtOA?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "2c03de97c806",
+      "title": "Mango pre-tagliato sospettato in un'epidemia di Salmonella nel Regno Unito - FreshPlaza",
+      "published": "2026-12-22T05:05:00+00:00",
+      "summary": "Mango pre-tagliato sospettato in un'epidemia di Salmonella nel Regno Unito&nbsp;&nbsp;FreshPlaza",
+      "sources": [
+        {
+          "name": "FreshPlaza",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0VQQjFiMWYwVjFwSmR2MVphXzJtaEs1blZxSW9uWU5KQm92elNOYVFuR2Exd1B5bFpfTEJVUW9jOE1Vel9XU2RrNG93STRfaXp5ZjU0eDJMUUctNjlFZVdQR0lCRjhkZENnWGR5bVlzM2Q4WDg1Z2s3RW15aUVaSUM4cWdyeFp5XzY2Z1ZyR1VSVDFaRDNDUTZRZGJNM0dsb1hVck02YnpVblRpanlocDZsMmpnWkwz?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "b716263f9ed5",
+      "title": "Salmonella nelle uova tra le principali cause di focolai alimentari nell’Ue - FarmaciaVirtuale.it",
+      "published": "2026-12-22T03:20:00+00:00",
+      "summary": "Salmonella nelle uova tra le principali cause di focolai alimentari nell’Ue&nbsp;&nbsp;FarmaciaVirtuale.it",
+      "sources": [
+        {
+          "name": "FarmaciaVirtuale.it",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMkFhWVBJdWlpVHgwVlhyVFJ5Znh0a0x1bVhCT1h5STAzX1hHYlVRamtRSkhlN2U4ZXU1Z2FSd3V2N3hOU3YtMVNwNTFBSkhia3pSYV9EeUN1djVmaUVVd3huOE5wN2NFeE1SYkxJdFJnZ1RqN3RmcmJqdG41RFE0R0JHMVloeTVMRDJvWUpCaVNXWm5ybHdwOHJ3RGpzSzNWQU1zb0R3?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "f3e1cfbdc3de",
+      "title": "Salmone e paté sotto la lente, soprattutto a Natale: cosa emerge dai controlli - Corriere del Ticino",
+      "published": "2026-12-21T17:09:00+00:00",
+      "summary": "Salmone e paté sotto la lente, soprattutto a Natale: cosa emerge dai controlli&nbsp;&nbsp;Corriere del Ticino",
       "sources": [
         {
           "name": "Corriere del Ticino",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOODZybXRVZ3hlTUZobmhhcGNTWVhJZnEtWGpyR01Jal9FVkwwU3Y5TndBZ0VyM2xaS0ZyLXVqN0l4eDJLMGdZcEd0akxKMzNjdS1UT2dUamJrRDdveF9JQ3V4SmduS0ZOYXRWMmNTbW1NN1c2cWs1ZlBDRGpERllZWnYydDdvYnlDZTNkbVBxTjNYYXo4cWxyREdGZWhOMFNaZFJRTzRETm54U1FYcDhtdTRLdi1Nc2ZSTXc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZk9MOFJmWTM0RmpYV3luSWZYVE1WbXN5dXR2TWV6X1ZTOTdpOW9RZjhhS1lTTlpyYjUzcExybXlwT3RELW40ckF1NWoxV25rTEtLYzd3UGFubk1CZlBjWUFRSjhGNWQzV2JmT0ZqcjllNlB3b08wb2hlV0VmZ1diandqd29ZOWNNQVQ5SXB0YzV4b3p1Q0NVYUpkR0tDVHVlNW9sM0ZHOENVaUZmWHBZeFYtVUwtdXM?oc=5"
         }
       ],
-      "query": "insufficienza cardiaca congestizia"
+      "query": "salmonella"
     },
     {
-      "id": "0beb4ad73c5e",
-      "title": "Frankie Valli, svelata la causa della morte del cantante - Sky TG24",
-      "published": "2026-12-22T08:32:38+00:00",
-      "summary": "Frankie Valli, svelata la causa della morte del cantante&nbsp;&nbsp;Sky TG24",
+      "id": "dc25a63729a5",
+      "title": "Criptosporidiosi, legionellosi e salmonellosi con 1 °C in più: 5 gesti quotidiani per proteggersi a casa e a tavola - My-personaltrainer",
+      "published": "2026-12-21T07:38:00+00:00",
+      "summary": "Criptosporidiosi, legionellosi e salmonellosi con 1 °C in più: 5 gesti quotidiani per proteggersi a casa e a tavola&nbsp;&nbsp;My-personaltrainer",
       "sources": [
         {
-          "name": "Sky TG24",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CdW9GZ0tqNXlXaWVOd1dfeDVtQkVKNTBtU3I0bDJWR19DNVdONXZnUlExSmxQUVZSaEw4MUJLSkc5RW9nbnJEMlVuVlJnd29XV3FyTWt3dzZmSDlieTJWTHFnVFNKUDE4QUdZMzN2ZTNaeGhvYjVfU1pQUWZCSm8?oc=5"
+          "name": "My-personaltrainer",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOek80U3RYNURhdE1rYU1JOTlLUENkemFVYnQtaGJkcG53eGI4QzhKVHR3aWs2ZzBSclFoX245cjVBSHpzVU1YTzFzZlZiOWlmVTR3Q0hyZkZtS2M3Y2oxakpMSjcycjVSNGxyb3lyZWNROFczZGEtbkZBbjVDRVZQVW9YV042aE9hU3F2OWVLVkktQ2NKdzhJbmZXNlZURUVRZ0U3YlVfazNpcFMtMzM1U1VVeXpGMEFxSlFyeXh1UDhqcUN6R1lQRllGYk5ocGJKY2piamtmZ1ppSWRGd0JNejBlVVRNcnFVTXAzaw?oc=5"
         }
       ],
-      "query": "insufficienza respiratoria"
+      "query": "salmonella"
     },
     {
-      "id": "5a2a5187ba87",
-      "title": "La Cina segnala tre casi di MERS in oltre un decennio, con un decesso. - Vietnam.vn",
-      "published": "2026-12-22T00:59:11+00:00",
-      "summary": "La Cina segnala tre casi di MERS in oltre un decennio, con un decesso.&nbsp;&nbsp;Vietnam.vn",
+      "id": "9aafd63055e9",
+      "title": "Maxi intossicazione dopo congresso a Turi, 4 ricoverati: ipotesi salmonella e escherichia coli. Sospetti su mozzarella - Quinto Potere",
+      "published": "2026-12-18T21:03:51+00:00",
+      "summary": "Maxi intossicazione dopo congresso a Turi, 4 ricoverati: ipotesi salmonella e escherichia coli. Sospetti su mozzarella&nbsp;&nbsp;Quinto Potere",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV21fOHJqTUpXX0JqNlpuRTM5dktFYXlFTUVCQmYzbFVzT2lkWkRfek9LYXdydXlidjc5RTM0TnB6TXFMWW9tOTB2QUkxMENIc21FYnBBUkZsUDJBOFBZWVhZZGdDamRXSmJQQ1VrbW5acUtaVWFhczd6bHQtLXhfeEFvT0NMMTJCVFJSdXFtb3FfeDVadWhFdGhWTQ?oc=5"
+          "name": "Quinto Potere",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcVluSjU3ZHo1ZFpyZ3p5TGZCSkRuZlE3cEpxNjZBRzBUb1BGLTNKeHF1TG42bFMzcVNTbTdGQVVNZjVtQ3ctdjlqNzVTQkJMaGdRY1VmbkpvOEluS1ZheHBEYWkycXpBYzlXVjBhMUpUenZjQkNpalc4dDZYTTRBVmVyTjZZbnFSU2NMYkhuSWJhVUdwZ1lhcXlrOTNvYmZVVS1iWjdmSVUyanprVWE2SXdJWVhvZ2h2dkh4OVhBSTc3RVlaRjZSNEhMMHRuNGF2bS15SlRtUUJwTDRR?oc=5"
         }
       ],
-      "query": "insufficienza respiratoria"
+      "query": "salmonella"
     },
     {
-      "id": "898948b4b33a",
-      "title": "Febbre persistente, insufficienza respiratoria dovuta a setticemia da Strongyloides e insufficienza multiorgano. - Vietnam.vn",
-      "published": "2026-12-21T07:38:32+00:00",
-      "summary": "Febbre persistente, insufficienza respiratoria dovuta a setticemia da Strongyloides e insufficienza multiorgano.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4bd620cd215d",
+      "title": "Insalate in busta, sono davvero sicure? I risultati di 2.495 controlli britannici e quando è necessario lavarle - Mondosanità",
+      "published": "2026-12-18T11:49:48+00:00",
+      "summary": "Insalate in busta, sono davvero sicure? I risultati di 2.495 controlli britannici e quando è necessario lavarle&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDR3TVA1YVcxVXdCbnZaZFJjak44NUdLUjZyNTRHWnZzdENVdFlJTi1uVS1OT01OLVVVOHJsMEhJems0T3Zjc21FZWY1WW9wbnNDTDAwNFF4dUp4S2pTeVBtdmlSNVpWWmtsbXJsOGZ6alRpZVFwMGlIUEh2ZGJsYkJPSE42VnFJMzhfWnh5MjZiMzdCX05kc2tPM1E?oc=5"
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOM201THdtd2JuUm0tek5Lc0xxWnVlenppRGVCYjZIWW1HbTYyeC01d000aDFlZkNIcEdwOGh6ZXY5TlVIV3pMTE9GaVZTTVJXdTAtOG9HQnBfcTBWdlB5WWtnLVpKeE5nZGNfRGg0OU8xNElUZHl3a204VVUycmRScnk1bUk5RjNwQUUwaXVpdDAzbUVpRWNmU1ZJeUlQMlB4bnMyb2tTLW9rNUNGSU9CQi13VjFHejJpYUxqN1JLLTBFMnlMclhnZDVRYTA1UEpBcDNtdUlya194MXAxSHctQXlXLVBtVjdRUnpBcXhncEpydw?oc=5"
         }
       ],
-      "query": "insufficienza respiratoria"
+      "query": "salmonella"
     },
     {
-      "id": "5ed7ee992ec9",
-      "title": "Attenzione: esiste il rischio di infezione permanente da vermi Strongyloides. - Vietnam.vn",
-      "published": "2026-12-21T07:16:04+00:00",
-      "summary": "Attenzione: esiste il rischio di infezione permanente da vermi Strongyloides.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRlNOVWtRdUdzNE9rcmVWdFo1d2RhcVJMT09ESEc4dmJnZ082cUtPMlRPNVdQX21INWhHU1JObkVncDVHU25SNFI0YWZGZ2NRRWVuYWFfWEZXRWJXRjBSblJ0VDhReWxfMXJYV3FxWFFIby1JUXNUZVoxQ3dVUi1FRHB0dDZDX1F1a1lxNTVfcTR3UQ?oc=5"
-        }
-      ],
-      "query": "insufficienza respiratoria"
-    },
-    {
-      "id": "646c8dcff2e0",
-      "title": "Questo tipo di verme si riproduce all'interno del corpo e può sopravvivere per tutta la vita. - Vietnam.vn",
-      "published": "2026-12-21T07:14:19+00:00",
-      "summary": "Questo tipo di verme si riproduce all'interno del corpo e può sopravvivere per tutta la vita.&nbsp;&nbsp;Vietnam.vn",
+      "id": "753483dbcf0c",
+      "title": "Hung Yen: Soluzioni proposte per il controllo della contaminazione microbica nella carne fresca. - Vietnam.vn",
+      "published": "2026-12-18T09:39:46+00:00",
+      "summary": "Hung Yen: Soluzioni proposte per il controllo della contaminazione microbica nella carne fresca.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNmQ3NXhQU3lZZ3dGazJOY2FCRHhJRVZKLVZlNXJ4UXpNdk9NTm5aNFR5MUFWYU5QbTlyazN0V1hpS2xVLXFna1JJOUk2RlFHV0c0RDRjQUJoaVJ6Rmh6Zmx2anZja3ZJeU9KN0ttRjFHbFJwdE9uVFFzQ1NYUXNMRVlHb3VZX3N3cHkyYw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkNxMGtvSUpoYU1tZU0yRHI5TXZ2dFFNanNXaEw4bUJxTHVJRHVxSDRqYmxrdHRVQjR3OU96alk4dldpWUNjczBTakRxQXRUS0MzQzd0ckpWNkF4ZXBQaWNHcWFUNnBuY3pseDVJZnMtUnd4bzNNT2ZFaHFMTWRpYVlER3M0N3VQZUJkanFDMmhWdDZjd0FCQTBRZWxFSklTblJURg?oc=5"
         }
       ],
-      "query": "insufficienza respiratoria"
-    },
-    {
-      "id": "a0a0396c1be9",
-      "title": "Il neonato smette di respirare a causa del virus respiratorio sinciziale (RSV), un segnale di allarme per gravi complicazioni. - Vietnam.vn",
-      "published": "2026-12-21T04:19:56+00:00",
-      "summary": "Il neonato smette di respirare a causa del virus respiratorio sinciziale (RSV), un segnale di allarme per gravi complicazioni.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOElUdzJJLVZETGZfZjc0R2ktRTd4aHFIWFNubXk5TjdxMnprVTRXblVVTy1rZlREUlRaLVlad3c5UVZWM09UelA2QUZuX2Ixc1lWcTlRbDNPb0RMOF9PYzRwT1JZd3RORDMxa2FyTXNhMEFtbzFEaW5Cd0VTNVVKaF9Md2I1aXhjbWRRclpTdGg?oc=5"
-        }
-      ],
-      "query": "insufficienza respiratoria"
-    },
-    {
-      "id": "e4576c43a486",
-      "title": "In caso di freddo intenso, le persone affette da broncopneumopatia cronica ostruttiva (BPCO) corrono il rischio di insufficienza respiratoria e morte. - Vietnam.vn",
-      "published": "2026-12-21T02:25:29+00:00",
-      "summary": "In caso di freddo intenso, le persone affette da broncopneumopatia cronica ostruttiva (BPCO) corrono il rischio di insufficienza respiratoria e morte.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc1ZEZUZObllWSjBsZWFEd2Y0LVhKUVY2dm1oT2lMYXBnYXVBMG5kSmtoZkJFZW52WGxRRzNYd1ZZUVJiT2c5c3hIUS15dGpOaWQzNXJEQUhIVmNNTm9fRTRXQWVtT2lqVWN0czZOVzdVc2VneDhpY05kbGwyZmdaRU1RYllnSVZLSDM5cmZtdW0xc1FVWFdILTVnZmc2OUJHRi1OUQ?oc=5"
-        }
-      ],
-      "query": "insufficienza respiratoria"
-    },
-    {
-      "id": "af7acbdf3724",
-      "title": "\"Mio figlio è entrato in ospedale per una crisi respiratoria ed è uscito con le gambe fratturate \": 13 indagati - Corriere Salentino",
-      "published": "2026-12-20T07:49:16+00:00",
-      "summary": "\"Mio figlio è entrato in ospedale per una crisi respiratoria ed è uscito con le gambe fratturate \": 13 indagati&nbsp;&nbsp;Corriere Salentino",
-      "sources": [
-        {
-          "name": "Corriere Salentino",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMGl0dDI3dnNWQUVCYTVIZ0hMNHNOT3dfV0sxaUV1VFpZSDBodVdBWG1PMTVYMWNuY1VKNFZxa0V6Mk9idXBoTWZLcS1McFJLVmdqMk5FUEkweEhEcmJmNXMwcHFDdlpXeVMzSWJnTmlZSXhldnF3cjdFYUtLU2FuZi1aNXVHalNhX1JSQlFSNjhWdXpiaXFIN2x2aWgzTnUtZUlQaXBnMk5haWJDd05YbmJUaTc4aWJoVUxQSl9oekZNM0RLTDh0aWpQMTNzcjVOX3hCR3BzSXFsajQ2dVhPSmFXdw?oc=5"
-        }
-      ],
-      "query": "insufficienza respiratoria"
-    },
-    {
-      "id": "e9a0fa530d0f",
-      "title": "Attenzione: il virus RSV causa polmonite e grave insufficienza respiratoria: oltre l'80% dei bambini è suscettibile. - Vietnam.vn",
-      "published": "2026-12-19T23:43:23+00:00",
-      "summary": "Attenzione: il virus RSV causa polmonite e grave insufficienza respiratoria: oltre l'80% dei bambini è suscettibile.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM05MZnBZNjN2eTlfWEppWVEzSmhQSmM3TVNVTzB1LUVUdUhCd0d4Z2pnWFNjV0VQbDQyUXNzT0R2OWZJUW91TFM1aTBGT05XQURNWnZLLUx2TWhlenFjVm1BTzBvWUhRcjk0TENkRmNSakFXbW9lQ0k4S2JmZDd4dGpZcW1pUFA1MjRHQU9JQzFTRFlVR29j?oc=5"
-        }
-      ],
-      "query": "insufficienza respiratoria"
-    },
-    {
-      "id": "ab22f43e8bf9",
-      "title": "La sifilide rappresenta un pericolo per i bambini fin dal grembo materno. - Vietnam.vn",
-      "published": "2026-12-19T13:13:34+00:00",
-      "summary": "La sifilide rappresenta un pericolo per i bambini fin dal grembo materno.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUjhzNTZ3bkNqY0dFYkJSNlZ4b3Vla0NmQk1NYWRqWjl2SUU0X2prMlViTFZjT2ZVSW5VSzl0S044TTNKdmlLQnJDTk1zOXFDeGVqMy1wMTh3dWRaM0pRSEh0cUVTWkRFaXJ1VmFRY21EYXZyRlRpSlkwZ1FjV0RCRmJNak9TUQ?oc=5"
-        }
-      ],
-      "query": "insufficienza respiratoria"
+      "query": "salmonella"
     }
   ]
 }

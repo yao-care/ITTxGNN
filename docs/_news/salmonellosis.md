@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su salmonella (salmonellosis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su salmonella (salmonellosis). 34 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su salmonella (salmonellosis). 36 notizie, 3 farmaci correlati."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Notizie su salmonella (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>34 notizie</strong> e 3 farmaci correlati.
+<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>36 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «salmonella�
 </ul>
 </div>
 
-## Notizie correlate (34)
+## Notizie correlate (36)
+
+### [Riccio africano in casa, attenzione alla Salmonella: può trasmetterla anche quando sembra perfettamente sano](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZjRKVlVNc0dDdjhVV1RTbksyR1JKZGpwWGdmRGZiVXRCeFJNbnVkRGlHZXdHV2twazNlNVNoTDBkdkJ6WEJWNFd5TFU0eEFEODZMaUtLWkdWYzFxMGg3YWJfSTR5SWEtb1VPaXc2QnZoZER2MjNSZG1sQmVkMHdlU2FHRkM1WkxnRnVqQnE5Wm4zNHp2WWFNOXVxaDJVN2REMVFjME5vUnRDWXRQaTV3cEl2NjViMTItRFZreXc3VTlQX0diTE5tcmIzX0o5YlREOGhjOWtzb3V0aGxPbjUxY1RTQm9oUzNIMFB6dHdn?oc=5)
+
+2026-12-23
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZjRKVlVNc0dDdjhVV1RTbksyR1JKZGpwWGdmRGZiVXRCeFJNbnVkRGlHZXdHV2twazNlNVNoTDBkdkJ6WEJWNFd5TFU0eEFEODZMaUtLWkdWYzFxMGg3YWJfSTR5SWEtb1VPaXc2QnZoZER2MjNSZG1sQmVkMHdlU2FHRkM1WkxnRnVqQnE5Wm4zNHp2WWFNOXVxaDJVN2REMVFjME5vUnRDWXRQaTV3cEl2NjViMTItRFZreXc3VTlQX0diTE5tcmIzX0o5YlREOGhjOWtzb3V0aGxPbjUxY1RTQm9oUzNIMFB6dHdn?oc=5)
+
+---
+
+### [Uovo crudo, fa davvero bene? Le proteine sono meno assorbibili e c’è il rischio salmonella](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNDZXanpYTEVVMmFXRzQzTHFvX1B2ZUFKRjdtRm9LdGlRWkdlTXFIR2hxNHFLZXBDdEZzd09rdzcyUWlyUy1HbmFEck8zM2JyYWRybEVjdk56NF82bnBRZHB2eDJ2aWI5NnRSMjF6S21uQUY3TnZFcDZBbU9RNnlrM0tLeVcxSHdudlplVU5pZmhsWVpiSkNuTmJKVWVINnd2Y3VpT01SZzVPUXk5dWlJcUw5V2hfdDBqb29YalVONWV4S0VxdEZYNFVkWWdKU2huRjFtOA?oc=5)
+
+2026-12-22
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNDZXanpYTEVVMmFXRzQzTHFvX1B2ZUFKRjdtRm9LdGlRWkdlTXFIR2hxNHFLZXBDdEZzd09rdzcyUWlyUy1HbmFEck8zM2JyYWRybEVjdk56NF82bnBRZHB2eDJ2aWI5NnRSMjF6S21uQUY3TnZFcDZBbU9RNnlrM0tLeVcxSHdudlplVU5pZmhsWVpiSkNuTmJKVWVINnd2Y3VpT01SZzVPUXk5dWlJcUw5V2hfdDBqb29YalVONWV4S0VxdEZYNFVkWWdKU2huRjFtOA?oc=5)
+
+---
 
 ### [Mango pre-tagliato sospettato in un'epidemia di Salmonella nel Regno Unito](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0VQQjFiMWYwVjFwSmR2MVphXzJtaEs1blZxSW9uWU5KQm92elNOYVFuR2Exd1B5bFpfTEJVUW9jOE1Vel9XU2RrNG93STRfaXp5ZjU0eDJMUUctNjlFZVdQR0lCRjhkZENnWGR5bVlzM2Q4WDg1Z2s3RW15aUVaSUM4cWdyeFp5XzY2Z1ZyR1VSVDFaRDNDUTZRZGJNM0dsb1hVck02YnpVblRpanlocDZsMmpnWkwz?oc=5)
 

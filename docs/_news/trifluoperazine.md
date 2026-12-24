@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Trifluoperazine. 1 indicazioni previste."
 permalink: /news/trifluoperazine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # Notizie su Trifluoperazine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Trifluoperazine?">
-<strong>Trifluoperazine</strong> conta attualmente <strong>11 notizie</strong> e 1 indicazioni previste.
+<strong>Trifluoperazine</strong> conta attualmente <strong>14 notizie</strong> e 1 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,37 @@ Questa pagina combina le indicazioni previste dall’IA per Trifluoperazine con 
 <p><a href="{{ '/drugs/trifluoperazine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (11)
+## Notizie correlate (14)
+
+### [Brown, campione Nba nei Lakers di Kobe, in preda alla schizofrenia. L'ex moglie: "Rintracciatelo, va aiutato" - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZDRFZjFPRTdsOVBUWjJvcnpJNXJFTHVMR2Fma2xteERTdlNRRE1WUk4wa192SW5ZeUdScFhibWVSTmxjdzVoZ1NSWjZDcTBqOXllR3JwNDdFNlVUMGRyeUNicDBSWlFhUE5oTkRTWGtzQnlPLWk1WlEzdDlfWjVfclV2dHU2SnYyVF91aWhTMVlKVEFjcUHSAZsBQVVfeXFMTTRGZmpMRzRQVzZKU0tDV2hwdlFrTnR1WmJReHU2dHU3cks2REM3cG9GMFd6R0N4WUJTSW1ITkgyQ1BDV0dOczhOb0tmelAxeTlGdWhTdGpZb0Q0dXJDLXpTT2dzUzdlcmROU2VfdlA0aTFTam42VlpPN3R5clZrSE50TEh5aHZ4QXFGbDdUV1RWQTVFY0Z6UDY1VG8?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizofrenia</span>
+
+<span class="news-basis">Collegamento: “schizofrenia” → indicazione originale</span>
+
+Fonte: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZDRFZjFPRTdsOVBUWjJvcnpJNXJFTHVMR2Fma2xteERTdlNRRE1WUk4wa192SW5ZeUdScFhibWVSTmxjdzVoZ1NSWjZDcTBqOXllR3JwNDdFNlVUMGRyeUNicDBSWlFhUE5oTkRTWGtzQnlPLWk1WlEzdDlfWjVfclV2dHU2SnYyVF91aWhTMVlKVEFjcUHSAZsBQVVfeXFMTTRGZmpMRzRQVzZKU0tDV2hwdlFrTnR1WmJReHU2dHU3cks2REM3cG9GMFd6R0N4WUJTSW1ITkgyQ1BDV0dOczhOb0tmelAxeTlGdWhTdGpZb0Q0dXJDLXpTT2dzUzdlcmROU2VfdlA0aTFTam42VlpPN3R5clZrSE50TEh5aHZ4QXFGbDdUV1RWQTVFY0Z6UDY1VG8?oc=5)
+
+---
+
+### [Roma-Juventus e la schizofrenia giallorossa](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWdpaHRWeVlmVmxacmQ2eno5MVVFS01Cb0Q0bjF5cE9JUmtjb3BCdl9NSXRsTXFKRTFDYk9fUGhWWEFYNDFUOUtpb2dzN2ItdVBFN1JtSk42cWJvNU9NMVh1b3lEUjdjbTJoeUc2RmM1TVpWbVI2djdycXNQS0MwYkU0aWxEbnBhdXRaWlNHUWZVbTR0c21xRjM3NkY5QVE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizofrenia</span>
+
+<span class="news-basis">Collegamento: “schizofrenia” → indicazione originale</span>
+
+Fonte: [IlRomanista.eu](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWdpaHRWeVlmVmxacmQ2eno5MVVFS01Cb0Q0bjF5cE9JUmtjb3BCdl9NSXRsTXFKRTFDYk9fUGhWWEFYNDFUOUtpb2dzN2ItdVBFN1JtSk42cWJvNU9NMVh1b3lEUjdjbTJoeUc2RmM1TVpWbVI2djdycXNQS0MwYkU0aWxEbnBhdXRaWlNHUWZVbTR0c21xRjM3NkY5QVE?oc=5)
+
+---
+
+### [All'ex Lakers Shannon Brown è stata diagnosticata la schizofrenia: il preoccupante video online](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa01fM0ctajNjTTB4SjQ0WlhKaWVqSXhRa19SSmNtZXRteXJHRk1XdkpXYVJQZGhNQXA1MGhWLU40ZjZZeS11VHk0TlUyUjRCa19zLWpqTndHdHVIdVVkVER2ZHluNVd4TDEtSHRlYWNQaG81aXlBNEg2TjVhV2ZlcEd1Q0JJMWV4SDc1Q25VbkZ0M1lDcm9DZnM4aHN4WF94S0U2OU83aWZGQTdJZm85Q2dPa0RJeHJ2RTR4M3UwcTRsUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizofrenia</span>
+
+<span class="news-basis">Collegamento: “schizofrenia” → indicazione originale</span>
+
+Fonte: [BasketUniverso](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa01fM0ctajNjTTB4SjQ0WlhKaWVqSXhRa19SSmNtZXRteXJHRk1XdkpXYVJQZGhNQXA1MGhWLU40ZjZZeS11VHk0TlUyUjRCa19zLWpqTndHdHVIdVVkVER2ZHluNVd4TDEtSHRlYWNQaG81aXlBNEg2TjVhV2ZlcEd1Q0JJMWV4SDc1Q25VbkZ0M1lDcm9DZnM4aHN4WF94S0U2OU83aWZGQTdJZm85Q2dPa0RJeHJ2RTR4M3UwcTRsUQ?oc=5)
+
+---
 
 ### [Consorzio FG/4, Sgarro, «Una schizofrenia amministrativa che rischia di costare cara»](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPXzNEWFVPS29LVkxUVTJILVg1dGlIVnBzaU41RkJZMXU3QUhRdVhMa3JPRjlCTVBZZHM2U3pjNFEzeXVrRDdYdFo5MFl1WV9oR1JqUUlkYU8xeUpwWGFjSlpmSTIwRFpoZG1ZOVAycmJDajJkT1hRbzRxbnl5S2hDeEdkcVFBSXdYNXpDV3dYMHZpUEtKQnBUS1dKR0xsa3RaaEZSWm1RVVQ5eC1oWUVVZUFzUUFVNll6UGI1b0w4VmM?oc=5)
 

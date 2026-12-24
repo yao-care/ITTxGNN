@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su anafilassi (anaphylaxis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su anafilassi (anaphylaxis). 19 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su anafilassi (anaphylaxis). 20 notizie, 2 farmaci correlati."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Notizie su anafilassi (anaphylaxis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano anafilassi (anaphylaxis)?">
-<strong>anafilassi (anaphylaxis)</strong> conta attualmente <strong>19 notizie</strong> e 2 farmaci correlati.
+<strong>anafilassi (anaphylaxis)</strong> conta attualmente <strong>20 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «anafilassi�
 </ul>
 </div>
 
-## Notizie correlate (19)
+## Notizie correlate (20)
+
+### [AEPNAA cerca che più comunità approvino misure scolastiche contro l’anafilassi nel 2027](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMERwV0YtdVpOY1MxNFBQd1VYbzJuNWs4ei1kZGZCenhJOVhBQ2dYU2NVaUVTV01aUTRMMk5GMHVMdHA3WU51djBadE1fbWJxUXhTcm5JbjhZLWlKanJSOE0ya3V6cGdSSjRVZnRvV3dPdDFmS2M0Z3lQd2otS2ZIUll6bFRKQWo0TDJ6SmY5YnE1XzJKenhuQ1kyNDQ1Mm94VDBnSGYxYmFzSVhwUDhQVkJkbnVyUVFxMFNrVTdiSU_SAcYBQVVfeXFMT0xGU1hjRmZ2dmNjZ1BpUmpCTmF2S2pnR1FqRW9scjJ0Rkswci1LNGxyNEc4NDZRY0RmQTVSM2sycEdYLWpaUWF6VUVnQTlKcE5oTElCd0swR3A2Tm9qYV9rYzFoNmJYVi1CYWVlZGxZQXc4MDl4WjRqdDhNNWZMUnFDMWxSOFdqTjdzQ25kb1ZSaGpvdi12OHdQa1g4OWJHT2pzOUhlMWFHeFZHbnBXRGM4TWltUVdqSXFtd1FRTlNjeTlTSW9n?oc=5)
+
+2026-12-22
+
+Fonte: [Demócrata](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMERwV0YtdVpOY1MxNFBQd1VYbzJuNWs4ei1kZGZCenhJOVhBQ2dYU2NVaUVTV01aUTRMMk5GMHVMdHA3WU51djBadE1fbWJxUXhTcm5JbjhZLWlKanJSOE0ya3V6cGdSSjRVZnRvV3dPdDFmS2M0Z3lQd2otS2ZIUll6bFRKQWo0TDJ6SmY5YnE1XzJKenhuQ1kyNDQ1Mm94VDBnSGYxYmFzSVhwUDhQVkJkbnVyUVFxMFNrVTdiSU_SAcYBQVVfeXFMT0xGU1hjRmZ2dmNjZ1BpUmpCTmF2S2pnR1FqRW9scjJ0Rkswci1LNGxyNEc4NDZRY0RmQTVSM2sycEdYLWpaUWF6VUVnQTlKcE5oTElCd0swR3A2Tm9qYV9rYzFoNmJYVi1CYWVlZGxZQXc4MDl4WjRqdDhNNWZMUnFDMWxSOFdqTjdzQ25kb1ZSaGpvdi12OHdQa1g4OWJHT2pzOUhlMWFHeFZHbnBXRGM4TWltUVdqSXFtd1FRTlNjeTlTSW9n?oc=5)
+
+---
 
 ### [Anafilassi, fondamentale riconoscere i segnali e sapere come intervenire - Milano Finanza](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMjVNWUQzRjg1dUhGNmp1bko0alJrMEFoc1dtUnNvUHU3c0ZWVk9LZmw3NTQteTdiaWZ2TGdaNnZ2Z0xnV0sta2U3WUdkbTJyYW5vQXpsX0VzQVJvSWlLUmNoaXV0bmNJdWNfSlNlNl9nYk85dXJVbnE2VGI3S0RkWTJOVV9ValI1NnpNLThWS1NkVGVqUlVpZ2x3RnBaenNlVTMtbG9ILTZWdHdhTXhKemhYZjhZRFloMmZDSmVyNjZZUQ?oc=5)
 

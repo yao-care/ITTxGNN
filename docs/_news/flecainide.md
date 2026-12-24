@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Flecainide. 9 indicazioni previste."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Notizie su Flecainide
@@ -43,16 +43,6 @@ Questa pagina combina le indicazioni previste dall’IA per Flecainide con le ul
 
 ## Notizie correlate (50)
 
-### [Variabilità della pressione: perché predice ictus e morte - Dossier Salute](https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVd6dTgtUUVTQ01sVUNCUU5MN0U2SW1JdVh5UHd0R0JESnhGQTBDbHRwRlNUZVhmSFdfX1QtZkl1cnpZeVYtZU1RNlo1OEFNTHBWRFdlWE53MGlHaWpOc3BPZ2RJVlN2bjZKMklMN1dqTlI4VFROcFlpMmZtTzZGd3dUeHh6TXk1TlhNUw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L2)</span>
-
-Fonte: [Dossier Salute](https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVd6dTgtUUVTQ01sVUNCUU5MN0U2SW1JdVh5UHd0R0JESnhGQTBDbHRwRlNUZVhmSFdfX1QtZkl1cnpZeVYtZU1RNlo1OEFNTHBWRFdlWE53MGlHaWpOc3BPZ2RJVlN2bjZKMklMN1dqTlI4VFROcFlpMmZtTzZGd3dUeHh6TXk1TlhNUw?oc=5)
-
----
-
 ### [Ictus: arriva un farmaco innovativo per scongiurare il rischio di un secondo attacco - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdnlNRHZrc2l1YTVzM1VOWThZLXVXOVgtNy1GOUpFc1R0ZEMwcVJEbmlKcjBlS2habDg2a3VTcndpa2VhOWw1azdwVWdIUVFWOWl6OWR2UWJyWTBfOUV0OUpfQ2JOMFZiclB5dnFMU2MyTVFRLWNBMnNkaUFudFhZUjk2STljX29pOUNMU1ZPSzN5clZBZHJic1EyXzBHWjdkelNmd0NBZTZsejY2NjBVTA?oc=5)
 
 2026-12-22 <span class="news-indication-tag">ictus</span>
@@ -60,6 +50,16 @@ Fonte: [Dossier Salute](https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVd
 <span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L2)</span>
 
 Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdnlNRHZrc2l1YTVzM1VOWThZLXVXOVgtNy1GOUpFc1R0ZEMwcVJEbmlKcjBlS2habDg2a3VTcndpa2VhOWw1azdwVWdIUVFWOWl6OWR2UWJyWTBfOUV0OUpfQ2JOMFZiclB5dnFMU2MyTVFRLWNBMnNkaUFudFhZUjk2STljX29pOUNMU1ZPSzN5clZBZHJic1EyXzBHWjdkelNmd0NBZTZsejY2NjBVTA?oc=5)
+
+---
+
+### [Variabilità della pressione: perché predice ictus e morte - Dossier Salute](https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVd6dTgtUUVTQ01sVUNCUU5MN0U2SW1JdVh5UHd0R0JESnhGQTBDbHRwRlNUZVhmSFdfX1QtZkl1cnpZeVYtZU1RNlo1OEFNTHBWRFdlWE53MGlHaWpOc3BPZ2RJVlN2bjZKMklMN1dqTlI4VFROcFlpMmZtTzZGd3dUeHh6TXk1TlhNUw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L2)</span>
+
+Fonte: [Dossier Salute](https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVd6dTgtUUVTQ01sVUNCUU5MN0U2SW1JdVh5UHd0R0JESnhGQTBDbHRwRlNUZVhmSFdfX1QtZkl1cnpZeVYtZU1RNlo1OEFNTHBWRFdlWE53MGlHaWpOc3BPZ2RJVlN2bjZKMklMN1dqTlI4VFROcFlpMmZtTzZGd3dUeHh6TXk1TlhNUw?oc=5)
 
 ---
 

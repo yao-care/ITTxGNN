@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Moxifloxacin. 9 indicazioni previste."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Notizie su Moxifloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Moxifloxacin?">
-<strong>Moxifloxacin</strong> conta attualmente <strong>43 notizie</strong> e 9 indicazioni previste.
+<strong>Moxifloxacin</strong> conta attualmente <strong>50 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,107 @@ Questa pagina combina le indicazioni previste dall’IA per Moxifloxacin con le 
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (43)
+## Notizie correlate (50)
+
+### [Polmonite, lo Spallanzani prepara un progetto con i medici di famiglia](https://news.google.com/rss/articles/CBMipgFBVV95cUxQN2pLVzA3SzBaTmV4VGxteTBGXzdMWGJ3d3dIWmdDRFk2R2tXTDRpZGY2TXM5dDJBZmxLNllzRG5HbVB6OUVDMENEZ3g5Z0RxSFUtaDYxT25YVUU1NjZnZkdpeFlDWWlwZXUtcEFmamZlLThTbnVMRGVRNjJaa2pCQlRWMkE4WFdGbjc1b2RzSTFScjQzWFAwVzNGYnNiRlI1dUd3Wml3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [RadioRoma.it](https://news.google.com/rss/articles/CBMipgFBVV95cUxQN2pLVzA3SzBaTmV4VGxteTBGXzdMWGJ3d3dIWmdDRFk2R2tXTDRpZGY2TXM5dDJBZmxLNllzRG5HbVB6OUVDMENEZ3g5Z0RxSFUtaDYxT25YVUU1NjZnZkdpeFlDWWlwZXUtcEFmamZlLThTbnVMRGVRNjJaa2pCQlRWMkE4WFdGbjc1b2RzSTFScjQzWFAwVzNGYnNiRlI1dUd3Wml3?oc=5)
+
+---
+
+### [Polmonite, dal primo sintomo al ritorno a casa: serve una cura continua](https://news.google.com/rss/articles/CBMivAFBVV95cUxNclMzUDZRSE1OX2xENy1IWHBfa2NBU3Zza0puNjAyOVVSeVBKNzBST0YydFU2cHNkaHRaWEE5VG1DX2h5REl6a3JjV3ItVHotcmRrU0hnNzhId0JqYm92RWNKanJKZ3Z5RmFfTDMybWNCTk5hUGpOMUh6a1NzUkRHb3hVd2pveDIyZ09felhTbm1VSXE2VWFhcVlLNmRLc1F6S3NhOTVyNDViUl9iZkpoYUZwOF9TcGNDV2VScg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMivAFBVV95cUxNclMzUDZRSE1OX2xENy1IWHBfa2NBU3Zza0puNjAyOVVSeVBKNzBST0YydFU2cHNkaHRaWEE5VG1DX2h5REl6a3JjV3ItVHotcmRrU0hnNzhId0JqYm92RWNKanJKZ3Z5RmFfTDMybWNCTk5hUGpOMUh6a1NzUkRHb3hVd2pveDIyZ09felhTbm1VSXE2VWFhcVlLNmRLc1F6S3NhOTVyNDViUl9iZkpoYUZwOF9TcGNDV2VScg?oc=5)
+
+---
+
+### [Influenza e Covid, attenzione alle complicanze: “Riconoscere presto la polmonite” - Radio Colonna](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNE1FUVNNX0E2aUoxQ285eklOVmo3Vm1SSVRJUGx3OXFUX3VnY19FNnRQY2piaFVzcUJfa1FMR2RoTWE0QWZDTDlxQTlsVDZRMFhaQi1yZExlVTJsejhFR0JJSmtNZ1oyeW96NDBiSXJvR3NHRDJndXhTNG9TSDRsTzhvUEdVUTRMb090SzFfNnNxVm5YSk50MFBob3FFMHNFc283ZmliWGxqdFAxdFdUTDNXSVJlN2lnZzJXQlJGQmVJT09lNW5V0gHHAUFVX3lxTFA0TUVRU01fQTZpSjFDbzl6SU5WajdWbVJJVElQbHc5cVRfdWdjX0U2dFBjamJoVXNxQl9rUUxHZGhNYTRBZkNMOXFBOWxUNlEwWFpCLXJkTGVVMmx6OEVHQklKa01nWjJ5b3o0MGJJcm9Hc0dEMmd1eFM0b1NINGxPOG9QR1VRNExvT3RLMV82c3FWblhKTnQwUGhvcUUwc0VzbzdmaWJYbGp0UDF0V1RMM1dJUmU3aWdnMldCUkZCZUlPT2U1blU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Radio Colonna](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNE1FUVNNX0E2aUoxQ285eklOVmo3Vm1SSVRJUGx3OXFUX3VnY19FNnRQY2piaFVzcUJfa1FMR2RoTWE0QWZDTDlxQTlsVDZRMFhaQi1yZExlVTJsejhFR0JJSmtNZ1oyeW96NDBiSXJvR3NHRDJndXhTNG9TSDRsTzhvUEdVUTRMb090SzFfNnNxVm5YSk50MFBob3FFMHNFc283ZmliWGxqdFAxdFdUTDNXSVJlN2lnZzJXQlJGQmVJT09lNW5V0gHHAUFVX3lxTFA0TUVRU01fQTZpSjFDbzl6SU5WajdWbVJJVElQbHc5cVRfdWdjX0U2dFBjamJoVXNxQl9rUUxHZGhNYTRBZkNMOXFBOWxUNlEwWFpCLXJkTGVVMmx6OEVHQklKa01nWjJ5b3o0MGJJcm9Hc0dEMmd1eFM0b1NINGxPOG9QR1VRNExvT3RLMV82c3FWblhKTnQwUGhvcUUwc0VzbzdmaWJYbGp0UDF0V1RMM1dJUmU3aWdnMldCUkZCZUlPT2U1blU?oc=5)
+
+---
+
+### [Polmonite, riconoscerla in tempo per curarla meglio: il nuovo progetto dello Spallanzani con i medici di famiglia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd2NMUlRDc29oYVQxOHB0Q3VqTWg3bmRGMFp5U2hJV3VlV2EwNFIyUVhsb0E0OHFJemVTUHZyUWgtdWRXXzhCLVRJSmpnQzg0TVdIbkxxTVJyYWpTUnIyWUJ1eEMzNl9fYkxiam9sdmRPcC1nb2VsRjdsNXJ5M3RWSHZVRjdaMUxHQUpnVWhELUhyNHdWdUhTc01uUThRbzdYVHJpNG40Vk4ySmZwZkd2RVVpTEU4ZmQ0YmxUdWdna3prNXRQaVoxUUxaNkx0bVZUc0tWZmJDZGtnN2xaU0tUUk9hRnFwS2hFWkVV0gHzAUFVX3lxTE8zYnBMSXZUVTVjOWNxc1ozUkxlQlktbWpyZS1JRTc0OHo3bWFwLVBKZ2lqZWdaVmdNMW10dWZfMTBpR3NRTHd5Mlg4Sms1alQ5UkRSN0Y5UzlfaVNSdm1TdnZ0WmVnVVVydWNITy13U1NTZlRsR2kwc0pNb0JBY3VodjJzTm90Y2VqUWwwZjVyTTFrMTBoUEVNZkllZ3ZGNFBEd3lTSEZiODY2SDJSSU9jTmt5d0c5anlKclE2UTJ2VTlfeER5X0xYeVZrdGF0ZDY0VFZNRTBqV29hRHRMeUFaYnhoRWtDMFEyeVM4OXEwUWVrUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [MeteoWeb](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd2NMUlRDc29oYVQxOHB0Q3VqTWg3bmRGMFp5U2hJV3VlV2EwNFIyUVhsb0E0OHFJemVTUHZyUWgtdWRXXzhCLVRJSmpnQzg0TVdIbkxxTVJyYWpTUnIyWUJ1eEMzNl9fYkxiam9sdmRPcC1nb2VsRjdsNXJ5M3RWSHZVRjdaMUxHQUpnVWhELUhyNHdWdUhTc01uUThRbzdYVHJpNG40Vk4ySmZwZkd2RVVpTEU4ZmQ0YmxUdWdna3prNXRQaVoxUUxaNkx0bVZUc0tWZmJDZGtnN2xaU0tUUk9hRnFwS2hFWkVV0gHzAUFVX3lxTE8zYnBMSXZUVTVjOWNxc1ozUkxlQlktbWpyZS1JRTc0OHo3bWFwLVBKZ2lqZWdaVmdNMW10dWZfMTBpR3NRTHd5Mlg4Sms1alQ5UkRSN0Y5UzlfaVNSdm1TdnZ0WmVnVVVydWNITy13U1NTZlRsR2kwc0pNb0JBY3VodjJzTm90Y2VqUWwwZjVyTTFrMTBoUEVNZkllZ3ZGNFBEd3lTSEZiODY2SDJSSU9jTmt5d0c5anlKclE2UTJ2VTlfeER5X0xYeVZrdGF0ZDY0VFZNRTBqV29hRHRMeUFaYnhoRWtDMFEyeVM4OXEwUWVrUQ?oc=5)
+
+---
+
+### [Polmonite negli anziani e nei fragili, allo studio un modello condiviso tra Spallanzani e medici di famiglia](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNU214dHg4YVZGeUQ1Q1J2RmJYTXk1bkdobXQtdkEtNGtDU0F0LUUydnd4dERRM19NZEVxdU5TQllYTXZ0TnVwMW5VYmpBTzVGOGxBS3lROVZMZENWdjE5RlFmcG41NFRWUEVxNmQ0a1BWdXRTdllBcGpfZkpTTHlmeUFkOWU1VEJxMDNrdXo3Q3NMeFVuVk9ja25zckpDZkYyMk9zTkE1WUc2VXE4LXpuM3p0ZnNVbHFQcXp1V3hvQW1JTDljaV91ZzhHcEx1QTlHUE9LX3hwajRZSGF4TzF3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [insalutenews.it](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNU214dHg4YVZGeUQ1Q1J2RmJYTXk1bkdobXQtdkEtNGtDU0F0LUUydnd4dERRM19NZEVxdU5TQllYTXZ0TnVwMW5VYmpBTzVGOGxBS3lROVZMZENWdjE5RlFmcG41NFRWUEVxNmQ0a1BWdXRTdllBcGpfZkpTTHlmeUFkOWU1VEJxMDNrdXo3Q3NMeFVuVk9ja25zckpDZkYyMk9zTkE1WUc2VXE4LXpuM3p0ZnNVbHFQcXp1V3hvQW1JTDljaV91ZzhHcEx1QTlHUE9LX3hwajRZSGF4TzF3?oc=5)
+
+---
+
+### [Covid. Bassetti a Radio2: "In ospedale abbiamo ricoverati con la polmonite esattamente come nel 2020. Basta cattiva informazione, vacciniamo subito i nonni e aprite le finestre durante i cenoni" - Secolo Trentino](https://news.google.com/rss/articles/CBMizAJBVV95cUxQNDVCcFhqWjFlQ29WcUhFN3VVYVJoMmZTYmtyT05ObVJuYjlSNWpQaE05YmhZQmhhRWNOSE1mc2ROdExMOGQxWWt6eWNuR2EwNmhKOGFMbnA4aWtVa0pOYng5dE1qeWNHU1p3OTE3cms1blRFR2s2TkVzS3o1QzA5aDhUT1NLTHNkTDNGdUQtUW41bDlCV3lQZ2dqbXo3REg0OFBXb2M3dkZqdl9uUWkxU2hkY01oX051SXBuRm5wNnB1N1NLd1AwVW9IN2NvenZlSHRnT0xFWnFQMHlmMWFkdTQ5US1ObVRRNnY2RWhMRXVQNkpGZ1BhN2sxQ0t6N3R2S2M4NlUyME8tYmM4RDR4Y3p3eGZTX1JQTm9WdUFCc3NHaHlqcUxncnlZYm9BcVVmRWVqRklhUmw1TG5CMWd0S0FmZEFYWHdxczBFaQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Secolo Trentino](https://news.google.com/rss/articles/CBMizAJBVV95cUxQNDVCcFhqWjFlQ29WcUhFN3VVYVJoMmZTYmtyT05ObVJuYjlSNWpQaE05YmhZQmhhRWNOSE1mc2ROdExMOGQxWWt6eWNuR2EwNmhKOGFMbnA4aWtVa0pOYng5dE1qeWNHU1p3OTE3cms1blRFR2s2TkVzS3o1QzA5aDhUT1NLTHNkTDNGdUQtUW41bDlCV3lQZ2dqbXo3REg0OFBXb2M3dkZqdl9uUWkxU2hkY01oX051SXBuRm5wNnB1N1NLd1AwVW9IN2NvenZlSHRnT0xFWnFQMHlmMWFkdTQ5US1ObVRRNnY2RWhMRXVQNkpGZ1BhN2sxQ0t6N3R2S2M4NlUyME8tYmM4RDR4Y3p3eGZTX1JQTm9WdUFCc3NHaHlqcUxncnlZYm9BcVVmRWVqRklhUmw1TG5CMWd0S0FmZEFYWHdxczBFaQ?oc=5)
+
+---
+
+### [Mers in Cina, Bassetti spiega il "coronavirus dei cammelli": "Alta mortalità, dà un quadro di polmonite"](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZGNickRCSWxYLUJiQlJVbGloX2NjRnowU0c5a2M4Y1p4M1dZeGpLMlJGZHZuSkZNcDdrcnc2V25lbmZxdWxoVWkzR2tKUnJoNVJGOXFrUER3alpLMTRFUEVzQlp1Nl9MNm9BOGhPV2Y4TVJ1LVAwaUZUMzRiT2NJSEtZZ2ZBVHg0N1Yza3dWUk83TS1qcmViYzVyaDVPUUszdjJMck0yTXBHNEtGRnl0MjA2bV9wZmo5aXpSUlhYZFI1MWZjblpNN05ERUtqY21reXg40gHYAUFVX3lxTE5UT2ZSeU52aEM1Uy1oallGZF90TlhUNVBHY1ZaN2dlR1JqM21fTDdEa3FMOG1NZndubF90VU9TS0YwTC1kVVhCSVBkeU5VMVFHNmRmX1FkY01HUkIzSklqMmJDZEdVUXM0b1VSOEFEbG85Q3VRQUphN3pBZkp2WjlXb0g0M3ZfUkQ3cHI1cXdkNkNXZnFYYjdRdHJaNlVxMXBZR09zOWIybUdEcjN6WUsxd1E3NmF4dHYtNTdFVWhVeG11bEtTeEM0R29RNXR1VzFXQ1diTDZYRw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Virgilio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZGNickRCSWxYLUJiQlJVbGloX2NjRnowU0c5a2M4Y1p4M1dZeGpLMlJGZHZuSkZNcDdrcnc2V25lbmZxdWxoVWkzR2tKUnJoNVJGOXFrUER3alpLMTRFUEVzQlp1Nl9MNm9BOGhPV2Y4TVJ1LVAwaUZUMzRiT2NJSEtZZ2ZBVHg0N1Yza3dWUk83TS1qcmViYzVyaDVPUUszdjJMck0yTXBHNEtGRnl0MjA2bV9wZmo5aXpSUlhYZFI1MWZjblpNN05ERUtqY21reXg40gHYAUFVX3lxTE5UT2ZSeU52aEM1Uy1oallGZF90TlhUNVBHY1ZaN2dlR1JqM21fTDdEa3FMOG1NZndubF90VU9TS0YwTC1kVVhCSVBkeU5VMVFHNmRmX1FkY01HUkIzSklqMmJDZEdVUXM0b1VSOEFEbG85Q3VRQUphN3pBZkp2WjlXb0g0M3ZfUkQ3cHI1cXdkNkNXZnFYYjdRdHJaNlVxMXBZR09zOWIybUdEcjN6WUsxd1E3NmF4dHYtNTdFVWhVeG11bEtTeEM0R29RNXR1VzFXQ1diTDZYRw?oc=5)
+
+---
+
+### [Tumori del sangue, così le cellule malate ingannano il sistema immunitario - Libero Quotidiano](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVV4em1OTDdNRElobFNXUHNMUVpvR3JtcWlKMGlwRE00SHNydFFkRnVpamdZN0tjWF9aZzNHdWhRV2tkOWNSanRjTFpoQTM2dy1YQS1mT0xNQ2xBajdyLUozeDRpTjdOc2g2dF9zY1hrc1gzSkNqTTNDMmtlbXZYS1gwYmppSWtaTTZGb05NY1B2aVRnenF3bU1jUjRuRk9ESzdtQ2thYnBvVVZScXdING16QU9LTVV6OHc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tumori del sangue</span>
+
+<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fonte: [Libero Quotidiano](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVV4em1OTDdNRElobFNXUHNMUVpvR3JtcWlKMGlwRE00SHNydFFkRnVpamdZN0tjWF9aZzNHdWhRV2tkOWNSanRjTFpoQTM2dy1YQS1mT0xNQ2xBajdyLUozeDRpTjdOc2g2dF9zY1hrc1gzSkNqTTNDMmtlbXZYS1gwYmppSWtaTTZGb05NY1B2aVRnenF3bU1jUjRuRk9ESzdtQ2thYnBvVVZScXdING16QU9LTVV6OHc?oc=5)
+
+---
+
+### [“Respiro male, non sto bene aiutami”. Antonio d’urgenza in ospedale: “Ha la polmonite” - Quinto Potere](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWRTcHBZYV84alpQLWVlVzc5QWNYcURKU3I1S3JfVGNxZWlRbERialUzLW9pMTRxY1pGbUJLdEEzSWJ6RTdicEVRcm9oYk5JUE5YSGpQcTg2SmNDMHhOVTM2WnktMl8ybjM4cV9jWjNqUXM4MTRuSE9QeFVyYnZVS3FOSGQ3ejQ4WXJ0UFlJMmMyc25NY2ZCVW00OVJVbE5PMTZZMmN4N19WcVk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Quinto Potere](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWRTcHBZYV84alpQLWVlVzc5QWNYcURKU3I1S3JfVGNxZWlRbERialUzLW9pMTRxY1pGbUJLdEEzSWJ6RTdicEVRcm9oYk5JUE5YSGpQcTg2SmNDMHhOVTM2WnktMl8ybjM4cV9jWjNqUXM4MTRuSE9QeFVyYnZVS3FOSGQ3ejQ4WXJ0UFlJMmMyc25NY2ZCVW00OVJVbE5PMTZZMmN4N19WcVk?oc=5)
+
+---
+
+### [Covid, Matteo Bassetti: "In ospedale abbiamo ricoverati con la polmonite esattamente come nel 2020"](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUVhoRzhnS3pzd2VfOGNzVjBoTmROZkpIaEMwbjBfdnZBSTZUZWRCYS0zRWlrTDZkSk5TTF9TTHBMbzY0V2Z5T29FRGw2bEY3aVl5YmItejdpb2JBTURSeWdBWFdqVTBma01CS3lTTFA2RGNPR1N5UjFjaHdqcjZSMm9ZSmM0Vm1zc04yLTVUWUpYUHJmRTFiTUUwN3ZJU3V2VXZVRHI3N3hFNXZLa2MzM1AyQ2lwT2VHZEFYRjQxMWRLbU1yMDBfdUdBTmY?oc=5)
+
+2026-12-22 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Agenpress](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUVhoRzhnS3pzd2VfOGNzVjBoTmROZkpIaEMwbjBfdnZBSTZUZWRCYS0zRWlrTDZkSk5TTF9TTHBMbzY0V2Z5T29FRGw2bEY3aVl5YmItejdpb2JBTURSeWdBWFdqVTBma01CS3lTTFA2RGNPR1N5UjFjaHdqcjZSMm9ZSmM0Vm1zc04yLTVUWUpYUHJmRTFiTUUwN3ZJU3V2VXZVRHI3N3hFNXZLa2MzM1AyQ2lwT2VHZEFYRjQxMWRLbU1yMDBfdUdBTmY?oc=5)
+
+---
 
 ### [Piombino, in Rianimazione a 37 anni per la polmonite: «Visita a casa negata, segnalerò la guardia medica - Il Tirreno](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZndJakhnUF8zWGlnQlFvaWxmLU1WMV9qWWJlZkpZOEZzbXVoY2t4M2hIeDNWWUVnajk0SncwWW1wa1hUV0xDSlhkMUxpTjVrekJVMm5TMTBrNlRXVXQ1VjE0UnAtVGFMOXVHSzdRY1o2T2pEQWFGRmR5SVFyYkJ0dnJ0Q25GZmd4WFpQcklxVC1fSXZiYk9VbFNNZy0xblRiX25kbWJnc2puaGNiN3o5UmNSRWk2SngzSlhoYndhYS1NbjI1ZHJXMFhNQTJuaXVqYWY3ckFxb24wbDVCQXRFc2RsdU5NcnVTQnBUejAtQlNHazBsdmc?oc=5)
 
@@ -440,36 +540,6 @@ Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUlZMcFNBdW
 <span class="news-basis">Collegamento: “broncopolmonite” → indicazione originale</span>
 
 Fonte: [Il Gazzettino](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVJ3ZkJBRGNYb05ScU5GNmtnSFc5NEI0TFVyc0RUaWNiRnVud1lxeEl1aTRhMS1rMXFPMmJKVFAyZ29yNGk4MGFjQW9MTldJT2dqMjVsQ2RRcEttczV3QmItNGRUNGp5V1J2NnBldXVnSEJsel95QlZSODBrN0lHZnhLVFBYakpaUHZCY0dEMVNMQzE4TVc5R3dIVGJXblpjaDdBSFRiMk9tZ9IBpgFBVV95cUxOb09tQklJbDE4aVhCdG9vY0hZN2FLcG9ldTZNbUFhblhMSk82U2FQeHRfM3ByNFF4QXlLUlVkVEdCNS1tM1N4eXNSbDc3U2stWU14M0VXdjc5a1dNUHFDSHYxSVdsMS1icGQtM3U1VXFoVU5od0phT0dSZG1rN3MyMDVucU9CbjRaTlVNSVpTd2VBNHVldnM4TkttMnVBYVZKdU1xUFZB?oc=5)
-
----
-
-### [Rodello, la musica dei Mistral per la ricerca sui tumori del sangue: il concerto per l'Ail](https://news.google.com/rss/articles/CBMivAFBVV95cUxPTDNJOTNYRmtVNGdvVzQ1bzNNaVVkbVlCaWRTWGJYQ2x6VWFHWFd0MGRHdGJCeHhfdEZjV280MVZDVUhYZ1lIc01abkhPLWFDWDIzXzQxTHRZY1hOY0RUQ1pGUHNaZTBtTktwV0JISW1aUmItUnl1MzItNEs2X3k1V196WHpjRzZ2TExCMlZhaXk0eHZCSVFnN3c2MlRiVnF5QVlXa0dfa0Z2TG1pVWp1cUpyQmpWaFFJajB6cg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">tumori del sangue</span>
-
-<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
-
-Fonte: [Cuneocronaca.it](https://news.google.com/rss/articles/CBMivAFBVV95cUxPTDNJOTNYRmtVNGdvVzQ1bzNNaVVkbVlCaWRTWGJYQ2x6VWFHWFd0MGRHdGJCeHhfdEZjV280MVZDVUhYZ1lIc01abkhPLWFDWDIzXzQxTHRZY1hOY0RUQ1pGUHNaZTBtTktwV0JISW1aUmItUnl1MzItNEs2X3k1V196WHpjRzZ2TExCMlZhaXk0eHZCSVFnN3c2MlRiVnF5QVlXa0dfa0Z2TG1pVWp1cUpyQmpWaFFJajB6cg?oc=5)
-
----
-
-### [Tumori del sangue, vivere vicino a siti contaminati può aumentare il rischio nei giovani adulti - Sanità Informazione](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNldxQzRQSVkxa3BrbDFMWVJia2pDdHg0MEJ2bzdWSkRfOU1GZHAyYmlpaUZDVlNwWkNtNU1MMmJhVkFDb0VwcXdsMXdKOWpQdEhzbV94WFFRUkxiek1BUlVnTVZGYXZIZnc4ZUljaTg0SmJpMDB3T3lRMlNqU2ttNXR5ek5vai02SmhCeV9rbDZKbmhNbGFqRjIxRVlMc0t6LUc5bkdLTFhFcXVKZkdUUWVZODBsUzJUbVFCaFVVVFVPVnVjaklieQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">tumori del sangue</span>
-
-<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
-
-Fonte: [Sanità Informazione](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNldxQzRQSVkxa3BrbDFMWVJia2pDdHg0MEJ2bzdWSkRfOU1GZHAyYmlpaUZDVlNwWkNtNU1MMmJhVkFDb0VwcXdsMXdKOWpQdEhzbV94WFFRUkxiek1BUlVnTVZGYXZIZnc4ZUljaTg0SmJpMDB3T3lRMlNqU2ttNXR5ek5vai02SmhCeV9rbDZKbmhNbGFqRjIxRVlMc0t6LUc5bkdLTFhFcXVKZkdUUWVZODBsUzJUbVFCaFVVVFVPVnVjaklieQ?oc=5)
-
----
-
-### [Le Stelle di Natale AIL tornano ad Asti: tre giorni per sostenere la ricerca sui tumori del sangue - La voce di Asti](https://news.google.com/rss/articles/CBMilwJBVV95cUxOWG5OX3V5VGNrdHVYbHdqdFY3eUpIeGYwcVhsOFlyejl1cUN6dXN5VkdRNVhpV29ERFVhTld1aVNoaURYcmFnRy1Qbi05ejIyZDZLYXdSYi1nQkFpdWloeHk4cDhXYUh4OHFVSm9QdkFfd2lQVnFDZzBseXFmeUdsTWNJUFJYZjl6Rk9rVUM3TnMtd2tuUnc0eGdIOHJFcTdKUE9pTWcxeHNPX0g4d1V3MW5PYzJwRktjbFpDWlcxM2wtdktUWl9aUDAzR2ZDNTljVkpIeld3eGtxZmJleTFWZ21NaTNTaHVJaC1YbUpFMWU0bGxfbFdkRHp3M3Z1VmFlQVdQNGgzbDVmc2RpWXE1alRaY0xYR03SAYoCQVVfeXFMT2RMaGh3dE1BUVJaRDdqMlh3TkcxendFelA0Zm1pV2hEOXNfbGRrNVAzNzhWZmIwWFA4RzZNbnlSRmpJODNjZjIwd1RGTVo1NFBUVzFPY0ZJdlJ1TlZnYkhWV0hjMDRSLXJqT1g3OWZjdEQzRTl2UmI5b0w1b0VpVHM0UnJjaHgyS0pTZ2NvVThBTHc3U2NXcFY4OVYza3ZZaWlidllRUldRdXljX1lEdU9GTV84b3BxZTZ0S3ZmRk16WWZEeURESUhMUEZ2dWhGQmtTUjIxMnZZRWthUkl0U2h3QTVyZWhPcVIyZG1KdXFFX2ZzdXFMZHNVUDBrSnpTR2drNDlhMlBYN0E?oc=5)
-
-2026-12-02 <span class="news-indication-tag">tumori del sangue</span>
-
-<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
-
-Fonte: [La voce di Asti](https://news.google.com/rss/articles/CBMilwJBVV95cUxOWG5OX3V5VGNrdHVYbHdqdFY3eUpIeGYwcVhsOFlyejl1cUN6dXN5VkdRNVhpV29ERFVhTld1aVNoaURYcmFnRy1Qbi05ejIyZDZLYXdSYi1nQkFpdWloeHk4cDhXYUh4OHFVSm9QdkFfd2lQVnFDZzBseXFmeUdsTWNJUFJYZjl6Rk9rVUM3TnMtd2tuUnc0eGdIOHJFcTdKUE9pTWcxeHNPX0g4d1V3MW5PYzJwRktjbFpDWlcxM2wtdktUWl9aUDAzR2ZDNTljVkpIeld3eGtxZmJleTFWZ21NaTNTaHVJaC1YbUpFMWU0bGxfbFdkRHp3M3Z1VmFlQVdQNGgzbDVmc2RpWXE1alRaY0xYR03SAYoCQVVfeXFMT2RMaGh3dE1BUVJaRDdqMlh3TkcxendFelA0Zm1pV2hEOXNfbGRrNVAzNzhWZmIwWFA4RzZNbnlSRmpJODNjZjIwd1RGTVo1NFBUVzFPY0ZJdlJ1TlZnYkhWV0hjMDRSLXJqT1g3OWZjdEQzRTl2UmI5b0w1b0VpVHM0UnJjaHgyS0pTZ2NvVThBTHc3U2NXcFY4OVYza3ZZaWlidllRUldRdXljX1lEdU9GTV84b3BxZTZ0S3ZmRk16WWZEeURESUhMUEZ2dWhGQmtTUjIxMnZZRWthUkl0U2h3QTVyZWhPcVIyZG1KdXFFX2ZzdXFMZHNVUDBrSnpTR2drNDlhMlBYN0E?oc=5)
 
 ---
 

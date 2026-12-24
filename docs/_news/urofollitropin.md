@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Urofollitropin. 9 indicazioni previste."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-23
 ---
 
 # Notizie su Urofollitropin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Urofollitropin?">
-<strong>Urofollitropin</strong> conta attualmente <strong>34 notizie</strong> e 9 indicazioni previste.
+<strong>Urofollitropin</strong> conta attualmente <strong>35 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Urofollitropin con l
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (34)
+## Notizie correlate (35)
+
+### [Sindrome della cauda equina in gravidanza: donna di 30 anni operata d’urgenza al Galliera](https://news.google.com/rss/articles/CBMinAFBVV95cUxNeUtEOU1tLW1NdkZRem5jOUw0VFRUME5ieXRXUFNKb29aNVRIdVM2Y1JSQ1JEaHNxQ0xva3V4dUtvXzhVclZwVHdRdnNJNm9CeG5HWnRIdS1jUGkyRUs4UjZUY21KZ3FNajNzS01WNE1HQUdCMzFLdnN5Z1NxV0V2SktYTERYYi16RnNjNHhHMzJBcW1FYy1GRU1xdFI?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Sindrome della cauda equina</span>
+
+<span class="news-basis">Collegamento: “Sindrome della cauda equina” → indicazione prevista «Sindrome della cauda equina (cauda equina syndrome)» (L5)</span>
+
+Fonte: [GenovaToday](https://news.google.com/rss/articles/CBMinAFBVV95cUxNeUtEOU1tLW1NdkZRem5jOUw0VFRUME5ieXRXUFNKb29aNVRIdVM2Y1JSQ1JEaHNxQ0xva3V4dUtvXzhVclZwVHdRdnNJNm9CeG5HWnRIdS1jUGkyRUs4UjZUY21KZ3FNajNzS01WNE1HQUdCMzFLdnN5Z1NxV0V2SktYTERYYi16RnNjNHhHMzJBcW1FYy1GRU1xdFI?oc=5)
+
+---
 
 ### [Dolore cronico ed emicrania: una “infiammazione nascosta” nel cervello è la nuova frontiera della ricerca - Il Messaggero](https://news.google.com/rss/articles/CBMingFBVV95cUxOeG4yT2lVb1d3VUdETTUxbFo2WnZTSkR5TmhPRUZDQzRKRFktT2doQUF6azVwMTU5VlA4MDFsR2xqR3dfcDFtUFZyLW1PWk15QVhzeFgtamZCVjZLcWFlRGJoVC1WRFE4b2ZXTHVNaF9xeURXLVZBVlp4TnBxb2VpT1M3UWdWT2E1QVRDNUVBUzZQYks1anhEQ2Y4REYzUdIBlwFBVV95cUxNRndORWowdENLeUF1ZnoteHlfaks5bW03TERja3F5ZmRfTDVSNkRHNXRuTXlMRjdJbVlQMV9vdThGbDdtVFFjdTRRWWt6R09JdTE3cmtYZXpCRlJkd0RVTGZxTlRHZjFQalZlV1ZhUTZ0R1VuSVRkOWRXVkhuM1FfczZaMnFPS2FsOERJc1N6TWtXeF9qVFVJ?oc=5)
 
