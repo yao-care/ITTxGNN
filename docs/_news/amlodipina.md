@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Amlodipina. 9 indicazioni previste."
 permalink: /news/amlodipina/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Notizie su Amlodipina
@@ -43,16 +43,6 @@ Questa pagina combina le indicazioni previste dall’IA per Amlodipina con le ul
 
 ## Notizie correlate (10)
 
-### [Mazara del Vallo, grave emorragia cerebrale e coma: giovane paziente si risveglia dopo il ricovero in Rianimazione](https://news.google.com/rss/articles/CBMifkFVX3lxTE5zYzM5UGpsZGpNdjk3MDRkYlBUOEhCektlN1pVSzhOTGVjZkJkeElIbnF0Q3I0NkZoUXJpZXdQQW5LM0tLZFdfX1N2dzR3MjNUUzFKdEdDOU9MOXJDeW84bFc5YmplV21BOENxQzllbkMxb2F5UExRNGxiTXk5dw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">emorragia cerebrale</span>
-
-<span class="news-basis">Collegamento: “emorragia cerebrale” → indicazione prevista «intracerebral hemorrhage» (L5)</span>
-
-Fonte: [Tele8](https://news.google.com/rss/articles/CBMifkFVX3lxTE5zYzM5UGpsZGpNdjk3MDRkYlBUOEhCektlN1pVSzhOTGVjZkJkeElIbnF0Q3I0NkZoUXJpZXdQQW5LM0tLZFdfX1N2dzR3MjNUUzFKdEdDOU9MOXJDeW84bFc5YmplV21BOENxQzllbkMxb2F5UExRNGxiTXk5dw?oc=5)
-
----
-
 ### [Ospedale di Potenza. Donato il fegato di un paziente morto per emorragia cerebrale, salverà un'altra vita](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcHFLQ1BKb3UyY1Fwc0labzRNWm5XVThtS3RQMEpxa1ZTc3VHNDlIcTZXcUgxdy1OUDdlZm5JenBtNEthOFRQajJXbjNFcjFLV04xWDdFeTR2TWFnbGY0bS11YWpJeFdZZnJZekplN3h4ZDM0N3h4V19sc0FrUmVZSDJSZzdJUFdleEN1cDVQNVFoN2xxYktwTV9jWm5pamdqMEVaazhyZGl1ckdJUW9ld0VEdTFoMmlPVllYXzdud0VJbDlPVlE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">emorragia cerebrale</span>
@@ -60,6 +50,16 @@ Fonte: [Tele8](https://news.google.com/rss/articles/CBMifkFVX3lxTE5zYzM5UGpsZGpN
 <span class="news-basis">Collegamento: “emorragia cerebrale” → indicazione prevista «intracerebral hemorrhage» (L5)</span>
 
 Fonte: [Ondanews](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcHFLQ1BKb3UyY1Fwc0labzRNWm5XVThtS3RQMEpxa1ZTc3VHNDlIcTZXcUgxdy1OUDdlZm5JenBtNEthOFRQajJXbjNFcjFLV04xWDdFeTR2TWFnbGY0bS11YWpJeFdZZnJZekplN3h4ZDM0N3h4V19sc0FrUmVZSDJSZzdJUFdleEN1cDVQNVFoN2xxYktwTV9jWm5pamdqMEVaazhyZGl1ckdJUW9ld0VEdTFoMmlPVllYXzdud0VJbDlPVlE?oc=5)
+
+---
+
+### [Mazara del Vallo, grave emorragia cerebrale e coma: giovane paziente si risveglia dopo il ricovero in Rianimazione](https://news.google.com/rss/articles/CBMifkFVX3lxTE5zYzM5UGpsZGpNdjk3MDRkYlBUOEhCektlN1pVSzhOTGVjZkJkeElIbnF0Q3I0NkZoUXJpZXdQQW5LM0tLZFdfX1N2dzR3MjNUUzFKdEdDOU9MOXJDeW84bFc5YmplV21BOENxQzllbkMxb2F5UExRNGxiTXk5dw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">emorragia cerebrale</span>
+
+<span class="news-basis">Collegamento: “emorragia cerebrale” → indicazione prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [Tele8](https://news.google.com/rss/articles/CBMifkFVX3lxTE5zYzM5UGpsZGpNdjk3MDRkYlBUOEhCektlN1pVSzhOTGVjZkJkeElIbnF0Q3I0NkZoUXJpZXdQQW5LM0tLZFdfX1N2dzR3MjNUUzFKdEdDOU9MOXJDeW84bFc5YmplV21BOENxQzllbkMxb2F5UExRNGxiTXk5dw?oc=5)
 
 ---
 
@@ -93,6 +93,16 @@ Fonte: [TP24.it](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZHJFQnhHeX
 
 ---
 
+### [Giovane paziente si risveglia dopo una grave emorragia cerebrale: decisivo il lavoro dell’équipe dell’Abele Ajello di Mazara](https://news.google.com/rss/articles/CBMihgJBVV95cUxPcUxTUS1UcUhrN3Q2Y2c3TUI5VGRpQVZFOENnVDVHanh3ejcyMEx0MUpKZVREaVBiSlNUWXp6N3EyVlI5ZWRmdzllcGJJQVhNUnAwNk9SeGNxcENOVzhCellKS2lRbXUwSFB0UHJHcUlQSmVYdHJORXE0UlJRMEhKb1QybmhHbHJ5aERjMUNwWkJvTjJiZGJTb3VJY2V5RFVfNzB2VmlISlpjSFBTa0hPQnU3YUZqM3VRMkhsTzlKYWxXUExZYXQ5QmFrM0RQSEdKR3R1M2pXLU9JTEE2cnNhcU1aOC10UThQNlhjd1BMLS1lOFJuTlVZWUhhNXVOR0RWZXI2NWpB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">emorragia cerebrale</span>
+
+<span class="news-basis">Collegamento: “emorragia cerebrale” → indicazione prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [Castelvetranonews.it](https://news.google.com/rss/articles/CBMihgJBVV95cUxPcUxTUS1UcUhrN3Q2Y2c3TUI5VGRpQVZFOENnVDVHanh3ejcyMEx0MUpKZVREaVBiSlNUWXp6N3EyVlI5ZWRmdzllcGJJQVhNUnAwNk9SeGNxcENOVzhCellKS2lRbXUwSFB0UHJHcUlQSmVYdHJORXE0UlJRMEhKb1QybmhHbHJ5aERjMUNwWkJvTjJiZGJTb3VJY2V5RFVfNzB2VmlISlpjSFBTa0hPQnU3YUZqM3VRMkhsTzlKYWxXUExZYXQ5QmFrM0RQSEdKR3R1M2pXLU9JTEE2cnNhcU1aOC10UThQNlhjd1BMLS1lOFJuTlVZWUhhNXVOR0RWZXI2NWpB?oc=5)
+
+---
+
 ### [Mazara del Vallo, giovane si risveglia dal coma dopo grave emorragia cerebrale](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWU5rYU1JSV9iY0UtX3U3RFpWbDdrRDhheGVDRWFPZlY0QWNMNWh0eG4zQVRRZjh0bWlHQ2pqaW5RRzJGODRhbHlFWW1pSnBPOGhtUktCZ1I4Q2tVTlJlQ0w3NkFZOHFWVWFZbFNMWWduNDVoZkd5Q0dXNWdZMHE5VmV0RklhT2tmVG1HZjRWN21sX0YxbW5xcXYwS2hfdlVyQWJKUnVn?oc=5)
 
 2026-12-21 <span class="news-indication-tag">emorragia cerebrale</span>
@@ -120,16 +130,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSktNWm1
 <span class="news-basis">Collegamento: “emorragia cerebrale” → indicazione prevista «intracerebral hemorrhage» (L5)</span>
 
 Fonte: [Risoluto](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZmpFRXNvVDlhSmJVaVNYbHhXcmpCaHlsZTdtY0ZmeGtnam14NzRmQjRGbHFqUGFCSGhtSGNiSTcyYk8yTXlzWERXcU5pd2d3VzlJTXMwQ1JQN3lld19nMkhEWGVyak8zV3hPOUdzYURZeHpCc214aGJGdk1ZYVRwT25tbmk?oc=5)
-
----
-
-### [Giovane paziente si risveglia dopo una grave emorragia cerebrale: decisivo il lavoro dell’équipe dell’Abele Ajello di Mazara](https://news.google.com/rss/articles/CBMihgJBVV95cUxPcUxTUS1UcUhrN3Q2Y2c3TUI5VGRpQVZFOENnVDVHanh3ejcyMEx0MUpKZVREaVBiSlNUWXp6N3EyVlI5ZWRmdzllcGJJQVhNUnAwNk9SeGNxcENOVzhCellKS2lRbXUwSFB0UHJHcUlQSmVYdHJORXE0UlJRMEhKb1QybmhHbHJ5aERjMUNwWkJvTjJiZGJTb3VJY2V5RFVfNzB2VmlISlpjSFBTa0hPQnU3YUZqM3VRMkhsTzlKYWxXUExZYXQ5QmFrM0RQSEdKR3R1M2pXLU9JTEE2cnNhcU1aOC10UThQNlhjd1BMLS1lOFJuTlVZWUhhNXVOR0RWZXI2NWpB?oc=5)
-
-2026-12-21 <span class="news-indication-tag">emorragia cerebrale</span>
-
-<span class="news-basis">Collegamento: “emorragia cerebrale” → indicazione prevista «intracerebral hemorrhage» (L5)</span>
-
-Fonte: [Castelvetranonews.it](https://news.google.com/rss/articles/CBMihgJBVV95cUxPcUxTUS1UcUhrN3Q2Y2c3TUI5VGRpQVZFOENnVDVHanh3ejcyMEx0MUpKZVREaVBiSlNUWXp6N3EyVlI5ZWRmdzllcGJJQVhNUnAwNk9SeGNxcENOVzhCellKS2lRbXUwSFB0UHJHcUlQSmVYdHJORXE0UlJRMEhKb1QybmhHbHJ5aERjMUNwWkJvTjJiZGJTb3VJY2V5RFVfNzB2VmlISlpjSFBTa0hPQnU3YUZqM3VRMkhsTzlKYWxXUExZYXQ5QmFrM0RQSEdKR3R1M2pXLU9JTEE2cnNhcU1aOC10UThQNlhjd1BMLS1lOFJuTlVZWUhhNXVOR0RWZXI2NWpB?oc=5) · [TrapaniOggi.it](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUDlvZ2ZRUVI5ZzRURHhsM0x6NnlPV1UxdlRJR3Jtb2F0X0xDUFpoV3hpbk82LTVCVVpZcGl5R0U4WFFzXzBudDlud3A2a09CRjdrU1BRSFhtaHFESEE3cllERExoSXpGVm1WY25SSUVsRjJILVk4S2toY3JhWEhPNHdPLUVpQmVvVldpTmpUZTlQRnZFQWhkWGxwbU15Y3ZldVd5NlBnb3RJdWZydDBVU0QzZ3FyZTlCWnZFUlVrUkZhVGNCZ1RMb205dGgybnFzUE1PbFVkVDA1OUNxS0lUYmxEM1hrR1lGTkE?oc=5)
 
 ---
 

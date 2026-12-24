@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su epatite C (hepatitis c virus infection)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su epatite C (hepatitis c virus infection). 3 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su epatite C (hepatitis c virus infection). 5 notizie, 1 farmaci correlati."
 permalink: /news/hepatitis-c-virus-infection/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Notizie su epatite C (hepatitis c virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano epatite C (hepatitis c virus infection)?">
-<strong>epatite C (hepatitis c virus infection)</strong> conta attualmente <strong>3 notizie</strong> e 1 farmaci correlati.
+<strong>epatite C (hepatitis c virus infection)</strong> conta attualmente <strong>5 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «epatite C»
 </ul>
 </div>
 
-## Notizie correlate (3)
+## Notizie correlate (5)
+
+### [Strisce reattive per anticorpi anti-epatite C: domanda in crescita fino al 2035 con l’estensione dei programmi di screening](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZFRqSEpMZ2p5amZKQ3QxSkFiUENpMnZGZnlhTWNocFNIRFJuX1ctWFJRQjhjdGVxOWh6QnY3WGl6QXRncHQ4WGJKU0RVMll2VVVYSzJ1eUl0TEs5WGVGU0RDek5VdVB4MzBFeEZ3OEk1RTI2bVdheXpITS1QODZLMkxqLU5pdE0ydmdEQzdER0Z0eUNWVlRxMFZaZXZzT2FYUTNWeGNuTU9wbDFZbE4wLWdrTzJLQ0RrRVpkNE91TS1RaURiQXotbF9uRVVmd0hVblB5eUVtN0ozQQ?oc=5)
+
+2026-12-24
+
+Fonte: [IndexBox](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZFRqSEpMZ2p5amZKQ3QxSkFiUENpMnZGZnlhTWNocFNIRFJuX1ctWFJRQjhjdGVxOWh6QnY3WGl6QXRncHQ4WGJKU0RVMll2VVVYSzJ1eUl0TEs5WGVGU0RDek5VdVB4MzBFeEZ3OEk1RTI2bVdheXpITS1QODZLMkxqLU5pdE0ydmdEQzdER0Z0eUNWVlRxMFZaZXZzT2FYUTNWeGNuTU9wbDFZbE4wLWdrTzJLQ0RrRVpkNE91TS1RaURiQXotbF9uRVVmd0hVblB5eUVtN0ozQQ?oc=5)
+
+---
+
+### [Carica virale dell’epatite C dopo il trattamento: risultati SVR12 - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeXNVUUdQYmZXTEZKSXpRbDNEaXV5RUNlVERGZ3FzMXI3alh1N0hWdnV6Nkt5Wk5kaVpDMVNPNnVxTG5aSHRzVkZraW9QQm1YMzBPNmpJOElraHd2aVd1MVBNZGZSSDBCN3NycEFxRmxZZy1oajVCeVpOU2o1dDMtVXk1VWJ0UnNLYzlEUm40ZFpXSlFMaGxubjF5MjZLSFBpeW1wa1hNUXpvbTg?oc=5)
+
+2026-12-23
+
+Fonte: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeXNVUUdQYmZXTEZKSXpRbDNEaXV5RUNlVERGZ3FzMXI3alh1N0hWdnV6Nkt5Wk5kaVpDMVNPNnVxTG5aSHRzVkZraW9QQm1YMzBPNmpJOElraHd2aVd1MVBNZGZSSDBCN3NycEFxRmxZZy1oajVCeVpOU2o1dDMtVXk1VWJ0UnNLYzlEUm40ZFpXSlFMaGxubjF5MjZLSFBpeW1wa1hNUXpvbTg?oc=5)
+
+---
 
 ### [Trasmissione Epatite B ed epatite C (20/12/2026) | Forum Fegato | Il Medico Risponde - Corriere della Sera](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUEx3QXNPcWhzOVROQkJTU09xTngyZFhJV0ZjN0s3bEQwNWxsd0U2dGs5dTBBd1NYYmsxRDMxaDFFdm4zUmlnUlJiZ2UzOF9jaVAwa2taUHpXNUNheVkzeVhHUm0xdW9XSzk3T001UnN3eFd5NTJCVTdKUVVrSTFKckNVMHJJVGswV1J2Vy1jaTJLdGZzeFBBYnRsdXdfU3cySHNsWQ?oc=5)
 

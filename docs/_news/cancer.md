@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su tumore (cancer)"
+title: "Notizie su cancro (cancer)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su tumore (cancer). 50 notizie, 8 farmaci correlati."
+description: "Notizie sulla salute su cancro (cancer). 50 notizie, 8 farmaci correlati."
 permalink: /news/cancer/
 last_modified_at: 2026-12-24
 ---
 
-# Notizie su tumore (cancer)
+# Notizie su cancro (cancer)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano tumore (cancer)?">
-<strong>tumore (cancer)</strong> conta attualmente <strong>50 notizie</strong> e 8 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano cancro (cancer)?">
+<strong>cancro (cancer)</strong> conta attualmente <strong>50 notizie</strong> e 8 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tumore» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cancro» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -38,6 +38,14 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tumore» ed
 </div>
 
 ## Notizie correlate (50)
+
+### [10 scoperte scientifiche rivoluzionarie nel 2026: dalla rivoluzione dell'IA in matematica alle terapie contro il cancro.](https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ1FrQjNlQ1ZYRlJKTlRqdGxud1RHRk45NTlvMUJUSC1rYTc0TFNHeWJIbW9vOVJuSnZXT1ZNUVNsUk5wekRRMTVzZHRYbV9iT1FKTGlSRTRjb2luV1E2ZGMtcjFzM1BWSDBSRFZxd3BHTTlXakFXalp6MlB4UjM4aVM3RWxuWFRpX1hlbHRSZi1MWkRxYTJoN25BOXFUNE1PUmpFb2I4NlVHUS1Ddjh2WC1QWXU?oc=5)
+
+2026-12-24
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ1FrQjNlQ1ZYRlJKTlRqdGxud1RHRk45NTlvMUJUSC1rYTc0TFNHeWJIbW9vOVJuSnZXT1ZNUVNsUk5wekRRMTVzZHRYbV9iT1FKTGlSRTRjb2luV1E2ZGMtcjFzM1BWSDBSRFZxd3BHTTlXakFXalp6MlB4UjM4aVM3RWxuWFRpX1hlbHRSZi1MWkRxYTJoN25BOXFUNE1PUmpFb2I4NlVHUS1Ddjh2WC1QWXU?oc=5)
+
+---
 
 ### [Tumore del pancreas, nuovo farmaco disponibile da oggi: Siena tra i tre centri autorizzati in Toscana - Siena News](https://news.google.com/rss/articles/CBMiekFVX3lxTE1VRE80T21pcW5VYmEtWlJpUDVqR1RETXBJcS1URE1LVDRJNEdraWdTUVVZaUs0TFk2dGdLMndxYml6aWR2ajZsbWp1eENlUk00ZUY0X0Y1TDI3OFhhNmM2bm1UZ2p3bHdsZURQdEx2R0RzemJHTF8tRzRR?oc=5)
 
@@ -428,14 +436,6 @@ Fonte: [Vivere Italia](https://news.google.com/rss/articles/CBMiswFBVV95cUxQUk16
 2026-12-18
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUnhRME5iM2JfNm15S2o2bHhOa3U3eXl4QUhmY0E3eW5WQ09IdGNyWE1FLW5RYXp4OEVKT3l3dWUxeXIzNUY2aG9mTVlCczJxMmZyUTA1M0NvSzgwd1JSMl83b05uYzc5akJYQ3h5ZTBVVzJmczM3MVBtRVY3WXpOWjdDME45THAx?oc=5)
-
----
-
-### [Tumore seno, oncologo Zambelli: "Con test genomico a 21 geni chemio più appropriata e cure personalizzate"](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckNUM0hCR3BuVW9WWDg0Sk1iNjhVbHVjWHVSMnVSNXJNVy1yd1VqNUFvN2Q4YnBDTU5HbXdtYjdoZEZlbUZ3aWMwSEstTHpQdzlrUnd3SEgwYWRvVTdObm5ndXNNcGx1MXhYQklCUkdiWkV3bTZrUklDZmp6eDVZLTBTcXEyd2l0Y1IzSkxmWVdYSFdzRUlWYktyaVNsdlVPM196V1FfcUlKMWdZNm1ZTzBjQjhOczJ2N01ObGFpS1hjVGpteUhSMjFpdjZnR0YxU1BUSVA0TmRPdzFEcDJ6cVIwMEpfd0x4YjkzRGhTdGs?oc=5)
-
-2026-12-18
-
-Fonte: [Adnkronos](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckNUM0hCR3BuVW9WWDg0Sk1iNjhVbHVjWHVSMnVSNXJNVy1yd1VqNUFvN2Q4YnBDTU5HbXdtYjdoZEZlbUZ3aWMwSEstTHpQdzlrUnd3SEgwYWRvVTdObm5ndXNNcGx1MXhYQklCUkdiWkV3bTZrUklDZmp6eDVZLTBTcXEyd2l0Y1IzSkxmWVdYSFdzRUlWYktyaVNsdlVPM196V1FfcUlKMWdZNm1ZTzBjQjhOczJ2N01ObGFpS1hjVGpteUhSMjFpdjZnR0YxU1BUSVA0TmRPdzFEcDJ6cVIwMEpfd0x4YjkzRGhTdGs?oc=5)
 
 ---
 

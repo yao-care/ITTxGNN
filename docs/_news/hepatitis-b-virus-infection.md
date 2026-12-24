@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su epatite B (hepatitis b virus infection)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su epatite B (hepatitis b virus infection). 7 notizie, 7 farmaci correlati."
+description: "Notizie sulla salute su epatite B (hepatitis b virus infection). 9 notizie, 7 farmaci correlati."
 permalink: /news/hepatitis-b-virus-infection/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Notizie su epatite B (hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano epatite B (hepatitis b virus infection)?">
-<strong>epatite B (hepatitis b virus infection)</strong> conta attualmente <strong>7 notizie</strong> e 7 farmaci correlati.
+<strong>epatite B (hepatitis b virus infection)</strong> conta attualmente <strong>9 notizie</strong> e 7 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «epatite B»
 </ul>
 </div>
 
-## Notizie correlate (7)
+## Notizie correlate (9)
+
+### [Tieni sotto controllo l'epatite B prima che sia troppo tardi.](https://news.google.com/rss/articles/CBMic0FVX3lxTE44VFhFR1FUUVJFRFRJeExDemNmSWlJazJnWGxTWEkxUjlWWnBXQ05CMFdtLWU5T24yRk9Ga1JiWUpvdE4yTy1XbFdZWTBnQ0NicHcybjJRRVhENWpreEIyeU52SzR5WDA2ZXpvemdfSndsNGs?oc=5)
+
+2026-12-24
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE44VFhFR1FUUVJFRFRJeExDemNmSWlJazJnWGxTWEkxUjlWWnBXQ05CMFdtLWU5T24yRk9Ga1JiWUpvdE4yTy1XbFdZWTBnQ0NicHcybjJRRVhENWpreEIyeU52SzR5WDA2ZXpvemdfSndsNGs?oc=5)
+
+---
+
+### [Proteggere i bambini nati da madri infette da HIV o epatite B.](https://news.google.com/rss/articles/CBMie0FVX3lxTFBoRjdjRkRtZkh4TG8tSHJKMkVBbUVLZnFabEtkMER1a2tZSDVwUmVua1M5Sy1CMkRJTEFkUnRITnRYR21ZSXdZTzQ1elEwVlpUQ08yUXB1MVk1LWxNTEdzVXF1SGxXRVNlbHMyR0ZFZGRLek1yNkswbFBjVQ?oc=5)
+
+2026-12-22
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTFBoRjdjRkRtZkh4TG8tSHJKMkVBbUVLZnFabEtkMER1a2tZSDVwUmVua1M5Sy1CMkRJTEFkUnRITnRYR21ZSXdZTzQ1elEwVlpUQ08yUXB1MVk1LWxNTEdzVXF1SGxXRVNlbHMyR0ZFZGRLek1yNkswbFBjVQ?oc=5)
+
+---
 
 ### [Molte persone necessitano di un trapianto di fegato perché sottovalutano i rischi dell'epatite B.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkUybFpTTmk0VUFsU2p3R0pnVnN4ekQ5RmltZVVnRjVmVERRWHdzeGY3SVB2UUJjOTRLa0RhZ2xvb01SZFFzSV9keWFvNUxVVlBZbmRvQ2pJSVJGNUg1OGJGS3pWdmViME83bXpKQmNhN1VZZ19TNFhuajZ2eXpYam9ZekQ?oc=5)
 

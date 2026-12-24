@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Pibrentasvir. 10 indicazioni previste."
 permalink: /news/pibrentasvir/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Notizie su Pibrentasvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Pibrentasvir?">
-<strong>Pibrentasvir</strong> conta attualmente <strong>7 notizie</strong> e 10 indicazioni previste.
+<strong>Pibrentasvir</strong> conta attualmente <strong>9 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Questa pagina combina le indicazioni previste dall’IA per Pibrentasvir con le 
 <p><a href="{{ '/drugs/pibrentasvir/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (7)
+## Notizie correlate (9)
+
+### [Tieni sotto controllo l'epatite B prima che sia troppo tardi.](https://news.google.com/rss/articles/CBMic0FVX3lxTE44VFhFR1FUUVJFRFRJeExDemNmSWlJazJnWGxTWEkxUjlWWnBXQ05CMFdtLWU5T24yRk9Ga1JiWUpvdE4yTy1XbFdZWTBnQ0NicHcybjJRRVhENWpreEIyeU52SzR5WDA2ZXpvemdfSndsNGs?oc=5)
+
+2026-12-24 <span class="news-indication-tag">epatite B</span>
+
+<span class="news-basis">Collegamento: “epatite B” → indicazione prevista «infezione da virus dell'epatite B (hepatitis B virus infection)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE44VFhFR1FUUVJFRFRJeExDemNmSWlJazJnWGxTWEkxUjlWWnBXQ05CMFdtLWU5T24yRk9Ga1JiWUpvdE4yTy1XbFdZWTBnQ0NicHcybjJRRVhENWpreEIyeU52SzR5WDA2ZXpvemdfSndsNGs?oc=5)
+
+---
+
+### [Proteggere i bambini nati da madri infette da HIV o epatite B.](https://news.google.com/rss/articles/CBMie0FVX3lxTFBoRjdjRkRtZkh4TG8tSHJKMkVBbUVLZnFabEtkMER1a2tZSDVwUmVua1M5Sy1CMkRJTEFkUnRITnRYR21ZSXdZTzQ1elEwVlpUQ08yUXB1MVk1LWxNTEdzVXF1SGxXRVNlbHMyR0ZFZGRLek1yNkswbFBjVQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">epatite B</span>
+
+<span class="news-basis">Collegamento: “epatite B” → indicazione prevista «infezione da virus dell'epatite B (hepatitis B virus infection)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTFBoRjdjRkRtZkh4TG8tSHJKMkVBbUVLZnFabEtkMER1a2tZSDVwUmVua1M5Sy1CMkRJTEFkUnRITnRYR21ZSXdZTzQ1elEwVlpUQ08yUXB1MVk1LWxNTEdzVXF1SGxXRVNlbHMyR0ZFZGRLek1yNkswbFBjVQ?oc=5)
+
+---
 
 ### [Molte persone necessitano di un trapianto di fegato perché sottovalutano i rischi dell'epatite B.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkUybFpTTmk0VUFsU2p3R0pnVnN4ekQ5RmltZVVnRjVmVERRWHdzeGY3SVB2UUJjOTRLa0RhZ2xvb01SZFFzSV9keWFvNUxVVlBZbmRvQ2pJSVJGNUg1OGJGS3pWdmViME83bXpKQmNhN1VZZ19TNFhuajZ2eXpYam9ZekQ?oc=5)
 

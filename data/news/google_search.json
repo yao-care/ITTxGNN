@@ -1,772 +1,902 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-24T11:56:18.079919+00:00",
-  "count": 54,
+  "fetched_at": "2026-12-24T19:14:14.495108+00:00",
+  "count": 64,
   "queries": [
-    "paralisi periodica familiare",
-    "paranasal sinus neoplasm",
-    "parapsoriasi",
-    "paratenonite",
-    "paratifo",
-    "pericoronite",
-    "peritonite",
-    "persistenza della circolazione fetale",
-    "peste setticemica",
-    "piastrinopenia",
-    "piastrinopenia alloimmune fetale e neonatale",
-    "piastrinopenia autoimmune",
-    "piastrinopenia immune",
-    "piastrinosi reattiva",
-    "pielite",
-    "pielonefrite xantogranulomatosa",
-    "piropoichilocitosi ereditaria",
-    "polipi endometriali",
-    "polipi uterini",
-    "polipo alle corde vocali",
-    "polipo cordale",
-    "polipo della corda vocale",
-    "polipo endometriale",
-    "polipo uterino",
-    "polmone iperlucente",
-    "polmonite",
-    "polmonite da Pneumocystis",
-    "polmonite da Pneumocystis jirovecii",
-    "polmonite da pneumococco",
-    "polmonite pneumococcica",
-    "polmonite streptococcica",
-    "porfiria acuta intermittente",
-    "porfiria epatica",
-    "porpora trombocitopenica",
-    "porpora trombocitopenica idiopatica",
-    "porpora trombotica trombocitopenica",
-    "priapismo",
-    "proctosigmoidite ulcerosa",
-    "pseudo-malattia di von Willebrand",
-    "pseudoacondroplasia",
-    "punte onde continue nel sonno",
-    "rachitismo ipofosfatemico",
-    "raffreddore",
-    "raffreddore comune",
-    "reazione anafilattica",
-    "reflusso biliare",
-    "renal hypoplasia",
-    "resistenza agli ormoni tiroidei",
-    "retinopatia diabetica",
-    "retinopatia diabetica non proliferativa grave",
-    "rhabdomyosarcoma",
-    "rinosinusite cronica",
-    "rinotracheite infettiva bovina",
-    "salmonella",
-    "salmonellosi",
-    "sarcoglicanopatia",
-    "sarcoma del fegato",
-    "sarcoma epatico",
-    "sarcoma fibromixoide di basso grado",
-    "sarcoma retroperitoneale"
+    "disturbi del movimento funzionali",
+    "disturbi del movimento psicogeni",
+    "disturbi fobici",
+    "disturbo bipolare",
+    "disturbo bipolare maniacale",
+    "disturbo da tic cronico",
+    "disturbo da tic transitorio",
+    "disturbo del metabolismo della tirosina",
+    "disturbo di personalità dipendente",
+    "disturbo dipendente di personalità",
+    "disturbo distimico",
+    "disturbo emicranico",
+    "disturbo fobico",
+    "disturbo maniaco-depressivo",
+    "disturbo narcisistico della personalità",
+    "disturbo narcisistico di personalità",
+    "disturbo ossessivo compulsivo",
+    "disturbo paranoide della personalità",
+    "disturbo paranoide di personalità",
+    "disturbo schizofreniforme",
+    "disturbo schizoide della personalità",
+    "disturbo schizotipico della personalità",
+    "disturbo schizotipico di personalità",
+    "disturbo specifico dello sviluppo",
+    "dolore miofasciale",
+    "echinococcosi",
+    "edema di Quincke",
+    "effluvio telogen",
+    "emangioendotelioma",
+    "emicrania basilare",
+    "emofilia C",
+    "emoglobinopatie",
+    "emorragia cerebrale",
+    "emorragia da varici esofagee",
+    "emorragia intracerebrale",
+    "encefalite di Rasmussen",
+    "encefalite subacuta di Rasmussen",
+    "encondroma",
+    "endocardite",
+    "epatite A",
+    "epatite B",
+    "epatite B cronica",
+    "epatite C",
+    "epatite C cronica",
+    "epatite E",
+    "epiglottite",
+    "epilessia occipitale benigna",
+    "episodio maniacale",
+    "epulide",
+    "eritroblastosi fetale",
+    "eritrodermia ittiosiforme congenita",
+    "exanthem",
+    "faringite",
+    "febbre catarrale maligna",
+    "febbre emorragica di Omsk",
+    "febbre tifoide",
+    "fenomeno di Raynaud",
+    "fibroma condromixoide",
+    "fibroma penduto",
+    "fibromatosi gengivale"
   ],
-  "failed": 1,
+  "failed": 0,
   "news": [
     {
-      "id": "1c6a8cb91b37",
-      "title": "Uno studente di Ho Chi Minh City ha sopportato forti dolori allo stomaco per prepararsi agli esami, riportando una perforazione gastrica. - Vietnam.vn",
-      "published": "2026-12-24T05:45:27+00:00",
-      "summary": "Uno studente di Ho Chi Minh City ha sopportato forti dolori allo stomaco per prepararsi agli esami, riportando una perforazione gastrica.&nbsp;&nbsp;Vietnam.vn",
+      "id": "eb306f722e55",
+      "title": "Morte di Maradona, chi sono i sei condannati: perché non andranno in carcere. Le figlie pronte a nuove denunce «chi lo ha spinto alla morte - Open",
+      "published": "2026-12-22T16:25:33+00:00",
+      "summary": "Morte di Maradona, chi sono i sei condannati: perché non andranno in carcere. Le figlie pronte a nuove denunce «chi lo ha spinto alla morte&nbsp;&nbsp;Open",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdVJ6ZEZ4YU1iNlkzYkhXM1hYZmVRdUQ3c1hiVGxPdjBzMUNMQWZqR1pURVA3aGRhN3RlODN6SGtWcVdFYnpqOE1YUHBNbzJZQ2g1VWtWNnVqS3hmaWtpS1BGMDI1bWxRbS01WTh2dnE0UGgtZlNNbmp1ek5OOUFlZnQ5R2FvMXQzZDNKMlA3aHM?oc=5"
+          "name": "Open",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrNHBCWW5ONDFlTl9jY3BRajVZdkJTdWl0ODhnOVpYRDJQV00xQ1Ixdm1ad1hFek9aTmRCUmNvQlNsdS1KQkd3NVRoRkpyWUNFRWNGR24xaGlDMTFjVjZPWlNQMDI3M2lXRnRwYU94VjdJMERPeDNTZUdZUnRobDQ?oc=5"
         }
       ],
-      "query": "peritonite"
+      "query": "disturbo bipolare"
     },
     {
-      "id": "792d17b3b823",
-      "title": "Uno studente maschio, che ha sofferto di mal di stomaco per 3 settimane durante il periodo di studio per gli esami, ha sviluppato una perforazione dello stomaco. - Vietnam.vn",
-      "published": "2026-12-23T15:13:37+00:00",
-      "summary": "Uno studente maschio, che ha sofferto di mal di stomaco per 3 settimane durante il periodo di studio per gli esami, ha sviluppato una perforazione dello stomaco.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaWxjNzZUcnRGazAtNVg1eFBfZW9vdWxfMHVZYmxIVlJFVXNRRE56WHpTZmJrOHR4SU1aeW5JZEpjdFd3dlE4SEpOT3JLaFJRVE9LYWhnNG10MXcxa2Jlam5NWndENElaVUlTNE1tY3l0LVJ4VGM4cFZKelV3Zm5DNm9BeGxPQUZmZ2c?oc=5"
-        }
-      ],
-      "query": "peritonite"
-    },
-    {
-      "id": "a195cfb5fe1c",
-      "title": "Quello che inizialmente pensava fosse un semplice mal di stomaco si è trasformato in un intervento chirurgico d'urgenza per una perforazione gastrica. - Vietnam.vn",
-      "published": "2026-12-23T11:30:25+00:00",
-      "summary": "Quello che inizialmente pensava fosse un semplice mal di stomaco si è trasformato in un intervento chirurgico d'urgenza per una perforazione gastrica.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWXFzeWZ4R0pjYzVBX3hMbGNJMHFDNldubktpZ3hGbzl1OXZqd1pGTUxJNjhCZkh0Nm9YVEgyalg4UDAwSG5vNkdXN2p6TTJLUVFJa3BxazlDNzlJRkhUZGJsWWx4VmticzR3X1JVODNiWUlBdldlMWd0b1pXYl9lSGJnX1R0RC1leU92YS01QkdNSHNFZ3E5b2FrODNsV3FfOC1acg?oc=5"
-        }
-      ],
-      "query": "peritonite"
-    },
-    {
-      "id": "289c27f3aa28",
-      "title": "Un corpo estraneo lungo 22 cm è stato trovato nel retto di un uomo di 31 anni, che è stato ricoverato in ospedale. - Vietnam.vn",
-      "published": "2026-12-20T08:56:09+00:00",
-      "summary": "Un corpo estraneo lungo 22 cm è stato trovato nel retto di un uomo di 31 anni, che è stato ricoverato in ospedale.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV3VlUXZIQlBtRThrcGRTdFd6bzlfSHhhd3o3cjduU3Zjd09UVENoMENhYXp5elloa2R6cW1GTHRoRTV1Rm9vUzQ2SkRlZ3RwUjEwazFVRnB1UWdYSzFKaXBpTjVpN05DWW11RkxhQ01yaWNkZ2l1aEpJbkxyV0NXTjV1U2ViaDJncFJDSV9lV05qdGV5aTBRa1k1ZVlpWGNT?oc=5"
-        }
-      ],
-      "query": "peritonite"
-    },
-    {
-      "id": "511766147721",
-      "title": "Polmonite, lo Spallanzani prepara un progetto con i medici di famiglia - RadioRoma.it",
-      "published": "2026-12-24T09:39:27+00:00",
-      "summary": "Polmonite, lo Spallanzani prepara un progetto con i medici di famiglia&nbsp;&nbsp;RadioRoma.it",
-      "sources": [
-        {
-          "name": "RadioRoma.it",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN2pLVzA3SzBaTmV4VGxteTBGXzdMWGJ3d3dIWmdDRFk2R2tXTDRpZGY2TXM5dDJBZmxLNllzRG5HbVB6OUVDMENEZ3g5Z0RxSFUtaDYxT25YVUU1NjZnZkdpeFlDWWlwZXUtcEFmamZlLThTbnVMRGVRNjJaa2pCQlRWMkE4WFdGbjc1b2RzSTFScjQzWFAwVzNGYnNiRlI1dUd3Wml3?oc=5"
-        }
-      ],
-      "query": "polmonite"
-    },
-    {
-      "id": "5c64bb4fd92e",
-      "title": "Polmonite, dal primo sintomo al ritorno a casa: serve una cura continua - Mondosanità",
-      "published": "2026-12-24T09:00:00+00:00",
-      "summary": "Polmonite, dal primo sintomo al ritorno a casa: serve una cura continua&nbsp;&nbsp;Mondosanità",
+      "id": "ae7c88c5be99",
+      "title": "ADHD, quando la diagnosi arriva a 40 anni: il caso di Bianca Balti e i segnali da non sottovalutare - Mondosanità",
+      "published": "2026-12-20T21:53:00+00:00",
+      "summary": "ADHD, quando la diagnosi arriva a 40 anni: il caso di Bianca Balti e i segnali da non sottovalutare&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
           "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNclMzUDZRSE1OX2xENy1IWHBfa2NBU3Zza0puNjAyOVVSeVBKNzBST0YydFU2cHNkaHRaWEE5VG1DX2h5REl6a3JjV3ItVHotcmRrU0hnNzhId0JqYm92RWNKanJKZ3Z5RmFfTDMybWNCTk5hUGpOMUh6a1NzUkRHb3hVd2pveDIyZ09felhTbm1VSXE2VWFhcVlLNmRLc1F6S3NhOTVyNDViUl9iZkpoYUZwOF9TcGNDV2VScg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV29IRWFQdGNaWnBERVJ0TzBZcmphRFotUlFRQnFXRUpfUUFSU2k0NWxaYzVXQzhyZTRwVmhNZXd6NGtfaS03aGZENFlJeTFiMDdVVTF4RldwdHMxZk4xc2JDQ25GNXBMRl9kR3BSNmJLSUY0clFiWUdQSWk4MkxnUF9WcUQyeGhYRkRnSTRQQnVnNmVIZDJOS08xN2NDZUMzT0dIcjVCZkZlQU9fY2p6TjdCWHdCcVpZV1NKVm0zZUI4UC1RUUZWSE1IRmU1bzJiRU1WQXVwdUktWktwVXNDc3h1Z1NmVDRYVUdBeg?oc=5"
         }
       ],
-      "query": "polmonite"
+      "query": "disturbo bipolare"
     },
     {
-      "id": "42ffc7e52e34",
-      "title": "Impennata di contagi di influenza e Covid: «Attenti alle polmoniti» - Il Messaggero",
-      "published": "2026-12-24T06:00:04+00:00",
-      "summary": "Impennata di contagi di influenza e Covid: «Attenti alle polmoniti»&nbsp;&nbsp;Il Messaggero",
+      "id": "34444cc7537c",
+      "title": "Fabio Macaluso premiato dall'associazione Peter Pan: \"Volevo un thè al limone\", il libro che racconta il disturbo bipolare con ironia e sensibilità - ReggioTV",
+      "published": "2026-12-20T06:50:00+00:00",
+      "summary": "Fabio Macaluso premiato dall'associazione Peter Pan: \"Volevo un thè al limone\", il libro che racconta il disturbo bipolare con ironia e sensibilità&nbsp;&nbsp;ReggioTV",
       "sources": [
         {
-          "name": "Il Messaggero",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYXhucEZDbHQzRnlRUWZwbHRBQ2lFYzlVV1Q1OXpkYTZGdGxsOE0xNkpBanJXMGxWWWwzaHhtaGhxTXNSQ0w5RzA2T0tXVzlHeEtGdTRmNm10TnBOemJNSERXVUl1OHNiTjFYYTFOb1llcnhMaW5ZUGxxMV91REVfNWxvTGVlZERueWhsNDBUeXhBQ3pXZTBfaWZVNHJpVk9jVlRuVTd4TGJYX19fYjlvNzNHQnZLQnk5dTJv0gHAAUFVX3lxTE1GNTRwTG9HbXA4a1hVdnVFb3hfMXRqUmZnWmlEeVQySFY5aFgxVFpfTXY2ZWQxR1ZGYUJfOWhvUDVlNG15WHZnbXNjYm9XTHV1SnliYU0yS2FWUnV3OF9TLV9HX2hpV2hXSlY1MHdRSHhZVWFSOXBteHl2TXZUYmlKM3VPTXZ5b3doTGVSUjZmNWxBUnNTMVp0ckZvaUxxNnlHYmlJVzZ3YnExZFlJMEVubFQ0ZnlValZxai01Y3otVw?oc=5"
+          "name": "ReggioTV",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOTjVJWUc4ZVR6Z3N3Vi0zUHZ1QVVoeXZOQUIxTEsxMmVkdHQtYllvSjRDU1c4eDg0blNQWVlEcUlMTWRoN0ZnblJISzNjbllzUEpnQk1kdmtHQjd1UTd6eFZFdlNVUjE0QTYtUkdlekgzcnRpT1BTMlJrU1g4NnR6UTRHaXZ2UDhIc2JoWlZwMHJET3dzLUExTXlZU0hOU3lWdktEN2tyZk54eEwtdEZmcldBMlBvWG80SFdwSHhWQWRxNWlCRTk4c3VXR29yenphOHEyOVNwNm5jYXUydElXVVpQa29zci1iSnN0QXJXVXBOckl2eW51N3RhRG5ZWkFHcG95VFJSdTBtZ2ZrRVZSWk5Yc1FONGhxajR3?oc=5"
         }
       ],
-      "query": "polmonite"
+      "query": "disturbo bipolare"
     },
     {
-      "id": "87d7c87cefdf",
-      "title": "Covid e infezioni respiratorie in aumento, dallo Spallanzani un progetto pilota per le polmoniti - RomaToday",
-      "published": "2026-12-23T20:32:00+00:00",
-      "summary": "Covid e infezioni respiratorie in aumento, dallo Spallanzani un progetto pilota per le polmoniti&nbsp;&nbsp;RomaToday",
+      "id": "3a655f88ad44",
+      "title": "«Volevo un tè al limone» di Fabio Macaluso premiato come libro dell’anno dall’associazione Peter Pan - Corriere della Calabria",
+      "published": "2026-12-19T13:26:00+00:00",
+      "summary": "«Volevo un tè al limone» di Fabio Macaluso premiato come libro dell’anno dall’associazione Peter Pan&nbsp;&nbsp;Corriere della Calabria",
       "sources": [
         {
-          "name": "RomaToday",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYThVSE8ySVVrY215Q3BGWDdoMkxWQUlvU2JlQURtU3hRT0VOUDZCTXpGYUpTOWhuRTF5c0hKcVBQOV9NbjJyY1UwUG9FeHk5S2dxYjhKR2FQVUlHRTRZVnA3b1NIQll6NjY1RUJ0OW1fSENIQmg4clBCRzdFc3FaR2hrRFc4MUVmejdHLVpB?oc=5"
+          "name": "Corriere della Calabria",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWEcteTdiR2dwQXF1YVRJYktIckxTN2U5UDJMc2JUUHlRdks0VGJEWk92OFQxcWtPTDNnMERRNFFtenBjOHVvQVFob1RuclhmbGVmdVhDSEp6c1FTR1dIVUM5U3FnYkVDUTgtbDNtQmlkVjNxSXpMLUhUTmJiaFhFWXNJR05zSUZZV2dZdHB3SXlHNEtHX1hReEdDaDV5TGdjRlBKeQ?oc=5"
         }
       ],
-      "query": "polmonite"
+      "query": "disturbo bipolare"
     },
     {
-      "id": "9734c734ebba",
-      "title": "Influenza e Covid, attenzione alle complicanze: “Riconoscere presto la polmonite” - Radio Colonna",
-      "published": "2026-12-23T15:35:00+00:00",
-      "summary": "Influenza e Covid, attenzione alle complicanze: “Riconoscere presto la polmonite”&nbsp;&nbsp;Radio Colonna",
-      "sources": [
-        {
-          "name": "Radio Colonna",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNE1FUVNNX0E2aUoxQ285eklOVmo3Vm1SSVRJUGx3OXFUX3VnY19FNnRQY2piaFVzcUJfa1FMR2RoTWE0QWZDTDlxQTlsVDZRMFhaQi1yZExlVTJsejhFR0JJSmtNZ1oyeW96NDBiSXJvR3NHRDJndXhTNG9TSDRsTzhvUEdVUTRMb090SzFfNnNxVm5YSk50MFBob3FFMHNFc283ZmliWGxqdFAxdFdUTDNXSVJlN2lnZzJXQlJGQmVJT09lNW5V0gHHAUFVX3lxTFA0TUVRU01fQTZpSjFDbzl6SU5WajdWbVJJVElQbHc5cVRfdWdjX0U2dFBjamJoVXNxQl9rUUxHZGhNYTRBZkNMOXFBOWxUNlEwWFpCLXJkTGVVMmx6OEVHQklKa01nWjJ5b3o0MGJJcm9Hc0dEMmd1eFM0b1NINGxPOG9QR1VRNExvT3RLMV82c3FWblhKTnQwUGhvcUUwc0VzbzdmaWJYbGp0UDF0V1RMM1dJUmU3aWdnMldCUkZCZUlPT2U1blU?oc=5"
-        }
-      ],
-      "query": "polmonite"
-    },
-    {
-      "id": "6ff5009d2a87",
-      "title": "Episodio 6 di The Sun Never Sets: Khanh An rimane sbalordita nell'incontrare la figlia di Thanh Son e riceve la notizia che suo padre è stato ricoverato d'urgenza in ospedale. - Vietnam.vn",
-      "published": "2026-12-23T13:48:46+00:00",
-      "summary": "Episodio 6 di The Sun Never Sets: Khanh An rimane sbalordita nell'incontrare la figlia di Thanh Son e riceve la notizia che suo padre è stato ricoverato d'urgenza in ospedale.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTE9wQkdFajhiV0Z6X1hsenMwQWtrYUdOd1VLZDN3OTMtR3BRdGRVdDZuLTlZWTk0aXFwTDl6OW9IdnI0M1ktMmF1bzRrT19fVVJ1aWY3QzhEYzBXMlo1Z2RzU0VROW80b3hVVVg4QkpRbl9IbVlNVldsdTBrOXI1ZUJBOEFZamhRNXdsSVJrUzhxUU1SdzJpc3BwaVRxeVM1LXRUeWhXcnUtQTYya01UZkxUU3dOWVdXM0pv?oc=5"
-        }
-      ],
-      "query": "polmonite"
-    },
-    {
-      "id": "a849ad29faef",
-      "title": "Polmonite, riconoscerla in tempo per curarla meglio: il nuovo progetto dello Spallanzani con i medici di famiglia - MeteoWeb",
-      "published": "2026-12-23T10:42:00+00:00",
-      "summary": "Polmonite, riconoscerla in tempo per curarla meglio: il nuovo progetto dello Spallanzani con i medici di famiglia&nbsp;&nbsp;MeteoWeb",
-      "sources": [
-        {
-          "name": "MeteoWeb",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd2NMUlRDc29oYVQxOHB0Q3VqTWg3bmRGMFp5U2hJV3VlV2EwNFIyUVhsb0E0OHFJemVTUHZyUWgtdWRXXzhCLVRJSmpnQzg0TVdIbkxxTVJyYWpTUnIyWUJ1eEMzNl9fYkxiam9sdmRPcC1nb2VsRjdsNXJ5M3RWSHZVRjdaMUxHQUpnVWhELUhyNHdWdUhTc01uUThRbzdYVHJpNG40Vk4ySmZwZkd2RVVpTEU4ZmQ0YmxUdWdna3prNXRQaVoxUUxaNkx0bVZUc0tWZmJDZGtnN2xaU0tUUk9hRnFwS2hFWkVV0gHzAUFVX3lxTE8zYnBMSXZUVTVjOWNxc1ozUkxlQlktbWpyZS1JRTc0OHo3bWFwLVBKZ2lqZWdaVmdNMW10dWZfMTBpR3NRTHd5Mlg4Sms1alQ5UkRSN0Y5UzlfaVNSdm1TdnZ0WmVnVVVydWNITy13U1NTZlRsR2kwc0pNb0JBY3VodjJzTm90Y2VqUWwwZjVyTTFrMTBoUEVNZkllZ3ZGNFBEd3lTSEZiODY2SDJSSU9jTmt5d0c5anlKclE2UTJ2VTlfeER5X0xYeVZrdGF0ZDY0VFZNRTBqV29hRHRMeUFaYnhoRWtDMFEyeVM4OXEwUWVrUQ?oc=5"
-        }
-      ],
-      "query": "polmonite"
-    },
-    {
-      "id": "21b6fa7c61c5",
-      "title": "Polmonite negli anziani e nei fragili, allo studio un modello condiviso tra Spallanzani e medici di famiglia - insalutenews.it",
-      "published": "2026-12-23T07:00:00+00:00",
-      "summary": "Polmonite negli anziani e nei fragili, allo studio un modello condiviso tra Spallanzani e medici di famiglia&nbsp;&nbsp;insalutenews.it",
-      "sources": [
-        {
-          "name": "insalutenews.it",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNU214dHg4YVZGeUQ1Q1J2RmJYTXk1bkdobXQtdkEtNGtDU0F0LUUydnd4dERRM19NZEVxdU5TQllYTXZ0TnVwMW5VYmpBTzVGOGxBS3lROVZMZENWdjE5RlFmcG41NFRWUEVxNmQ0a1BWdXRTdllBcGpfZkpTTHlmeUFkOWU1VEJxMDNrdXo3Q3NMeFVuVk9ja25zckpDZkYyMk9zTkE1WUc2VXE4LXpuM3p0ZnNVbHFQcXp1V3hvQW1JTDljaV91ZzhHcEx1QTlHUE9LX3hwajRZSGF4TzF3?oc=5"
-        }
-      ],
-      "query": "polmonite"
-    },
-    {
-      "id": "bfe653d2e550",
-      "title": "Covid. Bassetti a Radio2: \"In ospedale abbiamo ricoverati con la polmonite esattamente come nel 2020. Basta cattiva informazione, vacciniamo subito i nonni e aprite le finestre durante i cenoni\" - Secolo Trentino",
-      "published": "2026-12-23T07:00:00+00:00",
-      "summary": "Covid. Bassetti a Radio2: \"In ospedale abbiamo ricoverati con la polmonite esattamente come nel 2020. Basta cattiva informazione, vacciniamo subito i nonni e aprite le finestre durante i cenoni\"&nbsp;&nbsp;Secolo Trentino",
-      "sources": [
-        {
-          "name": "Secolo Trentino",
-          "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQNDVCcFhqWjFlQ29WcUhFN3VVYVJoMmZTYmtyT05ObVJuYjlSNWpQaE05YmhZQmhhRWNOSE1mc2ROdExMOGQxWWt6eWNuR2EwNmhKOGFMbnA4aWtVa0pOYng5dE1qeWNHU1p3OTE3cms1blRFR2s2TkVzS3o1QzA5aDhUT1NLTHNkTDNGdUQtUW41bDlCV3lQZ2dqbXo3REg0OFBXb2M3dkZqdl9uUWkxU2hkY01oX051SXBuRm5wNnB1N1NLd1AwVW9IN2NvenZlSHRnT0xFWnFQMHlmMWFkdTQ5US1ObVRRNnY2RWhMRXVQNkpGZ1BhN2sxQ0t6N3R2S2M4NlUyME8tYmM4RDR4Y3p3eGZTX1JQTm9WdUFCc3NHaHlqcUxncnlZYm9BcVVmRWVqRklhUmw1TG5CMWd0S0FmZEFYWHdxczBFaQ?oc=5"
-        }
-      ],
-      "query": "polmonite"
-    },
-    {
-      "id": "fa2ade1f9245",
-      "title": "Influenza e Covid, l’infettivologo di Modica: cosa circola - Ragusa Oggi",
-      "published": "2026-12-23T05:33:00+00:00",
-      "summary": "Influenza e Covid, l’infettivologo di Modica: cosa circola&nbsp;&nbsp;Ragusa Oggi",
-      "sources": [
-        {
-          "name": "Ragusa Oggi",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMDRvdkhGTnhvY1NQeU1NZVBCR0FmTzhpWEd2TFdIcVMzUzFfNEdyaXhDTUJJcVZ0WjVWUEE0Y04xUFBQN01Wd2ZXb0I0NW5fRnhqMnBkbzZmaFU2RWItY2doa1BLRWpDM1hwT1hsdFNmaWJKbi02bEJkX3dIVHc1eE5ucExub0ktMFQ1V3g2aTVNdEtyWk4wWXlMTVZtR29CZDJPRkhDdlpmbGNNbzBLRDNHcGI3aFlGUmVXazdZdk1fdnlNV1pFUzdXMkw4LVE5NFNKdE1RaThSdWltaUM4eg?oc=5"
-        }
-      ],
-      "query": "polmonite"
-    },
-    {
-      "id": "0fbd7a74aa70",
-      "title": "HIV in Italia: i dati ISS su diagnosi tardive e accesso alle cure - Notizie.it",
-      "published": "2026-12-19T06:03:00+00:00",
-      "summary": "HIV in Italia: i dati ISS su diagnosi tardive e accesso alle cure&nbsp;&nbsp;Notizie.it",
-      "sources": [
-        {
-          "name": "Notizie.it",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUkhvTVpXNjktWFA0bWZkUmh3RVkzLVVXTzZvWlZKWnRrMlYzWE5IWTQyeS1mb3BsNHRkRjRMWGJyNEltU3ZMQkZBbDRrSmNyMFIzOEJoSlcza2tIS0hudFZ1aGVmVGE4cFk5UHpRRDY2d01KVjdMQzNqeDJBU1AxejF2NnJ1TExyN2wtUGZuUTRSUQ?oc=5"
-        }
-      ],
-      "query": "polmonite da Pneumocystis jirovecii"
-    },
-    {
-      "id": "9af63921fad5",
-      "title": "Ipofosfatemia legata all’X, un'avventura a fumetti per spiegare la malattia ai bambini - Osservatorio Malattie Rare",
-      "published": "2026-12-21T23:01:04+00:00",
-      "summary": "Ipofosfatemia legata all’X, un'avventura a fumetti per spiegare la malattia ai bambini&nbsp;&nbsp;Osservatorio Malattie Rare",
-      "sources": [
-        {
-          "name": "Osservatorio Malattie Rare",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaDBpdEpBZmRqUzBxa3p2bHp5NFA0aTVsWkZCcDk1eVJMa093X3hwcmlRQllhME9CdnNJZFBzTFB4TTR4THNHSUdZWVJiYUNNbHB4VUw0NXBfOGczX2FzeUV3M1NaRjBNbHU2UXE3YzdOcGlKQmRkR21QZXBEckVyWjk5anUyWm4tY0U5MURoWXZMd2VZVzdFaWxPRElGWHRMOW9xTGNXN0RUalNyYl9xcjc3NzdaZnFnZ193Mmw1WGhZazRYVTVSOHVlMllaalBvQk5taXQyWVgyQlRMdElxUFgtSUZWYkpJYzMtM3JXM3dmUjVaWDMxNFdUVTNGUQ?oc=5"
-        }
-      ],
-      "query": "rachitismo ipofosfatemico"
-    },
-    {
-      "id": "0e12d84e0d79",
-      "title": "Gli antibiotici servono contro i virus? Gli errori più comuni d’inverno - Microbiologia Italia",
-      "published": "2026-12-24T08:40:00+00:00",
-      "summary": "Gli antibiotici servono contro i virus? Gli errori più comuni d’inverno&nbsp;&nbsp;Microbiologia Italia",
-      "sources": [
-        {
-          "name": "Microbiologia Italia",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXd1eEhaY2dnZDRzWmVUZ1N0RDVXeWNiN2lvczlpQlZkY1hVaHlJM210b19WVHhNVmQyNmRmM1YwZUhsRGZ3cktramtDYkYtTmIzZkF6R1c4akkwNmFuVDk4YzYwTW9KVEFabXptRWJzNTdHOG5QQmpQMllIN2RNaU9taWNOWnRlVzAxaQ?oc=5"
-        }
-      ],
-      "query": "raffreddore"
-    },
-    {
-      "id": "89945d72e274",
-      "title": "Natale, influenza e Covid: le cinque regole di Bassetti per proteggersi durante le feste - Primocanale",
-      "published": "2026-12-24T07:55:41+00:00",
-      "summary": "Natale, influenza e Covid: le cinque regole di Bassetti per proteggersi durante le feste&nbsp;&nbsp;Primocanale",
-      "sources": [
-        {
-          "name": "Primocanale",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNWxfd1BQYXVmdWp2UFRWNVNVU2R0ZE5EenI5ZERVcmFKUkcxT1hWZnlycmVpU2NDX3R6X2VfR01jaE9PbkNuaEFfSHBrbWlKWW5zSjV3ZlRhMDBCOEpneFhHcERYWllnU2dmVFRuR2VGWnB0Yno2N2czR0Q0cmZqMlU0MG13Mms4UWZwR1dkM1RMSVdkTTZqcWlQTWZ3eDQwNlp3NWlNUU1GM2I2bDE0OV9yONIBuAFBVV95cUxPdGNQYlNUeXJwa3N5aTFDNGZyYVJNU09fRmUxTmhoZkVLcGhTNUhYbS13YVVUNk9RQ0xIZU5TcmVRTFhhZ0VvM282TlNKX3lkakc2c1RpX0RjQTNKRzV3YzlRY3U0YVBRdXp2ZGIxRUF2YktiUG83clVpeXF2UFBRV1phdllLblBwNlF2M3V0T3M3VUk4N1ZOVUVWc19Gb2Z4NTBLQUhQRzNYaVhRM2F1UHFGaUZ1d0ha?oc=5"
-        }
-      ],
-      "query": "raffreddore"
-    },
-    {
-      "id": "b825880316e1",
-      "title": "Covid, influenza e virus intestinali: il decalogo per proteggersi tra cenoni, viaggi e incontri - Vivere Italia",
-      "published": "2026-12-24T05:38:00+00:00",
-      "summary": "Covid, influenza e virus intestinali: il decalogo per proteggersi tra cenoni, viaggi e incontri&nbsp;&nbsp;Vivere Italia",
-      "sources": [
-        {
-          "name": "Vivere Italia",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc0YwLVB3M1pQb2FSUGJITHNDSEZWS1o4SFJQQXdOeFQtLXEwUE1aT2VVU3Q2Y3N0N3RsMUt6elY5ZjIyQW5IUzRQMWJBaHNIUEdvSGRsVzgtWDQtV3hkYks0MEpyUkgydl9NOTVqQS1ZYmVMX3BRN05GME5CY1VzeUJ3cm1jQWVqRW1PS3lUYmtHLVVteS1WS2NETFpPVllmeUl3dXZqZDU0YTVvbUtrZFh4UEJJRjlZN0l5R0VFTUhrQ0lETVJnaHV3SmY3Zw?oc=5"
-        }
-      ],
-      "query": "raffreddore"
-    },
-    {
-      "id": "87a639d93261",
-      "title": "Influenza: Pregliasco, mix di virus a Natale, ecco i 3 errori da evitare - Ore12",
-      "published": "2026-12-23T14:59:27+00:00",
-      "summary": "Influenza: Pregliasco, mix di virus a Natale, ecco i 3 errori da evitare&nbsp;&nbsp;Ore12",
-      "sources": [
-        {
-          "name": "Ore12",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGdGRzJsOEhXcEI5b00xVjdOeHRRRWRQczhtbXRNUUJQbkxjNk1NcUpPMW9WUXNsWk4zYlFseGVxNUF5dGoyNTF6QWdOVHVrQ01PWWEzUWV0dng1Zlhwal9lX1ZnekMtekl0Tlhqc3FJcXl3RHF3OVNFT0ZQY0tHTXFWM3RlYk1kbERKSXF6WXJRZkctLVlv?oc=5"
-        }
-      ],
-      "query": "raffreddore"
-    },
-    {
-      "id": "04a3e9c2ee92",
-      "title": "Vicks VapoRub: usi alternativi, falsi miti e rischi - Tuttogreen",
-      "published": "2026-12-23T10:41:37+00:00",
-      "summary": "Vicks VapoRub: usi alternativi, falsi miti e rischi&nbsp;&nbsp;Tuttogreen",
-      "sources": [
-        {
-          "name": "Tuttogreen",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qQzBxYlRQdm1MSHYteG5kZllLWHVfeTY2bHoxOTAwN216cmpGeDFGZmRCdWVQS3Y3emNjNGdnY0c5Y1otVjQ2YjROZjMxVHd0YWZGMHZlR2hZY25CME95X2IyY3RqQTQ?oc=5"
-        }
-      ],
-      "query": "raffreddore"
-    },
-    {
-      "id": "abfdf21d96ca",
-      "title": "Influenza di fine anno: perché i contagi salgono proprio tra Natale e Capodanno - Microbiologia Italia",
-      "published": "2026-12-23T04:10:00+00:00",
-      "summary": "Influenza di fine anno: perché i contagi salgono proprio tra Natale e Capodanno&nbsp;&nbsp;Microbiologia Italia",
-      "sources": [
-        {
-          "name": "Microbiologia Italia",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50LWw1VTRhcVc5a2pOOWYydFU4X1V6bFhqaUpGU0hOR3hNY1hVZnJZemNsakNPWTBwTGhhaFdSMEc2eTdaSFM0TTdtRG1QVWlpZlNCYlNXMjJDNUFRT1VnMF9jQTJzcjdvRGFVOHhvbWpwM0xJYVc0?oc=5"
-        }
-      ],
-      "query": "raffreddore"
-    },
-    {
-      "id": "5c3786e0bff5",
-      "title": "Con l'arrivo del freddo, è importante prestare attenzione al virus respiratorio sinciziale (RSV) nei bambini piccoli. - Vietnam.vn",
-      "published": "2026-12-23T03:09:39+00:00",
-      "summary": "Con l'arrivo del freddo, è importante prestare attenzione al virus respiratorio sinciziale (RSV) nei bambini piccoli.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWVNBR3N0bU9JYjhtaDdHV010dkRvUFpud3piNmY1TUQyS3UtMHR3TnlvUy1Yb0hpVHFsaHloSmVGN3pEc2pyamlHd0Z5a3AtUUs0ZldDNWhLd0piaUpWOG9WMU9FRmlkMmJCUl9LSXYtdF9NRVdBYXQxZVhFbVl1Qg?oc=5"
-        }
-      ],
-      "query": "raffreddore"
-    },
-    {
-      "id": "c8683fede247",
-      "title": "Gli antibiotici contro il raffreddore non servono: cosa dice la resistenza batterica - Microbiologia Italia",
-      "published": "2026-12-22T18:10:00+00:00",
-      "summary": "Gli antibiotici contro il raffreddore non servono: cosa dice la resistenza batterica&nbsp;&nbsp;Microbiologia Italia",
-      "sources": [
-        {
-          "name": "Microbiologia Italia",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbEpySmpjSjRJem9UbzlfLW9iTWZGSF9kcWJaWm01YWZGQ0tVNWFWVm42dDlvbk1lS2czbDR6OW8yTVZWU2ZSTWFhYV82SlpQOFN4TFJWZHphb1hfS2tMdjk0bjR3ZkVteER3Y01UTmI0U2RvcWx6d19iREdScy0zZFA3UTE4UXlENno3S29aNmE?oc=5"
-        }
-      ],
-      "query": "raffreddore"
-    },
-    {
-      "id": "38bec231aef1",
-      "title": "Il virus respiratorio sinciziale adulti: quando non è solo un raffreddore - Microbiologia Italia",
-      "published": "2026-12-22T14:50:00+00:00",
-      "summary": "Il virus respiratorio sinciziale adulti: quando non è solo un raffreddore&nbsp;&nbsp;Microbiologia Italia",
-      "sources": [
-        {
-          "name": "Microbiologia Italia",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTzNNVVlsdzhuSkJiY01peTd5bUxQdjV6d254SVUzZVgzZFN2WFhVNlo2cHZRRGgzc2xwSHNnX0o1VEhTRnF0eEdLZV91Wl9NeE1adk9LanZ6TkREUy1UVVc5ZGJZYk5IUnZYNUZpRXZUbUJmQmF5SkFSY29CaTBQMUQ1U05LZWs2YkE?oc=5"
-        }
-      ],
-      "query": "raffreddore"
-    },
-    {
-      "id": "25e59aafaa28",
-      "title": "Raffreddore e mal di gola, attenzione all’umidità in casa: qual è il livello ideale - RDS 100% Grandi Successi",
-      "published": "2026-12-22T13:23:27+00:00",
-      "summary": "Raffreddore e mal di gola, attenzione all’umidità in casa: qual è il livello ideale&nbsp;&nbsp;RDS 100% Grandi Successi",
-      "sources": [
-        {
-          "name": "RDS 100% Grandi Successi",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN3ctUVlDMlN5ZkRCWTNUbG0xVjMyOEl3WFFWaHVsMmNFZTE3WURCUFVEWWVPQmlSRjdzLU5OMEdETXZJOGpPTV9ITDlpTUpybzdENl9yYUpURUVnYlYzQnFtNFdPNHRPQktYc05PRnhrMnEyQS1kcmxvVExwMXBPZWkwR1hpanBQZ1FvZGNIQlVFc1pZVnIwMDgzVDNsRk1Cc2lyLXlvcEk5bWRlWjZwYnlFcFNhU2dEUlBfN0p0bDZFQlk?oc=5"
-        }
-      ],
-      "query": "raffreddore"
-    },
-    {
-      "id": "02e18c1c87e4",
-      "title": "Tranquilli, è solo un raffreddore. E a Natale ce lo passiamo tutti - Mondosanità",
-      "published": "2026-12-22T07:52:00+00:00",
-      "summary": "Tranquilli, è solo un raffreddore. E a Natale ce lo passiamo tutti&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeVgzSnB4cEVxSjR2NHZZc0NvSG5JMGR0Rk1nTlNVc2JHNHU3Z2ZXTEYyR0s4d0lLRDZ1RGJURmtqbmFiM2VRZDJjcWtWTmJEWDZaZk9vTTlEcWNXT3VaSmxtZ2dzaWloN3R2NWpDVEM3TTBKNGpUc3g5V0UzaXQ0V3k2cHFHZmpoMzlCR182Vi1OVzRhTThHSTNfZVJjdDdsRklOSENHUklETVlLZ0Eyc3FmRmpVdw?oc=5"
-        }
-      ],
-      "query": "raffreddore comune"
-    },
-    {
-      "id": "f84e94fbdf90",
-      "title": "Quando arriva il picco dell’influenza, i dati aggiornati sui contagi - Quotidiano Nazionale",
-      "published": "2026-12-21T12:20:32+00:00",
-      "summary": "Quando arriva il picco dell’influenza, i dati aggiornati sui contagi&nbsp;&nbsp;Quotidiano Nazionale",
-      "sources": [
-        {
-          "name": "Quotidiano Nazionale",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqaS03OGZERVlIZWNnS0VrUngyZWdLOGwyVWhUUEU2TGQ3SjlzVXFRdG13Q0RlcUxxNkdLbFN4MERDSUZHeE9pM3U4WmJ4R25jNmJlUmxLUUxoZlhXenJTUVBqSV81MGZZa2lnZ1dZdUxQVTNGVjdVVlVOcGZCUQ?oc=5"
-        }
-      ],
-      "query": "raffreddore comune"
-    },
-    {
-      "id": "5b21574ae8bc",
-      "title": "Influenza, Covid o raffreddore? Come riconoscere i sintomi e non rovinarsi il Natale. Dicembre da incubo - Quotidiano Nazionale",
-      "published": "2026-12-21T10:19:45+00:00",
-      "summary": "Influenza, Covid o raffreddore? Come riconoscere i sintomi e non rovinarsi il Natale. Dicembre da incubo&nbsp;&nbsp;Quotidiano Nazionale",
-      "sources": [
-        {
-          "name": "Quotidiano Nazionale",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZVZGaHlydmhMc1FLRzRDNDVyQ0xPNnFMN0owVVVYbFRuZEFRVjlpTnlnNWZQSTZJcHI5amlHR2s1akV2RnpCVWFoQklIUUYxaGRnQVpjN2U5ZWRXQlktNmdPa1Y0cnNmOXkxRDZiN0s5Mm5KMlRnOVFvMzZHeG42bDBGUmc4SmJqZ2VhRFF5RmN2UHlXMjRVbg?oc=5"
-        }
-      ],
-      "query": "raffreddore comune"
-    },
-    {
-      "id": "889eec8f5846",
-      "title": "Influenza di stagione a Natale: perché i casi aumentano proprio ora - Microbiologia Italia",
-      "published": "2026-12-21T04:10:00+00:00",
-      "summary": "Influenza di stagione a Natale: perché i casi aumentano proprio ora&nbsp;&nbsp;Microbiologia Italia",
-      "sources": [
-        {
-          "name": "Microbiologia Italia",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94Wm52cUdjZVpGMUdHQnhvTDY0MEFUZFVLWnBaOFVqQVFGNTFwb0NuY1dKMzBfTmhtLTkxbTE1M1Fxazl6d2ppS1FYQXBiYTdURFQyMDU3aG5RSWlIemNCWlVFbTZWMDJ1N0pfV2w4bmp3OG5mdUE?oc=5"
-        }
-      ],
-      "query": "raffreddore comune"
-    },
-    {
-      "id": "7fd9d714f01c",
-      "title": "Influenza e Covid, 670 mila casi in 7 giorni: i numeri ISS - Sbircia la Notizia Magazine",
-      "published": "2026-12-18T15:36:00+00:00",
-      "summary": "Influenza e Covid, 670 mila casi in 7 giorni: i numeri ISS&nbsp;&nbsp;Sbircia la Notizia Magazine",
-      "sources": [
-        {
-          "name": "Sbircia la Notizia Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONnhidW95c0dQeGFBTHJILVh5V3NEMkppeUNsSUlwLUplNlh5ZExUQmNHVnFDb1UwWk8yR0xzTEtzR1cteGp5R0pjZlNyM1FWM0RCdTVLNHF3MVRZamtqaUxhQUhvN2NBVWdhcDVVbVhTcE03VG5ZSjlYMmUyT1RhcnFhUFNfOU5ST2NzeWM1UkR2bGVmc2hIX2pjSWJvSDZDMVdrVlNvRGhrbVk?oc=5"
-        }
-      ],
-      "query": "raffreddore comune"
-    },
-    {
-      "id": "36da70f8e1c4",
-      "title": "Farmaci come arma geopolitica: uno studio abruzzese svela la \"Pharmaceutical Chokepoint Coercion\" - IlPescara",
-      "published": "2026-12-17T17:45:26+00:00",
-      "summary": "Farmaci come arma geopolitica: uno studio abruzzese svela la \"Pharmaceutical Chokepoint Coercion\"&nbsp;&nbsp;IlPescara",
-      "sources": [
-        {
-          "name": "IlPescara",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2N1VldPeHFhYWI1WGhuUzRKelAtSVhlVTN0TEMxenlOS2VfVkt4SlpVdk4yVFVGN2JTcHRmaE9TZzR6ZUNPUWliS2F5X1FuVDI4ZnB6bjQwQy0zb3k4WUk4QVlXVVBhTUcwcDNhZEFhTGQwOHdEUEdkZnMxYV9JYUtYNUNTQ0doQzFHUWo0MkJiTU93cS1QcjJ2QXNkY0pxd2ZNSFpoYVIxMFU?oc=5"
-        }
-      ],
-      "query": "raffreddore comune"
-    },
-    {
-      "id": "75b30ae73950",
-      "title": "Il danno nello strato protettivo dei vasi sanguigni apre vie di fronte all’anafilassi - Demócrata",
-      "published": "2026-12-17T12:26:39+00:00",
-      "summary": "Il danno nello strato protettivo dei vasi sanguigni apre vie di fronte all’anafilassi&nbsp;&nbsp;Demócrata",
-      "sources": [
-        {
-          "name": "Demócrata",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTBzMmFSQWJielNic3U3V1U2LUt2NmZ2UjhTR05WZG5xYjdoSWhVVDlTUUpmMUptTWVuZ1ZtQ2drZUo4R0E3RllOTzhRbVcwazdIX3hPakVLa3ZCbDRCcHY1cW50UU1mVldEemFXT0lidllzWkVWbEF2M3k0Y3RuNDNIbk5hOENsUjBrRU8xWmxZVFZSYy1jOWlxTEJUQ2REc3JQWV9mYWlZYl9fSFh6X2o2eEFwNWlzV1NhQmtR0gHDAUFVX3lxTE8wNGpQZ2QwMWpkbnYweVNWY1hsVnV5N3A1NjlDNktFb01nbHJ5OW5CaGVGaERuUzN4RlJoUy13X1hpUC1rWXNGSUV0VElUR1hXeldQM1RmTW5rdG10LVVZemFvSjAyV25QNWlac3lWR3l0N1k5dURUZl9OZ3VROWxOUlN2c050VDRyemtycHZBOUYwSkNqUVdzQkVZMl9ieHFaRHI5dUJsbVFaOEJzbF8xTmpXcHpJVld6N21jMGdlTzRHNA?oc=5"
-        }
-      ],
-      "query": "reazione anafilattica"
-    },
-    {
-      "id": "9f6959030da1",
-      "title": "La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno",
-      "published": "2026-12-24T07:16:01+00:00",
-      "summary": "La Salute Vien Mangiando - La retinopatia diabetica&nbsp;&nbsp;La Gazzetta del Mezzogiorno",
-      "sources": [
-        {
-          "name": "La Gazzetta del Mezzogiorno",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOXR1cFpkVk1YRTl1U0kyeGZ3MngyQzFzb0xxOEs5dWJ0MU42QjlQQm5rZHROT1Y3SDgtRDVsMkFkYklrTU83bDN1cndONE5xeFJDbnczdy1wazljeklSOVI5S1NuUzlpcS11S1BmOVR3VXRJMXlrbEhCZmg3REZjZ1NvTEN3cko0eDBqdlF0bXc3cnNjZXhZNWlxbk5pRkhEOHFwRGpuaXNJaU50Q0RHWk5Ca0ZvYm50cHc?oc=5"
-        }
-      ],
-      "query": "retinopatia diabetica"
-    },
-    {
-      "id": "9a0b55dc6859",
-      "title": "Dal Medio Oriente al Policlinico di Bari: specialisti stranieri a scuola di cura per la retinopatia diabetica - BariToday",
-      "published": "2026-12-19T09:15:00+00:00",
-      "summary": "Dal Medio Oriente al Policlinico di Bari: specialisti stranieri a scuola di cura per la retinopatia diabetica&nbsp;&nbsp;BariToday",
-      "sources": [
-        {
-          "name": "BariToday",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYVhqdFJsalJHU1MyV2xZcVFnVGZRV01sdk5PWXluZlhNUG04V0J4RjRlLWNmZ1ZMWDQwcEUyQ01MbzVndGFzNFBiSDZQRDlTTnZrS0pfQ05lZVFSOWJyMGdud0FsOEdTRmFuVVhXTG90aXVodzBNa3pBZG9idUFfVzJCRk1RNGVZLWJSa3V0UHB5eVU5dXNVbl9fMjNIZnFnMzRyZTZMamxtOWg1Tmc?oc=5"
-        }
-      ],
-      "query": "retinopatia diabetica"
-    },
-    {
-      "id": "915144369c31",
-      "title": "Oftalmologia, specialisti dal Medio Oriente al Policlinico di Bari per studiare la retinopatia diabetica - La Gazzetta del Mezzogiorno",
-      "published": "2026-12-19T08:47:39+00:00",
-      "summary": "Oftalmologia, specialisti dal Medio Oriente al Policlinico di Bari per studiare la retinopatia diabetica&nbsp;&nbsp;La Gazzetta del Mezzogiorno",
-      "sources": [
-        {
-          "name": "La Gazzetta del Mezzogiorno",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORXg2dEp6YlRiZVpZWTRfWVhYR0J3OTBGQUJ1TW1GTHl2eW5nd3VvYURkWmJsY2UySEJiQUE3M2h4TWVSZkFkTno1X0RlWUR4X2xGN1RLNjRJVUFoTnE5Y0NxOTByTDBUZVYyM3FETHBsZXdPaEVQb0phdDV1bUJSRGNMR3VmRDl5aXFEV1U4M3g2ZUhNcmZfSmpRZU5fQlIwazZMd2sweGw2dXQwUUNQTHFRQnhJWkxkVk8tX0NUSDNYU2pleWtZb3pRUnNNamwwUFhPSU1DOF9lRzU3NXBjMEdNdFhpeWZXRF90SDlQVjNVcXI1MGZXNGpB0gH4AUFVX3lxTFBMNkpROVVuSVlyTlNVMlR5SWdzY2pWeHkzNGs0N0k4Uk40LUw5SER6VFJfQkhULXVzQmgxWjBEVmRtdDFWbUFDb0QyQ0tPQXpkXy1DZHJtUjE5YlBpQkZLNTFMNmpUWndsRWJWcXlnTkZma0lhU0pWSkRlaGhTdzBtbU5qSFdSdVlqUlFTTG9HVlp6azNfUGJ6cEszQ0ZFSmlNR192NW84TngzQ193RUoyOTNXcVNRR2NaTk9yLUJ3Z0J0YzVobjBCWGh1MW56Ukk4Z0VfaHZBSmFTT1BHOHNzSW9OaWhRR3pnRzFjWnBsZlQ5SFJxbGd6?oc=5"
-        }
-      ],
-      "query": "retinopatia diabetica"
-    },
-    {
-      "id": "2d07f0ea1d16",
-      "title": "Eliminare attivamente zanzare e larve di zanzara in ogni abitazione. - Vietnam.vn",
-      "published": "2026-12-23T03:48:09+00:00",
-      "summary": "Eliminare attivamente zanzare e larve di zanzara in ogni abitazione.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZNW1VQ1BWZ0JmZTQxVUxTRlpnRkc3YXg2T3pMZlNmZ2RLSGR3bmVTSE9acHpuVHR0UVpXWm1LUThla0h2SkxKVlZfTHZfMnRPLVg5VXVwZ1NqMWFqdTRwQVlfOG5semtERzNrU1p5ZTAzMFQyOXFrdjVTSkJjZw?oc=5"
-        }
-      ],
-      "query": "rinosinusite cronica"
-    },
-    {
-      "id": "578bf200ad35",
-      "title": "Le donne in gravidanza affette da sifilide rappresentano una minaccia per la salute del loro bambino non ancora nato. - Vietnam.vn",
-      "published": "2026-12-23T01:24:55+00:00",
-      "summary": "Le donne in gravidanza affette da sifilide rappresentano una minaccia per la salute del loro bambino non ancora nato.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jbU95cUI1NVA5YVQ0REQ1cURRbWdfNmh0YXFYMEtadlZTbktzXzRhX3R1YWF1R0xDTm9lWWhpckU2MFpxX2hVcnZBTG5TaGVGeGZzLXA4Wjl6MEdKcHpZVzRxdTJnWlRIU0NuSjNVLXl0NXhRUnpWRHFoR0JvZw?oc=5"
-        }
-      ],
-      "query": "rinosinusite cronica"
-    },
-    {
-      "id": "6f4bd3f8ac37",
-      "title": "Presunto caso di avvelenamento da pane ad Ha Tinh: il numero dei contagiati sale a 159. - Vietnam.vn",
-      "published": "2026-12-22T03:47:43+00:00",
-      "summary": "Presunto caso di avvelenamento da pane ad Ha Tinh: il numero dei contagiati sale a 159.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3drSDVyQUFmOVJXSk5FMV9HWlZhdjYyMl9qRFI1cnVNRFlKZDVUcG80Q2JDOWdKSzN3V3h3SUpmSUwzNFZZZnJERi1ka1FCYkhBaUF2UUdNSjJzS05HRDZhUlJPYTViU2FtVGNPaXVkenExQm1hT3F5akhWQ21PeVNxbmFqNmNjUC03UjNFSW1wc3kxaHc?oc=5"
-        }
-      ],
-      "query": "rinosinusite cronica"
-    },
-    {
-      "id": "79c8d59d95fa",
-      "title": "Fai attenzione alle ulcere corneali causate dall'herpes quando ti automedichi con colliri. - Vietnam.vn",
-      "published": "2026-12-21T11:56:21+00:00",
-      "summary": "Fai attenzione alle ulcere corneali causate dall'herpes quando ti automedichi con colliri.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMzlwUXdhY3d1eFVZSFpURGtjeEN1YXY1N1BISFpWX29wTXEteWFWYlc1VXNmTHEyQXJnUzQxcU4ya0FxMW8tY08wbmNPLTZlaWhCR2NhNHpMNHlOb0kxbFRzcXRiVHNDMm1jMF9tS0k4c0ZSVF9JZkE5YXZFelQxRkpab29fMDh6b2d6Q0NzZWRzYXo1UTBr?oc=5"
-        }
-      ],
-      "query": "rinosinusite cronica"
-    },
-    {
-      "id": "d35ffee599c7",
-      "title": "Shock settico critico in seguito a intervento chirurgico per perforazione del colon. - Vietnam.vn",
-      "published": "2026-12-21T09:52:52+00:00",
-      "summary": "Shock settico critico in seguito a intervento chirurgico per perforazione del colon.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSVRudk0wd3pkbXFXQ19rOVREUTVvWkRXSmlIMFFwWThrVzlXTHdEWXlNQ1VjMVk0SkRzSkpUV1ppcW0wMmY2T2sxazA0aEFGR1VfanNQdzdTOE1Xc050eXo3LXpqOGg4Q083MnZTa1h2d1FITDVRZUdDbWZXWV9KV0dMOVFqcXFOZUE?oc=5"
-        }
-      ],
-      "query": "rinosinusite cronica"
-    },
-    {
-      "id": "e40f97a0c1c0",
-      "title": "Come sta l'uomo rimasto intrappolato sotto un ponte a Ho Chi Minh City per 5 giorni? - Vietnam.vn",
-      "published": "2026-12-21T08:54:56+00:00",
-      "summary": "Come sta l'uomo rimasto intrappolato sotto un ponte a Ho Chi Minh City per 5 giorni?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRnRnVC11TmlYS0p2RWlqM2RxN1BFZ0dra2JJaUtuS3RlTmxZMkVLeDJ0aDQteURRQnZQb1ZrVFJPRmUwSGxuNUxDNnhYZlZtNzYyMVYyZ1ctdkZweU56NVBvenVnZ1dtUUFQLURlV2NmVjVWN1dZQXdsdzEwejl5TWNaLXVCVGNETmR3clVoODN2VTNBaW40?oc=5"
-        }
-      ],
-      "query": "rinosinusite cronica"
-    },
-    {
-      "id": "c8f4271bbb28",
-      "title": "L'ospedale generale della città di Can Tho lancia un programma per il controllo dell'ipertensione e del diabete. - Vietnam.vn",
-      "published": "2026-12-21T01:26:35+00:00",
-      "summary": "L'ospedale generale della città di Can Tho lancia un programma per il controllo dell'ipertensione e del diabete.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN3E0anF3UlRlbjU0djl6YnFMajZmSGJXa3dxR1Z1STlRTUpFTFN4a09OckUtQnAwdzg4RWhBckllU3JZMmFGdzBVMkJ4TWJnSl9LNWVBc2ZGbGxuU3pCaE53ZllxVWVDOGtsdGJhaEtHOW5xblVrN2NNekNZZTdXLWNJWGdBWTRpMURNcEZYOWloSGFjeGt6UDJYT25SWEtCZUJOTmNucl9Cd3piWnZTa0VXRG0yYkI4Z3A4?oc=5"
-        }
-      ],
-      "query": "rinosinusite cronica"
-    },
-    {
-      "id": "70882a0d9e66",
-      "title": "Il numero di nuove infezioni da HIV a Hai Phong è diminuito. - Vietnam.vn",
-      "published": "2026-12-19T14:11:39+00:00",
-      "summary": "Il numero di nuove infezioni da HIV a Hai Phong è diminuito.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IOWg5cTF2dVZhb3IzODZUWGZQSDdOZmRfbDZNTEd0MmxjeVZ5UmljaFJVeDFOZk9FLTBGUkN0N3NQZUNKUTVDQ2FvMVhxWVdzNnl0OUk4Y3FiUUdaeVF1QVhhZWs4cHJWUE12N3lIcVR0Zw?oc=5"
-        }
-      ],
-      "query": "rinosinusite cronica"
-    },
-    {
-      "id": "7118de0a314a",
-      "title": "Upstream Bio Inc annuncia risultati positivi dello studio VIBRANT di Fase 2 su verekitug nella rinosinusite cronica con polipi nasali - MarketScreener Italia",
-      "published": "2026-12-17T12:50:32+00:00",
-      "summary": "Upstream Bio Inc annuncia risultati positivi dello studio VIBRANT di Fase 2 su verekitug nella rinosinusite cronica con polipi nasali&nbsp;&nbsp;MarketScreener Italia",
-      "sources": [
-        {
-          "name": "MarketScreener Italia",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSWdGV3FlaWtRczViQ0Mxd1cyWkVZTERFSTQ0cFF3dWRPX2pPTnBEb2VRRTBjLVdKSmNiRklLekxMYWZWTldndDZ2MFJCMWNoRVJ5NVhQazJrdGZWVTgyMkFOZy12aEFRQV9wc0hYejFBZWhEQkl3UHRyZ1U1Y0txRS1FbFlYcTB3ZnRnZGFOWGxlNVNSQ0c5M3FIVDM0TDBzblJiMWt1RFhvZWViNXdSS1o2Wm9uQ2hMaWJPY3lLZDI0SVlWVy1JNGtCS2YtNVZDT2UtSDRmVXQ4TGdaT21CVEtvcDBpOEp6RzhV?oc=5"
-        }
-      ],
-      "query": "rinosinusite cronica"
-    },
-    {
-      "id": "bafbda778055",
-      "title": "Riccio africano in casa, attenzione alla Salmonella: può trasmetterla anche quando sembra perfettamente sano - Mondosanità",
-      "published": "2026-12-23T20:31:12+00:00",
-      "summary": "Riccio africano in casa, attenzione alla Salmonella: può trasmetterla anche quando sembra perfettamente sano&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZjRKVlVNc0dDdjhVV1RTbksyR1JKZGpwWGdmRGZiVXRCeFJNbnVkRGlHZXdHV2twazNlNVNoTDBkdkJ6WEJWNFd5TFU0eEFEODZMaUtLWkdWYzFxMGg3YWJfSTR5SWEtb1VPaXc2QnZoZER2MjNSZG1sQmVkMHdlU2FHRkM1WkxnRnVqQnE5Wm4zNHp2WWFNOXVxaDJVN2REMVFjME5vUnRDWXRQaTV3cEl2NjViMTItRFZreXc3VTlQX0diTE5tcmIzX0o5YlREOGhjOWtzb3V0aGxPbjUxY1RTQm9oUzNIMFB6dHdn?oc=5"
-        }
-      ],
-      "query": "salmonella"
-    },
-    {
-      "id": "8692c1c666f0",
-      "title": "Uovo crudo, fa davvero bene? Le proteine sono meno assorbibili e c’è il rischio salmonella - Mondosanità",
-      "published": "2026-12-22T15:31:00+00:00",
-      "summary": "Uovo crudo, fa davvero bene? Le proteine sono meno assorbibili e c’è il rischio salmonella&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNDZXanpYTEVVMmFXRzQzTHFvX1B2ZUFKRjdtRm9LdGlRWkdlTXFIR2hxNHFLZXBDdEZzd09rdzcyUWlyUy1HbmFEck8zM2JyYWRybEVjdk56NF82bnBRZHB2eDJ2aWI5NnRSMjF6S21uQUY3TnZFcDZBbU9RNnlrM0tLeVcxSHdudlplVU5pZmhsWVpiSkNuTmJKVWVINnd2Y3VpT01SZzVPUXk5dWlJcUw5V2hfdDBqb29YalVONWV4S0VxdEZYNFVkWWdKU2huRjFtOA?oc=5"
-        }
-      ],
-      "query": "salmonella"
-    },
-    {
-      "id": "2c03de97c806",
-      "title": "Mango pre-tagliato sospettato in un'epidemia di Salmonella nel Regno Unito - FreshPlaza",
-      "published": "2026-12-22T05:05:00+00:00",
-      "summary": "Mango pre-tagliato sospettato in un'epidemia di Salmonella nel Regno Unito&nbsp;&nbsp;FreshPlaza",
-      "sources": [
-        {
-          "name": "FreshPlaza",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0VQQjFiMWYwVjFwSmR2MVphXzJtaEs1blZxSW9uWU5KQm92elNOYVFuR2Exd1B5bFpfTEJVUW9jOE1Vel9XU2RrNG93STRfaXp5ZjU0eDJMUUctNjlFZVdQR0lCRjhkZENnWGR5bVlzM2Q4WDg1Z2s3RW15aUVaSUM4cWdyeFp5XzY2Z1ZyR1VSVDFaRDNDUTZRZGJNM0dsb1hVck02YnpVblRpanlocDZsMmpnWkwz?oc=5"
-        }
-      ],
-      "query": "salmonella"
-    },
-    {
-      "id": "b716263f9ed5",
-      "title": "Salmonella nelle uova tra le principali cause di focolai alimentari nell’Ue - FarmaciaVirtuale.it",
-      "published": "2026-12-22T03:20:00+00:00",
-      "summary": "Salmonella nelle uova tra le principali cause di focolai alimentari nell’Ue&nbsp;&nbsp;FarmaciaVirtuale.it",
-      "sources": [
-        {
-          "name": "FarmaciaVirtuale.it",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMkFhWVBJdWlpVHgwVlhyVFJ5Znh0a0x1bVhCT1h5STAzX1hHYlVRamtRSkhlN2U4ZXU1Z2FSd3V2N3hOU3YtMVNwNTFBSkhia3pSYV9EeUN1djVmaUVVd3huOE5wN2NFeE1SYkxJdFJnZ1RqN3RmcmJqdG41RFE0R0JHMVloeTVMRDJvWUpCaVNXWm5ybHdwOHJ3RGpzSzNWQU1zb0R3?oc=5"
-        }
-      ],
-      "query": "salmonella"
-    },
-    {
-      "id": "f3e1cfbdc3de",
-      "title": "Salmone e paté sotto la lente, soprattutto a Natale: cosa emerge dai controlli - Corriere del Ticino",
-      "published": "2026-12-21T17:09:00+00:00",
-      "summary": "Salmone e paté sotto la lente, soprattutto a Natale: cosa emerge dai controlli&nbsp;&nbsp;Corriere del Ticino",
-      "sources": [
-        {
-          "name": "Corriere del Ticino",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZk9MOFJmWTM0RmpYV3luSWZYVE1WbXN5dXR2TWV6X1ZTOTdpOW9RZjhhS1lTTlpyYjUzcExybXlwT3RELW40ckF1NWoxV25rTEtLYzd3UGFubk1CZlBjWUFRSjhGNWQzV2JmT0ZqcjllNlB3b08wb2hlV0VmZ1diandqd29ZOWNNQVQ5SXB0YzV4b3p1Q0NVYUpkR0tDVHVlNW9sM0ZHOENVaUZmWHBZeFYtVUwtdXM?oc=5"
-        }
-      ],
-      "query": "salmonella"
-    },
-    {
-      "id": "dc25a63729a5",
-      "title": "Criptosporidiosi, legionellosi e salmonellosi con 1 °C in più: 5 gesti quotidiani per proteggersi a casa e a tavola - My-personaltrainer",
-      "published": "2026-12-21T07:38:00+00:00",
-      "summary": "Criptosporidiosi, legionellosi e salmonellosi con 1 °C in più: 5 gesti quotidiani per proteggersi a casa e a tavola&nbsp;&nbsp;My-personaltrainer",
+      "id": "eaadea512939",
+      "title": "Winter blues: perché le giornate più corte influenzano l'umore e quando diventa un problema - My-personaltrainer",
+      "published": "2026-12-19T08:00:00+00:00",
+      "summary": "Winter blues: perché le giornate più corte influenzano l'umore e quando diventa un problema&nbsp;&nbsp;My-personaltrainer",
       "sources": [
         {
           "name": "My-personaltrainer",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOek80U3RYNURhdE1rYU1JOTlLUENkemFVYnQtaGJkcG53eGI4QzhKVHR3aWs2ZzBSclFoX245cjVBSHpzVU1YTzFzZlZiOWlmVTR3Q0hyZkZtS2M3Y2oxakpMSjcycjVSNGxyb3lyZWNROFczZGEtbkZBbjVDRVZQVW9YV042aE9hU3F2OWVLVkktQ2NKdzhJbmZXNlZURUVRZ0U3YlVfazNpcFMtMzM1U1VVeXpGMEFxSlFyeXh1UDhqcUN6R1lQRllGYk5ocGJKY2piamtmZ1ppSWRGd0JNejBlVVRNcnFVTXAzaw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaGtsa1dkSXFqR19xTHA3eUdnQVNtbHdOZ2x1bkNONnlILTdwZlRVY1FrLXBQaG4zN1BsMmg5cnJLRWpLUUNwSVF2ckFMUTBnMW1MeHI0X1lsY190YXVvaXlfQ0xtQVNyQ2RVa0hoVFlpaW9ZclFZaFhaeUlnMUdta1ZFa3o3NXVoVzB2UXM4UUhiSHZ2ejN0RjdMcnVqVzNzeE5SV3NXeU1QYjZtNEFIdlhPaDE3N2RnYnFRclRuX0JyTHZPOTNDNDFKLVA2dkQ0TnpYSC02ZmRnbjlFbURN?oc=5"
         }
       ],
-      "query": "salmonella"
+      "query": "disturbo bipolare"
     },
     {
-      "id": "9aafd63055e9",
-      "title": "Maxi intossicazione dopo congresso a Turi, 4 ricoverati: ipotesi salmonella e escherichia coli. Sospetti su mozzarella - Quinto Potere",
-      "published": "2026-12-18T21:03:51+00:00",
-      "summary": "Maxi intossicazione dopo congresso a Turi, 4 ricoverati: ipotesi salmonella e escherichia coli. Sospetti su mozzarella&nbsp;&nbsp;Quinto Potere",
-      "sources": [
-        {
-          "name": "Quinto Potere",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcVluSjU3ZHo1ZFpyZ3p5TGZCSkRuZlE3cEpxNjZBRzBUb1BGLTNKeHF1TG42bFMzcVNTbTdGQVVNZjVtQ3ctdjlqNzVTQkJMaGdRY1VmbkpvOEluS1ZheHBEYWkycXpBYzlXVjBhMUpUenZjQkNpalc4dDZYTTRBVmVyTjZZbnFSU2NMYkhuSWJhVUdwZ1lhcXlrOTNvYmZVVS1iWjdmSVUyanprVWE2SXdJWVhvZ2h2dkh4OVhBSTc3RVlaRjZSNEhMMHRuNGF2bS15SlRtUUJwTDRR?oc=5"
-        }
-      ],
-      "query": "salmonella"
-    },
-    {
-      "id": "4bd620cd215d",
-      "title": "Insalate in busta, sono davvero sicure? I risultati di 2.495 controlli britannici e quando è necessario lavarle - Mondosanità",
-      "published": "2026-12-18T11:49:48+00:00",
-      "summary": "Insalate in busta, sono davvero sicure? I risultati di 2.495 controlli britannici e quando è necessario lavarle&nbsp;&nbsp;Mondosanità",
+      "id": "6a4d257cc611",
+      "title": "Disturbo bipolare, lo smartwatch può anticipare le ricadute? I segnali che cambiano prima dell'umore - Mondosanità",
+      "published": "2026-12-18T16:10:17+00:00",
+      "summary": "Disturbo bipolare, lo smartwatch può anticipare le ricadute? I segnali che cambiano prima dell'umore&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
           "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOM201THdtd2JuUm0tek5Lc0xxWnVlenppRGVCYjZIWW1HbTYyeC01d000aDFlZkNIcEdwOGh6ZXY5TlVIV3pMTE9GaVZTTVJXdTAtOG9HQnBfcTBWdlB5WWtnLVpKeE5nZGNfRGg0OU8xNElUZHl3a204VVUycmRScnk1bUk5RjNwQUUwaXVpdDAzbUVpRWNmU1ZJeUlQMlB4bnMyb2tTLW9rNUNGSU9CQi13VjFHejJpYUxqN1JLLTBFMnlMclhnZDVRYTA1UEpBcDNtdUlya194MXAxSHctQXlXLVBtVjdRUnpBcXhncEpydw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcHVDcGpIMTZEY1YwcUdNTlZ2UVBYdE90MlZiTFR3OVRYS2pELVJNcjhsZXltLWdiX3NxMm8yOEU5djBHS0dmWDQ0YUZ5aHRQMHBrRGNpTmJVZzZKWlJ1QU16SnhCVXRpRktTMXRQcGVSbEFHSlpaVVk2Q2dxTUZrS0xQNDc0QXFfWDNFUXFmR3NvWFlGSkZ5SmZjLUxjTWN2S2lVc0lIOEJZbE5IZUJ6cVc2VGdCc2ktQVc4blpOMmlpXy1BenNmZWVSVHdYa3dRT1RmRWpQZlJHSXlvU1oyS3Budw?oc=5"
         }
       ],
-      "query": "salmonella"
+      "query": "disturbo bipolare"
     },
     {
-      "id": "753483dbcf0c",
-      "title": "Hung Yen: Soluzioni proposte per il controllo della contaminazione microbica nella carne fresca. - Vietnam.vn",
-      "published": "2026-12-18T09:39:46+00:00",
-      "summary": "Hung Yen: Soluzioni proposte per il controllo della contaminazione microbica nella carne fresca.&nbsp;&nbsp;Vietnam.vn",
+      "id": "122ae04f33c1",
+      "title": "L'avvocata della famiglia di Valentina Sarto, uccisa dal marito: \"Era lucido, non può essere prosciolto\" - Fanpage",
+      "published": "2026-12-18T15:52:11+00:00",
+      "summary": "L'avvocata della famiglia di Valentina Sarto, uccisa dal marito: \"Era lucido, non può essere prosciolto\"&nbsp;&nbsp;Fanpage",
+      "sources": [
+        {
+          "name": "Fanpage",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX0lnNzJFVEV4THkwcFVyTXVBMXNLVmkydUYwMDNscHNpMGJKd3Jwc2dDRm1KX1REQ0E4b2c1RVRqV0NhYlNVZXFqUkJmdGZXMklYY1Z1enh4d044YVNWNkRLbVlUN0xKd2pQVzl1Wm1QZHFpZ0U0SFBJSjhES3RjWF9UdkNDNnc3MF9rcE92dm5lbkF4YmJteURseUsya3hDUmQyY3RNcHk3V1Y3MTd6Y3hlNUo2c3JFeFlrTVVkX01YTjZndWZJbmxHaXRxZElzZ29yVFpR?oc=5"
+        }
+      ],
+      "query": "disturbo bipolare"
+    },
+    {
+      "id": "b7b453300c4e",
+      "title": "Diabete e depressione: la ricerca che svela perchè aumenta il rischio di complicanze - Libero Quotidiano",
+      "published": "2026-12-18T11:35:21+00:00",
+      "summary": "Diabete e depressione: la ricerca che svela perchè aumenta il rischio di complicanze&nbsp;&nbsp;Libero Quotidiano",
+      "sources": [
+        {
+          "name": "Libero Quotidiano",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTVFT2JyLUdULWh4N3pHc3R1Z3FCNkE2ai1ERUhVNC03LW1fUmg1NlpfMFVRQmRIOVdIWmotelJTeC1HaUpYMmYwMTVESWtKYzBZcThHdE9zcmpsUjNLR1NQMmJHMVB6Zkg2QzU4TG5DVGFZaXNLNXEyVngxMWJzemRxeUZlYnlRTkwwS3d0MV8wWmF3YVFIWjBoeDdVbkp6YWVYdE1rOU1YOWR0TUUzNVBnaEE4Y2dRTGFKdllXY3ByWWg3ZnU0?oc=5"
+        }
+      ],
+      "query": "disturbo bipolare"
+    },
+    {
+      "id": "fc4a51854b56",
+      "title": "Gossip, Nick Cannon rompe il silenzio sulla diagnosi e sui 12 figli: la confessione che divide il web - Cavalierenews",
+      "published": "2026-12-24T17:34:53+00:00",
+      "summary": "Gossip, Nick Cannon rompe il silenzio sulla diagnosi e sui 12 figli: la confessione che divide il web&nbsp;&nbsp;Cavalierenews",
+      "sources": [
+        {
+          "name": "Cavalierenews",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWk1IUkNldXZWb1lzQUFZQ1d1NWo5UVl2bGpZNmYwTy1sRE1nWTR4MlN6REd2WkdDM0wwMkNJV2RjTnZCVlh1ay1neXYtdjdPWnBBTk9zelhQSDFROWFWR0VaWWxmZzJFbzUwMmZmOUYtUzFmY3JyVWZOMFdZQkdZdGZlRmE4TGhjM19QWGVvWVFJYlNsaDVDWTJPX2s1NlMtM3hHbFJzZHNiUTI5aEdMU3BUS1YxRTBBTXhyVm45MThlSEE?oc=5"
+        }
+      ],
+      "query": "disturbo narcisistico di personalità"
+    },
+    {
+      "id": "17f0efdc8c10",
+      "title": "Brett Gelman, l’attore che ha reso simpatici gli uomini insopportabili - Martin Cid Magazine",
+      "published": "2026-12-24T09:55:54+00:00",
+      "summary": "Brett Gelman, l’attore che ha reso simpatici gli uomini insopportabili&nbsp;&nbsp;Martin Cid Magazine",
+      "sources": [
+        {
+          "name": "Martin Cid Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWFlwUjloZW9XU2w4bWQtYVJyWXhSSDhBcndqSC1rMW9wOVhDeEVnNlplU2dsTG1FMmQxMTNvNjYwekRLV0V6RDlQUGJhSXFRdEFOd0pQRHAyWUI3aHIyUG5YRi1PNVFRRFFoNEZreERaMDNxMUlJYVFqdzNvZ0VfWWxnZW5zS1lEVVJRck9kN09kSWk0U056eHV6UEJvNW9hY2Zj?oc=5"
+        }
+      ],
+      "query": "disturbo ossessivo compulsivo"
+    },
+    {
+      "id": "4565c679624a",
+      "title": "Zach Braff, il medico di Scrubs che al cinema torna sempre sul lutto - Martin Cid Magazine",
+      "published": "2026-12-23T20:18:44+00:00",
+      "summary": "Zach Braff, il medico di Scrubs che al cinema torna sempre sul lutto&nbsp;&nbsp;Martin Cid Magazine",
+      "sources": [
+        {
+          "name": "Martin Cid Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUURjQzZRdFByQl80N0VwWG13a2JtZjI5bXlXZTJhRlRBRHQyS2xDQkF3MUFmUTdZdDhDTWNTc1RaYm5OTTNSRXlWaFJMRFdkR0VKdm9FNjdBazJCTFR5UkdubmFZMzMtaWVrVk1lSW1ha2pnRG90WG5wTzVSbmNyRjVuOWdXcG5IQ0poMmppYVpHUWlLSVZpdVpOVEs5Z2JtdkE?oc=5"
+        }
+      ],
+      "query": "disturbo ossessivo compulsivo"
+    },
+    {
+      "id": "7fc83ac251f5",
+      "title": "Autocritica eccessiva: come sviluppare l'autocompassione con la Compassion Focused Therapy (CFT) - IPSICO, Firenze",
+      "published": "2026-12-23T15:47:05+00:00",
+      "summary": "Autocritica eccessiva: come sviluppare l'autocompassione con la Compassion Focused Therapy (CFT)&nbsp;&nbsp;IPSICO, Firenze",
+      "sources": [
+        {
+          "name": "IPSICO, Firenze",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcGVUXzlTWVhqanEyQ2lqRmQ2b2doTDJYZWNTR19yQk8yX2JQOVlmeGc2bUw5RXhseTZsaTlRMF9Dc05hRVMyRmJTNWpOQ3UzNGpxcUNVMWdlQVl6WlptSTl4SGFQeUQwYU5ONlpKQ09lWG9NWXdrNC01eUR4YTVXTXZ1SjZmdEJHYVBTUkx3VThvRDUwdEdGak13WWxZRUlPWkk1ODYxcTJzU3BFdWExN3RvWVNnQkE?oc=5"
+        }
+      ],
+      "query": "disturbo ossessivo compulsivo"
+    },
+    {
+      "id": "f136ca244662",
+      "title": "La superstizione e i riti scaramantici delle feste - Informatore Coop.fi",
+      "published": "2026-12-22T16:49:51+00:00",
+      "summary": "La superstizione e i riti scaramantici delle feste&nbsp;&nbsp;Informatore Coop.fi",
+      "sources": [
+        {
+          "name": "Informatore Coop.fi",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnFjX1lzTjZCRlRPTVlwcUJTZjFCckJ4Q2RWNWZUV1U4Zm1fLW11UG9EN3dweVhBS2FmRHBlWHpWdjhyOUJSYUZ1Sm1hYUU0bE9XdGtGazQwVE1ZNHdVcFU3cDFkNV9xVkotUDFkQjhxUFdJUmxZLWE0WUV6d0NmVGFVZjNOSEM4X1dSeGRiZzJHSXNhZ3VVdWxIOVlvQ2ZseHI4Tk13?oc=5"
+        }
+      ],
+      "query": "disturbo ossessivo compulsivo"
+    },
+    {
+      "id": "0a11e9604008",
+      "title": "Noah Kahan lascia fuori tutto Stick Season dal live Live From The Great Divide - Martin Cid Magazine",
+      "published": "2026-12-19T00:00:00+00:00",
+      "summary": "Noah Kahan lascia fuori tutto Stick Season dal live Live From The Great Divide&nbsp;&nbsp;Martin Cid Magazine",
+      "sources": [
+        {
+          "name": "Martin Cid Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORU0zZ0FLRGRXR3ZUQ0Z3OUtZNEZzcFc2UGpMTUxKNGlpRklRdmQyc1RDTGJHd21NUkI3XzJpemFGN0xyOWE0NUxiVmVUSzN6WjdnTzQzaFU4V1pWU2tfN2k0ZV9rZHVEc3dQRmVpUHZlREtneTZlQk9oMVdZY05aX3ctZnNmQjZocE9FVzFUd1B3bDNDa1g3SEdKMFE1ckJSaEFmNkNyYlNZakYyODNieThzUQ?oc=5"
+        }
+      ],
+      "query": "disturbo ossessivo compulsivo"
+    },
+    {
+      "id": "27d08bf45f04",
+      "title": "Ti strappi le pellicine delle dita? Cosa rivela questa abitudine e come spezzare il circolo vizioso - Mondosanità",
+      "published": "2026-12-17T22:31:01+00:00",
+      "summary": "Ti strappi le pellicine delle dita? Cosa rivela questa abitudine e come spezzare il circolo vizioso&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRFhaVEhrX2dJNnNFY3YyQlhsLXc5cEMxdHlER3VSdGdJUDRqUjhiRE9VNjk2TW9BeDVjTFNTV0FSWGtpaUVtREhSaEFNTDhObjRPU3IwcHBsbnpSM3pGOW55aFFWVDI5dmxubW03US0tbnVTWTcteDExQWQ3dENVQmtzUXQzdHZVLUlLOTF6UWtWb3hxd3J2ektFMVJTSUptb0dsb0NpYVY0dlJ0MnFNZXhQVFRyU1Y2ellPdXM0Qi1UUFR4bjBNb3Z6dG55MDI4b1ppbVNVcHR3T3dhSE5pZ1JjOA?oc=5"
+        }
+      ],
+      "query": "disturbo ossessivo compulsivo"
+    },
+    {
+      "id": "43a2394a6ca6",
+      "title": "Emoglobinopatie e sanità pubblica: la forza del team multidisciplinare - .:Anaao - Assomed:.",
+      "published": "2026-12-22T09:04:52+00:00",
+      "summary": "Emoglobinopatie e sanità pubblica: la forza del team multidisciplinare&nbsp;&nbsp;.:Anaao - Assomed:.",
+      "sources": [
+        {
+          "name": ".:Anaao - Assomed:.",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CMGxCTkc2ZkhaX3J4ZkowTzlSSHkzSEdzcHVTdUtWWWZZVmtrYXBaSGpid3ZMTU90ckJJbFQ4UDZoNDk3akU2TEtTekJoRHRPdlh0X0RR?oc=5"
+        }
+      ],
+      "query": "emoglobinopatie"
+    },
+    {
+      "id": "def6a8f0745f",
+      "title": "Due prelievi multiorgano al Moscati di Avellino da donatori irpini - binews.it",
+      "published": "2026-12-24T16:27:49+00:00",
+      "summary": "Due prelievi multiorgano al Moscati di Avellino da donatori irpini&nbsp;&nbsp;binews.it",
+      "sources": [
+        {
+          "name": "binews.it",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdmFwOUpDX2dhZFdsUmhYWWJoU3FfSUpVcWJFNGg0dnNXSFVyVGxJcjBqUmYyMTVtQXdXUGV2aDkzaEhkNF9JZXJqRGFtN09LdE56dWJXUDBTNTFacFBaOEZzcEF1SmxxOS1tS25PLUZiemxXcWhaeUZhQUdudlhMa3hYQ0lpM212ZDNTdw?oc=5"
+        }
+      ],
+      "query": "emorragia cerebrale"
+    },
+    {
+      "id": "e69937da1d38",
+      "title": "Ospedale di Potenza. Donato il fegato di un paziente morto per emorragia cerebrale, salverà un'altra vita - Ondanews",
+      "published": "2026-12-22T19:53:36+00:00",
+      "summary": "Ospedale di Potenza. Donato il fegato di un paziente morto per emorragia cerebrale, salverà un'altra vita&nbsp;&nbsp;Ondanews",
+      "sources": [
+        {
+          "name": "Ondanews",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcHFLQ1BKb3UyY1Fwc0labzRNWm5XVThtS3RQMEpxa1ZTc3VHNDlIcTZXcUgxdy1OUDdlZm5JenBtNEthOFRQajJXbjNFcjFLV04xWDdFeTR2TWFnbGY0bS11YWpJeFdZZnJZekplN3h4ZDM0N3h4V19sc0FrUmVZSDJSZzdJUFdleEN1cDVQNVFoN2xxYktwTV9jWm5pamdqMEVaazhyZGl1ckdJUW9ld0VEdTFoMmlPVllYXzdud0VJbDlPVlE?oc=5"
+        }
+      ],
+      "query": "emorragia cerebrale"
+    },
+    {
+      "id": "3113c1626788",
+      "title": "San Carlo, donati gli organi di un 78enne: il fegato a Roma per salvare una vita - La Nuova del Sud",
+      "published": "2026-12-22T14:28:00+00:00",
+      "summary": "San Carlo, donati gli organi di un 78enne: il fegato a Roma per salvare una vita&nbsp;&nbsp;La Nuova del Sud",
+      "sources": [
+        {
+          "name": "La Nuova del Sud",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMjhvRUFhRDFqQ29yRzFIRlZyWGY4bXdGNktLNDlaWDJFZTNITmdYN2tON0ZYWW8xQjkxOEx6UXA1YjVxTWc2T1FNTFhyWFpTVHZWT2tFU2tndzJWdXcwVlpPNUxleFRrNVhia1JPZEhxdjJrZFNzUngxVmpiVXEwTWY1NnkwYlFHdmpNTmkyUUV6MUFQMlJmcVRhMGNPUTgtLUtyeTN0UWhHbTBGTk56S1podEFYOXpObWtob3VKcHFTQQ?oc=5"
+        }
+      ],
+      "query": "emorragia cerebrale"
+    },
+    {
+      "id": "cd3a790de152",
+      "title": "Giovane si risveglia dal coma dopo una grave emorragia cerebrale: il lavoro di squadra dei sanitari dell’ospedale Abele Ajello - Marsala Live",
+      "published": "2026-12-21T17:51:24+00:00",
+      "summary": "Giovane si risveglia dal coma dopo una grave emorragia cerebrale: il lavoro di squadra dei sanitari dell’ospedale Abele Ajello&nbsp;&nbsp;Marsala Live",
+      "sources": [
+        {
+          "name": "Marsala Live",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPelN4M1I4ZzU1MjVVR3VSNHV3dzNHTExVYll6amVIRkxNME0wS2JTVkFhYTNXUXNTLTQ5NjJYamtPampFckRwMEdYWVlBNk1iUllkRHUyQ3BHR05qdy1kNWQ5M1JzOHdpMDR5T0kzVGNFOWVZWWZyN2djRmVuc29lb9IBhgFBVV95cUxOMlhfWG94bWdrTEZfai12ckEwWFQ4T1ozOUUxOXJINXlrakdRZldsOUgyQU5VUHFhYjlwR3BDWDVLQjJRbk9WSDZLbVFUVEY4N0k1RDZHMWJVWkdnNm1NemNjNFRreG9xZUFyTUluTGNrdmM1Q0ZqZGhQd20wQTBGTkRTOTVnUQ?oc=5"
+        }
+      ],
+      "query": "emorragia cerebrale"
+    },
+    {
+      "id": "8edc0536775d",
+      "title": "Sì alla donazione sulla carta d'identità. Prelievo multiorgano all'ospedale di Militello - Gazzetta del Sud",
+      "published": "2026-12-21T14:32:08+00:00",
+      "summary": "Sì alla donazione sulla carta d'identità. Prelievo multiorgano all'ospedale di Militello&nbsp;&nbsp;Gazzetta del Sud",
+      "sources": [
+        {
+          "name": "Gazzetta del Sud",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQa0JUT293Y00zM0I3STJQY3JxbXVuZk9jRnZBR2hDSzNNUHZ5aXA2am9pdkhmRk94TW80ZkxjR2hBMDJRWHhsQkJQOTVVYlN3bUNMbzlNYXRrWVFwMTZtQmE2aXR4c1E5YnVwNk1aU1h2SjdVUk9zNERscDd0WlA1OVJkZnU0NnZTQm9KWDRlUzhJdTRtTFFKajc5ajN5bWU1b3kzenMwc2lXNXRqYmxJZXk2b2lGaEUtd0o3OE5YQnI1Y3lvQXczaDg4NmM4ZDg0elcxWWFLU0N5b0YwOFNwczIycnViTzZ4a3FwejlyT3hrTVdYTlVXcmM2ZHBtUFNZOHBJeWFQYw?oc=5"
+        }
+      ],
+      "query": "emorragia cerebrale"
+    },
+    {
+      "id": "0555f0e4b88c",
+      "title": "Grave emorragia cerebrale, giovane si risveglia dal coma dopo il ricovero in Rianimazione a Mazara del Vallo - Alqamah",
+      "published": "2026-12-21T14:15:45+00:00",
+      "summary": "Grave emorragia cerebrale, giovane si risveglia dal coma dopo il ricovero in Rianimazione a Mazara del Vallo&nbsp;&nbsp;Alqamah",
+      "sources": [
+        {
+          "name": "Alqamah",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbnRhc2ZidUpXeGpibzI5ZjFOTVU0WWZGVWFULTNyaU9lRVlTRWNBWEJaQnJKX256bm1Fc3pJVHc1eDhGLWVydl9lbnVmRk1aM3RzaFlqYjd2U2FMVFBQZGJmUTRtbW40ekxLX01XdWVSU1VXcnpiTWwxZkxrUVpfaVVvNWtNUnhhS01wZTBWdGlMWjJVTFk4TDllRnNpU3RJSElZamdzQzBhQmNUNURTem95OFVZU2RlT0dkM005TE1NN25McmJjTXpCWGt1VWw0QkZmRGFJQ29ldw?oc=5"
+        }
+      ],
+      "query": "emorragia cerebrale"
+    },
+    {
+      "id": "0b68a932c5e6",
+      "title": "Militello Val di Catania, 60enne dona gli organi dopo la morte cerebrale: prelevati fegato, reni e cornee - Corriere Etneo",
+      "published": "2026-12-21T14:09:12+00:00",
+      "summary": "Militello Val di Catania, 60enne dona gli organi dopo la morte cerebrale: prelevati fegato, reni e cornee&nbsp;&nbsp;Corriere Etneo",
+      "sources": [
+        {
+          "name": "Corriere Etneo",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWGQ1Z1QwZTAybHZFTXAwRGRRUTlKUldHbzU2RTRnejZXRUt6WWhvbGVJaWJqc1NpVHFPMjZhRjNSRUEwcUlpMzB4QTdISkV0UlEwc2oweFhjc2Zfc1A2TXNNUG9zMmhWVHVTVWVtaEw4cXZndUR5Q2xfOEVhbjcycGlJWnh6RXV1bU9XaXhiYnVaa3hTMlhVNWg5Wk9XUW15SkFpMjNOYmtySFU?oc=5"
+        }
+      ],
+      "query": "emorragia cerebrale"
+    },
+    {
+      "id": "5099ca24f0a9",
+      "title": "Mazara, in coma per una grave emorragia cerebrale: giovane si risveglia dopo le cure in Rianimazione - TP24.it",
+      "published": "2026-12-21T12:58:58+00:00",
+      "summary": "Mazara, in coma per una grave emorragia cerebrale: giovane si risveglia dopo le cure in Rianimazione&nbsp;&nbsp;TP24.it",
+      "sources": [
+        {
+          "name": "TP24.it",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZHJFQnhHeXEtb1dCM2hYaUJNN3FpUFdRWlFFMktMSUgzMndWRXdLb0Y1c3dPWm12M1h2ZFFVLTFuMWdfU3JFN1RhLUh3SjhpTXdJM2RJcmYwbUNGeWJjb3I1YXVFNFBIWElWYjNSTjF3eDYxaDNDZkdZNXNtdUhZajRHMHJpb051MS0tMkc0bENFR2N3dE50WS1VNHkyeFB4bTViMHZCM2VYYmYtWDFPazZCUEdndG9lMEhfaktVbnJwdWQ3Qm8zZVNwTGtnR2owVDdhQ3M5SVFGUFhT?oc=5"
+        }
+      ],
+      "query": "emorragia cerebrale"
+    },
+    {
+      "id": "3a8a935ecca6",
+      "title": "Giovane paziente si risveglia dopo una grave emorragia cerebrale: decisivo il lavoro dell’équipe dell’Abele Ajello di Mazara - Castelvetranonews.it",
+      "published": "2026-12-21T12:48:39+00:00",
+      "summary": "Giovane paziente si risveglia dopo una grave emorragia cerebrale: decisivo il lavoro dell’équipe dell’Abele Ajello di Mazara&nbsp;&nbsp;Castelvetranonews.it",
+      "sources": [
+        {
+          "name": "Castelvetranonews.it",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPcUxTUS1UcUhrN3Q2Y2c3TUI5VGRpQVZFOENnVDVHanh3ejcyMEx0MUpKZVREaVBiSlNUWXp6N3EyVlI5ZWRmdzllcGJJQVhNUnAwNk9SeGNxcENOVzhCellKS2lRbXUwSFB0UHJHcUlQSmVYdHJORXE0UlJRMEhKb1QybmhHbHJ5aERjMUNwWkJvTjJiZGJTb3VJY2V5RFVfNzB2VmlISlpjSFBTa0hPQnU3YUZqM3VRMkhsTzlKYWxXUExZYXQ5QmFrM0RQSEdKR3R1M2pXLU9JTEE2cnNhcU1aOC10UThQNlhjd1BMLS1lOFJuTlVZWUhhNXVOR0RWZXI2NWpB?oc=5"
+        }
+      ],
+      "query": "emorragia cerebrale"
+    },
+    {
+      "id": "bc39be62f02f",
+      "title": "Mazara del Vallo, giovane si risveglia dal coma dopo grave emorragia cerebrale - trapanisi.it",
+      "published": "2026-12-21T12:27:22+00:00",
+      "summary": "Mazara del Vallo, giovane si risveglia dal coma dopo grave emorragia cerebrale&nbsp;&nbsp;trapanisi.it",
+      "sources": [
+        {
+          "name": "trapanisi.it",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWU5rYU1JSV9iY0UtX3U3RFpWbDdrRDhheGVDRWFPZlY0QWNMNWh0eG4zQVRRZjh0bWlHQ2pqaW5RRzJGODRhbHlFWW1pSnBPOGhtUktCZ1I4Q2tVTlJlQ0w3NkFZOHFWVWFZbFNMWWduNDVoZkd5Q0dXNWdZMHE5VmV0RklhT2tmVG1HZjRWN21sX0YxbW5xcXYwS2hfdlVyQWJKUnVn?oc=5"
+        }
+      ],
+      "query": "emorragia cerebrale"
+    },
+    {
+      "id": "78fadd53efe4",
+      "title": "Endocardite, perché le percentuali di mortalità cambiano quando si tiene conto del tumore e delle altre malattie - Mondosanità",
+      "published": "2026-12-18T04:15:01+00:00",
+      "summary": "Endocardite, perché le percentuali di mortalità cambiano quando si tiene conto del tumore e delle altre malattie&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQY0xQbTR1bXMzX0M4SnEtZlliblFvZXVuRHhsbm9tT0dkUld4S1B5eEtjUWlBaFd6UkdkS25jVlVjUXdsU1VENFF6Zk9CZ1ZxUHFpRU1LeTdCcU9JSUJZNGtTRzk5cTgtYkdrNDR3amhTTW04SHppa3dPeGUzSGVtLVFTNXl3YzV3VE5lYmxUZ3hNelNkTkozYmlDVHFVMWpWWUZ0eFFOX2FnZS1yelU4RFdGcUNWQ1ZwQkZzRUxTVEU2ejJxZkhjb0xQTThCZTlaaGQ0RkRoenMyNnJqZk55WTFHWGxRQmpMZ2dFemg3dTZ6dThSY2l3MXJlWmxYekpN?oc=5"
+        }
+      ],
+      "query": "endocardite"
+    },
+    {
+      "id": "aca57f661c2c",
+      "title": "Buone feste a tavola: le regole di Ats Brianza per mangiare pesce in sicurezza - Il Cittadino di Monza e Brianza",
+      "published": "2026-12-24T11:00:00+00:00",
+      "summary": "Buone feste a tavola: le regole di Ats Brianza per mangiare pesce in sicurezza&nbsp;&nbsp;Il Cittadino di Monza e Brianza",
+      "sources": [
+        {
+          "name": "Il Cittadino di Monza e Brianza",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVFQ3ODhoMS1nOXoxZF9sUWk5alFXd19BQzZjbzBiLTljdHhnc0NhQnVWNllDSEU2UGRpWGZuN0I2M1otLTVXRmFyYm9LSkRUekV2aUVOb3pfcVkwdFU0VEQtdldqWkVhZ0xYbmY1TjZ0R1huREtoSmFfdlROT0F0dmV3YzFsbGNnMEdzQUM0UVVNT19zUHozdmIzTkstMW1KRUZoRi1TMzNxeS1LZTBhNExBVkU1Zmw0ZnB6WA?oc=5"
+        }
+      ],
+      "query": "epatite A"
+    },
+    {
+      "id": "e0b86316bc4e",
+      "title": "Viaggi di Capodanno: quali vaccinazioni e precauzioni servono per le mete esotiche - Microbiologia Italia",
+      "published": "2026-12-24T05:05:00+00:00",
+      "summary": "Viaggi di Capodanno: quali vaccinazioni e precauzioni servono per le mete esotiche&nbsp;&nbsp;Microbiologia Italia",
+      "sources": [
+        {
+          "name": "Microbiologia Italia",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVS2VqS2dObThwaFI2Rkh4V2ttdHlieGpCS2VFakVhdVlCem5wV0dxbHJzaElCM3o1emxjeWpCM2VFVGw3TlFzWm9rSTQ4eDhub1JYWGZPYTZpQTNLam1VZW1vWTQ4OHZxNlYwaHJKQTVzYWp4UXd4aA?oc=5"
+        }
+      ],
+      "query": "epatite A"
+    },
+    {
+      "id": "791e1ec354dd",
+      "title": "Le autorità di Basilea, in Svizzera, hanno messo in quarantena 73 persone dopo che sono entrate in contatto con persone malate di morbillo - Informat.ro",
+      "published": "2026-12-23T09:45:50+00:00",
+      "summary": "Le autorità di Basilea, in Svizzera, hanno messo in quarantena 73 persone dopo che sono entrate in contatto con persone malate di morbillo&nbsp;&nbsp;Informat.ro",
+      "sources": [
+        {
+          "name": "Informat.ro",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNkVTNjdHaWlSOFlHNEFBNXcyZmpuaXNzVHdtNjRoUlhHMUFYOWd5SExERHlIcG44c29qeUpIQVJWMHRILVByWVNQMnNjR3BGVXcwRWN0Rm8yRTRjbnNaVEVMVHBvMVNQekZsRUZQYU5TS3V0bkxqbG9iRlUzVC0wOU54UWcyNmk4Qno5anRZWEZrQURzZ2NVR0o4cHlYVVhzbnVsY1dXdE83WnVuR0E?oc=5"
+        }
+      ],
+      "query": "epatite A"
+    },
+    {
+      "id": "0948e6361918",
+      "title": "Pesce in tavola per le feste: i 10 consigli di Ats per scegliere freschezza e qualità - LeccoToday",
+      "published": "2026-12-22T07:45:37+00:00",
+      "summary": "Pesce in tavola per le feste: i 10 consigli di Ats per scegliere freschezza e qualità&nbsp;&nbsp;LeccoToday",
+      "sources": [
+        {
+          "name": "LeccoToday",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbzVIdkdCMmtVODV0Q3Q5ZTVQUVJMajNENHBtbVFldFpaZ1ZqeHM2N1ZQYzlxU015ZjV6WElMY3RvdmhrcVdBTTZSWEd4ZnRQU0EweWpYMUJnNlBYLVlmaWZYcXUxU2tsS2hOdXNaanEyT21rYW5XWEtCMElYa3pPMTRmM1doWFBJRVk5bHc0NnQ4Q0JFa3JN?oc=5"
+        }
+      ],
+      "query": "epatite A"
+    },
+    {
+      "id": "82ff73a32721",
+      "title": "Pesce in tavola a Natale, come riconoscere quello fresco ed evitare brutte sorprese - MonzaToday",
+      "published": "2026-12-20T10:17:25+00:00",
+      "summary": "Pesce in tavola a Natale, come riconoscere quello fresco ed evitare brutte sorprese&nbsp;&nbsp;MonzaToday",
+      "sources": [
+        {
+          "name": "MonzaToday",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ2Q1Rm9VdHpzclpobktoWktOU21GcnNHbUFlVFIzWVY3RVA1QVlIVm5WekFqMUdlN0N4UXVMMHJodXhONjVrYlIyQTJEamx3dXROZHVjWkN1b21mSEpzRnZXSTBtWmxNNVZOS1BQY1M4bERkR0htMTVaVVVsdGNlMVUxV3pDdw?oc=5"
+        }
+      ],
+      "query": "epatite A"
+    },
+    {
+      "id": "c2af822e34c1",
+      "title": "Pesce e crudité in tavola a Natale: i consigli di Ats per non stare male - La Provincia Unica Tv",
+      "published": "2026-12-20T08:56:57+00:00",
+      "summary": "Pesce e crudité in tavola a Natale: i consigli di Ats per non stare male&nbsp;&nbsp;La Provincia Unica Tv",
+      "sources": [
+        {
+          "name": "La Provincia Unica Tv",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOa3k1OTZfMlJXNVlZNlpMRFpHRlVCdC15cVhpZFg0YVhJSDlwWE11MFR1djFmSUdMS0hQaXhIak41TG5nZkd2cVg0ajhOY1pDaUVMTmJzUHVBal84UTFROC1kSnR3bWpfZF9VQWlnWkpxWHdmODlTLVJJMFJybDQ1R1A5cE1lSlRxTldXYlkwUUc4eFllNThMMUJHeV8xMkNGVldXMGU4RGc1R1dRRFBRYmxsblZvUHFWR1ZaVVBzaEVJV2JMZlZrbEdCNUV2TWQ0WC10SkhzWVUwLVZUVVE?oc=5"
+        }
+      ],
+      "query": "epatite A"
+    },
+    {
+      "id": "0bdcef29e365",
+      "title": "Pesce sulle tavole delle feste: i consigli di ATS Brianza per scegliere freschezza e qualità - Lecco Notizie",
+      "published": "2026-12-19T08:34:16+00:00",
+      "summary": "Pesce sulle tavole delle feste: i consigli di ATS Brianza per scegliere freschezza e qualità&nbsp;&nbsp;Lecco Notizie",
+      "sources": [
+        {
+          "name": "Lecco Notizie",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMk5FVTVJNGxPYkgxNzZodlRCMWgzS3RfT0VQemdOSTd0ZTctcDRkZXlXX1k5S21VWk9JQUZFbnJfTDhqM2tWWFhNN1hiNm53LXYtSnk4STBwdHdrMi16ZW9mVkw2aC1FbFc4UUpSWnlmaWgwcVU4ZEJEa29qNnBVZ1Z3YkJDd3ktOUhaZFRzTjU0dTRjNGNQMDJzdUVOTTBleXdSMHNJT215azh0Rk1VQ2cxVS1vYmJZV1lTWjM0dlhtMV9LbV9naA?oc=5"
+        }
+      ],
+      "query": "epatite A"
+    },
+    {
+      "id": "85523bb268a1",
+      "title": "Le 10 scoperte scientifiche più interessanti del 2026 secondo Quotidiano Sanità - Quotidiano Sanità",
+      "published": "2026-12-23T11:41:44+00:00",
+      "summary": "Le 10 scoperte scientifiche più interessanti del 2026 secondo Quotidiano Sanità&nbsp;&nbsp;Quotidiano Sanità",
+      "sources": [
+        {
+          "name": "Quotidiano Sanità",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOHBaQmFPLWs5ME9HNEpKSVZlYkJ2N1ozSXotZHd0MWIwVjdua1ltdkVGNnRPZVg0aXN1dk5uZDRTS1NZZC1aRmM5RG5fWVBaRXJyb2g0aHpmeGZ1T3JDRVlEMC1jdUE4amQtTHRVd0hmcS00TFczUmk3MzBZNTdPVFBaalAydzFBOXc4d2owdEdmWm52N3dwbVVscC10LXVCLTRYUXQyUE9KVmlNYjJYTldhbmJCUGFTVWkzSm5ydnhnUFlTam03QzZ3?oc=5"
+        }
+      ],
+      "query": "epatite B"
+    },
+    {
+      "id": "b54d49275c36",
+      "title": "A San Donà l’ambulatorio per le infezioni a trasmissione sessuale, senza impegnativa - Giornale Nord Est",
+      "published": "2026-12-22T15:51:49+00:00",
+      "summary": "A San Donà l’ambulatorio per le infezioni a trasmissione sessuale, senza impegnativa&nbsp;&nbsp;Giornale Nord Est",
+      "sources": [
+        {
+          "name": "Giornale Nord Est",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeEpGLTN5SWg5R1pTZ09VVVUyVmEzTVYzeXJZeVVpdF84ZE9lTUpwSTNHZHhTZ2JPSUd6a3kwUzFXUnl2QXlHZ0U2UXpDS1pjMnZzNTJkSWdNVzgxQm1NTEFxalJNRFlLWGVYYUJ3M2pKNzhWeEFtTGNCeFg2eFc5T2lNR19EUlU4MVd4YzZ2cDQ1bDZUN1k5UHNndGdNRXYxWW5pNG1FX2Ntc3FZMEFvQUFESWU?oc=5"
+        }
+      ],
+      "query": "epatite B"
+    },
+    {
+      "id": "7047d86fa513",
+      "title": "Epatite Delta: il test HDV-RNA entra nei LEA e segna una svolta per diagnosi e accesso alle cure - AboutPharma",
+      "published": "2026-12-22T15:34:11+00:00",
+      "summary": "Epatite Delta: il test HDV-RNA entra nei LEA e segna una svolta per diagnosi e accesso alle cure&nbsp;&nbsp;AboutPharma",
+      "sources": [
+        {
+          "name": "AboutPharma",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQVRBdXdYeGtkYzNaUU5tZEowMmtidFJSemgxN191TG55TUJsVld2bWZ6ODRnWDVmTUNkUlhiYVZFZ0puakxnTTlCMGdtY2tnUGVSZGpBV2FKQWNseHJ2ZWZ5VnBQOFhyUkZodDN1eElUTmp4Y241UHFJdTRzZTZQRU9tcHJUT1VYYTQxSzRB?oc=5"
+        }
+      ],
+      "query": "epatite B"
+    },
+    {
+      "id": "b0e17334129b",
+      "title": "Ottimizzare i costi delle vaccinazioni e migliorare l'efficacia della tutela della salute infantile. - Vietnam.vn",
+      "published": "2026-12-22T09:36:07+00:00",
+      "summary": "Ottimizzare i costi delle vaccinazioni e migliorare l'efficacia della tutela della salute infantile.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkNxMGtvSUpoYU1tZU0yRHI5TXZ2dFFNanNXaEw4bUJxTHVJRHVxSDRqYmxrdHRVQjR3OU96alk4dldpWUNjczBTakRxQXRUS0MzQzd0ckpWNkF4ZXBQaWNHcWFUNnBuY3pseDVJZnMtUnd4bzNNT2ZFaHFMTWRpYVlER3M0N3VQZUJkanFDMmhWdDZjd0FCQTBRZWxFSklTblJURg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT1NrNG1yV1ZTaXpEbGsyakhJRnd4TGtSNVRXd3BhcUJib0piOGxHS1QtQ3NsM2prd3NGV0VNZEYxdGl4TzNDQ1AyVGRma250YkttVXg4aXhCLUEwd0lHcUZWVU1PVnhuUkI5SlVZcE0wVjNxOHVXTDJtZmEyMDBucEtSV3ljS3dWMmlGTWFQYmpPUlpJTUI4?oc=5"
         }
       ],
-      "query": "salmonella"
+      "query": "epatite B"
+    },
+    {
+      "id": "02640fdb9c2c",
+      "title": "Proteggere i bambini nati da madri infette da HIV o epatite B. - Vietnam.vn",
+      "published": "2026-12-22T05:46:58+00:00",
+      "summary": "Proteggere i bambini nati da madri infette da HIV o epatite B.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoRjdjRkRtZkh4TG8tSHJKMkVBbUVLZnFabEtkMER1a2tZSDVwUmVua1M5Sy1CMkRJTEFkUnRITnRYR21ZSXdZTzQ1elEwVlpUQ08yUXB1MVk1LWxNTEdzVXF1SGxXRVNlbHMyR0ZFZGRLek1yNkswbFBjVQ?oc=5"
+        }
+      ],
+      "query": "epatite B"
+    },
+    {
+      "id": "6f96cda9ab79",
+      "title": "Diagnosi inaspettata di cancro al fegato nonostante la funzionalità epatica fosse nella norma. - Vietnam.vn",
+      "published": "2026-12-20T13:11:20+00:00",
+      "summary": "Diagnosi inaspettata di cancro al fegato nonostante la funzionalità epatica fosse nella norma.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTE14enFLeTI3MlN2ZkJ3OXZWRVZDci1haFdtTkxjZXZCM2s5SjNuMUFCZlJKNVR3MU9OeWVQN0FRbVphX0VLTDdFa2dJeWtRLTNNQWxST0cyeDBlbzE1S21ZUEZsLXBYLVM4bTFfQnZwZ3JNUEx2b3NHc0lKcmhfVFo3VlowT3U3T3czdXNJWTlnQQ?oc=5"
+        }
+      ],
+      "query": "epatite B"
+    },
+    {
+      "id": "1b0b48e2a0e5",
+      "title": "Epatite B «guarita», perché chi cura artrite o malattie autoimmuni dovrebbe controllare le tracce del virus - Mondosanità",
+      "published": "2026-12-19T18:20:19+00:00",
+      "summary": "Epatite B «guarita», perché chi cura artrite o malattie autoimmuni dovrebbe controllare le tracce del virus&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOU2NkWHNPVWJPMWpEcnRYQ1lueUE1SGItcnQ2V2ZPNjRRajdhUkJ1a0MydnFGSno0U1RWbnZYZUFiXzE2akwybTZRa0VpZlNWOV8wdFhUY2g1Xzl2Xy14YWo4UkdPZW5MX2hldXFuTmlVZTkzaVdFeTVreGtidGVUSTNUdWx0amF2WFF4bFZSRWVkRlRmR3NVdDhETFozdHZRTXlLMkp6TFhxV1VDbUt1VndDNGlfdXZVNTUyWWZ3czl6YU42MFBwUnR6Tjk3T0lmbHU2MGNPT3lYR0Q5UU5fNGxGaVk3bi1ZU2FNdVdiMDZ5Q0hMM19F?oc=5"
+        }
+      ],
+      "query": "epatite B"
+    },
+    {
+      "id": "4e70fa0ccfdd",
+      "title": "Molte persone necessitano di un trapianto di fegato perché sottovalutano i rischi dell'epatite B. - Vietnam.vn",
+      "published": "2026-12-19T08:39:44+00:00",
+      "summary": "Molte persone necessitano di un trapianto di fegato perché sottovalutano i rischi dell'epatite B.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkUybFpTTmk0VUFsU2p3R0pnVnN4ekQ5RmltZVVnRjVmVERRWHdzeGY3SVB2UUJjOTRLa0RhZ2xvb01SZFFzSV9keWFvNUxVVlBZbmRvQ2pJSVJGNUg1OGJGS3pWdmViME83bXpKQmNhN1VZZ19TNFhuajZ2eXpYam9ZekQ?oc=5"
+        }
+      ],
+      "query": "epatite B"
+    },
+    {
+      "id": "b308239b9f98",
+      "title": "Portare la gestione e il trattamento dell'epatite B e C a livello di assistenza sanitaria di base: dai progetti pilota all'ampliamento su scala industriale. - Vietnam.vn",
+      "published": "2026-12-19T05:42:38+00:00",
+      "summary": "Portare la gestione e il trattamento dell'epatite B e C a livello di assistenza sanitaria di base: dai progetti pilota all'ampliamento su scala industriale.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUmt5NnNtS0hkdXZJbko5cXRhRUVjc05uY2kySjloTGdvODFCalI0OVRGOVBZYWV0ZDZNSWhfbU9RdlIwdW93SDlxb0JOcnk3MFJVcllkMTdJREJIakJxY1lBcm4tdExfY0hFQllSSk5hYXdUWW5VUlJTcFlaUWxzVGFubFJWdEVIeFBac0Y1OTZHSEFwS1JiSjZYX1ZXSVRHazVhbHd5aE50Q3VNRWc?oc=5"
+        }
+      ],
+      "query": "epatite B"
+    },
+    {
+      "id": "debd65a28b5d",
+      "title": "Epatite B, tumore pancreas: le scoperte del 2026 per Science - INNLIFES",
+      "published": "2026-12-18T13:29:20+00:00",
+      "summary": "Epatite B, tumore pancreas: le scoperte del 2026 per Science&nbsp;&nbsp;INNLIFES",
+      "sources": [
+        {
+          "name": "INNLIFES",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6MVRJSkk5aUh3ZF9QdWhYWktMV2ZpdGhOVGFSaHhDR2Q2VDRkLXJJcXU3cDVzQkZ0ZzdOTC0tcVNuRUZoRGNvWHhVQTVBR0NXUUREbEp6X1VxUlZjSzFpTWpwQ3FZUGJKWm5FeVFfWQ?oc=5"
+        }
+      ],
+      "query": "epatite B"
+    },
+    {
+      "id": "06ce54ff4dbb",
+      "title": "Tieni sotto controllo l'epatite B prima che sia troppo tardi. - Vietnam.vn",
+      "published": "2026-12-24T09:53:37+00:00",
+      "summary": "Tieni sotto controllo l'epatite B prima che sia troppo tardi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44VFhFR1FUUVJFRFRJeExDemNmSWlJazJnWGxTWEkxUjlWWnBXQ05CMFdtLWU5T24yRk9Ga1JiWUpvdE4yTy1XbFdZWTBnQ0NicHcybjJRRVhENWpreEIyeU52SzR5WDA2ZXpvemdfSndsNGs?oc=5"
+        }
+      ],
+      "query": "epatite B cronica"
+    },
+    {
+      "id": "53a129c7cfeb",
+      "title": "10 scoperte scientifiche rivoluzionarie nel 2026: dalla rivoluzione dell'IA in matematica alle terapie contro il cancro. - Vietnam.vn",
+      "published": "2026-12-24T01:54:48+00:00",
+      "summary": "10 scoperte scientifiche rivoluzionarie nel 2026: dalla rivoluzione dell'IA in matematica alle terapie contro il cancro.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ1FrQjNlQ1ZYRlJKTlRqdGxud1RHRk45NTlvMUJUSC1rYTc0TFNHeWJIbW9vOVJuSnZXT1ZNUVNsUk5wekRRMTVzZHRYbV9iT1FKTGlSRTRjb2luV1E2ZGMtcjFzM1BWSDBSRFZxd3BHTTlXakFXalp6MlB4UjM4aVM3RWxuWFRpX1hlbHRSZi1MWkRxYTJoN25BOXFUNE1PUmpFb2I4NlVHUS1Ddjh2WC1QWXU?oc=5"
+        }
+      ],
+      "query": "epatite B cronica"
+    },
+    {
+      "id": "d4dca37306c2",
+      "title": "Science premia l’IA nella matematica: la scoperta del 2026 - Sbircia la Notizia Magazine",
+      "published": "2026-12-18T05:37:28+00:00",
+      "summary": "Science premia l’IA nella matematica: la scoperta del 2026&nbsp;&nbsp;Sbircia la Notizia Magazine",
+      "sources": [
+        {
+          "name": "Sbircia la Notizia Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeGZEZEFfSFMyUzFGRU1ON29udjdDZklRT2hmcGc3YTN2ZjBjTXBpRGlJYjRmbWhSSnBudmJfdzdUS3VqR05sRTZhZEZYQ1VTaDBQM1k5SXg0MFdkUHdEUnpwLUJfYmNTdTd3YmZuYjhuVnNCd0x1andVZWkybGx0TWs4eHUxdFFjOUhoTUFZeHBmZmtVV0FSbVRaNkpaSUM2Q1RMZUlLcVlWNlEwbXZ3aDlTeXpsZmE0T2c?oc=5"
+        }
+      ],
+      "query": "epatite B cronica"
+    },
+    {
+      "id": "a60d2aeadeef",
+      "title": "Strisce reattive per anticorpi anti-epatite C: domanda in crescita fino al 2035 con l’estensione dei programmi di screening - IndexBox",
+      "published": "2026-12-24T04:21:15+00:00",
+      "summary": "Strisce reattive per anticorpi anti-epatite C: domanda in crescita fino al 2035 con l’estensione dei programmi di screening&nbsp;&nbsp;IndexBox",
+      "sources": [
+        {
+          "name": "IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZFRqSEpMZ2p5amZKQ3QxSkFiUENpMnZGZnlhTWNocFNIRFJuX1ctWFJRQjhjdGVxOWh6QnY3WGl6QXRncHQ4WGJKU0RVMll2VVVYSzJ1eUl0TEs5WGVGU0RDek5VdVB4MzBFeEZ3OEk1RTI2bVdheXpITS1QODZLMkxqLU5pdE0ydmdEQzdER0Z0eUNWVlRxMFZaZXZzT2FYUTNWeGNuTU9wbDFZbE4wLWdrTzJLQ0RrRVpkNE91TS1RaURiQXotbF9uRVVmd0hVblB5eUVtN0ozQQ?oc=5"
+        }
+      ],
+      "query": "epatite C"
+    },
+    {
+      "id": "00ebbc8325d1",
+      "title": "Carica virale dell’epatite C dopo il trattamento: risultati SVR12 - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-23T18:21:12+00:00",
+      "summary": "Carica virale dell’epatite C dopo il trattamento: risultati SVR12&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeXNVUUdQYmZXTEZKSXpRbDNEaXV5RUNlVERGZ3FzMXI3alh1N0hWdnV6Nkt5Wk5kaVpDMVNPNnVxTG5aSHRzVkZraW9QQm1YMzBPNmpJOElraHd2aVd1MVBNZGZSSDBCN3NycEFxRmxZZy1oajVCeVpOU2o1dDMtVXk1VWJ0UnNLYzlEUm40ZFpXSlFMaGxubjF5MjZLSFBpeW1wa1hNUXpvbTg?oc=5"
+        }
+      ],
+      "query": "epatite C"
+    },
+    {
+      "id": "17f8f14e20fe",
+      "title": "Epatite C contratta durante la dialisi all'ospedale di Jesolo: Ulss 4 condannata a risarcire oltre un milione di euro - Il Gazzettino",
+      "published": "2026-12-20T08:38:29+00:00",
+      "summary": "Epatite C contratta durante la dialisi all'ospedale di Jesolo: Ulss 4 condannata a risarcire oltre un milione di euro&nbsp;&nbsp;Il Gazzettino",
+      "sources": [
+        {
+          "name": "Il Gazzettino",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkc2STQ2eW9HNXhDdnZBeXZPa3YzRG9MZjhEVW1QWGJPZ2h1R2RjcUJUS3UySGJlSHpEY1RyLUN1bTZUclFlNmhnZjN6SmRGOC1zRTN5ZmpTZl84RlM4REFzUWZ0ZmZnVm9OU0w2SmxuY3ZZQVhPY1BvQkVGdlBGWjg3bWlnd0dfWXlzZDNxRzFnd2VKa2xzMWloTDdUQmJkTHplZ0YyN2JVM2c4WHd1UFdrSEtZa182cVlr0gG2AUFVX3lxTE5ZMnppN21iWlVrUFFMbWpGYlVYdTM3YkxURHhtbi1NVHQ4QVBjTUJUbjY5Z2xxLUtRQ0JBSE9wS2pDWmRWby1DaHdGNFEzUG9uVUo2cm5ITDYzWkZzakF0dnMtX3QxZ09MalBObU5nZnR5Ry1nMzF0WTB5cF9USUJfN1hUTzhMNkNYOEZ4QUNSYXFNT0JwYWJPeVNJbWRmXzBFRDd3ZFpvX1h2eWE4bzV3NWhkcV93?oc=5"
+        }
+      ],
+      "query": "epatite C"
+    },
+    {
+      "id": "2320bee3522a",
+      "title": "Salute in movimento: l’Asl Avellino porta i Camper della prevenzione a Summonte - Orticalab",
+      "published": "2026-12-20T06:51:20+00:00",
+      "summary": "Salute in movimento: l’Asl Avellino porta i Camper della prevenzione a Summonte&nbsp;&nbsp;Orticalab",
+      "sources": [
+        {
+          "name": "Orticalab",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN2dDOG1sOEh3N3d6RHgxbEhBV25sTmFCVkpzdkYyMTZNMGI3Rnp2UElVY3BNWWRtdGpSanRQdGQ5Zkg3U0ltNFI5SU0teEc5R2lBdkhMcnF2dmMyb3NleUVPZ0tLbHJHZFJoQzY0dllpY3J0RmR6SVFNRGpMUHIzZVM3LVR1R2NpZGdtczR6aldPRm9zSEQ0VHk1WG1kMUdXMDRra3Zn?oc=5"
+        }
+      ],
+      "query": "epatite C"
+    },
+    {
+      "id": "8c5e67d1d05d",
+      "title": "Dove si scopre qual è il germe che ci fa ammalare - La Prealpina",
+      "published": "2026-12-20T06:15:00+00:00",
+      "summary": "Dove si scopre qual è il germe che ci fa ammalare&nbsp;&nbsp;La Prealpina",
+      "sources": [
+        {
+          "name": "La Prealpina",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTWlaTElMTUJ0M0xFWlIzZDRiWjEwZzF6cmptNElmalhiQVdQdkdnOFdrd0hkRDNWTUtmT1pmcnlnM3dsS2hqejNteC1RMjNIOTF2Z1VWVUhXV0duZmhkTW9lbDVXdHdBaWg1ZGlVYVpUOWItWk9ueFZwRHBkQXZacnFYaEZ4cUxnQ01PZlJBdUliSGNYTEFHc0I3dWVmbHM?oc=5"
+        }
+      ],
+      "query": "epatite C"
+    },
+    {
+      "id": "0d2d5b22e186",
+      "title": "Carne di maiale, perché non basta che sia ben dorata: gli errori di cottura che possono mettere a rischio la salute - Mondosanità",
+      "published": "2026-12-18T13:29:00+00:00",
+      "summary": "Carne di maiale, perché non basta che sia ben dorata: gli errori di cottura che possono mettere a rischio la salute&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZzVnX3ZOejY3aDg3MEpBMVBmSEUyc19IejZmaXQ0Z1BTbzJmRk1la3ZHeFFZM0pnaHBrT25vYjZGOFJDcG9uSmkxLUhmYldzUWRaWTNaZk5DWDFIaXRKbV9iN1c1OV9NSDdPckl5WE1sYmJHYUxzTzNmM3dBeDRhUmpjOExjRWU2RlhRR3ZMT1lRWm5ScE9aa1Q1QWdIV0RJMWwwVUhJcHQwUE1VcFF0aW1Wbkppbkd6a3BsUlNrcVRGWDVXajFTZVpwa0ZLMzNtcTN2dXA5eXRaZDVMY056cjl4R0RBZ2ZNT3VnU2ZVOGp3bWlsaGpJ?oc=5"
+        }
+      ],
+      "query": "epatite C"
+    },
+    {
+      "id": "828f93219c6b",
+      "title": "Salerno, appuntamento con la prevenzione delle malattie infettive - TuttoSanità",
+      "published": "2026-12-18T07:05:35+00:00",
+      "summary": "Salerno, appuntamento con la prevenzione delle malattie infettive&nbsp;&nbsp;TuttoSanità",
+      "sources": [
+        {
+          "name": "TuttoSanità",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaUgzdUVZalFVVUxwWlVzaXNQa2tFSmt5akVYWm54bWRIVW5GTU1QTHhuZGk1SHo4Y0l5TzVhaEhKUnVrUVlJUURiNXIyTUtOX01sOWhVUHZUSE9mTzhMcmhXUU81eG9tTjFKZExFalFtWTlHY2NzWE40bE83Vy1JdlFpVHlfMXNGZ0NZQjFvTDdrcnFGQmJ1eA?oc=5"
+        }
+      ],
+      "query": "epatite C"
+    },
+    {
+      "id": "3010d68a5c82",
+      "title": "I combattimenti nel Nilo Azzurro costringono più di 378.000 persone ad abbandonare le proprie case - Demócrata",
+      "published": "2026-12-23T15:07:21+00:00",
+      "summary": "I combattimenti nel Nilo Azzurro costringono più di 378.000 persone ad abbandonare le proprie case&nbsp;&nbsp;Demócrata",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPanlsWVREaEF4OC1hN3lrOFZTM2JObS1NQmVkbnRNR0VvdGFDT2dma2xGTFczVG9OTnplQll2eUNDNi02bEdfRENIcTVwZ1JSVjJwbTFlSVlLNzR1U0JtYXF0M2RzaVEzWnFoUVAycVJlMXRXcFlYcGEyRFo2LUJXYjdCOEVrbXgwWHA1N3RIZnpVclNBdUFFdkUyQ0FqVDBKN3JocDRUSUE5MGNQbl8xN1VlYVNBUE5vZThpRXdQUm1TM3hvQ3pWMDRQSVAwOUNEWjA0WmY0SWp3QdIB3wFBVV95cUxQRFlfWjVGZERUWGRIekpaVmd3eGg5ZFlraTdEdFdEaC0tYXZxXzlHNGdrMkhubExjbVBPZ1c3UWsyT3lPV1VvTmdkemw0UFhpTmpKd2JUTTkwYTZFVlBLVktFSTI5Wnp6czFadzRlTDRMREFhaVVtTUdRYjdOcnBCRUVtOE1FNUFJakdPZjdmdEVjR2xFNzZXR2dDZDNNZ2tteF9wRVhmQ3BDT3dvSDRmeEY4bXpQblh3M2tMN1VYTGkzRURpSFpicV9kaFhtQ1lyMHZMTWdDN0RqQTIxRzdV?oc=5"
+        }
+      ],
+      "query": "epatite E"
+    },
+    {
+      "id": "7f0c6a133970",
+      "title": "Morbillo, 47enne non vaccinato ricoverato al San Martino con una grave epatite: è il 22esimo caso da fine estate - Lavocedigenova.it",
+      "published": "2026-12-22T15:57:29+00:00",
+      "summary": "Morbillo, 47enne non vaccinato ricoverato al San Martino con una grave epatite: è il 22esimo caso da fine estate&nbsp;&nbsp;Lavocedigenova.it",
+      "sources": [
+        {
+          "name": "Lavocedigenova.it",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQMnpiM0Y2WFBRNkFJVWZsME9uS1FTaHdUaWg3c0hOcTVNUUJiUGNRa2FDQjZVbmpzRmhNTUJ3WkJLREs3clBEaE8wZlQ0M09rNFg5Rk45bkM1MjVqOWIzaHBuaGloZlZMVV91V0RJZjNWWnRHWXB2b21SaEpwVEdNUElIYWdSUXNSVEUwYXc0YUZtUTJYYmxSS1RQTHFiVUdYaC1aQ0p5X2Q0V0diUnZua0xBdjRkMzdkUW02RTlFSkRFdDZQNG16eWVXVnIybTZ5YjVIVU9IcXl0cUtsWEswbXdFcVZORFpuajloYjBYQ084RzBlWWNVdFh1aHZyZnJiUTk3VUh5Z092M2ExakpGYklHVdIBhgJBVV95cUxNck1GQ2MtUzY3ZWszNFJReXB3OXZyeDVnT1MzUEhpcC1PaHd0alhpMWs2OU54ODA5RmFTWElTTzlmSXoxdXdrVUR2ZFBEaUo4ZXhjSzQ1NTgtbE9PYnN3bTJ5OUlwQmtoV01oRVU3T1BHVl9RWXlMb3JJN0JIcHh5MXBXVEZlOW8xVXF6YzdBSkR1dTcwTXAzNHNDZWNjdE5lUGxUT0lPa3BXZ3l6RkRidlpEYlVmMXF3MTZrbzVKdGlrMjhlMGhWeWVQR1NsbnFlQ0hPOHNiVlk2cVZLZ0NTQUE5N3gyUjRLRkNTOE9Nci1nU253SjV6TzVQODRmZWxBN3NmY1l3?oc=5"
+        }
+      ],
+      "query": "epatite E"
+    },
+    {
+      "id": "85f545134cc9",
+      "title": "Addio all’infettivologo Contini: \"In prima linea dall’Aids al Covid\" - Il Resto del Carlino",
+      "published": "2026-12-20T05:43:02+00:00",
+      "summary": "Addio all’infettivologo Contini: \"In prima linea dall’Aids al Covid\"&nbsp;&nbsp;Il Resto del Carlino",
+      "sources": [
+        {
+          "name": "Il Resto del Carlino",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZi1JN2U5c0RzSzVvNGRVeWlacy10eTdOUXF1aDR0VHgtang1Rk1ab3ROUG9jcmh5QUV6WkNvUDRtNDkzY05mdUJfX3Rqa0RVRzhxSXJnVVVEQVk4QUtiY2xkaGs2MDFpUHNqWG5FdGpmdDdJMTgxOUNVS3RYcnhJTVpQV0lrbWMtVUlNdkxlMVo0V0ljT0d3MnlrTQ?oc=5"
+        }
+      ],
+      "query": "epatite E"
+    },
+    {
+      "id": "62e55d09de1e",
+      "title": "Influenza, nuovo vaccino a mRNA: cosa cambia dopo i 50 anni - Pazienti.it",
+      "published": "2026-12-19T08:31:00+00:00",
+      "summary": "Influenza, nuovo vaccino a mRNA: cosa cambia dopo i 50 anni&nbsp;&nbsp;Pazienti.it",
+      "sources": [
+        {
+          "name": "Pazienti.it",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOWgxeGdLOFhMeTk2Z1ZKZEZkc3JZQ1pEeHdoVWR5eXp2SjRSQTJJOG1hd29IVXEyMVFBaVJCbngzSGNqSm9qX3l4NG1URHUxcjNac2UtejhUcUY1SUVXaW5seWxJRmFFdmRpUzNKZ01ZamMyTDh3b2RqM3d3TWNWalZURmotUVoyMXhJTjdUM1MyVU1abWlleVYwVk1TZFFzYThFYjBXV2Q?oc=5"
+        }
+      ],
+      "query": "febbre tifoide"
+    },
+    {
+      "id": "e31ccd1eec73",
+      "title": "L’Aquila, donato un nuovo capillaroscopio al reparto di Reumatologia del San Salvatore - Notizie d'Abruzzo",
+      "published": "2026-12-23T14:49:20+00:00",
+      "summary": "L’Aquila, donato un nuovo capillaroscopio al reparto di Reumatologia del San Salvatore&nbsp;&nbsp;Notizie d'Abruzzo",
+      "sources": [
+        {
+          "name": "Notizie d'Abruzzo",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM0ZTeDB1eDlNZnpRY2I0T0ZWMzFRVjBwV3phdDM0eFozX2FrNEp5QTBxUDlYM2VMY2g2Q01ZdUF3Z0dhTm9VXzBrc2p4Wlk4Z2VGVXZDRlVCclE2RlZScHhldmVVcTluSXZsRDVCbEw1eGY0SVNCa08zVW5pWW0teUVPYjNpV2dCb1l5dmVlSml3a1NJZFNlVC1WNmZ0RzRXczFkNk04UmlSVU8xODhPQTBnVVRtTkFyazV2N2drY0p4M01WX29nVFlPMVFpcmdLYnc?oc=5"
+        }
+      ],
+      "query": "fenomeno di Raynaud"
+    },
+    {
+      "id": "f831323129b5",
+      "title": "L’Aquila, donato un nuovo capillaroscopio alla Reumatologia del San Salvatore - ConfineLive",
+      "published": "2026-12-22T17:20:00+00:00",
+      "summary": "L’Aquila, donato un nuovo capillaroscopio alla Reumatologia del San Salvatore&nbsp;&nbsp;ConfineLive",
+      "sources": [
+        {
+          "name": "ConfineLive",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcnl6UFlmaGladW0wVkpfYXg1b1FzNUpWWXQ2clR6Q2R6U09SVjZ6dDRwZnZQRTRZemNDVXJibG93LVJQaTQ2UTdkWE9DWFkwb3JvNDZFaFlka1RBZi1QcnVPdXpwLTB0R0NwZXg3Wk9BZEg2Vng0WXRSRm5jTVFQcEpXbjZkZDNEVkFQbUNqWXVsRzlkbTh3SmIwYkpxeUhCcTUxeWVR?oc=5"
+        }
+      ],
+      "query": "fenomeno di Raynaud"
+    },
+    {
+      "id": "632c4818260f",
+      "title": "L’Aquila, nuovo capillaroscopio per la Reumatologia - Abruzzo Sera",
+      "published": "2026-12-22T15:06:29+00:00",
+      "summary": "L’Aquila, nuovo capillaroscopio per la Reumatologia&nbsp;&nbsp;Abruzzo Sera",
+      "sources": [
+        {
+          "name": "Abruzzo Sera",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYTVRVHIxX0tMb3h3Z0xJZnRjNGttM0ZYR0lzeXg3MkhrdVZYdW1aV3h3OEhaSDdzbzEwQVVJVC1tc3RreklpbzZDQjY1enBtalB6M29HajZXSWI2VjJmNnhZOU1QaUJidVRqVGJvb1J4Szd6SVo2ZlBmY2lUeHJaOXBFOW1pbFJ4?oc=5"
+        }
+      ],
+      "query": "fenomeno di Raynaud"
+    },
+    {
+      "id": "7adbf6fe7f29",
+      "title": "L’Aquila, donato un nuovo capillaroscopio alla Reumatologia del San Salvatore per la diagnosi precoce delle malattie del connettivo - Terre Marsicane",
+      "published": "2026-12-22T14:40:43+00:00",
+      "summary": "L’Aquila, donato un nuovo capillaroscopio alla Reumatologia del San Salvatore per la diagnosi precoce delle malattie del connettivo&nbsp;&nbsp;Terre Marsicane",
+      "sources": [
+        {
+          "name": "Terre Marsicane",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaVNMeXhOZlA4MFJtamxuejU1R21Qb3loUUllRmh4WFlUUzFkUFUzRUp3R0NPMTFHbmVuNEgwTTlPbDFWY3FFQlVkZmFrR1J2RW5FZW1KUWRINTZoQ1Btd1Vkbkg5NF8wSlo4WXd6cS03VmpHSHE4djlRTWlBS3AwZXp5QUpPVHZpSGFUVm02Zk8tRVpfaEE3cXZnYnA3dmswY2w2YTEydTI?oc=5"
+        }
+      ],
+      "query": "fenomeno di Raynaud"
+    },
+    {
+      "id": "b6d8ff2bd007",
+      "title": "Ospedale San Salvatore, nuovo capillaroscopio per la Reumatologia - Il Capoluogo",
+      "published": "2026-12-22T13:32:00+00:00",
+      "summary": "Ospedale San Salvatore, nuovo capillaroscopio per la Reumatologia&nbsp;&nbsp;Il Capoluogo",
+      "sources": [
+        {
+          "name": "Il Capoluogo",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNHhrWndUbUtMbVdVSXoyWHQwQ3k3a1RSVEtQZ3Y3SE83NTAxaDVNRU9KUVFUN2tKNnFqdTZnY19HVkRQdjMyMmFiSXh6ZVN6bGpUR1hYbldoT0tycDVOM1BFU2JyTnFGOWlvQUZYWUJBNVFEaFRhSlp1QnRrX2xabGlRZzNLaGs0d0ZZVjJBRDNFRzMxZ2FFQXhyX0RRemZtcVlfUlBB?oc=5"
+        }
+      ],
+      "query": "fenomeno di Raynaud"
+    },
+    {
+      "id": "31ff313e0ebb",
+      "title": "Donato un capillaroscopio alla Reumatologia dell'ospedale dell'Aquila - ANSA",
+      "published": "2026-12-22T12:24:00+00:00",
+      "summary": "Donato un capillaroscopio alla Reumatologia dell'ospedale dell'Aquila&nbsp;&nbsp;ANSA",
+      "sources": [
+        {
+          "name": "ANSA",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxORDdUNS1PeGxsTEtKYTRIM1A4WHVMUTVxWXU1SWVydVBEX191Nm1BOG53TUNFdkJpcU55eVI3S2I3WFd4SlU0bGpmNXBuMVlBS3F2RVNnd1Qya1d6UnhPcVlQdkFPMFJ4a0Q0dDdzTXBFdktDdDl4VWpDalNUYkE5Mk1lNFpVN0taWmhJQS1tUFBVMWFqUkQzdW9XTTI1bzFSdnQwQU9mamxBU3pRWFJPVDViRGZXZnh3NHUtTWdwMFNOVUUwQ3JaRWNwVG9pT1dVMi1iYzMxd05sMnl2Z2s4ZFVIV2xhY21nTEdZaF9jdm9tNUlaSlo2ZTJ4bUJDVEnSAYQCQVVfeXFMT0V1N3R4cE9GT2Q3QUota3ZPeXBJcF9CWU9fZ2JBQ1Y4aEFuS0NfT1V5VHEyUGVfaC12U2dnbUNBZkpXdnBkYUxVLXQ3cG5vQjhVaTEtbXpZV0NZRlJjc0FOMjRzQkRNTnVzZDE1QUs1NVBVaGstZkJVdXdqUEdzc3pUVnFtbTl5RHEybzlmUUlBLVExRDBYNGlPdnBnVVdCMGtkY0IwMU83XzBCYVdNUGotWUppU05vZXNsZURxZGRMV29oZnpCSVJQTHdXWmZ1NUFCbTR0TXZmNVBCVGtURGNxVTY4MHE2NENfNXJxNU5JN3l6N0ZPUlMySURXUjFRM3l4X1E?oc=5"
+        }
+      ],
+      "query": "fenomeno di Raynaud"
     }
   ]
 }
