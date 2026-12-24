@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Denosumab. 2 indicazioni previste."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Notizie su Denosumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Denosumab?">
-<strong>Denosumab</strong> conta attualmente <strong>14 notizie</strong> e 2 indicazioni previste.
+<strong>Denosumab</strong> conta attualmente <strong>15 notizie</strong> e 2 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Questa pagina combina le indicazioni previste dall’IA per Denosumab con le ult
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (14)
+## Notizie correlate (15)
+
+### [La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxOOXR1cFpkVk1YRTl1U0kyeGZ3MngyQzFzb0xxOEs5dWJ0MU42QjlQQm5rZHROT1Y3SDgtRDVsMkFkYklrTU83bDN1cndONE5xeFJDbnczdy1wazljeklSOVI5S1NuUzlpcS11S1BmOVR3VXRJMXlrbEhCZmg3REZjZ1NvTEN3cko0eDBqdlF0bXc3cnNjZXhZNWlxbk5pRkhEOHFwRGpuaXNJaU50Q0RHWk5Ca0ZvYm50cHc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">retinopatia diabetica</span>
+
+<span class="news-basis">Collegamento: “retinopatia diabetica” → indicazione prevista «diabetic retinopathy» (L5)</span>
+
+Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxOOXR1cFpkVk1YRTl1U0kyeGZ3MngyQzFzb0xxOEs5dWJ0MU42QjlQQm5rZHROT1Y3SDgtRDVsMkFkYklrTU83bDN1cndONE5xeFJDbnczdy1wazljeklSOVI5S1NuUzlpcS11S1BmOVR3VXRJMXlrbEhCZmg3REZjZ1NvTEN3cko0eDBqdlF0bXc3cnNjZXhZNWlxbk5pRkhEOHFwRGpuaXNJaU50Q0RHWk5Ca0ZvYm50cHc?oc=5)
+
+---
 
 ### [La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWcxejF2dk5SMERrVnFjVVpiMV9ZYk4ybnZyUmFGeGFYd09FNGFfb1FLOTNLZElYSG1hMzZnTGJSSFhGMERoN2JWS2UzNXZSSGRZVzlxc2R4Q1hRLURYRHl5TDM4M2E3eGZoZE90NEFVanBxMmxYQjQ0d3JOUUVqdll5WElGeTF3VG1Ja1k0bGtLNk16WWRQa1RZTVpQOFZydldLTUQydllXU3pYei04eDAxTHRkSGNWSmc?oc=5)
 

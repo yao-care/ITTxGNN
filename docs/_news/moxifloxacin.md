@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Moxifloxacin. 9 indicazioni previste."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Notizie su Moxifloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Moxifloxacin?">
-<strong>Moxifloxacin</strong> conta attualmente <strong>48 notizie</strong> e 9 indicazioni previste.
+<strong>Moxifloxacin</strong> conta attualmente <strong>50 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Questa pagina combina le indicazioni previste dall’IA per Moxifloxacin con le 
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (48)
+## Notizie correlate (50)
+
+### [Polmonite, lo Spallanzani prepara un progetto con i medici di famiglia](https://news.google.com/rss/articles/CBMipgFBVV95cUxQN2pLVzA3SzBaTmV4VGxteTBGXzdMWGJ3d3dIWmdDRFk2R2tXTDRpZGY2TXM5dDJBZmxLNllzRG5HbVB6OUVDMENEZ3g5Z0RxSFUtaDYxT25YVUU1NjZnZkdpeFlDWWlwZXUtcEFmamZlLThTbnVMRGVRNjJaa2pCQlRWMkE4WFdGbjc1b2RzSTFScjQzWFAwVzNGYnNiRlI1dUd3Wml3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [RadioRoma.it](https://news.google.com/rss/articles/CBMipgFBVV95cUxQN2pLVzA3SzBaTmV4VGxteTBGXzdMWGJ3d3dIWmdDRFk2R2tXTDRpZGY2TXM5dDJBZmxLNllzRG5HbVB6OUVDMENEZ3g5Z0RxSFUtaDYxT25YVUU1NjZnZkdpeFlDWWlwZXUtcEFmamZlLThTbnVMRGVRNjJaa2pCQlRWMkE4WFdGbjc1b2RzSTFScjQzWFAwVzNGYnNiRlI1dUd3Wml3?oc=5)
+
+---
+
+### [Polmonite, dal primo sintomo al ritorno a casa: serve una cura continua](https://news.google.com/rss/articles/CBMivAFBVV95cUxNclMzUDZRSE1OX2xENy1IWHBfa2NBU3Zza0puNjAyOVVSeVBKNzBST0YydFU2cHNkaHRaWEE5VG1DX2h5REl6a3JjV3ItVHotcmRrU0hnNzhId0JqYm92RWNKanJKZ3Z5RmFfTDMybWNCTk5hUGpOMUh6a1NzUkRHb3hVd2pveDIyZ09felhTbm1VSXE2VWFhcVlLNmRLc1F6S3NhOTVyNDViUl9iZkpoYUZwOF9TcGNDV2VScg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMivAFBVV95cUxNclMzUDZRSE1OX2xENy1IWHBfa2NBU3Zza0puNjAyOVVSeVBKNzBST0YydFU2cHNkaHRaWEE5VG1DX2h5REl6a3JjV3ItVHotcmRrU0hnNzhId0JqYm92RWNKanJKZ3Z5RmFfTDMybWNCTk5hUGpOMUh6a1NzUkRHb3hVd2pveDIyZ09felhTbm1VSXE2VWFhcVlLNmRLc1F6S3NhOTVyNDViUl9iZkpoYUZwOF9TcGNDV2VScg?oc=5)
+
+---
+
+### [Influenza e Covid, attenzione alle complicanze: “Riconoscere presto la polmonite” - Radio Colonna](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNE1FUVNNX0E2aUoxQ285eklOVmo3Vm1SSVRJUGx3OXFUX3VnY19FNnRQY2piaFVzcUJfa1FMR2RoTWE0QWZDTDlxQTlsVDZRMFhaQi1yZExlVTJsejhFR0JJSmtNZ1oyeW96NDBiSXJvR3NHRDJndXhTNG9TSDRsTzhvUEdVUTRMb090SzFfNnNxVm5YSk50MFBob3FFMHNFc283ZmliWGxqdFAxdFdUTDNXSVJlN2lnZzJXQlJGQmVJT09lNW5V0gHHAUFVX3lxTFA0TUVRU01fQTZpSjFDbzl6SU5WajdWbVJJVElQbHc5cVRfdWdjX0U2dFBjamJoVXNxQl9rUUxHZGhNYTRBZkNMOXFBOWxUNlEwWFpCLXJkTGVVMmx6OEVHQklKa01nWjJ5b3o0MGJJcm9Hc0dEMmd1eFM0b1NINGxPOG9QR1VRNExvT3RLMV82c3FWblhKTnQwUGhvcUUwc0VzbzdmaWJYbGp0UDF0V1RMM1dJUmU3aWdnMldCUkZCZUlPT2U1blU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Radio Colonna](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNE1FUVNNX0E2aUoxQ285eklOVmo3Vm1SSVRJUGx3OXFUX3VnY19FNnRQY2piaFVzcUJfa1FMR2RoTWE0QWZDTDlxQTlsVDZRMFhaQi1yZExlVTJsejhFR0JJSmtNZ1oyeW96NDBiSXJvR3NHRDJndXhTNG9TSDRsTzhvUEdVUTRMb090SzFfNnNxVm5YSk50MFBob3FFMHNFc283ZmliWGxqdFAxdFdUTDNXSVJlN2lnZzJXQlJGQmVJT09lNW5V0gHHAUFVX3lxTFA0TUVRU01fQTZpSjFDbzl6SU5WajdWbVJJVElQbHc5cVRfdWdjX0U2dFBjamJoVXNxQl9rUUxHZGhNYTRBZkNMOXFBOWxUNlEwWFpCLXJkTGVVMmx6OEVHQklKa01nWjJ5b3o0MGJJcm9Hc0dEMmd1eFM0b1NINGxPOG9QR1VRNExvT3RLMV82c3FWblhKTnQwUGhvcUUwc0VzbzdmaWJYbGp0UDF0V1RMM1dJUmU3aWdnMldCUkZCZUlPT2U1blU?oc=5)
+
+---
 
 ### [Polmonite, riconoscerla in tempo per curarla meglio: il nuovo progetto dello Spallanzani con i medici di famiglia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd2NMUlRDc29oYVQxOHB0Q3VqTWg3bmRGMFp5U2hJV3VlV2EwNFIyUVhsb0E0OHFJemVTUHZyUWgtdWRXXzhCLVRJSmpnQzg0TVdIbkxxTVJyYWpTUnIyWUJ1eEMzNl9fYkxiam9sdmRPcC1nb2VsRjdsNXJ5M3RWSHZVRjdaMUxHQUpnVWhELUhyNHdWdUhTc01uUThRbzdYVHJpNG40Vk4ySmZwZkd2RVVpTEU4ZmQ0YmxUdWdna3prNXRQaVoxUUxaNkx0bVZUc0tWZmJDZGtnN2xaU0tUUk9hRnFwS2hFWkVV0gHzAUFVX3lxTE8zYnBMSXZUVTVjOWNxc1ozUkxlQlktbWpyZS1JRTc0OHo3bWFwLVBKZ2lqZWdaVmdNMW10dWZfMTBpR3NRTHd5Mlg4Sms1alQ5UkRSN0Y5UzlfaVNSdm1TdnZ0WmVnVVVydWNITy13U1NTZlRsR2kwc0pNb0JBY3VodjJzTm90Y2VqUWwwZjVyTTFrMTBoUEVNZkllZ3ZGNFBEd3lTSEZiODY2SDJSSU9jTmt5d0c5anlKclE2UTJ2VTlfeER5X0xYeVZrdGF0ZDY0VFZNRTBqV29hRHRMeUFaYnhoRWtDMFEyeVM4OXEwUWVrUQ?oc=5)
 
@@ -50,6 +80,26 @@ Questa pagina combina le indicazioni previste dall’IA per Moxifloxacin con le 
 <span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
 
 Fonte: [MeteoWeb](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd2NMUlRDc29oYVQxOHB0Q3VqTWg3bmRGMFp5U2hJV3VlV2EwNFIyUVhsb0E0OHFJemVTUHZyUWgtdWRXXzhCLVRJSmpnQzg0TVdIbkxxTVJyYWpTUnIyWUJ1eEMzNl9fYkxiam9sdmRPcC1nb2VsRjdsNXJ5M3RWSHZVRjdaMUxHQUpnVWhELUhyNHdWdUhTc01uUThRbzdYVHJpNG40Vk4ySmZwZkd2RVVpTEU4ZmQ0YmxUdWdna3prNXRQaVoxUUxaNkx0bVZUc0tWZmJDZGtnN2xaU0tUUk9hRnFwS2hFWkVV0gHzAUFVX3lxTE8zYnBMSXZUVTVjOWNxc1ozUkxlQlktbWpyZS1JRTc0OHo3bWFwLVBKZ2lqZWdaVmdNMW10dWZfMTBpR3NRTHd5Mlg4Sms1alQ5UkRSN0Y5UzlfaVNSdm1TdnZ0WmVnVVVydWNITy13U1NTZlRsR2kwc0pNb0JBY3VodjJzTm90Y2VqUWwwZjVyTTFrMTBoUEVNZkllZ3ZGNFBEd3lTSEZiODY2SDJSSU9jTmt5d0c5anlKclE2UTJ2VTlfeER5X0xYeVZrdGF0ZDY0VFZNRTBqV29hRHRMeUFaYnhoRWtDMFEyeVM4OXEwUWVrUQ?oc=5)
+
+---
+
+### [Polmonite negli anziani e nei fragili, allo studio un modello condiviso tra Spallanzani e medici di famiglia](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNU214dHg4YVZGeUQ1Q1J2RmJYTXk1bkdobXQtdkEtNGtDU0F0LUUydnd4dERRM19NZEVxdU5TQllYTXZ0TnVwMW5VYmpBTzVGOGxBS3lROVZMZENWdjE5RlFmcG41NFRWUEVxNmQ0a1BWdXRTdllBcGpfZkpTTHlmeUFkOWU1VEJxMDNrdXo3Q3NMeFVuVk9ja25zckpDZkYyMk9zTkE1WUc2VXE4LXpuM3p0ZnNVbHFQcXp1V3hvQW1JTDljaV91ZzhHcEx1QTlHUE9LX3hwajRZSGF4TzF3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [insalutenews.it](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNU214dHg4YVZGeUQ1Q1J2RmJYTXk1bkdobXQtdkEtNGtDU0F0LUUydnd4dERRM19NZEVxdU5TQllYTXZ0TnVwMW5VYmpBTzVGOGxBS3lROVZMZENWdjE5RlFmcG41NFRWUEVxNmQ0a1BWdXRTdllBcGpfZkpTTHlmeUFkOWU1VEJxMDNrdXo3Q3NMeFVuVk9ja25zckpDZkYyMk9zTkE1WUc2VXE4LXpuM3p0ZnNVbHFQcXp1V3hvQW1JTDljaV91ZzhHcEx1QTlHUE9LX3hwajRZSGF4TzF3?oc=5)
+
+---
+
+### [Covid. Bassetti a Radio2: "In ospedale abbiamo ricoverati con la polmonite esattamente come nel 2020. Basta cattiva informazione, vacciniamo subito i nonni e aprite le finestre durante i cenoni" - Secolo Trentino](https://news.google.com/rss/articles/CBMizAJBVV95cUxQNDVCcFhqWjFlQ29WcUhFN3VVYVJoMmZTYmtyT05ObVJuYjlSNWpQaE05YmhZQmhhRWNOSE1mc2ROdExMOGQxWWt6eWNuR2EwNmhKOGFMbnA4aWtVa0pOYng5dE1qeWNHU1p3OTE3cms1blRFR2s2TkVzS3o1QzA5aDhUT1NLTHNkTDNGdUQtUW41bDlCV3lQZ2dqbXo3REg0OFBXb2M3dkZqdl9uUWkxU2hkY01oX051SXBuRm5wNnB1N1NLd1AwVW9IN2NvenZlSHRnT0xFWnFQMHlmMWFkdTQ5US1ObVRRNnY2RWhMRXVQNkpGZ1BhN2sxQ0t6N3R2S2M4NlUyME8tYmM4RDR4Y3p3eGZTX1JQTm9WdUFCc3NHaHlqcUxncnlZYm9BcVVmRWVqRklhUmw1TG5CMWd0S0FmZEFYWHdxczBFaQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Secolo Trentino](https://news.google.com/rss/articles/CBMizAJBVV95cUxQNDVCcFhqWjFlQ29WcUhFN3VVYVJoMmZTYmtyT05ObVJuYjlSNWpQaE05YmhZQmhhRWNOSE1mc2ROdExMOGQxWWt6eWNuR2EwNmhKOGFMbnA4aWtVa0pOYng5dE1qeWNHU1p3OTE3cms1blRFR2s2TkVzS3o1QzA5aDhUT1NLTHNkTDNGdUQtUW41bDlCV3lQZ2dqbXo3REg0OFBXb2M3dkZqdl9uUWkxU2hkY01oX051SXBuRm5wNnB1N1NLd1AwVW9IN2NvenZlSHRnT0xFWnFQMHlmMWFkdTQ5US1ObVRRNnY2RWhMRXVQNkpGZ1BhN2sxQ0t6N3R2S2M4NlUyME8tYmM4RDR4Y3p3eGZTX1JQTm9WdUFCc3NHaHlqcUxncnlZYm9BcVVmRWVqRklhUmw1TG5CMWd0S0FmZEFYWHdxczBFaQ?oc=5)
 
 ---
 
@@ -490,36 +540,6 @@ Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUlZMcFNBdW
 <span class="news-basis">Collegamento: “broncopolmonite” → indicazione originale</span>
 
 Fonte: [Il Gazzettino](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVJ3ZkJBRGNYb05ScU5GNmtnSFc5NEI0TFVyc0RUaWNiRnVud1lxeEl1aTRhMS1rMXFPMmJKVFAyZ29yNGk4MGFjQW9MTldJT2dqMjVsQ2RRcEttczV3QmItNGRUNGp5V1J2NnBldXVnSEJsel95QlZSODBrN0lHZnhLVFBYakpaUHZCY0dEMVNMQzE4TVc5R3dIVGJXblpjaDdBSFRiMk9tZ9IBpgFBVV95cUxOb09tQklJbDE4aVhCdG9vY0hZN2FLcG9ldTZNbUFhblhMSk82U2FQeHRfM3ByNFF4QXlLUlVkVEdCNS1tM1N4eXNSbDc3U2stWU14M0VXdjc5a1dNUHFDSHYxSVdsMS1icGQtM3U1VXFoVU5od0phT0dSZG1rN3MyMDVucU9CbjRaTlVNSVpTd2VBNHVldnM4TkttMnVBYVZKdU1xUFZB?oc=5)
-
----
-
-### [Rodello, la musica dei Mistral per la ricerca sui tumori del sangue: il concerto per l'Ail](https://news.google.com/rss/articles/CBMivAFBVV95cUxPTDNJOTNYRmtVNGdvVzQ1bzNNaVVkbVlCaWRTWGJYQ2x6VWFHWFd0MGRHdGJCeHhfdEZjV280MVZDVUhYZ1lIc01abkhPLWFDWDIzXzQxTHRZY1hOY0RUQ1pGUHNaZTBtTktwV0JISW1aUmItUnl1MzItNEs2X3k1V196WHpjRzZ2TExCMlZhaXk0eHZCSVFnN3c2MlRiVnF5QVlXa0dfa0Z2TG1pVWp1cUpyQmpWaFFJajB6cg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">tumori del sangue</span>
-
-<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
-
-Fonte: [Cuneocronaca.it](https://news.google.com/rss/articles/CBMivAFBVV95cUxPTDNJOTNYRmtVNGdvVzQ1bzNNaVVkbVlCaWRTWGJYQ2x6VWFHWFd0MGRHdGJCeHhfdEZjV280MVZDVUhYZ1lIc01abkhPLWFDWDIzXzQxTHRZY1hOY0RUQ1pGUHNaZTBtTktwV0JISW1aUmItUnl1MzItNEs2X3k1V196WHpjRzZ2TExCMlZhaXk0eHZCSVFnN3c2MlRiVnF5QVlXa0dfa0Z2TG1pVWp1cUpyQmpWaFFJajB6cg?oc=5)
-
----
-
-### [Tumori del sangue, vivere vicino a siti contaminati può aumentare il rischio nei giovani adulti - Sanità Informazione](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNldxQzRQSVkxa3BrbDFMWVJia2pDdHg0MEJ2bzdWSkRfOU1GZHAyYmlpaUZDVlNwWkNtNU1MMmJhVkFDb0VwcXdsMXdKOWpQdEhzbV94WFFRUkxiek1BUlVnTVZGYXZIZnc4ZUljaTg0SmJpMDB3T3lRMlNqU2ttNXR5ek5vai02SmhCeV9rbDZKbmhNbGFqRjIxRVlMc0t6LUc5bkdLTFhFcXVKZkdUUWVZODBsUzJUbVFCaFVVVFVPVnVjaklieQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">tumori del sangue</span>
-
-<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
-
-Fonte: [Sanità Informazione](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNldxQzRQSVkxa3BrbDFMWVJia2pDdHg0MEJ2bzdWSkRfOU1GZHAyYmlpaUZDVlNwWkNtNU1MMmJhVkFDb0VwcXdsMXdKOWpQdEhzbV94WFFRUkxiek1BUlVnTVZGYXZIZnc4ZUljaTg0SmJpMDB3T3lRMlNqU2ttNXR5ek5vai02SmhCeV9rbDZKbmhNbGFqRjIxRVlMc0t6LUc5bkdLTFhFcXVKZkdUUWVZODBsUzJUbVFCaFVVVFVPVnVjaklieQ?oc=5)
-
----
-
-### [Le Stelle di Natale AIL tornano ad Asti: tre giorni per sostenere la ricerca sui tumori del sangue - La voce di Asti](https://news.google.com/rss/articles/CBMilwJBVV95cUxOWG5OX3V5VGNrdHVYbHdqdFY3eUpIeGYwcVhsOFlyejl1cUN6dXN5VkdRNVhpV29ERFVhTld1aVNoaURYcmFnRy1Qbi05ejIyZDZLYXdSYi1nQkFpdWloeHk4cDhXYUh4OHFVSm9QdkFfd2lQVnFDZzBseXFmeUdsTWNJUFJYZjl6Rk9rVUM3TnMtd2tuUnc0eGdIOHJFcTdKUE9pTWcxeHNPX0g4d1V3MW5PYzJwRktjbFpDWlcxM2wtdktUWl9aUDAzR2ZDNTljVkpIeld3eGtxZmJleTFWZ21NaTNTaHVJaC1YbUpFMWU0bGxfbFdkRHp3M3Z1VmFlQVdQNGgzbDVmc2RpWXE1alRaY0xYR03SAYoCQVVfeXFMT2RMaGh3dE1BUVJaRDdqMlh3TkcxendFelA0Zm1pV2hEOXNfbGRrNVAzNzhWZmIwWFA4RzZNbnlSRmpJODNjZjIwd1RGTVo1NFBUVzFPY0ZJdlJ1TlZnYkhWV0hjMDRSLXJqT1g3OWZjdEQzRTl2UmI5b0w1b0VpVHM0UnJjaHgyS0pTZ2NvVThBTHc3U2NXcFY4OVYza3ZZaWlidllRUldRdXljX1lEdU9GTV84b3BxZTZ0S3ZmRk16WWZEeURESUhMUEZ2dWhGQmtTUjIxMnZZRWthUkl0U2h3QTVyZWhPcVIyZG1KdXFFX2ZzdXFMZHNVUDBrSnpTR2drNDlhMlBYN0E?oc=5)
-
-2026-12-02 <span class="news-indication-tag">tumori del sangue</span>
-
-<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
-
-Fonte: [La voce di Asti](https://news.google.com/rss/articles/CBMilwJBVV95cUxOWG5OX3V5VGNrdHVYbHdqdFY3eUpIeGYwcVhsOFlyejl1cUN6dXN5VkdRNVhpV29ERFVhTld1aVNoaURYcmFnRy1Qbi05ejIyZDZLYXdSYi1nQkFpdWloeHk4cDhXYUh4OHFVSm9QdkFfd2lQVnFDZzBseXFmeUdsTWNJUFJYZjl6Rk9rVUM3TnMtd2tuUnc0eGdIOHJFcTdKUE9pTWcxeHNPX0g4d1V3MW5PYzJwRktjbFpDWlcxM2wtdktUWl9aUDAzR2ZDNTljVkpIeld3eGtxZmJleTFWZ21NaTNTaHVJaC1YbUpFMWU0bGxfbFdkRHp3M3Z1VmFlQVdQNGgzbDVmc2RpWXE1alRaY0xYR03SAYoCQVVfeXFMT2RMaGh3dE1BUVJaRDdqMlh3TkcxendFelA0Zm1pV2hEOXNfbGRrNVAzNzhWZmIwWFA4RzZNbnlSRmpJODNjZjIwd1RGTVo1NFBUVzFPY0ZJdlJ1TlZnYkhWV0hjMDRSLXJqT1g3OWZjdEQzRTl2UmI5b0w1b0VpVHM0UnJjaHgyS0pTZ2NvVThBTHc3U2NXcFY4OVYza3ZZaWlidllRUldRdXljX1lEdU9GTV84b3BxZTZ0S3ZmRk16WWZEeURESUhMUEZ2dWhGQmtTUjIxMnZZRWthUkl0U2h3QTVyZWhPcVIyZG1KdXFFX2ZzdXFMZHNVUDBrSnpTR2drNDlhMlBYN0E?oc=5)
 
 ---
 

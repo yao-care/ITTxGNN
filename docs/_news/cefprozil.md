@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cefprozil. 10 indicazioni previste."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Notizie su Cefprozil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cefprozil?">
-<strong>Cefprozil</strong> conta attualmente <strong>28 notizie</strong> e 10 indicazioni previste.
+<strong>Cefprozil</strong> conta attualmente <strong>33 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Questa pagina combina le indicazioni previste dall’IA per Cefprozil con le ult
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (28)
+## Notizie correlate (33)
+
+### [Polmonite, lo Spallanzani prepara un progetto con i medici di famiglia](https://news.google.com/rss/articles/CBMipgFBVV95cUxQN2pLVzA3SzBaTmV4VGxteTBGXzdMWGJ3d3dIWmdDRFk2R2tXTDRpZGY2TXM5dDJBZmxLNllzRG5HbVB6OUVDMENEZ3g5Z0RxSFUtaDYxT25YVUU1NjZnZkdpeFlDWWlwZXUtcEFmamZlLThTbnVMRGVRNjJaa2pCQlRWMkE4WFdGbjc1b2RzSTFScjQzWFAwVzNGYnNiRlI1dUd3Wml3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione prevista «polmonite (pneumonia)» (L5)</span>
+
+Fonte: [RadioRoma.it](https://news.google.com/rss/articles/CBMipgFBVV95cUxQN2pLVzA3SzBaTmV4VGxteTBGXzdMWGJ3d3dIWmdDRFk2R2tXTDRpZGY2TXM5dDJBZmxLNllzRG5HbVB6OUVDMENEZ3g5Z0RxSFUtaDYxT25YVUU1NjZnZkdpeFlDWWlwZXUtcEFmamZlLThTbnVMRGVRNjJaa2pCQlRWMkE4WFdGbjc1b2RzSTFScjQzWFAwVzNGYnNiRlI1dUd3Wml3?oc=5)
+
+---
+
+### [Polmonite, dal primo sintomo al ritorno a casa: serve una cura continua](https://news.google.com/rss/articles/CBMivAFBVV95cUxNclMzUDZRSE1OX2xENy1IWHBfa2NBU3Zza0puNjAyOVVSeVBKNzBST0YydFU2cHNkaHRaWEE5VG1DX2h5REl6a3JjV3ItVHotcmRrU0hnNzhId0JqYm92RWNKanJKZ3Z5RmFfTDMybWNCTk5hUGpOMUh6a1NzUkRHb3hVd2pveDIyZ09felhTbm1VSXE2VWFhcVlLNmRLc1F6S3NhOTVyNDViUl9iZkpoYUZwOF9TcGNDV2VScg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione prevista «polmonite (pneumonia)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMivAFBVV95cUxNclMzUDZRSE1OX2xENy1IWHBfa2NBU3Zza0puNjAyOVVSeVBKNzBST0YydFU2cHNkaHRaWEE5VG1DX2h5REl6a3JjV3ItVHotcmRrU0hnNzhId0JqYm92RWNKanJKZ3Z5RmFfTDMybWNCTk5hUGpOMUh6a1NzUkRHb3hVd2pveDIyZ09felhTbm1VSXE2VWFhcVlLNmRLc1F6S3NhOTVyNDViUl9iZkpoYUZwOF9TcGNDV2VScg?oc=5)
+
+---
+
+### [Influenza e Covid, attenzione alle complicanze: “Riconoscere presto la polmonite” - Radio Colonna](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNE1FUVNNX0E2aUoxQ285eklOVmo3Vm1SSVRJUGx3OXFUX3VnY19FNnRQY2piaFVzcUJfa1FMR2RoTWE0QWZDTDlxQTlsVDZRMFhaQi1yZExlVTJsejhFR0JJSmtNZ1oyeW96NDBiSXJvR3NHRDJndXhTNG9TSDRsTzhvUEdVUTRMb090SzFfNnNxVm5YSk50MFBob3FFMHNFc283ZmliWGxqdFAxdFdUTDNXSVJlN2lnZzJXQlJGQmVJT09lNW5V0gHHAUFVX3lxTFA0TUVRU01fQTZpSjFDbzl6SU5WajdWbVJJVElQbHc5cVRfdWdjX0U2dFBjamJoVXNxQl9rUUxHZGhNYTRBZkNMOXFBOWxUNlEwWFpCLXJkTGVVMmx6OEVHQklKa01nWjJ5b3o0MGJJcm9Hc0dEMmd1eFM0b1NINGxPOG9QR1VRNExvT3RLMV82c3FWblhKTnQwUGhvcUUwc0VzbzdmaWJYbGp0UDF0V1RMM1dJUmU3aWdnMldCUkZCZUlPT2U1blU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione prevista «polmonite (pneumonia)» (L5)</span>
+
+Fonte: [Radio Colonna](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNE1FUVNNX0E2aUoxQ285eklOVmo3Vm1SSVRJUGx3OXFUX3VnY19FNnRQY2piaFVzcUJfa1FMR2RoTWE0QWZDTDlxQTlsVDZRMFhaQi1yZExlVTJsejhFR0JJSmtNZ1oyeW96NDBiSXJvR3NHRDJndXhTNG9TSDRsTzhvUEdVUTRMb090SzFfNnNxVm5YSk50MFBob3FFMHNFc283ZmliWGxqdFAxdFdUTDNXSVJlN2lnZzJXQlJGQmVJT09lNW5V0gHHAUFVX3lxTFA0TUVRU01fQTZpSjFDbzl6SU5WajdWbVJJVElQbHc5cVRfdWdjX0U2dFBjamJoVXNxQl9rUUxHZGhNYTRBZkNMOXFBOWxUNlEwWFpCLXJkTGVVMmx6OEVHQklKa01nWjJ5b3o0MGJJcm9Hc0dEMmd1eFM0b1NINGxPOG9QR1VRNExvT3RLMV82c3FWblhKTnQwUGhvcUUwc0VzbzdmaWJYbGp0UDF0V1RMM1dJUmU3aWdnMldCUkZCZUlPT2U1blU?oc=5)
+
+---
 
 ### [Polmonite, riconoscerla in tempo per curarla meglio: il nuovo progetto dello Spallanzani con i medici di famiglia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd2NMUlRDc29oYVQxOHB0Q3VqTWg3bmRGMFp5U2hJV3VlV2EwNFIyUVhsb0E0OHFJemVTUHZyUWgtdWRXXzhCLVRJSmpnQzg0TVdIbkxxTVJyYWpTUnIyWUJ1eEMzNl9fYkxiam9sdmRPcC1nb2VsRjdsNXJ5M3RWSHZVRjdaMUxHQUpnVWhELUhyNHdWdUhTc01uUThRbzdYVHJpNG40Vk4ySmZwZkd2RVVpTEU4ZmQ0YmxUdWdna3prNXRQaVoxUUxaNkx0bVZUc0tWZmJDZGtnN2xaU0tUUk9hRnFwS2hFWkVV0gHzAUFVX3lxTE8zYnBMSXZUVTVjOWNxc1ozUkxlQlktbWpyZS1JRTc0OHo3bWFwLVBKZ2lqZWdaVmdNMW10dWZfMTBpR3NRTHd5Mlg4Sms1alQ5UkRSN0Y5UzlfaVNSdm1TdnZ0WmVnVVVydWNITy13U1NTZlRsR2kwc0pNb0JBY3VodjJzTm90Y2VqUWwwZjVyTTFrMTBoUEVNZkllZ3ZGNFBEd3lTSEZiODY2SDJSSU9jTmt5d0c5anlKclE2UTJ2VTlfeER5X0xYeVZrdGF0ZDY0VFZNRTBqV29hRHRMeUFaYnhoRWtDMFEyeVM4OXEwUWVrUQ?oc=5)
 
@@ -51,6 +81,26 @@ Questa pagina combina le indicazioni previste dall’IA per Cefprozil con le ult
 <span class="news-basis">Collegamento: “polmonite” → indicazione prevista «polmonite (pneumonia)» (L5)</span>
 
 Fonte: [MeteoWeb](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd2NMUlRDc29oYVQxOHB0Q3VqTWg3bmRGMFp5U2hJV3VlV2EwNFIyUVhsb0E0OHFJemVTUHZyUWgtdWRXXzhCLVRJSmpnQzg0TVdIbkxxTVJyYWpTUnIyWUJ1eEMzNl9fYkxiam9sdmRPcC1nb2VsRjdsNXJ5M3RWSHZVRjdaMUxHQUpnVWhELUhyNHdWdUhTc01uUThRbzdYVHJpNG40Vk4ySmZwZkd2RVVpTEU4ZmQ0YmxUdWdna3prNXRQaVoxUUxaNkx0bVZUc0tWZmJDZGtnN2xaU0tUUk9hRnFwS2hFWkVV0gHzAUFVX3lxTE8zYnBMSXZUVTVjOWNxc1ozUkxlQlktbWpyZS1JRTc0OHo3bWFwLVBKZ2lqZWdaVmdNMW10dWZfMTBpR3NRTHd5Mlg4Sms1alQ5UkRSN0Y5UzlfaVNSdm1TdnZ0WmVnVVVydWNITy13U1NTZlRsR2kwc0pNb0JBY3VodjJzTm90Y2VqUWwwZjVyTTFrMTBoUEVNZkllZ3ZGNFBEd3lTSEZiODY2SDJSSU9jTmt5d0c5anlKclE2UTJ2VTlfeER5X0xYeVZrdGF0ZDY0VFZNRTBqV29hRHRMeUFaYnhoRWtDMFEyeVM4OXEwUWVrUQ?oc=5)
+
+---
+
+### [Polmonite negli anziani e nei fragili, allo studio un modello condiviso tra Spallanzani e medici di famiglia](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNU214dHg4YVZGeUQ1Q1J2RmJYTXk1bkdobXQtdkEtNGtDU0F0LUUydnd4dERRM19NZEVxdU5TQllYTXZ0TnVwMW5VYmpBTzVGOGxBS3lROVZMZENWdjE5RlFmcG41NFRWUEVxNmQ0a1BWdXRTdllBcGpfZkpTTHlmeUFkOWU1VEJxMDNrdXo3Q3NMeFVuVk9ja25zckpDZkYyMk9zTkE1WUc2VXE4LXpuM3p0ZnNVbHFQcXp1V3hvQW1JTDljaV91ZzhHcEx1QTlHUE9LX3hwajRZSGF4TzF3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione prevista «polmonite (pneumonia)» (L5)</span>
+
+Fonte: [insalutenews.it](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNU214dHg4YVZGeUQ1Q1J2RmJYTXk1bkdobXQtdkEtNGtDU0F0LUUydnd4dERRM19NZEVxdU5TQllYTXZ0TnVwMW5VYmpBTzVGOGxBS3lROVZMZENWdjE5RlFmcG41NFRWUEVxNmQ0a1BWdXRTdllBcGpfZkpTTHlmeUFkOWU1VEJxMDNrdXo3Q3NMeFVuVk9ja25zckpDZkYyMk9zTkE1WUc2VXE4LXpuM3p0ZnNVbHFQcXp1V3hvQW1JTDljaV91ZzhHcEx1QTlHUE9LX3hwajRZSGF4TzF3?oc=5)
+
+---
+
+### [Covid. Bassetti a Radio2: "In ospedale abbiamo ricoverati con la polmonite esattamente come nel 2020. Basta cattiva informazione, vacciniamo subito i nonni e aprite le finestre durante i cenoni" - Secolo Trentino](https://news.google.com/rss/articles/CBMizAJBVV95cUxQNDVCcFhqWjFlQ29WcUhFN3VVYVJoMmZTYmtyT05ObVJuYjlSNWpQaE05YmhZQmhhRWNOSE1mc2ROdExMOGQxWWt6eWNuR2EwNmhKOGFMbnA4aWtVa0pOYng5dE1qeWNHU1p3OTE3cms1blRFR2s2TkVzS3o1QzA5aDhUT1NLTHNkTDNGdUQtUW41bDlCV3lQZ2dqbXo3REg0OFBXb2M3dkZqdl9uUWkxU2hkY01oX051SXBuRm5wNnB1N1NLd1AwVW9IN2NvenZlSHRnT0xFWnFQMHlmMWFkdTQ5US1ObVRRNnY2RWhMRXVQNkpGZ1BhN2sxQ0t6N3R2S2M4NlUyME8tYmM4RDR4Y3p3eGZTX1JQTm9WdUFCc3NHaHlqcUxncnlZYm9BcVVmRWVqRklhUmw1TG5CMWd0S0FmZEFYWHdxczBFaQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione prevista «polmonite (pneumonia)» (L5)</span>
+
+Fonte: [Secolo Trentino](https://news.google.com/rss/articles/CBMizAJBVV95cUxQNDVCcFhqWjFlQ29WcUhFN3VVYVJoMmZTYmtyT05ObVJuYjlSNWpQaE05YmhZQmhhRWNOSE1mc2ROdExMOGQxWWt6eWNuR2EwNmhKOGFMbnA4aWtVa0pOYng5dE1qeWNHU1p3OTE3cms1blRFR2s2TkVzS3o1QzA5aDhUT1NLTHNkTDNGdUQtUW41bDlCV3lQZ2dqbXo3REg0OFBXb2M3dkZqdl9uUWkxU2hkY01oX051SXBuRm5wNnB1N1NLd1AwVW9IN2NvenZlSHRnT0xFWnFQMHlmMWFkdTQ5US1ObVRRNnY2RWhMRXVQNkpGZ1BhN2sxQ0t6N3R2S2M4NlUyME8tYmM4RDR4Y3p3eGZTX1JQTm9WdUFCc3NHaHlqcUxncnlZYm9BcVVmRWVqRklhUmw1TG5CMWd0S0FmZEFYWHdxczBFaQ?oc=5)
 
 ---
 

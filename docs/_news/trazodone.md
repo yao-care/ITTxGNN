@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Trazodone. 9 indicazioni previste."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Notizie su Trazodone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Trazodone?">
-<strong>Trazodone</strong> conta attualmente <strong>6 notizie</strong> e 9 indicazioni previste.
+<strong>Trazodone</strong> conta attualmente <strong>7 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Trazodone con le ult
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (6)
+## Notizie correlate (7)
+
+### [Usa, Fda verso decisione nel 2027 su primo farmaco psichedelico per depressione](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjZ0eGdObjJvZkJsejVwRC1udzdEN2xqN29IMGpKREw0ZWVmWE5PVjkzTHFSMi0xYnRJOENFaEZiR21zYTM4b045ckhoQzFoa2c4bFRUTkV6dkY5bDZoeGpXZlFtMzRja0xEWmZyLThGM0o1cWJuS09mMG4wejFESmo0NDU3ODdBQXgtTGRYUnZsVGcya3dmV0RKYUF2Rm1ubzlBSVhPTGVta3R4bGlpeWRkTQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">depressione</span>
+
+<span class="news-basis">Collegamento: “depressione” → indicazione originale</span>
+
+Fonte: [Euronews.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjZ0eGdObjJvZkJsejVwRC1udzdEN2xqN29IMGpKREw0ZWVmWE5PVjkzTHFSMi0xYnRJOENFaEZiR21zYTM4b045ckhoQzFoa2c4bFRUTkV6dkY5bDZoeGpXZlFtMzRja0xEWmZyLThGM0o1cWJuS09mMG4wejFESmo0NDU3ODdBQXgtTGRYUnZsVGcya3dmV0RKYUF2Rm1ubzlBSVhPTGVta3R4bGlpeWRkTQ?oc=5)
+
+---
 
 ### [Nocera Inferiore, l’arte entra nei percorsi di cura per ansia e depressione - Radio Alfa](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUzNIYUVsZUR3V215RnFEYWIwUTY0R1RJNGluT2tpY012Vk9aUUFZWWRDa0taWW5wTVZIb045M2pJSG50Z1pHSUktRXNERWZXdWZnZlo4REhfbWU2SzZXdER5TDlHdkRwUkxyei1MU3U0ZHBCR0hSZ3lXcVI0VjhHS1VGd280bmh2WTZka0l3NnAwQ0xEX2h5QWx4LTRGYXBz?oc=5)
 
