@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Dupilumab. 9 indicazioni previste."
 permalink: /news/dupilumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-24
 ---
 
 # Notizie su Dupilumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Dupilumab?">
-<strong>Dupilumab</strong> conta attualmente <strong>12 notizie</strong> e 9 indicazioni previste.
+<strong>Dupilumab</strong> conta attualmente <strong>13 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Dupilumab con le ult
 <p><a href="{{ '/drugs/dupilumab/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (12)
+## Notizie correlate (13)
+
+### [Dermatite da freddo: quando la pelle reagisce all’inverno come a un’allergia - Metropolitan Magazine Italia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWTJFWlZKenZqSUdMaG5nT1VqWTMxYmx1NUxlVWVXM18zZXdDb0hGVm1ISENUWE5tNFBZUjBZdEN2TDRFeFRhbnd3bTZ3X1RDSndOdEltUWNFeEFsYWE1YzZSSzFKeXdjVnJhVHlDSlVVaTNEM203MHVGSzZyQ0h0WlF6RFE2SGZlVEEzdnhCNUxZc280RnRxRHd6THdSWHdvaUtkVDhUMXdiZw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dermatite</span>
+
+<span class="news-basis">Collegamento: “dermatite” → indicazione originale</span>
+
+Fonte: [Metropolitan Magazine Italia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWTJFWlZKenZqSUdMaG5nT1VqWTMxYmx1NUxlVWVXM18zZXdDb0hGVm1ISENUWE5tNFBZUjBZdEN2TDRFeFRhbnd3bTZ3X1RDSndOdEltUWNFeEFsYWE1YzZSSzFKeXdjVnJhVHlDSlVVaTNEM203MHVGSzZyQ0h0WlF6RFE2SGZlVEEzdnhCNUxZc280RnRxRHd6THdSWHdvaUtkVDhUMXdiZw?oc=5)
+
+---
 
 ### [Matteo Bassetti - BRONCHITE NON SIGNIFICA ANTIBIOTICO! (15.12.26)](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTkJ4bHJnNEZzRjJDNF9sR2ZkVl9UWU1TY1I5cDQ2MnNLWm83R3hDYUxmRzJCX0ROdWFZU05mU3JJY2RkZVdUVDVuVlFOeXVPbjMtdzdoTzVtMzBiZl9ZejJfZFpMWjJ3SjFNSmFGelNTZkV1VnFiVWY0bFF1MXpoRF91NXpDbW00Z1RqMndaalJ5Z0VuQUxkbGI3dU0?oc=5)
 

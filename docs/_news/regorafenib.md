@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Regorafenib. 8 indicazioni previste."
 permalink: /news/regorafenib/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Notizie su Regorafenib
@@ -362,6 +362,16 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWUROd
 
 ---
 
+### [Scoperto in California un raro gruppo di casi di cancro alle ossa.](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSXhPUkk1Y1Q4S09sNDlqVVZvY2pUMk5FX2FCWC1WVGV3LVVIQThWTnowN2g0SGVCZUVrcmMtS1ZhMnV3b2o1eU1xWHg1SzZWMkM1RnUwRkcydnFwbkYtcHBNTUdOQmhaRmZJOUY1S09wVHdwM2F6SDhQRnFQMi1LeEdzTG0?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSXhPUkk1Y1Q4S09sNDlqVVZvY2pUMk5FX2FCWC1WVGV3LVVIQThWTnowN2g0SGVCZUVrcmMtS1ZhMnV3b2o1eU1xWHg1SzZWMkM1RnUwRkcydnFwbkYtcHBNTUdOQmhaRmZJOUY1S09wVHdwM2F6SDhQRnFQMi1LeEdzTG0?oc=5)
+
+---
+
 ### [Un nuovo tumore del polmone dopo il primo tumore: perché contano anche gli anni trascorsi](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeU1Yc3FCcGFzVFRyVHl0OHJnUWlNazd0NVhKUTNscFVEQkczQW9ZMHBTS2QzRm1UNDA0THhsellsQTJtTzgwQXVVRDR2cUZKVjByRlhBVHdmbG9FQ1Z0YmItSXF5Sm8yUUZaNDVvc2Zqam5YcS1CZTlPWnotVDRzTzhwbXp6clhyRWEzOGRCUERCTnF5R0ZyYXd0b2xhdlczcG5JTW4tSGR3bFFmVExDQy14cmlwd21FMGpNOXk3MGJ5UExCak9jSVh0UEJHdHNSM2Z1bi1UT1VCR04xbEFjXzZB?oc=5)
 
 2026-12-19 <span class="news-indication-tag">tumore</span>
@@ -529,16 +539,6 @@ Fonte: [Adnkronos](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckNUM0hC
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
 
 Fonte: [ANSA](https://news.google.com/rss/articles/CBMimgJBVV95cUxNeV9OMmdsWGQ0RXZvR2JzUnVGeHZvSWNFczY5b1lpSzd2VFQ4WVFZb09WX1I0b2dMREY1SHBKLVhzaFI1U1JMVlplU3NveHdXZUxMMm5IMVZ1NnNzYWZ2RXdmYmxlZXgtS3J4RmJFLWpWMk00OFF1WEpDMjVhdU9jTmczVXp0QXdsOEIzd3c0emRvM3RLNjdXUnBkX2czUjhZNm9CbGlINnBuNWtrVzFKOFBVX3ptM2RzV1dSSWl5WXdUTGd4RVRRRXVwZEdlV0czdE9CQzVkbDJyaUhtMXJYNllMQUIxWDE0NHY4WE5ZWG83Q2NBQXhzX0VHc3k1SHhvWjRTVTNJOFUyUnk1YWxBaXY3QUdrWWZHYWfSAZ8CQVVfeXFMTTFxRVJIOXdrTWotTGt6TnctTGthNGh6N0YtalRZTTh2emF5VGdoRWRmZi10Q1dHcWJNalhCZ2kwZk9nc1BPQXRBQ29pb3hpRHViNnJHT3dGYWVRSFIyX0Nva2Rkb21ReGdKelVaUy1nbERrVW5PVFZ2MHFXMHNKOHNrX01KNUlCOGp2YlhXZFVTX29SWXpQREhZdVRVT3I3SEhRWnQ2XzhCcWw1WHQtSk5saHZ6OFBXYzFIUXVxTWl4Z3NCTEMtcWhnaUhWVFZWN0RHRnVOWG1fREtVUk1hdV84LWRuclZUa3pGbGZmMjhnNTdpcjdJUEwtYmJCN3B3ZlJKR1dDdkNnZjVMWnBSTXRjb0hraGttX0ptSVN6aUU?oc=5)
-
----
-
-### [Tumore al rene con trombo neoplastico rimosso con il robot: eccezionale intervento](https://news.google.com/rss/articles/CBMijwFBVV95cUxPb0xvcVViem5jenJJM1pVekdXcHFvM083SllVSTNpeVhST0lOWkg3dTRIVUtSZ3JQbmRoaTdoQ1pmcllmVzg4SEdJakxJQ0otR0k4SzFEWEZjOVRQajZqdnROY0VneElfT094QVJjYTcxTjA1cWRWNF9IelVnd3d2MzlraThyaGZxMGQyalh5NA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [LeccoToday](https://news.google.com/rss/articles/CBMijwFBVV95cUxPb0xvcVViem5jenJJM1pVekdXcHFvM083SllVSTNpeVhST0lOWkg3dTRIVUtSZ3JQbmRoaTdoQ1pmcllmVzg4SEdJakxJQ0otR0k4SzFEWEZjOVRQajZqdnROY0VneElfT094QVJjYTcxTjA1cWRWNF9IelVnd3d2MzlraThyaGZxMGQyalh5NA?oc=5)
 
 ---
 

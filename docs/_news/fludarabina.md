@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Fludarabina. 10 indicazioni previste."
 permalink: /news/fludarabina/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Notizie su Fludarabina
@@ -374,6 +374,16 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWUROd
 
 ---
 
+### [Scoperto in California un raro gruppo di casi di cancro alle ossa.](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSXhPUkk1Y1Q4S09sNDlqVVZvY2pUMk5FX2FCWC1WVGV3LVVIQThWTnowN2g0SGVCZUVrcmMtS1ZhMnV3b2o1eU1xWHg1SzZWMkM1RnUwRkcydnFwbkYtcHBNTUdOQmhaRmZJOUY1S09wVHdwM2F6SDhQRnFQMi1LeEdzTG0?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSXhPUkk1Y1Q4S09sNDlqVVZvY2pUMk5FX2FCWC1WVGV3LVVIQThWTnowN2g0SGVCZUVrcmMtS1ZhMnV3b2o1eU1xWHg1SzZWMkM1RnUwRkcydnFwbkYtcHBNTUdOQmhaRmZJOUY1S09wVHdwM2F6SDhQRnFQMi1LeEdzTG0?oc=5)
+
+---
+
 ### [Un nuovo tumore del polmone dopo il primo tumore: perché contano anche gli anni trascorsi](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeU1Yc3FCcGFzVFRyVHl0OHJnUWlNazd0NVhKUTNscFVEQkczQW9ZMHBTS2QzRm1UNDA0THhsellsQTJtTzgwQXVVRDR2cUZKVjByRlhBVHdmbG9FQ1Z0YmItSXF5Sm8yUUZaNDVvc2Zqam5YcS1CZTlPWnotVDRzTzhwbXp6clhyRWEzOGRCUERCTnF5R0ZyYXd0b2xhdlczcG5JTW4tSGR3bFFmVExDQy14cmlwd21FMGpNOXk3MGJ5UExCak9jSVh0UEJHdHNSM2Z1bi1UT1VCR04xbEFjXzZB?oc=5)
 
 2026-12-19 <span class="news-indication-tag">tumore</span>
@@ -531,16 +541,6 @@ Fonte: [Vivere Italia](https://news.google.com/rss/articles/CBMiswFBVV95cUxQUk16
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUnhRME5iM2JfNm15S2o2bHhOa3U3eXl4QUhmY0E3eW5WQ09IdGNyWE1FLW5RYXp4OEVKT3l3dWUxeXIzNUY2aG9mTVlCczJxMmZyUTA1M0NvSzgwd1JSMl83b05uYzc5akJYQ3h5ZTBVVzJmczM3MVBtRVY3WXpOWjdDME45THAx?oc=5)
-
----
-
-### [Tumore seno, oncologo Zambelli: "Con test genomico a 21 geni chemio più appropriata e cure personalizzate"](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckNUM0hCR3BuVW9WWDg0Sk1iNjhVbHVjWHVSMnVSNXJNVy1yd1VqNUFvN2Q4YnBDTU5HbXdtYjdoZEZlbUZ3aWMwSEstTHpQdzlrUnd3SEgwYWRvVTdObm5ndXNNcGx1MXhYQklCUkdiWkV3bTZrUklDZmp6eDVZLTBTcXEyd2l0Y1IzSkxmWVdYSFdzRUlWYktyaVNsdlVPM196V1FfcUlKMWdZNm1ZTzBjQjhOczJ2N01ObGFpS1hjVGpteUhSMjFpdjZnR0YxU1BUSVA0TmRPdzFEcDJ6cVIwMEpfd0x4YjkzRGhTdGs?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
-
-Fonte: [Adnkronos](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckNUM0hCR3BuVW9WWDg0Sk1iNjhVbHVjWHVSMnVSNXJNVy1yd1VqNUFvN2Q4YnBDTU5HbXdtYjdoZEZlbUZ3aWMwSEstTHpQdzlrUnd3SEgwYWRvVTdObm5ndXNNcGx1MXhYQklCUkdiWkV3bTZrUklDZmp6eDVZLTBTcXEyd2l0Y1IzSkxmWVdYSFdzRUlWYktyaVNsdlVPM196V1FfcUlKMWdZNm1ZTzBjQjhOczJ2N01ObGFpS1hjVGpteUhSMjFpdjZnR0YxU1BUSVA0TmRPdzFEcDJ6cVIwMEpfd0x4YjkzRGhTdGs?oc=5)
 
 ---
 
