@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Dronedarone. 9 indicazioni previste."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Notizie su Dronedarone
@@ -42,6 +42,16 @@ Questa pagina combina le indicazioni previste dall’IA per Dronedarone con le u
 </div>
 
 ## Notizie correlate (50)
+
+### [L'ospedale generale di Vinh Long ha trattato con successo il suo primo ictus ischemico acuto causato da un'importante ostruzione di un vaso sanguigno.](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZU9NUFN6UFpFUWdKeE9USW82LWJRaWxZM3VoTE1TNFRobGtFcTZvVHBWSnFUWVd2bmxfd2hVLWg4cXBYQUFXUVJDRlNKRlkxUVBXWHZqS3dONjFSSWR1a1EtVjhMT3ZXZDlXMGJvOWlfZkxlYnBWZEVkbDl0azBWa2VkVkdkTE1iQWpnNjYyWV9ianVacmdRRVlZVW85WmNnWGNTOTdSU29wNmRFS0IydFE3THFzVG01SG1hdWctc2w?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZU9NUFN6UFpFUWdKeE9USW82LWJRaWxZM3VoTE1TNFRobGtFcTZvVHBWSnFUWVd2bmxfd2hVLWg4cXBYQUFXUVJDRlNKRlkxUVBXWHZqS3dONjFSSWR1a1EtVjhMT3ZXZDlXMGJvOWlfZkxlYnBWZEVkbDl0azBWa2VkVkdkTE1iQWpnNjYyWV9ianVacmdRRVlZVW85WmNnWGNTOTdSU29wNmRFS0IydFE3THFzVG01SG1hdWctc2w?oc=5)
+
+---
 
 ### [Ictus: arriva un farmaco innovativo per scongiurare il rischio di un secondo attacco - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdnlNRHZrc2l1YTVzM1VOWThZLXVXOVgtNy1GOUpFc1R0ZEMwcVJEbmlKcjBlS2habDg2a3VTcndpa2VhOWw1azdwVWdIUVFWOWl6OWR2UWJyWTBfOUV0OUpfQ2JOMFZiclB5dnFMU2MyTVFRLWNBMnNkaUFudFhZUjk2STljX29pOUNMU1ZPSzN5clZBZHJic1EyXzBHWjdkelNmd0NBZTZsejY2NjBVTA?oc=5)
 
@@ -530,16 +540,6 @@ Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWjZ
 <span class="news-basis">Collegamento: “stroke” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
 
 Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMilgFBVV95cUxOR0w4eERaQ2FlZTU2QXV3TjNmenFlNWNJd0Q0RGFnejZoSnZ2b0R5T3lGZFFreE13WnlLYnB4SHF6OUdleUVtSExVU3ducjZnQU9nSHpfb2d2QjgwRlBZaUtPM1VzUDFXV1dpeXp5TmxNWFFSUDNBeUFKZEtacUdOQi1wR1FqeXlmbDF0R1gtSUt4RGN4Ync?oc=5)
-
----
-
-### [Stroke Unit all'ospedale Grassi di Ostia, 4 posti per l'ictus - Vivere Roma](https://news.google.com/rss/articles/CBMipwFBVV95cUxNbjlEcUJyX1JKQzd1YUFWc2k2RkxmZFpRY05Jd3p4UWFTZGlnNTVydzItMU00ak9Ra1FuMmpyelNkLVN6MlZ0ZlpBOFU2V202RTJiSGp0dlBWYnZ4WThsNEIxTmtvQ3o2ZU92T0FrMl9QTHdNN0RMZ1NKbmhLaVVmNlIyUmdkYkNFckZtTTNwSDZfWXZvVFJYdFdQc0pXQ0VzX3lHeUxOZw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Collegamento: “stroke” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
-
-Fonte: [Vivere Roma](https://news.google.com/rss/articles/CBMipwFBVV95cUxNbjlEcUJyX1JKQzd1YUFWc2k2RkxmZFpRY05Jd3p4UWFTZGlnNTVydzItMU00ak9Ra1FuMmpyelNkLVN6MlZ0ZlpBOFU2V202RTJiSGp0dlBWYnZ4WThsNEIxTmtvQ3o2ZU92T0FrMl9QTHdNN0RMZ1NKbmhLaVVmNlIyUmdkYkNFckZtTTNwSDZfWXZvVFJYdFdQc0pXQ0VzX3lHeUxOZw?oc=5)
 
 ---
 

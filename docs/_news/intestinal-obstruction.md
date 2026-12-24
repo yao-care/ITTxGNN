@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute su occlusione intestinale (intestinal obstruction). 4 notizie, 1 farmaci correlati."
 permalink: /news/intestinal-obstruction/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-24
 ---
 
 # Notizie su occlusione intestinale (intestinal obstruction)
@@ -32,6 +32,14 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «occlusione 
 
 ## Notizie correlate (4)
 
+### [CALABRESE DI 59 ANNI RICOVERATO PER OCCLUSIONE INTESTINALE E DIFFICOLTÀ RESPIRATORIA: SCOPRE DI AVERE UN TUMORE DI 45CM NELL’INTESTINO, RIMOSSO EGREGIAMENTE A MATERA](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSGNYYnllR2I5amFFN18yNnVURXFPUXZMYzVqUGJfU3hGUm93ZFBQX0kzMUFDeXBKUGV4NnhHaU1JdXpDNWo0RXl4X2JIdDNuSFBNS0toVDk0d2tGb1pobVJiLWtwSHZpS01rWGcxbGZnQ0lVbEJ5b0VSRzhSRFZhai1BRkRLZjJQOTZlcWs1T3dvVmFsT21xTnFpRFlvT1h6TEF4dUxITXYydnBqTVpWaTQ3ZVgxZ1ptcEZvQ1JrWm5NUG0tbURrYXBnRk9WRGpNbEhZc0wxZWxUdnZKTkZwb3Rscy1ET2hRemVHOW8wQ3ZtQXd2MExrbVVybTJELTdDSU5TLTFlLThvTGdPX1JubDBuaEg?oc=5)
+
+2026-12-19
+
+Fonte: [Telemia](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSGNYYnllR2I5amFFN18yNnVURXFPUXZMYzVqUGJfU3hGUm93ZFBQX0kzMUFDeXBKUGV4NnhHaU1JdXpDNWo0RXl4X2JIdDNuSFBNS0toVDk0d2tGb1pobVJiLWtwSHZpS01rWGcxbGZnQ0lVbEJ5b0VSRzhSRFZhai1BRkRLZjJQOTZlcWs1T3dvVmFsT21xTnFpRFlvT1h6TEF4dUxITXYydnBqTVpWaTQ3ZVgxZ1ptcEZvQ1JrWm5NUG0tbURrYXBnRk9WRGpNbEhZc0wxZWxUdnZKTkZwb3Rscy1ET2hRemVHOW8wQ3ZtQXd2MExrbVVybTJELTdDSU5TLTFlLThvTGdPX1JubDBuaEg?oc=5)
+
+---
+
 ### [Sanità all’ospedale ‘San Luca’ di Lucca risolto per via endoscopica un raro caso di occlusione intestinale - Zazoom Social News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb3FDa3hiQi1uYkRmbVhGdDJ3V2dlV0hFQUJGeWQ2QlBkV3hVUl9Ld3dpYzJoenE0dU14SGQ3VTUySXp2bWx4VkxVX3V3WVlocHdoV0dEbEw5TW96VFNaUDBDaDBNM3hGZmd1eEFzZUNtY2dkMTd2Q0NIbG9Xa042cEVGUnl2SF9VelgzdV82R0cydWZrUFVOQ29sNkxDLWRtODBxcDU3SGlzQUFPWWNfTnFDUGMzOEZMQVVZdXRVcWFSQzZQRGxzbzVkeWVNRTVmNVprWkk2dS04dnlZN1NN?oc=5)
 
 2026-12-15
@@ -45,14 +53,6 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi3wFBVV95cUx
 2026-12-15
 
 Fonte: [LuccainDiretta](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWWE2TThEQlRrOUNKdnJYLWdJSVF3TU5leDZtcmltTExiZFpyTVppSk9DaXhFNDJNemhHaHVXYzN5aFhxYU53amtURFR2QXFpTU54OE1GVjlvTWozcHpFRGlXNlhmMFFkam9mY2tpczRLZlpJb3NoRXc2QmZIMmVHcXNmcU8xZUFXT21LeXlRWklIY2wycjBGSmQ5M1FKcDBqRmNobDZSZS1xMEZOOWxxa0k5ZThyaG1wMVhfUnk1OVZYVHBhQTlPUTRSSFNOLXlqMzQ2aS1ZaDRCOEhXVEQyeGJ3bUk?oc=5)
-
----
-
-### [CALABRESE DI 59 ANNI RICOVERATO PER OCCLUSIONE INTESTINALE E DIFFICOLTÀ RESPIRATORIA: SCOPRE DI AVERE UN TUMORE DI 45CM NELL’INTESTINO, RIMOSSO EGREGIAMENTE A MATERA](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSGNYYnllR2I5amFFN18yNnVURXFPUXZMYzVqUGJfU3hGUm93ZFBQX0kzMUFDeXBKUGV4NnhHaU1JdXpDNWo0RXl4X2JIdDNuSFBNS0toVDk0d2tGb1pobVJiLWtwSHZpS01rWGcxbGZnQ0lVbEJ5b0VSRzhSRFZhai1BRkRLZjJQOTZlcWs1T3dvVmFsT21xTnFpRFlvT1h6TEF4dUxITXYydnBqTVpWaTQ3ZVgxZ1ptcEZvQ1JrWm5NUG0tbURrYXBnRk9WRGpNbEhZc0wxZWxUdnZKTkZwb3Rscy1ET2hRemVHOW8wQ3ZtQXd2MExrbVVybTJELTdDSU5TLTFlLThvTGdPX1JubDBuaEg?oc=5)
-
-2026-12-14
-
-Fonte: [Telemia](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSGNYYnllR2I5amFFN18yNnVURXFPUXZMYzVqUGJfU3hGUm93ZFBQX0kzMUFDeXBKUGV4NnhHaU1JdXpDNWo0RXl4X2JIdDNuSFBNS0toVDk0d2tGb1pobVJiLWtwSHZpS01rWGcxbGZnQ0lVbEJ5b0VSRzhSRFZhai1BRkRLZjJQOTZlcWs1T3dvVmFsT21xTnFpRFlvT1h6TEF4dUxITXYydnBqTVpWaTQ3ZVgxZ1ptcEZvQ1JrWm5NUG0tbURrYXBnRk9WRGpNbEhZc0wxZWxUdnZKTkZwb3Rscy1ET2hRemVHOW8wQ3ZtQXd2MExrbVVybTJELTdDSU5TLTFlLThvTGdPX1JubDBuaEg?oc=5)
 
 ---
 

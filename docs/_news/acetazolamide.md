@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Acetazolamide. 10 indicazioni previste."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Notizie su Acetazolamide
@@ -54,6 +54,16 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaFhYa
 
 ---
 
+### [CALABRESE DI 59 ANNI RICOVERATO PER OCCLUSIONE INTESTINALE E DIFFICOLTÀ RESPIRATORIA: SCOPRE DI AVERE UN TUMORE DI 45CM NELL’INTESTINO, RIMOSSO EGREGIAMENTE A MATERA](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSGNYYnllR2I5amFFN18yNnVURXFPUXZMYzVqUGJfU3hGUm93ZFBQX0kzMUFDeXBKUGV4NnhHaU1JdXpDNWo0RXl4X2JIdDNuSFBNS0toVDk0d2tGb1pobVJiLWtwSHZpS01rWGcxbGZnQ0lVbEJ5b0VSRzhSRFZhai1BRkRLZjJQOTZlcWs1T3dvVmFsT21xTnFpRFlvT1h6TEF4dUxITXYydnBqTVpWaTQ3ZVgxZ1ptcEZvQ1JrWm5NUG0tbURrYXBnRk9WRGpNbEhZc0wxZWxUdnZKTkZwb3Rscy1ET2hRemVHOW8wQ3ZtQXd2MExrbVVybTJELTdDSU5TLTFlLThvTGdPX1JubDBuaEg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">occlusione intestinale</span>
+
+<span class="news-basis">Collegamento: “occlusione intestinale” → indicazione prevista «intestinal obstruction» (L5)</span>
+
+Fonte: [Telemia](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSGNYYnllR2I5amFFN18yNnVURXFPUXZMYzVqUGJfU3hGUm93ZFBQX0kzMUFDeXBKUGV4NnhHaU1JdXpDNWo0RXl4X2JIdDNuSFBNS0toVDk0d2tGb1pobVJiLWtwSHZpS01rWGcxbGZnQ0lVbEJ5b0VSRzhSRFZhai1BRkRLZjJQOTZlcWs1T3dvVmFsT21xTnFpRFlvT1h6TEF4dUxITXYydnBqTVpWaTQ3ZVgxZ1ptcEZvQ1JrWm5NUG0tbURrYXBnRk9WRGpNbEhZc0wxZWxUdnZKTkZwb3Rscy1ET2hRemVHOW8wQ3ZtQXd2MExrbVVybTJELTdDSU5TLTFlLThvTGdPX1JubDBuaEg?oc=5)
+
+---
+
 ### [ambulatorio cardarelli cardiomiopatie rare riconoscimento - Molise Tabloid](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSkhCSUNYMXNlLW12eURNV1U0S3J6eGwwMjB0US0xclNzZHpsb0ZJQXotbVZoNW5wN2ZkbmFQNGxxVkE0OGNCZUZXV2Z5MFR5Z3lqNHF2SHctSm1JVTliV1FFWGtSVk5RbkZkdFltNFB1NHRXNW1YUXNKeWtRM0VRNWxOQzN1VFdiY24zVFNjdGFJOHhidER3azVSWjZxOGNKaWhiRlpDSW92Q3hyQXVCYThweEwxOEpRRW5MdjFWbUg3UWxwdUV4ck5ER19wdWhGa2ZkNDZDYUhGR29rajFsMjZleks1aUk3SW41Zm50cDFmTGc1OFVzNHBLdmZDTVlGYzJwc1BLTXE?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cardiomiopatie</span>
@@ -91,16 +101,6 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi3wFBVV95cUx
 <span class="news-basis">Collegamento: “occlusione intestinale” → indicazione prevista «intestinal obstruction» (L5)</span>
 
 Fonte: [LuccainDiretta](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWWE2TThEQlRrOUNKdnJYLWdJSVF3TU5leDZtcmltTExiZFpyTVppSk9DaXhFNDJNemhHaHVXYzN5aFhxYU53amtURFR2QXFpTU54OE1GVjlvTWozcHpFRGlXNlhmMFFkam9mY2tpczRLZlpJb3NoRXc2QmZIMmVHcXNmcU8xZUFXT21LeXlRWklIY2wycjBGSmQ5M1FKcDBqRmNobDZSZS1xMEZOOWxxa0k5ZThyaG1wMVhfUnk1OVZYVHBhQTlPUTRSSFNOLXlqMzQ2aS1ZaDRCOEhXVEQyeGJ3bUk?oc=5)
-
----
-
-### [CALABRESE DI 59 ANNI RICOVERATO PER OCCLUSIONE INTESTINALE E DIFFICOLTÀ RESPIRATORIA: SCOPRE DI AVERE UN TUMORE DI 45CM NELL’INTESTINO, RIMOSSO EGREGIAMENTE A MATERA](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSGNYYnllR2I5amFFN18yNnVURXFPUXZMYzVqUGJfU3hGUm93ZFBQX0kzMUFDeXBKUGV4NnhHaU1JdXpDNWo0RXl4X2JIdDNuSFBNS0toVDk0d2tGb1pobVJiLWtwSHZpS01rWGcxbGZnQ0lVbEJ5b0VSRzhSRFZhai1BRkRLZjJQOTZlcWs1T3dvVmFsT21xTnFpRFlvT1h6TEF4dUxITXYydnBqTVpWaTQ3ZVgxZ1ptcEZvQ1JrWm5NUG0tbURrYXBnRk9WRGpNbEhZc0wxZWxUdnZKTkZwb3Rscy1ET2hRemVHOW8wQ3ZtQXd2MExrbVVybTJELTdDSU5TLTFlLThvTGdPX1JubDBuaEg?oc=5)
-
-2026-12-14 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">occlusione intestinale</span>
-
-<span class="news-basis">Collegamento: “occlusione intestinale” → indicazione prevista «intestinal obstruction» (L5)</span>
-
-Fonte: [Telemia](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSGNYYnllR2I5amFFN18yNnVURXFPUXZMYzVqUGJfU3hGUm93ZFBQX0kzMUFDeXBKUGV4NnhHaU1JdXpDNWo0RXl4X2JIdDNuSFBNS0toVDk0d2tGb1pobVJiLWtwSHZpS01rWGcxbGZnQ0lVbEJ5b0VSRzhSRFZhai1BRkRLZjJQOTZlcWs1T3dvVmFsT21xTnFpRFlvT1h6TEF4dUxITXYydnBqTVpWaTQ3ZVgxZ1ptcEZvQ1JrWm5NUG0tbURrYXBnRk9WRGpNbEhZc0wxZWxUdnZKTkZwb3Rscy1ET2hRemVHOW8wQ3ZtQXd2MExrbVVybTJELTdDSU5TLTFlLThvTGdPX1JubDBuaEg?oc=5)
 
 ---
 

@@ -143,6 +143,16 @@ Fonte: [Agenpress](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUVhoRzhn
 
 ---
 
+### [Tumori del sangue: storie di rinascita grazie alla terapia CAR T - Corriere della Sera](https://news.google.com/rss/articles/CBMitAFBVV95cUxQMTNMYTdNeUNyenBBVnQ5d29obU9tNHA5Zk8wWWhibE9vSWVpWk5XcGh1MnJMSk1KUE04R05zb2RaRWpNS0JUZTZxYkppUUtYM1lfRmg1SkxSSHZMMUFLaERQbURsZ1N2TTdNdnhKT2o3YnJtLVZpSlhDMEFrbTZhRGdjcjZ2bWxYc2xFWnNFbkpnb2ZCb2pzYThMR0ZfOERfY2oxV2xEcl8zQ28tXy1fWlVMZWQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tumori del sangue</span>
+
+<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMitAFBVV95cUxQMTNMYTdNeUNyenBBVnQ5d29obU9tNHA5Zk8wWWhibE9vSWVpWk5XcGh1MnJMSk1KUE04R05zb2RaRWpNS0JUZTZxYkppUUtYM1lfRmg1SkxSSHZMMUFLaERQbURsZ1N2TTdNdnhKT2o3YnJtLVZpSlhDMEFrbTZhRGdjcjZ2bWxYc2xFWnNFbkpnb2ZCb2pzYThMR0ZfOERfY2oxV2xEcl8zQ28tXy1fWlVMZWQ?oc=5)
+
+---
+
 ### [Piombino, in Rianimazione a 37 anni per la polmonite: «Visita a casa negata, segnalerò la guardia medica - Il Tirreno](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZndJakhnUF8zWGlnQlFvaWxmLU1WMV9qWWJlZkpZOEZzbXVoY2t4M2hIeDNWWUVnajk0SncwWW1wa1hUV0xDSlhkMUxpTjVrekJVMm5TMTBrNlRXVXQ1VjE0UnAtVGFMOXVHSzdRY1o2T2pEQWFGRmR5SVFyYkJ0dnJ0Q25GZmd4WFpQcklxVC1fSXZiYk9VbFNNZy0xblRiX25kbWJnc2puaGNiN3o5UmNSRWk2SngzSlhoYndhYS1NbjI1ZHJXMFhNQTJuaXVqYWY3ckFxb24wbDVCQXRFc2RsdU5NcnVTQnBUejAtQlNHazBsdmc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">polmonite</span>
@@ -530,16 +540,6 @@ Fonte: [CiaoComo](https://news.google.com/rss/articles/CBMizwFBVV95cUxQcDNqNlFBX
 <span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
 
 Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Z9IB_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Zw?oc=5)
-
----
-
-### [Stroncato a 36 anni da una broncopolmonite: chi era Giovanni Galifi, papà di una bimba di 9 anni - Il Gazzettino](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVJ3ZkJBRGNYb05ScU5GNmtnSFc5NEI0TFVyc0RUaWNiRnVud1lxeEl1aTRhMS1rMXFPMmJKVFAyZ29yNGk4MGFjQW9MTldJT2dqMjVsQ2RRcEttczV3QmItNGRUNGp5V1J2NnBldXVnSEJsel95QlZSODBrN0lHZnhLVFBYakpaUHZCY0dEMVNMQzE4TVc5R3dIVGJXblpjaDdBSFRiMk9tZ9IBpgFBVV95cUxOb09tQklJbDE4aVhCdG9vY0hZN2FLcG9ldTZNbUFhblhMSk82U2FQeHRfM3ByNFF4QXlLUlVkVEdCNS1tM1N4eXNSbDc3U2stWU14M0VXdjc5a1dNUHFDSHYxSVdsMS1icGQtM3U1VXFoVU5od0phT0dSZG1rN3MyMDVucU9CbjRaTlVNSVpTd2VBNHVldnM4TkttMnVBYVZKdU1xUFZB?oc=5)
-
-2026-12-02 <span class="news-indication-tag">broncopolmonite</span>
-
-<span class="news-basis">Collegamento: “broncopolmonite” → indicazione originale</span>
-
-Fonte: [Il Gazzettino](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVJ3ZkJBRGNYb05ScU5GNmtnSFc5NEI0TFVyc0RUaWNiRnVud1lxeEl1aTRhMS1rMXFPMmJKVFAyZ29yNGk4MGFjQW9MTldJT2dqMjVsQ2RRcEttczV3QmItNGRUNGp5V1J2NnBldXVnSEJsel95QlZSODBrN0lHZnhLVFBYakpaUHZCY0dEMVNMQzE4TVc5R3dIVGJXblpjaDdBSFRiMk9tZ9IBpgFBVV95cUxOb09tQklJbDE4aVhCdG9vY0hZN2FLcG9ldTZNbUFhblhMSk82U2FQeHRfM3ByNFF4QXlLUlVkVEdCNS1tM1N4eXNSbDc3U2stWU14M0VXdjc5a1dNUHFDSHYxSVdsMS1icGQtM3U1VXFoVU5od0phT0dSZG1rN3MyMDVucU9CbjRaTlVNSVpTd2VBNHVldnM4TkttMnVBYVZKdU1xUFZB?oc=5)
 
 ---
 
