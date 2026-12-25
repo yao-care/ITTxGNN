@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Pimozide. 10 indicazioni previste."
 permalink: /news/pimozide/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 ---
 
 # Notizie su Pimozide
@@ -43,6 +43,56 @@ Questa pagina combina le indicazioni previste dall’IA per Pimozide con le ulti
 </div>
 
 ## Notizie correlate (50)
+
+### [ADHD, la Sicilia stanzia 3,5 milioni di euro per persone e famiglie: fondi per assistenza e formazione degli insegnanti - Sanità in Sicilia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMWRjckFycmdBMlgzMUpLZXU4REtMTGc5S3ZtOFlSODZOMmdjNVFSM19OZzdMekNGbjRsSk5qX2FScTZiVGpmc1NHd0s2TTVISkdOOTBTcnZkRkF2NEw3b29WU0xUcDZzaUY4dDZmNFN6R0JabGNiOV81bV9IRlpxclhoUjhleV8yc0NZdEVTN3NKWW4xNGFrYXRoX28xSHBJOXZ6N0pSVy1RYV9LMGJEWXg4b2o2Qm94Sy0teUQtbVpHeUxsamF2N0RGbVdQaW1RdnBfREpQQWFMd0ph?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Sanità in Sicilia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMWRjckFycmdBMlgzMUpLZXU4REtMTGc5S3ZtOFlSODZOMmdjNVFSM19OZzdMekNGbjRsSk5qX2FScTZiVGpmc1NHd0s2TTVISkdOOTBTcnZkRkF2NEw3b29WU0xUcDZzaUY4dDZmNFN6R0JabGNiOV81bV9IRlpxclhoUjhleV8yc0NZdEVTN3NKWW4xNGFrYXRoX28xSHBJOXZ6N0pSVy1RYV9LMGJEWXg4b2o2Qm94Sy0teUQtbVpHeUxsamF2N0RGbVdQaW1RdnBfREpQQWFMd0ph?oc=5)
+
+---
+
+### [Tea Falco: dal provino con Lina Wertmüller alla diagnosi di ADHD - Donna Moderna](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR2dQX0oxNzlTNjNuWDFPcFFLb2tZMEFsbHI4UUduUkFCSGlESzBOVXlQa2VPVk1pZVZWb1JZQUZUT0RYRUNNUks3TGdRamt4eTNMNDVIRTljak1GZU56YS1POGhrY0JBMWFFNktsODg4RWxUa2xkU2oxdjZyV2dqTkRoeTNqMGQ0RnhDSG12cUdIUUJtMU56b1Q5MU1fTDJyWnRRelk5UGI?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Donna Moderna](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR2dQX0oxNzlTNjNuWDFPcFFLb2tZMEFsbHI4UUduUkFCSGlESzBOVXlQa2VPVk1pZVZWb1JZQUZUT0RYRUNNUks3TGdRamt4eTNMNDVIRTljak1GZU56YS1POGhrY0JBMWFFNktsODg4RWxUa2xkU2oxdjZyV2dqTkRoeTNqMGQ0RnhDSG12cUdIUUJtMU56b1Q5MU1fTDJyWnRRelk5UGI?oc=5)
+
+---
+
+### [Quali sono i sintomi di Adhd? A volte dietro la svogliatezza c'è una diagnosi: ecco come aiutare i propri alunni - Tecnica della Scuola](https://news.google.com/rss/articles/CBMib0FVX3lxTFBHNGtOdUp1OGFGX2VtclZIYjFycjczY0VuS2E2WVZVbm5WWk9jUDN3UlZ0Ti1zc3JmNDlmN0hxTlVCZFhKYWFjQ0pZZnF3VklmN1ZSb2tmeFdBZWw1eGJKeWVXbHRpbHdLeF90NGlsTQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Tecnica della Scuola](https://news.google.com/rss/articles/CBMib0FVX3lxTFBHNGtOdUp1OGFGX2VtclZIYjFycjczY0VuS2E2WVZVbm5WWk9jUDN3UlZ0Ti1zc3JmNDlmN0hxTlVCZFhKYWFjQ0pZZnF3VklmN1ZSb2tmeFdBZWw1eGJKeWVXbHRpbHdLeF90NGlsTQ?oc=5)
+
+---
+
+### [Giorgio Gros: "Sciavo a 150 all'ora con l'ADHD senza saperlo. Scoperto per caso da un amico, dicevano: non hai la testa"](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeVpJM2dmLTlQOV9RbnotY1hvNGxLVWJUZjVvSGg2RmdSdkZ3MlVDYjNPV2ItMnJVYjhaWkxEVVVQbXJ0NlFZVzJaSnd1c01mVHN6T3RvMktaSzZaQ0ZjUnZ0eEtxbXBvdmNqTTVzR1lFVmdoMEpDaW1RY0xwU1B0YkJwa2I3cVFPUDJPVzNuVFh2RlJvLTNXTjBmNzVXakNYZkhJMlc1M2l6QzIwUEQ0cFM3NUpLdTBIS2x6ZC1oX010cVdvSWtpNElRNUJJYWFWenRGRmxrS29EZWxDemRnT2x4UXU2dGtUc0t3X1dZcw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Fanpage](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeVpJM2dmLTlQOV9RbnotY1hvNGxLVWJUZjVvSGg2RmdSdkZ3MlVDYjNPV2ItMnJVYjhaWkxEVVVQbXJ0NlFZVzJaSnd1c01mVHN6T3RvMktaSzZaQ0ZjUnZ0eEtxbXBvdmNqTTVzR1lFVmdoMEpDaW1RY0xwU1B0YkJwa2I3cVFPUDJPVzNuVFh2RlJvLTNXTjBmNzVXakNYZkhJMlc1M2l6QzIwUEQ0cFM3NUpLdTBIS2x6ZC1oX010cVdvSWtpNElRNUJJYWFWenRGRmxrS29EZWxDemRnT2x4UXU2dGtUc0t3X1dZcw?oc=5)
+
+---
+
+### [ADHD e deterioramento cognitivo: in 187.341 adulti rischio di MCI o demenza più alto, ma non è una prova di causa](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0lCRUI4TERlQ0s4Mmhob0pMVEEtVDVPMUNFQXF3UmQyd0ZoamhCOXBzNm0tblZaamRIdUljWDZiY2UxeFB2QzFOd0EwSjFBa3JNZGNjcnRweW9aSHBJMHJrNUs3YkVXRjdNcUtVUmpkLVlIMzBkMXg3NHk0UVpKYTlNOTVoRzg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [salute33](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0lCRUI4TERlQ0s4Mmhob0pMVEEtVDVPMUNFQXF3UmQyd0ZoamhCOXBzNm0tblZaamRIdUljWDZiY2UxeFB2QzFOd0EwSjFBa3JNZGNjcnRweW9aSHBJMHJrNUs3YkVXRjdNcUtVUmpkLVlIMzBkMXg3NHk0UVpKYTlNOTVoRzg?oc=5)
+
+---
 
 ### [ADHD, autismo e disturbi cognitivi: la ASL Roma 3 apre un nuovo servizio per gli adulti - Abitare A Roma](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmpYNW5FekZQMXdjNnZGcTlaR2ZJMHlmS2tKWjlHSll2RFlnS293UTRicEY3NnYybDlhazlhVTgzaFl3dnlhQlRwdGlLMlEySUw1TE56YVBmb1M2TzFjOHFwQnB1M3N5bm01ZndVRGtyb2o0WVJmWGIxai11dk9PTkc3bmFpTUtrWHJiNjNMMnFvSmJUSFBuZFRueXRNTEpKbklqVVpGdkRYRGFWd3Bv?oc=5)
 
@@ -491,56 +541,6 @@ Fonte: [ANSA](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcTJ5bmxaWXg1V
 <span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
 
 Fonte: [ANSA](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYzNOSVEzdC1mQUZ1ZGFiOHdqdjlHbEJZb2hoY0dWSFZvN0pWc0ZJN0hCcGRsZlBoQU5jSWdrV0dVX0pHcDlYY2JaSC1IRFhoNkpPdFBDaC02WnlKWDFiS1UzbkZ2dWRqWDFHZUtycEJyRi1QYS1FelZBUGZJZnJ6TVJqWmRzYXhPa09CTXI5ckwwd2MwbVVPMGhyX3V2S3lXdG9aeWx0UjBjT0hKcUlmbEhWSjF5QWNDOHVDekNMZTNoU0JmQ2xTcVVQUGNqbldjM19JaHZhOGJmSmhnY25qajI2VzhYQ1p4aEtMWjdTTlN3eXJTQkVN?oc=5)
-
----
-
-### [L'insonnia è una malattia, pesa sulla salute e sull'economia](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWHB6dTRJQzdoTGRiaW9vUlBoeF8wdEFJaTJoeThFWDA4ZjQ4enJVX1FSTU1DSXpEQUFEX3dvT3ZwY2RnRlcyS28yQkR4aXM3MFFranRQMDdjS1gxMi03bmpXSkp6N1dxaXRhWlBjSWl5RFJQWS1NaXpHb3REaEhMdVpvN0NLQ21LM3ctUkkwcFdHWlh6TGxHeXEzeXRTQ1FiUG9ld21ob1BTUmRpay1HaFkzaTdLR0UyZEhyTzIybTY3NEg5d3c4eS1ZQ0NMbXY2bGxBclh6WXRhQmQzNW1wXzg0dXJHNTR5RlpYMGs4NG11RUk?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [ANSA](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWHB6dTRJQzdoTGRiaW9vUlBoeF8wdEFJaTJoeThFWDA4ZjQ4enJVX1FSTU1DSXpEQUFEX3dvT3ZwY2RnRlcyS28yQkR4aXM3MFFranRQMDdjS1gxMi03bmpXSkp6N1dxaXRhWlBjSWl5RFJQWS1NaXpHb3REaEhMdVpvN0NLQ21LM3ctUkkwcFdHWlh6TGxHeXEzeXRTQ1FiUG9ld21ob1BTUmRpay1HaFkzaTdLR0UyZEhyTzIybTY3NEg5d3c4eS1ZQ0NMbXY2bGxBclh6WXRhQmQzNW1wXzg0dXJHNTR5RlpYMGs4NG11RUk?oc=5)
-
----
-
-### [L'insonnia è una malattia, pesa sulla salute e sull'economia](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGR3UGdtMnVfMzhnSnBxSXZwZm5aMlk1WERsWGxvZ2trS0xXaVVNekJNQTBaZ19kVXhYYm03YWJqcW9hbnhZOXU4Z1ZDQ3pXNWlpaTNiT0VEQlFZV0dkdUxCM2FjaGZqMXlXeXF3UHVuejVJeGNiYm5kcGtSRGhLUHY3YnIwME56MEItRjRxY3p1Nm9CU3Nhel9OVzEtVDc4QkZvZWVFZTZhTjZ3b0paeGNXNWdfOVFiTUt1WnY4NmIxZjZHQlFOTFZpdzUzTFA4emNMMjdNVG5uRDBUemk3MFdpOXo5TWY4dk9VNGpB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [ANSA](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGR3UGdtMnVfMzhnSnBxSXZwZm5aMlk1WERsWGxvZ2trS0xXaVVNekJNQTBaZ19kVXhYYm03YWJqcW9hbnhZOXU4Z1ZDQ3pXNWlpaTNiT0VEQlFZV0dkdUxCM2FjaGZqMXlXeXF3UHVuejVJeGNiYm5kcGtSRGhLUHY3YnIwME56MEItRjRxY3p1Nm9CU3Nhel9OVzEtVDc4QkZvZWVFZTZhTjZ3b0paeGNXNWdfOVFiTUt1WnY4NmIxZjZHQlFOTFZpdzUzTFA4emNMMjdNVG5uRDBUemk3MFdpOXo5TWY4dk9VNGpB?oc=5)
-
----
-
-### [Dal riposo negato all’equilibrio quotidiano: l’impatto dell’insonnia cronica sulla salute - In Terris](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlgtd0JITExuX3FLZjBKSzRrN0t5djJUWFA5c3BMSEVTbzdBVlBJNWFZajV1aGVqNXBUZTR0ZkEzUC1uNmZ4OUM0cEtjcDBFV21GTzhveVNDSHdocVJnYXRvV3h1QkgwTEFmNVVJRVhqMWpzanJmV19ZbDJBZlphb3B0cmh4NEpjODlBdWtfYzVUNDJEb1YyQ284cG9WQTR5bkhXbFNITEo4cHk0YUtwcjJhTlFJaTRWVG1rRQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [In Terris](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlgtd0JITExuX3FLZjBKSzRrN0t5djJUWFA5c3BMSEVTbzdBVlBJNWFZajV1aGVqNXBUZTR0ZkEzUC1uNmZ4OUM0cEtjcDBFV21GTzhveVNDSHdocVJnYXRvV3h1QkgwTEFmNVVJRVhqMWpzanJmV19ZbDJBZlphb3B0cmh4NEpjODlBdWtfYzVUNDJEb1YyQ284cG9WQTR5bkhXbFNITEo4cHk0YUtwcjJhTlFJaTRWVG1rRQ?oc=5)
-
----
-
-### [L'insonnia è una malattia, pesa sulla salute e sull'economia](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTHpLN0JBMnBWM1JvVE9iLUl5anZqSHNmWnJHNzdjdXNPN2wydVlwdUdUa2syX0hCcWNJYjZGbUxYal96ZzFJanV1emNOVTdqUVJMYlRFSnpPMHhNZnFYalo5SUQ4SUVSY04zbmVocDZSNGpGZjdReXNVcUJyVUlwQkt3bzNQeWR4ZHIyZnZZY1hJTWNfSWhfRGcxd21rRV91LWNfcG45cDlUQ19lOThKX3oyazFyWVc1YUp3amRqN3ctSlZZRllObVlObHBHU0NjX2NyNFpZNmxKMmVYdkJvVjVuNm5QeXNyZ3hyQ3NiX2xsNGpMZXNNWl9oM0Vhd9IBgwJBVV95cUxNR29RXy1XWFJCZTREOFg3WlJaRjNfaEtPSG8wbGNLdDZTeTFkczgwVk00bmkwb0VyM2YzSVRsZjFuUDgwOEJGY245aEVtNzJVSFpFRHpTT203TmRFQ3Rxem96b3RfY040SUNxSWJQYUt1ZG0zdEE2c0RDazFka2ZVRHptZm9Pemk5QS0talpTOEI0NFdINEdkeFdLWTBIdGhaRmNJa2s2c0EtdnZaLVVqVmlvb0lYZkVCUDQ1TFRaRUZQbWRvcDg5RHYyQ1phNUFoajVQSzJWSXRYU2piTk0xYXc1bWpXa24zYWFabW5nVUU3eWVPb3lVTlNTRDVXOGw3VF9n?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [ANSA](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTHpLN0JBMnBWM1JvVE9iLUl5anZqSHNmWnJHNzdjdXNPN2wydVlwdUdUa2syX0hCcWNJYjZGbUxYal96ZzFJanV1emNOVTdqUVJMYlRFSnpPMHhNZnFYalo5SUQ4SUVSY04zbmVocDZSNGpGZjdReXNVcUJyVUlwQkt3bzNQeWR4ZHIyZnZZY1hJTWNfSWhfRGcxd21rRV91LWNfcG45cDlUQ19lOThKX3oyazFyWVc1YUp3amRqN3ctSlZZRllObVlObHBHU0NjX2NyNFpZNmxKMmVYdkJvVjVuNm5QeXNyZ3hyQ3NiX2xsNGpMZXNNWl9oM0Vhd9IBgwJBVV95cUxNR29RXy1XWFJCZTREOFg3WlJaRjNfaEtPSG8wbGNLdDZTeTFkczgwVk00bmkwb0VyM2YzSVRsZjFuUDgwOEJGY245aEVtNzJVSFpFRHpTT203TmRFQ3Rxem96b3RfY040SUNxSWJQYUt1ZG0zdEE2c0RDazFka2ZVRHptZm9Pemk5QS0talpTOEI0NFdINEdkeFdLWTBIdGhaRmNJa2s2c0EtdnZaLVVqVmlvb0lYZkVCUDQ1TFRaRUZQbWRvcDg5RHYyQ1phNUFoajVQSzJWSXRYU2piTk0xYXc1bWpXa24zYWFabW5nVUU3eWVPb3lVTlNTRDVXOGw3VF9n?oc=5)
-
----
-
-### [Integratori per l'insonnia al 2035: la crescita passa dalla consapevolezza del sonno e dall'invecchiamento della popolazione - Notizie e Statistiche](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONzBoNjduZ1I0UldjQTdUUzVGTWp4MW9QZVZFdklmRGx2aFM5T21jcThPM3VUa0RaaHRPbnAtOXJ3Q2VOTFM3ZnNNTFJpVm5CUW9TYTYyQU9YdWtHZjhNLU94aFprYXphS3djM29lNFBHMU9wdWRwcFhrVzFKNG1YcVZTOUdycFRZZjAxbFZVcmZEdFhvd0Z4QXhjNmhwcmdacXdjQ1NreUV2WkNIVnlnTE0tNS1QUHlyTkpxY0o0R3ZLLThEMGRHVkVSUTB1YmpzS0VELWlIYmp6MEVKSHliQWNLQVVhUDQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [IndexBox](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONzBoNjduZ1I0UldjQTdUUzVGTWp4MW9QZVZFdklmRGx2aFM5T21jcThPM3VUa0RaaHRPbnAtOXJ3Q2VOTFM3ZnNNTFJpVm5CUW9TYTYyQU9YdWtHZjhNLU94aFprYXphS3djM29lNFBHMU9wdWRwcFhrVzFKNG1YcVZTOUdycFRZZjAxbFZVcmZEdFhvd0Z4QXhjNmhwcmdacXdjQ1NreUV2WkNIVnlnTE0tNS1QUHlyTkpxY0o0R3ZLLThEMGRHVkVSUTB1YmpzS0VELWlIYmp6MEVKSHliQWNLQVVhUDQ?oc=5)
 
 ---
 

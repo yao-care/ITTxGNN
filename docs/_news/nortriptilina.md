@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Nortriptilina. 2 indicazioni previste."
 permalink: /news/nortriptilina/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Notizie su Nortriptilina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Nortriptilina?">
-<strong>Nortriptilina</strong> conta attualmente <strong>29 notizie</strong> e 2 indicazioni previste.
+<strong>Nortriptilina</strong> conta attualmente <strong>34 notizie</strong> e 2 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,57 @@ Questa pagina combina le indicazioni previste dall’IA per Nortriptilina con le
 <p><a href="{{ '/drugs/nortriptilina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (29)
+## Notizie correlate (34)
+
+### [ADHD, la Sicilia stanzia 3,5 milioni di euro per persone e famiglie: fondi per assistenza e formazione degli insegnanti - Sanità in Sicilia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMWRjckFycmdBMlgzMUpLZXU4REtMTGc5S3ZtOFlSODZOMmdjNVFSM19OZzdMekNGbjRsSk5qX2FScTZiVGpmc1NHd0s2TTVISkdOOTBTcnZkRkF2NEw3b29WU0xUcDZzaUY4dDZmNFN6R0JabGNiOV81bV9IRlpxclhoUjhleV8yc0NZdEVTN3NKWW4xNGFrYXRoX28xSHBJOXZ6N0pSVy1RYV9LMGJEWXg4b2o2Qm94Sy0teUQtbVpHeUxsamF2N0RGbVdQaW1RdnBfREpQQWFMd0ph?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L3)</span>
+
+Fonte: [Sanità in Sicilia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMWRjckFycmdBMlgzMUpLZXU4REtMTGc5S3ZtOFlSODZOMmdjNVFSM19OZzdMekNGbjRsSk5qX2FScTZiVGpmc1NHd0s2TTVISkdOOTBTcnZkRkF2NEw3b29WU0xUcDZzaUY4dDZmNFN6R0JabGNiOV81bV9IRlpxclhoUjhleV8yc0NZdEVTN3NKWW4xNGFrYXRoX28xSHBJOXZ6N0pSVy1RYV9LMGJEWXg4b2o2Qm94Sy0teUQtbVpHeUxsamF2N0RGbVdQaW1RdnBfREpQQWFMd0ph?oc=5)
+
+---
+
+### [Tea Falco: dal provino con Lina Wertmüller alla diagnosi di ADHD - Donna Moderna](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR2dQX0oxNzlTNjNuWDFPcFFLb2tZMEFsbHI4UUduUkFCSGlESzBOVXlQa2VPVk1pZVZWb1JZQUZUT0RYRUNNUks3TGdRamt4eTNMNDVIRTljak1GZU56YS1POGhrY0JBMWFFNktsODg4RWxUa2xkU2oxdjZyV2dqTkRoeTNqMGQ0RnhDSG12cUdIUUJtMU56b1Q5MU1fTDJyWnRRelk5UGI?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L3)</span>
+
+Fonte: [Donna Moderna](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR2dQX0oxNzlTNjNuWDFPcFFLb2tZMEFsbHI4UUduUkFCSGlESzBOVXlQa2VPVk1pZVZWb1JZQUZUT0RYRUNNUks3TGdRamt4eTNMNDVIRTljak1GZU56YS1POGhrY0JBMWFFNktsODg4RWxUa2xkU2oxdjZyV2dqTkRoeTNqMGQ0RnhDSG12cUdIUUJtMU56b1Q5MU1fTDJyWnRRelk5UGI?oc=5)
+
+---
+
+### [Quali sono i sintomi di Adhd? A volte dietro la svogliatezza c'è una diagnosi: ecco come aiutare i propri alunni - Tecnica della Scuola](https://news.google.com/rss/articles/CBMib0FVX3lxTFBHNGtOdUp1OGFGX2VtclZIYjFycjczY0VuS2E2WVZVbm5WWk9jUDN3UlZ0Ti1zc3JmNDlmN0hxTlVCZFhKYWFjQ0pZZnF3VklmN1ZSb2tmeFdBZWw1eGJKeWVXbHRpbHdLeF90NGlsTQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L3)</span>
+
+Fonte: [Tecnica della Scuola](https://news.google.com/rss/articles/CBMib0FVX3lxTFBHNGtOdUp1OGFGX2VtclZIYjFycjczY0VuS2E2WVZVbm5WWk9jUDN3UlZ0Ti1zc3JmNDlmN0hxTlVCZFhKYWFjQ0pZZnF3VklmN1ZSb2tmeFdBZWw1eGJKeWVXbHRpbHdLeF90NGlsTQ?oc=5)
+
+---
+
+### [Giorgio Gros: "Sciavo a 150 all'ora con l'ADHD senza saperlo. Scoperto per caso da un amico, dicevano: non hai la testa"](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeVpJM2dmLTlQOV9RbnotY1hvNGxLVWJUZjVvSGg2RmdSdkZ3MlVDYjNPV2ItMnJVYjhaWkxEVVVQbXJ0NlFZVzJaSnd1c01mVHN6T3RvMktaSzZaQ0ZjUnZ0eEtxbXBvdmNqTTVzR1lFVmdoMEpDaW1RY0xwU1B0YkJwa2I3cVFPUDJPVzNuVFh2RlJvLTNXTjBmNzVXakNYZkhJMlc1M2l6QzIwUEQ0cFM3NUpLdTBIS2x6ZC1oX010cVdvSWtpNElRNUJJYWFWenRGRmxrS29EZWxDemRnT2x4UXU2dGtUc0t3X1dZcw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L3)</span>
+
+Fonte: [Fanpage](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeVpJM2dmLTlQOV9RbnotY1hvNGxLVWJUZjVvSGg2RmdSdkZ3MlVDYjNPV2ItMnJVYjhaWkxEVVVQbXJ0NlFZVzJaSnd1c01mVHN6T3RvMktaSzZaQ0ZjUnZ0eEtxbXBvdmNqTTVzR1lFVmdoMEpDaW1RY0xwU1B0YkJwa2I3cVFPUDJPVzNuVFh2RlJvLTNXTjBmNzVXakNYZkhJMlc1M2l6QzIwUEQ0cFM3NUpLdTBIS2x6ZC1oX010cVdvSWtpNElRNUJJYWFWenRGRmxrS29EZWxDemRnT2x4UXU2dGtUc0t3X1dZcw?oc=5)
+
+---
+
+### [ADHD e deterioramento cognitivo: in 187.341 adulti rischio di MCI o demenza più alto, ma non è una prova di causa](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0lCRUI4TERlQ0s4Mmhob0pMVEEtVDVPMUNFQXF3UmQyd0ZoamhCOXBzNm0tblZaamRIdUljWDZiY2UxeFB2QzFOd0EwSjFBa3JNZGNjcnRweW9aSHBJMHJrNUs3YkVXRjdNcUtVUmpkLVlIMzBkMXg3NHk0UVpKYTlNOTVoRzg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L3)</span>
+
+Fonte: [salute33](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0lCRUI4TERlQ0s4Mmhob0pMVEEtVDVPMUNFQXF3UmQyd0ZoamhCOXBzNm0tblZaamRIdUljWDZiY2UxeFB2QzFOd0EwSjFBa3JNZGNjcnRweW9aSHBJMHJrNUs3YkVXRjdNcUtVUmpkLVlIMzBkMXg3NHk0UVpKYTlNOTVoRzg?oc=5)
+
+---
 
 ### [ADHD, autismo e disturbi cognitivi: la ASL Roma 3 apre un nuovo servizio per gli adulti - Abitare A Roma](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmpYNW5FekZQMXdjNnZGcTlaR2ZJMHlmS2tKWjlHSll2RFlnS293UTRicEY3NnYybDlhazlhVTgzaFl3dnlhQlRwdGlLMlEySUw1TE56YVBmb1M2TzFjOHFwQnB1M3N5bm01ZndVRGtyb2o0WVJmWGIxai11dk9PTkc3bmFpTUtrWHJiNjNMMnFvSmJUSFBuZFRueXRNTEpKbklqVVpGdkRYRGFWd3Bv?oc=5)
 

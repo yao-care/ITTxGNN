@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Biperiden. 10 indicazioni previste."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Notizie su Biperiden
@@ -44,6 +44,46 @@ Questa pagina combina le indicazioni previste dall’IA per Biperiden con le ult
 
 ## Notizie correlate (50)
 
+### [ADHD, la Sicilia stanzia 3,5 milioni di euro per persone e famiglie: fondi per assistenza e formazione degli insegnanti - Sanità in Sicilia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMWRjckFycmdBMlgzMUpLZXU4REtMTGc5S3ZtOFlSODZOMmdjNVFSM19OZzdMekNGbjRsSk5qX2FScTZiVGpmc1NHd0s2TTVISkdOOTBTcnZkRkF2NEw3b29WU0xUcDZzaUY4dDZmNFN6R0JabGNiOV81bV9IRlpxclhoUjhleV8yc0NZdEVTN3NKWW4xNGFrYXRoX28xSHBJOXZ6N0pSVy1RYV9LMGJEWXg4b2o2Qm94Sy0teUQtbVpHeUxsamF2N0RGbVdQaW1RdnBfREpQQWFMd0ph?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Sanità in Sicilia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMWRjckFycmdBMlgzMUpLZXU4REtMTGc5S3ZtOFlSODZOMmdjNVFSM19OZzdMekNGbjRsSk5qX2FScTZiVGpmc1NHd0s2TTVISkdOOTBTcnZkRkF2NEw3b29WU0xUcDZzaUY4dDZmNFN6R0JabGNiOV81bV9IRlpxclhoUjhleV8yc0NZdEVTN3NKWW4xNGFrYXRoX28xSHBJOXZ6N0pSVy1RYV9LMGJEWXg4b2o2Qm94Sy0teUQtbVpHeUxsamF2N0RGbVdQaW1RdnBfREpQQWFMd0ph?oc=5)
+
+---
+
+### [Tea Falco: dal provino con Lina Wertmüller alla diagnosi di ADHD - Donna Moderna](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR2dQX0oxNzlTNjNuWDFPcFFLb2tZMEFsbHI4UUduUkFCSGlESzBOVXlQa2VPVk1pZVZWb1JZQUZUT0RYRUNNUks3TGdRamt4eTNMNDVIRTljak1GZU56YS1POGhrY0JBMWFFNktsODg4RWxUa2xkU2oxdjZyV2dqTkRoeTNqMGQ0RnhDSG12cUdIUUJtMU56b1Q5MU1fTDJyWnRRelk5UGI?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Donna Moderna](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR2dQX0oxNzlTNjNuWDFPcFFLb2tZMEFsbHI4UUduUkFCSGlESzBOVXlQa2VPVk1pZVZWb1JZQUZUT0RYRUNNUks3TGdRamt4eTNMNDVIRTljak1GZU56YS1POGhrY0JBMWFFNktsODg4RWxUa2xkU2oxdjZyV2dqTkRoeTNqMGQ0RnhDSG12cUdIUUJtMU56b1Q5MU1fTDJyWnRRelk5UGI?oc=5)
+
+---
+
+### [Quali sono i sintomi di Adhd? A volte dietro la svogliatezza c'è una diagnosi: ecco come aiutare i propri alunni - Tecnica della Scuola](https://news.google.com/rss/articles/CBMib0FVX3lxTFBHNGtOdUp1OGFGX2VtclZIYjFycjczY0VuS2E2WVZVbm5WWk9jUDN3UlZ0Ti1zc3JmNDlmN0hxTlVCZFhKYWFjQ0pZZnF3VklmN1ZSb2tmeFdBZWw1eGJKeWVXbHRpbHdLeF90NGlsTQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Tecnica della Scuola](https://news.google.com/rss/articles/CBMib0FVX3lxTFBHNGtOdUp1OGFGX2VtclZIYjFycjczY0VuS2E2WVZVbm5WWk9jUDN3UlZ0Ti1zc3JmNDlmN0hxTlVCZFhKYWFjQ0pZZnF3VklmN1ZSb2tmeFdBZWw1eGJKeWVXbHRpbHdLeF90NGlsTQ?oc=5)
+
+---
+
+### [Giorgio Gros: "Sciavo a 150 all'ora con l'ADHD senza saperlo. Scoperto per caso da un amico, dicevano: non hai la testa"](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeVpJM2dmLTlQOV9RbnotY1hvNGxLVWJUZjVvSGg2RmdSdkZ3MlVDYjNPV2ItMnJVYjhaWkxEVVVQbXJ0NlFZVzJaSnd1c01mVHN6T3RvMktaSzZaQ0ZjUnZ0eEtxbXBvdmNqTTVzR1lFVmdoMEpDaW1RY0xwU1B0YkJwa2I3cVFPUDJPVzNuVFh2RlJvLTNXTjBmNzVXakNYZkhJMlc1M2l6QzIwUEQ0cFM3NUpLdTBIS2x6ZC1oX010cVdvSWtpNElRNUJJYWFWenRGRmxrS29EZWxDemRnT2x4UXU2dGtUc0t3X1dZcw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Fanpage](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeVpJM2dmLTlQOV9RbnotY1hvNGxLVWJUZjVvSGg2RmdSdkZ3MlVDYjNPV2ItMnJVYjhaWkxEVVVQbXJ0NlFZVzJaSnd1c01mVHN6T3RvMktaSzZaQ0ZjUnZ0eEtxbXBvdmNqTTVzR1lFVmdoMEpDaW1RY0xwU1B0YkJwa2I3cVFPUDJPVzNuVFh2RlJvLTNXTjBmNzVXakNYZkhJMlc1M2l6QzIwUEQ0cFM3NUpLdTBIS2x6ZC1oX010cVdvSWtpNElRNUJJYWFWenRGRmxrS29EZWxDemRnT2x4UXU2dGtUc0t3X1dZcw?oc=5)
+
+---
+
 ### [US President Donald Trump says no immediate plan for further military action in Iran](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRWpyNnBSeDJaYUU4VHpGN3N1c1BOdlJUSFAtelJxYktjbnh6TlM5amZadWhwRGJzd3JCVThHaGlFOFd6OFhNRGNxNkpuMDc0el9CZEtyOTA2TElaUjQ5aDlxNTYyLU1fNDlwNXBOcHFxN0VhWmtqZTBzOS11R0tGZlMyRlpibE42VmQwYUlENVNMQ1ZmMFhzQzBvUFBXelc1WFBHOWtndmUtUzVtMjZnV1E4SGk5Y1QwSmNZX1hkUE9KSWw4VlRqYkdLT1pzVTRzOFFrQTYzY1QwSlJDd3hQSUdJMW0?oc=5)
 
 2026-12-24 <span class="news-indication-tag">PLAN</span>
@@ -81,6 +121,16 @@ Fonte: [Sportface.it](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTm5EM
 <span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fonte: [DiscoveryAlps](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWVRVaHIyVGtuRFZyWC1DM0Vwd2ZUUmZ2elk0RGpkNVVWWU8tU1dUZ0x6bThneTlWUDNmRDJWSHFDbmV6bGF4X3puUWRuVkZPdFpzUnNBZXg2ZGNydTVlLVlGVmowRlRqa0pKWDJLUmxHbDc2UUViQTVMVHZCS0tFemRmUXdxeGJKSmVSazBJM3YxN0EtSXFNR2g5X0Y4VC02MkZkbEhucEd5eHJrZ1FXeQ?oc=5)
+
+---
+
+### [ADHD e deterioramento cognitivo: in 187.341 adulti rischio di MCI o demenza più alto, ma non è una prova di causa](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0lCRUI4TERlQ0s4Mmhob0pMVEEtVDVPMUNFQXF3UmQyd0ZoamhCOXBzNm0tblZaamRIdUljWDZiY2UxeFB2QzFOd0EwSjFBa3JNZGNjcnRweW9aSHBJMHJrNUs3YkVXRjdNcUtVUmpkLVlIMzBkMXg3NHk0UVpKYTlNOTVoRzg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [salute33](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0lCRUI4TERlQ0s4Mmhob0pMVEEtVDVPMUNFQXF3UmQyd0ZoamhCOXBzNm0tblZaamRIdUljWDZiY2UxeFB2QzFOd0EwSjFBa3JNZGNjcnRweW9aSHBJMHJrNUs3YkVXRjdNcUtVUmpkLVlIMzBkMXg3NHk0UVpKYTlNOTVoRzg?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Fonte: [Alto Adige](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQek1WMHB
 <span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaFk4U3Zla1NPNGtKVU1hWDNjRkFGNERnMjZ4T0J0WElKY1F1d3I1VFFxM09wQjVDX24zb005ZTdFa29jNWMxZ1hiU09QU0ZHUkM0dnVDc29VczVaVDdZX1paOFFpeWFIeV90OGdkMHVocm5BUWJqZmNJV0pPR0Izci04UGE2MG11bl96Sml3X0I0MEktYkt5dkdvQmtibHY4eWlWV05zU0Y0Q2UxaTMxWUpzMHBJUG9fTHJMXzZuTlJQZ1VCckx6U3gxd2tZVHZLQ0JEZVJ6LTJMNl9lS21EcFlLVXdab0RMNVZoemdPV0N5WVRlaHl3M3lUaGpWeTNzejFkZWdsSzc?oc=5)
-
----
-
-### [CALTANISSETTA, GRANDE PARTECIPAZIONE PER IL WORKSHOP SULL’ADHD - la voce del nisseno](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGdqLXhhdkppd2RMa1pmR3JIMVN6YW9QQUpHVklMWmVldjZaV0JhQzV4XzFLUU1UNFV3dURqbE8tdkd3SVlRYjZNSU9PYkM3cXMzMlNKeUFuUUE2ZG5VSWtlVVQxc2U2WlNTOGY5X29ueHZ5X3pXU3o4ZllhRl8tM2RTaG1oYVVSUTBFd09SSE1GM1IxT1hlbQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fonte: [la voce del nisseno](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGdqLXhhdkppd2RMa1pmR3JIMVN6YW9QQUpHVklMWmVldjZaV0JhQzV4XzFLUU1UNFV3dURqbE8tdkd3SVlRYjZNSU9PYkM3cXMzMlNKeUFuUUE2ZG5VSWtlVVQxc2U2WlNTOGY5X29ueHZ5X3pXU3o4ZllhRl8tM2RTaG1oYVVSUTBFd09SSE1GM1IxT1hlbQ?oc=5)
-
----
-
-### [Meghan Markle’s ‘Nasty’ Plan Annoying Kate Middleton](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMd3VKQnZZajNzNTBLREpiT2RkOUNidE01bUxzUG04NWZ6NWtCYkswNGZCSTZOVV81MXJjcUpHSFNlMmZJYWxhZVRWcTJrNkpkal9xTlVtdkdiUVE5WnViOGpfT2s?oc=5)
-
-2026-12-15 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [IMDb](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMd3VKQnZZajNzNTBLREpiT2RkOUNidE01bUxzUG04NWZ6NWtCYkswNGZCSTZOVV81MXJjcUpHSFNlMmZJYWxhZVRWcTJrNkpkal9xTlVtdkdiUVE5WnViOGpfT2s?oc=5)
-
----
-
-### [Fs, Strisciuglio: 2026 ends with a net loss; a three-phase plan for a new direction - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNDJnd0x3cWZGMzV0ZmxMdFRHTW9WS1lPVmhSMDE2YmdvZTdJaC02dlpyMm80MmRxN0hwRGJQTWw1X3hZTXVNb3ZYV1N0UHdRbHNubFY3cndidlVwTzcxY2o2YzJtdFNKU0FZMUI1RDdxOGpMVkhFbGF5bW1qSENUTVVtcHpZVjM5bTdWX3JEVnRPbXdTZEhZQnJfS0dLZ2dCLTM2cXE4SnNLNUZuLTZLZ1YzMHJIdjA3LVo3RVZFMTdyQ2IzNXlr?oc=5)
-
-2026-12-15 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNDJnd0x3cWZGMzV0ZmxMdFRHTW9WS1lPVmhSMDE2YmdvZTdJaC02dlpyMm80MmRxN0hwRGJQTWw1X3hZTXVNb3ZYV1N0UHdRbHNubFY3cndidlVwTzcxY2o2YzJtdFNKU0FZMUI1RDdxOGpMVkhFbGF5bW1qSENUTVVtcHpZVjM5bTdWX3JEVnRPbXdTZEhZQnJfS0dLZ2dCLTM2cXE4SnNLNUZuLTZLZ1YzMHJIdjA3LVo3RVZFMTdyQ2IzNXlr?oc=5)
-
----
-
-### [Snam aggiorna il Transition Plan: 13,7 miliardi di investimenti e neutralità carbonica al 2040 - Industria Italiana](https://news.google.com/rss/articles/CBMivgFBVV95cUxNc05hTGJITWR2V0NzMlIyM3BNNmp4M2ZHaEI5SlFPbGw0YnlXRGxZd3JHQm4zbFVJaUh4c0NhTkVjWlZTdHUxSWlsd0tRaURQOHFVQ3RvbzJpeElKNjIyd0JBWDNCRWJPZWhyUjV1THdzaGh1YzRUT0d6TjEwUE1QRTNvSEhNZjI2VTFMSVNRNXJkc0FEQkFpamgtZWUtWEkxSWJMbjRqXzJBMDh4NVRpQmFDdl8wNnNjTVZzaER3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [Industria Italiana](https://news.google.com/rss/articles/CBMivgFBVV95cUxNc05hTGJITWR2V0NzMlIyM3BNNmp4M2ZHaEI5SlFPbGw0YnlXRGxZd3JHQm4zbFVJaUh4c0NhTkVjWlZTdHUxSWlsd0tRaURQOHFVQ3RvbzJpeElKNjIyd0JBWDNCRWJPZWhyUjV1THdzaGh1YzRUT0d6TjEwUE1QRTNvSEhNZjI2VTFMSVNRNXJkc0FEQkFpamgtZWUtWEkxSWJMbjRqXzJBMDh4NVRpQmFDdl8wNnNjTVZzaER3?oc=5)
-
----
-
-### [Fondazione Aquileia e Riserva Mondiale della Biosfera Unesco del Monte Peglia promuovono MABSynergies in attuazione dell'Action Target 22 dello Hangzhou Strategic Action Plan](https://news.google.com/rss/articles/CBMi0wJBVV95cUxPdjg0VVpKdHFTZDJUV014ckFDVmk2QVFSQm9EdnBRdzRKUGpIdWQ5LU1kUW5oRy1RXy10NmZ2U1YzSnVBSldCRkMyMGxpOWNGNl9nM3NkTXJKZlNZS1VPSHc0eGNPaTVtU0pabTRtR3BJOGZNRzBTWkJfRzVWV1pSeW05Rk5fOWx4Z1o3VEZ1d2FuT2JGbGRMenhLLUx6aWd1OHlHWEhuV3N3V0tOc2J5YkhJNmIyTW1JTmNjZGpTcUxRTjhmWEJrdERZN1RnYmZEeC1zdDVzQm9mMGlNM3JKQWFQS2NaYUtsZy1LTFZkVllqOEdIMXFLMUNZaGpyS251YU9hRm9Ja0NUN2xIeC1fX1FMWHJzTXdaT1U1ZGxtVzZ4akZqTkNHQThuX2hNUm1wUFdmWWQ4WDdldDYzdzNrLUxZOXI1QUNTQzR1aDVzUDhkRkE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [Orvietonews](https://news.google.com/rss/articles/CBMi0wJBVV95cUxPdjg0VVpKdHFTZDJUV014ckFDVmk2QVFSQm9EdnBRdzRKUGpIdWQ5LU1kUW5oRy1RXy10NmZ2U1YzSnVBSldCRkMyMGxpOWNGNl9nM3NkTXJKZlNZS1VPSHc0eGNPaTVtU0pabTRtR3BJOGZNRzBTWkJfRzVWV1pSeW05Rk5fOWx4Z1o3VEZ1d2FuT2JGbGRMenhLLUx6aWd1OHlHWEhuV3N3V0tOc2J5YkhJNmIyTW1JTmNjZGpTcUxRTjhmWEJrdERZN1RnYmZEeC1zdDVzQm9mMGlNM3JKQWFQS2NaYUtsZy1LTFZkVllqOEdIMXFLMUNZaGpyS251YU9hRm9Ja0NUN2xIeC1fX1FMWHJzTXdaT1U1ZGxtVzZ4akZqTkNHQThuX2hNUm1wUFdmWWQ4WDdldDYzdzNrLUxZOXI1QUNTQzR1aDVzUDhkRkE?oc=5)
 
 ---
 
