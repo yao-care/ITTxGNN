@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Baclofen?">
-<strong>Baclofen</strong> conta attualmente <strong>37 notizie</strong> e 2 indicazioni previste.
+<strong>Baclofen</strong> conta attualmente <strong>38 notizie</strong> e 2 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Questa pagina combina le indicazioni previste dall’IA per Baclofen con le ulti
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (37)
+## Notizie correlate (38)
 
 ### [ADHD, la Sicilia stanzia 3,5 milioni di euro per persone e famiglie: fondi per assistenza e formazione degli insegnanti - Sanità in Sicilia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMWRjckFycmdBMlgzMUpLZXU4REtMTGc5S3ZtOFlSODZOMmdjNVFSM19OZzdMekNGbjRsSk5qX2FScTZiVGpmc1NHd0s2TTVISkdOOTBTcnZkRkF2NEw3b29WU0xUcDZzaUY4dDZmNFN6R0JabGNiOV81bV9IRlpxclhoUjhleV8yc0NZdEVTN3NKWW4xNGFrYXRoX28xSHBJOXZ6N0pSVy1RYV9LMGJEWXg4b2o2Qm94Sy0teUQtbVpHeUxsamF2N0RGbVdQaW1RdnBfREpQQWFMd0ph?oc=5)
 
@@ -73,6 +73,16 @@ Fonte: [Tecnica della Scuola](https://news.google.com/rss/articles/CBMib0FVX3lxT
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [Fanpage](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeVpJM2dmLTlQOV9RbnotY1hvNGxLVWJUZjVvSGg2RmdSdkZ3MlVDYjNPV2ItMnJVYjhaWkxEVVVQbXJ0NlFZVzJaSnd1c01mVHN6T3RvMktaSzZaQ0ZjUnZ0eEtxbXBvdmNqTTVzR1lFVmdoMEpDaW1RY0xwU1B0YkJwa2I3cVFPUDJPVzNuVFh2RlJvLTNXTjBmNzVXakNYZkhJMlc1M2l6QzIwUEQ0cFM3NUpLdTBIS2x6ZC1oX010cVdvSWtpNElRNUJJYWFWenRGRmxrS29EZWxDemRnT2x4UXU2dGtUc0t3X1dZcw?oc=5)
+
+---
+
+### [Giornata mondiale senza tabacco, Medici Firenze e Lilt: ‘Cresce dipendenza da nicotina tra i giovani’ - 055 Firenze](https://news.google.com/rss/articles/CBMiygFBVV95cUxQekw4ZU53a1BCRHljMHlpenhJQzZnWlVmeUVSb0FiSkREXzBYanNEd2l5cmplMDdqUnhXaXhJU09IbnZWWmUwWTdMX3djMEg5QVpwc185RkZtSG5pWS1DOVZpYzNnTWRtOE4wV2RNVXlFNHBoUlZWaDhZMjlHdmRTb20ta0NoUTZSVUdlY3dPSFVabXJSb1dVY2REVHhxbm5vQ21fUXR3QVlmUVVKczFuSU1zT1NnQ3huVUhIVmhfdEJyMnhHRF9nTk1R?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dipendenza da nicotina</span>
+
+<span class="news-basis">Collegamento: “dipendenza da nicotina” → indicazione prevista «nicotine dependence» (L5)</span>
+
+Fonte: [055 Firenze](https://news.google.com/rss/articles/CBMiygFBVV95cUxQekw4ZU53a1BCRHljMHlpenhJQzZnWlVmeUVSb0FiSkREXzBYanNEd2l5cmplMDdqUnhXaXhJU09IbnZWWmUwWTdMX3djMEg5QVpwc185RkZtSG5pWS1DOVZpYzNnTWRtOE4wV2RNVXlFNHBoUlZWaDhZMjlHdmRTb20ta0NoUTZSVUdlY3dPSFVabXJSb1dVY2REVHhxbm5vQ21fUXR3QVlmUVVKczFuSU1zT1NnQ3huVUhIVmhfdEJyMnhHRF9nTk1R?oc=5)
 
 ---
 

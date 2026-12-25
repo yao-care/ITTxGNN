@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Omalizumab. 9 indicazioni previste."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Notizie su Omalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Omalizumab?">
-<strong>Omalizumab</strong> conta attualmente <strong>13 notizie</strong> e 9 indicazioni previste.
+<strong>Omalizumab</strong> conta attualmente <strong>19 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ Questa pagina combina le indicazioni previste dall’IA per Omalizumab con le ul
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (13)
+## Notizie correlate (19)
+
+### [Dermatite atopica, con tralokinumab migliorano prurito e sonno - Corriere Nazionale](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN0Jya180cTZhXzlZd1lmVUR5WlR5Y3lxMXBfZk9aYTFkWGYzOW1yV2ZyLTNld2hYbkxTWVdHOWFFOFNFbmk3ajJrX294dkZJLWpKeFlGdTBLQk5od2FVazljbEt4RV8yT0RRbE1zdWx0WFpEUDdncExMa3BaRF9Gc0xRaThaWkFNcVdTN1N6dlEwc0tRS3dkUmxfcjNFWTdMTVdqUEF2UzNHQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">dermatite</span>
+
+<span class="news-basis">Collegamento: “dermatite” → indicazione prevista «dermatitis» (L5)</span>
+
+Fonte: [Corriere Nazionale](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN0Jya180cTZhXzlZd1lmVUR5WlR5Y3lxMXBfZk9aYTFkWGYzOW1yV2ZyLTNld2hYbkxTWVdHOWFFOFNFbmk3ajJrX294dkZJLWpKeFlGdTBLQk5od2FVazljbEt4RV8yT0RRbE1zdWx0WFpEUDdncExMa3BaRF9Gc0xRaThaWkFNcVdTN1N6dlEwc0tRS3dkUmxfcjNFWTdMTVdqUEF2UzNHQQ?oc=5)
+
+---
+
+### [Dermatite bovina, un mese dopo il blocco di Olbia](https://news.google.com/rss/articles/CBMihwFBVV95cUxOd1AxNnVRMUZFblhVS2Q5NF9KYV8zOHFFUkZJTGVpT1M1ZVFCelVqdU05ajl0ZEpZZ1FPTEMzdkROU1RKU0QwZmVtSFhpN2JYMDdsUndCZURMRXpDWUlPdEpoUWNocW9yc1RyVFpVVGJZM3M5QlRCeEc3S2JwcU5FZ2xXVXdGQ00?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dermatite</span>
+
+<span class="news-basis">Collegamento: “dermatite” → indicazione prevista «dermatitis» (L5)</span>
+
+Fonte: [OmniTrattore.it](https://news.google.com/rss/articles/CBMihwFBVV95cUxOd1AxNnVRMUZFblhVS2Q5NF9KYV8zOHFFUkZJTGVpT1M1ZVFCelVqdU05ajl0ZEpZZ1FPTEMzdkROU1RKU0QwZmVtSFhpN2JYMDdsUndCZURMRXpDWUlPdEpoUWNocW9yc1RyVFpVVGJZM3M5QlRCeEc3S2JwcU5FZ2xXVXdGQ00?oc=5)
+
+---
+
+### [Dermatite atopica grave nei bambini: come gestirla - Radio Kiss Kiss](https://news.google.com/rss/articles/CBMihAFBVV95cUxOeHNUaVlsSmMycUlBVXgzakpoVkVDMUF5LXU0TzhrMEhXTEdTQmpVZC11UmwyLXFaOHJsUHVkb0pTc0VLQkhwY1JtemNvNmdST1VzNnRIZXVIYXJSNzVUbnpNYjd1Qjg5VkUtVUpaWlN5Nzg1UzBheXlSUTZ2V1F2Q2ZIY2s?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dermatite</span>
+
+<span class="news-basis">Collegamento: “dermatite” → indicazione prevista «dermatitis» (L5)</span>
+
+Fonte: [Radio Kiss Kiss](https://news.google.com/rss/articles/CBMihAFBVV95cUxOeHNUaVlsSmMycUlBVXgzakpoVkVDMUF5LXU0TzhrMEhXTEdTQmpVZC11UmwyLXFaOHJsUHVkb0pTc0VLQkhwY1JtemNvNmdST1VzNnRIZXVIYXJSNzVUbnpNYjd1Qjg5VkUtVUpaWlN5Nzg1UzBheXlSUTZ2V1F2Q2ZIY2s?oc=5)
+
+---
+
+### [Dermatite nodulare: nel 2027 via libera all’estivazione dei bovini svizzeri nelle Alpi francesi - Nos Alpes - Le nostre Alpi](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOenZSSHRpOFRhU3RYM0w5Ujlhd2JVcHB4YzZzb2pJM1VuVHM0aGVRRHhyUVRmWUNTbzdfczBhUGdGX0l1dVVOWGZpXzNwRGxPVHYxNkdfcGhON0xHdDBjMmN1UXh2VlBhYTM4cEcxRzVHZDVQQy10Smp1RWxpaVRWbDBuN0FNX2JES2FrbGhIekU4b09KS2V4M2pCNnI1OGprNjR2dmtOLWEtN0c0UnpIc3VydFkyVlZFMUxjZGRjV19xLXc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dermatite</span>
+
+<span class="news-basis">Collegamento: “dermatite” → indicazione prevista «dermatitis» (L5)</span>
+
+Fonte: [Nos Alpes - Le nostre Alpi](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOenZSSHRpOFRhU3RYM0w5Ujlhd2JVcHB4YzZzb2pJM1VuVHM0aGVRRHhyUVRmWUNTbzdfczBhUGdGX0l1dVVOWGZpXzNwRGxPVHYxNkdfcGhON0xHdDBjMmN1UXh2VlBhYTM4cEcxRzVHZDVQQy10Smp1RWxpaVRWbDBuN0FNX2JES2FrbGhIekU4b09KS2V4M2pCNnI1OGprNjR2dmtOLWEtN0c0UnpIc3VydFkyVlZFMUxjZGRjV19xLXc?oc=5)
+
+---
 
 ### [Dermatite da freddo: quando la pelle reagisce all’inverno come a un’allergia - Metropolitan Magazine Italia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWTJFWlZKenZqSUdMaG5nT1VqWTMxYmx1NUxlVWVXM18zZXdDb0hGVm1ISENUWE5tNFBZUjBZdEN2TDRFeFRhbnd3bTZ3X1RDSndOdEltUWNFeEFsYWE1YzZSSzFKeXdjVnJhVHlDSlVVaTNEM203MHVGSzZyQ0h0WlF6RFE2SGZlVEEzdnhCNUxZc280RnRxRHd6THdSWHdvaUtkVDhUMXdiZw?oc=5)
 
@@ -50,6 +90,26 @@ Questa pagina combina le indicazioni previste dall’IA per Omalizumab con le ul
 <span class="news-basis">Collegamento: “dermatite” → indicazione prevista «dermatitis» (L5)</span>
 
 Fonte: [Metropolitan Magazine Italia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWTJFWlZKenZqSUdMaG5nT1VqWTMxYmx1NUxlVWVXM18zZXdDb0hGVm1ISENUWE5tNFBZUjBZdEN2TDRFeFRhbnd3bTZ3X1RDSndOdEltUWNFeEFsYWE1YzZSSzFKeXdjVnJhVHlDSlVVaTNEM203MHVGSzZyQ0h0WlF6RFE2SGZlVEEzdnhCNUxZc280RnRxRHd6THdSWHdvaUtkVDhUMXdiZw?oc=5)
+
+---
+
+### [I migliori detersivi lavatrice per pelli con dermatite atopica - Gente IT](https://news.google.com/rss/articles/CBMijAFBVV95cUxPOC12VmpRcm11WDUxcWxHcXV6azI5UjRfUS1DVFpkellxS2pGRFkxb2ZYb25OQjNnSkhsMy1RZFA5Q2FtNG03NkN2eTFLeWd5T0F6QnY1NnZiZVNDVjMxWS00bUZLQzNXQVd6dmFXNjZZb2VuR2c2ZEhyeFR2TlNBMnVrd0piMTNPZ2RZeQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">dermatite</span>
+
+<span class="news-basis">Collegamento: “dermatite” → indicazione prevista «dermatitis» (L5)</span>
+
+Fonte: [Gente IT](https://news.google.com/rss/articles/CBMijAFBVV95cUxPOC12VmpRcm11WDUxcWxHcXV6azI5UjRfUS1DVFpkellxS2pGRFkxb2ZYb25OQjNnSkhsMy1RZFA5Q2FtNG03NkN2eTFLeWd5T0F6QnY1NnZiZVNDVjMxWS00bUZLQzNXQVd6dmFXNjZZb2VuR2c2ZEhyeFR2TlNBMnVrd0piMTNPZ2RZeQ?oc=5)
+
+---
+
+### [Industria e Agricoltura, via libera in V Commissione al programma di spesa per i consorzi industriali e ai sostegni alle aziende colpite dalla dermatite bovina. – CronacaOnline](https://news.google.com/rss/articles/CBMiswJBVV95cUxQajZIUmdVWGs3aXpleGRVSm1sZ0RMRUg4TzkzalAwTUlxYm1EaFQwd1hWbEFvTVdXV3dBeG5ZNE9rX1NfcGVNbFRnRW9FTm1rYnlhVFdTNGtXdThIY3dsdlZVQllJcktIQVpPU3pRN3QtS21HZ2hXMGVoUkt6RlotQzJmcmc2czliaTZubm03a1dWVkRZbmt5RDF2TzFQdnZ4WlNVU1RabUxyTTg4aTBYS0NYWVllNlMxWXRsOU5mOG9jVmF3dGNhbHlSYzhTVElfMll2eTBLbVl5XzZlTEtqM2prWUV1WHNFVGZBTndqckI4WGM3U0dPNGN4WmtpTG9mdFNlbUM0ZUJqSXUtQzh6bHAtVm1fTzVsbWVpZUtrWWt5M01iMm14OWlGZ0RtdDEzdEpR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">dermatite</span>
+
+<span class="news-basis">Collegamento: “dermatite” → indicazione prevista «dermatitis» (L5)</span>
+
+Fonte: [CronacaOnline](https://news.google.com/rss/articles/CBMiswJBVV95cUxQajZIUmdVWGs3aXpleGRVSm1sZ0RMRUg4TzkzalAwTUlxYm1EaFQwd1hWbEFvTVdXV3dBeG5ZNE9rX1NfcGVNbFRnRW9FTm1rYnlhVFdTNGtXdThIY3dsdlZVQllJcktIQVpPU3pRN3QtS21HZ2hXMGVoUkt6RlotQzJmcmc2czliaTZubm03a1dWVkRZbmt5RDF2TzFQdnZ4WlNVU1RabUxyTTg4aTBYS0NYWVllNlMxWXRsOU5mOG9jVmF3dGNhbHlSYzhTVElfMll2eTBLbVl5XzZlTEtqM2prWUV1WHNFVGZBTndqckI4WGM3U0dPNGN4WmtpTG9mdFNlbUM0ZUJqSXUtQzh6bHAtVm1fTzVsbWVpZUtrWWt5M01iMm14OWlGZ0RtdDEzdEpR?oc=5)
 
 ---
 

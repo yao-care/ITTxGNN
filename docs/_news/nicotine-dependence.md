@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su tabagismo (nicotine dependence)"
+title: "Notizie su dipendenza da nicotina (nicotine dependence)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su tabagismo (nicotine dependence). 3 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su dipendenza da nicotina (nicotine dependence). 4 notizie, 1 farmaci correlati."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-25
 ---
 
-# Notizie su tabagismo (nicotine dependence)
+# Notizie su dipendenza da nicotina (nicotine dependence)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano tabagismo (nicotine dependence)?">
-<strong>tabagismo (nicotine dependence)</strong> conta attualmente <strong>3 notizie</strong> e 1 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano dipendenza da nicotina (nicotine dependence)?">
+<strong>dipendenza da nicotina (nicotine dependence)</strong> conta attualmente <strong>4 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tabagismo» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «dipendenza da nicotina» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tabagismo»
 </ul>
 </div>
 
-## Notizie correlate (3)
+## Notizie correlate (4)
+
+### [Giornata mondiale senza tabacco, Medici Firenze e Lilt: ‘Cresce dipendenza da nicotina tra i giovani’ - 055 Firenze](https://news.google.com/rss/articles/CBMiygFBVV95cUxQekw4ZU53a1BCRHljMHlpenhJQzZnWlVmeUVSb0FiSkREXzBYanNEd2l5cmplMDdqUnhXaXhJU09IbnZWWmUwWTdMX3djMEg5QVpwc185RkZtSG5pWS1DOVZpYzNnTWRtOE4wV2RNVXlFNHBoUlZWaDhZMjlHdmRTb20ta0NoUTZSVUdlY3dPSFVabXJSb1dVY2REVHhxbm5vQ21fUXR3QVlmUVVKczFuSU1zT1NnQ3huVUhIVmhfdEJyMnhHRF9nTk1R?oc=5)
+
+2026-12-24
+
+Fonte: [055 Firenze](https://news.google.com/rss/articles/CBMiygFBVV95cUxQekw4ZU53a1BCRHljMHlpenhJQzZnWlVmeUVSb0FiSkREXzBYanNEd2l5cmplMDdqUnhXaXhJU09IbnZWWmUwWTdMX3djMEg5QVpwc185RkZtSG5pWS1DOVZpYzNnTWRtOE4wV2RNVXlFNHBoUlZWaDhZMjlHdmRTb20ta0NoUTZSVUdlY3dPSFVabXJSb1dVY2REVHhxbm5vQ21fUXR3QVlmUVVKczFuSU1zT1NnQ3huVUhIVmhfdEJyMnhHRF9nTk1R?oc=5)
+
+---
 
 ### [Prevenzione del tabagismo: concluso il progetto “Libera il Respiro” alla scuola Monterisi](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaXdwWWc5Tnpvb3FjVHZVVlRCeWhrUGMtTWR1T0NOc2d2ekxXZ0QwN21aQnBCSlg1d3A5MzZqMnB6TzEtLV9YcEw3MnlGSGl0d2x3Z2hXS256RWJGc0p6cW1SaVFZWmt1T3dPYXppaEhMdGFWS2FBY0pIQTNZV3R6dUtSZDdwUDVCeGl5RjN5cklPTDJGZFVYLUl5aEpLTFlGQ0NTSmRhdnhzNFZyZmJUWGgwdmZoZ0JqMG1Icl9YWlFMQQ?oc=5)
 
