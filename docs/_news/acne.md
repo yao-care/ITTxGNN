@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su brufoli (acne)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su brufoli (acne). 6 notizie, 7 farmaci correlati."
+description: "Notizie sulla salute su brufoli (acne). 8 notizie, 7 farmaci correlati."
 permalink: /news/acne/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Notizie su brufoli (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano brufoli (acne)?">
-<strong>brufoli (acne)</strong> conta attualmente <strong>6 notizie</strong> e 7 farmaci correlati.
+<strong>brufoli (acne)</strong> conta attualmente <strong>8 notizie</strong> e 7 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «brufoli» e
 </ul>
 </div>
 
-## Notizie correlate (6)
+## Notizie correlate (8)
 
 ### [Doxiciclina per l'acne: i geni di resistenza in gola - Dossier Salute](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOEdQVF9acW9odFZYMWdISThMQ29hb0lReXV6ZEtTckhnRVdUa0tnU21LdExLR3pZd093NmpidXJ5NE9SaWNZS3Q3by16Q0c2UUMyaGUzLWJTYy13LWtWNDZ2ejkwOE5NQm8wTDY5WDczbmF4YldNY0toXzlUaHh1SHlrU1hxNXhzR0NqX2xUVXFkZWZRYmpCMFFab1ZNNi1aZzRWUw?oc=5)
 
@@ -46,11 +46,27 @@ Fonte: [Dossier Salute](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOEd
 
 ---
 
+### [L’acne non va ignorata, falsi miti e verità. Ecco come affrontarla](https://news.google.com/rss/articles/CBMipAFBVV95cUxOLUEyTDdRcFJvOXlLOFo0TG4wN3BjNFNXZE5HSDJnYWo3WGdSancwb2hvek83TlpWSXlUXzZ3dTNGNU9NRzBrWkVOaGs4cWRXVDVDbHB1UGw0M3E3Z2kwUmFKcGF6aUxUcTVXOExQcThJOUhNT0l0a0gtS1BsdHNMMUJmNi04V01peDdwY1dpV1hoanRQWXBCWkZYT1FheXQwV3ZGaQ?oc=5)
+
+2026-12-22
+
+Fonte: [insalutenews.it](https://news.google.com/rss/articles/CBMipAFBVV95cUxOLUEyTDdRcFJvOXlLOFo0TG4wN3BjNFNXZE5HSDJnYWo3WGdSancwb2hvek83TlpWSXlUXzZ3dTNGNU9NRzBrWkVOaGs4cWRXVDVDbHB1UGw0M3E3Z2kwUmFKcGF6aUxUcTVXOExQcThJOUhNT0l0a0gtS1BsdHNMMUJmNi04V01peDdwY1dpV1hoanRQWXBCWkZYT1FheXQwV3ZGaQ?oc=5)
+
+---
+
 ### [Acne, aspettare che passi da sola è un errore: cinque domande tra vero e falso](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSVpJaUJHNHA5YmVwbVhlWkY4QUpHT0NpN2ItTHBqUkk1cWlmM2I0d2tlZGVCelRNTzhHeUQ5TnBzeE9hbUNlejJsdUNKbUtYX2FELVBBTVU0V1Q5ZTR6OHpQZVktcnJfUkN6cDlEcktuaGxRMUZUTHRYdmdQR0lnZk1ZWC14S1VxcmxoTlo4VXlfaWdaQ3pGSE05aWJlQy03d1ltbWw4Q0NOUk14RmV0anpnVE1IaXQ2V1Y1SHFhQnRwbGRKU3VrRG85SUJrUQ?oc=5)
 
 2026-12-22
 
 Fonte: [Sanihelp.it](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSVpJaUJHNHA5YmVwbVhlWkY4QUpHT0NpN2ItTHBqUkk1cWlmM2I0d2tlZGVCelRNTzhHeUQ5TnBzeE9hbUNlejJsdUNKbUtYX2FELVBBTVU0V1Q5ZTR6OHpQZVktcnJfUkN6cDlEcktuaGxRMUZUTHRYdmdQR0lnZk1ZWC14S1VxcmxoTlo4VXlfaWdaQ3pGSE05aWJlQy03d1ltbWw4Q0NOUk14RmV0anpnVE1IaXQ2V1Y1SHFhQnRwbGRKU3VrRG85SUJrUQ?oc=5)
+
+---
+
+### [Acne, sfatare i falsi miti per scegliere le cure più efficaci - Sanità Informazione](https://news.google.com/rss/articles/CBMimgFBVV95cUxNU3I4S1pvVjhuX3lMN295bFIyMHQ2a0pZeV9xWVpJTGNHajZWNFMyUTRMN3dfRi00TmJEUEIyTXJEYUpXNGl0Z2JvdmRLWVBRdnpROWxCa1pQN0szNlk3aDNNQ1otOFZyYWZ4ZmVoR0R1X292MlZTdUFBYS03X2c0UmhHVWdEaThYRjJnbHI0bDAtbnBub0NMMWxn?oc=5)
+
+2026-12-22
+
+Fonte: [Sanità Informazione](https://news.google.com/rss/articles/CBMimgFBVV95cUxNU3I4S1pvVjhuX3lMN295bFIyMHQ2a0pZeV9xWVpJTGNHajZWNFMyUTRMN3dfRi00TmJEUEIyTXJEYUpXNGl0Z2JvdmRLWVBRdnpROWxCa1pQN0szNlk3aDNNQ1otOFZyYWZ4ZmVoR0R1X292MlZTdUFBYS03X2c0UmhHVWdEaThYRjJnbHI0bDAtbnBub0NMMWxn?oc=5)
 
 ---
 

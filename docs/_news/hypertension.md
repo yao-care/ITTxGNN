@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su pressione alta (hypertension)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su pressione alta (hypertension). 26 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su pressione alta (hypertension). 27 notizie, 1 farmaci correlati."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Notizie su pressione alta (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano pressione alta (hypertension)?">
-<strong>pressione alta (hypertension)</strong> conta attualmente <strong>26 notizie</strong> e 1 farmaci correlati.
+<strong>pressione alta (hypertension)</strong> conta attualmente <strong>27 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «pressione a
 </ul>
 </div>
 
-## Notizie correlate (26)
+## Notizie correlate (27)
+
+### [Diabete, pressione alta e anticoagulanti al brindisi delle feste: le 4 aree da gestire per proteggere cuore, glicemia e salute mentale](https://news.google.com/rss/articles/CBMihgJBVV95cUxOY3VqRm0yVzJUMVhGbzJlX1pldG1WVHJNN0laNmNjSzhJV1d5Sm15QjJXWndCMGxKSk1uWERGYTRGaFJzWWg5TG0yQmFVZEhMNUVUbzZjM3dVTVZnVzk1OGVCazQwM3NhR2R3TV9rbHpWS0NxYjRHTjBHbUlQSkZUVGpZdEpxUjRmZkc5cTZZb2tYeHhLc0VYVTg2cHFsX1dMU25IZEkwVmJFRFFudFdNdkZXVXNrTEhGOGJUZDNNZEpza1hXRy1LdF96ek5PMG9Vd3BWOE1ENjk5LWVNX2dWYzR5TVRISDNfd3JuSnhxSmUwR2xlSGROMC15ZEtibUg5UllYVVhB?oc=5)
+
+2026-12-23
+
+Fonte: [My-personaltrainer](https://news.google.com/rss/articles/CBMihgJBVV95cUxOY3VqRm0yVzJUMVhGbzJlX1pldG1WVHJNN0laNmNjSzhJV1d5Sm15QjJXWndCMGxKSk1uWERGYTRGaFJzWWg5TG0yQmFVZEhMNUVUbzZjM3dVTVZnVzk1OGVCazQwM3NhR2R3TV9rbHpWS0NxYjRHTjBHbUlQSkZUVGpZdEpxUjRmZkc5cTZZb2tYeHhLc0VYVTg2cHFsX1dMU25IZEkwVmJFRFFudFdNdkZXVXNrTEhGOGJUZDNNZEpza1hXRy1LdF96ek5PMG9Vd3BWOE1ENjk5LWVNX2dWYzR5TVRISDNfd3JuSnhxSmUwR2xlSGROMC15ZEtibUg5UllYVVhB?oc=5)
+
+---
 
 ### [Pressione alta nonostante i farmaci: come capire se la cura funziona davvero](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWTB4bGJ5WWlXeFVrUzNfckRoV0RkQXVJZkpDYzdwSWR5UWMwenhqMk90NVQ2XzY1YlVoTjRudG9EZTV0dHpaeS15Y1dDQXNBcC1IWHJ1X3hHVzBLZ0xuYkhRRHNvTU8tZHVaY0dyeG5VamZLMXlXV2dBWGlBR2lxNlFQZUQwWW0zbktVdjZHbjI4aFlxWWxETXdpMjdJMlVWUkZNSnhXWE05d3JDOEF3WWVGQkRxRWhpQmhtTEFEcFNHUWVrRUNKMUtuZHEyV21G?oc=5)
 

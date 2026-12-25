@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Acetazolamide. 10 indicazioni previste."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Notizie su Acetazolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Acetazolamide?">
-<strong>Acetazolamide</strong> conta attualmente <strong>11 notizie</strong> e 10 indicazioni previste.
+<strong>Acetazolamide</strong> conta attualmente <strong>12 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Acetazolamide con le
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (11)
+## Notizie correlate (12)
+
+### [Cardiomiopatie, le novità da ESC Congress 2026 in un quaderno CardioInfo](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTjdzODE4OW5iX1V6RUw3ZVBPTG4zcU5vWF91dnBFRW9sa3FHeW5LOTFweUxEUmEwT3RHVE1yMnNScjVIclB3OWdyTzdjcFpfVjc4aXplYklmb0hDd2hqcU5FRGNHQWtULVYwZmVFblJQR213aHg5NnFDeFRFU2cyemRydnFBeVYzUkp6UlRhSHBIb2lCWDRRMVdmVU1GT1gx?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cardiomiopatie</span>
+
+<span class="news-basis">Collegamento: “cardiomiopatie” → indicazione prevista «cardiomyopathy» (L5)</span>
+
+Fonte: [CardioInfo](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTjdzODE4OW5iX1V6RUw3ZVBPTG4zcU5vWF91dnBFRW9sa3FHeW5LOTFweUxEUmEwT3RHVE1yMnNScjVIclB3OWdyTzdjcFpfVjc4aXplYklmb0hDd2hqcU5FRGNHQWtULVYwZmVFblJQR213aHg5NnFDeFRFU2cyemRydnFBeVYzUkp6UlRhSHBIb2lCWDRRMVdmVU1GT1gx?oc=5)
+
+---
 
 ### [Cardiomiopatia ischemica, l’indizio sul rischio che potrebbe arrivare dai mitocondri](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaFhYaEZJX3NLc3RkeFU0LWQtQW1jQVVRN0RPS3RwQUJIZjgxbjgzR2hVTFZweGl5elZObHNQcDk5UGNndksyOWd0UF9uMjd3R2haOVZXOWlwbnJNak9BMU9fUlRjSzhqM1VUZnFUdFdUS3E0clhfMGV3WVV2Q19makhHZHozWmpZUnFIQ0tNM2pZUFM1VExGUWZHVnJkaWtydWZvUDkzTGwtcXdHMjc2b1FRcGNUeTM0VXhoaVJmVDBCU2lSYlpjeU42VjA4ZUc5YmxyU3hJaHByUQ?oc=5)
 

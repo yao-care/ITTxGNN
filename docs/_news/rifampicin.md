@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Rifampicin. 10 indicazioni previste."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Notizie su Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Rifampicin?">
-<strong>Rifampicin</strong> conta attualmente <strong>11 notizie</strong> e 10 indicazioni previste.
+<strong>Rifampicin</strong> conta attualmente <strong>13 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Rifampicin con le ul
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (11)
+## Notizie correlate (13)
 
 ### [Doxiciclina per l'acne: i geni di resistenza in gola - Dossier Salute](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOEdQVF9acW9odFZYMWdISThMQ29hb0lReXV6ZEtTckhnRVdUa0tnU21LdExLR3pZd093NmpidXJ5NE9SaWNZS3Q3by16Q0c2UUMyaGUzLWJTYy13LWtWNDZ2ejkwOE5NQm8wTDY5WDczbmF4YldNY0toXzlUaHh1SHlrU1hxNXhzR0NqX2xUVXFkZWZRYmpCMFFab1ZNNi1aZzRWUw?oc=5)
 
@@ -54,6 +54,16 @@ Fonte: [Dossier Salute](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOEd
 
 ---
 
+### [L’acne non va ignorata, falsi miti e verità. Ecco come affrontarla](https://news.google.com/rss/articles/CBMipAFBVV95cUxOLUEyTDdRcFJvOXlLOFo0TG4wN3BjNFNXZE5HSDJnYWo3WGdSancwb2hvek83TlpWSXlUXzZ3dTNGNU9NRzBrWkVOaGs4cWRXVDVDbHB1UGw0M3E3Z2kwUmFKcGF6aUxUcTVXOExQcThJOUhNT0l0a0gtS1BsdHNMMUJmNi04V01peDdwY1dpV1hoanRQWXBCWkZYT1FheXQwV3ZGaQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Collegamento: “acne” → indicazione prevista «Acne (acne (disease))» (L4)</span>
+
+Fonte: [insalutenews.it](https://news.google.com/rss/articles/CBMipAFBVV95cUxOLUEyTDdRcFJvOXlLOFo0TG4wN3BjNFNXZE5HSDJnYWo3WGdSancwb2hvek83TlpWSXlUXzZ3dTNGNU9NRzBrWkVOaGs4cWRXVDVDbHB1UGw0M3E3Z2kwUmFKcGF6aUxUcTVXOExQcThJOUhNT0l0a0gtS1BsdHNMMUJmNi04V01peDdwY1dpV1hoanRQWXBCWkZYT1FheXQwV3ZGaQ?oc=5)
+
+---
+
 ### [Acne, aspettare che passi da sola è un errore: cinque domande tra vero e falso](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSVpJaUJHNHA5YmVwbVhlWkY4QUpHT0NpN2ItTHBqUkk1cWlmM2I0d2tlZGVCelRNTzhHeUQ5TnBzeE9hbUNlejJsdUNKbUtYX2FELVBBTVU0V1Q5ZTR6OHpQZVktcnJfUkN6cDlEcktuaGxRMUZUTHRYdmdQR0lnZk1ZWC14S1VxcmxoTlo4VXlfaWdaQ3pGSE05aWJlQy03d1ltbWw4Q0NOUk14RmV0anpnVE1IaXQ2V1Y1SHFhQnRwbGRKU3VrRG85SUJrUQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">acne</span>
@@ -61,6 +71,16 @@ Fonte: [Dossier Salute](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOEd
 <span class="news-basis">Collegamento: “acne” → indicazione prevista «Acne (acne (disease))» (L4)</span>
 
 Fonte: [Sanihelp.it](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSVpJaUJHNHA5YmVwbVhlWkY4QUpHT0NpN2ItTHBqUkk1cWlmM2I0d2tlZGVCelRNTzhHeUQ5TnBzeE9hbUNlejJsdUNKbUtYX2FELVBBTVU0V1Q5ZTR6OHpQZVktcnJfUkN6cDlEcktuaGxRMUZUTHRYdmdQR0lnZk1ZWC14S1VxcmxoTlo4VXlfaWdaQ3pGSE05aWJlQy03d1ltbWw4Q0NOUk14RmV0anpnVE1IaXQ2V1Y1SHFhQnRwbGRKU3VrRG85SUJrUQ?oc=5)
+
+---
+
+### [Acne, sfatare i falsi miti per scegliere le cure più efficaci - Sanità Informazione](https://news.google.com/rss/articles/CBMimgFBVV95cUxNU3I4S1pvVjhuX3lMN295bFIyMHQ2a0pZeV9xWVpJTGNHajZWNFMyUTRMN3dfRi00TmJEUEIyTXJEYUpXNGl0Z2JvdmRLWVBRdnpROWxCa1pQN0szNlk3aDNNQ1otOFZyYWZ4ZmVoR0R1X292MlZTdUFBYS03X2c0UmhHVWdEaThYRjJnbHI0bDAtbnBub0NMMWxn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Collegamento: “acne” → indicazione prevista «Acne (acne (disease))» (L4)</span>
+
+Fonte: [Sanità Informazione](https://news.google.com/rss/articles/CBMimgFBVV95cUxNU3I4S1pvVjhuX3lMN295bFIyMHQ2a0pZeV9xWVpJTGNHajZWNFMyUTRMN3dfRi00TmJEUEIyTXJEYUpXNGl0Z2JvdmRLWVBRdnpROWxCa1pQN0szNlk3aDNNQ1otOFZyYWZ4ZmVoR0R1X292MlZTdUFBYS03X2c0UmhHVWdEaThYRjJnbHI0bDAtbnBub0NMMWxn?oc=5)
 
 ---
 

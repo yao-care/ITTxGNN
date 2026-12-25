@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute su ictus (stroke). 50 notizie, 2 farmaci correlati."
 permalink: /news/stroke/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Notizie su ictus (stroke)
@@ -32,6 +32,14 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ictus» ed 
 </div>
 
 ## Notizie correlate (50)
+
+### [Cuore a rischio da giovani: statine legate a meno infarti e ictus - The Wom Healthy](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnhzeUwydlJkR2txbDlCQmU0cHJVcTdJQnlBVklrWU05Y2QtcjRZOVRPSXB4Y2VndVpjMnlPQTRJcmpMY2JlX01iQk1rakhKZTB4cUZNY19GSFJ5Z1VrY3VmUXhUeDJiWHJxRWl1OEo1SjRPbF9FUS1oS21Bdnp0c01URjQxYkREM2lEVGVOcVBybk51SEtHRkpDWmlOTzQ3bjlYRmZ1UW0tSW9hRXAtVDdpalg1UjND?oc=5)
+
+2026-12-25
+
+Fonte: [The Wom Healthy](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnhzeUwydlJkR2txbDlCQmU0cHJVcTdJQnlBVklrWU05Y2QtcjRZOVRPSXB4Y2VndVpjMnlPQTRJcmpMY2JlX01iQk1rakhKZTB4cUZNY19GSFJ5Z1VrY3VmUXhUeDJiWHJxRWl1OEo1SjRPbF9FUS1oS21Bdnp0c01URjQxYkREM2lEVGVOcVBybk51SEtHRkpDWmlOTzQ3bjlYRmZ1UW0tSW9hRXAtVDdpalg1UjND?oc=5)
+
+---
 
 ### [L'ospedale generale di Vinh Long ha trattato con successo il suo primo ictus ischemico acuto causato da un'importante ostruzione di un vaso sanguigno.](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZU9NUFN6UFpFUWdKeE9USW82LWJRaWxZM3VoTE1TNFRobGtFcTZvVHBWSnFUWVd2bmxfd2hVLWg4cXBYQUFXUVJDRlNKRlkxUVBXWHZqS3dONjFSSWR1a1EtVjhMT3ZXZDlXMGJvOWlfZkxlYnBWZEVkbDl0azBWa2VkVkdkTE1iQWpnNjYyWV9ianVacmdRRVlZVW85WmNnWGNTOTdSU29wNmRFS0IydFE3THFzVG01SG1hdWctc2w?oc=5)
 
@@ -422,14 +430,6 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMG9WT
 2026-12-15
 
 Fonte: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWjZlQzZpUnFhQmoyNk84cTR2SzN4d25oODdMaGVaWXBmUms1V2lRcE5LZG1zUTFIeEthdVcyaTVLYjY5bGQ5RDlJUllTSDgyMXZUMUFSb0xQVkhRNGlod2tNRkxXV0pNak5SX2F5YVhXcHVtTm9EYjRvT0REZndIX1ZXR3Y2bzRJUWJzVWVub1pGWEZ5R0RNT0FnNVNpU2JtaEpMRG5ha2pZZFU?oc=5)
-
----
-
-### [Ospedali Grassi di Ostia, apre la Stroke Unit - Quotidiano Sanità](https://news.google.com/rss/articles/CBMilgFBVV95cUxOR0w4eERaQ2FlZTU2QXV3TjNmenFlNWNJd0Q0RGFnejZoSnZ2b0R5T3lGZFFreE13WnlLYnB4SHF6OUdleUVtSExVU3ducjZnQU9nSHpfb2d2QjgwRlBZaUtPM1VzUDFXV1dpeXp5TmxNWFFSUDNBeUFKZEtacUdOQi1wR1FqeXlmbDF0R1gtSUt4RGN4Ync?oc=5)
-
-2026-12-15
-
-Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMilgFBVV95cUxOR0w4eERaQ2FlZTU2QXV3TjNmenFlNWNJd0Q0RGFnejZoSnZ2b0R5T3lGZFFreE13WnlLYnB4SHF6OUdleUVtSExVU3ducjZnQU9nSHpfb2d2QjgwRlBZaUtPM1VzUDFXV1dpeXp5TmxNWFFSUDNBeUFKZEtacUdOQi1wR1FqeXlmbDF0R1gtSUt4RGN4Ync?oc=5)
 
 ---
 

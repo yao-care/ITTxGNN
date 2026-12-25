@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su cardiomiopatia (cardiomyopathy)"
+title: "Notizie su cardiomiopatie (cardiomyopathy)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su cardiomiopatia (cardiomyopathy). 7 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su cardiomiopatie (cardiomyopathy). 8 notizie, 1 farmaci correlati."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 ---
 
-# Notizie su cardiomiopatia (cardiomyopathy)
+# Notizie su cardiomiopatie (cardiomyopathy)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano cardiomiopatia (cardiomyopathy)?">
-<strong>cardiomiopatia (cardiomyopathy)</strong> conta attualmente <strong>7 notizie</strong> e 1 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano cardiomiopatie (cardiomyopathy)?">
+<strong>cardiomiopatie (cardiomyopathy)</strong> conta attualmente <strong>8 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiomiopatia» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiomiopatie» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiomiopa
 </ul>
 </div>
 
-## Notizie correlate (7)
+## Notizie correlate (8)
+
+### [Cardiomiopatie, le novità da ESC Congress 2026 in un quaderno CardioInfo](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTjdzODE4OW5iX1V6RUw3ZVBPTG4zcU5vWF91dnBFRW9sa3FHeW5LOTFweUxEUmEwT3RHVE1yMnNScjVIclB3OWdyTzdjcFpfVjc4aXplYklmb0hDd2hqcU5FRGNHQWtULVYwZmVFblJQR213aHg5NnFDeFRFU2cyemRydnFBeVYzUkp6UlRhSHBIb2lCWDRRMVdmVU1GT1gx?oc=5)
+
+2026-12-21
+
+Fonte: [CardioInfo](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTjdzODE4OW5iX1V6RUw3ZVBPTG4zcU5vWF91dnBFRW9sa3FHeW5LOTFweUxEUmEwT3RHVE1yMnNScjVIclB3OWdyTzdjcFpfVjc4aXplYklmb0hDd2hqcU5FRGNHQWtULVYwZmVFblJQR213aHg5NnFDeFRFU2cyemRydnFBeVYzUkp6UlRhSHBIb2lCWDRRMVdmVU1GT1gx?oc=5)
+
+---
 
 ### [Cardiomiopatia ischemica, l’indizio sul rischio che potrebbe arrivare dai mitocondri](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaFhYaEZJX3NLc3RkeFU0LWQtQW1jQVVRN0RPS3RwQUJIZjgxbjgzR2hVTFZweGl5elZObHNQcDk5UGNndksyOWd0UF9uMjd3R2haOVZXOWlwbnJNak9BMU9fUlRjSzhqM1VUZnFUdFdUS3E0clhfMGV3WVV2Q19makhHZHozWmpZUnFIQ0tNM2pZUFM1VExGUWZHVnJkaWtydWZvUDkzTGwtcXdHMjc2b1FRcGNUeTM0VXhoaVJmVDBCU2lSYlpjeU42VjA4ZUc5YmxyU3hJaHByUQ?oc=5)
 

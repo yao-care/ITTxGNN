@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su candida (candidiasis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su candida (candidiasis). 38 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su candida (candidiasis). 48 notizie, 2 farmaci correlati."
 permalink: /news/candidiasis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 ---
 
 # Notizie su candida (candidiasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano candida (candidiasis)?">
-<strong>candida (candidiasis)</strong> conta attualmente <strong>38 notizie</strong> e 2 farmaci correlati.
+<strong>candida (candidiasis)</strong> conta attualmente <strong>48 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,87 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «candida» e
 </ul>
 </div>
 
-## Notizie correlate (38)
+## Notizie correlate (48)
+
+### [Emanuele Fagiani si candida a sindaco di Rieti alle Amministrative 2027](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUE04U0x4dmQwQlN5V084Q2dETG5lU2FxTUFlMlZHYU1xUGJZV1J5MmhKSk1kTmxMMm5XR2w3WXhzSjRBem83bFZwRTBQbXFsVWhDcDJ6cjNONHpVemtLeUw3ZzdrQzZCSUFOQ3ZDMWxqejRvQUJIWkdvUktXbWM2QlM5Ulgwc05zaEZKcjFyMjF0MjdhVzNEdTd2bDdEYi1iVUN3?oc=5)
+
+2026-12-25
+
+Fonte: [Rietinvetrina](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUE04U0x4dmQwQlN5V084Q2dETG5lU2FxTUFlMlZHYU1xUGJZV1J5MmhKSk1kTmxMMm5XR2w3WXhzSjRBem83bFZwRTBQbXFsVWhDcDJ6cjNONHpVemtLeUw3ZzdrQzZCSUFOQ3ZDMWxqejRvQUJIWkdvUktXbWM2QlM5Ulgwc05zaEZKcjFyMjF0MjdhVzNEdTd2bDdEYi1iVUN3?oc=5)
+
+---
+
+### [Daniele Grasso esce allo scoperto e si candida a sindaco: correrà da solo? - Chioggia News 24 Quotidiano Online](https://news.google.com/rss/articles/CBMipgFBVV95cUxQNEk3WUE5UVBOMHhKUGVsMVFScTY1WUdDM3NnaUdZQnc0NTJTY1JrYnRHdTY1WTA3SzVwUnNQV2NpS1RxNGsxYkNCVTNxMGhjLUw4VU5idTIzYmNaMmhTZWVxLW5aQjkzLVYzRDR0dWpySzBBVlNJbHlmWHpBeHl0U090UlctZTlsMkNENkdFWmFldS1xak01OEtCVFN5bWtMNV9sT09R?oc=5)
+
+2026-12-24
+
+Fonte: [Chioggia News 24 Quotidiano Online](https://news.google.com/rss/articles/CBMipgFBVV95cUxQNEk3WUE5UVBOMHhKUGVsMVFScTY1WUdDM3NnaUdZQnc0NTJTY1JrYnRHdTY1WTA3SzVwUnNQV2NpS1RxNGsxYkNCVTNxMGhjLUw4VU5idTIzYmNaMmhTZWVxLW5aQjkzLVYzRDR0dWpySzBBVlNJbHlmWHpBeHl0U090UlctZTlsMkNENkdFWmFldS1xak01OEtCVFN5bWtMNV9sT09R?oc=5)
+
+---
+
+### [Cade l’amministrazione, Leverano al Centro si candida alla guida del paese: “Un motivo in più per brindare al 2027” - Corriere Salentino](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRUFES3NieF8tMk05TzdOMUpIa1c4VThfNndUaFRoQVM5WHBfWEotR1J0cF9SZkJBd1dWTWkzZVBPVjBqbDI2UUc5RDRYWG5WRzJJUkgyemdmeXlBTC1IQWlaSVZpRDZiQ3RaWlgtdG1NRnVLRS1MaDU0NVN0YTNYSDhIakR2d0VobjlXYUtNaFZFVzNxY1JSV2pTR2lmUWpCdUUyOUVUbFBta3FlZzV2NHVHeEpCcDRkY0xvWVJQdGxqelZWQmphNGJCMndqTGNZTUZrTVc3eFAxNmExOUJaQVlrRGJhWm8?oc=5)
+
+2026-12-24
+
+Fonte: [Corriere Salentino](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRUFES3NieF8tMk05TzdOMUpIa1c4VThfNndUaFRoQVM5WHBfWEotR1J0cF9SZkJBd1dWTWkzZVBPVjBqbDI2UUc5RDRYWG5WRzJJUkgyemdmeXlBTC1IQWlaSVZpRDZiQ3RaWlgtdG1NRnVLRS1MaDU0NVN0YTNYSDhIakR2d0VobjlXYUtNaFZFVzNxY1JSV2pTR2lmUWpCdUUyOUVUbFBta3FlZzV2NHVHeEpCcDRkY0xvWVJQdGxqelZWQmphNGJCMndqTGNZTUZrTVc3eFAxNmExOUJaQVlrRGJhWm8?oc=5)
+
+---
+
+### [Dalla protesta alla politica: Pietro Squillace si candida con Bardelli e sfida Galimberti - La Prealpina](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcExTakRGYVY2ZHVjTkpod2Myb3NtbHVoSjJMTXRWYk13QUlmb0N1SzdhZ3UwUWE1VEdCR2NKaGpjOXpXQjNKakZvNzJ2Mk9VR2Jwak9yZ3B2cDFyNHUwLWFXUkhfZlU3N0U0eEx5NmlFY2NSRVVrd3JtNklaUlVWYlpyQjJBcDZhWldQckpjajlMVC1IcnNVSmpoVVBGWEpfd1VCQnJDY0tuXzhjWW00cVpRYmFSWHBJYmhGY0lYZ1NXNS0xTGZKMlpsQnBrQ2ZuVURV?oc=5)
+
+2026-12-24
+
+Fonte: [La Prealpina](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcExTakRGYVY2ZHVjTkpod2Myb3NtbHVoSjJMTXRWYk13QUlmb0N1SzdhZ3UwUWE1VEdCR2NKaGpjOXpXQjNKakZvNzJ2Mk9VR2Jwak9yZ3B2cDFyNHUwLWFXUkhfZlU3N0U0eEx5NmlFY2NSRVVrd3JtNklaUlVWYlpyQjJBcDZhWldQckpjajlMVC1IcnNVSmpoVVBGWEpfd1VCQnJDY0tuXzhjWW00cVpRYmFSWHBJYmhGY0lYZ1NXNS0xTGZKMlpsQnBrQ2ZuVURV?oc=5)
+
+---
+
+### [Tre gol in tre partite a dicembre: Woltemade si candida a miglior giocatore del mese in Serie A](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNFdfUV81a29paDZxTnBLbEFhTHB3RklITFRVNlVmeVRsYzNodlY1LVNXOVp2c05rakplUGdWVEIybHZoM1I0MnpSZ2FNYVp4ZEkxQnNNb0JrY0J2RDBkZFVHcnhrZmdtcG1yN0ZNWlFybGhhVjlOcnA0bmg5QWxKTmZiTm1mU1BlSC0tbHEzY29WZkFtT19TOUxDdi1KZFV4U2k0LTJIUDFWb0FsTHJ6cXhfaXlkTjQ4TjBSbVlZTEl1d9IBxwFBVV95cUxNOFhNcTJsX1FRaUd4MFNDdy0xdUlhUGxubG9YQlU4V3h0NlZYUXBmdUVyUUpoQmpJTVhrZEt3TW5qbEN3REJFaDJpQWo1V0Y0RFpEM0hOU1hGOGFITzNVMFdBeEp1bEhZYUlqRUw5bG9zc3c1aklTZ2Q2SjlieEdaMkFTbHJ2R1ZXYXhQSEE0TzFNaHdLaGVnV2tYd240NFk4Unc0U19lYWZaREd0WGU0T0x1NXRTWUIxajJMLUdBelRhdlNmN2F3?oc=5)
+
+2026-12-24
+
+Fonte: [Juvenews.eu](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNFdfUV81a29paDZxTnBLbEFhTHB3RklITFRVNlVmeVRsYzNodlY1LVNXOVp2c05rakplUGdWVEIybHZoM1I0MnpSZ2FNYVp4ZEkxQnNNb0JrY0J2RDBkZFVHcnhrZmdtcG1yN0ZNWlFybGhhVjlOcnA0bmg5QWxKTmZiTm1mU1BlSC0tbHEzY29WZkFtT19TOUxDdi1KZFV4U2k0LTJIUDFWb0FsTHJ6cXhfaXlkTjQ4TjBSbVlZTEl1d9IBxwFBVV95cUxNOFhNcTJsX1FRaUd4MFNDdy0xdUlhUGxubG9YQlU4V3h0NlZYUXBmdUVyUUpoQmpJTVhrZEt3TW5qbEN3REJFaDJpQWo1V0Y0RFpEM0hOU1hGOGFITzNVMFdBeEp1bEhZYUlqRUw5bG9zc3c1aklTZ2Q2SjlieEdaMkFTbHJ2R1ZXYXhQSEE0TzFNaHdLaGVnV2tYd240NFk4Unc0U19lYWZaREd0WGU0T0x1NXRTWUIxajJMLUdBelRhdlNmN2F3?oc=5)
+
+---
+
+### [Monte San Giovanni Campano, Elezioni, Donato Traversari si candida a sindaco - Ciociaria Oggi](https://news.google.com/rss/articles/CBMivAFBVV95cUxNQUg0YV9FSXd0Ym5VcWJlOHNSVFNMNmxnU0VBOWR0RFotZWJ2ejh6Z2VHb1N4MWNoa3RJNU4yQnh0UXZTQXg3V2hURmtjTW5SVGlpOEVrWjFPOUZ2ckJyOHVXQmJ1SE5kakEyRl8tNjMwQS1wUTR2WWFZc0FFaVh0bmZ4Q21VRFYwNTZhaXdvdHg0RDVXLVhyUTBEZkVsTmRhZGROdENFYWtLQUZhZDlvcVZJWmw4eXFOeWlGLQ?oc=5)
+
+2026-12-24
+
+Fonte: [Ciociaria Oggi](https://news.google.com/rss/articles/CBMivAFBVV95cUxNQUg0YV9FSXd0Ym5VcWJlOHNSVFNMNmxnU0VBOWR0RFotZWJ2ejh6Z2VHb1N4MWNoa3RJNU4yQnh0UXZTQXg3V2hURmtjTW5SVGlpOEVrWjFPOUZ2ckJyOHVXQmJ1SE5kakEyRl8tNjMwQS1wUTR2WWFZc0FFaVh0bmZ4Q21VRFYwNTZhaXdvdHg0RDVXLVhyUTBEZkVsTmRhZGROdENFYWtLQUZhZDlvcVZJWmw4eXFOeWlGLQ?oc=5)
+
+---
+
+### [Rubio candida l'americana Bechdol alla direzione della Fao Archivi - Espansione TV](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSW9mM2l0anhLaklWcnZtU2VJTVVTeXA1dkR2ZFlBc0FLd1JZRzItZ1BmLXp2ZVhtWEFPQlFlWFd3RnNaWW9HSzhYajJpSTB6bW0teVoyX0NuMjhXejlPc203aWZLTWNWWk5HSGh6WFZhcmhILXlUMXNCdkptWGNvQ1A4MER5UVhtM0NLQy0xWHo0Rjho?oc=5)
+
+2026-12-24
+
+Fonte: [Espansione TV](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSW9mM2l0anhLaklWcnZtU2VJTVVTeXA1dkR2ZFlBc0FLd1JZRzItZ1BmLXp2ZVhtWEFPQlFlWFd3RnNaWW9HSzhYajJpSTB6bW0teVoyX0NuMjhXejlPc203aWZLTWNWWk5HSGh6WFZhcmhILXlUMXNCdkptWGNvQ1A4MER5UVhtM0NLQy0xWHo0Rjho?oc=5)
+
+---
+
+### [Saronno si candida a Città italiana dei giovani 2027 con il progetto «Scendo a Saronno»](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRURzdFlQM015YzJ1bTRIdk9kVmt6cjVjZEtvSVF4WHRfckRQemtkNkNQTV9xdzZTVExLcDB6cnRMcUZ3X0dPWGh2Rk9EZ2pWUU1Ddms4QVdVaTU5YVYtM2lBN1JrU3Z3bmFhWE1UM0xQMHRmdm5BcW5LZDRqaUFBOUN6cTNSOHNUU2E3TjRTUXNuN09sZDZjYVgtdlM3YmY1Ymk1ZHdFajFMX0E1MC1iTEtjR2w2dWs2ZzZTQ19mMGxOZnZGaUNv?oc=5)
+
+2026-12-24
+
+Fonte: [VareseNews](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRURzdFlQM015YzJ1bTRIdk9kVmt6cjVjZEtvSVF4WHRfckRQemtkNkNQTV9xdzZTVExLcDB6cnRMcUZ3X0dPWGh2Rk9EZ2pWUU1Ddms4QVdVaTU5YVYtM2lBN1JrU3Z3bmFhWE1UM0xQMHRmdm5BcW5LZDRqaUFBOUN6cTNSOHNUU2E3TjRTUXNuN09sZDZjYVgtdlM3YmY1Ymk1ZHdFajFMX0E1MC1iTEtjR2w2dWs2ZzZTQ19mMGxOZnZGaUNv?oc=5)
+
+---
+
+### [Como, hai sentito Luis Enrique? Chiude al ritorno al Barcellona e candida Fabregas: “Allenerei solo un altro club spagnolo”](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcmo1Uktsa2hEWkpyWGl5ZGpBNE9xb3Uwel8zamtoWkllR1VSV01Bd2w5bTJRY2ZLUUdUZUdKOEVhWHlXUDFRZU1jWG1hN2h0OE44YTJqVjAtTHVvYzgzcmx6a2tRNTNPVnZCVlpmaFg4TGoxcG9QLWY0SHd3TGhfOWhjc1dfWWdzZUp3VTFWWlFiRHNrX2ZLejFWQVVRVlBxT3ZfcHZmTzN0dV8tNW0zNFNmNzdTMFZPNnA2NUNhdWQ5aFVsa2cxeG81TWRBU040amVtYtIB2wFBVV95cUxNcXBJWWIyWld6N243T05YVlFKS0ltOU5KaTNkVUNfQVZ4elJFYUdwVFliTkQwTmRIQ1FONnI3RktTcENUZk1IOVplQXFNU1FBclZPMV9aNTR2cHRMRHBaVzFMeHQ2MkRjTHotNXM4NXdwdTdySVZTTU5aMjZZRHU1cFdSSGY5dTJCeWdFM3dpU19xWHBJTzhYdlZNalptWG1LYmZfY1lVWTA5a1hXbUFpbTYxQ2ZocGtjWXAycFJ6MXNyUzNtOV90V2hhWTJ6VEZFazNUeFhNY1p0Y3c?oc=5)
+
+2026-12-24
+
+Fonte: [Virgilio](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcmo1Uktsa2hEWkpyWGl5ZGpBNE9xb3Uwel8zamtoWkllR1VSV01Bd2w5bTJRY2ZLUUdUZUdKOEVhWHlXUDFRZU1jWG1hN2h0OE44YTJqVjAtTHVvYzgzcmx6a2tRNTNPVnZCVlpmaFg4TGoxcG9QLWY0SHd3TGhfOWhjc1dfWWdzZUp3VTFWWlFiRHNrX2ZLejFWQVVRVlBxT3ZfcHZmTzN0dV8tNW0zNFNmNzdTMFZPNnA2NUNhdWQ5aFVsa2cxeG81TWRBU040amVtYtIB2wFBVV95cUxNcXBJWWIyWld6N243T05YVlFKS0ltOU5KaTNkVUNfQVZ4elJFYUdwVFliTkQwTmRIQ1FONnI3RktTcENUZk1IOVplQXFNU1FBclZPMV9aNTR2cHRMRHBaVzFMeHQ2MkRjTHotNXM4NXdwdTdySVZTTU5aMjZZRHU1cFdSSGY5dTJCeWdFM3dpU19xWHBJTzhYdlZNalptWG1LYmZfY1lVWTA5a1hXbUFpbTYxQ2ZocGtjWXAycFJ6MXNyUzNtOV90V2hhWTJ6VEZFazNUeFhNY1p0Y3c?oc=5)
+
+---
+
+### [Pietro Squillace si candida al consiglio comunale di Varese con il MAV](https://news.google.com/rss/articles/CBMioAFBVV95cUxPOU9qMWxuQ2hzSlVCbnhlNE5WWU1aTVVJX09feHh6TTRzYXZCVDlYeElvTVpLc3BIUXN0cVc2RDN1eVRRbWhFd1dkenJCdWZaempVS2Q5RGtsZ1ZUNENzQnprUlhiX1R5anU1bXhWYjg0c2lhVUU2akZrVWRZTkhOZ3Ztam0zNVlqUHFERzlYMXlFcXNtdWNJSnZnS3ZXV0FG?oc=5)
+
+2026-12-24
+
+Fonte: [VareseNews](https://news.google.com/rss/articles/CBMioAFBVV95cUxPOU9qMWxuQ2hzSlVCbnhlNE5WWU1aTVVJX09feHh6TTRzYXZCVDlYeElvTVpLc3BIUXN0cVc2RDN1eVRRbWhFd1dkenJCdWZaempVS2Q5RGtsZ1ZUNENzQnprUlhiX1R5anU1bXhWYjg0c2lhVUU2akZrVWRZTkhOZ3Ztam0zNVlqUHFERzlYMXlFcXNtdWNJSnZnS3ZXV0FG?oc=5)
+
+---
 
 ### [Ladispoli, Ascani si candida e stringe un patto elettorale con Paolacci per Cerveteri](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX21zWjRydFQxRFRqX2pNLVd2czZ3ZkF4YjhpenJMTEhDcVlFTGZ5X3YtdnZkck5KbGJWYnpaOXZUczhObDIwVUFVS0gtbUlnZG9TRFlyODF4azd3cWYtTG9fYWJjcGdTbWpmQ0xIal9aeXhCaUZ5MWZrWkY2MW10czA4azl4Qk0zbF8xQVFRUGNZYWhqX25hNkhkREVFeEM2RWNNdU1WM0E?oc=5)
 
