@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su candida (candidiasis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su candida (candidiasis). 48 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su candida (candidiasis). 50 notizie, 2 farmaci correlati."
 permalink: /news/candidiasis/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Notizie su candida (candidiasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano candida (candidiasis)?">
-<strong>candida (candidiasis)</strong> conta attualmente <strong>48 notizie</strong> e 2 farmaci correlati.
+<strong>candida (candidiasis)</strong> conta attualmente <strong>50 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,63 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «candida» e
 </ul>
 </div>
 
-## Notizie correlate (48)
+## Notizie correlate (50)
+
+### [Il nuovo progetto delle 100 strade più belle d’Italia: il Piemonte candida due itinerari - Torino Cronaca](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUldGQndFaGt0d3NSRVFhOV9kYk9iMEwzYmF0ZC1PQ2YzSEdxZ1NnamU4aVNwYmV2bDVSMHBtaFZTYVNESXV6bXJPLUxPQzlvTEZpMnNQNEZqRS1NMW5DNEJzQnpJMHhqT2NUYVlNVEM2QkY1bUhVU21YcUdENWVSNTNweFJra0FHVmdwZWZhTjQ4VU95Z3B2MVdMSk02bTF0MFNwNnpiTFdxVl9JNXRhdVpmZG9MUlZlekhfbmUyTWV0cWMzUFJCb2paUVhSMjZiWlVvVmVR?oc=5)
+
+2026-12-26
+
+Fonte: [Torino Cronaca](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUldGQndFaGt0d3NSRVFhOV9kYk9iMEwzYmF0ZC1PQ2YzSEdxZ1NnamU4aVNwYmV2bDVSMHBtaFZTYVNESXV6bXJPLUxPQzlvTEZpMnNQNEZqRS1NMW5DNEJzQnpJMHhqT2NUYVlNVEM2QkY1bUhVU21YcUdENWVSNTNweFJra0FHVmdwZWZhTjQ4VU95Z3B2MVdMSk02bTF0MFNwNnpiTFdxVl9JNXRhdVpmZG9MUlZlekhfbmUyTWV0cWMzUFJCb2paUVhSMjZiWlVvVmVR?oc=5)
+
+---
+
+### [Perdifumo si candida al Sai con 15 posti di accoglienza: progetto scritto con la cooperativa Snodi](https://news.google.com/rss/articles/CBMie0FVX3lxTE1Vb2tJTHRuNWtfV3RMcnc2cVYwa29qNkVONzhrSTNiX0V3Q0sxODhqMUlZektjWDZyazRhdUVQRVZyM0R0T1RXU21vd3NpSUdzNjdDUkVLQ09pd2VHYk4wSGJjZElNVm9xYzg1WS1GTW1tRHdZQkdBVWR5QQ?oc=5)
+
+2026-12-26
+
+Fonte: [InfoCilento](https://news.google.com/rss/articles/CBMie0FVX3lxTE1Vb2tJTHRuNWtfV3RMcnc2cVYwa29qNkVONzhrSTNiX0V3Q0sxODhqMUlZektjWDZyazRhdUVQRVZyM0R0T1RXU21vd3NpSUdzNjdDUkVLQ09pd2VHYk4wSGJjZElNVm9xYzg1WS1GTW1tRHdZQkdBVWR5QQ?oc=5)
+
+---
+
+### [Nevis, l'isola caraibica che si candida a diventare il paradiso delle criptovalute](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOOFBwRUQtMmxCMl9XRWNkMnVUbWFoSnQ0c3BEWnNWYmZBak05ZUNkRC1OUU01bThrMlJndTdQbFdLc216Q2FBZmRRM1ZlWDc0WjJYdDZhTnZPSEcyd1Y4Y3BrZ25xMEJRM2JCeFpNb3dKS1RWU1lFUDZFWVpqX0w3a1hYdHN4N1JGY2dnYnNENVI1MkI2TGhUMXY3RjV0NDcxQzJObkw2ZTZ2NlRtT240cGEwSENuNjlLZ1Q0OFlIbHF3a0QyNVlnR2VIeG1NeVRCd2dEc0RWcG1SRlVzMkpwUXdBbU9yeDNLMzNuNDJxUTNFbFpXM2w40gFvQVVfeXFMUE9GNWFVSU5TdVBiS0RfTzNvaGc4ZEotUXhjVDVYa1RmZy1zM0ZFUkNfMXVfVTFoejI2S29laEFrbnc2c1IyMUJ4cmlfSmFvUnpESXFsVnRTTzFDNGNZcGlnYWJ0Q2NVZWpjTXhuQTNN?oc=5)
+
+2026-12-26
+
+Fonte: [Tgcom24](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOOFBwRUQtMmxCMl9XRWNkMnVUbWFoSnQ0c3BEWnNWYmZBak05ZUNkRC1OUU01bThrMlJndTdQbFdLc216Q2FBZmRRM1ZlWDc0WjJYdDZhTnZPSEcyd1Y4Y3BrZ25xMEJRM2JCeFpNb3dKS1RWU1lFUDZFWVpqX0w3a1hYdHN4N1JGY2dnYnNENVI1MkI2TGhUMXY3RjV0NDcxQzJObkw2ZTZ2NlRtT240cGEwSENuNjlLZ1Q0OFlIbHF3a0QyNVlnR2VIeG1NeVRCd2dEc0RWcG1SRlVzMkpwUXdBbU9yeDNLMzNuNDJxUTNFbFpXM2w40gFvQVVfeXFMUE9GNWFVSU5TdVBiS0RfTzNvaGc4ZEotUXhjVDVYa1RmZy1zM0ZFUkNfMXVfVTFoejI2S29laEFrbnc2c1IyMUJ4cmlfSmFvUnpESXFsVnRTTzFDNGNZcGlnYWJ0Q2NVZWpjTXhuQTNN?oc=5)
+
+---
+
+### [Barbaresco: Gabriele Boffa si candida alla carica di sindaco - Gazzetta d'Alba](https://news.google.com/rss/articles/CBMingFBVV95cUxPY3lQT1ZxWjlSZzR5VmJLR1E1LXF1ZTNydGZmRTNULWt1WWxhZVA1eGlCSk5NeUpDYWFCOF84UHlfRE40R05rY01ocHdQTDZZXzFqcW16RjA2VmlCNVdrU0ZBZU44c1NMVDhCWTY3aEFYMXlPb2dMRU9WalE4Umk5MVk3NGYxcnp6d19mSGdvZEpMSjlsbUJTQm85cm5qZw?oc=5)
+
+2026-12-25
+
+Fonte: [Gazzetta d'Alba](https://news.google.com/rss/articles/CBMingFBVV95cUxPY3lQT1ZxWjlSZzR5VmJLR1E1LXF1ZTNydGZmRTNULWt1WWxhZVA1eGlCSk5NeUpDYWFCOF84UHlfRE40R05rY01ocHdQTDZZXzFqcW16RjA2VmlCNVdrU0ZBZU44c1NMVDhCWTY3aEFYMXlPb2dMRU9WalE4Umk5MVk3NGYxcnp6d19mSGdvZEpMSjlsbUJTQm85cm5qZw?oc=5)
+
+---
+
+### [Migranti, il Ruanda si candida a hub europeo per i rimpatri - La Verità](https://news.google.com/rss/articles/CBMia0FVX3lxTE5yOE1ZeklobXRvUTVVUWpDbUdwdlN5ZzA0SlV5WmRENm5pV29YVFRGaDVmX2tyRkx5V1R1TzIyeHdnUGlPbGlGRUlySnd4VlVQaGpPOEZHTWxFRU5ISk9BY1hfV0xqNHpEYWJ3?oc=5)
+
+2026-12-25
+
+Fonte: [La Verità](https://news.google.com/rss/articles/CBMia0FVX3lxTE5yOE1ZeklobXRvUTVVUWpDbUdwdlN5ZzA0SlV5WmRENm5pV29YVFRGaDVmX2tyRkx5V1R1TzIyeHdnUGlPbGlGRUlySnd4VlVQaGpPOEZHTWxFRU5ISk9BY1hfV0xqNHpEYWJ3?oc=5)
+
+---
+
+### [Torino, Ismajli salta il Venezia: Cömert si candida per una maglia](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTVJCcXg0YnJiOWprVmd6b2xlclRvQW5LMHhMd0ZidmtTUUkwTlcxN3ZFMk9XMEl3S2ZUT3BrTm5hSjI2dlNjdFlndFdPS2VjR2VIazZlTXNqdVI2R0lmZl82WFpELWxDbXJjRkVZREw0b0JpUXNXelJrN0FqdHlhQ2ptdVU3ZVBKd3lmQVk1OUZYSVhLaUxr?oc=5)
+
+2026-12-25
+
+Fonte: [Bottadiculo](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTVJCcXg0YnJiOWprVmd6b2xlclRvQW5LMHhMd0ZidmtTUUkwTlcxN3ZFMk9XMEl3S2ZUT3BrTm5hSjI2dlNjdFlndFdPS2VjR2VIazZlTXNqdVI2R0lmZl82WFpELWxDbXJjRkVZREw0b0JpUXNXelJrN0FqdHlhQ2ptdVU3ZVBKd3lmQVk1OUZYSVhLaUxr?oc=5)
+
+---
+
+### [Alatri, Antonello Iannarilli si candida a sindaco - Ciociaria Oggi](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUkJnd0YtUG1EZ1ZkLXF0Wmw2UGNUQnV6TVVtX1UtSlRpQ3Zveks2eHFJV1hhNkJKT2Y1RFlSME5SSVRMZEpfV0V0QVYyei16VW14NVJaUjJzSUZaMGItRkYzZ2poX0dtWHBCdWV2NWFfeEg1elBSMmpYYW9UTDNpbDhHanpBOTQ5OC1vZWFrSENxenFvQlJJdi1n?oc=5)
+
+2026-12-25
+
+Fonte: [Ciociaria Oggi](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUkJnd0YtUG1EZ1ZkLXF0Wmw2UGNUQnV6TVVtX1UtSlRpQ3Zveks2eHFJV1hhNkJKT2Y1RFlSME5SSVRMZEpfV0V0QVYyei16VW14NVJaUjJzSUZaMGItRkYzZ2poX0dtWHBCdWV2NWFfeEg1elBSMmpYYW9UTDNpbDhHanpBOTQ5OC1vZWFrSENxenFvQlJJdi1n?oc=5)
+
+---
 
 ### [Emanuele Fagiani si candida a sindaco di Rieti alle Amministrative 2027](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUE04U0x4dmQwQlN5V084Q2dETG5lU2FxTUFlMlZHYU1xUGJZV1J5MmhKSk1kTmxMMm5XR2w3WXhzSjRBem83bFZwRTBQbXFsVWhDcDJ6cjNONHpVemtLeUw3ZzdrQzZCSUFOQ3ZDMWxqejRvQUJIWkdvUktXbWM2QlM5Ulgwc05zaEZKcjFyMjF0MjdhVzNEdTd2bDdEYi1iVUN3?oc=5)
 
@@ -374,46 +430,6 @@ Fonte: [EcoDelloJonio.it](https://news.google.com/rss/articles/CBMingJBVV95cUxQY
 2026-12-05
 
 Fonte: [TUTTOmercatoWEB](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjZSSUZNaTZ3ZjdEVmh5S2FxMlR0UXpJUWZkbzZSanlUQW9mNzJuRzROSU15Yi1lUjVkMkRSbER2UXR4YWdnZFd4VVVUaUdSejdmRWtoV2I5bzYzNjdpTWJudy1BMnVGbEt5ODdIWW43R1YzV2xTcjJTeTZDMEdkR1BxTEVSWllFNEFWWGpDNlBiYjZIUFFxampnVXYzWTNOY1B6eVBKVHY2TTBYdXd4VnpKblp1ZjRCWHc?oc=5)
-
----
-
-### [Yas Marina - Libere 3 Norris si candida alla pole](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTUZfOTE1M1AxNlRSMTlseU80dkZpMDlnZndqel9KQXAwYUZNdlVyX2oxZW1HRUduR2swRk9TcEkwZ2oteEEzVnJYa2QxaDNGRDhvREl4Y25UN2VFYVozQlFMNzN6cGV1Q3pxWmJoWDBvRDBJT2NHdUtxTkF5R3NETERlYjUxNG43MkRsUmlyTUU?oc=5)
-
-2026-12-05
-
-Fonte: [Italiaracing](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTUZfOTE1M1AxNlRSMTlseU80dkZpMDlnZndqel9KQXAwYUZNdlVyX2oxZW1HRUduR2swRk9TcEkwZ2oteEEzVnJYa2QxaDNGRDhvREl4Y25UN2VFYVozQlFMNzN6cGV1Q3pxWmJoWDBvRDBJT2NHdUtxTkF5R3NETERlYjUxNG43MkRsUmlyTUU?oc=5)
-
----
-
-### [Benedetta Pilato si candida per una medaglia: prestazione convincente nella semifinale dei 50 rana ai Mondiali - OA Sport](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY3hIV0xFbE5vTDNkT0hHWWVWNWQwUm5INGlkSGV4MDhkckFaWERKUzBlWHJsOVhhNTFMNmtkQVJIVHluMlRXWGNORHE0X0xxMnI0WGxGY2xVYTM4OFd3UVZjaklnendMOVlWTWNBN3ZGUHdicHhaZmxibDZoQlJQWTEwU0E3NVJ0cnQ2SGQxd0NiR2xOQmxSUm9BMzZrYlNFVnZaTEtqd3VYVktBRnVjOF8wVnJBSFBEeTh3bnZHVlY2eHR5YWx1N3NLb2ZvOEhtTlBSdGJ2N0_SAd4BQVVfeXFMUFJqV3AzakpzUElMaWNVaklHSDNaV2RjYndyS1dBYk5uclFKdDFSb3Z0eWRZNUpPaV9aNWZiSm9tWDBfY1p5NlRXYnBYOWpFVDdaajBmRDMwdEQtc3RzM0V3eXhmYjNBZUxlNjRfLUlhLUFUTzZGemdibWd1LWltNUFhM25OZTBUQ1ZqcFVBQldqWDlfRnJoT1RsYlJQTC1pNjgzUTc2cTJhY1I1cnFhQ2kzM2VjZGpBbWF4OXFXTGJmeWV6LW8zTmpnNkxKWXB4dzY2OFhTX05SSnlseGhn?oc=5)
-
-2026-12-05
-
-Fonte: [OA Sport](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY3hIV0xFbE5vTDNkT0hHWWVWNWQwUm5INGlkSGV4MDhkckFaWERKUzBlWHJsOVhhNTFMNmtkQVJIVHluMlRXWGNORHE0X0xxMnI0WGxGY2xVYTM4OFd3UVZjaklnendMOVlWTWNBN3ZGUHdicHhaZmxibDZoQlJQWTEwU0E3NVJ0cnQ2SGQxd0NiR2xOQmxSUm9BMzZrYlNFVnZaTEtqd3VYVktBRnVjOF8wVnJBSFBEeTh3bnZHVlY2eHR5YWx1N3NLb2ZvOEhtTlBSdGJ2N0_SAd4BQVVfeXFMUFJqV3AzakpzUElMaWNVaklHSDNaV2RjYndyS1dBYk5uclFKdDFSb3Z0eWRZNUpPaV9aNWZiSm9tWDBfY1p5NlRXYnBYOWpFVDdaajBmRDMwdEQtc3RzM0V3eXhmYjNBZUxlNjRfLUlhLUFUTzZGemdibWd1LWltNUFhM25OZTBUQ1ZqcFVBQldqWDlfRnJoT1RsYlJQTC1pNjgzUTc2cTJhY1I1cnFhQ2kzM2VjZGpBbWF4OXFXTGJmeWV6LW8zTmpnNkxKWXB4dzY2OFhTX05SSnlseGhn?oc=5)
-
----
-
-### [F1 | Sintesi, risultati e classifica finale FP3: Norris si candida alla pole, Ferrari ha dei rimpianti – GP Abu Dhabi](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZzlrVk92eHFQQ3V6T29nYVA5V1A5RGZZZXBGb2lWeWY3Wm1yTkpsYmIxZlVFRTl3YmdzTmxQbFY2WmU1bTdqMTlfZWQ1RW1hd2RCWlVLRzdpTlNPdm5FVFFLbTdBZGFwWHpHM2ctVi1aNkY3aGxKdHlfWUpMUWdkM3VGd2dKeE5MZG1SRFZ3WVpqS0pKdzdPUlhVMVZkVFF2Qy13ZGhma3J4WUwwXzNWTkV3T25TT0RRbTBLazNZZ05odzNfeGxYTTRsbm1JZ2VqX19tSWFn?oc=5)
-
-2026-12-05
-
-Fonte: [F1ingenerale](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZzlrVk92eHFQQ3V6T29nYVA5V1A5RGZZZXBGb2lWeWY3Wm1yTkpsYmIxZlVFRTl3YmdzTmxQbFY2WmU1bTdqMTlfZWQ1RW1hd2RCWlVLRzdpTlNPdm5FVFFLbTdBZGFwWHpHM2ctVi1aNkY3aGxKdHlfWUpMUWdkM3VGd2dKeE5MZG1SRFZ3WVpqS0pKdzdPUlhVMVZkVFF2Qy13ZGhma3J4WUwwXzNWTkV3T25TT0RRbTBLazNZZ05odzNfeGxYTTRsbm1JZ2VqX19tSWFn?oc=5)
-
----
-
-### [Nicosia candida trentamila metri quadri di bosco a Prati Gurri per farne un parco urbano](https://news.google.com/rss/articles/CBMixAFBVV95cUxOV1lRUnFmNFdRQS13eHhoQl92Y1MyRV9CTEIzWkZqZmFJenF2VlVPaGdkbmx6UHVJS3Z1WTVjei11NnptWUZlbHh2RlBhaElKQzZfbTZ3VzB0TC1VbWRmUFgzb3BSd1I4WGF3TlNWbkZNVWhoV085eVJXVFlwMFhFSzk5YXhFcXE5dDJ4cXVGNkpUVjZnd1VhRTRJeXV6SmRsNy1PRDhqQ1JoV1NDd2hyRGVzWkR0WHJFTWtvb1VGeEhIemp5?oc=5)
-
-2026-12-05
-
-Fonte: [StartNews](https://news.google.com/rss/articles/CBMixAFBVV95cUxOV1lRUnFmNFdRQS13eHhoQl92Y1MyRV9CTEIzWkZqZmFJenF2VlVPaGdkbmx6UHVJS3Z1WTVjei11NnptWUZlbHh2RlBhaElKQzZfbTZ3VzB0TC1VbWRmUFgzb3BSd1I4WGF3TlNWbkZNVWhoV085eVJXVFlwMFhFSzk5YXhFcXE5dDJ4cXVGNkpUVjZnd1VhRTRJeXV6SmRsNy1PRDhqQ1JoV1NDd2hyRGVzWkR0WHJFTWtvb1VGeEhIemp5?oc=5)
-
----
-
-### [RAGUSA - CASSI’ SI CANDIDA O NO? - Video Mediterraneo](https://news.google.com/rss/articles/CBMifEFVX3lxTE91dS0yRWRvWGFqbklmTV91eG56M19qZm1VckdiamlXd1JEbXYxMS1aM3Zxb3RfclRDbFR2bnk2alRPZ2FRMjNrQWR0QVNzZkVMelBnaUNrWnJ1WXJWOGxvODh2Ym96VXNmQ2xYRl9CbC04Y05NdXJrQXZvOVM?oc=5)
-
-2026-12-05
-
-Fonte: [Video Mediterraneo](https://news.google.com/rss/articles/CBMifEFVX3lxTE91dS0yRWRvWGFqbklmTV91eG56M19qZm1VckdiamlXd1JEbXYxMS1aM3Zxb3RfclRDbFR2bnk2alRPZ2FRMjNrQWR0QVNzZkVMelBnaUNrWnJ1WXJWOGxvODh2Ym96VXNmQ2xYRl9CbC04Y05NdXJrQXZvOVM?oc=5)
 
 ---
 
