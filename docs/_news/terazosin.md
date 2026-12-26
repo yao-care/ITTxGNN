@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Terazosin. 10 indicazioni previste."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # Notizie su Terazosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Terazosin?">
-<strong>Terazosin</strong> conta attualmente <strong>35 notizie</strong> e 10 indicazioni previste.
+<strong>Terazosin</strong> conta attualmente <strong>36 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Terazosin con le ult
 <p><a href="{{ '/drugs/terazosin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (35)
+## Notizie correlate (36)
+
+### [Fai attenzione alle malattie autoimmuni, tra cui la sindrome di Raynaud, che può causare gangrena in caso di freddo intenso.](https://news.google.com/rss/articles/CBMimwFBVV95cUxObHFRU2dpZ3k5V0RpTGFXVU9DQ0VTa1hLRG9ub05ULWFQcUc3M204VW1XZ0xRckFGeHU5cmIxa3hJQUpMZ1NXWEJBX3lqbmNIVTVISERhU1U4U1lsbzB6ZDVxN3dobThrSzZVS21NajhzZ09QbDhScHQ0dnlvQWNYLXZHeXlPazRqT1Y4RVZ4b1NTdnNSMVFVNThmaw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">sindrome di Raynaud</span>
+
+<span class="news-basis">Collegamento: “sindrome di Raynaud” → indicazione prevista «Raynaud disease» (L4)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxObHFRU2dpZ3k5V0RpTGFXVU9DQ0VTa1hLRG9ub05ULWFQcUc3M204VW1XZ0xRckFGeHU5cmIxa3hJQUpMZ1NXWEJBX3lqbmNIVTVISERhU1U4U1lsbzB6ZDVxN3dobThrSzZVS21NajhzZ09QbDhScHQ0dnlvQWNYLXZHeXlPazRqT1Y4RVZ4b1NTdnNSMVFVNThmaw?oc=5)
+
+---
 
 ### [Alopecia, perché lo stesso trattamento con il plasma non dà sempre gli stessi risultati](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXBfMkdXaHRNQ2FzX2loN0xGWWhxc1p6LTdDdFIxNkJfYUltd2hKSUdEQjFUQnR6Vkw3ZXRidE1sd0RRMlgtSFJVaGJkVEdVa190dlBVTDFwWUtFS0JSMm1OQW4zLTFOalVNaWx2OGd3YmxrVXd6R1RuTjkzOUI1UmZWMXhJNnE3NTdEbUVTQ1F4Rms1VEhVOVoxY2NhT3hWQW9RZnpGM3Rndi1PM3FHcFl0ZV9FcnN3eS1Ld0FMQnBTWE5JaWs4UEJ0WXlqZ2dfcHBkdEVZM1JSU1lrc3Vr?oc=5)
 

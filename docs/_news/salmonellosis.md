@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su salmonella (salmonellosis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su salmonella (salmonellosis). 37 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su salmonella (salmonellosis). 36 notizie, 3 farmaci correlati."
 permalink: /news/salmonellosis/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>37 notizie</strong> e 3 farmaci correlati.
+<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>36 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «salmonella�
 </ul>
 </div>
 
-## Notizie correlate (37)
+## Notizie correlate (36)
 
 ### [Salmonella negli allevamenti di un fornitore di McDonald’s e KFC: l’inchiesta](https://news.google.com/rss/articles/CBMimwFBVV95cUxOelI3aUF3THJ5LU13QXlCYjlZdzg3M2JMUENKai1RMFhuWXpVR1dSQlN5WFZwcHF2V0ctZ2h2Zld6dDZVZDIwU1RiTHdVSHhtWVB2V3MzbTJSeERQVnVHT1gxMFY5cXVtVlI3N0NrenV5STJka2tpU3ZibXFBb3FTSk9DZXVOV3QxZ1l1Tk4wdFUzSmFzUzBUblRGSQ?oc=5)
 
@@ -319,14 +319,6 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVEhZe
 2026-11-27
 
 Fonte: [PianetaMamma.it](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZW5BcXpndFpDSU8tbnRjUWZTN2tVU2lYV3lQUUZ3MUFqdWdSaV9VMVNGWnkzbEtyM2tfdE5La3JvSlFSaUxGWVVkam9wNUVGeUJCNFhVTEhKZFdrOTZMbVNIWHNfWVNONTc4Sk5FV0ZfemMyWlF3dFFvTFl3UENPN1NWYWlWQ09IbGNEVkdOcTFhTGdseVFWazB5TXItSlB0RXcwNzFhN243U1AxNDZkeTczMU82T3RLTzB3LWNvNEc5TTNxZF9rd2hhNXRfQ1BEeFNFWW5BYjVwbFAtelFWaVl6X0FmZUpZM1E?oc=5)
-
----
-
-### [Formaggio Iperal richiamato per Salmonella: i due lotti da controllare](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdC1SdXFlUDdIY0QtNS00N2RDZ0Y2NF9DWnNhSDVBV1ItTllDRVcyUmpOOTM0dGlaNTU1QlJUZ2VwZFBkUXNad2w0ZFNULW5lN0VmeklJM0dhWDAxRVhsbVR2TUlRd2tTRnM5WUFwT3FobElWS3djS2dTUjQwZXBaa19UNHR1YWY0T1h4RVRMNG50NUpva2Z3dE83NThwQzgyb0xvN29qMHhhcUdOT2pialB5M09GVVQ2?oc=5)
-
-2026-11-26
-
-Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdC1SdXFlUDdIY0QtNS00N2RDZ0Y2NF9DWnNhSDVBV1ItTllDRVcyUmpOOTM0dGlaNTU1QlJUZ2VwZFBkUXNad2w0ZFNULW5lN0VmeklJM0dhWDAxRVhsbVR2TUlRd2tTRnM5WUFwT3FobElWS3djS2dTUjQwZXBaa19UNHR1YWY0T1h4RVRMNG50NUpva2Z3dE83NThwQzgyb0xvN29qMHhhcUdOT2pialB5M09GVVQ2?oc=5)
 
 ---
 

@@ -83,7 +83,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "Notizie su salmonella (salmonellosis)",
-      "count": 37
+      "count": 36
     }
   ],
   "/drugs/aminophylline/": [
@@ -175,12 +175,12 @@
     {
       "url": "/news/apomorphine/",
       "title": "Notizie su Apomorphine",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/atomoxetina/": [
@@ -332,24 +332,24 @@
     {
       "url": "/news/bromocriptina/",
       "title": "Notizie su Bromocriptina",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/bromocriptine/": [
     {
       "url": "/news/bromocriptine/",
       "title": "Notizie su Bromocriptine",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/budesonide/": [
@@ -1302,12 +1302,17 @@
     {
       "url": "/news/inclisiran/",
       "title": "Notizie su Inclisiran",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Notizie su Emicrania (migraine disorder)",
       "count": 29
+    },
+    {
+      "url": "/news/raynaud-disease/",
+      "title": "Notizie su sindrome di Raynaud (raynaud disease)",
+      "count": 1
     }
   ],
   "/drugs/indacaterol/": [
@@ -1883,24 +1888,24 @@
     {
       "url": "/news/orfenadrina/",
       "title": "Notizie su Orfenadrina",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/orphenadrine/": [
     {
       "url": "/news/orphenadrine/",
       "title": "Notizie su Orphenadrine",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/oxacillin/": [
@@ -2042,7 +2047,7 @@
     {
       "url": "/news/pramipexole/",
       "title": "Notizie su Pramipexole",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2052,7 +2057,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/prasugrel/": [
@@ -2339,7 +2344,7 @@
     {
       "url": "/news/ropinirole/",
       "title": "Notizie su Ropinirole",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2349,14 +2354,14 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/rotigotina/": [
     {
       "url": "/news/rotigotina/",
       "title": "Notizie su Rotigotina",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2366,14 +2371,14 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Notizie su Rotigotine",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2383,7 +2388,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/roxadustat/": [
@@ -2489,24 +2494,24 @@
     {
       "url": "/news/selegilina/",
       "title": "Notizie su Selegilina",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/selegiline/": [
     {
       "url": "/news/selegiline/",
       "title": "Notizie su Selegiline",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/siponimod/": [
@@ -2634,7 +2639,7 @@
     {
       "url": "/news/terazosin/",
       "title": "Notizie su Terazosin",
-      "count": 35
+      "count": 36
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2645,6 +2650,11 @@
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
       "count": 6
+    },
+    {
+      "url": "/news/raynaud-disease/",
+      "title": "Notizie su sindrome di Raynaud (raynaud disease)",
+      "count": 1
     }
   ],
   "/drugs/teriparatide/": [
@@ -2776,19 +2786,19 @@
     {
       "url": "/news/trifluoperazine/",
       "title": "Notizie su Trifluoperazine",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/urofollitropin/": [
     {
       "url": "/news/urofollitropin/",
       "title": "Notizie su Urofollitropin",
-      "count": 35
+      "count": 36
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2799,6 +2809,11 @@
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Notizie su POTS (postural orthostatic tachycardia syndrome)",
       "count": 5
+    },
+    {
+      "url": "/news/raynaud-disease/",
+      "title": "Notizie su sindrome di Raynaud (raynaud disease)",
+      "count": 1
     },
     {
       "url": "/news/cauda-equina-syndrome/",
@@ -2844,7 +2859,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "Notizie su salmonella (salmonellosis)",
-      "count": 37
+      "count": 36
     }
   ],
   "/drugs/vancomycin/": [
@@ -2861,7 +2876,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "Notizie su salmonella (salmonellosis)",
-      "count": 37
+      "count": 36
     }
   ],
   "/drugs/vareniclina/": [

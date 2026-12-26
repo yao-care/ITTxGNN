@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Ropinirole?">
-<strong>Ropinirole</strong> conta attualmente <strong>50 notizie</strong> e 10 indicazioni previste.
+<strong>Ropinirole</strong> conta attualmente <strong>49 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Ropinirole con le ul
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (50)
+## Notizie correlate (49)
 
 ### [ADHD, la Sicilia stanzia oltre 3 milioni di euro: fondi per assistenza e formazione degli insegnanti - Orizzonte Scuola Notizie](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRHBwa1FWay1qb1RWb2pxZ2hUczg0azQ3Y24wcGNka0lBV3F1ZEtrWVhPT0wtZWxlTzlZbktYdUpwaTgtNUFYc0lfbDRnQk5XUmExNzZFX1BZODR0bUlvMmFpQUVSWTFRQTlkSUFLMDhTUXFSZHBweV9aS3dfRm9tOGpSa1RvdUJESm9tb3o3MGRJcGladDdhbzk2cEFuRGtLZGRXMVhYQ09JaFVCbndBMjZGcm10ZjAybXl2dHZnVzV0Sm1vX21ZTkJB?oc=5)
 
@@ -531,16 +531,6 @@ Fonte: [Virgilio](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVWZTY0g4Z
 <span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
 
 Fonte: [Pikaia – Il portale dell’evoluzione](https://news.google.com/rss/articles/CBMieEFVX3lxTE5Mam9Fek5iaXdtdE5wRjVBTWJkdDZjQUdQVEVtMjh6RldHNkR1M3NRTHp4U2x4Nl9DWHpJdHRqLW9wZnh3N0xfNkFSYTRROWVmOVlvUm13dHp5elhvSkt6X1R2SGQ5RG4xSmlodmpNZG9Lc1hON0ZCMQ?oc=5)
-
----
-
-### [Coltivava piante di marijuana in casa per curare la schizofrenia: 58enne di Montebelluna assolto](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY1lPNWMwNEtjLXNaU1pRYVd6R3JkWkQ1a3RUOTNJX25ER0R4Qkc3ZmdQRVFPSXU4a1lfWDVkR2tEQW1ydDJtWUhMQlNQTEtVU2YwX0I4OGJRMFNsbGQ2X3NUcmVwcWJVTnAtWFpUTmpRSXhLTEpoajBrLUpQTm5lb24yV2ZsX3VOQzJNZ0puN3NrdjFDamhOb2ZKSDhIbW5ReHhmQ01YOWFpaGtkZHBkNUhZaEk3WWk1Z3BaZ0U1YWt6NzVJVFE?oc=5)
-
-2026-11-26 <span class="news-indication-tag">schizofrenia</span>
-
-<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
-
-Fonte: [OggiTreviso](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY1lPNWMwNEtjLXNaU1pRYVd6R3JkWkQ1a3RUOTNJX25ER0R4Qkc3ZmdQRVFPSXU4a1lfWDVkR2tEQW1ydDJtWUhMQlNQTEtVU2YwX0I4OGJRMFNsbGQ2X3NUcmVwcWJVTnAtWFpUTmpRSXhLTEpoajBrLUpQTm5lb24yV2ZsX3VOQzJNZ0puN3NrdjFDamhOb2ZKSDhIbW5ReHhmQ01YOWFpaGtkZHBkNUhZaEk3WWk1Z3BaZ0U1YWt6NzVJVFE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Inclisiran. 9 indicazioni previste."
 permalink: /news/inclisiran/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-26
 ---
 
 # Notizie su Inclisiran
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Inclisiran?">
-<strong>Inclisiran</strong> conta attualmente <strong>30 notizie</strong> e 9 indicazioni previste.
+<strong>Inclisiran</strong> conta attualmente <strong>31 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Inclisiran con le ul
 <p><a href="{{ '/drugs/inclisiran/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (30)
+## Notizie correlate (31)
+
+### [Fai attenzione alle malattie autoimmuni, tra cui la sindrome di Raynaud, che può causare gangrena in caso di freddo intenso.](https://news.google.com/rss/articles/CBMimwFBVV95cUxObHFRU2dpZ3k5V0RpTGFXVU9DQ0VTa1hLRG9ub05ULWFQcUc3M204VW1XZ0xRckFGeHU5cmIxa3hJQUpMZ1NXWEJBX3lqbmNIVTVISERhU1U4U1lsbzB6ZDVxN3dobThrSzZVS21NajhzZ09QbDhScHQ0dnlvQWNYLXZHeXlPazRqT1Y4RVZ4b1NTdnNSMVFVNThmaw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">sindrome di Raynaud</span>
+
+<span class="news-basis">Collegamento: “sindrome di Raynaud” → indicazione prevista «Raynaud disease» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxObHFRU2dpZ3k5V0RpTGFXVU9DQ0VTa1hLRG9ub05ULWFQcUc3M204VW1XZ0xRckFGeHU5cmIxa3hJQUpMZ1NXWEJBX3lqbmNIVTVISERhU1U4U1lsbzB6ZDVxN3dobThrSzZVS21NajhzZ09QbDhScHQ0dnlvQWNYLXZHeXlPazRqT1Y4RVZ4b1NTdnNSMVFVNThmaw?oc=5)
+
+---
 
 ### [Dolore cronico ed emicrania: una “infiammazione nascosta” nel cervello è la nuova frontiera della ricerca - Il Messaggero](https://news.google.com/rss/articles/CBMingFBVV95cUxOeG4yT2lVb1d3VUdETTUxbFo2WnZTSkR5TmhPRUZDQzRKRFktT2doQUF6azVwMTU5VlA4MDFsR2xqR3dfcDFtUFZyLW1PWk15QVhzeFgtamZCVjZLcWFlRGJoVC1WRFE4b2ZXTHVNaF9xeURXLVZBVlp4TnBxb2VpT1M3UWdWT2E1QVRDNUVBUzZQYks1anhEQ2Y4REYzUdIBlwFBVV95cUxNRndORWowdENLeUF1ZnoteHlfaks5bW03TERja3F5ZmRfTDVSNkRHNXRuTXlMRjdJbVlQMV9vdThGbDdtVFFjdTRRWWt6R09JdTE3cmtYZXpCRlJkd0RVTGZxTlRHZjFQalZlV1ZhUTZ0R1VuSVRkOWRXVkhuM1FfczZaMnFPS2FsOERJc1N6TWtXeF9qVFVJ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su schizofrenia (schizophrenia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su schizofrenia (schizophrenia). 14 notizie, 12 farmaci correlati."
+description: "Notizie sulla salute su schizofrenia (schizophrenia). 13 notizie, 12 farmaci correlati."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Notizie su schizofrenia (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano schizofrenia (schizophrenia)?">
-<strong>schizofrenia (schizophrenia)</strong> conta attualmente <strong>14 notizie</strong> e 12 farmaci correlati.
+<strong>schizofrenia (schizophrenia)</strong> conta attualmente <strong>13 notizie</strong> e 12 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -48,7 +48,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «schizofreni
 </ul>
 </div>
 
-## Notizie correlate (14)
+## Notizie correlate (13)
 
 ### [Brown, campione Nba nei Lakers di Kobe, in preda alla schizofrenia. L'ex moglie: "Rintracciatelo, va aiutato" - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZDRFZjFPRTdsOVBUWjJvcnpJNXJFTHVMR2Fma2xteERTdlNRRE1WUk4wa192SW5ZeUdScFhibWVSTmxjdzVoZ1NSWjZDcTBqOXllR3JwNDdFNlVUMGRyeUNicDBSWlFhUE5oTkRTWGtzQnlPLWk1WlEzdDlfWjVfclV2dHU2SnYyVF91aWhTMVlKVEFjcUHSAZsBQVVfeXFMTTRGZmpMRzRQVzZKU0tDV2hwdlFrTnR1WmJReHU2dHU3cks2REM3cG9GMFd6R0N4WUJTSW1ITkgyQ1BDV0dOczhOb0tmelAxeTlGdWhTdGpZb0Q0dXJDLXpTT2dzUzdlcmROU2VfdlA0aTFTam42VlpPN3R5clZrSE50TEh5aHZ4QXFGbDdUV1RWQTVFY0Z6UDY1VG8?oc=5)
 
@@ -151,14 +151,6 @@ Fonte: [Virgilio](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVWZTY0g4Z
 2026-11-27
 
 Fonte: [Pikaia – Il portale dell’evoluzione](https://news.google.com/rss/articles/CBMieEFVX3lxTE5Mam9Fek5iaXdtdE5wRjVBTWJkdDZjQUdQVEVtMjh6RldHNkR1M3NRTHp4U2x4Nl9DWHpJdHRqLW9wZnh3N0xfNkFSYTRROWVmOVlvUm13dHp5elhvSkt6X1R2SGQ5RG4xSmlodmpNZG9Lc1hON0ZCMQ?oc=5)
-
----
-
-### [Coltivava piante di marijuana in casa per curare la schizofrenia: 58enne di Montebelluna assolto](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY1lPNWMwNEtjLXNaU1pRYVd6R3JkWkQ1a3RUOTNJX25ER0R4Qkc3ZmdQRVFPSXU4a1lfWDVkR2tEQW1ydDJtWUhMQlNQTEtVU2YwX0I4OGJRMFNsbGQ2X3NUcmVwcWJVTnAtWFpUTmpRSXhLTEpoajBrLUpQTm5lb24yV2ZsX3VOQzJNZ0puN3NrdjFDamhOb2ZKSDhIbW5ReHhmQ01YOWFpaGtkZHBkNUhZaEk3WWk1Z3BaZ0U1YWt6NzVJVFE?oc=5)
-
-2026-11-26
-
-Fonte: [OggiTreviso](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY1lPNWMwNEtjLXNaU1pRYVd6R3JkWkQ1a3RUOTNJX25ER0R4Qkc3ZmdQRVFPSXU4a1lfWDVkR2tEQW1ydDJtWUhMQlNQTEtVU2YwX0I4OGJRMFNsbGQ2X3NUcmVwcWJVTnAtWFpUTmpRSXhLTEpoajBrLUpQTm5lb24yV2ZsX3VOQzJNZ0puN3NrdjFDamhOb2ZKSDhIbW5ReHhmQ01YOWFpaGtkZHBkNUhZaEk3WWk1Z3BaZ0U1YWt6NzVJVFE?oc=5)
 
 ---
 
