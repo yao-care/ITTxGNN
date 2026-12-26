@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Pitolisant. 3 indicazioni previste."
 permalink: /news/pitolisant/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Notizie su Pitolisant
@@ -36,6 +36,16 @@ Questa pagina combina le indicazioni previste dall’IA per Pitolisant con le ul
 </div>
 
 ## Notizie correlate (50)
+
+### [ADHD, la Sicilia stanzia oltre 3 milioni di euro: fondi per assistenza e formazione degli insegnanti - Orizzonte Scuola Notizie](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRHBwa1FWay1qb1RWb2pxZ2hUczg0azQ3Y24wcGNka0lBV3F1ZEtrWVhPT0wtZWxlTzlZbktYdUpwaTgtNUFYc0lfbDRnQk5XUmExNzZFX1BZODR0bUlvMmFpQUVSWTFRQTlkSUFLMDhTUXFSZHBweV9aS3dfRm9tOGpSa1RvdUJESm9tb3o3MGRJcGladDdhbzk2cEFuRGtLZGRXMVhYQ09JaFVCbndBMjZGcm10ZjAybXl2dHZnVzV0Sm1vX21ZTkJB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Orizzonte Scuola Notizie](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRHBwa1FWay1qb1RWb2pxZ2hUczg0azQ3Y24wcGNka0lBV3F1ZEtrWVhPT0wtZWxlTzlZbktYdUpwaTgtNUFYc0lfbDRnQk5XUmExNzZFX1BZODR0bUlvMmFpQUVSWTFRQTlkSUFLMDhTUXFSZHBweV9aS3dfRm9tOGpSa1RvdUJESm9tb3o3MGRJcGladDdhbzk2cEFuRGtLZGRXMVhYQ09JaFVCbndBMjZGcm10ZjAybXl2dHZnVzV0Sm1vX21ZTkJB?oc=5)
+
+---
 
 ### [ADHD, la Sicilia stanzia 3,5 milioni di euro per persone e famiglie: fondi per assistenza e formazione degli insegnanti - Sanità in Sicilia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMWRjckFycmdBMlgzMUpLZXU4REtMTGc5S3ZtOFlSODZOMmdjNVFSM19OZzdMekNGbjRsSk5qX2FScTZiVGpmc1NHd0s2TTVISkdOOTBTcnZkRkF2NEw3b29WU0xUcDZzaUY4dDZmNFN6R0JabGNiOV81bV9IRlpxclhoUjhleV8yc0NZdEVTN3NKWW4xNGFrYXRoX28xSHBJOXZ6N0pSVy1RYV9LMGJEWXg4b2o2Qm94Sy0teUQtbVpHeUxsamF2N0RGbVdQaW1RdnBfREpQQWFMd0ph?oc=5)
 
@@ -84,6 +94,16 @@ Fonte: [Fanpage](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeVpJM2dmLT
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [salute33](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0lCRUI4TERlQ0s4Mmhob0pMVEEtVDVPMUNFQXF3UmQyd0ZoamhCOXBzNm0tblZaamRIdUljWDZiY2UxeFB2QzFOd0EwSjFBa3JNZGNjcnRweW9aSHBJMHJrNUs3YkVXRjdNcUtVUmpkLVlIMzBkMXg3NHk0UVpKYTlNOTVoRzg?oc=5)
+
+---
+
+### [Dal Fondo speciale alla formazione per i docenti: la Sicilia pioniera nella lotta all’ADHD](https://news.google.com/rss/articles/CBMihwFBVV95cUxNeDhReFdUcUdRX2syM1lCNFNhQmwwTmc1SnF1TWJTdjBqVVF0Rm5mZXllWWJDaV9OcWVWdzNiR0hTTVFoc3BWMElCel96Rl80R3YxRGZhNGx2bzZzOFJHMzN2YUx5Q1QtWkd4bnl6UkFwTkJHTGx3UzIyODRqN0I2Tnl0LXNzSk0?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [QdS](https://news.google.com/rss/articles/CBMihwFBVV95cUxNeDhReFdUcUdRX2syM1lCNFNhQmwwTmc1SnF1TWJTdjBqVVF0Rm5mZXllWWJDaV9OcWVWdzNiR0hTTVFoc3BWMElCel96Rl80R3YxRGZhNGx2bzZzOFJHMzN2YUx5Q1QtWkd4bnl6UkFwTkJHTGx3UzIyODRqN0I2Tnl0LXNzSk0?oc=5)
 
 ---
 
@@ -514,26 +534,6 @@ Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMihgFBVV95cUxORmln
 <span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
 
 Fonte: [Nurse Times](https://news.google.com/rss/articles/CBMikwJBVV95cUxPOFJKay1HeTM5bTVSSTEzYU9vR1F1SDMxaUdkc1ZPUXcwbTE2VHVua3ZyVk9fcEtEWVJDbV8tN3F1RjUzTWJpaWRLOUJEY3FrYkpRQW1TM3k1ZVJxXzBYcWZmMlhKWGpRd0xsZ0NLTlBuTDF5dWJVRjREQ2FzNUttMk9TNW1BRHVHeVBjSmQ2cE1jczZFaWhVbnFCTV9iYjJEeEtqWk1tZFk3Y3BWcHJiVnRnWkI3V2tGOVZoQ0ZUVUZCbFdZZURvMGMzWDYwXzBRa3F3STIyS0t3UzFlX1ZnSkNaRkJoR0ZSeFlteWFPaUhjREpXZnBQd25mOEdEVlhwS0E4anhNYVJuVGdvdW16ekZhSQ?oc=5)
-
----
-
-### [Insonnia, un ddl per riconoscerla e inserirla nel Piano cronicità](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcTJ5bmxaWXg1VzAwY0hPUlNrZGFXNDJaVWJ0RXFUbmEzUDg4RHpzQzZwT0RZRWNZdkd4YjJ0TmU2UUFYSUhuQWQxZThjdW5mTGdwb3pCUXlNN2xSTkIzcUxIM2E5NV9KZVFTeVVjOUVOelBraWJjS2hLYUxnRGtObnAyMWE1UzJ6ZkdseDJ2aWdZa0tUeVFzUFFiMWZuQUt4bDZfWTV3THdSZEdxNC1iaHQyUXdkaXdGaGtGQWJSSDFPdG1RajUyaDc0RmlXcnJLblRLTUlnRUdRUHZIbm5icmMxVnV1RENXbllMamdUZ0tZWkt3SzczMWItWFc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [ANSA](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcTJ5bmxaWXg1VzAwY0hPUlNrZGFXNDJaVWJ0RXFUbmEzUDg4RHpzQzZwT0RZRWNZdkd4YjJ0TmU2UUFYSUhuQWQxZThjdW5mTGdwb3pCUXlNN2xSTkIzcUxIM2E5NV9KZVFTeVVjOUVOelBraWJjS2hLYUxnRGtObnAyMWE1UzJ6ZkdseDJ2aWdZa0tUeVFzUFFiMWZuQUt4bDZfWTV3THdSZEdxNC1iaHQyUXdkaXdGaGtGQWJSSDFPdG1RajUyaDc0RmlXcnJLblRLTUlnRUdRUHZIbm5icmMxVnV1RENXbllMamdUZ0tZWkt3SzczMWItWFc?oc=5)
-
----
-
-### [Insonnia, un ddl per riconoscerla e inserirla nel Piano cronicità](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYzNOSVEzdC1mQUZ1ZGFiOHdqdjlHbEJZb2hoY0dWSFZvN0pWc0ZJN0hCcGRsZlBoQU5jSWdrV0dVX0pHcDlYY2JaSC1IRFhoNkpPdFBDaC02WnlKWDFiS1UzbkZ2dWRqWDFHZUtycEJyRi1QYS1FelZBUGZJZnJ6TVJqWmRzYXhPa09CTXI5ckwwd2MwbVVPMGhyX3V2S3lXdG9aeWx0UjBjT0hKcUlmbEhWSjF5QWNDOHVDekNMZTNoU0JmQ2xTcVVQUGNqbldjM19JaHZhOGJmSmhnY25qajI2VzhYQ1p4aEtMWjdTTlN3eXJTQkVN?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [ANSA](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYzNOSVEzdC1mQUZ1ZGFiOHdqdjlHbEJZb2hoY0dWSFZvN0pWc0ZJN0hCcGRsZlBoQU5jSWdrV0dVX0pHcDlYY2JaSC1IRFhoNkpPdFBDaC02WnlKWDFiS1UzbkZ2dWRqWDFHZUtycEJyRi1QYS1FelZBUGZJZnJ6TVJqWmRzYXhPa09CTXI5ckwwd2MwbVVPMGhyX3V2S3lXdG9aeWx0UjBjT0hKcUlmbEhWSjF5QWNDOHVDekNMZTNoU0JmQ2xTcVVQUGNqbldjM19JaHZhOGJmSmhnY25qajI2VzhYQ1p4aEtMWjdTTlN3eXJTQkVN?oc=5)
 
 ---
 

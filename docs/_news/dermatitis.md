@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su dermatite (dermatitis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su dermatite (dermatitis). 8 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su dermatite (dermatitis). 10 notizie, 3 farmaci correlati."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Notizie su dermatite (dermatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano dermatite (dermatitis)?">
-<strong>dermatite (dermatitis)</strong> conta attualmente <strong>8 notizie</strong> e 3 farmaci correlati.
+<strong>dermatite (dermatitis)</strong> conta attualmente <strong>10 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «dermatite»
 </ul>
 </div>
 
-## Notizie correlate (8)
+## Notizie correlate (10)
 
 ### [Dermatite atopica, con tralokinumab migliorano prurito e sonno - Corriere Nazionale](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN0Jya180cTZhXzlZd1lmVUR5WlR5Y3lxMXBfZk9aYTFkWGYzOW1yV2ZyLTNld2hYbkxTWVdHOWFFOFNFbmk3ajJrX294dkZJLWpKeFlGdTBLQk5od2FVazljbEt4RV8yT0RRbE1zdWx0WFpEUDdncExMa3BaRF9Gc0xRaThaWkFNcVdTN1N6dlEwc0tRS3dkUmxfcjNFWTdMTVdqUEF2UzNHQQ?oc=5)
 
@@ -94,6 +94,22 @@ Fonte: [Gente IT](https://news.google.com/rss/articles/CBMijAFBVV95cUxPOC12VmpRc
 2026-12-22
 
 Fonte: [CronacaOnline](https://news.google.com/rss/articles/CBMiswJBVV95cUxQajZIUmdVWGs3aXpleGRVSm1sZ0RMRUg4TzkzalAwTUlxYm1EaFQwd1hWbEFvTVdXV3dBeG5ZNE9rX1NfcGVNbFRnRW9FTm1rYnlhVFdTNGtXdThIY3dsdlZVQllJcktIQVpPU3pRN3QtS21HZ2hXMGVoUkt6RlotQzJmcmc2czliaTZubm03a1dWVkRZbmt5RDF2TzFQdnZ4WlNVU1RabUxyTTg4aTBYS0NYWVllNlMxWXRsOU5mOG9jVmF3dGNhbHlSYzhTVElfMll2eTBLbVl5XzZlTEtqM2prWUV1WHNFVGZBTndqckI4WGM3U0dPNGN4WmtpTG9mdFNlbUM0ZUJqSXUtQzh6bHAtVm1fTzVsbWVpZUtrWWt5M01iMm14OWlGZ0RtdDEzdEpR?oc=5)
+
+---
+
+### [Freddo sulla pelle: perché la dermatite atopica peggiora in inverno - la Repubblica](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUVjSEpUWFo0YnU4U0hGc3pLZnQ1dnpzOVlPeHlhbkg1aURaU295RWtWaDNkNkpQMUUzMk8zdWFmSGtFOHlxallsU3JiZjZ5MUVWeTRyS0daTHMwWmptR05CYlJQNlJNVXR2c2FXSDdKUk01bmt3dVJSUGg2bnRHMWRSSXg0Yy00UDhlUzB5ckZqdUpRTUhLUkhZcV82OGwyQXNfY0ZJX3VSSWduR2NMd3RMVkJWd1JlcUVyWlpEN0dDVGg3NkFPbDdrOFZZUQ?oc=5)
+
+2026-12-21
+
+Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUVjSEpUWFo0YnU4U0hGc3pLZnQ1dnpzOVlPeHlhbkg1aURaU295RWtWaDNkNkpQMUUzMk8zdWFmSGtFOHlxallsU3JiZjZ5MUVWeTRyS0daTHMwWmptR05CYlJQNlJNVXR2c2FXSDdKUk01bmt3dVJSUGg2bnRHMWRSSXg0Yy00UDhlUzB5ckZqdUpRTUhLUkhZcV82OGwyQXNfY0ZJX3VSSWduR2NMd3RMVkJWd1JlcUVyWlpEN0dDVGg3NkFPbDdrOFZZUQ?oc=5)
+
+---
+
+### [Dermatite nodulare contagiosa: in Sardegna nuove deroghe alla movimentazione dei bovini](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMnRMdFpGaW1NazY0WUVqMC1GQUt0eGl3LW5qUlh2bmRnQWRkNzJEdFVfUmhyTTY4dlIxRHBtZE5WVkxXbDBnbVRrQUNNVllrMF9NeVpmek81OTQyeDdFUjl6UXlZMEQ4enBwYkpQbXJPbDhwSkxQaF93WXViVENuSU9rZEF0UExRQndyTTdGMkpRSlg0a3VHWnhkdktuLXVrTVZFeGxIY24tYlZTbzRvalllMA?oc=5)
+
+2026-12-21
+
+Fonte: [Ruminantia](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMnRMdFpGaW1NazY0WUVqMC1GQUt0eGl3LW5qUlh2bmRnQWRkNzJEdFVfUmhyTTY4dlIxRHBtZE5WVkxXbDBnbVRrQUNNVllrMF9NeVpmek81OTQyeDdFUjl6UXlZMEQ4enBwYkpQbXJPbDhwSkxQaF93WXViVENuSU9rZEF0UExRQndyTTdGMkpRSlg0a3VHWnhkdktuLXVrTVZFeGxIY24tYlZTbzRvalllMA?oc=5)
 
 ---
 

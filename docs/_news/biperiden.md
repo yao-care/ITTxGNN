@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Biperiden. 10 indicazioni previste."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Notizie su Biperiden
@@ -43,6 +43,16 @@ Questa pagina combina le indicazioni previste dall’IA per Biperiden con le ult
 </div>
 
 ## Notizie correlate (50)
+
+### [ADHD, la Sicilia stanzia oltre 3 milioni di euro: fondi per assistenza e formazione degli insegnanti - Orizzonte Scuola Notizie](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRHBwa1FWay1qb1RWb2pxZ2hUczg0azQ3Y24wcGNka0lBV3F1ZEtrWVhPT0wtZWxlTzlZbktYdUpwaTgtNUFYc0lfbDRnQk5XUmExNzZFX1BZODR0bUlvMmFpQUVSWTFRQTlkSUFLMDhTUXFSZHBweV9aS3dfRm9tOGpSa1RvdUJESm9tb3o3MGRJcGladDdhbzk2cEFuRGtLZGRXMVhYQ09JaFVCbndBMjZGcm10ZjAybXl2dHZnVzV0Sm1vX21ZTkJB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Orizzonte Scuola Notizie](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRHBwa1FWay1qb1RWb2pxZ2hUczg0azQ3Y24wcGNka0lBV3F1ZEtrWVhPT0wtZWxlTzlZbktYdUpwaTgtNUFYc0lfbDRnQk5XUmExNzZFX1BZODR0bUlvMmFpQUVSWTFRQTlkSUFLMDhTUXFSZHBweV9aS3dfRm9tOGpSa1RvdUJESm9tb3o3MGRJcGladDdhbzk2cEFuRGtLZGRXMVhYQ09JaFVCbndBMjZGcm10ZjAybXl2dHZnVzV0Sm1vX21ZTkJB?oc=5)
+
+---
 
 ### [ADHD, la Sicilia stanzia 3,5 milioni di euro per persone e famiglie: fondi per assistenza e formazione degli insegnanti - Sanità in Sicilia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMWRjckFycmdBMlgzMUpLZXU4REtMTGc5S3ZtOFlSODZOMmdjNVFSM19OZzdMekNGbjRsSk5qX2FScTZiVGpmc1NHd0s2TTVISkdOOTBTcnZkRkF2NEw3b29WU0xUcDZzaUY4dDZmNFN6R0JabGNiOV81bV9IRlpxclhoUjhleV8yc0NZdEVTN3NKWW4xNGFrYXRoX28xSHBJOXZ6N0pSVy1RYV9LMGJEWXg4b2o2Qm94Sy0teUQtbVpHeUxsamF2N0RGbVdQaW1RdnBfREpQQWFMd0ph?oc=5)
 
@@ -181,6 +191,16 @@ Fonte: [Idealista](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd0hibVdp
 <span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fonte: [AnimeClick](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZXZQTGpoNkpfMHNVZElwY05Rckw2N3o4WEpSX1NnVm15Ty1BZ0lZT3YzUHhHQ1hVQTRfQk5CY0hFYUU5dDgzbWNvTGU2d1RCQVF5NXpvV2NQTXVmbEhxRXk4LUU0RVBsN2w4dWpXU3BVR2ItVDVsVDZIdkRHMmFpRWZLbExBQnNzQktDQmpNVXVkQndrWm9XZ1k5OFR4MjdEOVFzbkRoSXpVbHdwWnB3SEhzclpId200XzIyUW9tM0NKX3ByR3RzbjVJbEpXSnN5bHBzaWh0cGU?oc=5)
+
+---
+
+### [Dal Fondo speciale alla formazione per i docenti: la Sicilia pioniera nella lotta all’ADHD](https://news.google.com/rss/articles/CBMihwFBVV95cUxNeDhReFdUcUdRX2syM1lCNFNhQmwwTmc1SnF1TWJTdjBqVVF0Rm5mZXllWWJDaV9OcWVWdzNiR0hTTVFoc3BWMElCel96Rl80R3YxRGZhNGx2bzZzOFJHMzN2YUx5Q1QtWkd4bnl6UkFwTkJHTGx3UzIyODRqN0I2Tnl0LXNzSk0?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [QdS](https://news.google.com/rss/articles/CBMihwFBVV95cUxNeDhReFdUcUdRX2syM1lCNFNhQmwwTmc1SnF1TWJTdjBqVVF0Rm5mZXllWWJDaV9OcWVWdzNiR0hTTVFoc3BWMElCel96Rl80R3YxRGZhNGx2bzZzOFJHMzN2YUx5Q1QtWkd4bnl6UkFwTkJHTGx3UzIyODRqN0I2Tnl0LXNzSk0?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fonte: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMiyAJBVV95cU
 <span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYlo5d2daQ3VJcnJLdXBuU3ByczRNZjNVSFpXRmd5TFNJanhKZzNtOS1DUW5UWVAwdFdFdm5FU3dPVHU5MDBBVjR1cnJVZl96R1duOEpEcWFDbm1Edi01SWFVa1h0cVRXUmlxLUpqSnkwd2xESVFnazJPRlJHZUR5cWtIcUhUODJjZTExLXRLQmx4Y013UlQ2dm5NR2FJUXhmUHZ4b1gtUVQ5Mmcy?oc=5)
-
----
-
-### [Plan de Corones, sciano ubriachi tra famiglie e bambini: tre turisti multati - Alto Adige](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQek1WMHBPSnVYVG1zNmxobkY4S0owSmNoMzdEYmRjWG5jaHJzd25SeUttN1JLeEExQU0wVGV1SzVESHdhM3Q2RDY5QmJTZndKS3FXdEVPMjM1MkFoN2dZa2xyd3o1UndFY2JuQ1dkTzIxeDNES2VrVDRzUjFZR2szTjR1bEZnQmtXMTdpTEl6c2tZaDJJV0ljR3lNSHhNUG1uMUFmLTBYbzFyOWRvRDZqQi1wdkdIc1BiU2NlUUp6ZzVJODNjRVpCVzRwT0lLUWtnOV9wbEh3?oc=5)
-
-2026-12-16 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [Alto Adige](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQek1WMHBPSnVYVG1zNmxobkY4S0owSmNoMzdEYmRjWG5jaHJzd25SeUttN1JLeEExQU0wVGV1SzVESHdhM3Q2RDY5QmJTZndKS3FXdEVPMjM1MkFoN2dZa2xyd3o1UndFY2JuQ1dkTzIxeDNES2VrVDRzUjFZR2szTjR1bEZnQmtXMTdpTEl6c2tZaDJJV0ljR3lNSHhNUG1uMUFmLTBYbzFyOWRvRDZqQi1wdkdIc1BiU2NlUUp6ZzVJODNjRVpCVzRwT0lLUWtnOV9wbEh3?oc=5)
-
----
-
-### [CARABINIERI * BOLZANO: «TRE SCIATORI SLOVENI FERMATI A PLAN DE CORONES PER EBBREZZA, SCATTANO LE SANZIONI AMMINISTRATIVE - agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaFk4U3Zla1NPNGtKVU1hWDNjRkFGNERnMjZ4T0J0WElKY1F1d3I1VFFxM09wQjVDX24zb005ZTdFa29jNWMxZ1hiU09QU0ZHUkM0dnVDc29VczVaVDdZX1paOFFpeWFIeV90OGdkMHVocm5BUWJqZmNJV0pPR0Izci04UGE2MG11bl96Sml3X0I0MEktYkt5dkdvQmtibHY4eWlWV05zU0Y0Q2UxaTMxWUpzMHBJUG9fTHJMXzZuTlJQZ1VCckx6U3gxd2tZVHZLQ0JEZVJ6LTJMNl9lS21EcFlLVXdab0RMNVZoemdPV0N5WVRlaHl3M3lUaGpWeTNzejFkZWdsSzc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaFk4U3Zla1NPNGtKVU1hWDNjRkFGNERnMjZ4T0J0WElKY1F1d3I1VFFxM09wQjVDX24zb005ZTdFa29jNWMxZ1hiU09QU0ZHUkM0dnVDc29VczVaVDdZX1paOFFpeWFIeV90OGdkMHVocm5BUWJqZmNJV0pPR0Izci04UGE2MG11bl96Sml3X0I0MEktYkt5dkdvQmtibHY4eWlWV05zU0Y0Q2UxaTMxWUpzMHBJUG9fTHJMXzZuTlJQZ1VCckx6U3gxd2tZVHZLQ0JEZVJ6LTJMNl9lS21EcFlLVXdab0RMNVZoemdPV0N5WVRlaHl3M3lUaGpWeTNzejFkZWdsSzc?oc=5)
 
 ---
 

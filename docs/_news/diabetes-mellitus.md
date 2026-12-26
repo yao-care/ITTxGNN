@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su diabete (diabetes mellitus)"
+title: "Notizie su glicemia (diabetes mellitus)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su diabete (diabetes mellitus). 39 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su glicemia (diabetes mellitus). 40 notizie, 2 farmaci correlati."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-26
 ---
 
-# Notizie su diabete (diabetes mellitus)
+# Notizie su glicemia (diabetes mellitus)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano diabete (diabetes mellitus)?">
-<strong>diabete (diabetes mellitus)</strong> conta attualmente <strong>39 notizie</strong> e 2 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano glicemia (diabetes mellitus)?">
+<strong>glicemia (diabetes mellitus)</strong> conta attualmente <strong>40 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «diabete» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «glicemia» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «diabete» e
 </ul>
 </div>
 
-## Notizie correlate (39)
+## Notizie correlate (40)
+
+### [Lenticchie a Capodanno, cosa fanno davvero alla glicemia, al colesterolo e al microbiota](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY0pIcHBBc1IxM1pSOEdBMGZNMndPNUxLV3NrTUZ4aGpIa3Bya2ZFOG1VVjczcWV5X1R0Z09wZW54aUxiMXBwSEJ6VG50Nnl2dk11RDdYT3MwWjV3eU42dWdPdEVXeW1rWUdSb3cwZ3JZQlhJNDl6aXFhR2M3UVpnb19UUDNTRldXVFhFaEtKcEJkRVp0cWFQbVUzY1R5bkFxblhxYzFreXlPVk50WHVjZkdCNEFvTUhGaThIcTIwTTNTRllFY3BvTEpkSVMwOWRrcHVr?oc=5)
+
+2026-12-26
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY0pIcHBBc1IxM1pSOEdBMGZNMndPNUxLV3NrTUZ4aGpIa3Bya2ZFOG1VVjczcWV5X1R0Z09wZW54aUxiMXBwSEJ6VG50Nnl2dk11RDdYT3MwWjV3eU42dWdPdEVXeW1rWUdSb3cwZ3JZQlhJNDl6aXFhR2M3UVpnb19UUDNTRldXVFhFaEtKcEJkRVp0cWFQbVUzY1R5bkFxblhxYzFreXlPVk50WHVjZkdCNEFvTUhGaThIcTIwTTNTRllFY3BvTEpkSVMwOWRrcHVr?oc=5)
+
+---
 
 ### [Piatti deliziosi per il Tet (Capodanno lunare) che le persone con malattie cardiovascolari e diabete dovrebbero consumare con moderazione.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPdzhZYlViOEQwMWl6aXJtY3dySWZLc3BESGJhdmpvQ0hJNFVHZXRsdVl0SXFZVFhRRGdLeWhGVzQtYlltblhUaGVVcW1hVXBUcFpuMTlJbXB6Yy0wQ1NMQl9BQ2J0TVdJd0RtRGY1ZUFuWUt3d3VLRk5ZRzhwdmFPUXc2czM0VF9mTWd2WA?oc=5)
 
