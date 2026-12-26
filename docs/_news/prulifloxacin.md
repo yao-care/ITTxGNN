@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Prulifloxacin. 10 indicazioni previste."
 permalink: /news/prulifloxacin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Notizie su Prulifloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Prulifloxacin?">
-<strong>Prulifloxacin</strong> conta attualmente <strong>19 notizie</strong> e 10 indicazioni previste.
+<strong>Prulifloxacin</strong> conta attualmente <strong>20 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Prulifloxacin con le
 <p><a href="{{ '/drugs/prulifloxacin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (19)
+## Notizie correlate (20)
+
+### [Piatti deliziosi per il Tet (Capodanno lunare) che le persone con malattie cardiovascolari e diabete dovrebbero consumare con moderazione.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPdzhZYlViOEQwMWl6aXJtY3dySWZLc3BESGJhdmpvQ0hJNFVHZXRsdVl0SXFZVFhRRGdLeWhGVzQtYlltblhUaGVVcW1hVXBUcFpuMTlJbXB6Yy0wQ1NMQl9BQ2J0TVdJd0RtRGY1ZUFuWUt3d3VLRk5ZRzhwdmFPUXc2czM0VF9mTWd2WA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">malattie cardiovascolari</span>
+
+<span class="news-basis">Collegamento: “malattie cardiovascolari” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPdzhZYlViOEQwMWl6aXJtY3dySWZLc3BESGJhdmpvQ0hJNFVHZXRsdVl0SXFZVFhRRGdLeWhGVzQtYlltblhUaGVVcW1hVXBUcFpuMTlJbXB6Yy0wQ1NMQl9BQ2J0TVdJd0RtRGY1ZUFuWUt3d3VLRk5ZRzhwdmFPUXc2czM0VF9mTWd2WA?oc=5)
+
+---
 
 ### [Senza bisogno di intervento chirurgico a cielo aperto, un paziente di 73 anni affetto da una grave cardiopatia si è ripreso rapidamente dopo una procedura durata 3 ore.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc1lRQVY5a0xNYzRxTnZpYlg0WHIzSjNqTUdHclRTUnNHVjdXNjN3OTBURnhJQ3BHMUt0akQxSWxwd0JldVBMU0NDMms2aTBGSUhJVGF0VlVWbWRFMHo2aHZSR0JjRnJHRTZHaFFnUUFmLVZaZXZPZ05iZUQzSGEydXl2NXo1WkJRQ0c3a2tadnlsWlFTRlFaSEo3VEhHV1hMTVBObzhoSTl0dEtoV01LYkZZTHZWOWp5bTV4Qmp0UVhGUDdoSUprXw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Vildagliptin. 9 indicazioni previste."
 permalink: /news/vildagliptin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Notizie su Vildagliptin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Vildagliptin?">
-<strong>Vildagliptin</strong> conta attualmente <strong>38 notizie</strong> e 9 indicazioni previste.
+<strong>Vildagliptin</strong> conta attualmente <strong>39 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Vildagliptin con le 
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (38)
+## Notizie correlate (39)
+
+### [Piatti deliziosi per il Tet (Capodanno lunare) che le persone con malattie cardiovascolari e diabete dovrebbero consumare con moderazione.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPdzhZYlViOEQwMWl6aXJtY3dySWZLc3BESGJhdmpvQ0hJNFVHZXRsdVl0SXFZVFhRRGdLeWhGVzQtYlltblhUaGVVcW1hVXBUcFpuMTlJbXB6Yy0wQ1NMQl9BQ2J0TVdJd0RtRGY1ZUFuWUt3d3VLRk5ZRzhwdmFPUXc2czM0VF9mTWd2WA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">malattie cardiovascolari</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPdzhZYlViOEQwMWl6aXJtY3dySWZLc3BESGJhdmpvQ0hJNFVHZXRsdVl0SXFZVFhRRGdLeWhGVzQtYlltblhUaGVVcW1hVXBUcFpuMTlJbXB6Yy0wQ1NMQl9BQ2J0TVdJd0RtRGY1ZUFuWUt3d3VLRk5ZRzhwdmFPUXc2czM0VF9mTWd2WA?oc=5)
+
+---
 
 ### [Gliflozine e diabete: perché l’ematocrito aumenta e che cosa significa se non sale?](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUlkVS1vZ0V3X2YwYTVFMUUxX0Roak93dzdlZUd4ZkNnT0FtM3E3UHVkRk9zZmpkU0hwem03WmRvZTBkQ3E1M2ZDMndlMUZrU2RZZi12bWhub2tPY2QyWTZKZ1lPbS04VTBFSEJSWDlwRVhtVFFLLS1SaC1ZSFBtX09aX1kxZTF5NkVwWHdrTDdGNUFwZmJRb3dKTGRzQkcybEY0SjNrWUhqSzB3WWlScW5HeGFsUGhIZTBNWW4ydjM1Rm8ycUxzWXp1amFrQkY2MExFWW8ydw?oc=5)
 

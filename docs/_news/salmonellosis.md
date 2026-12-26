@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su salmonella (salmonellosis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su salmonella (salmonellosis). 36 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su salmonella (salmonellosis). 37 notizie, 3 farmaci correlati."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Notizie su salmonella (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>36 notizie</strong> e 3 farmaci correlati.
+<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>37 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «salmonella�
 </ul>
 </div>
 
-## Notizie correlate (36)
+## Notizie correlate (37)
+
+### [Salmonella negli allevamenti di un fornitore di McDonald’s e KFC: l’inchiesta](https://news.google.com/rss/articles/CBMimwFBVV95cUxOelI3aUF3THJ5LU13QXlCYjlZdzg3M2JMUENKai1RMFhuWXpVR1dSQlN5WFZwcHF2V0ctZ2h2Zld6dDZVZDIwU1RiTHdVSHhtWVB2V3MzbTJSeERQVnVHT1gxMFY5cXVtVlI3N0NrenV5STJka2tpU3ZibXFBb3FTSk9DZXVOV3QxZ1l1Tk4wdFUzSmFzUzBUblRGSQ?oc=5)
+
+2026-12-24
+
+Fonte: [95047](https://news.google.com/rss/articles/CBMimwFBVV95cUxOelI3aUF3THJ5LU13QXlCYjlZdzg3M2JMUENKai1RMFhuWXpVR1dSQlN5WFZwcHF2V0ctZ2h2Zld6dDZVZDIwU1RiTHdVSHhtWVB2V3MzbTJSeERQVnVHT1gxMFY5cXVtVlI3N0NrenV5STJka2tpU3ZibXFBb3FTSk9DZXVOV3QxZ1l1Tk4wdFUzSmFzUzBUblRGSQ?oc=5)
+
+---
 
 ### [Riccio africano in casa, attenzione alla Salmonella: può trasmetterla anche quando sembra perfettamente sano](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZjRKVlVNc0dDdjhVV1RTbksyR1JKZGpwWGdmRGZiVXRCeFJNbnVkRGlHZXdHV2twazNlNVNoTDBkdkJ6WEJWNFd5TFU0eEFEODZMaUtLWkdWYzFxMGg3YWJfSTR5SWEtb1VPaXc2QnZoZER2MjNSZG1sQmVkMHdlU2FHRkM1WkxnRnVqQnE5Wm4zNHp2WWFNOXVxaDJVN2REMVFjME5vUnRDWXRQaTV3cEl2NjViMTItRFZreXc3VTlQX0diTE5tcmIzX0o5YlREOGhjOWtzb3V0aGxPbjUxY1RTQm9oUzNIMFB6dHdn?oc=5)
 

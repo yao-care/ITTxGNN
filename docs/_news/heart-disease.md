@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su cardiopatia (heart disease)"
+title: "Notizie su malattie cardiovascolari (heart disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su cardiopatia (heart disease). 19 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su malattie cardiovascolari (heart disease). 20 notizie, 3 farmaci correlati."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
-# Notizie su cardiopatia (heart disease)
+# Notizie su malattie cardiovascolari (heart disease)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano cardiopatia (heart disease)?">
-<strong>cardiopatia (heart disease)</strong> conta attualmente <strong>19 notizie</strong> e 3 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano malattie cardiovascolari (heart disease)?">
+<strong>malattie cardiovascolari (heart disease)</strong> conta attualmente <strong>20 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiopatia» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «malattie cardiovascolari» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «cardiopatia
 </ul>
 </div>
 
-## Notizie correlate (19)
+## Notizie correlate (20)
+
+### [Piatti deliziosi per il Tet (Capodanno lunare) che le persone con malattie cardiovascolari e diabete dovrebbero consumare con moderazione.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPdzhZYlViOEQwMWl6aXJtY3dySWZLc3BESGJhdmpvQ0hJNFVHZXRsdVl0SXFZVFhRRGdLeWhGVzQtYlltblhUaGVVcW1hVXBUcFpuMTlJbXB6Yy0wQ1NMQl9BQ2J0TVdJd0RtRGY1ZUFuWUt3d3VLRk5ZRzhwdmFPUXc2czM0VF9mTWd2WA?oc=5)
+
+2026-12-25
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPdzhZYlViOEQwMWl6aXJtY3dySWZLc3BESGJhdmpvQ0hJNFVHZXRsdVl0SXFZVFhRRGdLeWhGVzQtYlltblhUaGVVcW1hVXBUcFpuMTlJbXB6Yy0wQ1NMQl9BQ2J0TVdJd0RtRGY1ZUFuWUt3d3VLRk5ZRzhwdmFPUXc2czM0VF9mTWd2WA?oc=5)
+
+---
 
 ### [Senza bisogno di intervento chirurgico a cielo aperto, un paziente di 73 anni affetto da una grave cardiopatia si è ripreso rapidamente dopo una procedura durata 3 ore.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc1lRQVY5a0xNYzRxTnZpYlg0WHIzSjNqTUdHclRTUnNHVjdXNjN3OTBURnhJQ3BHMUt0akQxSWxwd0JldVBMU0NDMms2aTBGSUhJVGF0VlVWbWRFMHo2aHZSR0JjRnJHRTZHaFFnUUFmLVZaZXZPZ05iZUQzSGEydXl2NXo1WkJRQ0c3a2tadnlsWlFTRlFaSEo3VEhHV1hMTVBObzhoSTl0dEtoV01LYkZZTHZWOWp5bTV4Qmp0UVhGUDdoSUprXw?oc=5)
 

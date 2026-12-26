@@ -83,7 +83,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "Notizie su salmonella (salmonellosis)",
-      "count": 36
+      "count": 37
     }
   ],
   "/drugs/aminophylline/": [
@@ -426,12 +426,12 @@
     {
       "url": "/news/cefazolin/",
       "title": "Notizie su Cefazolin",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/pneumonia/",
       "title": "Notizie su polmonite (pneumonia)",
-      "count": 30
+      "count": 32
     },
     {
       "url": "/news/bronchitis/",
@@ -455,12 +455,12 @@
     {
       "url": "/news/cefprozil/",
       "title": "Notizie su Cefprozil",
-      "count": 33
+      "count": 35
     },
     {
       "url": "/news/pneumonia/",
       "title": "Notizie su polmonite (pneumonia)",
-      "count": 30
+      "count": 32
     },
     {
       "url": "/news/urinary-tract-infection/",
@@ -666,16 +666,28 @@
       "count": 1
     }
   ],
+  "/drugs/degarelix/": [
+    {
+      "url": "/news/degarelix/",
+      "title": "Notizie su Degarelix",
+      "count": 1
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Notizie su Orticaria da freddo (cold urticaria)",
+      "count": 1
+    }
+  ],
   "/drugs/denosumab/": [
     {
       "url": "/news/denosumab/",
       "title": "Notizie su Denosumab",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Notizie su retinopatia diabetica (diabetic retinopathy)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/dienogest/": [
@@ -716,16 +728,16 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Notizie su Dorzolamide",
-      "count": 12
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "Notizie su calvizie (alopecia)",
-      "count": 6
+      "count": 13
     },
     {
       "url": "/news/respiratory-failure/",
       "title": "Notizie su insufficienza respiratoria (respiratory failure)",
+      "count": 7
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Notizie su calvizie (alopecia)",
       "count": 6
     }
   ],
@@ -745,12 +757,12 @@
     {
       "url": "/news/doxofylline/",
       "title": "Notizie su Doxofylline",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Notizie su cardiopatia (heart disease)",
-      "count": 19
+      "title": "Notizie su malattie cardiovascolari (heart disease)",
+      "count": 20
     }
   ],
   "/drugs/doxycycline/": [
@@ -1186,12 +1198,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Notizie su Glimepiride",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 38
+      "count": 39
     }
   ],
   "/drugs/glucagon/": [
@@ -1222,7 +1234,7 @@
     {
       "url": "/news/granisetron/",
       "title": "Notizie su Granisetron",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1238,6 +1250,11 @@
       "url": "/news/conjunctivitis/",
       "title": "Notizie su Congiuntivite (conjunctivitis)",
       "count": 5
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Notizie su Orticaria da freddo (cold urticaria)",
+      "count": 1
     },
     {
       "url": "/news/angioedema/",
@@ -1297,12 +1314,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Notizie su Indacaterol",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Notizie su anafilassi (anaphylaxis)",
-      "count": 20
+      "title": "Notizie su reazione anafilattica (anaphylaxis)",
+      "count": 21
     },
     {
       "url": "/news/headache-disorder/",
@@ -1437,12 +1454,12 @@
     {
       "url": "/news/lipegfilgrastim/",
       "title": "Notizie su Lipegfilgrastim",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Notizie su retinopatia diabetica (diabetic retinopathy)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/lomitapide/": [
@@ -1731,7 +1748,7 @@
     {
       "url": "/news/pneumonia/",
       "title": "Notizie su polmonite (pneumonia)",
-      "count": 30
+      "count": 32
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
@@ -1784,12 +1801,12 @@
     {
       "url": "/news/niclosamide/",
       "title": "Notizie su Niclosamide",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Notizie su cardiopatia (heart disease)",
-      "count": 19
+      "title": "Notizie su malattie cardiovascolari (heart disease)",
+      "count": 20
     }
   ],
   "/drugs/nitrofurantoina/": [
@@ -1919,12 +1936,12 @@
     {
       "url": "/news/pegfilgrastim/",
       "title": "Notizie su Pegfilgrastim",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Notizie su retinopatia diabetica (diabetic retinopathy)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/periciazina/": [
@@ -2117,12 +2134,12 @@
     {
       "url": "/news/prulifloxacin/",
       "title": "Notizie su Prulifloxacin",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Notizie su cardiopatia (heart disease)",
-      "count": 19
+      "title": "Notizie su malattie cardiovascolari (heart disease)",
+      "count": 20
     }
   ],
   "/drugs/ramipril/": [
@@ -2431,12 +2448,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Notizie su Salbutamol",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Notizie su anafilassi (anaphylaxis)",
-      "count": 20
+      "title": "Notizie su reazione anafilattica (anaphylaxis)",
+      "count": 21
     },
     {
       "url": "/news/common-cold/",
@@ -2827,7 +2844,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "Notizie su salmonella (salmonellosis)",
-      "count": 36
+      "count": 37
     }
   ],
   "/drugs/vancomycin/": [
@@ -2844,7 +2861,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "Notizie su salmonella (salmonellosis)",
-      "count": 36
+      "count": 37
     }
   ],
   "/drugs/vareniclina/": [
@@ -2890,12 +2907,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Notizie su Vildagliptin",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 38
+      "count": 39
     }
   ],
   "/drugs/vinorelbina/": [

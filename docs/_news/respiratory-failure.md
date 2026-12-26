@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su insufficienza respiratoria (respiratory failure)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su insufficienza respiratoria (respiratory failure). 6 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su insufficienza respiratoria (respiratory failure). 7 notizie, 1 farmaci correlati."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Notizie su insufficienza respiratoria (respiratory failure)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano insufficienza respiratoria (respiratory failure)?">
-<strong>insufficienza respiratoria (respiratory failure)</strong> conta attualmente <strong>6 notizie</strong> e 1 farmaci correlati.
+<strong>insufficienza respiratoria (respiratory failure)</strong> conta attualmente <strong>7 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «insufficien
 </ul>
 </div>
 
-## Notizie correlate (6)
+## Notizie correlate (7)
+
+### [Con l'aumento dei focolai di influenza stagionale e il rischio di contagio durante le festività del Tet, è fondamentale adottare misure preventive per evitare polmonite e insufficienza respiratoria.](https://news.google.com/rss/articles/CBMivwFBVV95cUxPNEhiVEljbnNrNGtfT3JWOHJLazVMOUZ4T3VVcFpidXJpZjZqSVRlV3JwMHVSR0c4MzUyRVUxUFA4WUIxanNFV05qM1puNHg2cFo3eUVoNUlKSUVqMTZZTDJpbGhTOGI3S3JQVFFMNVRNQWVVU1FDaXowSFZRWVRiSFJidDhYMTM2d0xGUll2TDA3eV9EWnBCRG5ySGhENWR3VmVmSjZXZ0d1MFVpUWRCMVNOcnpZWHZnd3B4RkFObw?oc=5)
+
+2026-12-24
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxPNEhiVEljbnNrNGtfT3JWOHJLazVMOUZ4T3VVcFpidXJpZjZqSVRlV3JwMHVSR0c4MzUyRVUxUFA4WUIxanNFV05qM1puNHg2cFo3eUVoNUlKSUVqMTZZTDJpbGhTOGI3S3JQVFFMNVRNQWVVU1FDaXowSFZRWVRiSFJidDhYMTM2d0xGUll2TDA3eV9EWnBCRG5ySGhENWR3VmVmSjZXZ0d1MFVpUWRCMVNOcnpZWHZnd3B4RkFObw?oc=5)
+
+---
 
 ### [Febbre persistente, insufficienza respiratoria dovuta a setticemia da Strongyloides e insufficienza multiorgano.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDR3TVA1YVcxVXdCbnZaZFJjak44NUdLUjZyNTRHWnZzdENVdFlJTi1uVS1OT01OLVVVOHJsMEhJems0T3Zjc21FZWY1WW9wbnNDTDAwNFF4dUp4S2pTeVBtdmlSNVpWWmtsbXJsOGZ6alRpZVFwMGlIUEh2ZGJsYkJPSE42VnFJMzhfWnh5MjZiMzdCX05kc2tPM1E?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cefazolin. 8 indicazioni previste."
 permalink: /news/cefazolin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Notizie su Cefazolin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cefazolin?">
-<strong>Cefazolin</strong> conta attualmente <strong>41 notizie</strong> e 8 indicazioni previste.
+<strong>Cefazolin</strong> conta attualmente <strong>43 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Questa pagina combina le indicazioni previste dall’IA per Cefazolin con le ult
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (41)
+## Notizie correlate (43)
+
+### [Una donna incinta di 29 settimane è in condizioni critiche a causa di complicazioni dovute all'influenza A, tra cui una grave polmonite.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbXNvNDE0bVA1VE1YYkFrU3BKOG51eUFtaHY0WkZHWWFuN0ZtZHNRZFNDbGlJRXpFdkkwcnlHSHdsblhwWVNqUjFya0Z3RDRaYUFtTm1TeUhEblMwY0pzUUZWUVJpaDI1Y1RveVRFRU04M0YteHppaTIxZlRSNDYxOFBSVk5JenEyRUZXMldnYV9EMHk2WFBHUlJldDE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">polmonite</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbXNvNDE0bVA1VE1YYkFrU3BKOG51eUFtaHY0WkZHWWFuN0ZtZHNRZFNDbGlJRXpFdkkwcnlHSHdsblhwWVNqUjFya0Z3RDRaYUFtTm1TeUhEblMwY0pzUUZWUVJpaDI1Y1RveVRFRU04M0YteHppaTIxZlRSNDYxOFBSVk5JenEyRUZXMldnYV9EMHk2WFBHUlJldDE?oc=5)
+
+---
+
+### [Con l'aumento dei focolai di influenza stagionale e il rischio di contagio durante le festività del Tet, è fondamentale adottare misure preventive per evitare polmonite e insufficienza respiratoria.](https://news.google.com/rss/articles/CBMivwFBVV95cUxPNEhiVEljbnNrNGtfT3JWOHJLazVMOUZ4T3VVcFpidXJpZjZqSVRlV3JwMHVSR0c4MzUyRVUxUFA4WUIxanNFV05qM1puNHg2cFo3eUVoNUlKSUVqMTZZTDJpbGhTOGI3S3JQVFFMNVRNQWVVU1FDaXowSFZRWVRiSFJidDhYMTM2d0xGUll2TDA3eV9EWnBCRG5ySGhENWR3VmVmSjZXZ0d1MFVpUWRCMVNOcnpZWHZnd3B4RkFObw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">polmonite</span> <span class="news-indication-tag">insufficienza respiratoria</span>
+
+<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxPNEhiVEljbnNrNGtfT3JWOHJLazVMOUZ4T3VVcFpidXJpZjZqSVRlV3JwMHVSR0c4MzUyRVUxUFA4WUIxanNFV05qM1puNHg2cFo3eUVoNUlKSUVqMTZZTDJpbGhTOGI3S3JQVFFMNVRNQWVVU1FDaXowSFZRWVRiSFJidDhYMTM2d0xGUll2TDA3eV9EWnBCRG5ySGhENWR3VmVmSjZXZ0d1MFVpUWRCMVNOcnpZWHZnd3B4RkFObw?oc=5)
+
+---
 
 ### [Polmonite, lo Spallanzani prepara un progetto con i medici di famiglia](https://news.google.com/rss/articles/CBMipgFBVV95cUxQN2pLVzA3SzBaTmV4VGxteTBGXzdMWGJ3d3dIWmdDRFk2R2tXTDRpZGY2TXM5dDJBZmxLNllzRG5HbVB6OUVDMENEZ3g5Z0RxSFUtaDYxT25YVUU1NjZnZkdpeFlDWWlwZXUtcEFmamZlLThTbnVMRGVRNjJaa2pCQlRWMkE4WFdGbjc1b2RzSTFScjQzWFAwVzNGYnNiRlI1dUd3Wml3?oc=5)
 

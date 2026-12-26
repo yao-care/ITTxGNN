@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Dorzolamide. 7 indicazioni previste."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Notizie su Dorzolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Dorzolamide?">
-<strong>Dorzolamide</strong> conta attualmente <strong>12 notizie</strong> e 7 indicazioni previste.
+<strong>Dorzolamide</strong> conta attualmente <strong>13 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Questa pagina combina le indicazioni previste dall’IA per Dorzolamide con le u
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (12)
+## Notizie correlate (13)
+
+### [Con l'aumento dei focolai di influenza stagionale e il rischio di contagio durante le festività del Tet, è fondamentale adottare misure preventive per evitare polmonite e insufficienza respiratoria.](https://news.google.com/rss/articles/CBMivwFBVV95cUxPNEhiVEljbnNrNGtfT3JWOHJLazVMOUZ4T3VVcFpidXJpZjZqSVRlV3JwMHVSR0c4MzUyRVUxUFA4WUIxanNFV05qM1puNHg2cFo3eUVoNUlKSUVqMTZZTDJpbGhTOGI3S3JQVFFMNVRNQWVVU1FDaXowSFZRWVRiSFJidDhYMTM2d0xGUll2TDA3eV9EWnBCRG5ySGhENWR3VmVmSjZXZ0d1MFVpUWRCMVNOcnpZWHZnd3B4RkFObw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">polmonite</span> <span class="news-indication-tag">insufficienza respiratoria</span>
+
+<span class="news-basis">Collegamento: “insufficienza respiratoria” → indicazione prevista «respiratory failure» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxPNEhiVEljbnNrNGtfT3JWOHJLazVMOUZ4T3VVcFpidXJpZjZqSVRlV3JwMHVSR0c4MzUyRVUxUFA4WUIxanNFV05qM1puNHg2cFo3eUVoNUlKSUVqMTZZTDJpbGhTOGI3S3JQVFFMNVRNQWVVU1FDaXowSFZRWVRiSFJidDhYMTM2d0xGUll2TDA3eV9EWnBCRG5ySGhENWR3VmVmSjZXZ0d1MFVpUWRCMVNOcnpZWHZnd3B4RkFObw?oc=5)
+
+---
 
 ### [Febbre persistente, insufficienza respiratoria dovuta a setticemia da Strongyloides e insufficienza multiorgano.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDR3TVA1YVcxVXdCbnZaZFJjak44NUdLUjZyNTRHWnZzdENVdFlJTi1uVS1OT01OLVVVOHJsMEhJems0T3Zjc21FZWY1WW9wbnNDTDAwNFF4dUp4S2pTeVBtdmlSNVpWWmtsbXJsOGZ6alRpZVFwMGlIUEh2ZGJsYkJPSE42VnFJMzhfWnh5MjZiMzdCX05kc2tPM1E?oc=5)
 

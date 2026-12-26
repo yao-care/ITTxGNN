@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Vancomycin. 10 indicazioni previste."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Notizie su Vancomycin
@@ -43,6 +43,16 @@ Questa pagina combina le indicazioni previste dall’IA per Vancomycin con le ul
 </div>
 
 ## Notizie correlate (50)
+
+### [Salmonella negli allevamenti di un fornitore di McDonald’s e KFC: l’inchiesta](https://news.google.com/rss/articles/CBMimwFBVV95cUxOelI3aUF3THJ5LU13QXlCYjlZdzg3M2JMUENKai1RMFhuWXpVR1dSQlN5WFZwcHF2V0ctZ2h2Zld6dDZVZDIwU1RiTHdVSHhtWVB2V3MzbTJSeERQVnVHT1gxMFY5cXVtVlI3N0NrenV5STJka2tpU3ZibXFBb3FTSk9DZXVOV3QxZ1l1Tk4wdFUzSmFzUzBUblRGSQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
+
+Fonte: [95047](https://news.google.com/rss/articles/CBMimwFBVV95cUxOelI3aUF3THJ5LU13QXlCYjlZdzg3M2JMUENKai1RMFhuWXpVR1dSQlN5WFZwcHF2V0ctZ2h2Zld6dDZVZDIwU1RiTHdVSHhtWVB2V3MzbTJSeERQVnVHT1gxMFY5cXVtVlI3N0NrenV5STJka2tpU3ZibXFBb3FTSk9DZXVOV3QxZ1l1Tk4wdFUzSmFzUzBUblRGSQ?oc=5)
+
+---
 
 ### [Riccio africano in casa, attenzione alla Salmonella: può trasmetterla anche quando sembra perfettamente sano](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZjRKVlVNc0dDdjhVV1RTbksyR1JKZGpwWGdmRGZiVXRCeFJNbnVkRGlHZXdHV2twazNlNVNoTDBkdkJ6WEJWNFd5TFU0eEFEODZMaUtLWkdWYzFxMGg3YWJfSTR5SWEtb1VPaXc2QnZoZER2MjNSZG1sQmVkMHdlU2FHRkM1WkxnRnVqQnE5Wm4zNHp2WWFNOXVxaDJVN2REMVFjME5vUnRDWXRQaTV3cEl2NjViMTItRFZreXc3VTlQX0diTE5tcmIzX0o5YlREOGhjOWtzb3V0aGxPbjUxY1RTQm9oUzNIMFB6dHdn?oc=5)
 
@@ -531,16 +541,6 @@ Fonte: [La Gazzetta del Gusto](https://news.google.com/rss/articles/CBMiiAFBVV95
 <span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUWRZT080MzRDblNQSGExNlJQMUVKWURWZlc0WnAwbnByRzBUQ2ZnSVdMelpwUDUySXdHanlhcEczUmdLLXZIcW1FVVQyV2hkdzdMUW1UOFJuRWlqbllOV0l1MV8zTzhjQm9xbUs3QXdzNFd3RGdTaHh1NzVydGsybm5WS19KcktsU1J5WUcxYzJYTDNROV9QNnNxdEd1NElSakM3UkttZm4tRWk1ekExRVU5U0VPOHFGOE9uOFdWT1haQnQyLXNtRnRjZElBS29VbUFFU052S0NMSmdSTlROcFU2bUEtcGJfRnc?oc=5)
-
----
-
-### [Bastia, per la salmonella a scuola la mensa resta ancora chiusa](https://news.google.com/rss/articles/CBMikgFBVV95cUxOMVVyaUJVdGc4QXZtdVlhWHNHQ3kzUWR1aDlfa0ZIYWs0TXhUeWExZVRhcmItdmdhMW9nSHBzTXNqQ0N1TWh2enRPcHQtMGgtdkctdFdBaDlaQ2t3ZGNRT0FYNlNXWFlUdmpQS29hbkhGRlZDMEZ6UFF0RWVJS1pvTTB0OU9hVmlPVlZ4QTdfSkI2QQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [Bastia.it](https://news.google.com/rss/articles/CBMikgFBVV95cUxOMVVyaUJVdGc4QXZtdVlhWHNHQ3kzUWR1aDlfa0ZIYWs0TXhUeWExZVRhcmItdmdhMW9nSHBzTXNqQ0N1TWh2enRPcHQtMGgtdkctdFdBaDlaQ2t3ZGNRT0FYNlNXWFlUdmpQS29hbkhGRlZDMEZ6UFF0RWVJS1pvTTB0OU9hVmlPVlZ4QTdfSkI2QQ?oc=5)
 
 ---
 
