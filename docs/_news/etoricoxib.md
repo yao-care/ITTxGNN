@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Etoricoxib. 9 indicazioni previste."
 permalink: /news/etoricoxib/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Etoricoxib
@@ -42,6 +42,16 @@ Questa pagina combina le indicazioni previste dall’IA per Etoricoxib con le ul
 </div>
 
 ## Notizie correlate (50)
+
+### [Smartphone, 4 ore o più al giorno si associano a forti mal di testa - Tom's Hardware](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTc3MXpJMDR6OVgybk5GSTdOaUtac3NLdEs3eXNJZXZDZGEtRV9fdjBTOU9GZXZGTUJsMk84N1Vqaktfa0ZxNWN5REU0cmE0c1Z3OV8xSVQ1NV9HOWRLWGhidlh2UnY5NHFIQUdERjlvc2JrdlRCdUF0ODRjSHRydm1pYjFSV280a1ZJdzVCMjA3ZlNUQ21KVkE2R2JtR0VW?oc=5)
+
+2026-12-25 <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Tom's Hardware](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTc3MXpJMDR6OVgybk5GSTdOaUtac3NLdEs3eXNJZXZDZGEtRV9fdjBTOU9GZXZGTUJsMk84N1Vqaktfa0ZxNWN5REU0cmE0c1Z3OV8xSVQ1NV9HOWRLWGhidlh2UnY5NHFIQUdERjlvc2JrdlRCdUF0ODRjSHRydm1pYjFSV280a1ZJdzVCMjA3ZlNUQ21KVkE2R2JtR0VW?oc=5)
+
+---
 
 ### [Dolore cronico ed emicrania: una “infiammazione nascosta” nel cervello è la nuova frontiera della ricerca - Il Messaggero](https://news.google.com/rss/articles/CBMingFBVV95cUxOeG4yT2lVb1d3VUdETTUxbFo2WnZTSkR5TmhPRUZDQzRKRFktT2doQUF6azVwMTU5VlA4MDFsR2xqR3dfcDFtUFZyLW1PWk15QVhzeFgtamZCVjZLcWFlRGJoVC1WRFE4b2ZXTHVNaF9xeURXLVZBVlp4TnBxb2VpT1M3UWdWT2E1QVRDNUVBUzZQYks1anhEQ2Y4REYzUdIBlwFBVV95cUxNRndORWowdENLeUF1ZnoteHlfaks5bW03TERja3F5ZmRfTDVSNkRHNXRuTXlMRjdJbVlQMV9vdThGbDdtVFFjdTRRWWt6R09JdTE3cmtYZXpCRlJkd0RVTGZxTlRHZjFQalZlV1ZhUTZ0R1VuSVRkOWRXVkhuM1FfczZaMnFPS2FsOERJc1N6TWtXeF9qVFVJ?oc=5)
 
@@ -530,16 +540,6 @@ Fonte: [vetrina tv](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcEJudGl
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [SISMED - Società Italiana Scienze Mediche](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbU5ENkVxLUtPSHh4cFRJZUgwU0dMUUNqU3RXSTJLQllxYnZ2bXNyMHJuT0c5Qy1QS210YlpIdFQ0dlR3MzctYjVKejdBVUs1VVNQTWI3U0hCa3pGRkd5aE85OThfNlYzNHl0aHFPU2lUX3phMEUzT3RyN2JlXzBHbHByQ0dndnI3ZFBGVWtRYnhzaG5xR2c4?oc=5)
-
----
-
-### [Emicrania. Non posso mica prendere una pastiglia ogni volta che ho mal di testa](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">Emicrania</span> <span class="news-indication-tag">mal di testa</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5); “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
 
 ---
 

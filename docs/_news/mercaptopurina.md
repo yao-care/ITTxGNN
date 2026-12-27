@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Mercaptopurina. 8 indicazioni previste."
 permalink: /news/mercaptopurina/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Mercaptopurina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Mercaptopurina?">
-<strong>Mercaptopurina</strong> conta attualmente <strong>14 notizie</strong> e 8 indicazioni previste.
+<strong>Mercaptopurina</strong> conta attualmente <strong>16 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Questa pagina combina le indicazioni previste dall’IA per Mercaptopurina con l
 <p><a href="{{ '/drugs/mercaptopurina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (14)
+## Notizie correlate (16)
+
+### [Sofia Crescenzo che ha avuto una diagnosi di linfoma di Hodgkin: «Sembra strano dirlo, eppure quando devi iniziare la chemioterapia non pensi che ti farà guarire, ma che perderai i capelli» - Vanity Fair Italia](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZHF3YlhEakF6aC1EYVVlaU5obngwY1BEMHpqMGZqb0ZIT2tfUDgzemYtc0tPb1BNV19SRzJSMmJPZlBpdTBQRFByRlVxUmlpNURSTjE4VkhkRjIzM0g2RHpKTV94SndaU3BHQ283VGFfY0k2SUFSaTMzRGlCelZjYkR5VEJ2WWVRZHp0dUFkV1MyZU9POXVnS3hqVGVXNlZKT29fME9NMFljZWI1TWVwTjhhYUR4UmZMQXc1ZE5fX1ZUTllsemZscEhMZl95dndIUzktdnFfRDVZNDVXYkxZWENBMFZJTkl0LTBIOTBGOHRGQlBBUllDd0J5RkNUcnc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">linfoma di Hodgkin</span>
+
+<span class="news-basis">Collegamento: “linfoma di Hodgkin” → indicazione prevista «Hodgkins lymphoma» (L5)</span>
+
+Fonte: [Vanity Fair Italia](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZHF3YlhEakF6aC1EYVVlaU5obngwY1BEMHpqMGZqb0ZIT2tfUDgzemYtc0tPb1BNV19SRzJSMmJPZlBpdTBQRFByRlVxUmlpNURSTjE4VkhkRjIzM0g2RHpKTV94SndaU3BHQ283VGFfY0k2SUFSaTMzRGlCelZjYkR5VEJ2WWVRZHp0dUFkV1MyZU9POXVnS3hqVGVXNlZKT29fME9NMFljZWI1TWVwTjhhYUR4UmZMQXc1ZE5fX1ZUTllsemZscEhMZl95dndIUzktdnFfRDVZNDVXYkxZWENBMFZJTkl0LTBIOTBGOHRGQlBBUllDd0J5RkNUcnc?oc=5)
+
+---
+
+### [Leucemia mieloide acuta nei bambini, primi risultati con le CAR-T contro un nuovo bersaglio](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWjJXWXNTNTFyZXJkUGhESWRLUVpVd2RZTFNxSkI4cFpxMzNTZTlMRHBOZzZDMG5uTDRzdndfd3JkQXVCUGdwWmlOTklDcWZLdXRmTFZ0QnlNUnd3eWtjcTRRVG5WcXZwWTctWDhibkNtTkpRNHFkWWZkNHBBS045OG1DM1RtdU4wSndfTlp4djAzUXJ2TjRpWXJhaWpCbDFGWmFrUFZZa0RMVEJqc082S2NZNVcwUmJqak0yeHZ1NnBGWUtTUVk3TQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">leucemia mieloide</span>
+
+<span class="news-basis">Collegamento: “leucemia mieloide” → indicazione prevista «Leucemia mieloide (myeloid leukemia)» (L5)</span>
+
+Fonte: [Doctor33](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWjJXWXNTNTFyZXJkUGhESWRLUVpVd2RZTFNxSkI4cFpxMzNTZTlMRHBOZzZDMG5uTDRzdndfd3JkQXVCUGdwWmlOTklDcWZLdXRmTFZ0QnlNUnd3eWtjcTRRVG5WcXZwWTctWDhibkNtTkpRNHFkWWZkNHBBS045OG1DM1RtdU4wSndfTlp4djAzUXJ2TjRpWXJhaWpCbDFGWmFrUFZZa0RMVEJqc082S2NZNVcwUmJqak0yeHZ1NnBGWUtTUVk3TQ?oc=5)
+
+---
 
 ### [Leucemia mieloide cronica, in Toscana confronto su innovazione e qualità delle cure - Maremma News](https://news.google.com/rss/articles/CBMiygFBVV95cUxPdXhDSjY4LTJ5TThOWGk3Wlo2UEF4QWtOZTRPTW50YlA2Rjh3ZFVqNm9DM3VZUERGbFNqcjlQbTlabGlqbXVUdm5ia3hRREcycTQ0cEdWQkw0OFdleXpRbmw1VlRsRHNPN2FHT3JnSjJSeG1Bb1dlbXpFR1V2RmMzWExtMzhKWTRVVzlsRXEyQUdxVVJVUTRLU2ZzTmVFYlN1TTVnamc1TUEwMUI3QVBaNnJ2OGZ6UVNnb1c0UjJoOFhyREE2SnBmM1h3?oc=5)
 

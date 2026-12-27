@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Mercaptopurine. 8 indicazioni previste."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Mercaptopurine
@@ -129,6 +129,16 @@ Fonte: [upday News](https://news.google.com/rss/articles/CBMisgFBVV95cUxORHVXTFg
 <span class="news-basis">Collegamento: “cancro” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
 
 Fonte: [Focus.it](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDFwUVcxSC1oY3dGS2hnckw5ZFlUaUNSXzNmUEpieFRMSUNFSFJsSE5YT3kxNjZ2blJzN3NBdk5qTHF2WWJac1d1bkUzM2dEVEFiaDRlSFh1R3JZVnBMdHBGZW5EdC1vYlJJTUp1ZXY0QktyNGJLT25TcGxNbkpKOXNXSWY3cUNjZ3pSVG11Um9OdE44WVNkWUp4WllZejJYQmlFbDhXeHdHcjNyMXA0R1hvaW0xR0Jl?oc=5)
+
+---
+
+### [Sofia Crescenzo che ha avuto una diagnosi di linfoma di Hodgkin: «Sembra strano dirlo, eppure quando devi iniziare la chemioterapia non pensi che ti farà guarire, ma che perderai i capelli» - Vanity Fair Italia](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZHF3YlhEakF6aC1EYVVlaU5obngwY1BEMHpqMGZqb0ZIT2tfUDgzemYtc0tPb1BNV19SRzJSMmJPZlBpdTBQRFByRlVxUmlpNURSTjE4VkhkRjIzM0g2RHpKTV94SndaU3BHQ283VGFfY0k2SUFSaTMzRGlCelZjYkR5VEJ2WWVRZHp0dUFkV1MyZU9POXVnS3hqVGVXNlZKT29fME9NMFljZWI1TWVwTjhhYUR4UmZMQXc1ZE5fX1ZUTllsemZscEhMZl95dndIUzktdnFfRDVZNDVXYkxZWENBMFZJTkl0LTBIOTBGOHRGQlBBUllDd0J5RkNUcnc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">linfoma di Hodgkin</span>
+
+<span class="news-basis">Collegamento: “linfoma di Hodgkin” → indicazione prevista «Hodgkins lymphoma» (L5)</span>
+
+Fonte: [Vanity Fair Italia](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZHF3YlhEakF6aC1EYVVlaU5obngwY1BEMHpqMGZqb0ZIT2tfUDgzemYtc0tPb1BNV19SRzJSMmJPZlBpdTBQRFByRlVxUmlpNURSTjE4VkhkRjIzM0g2RHpKTV94SndaU3BHQ283VGFfY0k2SUFSaTMzRGlCelZjYkR5VEJ2WWVRZHp0dUFkV1MyZU9POXVnS3hqVGVXNlZKT29fME9NMFljZWI1TWVwTjhhYUR4UmZMQXc1ZE5fX1ZUTllsemZscEhMZl95dndIUzktdnFfRDVZNDVXYkxZWENBMFZJTkl0LTBIOTBGOHRGQlBBUllDd0J5RkNUcnc?oc=5)
 
 ---
 
@@ -492,6 +502,16 @@ Fonte: [Metropolisweb](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOG5u
 
 ---
 
+### [Leucemia mieloide acuta nei bambini, primi risultati con le CAR-T contro un nuovo bersaglio](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWjJXWXNTNTFyZXJkUGhESWRLUVpVd2RZTFNxSkI4cFpxMzNTZTlMRHBOZzZDMG5uTDRzdndfd3JkQXVCUGdwWmlOTklDcWZLdXRmTFZ0QnlNUnd3eWtjcTRRVG5WcXZwWTctWDhibkNtTkpRNHFkWWZkNHBBS045OG1DM1RtdU4wSndfTlp4djAzUXJ2TjRpWXJhaWpCbDFGWmFrUFZZa0RMVEJqc082S2NZNVcwUmJqak0yeHZ1NnBGWUtTUVk3TQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">leucemia mieloide</span>
+
+<span class="news-basis">Collegamento: “leucemia mieloide” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fonte: [Doctor33](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWjJXWXNTNTFyZXJkUGhESWRLUVpVd2RZTFNxSkI4cFpxMzNTZTlMRHBOZzZDMG5uTDRzdndfd3JkQXVCUGdwWmlOTklDcWZLdXRmTFZ0QnlNUnd3eWtjcTRRVG5WcXZwWTctWDhibkNtTkpRNHFkWWZkNHBBS045OG1DM1RtdU4wSndfTlp4djAzUXJ2TjRpWXJhaWpCbDFGWmFrUFZZa0RMVEJqc082S2NZNVcwUmJqak0yeHZ1NnBGWUtTUVk3TQ?oc=5)
+
+---
+
 ### [Tumore della prostata, il dettaglio nelle immagini della PET che potrebbe aiutare prima della biopsia](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNb2RlMzZHLTVyUUhrZkxRTGdpV2dfWk51RlZhNmw1WWtkR05jM2x6LWxjWEtIbnNkRUVrVDVHOHVjVHNQQklUeVo2ZEk3a3luU1lHcHB5WTRXM01MQzliSTcwZTlmdm1LSGg5ZVE2cUJxR19OeVZ1c1dQN1Q3cTV5Y3VCdTJ1TU5kS191MGUxVm9rdmxTOUxxZmtKelEtV0ZFLXM3aWFOSUV4aklBQTQ2dUlEdWlHdTVmOC1odjhQcGVqek9oS0ZVelFBUndpeG5xd1EtLXlYV2VnSFRqWFRobVM1Ym9obFk1X3BsYXVhUllCZw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">tumore</span>
@@ -519,26 +539,6 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaGRSa
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
 
 Fonte: [Il Resto del Carlino](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeW1VbTF0VFpnOXpBZ3NKLVFQNWd5SWdFSFFpc3pZTWNsams0bHRoeWZlT1lJUVpsNVlELU9OVV9Bc0V6aEJua0hydnktR2xIdlFMLWEtakJKdGZYUUhBX3hiU3hxalJBaHJ1Sm5VVHBscjc3Y1lXWXNmaG9uOFBfLUxPT0ZUT3gzcThHOUxHM3BoM0pCU2hpU0JIblVsTDR3V3RsdWxuRDJrRjdqZGNSaE1oTjEtX1ZwM091ZF9TWUVlb1liNVhJMg?oc=5)
-
----
-
-### [Tivoli - Ospedale, intervento di dieci ore per rimuovere un tumore alla bocca: riconoscimento dal presidente del Consiglio regionale - La Tiburtina](https://news.google.com/rss/articles/CBMigAJBVV95cUxOTE42bHZDZFJiSXpic2Nab3IwX2J0LWFJenAwUGFfc3otcW5wd204RkxlZllfa19EczhULXR2M0ZFRF9FM2J2QVBIVzVqUVNrNGZRWEx1dHdfUEE1NTdJM0gxdnlBb3JTMXZBMU9aSEVUZG94dzVSUkJ3Q1l0b0ZlRWJJdS1xWGwzWTEyNFhLY3NLTGZRU0k5SWZHODdvMXZNR1FkakV4Y1dnZnctMkh5aVdDaUFrbDZRejVyTHhvU0JzTk9mcGRaSy1aRmVPdlV4X2pGSDJvNGV3WnlsQ2JZQ3V2bnhTc1NVZTk2NFBuVktlRHhQZDZzOWZQYkVJLWs2?oc=5)
-
-2026-12-22 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [La Tiburtina](https://news.google.com/rss/articles/CBMigAJBVV95cUxOTE42bHZDZFJiSXpic2Nab3IwX2J0LWFJenAwUGFfc3otcW5wd204RkxlZllfa19EczhULXR2M0ZFRF9FM2J2QVBIVzVqUVNrNGZRWEx1dHdfUEE1NTdJM0gxdnlBb3JTMXZBMU9aSEVUZG94dzVSUkJ3Q1l0b0ZlRWJJdS1xWGwzWTEyNFhLY3NLTGZRU0k5SWZHODdvMXZNR1FkakV4Y1dnZnctMkh5aVdDaUFrbDZRejVyTHhvU0JzTk9mcGRaSy1aRmVPdlV4X2pGSDJvNGV3WnlsQ2JZQ3V2bnhTc1NVZTk2NFBuVktlRHhQZDZzOWZQYkVJLWs2?oc=5)
-
----
-
-### [Da Pompei al Texas, l’oncologa Claudia Calderaio premiata per la ricerca contro il tumore al seno - Lo Strillone](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQV0lyZFVZaHo3dVZfSGNPamNFOW85amZiTzFpUTQxWl85Z05HWFJDMHh1Y2tGd2gzWENDV3Z0enlKeXl1aUpVbi1CM1BCdzRyQ2RKcFc2cDZOZTJ4c0dJdEl3b29FQjVHRFQ1TGtrRXpjS3dzM2tSRThrWWFkSm94bzZTVkRUaXNQUGpLaTVfb1hCc0gxU2xRWEtrZ2R3RWI3cjRNaGI1Wks1VlhJRzQ4WkJ0aXNNX0hPZGdTLWJPVy1mRWN5am5QUV9zNTVaXzdMbVR5WnVOTVVzbTZabS1RWQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fonte: [Lo Strillone](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQV0lyZFVZaHo3dVZfSGNPamNFOW85amZiTzFpUTQxWl85Z05HWFJDMHh1Y2tGd2gzWENDV3Z0enlKeXl1aUpVbi1CM1BCdzRyQ2RKcFc2cDZOZTJ4c0dJdEl3b29FQjVHRFQ1TGtrRXpjS3dzM2tSRThrWWFkSm94bzZTVkRUaXNQUGpLaTVfb1hCc0gxU2xRWEtrZ2R3RWI3cjRNaGI1Wks1VlhJRzQ4WkJ0aXNNX0hPZGdTLWJPVy1mRWN5am5QUV9zNTVaXzdMbVR5WnVOTVVzbTZabS1RWQ?oc=5)
 
 ---
 

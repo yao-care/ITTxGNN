@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su leucemia mieloide (myeloid leukemia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su leucemia mieloide (myeloid leukemia). 14 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su leucemia mieloide (myeloid leukemia). 15 notizie, 2 farmaci correlati."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su leucemia mieloide (myeloid leukemia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano leucemia mieloide (myeloid leukemia)?">
-<strong>leucemia mieloide (myeloid leukemia)</strong> conta attualmente <strong>14 notizie</strong> e 2 farmaci correlati.
+<strong>leucemia mieloide (myeloid leukemia)</strong> conta attualmente <strong>15 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «leucemia mi
 </ul>
 </div>
 
-## Notizie correlate (14)
+## Notizie correlate (15)
+
+### [Leucemia mieloide acuta nei bambini, primi risultati con le CAR-T contro un nuovo bersaglio](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWjJXWXNTNTFyZXJkUGhESWRLUVpVd2RZTFNxSkI4cFpxMzNTZTlMRHBOZzZDMG5uTDRzdndfd3JkQXVCUGdwWmlOTklDcWZLdXRmTFZ0QnlNUnd3eWtjcTRRVG5WcXZwWTctWDhibkNtTkpRNHFkWWZkNHBBS045OG1DM1RtdU4wSndfTlp4djAzUXJ2TjRpWXJhaWpCbDFGWmFrUFZZa0RMVEJqc082S2NZNVcwUmJqak0yeHZ1NnBGWUtTUVk3TQ?oc=5)
+
+2026-12-23
+
+Fonte: [Doctor33](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWjJXWXNTNTFyZXJkUGhESWRLUVpVd2RZTFNxSkI4cFpxMzNTZTlMRHBOZzZDMG5uTDRzdndfd3JkQXVCUGdwWmlOTklDcWZLdXRmTFZ0QnlNUnd3eWtjcTRRVG5WcXZwWTctWDhibkNtTkpRNHFkWWZkNHBBS045OG1DM1RtdU4wSndfTlp4djAzUXJ2TjRpWXJhaWpCbDFGWmFrUFZZa0RMVEJqc082S2NZNVcwUmJqak0yeHZ1NnBGWUtTUVk3TQ?oc=5)
+
+---
 
 ### [Leucemia mieloide cronica, in Toscana confronto su innovazione e qualità delle cure - Maremma News](https://news.google.com/rss/articles/CBMiygFBVV95cUxPdXhDSjY4LTJ5TThOWGk3Wlo2UEF4QWtOZTRPTW50YlA2Rjh3ZFVqNm9DM3VZUERGbFNqcjlQbTlabGlqbXVUdm5ia3hRREcycTQ0cEdWQkw0OFdleXpRbmw1VlRsRHNPN2FHT3JnSjJSeG1Bb1dlbXpFR1V2RmMzWExtMzhKWTRVVzlsRXEyQUdxVVJVUTRLU2ZzTmVFYlN1TTVnamc1TUEwMUI3QVBaNnJ2OGZ6UVNnb1c0UjJoOFhyREE2SnBmM1h3?oc=5)
 

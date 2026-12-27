@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Acyclovir. 10 indicazioni previste."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Acyclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Acyclovir?">
-<strong>Acyclovir</strong> conta attualmente <strong>8 notizie</strong> e 10 indicazioni previste.
+<strong>Acyclovir</strong> conta attualmente <strong>10 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Acyclovir con le ult
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (8)
+## Notizie correlate (10)
 
 ### [Long Covid, un farmaco potrebbe aiutare contro la stanchezza: al via uno studio su 1.300 giovani](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQWcyOTQyS0c4Sm43WGVTMzA1Zm5pVmtfMkVYdE83NUJueUpWYlJPZnJObi1ab0l1NFRrN252cFc3R3ozUzRQSkYzRUR3UE1aN1l4LWFWaGM5bWRocHhYUnFrcWRWN2RlcHd5aWVEa3RZNFQ5SXZXRTU4ZkhuYVN3Z3pKRHcyRDRXeHAwcVRWXy1JNWpNMmd5N0FjUllXYnRkUms3bHMyRTRMUkFYUDMydG9WWUxPLWhKSjZWMndqYWdoRGE1cWx3b0lBaENPbWV3?oc=5)
 
@@ -54,6 +54,16 @@ Fonte: [Panorama](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQWcyOTQyS
 
 ---
 
+### [Long Covid, quando iniziano a migliorare i sintomi? Le risposte da 94 studi](https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0dEUDdlbmp5TFVHOFdMOEluVzVMd3dYem9xSVp0RzJ1VWU1LXI0SVZjTmJGOFJIRjBlb210bEdnNmNhNFpHSVNINWliZk1rUUZCeHNUT3FRQ1dlWjVLUmRyaDVxZUc5UkJWalFYVFVDUi1URkZiLWE1S25jREFocjVQXzBKWWZLR09teHpjUjN0eVBTZm4weFl3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Collegamento: “long covid” → indicazione prevista «sequela of COVID-19» (L5)</span>
+
+Fonte: [My-personaltrainer](https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0dEUDdlbmp5TFVHOFdMOEluVzVMd3dYem9xSVp0RzJ1VWU1LXI0SVZjTmJGOFJIRjBlb210bEdnNmNhNFpHSVNINWliZk1rUUZCeHNUT3FRQ1dlWjVLUmRyaDVxZUc5UkJWalFYVFVDUi1URkZiLWE1S25jREFocjVQXzBKWWZLR09teHpjUjN0eVBTZm4weFl3?oc=5)
+
+---
+
 ### [Long Covid nei bambini, dagli USA il primo grande studio su un farmaco contro la stanchezza cronica](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeXdEWGw5SHE3WXNmaVMxaUdWdVU3WXFvSHYyaDQtSHJsekFocDNVYXptcVduREV4NnJFNGIzdFZKaXo4amhnR0dIVGFfeDdsT0lMY1lJc2VaTjc4dmV0c2lQUFVFeDJ2c0xyMXA5REIzQnAwQUYzWTRkUGRLZ1J3UUN6ZF83aFRLY3FWdjlkeDVUbjh4TFo2NHJySDJ2cWhkaFhRdGdwei15VDlKTGt1OGxDYVRkcTZVZ0VCYXNDTjk2SlhweXMwWmo3dDBsNjZqU3h1NEQzOGxFQdIB4gFBVV95cUxNTWd6a2dGOElIUEpEbk5aU2V5OGN3ckl2RVpnaEFMQ1hQU2JmbDZpbGlwMW9aeWhWNFplVGxpRGIwN3MtRnIydE4yYkstcGlCM29VeXhWTVQ3dFZZMmZTZHh3aWtEZ2FEQjk4RXpnZmlrM29pWEFOajQxUVQtWkMxSVVCWlVLU0tNcFhxOTRJWFI1Y3JNRXZ3WHQ2YkFMbXBWalkyam5KcnU5bF96MHY1Um14c1M3dXBFS3lKTmRwWFQxQWlMVFNGaXMxVDFoUFdrd3hSWExXcm9FWmM0WEU5NWxR?oc=5)
 
 2026-12-22 <span class="news-indication-tag">long covid</span>
@@ -61,6 +71,16 @@ Fonte: [Panorama](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQWcyOTQyS
 <span class="news-basis">Collegamento: “long covid” → indicazione prevista «sequela of COVID-19» (L5)</span>
 
 Fonte: [MeteoWeb](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeXdEWGw5SHE3WXNmaVMxaUdWdVU3WXFvSHYyaDQtSHJsekFocDNVYXptcVduREV4NnJFNGIzdFZKaXo4amhnR0dIVGFfeDdsT0lMY1lJc2VaTjc4dmV0c2lQUFVFeDJ2c0xyMXA5REIzQnAwQUYzWTRkUGRLZ1J3UUN6ZF83aFRLY3FWdjlkeDVUbjh4TFo2NHJySDJ2cWhkaFhRdGdwei15VDlKTGt1OGxDYVRkcTZVZ0VCYXNDTjk2SlhweXMwWmo3dDBsNjZqU3h1NEQzOGxFQdIB4gFBVV95cUxNTWd6a2dGOElIUEpEbk5aU2V5OGN3ckl2RVpnaEFMQ1hQU2JmbDZpbGlwMW9aeWhWNFplVGxpRGIwN3MtRnIydE4yYkstcGlCM29VeXhWTVQ3dFZZMmZTZHh3aWtEZ2FEQjk4RXpnZmlrM29pWEFOajQxUVQtWkMxSVVCWlVLU0tNcFhxOTRJWFI1Y3JNRXZ3WHQ2YkFMbXBWalkyam5KcnU5bF96MHY1Um14c1M3dXBFS3lKTmRwWFQxQWlMVFNGaXMxVDFoUFdrd3hSWExXcm9FWmM0WEU5NWxR?oc=5)
+
+---
+
+### [Long Covid, gli effetti insospettati della proteina Spike: la ricerca](https://news.google.com/rss/articles/CBMiugFBVV95cUxOd2ZId0dJdmhjTkF4YnZOb0U5czllMFQ5ZzdLRDN1bEpEb1NWUVBfcXdpbDdGNmY5Y2ZPdGk3cjd3NHRWSURCODYtUkg5REo2U3ppcjVMb2xmQU0wc01qWHhPQzVDNE8zb1dBYjVla0tpa19ZYktuaFZqT2c1OVdHcEFJMkJ5Ym00cnExam9wNHZDQTE0WTVaSURPeExKSjRUbFZlelRxMEFYdlJ2QlZMNEl0REQ1ZTBWbkE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Collegamento: “long covid” → indicazione prevista «sequela of COVID-19» (L5)</span>
+
+Fonte: [LaPresse](https://news.google.com/rss/articles/CBMiugFBVV95cUxOd2ZId0dJdmhjTkF4YnZOb0U5czllMFQ5ZzdLRDN1bEpEb1NWUVBfcXdpbDdGNmY5Y2ZPdGk3cjd3NHRWSURCODYtUkg5REo2U3ppcjVMb2xmQU0wc01qWHhPQzVDNE8zb1dBYjVla0tpa19ZYktuaFZqT2c1OVdHcEFJMkJ5Ym00cnExam9wNHZDQTE0WTVaSURPeExKSjRUbFZlelRxMEFYdlJ2QlZMNEl0REQ1ZTBWbkE?oc=5)
 
 ---
 

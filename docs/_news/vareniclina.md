@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Vareniclina. 10 indicazioni previste."
 permalink: /news/vareniclina/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Vareniclina
@@ -43,6 +43,16 @@ Questa pagina combina le indicazioni previste dall’IA per Vareniclina con le u
 </div>
 
 ## Notizie correlate (50)
+
+### [Smartphone, 4 ore o più al giorno si associano a forti mal di testa - Tom's Hardware](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTc3MXpJMDR6OVgybk5GSTdOaUtac3NLdEs3eXNJZXZDZGEtRV9fdjBTOU9GZXZGTUJsMk84N1Vqaktfa0ZxNWN5REU0cmE0c1Z3OV8xSVQ1NV9HOWRLWGhidlh2UnY5NHFIQUdERjlvc2JrdlRCdUF0ODRjSHRydm1pYjFSV280a1ZJdzVCMjA3ZlNUQ21KVkE2R2JtR0VW?oc=5)
+
+2026-12-25 <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «headache disorder» (L5)</span>
+
+Fonte: [Tom's Hardware](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTc3MXpJMDR6OVgybk5GSTdOaUtac3NLdEs3eXNJZXZDZGEtRV9fdjBTOU9GZXZGTUJsMk84N1Vqaktfa0ZxNWN5REU0cmE0c1Z3OV8xSVQ1NV9HOWRLWGhidlh2UnY5NHFIQUdERjlvc2JrdlRCdUF0ODRjSHRydm1pYjFSV280a1ZJdzVCMjA3ZlNUQ21KVkE2R2JtR0VW?oc=5)
+
+---
 
 ### [Alopecia, perché lo stesso trattamento con il plasma non dà sempre gli stessi risultati](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXBfMkdXaHRNQ2FzX2loN0xGWWhxc1p6LTdDdFIxNkJfYUltd2hKSUdEQjFUQnR6Vkw3ZXRidE1sd0RRMlgtSFJVaGJkVEdVa190dlBVTDFwWUtFS0JSMm1OQW4zLTFOalVNaWx2OGd3YmxrVXd6R1RuTjkzOUI1UmZWMXhJNnE3NTdEbUVTQ1F4Rms1VEhVOVoxY2NhT3hWQW9RZnpGM3Rndi1PM3FHcFl0ZV9FcnN3eS1Ld0FMQnBTWE5JaWs4UEJ0WXlqZ2dfcHBkdEVZM1JSU1lrc3Vr?oc=5)
 
@@ -531,16 +541,6 @@ Fonte: [Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.goog
 <span class="news-basis">Collegamento: “calvizie” → indicazione prevista «alopecia» (L5)</span>
 
 Fonte: [Everyeye Tech](https://news.google.com/rss/articles/CBMivgFBVV95cUxPT1pDWkowTDJxRnZOOENhT19CSUQtcFkxb3dHQ0VyUFBnZVhtdkZLdTVwY2dNOXJ2OTlUbU9wa0FOMlozU2lpaWFSRzlSNlZmRURZUThGbC1RWm14Tm9OU0tWWHdSMWNWeENVU3lCMzlPd1JWOWJhRGg1bkNVanhKejBVTXVZNGs5cThqMm1FUk9PVjEyVUdPRW5qZ0VkaFdRZXF6cjhtQkxOanZYVnNaYnU3Ym11dFlneWxNWjNB?oc=5)
-
----
-
-### [Ipertensione polmonare, Vivenzio (Amip), ‘con Aria di vita i pazienti non sono soli’ - LO_SPECIALE »](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1Ixcnl3aTR2aUd5aFlOZEFyWURKY0pmY3g4V1VON1VOTGRyVDhRWkxNdVJob2N6WDJHQmNuQ1Y2enBuODZCWjNiWU14NTZTT1dEeUsyTTVQSGhybEJBMEp5Mzl2LVNWZnVBSU5hckpYRExITzBMUzUxSEJKek4zUXEyaXhERmQ5TjlER1oxZWtjaG5BeW1KcC1Ga1d3ZFcxOWtWSXVpdTNvQU9MSTlOMXF5R1FUbnNRc2NtdmRMVlBZdw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
-
-<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «pulmonary hypertension» (L5)</span>
-
-Fonte: [LO_SPECIALE »](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1Ixcnl3aTR2aUd5aFlOZEFyWURKY0pmY3g4V1VON1VOTGRyVDhRWkxNdVJob2N6WDJHQmNuQ1Y2enBuODZCWjNiWU14NTZTT1dEeUsyTTVQSGhybEJBMEp5Mzl2LVNWZnVBSU5hckpYRExITzBMUzUxSEJKek4zUXEyaXhERmQ5TjlER1oxZWtjaG5BeW1KcC1Ga1d3ZFcxOWtWSXVpdTNvQU9MSTlOMXF5R1FUbnNRc2NtdmRMVlBZdw?oc=5)
 
 ---
 

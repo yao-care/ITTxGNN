@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Mebendazole. 1 indicazioni previste."
 permalink: /news/mebendazole/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Mebendazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Mebendazole?">
-<strong>Mebendazole</strong> conta attualmente <strong>8 notizie</strong> e 1 indicazioni previste.
+<strong>Mebendazole</strong> conta attualmente <strong>9 notizie</strong> e 1 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Questa pagina combina le indicazioni previste dall’IA per Mebendazole con le u
 <p><a href="{{ '/drugs/mebendazole/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (8)
+## Notizie correlate (9)
+
+### [Isotretinoina contro l’acne, le segnalazioni di disturbi sessuali anche dopo la terapia: cosa sappiamo](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTFJWTU9wRERNZ0ROZU0xTm1MWVlEV3prUW9WdGdpdnFZZnU0eEFKc0lXX1RLTVdjZVYxdU1mcDR3YUlIVFdSOVNGcmVBcUVrNzhFY056U2Z4QXZBeWppVHJTNXNsb0hzOHNDMmQtOHljR0lIME1CbmJ0N1hKUl9MOFhvX0JmQlpWSmZmaXZ1UjlBVWdDZDVaZ2x1T1p5TmN5ZVBwVjJwZW5SVjZxc1pob0lZemVmUVNPZmx5eExjV201RFlySXZib0dIZEpfWEVXaHZmMWp3WUNmb2t3OTZiWVJVOGs2T2E4ZmEwTUlNQVg?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Isotretinoina</span> <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Collegamento: “acne” → indicazione prevista «Acne (acne (disease))» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTFJWTU9wRERNZ0ROZU0xTm1MWVlEV3prUW9WdGdpdnFZZnU0eEFKc0lXX1RLTVdjZVYxdU1mcDR3YUlIVFdSOVNGcmVBcUVrNzhFY056U2Z4QXZBeWppVHJTNXNsb0hzOHNDMmQtOHljR0lIME1CbmJ0N1hKUl9MOFhvX0JmQlpWSmZmaXZ1UjlBVWdDZDVaZ2x1T1p5TmN5ZVBwVjJwZW5SVjZxc1pob0lZemVmUVNPZmx5eExjV201RFlySXZib0dIZEpfWEVXaHZmMWp3WUNmb2t3OTZiWVJVOGs2T2E4ZmEwTUlNQVg?oc=5)
+
+---
 
 ### [Doxiciclina per l'acne: i geni di resistenza in gola - Dossier Salute](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOEdQVF9acW9odFZYMWdISThMQ29hb0lReXV6ZEtTckhnRVdUa0tnU21LdExLR3pZd093NmpidXJ5NE9SaWNZS3Q3by16Q0c2UUMyaGUzLWJTYy13LWtWNDZ2ejkwOE5NQm8wTDY5WDczbmF4YldNY0toXzlUaHh1SHlrU1hxNXhzR0NqX2xUVXFkZWZRYmpCMFFab1ZNNi1aZzRWUw?oc=5)
 

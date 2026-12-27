@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Doxofylline. 10 indicazioni previste."
 permalink: /news/doxofylline/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Doxofylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Doxofylline?">
-<strong>Doxofylline</strong> conta attualmente <strong>20 notizie</strong> e 10 indicazioni previste.
+<strong>Doxofylline</strong> conta attualmente <strong>21 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Doxofylline con le u
 <p><a href="{{ '/drugs/doxofylline/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (20)
+## Notizie correlate (21)
 
 ### [Piatti deliziosi per il Tet (Capodanno lunare) che le persone con malattie cardiovascolari e diabete dovrebbero consumare con moderazione.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPdzhZYlViOEQwMWl6aXJtY3dySWZLc3BESGJhdmpvQ0hJNFVHZXRsdVl0SXFZVFhRRGdLeWhGVzQtYlltblhUaGVVcW1hVXBUcFpuMTlJbXB6Yy0wQ1NMQl9BQ2J0TVdJd0RtRGY1ZUFuWUt3d3VLRk5ZRzhwdmFPUXc2czM0VF9mTWd2WA?oc=5)
 
@@ -51,6 +51,16 @@ Questa pagina combina le indicazioni previste dall’IA per Doxofylline con le u
 <span class="news-basis">Collegamento: “malattie cardiovascolari” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPdzhZYlViOEQwMWl6aXJtY3dySWZLc3BESGJhdmpvQ0hJNFVHZXRsdVl0SXFZVFhRRGdLeWhGVzQtYlltblhUaGVVcW1hVXBUcFpuMTlJbXB6Yy0wQ1NMQl9BQ2J0TVdJd0RtRGY1ZUFuWUt3d3VLRk5ZRzhwdmFPUXc2czM0VF9mTWd2WA?oc=5)
+
+---
+
+### [Sassari, 141 mila euro da Conad per i bimbi: sette malattie cardiache scoperte - Sassari Oggi](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWHA1cXZ0aWN6OHZDaG9RVmhfUkwwbExXajk2Mkpfd3lUS1lRSjhCQlY1UGJHZjEtT0JJZm5QQTdTdmxlbzk3NldDTUZ4MWNJZE5LUUxZaDRFT1ZfcXhGNGRXZUZpWHJHbzdoZVpGODJVYWxDaXJsSldhT3lIdm5WWU9lMHVHemptRGFtSEY3QzJPNkl0SG12a0dZOHVuOTVPY0E?oc=5)
+
+2026-12-21 <span class="news-indication-tag">malattie cardiache</span>
+
+<span class="news-basis">Collegamento: “malattie cardiache” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
+
+Fonte: [Sassari Oggi](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWHA1cXZ0aWN6OHZDaG9RVmhfUkwwbExXajk2Mkpfd3lUS1lRSjhCQlY1UGJHZjEtT0JJZm5QQTdTdmxlbzk3NldDTUZ4MWNJZE5LUUxZaDRFT1ZfcXhGNGRXZUZpWHJHbzdoZVpGODJVYWxDaXJsSldhT3lIdm5WWU9lMHVHemptRGFtSEY3QzJPNkl0SG12a0dZOHVuOTVPY0E?oc=5)
 
 ---
 

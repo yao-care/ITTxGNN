@@ -32,24 +32,24 @@
     {
       "url": "/news/acitretin/",
       "title": "Notizie su Acitretin",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/acyclovir/": [
     {
       "url": "/news/acyclovir/",
       "title": "Notizie su Acyclovir",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Notizie su long covid (sequela of covid-19)",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/common-wart/",
@@ -67,6 +67,18 @@
       "url": "/news/obstructive-lung-disease/",
       "title": "Notizie su BPCO (obstructive lung disease)",
       "count": 26
+    }
+  ],
+  "/drugs/aliskiren/": [
+    {
+      "url": "/news/aliskiren/",
+      "title": "Notizie su Aliskiren",
+      "count": 1
+    },
+    {
+      "url": "/news/cerebrovascular-disorder/",
+      "title": "Notizie su malattie cerebrovascolari (cerebrovascular disorder)",
+      "count": 1
     }
   ],
   "/drugs/amikacin/": [
@@ -757,12 +769,12 @@
     {
       "url": "/news/doxofylline/",
       "title": "Notizie su Doxofylline",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/heart-disease/",
       "title": "Notizie su malattie cardiovascolari (heart disease)",
-      "count": 20
+      "count": 21
     }
   ],
   "/drugs/doxycycline/": [
@@ -787,6 +799,11 @@
       "url": "/news/stroke/",
       "title": "Notizie su ictus (stroke)",
       "count": 50
+    },
+    {
+      "url": "/news/cerebrovascular-disorder/",
+      "title": "Notizie su malattie cerebrovascolari (cerebrovascular disorder)",
+      "count": 1
     }
   ],
   "/drugs/dupilumab/": [
@@ -921,7 +938,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Notizie su mal di testa (headache disorder)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -962,12 +979,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "Notizie su Famciclovir",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Notizie su long covid (sequela of covid-19)",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/chickenpox/",
@@ -979,12 +996,12 @@
     {
       "url": "/news/famotidine/",
       "title": "Notizie su Famotidine",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/felbamate/": [
@@ -1057,6 +1074,11 @@
       "url": "/news/stroke/",
       "title": "Notizie su ictus (stroke)",
       "count": 50
+    },
+    {
+      "url": "/news/cerebrovascular-disorder/",
+      "title": "Notizie su malattie cerebrovascolari (cerebrovascular disorder)",
+      "count": 1
     }
   ],
   "/drugs/flucloxacillin/": [
@@ -1198,12 +1220,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Notizie su Glimepiride",
-      "count": 40
+      "count": 45
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su glicemia (diabetes mellitus)",
-      "count": 40
+      "count": 45
     }
   ],
   "/drugs/glucagon/": [
@@ -1319,7 +1341,7 @@
     {
       "url": "/news/indacaterol/",
       "title": "Notizie su Indacaterol",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1329,7 +1351,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Notizie su mal di testa (headache disorder)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/isoniazid/": [
@@ -1344,28 +1366,35 @@
       "count": 5
     }
   ],
+  "/drugs/isotretinoina/": [
+    {
+      "url": "/news/isotretinoina/",
+      "title": "Notizie su Isotretinoina",
+      "count": 1
+    }
+  ],
   "/drugs/ketoconazole/": [
     {
       "url": "/news/ketoconazole/",
       "title": "Notizie su Ketoconazole",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/ketorolac/": [
     {
       "url": "/news/ketorolac/",
       "title": "Notizie su Ketorolac",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Notizie su mal di testa (headache disorder)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/lacosamide/": [
@@ -1447,12 +1476,12 @@
     {
       "url": "/news/levonorgestrel/",
       "title": "Notizie su Levonorgestrel",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/lipegfilgrastim/": [
@@ -1524,12 +1553,12 @@
     {
       "url": "/news/mebendazole/",
       "title": "Notizie su Mebendazole",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/memantina/": [
@@ -1560,12 +1589,17 @@
     {
       "url": "/news/mercaptopurina/",
       "title": "Notizie su Mercaptopurina",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notizie su leucemia mieloide (myeloid leukemia)",
-      "count": 14
+      "count": 15
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Notizie su linfoma di Hodgkin (hodgkins lymphoma)",
+      "count": 1
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -1582,7 +1616,12 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Notizie su leucemia mieloide (myeloid leukemia)",
-      "count": 14
+      "count": 15
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Notizie su linfoma di Hodgkin (hodgkins lymphoma)",
+      "count": 1
     }
   ],
   "/drugs/metformina/": [
@@ -1596,7 +1635,7 @@
     {
       "url": "/news/methadone/",
       "title": "Notizie su Methadone",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1606,11 +1645,23 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Notizie su mal di testa (headache disorder)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/common-cold/",
       "title": "Notizie su raffreddore comune (common cold)",
+      "count": 1
+    }
+  ],
+  "/drugs/methotrexate/": [
+    {
+      "url": "/news/methotrexate/",
+      "title": "Notizie su Methotrexate",
+      "count": 1
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Notizie su linfoma di Hodgkin (hodgkins lymphoma)",
       "count": 1
     }
   ],
@@ -1629,6 +1680,18 @@
       "url": "/news/pulmonary-hypertension/",
       "title": "Notizie su Ipertensione polmonare (pulmonary hypertension)",
       "count": 11
+    }
+  ],
+  "/drugs/metotrexato/": [
+    {
+      "url": "/news/metotrexato/",
+      "title": "Notizie su Metotrexato",
+      "count": 1
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Notizie su linfoma di Hodgkin (hodgkins lymphoma)",
+      "count": 1
     }
   ],
   "/drugs/metronidazole/": [
@@ -1659,12 +1722,12 @@
     {
       "url": "/news/miconazole/",
       "title": "Notizie su Miconazole",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/midazolam/": [
@@ -1806,12 +1869,12 @@
     {
       "url": "/news/niclosamide/",
       "title": "Notizie su Niclosamide",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/heart-disease/",
       "title": "Notizie su malattie cardiovascolari (heart disease)",
-      "count": 20
+      "count": 21
     }
   ],
   "/drugs/nitrofurantoina/": [
@@ -2130,6 +2193,11 @@
       "count": 50
     },
     {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Notizie su linfoma di Hodgkin (hodgkins lymphoma)",
+      "count": 1
+    },
+    {
       "url": "/news/follicular-lymphoma/",
       "title": "Notizie su Linfoma follicolare (follicular lymphoma)",
       "count": 1
@@ -2139,12 +2207,12 @@
     {
       "url": "/news/prulifloxacin/",
       "title": "Notizie su Prulifloxacin",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/heart-disease/",
       "title": "Notizie su malattie cardiovascolari (heart disease)",
-      "count": 20
+      "count": 21
     }
   ],
   "/drugs/ramipril/": [
@@ -2279,12 +2347,12 @@
     {
       "url": "/news/rifampicin/",
       "title": "Notizie su Rifampicin",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/conjunctivitis/",
@@ -2622,12 +2690,12 @@
     {
       "url": "/news/tenoxicam/",
       "title": "Notizie su Tenoxicam",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Notizie su mal di testa (headache disorder)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
@@ -2893,7 +2961,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Notizie su mal di testa (headache disorder)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2922,12 +2990,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Notizie su Vildagliptin",
-      "count": 40
+      "count": 45
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su glicemia (diabetes mellitus)",
-      "count": 40
+      "count": 45
     }
   ],
   "/drugs/vinorelbina/": [

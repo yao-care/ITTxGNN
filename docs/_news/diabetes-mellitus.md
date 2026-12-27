@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su glicemia (diabetes mellitus)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su glicemia (diabetes mellitus). 40 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su glicemia (diabetes mellitus). 45 notizie, 2 farmaci correlati."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su glicemia (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano glicemia (diabetes mellitus)?">
-<strong>glicemia (diabetes mellitus)</strong> conta attualmente <strong>40 notizie</strong> e 2 farmaci correlati.
+<strong>glicemia (diabetes mellitus)</strong> conta attualmente <strong>45 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «glicemia» 
 </ul>
 </div>
 
-## Notizie correlate (40)
+## Notizie correlate (45)
 
 ### [Lenticchie a Capodanno, cosa fanno davvero alla glicemia, al colesterolo e al microbiota](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY0pIcHBBc1IxM1pSOEdBMGZNMndPNUxLV3NrTUZ4aGpIa3Bya2ZFOG1VVjczcWV5X1R0Z09wZW54aUxiMXBwSEJ6VG50Nnl2dk11RDdYT3MwWjV3eU42dWdPdEVXeW1rWUdSb3cwZ3JZQlhJNDl6aXFhR2M3UVpnb19UUDNTRldXVFhFaEtKcEJkRVp0cWFQbVUzY1R5bkFxblhxYzFreXlPVk50WHVjZkdCNEFvTUhGaThIcTIwTTNTRllFY3BvTEpkSVMwOWRrcHVr?oc=5)
 
 2026-12-26
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY0pIcHBBc1IxM1pSOEdBMGZNMndPNUxLV3NrTUZ4aGpIa3Bya2ZFOG1VVjczcWV5X1R0Z09wZW54aUxiMXBwSEJ6VG50Nnl2dk11RDdYT3MwWjV3eU42dWdPdEVXeW1rWUdSb3cwZ3JZQlhJNDl6aXFhR2M3UVpnb19UUDNTRldXVFhFaEtKcEJkRVp0cWFQbVUzY1R5bkFxblhxYzFreXlPVk50WHVjZkdCNEFvTUhGaThIcTIwTTNTRllFY3BvTEpkSVMwOWRrcHVr?oc=5)
+
+---
+
+### [Le ricerche dimostrano che la combinazione di queste tre abitudini può ridurre del 31% il rischio di diabete di tipo 2.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRlV4MHY2ajB4clJNN2hZMHNjamgweVBnUzdaZGJ3SHROVVI1Q0h3ZlhJbDBObDRFeG5tcE5wRTMxUkRabGxZV09WcFhLd01vYnNNd3NOVW1HbHBxN3lYZmNpbjhXeVpTVnlFbEUtVHhld1NOOWpaTlo3YUxoQ1ltX20wcEFqUFBQWklLby11TDNHeWxCWDlYVF9OZmVEZzg?oc=5)
+
+2026-12-26
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPRlV4MHY2ajB4clJNN2hZMHNjamgweVBnUzdaZGJ3SHROVVI1Q0h3ZlhJbDBObDRFeG5tcE5wRTMxUkRabGxZV09WcFhLd01vYnNNd3NOVW1HbHBxN3lYZmNpbjhXeVpTVnlFbEUtVHhld1NOOWpaTlo3YUxoQ1ltX20wcEFqUFBQWklLby11TDNHeWxCWDlYVF9OZmVEZzg?oc=5)
 
 ---
 
@@ -49,6 +57,14 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPdzhZYlV
 
 ---
 
+### [Rischio di diabete: quando il girovita dice più della bilancia](https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ1l1cUJrWnBIRjByQjRSX1ZvWEd1WFZnT2JSai1UbWlLRmY0TzV5UGNaMVVMMnFHMnRCeEJ3SXpscFVpeS12SnA0czh2SFhXMXdYV2IyT1U5bGwwNVo4SEVmMl96bUFhemVrU0Rub0xkVnA0OU42SkhvSS1YSTZVTmFUOE0zWVp3MEloa2hweEU0MlVPZVdxRWFjV0hSTGV5UG1oaUFJNFB4Wm9ZOTBsellOd0Nsd1V5eVZOTG5n?oc=5)
+
+2026-12-24
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ1l1cUJrWnBIRjByQjRSX1ZvWEd1WFZnT2JSai1UbWlLRmY0TzV5UGNaMVVMMnFHMnRCeEJ3SXpscFVpeS12SnA0czh2SFhXMXdYV2IyT1U5bGwwNVo4SEVmMl96bUFhemVrU0Rub0xkVnA0OU42SkhvSS1YSTZVTmFUOE0zWVp3MEloa2hweEU0MlVPZVdxRWFjV0hSTGV5UG1oaUFJNFB4Wm9ZOTBsellOd0Nsd1V5eVZOTG5n?oc=5)
+
+---
+
 ### [Gliflozine e diabete: perché l’ematocrito aumenta e che cosa significa se non sale?](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUlkVS1vZ0V3X2YwYTVFMUUxX0Roak93dzdlZUd4ZkNnT0FtM3E3UHVkRk9zZmpkU0hwem03WmRvZTBkQ3E1M2ZDMndlMUZrU2RZZi12bWhub2tPY2QyWTZKZ1lPbS04VTBFSEJSWDlwRVhtVFFLLS1SaC1ZSFBtX09aX1kxZTF5NkVwWHdrTDdGNUFwZmJRb3dKTGRzQkcybEY0SjNrWUhqSzB3WWlScW5HeGFsUGhIZTBNWW4ydjM1Rm8ycUxzWXp1amFrQkY2MExFWW8ydw?oc=5)
 
 2026-12-23
@@ -57,11 +73,27 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUlkV
 
 ---
 
+### [Caffè e tè sono due bevande che le persone con diabete e ictus "temono", ma come dovrebbero essere consumate?](https://news.google.com/rss/articles/CBMipwFBVV95cUxPLVZ5S3VIZzF3TEJ6dHIyaUZnSVlTVVRFOGhfdzJRN2dyaGZ6UWd4SGJlamVGaE9XalFERnM4TmVRdWpsS0hta1laREg3bE9xaUNDMzJ1OFJyeGoyRDRobzdKMjRWWUx6MkE4M2drc0Z5bVlKYzA4RndiRkIyU0ZRemhHNGlyWmYtMzNhZ21lYTJ1R25IczYwYkZkQXNhaGtHWWZxeG82RQ?oc=5)
+
+2026-12-23
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxPLVZ5S3VIZzF3TEJ6dHIyaUZnSVlTVVRFOGhfdzJRN2dyaGZ6UWd4SGJlamVGaE9XalFERnM4TmVRdWpsS0hta1laREg3bE9xaUNDMzJ1OFJyeGoyRDRobzdKMjRWWUx6MkE4M2drc0Z5bVlKYzA4RndiRkIyU0ZRemhHNGlyWmYtMzNhZ21lYTJ1R25IczYwYkZkQXNhaGtHWWZxeG82RQ?oc=5)
+
+---
+
 ### [Diabete, pressione alta e anticoagulanti al brindisi delle feste: le 4 aree da gestire per proteggere cuore, glicemia e salute mentale](https://news.google.com/rss/articles/CBMihgJBVV95cUxOY3VqRm0yVzJUMVhGbzJlX1pldG1WVHJNN0laNmNjSzhJV1d5Sm15QjJXWndCMGxKSk1uWERGYTRGaFJzWWg5TG0yQmFVZEhMNUVUbzZjM3dVTVZnVzk1OGVCazQwM3NhR2R3TV9rbHpWS0NxYjRHTjBHbUlQSkZUVGpZdEpxUjRmZkc5cTZZb2tYeHhLc0VYVTg2cHFsX1dMU25IZEkwVmJFRFFudFdNdkZXVXNrTEhGOGJUZDNNZEpza1hXRy1LdF96ek5PMG9Vd3BWOE1ENjk5LWVNX2dWYzR5TVRISDNfd3JuSnhxSmUwR2xlSGROMC15ZEtibUg5UllYVVhB?oc=5)
 
 2026-12-23
 
 Fonte: [My-personaltrainer](https://news.google.com/rss/articles/CBMihgJBVV95cUxOY3VqRm0yVzJUMVhGbzJlX1pldG1WVHJNN0laNmNjSzhJV1d5Sm15QjJXWndCMGxKSk1uWERGYTRGaFJzWWg5TG0yQmFVZEhMNUVUbzZjM3dVTVZnVzk1OGVCazQwM3NhR2R3TV9rbHpWS0NxYjRHTjBHbUlQSkZUVGpZdEpxUjRmZkc5cTZZb2tYeHhLc0VYVTg2cHFsX1dMU25IZEkwVmJFRFFudFdNdkZXVXNrTEhGOGJUZDNNZEpza1hXRy1LdF96ek5PMG9Vd3BWOE1ENjk5LWVNX2dWYzR5TVRISDNfd3JuSnhxSmUwR2xlSGROMC15ZEtibUg5UllYVVhB?oc=5)
+
+---
+
+### [Diabete non controllato: 5 organi che possono essere danneggiati](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd2tqUUx6eHBHbHgtT243cDY0c0tWNG9TbkhNWVF6WkRESEIzT1MwS0xwZzhPSWFLMnRVMDN5MFV1ZnNJNVlqWkVJamFhOWwwNXFGNzR0U1RDUUdOMlNlVDh5RFdMeFdaVldhWWY3YzJlUmd3NWRPZGNNdmw0dVk3SGdac09ick9yU0JZ?oc=5)
+
+2026-12-23
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd2tqUUx6eHBHbHgtT243cDY0c0tWNG9TbkhNWVF6WkRESEIzT1MwS0xwZzhPSWFLMnRVMDN5MFV1ZnNJNVlqWkVJamFhOWwwNXFGNzR0U1RDUUdOMlNlVDh5RFdMeFdaVldhWWY3YzJlUmd3NWRPZGNNdmw0dVk3SGdac09ick9yU0JZ?oc=5)
 
 ---
 
@@ -86,6 +118,14 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbjFtQ
 2026-12-22
 
 Fonte: [Quotidiano La Voce](https://news.google.com/rss/articles/CBMivgFBVV95cUxPbi1WNWJWYzlNWkw4cnBKUEszdUJ4SDI0emVYVGFocDdMVUN1aWdKLTN4RGhBTVkyUkpjNjZ1Yml2b0tTUVgyYndRRGd2ckRjYkJEVGhvZndBRkNHZ2pqV1RONVhsTnVVMG8zNTkwcXdGMV8yaG5ObUV3VW91MUJJMTdqcDZXQ3RXcGdETXZLYWoxN09BY0M2ZGI3Z0pKVDk2bkI4NDZ5bjZWLUJIUWhOV3NVSERidFBSTTF0dll30gHDAUFVX3lxTE1iVGZXdlRWemV4b0RGVVIzY291RV9OdnN6bmFWVXQwRVl4UVZ6OW1GRW5rTUt0ZlNjejVKajB4aDVDNWdTMFpuX2RpcS1lT0ZUcEZDekszb1YtbGV2TmUwNUJiQnJCeWk4OGlDTFVwZndKeTNYQ1h4SVNwakJ6bEJVQ29fekdIeW4xOWVUOVpQUV9WbmFuUEdqWXdSV3FlZDVGN1ZjejBCZ0xqeDQ5VUFiZmxQWExNSjQwMERnOGZyWGJFdw?oc=5)
+
+---
+
+### [Diabete, la retina parte del sistema nervoso: la salute dell'occhio specchio di quella del cervello](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNGEwVVFicW5MODNuRkJwdGFnSlRrSHNHaU5tdG13UEp1ZV84WnpCbTNSRkdmUHpoZE5nRmFiY0V5U2RELTB4RmM0Mlp3aWxwM2QwcTNBVlZLLVR4dElYWk9kR21VdWJJUjdFMVlHUHF0NWdYTmUzVU1USkhTdjhLOV9TY2I3OHI4bndBdWZtYW9mcTRVaWE3cGVoeFVLczJhMzlhR2ZraVpudTlRNlczUC1YUV84aTh3eWlpdWM1V0VMLTlUMEtsZmJwbFU4ekxwRC1EbGk2MTJGbm10OTd1VWln?oc=5)
+
+2026-12-21
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNGEwVVFicW5MODNuRkJwdGFnSlRrSHNHaU5tdG13UEp1ZV84WnpCbTNSRkdmUHpoZE5nRmFiY0V5U2RELTB4RmM0Mlp3aWxwM2QwcTNBVlZLLVR4dElYWk9kR21VdWJJUjdFMVlHUHF0NWdYTmUzVU1USkhTdjhLOV9TY2I3OHI4bndBdWZtYW9mcTRVaWE3cGVoeFVLczJhMzlhR2ZraVpudTlRNlczUC1YUV84aTh3eWlpdWM1V0VMLTlUMEtsZmJwbFU4ekxwRC1EbGk2MTJGbm10OTd1VWln?oc=5)
 
 ---
 

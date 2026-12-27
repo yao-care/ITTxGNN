@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute su leucodistrofia metacromatica (metachromatic leukodystrophy). 2 notizie, 1 farmaci correlati."
 permalink: /news/metachromatic-leukodystrophy/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su leucodistrofia metacromatica (metachromatic leukodystrophy)
@@ -32,19 +32,19 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «leucodistro
 
 ## Notizie correlate (2)
 
+### [Leucodistrofia metacromatica, il primo neonato in Italia trattato prima dei sintomi grazie allo screening neonatale](https://news.google.com/rss/articles/CBMiekFVX3lxTFBfc1hnc21JelZsblRhQzBNNHkwLTBtQjBFVEt5YTFlTkc4Z3NHczZ3emY1N2pNejhDRlU5Z2U5S2c3QXlzT1hOaG9ISngyYXZuc3JVeFByc2s5RXQ2ZXdVYXc2eE4telZYYzRRZnc2NllDbEQ2Y2JhQ0ln?oc=5)
+
+2026-12-21
+
+Fonte: [INNLIFES](https://news.google.com/rss/articles/CBMiekFVX3lxTFBfc1hnc21JelZsblRhQzBNNHkwLTBtQjBFVEt5YTFlTkc4Z3NHczZ3emY1N2pNejhDRlU5Z2U5S2c3QXlzT1hOaG9ISngyYXZuc3JVeFByc2s5RXQ2ZXdVYXc2eE4telZYYzRRZnc2NllDbEQ2Y2JhQ0ln?oc=5)
+
+---
+
 ### [Via allo screening in Piemonte per la leucodistrofia metacromatica - Gazzetta d'Alba](https://news.google.com/rss/articles/CBMipwFBVV95cUxQYi1faW1qNWtTMEhLeHpJeDEyVVVwMmcyeWtNMHNzSWRzcWlSc2M1WkhfM2w2R1R6X3N3NVdLX1Fsc2c5QjZCdDN6VEphQ3dabDNDUWthWDFNRjktSlhGdkszTktmc0JBbUVYbjhtR19lWkNaSG9yTFBNazI2RWlkRHZ0VzVnYkdzS2M3bGxOblJQM09EblRNYnMyRVYybGdITlNDcHdCZw?oc=5)
 
 2026-12-16
 
 Fonte: [Gazzetta d'Alba](https://news.google.com/rss/articles/CBMipwFBVV95cUxQYi1faW1qNWtTMEhLeHpJeDEyVVVwMmcyeWtNMHNzSWRzcWlSc2M1WkhfM2w2R1R6X3N3NVdLX1Fsc2c5QjZCdDN6VEphQ3dabDNDUWthWDFNRjktSlhGdkszTktmc0JBbUVYbjhtR19lWkNaSG9yTFBNazI2RWlkRHZ0VzVnYkdzS2M3bGxOblJQM09EblRNYnMyRVYybGdITlNDcHdCZw?oc=5)
-
----
-
-### [Leucodistrofia metacromatica, il primo neonato in Italia trattato prima dei sintomi grazie allo screening neonatale](https://news.google.com/rss/articles/CBMiekFVX3lxTFBfc1hnc21JelZsblRhQzBNNHkwLTBtQjBFVEt5YTFlTkc4Z3NHczZ3emY1N2pNejhDRlU5Z2U5S2c3QXlzT1hOaG9ISngyYXZuc3JVeFByc2s5RXQ2ZXdVYXc2eE4telZYYzRRZnc2NllDbEQ2Y2JhQ0ln?oc=5)
-
-2026-12-10
-
-Fonte: [INNLIFES](https://news.google.com/rss/articles/CBMiekFVX3lxTFBfc1hnc21JelZsblRhQzBNNHkwLTBtQjBFVEt5YTFlTkc4Z3NHczZ3emY1N2pNejhDRlU5Z2U5S2c3QXlzT1hOaG9ISngyYXZuc3JVeFByc2s5RXQ2ZXdVYXc2eE4telZYYzRRZnc2NllDbEQ2Y2JhQ0ln?oc=5)
 
 ---
 

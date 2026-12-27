@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Dronedarone. 9 indicazioni previste."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Dronedarone
@@ -29,7 +29,7 @@ Questa pagina combina le indicazioni previste dall’IA per Dronedarone con le u
 <li><strong>Indicazioni previste (9)</strong>:<ul>
 <li>Ictus (stroke disorder)</li>
 <li>ABri amyloidosis</li>
-<li>cerebrovascular disorder</li>
+<li class="indication-matched">cerebrovascular disorder<span class="indication-tag">📰 malattie cerebrovascolari</span></li>
 <li>infarto del tronco encefalico (brain stem infarction)</li>
 <li>sick sinus syndrome 2, autosomal dominant</li>
 <li>Ostruzione duodenale (duodenal obstruction)</li>
@@ -42,6 +42,36 @@ Questa pagina combina le indicazioni previste dall’IA per Dronedarone con le u
 </div>
 
 ## Notizie correlate (50)
+
+### [Ictus in climi freddi: chi deve stare attento e come si può ridurre il rischio?](https://news.google.com/rss/articles/CBMilAFBVV95cUxPYXNpYUJmdnMxLTYtT2o0dE1VZ3pTNzRjNzZmMDJjbC04SWlGTkxwcjVWZDhjMTJITTgxc01FVXdsY0JEVnh5U25BYkFtaER5QkZwcTlOMnlZNERDM2Jza0tmNXRpb1hXcFBEbUdKMm9pbkE2S193eXR3N3J0R0lQWG9YNjJzdzhpa2ZLVmMyY090U0xx?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPYXNpYUJmdnMxLTYtT2o0dE1VZ3pTNzRjNzZmMDJjbC04SWlGTkxwcjVWZDhjMTJITTgxc01FVXdsY0JEVnh5U25BYkFtaER5QkZwcTlOMnlZNERDM2Jza0tmNXRpb1hXcFBEbUdKMm9pbkE2S193eXR3N3J0R0lQWG9YNjJzdzhpa2ZLVmMyY090U0xx?oc=5)
+
+---
+
+### [Workshop scientifico "La terra delle pietre fiorite" sulla diagnosi e il trattamento delle malattie cerebrovascolari e dell'ictus.](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHNBVEtUY0Z0N2pfcFRfYXc4aEhqQldvM21JX2tRMzdwN2ExbmNadUJBWC1QZmUwVkRhRFFrZ1hlUTVnTFo0c3hObzMyaHowenZySWVabmd6MlcwdVlZdmkwZGRCa0dJU3Z6Um1POGZ2S1h5RTEwWXZyVnFFcHJrX2RKWTBZME5hVVotRmlNdzJxQ1p4T0lWRDcyeE1MNFlPZGxzU3pLZ2tkM29ubVBiTEx3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">malattie cerebrovascolari</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4); “malattie cerebrovascolari” → indicazione prevista «cerebrovascular disorder» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHNBVEtUY0Z0N2pfcFRfYXc4aEhqQldvM21JX2tRMzdwN2ExbmNadUJBWC1QZmUwVkRhRFFrZ1hlUTVnTFo0c3hObzMyaHowenZySWVabmd6MlcwdVlZdmkwZGRCa0dJU3Z6Um1POGZ2S1h5RTEwWXZyVnFFcHJrX2RKWTBZME5hVVotRmlNdzJxQ1p4T0lWRDcyeE1MNFlPZGxzU3pLZ2tkM29ubVBiTEx3?oc=5)
+
+---
+
+### [Prevenire gli ictus durante la stagione fredda.](https://news.google.com/rss/articles/CBMiY0FVX3lxTE15VjZwUkxUcl9TU2ZGYWk0NXpNOHh2anZ0VUMwdDkteDF3by1Ec3k3RkEtZlJfZmtWRVpzMl9WeFZWcEdfc1NhMUVPTEI1X1k4N2JnaXp2aTcxRzduTFRMTlFqVQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiY0FVX3lxTE15VjZwUkxUcl9TU2ZGYWk0NXpNOHh2anZ0VUMwdDkteDF3by1Ec3k3RkEtZlJfZmtWRVpzMl9WeFZWcEdfc1NhMUVPTEI1X1k4N2JnaXp2aTcxRzduTFRMTlFqVQ?oc=5)
+
+---
 
 ### [Nel Vietnam settentrionale il freddo è intenso: i medici dell'ospedale Bach Mai avvertono che l'ictus può essere facilmente scambiato per un comune raffreddore.](https://news.google.com/rss/articles/CBMingFBVV95cUxPaTZnZjZlMk5LSUZ4TUVlcEgzNERsUlNHZlVCZWdVZzg0S090NDktd2EzaW9wRUJZMkprbnZ5QUF6ME01T2YxNFduMjY1eFpRZEhVY2lKT0R6cTY3RkhDclFyS1dQV1p4ZTRKRG5DM2Y3Rnk4RVhIbGIxWlFyTkRjOWltM0lwZUxta0QwbVpXZmlqUEkya1dqa2swVko0QQ?oc=5)
 
@@ -60,6 +90,36 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPaTZnZjZ
 <span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
 
 Fonte: [The Wom Healthy](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnhzeUwydlJkR2txbDlCQmU0cHJVcTdJQnlBVklrWU05Y2QtcjRZOVRPSXB4Y2VndVpjMnlPQTRJcmpMY2JlX01iQk1rakhKZTB4cUZNY19GSFJ5Z1VrY3VmUXhUeDJiWHJxRWl1OEo1SjRPbF9FUS1oS21Bdnp0c01URjQxYkREM2lEVGVOcVBybk51SEtHRkpDWmlOTzQ3bjlYRmZ1UW0tSW9hRXAtVDdpalg1UjND?oc=5)
+
+---
+
+### [Freddo intenso e rischio di ictus: non perdete l'ora d'oro per un trattamento di emergenza.](https://news.google.com/rss/articles/CBMilgFBVV95cUxOZS1rcVBlMFNyVEJ6aWJ2dks0bV9odElEbEVqUl9mdUJnYXZBRjIwS2Via05ReEdJajRHeVBRRDAzQV95QkNSM1pScTlETlhCUUFGX3NiX25mZEU2YmJCbFotQ0V1VFR1dS1HTnRFdFZQV0RhbWNoWDNORDktUlNnVkd6TTB2c0ZKaS12dUpTYnRCSWxTc0E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOZS1rcVBlMFNyVEJ6aWJ2dks0bV9odElEbEVqUl9mdUJnYXZBRjIwS2Via05ReEdJajRHeVBRRDAzQV95QkNSM1pScTlETlhCUUFGX3NiX25mZEU2YmJCbFotQ0V1VFR1dS1HTnRFdFZQV0RhbWNoWDNORDktUlNnVkd6TTB2c0ZKaS12dUpTYnRCSWxTc0E?oc=5)
+
+---
+
+### [Dieta Planetary Health e ictus: rischio 40% più basso in 364.745 adulti, ma è uno studio osservazionale](https://news.google.com/rss/articles/CBMie0FVX3lxTE5mSGRQWG91REVnN0JxNC1CN21vM29QWG1rM1M1MWVEbGhJNjFLbzE0NkVGU2dkb1MxaWJLOHBpcWlJdk5xQ1czX0R2amstbktEbldQeHpWWTBSdER2dFRvWkx3X1dzdHpvN2s0bC1JYVQ2S3V0NDBrbXdoVQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [salute33](https://news.google.com/rss/articles/CBMie0FVX3lxTE5mSGRQWG91REVnN0JxNC1CN21vM29QWG1rM1M1MWVEbGhJNjFLbzE0NkVGU2dkb1MxaWJLOHBpcWlJdk5xQ1czX0R2amstbktEbldQeHpWWTBSdER2dFRvWkx3X1dzdHpvN2s0bC1JYVQ2S3V0NDBrbXdoVQ?oc=5)
+
+---
+
+### [Caffè e tè sono due bevande che le persone con diabete e ictus "temono", ma come dovrebbero essere consumate?](https://news.google.com/rss/articles/CBMipwFBVV95cUxPLVZ5S3VIZzF3TEJ6dHIyaUZnSVlTVVRFOGhfdzJRN2dyaGZ6UWd4SGJlamVGaE9XalFERnM4TmVRdWpsS0hta1laREg3bE9xaUNDMzJ1OFJyeGoyRDRobzdKMjRWWUx6MkE4M2drc0Z5bVlKYzA4RndiRkIyU0ZRemhHNGlyWmYtMzNhZ21lYTJ1R25IczYwYkZkQXNhaGtHWWZxeG82RQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxPLVZ5S3VIZzF3TEJ6dHIyaUZnSVlTVVRFOGhfdzJRN2dyaGZ6UWd4SGJlamVGaE9XalFERnM4TmVRdWpsS0hta1laREg3bE9xaUNDMzJ1OFJyeGoyRDRobzdKMjRWWUx6MkE4M2drc0Z5bVlKYzA4RndiRkIyU0ZRemhHNGlyWmYtMzNhZ21lYTJ1R25IczYwYkZkQXNhaGtHWWZxeG82RQ?oc=5)
 
 ---
 
@@ -480,66 +540,6 @@ Fonte: [Riviera24](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMHptN0Vj
 <span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
 
 Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQd1RmUy1fMDJCM19NbW50S0lXcmpab0hlcnU4TEtMTERET3VXZjFGZWk2RXVudmRPTzM5Q1NuMUNRdGNnaVRKbHZhQWIxaTNxR0JaS3g4X1lwMDZBS29OM3AzNXppNFpJTUFDZ1BPRHpMYmR5M3lVaEE0Z1p2MXY2bkNXYmFnYnQzY0N3aG1uSE9EVDBaM2RSLUJvam56ajhMR2J2VUJiVkVQM1ZseWxBUnJlYWVaUDFGV25vRGs2Umt5TEp6dmpRVXNqU2pRT2dLaVNQUGhCODF1dEN0TkQ1MExsTGdHREN6VE84MFh4Z9IB9AFBVV95cUxOb2ttSGljeFYzYlZnYjlhbE80dGEtVVM5dkluRDI4a1JjQ2tfYnVlNEIwc3hKUndjQmxoR2JPM1paY2d0eWtYRE5mM0tocXBaNFRxR2JXNkd4V1ZkQXNUcVNrMjI1RUVyYWxpenFPeDNJLVV5RzRsc2Q5NXY5eWNVQkxrNHFLNUJjdnZuZGRIVkRUOGp3Y0FvYzNzQmk1MEdxUkthZVFjYV9wWmRxUENpNzNSSTRmTDdpQl9uLV90TWlTSEFCaWN1UXF2SU1RQ0tpUzBUdW5CMERCanpDM0JTak42N0JZc1JUSWJ4RVBJeGRtZ2ts?oc=5)
-
----
-
-### [Dormire meno di 6 ore aumenta il rischio di diabete, infarto e ictus: i dati emersi al Congresso Nazionale SIMI](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcjBJbjNaZnhtUEtRQnBFczA5T1Z0M3NTb0VUaEhFZFNqcVZlb21GV3VMeW1RSjdRbWdJQ1ktazVYYzB2QXZ4RG03MEUxNTUtS0hkY0szM2s3MzFKbjBvaVRPd3RDbXRxXy12NFBCMy1ZeDVkSV9HZHhsTW44azJLSjFmYUx5dlo4ejZOcjBvQnZMdHlGd212eEN1VFJQRlJMTnhReEVVRkowQWltWWRJUW82YWJZTVpfODI0Z1pDSlRZaWVKcnUzbEQ0VExlNVVnQU1nWnAzUHljZWRDT3VVOWlBRU1EWjI50gHwAUFVX3lxTE1uUnJZbWUxU2RZeFhkYm1OdzFHZERCcUlNZU8ycFg2Q2ZsRVhXa2QtWGIyTnNzbjVwM09wTzlrYzFxNERhZXdWRjExMjB2WDJ0UFltWXRHS29selk2RjVBVmp4UDRtRC1mWkdhVDQwMy1fekVvMi1vOV9vdkhGalRPNnQxZjJORkxDTnFUcE1hVUt3eTc5NHZzNmJlaG5TemRhUm5QQ0lOMDlhMXhLdjBYT1hSVl9WRzM5T0RDMUJyQXFMMUltRG1lUVd4N1o1ekNLOHhheFE5bHNabER2R19sMTFOeUktZHFrdzliSXJyOQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
-
-Fonte: [MeteoWeb](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcjBJbjNaZnhtUEtRQnBFczA5T1Z0M3NTb0VUaEhFZFNqcVZlb21GV3VMeW1RSjdRbWdJQ1ktazVYYzB2QXZ4RG03MEUxNTUtS0hkY0szM2s3MzFKbjBvaVRPd3RDbXRxXy12NFBCMy1ZeDVkSV9HZHhsTW44azJLSjFmYUx5dlo4ejZOcjBvQnZMdHlGd212eEN1VFJQRlJMTnhReEVVRkowQWltWWRJUW82YWJZTVpfODI0Z1pDSlRZaWVKcnUzbEQ0VExlNVVnQU1nWnAzUHljZWRDT3VVOWlBRU1EWjI50gHwAUFVX3lxTE1uUnJZbWUxU2RZeFhkYm1OdzFHZERCcUlNZU8ycFg2Q2ZsRVhXa2QtWGIyTnNzbjVwM09wTzlrYzFxNERhZXdWRjExMjB2WDJ0UFltWXRHS29selk2RjVBVmp4UDRtRC1mWkdhVDQwMy1fekVvMi1vOV9vdkhGalRPNnQxZjJORkxDTnFUcE1hVUt3eTc5NHZzNmJlaG5TemRhUm5QQ0lOMDlhMXhLdjBYT1hSVl9WRzM5T0RDMUJyQXFMMUltRG1lUVd4N1o1ekNLOHhheFE5bHNabER2R19sMTFOeUktZHFrdzliSXJyOQ?oc=5)
-
----
-
-### [Otto persone su dieci spagnoli non conoscono il legame tra l’influenza e il rischio di infarto o ictus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPalZyMGVZdFRLN0dJbFZRZ3FfQl9MdkV4aTZKdEpJQ3hqdFB6elplNFhPY3RhcmtiQ3EzMjhfNVFHZS0tN2hLeXZGQWl1TTQwcWxHck93a2NKWTRFekpiSWtDd0dHbFhTWHpjNTdjSUdhVzZTVEJnNDlsRTJLY1RFQUU5NEhHdWtxZndmdHRBLWc2MmZqQVJHOGJNMC0wSU9ZLUxDX25wU2lVSTZxOVlNQjRkYkZwU0ZmUmhROU9LTjNtSGlUamhQY0JxdmZBX1B2V2hPWtIB2gFBVV95cUxPY0x5UVZvOWtaRG0ySm5FMWlUbkNxMVB0MmIxdjRaVzdJLUNCRWRySW56UjhnaXY3R19EVjZ5WWR5V1pUSG02QTdudEdWa0Rla2JLWnZLd3VwbUNDMkVZMFVkSjdhVmNmRHFxM2tKZ3RGTG5PTjJMakRqOWY5b1pTSlJwX0RJeUVMdkhxWjV0QkhDY2VuVm9CSTBMVzdXSDVIcFA0NmVLRkNqQ3Izd3E3c19rbnZJV2NGc0tJdm5KaEwwRXJUVEVkTDVfOG40UlZldW1OU0pHNFhpdw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
-
-Fonte: [Demócrata](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPalZyMGVZdFRLN0dJbFZRZ3FfQl9MdkV4aTZKdEpJQ3hqdFB6elplNFhPY3RhcmtiQ3EzMjhfNVFHZS0tN2hLeXZGQWl1TTQwcWxHck93a2NKWTRFekpiSWtDd0dHbFhTWHpjNTdjSUdhVzZTVEJnNDlsRTJLY1RFQUU5NEhHdWtxZndmdHRBLWc2MmZqQVJHOGJNMC0wSU9ZLUxDX25wU2lVSTZxOVlNQjRkYkZwU0ZmUmhROU9LTjNtSGlUamhQY0JxdmZBX1B2V2hPWtIB2gFBVV95cUxPY0x5UVZvOWtaRG0ySm5FMWlUbkNxMVB0MmIxdjRaVzdJLUNCRWRySW56UjhnaXY3R19EVjZ5WWR5V1pUSG02QTdudEdWa0Rla2JLWnZLd3VwbUNDMkVZMFVkSjdhVmNmRHFxM2tKZ3RGTG5PTjJMakRqOWY5b1pTSlJwX0RJeUVMdkhxWjV0QkhDY2VuVm9CSTBMVzdXSDVIcFA0NmVLRkNqQ3Izd3E3c19rbnZJV2NGc0tJdm5KaEwwRXJUVEVkTDVfOG40UlZldW1OU0pHNFhpdw?oc=5)
-
----
-
-### [Al Grassi di Ostia la nuova Stroke Unit con quattro posti letto - In Terris](https://news.google.com/rss/articles/CBMinwFBVV95cUxNOVd1NkZJb29kSHZvT3VVMk5fNkJJd21VUzhmVG9pYmZieDdPYkU5NkZQSWNiSUhVREVtM0V0VTI4dUVmVnU1QTVNWlpmOEJHVkNBZVFTemg4N251YWJlWTBWeWZIN1Y4aWFUa3ExQWNabzZyU05xT0tVLWZZU1VSU2ZTeWpFSi1TUHI4NjRyOHozQlpHZW5pU2I2Z3hQcnM?oc=5)
-
-2026-12-16 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Collegamento: “stroke” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
-
-Fonte: [In Terris](https://news.google.com/rss/articles/CBMinwFBVV95cUxNOVd1NkZJb29kSHZvT3VVMk5fNkJJd21VUzhmVG9pYmZieDdPYkU5NkZQSWNiSUhVREVtM0V0VTI4dUVmVnU1QTVNWlpmOEJHVkNBZVFTemg4N251YWJlWTBWeWZIN1Y4aWFUa3ExQWNabzZyU05xT0tVLWZZU1VSU2ZTeWpFSi1TUHI4NjRyOHozQlpHZW5pU2I2Z3hQcnM?oc=5)
-
----
-
-### [Dalla cefalea alla prevenzione dell’ictus: un polo multidisciplinare lancia un percorso di neurologia per le donne](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmt6QzgtcFFjWF9SaUU0a2x1WjFKcmI2SzhPRmlpcTczRjZhRWdKNGh6ZnRwZWpNNkQzb2Jndy1YSUpRMjhEbTVEdG9URTUtQnNFSHViRHpfejJkS3Y4MTlnSlJXeWZrR3g5eW0xLUNxNWtxeldYR2FfU0p6M0J1NVJyekw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">Cefalea</span>
-
-<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
-
-Fonte: [RomaToday](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmt6QzgtcFFjWF9SaUU0a2x1WjFKcmI2SzhPRmlpcTczRjZhRWdKNGh6ZnRwZWpNNkQzb2Jndy1YSUpRMjhEbTVEdG9URTUtQnNFSHViRHpfejJkS3Y4MTlnSlJXeWZrR3g5eW0xLUNxNWtxeldYR2FfU0p6M0J1NVJyekw?oc=5)
-
----
-
-### [Il rischio di ictus potrebbe diminuire con questa quantità di caffè al giorno, secondo i cardiologi - Men's Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZFQ2RVI3cjFkZEF6UFhjRFEyRE5XenpBb19ad20zeVJ0NmRlUkIyaWg0YVJNVkxpODlOck5uSXVXSEtOQmItd2R4Y0hfR19kNklzcFE4UE4tVVowdGFwX1FvRVRBZW5vNlpqd3FiZWhOeURJS1l4VElHMVozTm9DV1M0WU5KYjFZcHdlN3J3?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
-
-Fonte: [Men's Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZFQ2RVI3cjFkZEF6UFhjRFEyRE5XenpBb19ad20zeVJ0NmRlUkIyaWg0YVJNVkxpODlOck5uSXVXSEtOQmItd2R4Y0hfR19kNklzcFE4UE4tVVowdGFwX1FvRVRBZW5vNlpqd3FiZWhOeURJS1l4VElHMVozTm9DV1M0WU5KYjFZcHdlN3J3?oc=5)
-
----
-
-### [Ictus prima dei 45 anni, a Shenzhen crescono i casi con ipertensione o diabete. Ma la curva non è uguale per tutti](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMG9WTWdoU1RjUGF5ckRPME9QMk43d0diRVFaeEdRNFVpY2lyVUtoNzhtSzNiN2FvQ1NsUHhPX2JlVW04MW9Xd3BKTnk1UTBOVGczVC1RNG9MenlzYml5YmsxWjhncEtOTTdlN3I5TW9oalM1bGk2aXBnMmtScGRfQUtLbDYxVzFDbVdGTHlqNVRoUmlLeURBMk1IMTBDcTVLMXNqd3VzVzAzVnV0eVMtaFBGVk4yc3RjNndwRFZWaTZSQmlaSjFJbExKLXhRYWFpMUk1R1NEaW15SXNOSTNxM28weHZqU3hjTTB3THYyUGlLUzVJTEdoOFR1RnU3NkpUZWc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L4)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMG9WTWdoU1RjUGF5ckRPME9QMk43d0diRVFaeEdRNFVpY2lyVUtoNzhtSzNiN2FvQ1NsUHhPX2JlVW04MW9Xd3BKTnk1UTBOVGczVC1RNG9MenlzYml5YmsxWjhncEtOTTdlN3I5TW9oalM1bGk2aXBnMmtScGRfQUtLbDYxVzFDbVdGTHlqNVRoUmlLeURBMk1IMTBDcTVLMXNqd3VzVzAzVnV0eVMtaFBGVk4yc3RjNndwRFZWaTZSQmlaSjFJbExKLXhRYWFpMUk1R1NEaW15SXNOSTNxM28weHZqU3hjTTB3THYyUGlLUzVJTEdoOFR1RnU3NkpUZWc?oc=5)
 
 ---
 
