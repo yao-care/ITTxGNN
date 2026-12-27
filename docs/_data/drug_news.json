@@ -95,7 +95,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "Notizie su salmonella (salmonellosis)",
-      "count": 33
+      "count": 32
     }
   ],
   "/drugs/aminophylline/": [
@@ -136,12 +136,12 @@
     {
       "url": "/news/amlodipina/",
       "title": "Notizie su Amlodipina",
-      "count": 10
+      "count": 17
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Notizie su emorragia cerebrale (intracerebral hemorrhage)",
-      "count": 10
+      "count": 17
     }
   ],
   "/drugs/ampicillin/": [
@@ -187,12 +187,12 @@
     {
       "url": "/news/apomorphine/",
       "title": "Notizie su Apomorphine",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 12
+      "count": 11
     }
   ],
   "/drugs/atomoxetina/": [
@@ -344,24 +344,24 @@
     {
       "url": "/news/bromocriptina/",
       "title": "Notizie su Bromocriptina",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 12
+      "count": 11
     }
   ],
   "/drugs/bromocriptine/": [
     {
       "url": "/news/bromocriptine/",
       "title": "Notizie su Bromocriptine",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 12
+      "count": 11
     }
   ],
   "/drugs/budesonide/": [
@@ -863,12 +863,12 @@
     {
       "url": "/news/entecavir/",
       "title": "Notizie su Entecavir",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Notizie su epatite C (hepatitis c virus infection)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/eslicarbazepina/": [
@@ -1113,6 +1113,11 @@
       "url": "/news/myelodysplastic-syndrome/",
       "title": "Notizie su sindromi mielodisplastiche (myelodysplastic syndrome)",
       "count": 2
+    },
+    {
+      "url": "/news/plasma-cell-myeloma/",
+      "title": "Notizie su mieloma multiplo (plasma cell myeloma)",
+      "count": 1
     },
     {
       "url": "/news/hyperthyroidism/",
@@ -1951,24 +1956,24 @@
     {
       "url": "/news/orfenadrina/",
       "title": "Notizie su Orfenadrina",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 12
+      "count": 11
     }
   ],
   "/drugs/orphenadrine/": [
     {
       "url": "/news/orphenadrine/",
       "title": "Notizie su Orphenadrine",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 12
+      "count": 11
     }
   ],
   "/drugs/oxacillin/": [
@@ -2110,7 +2115,7 @@
     {
       "url": "/news/pramipexole/",
       "title": "Notizie su Pramipexole",
-      "count": 48
+      "count": 47
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2120,7 +2125,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 12
+      "count": 11
     }
   ],
   "/drugs/prasugrel/": [
@@ -2219,12 +2224,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Notizie su Ramipril",
-      "count": 10
+      "count": 17
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Notizie su emorragia cerebrale (intracerebral hemorrhage)",
-      "count": 10
+      "count": 17
     }
   ],
   "/drugs/rasagilina/": [
@@ -2412,7 +2417,7 @@
     {
       "url": "/news/ropinirole/",
       "title": "Notizie su Ropinirole",
-      "count": 48
+      "count": 47
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2422,14 +2427,14 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 12
+      "count": 11
     }
   ],
   "/drugs/rotigotina/": [
     {
       "url": "/news/rotigotina/",
       "title": "Notizie su Rotigotina",
-      "count": 48
+      "count": 47
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2439,14 +2444,14 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 12
+      "count": 11
     }
   ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Notizie su Rotigotine",
-      "count": 48
+      "count": 47
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2456,7 +2461,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 12
+      "count": 11
     }
   ],
   "/drugs/roxadustat/": [
@@ -2562,24 +2567,24 @@
     {
       "url": "/news/selegilina/",
       "title": "Notizie su Selegilina",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 12
+      "count": 11
     }
   ],
   "/drugs/selegiline/": [
     {
       "url": "/news/selegiline/",
       "title": "Notizie su Selegiline",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 12
+      "count": 11
     }
   ],
   "/drugs/siponimod/": [
@@ -2678,12 +2683,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Notizie su Telmisartan",
-      "count": 10
+      "count": 17
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Notizie su emorragia cerebrale (intracerebral hemorrhage)",
-      "count": 10
+      "count": 17
     }
   ],
   "/drugs/tenoxicam/": [
@@ -2854,12 +2859,12 @@
     {
       "url": "/news/trifluoperazine/",
       "title": "Notizie su Trifluoperazine",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 12
+      "count": 11
     }
   ],
   "/drugs/urofollitropin/": [
@@ -2927,7 +2932,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "Notizie su salmonella (salmonellosis)",
-      "count": 33
+      "count": 32
     }
   ],
   "/drugs/vancomycin/": [
@@ -2944,7 +2949,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "Notizie su salmonella (salmonellosis)",
-      "count": 33
+      "count": 32
     }
   ],
   "/drugs/vareniclina/": [

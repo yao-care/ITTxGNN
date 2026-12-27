@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su epatite C (hepatitis c virus infection)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su epatite C (hepatitis c virus infection). 5 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su epatite C (hepatitis c virus infection). 6 notizie, 1 farmaci correlati."
 permalink: /news/hepatitis-c-virus-infection/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su epatite C (hepatitis c virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano epatite C (hepatitis c virus infection)?">
-<strong>epatite C (hepatitis c virus infection)</strong> conta attualmente <strong>5 notizie</strong> e 1 farmaci correlati.
+<strong>epatite C (hepatitis c virus infection)</strong> conta attualmente <strong>6 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «epatite C»
 </ul>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (6)
+
+### [Sassari, prorogato al 2028 il progetto per lo screening dell’epatite C - Sassari Oggi](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdE82M3B3VTF5NGVXMUh1M3RFOFBOdlBBbDhvaVItSGFFcVM5MlBKZWJ2OXMzRTNCRy02VWNoMm1VUk03ZjN0cTREc25LVkRfZXR2U21pX3EzZXNnTDg3bElUX2NRNnNLZkJ5ZFVibmgtd0l6T3l3Ul9EYmhxMVRSYXpFTGFxejFNSk91NEY5a2JlWkhlbVdLTw?oc=5)
+
+2026-12-26
+
+Fonte: [Sassari Oggi](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdE82M3B3VTF5NGVXMUh1M3RFOFBOdlBBbDhvaVItSGFFcVM5MlBKZWJ2OXMzRTNCRy02VWNoMm1VUk03ZjN0cTREc25LVkRfZXR2U21pX3EzZXNnTDg3bElUX2NRNnNLZkJ5ZFVibmgtd0l6T3l3Ul9EYmhxMVRSYXpFTGFxejFNSk91NEY5a2JlWkhlbVdLTw?oc=5)
+
+---
 
 ### [Strisce reattive per anticorpi anti-epatite C: domanda in crescita fino al 2035 con l’estensione dei programmi di screening](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZFRqSEpMZ2p5amZKQ3QxSkFiUENpMnZGZnlhTWNocFNIRFJuX1ctWFJRQjhjdGVxOWh6QnY3WGl6QXRncHQ4WGJKU0RVMll2VVVYSzJ1eUl0TEs5WGVGU0RDek5VdVB4MzBFeEZ3OEk1RTI2bVdheXpITS1QODZLMkxqLU5pdE0ydmdEQzdER0Z0eUNWVlRxMFZaZXZzT2FYUTNWeGNuTU9wbDFZbE4wLWdrTzJLQ0RrRVpkNE91TS1RaURiQXotbF9uRVVmd0hVblB5eUVtN0ozQQ?oc=5)
 

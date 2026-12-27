@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su emorragia cerebrale (intracerebral hemorrhage)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su emorragia cerebrale (intracerebral hemorrhage). 10 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su emorragia cerebrale (intracerebral hemorrhage). 17 notizie, 3 farmaci correlati."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su emorragia cerebrale (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano emorragia cerebrale (intracerebral hemorrhage)?">
-<strong>emorragia cerebrale (intracerebral hemorrhage)</strong> conta attualmente <strong>10 notizie</strong> e 3 farmaci correlati.
+<strong>emorragia cerebrale (intracerebral hemorrhage)</strong> conta attualmente <strong>17 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,63 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «emorragia c
 </ul>
 </div>
 
-## Notizie correlate (10)
+## Notizie correlate (17)
+
+### [Francesco Vairano ricoverato a Napoli per un'emorragia cerebrale: è la voce italiana di Piton e Gollum - Associated Medias](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTG9Ld203bHJob0hxcmhzUTczbkFRNDJLWGxPdDlmaURTcno4QU5jTk5hclpYdE9uQldmdVNUR19GbndvY01lQlZ2MmZNVFlCNlBja3VUM3RRVzJ6UDBTZ1lhZzRMNk5rN3Y0WXJMb3FDMUF6eU1hTVpkWEFLQWFBSHE1RHI5MUhlOWlWUGNoaklWTzRDNExjWXhNNkptdW9EbGVkUUV0V2lFR2VWNG5CZzNJbW1jOE8zbmdPSW1ZaE9TRk9vT05DOGt0amhwQQ?oc=5)
+
+2026-12-27
+
+Fonte: [Associated Medias](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTG9Ld203bHJob0hxcmhzUTczbkFRNDJLWGxPdDlmaURTcno4QU5jTk5hclpYdE9uQldmdVNUR19GbndvY01lQlZ2MmZNVFlCNlBja3VUM3RRVzJ6UDBTZ1lhZzRMNk5rN3Y0WXJMb3FDMUF6eU1hTVpkWEFLQWFBSHE1RHI5MUhlOWlWUGNoaklWTzRDNExjWXhNNkptdW9EbGVkUUV0V2lFR2VWNG5CZzNJbW1jOE8zbmdPSW1ZaE9TRk9vT05DOGt0amhwQQ?oc=5)
+
+---
+
+### [Francesco Vairano ricoverato per emorragia cerebrale, la voce di Severus Piton in Harry Potter](https://news.google.com/rss/articles/CBMisgFBVV95cUxQX3hNT1RyRVFXVjF6bnNURGp4ZGx6RUpvR3BKTGZweUtxSmY1eDI0M2dlX3Z1VXlLM0xCbThKSHhGSXJjbTdlS2NsTUhSVjZ4N1Z1NzJuTld1dlNkRl9mUWlTMHpJT1ZLQkhhQ2xLRm11bW5aRF84QXFIT211UHlGd1B0OExEc2htV2FHNXJETUFOYzZpOGdGZ093ZURZQ0d1aVAyT3pzN05SZW9lNU9QS3dR?oc=5)
+
+2026-12-27
+
+Fonte: [bigodino.it](https://news.google.com/rss/articles/CBMisgFBVV95cUxQX3hNT1RyRVFXVjF6bnNURGp4ZGx6RUpvR3BKTGZweUtxSmY1eDI0M2dlX3Z1VXlLM0xCbThKSHhGSXJjbTdlS2NsTUhSVjZ4N1Z1NzJuTld1dlNkRl9mUWlTMHpJT1ZLQkhhQ2xLRm11bW5aRF84QXFIT211UHlGd1B0OExEc2htV2FHNXJETUFOYzZpOGdGZ093ZURZQ0d1aVAyT3pzN05SZW9lNU9QS3dR?oc=5) · [Fanpage](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSzVYQm9UdVl4WEhhVWFQYy1Pa1kxdEQ4Q2xIaEwtRTNSQ2FaUjNyV0h0UW85ZFpFOXk1OXB3VEhXUGZubEJqZUtZUkJkNDNyNnpQR0VENnpFMWoxWU1uZ2Rja1VHdDB6VFhHSnBXT1hUZ3B1OEhQSnJJcm96RFJMMTR3a2pLR1JWV29pQVJ2Q2YyemtldHJyMWZ0N0ZuN2VwUmttMkJ0NVlkZzM5YXgtYk00bWE0OTJpYmpwc3Z5YndMdENWblMyNU5uNml5MTktakdPYUZpUDdPTHVma3lJclRKMA?oc=5)
+
+---
+
+### [Francesco Vairano ricoverato a Napoli per emorragia cerebrale, è la voce di Piton in 'Harry Potter' e Gollum ne 'Il Signore degli Anelli' - Eventi e News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWjJ4Ql9odS1vcFVwdU5KSXVvOVFLSXdMR05PTHMzRVlmMjVNdWF2aktJb1JCSW14YmdLVEpiVFFwM3RLRUpXZzdTQ0ExaXhNenllanVucGRwZHprcXBhcnZRVlJvbjdoam1SZHNjMDRVV3k1aV9rYUsyOEluU3NFalBUM2EwZ1ctUzdOM2E4WFVSQlRGb3FYSDFudFVyNUc5WjZIUmc4U0lGVFhLbkV4T0Q1Vk5EVG1KRXU1VmppZDZBY2ZVNzNDbHJDTlI1WVhDNjhRd2xfYVNzNHhOYzZscmxnYlc1ZUFNYTVmcA?oc=5)
+
+2026-12-27
+
+Fonte: [Eventi e News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWjJ4Ql9odS1vcFVwdU5KSXVvOVFLSXdMR05PTHMzRVlmMjVNdWF2aktJb1JCSW14YmdLVEpiVFFwM3RLRUpXZzdTQ0ExaXhNenllanVucGRwZHprcXBhcnZRVlJvbjdoam1SZHNjMDRVV3k1aV9rYUsyOEluU3NFalBUM2EwZ1ctUzdOM2E4WFVSQlRGb3FYSDFudFVyNUc5WjZIUmc4U0lGVFhLbkV4T0Q1Vk5EVG1KRXU1VmppZDZBY2ZVNzNDbHJDTlI1WVhDNjhRd2xfYVNzNHhOYzZscmxnYlc1ZUFNYTVmcA?oc=5)
+
+---
+
+### [Napoli: Francesco Vairano, voce italiana di Severus Piton e Gollum ricoverato per un'emorragia cerebrale - La Bussola TV](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWnBXVUl0WmlUdkpybHBaakhmR211YXNPLVdHUDFlQUxxb2xYVW41RHEwQi11azdPcTJ1RHJtMjBPOXhjZ1VpTEVJbEYycnFrMk5pQ2xqdzE5cEVONldtWWNvTEd3OWhPTzYycENKcUlUSTdsRDY3cTl5aGRpSkJBNW5UQzFWaEJtWHJuck43c2o1MnlsbTVsQ0Z4ZGl2aHNSVkgwSEowNmVwMlgtalg4S3p4dTZpYnUza2hPNXVLb1JTMURtLWR6TU1kMnJjLUVuQkNNbS1UU2NLQQ?oc=5)
+
+2026-12-27
+
+Fonte: [La Bussola TV](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWnBXVUl0WmlUdkpybHBaakhmR211YXNPLVdHUDFlQUxxb2xYVW41RHEwQi11azdPcTJ1RHJtMjBPOXhjZ1VpTEVJbEYycnFrMk5pQ2xqdzE5cEVONldtWWNvTEd3OWhPTzYycENKcUlUSTdsRDY3cTl5aGRpSkJBNW5UQzFWaEJtWHJuck43c2o1MnlsbTVsQ0Z4ZGl2aHNSVkgwSEowNmVwMlgtalg4S3p4dTZpYnUza2hPNXVLb1JTMURtLWR6TU1kMnJjLUVuQkNNbS1UU2NLQQ?oc=5)
+
+---
+
+### [Francesco Vairano in miglioramento dopo il ricovero per emorragia cerebrale - Blasting News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT2xtdmxtV3hxMk5zZi11LVBkS3Y5QmxMWHVJNHllbGl1dWlWd1hqdE1saGRtR2Y3elBYdm5sclkyWkV0Rk1pQTZhM2FOaERZM1Nma0Y5M3QzcHlOZmhzYldFSlg5c0k5OGxRbXpyUTNZb1VoVXpMLXZCc3FWUEFnN0k0X3dMWTJvY1JpeUpLWU0tSWIybDI5b2ZEYnBPWVhnblNSS01oOFBIal9IeXdDT2pxYWtybkJXMi05cW41MmRpOFRFMi1OUnI3Q2RPNkhSTjlMSFJsS2VnM3A0Nnc?oc=5)
+
+2026-12-27
+
+Fonte: [Blasting News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT2xtdmxtV3hxMk5zZi11LVBkS3Y5QmxMWHVJNHllbGl1dWlWd1hqdE1saGRtR2Y3elBYdm5sclkyWkV0Rk1pQTZhM2FOaERZM1Nma0Y5M3QzcHlOZmhzYldFSlg5c0k5OGxRbXpyUTNZb1VoVXpMLXZCc3FWUEFnN0k0X3dMWTJvY1JpeUpLWU0tSWIybDI5b2ZEYnBPWVhnblNSS01oOFBIal9IeXdDT2pxYWtybkJXMi05cW41MmRpOFRFMi1OUnI3Q2RPNkhSTjlMSFJsS2VnM3A0Nnc?oc=5)
+
+---
+
+### [Francesco Vairano ricoverato per emorragia cerebrale, noto per Harry Potter e Gollum](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaHZIN2RhNndHZEhxOS1rLUhqR2huTHNucXdUM2hRR1hmcEZkeVFVV0VUVUd5Q3NSWm8xVjIwSDMwWkxDRUdnZkFldUp5T0ljRHpVOWlJUzdMWHFXLW1ucy1oTU9oN3pyN0hURDZoQmpneUtnRWNSZTJQVThiZU1RZXNzeXlSUXE1Q2tZcHFseE9qV19ISlBGa3R2bzdhVlBtZTdhMG5XTDZZZw?oc=5)
+
+2026-12-27
+
+Fonte: [V-news.it](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaHZIN2RhNndHZEhxOS1rLUhqR2huTHNucXdUM2hRR1hmcEZkeVFVV0VUVUd5Q3NSWm8xVjIwSDMwWkxDRUdnZkFldUp5T0ljRHpVOWlJUzdMWHFXLW1ucy1oTU9oN3pyN0hURDZoQmpneUtnRWNSZTJQVThiZU1RZXNzeXlSUXE1Q2tZcHFseE9qV19ISlBGa3R2bzdhVlBtZTdhMG5XTDZZZw?oc=5)
+
+---
+
+### [Francesco Vairano ricoverato a Napoli per emorragia cerebrale: è in miglioramento](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSzZ5RFJEVm42eHNBUTQ0cHlMcXZEV04tcUx1cS1YYkc0WmJKRWpWLUFvREhRNXh4MTd2NUQ5cWFmX09ZQ3dKTGtjdjJ0THZhQmFtSER4NDdPWWczZUtsYk1CZjlsUGU4djN5YkxLU3hDRGF1R3BPMGJtU0piR1pyVzRZSHNIVlNERkV5SkJkNWl3T2xQYUpN?oc=5)
+
+2026-12-27
+
+Fonte: [bigodino.it](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSzZ5RFJEVm42eHNBUTQ0cHlMcXZEV04tcUx1cS1YYkc0WmJKRWpWLUFvREhRNXh4MTd2NUQ5cWFmX09ZQ3dKTGtjdjJ0THZhQmFtSER4NDdPWWczZUtsYk1CZjlsUGU4djN5YkxLU3hDRGF1R3BPMGJtU0piR1pyVzRZSHNIVlNERkV5SkJkNWl3T2xQYUpN?oc=5) · [Notizie.it](https://news.google.com/rss/articles/CBMijgFBVV95cUxOXy12WWUtY05zeXFobWZhQ0J3cGkxeXdMdXhONXBVZDdBUTlSVnYwQy0xYXhPS3ZyNjNRd0NQZXZaUm9oQU43RkpOY2UxNjJnaUJ5X0hSOWdSR0pDNjhxMmNtZENnOGJiTjdfUTNqTWZ0SkZiN0tTQjduSTZWZ2F5V1U3NmhuMVZJNW91MHdR?oc=5)
+
+---
 
 ### [Ospedale di Potenza. Donato il fegato di un paziente morto per emorragia cerebrale, salverà un'altra vita](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcHFLQ1BKb3UyY1Fwc0labzRNWm5XVThtS3RQMEpxa1ZTc3VHNDlIcTZXcUgxdy1OUDdlZm5JenBtNEthOFRQajJXbjNFcjFLV04xWDdFeTR2TWFnbGY0bS11YWpJeFdZZnJZekplN3h4ZDM0N3h4V19sc0FrUmVZSDJSZzdJUFdleEN1cDVQNVFoN2xxYktwTV9jWm5pamdqMEVaazhyZGl1ckdJUW9ld0VEdTFoMmlPVllYXzdud0VJbDlPVlE?oc=5)
 

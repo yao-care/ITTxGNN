@@ -179,6 +179,16 @@ Fonte: [Vanity Fair Italia](https://news.google.com/rss/articles/CBMi_wFBVV95cUx
 
 ---
 
+### [Prevenzione del cancro attraverso lo stile di vita](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RLS1OdTRDMl9uWDh1TzZpQ1BHTTNCUUp2LS1zYnhTSW9wa0V6elV6N3F4Rjg1N25wZ0txaDhhYTJmbmJlWUdPZXNPWmtBdXk2YU9UR2JtZEh0YWpSckxCTkRCOHNoYWJTSWc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RLS1OdTRDMl9uWDh1TzZpQ1BHTTNCUUp2LS1zYnhTSW9wa0V6elV6N3F4Rjg1N25wZ0txaDhhYTJmbmJlWUdPZXNPWmtBdXk2YU9UR2JtZEh0YWpSckxCTkRCOHNoYWJTSWc?oc=5)
+
+---
+
 ### [Tumore dell'endometrio, il segnale che molte donne faticano a riconoscere](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHZUcXJmN24tYzk2SXZreUVHN3hQcm13bjBvam5hS2VJaEdMUGhhWDJWbWRORmpEMHV5eEg3Y2NHaVRtNUgzMElfaFJaMGhLdDNubEpnNFZlVUMxNUNtTG4zODdiVDcxNTByTkhmNWdqUG03dnY5ZzBxNWlwSXVNQVNXSS1PWFhQeWIzdWVIZFAzai1yLVgyZWNmUVllZ3RGV08zWGJoZ2pvNjF1R1JiYy1PWmRBYnNxUEE4ei0zekdRUFlYeG9STkFnN0Q?oc=5)
 
 2026-12-25 <span class="news-indication-tag">tumore</span>
@@ -526,16 +536,6 @@ Fonte: [AnconaToday](https://news.google.com/rss/articles/CBMifEFVX3lxTFBSRnlBYU
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
 
 Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaUd2WS10eVJBVlQtN2JvNktWdFlrd2pvaFgzRG5fREM2dWlqLWhHalJqN2RWTElPeHZhbGd2Yzc5UGNGTWE5c2FzUkNPMDBkY2JlNllhY200SEcya2VHQ0pXS0ZCUjh2SU1tRmFOanRIU01DUE5mREZ2Y2RiUFduMktuUmk0S0RyaVZWcXg4X2EwdUJmZTJHbU5RMTQxZWJRV1VNVUh5bkNoV3JpUFZIUURYNzZtdmVhWVZlbzE4Z0xfYU5aRmw3bDFOZnFKUk9ud1c0U1BEUlJVcngzNWlSZ2FwUVAtaE0xbVpKSVVSVWZUOUd6RXpoatIB9wFBVV95cUxPaFFwVW1HVEZ1S1FmZVdScnlTbndJVl9iMHd6VXI1cWJpd1haRF9MWDZaNG5jNVBWQUhVV0RLOTVKTmZBVVUtcWgxcUFmZ1QtbXRPTEYzS3dpTUpHcGhhcmswOXhjVTJnZ0xUNFR2cVBoWEVvT2lkQmdCUHpUVXR0bzYtdF9yamFQNlVWMUJ0T3RyNEYzVDFYcExzTGRHUFlla1hIb2hseVA1SmFPX3RhTERrYzFkT2QyanB1ZUI5RVlMNGJ2ZlRHaUt4RDBTVTJEWllYbnlReE1WVlFkVUtrM0dybi1TbXl5Qld5MzNpaXZuQVRWYmtF?oc=5)
-
----
-
-### [Tumore del seno triplo negativo avanzato, positivi i risultati degli studi Ascent-03 e Ascent-04 - LO_SPECIALE »](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRzd4NkF4djRoTGwtcUt5blAza2Q2dWlrb241RWxwQlpPWVJyd2JXMVpPWVhGY2lGcjFhQmZxWXpaalZXWlBWWndiZjhtNWNobDR4M3VxR0dhcWh6RFZtdU9NYXVXWVgtZlJRdkNyMzQtWVNuNTRZckgyRk1lRUpTNDB4OC05cjlEMUVtY1NVNXdIUG9qSmVyOHE0ajdsTG9yNzZCWVRybHphZ0xyZjJJb2tFcDV4TmZnNzRhTkJfNmVHdHZTdTFObWlFYWJLQVpEeEREcUI0OUk?oc=5)
-
-2026-12-23 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [LO_SPECIALE »](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRzd4NkF4djRoTGwtcUt5blAza2Q2dWlrb241RWxwQlpPWVJyd2JXMVpPWVhGY2lGcjFhQmZxWXpaalZXWlBWWndiZjhtNWNobDR4M3VxR0dhcWh6RFZtdU9NYXVXWVgtZlJRdkNyMzQtWVNuNTRZckgyRk1lRUpTNDB4OC05cjlEMUVtY1NVNXdIUG9qSmVyOHE0ajdsTG9yNzZCWVRybHphZ0xyZjJJb2tFcDV4TmZnNzRhTkJfNmVHdHZTdTFObWlFYWJLQVpEeEREcUI0OUk?oc=5) · [vetrina tv](https://news.google.com/rss/articles/CBMivgFBVV95cUxNS1lfZHY2SFZYZV93NHNoX1Ytdjh1STI1X0h1NVdLNGtkZlJJRUJaODN2T2pQbUpLX0I1LXkxcktYTFpUMUw5blRFNXVEUWxqbjZMUXVEUWd6UWtnYVZvSUlzNHliSk5sTmEzSG04b3FWbF91NE1rcFRLVTRlWk9WUWtOWEtYY2llQlo1V3VCVVlzbWhiNUE0NE80el9ra0cwb1Z3cFRnN2h1cW92NlpOWk1pQ0JDTUZqSzFob09n?oc=5) · [Quotidiano di Foggia](https://news.google.com/rss/articles/CBMixAFBVV95cUxQdW5XSG8yT1BKM0JBdktYNmVPREYxWnAybWlVejNsX19tdnJEcDFVa21acUtqVXh4ZUdqSVhhV1JaMWNjUllwczJrRjF1M2JGY1BWSFJHX0JCTHVRYXhZdlF5R3pJMmJ5MFRLZTJxTnE4UWMxMF94Q1lRUjhWOEF6Tk9Mazh2Yy1IMWpaVy10N1U3Q3VCemdKNHVwb2dkVzIyTW4tWHkyaTctbGFxa2NNNnR4SGgxaXZVc0R5b2piaDhEQUxE?oc=5) · [Il Giorno](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU1lGaTM0ZGdHSnFWQW1jWWlnVDdoWWVQX251UnNRQ1dXNHROQVNyMkpfTkJwc0RsSWJXQlBVdUtmb1ItVzd4TWt0WXdBZzVxcGUzU3lrVjJOUEQyUVpmOUN3X1hYeHd3Q2hLMUNmSDlZUXlNZlRrOXJOU0NhN0FpNzJWY25hTG5pVlUyNkZZdzk0X0FCc1lqR1oxd20zb1Z6cFh0enNTdHdrRUd5V2FMaHlhR0tGMk9uZnpDamVCNTMzb1IzeDE4bDRVdDJyal9GNTIzX2J3?oc=5) · [Adnkronos](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWHNlU0NiVTAwRUZKQW5zdEh4RlU2Mm92aDZhYW9Pbm84aG10dV9pSUFRVURFWF9SbG5BUTZleFlRUXlCVl8yaXNFalFLMk13VnNKWGd2VTFlMVNqY1M5WllObWdDNXpnZzdTbGVkZzBYcUd5MU0xZ1NCRjhVMktUUC0yNS1WLXdHeTdlX2N0WmJPdl9MbHBLeHZnUVVuN2t5aUpKb0VQa1ZEcjROWjBsYzdOQVBFUk4wM1dHY3RRSmtVVFRBWXEtM1lKZkt3Wk5SZ2JzUmNyRlNsT3M2OENxMmtiRjVFQQ?oc=5)
 
 ---
 

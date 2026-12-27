@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Rotigotina?">
-<strong>Rotigotina</strong> conta attualmente <strong>48 notizie</strong> e 10 indicazioni previste.
+<strong>Rotigotina</strong> conta attualmente <strong>47 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Rotigotina con le ul
 <p><a href="{{ '/drugs/rotigotina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (48)
+## Notizie correlate (47)
 
 ### [ADHD, la Sicilia stanzia oltre 3 milioni di euro: fondi per assistenza e formazione degli insegnanti - Orizzonte Scuola Notizie](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRHBwa1FWay1qb1RWb2pxZ2hUczg0azQ3Y24wcGNka0lBV3F1ZEtrWVhPT0wtZWxlTzlZbktYdUpwaTgtNUFYc0lfbDRnQk5XUmExNzZFX1BZODR0bUlvMmFpQUVSWTFRQTlkSUFLMDhTUXFSZHBweV9aS3dfRm9tOGpSa1RvdUJESm9tb3o3MGRJcGladDdhbzk2cEFuRGtLZGRXMVhYQ09JaFVCbndBMjZGcm10ZjAybXl2dHZnVzV0Sm1vX21ZTkJB?oc=5)
 
@@ -511,16 +511,6 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi0AFBVV95cUx
 <span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
 
 Fonte: [La Nazione](https://news.google.com/rss/articles/CBMigAFBVV95cUxPS3lBLXc5R2tzSHhybVlWRTlxeTlPRkdJSlZjb0ZTb3VqZGFpTEYyUDFvOGpYY0pWQ3R4Z0lVVWdMYUpRdWViWHdpalF6bmtkczc5bFFYcHNyMXZuVGFMWlAzTEVWRUZtN3pVRkJtR2tXNTJNVHA1RHJaWnNXRllOUw?oc=5)
-
----
-
-### [Tyson Fury racconta la battaglia con i suoi demoni in un doc Netflix. La moglie parla di schizofrenia, poi deve ritrattare](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVWZTY0g4ZUt3Vk1zQXg5VExabGc1OUo1eEc4WWU1U3E1ZHBsc3ByRDh1dTRhSklyYm5OdkIwVHg3VkNMVUNxaVYxTmdDT0JROUxhdGcycEtQbG9hekM1RnVHMGxrbHZtWDVPRzdiVW5vRk1lNTk0Qll2N0RKcHNpSXlmZlNyYlNYeVFuR0ltelAwazFLamk2R0RudU5tWXQ2Vjg5SndFQVdRaGxaU0lVVnl1ZW43RzZlb2RmR3l4VGhNLW5oZ0VjNVdKWi03MlBJaHhMS2tzVjBvYURLU1BqT1FWQ0RMN3drVzBVbUZn0gH0AUFVX3lxTE44Z3dPdXRkYUVmVjUwZUlicDJsYzI1Ty1jVHRXNDBGUXVCQmp3SDVYR19BQ0NBNVlhVExxSjJRQzhpcmdZZWM3TTk4X2JtejFwazRpVWxoYUtHZlpxNHNuUjZKOEJJQXlSZTRrbmRkNUVfV01SWFNuYnp4OUdmZXU1d1RvM1ZPbkpBMGwtTU1YRlZWVmR4QlZBUDVVN1IwZmNoTFlXNGUyb2dGWmsyNXhJM1MxTEY4amlUeUFKQnNmQXFmZHdZQ3BGMk5TbWZBSXZaVFhSdWJwMm9iMzc3NGZnSURfM1RMTzd0LW5aMDJhZWxhVG8?oc=5)
-
-2026-11-27 <span class="news-indication-tag">schizofrenia</span>
-
-<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
-
-Fonte: [Virgilio](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVWZTY0g4ZUt3Vk1zQXg5VExabGc1OUo1eEc4WWU1U3E1ZHBsc3ByRDh1dTRhSklyYm5OdkIwVHg3VkNMVUNxaVYxTmdDT0JROUxhdGcycEtQbG9hekM1RnVHMGxrbHZtWDVPRzdiVW5vRk1lNTk0Qll2N0RKcHNpSXlmZlNyYlNYeVFuR0ltelAwazFLamk2R0RudU5tWXQ2Vjg5SndFQVdRaGxaU0lVVnl1ZW43RzZlb2RmR3l4VGhNLW5oZ0VjNVdKWi03MlBJaHhMS2tzVjBvYURLU1BqT1FWQ0RMN3drVzBVbUZn0gH0AUFVX3lxTE44Z3dPdXRkYUVmVjUwZUlicDJsYzI1Ty1jVHRXNDBGUXVCQmp3SDVYR19BQ0NBNVlhVExxSjJRQzhpcmdZZWM3TTk4X2JtejFwazRpVWxoYUtHZlpxNHNuUjZKOEJJQXlSZTRrbmRkNUVfV01SWFNuYnp4OUdmZXU1d1RvM1ZPbkpBMGwtTU1YRlZWVmR4QlZBUDVVN1IwZmNoTFlXNGUyb2dGWmsyNXhJM1MxTEY4amlUeUFKQnNmQXFmZHdZQ3BGMk5TbWZBSXZaVFhSdWJwMm9iMzc3NGZnSURfM1RMTzd0LW5aMDJhZWxhVG8?oc=5)
 
 ---
 

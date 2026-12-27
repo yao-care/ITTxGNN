@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su salmonella (salmonellosis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su salmonella (salmonellosis). 33 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su salmonella (salmonellosis). 32 notizie, 3 farmaci correlati."
 permalink: /news/salmonellosis/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>33 notizie</strong> e 3 farmaci correlati.
+<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>32 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «salmonella�
 </ul>
 </div>
 
-## Notizie correlate (33)
+## Notizie correlate (32)
 
 ### [Salmonella negli allevamenti di un fornitore di McDonald’s e KFC: l’inchiesta](https://news.google.com/rss/articles/CBMimwFBVV95cUxOelI3aUF3THJ5LU13QXlCYjlZdzg3M2JMUENKai1RMFhuWXpVR1dSQlN5WFZwcHF2V0ctZ2h2Zld6dDZVZDIwU1RiTHdVSHhtWVB2V3MzbTJSeERQVnVHT1gxMFY5cXVtVlI3N0NrenV5STJka2tpU3ZibXFBb3FTSk9DZXVOV3QxZ1l1Tk4wdFUzSmFzUzBUblRGSQ?oc=5)
 
@@ -287,14 +287,6 @@ Fonte: [La Gazzetta di San Severo](https://news.google.com/rss/articles/CBMi1wFB
 2026-11-28
 
 Fonte: [Demócrata](https://news.google.com/rss/articles/CBMirwFBVV95cUxNT193YldLcENIUlJrYW1sQkpsYWhONE1qQUJzaFBXOXl2dnhDWXVKM0dUYU1VdEg4MjdNZ0R5RUZ4ZDlKdmtlMGwzN2xmZHFjc09fdjRUT2lMc3gxeWJ0M2FtS25uLVJIUUp1R1E0TUNwNDRsaUU0c3p0MTg3WXlKVDVhc0hJcUU1b2lpZC1YRXRkV3pVT3B2YkZCaU1wZUFwMXZ3YnZ1QW1TNlpzNW400gG0AUFVX3lxTE9Gb1pFVGlnNW1LQ0M3UHhzWmtLZXpXeV9mZGRPaTNqTkJjOWhtTDgwZ0xPamtXQjFHRW1OVmJlRW9ua3VpUnpqZWJ4YUFaOHV0UGc2eGZNekZNR3FON0xlZHkySUNHV3AzMUZ3ai0xc01JNHRnMldWcVRndkxJY1hvLU1EeWthV1U3Z3RSMUtScHBoWHZBT1pYanM4eUY0QjlUWldHWjdnbEFNeGxITnVINnVzdw?oc=5)
-
----
-
-### [Formaggio Iperal richiamato per salmonella: i lotti da non consumare - Eventi e News](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVFdxQVhWWGlSWmh1T1BLSVY3VGVwQl9JRk1tbnJ2VVZ0Z25SNnVVRW5YeVhBb3R0TEVfS3NCXzhKaGlMOUhHQXlVTzBOSW95MUk5T28ySVNzM2pqOUl1Zl9LV0JMelNxMnItTGEyQUVBa2lZZ0dMLV8zQzVqeXNsVHpaMlFjbmc?oc=5)
-
-2026-11-27
-
-Fonte: [Eventi e News](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVFdxQVhWWGlSWmh1T1BLSVY3VGVwQl9JRk1tbnJ2VVZ0Z25SNnVVRW5YeVhBb3R0TEVfS3NCXzhKaGlMOUhHQXlVTzBOSW95MUk5T28ySVNzM2pqOUl1Zl9LV0JMelNxMnItTGEyQUVBa2lZZ0dMLV8zQzVqeXNsVHpaMlFjbmc?oc=5)
 
 ---
 

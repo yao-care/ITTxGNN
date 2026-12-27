@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Entecavir. 9 indicazioni previste."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Entecavir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Entecavir?">
-<strong>Entecavir</strong> conta attualmente <strong>5 notizie</strong> e 9 indicazioni previste.
+<strong>Entecavir</strong> conta attualmente <strong>6 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Entecavir con le ult
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (6)
+
+### [Sassari, prorogato al 2028 il progetto per lo screening dell’epatite C - Sassari Oggi](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdE82M3B3VTF5NGVXMUh1M3RFOFBOdlBBbDhvaVItSGFFcVM5MlBKZWJ2OXMzRTNCRy02VWNoMm1VUk03ZjN0cTREc25LVkRfZXR2U21pX3EzZXNnTDg3bElUX2NRNnNLZkJ5ZFVibmgtd0l6T3l3Ul9EYmhxMVRSYXpFTGFxejFNSk91NEY5a2JlWkhlbVdLTw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">epatite C</span>
+
+<span class="news-basis">Collegamento: “epatite C” → indicazione prevista «hepatitis C virus infection» (L5)</span>
+
+Fonte: [Sassari Oggi](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdE82M3B3VTF5NGVXMUh1M3RFOFBOdlBBbDhvaVItSGFFcVM5MlBKZWJ2OXMzRTNCRy02VWNoMm1VUk03ZjN0cTREc25LVkRfZXR2U21pX3EzZXNnTDg3bElUX2NRNnNLZkJ5ZFVibmgtd0l6T3l3Ul9EYmhxMVRSYXpFTGFxejFNSk91NEY5a2JlWkhlbVdLTw?oc=5)
+
+---
 
 ### [Strisce reattive per anticorpi anti-epatite C: domanda in crescita fino al 2035 con l’estensione dei programmi di screening](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZFRqSEpMZ2p5amZKQ3QxSkFiUENpMnZGZnlhTWNocFNIRFJuX1ctWFJRQjhjdGVxOWh6QnY3WGl6QXRncHQ4WGJKU0RVMll2VVVYSzJ1eUl0TEs5WGVGU0RDek5VdVB4MzBFeEZ3OEk1RTI2bVdheXpITS1QODZLMkxqLU5pdE0ydmdEQzdER0Z0eUNWVlRxMFZaZXZzT2FYUTNWeGNuTU9wbDFZbE4wLWdrTzJLQ0RrRVpkNE91TS1RaURiQXotbF9uRVVmd0hVblB5eUVtN0ozQQ?oc=5)
 

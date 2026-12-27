@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su schizofrenia (schizophrenia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su schizofrenia (schizophrenia). 12 notizie, 12 farmaci correlati."
+description: "Notizie sulla salute su schizofrenia (schizophrenia). 11 notizie, 12 farmaci correlati."
 permalink: /news/schizophrenia/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano schizofrenia (schizophrenia)?">
-<strong>schizofrenia (schizophrenia)</strong> conta attualmente <strong>12 notizie</strong> e 12 farmaci correlati.
+<strong>schizofrenia (schizophrenia)</strong> conta attualmente <strong>11 notizie</strong> e 12 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -48,7 +48,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «schizofreni
 </ul>
 </div>
 
-## Notizie correlate (12)
+## Notizie correlate (11)
 
 ### [Brown, campione Nba nei Lakers di Kobe, in preda alla schizofrenia. L'ex moglie: "Rintracciatelo, va aiutato" - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZDRFZjFPRTdsOVBUWjJvcnpJNXJFTHVMR2Fma2xteERTdlNRRE1WUk4wa192SW5ZeUdScFhibWVSTmxjdzVoZ1NSWjZDcTBqOXllR3JwNDdFNlVUMGRyeUNicDBSWlFhUE5oTkRTWGtzQnlPLWk1WlEzdDlfWjVfclV2dHU2SnYyVF91aWhTMVlKVEFjcUHSAZsBQVVfeXFMTTRGZmpMRzRQVzZKU0tDV2hwdlFrTnR1WmJReHU2dHU3cks2REM3cG9GMFd6R0N4WUJTSW1ITkgyQ1BDV0dOczhOb0tmelAxeTlGdWhTdGpZb0Q0dXJDLXpTT2dzUzdlcmROU2VfdlA0aTFTam42VlpPN3R5clZrSE50TEh5aHZ4QXFGbDdUV1RWQTVFY0Z6UDY1VG8?oc=5)
 
@@ -135,14 +135,6 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi0AFBVV95cUx
 2026-11-28
 
 Fonte: [La Nazione](https://news.google.com/rss/articles/CBMigAFBVV95cUxPS3lBLXc5R2tzSHhybVlWRTlxeTlPRkdJSlZjb0ZTb3VqZGFpTEYyUDFvOGpYY0pWQ3R4Z0lVVWdMYUpRdWViWHdpalF6bmtkczc5bFFYcHNyMXZuVGFMWlAzTEVWRUZtN3pVRkJtR2tXNTJNVHA1RHJaWnNXRllOUw?oc=5)
-
----
-
-### [Tyson Fury racconta la battaglia con i suoi demoni in un doc Netflix. La moglie parla di schizofrenia, poi deve ritrattare](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVWZTY0g4ZUt3Vk1zQXg5VExabGc1OUo1eEc4WWU1U3E1ZHBsc3ByRDh1dTRhSklyYm5OdkIwVHg3VkNMVUNxaVYxTmdDT0JROUxhdGcycEtQbG9hekM1RnVHMGxrbHZtWDVPRzdiVW5vRk1lNTk0Qll2N0RKcHNpSXlmZlNyYlNYeVFuR0ltelAwazFLamk2R0RudU5tWXQ2Vjg5SndFQVdRaGxaU0lVVnl1ZW43RzZlb2RmR3l4VGhNLW5oZ0VjNVdKWi03MlBJaHhMS2tzVjBvYURLU1BqT1FWQ0RMN3drVzBVbUZn0gH0AUFVX3lxTE44Z3dPdXRkYUVmVjUwZUlicDJsYzI1Ty1jVHRXNDBGUXVCQmp3SDVYR19BQ0NBNVlhVExxSjJRQzhpcmdZZWM3TTk4X2JtejFwazRpVWxoYUtHZlpxNHNuUjZKOEJJQXlSZTRrbmRkNUVfV01SWFNuYnp4OUdmZXU1d1RvM1ZPbkpBMGwtTU1YRlZWVmR4QlZBUDVVN1IwZmNoTFlXNGUyb2dGWmsyNXhJM1MxTEY4amlUeUFKQnNmQXFmZHdZQ3BGMk5TbWZBSXZaVFhSdWJwMm9iMzc3NGZnSURfM1RMTzd0LW5aMDJhZWxhVG8?oc=5)
-
-2026-11-27
-
-Fonte: [Virgilio](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVWZTY0g4ZUt3Vk1zQXg5VExabGc1OUo1eEc4WWU1U3E1ZHBsc3ByRDh1dTRhSklyYm5OdkIwVHg3VkNMVUNxaVYxTmdDT0JROUxhdGcycEtQbG9hekM1RnVHMGxrbHZtWDVPRzdiVW5vRk1lNTk0Qll2N0RKcHNpSXlmZlNyYlNYeVFuR0ltelAwazFLamk2R0RudU5tWXQ2Vjg5SndFQVdRaGxaU0lVVnl1ZW43RzZlb2RmR3l4VGhNLW5oZ0VjNVdKWi03MlBJaHhMS2tzVjBvYURLU1BqT1FWQ0RMN3drVzBVbUZn0gH0AUFVX3lxTE44Z3dPdXRkYUVmVjUwZUlicDJsYzI1Ty1jVHRXNDBGUXVCQmp3SDVYR19BQ0NBNVlhVExxSjJRQzhpcmdZZWM3TTk4X2JtejFwazRpVWxoYUtHZlpxNHNuUjZKOEJJQXlSZTRrbmRkNUVfV01SWFNuYnp4OUdmZXU1d1RvM1ZPbkpBMGwtTU1YRlZWVmR4QlZBUDVVN1IwZmNoTFlXNGUyb2dGWmsyNXhJM1MxTEY4amlUeUFKQnNmQXFmZHdZQ3BGMk5TbWZBSXZaVFhSdWJwMm9iMzc3NGZnSURfM1RMTzd0LW5aMDJhZWxhVG8?oc=5)
 
 ---
 
