@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Vildagliptin?">
-<strong>Vildagliptin</strong> conta attualmente <strong>46 notizie</strong> e 9 indicazioni previste.
+<strong>Vildagliptin</strong> conta attualmente <strong>47 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Vildagliptin con le 
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (46)
+## Notizie correlate (47)
+
+### [Gli spinaci d'acqua sono poveri di amido, quindi come dovrebbero consumarli le persone con diabete?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZWlmWjVSRV94bzZ5VEx6VHc0SGx1aGNkZUpaNnNXN2FZZkF0bFZzUWFYellhZmczVG9DTGVaeFlXMHlDM2tQcXYzN3Y0Ync4emlENVdfLUZSLVh4bjNNX1YzdHpiT3JoeC1aZ0Uwb2g0U2NJX0VsR1hHUndqeVQzZ19DV3o3Zkg4bkJ3?oc=5)
+
+2026-12-27 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZWlmWjVSRV94bzZ5VEx6VHc0SGx1aGNkZUpaNnNXN2FZZkF0bFZzUWFYellhZmczVG9DTGVaeFlXMHlDM2tQcXYzN3Y0Ync4emlENVdfLUZSLVh4bjNNX1YzdHpiT3JoeC1aZ0Uwb2g0U2NJX0VsR1hHUndqeVQzZ19DV3o3Zkg4bkJ3?oc=5)
+
+---
 
 ### [Malattie cardiovascolari e rischio di cancro: in 108.735 adulti il diabete aumenta ulteriormente il rischio](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWWtXcy1ibGhXdlM3QXZSenV6VDJlajlrT21vNVV4b1dRb0dxS0JXVy1sMVBhTzY1bllwNnNJUTZ1YVlFODBFU2s2XzBWVWVoX2dPRURlZVFPSGFqVmxTaW1BVTBLTmxQTThNYzNnLUlVSnpQXzdLakNiVlYzeThOMUVYcmJyM3dBRGxJ?oc=5)
 

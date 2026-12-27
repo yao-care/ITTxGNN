@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su ipertensione (hypertension)"
+title: "Notizie su pressione alta (hypertension)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su ipertensione (hypertension). 33 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su pressione alta (hypertension). 34 notizie, 1 farmaci correlati."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-27
 ---
 
-# Notizie su ipertensione (hypertension)
+# Notizie su pressione alta (hypertension)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano ipertensione (hypertension)?">
-<strong>ipertensione (hypertension)</strong> conta attualmente <strong>33 notizie</strong> e 1 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano pressione alta (hypertension)?">
+<strong>pressione alta (hypertension)</strong> conta attualmente <strong>34 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ipertensione» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «pressione alta» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ipertension
 </ul>
 </div>
 
-## Notizie correlate (33)
+## Notizie correlate (34)
+
+### [Pressione alta e integratori: quali evitare a colazione se prendi già la terapia](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTG9PVXVyRUdiQ0JKNlQ0UXBjamw2X3dKNUVhZHpGcmFzTVlOd29yWUk1dlAxZTUyeGIyZlV4X2JucGJWQzFxVmMzdFloLUM2cXVGcF9WdS0xSEExdzNGRXp0aVZqdFFxNzEybHd0VnZtNHVJMEx2Y3g1Z2J1aTNhYzJqSWsxU1k4TTlMLXBYRGlXMnhlNTQ1RWlMVTgyVVlRUVdYQWhaUUtLa1FSWk9SalBOVW1DUU40UFp3WEJaem9VOHk5clROU2Nzek55S2Jr?oc=5)
+
+2026-12-27
+
+Fonte: [My-personaltrainer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTG9PVXVyRUdiQ0JKNlQ0UXBjamw2X3dKNUVhZHpGcmFzTVlOd29yWUk1dlAxZTUyeGIyZlV4X2JucGJWQzFxVmMzdFloLUM2cXVGcF9WdS0xSEExdzNGRXp0aVZqdFFxNzEybHd0VnZtNHVJMEx2Y3g1Z2J1aTNhYzJqSWsxU1k4TTlMLXBYRGlXMnhlNTQ1RWlMVTgyVVlRUVdYQWhaUUtLa1FSWk9SalBOVW1DUU40UFp3WEJaem9VOHk5clROU2Nzek55S2Jr?oc=5)
+
+---
 
 ### [Ipertensione in gravidanza, rischio cardiovascolare aumenta dopo il parto - Corriere Nazionale](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdDB6YTRxbGFuc3U4ZFFWd0xDT2dKUC1renVseHZZOTZSb0tLNXlubnRueFduMllJTmd3d3pNSnBpNXRPM29SdWVHUl9hR1BkaFhTM0Rwc2ZqdTJOMUpuQ1FXaFJzdGlCTGc1OXlka2stZzdTVjFfaWtZYzFyOGlmLTM1Tzl0a0JpQVQ4NFRxNzNqNVRqMVRSQUFVeDFhd3JDTUdTMUJhZTFVTG1RVUtyYUJkQnR5QmRL?oc=5)
 

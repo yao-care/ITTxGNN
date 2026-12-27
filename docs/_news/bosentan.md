@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Bosentan?">
-<strong>Bosentan</strong> conta attualmente <strong>19 notizie</strong> e 8 indicazioni previste.
+<strong>Bosentan</strong> conta attualmente <strong>21 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Questa pagina combina le indicazioni previste dall’IA per Bosentan con le ulti
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (19)
+## Notizie correlate (21)
+
+### [Pensando che la sua gotta si fosse riacutizzata, l'uomo rimase sconvolto nello scoprire di avere la leucemia.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNSHJ5bjVMbHo4ZWpMa2VtTEVqMU5NT3l2dGJhVmlTWjgxMkZVcVBkbUFyQ3RkVHJNcGd0N3ZtRnpPVTQwWjJqQXJ0NENDR2V4UGFuUXBtelNxUC0zejFYWXpKTWI3WmVUeHk0N09KMDhfQlBHcXY1aFdiYkpyZWt6RGpKMURENHVPQS10UXM3YVc2TFk1dTZmR2xmcEYtOFU?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNSHJ5bjVMbHo4ZWpMa2VtTEVqMU5NT3l2dGJhVmlTWjgxMkZVcVBkbUFyQ3RkVHJNcGd0N3ZtRnpPVTQwWjJqQXJ0NENDR2V4UGFuUXBtelNxUC0zejFYWXpKTWI3WmVUeHk0N09KMDhfQlBHcXY1aFdiYkpyZWt6RGpKMURENHVPQS10UXM3YVc2TFk1dTZmR2xmcEYtOFU?oc=5)
+
+---
+
+### [Roberto Gotta: le grandi rivalità della NFL Streaming | DAZN IT](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVy02UjJfd1JkaUZtMkYwWlRtZGtUdlFUMXNDUHFUdnlDUlN3VzBDOF9kTUF0amRmTHhESllHVUVBeEwwSTlIa3l2S1RTcU5vNG4tMXk4UW8xaHJJclRqVHhLakZkY2NDZzlSVTdhdnNmWFZMbjVGdzdTZlIwVUFEX0hGaUxLc2MxSVVzdXQwTlVyR2piRkctd1pzdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
+
+Fonte: [DAZN](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVy02UjJfd1JkaUZtMkYwWlRtZGtUdlFUMXNDUHFUdnlDUlN3VzBDOF9kTUF0amRmTHhESllHVUVBeEwwSTlIa3l2S1RTcU5vNG4tMXk4UW8xaHJJclRqVHhLakZkY2NDZzlSVTdhdnNmWFZMbjVGdzdTZlIwVUFEX0hGaUxLc2MxSVVzdXQwTlVyR2piRkctd1pzdw?oc=5)
+
+---
+
+### [Roberto Gotta: dalle videocassette ai Super Bowl più memorabili, l’evoluzione della NFL Streaming | DAZN IT](https://news.google.com/rss/articles/CBMimAFBVV95cUxPMHo0Ty1tekgycm9wUGw1NkVSSUN3T09LblpIMk9pQUlYUGtEdkJTTXlxYk03YS1INGVkal9Sc2FQNzJtNXc3Vk5WLU1jNEN0TXgzR05BS2otc0ZPMkFYUHZXVVJQM1FJVGwtN1VYUmRGNVR4Qkx2NzJQb2lXdzNMbG1haVA2dmN4MVItc1R4SzQzdEpoempfdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Gotta</span>
+
+<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
+
+Fonte: [DAZN](https://news.google.com/rss/articles/CBMimAFBVV95cUxPMHo0Ty1tekgycm9wUGw1NkVSSUN3T09LblpIMk9pQUlYUGtEdkJTTXlxYk03YS1INGVkal9Sc2FQNzJtNXc3Vk5WLU1jNEN0TXgzR05BS2otc0ZPMkFYUHZXVVJQM1FJVGwtN1VYUmRGNVR4Qkx2NzJQb2lXdzNMbG1haVA2dmN4MVItc1R4SzQzdEpoempfdw?oc=5)
+
+---
 
 ### [Un piatto tipico del Tet (Capodanno lunare) può facilmente scatenare attacchi di gotta nelle persone che ne soffrono.](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjA5c3A1U2JBdU13RHYwLWhsYk12RlduN1pBTTJndDh2QTQ1Tmt4TXg3MVNDVmtQcWF4a0FDQVhnb3VBR0FUMjE3ZGpFc0JBNjdQQmhwdnYxcjZWN0RGS0MtTkF6SDRUX09STnc2WGx4RVYzWm40VU1TUkQ0a2tsc2FmNHh4VHNXN3d1M3o0SQ?oc=5)
 
@@ -49,16 +79,6 @@ Questa pagina combina le indicazioni previste dall’IA per Bosentan con le ulti
 <span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjA5c3A1U2JBdU13RHYwLWhsYk12RlduN1pBTTJndDh2QTQ1Tmt4TXg3MVNDVmtQcWF4a0FDQVhnb3VBR0FUMjE3ZGpFc0JBNjdQQmhwdnYxcjZWN0RGS0MtTkF6SDRUX09STnc2WGx4RVYzWm40VU1TUkQ0a2tsc2FmNHh4VHNXN3d1M3o0SQ?oc=5)
-
----
-
-### [Roberto Gotta: dalle videocassette ai Super Bowl più memorabili, l’evoluzione della NFL Streaming | DAZN IT](https://news.google.com/rss/articles/CBMimAFBVV95cUxPMHo0Ty1tekgycm9wUGw1NkVSSUN3T09LblpIMk9pQUlYUGtEdkJTTXlxYk03YS1INGVkal9Sc2FQNzJtNXc3Vk5WLU1jNEN0TXgzR05BS2otc0ZPMkFYUHZXVVJQM1FJVGwtN1VYUmRGNVR4Qkx2NzJQb2lXdzNMbG1haVA2dmN4MVItc1R4SzQzdEpoempfdw?oc=5)
-
-2026-12-26 <span class="news-indication-tag">Gotta</span>
-
-<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «Gotta (gout)» (L5)</span>
-
-Fonte: [DAZN](https://news.google.com/rss/articles/CBMimAFBVV95cUxPMHo0Ty1tekgycm9wUGw1NkVSSUN3T09LblpIMk9pQUlYUGtEdkJTTXlxYk03YS1INGVkal9Sc2FQNzJtNXc3Vk5WLU1jNEN0TXgzR05BS2otc0ZPMkFYUHZXVVJQM1FJVGwtN1VYUmRGNVR4Qkx2NzJQb2lXdzNMbG1haVA2dmN4MVItc1R4SzQzdEpoempfdw?oc=5)
 
 ---
 
