@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Rifabutin. 10 indicazioni previste."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Rifabutin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Rifabutin?">
-<strong>Rifabutin</strong> conta attualmente <strong>10 notizie</strong> e 10 indicazioni previste.
+<strong>Rifabutin</strong> conta attualmente <strong>11 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Rifabutin con le ult
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (10)
+## Notizie correlate (11)
+
+### [Scambiandola per una comune congiuntivite, il medico ha avvertito del rischio di ulcera corneale.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1E3eGxNNVVrWDZoOXFJS1hHV2ZPYjlXejFkUzJBRG9IZFBERXJUaXRiN3RRYW93OUhrbkQ2YzZVVzlEUTBKRE5FZkVHbXdWS0FzMUY4dGM3VVhXMU02UDBiVVNZRDdmT0lNYlM0cTRSdlRFSnM2Nmx2cnJ6aDMzTjQtZTZtb3liVG5jUG5ZNF9MRVh6WVhaRw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Congiuntivite</span>
+
+<span class="news-basis">Collegamento: “Congiuntivite” → indicazione prevista «Congiuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1E3eGxNNVVrWDZoOXFJS1hHV2ZPYjlXejFkUzJBRG9IZFBERXJUaXRiN3RRYW93OUhrbkQ2YzZVVzlEUTBKRE5FZkVHbXdWS0FzMUY4dGM3VVhXMU02UDBiVVNZRDdmT0lNYlM0cTRSdlRFSnM2Nmx2cnJ6aDMzTjQtZTZtb3liVG5jUG5ZNF9MRVh6WVhaRw?oc=5)
+
+---
 
 ### [Endocardite, perché le percentuali di mortalità cambiano quando si tiene conto del tumore e delle altre malattie](https://news.google.com/rss/articles/CBMigAJBVV95cUxQY0xQbTR1bXMzX0M4SnEtZlliblFvZXVuRHhsbm9tT0dkUld4S1B5eEtjUWlBaFd6UkdkS25jVlVjUXdsU1VENFF6Zk9CZ1ZxUHFpRU1LeTdCcU9JSUJZNGtTRzk5cTgtYkdrNDR3amhTTW04SHppa3dPeGUzSGVtLVFTNXl3YzV3VE5lYmxUZ3hNelNkTkozYmlDVHFVMWpWWUZ0eFFOX2FnZS1yelU4RFdGcUNWQ1ZwQkZzRUxTVEU2ejJxZkhjb0xQTThCZTlaaGQ0RkRoenMyNnJqZk55WTFHWGxRQmpMZ2dFemg3dTZ6dThSY2l3MXJlWmxYekpN?oc=5)
 

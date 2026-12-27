@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Congiuntivite (conjunctivitis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Congiuntivite (conjunctivitis). 5 notizie, 7 farmaci correlati."
+description: "Notizie sulla salute su Congiuntivite (conjunctivitis). 6 notizie, 7 farmaci correlati."
 permalink: /news/conjunctivitis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Congiuntivite (conjunctivitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Congiuntivite (conjunctivitis)?">
-<strong>Congiuntivite (conjunctivitis)</strong> conta attualmente <strong>5 notizie</strong> e 7 farmaci correlati.
+<strong>Congiuntivite (conjunctivitis)</strong> conta attualmente <strong>6 notizie</strong> e 7 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Congiuntivi
 </ul>
 </div>
 
-## Notizie correlate (5)
+## Notizie correlate (6)
+
+### [Scambiandola per una comune congiuntivite, il medico ha avvertito del rischio di ulcera corneale.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1E3eGxNNVVrWDZoOXFJS1hHV2ZPYjlXejFkUzJBRG9IZFBERXJUaXRiN3RRYW93OUhrbkQ2YzZVVzlEUTBKRE5FZkVHbXdWS0FzMUY4dGM3VVhXMU02UDBiVVNZRDdmT0lNYlM0cTRSdlRFSnM2Nmx2cnJ6aDMzTjQtZTZtb3liVG5jUG5ZNF9MRVh6WVhaRw?oc=5)
+
+2026-12-27
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1E3eGxNNVVrWDZoOXFJS1hHV2ZPYjlXejFkUzJBRG9IZFBERXJUaXRiN3RRYW93OUhrbkQ2YzZVVzlEUTBKRE5FZkVHbXdWS0FzMUY4dGM3VVhXMU02UDBiVVNZRDdmT0lNYlM0cTRSdlRFSnM2Nmx2cnJ6aDMzTjQtZTZtb3liVG5jUG5ZNF9MRVh6WVhaRw?oc=5)
+
+---
 
 ### [Simona Ventura risponde a D’Urso: Il mio occhio? Solo congiuntivite](https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3ZJUUpkdzVYTV9naklZUjRMazVPTmZ4TzNockpnNVpZT2l3TDBUR2lBRnY3ZEtWQUFWc1BNeEMzdGxrX2xRYXozTUJMREVobVdBS0VYZ3FZVzQzWE9ZU2RkMHNrX1NsZEhJaU9odGY4MnAySlhhQWJpZm16QXh4NlY3eVpRX1VkZjh5UE8tdEE?oc=5)
 

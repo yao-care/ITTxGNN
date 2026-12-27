@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Voxilaprevir. 10 indicazioni previste."
 permalink: /news/voxilaprevir/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Voxilaprevir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Voxilaprevir?">
-<strong>Voxilaprevir</strong> conta attualmente <strong>9 notizie</strong> e 10 indicazioni previste.
+<strong>Voxilaprevir</strong> conta attualmente <strong>10 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Voxilaprevir con le 
 <p><a href="{{ '/drugs/voxilaprevir/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (9)
+## Notizie correlate (10)
+
+### [Un antivirale già usato contro l’epatite B fa regredire l’ipertensione polmonare nei ratti - The Wom Healthy](https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2lPVHlncDc1UklzYWd6X280WGlNYzJsZnU2QTR0VjRTSkZMYi15VGRMZG8yLWZxQ3pEczYtVXNzOU1vV2plVXZFWkhQUUIyWWE1N2xSX3JtZVIxWGh4UjR6LXdDZ1pEcy1GUDdPTm54NmxRalMtZVR4ejRWdkNWeVJxT2FGWVdJcnUyUkRuUHg0MEdpS0w4VjF3XzFfYlVBTER1a2Y4bE8yX2pzS3I3eWptV09UbllJZ3ByRFY1T3ZHTjVk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span> <span class="news-indication-tag">epatite B</span>
+
+<span class="news-basis">Collegamento: “epatite B” → indicazione prevista «infezione da virus dell'epatite B (hepatitis B virus infection)» (L5)</span>
+
+Fonte: [The Wom Healthy](https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2lPVHlncDc1UklzYWd6X280WGlNYzJsZnU2QTR0VjRTSkZMYi15VGRMZG8yLWZxQ3pEczYtVXNzOU1vV2plVXZFWkhQUUIyWWE1N2xSX3JtZVIxWGh4UjR6LXdDZ1pEcy1GUDdPTm54NmxRalMtZVR4ejRWdkNWeVJxT2FGWVdJcnUyUkRuUHg0MEdpS0w4VjF3XzFfYlVBTER1a2Y4bE8yX2pzS3I3eWptV09UbllJZ3ByRFY1T3ZHTjVk?oc=5)
+
+---
 
 ### [Tieni sotto controllo l'epatite B prima che sia troppo tardi.](https://news.google.com/rss/articles/CBMic0FVX3lxTE44VFhFR1FUUVJFRFRJeExDemNmSWlJazJnWGxTWEkxUjlWWnBXQ05CMFdtLWU5T24yRk9Ga1JiWUpvdE4yTy1XbFdZWTBnQ0NicHcybjJRRVhENWpreEIyeU52SzR5WDA2ZXpvemdfSndsNGs?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Siponimod. 7 indicazioni previste."
 permalink: /news/siponimod/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Siponimod
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Siponimod?">
-<strong>Siponimod</strong> conta attualmente <strong>40 notizie</strong> e 7 indicazioni previste.
+<strong>Siponimod</strong> conta attualmente <strong>46 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,67 @@ Questa pagina combina le indicazioni previste dall’IA per Siponimod con le ult
 <p><a href="{{ '/drugs/siponimod/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (40)
+## Notizie correlate (46)
+
+### [Emicrania, meno dolore con l’auricoloterapia: il nodo placebo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGpKM2ZiWHU0em1DMy1wWUdBb2JXWWJ0Z2wwRTZ1bTlKczVoanRSdEkwRjZwRHNLc19FR052U3p1bW1SdURhRnpPYWd4WDZoa3d5UWtBODc2X2pocTVrLThudC1aN2FlRnd2WGxEdjZrRVBrcDBPX0l2Q21ZSkJNQzNmaXFqODFo?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [MetroToday](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGpKM2ZiWHU0em1DMy1wWUdBb2JXWWJ0Z2wwRTZ1bTlKczVoanRSdEkwRjZwRHNLc19FR052U3p1bW1SdURhRnpPYWd4WDZoa3d5UWtBODc2X2pocTVrLThudC1aN2FlRnd2WGxEdjZrRVBrcDBPX0l2Q21ZSkJNQzNmaXFqODFo?oc=5)
+
+---
+
+### [Un antivirale già usato contro l’epatite B fa regredire l’ipertensione polmonare nei ratti - The Wom Healthy](https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2lPVHlncDc1UklzYWd6X280WGlNYzJsZnU2QTR0VjRTSkZMYi15VGRMZG8yLWZxQ3pEczYtVXNzOU1vV2plVXZFWkhQUUIyWWE1N2xSX3JtZVIxWGh4UjR6LXdDZ1pEcy1GUDdPTm54NmxRalMtZVR4ejRWdkNWeVJxT2FGWVdJcnUyUkRuUHg0MEdpS0w4VjF3XzFfYlVBTER1a2Y4bE8yX2pzS3I3eWptV09UbllJZ3ByRFY1T3ZHTjVk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span> <span class="news-indication-tag">epatite B</span>
+
+<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
+
+Fonte: [The Wom Healthy](https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2lPVHlncDc1UklzYWd6X280WGlNYzJsZnU2QTR0VjRTSkZMYi15VGRMZG8yLWZxQ3pEczYtVXNzOU1vV2plVXZFWkhQUUIyWWE1N2xSX3JtZVIxWGh4UjR6LXdDZ1pEcy1GUDdPTm54NmxRalMtZVR4ejRWdkNWeVJxT2FGWVdJcnUyUkRuUHg0MEdpS0w4VjF3XzFfYlVBTER1a2Y4bE8yX2pzS3I3eWptV09UbllJZ3ByRFY1T3ZHTjVk?oc=5)
+
+---
+
+### [Ipertensione polmonare e test del sangue: 10 proteine legate al rischio futuro in 45.399 persone, ma non è ancora un esame clinico](https://news.google.com/rss/articles/CBMiigFBVV95cUxOLUZlTDlqc3pjTjFCdzdHajhnQ2pSWjhpY1hScmEyclR3d2ZvUHp5RlZwZFVlNGdUalVtZURIUTg1RFVuRVc5S3lDNUVuSEd2VTlwMkU3NFZESUZCbnhhcVlkcVNPT2lYZU9tU3dOQ3VDMEpFR3B5bldtdjl6dVpSYVRRUWtYM2c5MVE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
+
+<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
+
+Fonte: [salute33](https://news.google.com/rss/articles/CBMiigFBVV95cUxOLUZlTDlqc3pjTjFCdzdHajhnQ2pSWjhpY1hScmEyclR3d2ZvUHp5RlZwZFVlNGdUalVtZURIUTg1RFVuRVc5S3lDNUVuSEd2VTlwMkU3NFZESUZCbnhhcVlkcVNPT2lYZU9tU3dOQ3VDMEpFR3B5bldtdjl6dVpSYVRRUWtYM2c5MVE?oc=5)
+
+---
+
+### [Napoli, “Aria di Vita”: la musica di Vessicchio e Melozzi racconta l’ipertensione polmonare](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQWFNdUFiMmZhVnFKQ3VOVl9LMjc3c0RLRmR0X04wMHhaMUo1TFpaYk10c0J0U3BIeVZINHc3RzB5WTY3RmJUOHRNbmxqemd6dmtOcnJYVS11UFUxVEtZUC1wcmVLb1hHa01wV2RqYUlEZThfNXJFdUo4Vy1HWU0tZkhteFE2TjU2UGd2QkZGV2VPU3NVN3RLbE16cXFRQkxEdVdKZG85a0pnWFktZFZlVUE4VXpFQXBFRTZtZlMwZmJ2XzJNcW1NUHl6QTdjcVFqdkpPX3htREd3NmpBVkV3LThfSm5ETmp0SFBORw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
+
+<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
+
+Fonte: [Pupia.tv](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQWFNdUFiMmZhVnFKQ3VOVl9LMjc3c0RLRmR0X04wMHhaMUo1TFpaYk10c0J0U3BIeVZINHc3RzB5WTY3RmJUOHRNbmxqemd6dmtOcnJYVS11UFUxVEtZUC1wcmVLb1hHa01wV2RqYUlEZThfNXJFdUo4Vy1HWU0tZkhteFE2TjU2UGd2QkZGV2VPU3NVN3RLbE16cXFRQkxEdVdKZG85a0pnWFktZFZlVUE4VXpFQXBFRTZtZlMwZmJ2XzJNcW1NUHl6QTdjcVFqdkpPX3htREd3NmpBVkV3LThfSm5ETmp0SFBORw?oc=5)
+
+---
+
+### [Christiane Endler non gioca col Fleury: il motivo è l'emicrania - Tu Futbolero](https://news.google.com/rss/articles/CBMinwFBVV95cUxPUjVITzBhdmF2TkRMQXVFTFZXYy1kYmEwREI5bHhNREJwZFFoWlNFYmdiWjBaSm9jM09KaXVBYU1OeTZFZEJHTUxPb3RwMUJCanl2aXYwVHNSazdHZXJ3NUNOTEozYlZDM3FwRHhDUHlfd1BTb2ZUbHJNdkNuOVdPbGZJX3dvVmItZjZ1VHZZNmQ5T3dtVHhwdWk5bmhtNkk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [Tu Futbolero](https://news.google.com/rss/articles/CBMinwFBVV95cUxPUjVITzBhdmF2TkRMQXVFTFZXYy1kYmEwREI5bHhNREJwZFFoWlNFYmdiWjBaSm9jM09KaXVBYU1OeTZFZEJHTUxPb3RwMUJCanl2aXYwVHNSazdHZXJ3NUNOTEozYlZDM3FwRHhDUHlfd1BTb2ZUbHJNdkNuOVdPbGZJX3dvVmItZjZ1VHZZNmQ5T3dtVHhwdWk5bmhtNkk?oc=5)
+
+---
+
+### [Dolore cronico ‘invisibile’? L'infiammazione nel cervello bersaglio di nuove cure per emicrania e mal di schiena](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYlFkVnJVZWpuTloyRVhOXzEydTZmM3UtbVVER2tjcHlQcHRCSE9tSTA3dVB3UC1XRU1vTVdTQ3lGOElQdV9XWTAzLVZTbG1qMlBTZE1XNTgzUVhxLWcxX3JTWGhkVDZRbVBFekpSV3ZHNHNGcVBja3RZbXdxOENsMGZDSlpkQ3BKVC1KTGNkaXNQMHNfcnlhSU1UMGZxeTdIbVREaDhQMHBuVzFVOFZHbjNhTmh2cG9NV2g5V2tDYmtTdlJ0TlpJT1NUd1o4UWtqclF0bDdqY2o1T3R5Nl9mY3R2RlQ2cnhmS1hLcFB3TXQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [LaPresse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYlFkVnJVZWpuTloyRVhOXzEydTZmM3UtbVVER2tjcHlQcHRCSE9tSTA3dVB3UC1XRU1vTVdTQ3lGOElQdV9XWTAzLVZTbG1qMlBTZE1XNTgzUVhxLWcxX3JTWGhkVDZRbVBFekpSV3ZHNHNGcVBja3RZbXdxOENsMGZDSlpkQ3BKVC1KTGNkaXNQMHNfcnlhSU1UMGZxeTdIbVREaDhQMHBuVzFVOFZHbjNhTmh2cG9NV2g5V2tDYmtTdlJ0TlpJT1NUd1o4UWtqclF0bDdqY2o1T3R5Nl9mY3R2RlQ2cnhmS1hLcFB3TXQ?oc=5)
+
+---
 
 ### [Dolore cronico ed emicrania: una “infiammazione nascosta” nel cervello è la nuova frontiera della ricerca - Il Messaggero](https://news.google.com/rss/articles/CBMingFBVV95cUxOeG4yT2lVb1d3VUdETTUxbFo2WnZTSkR5TmhPRUZDQzRKRFktT2doQUF6azVwMTU5VlA4MDFsR2xqR3dfcDFtUFZyLW1PWk15QVhzeFgtamZCVjZLcWFlRGJoVC1WRFE4b2ZXTHVNaF9xeURXLVZBVlp4TnBxb2VpT1M3UWdWT2E1QVRDNUVBUzZQYks1anhEQ2Y4REYzUdIBlwFBVV95cUxNRndORWowdENLeUF1ZnoteHlfaks5bW03TERja3F5ZmRfTDVSNkRHNXRuTXlMRjdJbVlQMV9vdThGbDdtVFFjdTRRWWt6R09JdTE3cmtYZXpCRlJkd0RVTGZxTlRHZjFQalZlV1ZhUTZ0R1VuSVRkOWRXVkhuM1FfczZaMnFPS2FsOERJc1N6TWtXeF9qVFVJ?oc=5)
 

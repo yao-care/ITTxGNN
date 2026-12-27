@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Granisetron. 10 indicazioni previste."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Granisetron
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Granisetron?">
-<strong>Granisetron</strong> conta attualmente <strong>35 notizie</strong> e 10 indicazioni previste.
+<strong>Granisetron</strong> conta attualmente <strong>37 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Questa pagina combina le indicazioni previste dall’IA per Granisetron con le u
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (35)
+## Notizie correlate (37)
+
+### [Scambiandola per una comune congiuntivite, il medico ha avvertito del rischio di ulcera corneale.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1E3eGxNNVVrWDZoOXFJS1hHV2ZPYjlXejFkUzJBRG9IZFBERXJUaXRiN3RRYW93OUhrbkQ2YzZVVzlEUTBKRE5FZkVHbXdWS0FzMUY4dGM3VVhXMU02UDBiVVNZRDdmT0lNYlM0cTRSdlRFSnM2Nmx2cnJ6aDMzTjQtZTZtb3liVG5jUG5ZNF9MRVh6WVhaRw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Congiuntivite</span>
+
+<span class="news-basis">Collegamento: “Congiuntivite” → indicazione prevista «Congiuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1E3eGxNNVVrWDZoOXFJS1hHV2ZPYjlXejFkUzJBRG9IZFBERXJUaXRiN3RRYW93OUhrbkQ2YzZVVzlEUTBKRE5FZkVHbXdWS0FzMUY4dGM3VVhXMU02UDBiVVNZRDdmT0lNYlM0cTRSdlRFSnM2Nmx2cnJ6aDMzTjQtZTZtb3liVG5jUG5ZNF9MRVh6WVhaRw?oc=5)
+
+---
+
+### [Fiordaliso: "Buon Natale con la bronchite": lo scatto con l'aerosol nel giorno di Natale](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWUpvNlBCUUduS3RUSUhMcmR2d0dxd1VHQmNCZm03dDBtY082aW5rWDRuRUIzV2hMcmg4LWM2VXNzTVN3cGprcjYwUnpIUlA4TVZpQXhhdFhWYWxRZEZNVlhrYUp6dlVDSklENEx0Q19nUmJncE1jUkhkaU12UW5tc3haTDFZZHkxbV9oZlNmN05NZG0xZlBRRzhBYmNKQzRjTXVJU1NNVm1kdlE4WW53LUJBaGJoTldDTmJGRGxQUURXbUtTN3VXWW92Y0RtZHh4aUhuRkphY0Q4WlNpbEwwVmVMNmpRZUNhRXBfSNIBb0FVX3lxTE9HYVp0RE9OZmY5bWQyOE9lY3Q0NS15QTh4dkdRQzdVYU5ueEJEYUhMeGhhSlE0dGlaR19jVFJ2ZXFiQ3pBajRoWTloNkh1RXA5aVB3aUo3NnJ5cFpETVkxWlVGa1lvbW5qYVBxNnRCdw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Bronchite</span>
+
+<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
+
+Fonte: [Tgcom24](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWUpvNlBCUUduS3RUSUhMcmR2d0dxd1VHQmNCZm03dDBtY082aW5rWDRuRUIzV2hMcmg4LWM2VXNzTVN3cGprcjYwUnpIUlA4TVZpQXhhdFhWYWxRZEZNVlhrYUp6dlVDSklENEx0Q19nUmJncE1jUkhkaU12UW5tc3haTDFZZHkxbV9oZlNmN05NZG0xZlBRRzhBYmNKQzRjTXVJU1NNVm1kdlE4WW53LUJBaGJoTldDTmJGRGxQUURXbUtTN3VXWW92Y0RtZHh4aUhuRkphY0Q4WlNpbEwwVmVMNmpRZUNhRXBfSNIBb0FVX3lxTE9HYVp0RE9OZmY5bWQyOE9lY3Q0NS15QTh4dkdRQzdVYU5ueEJEYUhMeGhhSlE0dGlaR19jVFJ2ZXFiQ3pBajRoWTloNkh1RXA5aVB3aUo3NnJ5cFpETVkxWlVGa1lvbW5qYVBxNnRCdw?oc=5)
+
+---
 
 ### [Nelle persone affette da orticaria da freddo, fare una doccia fredda può scatenare una reazione anafilattica.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2ZTdjZzVTNqU1kzeWdxZ0FoZG5oMnBpaFM4VEs3Ylc0Z1k1aEl6V3VEZi1vaFJIZk1NNEs4WW5VLWptbG9vRWY0VFlvLWNRa2U1M2MydVctQnM3Sy1mVUsxLXlQRUpYLWlhZHl6VUpwZmsxOXFvQ3paMTRZcWRhaWlIOU9INzd0czVlWm9UbnFtSTducTZn?oc=5)
 

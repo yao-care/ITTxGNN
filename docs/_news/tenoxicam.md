@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Tenoxicam?">
-<strong>Tenoxicam</strong> conta attualmente <strong>20 notizie</strong> e 8 indicazioni previste.
+<strong>Tenoxicam</strong> conta attualmente <strong>21 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Questa pagina combina le indicazioni previste dall’IA per Tenoxicam con le ult
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (20)
+## Notizie correlate (21)
 
 ### [Smartphone, 4 ore o più al giorno si associano a forti mal di testa - Tom's Hardware](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTc3MXpJMDR6OVgybk5GSTdOaUtac3NLdEs3eXNJZXZDZGEtRV9fdjBTOU9GZXZGTUJsMk84N1Vqaktfa0ZxNWN5REU0cmE0c1Z3OV8xSVQ1NV9HOWRLWGhidlh2UnY5NHFIQUdERjlvc2JrdlRCdUF0ODRjSHRydm1pYjFSV280a1ZJdzVCMjA3ZlNUQ21KVkE2R2JtR0VW?oc=5)
 
@@ -49,6 +49,16 @@ Questa pagina combina le indicazioni previste dall’IA per Tenoxicam con le ult
 <span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
 
 Fonte: [Tom's Hardware](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTc3MXpJMDR6OVgybk5GSTdOaUtac3NLdEs3eXNJZXZDZGEtRV9fdjBTOU9GZXZGTUJsMk84N1Vqaktfa0ZxNWN5REU0cmE0c1Z3OV8xSVQ1NV9HOWRLWGhidlh2UnY5NHFIQUdERjlvc2JrdlRCdUF0ODRjSHRydm1pYjFSV280a1ZJdzVCMjA3ZlNUQ21KVkE2R2JtR0VW?oc=5)
+
+---
+
+### [Mal di testa durante le feste: ecco come stargli alla larga - iO Donna](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcGxKc3dNT0U2dHM0TGtMaUJHakc2X2tOVWZJd2Rxd0lCRGJ2bnRlNTF0ZExwMy1PakJDSzc3VUpKaExJNjg2ZnlaLXBJZ1VEMDRhVmtla2U1S0ZPUnExckotVXpwNllPNnFsVEtlYjdWWDRITnV2eXBTM3dkbnFmUWMxb1E4X3VYTjBTNnJBUVB3UFdhQ0Q1RmFKZTBEcmc5V18wbi1iWHBuMGtvQnJGdGNxdWFiVWZydlRSV1YxbEQ3ZVFFZ2RZSUtiT3Z6amhBd2xmZU5n?oc=5)
+
+2026-12-23 <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [iO Donna](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcGxKc3dNT0U2dHM0TGtMaUJHakc2X2tOVWZJd2Rxd0lCRGJ2bnRlNTF0ZExwMy1PakJDSzc3VUpKaExJNjg2ZnlaLXBJZ1VEMDRhVmtla2U1S0ZPUnExckotVXpwNllPNnFsVEtlYjdWWDRITnV2eXBTM3dkbnFmUWMxb1E4X3VYTjBTNnJBUVB3UFdhQ0Q1RmFKZTBEcmc5V18wbi1iWHBuMGtvQnJGdGNxdWFiVWZydlRSV1YxbEQ3ZVFFZ2RZSUtiT3Z6amhBd2xmZU5n?oc=5)
 
 ---
 

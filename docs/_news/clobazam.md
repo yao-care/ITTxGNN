@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clobazam. 10 indicazioni previste."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Clobazam?">
-<strong>Clobazam</strong> conta attualmente <strong>13 notizie</strong> e 10 indicazioni previste.
+<strong>Clobazam</strong> conta attualmente <strong>16 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Questa pagina combina le indicazioni previste dall’IA per Clobazam con le ulti
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (13)
+## Notizie correlate (16)
+
+### [Putin fires missiles at Ukraine, then calls a Christmas truce. - L'Unione Sarda](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZEdwS2dWcmhuTTN4VHNnZDRnQ1JPLWRha0tfTVJOMXdLTnZPSWVsTXhSTG1JcW8wZUNfQmNwWDlvTHVzb3JQZFpPVTBPV1VkS2k4ZG1nR1hCVEhwOU8xOHo1U25sNFdGTW9LZnVGajYzYy16OHlBX2JuZEJXNm1vSjFlYnRzWk1sOFBLc2dtb052WUtBV0xISFY4eFdBMlNSeHNoWjFUdzPSAbABQVVfeXFMTUZCZkhHYlotYzFIRk81ZVhXVHhHM3d0WllGcEEwVTdTa1phLXBjLTlPSk5DZXBDektMRzJ4MndkeHNOM2RqM3Jod3FIV1J3cS1VZW1uSlc0N1BzLXNibFNlX0xpTC10UjBySkFDQnlVTmpkczB4dExvTTZYd09xVXF0WkZtZWxCZjlhV21URmMzRHZQUGYtbGUyUUpZRUdtQWhsbzZzV3FxM2Z5cER6Skc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Collegamento: “FIRES” → indicazione prevista «sindrome epilettica correlata a infezione febbrile (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fonte: [L'Unione Sarda](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZEdwS2dWcmhuTTN4VHNnZDRnQ1JPLWRha0tfTVJOMXdLTnZPSWVsTXhSTG1JcW8wZUNfQmNwWDlvTHVzb3JQZFpPVTBPV1VkS2k4ZG1nR1hCVEhwOU8xOHo1U25sNFdGTW9LZnVGajYzYy16OHlBX2JuZEJXNm1vSjFlYnRzWk1sOFBLc2dtb052WUtBV0xISFY4eFdBMlNSeHNoWjFUdzPSAbABQVVfeXFMTUZCZkhHYlotYzFIRk81ZVhXVHhHM3d0WllGcEEwVTdTa1phLXBjLTlPSk5DZXBDektMRzJ4MndkeHNOM2RqM3Jod3FIV1J3cS1VZW1uSlc0N1BzLXNibFNlX0xpTC10UjBySkFDQnlVTmpkczB4dExvTTZYd09xVXF0WkZtZWxCZjlhV21URmMzRHZQUGYtbGUyUUpZRUdtQWhsbzZzV3FxM2Z5cER6Skc?oc=5)
+
+---
+
+### [Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMiugFBVV95cUxNdGtnY082MUNBT0hBdVp4ZDZPdzRhVEZMeGJxQ2RGdDNEVVlKZmJPTGFNbnVwSXc1REdIUktLZnBYOEpabG1YUWxTMlFKd3d0NG9HbkQteGlvWEoyck5Mb2JHNFRWeEstWGgySTBYcEdCbVdDanVUbEVlbU90emVsamx1b1d0TmkwZWMzb1dLRHA3bjlMSnBvUHRDemZvRFIyVjBhMnJ5M3laX3JXM3hCVkNINFJoX21DakE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Collegamento: “FIRES” → indicazione prevista «sindrome epilettica correlata a infezione febbrile (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fonte: [OneFootball](https://news.google.com/rss/articles/CBMiugFBVV95cUxNdGtnY082MUNBT0hBdVp4ZDZPdzRhVEZMeGJxQ2RGdDNEVVlKZmJPTGFNbnVwSXc1REdIUktLZnBYOEpabG1YUWxTMlFKd3d0NG9HbkQteGlvWEoyck5Mb2JHNFRWeEstWGgySTBYcEdCbVdDanVUbEVlbU90emVsamx1b1d0TmkwZWMzb1dLRHA3bjlMSnBvUHRDemZvRFIyVjBhMnJ5M3laX3JXM3hCVkNINFJoX21DakE?oc=5)
+
+---
+
+### [Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd](https://news.google.com/rss/articles/CBMiswFBVV95cUxPYUN6ampOYkwxek1TYmVJcG9hS0N6ZGJlVHo5TXp2YVhtQ3Q2N094UWZCRjNPenFhWnFGdjFmMmh1RElaZDROOUFIaFZ1WWVZbUJYaVJLU2FRUm05LXhJUmQzbVZJUXFhNjMwZVFSTlVxU2hIZ0hRVDdPVGhkQXkwRE1EMzN5SWRONFR6VUhxMzJYalFGNjhXaExNMG05cWoxZFI0RndlVkxpMmdwV29GU0xWNA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Collegamento: “FIRES” → indicazione prevista «sindrome epilettica correlata a infezione febbrile (febrile infection-related epilepsy syndrome)» (L5)</span>
+
+Fonte: [OneFootball](https://news.google.com/rss/articles/CBMiswFBVV95cUxPYUN6ampOYkwxek1TYmVJcG9hS0N6ZGJlVHo5TXp2YVhtQ3Q2N094UWZCRjNPenFhWnFGdjFmMmh1RElaZDROOUFIaFZ1WWVZbUJYaVJLU2FRUm05LXhJUmQzbVZJUXFhNjMwZVFSTlVxU2hIZ0hRVDdPVGhkQXkwRE1EMzN5SWRONFR6VUhxMzJYalFGNjhXaExNMG05cWoxZFI0RndlVkxpMmdwV29GU0xWNA?oc=5)
+
+---
 
 ### [‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts”](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GNFprUXNpT19jbVkwcURVWXZmXzROMHdFU2V6OUJON2FUQjVvRHNVb2RoeFNCNkpzQ0lKUkF4UEpNS1lyMGRwY05vUmswU1ZRbXE4Y3pCNXdQZG9NUTQyM0hUa1k3QUFOOHc?oc=5)
 

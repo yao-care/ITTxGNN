@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Selegiline. 4 indicazioni previste."
 permalink: /news/selegiline/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Selegiline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Selegiline?">
-<strong>Selegiline</strong> conta attualmente <strong>13 notizie</strong> e 4 indicazioni previste.
+<strong>Selegiline</strong> conta attualmente <strong>12 notizie</strong> e 4 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Questa pagina combina le indicazioni previste dall’IA per Selegiline con le ul
 <p><a href="{{ '/drugs/selegiline/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (13)
+## Notizie correlate (12)
 
 ### [Brown, campione Nba nei Lakers di Kobe, in preda alla schizofrenia. L'ex moglie: "Rintracciatelo, va aiutato" - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZDRFZjFPRTdsOVBUWjJvcnpJNXJFTHVMR2Fma2xteERTdlNRRE1WUk4wa192SW5ZeUdScFhibWVSTmxjdzVoZ1NSWjZDcTBqOXllR3JwNDdFNlVUMGRyeUNicDBSWlFhUE5oTkRTWGtzQnlPLWk1WlEzdDlfWjVfclV2dHU2SnYyVF91aWhTMVlKVEFjcUHSAZsBQVVfeXFMTTRGZmpMRzRQVzZKU0tDV2hwdlFrTnR1WmJReHU2dHU3cks2REM3cG9GMFd6R0N4WUJTSW1ITkgyQ1BDV0dOczhOb0tmelAxeTlGdWhTdGpZb0Q0dXJDLXpTT2dzUzdlcmROU2VfdlA0aTFTam42VlpPN3R5clZrSE50TEh5aHZ4QXFGbDdUV1RWQTVFY0Z6UDY1VG8?oc=5)
 
@@ -155,16 +155,6 @@ Fonte: [La Nazione](https://news.google.com/rss/articles/CBMigAFBVV95cUxPS3lBLXc
 <span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
 
 Fonte: [Virgilio](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVWZTY0g4ZUt3Vk1zQXg5VExabGc1OUo1eEc4WWU1U3E1ZHBsc3ByRDh1dTRhSklyYm5OdkIwVHg3VkNMVUNxaVYxTmdDT0JROUxhdGcycEtQbG9hekM1RnVHMGxrbHZtWDVPRzdiVW5vRk1lNTk0Qll2N0RKcHNpSXlmZlNyYlNYeVFuR0ltelAwazFLamk2R0RudU5tWXQ2Vjg5SndFQVdRaGxaU0lVVnl1ZW43RzZlb2RmR3l4VGhNLW5oZ0VjNVdKWi03MlBJaHhMS2tzVjBvYURLU1BqT1FWQ0RMN3drVzBVbUZn0gH0AUFVX3lxTE44Z3dPdXRkYUVmVjUwZUlicDJsYzI1Ty1jVHRXNDBGUXVCQmp3SDVYR19BQ0NBNVlhVExxSjJRQzhpcmdZZWM3TTk4X2JtejFwazRpVWxoYUtHZlpxNHNuUjZKOEJJQXlSZTRrbmRkNUVfV01SWFNuYnp4OUdmZXU1d1RvM1ZPbkpBMGwtTU1YRlZWVmR4QlZBUDVVN1IwZmNoTFlXNGUyb2dGWmsyNXhJM1MxTEY4amlUeUFKQnNmQXFmZHdZQ3BGMk5TbWZBSXZaVFhSdWJwMm9iMzc3NGZnSURfM1RMTzd0LW5aMDJhZWxhVG8?oc=5)
-
----
-
-### [Schizofrenia e varianti genetica neandertaliane - Pikaia – Il portale dell’evoluzione](https://news.google.com/rss/articles/CBMieEFVX3lxTE5Mam9Fek5iaXdtdE5wRjVBTWJkdDZjQUdQVEVtMjh6RldHNkR1M3NRTHp4U2x4Nl9DWHpJdHRqLW9wZnh3N0xfNkFSYTRROWVmOVlvUm13dHp5elhvSkt6X1R2SGQ5RG4xSmlodmpNZG9Lc1hON0ZCMQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">schizofrenia</span>
-
-<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
-
-Fonte: [Pikaia – Il portale dell’evoluzione](https://news.google.com/rss/articles/CBMieEFVX3lxTE5Mam9Fek5iaXdtdE5wRjVBTWJkdDZjQUdQVEVtMjh6RldHNkR1M3NRTHp4U2x4Nl9DWHpJdHRqLW9wZnh3N0xfNkFSYTRROWVmOVlvUm13dHp5elhvSkt6X1R2SGQ5RG4xSmlodmpNZG9Lc1hON0ZCMQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Urofollitropin. 9 indicazioni previste."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Urofollitropin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Urofollitropin?">
-<strong>Urofollitropin</strong> conta attualmente <strong>36 notizie</strong> e 9 indicazioni previste.
+<strong>Urofollitropin</strong> conta attualmente <strong>39 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Urofollitropin con l
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (36)
+## Notizie correlate (39)
+
+### [Emicrania, meno dolore con l’auricoloterapia: il nodo placebo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGpKM2ZiWHU0em1DMy1wWUdBb2JXWWJ0Z2wwRTZ1bTlKczVoanRSdEkwRjZwRHNLc19FR052U3p1bW1SdURhRnpPYWd4WDZoa3d5UWtBODc2X2pocTVrLThudC1aN2FlRnd2WGxEdjZrRVBrcDBPX0l2Q21ZSkJNQzNmaXFqODFo?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [MetroToday](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGpKM2ZiWHU0em1DMy1wWUdBb2JXWWJ0Z2wwRTZ1bTlKczVoanRSdEkwRjZwRHNLc19FR052U3p1bW1SdURhRnpPYWd4WDZoa3d5UWtBODc2X2pocTVrLThudC1aN2FlRnd2WGxEdjZrRVBrcDBPX0l2Q21ZSkJNQzNmaXFqODFo?oc=5)
+
+---
 
 ### [Fai attenzione alle malattie autoimmuni, tra cui la sindrome di Raynaud, che può causare gangrena in caso di freddo intenso.](https://news.google.com/rss/articles/CBMimwFBVV95cUxObHFRU2dpZ3k5V0RpTGFXVU9DQ0VTa1hLRG9ub05ULWFQcUc3M204VW1XZ0xRckFGeHU5cmIxa3hJQUpMZ1NXWEJBX3lqbmNIVTVISERhU1U4U1lsbzB6ZDVxN3dobThrSzZVS21NajhzZ09QbDhScHQ0dnlvQWNYLXZHeXlPazRqT1Y4RVZ4b1NTdnNSMVFVNThmaw?oc=5)
 
@@ -60,6 +70,26 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxObHFRU2d
 <span class="news-basis">Collegamento: “Sindrome della cauda equina” → indicazione prevista «Sindrome della cauda equina (cauda equina syndrome)» (L5)</span>
 
 Fonte: [GenovaToday](https://news.google.com/rss/articles/CBMinAFBVV95cUxNeUtEOU1tLW1NdkZRem5jOUw0VFRUME5ieXRXUFNKb29aNVRIdVM2Y1JSQ1JEaHNxQ0xva3V4dUtvXzhVclZwVHdRdnNJNm9CeG5HWnRIdS1jUGkyRUs4UjZUY21KZ3FNajNzS01WNE1HQUdCMzFLdnN5Z1NxV0V2SktYTERYYi16RnNjNHhHMzJBcW1FYy1GRU1xdFI?oc=5)
+
+---
+
+### [Christiane Endler non gioca col Fleury: il motivo è l'emicrania - Tu Futbolero](https://news.google.com/rss/articles/CBMinwFBVV95cUxPUjVITzBhdmF2TkRMQXVFTFZXYy1kYmEwREI5bHhNREJwZFFoWlNFYmdiWjBaSm9jM09KaXVBYU1OeTZFZEJHTUxPb3RwMUJCanl2aXYwVHNSazdHZXJ3NUNOTEozYlZDM3FwRHhDUHlfd1BTb2ZUbHJNdkNuOVdPbGZJX3dvVmItZjZ1VHZZNmQ5T3dtVHhwdWk5bmhtNkk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [Tu Futbolero](https://news.google.com/rss/articles/CBMinwFBVV95cUxPUjVITzBhdmF2TkRMQXVFTFZXYy1kYmEwREI5bHhNREJwZFFoWlNFYmdiWjBaSm9jM09KaXVBYU1OeTZFZEJHTUxPb3RwMUJCanl2aXYwVHNSazdHZXJ3NUNOTEozYlZDM3FwRHhDUHlfd1BTb2ZUbHJNdkNuOVdPbGZJX3dvVmItZjZ1VHZZNmQ5T3dtVHhwdWk5bmhtNkk?oc=5)
+
+---
+
+### [Dolore cronico ‘invisibile’? L'infiammazione nel cervello bersaglio di nuove cure per emicrania e mal di schiena](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYlFkVnJVZWpuTloyRVhOXzEydTZmM3UtbVVER2tjcHlQcHRCSE9tSTA3dVB3UC1XRU1vTVdTQ3lGOElQdV9XWTAzLVZTbG1qMlBTZE1XNTgzUVhxLWcxX3JTWGhkVDZRbVBFekpSV3ZHNHNGcVBja3RZbXdxOENsMGZDSlpkQ3BKVC1KTGNkaXNQMHNfcnlhSU1UMGZxeTdIbVREaDhQMHBuVzFVOFZHbjNhTmh2cG9NV2g5V2tDYmtTdlJ0TlpJT1NUd1o4UWtqclF0bDdqY2o1T3R5Nl9mY3R2RlQ2cnhmS1hLcFB3TXQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [LaPresse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYlFkVnJVZWpuTloyRVhOXzEydTZmM3UtbVVER2tjcHlQcHRCSE9tSTA3dVB3UC1XRU1vTVdTQ3lGOElQdV9XWTAzLVZTbG1qMlBTZE1XNTgzUVhxLWcxX3JTWGhkVDZRbVBFekpSV3ZHNHNGcVBja3RZbXdxOENsMGZDSlpkQ3BKVC1KTGNkaXNQMHNfcnlhSU1UMGZxeTdIbVREaDhQMHBuVzFVOFZHbjNhTmh2cG9NV2g5V2tDYmtTdlJ0TlpJT1NUd1o4UWtqclF0bDdqY2o1T3R5Nl9mY3R2RlQ2cnhmS1hLcFB3TXQ?oc=5)
 
 ---
 

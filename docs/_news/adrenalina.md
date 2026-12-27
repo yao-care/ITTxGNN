@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Adrenalina. 3 indicazioni previste."
 permalink: /news/adrenalina/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Adrenalina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Adrenalina?">
-<strong>Adrenalina</strong> conta attualmente <strong>32 notizie</strong> e 3 indicazioni previste.
+<strong>Adrenalina</strong> conta attualmente <strong>33 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Questa pagina combina le indicazioni previste dall’IA per Adrenalina con le ul
 <p><a href="{{ '/drugs/adrenalina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (32)
+## Notizie correlate (33)
+
+### [BPCO, l’ecografia guarda il diaframma mentre si respira: cosa ha rivelato nelle prime sei ore](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcE9IT2t1YXJ1SllyVUR2S1dJb2dVZ05rWEF5TTR5S1NVdU5Ja2gtYk5OeEUtb0ltOTZ2YlNXTzVmQkZwaWxHUGFkN3YxSzNCc0MwRFJfYnlicXdDX1dvYXNnSmRqVlBuMnUxRWNTUG1ENXFpTUtiWlgwN3ZjdzMxVUx4NDhrTHVTRUpPWk9lc0RhalpYN2xTZE1JN04tZExGZjRrUTBjUEd3N1Z4ZFJkcFllajJPQ1MzZW9ISkJtcTYya215dl9oMS1JczVScFhlZ3lJVUtWSkl5NUJ4Y2ltTE1aUHY?oc=5)
+
+2026-12-24 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcE9IT2t1YXJ1SllyVUR2S1dJb2dVZ05rWEF5TTR5S1NVdU5Ja2gtYk5OeEUtb0ltOTZ2YlNXTzVmQkZwaWxHUGFkN3YxSzNCc0MwRFJfYnlicXdDX1dvYXNnSmRqVlBuMnUxRWNTUG1ENXFpTUtiWlgwN3ZjdzMxVUx4NDhrTHVTRUpPWk9lc0RhalpYN2xTZE1JN04tZExGZjRrUTBjUEd3N1Z4ZFJkcFllajJPQ1MzZW9ISkJtcTYya215dl9oMS1JczVScFhlZ3lJVUtWSkl5NUJ4Y2ltTE1aUHY?oc=5)
+
+---
 
 ### [SALUTE: BPCO, ORTOPEDIA E MEDICINA DI PRECISIONE - Radio Più](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWNoam9CUV9Lc1Nfd1ZWWjlYM2lEZ3VhQk1qcGppSnBhXzdtcFV0LS1VOS0zaTEzdlRiXzFLVmU4TTZQOVE5UWN2dTE1SWxibnVGRjVRZGhVeUtTUjhyOWVUUlRQdk1IN0t1Q3M4REY4RFFkMDNCVnIxbjFnZGp2R3Zad2RhQVRER1E?oc=5)
 

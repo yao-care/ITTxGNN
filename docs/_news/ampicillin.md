@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Ampicillin. 9 indicazioni previste."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Ampicillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Ampicillin?">
-<strong>Ampicillin</strong> conta attualmente <strong>17 notizie</strong> e 9 indicazioni previste.
+<strong>Ampicillin</strong> conta attualmente <strong>18 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Ampicillin con le ul
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (17)
+## Notizie correlate (18)
+
+### [Scambiandola per una comune congiuntivite, il medico ha avvertito del rischio di ulcera corneale.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1E3eGxNNVVrWDZoOXFJS1hHV2ZPYjlXejFkUzJBRG9IZFBERXJUaXRiN3RRYW93OUhrbkQ2YzZVVzlEUTBKRE5FZkVHbXdWS0FzMUY4dGM3VVhXMU02UDBiVVNZRDdmT0lNYlM0cTRSdlRFSnM2Nmx2cnJ6aDMzTjQtZTZtb3liVG5jUG5ZNF9MRVh6WVhaRw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Congiuntivite</span>
+
+<span class="news-basis">Collegamento: “Congiuntivite” → indicazione prevista «Congiuntivite (conjunctivitis)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1E3eGxNNVVrWDZoOXFJS1hHV2ZPYjlXejFkUzJBRG9IZFBERXJUaXRiN3RRYW93OUhrbkQ2YzZVVzlEUTBKRE5FZkVHbXdWS0FzMUY4dGM3VVhXMU02UDBiVVNZRDdmT0lNYlM0cTRSdlRFSnM2Nmx2cnJ6aDMzTjQtZTZtb3liVG5jUG5ZNF9MRVh6WVhaRw?oc=5)
+
+---
 
 ### [Samantha De Grenet operata d’urgenza per artrite settica](https://news.google.com/rss/articles/CBMitwFBVV95cUxNeFlFTE82Q1J1X0puVmd3aDRZSl80bGp5VU5oNzZ3ZGxHendXRFFCZ0ZUTUFreTJGdmJ0UjE0RG5oWmt1MDM0ekF2MEJGbFRoR25fN2tMYUdsTDQzWjBfVjRackdDQXd1aG9fQWxmaThWQ1BuQnlPVV9nRm5uWnRHNmpNeUpYeVJJdjhoSEdVMnE0LWI1ZFlSVzd1b2M0VkVpczlnM3J2aGx4OXJzSkRJM0R1WVo5T0U?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Tapentadol. 2 indicazioni previste."
 permalink: /news/tapentadol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Tapentadol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Tapentadol?">
-<strong>Tapentadol</strong> conta attualmente <strong>29 notizie</strong> e 2 indicazioni previste.
+<strong>Tapentadol</strong> conta attualmente <strong>32 notizie</strong> e 2 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,37 @@ Questa pagina combina le indicazioni previste dall’IA per Tapentadol con le ul
 <p><a href="{{ '/drugs/tapentadol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (29)
+## Notizie correlate (32)
+
+### [Emicrania, meno dolore con l’auricoloterapia: il nodo placebo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGpKM2ZiWHU0em1DMy1wWUdBb2JXWWJ0Z2wwRTZ1bTlKczVoanRSdEkwRjZwRHNLc19FR052U3p1bW1SdURhRnpPYWd4WDZoa3d5UWtBODc2X2pocTVrLThudC1aN2FlRnd2WGxEdjZrRVBrcDBPX0l2Q21ZSkJNQzNmaXFqODFo?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [MetroToday](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGpKM2ZiWHU0em1DMy1wWUdBb2JXWWJ0Z2wwRTZ1bTlKczVoanRSdEkwRjZwRHNLc19FR052U3p1bW1SdURhRnpPYWd4WDZoa3d5UWtBODc2X2pocTVrLThudC1aN2FlRnd2WGxEdjZrRVBrcDBPX0l2Q21ZSkJNQzNmaXFqODFo?oc=5)
+
+---
+
+### [Christiane Endler non gioca col Fleury: il motivo è l'emicrania - Tu Futbolero](https://news.google.com/rss/articles/CBMinwFBVV95cUxPUjVITzBhdmF2TkRMQXVFTFZXYy1kYmEwREI5bHhNREJwZFFoWlNFYmdiWjBaSm9jM09KaXVBYU1OeTZFZEJHTUxPb3RwMUJCanl2aXYwVHNSazdHZXJ3NUNOTEozYlZDM3FwRHhDUHlfd1BTb2ZUbHJNdkNuOVdPbGZJX3dvVmItZjZ1VHZZNmQ5T3dtVHhwdWk5bmhtNkk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [Tu Futbolero](https://news.google.com/rss/articles/CBMinwFBVV95cUxPUjVITzBhdmF2TkRMQXVFTFZXYy1kYmEwREI5bHhNREJwZFFoWlNFYmdiWjBaSm9jM09KaXVBYU1OeTZFZEJHTUxPb3RwMUJCanl2aXYwVHNSazdHZXJ3NUNOTEozYlZDM3FwRHhDUHlfd1BTb2ZUbHJNdkNuOVdPbGZJX3dvVmItZjZ1VHZZNmQ5T3dtVHhwdWk5bmhtNkk?oc=5)
+
+---
+
+### [Dolore cronico ‘invisibile’? L'infiammazione nel cervello bersaglio di nuove cure per emicrania e mal di schiena](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYlFkVnJVZWpuTloyRVhOXzEydTZmM3UtbVVER2tjcHlQcHRCSE9tSTA3dVB3UC1XRU1vTVdTQ3lGOElQdV9XWTAzLVZTbG1qMlBTZE1XNTgzUVhxLWcxX3JTWGhkVDZRbVBFekpSV3ZHNHNGcVBja3RZbXdxOENsMGZDSlpkQ3BKVC1KTGNkaXNQMHNfcnlhSU1UMGZxeTdIbVREaDhQMHBuVzFVOFZHbjNhTmh2cG9NV2g5V2tDYmtTdlJ0TlpJT1NUd1o4UWtqclF0bDdqY2o1T3R5Nl9mY3R2RlQ2cnhmS1hLcFB3TXQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [LaPresse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYlFkVnJVZWpuTloyRVhOXzEydTZmM3UtbVVER2tjcHlQcHRCSE9tSTA3dVB3UC1XRU1vTVdTQ3lGOElQdV9XWTAzLVZTbG1qMlBTZE1XNTgzUVhxLWcxX3JTWGhkVDZRbVBFekpSV3ZHNHNGcVBja3RZbXdxOENsMGZDSlpkQ3BKVC1KTGNkaXNQMHNfcnlhSU1UMGZxeTdIbVREaDhQMHBuVzFVOFZHbjNhTmh2cG9NV2g5V2tDYmtTdlJ0TlpJT1NUd1o4UWtqclF0bDdqY2o1T3R5Nl9mY3R2RlQ2cnhmS1hLcFB3TXQ?oc=5)
+
+---
 
 ### [Dolore cronico ed emicrania: una “infiammazione nascosta” nel cervello è la nuova frontiera della ricerca - Il Messaggero](https://news.google.com/rss/articles/CBMingFBVV95cUxOeG4yT2lVb1d3VUdETTUxbFo2WnZTSkR5TmhPRUZDQzRKRFktT2doQUF6azVwMTU5VlA4MDFsR2xqR3dfcDFtUFZyLW1PWk15QVhzeFgtamZCVjZLcWFlRGJoVC1WRFE4b2ZXTHVNaF9xeURXLVZBVlp4TnBxb2VpT1M3UWdWT2E1QVRDNUVBUzZQYks1anhEQ2Y4REYzUdIBlwFBVV95cUxNRndORWowdENLeUF1ZnoteHlfaks5bW03TERja3F5ZmRfTDVSNkRHNXRuTXlMRjdJbVlQMV9vdThGbDdtVFFjdTRRWWt6R09JdTE3cmtYZXpCRlJkd0RVTGZxTlRHZjFQalZlV1ZhUTZ0R1VuSVRkOWRXVkhuM1FfczZaMnFPS2FsOERJc1N6TWtXeF9qVFVJ?oc=5)
 

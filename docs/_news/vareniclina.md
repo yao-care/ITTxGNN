@@ -44,6 +44,16 @@ Questa pagina combina le indicazioni previste dall’IA per Vareniclina con le u
 
 ## Notizie correlate (50)
 
+### [Emicrania, meno dolore con l’auricoloterapia: il nodo placebo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGpKM2ZiWHU0em1DMy1wWUdBb2JXWWJ0Z2wwRTZ1bTlKczVoanRSdEkwRjZwRHNLc19FR052U3p1bW1SdURhRnpPYWd4WDZoa3d5UWtBODc2X2pocTVrLThudC1aN2FlRnd2WGxEdjZrRVBrcDBPX0l2Q21ZSkJNQzNmaXFqODFo?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «disturbo emicranico (migraine disorder)» (L5)</span>
+
+Fonte: [MetroToday](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGpKM2ZiWHU0em1DMy1wWUdBb2JXWWJ0Z2wwRTZ1bTlKczVoanRSdEkwRjZwRHNLc19FR052U3p1bW1SdURhRnpPYWd4WDZoa3d5UWtBODc2X2pocTVrLThudC1aN2FlRnd2WGxEdjZrRVBrcDBPX0l2Q21ZSkJNQzNmaXFqODFo?oc=5)
+
+---
+
 ### [Smartphone, 4 ore o più al giorno si associano a forti mal di testa - Tom's Hardware](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTc3MXpJMDR6OVgybk5GSTdOaUtac3NLdEs3eXNJZXZDZGEtRV9fdjBTOU9GZXZGTUJsMk84N1Vqaktfa0ZxNWN5REU0cmE0c1Z3OV8xSVQ1NV9HOWRLWGhidlh2UnY5NHFIQUdERjlvc2JrdlRCdUF0ODRjSHRydm1pYjFSV280a1ZJdzVCMjA3ZlNUQ21KVkE2R2JtR0VW?oc=5)
 
 2026-12-25 <span class="news-indication-tag">mal di testa</span>
@@ -51,6 +61,66 @@ Questa pagina combina le indicazioni previste dall’IA per Vareniclina con le u
 <span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «headache disorder» (L5)</span>
 
 Fonte: [Tom's Hardware](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTc3MXpJMDR6OVgybk5GSTdOaUtac3NLdEs3eXNJZXZDZGEtRV9fdjBTOU9GZXZGTUJsMk84N1Vqaktfa0ZxNWN5REU0cmE0c1Z3OV8xSVQ1NV9HOWRLWGhidlh2UnY5NHFIQUdERjlvc2JrdlRCdUF0ODRjSHRydm1pYjFSV280a1ZJdzVCMjA3ZlNUQ21KVkE2R2JtR0VW?oc=5)
+
+---
+
+### [Un antivirale già usato contro l’epatite B fa regredire l’ipertensione polmonare nei ratti - The Wom Healthy](https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2lPVHlncDc1UklzYWd6X280WGlNYzJsZnU2QTR0VjRTSkZMYi15VGRMZG8yLWZxQ3pEczYtVXNzOU1vV2plVXZFWkhQUUIyWWE1N2xSX3JtZVIxWGh4UjR6LXdDZ1pEcy1GUDdPTm54NmxRalMtZVR4ejRWdkNWeVJxT2FGWVdJcnUyUkRuUHg0MEdpS0w4VjF3XzFfYlVBTER1a2Y4bE8yX2pzS3I3eWptV09UbllJZ3ByRFY1T3ZHTjVk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span> <span class="news-indication-tag">epatite B</span>
+
+<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «pulmonary hypertension» (L5)</span>
+
+Fonte: [The Wom Healthy](https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2lPVHlncDc1UklzYWd6X280WGlNYzJsZnU2QTR0VjRTSkZMYi15VGRMZG8yLWZxQ3pEczYtVXNzOU1vV2plVXZFWkhQUUIyWWE1N2xSX3JtZVIxWGh4UjR6LXdDZ1pEcy1GUDdPTm54NmxRalMtZVR4ejRWdkNWeVJxT2FGWVdJcnUyUkRuUHg0MEdpS0w4VjF3XzFfYlVBTER1a2Y4bE8yX2pzS3I3eWptV09UbllJZ3ByRFY1T3ZHTjVk?oc=5)
+
+---
+
+### [Mal di testa durante le feste: ecco come stargli alla larga - iO Donna](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcGxKc3dNT0U2dHM0TGtMaUJHakc2X2tOVWZJd2Rxd0lCRGJ2bnRlNTF0ZExwMy1PakJDSzc3VUpKaExJNjg2ZnlaLXBJZ1VEMDRhVmtla2U1S0ZPUnExckotVXpwNllPNnFsVEtlYjdWWDRITnV2eXBTM3dkbnFmUWMxb1E4X3VYTjBTNnJBUVB3UFdhQ0Q1RmFKZTBEcmc5V18wbi1iWHBuMGtvQnJGdGNxdWFiVWZydlRSV1YxbEQ3ZVFFZ2RZSUtiT3Z6amhBd2xmZU5n?oc=5)
+
+2026-12-23 <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «headache disorder» (L5)</span>
+
+Fonte: [iO Donna](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcGxKc3dNT0U2dHM0TGtMaUJHakc2X2tOVWZJd2Rxd0lCRGJ2bnRlNTF0ZExwMy1PakJDSzc3VUpKaExJNjg2ZnlaLXBJZ1VEMDRhVmtla2U1S0ZPUnExckotVXpwNllPNnFsVEtlYjdWWDRITnV2eXBTM3dkbnFmUWMxb1E4X3VYTjBTNnJBUVB3UFdhQ0Q1RmFKZTBEcmc5V18wbi1iWHBuMGtvQnJGdGNxdWFiVWZydlRSV1YxbEQ3ZVFFZ2RZSUtiT3Z6amhBd2xmZU5n?oc=5)
+
+---
+
+### [Ipertensione polmonare e test del sangue: 10 proteine legate al rischio futuro in 45.399 persone, ma non è ancora un esame clinico](https://news.google.com/rss/articles/CBMiigFBVV95cUxOLUZlTDlqc3pjTjFCdzdHajhnQ2pSWjhpY1hScmEyclR3d2ZvUHp5RlZwZFVlNGdUalVtZURIUTg1RFVuRVc5S3lDNUVuSEd2VTlwMkU3NFZESUZCbnhhcVlkcVNPT2lYZU9tU3dOQ3VDMEpFR3B5bldtdjl6dVpSYVRRUWtYM2c5MVE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
+
+<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «pulmonary hypertension» (L5)</span>
+
+Fonte: [salute33](https://news.google.com/rss/articles/CBMiigFBVV95cUxOLUZlTDlqc3pjTjFCdzdHajhnQ2pSWjhpY1hScmEyclR3d2ZvUHp5RlZwZFVlNGdUalVtZURIUTg1RFVuRVc5S3lDNUVuSEd2VTlwMkU3NFZESUZCbnhhcVlkcVNPT2lYZU9tU3dOQ3VDMEpFR3B5bldtdjl6dVpSYVRRUWtYM2c5MVE?oc=5)
+
+---
+
+### [Napoli, “Aria di Vita”: la musica di Vessicchio e Melozzi racconta l’ipertensione polmonare](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQWFNdUFiMmZhVnFKQ3VOVl9LMjc3c0RLRmR0X04wMHhaMUo1TFpaYk10c0J0U3BIeVZINHc3RzB5WTY3RmJUOHRNbmxqemd6dmtOcnJYVS11UFUxVEtZUC1wcmVLb1hHa01wV2RqYUlEZThfNXJFdUo4Vy1HWU0tZkhteFE2TjU2UGd2QkZGV2VPU3NVN3RLbE16cXFRQkxEdVdKZG85a0pnWFktZFZlVUE4VXpFQXBFRTZtZlMwZmJ2XzJNcW1NUHl6QTdjcVFqdkpPX3htREd3NmpBVkV3LThfSm5ETmp0SFBORw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
+
+<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «pulmonary hypertension» (L5)</span>
+
+Fonte: [Pupia.tv](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQWFNdUFiMmZhVnFKQ3VOVl9LMjc3c0RLRmR0X04wMHhaMUo1TFpaYk10c0J0U3BIeVZINHc3RzB5WTY3RmJUOHRNbmxqemd6dmtOcnJYVS11UFUxVEtZUC1wcmVLb1hHa01wV2RqYUlEZThfNXJFdUo4Vy1HWU0tZkhteFE2TjU2UGd2QkZGV2VPU3NVN3RLbE16cXFRQkxEdVdKZG85a0pnWFktZFZlVUE4VXpFQXBFRTZtZlMwZmJ2XzJNcW1NUHl6QTdjcVFqdkpPX3htREd3NmpBVkV3LThfSm5ETmp0SFBORw?oc=5)
+
+---
+
+### [Christiane Endler non gioca col Fleury: il motivo è l'emicrania - Tu Futbolero](https://news.google.com/rss/articles/CBMinwFBVV95cUxPUjVITzBhdmF2TkRMQXVFTFZXYy1kYmEwREI5bHhNREJwZFFoWlNFYmdiWjBaSm9jM09KaXVBYU1OeTZFZEJHTUxPb3RwMUJCanl2aXYwVHNSazdHZXJ3NUNOTEozYlZDM3FwRHhDUHlfd1BTb2ZUbHJNdkNuOVdPbGZJX3dvVmItZjZ1VHZZNmQ5T3dtVHhwdWk5bmhtNkk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «disturbo emicranico (migraine disorder)» (L5)</span>
+
+Fonte: [Tu Futbolero](https://news.google.com/rss/articles/CBMinwFBVV95cUxPUjVITzBhdmF2TkRMQXVFTFZXYy1kYmEwREI5bHhNREJwZFFoWlNFYmdiWjBaSm9jM09KaXVBYU1OeTZFZEJHTUxPb3RwMUJCanl2aXYwVHNSazdHZXJ3NUNOTEozYlZDM3FwRHhDUHlfd1BTb2ZUbHJNdkNuOVdPbGZJX3dvVmItZjZ1VHZZNmQ5T3dtVHhwdWk5bmhtNkk?oc=5)
+
+---
+
+### [Dolore cronico ‘invisibile’? L'infiammazione nel cervello bersaglio di nuove cure per emicrania e mal di schiena](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYlFkVnJVZWpuTloyRVhOXzEydTZmM3UtbVVER2tjcHlQcHRCSE9tSTA3dVB3UC1XRU1vTVdTQ3lGOElQdV9XWTAzLVZTbG1qMlBTZE1XNTgzUVhxLWcxX3JTWGhkVDZRbVBFekpSV3ZHNHNGcVBja3RZbXdxOENsMGZDSlpkQ3BKVC1KTGNkaXNQMHNfcnlhSU1UMGZxeTdIbVREaDhQMHBuVzFVOFZHbjNhTmh2cG9NV2g5V2tDYmtTdlJ0TlpJT1NUd1o4UWtqclF0bDdqY2o1T3R5Nl9mY3R2RlQ2cnhmS1hLcFB3TXQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «disturbo emicranico (migraine disorder)» (L5)</span>
+
+Fonte: [LaPresse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYlFkVnJVZWpuTloyRVhOXzEydTZmM3UtbVVER2tjcHlQcHRCSE9tSTA3dVB3UC1XRU1vTVdTQ3lGOElQdV9XWTAzLVZTbG1qMlBTZE1XNTgzUVhxLWcxX3JTWGhkVDZRbVBFekpSV3ZHNHNGcVBja3RZbXdxOENsMGZDSlpkQ3BKVC1KTGNkaXNQMHNfcnlhSU1UMGZxeTdIbVREaDhQMHBuVzFVOFZHbjNhTmh2cG9NV2g5V2tDYmtTdlJ0TlpJT1NUd1o4UWtqclF0bDdqY2o1T3R5Nl9mY3R2RlQ2cnhmS1hLcFB3TXQ?oc=5)
 
 ---
 
@@ -471,76 +541,6 @@ Fonte: [RTN Web Radio-TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxQU
 <span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «pulmonary hypertension» (L5)</span>
 
 Fonte: [Padova24Ore](https://news.google.com/rss/articles/CBMimAJBVV95cUxOOU1scFYxNDhXb3VXTkRhXzU0akxWU1JNTFpPSUN0YTBObGdQMU9LaElmT3gwX3VoT2RWVkw0QmVmNEtGWVd6MjhXTTZaZEVuajJ5RU44VlRhcUVWdkpvNmpsRnNqM0VJUFQ3QUpXT0RIWmY1Ujg2am1GVnJYUjhUVjgzNG84YzRlRHJJVTcteHhycE5ieC0tM2FNUWREYkRUYVFsMVBhanJ4SDltVmNhX1FJZUhOVm9USldNaWYwdVpJa0lCeWRkdUNabTNWUHJqbjFUeTNPZjNLV2Y0c0tTTXJwTkpGeEczT01wbTMxNVJYal9sdUxBTWEyRnlGNV9FbTVtXy14VnB6TTFNYjJkdWtSazhUV0l4?oc=5)
-
----
-
-### [Emicrania cronica, oltre un paziente su due usa troppo spesso i farmaci per le crisi](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHhOWnB4SGNJNGtFNzdsaE1tb2sySkROWDYyX3Y4STM1ZVg1Tkp1YnlsWWZjU1FrTkk0YklPa2hTZ1laUV9uUkh2LUpiWUV1WkhQLXM1SkZPZVFIalVXMXdmY0hQX0JBZmZKMVM2MWE3a003WEF0WHJ4ZldNbUc0cEJIWVJFc1gzanh3c0VkWTNiV2ttaUZMdjFFM2hxVTBZZzU3TWExZmFLdVU2UmU4OGZBa1FWcHM4QktzN2FUNA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «disturbo emicranico (migraine disorder)» (L5)</span>
-
-Fonte: [Doctor33](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHhOWnB4SGNJNGtFNzdsaE1tb2sySkROWDYyX3Y4STM1ZVg1Tkp1YnlsWWZjU1FrTkk0YklPa2hTZ1laUV9uUkh2LUpiWUV1WkhQLXM1SkZPZVFIalVXMXdmY0hQX0JBZmZKMVM2MWE3a003WEF0WHJ4ZldNbUc0cEJIWVJFc1gzanh3c0VkWTNiV2ttaUZMdjFFM2hxVTBZZzU3TWExZmFLdVU2UmU4OGZBa1FWcHM4QktzN2FUNA?oc=5)
-
----
-
-### [Ipertensione polmonare, Vivenzio (Amip), ‘con Aria di vita i pazienti non sono soli’](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZlVrRElYdkQ5VXlsMFJZVHZYc05hRVRVTU5WVVEzMW1OcUNVTUFlMk4yTHBRNXdjREtqMG0xRmRuZlkyU1Q2TWRiZWVTcGthNE9INlVmd2pQMnpldDkwQlVRZjBaRjVqLUdMdlNjUFFGOUs3WGVlMHN6Um5EZzdBZno2bEd1MGQ0MWdMNHpaOHFfc2RmVTRSMURGRWRMaW5zNlk5U1pVUW41UkpGX2lIaFpKUTlhTjltOHdTUWxCbVZJZXVOVzJDZXY0WGxZUTZPdE1aMzlValZaQWpWU0FTcVB6UnppOXgwWXRfVjZhMFJ0RVp4NkdqeHdPNUcxSFg3Z1dlNjRoa0Mtdm5RMGVRZG1SZzVyQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
-
-<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «pulmonary hypertension» (L5)</span>
-
-Fonte: [Padova24Ore](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZlVrRElYdkQ5VXlsMFJZVHZYc05hRVRVTU5WVVEzMW1OcUNVTUFlMk4yTHBRNXdjREtqMG0xRmRuZlkyU1Q2TWRiZWVTcGthNE9INlVmd2pQMnpldDkwQlVRZjBaRjVqLUdMdlNjUFFGOUs3WGVlMHN6Um5EZzdBZno2bEd1MGQ0MWdMNHpaOHFfc2RmVTRSMURGRWRMaW5zNlk5U1pVUW41UkpGX2lIaFpKUTlhTjltOHdTUWxCbVZJZXVOVzJDZXY0WGxZUTZPdE1aMzlValZaQWpWU0FTcVB6UnppOXgwWXRfVjZhMFJ0RVp4NkdqeHdPNUcxSFg3Z1dlNjRoa0Mtdm5RMGVRZG1SZzVyQQ?oc=5)
-
----
-
-### [Emicrania mestruale, un farmaco punta a prevenire gli attacchi - Tom's Hardware](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXUxU0lPc0VmX1ppamhSMm8tTkdHdmhubHN6anBneHVTWDRFdlZCS3NNUXdPd21oVG53QlppRTU3OVFKQU0yVlBtcmZ0dmdraTZ2TWxhRVg1anZMNnVfcnlDSGRwR1JGdDZDeHhZWUVKNGozb1EtMzZVclJOZDlGR1B5bndEcmRYYUZveXpXUWpNMnZSaWw4aVdMaHRJRUlEeFE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «disturbo emicranico (migraine disorder)» (L5)</span>
-
-Fonte: [Tom's Hardware](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXUxU0lPc0VmX1ppamhSMm8tTkdHdmhubHN6anBneHVTWDRFdlZCS3NNUXdPd21oVG53QlppRTU3OVFKQU0yVlBtcmZ0dmdraTZ2TWxhRVg1anZMNnVfcnlDSGRwR1JGdDZDeHhZWUVKNGozb1EtMzZVclJOZDlGR1B5bndEcmRYYUZveXpXUWpNMnZSaWw4aVdMaHRJRUlEeFE?oc=5)
-
----
-
-### [Pettine elettrico contro la calvizie: cosa dice lo studio sui topi - Donne Magazine](https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTVHNlk5QWRMTkx5NS1iLVpkTWx1TDNlaGNaa180QzF6a3BoZjRZd1NaOFl4ZXhfRlBMUFFEYlFGbS1ZVHZPeFUyT3VNT1ZvMUZ1MEZiM0pjbU5NLXhJTlFPaEZsbjl6SU9lZHFoSE5yS2xmZFFETTRmYjhjUDZxMVA5dE9nZTdwYmEwbGxXaGFWRDc4QTJsNVNrUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">calvizie</span>
-
-<span class="news-basis">Collegamento: “calvizie” → indicazione prevista «alopecia» (L5)</span>
-
-Fonte: [Donne Magazine](https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTVHNlk5QWRMTkx5NS1iLVpkTWx1TDNlaGNaa180QzF6a3BoZjRZd1NaOFl4ZXhfRlBMUFFEYlFGbS1ZVHZPeFUyT3VNT1ZvMUZ1MEZiM0pjbU5NLXhJTlFPaEZsbjl6SU9lZHFoSE5yS2xmZFFETTRmYjhjUDZxMVA5dE9nZTdwYmEwbGxXaGFWRDc4QTJsNVNrUQ?oc=5)
-
----
-
-### [Un uomo di 58 anni, che soffriva di mal di testa e vista offuscata, ha scoperto di avere un tumore ipofisario di 3 cm.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcEVYUl90QzMwNU5qQ1JIckMzSFVkZXB6UHlRZElBWjBka19fRXNTck5MdnN6bUUyUlFhakpQTzhzQkdIX09wZDJaMzNLM3ZzN0JEcnZCYUl6NGtPTVp4Ty1qdFJUdS1oQUROcTZ2d0p3ODlFZHJZcGZyZ2ZhY1ZWTjM3SjBuenJ4U0t4ME40M1hSdw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">tumore ipofisario</span> <span class="news-indication-tag">mal di testa</span>
-
-<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «headache disorder» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcEVYUl90QzMwNU5qQ1JIckMzSFVkZXB6UHlRZElBWjBka19fRXNTck5MdnN6bUUyUlFhakpQTzhzQkdIX09wZDJaMzNLM3ZzN0JEcnZCYUl6NGtPTVp4Ty1qdFJUdS1oQUROcTZ2d0p3ODlFZHJZcGZyZ2ZhY1ZWTjM3SjBuenJ4U0t4ME40M1hSdw?oc=5)
-
----
-
-### [Ubrelvy di AbbVie centra tutti gli endpoint nello studio sull’emicrania mestruale - Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTFRYTVEyODRiY2VrWnFEa0VPRHdLRmNJWUNGMHRiWDhuaUVFb1dpZkdOUWlwV2NFcWhITm9lcFBrT1JUdExIN0RsQnRYelNIUVFCNi03dWItZjFpYUdEbktuT0g0UWNNUVRpRXFDZUVacEpMUk5YLXJBSlhEcVBST2ViaGlfZV9KbTVDMVBHalRPN2RIeTJKeEJmbnRJSzZJLWV2cDdiY2NaYUZOcE1jcGpmaEFQQlVrTExWTUxQZ0EzMzRCdVJRSzlvRXAzenV0WEE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «disturbo emicranico (migraine disorder)» (L5)</span>
-
-Fonte: [Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTFRYTVEyODRiY2VrWnFEa0VPRHdLRmNJWUNGMHRiWDhuaUVFb1dpZkdOUWlwV2NFcWhITm9lcFBrT1JUdExIN0RsQnRYelNIUVFCNi03dWItZjFpYUdEbktuT0g0UWNNUVRpRXFDZUVacEpMUk5YLXJBSlhEcVBST2ViaGlfZV9KbTVDMVBHalRPN2RIeTJKeEJmbnRJSzZJLWV2cDdiY2NaYUZOcE1jcGpmaEFQQlVrTExWTUxQZ0EzMzRCdVJRSzlvRXAzenV0WEE?oc=5)
-
----
-
-### [Addio calvizie? Il pettine bioelettronico che rigenera i follicoli in un mese promette magie - Everyeye Tech](https://news.google.com/rss/articles/CBMivgFBVV95cUxPT1pDWkowTDJxRnZOOENhT19CSUQtcFkxb3dHQ0VyUFBnZVhtdkZLdTVwY2dNOXJ2OTlUbU9wa0FOMlozU2lpaWFSRzlSNlZmRURZUThGbC1RWm14Tm9OU0tWWHdSMWNWeENVU3lCMzlPd1JWOWJhRGg1bkNVanhKejBVTXVZNGs5cThqMm1FUk9PVjEyVUdPRW5qZ0VkaFdRZXF6cjhtQkxOanZYVnNaYnU3Ym11dFlneWxNWjNB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">calvizie</span>
-
-<span class="news-basis">Collegamento: “calvizie” → indicazione prevista «alopecia» (L5)</span>
-
-Fonte: [Everyeye Tech](https://news.google.com/rss/articles/CBMivgFBVV95cUxPT1pDWkowTDJxRnZOOENhT19CSUQtcFkxb3dHQ0VyUFBnZVhtdkZLdTVwY2dNOXJ2OTlUbU9wa0FOMlozU2lpaWFSRzlSNlZmRURZUThGbC1RWm14Tm9OU0tWWHdSMWNWeENVU3lCMzlPd1JWOWJhRGg1bkNVanhKejBVTXVZNGs5cThqMm1FUk9PVjEyVUdPRW5qZ0VkaFdRZXF6cjhtQkxOanZYVnNaYnU3Ym11dFlneWxNWjNB?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Morphine. 10 indicazioni previste."
 permalink: /news/morphine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Morphine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Morphine?">
-<strong>Morphine</strong> conta attualmente <strong>46 notizie</strong> e 10 indicazioni previste.
+<strong>Morphine</strong> conta attualmente <strong>49 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Morphine con le ulti
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (46)
+## Notizie correlate (49)
+
+### [Emicrania, meno dolore con l’auricoloterapia: il nodo placebo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGpKM2ZiWHU0em1DMy1wWUdBb2JXWWJ0Z2wwRTZ1bTlKczVoanRSdEkwRjZwRHNLc19FR052U3p1bW1SdURhRnpPYWd4WDZoa3d5UWtBODc2X2pocTVrLThudC1aN2FlRnd2WGxEdjZrRVBrcDBPX0l2Q21ZSkJNQzNmaXFqODFo?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [MetroToday](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGpKM2ZiWHU0em1DMy1wWUdBb2JXWWJ0Z2wwRTZ1bTlKczVoanRSdEkwRjZwRHNLc19FR052U3p1bW1SdURhRnpPYWd4WDZoa3d5UWtBODc2X2pocTVrLThudC1aN2FlRnd2WGxEdjZrRVBrcDBPX0l2Q21ZSkJNQzNmaXFqODFo?oc=5)
+
+---
 
 ### [I Swear: chiedi cos’è la Sindrome di Tourette - Reti Solidali](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTVo5aHd5S25ORFhBdC1NbTJ2WWVxejJua25qSkpmc3BUb1Rkdl94VGlYYVBwQmVUcUJLSF9DbUgzdVJpdzlLbWtyWlhqYVhkTllBUjN3eWNOaVRBUXhaQWY1ZHlRbHFOUm1IVlpDbVBtUlhDbU5Ub2FmTDZWQ1N2aGVmRGVidFBQeE1jWk1vdmw5Zw?oc=5)
 
@@ -51,6 +61,26 @@ Questa pagina combina le indicazioni previste dall’IA per Morphine con le ulti
 <span class="news-basis">Collegamento: “Sindrome di Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
 
 Fonte: [Reti Solidali](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTVo5aHd5S25ORFhBdC1NbTJ2WWVxejJua25qSkpmc3BUb1Rkdl94VGlYYVBwQmVUcUJLSF9DbUgzdVJpdzlLbWtyWlhqYVhkTllBUjN3eWNOaVRBUXhaQWY1ZHlRbHFOUm1IVlpDbVBtUlhDbU5Ub2FmTDZWQ1N2aGVmRGVidFBQeE1jWk1vdmw5Zw?oc=5)
+
+---
+
+### [Christiane Endler non gioca col Fleury: il motivo è l'emicrania - Tu Futbolero](https://news.google.com/rss/articles/CBMinwFBVV95cUxPUjVITzBhdmF2TkRMQXVFTFZXYy1kYmEwREI5bHhNREJwZFFoWlNFYmdiWjBaSm9jM09KaXVBYU1OeTZFZEJHTUxPb3RwMUJCanl2aXYwVHNSazdHZXJ3NUNOTEozYlZDM3FwRHhDUHlfd1BTb2ZUbHJNdkNuOVdPbGZJX3dvVmItZjZ1VHZZNmQ5T3dtVHhwdWk5bmhtNkk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [Tu Futbolero](https://news.google.com/rss/articles/CBMinwFBVV95cUxPUjVITzBhdmF2TkRMQXVFTFZXYy1kYmEwREI5bHhNREJwZFFoWlNFYmdiWjBaSm9jM09KaXVBYU1OeTZFZEJHTUxPb3RwMUJCanl2aXYwVHNSazdHZXJ3NUNOTEozYlZDM3FwRHhDUHlfd1BTb2ZUbHJNdkNuOVdPbGZJX3dvVmItZjZ1VHZZNmQ5T3dtVHhwdWk5bmhtNkk?oc=5)
+
+---
+
+### [Dolore cronico ‘invisibile’? L'infiammazione nel cervello bersaglio di nuove cure per emicrania e mal di schiena](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYlFkVnJVZWpuTloyRVhOXzEydTZmM3UtbVVER2tjcHlQcHRCSE9tSTA3dVB3UC1XRU1vTVdTQ3lGOElQdV9XWTAzLVZTbG1qMlBTZE1XNTgzUVhxLWcxX3JTWGhkVDZRbVBFekpSV3ZHNHNGcVBja3RZbXdxOENsMGZDSlpkQ3BKVC1KTGNkaXNQMHNfcnlhSU1UMGZxeTdIbVREaDhQMHBuVzFVOFZHbjNhTmh2cG9NV2g5V2tDYmtTdlJ0TlpJT1NUd1o4UWtqclF0bDdqY2o1T3R5Nl9mY3R2RlQ2cnhmS1hLcFB3TXQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [LaPresse](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYlFkVnJVZWpuTloyRVhOXzEydTZmM3UtbVVER2tjcHlQcHRCSE9tSTA3dVB3UC1XRU1vTVdTQ3lGOElQdV9XWTAzLVZTbG1qMlBTZE1XNTgzUVhxLWcxX3JTWGhkVDZRbVBFekpSV3ZHNHNGcVBja3RZbXdxOENsMGZDSlpkQ3BKVC1KTGNkaXNQMHNfcnlhSU1UMGZxeTdIbVREaDhQMHBuVzFVOFZHbjNhTmh2cG9NV2g5V2tDYmtTdlJ0TlpJT1NUd1o4UWtqclF0bDdqY2o1T3R5Nl9mY3R2RlQ2cnhmS1hLcFB3TXQ?oc=5)
 
 ---
 

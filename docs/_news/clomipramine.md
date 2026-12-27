@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clomipramine. 8 indicazioni previste."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Clomipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Clomipramine?">
-<strong>Clomipramine</strong> conta attualmente <strong>37 notizie</strong> e 8 indicazioni previste.
+<strong>Clomipramine</strong> conta attualmente <strong>38 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Questa pagina combina le indicazioni previste dall’IA per Clomipramine con le 
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (37)
+## Notizie correlate (38)
 
 ### [ADHD, la Sicilia stanzia oltre 3 milioni di euro: fondi per assistenza e formazione degli insegnanti - Orizzonte Scuola Notizie](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRHBwa1FWay1qb1RWb2pxZ2hUczg0azQ3Y24wcGNka0lBV3F1ZEtrWVhPT0wtZWxlTzlZbktYdUpwaTgtNUFYc0lfbDRnQk5XUmExNzZFX1BZODR0bUlvMmFpQUVSWTFRQTlkSUFLMDhTUXFSZHBweV9aS3dfRm9tOGpSa1RvdUJESm9tb3o3MGRJcGladDdhbzk2cEFuRGtLZGRXMVhYQ09JaFVCbndBMjZGcm10ZjAybXl2dHZnVzV0Sm1vX21ZTkJB?oc=5)
 
@@ -49,6 +49,16 @@ Questa pagina combina le indicazioni previste dall’IA per Clomipramine con le 
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [Orizzonte Scuola Notizie](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRHBwa1FWay1qb1RWb2pxZ2hUczg0azQ3Y24wcGNka0lBV3F1ZEtrWVhPT0wtZWxlTzlZbktYdUpwaTgtNUFYc0lfbDRnQk5XUmExNzZFX1BZODR0bUlvMmFpQUVSWTFRQTlkSUFLMDhTUXFSZHBweV9aS3dfRm9tOGpSa1RvdUJESm9tb3o3MGRJcGladDdhbzk2cEFuRGtLZGRXMVhYQ09JaFVCbndBMjZGcm10ZjAybXl2dHZnVzV0Sm1vX21ZTkJB?oc=5)
+
+---
+
+### [L'ascensore si ferma sotto il piano terra e il condominio risarcisce la passeggera per il disturbo d'ansia - Condominio web](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYk9Uc3MxTTQtNWxKRkVRd2FFeHVQTWdoUU9KTWZfU3plaUxYMGZoaHA2YXFnUlNvb0dUdWRTS3NpaFNKYkFORkxyajQ3QTUzU21JUU1qSjdUQ2k2cUpxQnZjaTNxbjlCVGdwa05IR1lJZ1VhNWsxSVFBRFlOVFZNcldocjhveUZ6bk5XSVVHZkxpUlZsY3QzT3NqWUlOcWt0Sl81UzZENUctTTVfdDBuSWFUUkJ1OHdFMDFRaTVYLUM?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Disturbo d'ansia</span>
+
+<span class="news-basis">Collegamento: “Disturbo d'ansia” → indicazione prevista «Disturbo d'ansia (anxiety disorder)» (L1)</span>
+
+Fonte: [Condominio web](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYk9Uc3MxTTQtNWxKRkVRd2FFeHVQTWdoUU9KTWZfU3plaUxYMGZoaHA2YXFnUlNvb0dUdWRTS3NpaFNKYkFORkxyajQ3QTUzU21JUU1qSjdUQ2k2cUpxQnZjaTNxbjlCVGdwa05IR1lJZ1VhNWsxSVFBRFlOVFZNcldocjhveUZ6bk5XSVVHZkxpUlZsY3QzT3NqWUlOcWt0Sl81UzZENUctTTVfdDBuSWFUUkJ1OHdFMDFRaTVYLUM?oc=5)
 
 ---
 

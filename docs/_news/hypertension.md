@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su pressione alta (hypertension)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su pressione alta (hypertension). 28 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su pressione alta (hypertension). 32 notizie, 1 farmaci correlati."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su pressione alta (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano pressione alta (hypertension)?">
-<strong>pressione alta (hypertension)</strong> conta attualmente <strong>28 notizie</strong> e 1 farmaci correlati.
+<strong>pressione alta (hypertension)</strong> conta attualmente <strong>32 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «pressione a
 </ul>
 </div>
 
-## Notizie correlate (28)
+## Notizie correlate (32)
 
 ### [Pressione alta che non risponde ai farmaci: e se il problema fosse il modo in cui respiriamo durante il sonno?](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY1doNDRjVjVjVGpEVjhHS3pYWF8yc0Y1Y3VLLUNLTGpBaGR4V0pNYWhZemNZcVB5ZTNSb1BhZ3VCN0Y5Q2NRM0FYR2RVcGhYc3lBVTcyVzd5RmxPdVJXMkpTTGdBV1VvWkw0NVlxMEhpSm15UHlBbkpDb2VjZHlxaURxeTVGQXV2VmtJRjRzN1Z3VkgxdjZ6cGk4Sm1jWmlUdUFRUjQzQWwxa3dmOVU4TDctNHUxckZaT2J6TTZJS2hzLXZISFZURkE1Z2x5YTBsNmlJS3RJblFqQjM1cm9hWVBXSWFMY19vekp5a1YtT2k?oc=5)
 
@@ -40,11 +40,35 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY1doN
 
 ---
 
+### [Un antivirale già usato contro l’epatite B fa regredire l’ipertensione polmonare nei ratti - The Wom Healthy](https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2lPVHlncDc1UklzYWd6X280WGlNYzJsZnU2QTR0VjRTSkZMYi15VGRMZG8yLWZxQ3pEczYtVXNzOU1vV2plVXZFWkhQUUIyWWE1N2xSX3JtZVIxWGh4UjR6LXdDZ1pEcy1GUDdPTm54NmxRalMtZVR4ejRWdkNWeVJxT2FGWVdJcnUyUkRuUHg0MEdpS0w4VjF3XzFfYlVBTER1a2Y4bE8yX2pzS3I3eWptV09UbllJZ3ByRFY1T3ZHTjVk?oc=5)
+
+2026-12-24
+
+Fonte: [The Wom Healthy](https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2lPVHlncDc1UklzYWd6X280WGlNYzJsZnU2QTR0VjRTSkZMYi15VGRMZG8yLWZxQ3pEczYtVXNzOU1vV2plVXZFWkhQUUIyWWE1N2xSX3JtZVIxWGh4UjR6LXdDZ1pEcy1GUDdPTm54NmxRalMtZVR4ejRWdkNWeVJxT2FGWVdJcnUyUkRuUHg0MEdpS0w4VjF3XzFfYlVBTER1a2Y4bE8yX2pzS3I3eWptV09UbllJZ3ByRFY1T3ZHTjVk?oc=5)
+
+---
+
 ### [Diabete, pressione alta e anticoagulanti al brindisi delle feste: le 4 aree da gestire per proteggere cuore, glicemia e salute mentale](https://news.google.com/rss/articles/CBMihgJBVV95cUxOY3VqRm0yVzJUMVhGbzJlX1pldG1WVHJNN0laNmNjSzhJV1d5Sm15QjJXWndCMGxKSk1uWERGYTRGaFJzWWg5TG0yQmFVZEhMNUVUbzZjM3dVTVZnVzk1OGVCazQwM3NhR2R3TV9rbHpWS0NxYjRHTjBHbUlQSkZUVGpZdEpxUjRmZkc5cTZZb2tYeHhLc0VYVTg2cHFsX1dMU25IZEkwVmJFRFFudFdNdkZXVXNrTEhGOGJUZDNNZEpza1hXRy1LdF96ek5PMG9Vd3BWOE1ENjk5LWVNX2dWYzR5TVRISDNfd3JuSnhxSmUwR2xlSGROMC15ZEtibUg5UllYVVhB?oc=5)
 
 2026-12-23
 
 Fonte: [My-personaltrainer](https://news.google.com/rss/articles/CBMihgJBVV95cUxOY3VqRm0yVzJUMVhGbzJlX1pldG1WVHJNN0laNmNjSzhJV1d5Sm15QjJXWndCMGxKSk1uWERGYTRGaFJzWWg5TG0yQmFVZEhMNUVUbzZjM3dVTVZnVzk1OGVCazQwM3NhR2R3TV9rbHpWS0NxYjRHTjBHbUlQSkZUVGpZdEpxUjRmZkc5cTZZb2tYeHhLc0VYVTg2cHFsX1dMU25IZEkwVmJFRFFudFdNdkZXVXNrTEhGOGJUZDNNZEpza1hXRy1LdF96ek5PMG9Vd3BWOE1ENjk5LWVNX2dWYzR5TVRISDNfd3JuSnhxSmUwR2xlSGROMC15ZEtibUg5UllYVVhB?oc=5)
+
+---
+
+### [Ipertensione polmonare e test del sangue: 10 proteine legate al rischio futuro in 45.399 persone, ma non è ancora un esame clinico](https://news.google.com/rss/articles/CBMiigFBVV95cUxOLUZlTDlqc3pjTjFCdzdHajhnQ2pSWjhpY1hScmEyclR3d2ZvUHp5RlZwZFVlNGdUalVtZURIUTg1RFVuRVc5S3lDNUVuSEd2VTlwMkU3NFZESUZCbnhhcVlkcVNPT2lYZU9tU3dOQ3VDMEpFR3B5bldtdjl6dVpSYVRRUWtYM2c5MVE?oc=5)
+
+2026-12-23
+
+Fonte: [salute33](https://news.google.com/rss/articles/CBMiigFBVV95cUxOLUZlTDlqc3pjTjFCdzdHajhnQ2pSWjhpY1hScmEyclR3d2ZvUHp5RlZwZFVlNGdUalVtZURIUTg1RFVuRVc5S3lDNUVuSEd2VTlwMkU3NFZESUZCbnhhcVlkcVNPT2lYZU9tU3dOQ3VDMEpFR3B5bldtdjl6dVpSYVRRUWtYM2c5MVE?oc=5)
+
+---
+
+### [Napoli, “Aria di Vita”: la musica di Vessicchio e Melozzi racconta l’ipertensione polmonare](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQWFNdUFiMmZhVnFKQ3VOVl9LMjc3c0RLRmR0X04wMHhaMUo1TFpaYk10c0J0U3BIeVZINHc3RzB5WTY3RmJUOHRNbmxqemd6dmtOcnJYVS11UFUxVEtZUC1wcmVLb1hHa01wV2RqYUlEZThfNXJFdUo4Vy1HWU0tZkhteFE2TjU2UGd2QkZGV2VPU3NVN3RLbE16cXFRQkxEdVdKZG85a0pnWFktZFZlVUE4VXpFQXBFRTZtZlMwZmJ2XzJNcW1NUHl6QTdjcVFqdkpPX3htREd3NmpBVkV3LThfSm5ETmp0SFBORw?oc=5)
+
+2026-12-22
+
+Fonte: [Pupia.tv](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQWFNdUFiMmZhVnFKQ3VOVl9LMjc3c0RLRmR0X04wMHhaMUo1TFpaYk10c0J0U3BIeVZINHc3RzB5WTY3RmJUOHRNbmxqemd6dmtOcnJYVS11UFUxVEtZUC1wcmVLb1hHa01wV2RqYUlEZThfNXJFdUo4Vy1HWU0tZkhteFE2TjU2UGd2QkZGV2VPU3NVN3RLbE16cXFRQkxEdVdKZG85a0pnWFktZFZlVUE4VXpFQXBFRTZtZlMwZmJ2XzJNcW1NUHl6QTdjcVFqdkpPX3htREd3NmpBVkV3LThfSm5ETmp0SFBORw?oc=5)
 
 ---
 
@@ -61,6 +85,14 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWTB4b
 2026-12-22
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMizwFBVV95cUxNRmZLaGxzWVJWUXdlZFVzclpsQWpsVS01UjlYZWcwNkFJcE85ZWJhc3pkcXlHcE1Gdll1WXJxYl8tWGFucnZ0dDhwc3RnckdIWnh6YkZLVTEyekNQclU4UEhfYUU5ZG5TTzZJek5iQXNVdUI3NllrZUllanplSlBTZVdtZ3hTUXJlYVhSa3dpbUxZMmhoUmVsalU4VkhaQWkwOUlKMElWelE0UHNvdFpXbjY5X21XVk9pYjJGNDhvdU5qMmQ2N29WS2JvSTFvajg?oc=5)
+
+---
+
+### [Giornata mondiale della meditazione: meditare abbassa davvero la pressione alta? Cosa hanno scoperto i ricercatori](https://news.google.com/rss/articles/CBMigAJBVV95cUxOQmNUNm1YcVp1OHU3a1RLOEI5bS0wbUZ2cG42QXYtd1JsVXhZU0Y2NUdPcjJRWU8yQVoyWmZBclE3QmNZREdFWFFKa2IyS2VEeGZVRnIwV0gxcFVBczZfVUJOQXRFYXdod1dwZEt0OXpCTTNzdktYQ0lveEVKRDhmOHdUT0oxUHJaRkNwRTZOcTZaUWhSSVZkQnNzSDdhVThtNGRNNlMtNDNlblQwZWkycjgySXIxX2NSSEZOV1FhMGNHRTB4Njh6cnNKOFRPWHJKOS0ybmN4MmQzWWJDRDl2ZXNpWWxPdnRteFpjQTh4V01JcHR6VUJQeDRxSHpjdUl5?oc=5)
+
+2026-12-21
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMigAJBVV95cUxOQmNUNm1YcVp1OHU3a1RLOEI5bS0wbUZ2cG42QXYtd1JsVXhZU0Y2NUdPcjJRWU8yQVoyWmZBclE3QmNZREdFWFFKa2IyS2VEeGZVRnIwV0gxcFVBczZfVUJOQXRFYXdod1dwZEt0OXpCTTNzdktYQ0lveEVKRDhmOHdUT0oxUHJaRkNwRTZOcTZaUWhSSVZkQnNzSDdhVThtNGRNNlMtNDNlblQwZWkycjgySXIxX2NSSEZOV1FhMGNHRTB4Njh6cnNKOFRPWHJKOS0ybmN4MmQzWWJDRDl2ZXNpWWxPdnRteFpjQTh4V01JcHR6VUJQeDRxSHpjdUl5?oc=5)
 
 ---
 

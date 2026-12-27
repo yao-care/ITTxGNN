@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Gotta (gout)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Gotta (gout). 16 notizie, 6 farmaci correlati."
+description: "Notizie sulla salute su Gotta (gout). 19 notizie, 6 farmaci correlati."
 permalink: /news/gout/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Gotta (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Gotta (gout)?">
-<strong>Gotta (gout)</strong> conta attualmente <strong>16 notizie</strong> e 6 farmaci correlati.
+<strong>Gotta (gout)</strong> conta attualmente <strong>19 notizie</strong> e 6 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,31 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Gotta» ed 
 </ul>
 </div>
 
-## Notizie correlate (16)
+## Notizie correlate (19)
+
+### [Un piatto tipico del Tet (Capodanno lunare) può facilmente scatenare attacchi di gotta nelle persone che ne soffrono.](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjA5c3A1U2JBdU13RHYwLWhsYk12RlduN1pBTTJndDh2QTQ1Tmt4TXg3MVNDVmtQcWF4a0FDQVhnb3VBR0FUMjE3ZGpFc0JBNjdQQmhwdnYxcjZWN0RGS0MtTkF6SDRUX09STnc2WGx4RVYzWm40VU1TUkQ0a2tsc2FmNHh4VHNXN3d1M3o0SQ?oc=5)
+
+2026-12-26
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjA5c3A1U2JBdU13RHYwLWhsYk12RlduN1pBTTJndDh2QTQ1Tmt4TXg3MVNDVmtQcWF4a0FDQVhnb3VBR0FUMjE3ZGpFc0JBNjdQQmhwdnYxcjZWN0RGS0MtTkF6SDRUX09STnc2WGx4RVYzWm40VU1TUkQ0a2tsc2FmNHh4VHNXN3d1M3o0SQ?oc=5)
+
+---
+
+### [Roberto Gotta: dalle videocassette ai Super Bowl più memorabili, l’evoluzione della NFL Streaming | DAZN IT](https://news.google.com/rss/articles/CBMimAFBVV95cUxPMHo0Ty1tekgycm9wUGw1NkVSSUN3T09LblpIMk9pQUlYUGtEdkJTTXlxYk03YS1INGVkal9Sc2FQNzJtNXc3Vk5WLU1jNEN0TXgzR05BS2otc0ZPMkFYUHZXVVJQM1FJVGwtN1VYUmRGNVR4Qkx2NzJQb2lXdzNMbG1haVA2dmN4MVItc1R4SzQzdEpoempfdw?oc=5)
+
+2026-12-26
+
+Fonte: [DAZN](https://news.google.com/rss/articles/CBMimAFBVV95cUxPMHo0Ty1tekgycm9wUGw1NkVSSUN3T09LblpIMk9pQUlYUGtEdkJTTXlxYk03YS1INGVkal9Sc2FQNzJtNXc3Vk5WLU1jNEN0TXgzR05BS2otc0ZPMkFYUHZXVVJQM1FJVGwtN1VYUmRGNVR4Qkx2NzJQb2lXdzNMbG1haVA2dmN4MVItc1R4SzQzdEpoempfdw?oc=5)
+
+---
+
+### [La bevuta ha provocato al quarantenne un attacco acuto di gotta e un danno alla funzionalità renale.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOa3pQVThwUjNvVnVlbFg4cjFqck0tTE5YekdvM2RyRktTSTZqU0pyb0NRVDg5RUNhWnZ2c0RzbHFlbkZMdFR2SWJpREhyTEwzdkFNd1p4cWVzblRsMEphSV8xcHI3a2Y0VmNlUVVLdHRVOGNSSl9HcXVnUnVPVnBFRURBZ1d5R0VHaTNFZTZHZ2JzbC1OWUlUb09mUjdYalU?oc=5)
+
+2026-12-25
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOa3pQVThwUjNvVnVlbFg4cjFqck0tTE5YekdvM2RyRktTSTZqU0pyb0NRVDg5RUNhWnZ2c0RzbHFlbkZMdFR2SWJpREhyTEwzdkFNd1p4cWVzblRsMEphSV8xcHI3a2Y0VmNlUVVLdHRVOGNSSl9HcXVnUnVPVnBFRURBZ1d5R0VHaTNFZTZHZ2JzbC1OWUlUb09mUjdYalU?oc=5)
+
+---
 
 ### [Crisi di maggioranza ad Acqui, Gotta nuova assessora al Bilancio - La Stampa](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVVFmMjhRQ1FSSkN5ZWZhWExVX01nS1hqbjJIeHpyaUJaSGRLNmFfWVhyWXdzZ2RWeDVPSlFPQlJYM0tfeUNDdUFXUU1Ra2owRWczckJ1V0RpZ0hYTE9zYzlKUG1jUVV5VjFNcVliUEpSckxNeVktTDd0Rkk0S2FlRE8ybDJ5SnRnakEyVFdub2dmVGNaQkMxR1lKUElfcVpjQng3RGFMR2JEQkpGR3ltUG53Wl9VVGs?oc=5)
 

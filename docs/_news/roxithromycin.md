@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Roxithromycin. 8 indicazioni previste."
 permalink: /news/roxithromycin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-27
 ---
 
 # Notizie su Roxithromycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Roxithromycin?">
-<strong>Roxithromycin</strong> conta attualmente <strong>13 notizie</strong> e 8 indicazioni previste.
+<strong>Roxithromycin</strong> conta attualmente <strong>16 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Questa pagina combina le indicazioni previste dall’IA per Roxithromycin con le
 <p><a href="{{ '/drugs/roxithromycin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (13)
+## Notizie correlate (16)
+
+### [Un antivirale già usato contro l’epatite B fa regredire l’ipertensione polmonare nei ratti - The Wom Healthy](https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2lPVHlncDc1UklzYWd6X280WGlNYzJsZnU2QTR0VjRTSkZMYi15VGRMZG8yLWZxQ3pEczYtVXNzOU1vV2plVXZFWkhQUUIyWWE1N2xSX3JtZVIxWGh4UjR6LXdDZ1pEcy1GUDdPTm54NmxRalMtZVR4ejRWdkNWeVJxT2FGWVdJcnUyUkRuUHg0MEdpS0w4VjF3XzFfYlVBTER1a2Y4bE8yX2pzS3I3eWptV09UbllJZ3ByRFY1T3ZHTjVk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span> <span class="news-indication-tag">epatite B</span>
+
+<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
+
+Fonte: [The Wom Healthy](https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2lPVHlncDc1UklzYWd6X280WGlNYzJsZnU2QTR0VjRTSkZMYi15VGRMZG8yLWZxQ3pEczYtVXNzOU1vV2plVXZFWkhQUUIyWWE1N2xSX3JtZVIxWGh4UjR6LXdDZ1pEcy1GUDdPTm54NmxRalMtZVR4ejRWdkNWeVJxT2FGWVdJcnUyUkRuUHg0MEdpS0w4VjF3XzFfYlVBTER1a2Y4bE8yX2pzS3I3eWptV09UbllJZ3ByRFY1T3ZHTjVk?oc=5)
+
+---
+
+### [Ipertensione polmonare e test del sangue: 10 proteine legate al rischio futuro in 45.399 persone, ma non è ancora un esame clinico](https://news.google.com/rss/articles/CBMiigFBVV95cUxOLUZlTDlqc3pjTjFCdzdHajhnQ2pSWjhpY1hScmEyclR3d2ZvUHp5RlZwZFVlNGdUalVtZURIUTg1RFVuRVc5S3lDNUVuSEd2VTlwMkU3NFZESUZCbnhhcVlkcVNPT2lYZU9tU3dOQ3VDMEpFR3B5bldtdjl6dVpSYVRRUWtYM2c5MVE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
+
+<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
+
+Fonte: [salute33](https://news.google.com/rss/articles/CBMiigFBVV95cUxOLUZlTDlqc3pjTjFCdzdHajhnQ2pSWjhpY1hScmEyclR3d2ZvUHp5RlZwZFVlNGdUalVtZURIUTg1RFVuRVc5S3lDNUVuSEd2VTlwMkU3NFZESUZCbnhhcVlkcVNPT2lYZU9tU3dOQ3VDMEpFR3B5bldtdjl6dVpSYVRRUWtYM2c5MVE?oc=5)
+
+---
+
+### [Napoli, “Aria di Vita”: la musica di Vessicchio e Melozzi racconta l’ipertensione polmonare](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQWFNdUFiMmZhVnFKQ3VOVl9LMjc3c0RLRmR0X04wMHhaMUo1TFpaYk10c0J0U3BIeVZINHc3RzB5WTY3RmJUOHRNbmxqemd6dmtOcnJYVS11UFUxVEtZUC1wcmVLb1hHa01wV2RqYUlEZThfNXJFdUo4Vy1HWU0tZkhteFE2TjU2UGd2QkZGV2VPU3NVN3RLbE16cXFRQkxEdVdKZG85a0pnWFktZFZlVUE4VXpFQXBFRTZtZlMwZmJ2XzJNcW1NUHl6QTdjcVFqdkpPX3htREd3NmpBVkV3LThfSm5ETmp0SFBORw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
+
+<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
+
+Fonte: [Pupia.tv](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQWFNdUFiMmZhVnFKQ3VOVl9LMjc3c0RLRmR0X04wMHhaMUo1TFpaYk10c0J0U3BIeVZINHc3RzB5WTY3RmJUOHRNbmxqemd6dmtOcnJYVS11UFUxVEtZUC1wcmVLb1hHa01wV2RqYUlEZThfNXJFdUo4Vy1HWU0tZkhteFE2TjU2UGd2QkZGV2VPU3NVN3RLbE16cXFRQkxEdVdKZG85a0pnWFktZFZlVUE4VXpFQXBFRTZtZlMwZmJ2XzJNcW1NUHl6QTdjcVFqdkpPX3htREd3NmpBVkV3LThfSm5ETmp0SFBORw?oc=5)
+
+---
 
 ### [Ipertensione polmonare, Msd Italia porta a Napoli la musica di "Aria di Vita" - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VazB0OG52aHoxdElNdHcwZXVibEtQbTVOQkZxd0oydElEQU8taXlISXhoNWhpT3BKUVBjS0FQd0dlQ09pdjEzTndXbzZtcU9nME5EVGFvVG5sd3c?oc=5)
 
