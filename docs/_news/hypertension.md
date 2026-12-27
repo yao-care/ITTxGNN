@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su pressione alta (hypertension)"
+title: "Notizie su ipertensione (hypertension)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su pressione alta (hypertension). 32 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su ipertensione (hypertension). 33 notizie, 1 farmaci correlati."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-27
 ---
 
-# Notizie su pressione alta (hypertension)
+# Notizie su ipertensione (hypertension)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano pressione alta (hypertension)?">
-<strong>pressione alta (hypertension)</strong> conta attualmente <strong>32 notizie</strong> e 1 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano ipertensione (hypertension)?">
+<strong>ipertensione (hypertension)</strong> conta attualmente <strong>33 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «pressione alta» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ipertensione» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «pressione a
 </ul>
 </div>
 
-## Notizie correlate (32)
+## Notizie correlate (33)
+
+### [Ipertensione in gravidanza, rischio cardiovascolare aumenta dopo il parto - Corriere Nazionale](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdDB6YTRxbGFuc3U4ZFFWd0xDT2dKUC1renVseHZZOTZSb0tLNXlubnRueFduMllJTmd3d3pNSnBpNXRPM29SdWVHUl9hR1BkaFhTM0Rwc2ZqdTJOMUpuQ1FXaFJzdGlCTGc1OXlka2stZzdTVjFfaWtZYzFyOGlmLTM1Tzl0a0JpQVQ4NFRxNzNqNVRqMVRSQUFVeDFhd3JDTUdTMUJhZTFVTG1RVUtyYUJkQnR5QmRL?oc=5)
+
+2026-12-27
+
+Fonte: [Corriere Nazionale](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdDB6YTRxbGFuc3U4ZFFWd0xDT2dKUC1renVseHZZOTZSb0tLNXlubnRueFduMllJTmd3d3pNSnBpNXRPM29SdWVHUl9hR1BkaFhTM0Rwc2ZqdTJOMUpuQ1FXaFJzdGlCTGc1OXlka2stZzdTVjFfaWtZYzFyOGlmLTM1Tzl0a0JpQVQ4NFRxNzNqNVRqMVRSQUFVeDFhd3JDTUdTMUJhZTFVTG1RVUtyYUJkQnR5QmRL?oc=5)
+
+---
 
 ### [Pressione alta che non risponde ai farmaci: e se il problema fosse il modo in cui respiriamo durante il sonno?](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY1doNDRjVjVjVGpEVjhHS3pYWF8yc0Y1Y3VLLUNLTGpBaGR4V0pNYWhZemNZcVB5ZTNSb1BhZ3VCN0Y5Q2NRM0FYR2RVcGhYc3lBVTcyVzd5RmxPdVJXMkpTTGdBV1VvWkw0NVlxMEhpSm15UHlBbkpDb2VjZHlxaURxeTVGQXV2VmtJRjRzN1Z3VkgxdjZ6cGk4Sm1jWmlUdUFRUjQzQWwxa3dmOVU4TDctNHUxckZaT2J6TTZJS2hzLXZISFZURkE1Z2x5YTBsNmlJS3RJblFqQjM1cm9hWVBXSWFMY19vekp5a1YtT2k?oc=5)
 

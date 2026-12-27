@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Notizie su glicemia (diabetes mellitus)"
+title: "Notizie su diabete (diabetes mellitus)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su glicemia (diabetes mellitus). 45 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su diabete (diabetes mellitus). 46 notizie, 2 farmaci correlati."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-27
 ---
 
-# Notizie su glicemia (diabetes mellitus)
+# Notizie su diabete (diabetes mellitus)
 
 [← Torna alla panoramica delle notizie]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Quali notizie riguardano glicemia (diabetes mellitus)?">
-<strong>glicemia (diabetes mellitus)</strong> conta attualmente <strong>45 notizie</strong> e 2 farmaci correlati.
+<p class="key-answer" data-question="Quali notizie riguardano diabete (diabetes mellitus)?">
+<strong>diabete (diabetes mellitus)</strong> conta attualmente <strong>46 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
-Questa pagina raccoglie le ultime notizie sulla salute riguardanti «glicemia» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
+Questa pagina raccoglie le ultime notizie sulla salute riguardanti «diabete» ed elenca separatamente i farmaci della banca dati ITTxGNN le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «glicemia» 
 </ul>
 </div>
 
-## Notizie correlate (45)
+## Notizie correlate (46)
+
+### [Malattie cardiovascolari e rischio di cancro: in 108.735 adulti il diabete aumenta ulteriormente il rischio](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWWtXcy1ibGhXdlM3QXZSenV6VDJlajlrT21vNVV4b1dRb0dxS0JXVy1sMVBhTzY1bllwNnNJUTZ1YVlFODBFU2s2XzBWVWVoX2dPRURlZVFPSGFqVmxTaW1BVTBLTmxQTThNYzNnLUlVSnpQXzdLakNiVlYzeThOMUVYcmJyM3dBRGxJ?oc=5)
+
+2026-12-27
+
+Fonte: [salute33](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWWtXcy1ibGhXdlM3QXZSenV6VDJlajlrT21vNVV4b1dRb0dxS0JXVy1sMVBhTzY1bllwNnNJUTZ1YVlFODBFU2s2XzBWVWVoX2dPRURlZVFPSGFqVmxTaW1BVTBLTmxQTThNYzNnLUlVSnpQXzdLakNiVlYzeThOMUVYcmJyM3dBRGxJ?oc=5)
+
+---
 
 ### [Lenticchie a Capodanno, cosa fanno davvero alla glicemia, al colesterolo e al microbiota](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY0pIcHBBc1IxM1pSOEdBMGZNMndPNUxLV3NrTUZ4aGpIa3Bya2ZFOG1VVjczcWV5X1R0Z09wZW54aUxiMXBwSEJ6VG50Nnl2dk11RDdYT3MwWjV3eU42dWdPdEVXeW1rWUdSb3cwZ3JZQlhJNDl6aXFhR2M3UVpnb19UUDNTRldXVFhFaEtKcEJkRVp0cWFQbVUzY1R5bkFxblhxYzFreXlPVk50WHVjZkdCNEFvTUhGaThIcTIwTTNTRllFY3BvTEpkSVMwOWRrcHVr?oc=5)
 

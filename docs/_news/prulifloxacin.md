@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Prulifloxacin?">
-<strong>Prulifloxacin</strong> conta attualmente <strong>21 notizie</strong> e 10 indicazioni previste.
+<strong>Prulifloxacin</strong> conta attualmente <strong>24 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Questa pagina combina le indicazioni previste dall’IA per Prulifloxacin con le
 <p><a href="{{ '/drugs/prulifloxacin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (21)
+## Notizie correlate (24)
+
+### [Nella provincia di Lam Dong, i residenti possono usufruire di screening gratuiti per le malattie cardiovascolari.](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZUpqVkNJeXZ1Njk5d2dWQllObGpnV2IwVUxoenN2T2swemF2ekxFeElvdDFkNXVMMHpxbVdLTFJzZDN2Tk9oSFpvTGFzd0pvbjZpS2x6WFFmSm9JcTZub0lYbC1xb1FMOVVHU2NTWGhwMEFUM1dHZ0ZPLXY4VVpXWnNyTmttMUlmNmFOVVFxaWZkdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">malattie cardiovascolari</span>
+
+<span class="news-basis">Collegamento: “malattie cardiovascolari” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZUpqVkNJeXZ1Njk5d2dWQllObGpnV2IwVUxoenN2T2swemF2ekxFeElvdDFkNXVMMHpxbVdLTFJzZDN2Tk9oSFpvTGFzd0pvbjZpS2x6WFFmSm9JcTZub0lYbC1xb1FMOVVHU2NTWGhwMEFUM1dHZ0ZPLXY4VVpXWnNyTmttMUlmNmFOVVFxaWZkdw?oc=5)
+
+---
+
+### [Malattie cardiovascolari e rischio di cancro: in 108.735 adulti il diabete aumenta ulteriormente il rischio](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWWtXcy1ibGhXdlM3QXZSenV6VDJlajlrT21vNVV4b1dRb0dxS0JXVy1sMVBhTzY1bllwNnNJUTZ1YVlFODBFU2s2XzBWVWVoX2dPRURlZVFPSGFqVmxTaW1BVTBLTmxQTThNYzNnLUlVSnpQXzdLakNiVlYzeThOMUVYcmJyM3dBRGxJ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">cancro</span> <span class="news-indication-tag">malattie cardiovascolari</span>
+
+<span class="news-basis">Collegamento: “malattie cardiovascolari” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
+
+Fonte: [salute33](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWWtXcy1ibGhXdlM3QXZSenV6VDJlajlrT21vNVV4b1dRb0dxS0JXVy1sMVBhTzY1bllwNnNJUTZ1YVlFODBFU2s2XzBWVWVoX2dPRURlZVFPSGFqVmxTaW1BVTBLTmxQTThNYzNnLUlVSnpQXzdLakNiVlYzeThOMUVYcmJyM3dBRGxJ?oc=5)
+
+---
+
+### [Vaccino antinfluenzale e malattie cardiovascolari: l'appello dei cardiologi ospedalieri - Corriere della Sera](https://news.google.com/rss/articles/CBMilgJBVV95cUxPelV4NFg2UWxNQ2s1LXhmdXpsUG85QXRLNHVuWkJERHJhY2hWRU50NlgtNGwzU1pMTFE3TnZoREpuV0lKdUdtcTRaX1RoaE9QZzljZ0JQdC13bjY0aG5LQWwteGt0cFFBa1pMaXJSMXFtbzF5UUVFUVFNYVBMVTNfc0FWOUlUaVlidEJXTGk4czlwNDBYMXFEVTdEdURYTHJTTWRGaWVRa0h1dE5VYmJtSkhiajZLRGlXc3VGMWN2Zk1IT29CQllmS2lPR0ZCVVNnZTVBSHdhZjh1N3h4MTlGNlVFeF9qVnFnM0wzekNKcXk2b2FMcUVXRVV1M0IwWVh5U0VKenZydVM0Y3p4TF9RcWhoMGRkZ9IBmwJBVV95cUxQaERSMWdNTlhSZGlRRkxMU1RBaS1SRms3VFYwUVB0RkFqQXV6c3NMR1RCa2pvMUtsUHFfck9YYklYNzJ3ZDlnY3lxdTQtVUF2QnlVenRuVzdqcUFIRXZzQU1JVzgxdzVtVE9DeDA3NHIyenBQYUFjaUxubDZiZHNRM0g1cERjNlo3SGs5VnN5SUJqc1ZCZEhTaEwwU0czcUczaENHd21TaE0yV1JHeVRXZk1qZ0pzTmYzeTJUV2wxRE1vak02cjA4U0pzQ0JJaGpsSU1ReFphSW9ELVVqYkROa2twd3pBWmtKbEhJTlZYd2hlY3BkWkRJWnFidEQyV0VEVktEQ2lsSzB5Y1B2NFBrTVJ1S2JIUWFZMURn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">malattie cardiovascolari</span>
+
+<span class="news-basis">Collegamento: “malattie cardiovascolari” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMilgJBVV95cUxPelV4NFg2UWxNQ2s1LXhmdXpsUG85QXRLNHVuWkJERHJhY2hWRU50NlgtNGwzU1pMTFE3TnZoREpuV0lKdUdtcTRaX1RoaE9QZzljZ0JQdC13bjY0aG5LQWwteGt0cFFBa1pMaXJSMXFtbzF5UUVFUVFNYVBMVTNfc0FWOUlUaVlidEJXTGk4czlwNDBYMXFEVTdEdURYTHJTTWRGaWVRa0h1dE5VYmJtSkhiajZLRGlXc3VGMWN2Zk1IT29CQllmS2lPR0ZCVVNnZTVBSHdhZjh1N3h4MTlGNlVFeF9qVnFnM0wzekNKcXk2b2FMcUVXRVV1M0IwWVh5U0VKenZydVM0Y3p4TF9RcWhoMGRkZ9IBmwJBVV95cUxQaERSMWdNTlhSZGlRRkxMU1RBaS1SRms3VFYwUVB0RkFqQXV6c3NMR1RCa2pvMUtsUHFfck9YYklYNzJ3ZDlnY3lxdTQtVUF2QnlVenRuVzdqcUFIRXZzQU1JVzgxdzVtVE9DeDA3NHIyenBQYUFjaUxubDZiZHNRM0g1cERjNlo3SGs5VnN5SUJqc1ZCZEhTaEwwU0czcUczaENHd21TaE0yV1JHeVRXZk1qZ0pzTmYzeTJUV2wxRE1vak02cjA4U0pzQ0JJaGpsSU1ReFphSW9ELVVqYkROa2twd3pBWmtKbEhJTlZYd2hlY3BkWkRJWnFidEQyV0VEVktEQ2lsSzB5Y1B2NFBrTVJ1S2JIUWFZMURn?oc=5)
+
+---
 
 ### [Piatti deliziosi per il Tet (Capodanno lunare) che le persone con malattie cardiovascolari e diabete dovrebbero consumare con moderazione.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPdzhZYlViOEQwMWl6aXJtY3dySWZLc3BESGJhdmpvQ0hJNFVHZXRsdVl0SXFZVFhRRGdLeWhGVzQtYlltblhUaGVVcW1hVXBUcFpuMTlJbXB6Yy0wQ1NMQl9BQ2J0TVdJd0RtRGY1ZUFuWUt3d3VLRk5ZRzhwdmFPUXc2czM0VF9mTWd2WA?oc=5)
 

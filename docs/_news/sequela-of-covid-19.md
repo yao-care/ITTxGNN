@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su long covid (sequela of covid-19)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su long covid (sequela of covid-19). 9 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su long covid (sequela of covid-19). 11 notizie, 2 farmaci correlati."
 permalink: /news/sequela-of-covid-19/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> conta attualmente <strong>9 notizie</strong> e 2 farmaci correlati.
+<strong>long covid (sequela of covid-19)</strong> conta attualmente <strong>11 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,29 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti Â«long covidÂ
 </ul>
 </div>
 
-## Notizie correlate (9)
+## Notizie correlate (11)
+
+### [Long COVID, la ketamina potrebbe alleviare la stanchezza cronica e la nebbia mentale](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYU1RNnltQm5vdUx4T29mOEZ2Slp0QWQxa3RFNk1tYmZiX1NySThwOFQ4R0dDOEdQcE03VnRGMWRvV2VXSU4zamExNEUyS1BOcjEwaW8ydG1iNGpnUjFucUFOV19VcjVJUzRHR1UxcmhhMm1UNmoxUndCZ0tnTWgtU1JoWlRxVGN3SXVZ?oc=5)
+
+2026-12-27
+
+Fonte: [FocusTECH](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYU1RNnltQm5vdUx4T29mOEZ2Slp0QWQxa3RFNk1tYmZiX1NySThwOFQ4R0dDOEdQcE03VnRGMWRvV2VXSU4zamExNEUyS1BOcjEwaW8ydG1iNGpnUjFucUFOV19VcjVJUzRHR1UxcmhhMm1UNmoxUndCZ0tnTWgtU1JoWlRxVGN3SXVZ?oc=5)
+
+---
 
 ### [Long Covid, un farmaco potrebbe aiutare contro la stanchezza: al via uno studio su 1.300 giovani](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQWcyOTQyS0c4Sm43WGVTMzA1Zm5pVmtfMkVYdE83NUJueUpWYlJPZnJObi1ab0l1NFRrN252cFc3R3ozUzRQSkYzRUR3UE1aN1l4LWFWaGM5bWRocHhYUnFrcWRWN2RlcHd5aWVEa3RZNFQ5SXZXRTU4ZkhuYVN3Z3pKRHcyRDRXeHAwcVRWXy1JNWpNMmd5N0FjUllXYnRkUms3bHMyRTRMUkFYUDMydG9WWUxPLWhKSjZWMndqYWdoRGE1cWx3b0lBaENPbWV3?oc=5)
 
 2026-12-25
 
 Fonte: [Panorama](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQWcyOTQyS0c4Sm43WGVTMzA1Zm5pVmtfMkVYdE83NUJueUpWYlJPZnJObi1ab0l1NFRrN252cFc3R3ozUzRQSkYzRUR3UE1aN1l4LWFWaGM5bWRocHhYUnFrcWRWN2RlcHd5aWVEa3RZNFQ5SXZXRTU4ZkhuYVN3Z3pKRHcyRDRXeHAwcVRWXy1JNWpNMmd5N0FjUllXYnRkUms3bHMyRTRMUkFYUDMydG9WWUxPLWhKSjZWMndqYWdoRGE1cWx3b0lBaENPbWV3?oc=5)
+
+---
+
+### [Ricerca: Long Covid, gli effetti insospettati della proteina Spike](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZUhVb2VvOThwSVAzeG1mMEl2aURWZ3hLRjlPN3pPbzZ3NGgtanV5V3c5amFBR2xka0FlVVdHdVdOQkg0ZS10OFZINER0XzZuc21YLUxleWhZbVpPYjF4eV96MlE1V2NWblljUGJmTm1WZ0p1UjlMNHBCS2d3R2dGRUQ4YWh3NWhxREVHT3lMdko?oc=5)
+
+2026-12-23
+
+Fonte: [Ore12](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZUhVb2VvOThwSVAzeG1mMEl2aURWZ3hLRjlPN3pPbzZ3NGgtanV5V3c5amFBR2xka0FlVVdHdVdOQkg0ZS10OFZINER0XzZuc21YLUxleWhZbVpPYjF4eV96MlE1V2NWblljUGJmTm1WZ0p1UjlMNHBCS2d3R2dGRUQ4YWh3NWhxREVHT3lMdko?oc=5)
 
 ---
 

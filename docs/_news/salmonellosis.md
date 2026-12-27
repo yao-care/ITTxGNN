@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su salmonella (salmonellosis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su salmonella (salmonellosis). 35 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su salmonella (salmonellosis). 34 notizie, 3 farmaci correlati."
 permalink: /news/salmonellosis/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>35 notizie</strong> e 3 farmaci correlati.
+<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>34 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «salmonella�
 </ul>
 </div>
 
-## Notizie correlate (35)
+## Notizie correlate (34)
 
 ### [Salmonella negli allevamenti di un fornitore di McDonald’s e KFC: l’inchiesta](https://news.google.com/rss/articles/CBMimwFBVV95cUxOelI3aUF3THJ5LU13QXlCYjlZdzg3M2JMUENKai1RMFhuWXpVR1dSQlN5WFZwcHF2V0ctZ2h2Zld6dDZVZDIwU1RiTHdVSHhtWVB2V3MzbTJSeERQVnVHT1gxMFY5cXVtVlI3N0NrenV5STJka2tpU3ZibXFBb3FTSk9DZXVOV3QxZ1l1Tk4wdFUzSmFzUzBUblRGSQ?oc=5)
 
@@ -303,14 +303,6 @@ Fonte: [Eventi e News](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVFdx
 2026-11-27
 
 Fonte: [Demócrata](https://news.google.com/rss/articles/CBMirwFBVV95cUxNeTVELWhrVDIxYkVxMnA5Q29JS0R0UkJfYjNEbGZZUnhMdUprN2pkRzRWbFluQVdaOGlJcEk0Z0JSbmxIR05lcmR0SFZHTVByX296VG9nSVVIa3dlMmpSb01iN0NIb0dxb01mQWtWM1hSdm1hZmtfOHRkQlFKSklYUUFXMWFDbi0wSXJiRzVxVVJzNm1Nb2kwM1p3Um9Lcm1JN1dEeXVlbkxfTEczVnZj0gG0AUFVX3lxTE1RYi1YZnhua2dodDRJdl9UZjJyQjQ5WEdzVTVOdW9ZVHZVWWtobUdnQVRHOHc3TDdMM1ZHZlFZQ29HNGNFM0luUVhIN0FubWhXd0xlbGFsbGJfdnpwYmZrV3hfMjVqNWFJV2IzWERpZEJRQWxLN0xxMnM1b3BRa21sWHRNb3g1Q3hTTjdQQzhYeUR3eXEtVDF3S0lPLXJBZmxIbXJ4ZG04NVhDc3h3UEhfdGpqMw?oc=5)
-
----
-
-### [Un virus contro la Salmonella nelle uova: in 12 ore abbatte la carica batterica di oltre tre milioni di volte](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVEhZemNHVi1DOVNHUm13dGpkZmMxTlN5WHZLeXk5WHpGNFRXbEkwWGxWQmczaDR4Mk81TS02SHc4ajllUTkxeFYtei1uM01aSGwxX1BGM1lHaS1tMVJyQ1VOaENneG5QMUktU0cyaG9QQlh4TUlLbDlZTkJNdUhPZU5LUm5PWGFGWTFuaFJvZDVObVJIU3FfNGduSFp5Y1phT2l5NDVJeE90Y3c3WkdkTFhkS190TUpvTUoyUS1nRUhqRVkzbEFUYmQwNjlOU3piYWNxRktvZHU4YnNPOWJWNlE3Y0ZXcmNLVW13REMtS1haeGU4TEFUcmkzM1Q?oc=5)
-
-2026-11-27
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVEhZemNHVi1DOVNHUm13dGpkZmMxTlN5WHZLeXk5WHpGNFRXbEkwWGxWQmczaDR4Mk81TS02SHc4ajllUTkxeFYtei1uM01aSGwxX1BGM1lHaS1tMVJyQ1VOaENneG5QMUktU0cyaG9QQlh4TUlLbDlZTkJNdUhPZU5LUm5PWGFGWTFuaFJvZDVObVJIU3FfNGduSFp5Y1phT2l5NDVJeE90Y3c3WkdkTFhkS190TUpvTUoyUS1nRUhqRVkzbEFUYmQwNjlOU3piYWNxRktvZHU4YnNPOWJWNlE3Y0ZXcmNLVW13REMtS1haeGU4TEFUcmkzM1Q?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Valsartan?">
-<strong>Valsartan</strong> conta attualmente <strong>32 notizie</strong> e 6 indicazioni previste.
+<strong>Valsartan</strong> conta attualmente <strong>33 notizie</strong> e 6 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Questa pagina combina le indicazioni previste dall’IA per Valsartan con le ult
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (32)
+## Notizie correlate (33)
+
+### [Ipertensione in gravidanza, rischio cardiovascolare aumenta dopo il parto - Corriere Nazionale](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdDB6YTRxbGFuc3U4ZFFWd0xDT2dKUC1renVseHZZOTZSb0tLNXlubnRueFduMllJTmd3d3pNSnBpNXRPM29SdWVHUl9hR1BkaFhTM0Rwc2ZqdTJOMUpuQ1FXaFJzdGlCTGc1OXlka2stZzdTVjFfaWtZYzFyOGlmLTM1Tzl0a0JpQVQ4NFRxNzNqNVRqMVRSQUFVeDFhd3JDTUdTMUJhZTFVTG1RVUtyYUJkQnR5QmRL?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ipertensione</span>
+
+<span class="news-basis">Collegamento: “ipertensione” → indicazione originale</span>
+
+Fonte: [Corriere Nazionale](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdDB6YTRxbGFuc3U4ZFFWd0xDT2dKUC1renVseHZZOTZSb0tLNXlubnRueFduMllJTmd3d3pNSnBpNXRPM29SdWVHUl9hR1BkaFhTM0Rwc2ZqdTJOMUpuQ1FXaFJzdGlCTGc1OXlka2stZzdTVjFfaWtZYzFyOGlmLTM1Tzl0a0JpQVQ4NFRxNzNqNVRqMVRSQUFVeDFhd3JDTUdTMUJhZTFVTG1RVUtyYUJkQnR5QmRL?oc=5)
+
+---
 
 ### [Pressione alta che non risponde ai farmaci: e se il problema fosse il modo in cui respiriamo durante il sonno?](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY1doNDRjVjVjVGpEVjhHS3pYWF8yc0Y1Y3VLLUNLTGpBaGR4V0pNYWhZemNZcVB5ZTNSb1BhZ3VCN0Y5Q2NRM0FYR2RVcGhYc3lBVTcyVzd5RmxPdVJXMkpTTGdBV1VvWkw0NVlxMEhpSm15UHlBbkpDb2VjZHlxaURxeTVGQXV2VmtJRjRzN1Z3VkgxdjZ6cGk4Sm1jWmlUdUFRUjQzQWwxa3dmOVU4TDctNHUxckZaT2J6TTZJS2hzLXZISFZURkE1Z2x5YTBsNmlJS3RJblFqQjM1cm9hWVBXSWFMY19vekp5a1YtT2k?oc=5)
 

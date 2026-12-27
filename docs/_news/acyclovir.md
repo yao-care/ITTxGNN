@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Acyclovir?">
-<strong>Acyclovir</strong> conta attualmente <strong>10 notizie</strong> e 10 indicazioni previste.
+<strong>Acyclovir</strong> conta attualmente <strong>12 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Acyclovir con le ult
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (10)
+## Notizie correlate (12)
+
+### [Long COVID, la ketamina potrebbe alleviare la stanchezza cronica e la nebbia mentale](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYU1RNnltQm5vdUx4T29mOEZ2Slp0QWQxa3RFNk1tYmZiX1NySThwOFQ4R0dDOEdQcE03VnRGMWRvV2VXSU4zamExNEUyS1BOcjEwaW8ydG1iNGpnUjFucUFOV19VcjVJUzRHR1UxcmhhMm1UNmoxUndCZ0tnTWgtU1JoWlRxVGN3SXVZ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Collegamento: “long covid” → indicazione prevista «sequela of COVID-19» (L5)</span>
+
+Fonte: [FocusTECH](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYU1RNnltQm5vdUx4T29mOEZ2Slp0QWQxa3RFNk1tYmZiX1NySThwOFQ4R0dDOEdQcE03VnRGMWRvV2VXSU4zamExNEUyS1BOcjEwaW8ydG1iNGpnUjFucUFOV19VcjVJUzRHR1UxcmhhMm1UNmoxUndCZ0tnTWgtU1JoWlRxVGN3SXVZ?oc=5)
+
+---
 
 ### [Long Covid, un farmaco potrebbe aiutare contro la stanchezza: al via uno studio su 1.300 giovani](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQWcyOTQyS0c4Sm43WGVTMzA1Zm5pVmtfMkVYdE83NUJueUpWYlJPZnJObi1ab0l1NFRrN252cFc3R3ozUzRQSkYzRUR3UE1aN1l4LWFWaGM5bWRocHhYUnFrcWRWN2RlcHd5aWVEa3RZNFQ5SXZXRTU4ZkhuYVN3Z3pKRHcyRDRXeHAwcVRWXy1JNWpNMmd5N0FjUllXYnRkUms3bHMyRTRMUkFYUDMydG9WWUxPLWhKSjZWMndqYWdoRGE1cWx3b0lBaENPbWV3?oc=5)
 
@@ -51,6 +61,16 @@ Questa pagina combina le indicazioni previste dall’IA per Acyclovir con le ult
 <span class="news-basis">Collegamento: “long covid” → indicazione prevista «sequela of COVID-19» (L5)</span>
 
 Fonte: [Panorama](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQWcyOTQyS0c4Sm43WGVTMzA1Zm5pVmtfMkVYdE83NUJueUpWYlJPZnJObi1ab0l1NFRrN252cFc3R3ozUzRQSkYzRUR3UE1aN1l4LWFWaGM5bWRocHhYUnFrcWRWN2RlcHd5aWVEa3RZNFQ5SXZXRTU4ZkhuYVN3Z3pKRHcyRDRXeHAwcVRWXy1JNWpNMmd5N0FjUllXYnRkUms3bHMyRTRMUkFYUDMydG9WWUxPLWhKSjZWMndqYWdoRGE1cWx3b0lBaENPbWV3?oc=5)
+
+---
+
+### [Ricerca: Long Covid, gli effetti insospettati della proteina Spike](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZUhVb2VvOThwSVAzeG1mMEl2aURWZ3hLRjlPN3pPbzZ3NGgtanV5V3c5amFBR2xka0FlVVdHdVdOQkg0ZS10OFZINER0XzZuc21YLUxleWhZbVpPYjF4eV96MlE1V2NWblljUGJmTm1WZ0p1UjlMNHBCS2d3R2dGRUQ4YWh3NWhxREVHT3lMdko?oc=5)
+
+2026-12-23 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Collegamento: “long covid” → indicazione prevista «sequela of COVID-19» (L5)</span>
+
+Fonte: [Ore12](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZUhVb2VvOThwSVAzeG1mMEl2aURWZ3hLRjlPN3pPbzZ3NGgtanV5V3c5amFBR2xka0FlVVdHdVdOQkg0ZS10OFZINER0XzZuc21YLUxleWhZbVpPYjF4eV96MlE1V2NWblljUGJmTm1WZ0p1UjlMNHBCS2d3R2dGRUQ4YWh3NWhxREVHT3lMdko?oc=5)
 
 ---
 
