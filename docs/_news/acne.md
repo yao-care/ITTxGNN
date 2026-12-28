@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su brufoli (acne)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su brufoli (acne). 9 notizie, 7 farmaci correlati."
+description: "Notizie sulla salute su brufoli (acne). 10 notizie, 7 farmaci correlati."
 permalink: /news/acne/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su brufoli (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano brufoli (acne)?">
-<strong>brufoli (acne)</strong> conta attualmente <strong>9 notizie</strong> e 7 farmaci correlati.
+<strong>brufoli (acne)</strong> conta attualmente <strong>10 notizie</strong> e 7 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,21 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «brufoli» e
 </ul>
 </div>
 
-## Notizie correlate (9)
+## Notizie correlate (10)
 
 ### [Isotretinoina contro l’acne, le segnalazioni di disturbi sessuali anche dopo la terapia: cosa sappiamo](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTFJWTU9wRERNZ0ROZU0xTm1MWVlEV3prUW9WdGdpdnFZZnU0eEFKc0lXX1RLTVdjZVYxdU1mcDR3YUlIVFdSOVNGcmVBcUVrNzhFY056U2Z4QXZBeWppVHJTNXNsb0hzOHNDMmQtOHljR0lIME1CbmJ0N1hKUl9MOFhvX0JmQlpWSmZmaXZ1UjlBVWdDZDVaZ2x1T1p5TmN5ZVBwVjJwZW5SVjZxc1pob0lZemVmUVNPZmx5eExjV201RFlySXZib0dIZEpfWEVXaHZmMWp3WUNmb2t3OTZiWVJVOGs2T2E4ZmEwTUlNQVg?oc=5)
 
 2026-12-26
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTFJWTU9wRERNZ0ROZU0xTm1MWVlEV3prUW9WdGdpdnFZZnU0eEFKc0lXX1RLTVdjZVYxdU1mcDR3YUlIVFdSOVNGcmVBcUVrNzhFY056U2Z4QXZBeWppVHJTNXNsb0hzOHNDMmQtOHljR0lIME1CbmJ0N1hKUl9MOFhvX0JmQlpWSmZmaXZ1UjlBVWdDZDVaZ2x1T1p5TmN5ZVBwVjJwZW5SVjZxc1pob0lZemVmUVNPZmx5eExjV201RFlySXZib0dIZEpfWEVXaHZmMWp3WUNmb2t3OTZiWVJVOGs2T2E4ZmEwTUlNQVg?oc=5)
+
+---
+
+### [Acne. Aspettare che passi da sola è un errore. Il vero e falso degli esperti SIDeMaST - Il Farmacista Online](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOWV3elFBV3puNTAzQnZwZE8tbkFMMmpPcjJSazhUcWVyODZoeVZmc1RJS0VsRHZ3dEhRbjFPaHBuN0lDdGU0cW9lTG5jR2pXZ1V4S1BZTFp6WE1OcnRFLU5PUEhDdHZjWFotLTFrWEYwNU1VWFZDRDl4N291VDEwczFmTWtpLXNJeTdF?oc=5)
+
+2026-12-22
+
+Fonte: [Il Farmacista Online](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOWV3elFBV3puNTAzQnZwZE8tbkFMMmpPcjJSazhUcWVyODZoeVZmc1RJS0VsRHZ3dEhRbjFPaHBuN0lDdGU0cW9lTG5jR2pXZ1V4S1BZTFp6WE1OcnRFLU5PUEhDdHZjWFotLTFrWEYwNU1VWFZDRDl4N291VDEwczFmTWtpLXNJeTdF?oc=5)
 
 ---
 

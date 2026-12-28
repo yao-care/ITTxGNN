@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Tenoxicam. 8 indicazioni previste."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Tenoxicam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Tenoxicam?">
-<strong>Tenoxicam</strong> conta attualmente <strong>21 notizie</strong> e 8 indicazioni previste.
+<strong>Tenoxicam</strong> conta attualmente <strong>22 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Questa pagina combina le indicazioni previste dall’IA per Tenoxicam con le ult
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (21)
+## Notizie correlate (22)
+
+### [Calvizie, la ricerca di Taiwan apre una possibile nuova strada: due acidi grassi riattivano i follicoli piliferi nei topi](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeV9pSFlHa3BfNGpDdV91WlpWNVBwSl96RWNDV29kVTlFMmRzZUpweE51aXVVYkRBSlRPelFVV01qOHdyQjY2R3R0cGdfTlJZVWdYTXRiTXZ3Rk05N2ZZOGRoempMR0tESXRrcHRSTTZqTWtFN0tfa0FXYlVFZkI1UERoZlFCY1M1ZU9QcXdnTldVLW5RYTVPejVrVEZXTV80VmktcHVrSXVCbnpReHVBbmhEOVg5WGxBcE5nUVZlVW9rRU9aUlFzaEhZX1pBWWhmSnVtRmR1YUdpRG5XZUVpcVNleVlFTjBqY0hrc1poNnU1cnVKYUNlMDNuYw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">calvizie</span>
+
+<span class="news-basis">Collegamento: “calvizie” → indicazione prevista «alopecia» (L5)</span>
+
+Fonte: [HTTPS://IRPINIATTIVA.NEWS](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeV9pSFlHa3BfNGpDdV91WlpWNVBwSl96RWNDV29kVTlFMmRzZUpweE51aXVVYkRBSlRPelFVV01qOHdyQjY2R3R0cGdfTlJZVWdYTXRiTXZ3Rk05N2ZZOGRoempMR0tESXRrcHRSTTZqTWtFN0tfa0FXYlVFZkI1UERoZlFCY1M1ZU9QcXdnTldVLW5RYTVPejVrVEZXTV80VmktcHVrSXVCbnpReHVBbmhEOVg5WGxBcE5nUVZlVW9rRU9aUlFzaEhZX1pBWWhmSnVtRmR1YUdpRG5XZUVpcVNleVlFTjBqY0hrc1poNnU1cnVKYUNlMDNuYw?oc=5)
+
+---
 
 ### [Smartphone, 4 ore o più al giorno si associano a forti mal di testa - Tom's Hardware](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTc3MXpJMDR6OVgybk5GSTdOaUtac3NLdEs3eXNJZXZDZGEtRV9fdjBTOU9GZXZGTUJsMk84N1Vqaktfa0ZxNWN5REU0cmE0c1Z3OV8xSVQ1NV9HOWRLWGhidlh2UnY5NHFIQUdERjlvc2JrdlRCdUF0ODRjSHRydm1pYjFSV280a1ZJdzVCMjA3ZlNUQ21KVkE2R2JtR0VW?oc=5)
 

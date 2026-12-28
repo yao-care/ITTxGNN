@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Vareniclina. 10 indicazioni previste."
 permalink: /news/vareniclina/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Vareniclina
@@ -43,6 +43,16 @@ Questa pagina combina le indicazioni previste dall’IA per Vareniclina con le u
 </div>
 
 ## Notizie correlate (50)
+
+### [Calvizie, la ricerca di Taiwan apre una possibile nuova strada: due acidi grassi riattivano i follicoli piliferi nei topi](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeV9pSFlHa3BfNGpDdV91WlpWNVBwSl96RWNDV29kVTlFMmRzZUpweE51aXVVYkRBSlRPelFVV01qOHdyQjY2R3R0cGdfTlJZVWdYTXRiTXZ3Rk05N2ZZOGRoempMR0tESXRrcHRSTTZqTWtFN0tfa0FXYlVFZkI1UERoZlFCY1M1ZU9QcXdnTldVLW5RYTVPejVrVEZXTV80VmktcHVrSXVCbnpReHVBbmhEOVg5WGxBcE5nUVZlVW9rRU9aUlFzaEhZX1pBWWhmSnVtRmR1YUdpRG5XZUVpcVNleVlFTjBqY0hrc1poNnU1cnVKYUNlMDNuYw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">calvizie</span>
+
+<span class="news-basis">Collegamento: “calvizie” → indicazione prevista «alopecia» (L5)</span>
+
+Fonte: [HTTPS://IRPINIATTIVA.NEWS](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeV9pSFlHa3BfNGpDdV91WlpWNVBwSl96RWNDV29kVTlFMmRzZUpweE51aXVVYkRBSlRPelFVV01qOHdyQjY2R3R0cGdfTlJZVWdYTXRiTXZ3Rk05N2ZZOGRoempMR0tESXRrcHRSTTZqTWtFN0tfa0FXYlVFZkI1UERoZlFCY1M1ZU9QcXdnTldVLW5RYTVPejVrVEZXTV80VmktcHVrSXVCbnpReHVBbmhEOVg5WGxBcE5nUVZlVW9rRU9aUlFzaEhZX1pBWWhmSnVtRmR1YUdpRG5XZUVpcVNleVlFTjBqY0hrc1poNnU1cnVKYUNlMDNuYw?oc=5)
+
+---
 
 ### [Emicrania, meno dolore con l’auricoloterapia: il nodo placebo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGpKM2ZiWHU0em1DMy1wWUdBb2JXWWJ0Z2wwRTZ1bTlKczVoanRSdEkwRjZwRHNLc19FR052U3p1bW1SdURhRnpPYWd4WDZoa3d5UWtBODc2X2pocTVrLThudC1aN2FlRnd2WGxEdjZrRVBrcDBPX0l2Q21ZSkJNQzNmaXFqODFo?oc=5)
 
@@ -531,16 +541,6 @@ Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95
 <span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «pulmonary hypertension» (L5)</span>
 
 Fonte: [RTN Web Radio-TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVlfMkFSeGpiM3NCUUdhRUtkSDVGbnp5MldnSjE3ZUc3Nmd3cFZWLWVobHN6MmhZSVc3Qm5xZlVPWXlQb0dBSmptcFBmaG9WVGtRY1BkYXNyY2NwQndnbnFoSjBkbjJtaDBBUl9jbE9pMEhITktObGxwdDBsM2s4c19LdTBmQ2dISnhTSUI4bU40ZUE0dTQyQzVfX1lvdVFFRXp6ZUhGam90aGJHZW8xdzdn?oc=5)
-
----
-
-### [‘Aria di Vita’, a Napoli la campagna Msd sull’ipertensione polmonare diventa musica](https://news.google.com/rss/articles/CBMimAJBVV95cUxOOU1scFYxNDhXb3VXTkRhXzU0akxWU1JNTFpPSUN0YTBObGdQMU9LaElmT3gwX3VoT2RWVkw0QmVmNEtGWVd6MjhXTTZaZEVuajJ5RU44VlRhcUVWdkpvNmpsRnNqM0VJUFQ3QUpXT0RIWmY1Ujg2am1GVnJYUjhUVjgzNG84YzRlRHJJVTcteHhycE5ieC0tM2FNUWREYkRUYVFsMVBhanJ4SDltVmNhX1FJZUhOVm9USldNaWYwdVpJa0lCeWRkdUNabTNWUHJqbjFUeTNPZjNLV2Y0c0tTTXJwTkpGeEczT01wbTMxNVJYal9sdUxBTWEyRnlGNV9FbTVtXy14VnB6TTFNYjJkdWtSazhUV0l4?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
-
-<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «pulmonary hypertension» (L5)</span>
-
-Fonte: [Padova24Ore](https://news.google.com/rss/articles/CBMimAJBVV95cUxOOU1scFYxNDhXb3VXTkRhXzU0akxWU1JNTFpPSUN0YTBObGdQMU9LaElmT3gwX3VoT2RWVkw0QmVmNEtGWVd6MjhXTTZaZEVuajJ5RU44VlRhcUVWdkpvNmpsRnNqM0VJUFQ3QUpXT0RIWmY1Ujg2am1GVnJYUjhUVjgzNG84YzRlRHJJVTcteHhycE5ieC0tM2FNUWREYkRUYVFsMVBhanJ4SDltVmNhX1FJZUhOVm9USldNaWYwdVpJa0lCeWRkdUNabTNWUHJqbjFUeTNPZjNLV2Y0c0tTTXJwTkpGeEczT01wbTMxNVJYal9sdUxBTWEyRnlGNV9FbTVtXy14VnB6TTFNYjJkdWtSazhUV0l4?oc=5)
 
 ---
 

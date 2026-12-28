@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Levonorgestrel. 5 indicazioni previste."
 permalink: /news/levonorgestrel/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Levonorgestrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Levonorgestrel?">
-<strong>Levonorgestrel</strong> conta attualmente <strong>9 notizie</strong> e 5 indicazioni previste.
+<strong>Levonorgestrel</strong> conta attualmente <strong>10 notizie</strong> e 5 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Questa pagina combina le indicazioni previste dall’IA per Levonorgestrel con l
 <p><a href="{{ '/drugs/levonorgestrel/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (9)
+## Notizie correlate (10)
 
 ### [Isotretinoina contro l’acne, le segnalazioni di disturbi sessuali anche dopo la terapia: cosa sappiamo](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTFJWTU9wRERNZ0ROZU0xTm1MWVlEV3prUW9WdGdpdnFZZnU0eEFKc0lXX1RLTVdjZVYxdU1mcDR3YUlIVFdSOVNGcmVBcUVrNzhFY056U2Z4QXZBeWppVHJTNXNsb0hzOHNDMmQtOHljR0lIME1CbmJ0N1hKUl9MOFhvX0JmQlpWSmZmaXZ1UjlBVWdDZDVaZ2x1T1p5TmN5ZVBwVjJwZW5SVjZxc1pob0lZemVmUVNPZmx5eExjV201RFlySXZib0dIZEpfWEVXaHZmMWp3WUNmb2t3OTZiWVJVOGs2T2E4ZmEwTUlNQVg?oc=5)
 
@@ -46,6 +46,16 @@ Questa pagina combina le indicazioni previste dall’IA per Levonorgestrel con l
 <span class="news-basis">Collegamento: “acne” → indicazione prevista «Acne (acne (disease))» (L2)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTFJWTU9wRERNZ0ROZU0xTm1MWVlEV3prUW9WdGdpdnFZZnU0eEFKc0lXX1RLTVdjZVYxdU1mcDR3YUlIVFdSOVNGcmVBcUVrNzhFY056U2Z4QXZBeWppVHJTNXNsb0hzOHNDMmQtOHljR0lIME1CbmJ0N1hKUl9MOFhvX0JmQlpWSmZmaXZ1UjlBVWdDZDVaZ2x1T1p5TmN5ZVBwVjJwZW5SVjZxc1pob0lZemVmUVNPZmx5eExjV201RFlySXZib0dIZEpfWEVXaHZmMWp3WUNmb2t3OTZiWVJVOGs2T2E4ZmEwTUlNQVg?oc=5)
+
+---
+
+### [Acne. Aspettare che passi da sola è un errore. Il vero e falso degli esperti SIDeMaST - Il Farmacista Online](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOWV3elFBV3puNTAzQnZwZE8tbkFMMmpPcjJSazhUcWVyODZoeVZmc1RJS0VsRHZ3dEhRbjFPaHBuN0lDdGU0cW9lTG5jR2pXZ1V4S1BZTFp6WE1OcnRFLU5PUEhDdHZjWFotLTFrWEYwNU1VWFZDRDl4N291VDEwczFmTWtpLXNJeTdF?oc=5)
+
+2026-12-22 <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Collegamento: “acne” → indicazione prevista «Acne (acne (disease))» (L2)</span>
+
+Fonte: [Il Farmacista Online](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOWV3elFBV3puNTAzQnZwZE8tbkFMMmpPcjJSazhUcWVyODZoeVZmc1RJS0VsRHZ3dEhRbjFPaHBuN0lDdGU0cW9lTG5jR2pXZ1V4S1BZTFp6WE1OcnRFLU5PUEhDdHZjWFotLTFrWEYwNU1VWFZDRDl4N291VDEwczFmTWtpLXNJeTdF?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Tamsulosin. 10 indicazioni previste."
 permalink: /news/tamsulosin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Tamsulosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Tamsulosin?">
-<strong>Tamsulosin</strong> conta attualmente <strong>6 notizie</strong> e 10 indicazioni previste.
+<strong>Tamsulosin</strong> conta attualmente <strong>7 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Tamsulosin con le ul
 <p><a href="{{ '/drugs/tamsulosin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (6)
+## Notizie correlate (7)
+
+### [Calvizie, la ricerca di Taiwan apre una possibile nuova strada: due acidi grassi riattivano i follicoli piliferi nei topi](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeV9pSFlHa3BfNGpDdV91WlpWNVBwSl96RWNDV29kVTlFMmRzZUpweE51aXVVYkRBSlRPelFVV01qOHdyQjY2R3R0cGdfTlJZVWdYTXRiTXZ3Rk05N2ZZOGRoempMR0tESXRrcHRSTTZqTWtFN0tfa0FXYlVFZkI1UERoZlFCY1M1ZU9QcXdnTldVLW5RYTVPejVrVEZXTV80VmktcHVrSXVCbnpReHVBbmhEOVg5WGxBcE5nUVZlVW9rRU9aUlFzaEhZX1pBWWhmSnVtRmR1YUdpRG5XZUVpcVNleVlFTjBqY0hrc1poNnU1cnVKYUNlMDNuYw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">calvizie</span>
+
+<span class="news-basis">Collegamento: “calvizie” → indicazione prevista «alopecia» (L5)</span>
+
+Fonte: [HTTPS://IRPINIATTIVA.NEWS](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeV9pSFlHa3BfNGpDdV91WlpWNVBwSl96RWNDV29kVTlFMmRzZUpweE51aXVVYkRBSlRPelFVV01qOHdyQjY2R3R0cGdfTlJZVWdYTXRiTXZ3Rk05N2ZZOGRoempMR0tESXRrcHRSTTZqTWtFN0tfa0FXYlVFZkI1UERoZlFCY1M1ZU9QcXdnTldVLW5RYTVPejVrVEZXTV80VmktcHVrSXVCbnpReHVBbmhEOVg5WGxBcE5nUVZlVW9rRU9aUlFzaEhZX1pBWWhmSnVtRmR1YUdpRG5XZUVpcVNleVlFTjBqY0hrc1poNnU1cnVKYUNlMDNuYw?oc=5)
+
+---
 
 ### [Alopecia, perché lo stesso trattamento con il plasma non dà sempre gli stessi risultati](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXBfMkdXaHRNQ2FzX2loN0xGWWhxc1p6LTdDdFIxNkJfYUltd2hKSUdEQjFUQnR6Vkw3ZXRidE1sd0RRMlgtSFJVaGJkVEdVa190dlBVTDFwWUtFS0JSMm1OQW4zLTFOalVNaWx2OGd3YmxrVXd6R1RuTjkzOUI1UmZWMXhJNnE3NTdEbUVTQ1F4Rms1VEhVOVoxY2NhT3hWQW9RZnpGM3Rndi1PM3FHcFl0ZV9FcnN3eS1Ld0FMQnBTWE5JaWs4UEJ0WXlqZ2dfcHBkdEVZM1JSU1lrc3Vr?oc=5)
 

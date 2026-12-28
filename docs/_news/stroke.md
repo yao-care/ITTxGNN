@@ -33,6 +33,14 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ictus» ed 
 
 ## Notizie correlate (50)
 
+### [Cuore, due farmaci sperimentali non hanno portato una riduzione di infarti, ictus e decessi cardiovascolari - Giornale di Sicilia](https://news.google.com/rss/articles/CBMiowJBVV95cUxQQUpiakNHWVJPSkROaGMxNVlwYlNWMTVkM3QtZ2F0SS1pd2hRR2ZTTXFpWWxBMXJNZW5OOWQwZEZfZDlqOWRmV2dGQXN0R1ZpbXpDLXNIZEF5ZVFxdDI0Zkx5YXRLQTBjcU5STVhrcy0zakttY3NIUXB5YzZDbDlFcXlZZXBHTGRxXzJKN09FVUtyOWZNM3FWekZOUkUxZmZUZzI1Y1R1djE1OVZGenlsRXo3dTFwMVczREVhbmxFNWwtU2FISzVSdWdDeWlHR3Brcnh4c0VYajlrTVZ1c1pzMWV0dTF6NlFXcGoyV3F4WDNCNFh0dkVqd2MwamJIbTEycWRUTlVxbmxZckZEWkV0a2puam0zUG50dUZKOEc0czFuM2s?oc=5)
+
+2026-12-28
+
+Fonte: [Giornale di Sicilia](https://news.google.com/rss/articles/CBMiowJBVV95cUxQQUpiakNHWVJPSkROaGMxNVlwYlNWMTVkM3QtZ2F0SS1pd2hRR2ZTTXFpWWxBMXJNZW5OOWQwZEZfZDlqOWRmV2dGQXN0R1ZpbXpDLXNIZEF5ZVFxdDI0Zkx5YXRLQTBjcU5STVhrcy0zakttY3NIUXB5YzZDbDlFcXlZZXBHTGRxXzJKN09FVUtyOWZNM3FWekZOUkUxZmZUZzI1Y1R1djE1OVZGenlsRXo3dTFwMVczREVhbmxFNWwtU2FISzVSdWdDeWlHR3Brcnh4c0VYajlrTVZ1c1pzMWV0dTF6NlFXcGoyV3F4WDNCNFh0dkVqd2MwamJIbTEycWRUTlVxbmxZckZEWkV0a2puam0zUG50dUZKOEc0czFuM2s?oc=5)
+
+---
+
 ### [Sembrava fuoco di Sant'Antonio, poi la febbre e gli ictus: la risposta era in due croste sulla schiena](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYjJjejRrSnNjSzhLMEs0RXR0bXlGU2VLMVBqY09BaHZkOGNvdmM5SHlQUEM4b3I5amI5b0VIZnpocldWX2c4a0FoMWZJZ1lUZTZqdlVuVlVwSXJUQXE0LUpXcDJaVndrcHFQa0dqaWVTNnNPOUZvbU1BWDdDT2xmRjRXeFR6X3RySU85YXBWSTY0a0t5aUdQVVVmY29ibldRb1F2WkJPQUZZM09QeWFhYWxiT2NtYms1Q2s4a0U5eW1JQjBpWHYxQ0lUYUFNcVBIYUI1dHZFNFB3Y2dQZFg4VUJQVm52Zw?oc=5)
 
 2026-12-27
@@ -422,14 +430,6 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiowFBVV95cUx
 2026-12-17
 
 Fonte: [Il Resto del Carlino](https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTFrNGhlM00tdVdfaXNoY0xHWXF5X3BNdVFxUlFJUEpWdlE4Y1UtdzE3akZ1N1RtZ2Y0UnJ1MUJ6VUdFXzkySWJxZmRvdFNab0YtanFrenNfV250UzVYOGlILTJWaEEtWlBjelBTNWNlMmxwbFhmQUxVeUZTcm4yYTB5bFZjTHcxZDBkNjBJZw?oc=5)
-
----
-
-### [La Cina ha emesso un avviso sui rischi di infarto e ictus dovuti alle basse temperature.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3gydFhKLWtPeWUtZUNyTXBiSHVKcWdiWTJwNlFqYXZqOG5DeUI2ay1RSmVZNEpXbS1vOFBjVmZPZmRJdjVPNW11dzBtYVlEcVFLTktFOXhjMHhNZjlJSzM0dEwzTm13LUg1YVJCSFpTamtsSWo3QVh1SXRnWTg0Vk4tR2dfMWN6UGJydEhjUE1EOVY2T1JZNklDUU84MUYwR1NzbG9uZzlOQQ?oc=5)
-
-2026-12-16
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3gydFhKLWtPeWUtZUNyTXBiSHVKcWdiWTJwNlFqYXZqOG5DeUI2ay1RSmVZNEpXbS1vOFBjVmZPZmRJdjVPNW11dzBtYVlEcVFLTktFOXhjMHhNZjlJSzM0dEwzTm13LUg1YVJCSFpTamtsSWo3QVh1SXRnWTg0Vk4tR2dfMWN6UGJydEhjUE1EOVY2T1JZNklDUU84MUYwR1NzbG9uZzlOQQ?oc=5)
 
 ---
 

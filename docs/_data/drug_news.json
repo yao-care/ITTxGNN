@@ -32,12 +32,12 @@
     {
       "url": "/news/acitretin/",
       "title": "Notizie su Acitretin",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/acyclovir/": [
@@ -219,6 +219,13 @@
       "count": 17
     }
   ],
+  "/drugs/azitromicina/": [
+    {
+      "url": "/news/azitromicina/",
+      "title": "Notizie su Azitromicina",
+      "count": 1
+    }
+  ],
   "/drugs/baclofen/": [
     {
       "url": "/news/baclofen/",
@@ -291,12 +298,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Notizie su Bimatoprost",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/biperiden/": [
@@ -740,17 +747,17 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Notizie su Dorzolamide",
-      "count": 13
+      "count": 14
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Notizie su calvizie (alopecia)",
+      "count": 7
     },
     {
       "url": "/news/respiratory-failure/",
       "title": "Notizie su insufficienza respiratoria (respiratory failure)",
       "count": 7
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "Notizie su calvizie (alopecia)",
-      "count": 6
     }
   ],
   "/drugs/doxazosina/": [
@@ -996,12 +1003,12 @@
     {
       "url": "/news/famotidine/",
       "title": "Notizie su Famotidine",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/felbamate/": [
@@ -1382,12 +1389,12 @@
     {
       "url": "/news/ketoconazole/",
       "title": "Notizie su Ketoconazole",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/ketorolac/": [
@@ -1481,12 +1488,12 @@
     {
       "url": "/news/levonorgestrel/",
       "title": "Notizie su Levonorgestrel",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/lipegfilgrastim/": [
@@ -1558,12 +1565,12 @@
     {
       "url": "/news/mebendazole/",
       "title": "Notizie su Mebendazole",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/memantina/": [
@@ -1727,12 +1734,12 @@
     {
       "url": "/news/miconazole/",
       "title": "Notizie su Miconazole",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/midazolam/": [
@@ -1850,24 +1857,24 @@
     {
       "url": "/news/moxonidina/",
       "title": "Notizie su Moxonidina",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/moxonidine/": [
     {
       "url": "/news/moxonidine/",
       "title": "Notizie su Moxonidine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/niclosamide/": [
@@ -2352,12 +2359,12 @@
     {
       "url": "/news/rifampicin/",
       "title": "Notizie su Rifampicin",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/acne/",
       "title": "Notizie su brufoli (acne)",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/conjunctivitis/",
@@ -2659,12 +2666,12 @@
     {
       "url": "/news/tamsulosin/",
       "title": "Notizie su Tamsulosin",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/tapentadol/": [
@@ -2695,7 +2702,7 @@
     {
       "url": "/news/tenoxicam/",
       "title": "Notizie su Tenoxicam",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/headache-disorder/",
@@ -2705,14 +2712,14 @@
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/terazosin/": [
     {
       "url": "/news/terazosin/",
       "title": "Notizie su Terazosin",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2722,7 +2729,7 @@
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/raynaud-disease/",
@@ -2976,7 +2983,7 @@
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/velpatasvir/": [
