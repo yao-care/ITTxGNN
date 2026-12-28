@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Urofollitropin. 9 indicazioni previste."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Urofollitropin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Urofollitropin?">
-<strong>Urofollitropin</strong> conta attualmente <strong>39 notizie</strong> e 9 indicazioni previste.
+<strong>Urofollitropin</strong> conta attualmente <strong>38 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Urofollitropin con l
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (39)
+## Notizie correlate (38)
 
 ### [Emicrania, meno dolore con l’auricoloterapia: il nodo placebo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGpKM2ZiWHU0em1DMy1wWUdBb2JXWWJ0Z2wwRTZ1bTlKczVoanRSdEkwRjZwRHNLc19FR052U3p1bW1SdURhRnpPYWd4WDZoa3d5UWtBODc2X2pocTVrLThudC1aN2FlRnd2WGxEdjZrRVBrcDBPX0l2Q21ZSkJNQzNmaXFqODFo?oc=5)
 
@@ -420,16 +420,6 @@ Fonte: [TradingView](https://news.google.com/rss/articles/CBMib0FVX3lxTE9LTmFCSE
 <span class="news-basis">Collegamento: “POTS” → indicazione prevista «postural orthostatic tachycardia syndrome» (L5)</span>
 
 Fonte: [TradingView](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzRpV0FHT2JPY3VPSFl0LWgxZ1dnbG5NUVNwLTJqYlNxMGJVNW03Rk5pZ0lfWXhCXy1zc0tDcUNmNTBMNklOUDlPcU1lVlFmVHNua0ZDSEd4SUpwNTgzWEFNZDB2X3JRdWN5VVBrcm9Zb0k1bERSM1N2YVJOUndZMnFTc3FPdTFfOU5RUTFRLXhnNEVKRW5SNllPTF9EaUlpU2FMVGVKcVJ0VUMwTkdEYUdnSF9ReW5ZU0w0?oc=5)
-
----
-
-### [Cannabis e emicrania: il presunto collegamento non regge alle correzioni statistiche - Hanf Magazin](https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ2dDSXpHc3N3WXpKdFJpVzN4ZVpLX3BTUGhGOEFwendNc0h3amdiZ0NXWEhOWFQycVJjdkdXQ2o5VnRxaVI2U1FKN3lMT2NmUmpCRGE0OXVPX3pudzRseE5hNnVDTHBHN1dKQ2Z2ME8tblRXNVc1eExsLUlQT2RwMXdB?oc=5)
-
-2026-11-28 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
-
-Fonte: [Hanf Magazin](https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ2dDSXpHc3N3WXpKdFJpVzN4ZVpLX3BTUGhGOEFwendNc0h3amdiZ0NXWEhOWFQycVJjdkdXQ2o5VnRxaVI2U1FKN3lMT2NmUmpCRGE0OXVPX3pudzRseE5hNnVDTHBHN1dKQ2Z2ME8tblRXNVc1eExsLUlQT2RwMXdB?oc=5)
 
 ---
 

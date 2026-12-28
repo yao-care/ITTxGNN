@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Telmisartan. 9 indicazioni previste."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Telmisartan?">
-<strong>Telmisartan</strong> conta attualmente <strong>17 notizie</strong> e 9 indicazioni previste.
+<strong>Telmisartan</strong> conta attualmente <strong>19 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Questa pagina combina le indicazioni previste dall’IA per Telmisartan con le u
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (17)
+## Notizie correlate (19)
+
+### [Emorragia cerebrale: come sta Francesco Vairano, voce di Gollum e Severus Piton](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeDRiV0p4OEoxd1BUcndDRTI5WnlaUjNfMDN0Qmo0WmZnczhPWWNXX05tcVJRWktOQnd0WkFma0hQOVpqOElFYXNTRFB5RjBQc1NyZXZRT2xoZ1R3RXJaUlJjS3lscTViSklWeVpYbHhyWkQtMU5SN00tckJsOGp0TEp3UUsyY2ZhNXc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">emorragia cerebrale</span>
+
+<span class="news-basis">Collegamento: “emorragia cerebrale” → indicazione prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [NapoliToday](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeDRiV0p4OEoxd1BUcndDRTI5WnlaUjNfMDN0Qmo0WmZnczhPWWNXX05tcVJRWktOQnd0WkFma0hQOVpqOElFYXNTRFB5RjBQc1NyZXZRT2xoZ1R3RXJaUlJjS3lscTViSklWeVpYbHhyWkQtMU5SN00tckJsOGp0TEp3UUsyY2ZhNXc?oc=5)
+
+---
+
+### [Francesco Vairano ricoverato d'urgenza in ospedale per emorragia cerebrale: come sta davvero la voce di Piton di Harry Potter dopo l’intervento](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS3dQUENnUjR0R29Jby1BeUs4d3BNa3QwaXJBajFOZVZzSnlFQ1VZbVhfZUVxMjJPWElkd3JWNk1ETmhtOWl5SE5rczlvTGwtdjlPa0lHcnZGakR2eDliQXJ5MGZiYmdkbDZRODdscGc1a082MGtIMDEtYW4wN1ptajVvNDJKTUtub3dlaUFZUDZEcHp6blE1dGZHbHpnWS1QdHFFeTNFV25uUjN2bVZ3RlBjZEpDbVRfTXZFVkY1d082RHBOLWZTSDQ1MUVfcmJa0gHWAUFVX3lxTE14cDhiaGNEVW9DMWRVNVpBclNqVnI5SGM2SHI0WFRHcF9UNlloOG0wbDY5dmthRjVYZ3h6angyWjh3Q05EUG56YjRJdnRjMVdTUUlrNXdBNC16azFSYmdXZTBXaUM2R0tYOW5yR1ljVG85UnFtSkRRVFdta0xjaktHWk9kQmVySHdDMmtsU1dmYkdialFrb1NlckFqdy1fT2tFYUpyNDRCRXJmeHhlX2NIeXoySTU3MnFaMm00MWJDdThNaU1MMzNHSlBIRDZKRm1mUTQ5TEE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">emorragia cerebrale</span>
+
+<span class="news-basis">Collegamento: “emorragia cerebrale” → indicazione prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [Libero](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS3dQUENnUjR0R29Jby1BeUs4d3BNa3QwaXJBajFOZVZzSnlFQ1VZbVhfZUVxMjJPWElkd3JWNk1ETmhtOWl5SE5rczlvTGwtdjlPa0lHcnZGakR2eDliQXJ5MGZiYmdkbDZRODdscGc1a082MGtIMDEtYW4wN1ptajVvNDJKTUtub3dlaUFZUDZEcHp6blE1dGZHbHpnWS1QdHFFeTNFV25uUjN2bVZ3RlBjZEpDbVRfTXZFVkY1d082RHBOLWZTSDQ1MUVfcmJa0gHWAUFVX3lxTE14cDhiaGNEVW9DMWRVNVpBclNqVnI5SGM2SHI0WFRHcF9UNlloOG0wbDY5dmthRjVYZ3h6angyWjh3Q05EUG56YjRJdnRjMVdTUUlrNXdBNC16azFSYmdXZTBXaUM2R0tYOW5yR1ljVG85UnFtSkRRVFdta0xjaktHWk9kQmVySHdDMmtsU1dmYkdialFrb1NlckFqdy1fT2tFYUpyNDRCRXJmeHhlX2NIeXoySTU3MnFaMm00MWJDdThNaU1MMzNHSlBIRDZKRm1mUTQ5TEE?oc=5)
+
+---
 
 ### [Francesco Vairano ricoverato a Napoli per un'emorragia cerebrale: è la voce italiana di Piton e Gollum - Associated Medias](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTG9Ld203bHJob0hxcmhzUTczbkFRNDJLWGxPdDlmaURTcno4QU5jTk5hclpYdE9uQldmdVNUR19GbndvY01lQlZ2MmZNVFlCNlBja3VUM3RRVzJ6UDBTZ1lhZzRMNk5rN3Y0WXJMb3FDMUF6eU1hTVpkWEFLQWFBSHE1RHI5MUhlOWlWUGNoaklWTzRDNExjWXhNNkptdW9EbGVkUUV0V2lFR2VWNG5CZzNJbW1jOE8zbmdPSW1ZaE9TRk9vT05DOGt0amhwQQ?oc=5)
 
@@ -63,13 +83,13 @@ Fonte: [bigodino.it](https://news.google.com/rss/articles/CBMisgFBVV95cUxQX3hNT1
 
 ---
 
-### [Francesco Vairano ricoverato a Napoli per emorragia cerebrale, è la voce di Piton in 'Harry Potter' e Gollum ne 'Il Signore degli Anelli' - Eventi e News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWjJ4Ql9odS1vcFVwdU5KSXVvOVFLSXdMR05PTHMzRVlmMjVNdWF2aktJb1JCSW14YmdLVEpiVFFwM3RLRUpXZzdTQ0ExaXhNenllanVucGRwZHprcXBhcnZRVlJvbjdoam1SZHNjMDRVV3k1aV9rYUsyOEluU3NFalBUM2EwZ1ctUzdOM2E4WFVSQlRGb3FYSDFudFVyNUc5WjZIUmc4U0lGVFhLbkV4T0Q1Vk5EVG1KRXU1VmppZDZBY2ZVNzNDbHJDTlI1WVhDNjhRd2xfYVNzNHhOYzZscmxnYlc1ZUFNYTVmcA?oc=5)
+### [Francesco Vairano ricoverato a Napoli per emorragia cerebrale, è la voce di Piton in ‘Harry Potter’ e Gollum ne ‘Il Signore degli Anelli’ - Spot and Web](https://news.google.com/rss/articles/CBMiugNBVV95cUxNb195ZWtUa2xTeDRhVE1GN0lGS19mZ2ZBVzh3MlZqRnpJOXBYLVF6cjRvX0tUcC1JLWZhYS1KQTJJSEJVWFZhMDNyY1Rnb2t2MEhZQmI3QS1fNmNtc3l4QTktbnBLYng4WnVhRzVPRzl1Wkk5eEROWmZyaTJ3STBURkVkRGtBWWJTTzluVU8xa0ExRTM5RFZiSG5fR3JUMGV3alFMbWUtYmpWcF9TazlXTlQ2SVN0VFZ3Y1RiSWVrN24waUx1dTYtNEtrWVhfeEFWVzg5U1V3WkNnYW1VOGZsazFqdENoUTZmc0VoOFh3Q2pLcGFjR1ZNRW5QV1BERG5LQzJ4NjRub2ZjUXFaVUlBZW10TzQxTS1rNVJtQ3FxNW1kMkluaTNGVUNabEtObEIyb3lIN2hxTkQ3MTcyNUY0MTY5R2pSakgxbFRJMU5rTGRpWExlUVBOcGhRQUpNY05YRWx1WWZZcmVPTEJqemxkZW9ZVDlNT0FSa3hrSHdNa2VGQ3dQYS1fM3lJU0JJemhXVm5ISjEzTGJybFdheVktSTBvUTVWTTVLcXFjdllIOHNBYzVWdW9fWDVn?oc=5)
 
 2026-12-27 <span class="news-indication-tag">emorragia cerebrale</span>
 
 <span class="news-basis">Collegamento: “emorragia cerebrale” → indicazione prevista «intracerebral hemorrhage» (L5)</span>
 
-Fonte: [Eventi e News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWjJ4Ql9odS1vcFVwdU5KSXVvOVFLSXdMR05PTHMzRVlmMjVNdWF2aktJb1JCSW14YmdLVEpiVFFwM3RLRUpXZzdTQ0ExaXhNenllanVucGRwZHprcXBhcnZRVlJvbjdoam1SZHNjMDRVV3k1aV9rYUsyOEluU3NFalBUM2EwZ1ctUzdOM2E4WFVSQlRGb3FYSDFudFVyNUc5WjZIUmc4U0lGVFhLbkV4T0Q1Vk5EVG1KRXU1VmppZDZBY2ZVNzNDbHJDTlI1WVhDNjhRd2xfYVNzNHhOYzZscmxnYlc1ZUFNYTVmcA?oc=5)
+Fonte: [Spot and Web](https://news.google.com/rss/articles/CBMiugNBVV95cUxNb195ZWtUa2xTeDRhVE1GN0lGS19mZ2ZBVzh3MlZqRnpJOXBYLVF6cjRvX0tUcC1JLWZhYS1KQTJJSEJVWFZhMDNyY1Rnb2t2MEhZQmI3QS1fNmNtc3l4QTktbnBLYng4WnVhRzVPRzl1Wkk5eEROWmZyaTJ3STBURkVkRGtBWWJTTzluVU8xa0ExRTM5RFZiSG5fR3JUMGV3alFMbWUtYmpWcF9TazlXTlQ2SVN0VFZ3Y1RiSWVrN24waUx1dTYtNEtrWVhfeEFWVzg5U1V3WkNnYW1VOGZsazFqdENoUTZmc0VoOFh3Q2pLcGFjR1ZNRW5QV1BERG5LQzJ4NjRub2ZjUXFaVUlBZW10TzQxTS1rNVJtQ3FxNW1kMkluaTNGVUNabEtObEIyb3lIN2hxTkQ3MTcyNUY0MTY5R2pSakgxbFRJMU5rTGRpWExlUVBOcGhRQUpNY05YRWx1WWZZcmVPTEJqemxkZW9ZVDlNT0FSa3hrSHdNa2VGQ3dQYS1fM3lJU0JJemhXVm5ISjEzTGJybFdheVktSTBvUTVWTTVLcXFjdllIOHNBYzVWdW9fWDVn?oc=5) · [Eventi e News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWjJ4Ql9odS1vcFVwdU5KSXVvOVFLSXdMR05PTHMzRVlmMjVNdWF2aktJb1JCSW14YmdLVEpiVFFwM3RLRUpXZzdTQ0ExaXhNenllanVucGRwZHprcXBhcnZRVlJvbjdoam1SZHNjMDRVV3k1aV9rYUsyOEluU3NFalBUM2EwZ1ctUzdOM2E4WFVSQlRGb3FYSDFudFVyNUc5WjZIUmc4U0lGVFhLbkV4T0Q1Vk5EVG1KRXU1VmppZDZBY2ZVNzNDbHJDTlI1WVhDNjhRd2xfYVNzNHhOYzZscmxnYlc1ZUFNYTVmcA?oc=5)
 
 ---
 

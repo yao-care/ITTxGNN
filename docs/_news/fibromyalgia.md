@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su fibromialgia (fibromyalgia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su fibromialgia (fibromyalgia). 17 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su fibromialgia (fibromyalgia). 18 notizie, 1 farmaci correlati."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su fibromialgia (fibromyalgia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano fibromialgia (fibromyalgia)?">
-<strong>fibromialgia (fibromyalgia)</strong> conta attualmente <strong>17 notizie</strong> e 1 farmaci correlati.
+<strong>fibromialgia (fibromyalgia)</strong> conta attualmente <strong>18 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «fibromialgi
 </ul>
 </div>
 
-## Notizie correlate (17)
+## Notizie correlate (18)
+
+### [Fibromialgia, anche la pausa conta: Tai Chi e Qigong nell’intervista a Biundo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0hqYllSMUlfMXdqX2tXUWFnQmtaNFFlRVNmcGYtUFA4YWVaODh6NWpwTVdLLVpKUnpzYnFWU05WX2tXeURITGRpejBRQXpMVDVRa1dhSHVzNnVONkNSWmpPb3pfTjlGMU1Lb1p1T2FvaC1GeDQtV1R3cklfZUIyX0ItY0hvT1ZzaTJxWmQ2LVkwcXlCMW1SRWFFc0ptM0kzdTcyTFJTZmtoODhrbk9hQjJQNXBHR3RpbFoyV0IwX2FvcTQ?oc=5)
+
+2026-12-26
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0hqYllSMUlfMXdqX2tXUWFnQmtaNFFlRVNmcGYtUFA4YWVaODh6NWpwTVdLLVpKUnpzYnFWU05WX2tXeURITGRpejBRQXpMVDVRa1dhSHVzNnVONkNSWmpPb3pfTjlGMU1Lb1p1T2FvaC1GeDQtV1R3cklfZUIyX0ItY0hvT1ZzaTJxWmQ2LVkwcXlCMW1SRWFFc0ptM0kzdTcyTFJTZmtoODhrbk9hQjJQNXBHR3RpbFoyV0IwX2FvcTQ?oc=5)
+
+---
 
 ### [Linda Rea presenta "Fibromialgia: insieme per stare meglio". Il 29 gennaio grande manifestazione di solidarietà a Caserta](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY1g2Y2JiWDNGY3ZxS2tSM1V5aTFHRDJ4bjFkS0tvd1ZCX1pQcHppZGZJeXc1ZUdHUkplVUFleXdGMzlxTW9QT1NpUmRFVFZ2LW8wRnVoVW9RN2dqMGhGWVVDd1pNUUltMXBuQlNnZVlPaVFaMlotdEczWWEyTmpHMzdiYWpnUWdwUUpWeGdmMk5TdWs4UEVCNDlmdWVMa1pKelpqY0FwUF8tS2VZdzUxcGdJY2ItODFXXzFmYldKVHp6M0N4QVJfUXJKTjJ5bnhsSGdlX3gzOWpwM0hiQ2UzNzF3?oc=5)
 

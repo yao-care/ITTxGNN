@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clonazepam. 3 indicazioni previste."
 permalink: /news/clonazepam/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Clonazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Clonazepam?">
-<strong>Clonazepam</strong> conta attualmente <strong>24 notizie</strong> e 3 indicazioni previste.
+<strong>Clonazepam</strong> conta attualmente <strong>23 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Questa pagina combina le indicazioni previste dall’IA per Clonazepam con le ul
 <p><a href="{{ '/drugs/clonazepam/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (24)
+## Notizie correlate (23)
 
 ### [Farmaco per l’asma nei bambini: più rischio di insonnia e incubi con montelukast - OK Salute e Benessere](https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0VMbG1UdVA5eUhBYVJQc2hTWENYSnQ3MFRPclBtR2JNZ3RuOTZ2b0l0YnBtYms2VmdxX2xWQmFPZDVOZ3JmbkhVamtMWDJfQmEzQVBVWU16aGE2dkJFYzNMbGxHdDRKeWN3MVFzZnBwZU5RMmJTRVBwLUljQUxLeU0zZHZ3QzNYQXUtSTd5VDhCQVNlMVBYc2lGbjRydDdEbTNJSDhzaUZudzlfM3FxTmNn?oc=5)
 
@@ -264,16 +264,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjRIS3B
 <span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
 
 Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMingFBVV95cUxQMzExT3Bub1NJSGJiYVhMUnVCcGlkUFY2NmQ4TndDS0xxdG5UT2JyMkpKMDJDQlFkaWNuSzMtZEZGR180aVZkQ2laX2JOLVFZbXpwN2lBaG93Q0VUSjBPcnpIVFRjbndkM0NvNUhYSy1NQTUwWXpBeEdVTlJqcW9oUElmMUZJdUl2Q2NUUDRpSEVqQ3JnalBFVm9yZk0yQQ?oc=5) · [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYWFoYmNvajVCVF9zZExrWko5bzFQcVFXdV9TUk5fR2lzU1hzSEd6RDFvdUhUeXlxTnUxOTlxODNEWWtxaDkyLVdJa2FmUFNRMGpZMXFnSW84NENtTDAwRGZsLWVNSWRzUFNQQUVLSzZwdndwY1U1ZjhEWUhrbFdJUTZIVGRmWlI2bG80?oc=5)
-
----
-
-### [“Buongiorno benessere” del 28 novembre su Rai 1: insonnia, sincope e primo soccorso - La Notizia.net](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pM0xYdkg1Q2xPMUJQVWxGS1FtUFJFSkJBU3gzdGU5TTlMOUVPZERuUk5MSWd4WWJHdkx0NnFHbnpkQng1V25XNkdJRXFtLUxxdHYwUzRHaFVXdDdGNGRXOUVDVDBvMk02YVE5cWJ1ckFGalFaMGF1UjJn?oc=5)
-
-2026-11-28 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [La Notizia.net](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pM0xYdkg1Q2xPMUJQVWxGS1FtUFJFSkJBU3gzdGU5TTlMOUVPZERuUk5MSWd4WWJHdkx0NnFHbnpkQng1V25XNkdJRXFtLUxxdHYwUzRHaFVXdDdGNGRXOUVDVDBvMk02YVE5cWJ1ckFGalFaMGF1UjJn?oc=5)
 
 ---
 

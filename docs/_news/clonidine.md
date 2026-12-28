@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clonidine. 10 indicazioni previste."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Clonidine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Clonidine?">
-<strong>Clonidine</strong> conta attualmente <strong>49 notizie</strong> e 10 indicazioni previste.
+<strong>Clonidine</strong> conta attualmente <strong>48 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Clonidine con le ult
 <p><a href="{{ '/drugs/clonidine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (49)
+## Notizie correlate (48)
 
 ### [Emicrania, meno dolore con l’auricoloterapia: il nodo placebo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGpKM2ZiWHU0em1DMy1wWUdBb2JXWWJ0Z2wwRTZ1bTlKczVoanRSdEkwRjZwRHNLc19FR052U3p1bW1SdURhRnpPYWd4WDZoa3d5UWtBODc2X2pocTVrLThudC1aN2FlRnd2WGxEdjZrRVBrcDBPX0l2Q21ZSkJNQzNmaXFqODFo?oc=5)
 
@@ -521,16 +521,6 @@ Fonte: [SISMED - Società Italiana Scienze Mediche](https://news.google.com/rss/
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
-
----
-
-### [Cannabis e emicrania: il presunto collegamento non regge alle correzioni statistiche - Hanf Magazin](https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ2dDSXpHc3N3WXpKdFJpVzN4ZVpLX3BTUGhGOEFwendNc0h3amdiZ0NXWEhOWFQycVJjdkdXQ2o5VnRxaVI2U1FKN3lMT2NmUmpCRGE0OXVPX3pudzRseE5hNnVDTHBHN1dKQ2Z2ME8tblRXNVc1eExsLUlQT2RwMXdB?oc=5)
-
-2026-11-28 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
-
-Fonte: [Hanf Magazin](https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ2dDSXpHc3N3WXpKdFJpVzN4ZVpLX3BTUGhGOEFwendNc0h3amdiZ0NXWEhOWFQycVJjdkdXQ2o5VnRxaVI2U1FKN3lMT2NmUmpCRGE0OXVPX3pudzRseE5hNnVDTHBHN1dKQ2Z2ME8tblRXNVc1eExsLUlQT2RwMXdB?oc=5)
 
 ---
 

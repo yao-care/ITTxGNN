@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Trazodone. 9 indicazioni previste."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Trazodone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Trazodone?">
-<strong>Trazodone</strong> conta attualmente <strong>7 notizie</strong> e 9 indicazioni previste.
+<strong>Trazodone</strong> conta attualmente <strong>8 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Trazodone con le ult
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (7)
+## Notizie correlate (8)
+
+### [Acetil-L-carnitina, dal mal di schiena alla depressione e alla memoria: dove si trova e quando può essere utile](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaC1nVTUwSzRtdW5fVVE5aG9mQkQxT3owcFVHY0RsY0FuemVDY1ZMXzhKUVRWQWdiX0IwaGo1akJLX1hTelB3T2JVcTBQSXZhVTc2aW05UlVadkotMFJPcDZMcGpPNGk5TlY4aHZ3dzZweUM3TkxXc3Y5M2l5b09QVGx2b3AwUE1PUmF5ZjFMeE1aQ0MzandINDl0eHFXaXF5VEhNMmZKNlQ1OTNXMXRzUEJ0NmNKWHpGTURITFB1dlcyZW1kQndZejk0dHNfOVRablV1MXpkRjE1ZFdHX2VfODJxNXZ6WHBxWGVjaDhJQzU0Zw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">depressione</span>
+
+<span class="news-basis">Collegamento: “depressione” → indicazione originale</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaC1nVTUwSzRtdW5fVVE5aG9mQkQxT3owcFVHY0RsY0FuemVDY1ZMXzhKUVRWQWdiX0IwaGo1akJLX1hTelB3T2JVcTBQSXZhVTc2aW05UlVadkotMFJPcDZMcGpPNGk5TlY4aHZ3dzZweUM3TkxXc3Y5M2l5b09QVGx2b3AwUE1PUmF5ZjFMeE1aQ0MzandINDl0eHFXaXF5VEhNMmZKNlQ1OTNXMXRzUEJ0NmNKWHpGTURITFB1dlcyZW1kQndZejk0dHNfOVRablV1MXpkRjE1ZFdHX2VfODJxNXZ6WHBxWGVjaDhJQzU0Zw?oc=5)
+
+---
 
 ### [Usa, Fda verso decisione nel 2027 su primo farmaco psichedelico per depressione](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjZ0eGdObjJvZkJsejVwRC1udzdEN2xqN29IMGpKREw0ZWVmWE5PVjkzTHFSMi0xYnRJOENFaEZiR21zYTM4b045ckhoQzFoa2c4bFRUTkV6dkY5bDZoeGpXZlFtMzRja0xEWmZyLThGM0o1cWJuS09mMG4wejFESmo0NDU3ODdBQXgtTGRYUnZsVGcya3dmV0RKYUF2Rm1ubzlBSVhPTGVta3R4bGlpeWRkTQ?oc=5)
 

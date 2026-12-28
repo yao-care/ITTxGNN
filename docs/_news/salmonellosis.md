@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su salmonella (salmonellosis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su salmonella (salmonellosis). 32 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su salmonella (salmonellosis). 31 notizie, 3 farmaci correlati."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su salmonella (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>32 notizie</strong> e 3 farmaci correlati.
+<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>31 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «salmonella�
 </ul>
 </div>
 
-## Notizie correlate (32)
+## Notizie correlate (31)
 
 ### [Salmonella negli allevamenti di un fornitore di McDonald’s e KFC: l’inchiesta](https://news.google.com/rss/articles/CBMimwFBVV95cUxOelI3aUF3THJ5LU13QXlCYjlZdzg3M2JMUENKai1RMFhuWXpVR1dSQlN5WFZwcHF2V0ctZ2h2Zld6dDZVZDIwU1RiTHdVSHhtWVB2V3MzbTJSeERQVnVHT1gxMFY5cXVtVlI3N0NrenV5STJka2tpU3ZibXFBb3FTSk9DZXVOV3QxZ1l1Tk4wdFUzSmFzUzBUblRGSQ?oc=5)
 
@@ -279,14 +279,6 @@ Fonte: [Quinto Potere](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbHE2
 2026-11-29
 
 Fonte: [La Gazzetta di San Severo](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazVtUTF2N0l3Nm9IQ3dVUUxZcFhxZ01tZW03Wmh0by1MUk4zZWUyaWFVejliT3F0bGNqNXNpd2FSTjB6a25UVFVHNFR5a2diQm5WaE1UUVRWSkFwTlVjc0xmZW8zYUlYNUNSMjZ3LTRSWVBxQXN2bmRVRDJTak93N0MzRlpDbGNVbjlaQVZLa2VobE9zYWdhLWQ1MmEtUnFHTHFGZEIwWW0wX05pOXNJLXN3anVSZW91Xy1pdDR1NnpTTmFJUGlEUUZJcGpWamtGbHFESE9JUQ?oc=5)
-
----
-
-### [Allerta per la salmonella nelle uova Eroski e Larrabe: lotti interessati](https://news.google.com/rss/articles/CBMirwFBVV95cUxNT193YldLcENIUlJrYW1sQkpsYWhONE1qQUJzaFBXOXl2dnhDWXVKM0dUYU1VdEg4MjdNZ0R5RUZ4ZDlKdmtlMGwzN2xmZHFjc09fdjRUT2lMc3gxeWJ0M2FtS25uLVJIUUp1R1E0TUNwNDRsaUU0c3p0MTg3WXlKVDVhc0hJcUU1b2lpZC1YRXRkV3pVT3B2YkZCaU1wZUFwMXZ3YnZ1QW1TNlpzNW400gG0AUFVX3lxTE9Gb1pFVGlnNW1LQ0M3UHhzWmtLZXpXeV9mZGRPaTNqTkJjOWhtTDgwZ0xPamtXQjFHRW1OVmJlRW9ua3VpUnpqZWJ4YUFaOHV0UGc2eGZNekZNR3FON0xlZHkySUNHV3AzMUZ3ai0xc01JNHRnMldWcVRndkxJY1hvLU1EeWthV1U3Z3RSMUtScHBoWHZBT1pYanM4eUY0QjlUWldHWjdnbEFNeGxITnVINnVzdw?oc=5)
-
-2026-11-28
-
-Fonte: [Demócrata](https://news.google.com/rss/articles/CBMirwFBVV95cUxNT193YldLcENIUlJrYW1sQkpsYWhONE1qQUJzaFBXOXl2dnhDWXVKM0dUYU1VdEg4MjdNZ0R5RUZ4ZDlKdmtlMGwzN2xmZHFjc09fdjRUT2lMc3gxeWJ0M2FtS25uLVJIUUp1R1E0TUNwNDRsaUU0c3p0MTg3WXlKVDVhc0hJcUU1b2lpZC1YRXRkV3pVT3B2YkZCaU1wZUFwMXZ3YnZ1QW1TNlpzNW400gG0AUFVX3lxTE9Gb1pFVGlnNW1LQ0M3UHhzWmtLZXpXeV9mZGRPaTNqTkJjOWhtTDgwZ0xPamtXQjFHRW1OVmJlRW9ua3VpUnpqZWJ4YUFaOHV0UGc2eGZNekZNR3FON0xlZHkySUNHV3AzMUZ3ai0xc01JNHRnMldWcVRndkxJY1hvLU1EeWthV1U3Z3RSMUtScHBoWHZBT1pYanM4eUY0QjlUWldHWjdnbEFNeGxITnVINnVzdw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Zonisamide. 9 indicazioni previste."
 permalink: /news/zonisamide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Zonisamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Zonisamide?">
-<strong>Zonisamide</strong> conta attualmente <strong>40 notizie</strong> e 9 indicazioni previste.
+<strong>Zonisamide</strong> conta attualmente <strong>41 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Zonisamide con le ul
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (40)
+## Notizie correlate (41)
 
 ### [Scambiandola per una comune congiuntivite, il medico ha avvertito del rischio di ulcera corneale.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1E3eGxNNVVrWDZoOXFJS1hHV2ZPYjlXejFkUzJBRG9IZFBERXJUaXRiN3RRYW93OUhrbkQ2YzZVVzlEUTBKRE5FZkVHbXdWS0FzMUY4dGM3VVhXMU02UDBiVVNZRDdmT0lNYlM0cTRSdlRFSnM2Nmx2cnJ6aDMzTjQtZTZtb3liVG5jUG5ZNF9MRVh6WVhaRw?oc=5)
 
@@ -50,6 +50,16 @@ Questa pagina combina le indicazioni previste dall’IA per Zonisamide con le ul
 <span class="news-basis">Collegamento: “Congiuntivite” → indicazione prevista «Congiuntivite (conjunctivitis)» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1E3eGxNNVVrWDZoOXFJS1hHV2ZPYjlXejFkUzJBRG9IZFBERXJUaXRiN3RRYW93OUhrbkQ2YzZVVzlEUTBKRE5FZkVHbXdWS0FzMUY4dGM3VVhXMU02UDBiVVNZRDdmT0lNYlM0cTRSdlRFSnM2Nmx2cnJ6aDMzTjQtZTZtb3liVG5jUG5ZNF9MRVh6WVhaRw?oc=5)
+
+---
+
+### [Fibromialgia, anche la pausa conta: Tai Chi e Qigong nell’intervista a Biundo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0hqYllSMUlfMXdqX2tXUWFnQmtaNFFlRVNmcGYtUFA4YWVaODh6NWpwTVdLLVpKUnpzYnFWU05WX2tXeURITGRpejBRQXpMVDVRa1dhSHVzNnVONkNSWmpPb3pfTjlGMU1Lb1p1T2FvaC1GeDQtV1R3cklfZUIyX0ItY0hvT1ZzaTJxWmQ2LVkwcXlCMW1SRWFFc0ptM0kzdTcyTFJTZmtoODhrbk9hQjJQNXBHR3RpbFoyV0IwX2FvcTQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0hqYllSMUlfMXdqX2tXUWFnQmtaNFFlRVNmcGYtUFA4YWVaODh6NWpwTVdLLVpKUnpzYnFWU05WX2tXeURITGRpejBRQXpMVDVRa1dhSHVzNnVONkNSWmpPb3pfTjlGMU1Lb1p1T2FvaC1GeDQtV1R3cklfZUIyX0ItY0hvT1ZzaTJxWmQ2LVkwcXlCMW1SRWFFc0ptM0kzdTcyTFJTZmtoODhrbk9hQjJQNXBHR3RpbFoyV0IwX2FvcTQ?oc=5)
 
 ---
 

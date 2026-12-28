@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Reboxetine?">
-<strong>Reboxetine</strong> conta attualmente <strong>12 notizie</strong> e 7 indicazioni previste.
+<strong>Reboxetine</strong> conta attualmente <strong>13 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Questa pagina combina le indicazioni previste dall’IA per Reboxetine con le ul
 <p><a href="{{ '/drugs/reboxetine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (12)
+## Notizie correlate (13)
+
+### [Acetil-L-carnitina, dal mal di schiena alla depressione e alla memoria: dove si trova e quando può essere utile](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaC1nVTUwSzRtdW5fVVE5aG9mQkQxT3owcFVHY0RsY0FuemVDY1ZMXzhKUVRWQWdiX0IwaGo1akJLX1hTelB3T2JVcTBQSXZhVTc2aW05UlVadkotMFJPcDZMcGpPNGk5TlY4aHZ3dzZweUM3TkxXc3Y5M2l5b09QVGx2b3AwUE1PUmF5ZjFMeE1aQ0MzandINDl0eHFXaXF5VEhNMmZKNlQ1OTNXMXRzUEJ0NmNKWHpGTURITFB1dlcyZW1kQndZejk0dHNfOVRablV1MXpkRjE1ZFdHX2VfODJxNXZ6WHBxWGVjaDhJQzU0Zw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">depressione</span>
+
+<span class="news-basis">Collegamento: “depressione” → indicazione originale</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaC1nVTUwSzRtdW5fVVE5aG9mQkQxT3owcFVHY0RsY0FuemVDY1ZMXzhKUVRWQWdiX0IwaGo1akJLX1hTelB3T2JVcTBQSXZhVTc2aW05UlVadkotMFJPcDZMcGpPNGk5TlY4aHZ3dzZweUM3TkxXc3Y5M2l5b09QVGx2b3AwUE1PUmF5ZjFMeE1aQ0MzandINDl0eHFXaXF5VEhNMmZKNlQ1OTNXMXRzUEJ0NmNKWHpGTURITFB1dlcyZW1kQndZejk0dHNfOVRablV1MXpkRjE1ZFdHX2VfODJxNXZ6WHBxWGVjaDhJQzU0Zw?oc=5)
+
+---
 
 ### [Jacopo Pannocchia e i paesaggi interiori della nevrosi: una mostra da scoprire a Tolentino](https://news.google.com/rss/articles/CBMivgFBVV95cUxOYm5TWEpIQVlMdTE4OEZLNVhCV19fbDlVcHV4QVlueXFvLXA4ZVNGamdmdjBzbVVhdG82MGpBVDB3bUd6NUtVOHZfSGFVSWd6Sm9JOVBqWk9tdF9ST1dqLXg2SXh1ODRQRkw2U1ZyejhVVFBlY25OcVpqOWZSVnZhOERTaXViYklubWJrMkc3NktNNDVyOE5xb003OXo5RGtFLXRyOXJNZm5zajdkWldCT1NUbXFzMUhlV3J4RGJ30gHDAUFVX3lxTE40NThGWWdhcmg5dTFieFpiVGd6c3E0OElucnZ2bGV6VkotbU80d1NSQkczZWFXWDJWVTBBX0NSVUJ6aHNVR0FoZlJ3SzNzSjVFOFhfUjFRNFVVRGdIQWk3R3JjdTlYb1lhemxGeXd2ek9YUnFTUFBlc2I0OXRxRzRCZUx4NF9mZndyVlR6YndRME9JLXRaWE91VUZLTE9odlZHa3ZZSjEzeE5rTjdMQzVYWWVKdV9YR3hqSmw3U3BnYzh4bw?oc=5)
 

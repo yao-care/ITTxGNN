@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Selegiline. 4 indicazioni previste."
 permalink: /news/selegiline/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Selegiline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Selegiline?">
-<strong>Selegiline</strong> conta attualmente <strong>11 notizie</strong> e 4 indicazioni previste.
+<strong>Selegiline</strong> conta attualmente <strong>9 notizie</strong> e 4 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Questa pagina combina le indicazioni previste dall’IA per Selegiline con le ul
 <p><a href="{{ '/drugs/selegiline/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (11)
+## Notizie correlate (9)
 
 ### [Brown, campione Nba nei Lakers di Kobe, in preda alla schizofrenia. L'ex moglie: "Rintracciatelo, va aiutato" - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZDRFZjFPRTdsOVBUWjJvcnpJNXJFTHVMR2Fma2xteERTdlNRRE1WUk4wa192SW5ZeUdScFhibWVSTmxjdzVoZ1NSWjZDcTBqOXllR3JwNDdFNlVUMGRyeUNicDBSWlFhUE5oTkRTWGtzQnlPLWk1WlEzdDlfWjVfclV2dHU2SnYyVF91aWhTMVlKVEFjcUHSAZsBQVVfeXFMTTRGZmpMRzRQVzZKU0tDV2hwdlFrTnR1WmJReHU2dHU3cks2REM3cG9GMFd6R0N4WUJTSW1ITkgyQ1BDV0dOczhOb0tmelAxeTlGdWhTdGpZb0Q0dXJDLXpTT2dzUzdlcmROU2VfdlA0aTFTam42VlpPN3R5clZrSE50TEh5aHZ4QXFGbDdUV1RWQTVFY0Z6UDY1VG8?oc=5)
 
@@ -125,26 +125,6 @@ Fonte: [Oltre la Linea](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHR
 <span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
 
 Fonte: [Sanità Informazione](https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1FHcS1HU3V0enI0LWFQeFpyMm95VlRxNldEa1ZNSEZBYVluZEFtc0lKdDVJRGV1SC00bXNSSE5lWVQ3OWlmRUhtTnJSTUtmcTVNYlVvRDQxRkJ2Vjlhcm9BUU95U1hZQ3IzYzN0LW5QMm5fUXIzWmtxc1U5WDRWUTRxb1pNbnFpM1gyTGlGRE1ZSTJPbU4wY1hHbkg5Y0l6WWRYbw?oc=5)
-
----
-
-### [Tyson Fury e la schizofrenia | sintomi e campanelli d' allarme pure nello sport secondo l' esperto - Zazoom Social News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSV9wUlZJVEtWVF9KdlpmbnBSUjN2Smt6amNpWFR3VnRZMTFKN0liWmlWLW5ScUdvdkRycmd0NU1iejR0Um5fRU5PWGpCOG1Xd1NOXzZiVWFCUnpldFJHaDhrX2NKLVpiR01rc3hONGY1ZF95Q2RtZ05iWmxoZnp5eHZlMERyeXNBbVRwWnRKSS04M05SNUVCYUhXY3JvYTB1NWprd0pLNWt2OXJtMHo3WC1HUDRDMUhkckg3QUtibV9MTFlGODE3SVd5TVpDQjBp?oc=5)
-
-2026-11-28 <span class="news-indication-tag">schizofrenia</span>
-
-<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
-
-Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSV9wUlZJVEtWVF9KdlpmbnBSUjN2Smt6amNpWFR3VnRZMTFKN0liWmlWLW5ScUdvdkRycmd0NU1iejR0Um5fRU5PWGpCOG1Xd1NOXzZiVWFCUnpldFJHaDhrX2NKLVpiR01rc3hONGY1ZF95Q2RtZ05iWmxoZnp5eHZlMERyeXNBbVRwWnRKSS04M05SNUVCYUhXY3JvYTB1NWprd0pLNWt2OXJtMHo3WC1HUDRDMUhkckg3QUtibV9MTFlGODE3SVd5TVpDQjBp?oc=5) · [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZkJsU21ldllwRHFGODRDLTBiekRJQXVGaDB3Vnl6ZWJTcGJkMG1sN3c0MFJJbTFLT2FzTUxyZzZQcE5TaXg5dFRPY2VsOW5oQW5kTU5ocXpjc0tIdEdzbUIyZnpab3ZHSXRKZWdhbkd5Ql9WWmg5N3g2eGVVNHBPekRmSllxdy1teFhpenZWcEE0VWhKTGdyYWJMbS1VRDh6b0dCQVJrWUpwa0VBckdfRU01RmY5Sk1hTmU1QlVCUTB6ZXQzenhCUzFGV29Ddk5M0gHIAUFVX3lxTE0zOTl6UFE0Ny1ldWRZMnRRYUFjWTcwVHFqUTZVYjdMMUFndGp5ajBVMnFfc3VxQXZkV1BBUkdUYnVGdHdobEkzN1BYZzNYR3FjYURHUlZVdnpFajdqNlctTklrR0QzRFFnN3JUblNEOC16WXNWWlVJRHBzNG82SU53bjFUc2p5ZzhEYkxjRHJCbExHYXZtUWxjSUJQNVUzTFRZbS1rM3d3eVA5ZkNHVVN4YUJ2bEljVnJicXRRSF9mSmpTeWtBQlhF?oc=5)
-
----
-
-### [Michelotti: "Mps, un futuro di nuove opportunità. Schizofrenia a sinistra" - La Nazione](https://news.google.com/rss/articles/CBMigAFBVV95cUxPS3lBLXc5R2tzSHhybVlWRTlxeTlPRkdJSlZjb0ZTb3VqZGFpTEYyUDFvOGpYY0pWQ3R4Z0lVVWdMYUpRdWViWHdpalF6bmtkczc5bFFYcHNyMXZuVGFMWlAzTEVWRUZtN3pVRkJtR2tXNTJNVHA1RHJaWnNXRllOUw?oc=5)
-
-2026-11-28 <span class="news-indication-tag">schizofrenia</span>
-
-<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
-
-Fonte: [La Nazione](https://news.google.com/rss/articles/CBMigAFBVV95cUxPS3lBLXc5R2tzSHhybVlWRTlxeTlPRkdJSlZjb0ZTb3VqZGFpTEYyUDFvOGpYY0pWQ3R4Z0lVVWdMYUpRdWViWHdpalF6bmtkczc5bFFYcHNyMXZuVGFMWlAzTEVWRUZtN3pVRkJtR2tXNTJNVHA1RHJaWnNXRllOUw?oc=5)
 
 ---
 
