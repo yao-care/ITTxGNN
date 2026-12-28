@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Acetazolamide. 10 indicazioni previste."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Acetazolamide
@@ -44,6 +44,16 @@ Questa pagina combina le indicazioni previste dall’IA per Acetazolamide con le
 
 ## Notizie correlate (12)
 
+### [CALABRESE DI 59 ANNI RICOVERATO PER OCCLUSIONE INTESTINALE E DIFFICOLTÀ RESPIRATORIA: SCOPRE DI AVERE UN TUMORE DI 45CM NELL’INTESTINO, RIMOSSO EGREGIAMENTE A MATERA](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSGNYYnllR2I5amFFN18yNnVURXFPUXZMYzVqUGJfU3hGUm93ZFBQX0kzMUFDeXBKUGV4NnhHaU1JdXpDNWo0RXl4X2JIdDNuSFBNS0toVDk0d2tGb1pobVJiLWtwSHZpS01rWGcxbGZnQ0lVbEJ5b0VSRzhSRFZhai1BRkRLZjJQOTZlcWs1T3dvVmFsT21xTnFpRFlvT1h6TEF4dUxITXYydnBqTVpWaTQ3ZVgxZ1ptcEZvQ1JrWm5NUG0tbURrYXBnRk9WRGpNbEhZc0wxZWxUdnZKTkZwb3Rscy1ET2hRemVHOW8wQ3ZtQXd2MExrbVVybTJELTdDSU5TLTFlLThvTGdPX1JubDBuaEg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">occlusione intestinale</span>
+
+<span class="news-basis">Collegamento: “occlusione intestinale” → indicazione prevista «intestinal obstruction» (L5)</span>
+
+Fonte: [Telemia](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSGNYYnllR2I5amFFN18yNnVURXFPUXZMYzVqUGJfU3hGUm93ZFBQX0kzMUFDeXBKUGV4NnhHaU1JdXpDNWo0RXl4X2JIdDNuSFBNS0toVDk0d2tGb1pobVJiLWtwSHZpS01rWGcxbGZnQ0lVbEJ5b0VSRzhSRFZhai1BRkRLZjJQOTZlcWs1T3dvVmFsT21xTnFpRFlvT1h6TEF4dUxITXYydnBqTVpWaTQ3ZVgxZ1ptcEZvQ1JrWm5NUG0tbURrYXBnRk9WRGpNbEhZc0wxZWxUdnZKTkZwb3Rscy1ET2hRemVHOW8wQ3ZtQXd2MExrbVVybTJELTdDSU5TLTFlLThvTGdPX1JubDBuaEg?oc=5)
+
+---
+
 ### [Cardiomiopatie, le novità da ESC Congress 2026 in un quaderno CardioInfo](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTjdzODE4OW5iX1V6RUw3ZVBPTG4zcU5vWF91dnBFRW9sa3FHeW5LOTFweUxEUmEwT3RHVE1yMnNScjVIclB3OWdyTzdjcFpfVjc4aXplYklmb0hDd2hqcU5FRGNHQWtULVYwZmVFblJQR213aHg5NnFDeFRFU2cyemRydnFBeVYzUkp6UlRhSHBIb2lCWDRRMVdmVU1GT1gx?oc=5)
 
 2026-12-21 <span class="news-indication-tag">cardiomiopatie</span>
@@ -61,16 +71,6 @@ Fonte: [CardioInfo](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTjdzODE
 <span class="news-basis">Collegamento: “cardiomiopatia” → indicazione prevista «cardiomyopathy» (L5)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaFhYaEZJX3NLc3RkeFU0LWQtQW1jQVVRN0RPS3RwQUJIZjgxbjgzR2hVTFZweGl5elZObHNQcDk5UGNndksyOWd0UF9uMjd3R2haOVZXOWlwbnJNak9BMU9fUlRjSzhqM1VUZnFUdFdUS3E0clhfMGV3WVV2Q19makhHZHozWmpZUnFIQ0tNM2pZUFM1VExGUWZHVnJkaWtydWZvUDkzTGwtcXdHMjc2b1FRcGNUeTM0VXhoaVJmVDBCU2lSYlpjeU42VjA4ZUc5YmxyU3hJaHByUQ?oc=5)
-
----
-
-### [CALABRESE DI 59 ANNI RICOVERATO PER OCCLUSIONE INTESTINALE E DIFFICOLTÀ RESPIRATORIA: SCOPRE DI AVERE UN TUMORE DI 45CM NELL’INTESTINO, RIMOSSO EGREGIAMENTE A MATERA](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSGNYYnllR2I5amFFN18yNnVURXFPUXZMYzVqUGJfU3hGUm93ZFBQX0kzMUFDeXBKUGV4NnhHaU1JdXpDNWo0RXl4X2JIdDNuSFBNS0toVDk0d2tGb1pobVJiLWtwSHZpS01rWGcxbGZnQ0lVbEJ5b0VSRzhSRFZhai1BRkRLZjJQOTZlcWs1T3dvVmFsT21xTnFpRFlvT1h6TEF4dUxITXYydnBqTVpWaTQ3ZVgxZ1ptcEZvQ1JrWm5NUG0tbURrYXBnRk9WRGpNbEhZc0wxZWxUdnZKTkZwb3Rscy1ET2hRemVHOW8wQ3ZtQXd2MExrbVVybTJELTdDSU5TLTFlLThvTGdPX1JubDBuaEg?oc=5)
-
-2026-12-19 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">occlusione intestinale</span>
-
-<span class="news-basis">Collegamento: “occlusione intestinale” → indicazione prevista «intestinal obstruction» (L5)</span>
-
-Fonte: [Telemia](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSGNYYnllR2I5amFFN18yNnVURXFPUXZMYzVqUGJfU3hGUm93ZFBQX0kzMUFDeXBKUGV4NnhHaU1JdXpDNWo0RXl4X2JIdDNuSFBNS0toVDk0d2tGb1pobVJiLWtwSHZpS01rWGcxbGZnQ0lVbEJ5b0VSRzhSRFZhai1BRkRLZjJQOTZlcWs1T3dvVmFsT21xTnFpRFlvT1h6TEF4dUxITXYydnBqTVpWaTQ3ZVgxZ1ptcEZvQ1JrWm5NUG0tbURrYXBnRk9WRGpNbEhZc0wxZWxUdnZKTkZwb3Rscy1ET2hRemVHOW8wQ3ZtQXd2MExrbVVybTJELTdDSU5TLTFlLThvTGdPX1JubDBuaEg?oc=5)
 
 ---
 

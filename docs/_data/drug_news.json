@@ -524,7 +524,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     }
   ],
@@ -954,7 +954,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     }
   ],
@@ -1106,18 +1106,18 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/plasma-cell-myeloma/",
+      "title": "Notizie su mieloma multiplo (plasma cell myeloma)",
+      "count": 2
     },
     {
       "url": "/news/myelodysplastic-syndrome/",
       "title": "Notizie su sindromi mielodisplastiche (myelodysplastic syndrome)",
       "count": 2
-    },
-    {
-      "url": "/news/plasma-cell-myeloma/",
-      "title": "Notizie su mieloma multiplo (plasma cell myeloma)",
-      "count": 1
     },
     {
       "url": "/news/hyperthyroidism/",
@@ -1225,12 +1225,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Notizie su Glimepiride",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 47
+      "count": 48
     }
   ],
   "/drugs/glucagon/": [
@@ -1615,7 +1615,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     },
     {
@@ -1715,12 +1715,12 @@
     {
       "url": "/news/mianserin/",
       "title": "Notizie su Mianserin",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "Notizie su nevrosi (neurotic disorder)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/miconazole/": [
@@ -2194,7 +2194,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     },
     {
@@ -2260,19 +2260,19 @@
     {
       "url": "/news/reboxetina/",
       "title": "Notizie su Reboxetina",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "Notizie su nevrosi (neurotic disorder)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/reboxetine/": [
     {
       "url": "/news/reboxetine/",
       "title": "Notizie su Reboxetine",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/depression/",
@@ -2282,7 +2282,7 @@
     {
       "url": "/news/neurotic-disorder/",
       "title": "Notizie su nevrosi (neurotic disorder)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/regorafenib/": [
@@ -2293,7 +2293,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     }
   ],
@@ -2468,7 +2468,7 @@
     {
       "url": "/news/roxadustat/",
       "title": "Notizie su Roxadustat",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/squamous-cell-carcinoma/",
@@ -2478,7 +2478,7 @@
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Notizie su occhio secco (dry eye syndrome)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/roxithromycin/": [
@@ -2995,12 +2995,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Notizie su Vildagliptin",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Notizie su diabete (diabetes mellitus)",
-      "count": 47
+      "count": 48
     }
   ],
   "/drugs/vinorelbina/": [
@@ -3011,7 +3011,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     }
   ],
@@ -3023,7 +3023,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Notizie su tumore (cancer)",
+      "title": "Notizie su cancro (cancer)",
       "count": 50
     }
   ],
@@ -3031,24 +3031,24 @@
     {
       "url": "/news/vortioxetina/",
       "title": "Notizie su Vortioxetina",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "Notizie su nevrosi (neurotic disorder)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/vortioxetine/": [
     {
       "url": "/news/vortioxetine/",
       "title": "Notizie su Vortioxetine",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "Notizie su nevrosi (neurotic disorder)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/voxilaprevir/": [

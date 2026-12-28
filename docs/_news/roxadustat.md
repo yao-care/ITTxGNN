@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Roxadustat. 4 indicazioni previste."
 permalink: /news/roxadustat/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Roxadustat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Roxadustat?">
-<strong>Roxadustat</strong> conta attualmente <strong>9 notizie</strong> e 4 indicazioni previste.
+<strong>Roxadustat</strong> conta attualmente <strong>10 notizie</strong> e 4 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Questa pagina combina le indicazioni previste dall’IA per Roxadustat con le ul
 <p><a href="{{ '/drugs/roxadustat/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (9)
+## Notizie correlate (10)
+
+### [Il cane tiene gli occhi socchiusi? L’occhio secco può nascondersi dietro un dettaglio di razza](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUTMtQ05JbnN5cWVlTmdfSi1wdjJXVVp4MC1BT2R5V0t4NWZYd3NMVFNiNWo1UElKU3FSb3VLU2hXajQxeS1SY3dkZDY3TERWVjZWOHlMbk9JOUV6ZHlCMF9PZVZ4cWVjNklUTFM0WUotRXRraVZqWG04QTlzTG50OE1SWDcyVW5aU1BjZ1FjVk5XMUtHeGpXOEJ6b2lyODJLdnFXbmYydVR0STUwYjJhcHR0QmttWUE3NWkydlRpRy1wVjZEVjZQTUJRVnZIMW1lUE5oZFhkaGk1Z0lDaEt2QnA5UUp4Zw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">occhio secco</span>
+
+<span class="news-basis">Collegamento: “occhio secco” → indicazione prevista «Sindrome dell'occhio secco (dry eye syndrome)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUTMtQ05JbnN5cWVlTmdfSi1wdjJXVVp4MC1BT2R5V0t4NWZYd3NMVFNiNWo1UElKU3FSb3VLU2hXajQxeS1SY3dkZDY3TERWVjZWOHlMbk9JOUV6ZHlCMF9PZVZ4cWVjNklUTFM0WUotRXRraVZqWG04QTlzTG50OE1SWDcyVW5aU1BjZ1FjVk5XMUtHeGpXOEJ6b2lyODJLdnFXbmYydVR0STUwYjJhcHR0QmttWUE3NWkydlRpRy1wVjZEVjZQTUJRVnZIMW1lUE5oZFhkaGk1Z0lDaEt2QnA5UUp4Zw?oc=5)
+
+---
 
 ### [Un farmaco per l’occhio secco e i comportamenti legati all’autismo: cosa emerge dai test sui topi adulti - Cronache della Campania](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOFVnYUdzVENIN0N6LUZTdDBfaVQ5QnVsbXNfVkV5VEFEaWk3bTlPMG1JdTY0Vm5HMUVGRmt0Z0wwdUxOV25hX0ZlMkR1cE9PaGV3bDI1dGJfWURObmdCcTdPNUplcFJkQ0F0ZEE0bTRsSTFFU1ZGYjdNV1NMTGZDVWVQQlpuTkNYWVpTNmh1ZEZxUU5IWGluV0FtQk50dlZHc3pNcloyY0tSSHYtMHdqbG02MzZRbFN1dUhoREdnQ01VWDRFNDl1T1VQNV9ySzVlNEl6LWowLTBseHg3WVQ40gHkAUFVX3lxTFBTZmRFQnZscThndEVuZk1sUmswZmxNRDRPbXNRcHptOUI2dGt0ajY0Qm1rZkZPblNJMXVST3EycmJIeEpPREtMdkVFQUhaaWQ0YTZLYXBGSlR5SGxwQVRnS09lRFdSdWw1R3NCMzFQcmtQLUQ0RnBxT2dfWDlmYTBoclpic2RvcFVpUUcwdlQ3UjV5UC1QTzlUWVJKWE1FT1RwcEd6Y3JPMkhQaS1BVnlQQl81aEZGWjZQWXhfdkRqYVZCTTc0VGZ6Y3V4cm12YWg1SjI4SHpPWWtmZkZ1MmZJbkxkRg?oc=5)
 

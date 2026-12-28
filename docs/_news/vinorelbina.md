@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Vinorelbina. 8 indicazioni previste."
 permalink: /news/vinorelbina/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Vinorelbina
@@ -42,6 +42,16 @@ Questa pagina combina le indicazioni previste dall’IA per Vinorelbina con le u
 
 ## Notizie correlate (50)
 
+### [Vaccino contro il cancro: anche per il tumore della vescica le aziende produttrici annunciano risultati promettenti - Corriere della Sera](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOaW1ZYW5nWW5KWFNnbnlkSjdlNGlkSFJNOGhoQ193RWdna1NKbEVxeW84bE9iSExhY25OZW5hYnNXSzFmNFNHU2hRdEl4N2Y2RlcxSWN4cms4bGhFVzY2b0tiZFBkTDlNeDVnUVFfekd2cjZ2R2RYLXZxX2dSQ0lBVHlyVURMUnVwbENyR0JMUHZuVXVHSXFpMk9raVVscVJqekw1VS04VVROT2FzYU1MNnFVRmJHZ25aOE9EM2dGMUhmQnRTY1JEX0dIWEhwVnlXWU9LRklhVktZMjItZklENk1PMnBzZGhxVG12R1k2Y196UkVwMHZKVXNWM2wtcmx3b29lTUdhTjRRN1ladW8tRUpaSUFJNlM5MnFDZC05UzhLRnpjWEVhbHRwSzBvRUc5bmtvT1phZHlFU3hGNko3Z0d30gHHAkFVX3lxTE5XNlVDWmNmT2lzNHFFdmNlSGVYVjAyTDU2THV2NHE1Nm02cHZyWVhzcGhUbXVRZGNhbVZDWDJJSktKVldRMjRiTUVKNmJKYjdPTVROZFB2dXdNZUx6X1pwN0NEN2lSZHVXVk5SM2Fha1BIc0djbGFhYUExUGZjcG1SdHVsMDl0ajJtblNYcXFfQVFkZU8xMlctblJoSXRmdmtKOWJzOTg5d09JWnNDOUVSX0V2N21IbXhpYzZSQU1ucmNxS0ZOX3NYcXlvSTVlenZFX3NqdU5paF9nWkY0TzVFTHRnTWhfOXQ1SjJVcEZOYW4xTGNIUGl1N1ZUVENYYXpPYmd1ekVid1lQdERPeWNVTlJjM3AzUGVRMF9YSnJ2SjV4WVVUOE1LR2drZUdFSm9IMHdVQ001QXlwbHJOZGczSTJUaWl0MA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOaW1ZYW5nWW5KWFNnbnlkSjdlNGlkSFJNOGhoQ193RWdna1NKbEVxeW84bE9iSExhY25OZW5hYnNXSzFmNFNHU2hRdEl4N2Y2RlcxSWN4cms4bGhFVzY2b0tiZFBkTDlNeDVnUVFfekd2cjZ2R2RYLXZxX2dSQ0lBVHlyVURMUnVwbENyR0JMUHZuVXVHSXFpMk9raVVscVJqekw1VS04VVROT2FzYU1MNnFVRmJHZ25aOE9EM2dGMUhmQnRTY1JEX0dIWEhwVnlXWU9LRklhVktZMjItZklENk1PMnBzZGhxVG12R1k2Y196UkVwMHZKVXNWM2wtcmx3b29lTUdhTjRRN1ladW8tRUpaSUFJNlM5MnFDZC05UzhLRnpjWEVhbHRwSzBvRUc5bmtvT1phZHlFU3hGNko3Z0d30gHHAkFVX3lxTE5XNlVDWmNmT2lzNHFFdmNlSGVYVjAyTDU2THV2NHE1Nm02cHZyWVhzcGhUbXVRZGNhbVZDWDJJSktKVldRMjRiTUVKNmJKYjdPTVROZFB2dXdNZUx6X1pwN0NEN2lSZHVXVk5SM2Fha1BIc0djbGFhYUExUGZjcG1SdHVsMDl0ajJtblNYcXFfQVFkZU8xMlctblJoSXRmdmtKOWJzOTg5d09JWnNDOUVSX0V2N21IbXhpYzZSQU1ucmNxS0ZOX3NYcXlvSTVlenZFX3NqdU5paF9nWkY0TzVFTHRnTWhfOXQ1SjJVcEZOYW4xTGNIUGl1N1ZUVENYYXpPYmd1ekVid1lQdERPeWNVTlJjM3AzUGVRMF9YSnJ2SjV4WVVUOE1LR2drZUdFSm9IMHdVQ001QXlwbHJOZGczSTJUaWl0MA?oc=5)
+
+---
+
 ### [Bianca Balti racconta la menopausa arrivata dopo il tumore e il desiderio del terzo figlio](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaDU0c2NkbmtkcHFhb1ZTN3ZUMXZUbEc2d05fVTVsTUZWUHJlZXFqSU0zZmFSVVdrWklhN1Y4NWNaOEcweGJoU0RiWTZENEl1WVA1WEpnSFQ4dk9XOHNXZjBPMmhmWU9jUHBqX3c3U2dIdDAydXV5QzM5a09wd3JqdlVVU3B2VGtONURIaVNUbm83MzY5MlVwTXFUajN6d2EwQ0FFR3RFalB3RWZNZUdxNDhtOFdFQWZ0b1JLalBCZUl5ZWZ1?oc=5)
 
 2026-12-27 <span class="news-indication-tag">tumore</span>
@@ -52,6 +62,16 @@ Fonte: [DonnaPOP](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaDU0c2Nkb
 
 ---
 
+### [Tumori del gatto, dalla Federico II di Napoli il farmaco Cetuximab contro il carcinoma squamoso, prossimo step i test clinici - Il Giornale d'Italia](https://news.google.com/rss/articles/CBMijgJBVV95cUxQSkdEaTNNMWhvVlQ3YjhsR1BidW85SkZGQnF4THNBLVJ5OXZWWkYwNzFtZ1dIY3pPSmhtc1ZzbTZYdXVjb2hUUFJrVml2NEt0R1JFVnRyOUEwMmt4cEI3WEtuVUh3OGRwNUd1N1BCVGVXRGN4bGp4Sk5NSzVTVXJfZ2JMUGpNTnhTQlVpbUhjYXNVN2UtU1NYaG9MTDJUdmdEY2pCWUlwdVJHYmdteG4wTzVmcEVBTkExclRSSHNCQjlHT2RqcmxQMEdtRUhUeVNKaTRXY0Fwa19HN2dxVnVZSi1vMWpwRTRRdXQ4MGJ5aVlnSHhzUG0zN3NqLVdKSEtDOVhLNGR5MHVwZnFSZFE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">carcinoma</span>
+
+<span class="news-basis">Collegamento: “carcinoma” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Il Giornale d'Italia](https://news.google.com/rss/articles/CBMijgJBVV95cUxQSkdEaTNNMWhvVlQ3YjhsR1BidW85SkZGQnF4THNBLVJ5OXZWWkYwNzFtZ1dIY3pPSmhtc1ZzbTZYdXVjb2hUUFJrVml2NEt0R1JFVnRyOUEwMmt4cEI3WEtuVUh3OGRwNUd1N1BCVGVXRGN4bGp4Sk5NSzVTVXJfZ2JMUGpNTnhTQlVpbUhjYXNVN2UtU1NYaG9MTDJUdmdEY2pCWUlwdVJHYmdteG4wTzVmcEVBTkExclRSSHNCQjlHT2RqcmxQMEdtRUhUeVNKaTRXY0Fwa19HN2dxVnVZSi1vMWpwRTRRdXQ4MGJ5aVlnSHhzUG0zN3NqLVdKSEtDOVhLNGR5MHVwZnFSZFE?oc=5)
+
+---
+
 ### [Malattie cardiovascolari e rischio di cancro: in 108.735 adulti il diabete aumenta ulteriormente il rischio](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWWtXcy1ibGhXdlM3QXZSenV6VDJlajlrT21vNVV4b1dRb0dxS0JXVy1sMVBhTzY1bllwNnNJUTZ1YVlFODBFU2s2XzBWVWVoX2dPRURlZVFPSGFqVmxTaW1BVTBLTmxQTThNYzNnLUlVSnpQXzdLakNiVlYzeThOMUVYcmJyM3dBRGxJ?oc=5)
 
 2026-12-27 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">cancro</span> <span class="news-indication-tag">malattie cardiovascolari</span>
@@ -59,6 +79,16 @@ Fonte: [DonnaPOP](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaDU0c2Nkb
 <span class="news-basis">Collegamento: “cancro” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [salute33](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWWtXcy1ibGhXdlM3QXZSenV6VDJlajlrT21vNVV4b1dRb0dxS0JXVy1sMVBhTzY1bllwNnNJUTZ1YVlFODBFU2s2XzBWVWVoX2dPRURlZVFPSGFqVmxTaW1BVTBLTmxQTThNYzNnLUlVSnpQXzdLakNiVlYzeThOMUVYcmJyM3dBRGxJ?oc=5)
+
+---
+
+### [Donate all’Oncologia di Nottola copertine fatte a mano dall’Auser - La Nazione](https://news.google.com/rss/articles/CBMikgFBVV95cUxOaXk3YXIyNGR1RGpVcUwyZzFLZWtKYjlqWktmZWVzNHpCa29NUWtiRE1COUNPaWVfQ1diTmNENnBNaFRDa1liVkhFNFNlaFh0TVhyMWdyUXJaSGYxTGhFaTJXSG1XVWxwS2NxVTU3QkpNYUJMSE96Wi1idzdleDBZdWxoMWVuWG1FQ05UYTZsWWVYQQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">oncologia</span>
+
+<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [La Nazione](https://news.google.com/rss/articles/CBMikgFBVV95cUxOaXk3YXIyNGR1RGpVcUwyZzFLZWtKYjlqWktmZWVzNHpCa29NUWtiRE1COUNPaWVfQ1diTmNENnBNaFRDa1liVkhFNFNlaFh0TVhyMWdyUXJaSGYxTGhFaTJXSG1XVWxwS2NxVTU3QkpNYUJMSE96Wi1idzdleDBZdWxoMWVuWG1FQ05UYTZsWWVYQQ?oc=5)
 
 ---
 
@@ -92,6 +122,16 @@ Fonte: [Virgilio](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlbnAzazZpc
 
 ---
 
+### [Pedalate di speranza per la riabilitazione e l’oncologia - La Difesa del Popolo](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2F3amh3M1A3RF80REZCV001MVkzQkt1emxaOUQxRmxHSTVjN2xrWjVDWGNzMWpYT1VSVlJyeWU2RkMwLVhpN3N4VDhURWJMWmFQNmlMaEZ5ZVFrWnlWVVdfLU1XU1dqRDBtUTN0ZHZMbFpNSWdjVGJnQkVUbmlNUGpFTlZuazNob3dPSg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">oncologia</span>
+
+<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [La Difesa del Popolo](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2F3amh3M1A3RF80REZCV001MVkzQkt1emxaOUQxRmxHSTVjN2xrWjVDWGNzMWpYT1VSVlJyeWU2RkMwLVhpN3N4VDhURWJMWmFQNmlMaEZ5ZVFrWnlWVVdfLU1XU1dqRDBtUTN0ZHZMbFpNSWdjVGJnQkVUbmlNUGpFTlZuazNob3dPSg?oc=5)
+
+---
+
 ### [Una marea rosa pronta a invadere Torino: torna "Just The Woman I Am", tre giorni per correre contro il cancro e sostenere la ricerca - Unione Monregalese](https://news.google.com/rss/articles/CBMilgJBVV95cUxQclBFRjN6d3pFaDdDYjhJbnNtc2ZRU3ZkdFlIVl9DaUVZQUNjZ2hGcTJZWUhTM1NJaV96azBxMjBGeEF0bkRCWVNVWVZDNTdwZ0hNNDlrVFZjb2dyNWJOdXhmYlpUWWdvOF85V1g5VkFCSkgycWFkMVV0ZEpiZy03ekhxTlJqOG1GWXVXaW1GR1NlcGxMTmFzVXdXMjhMSmJ0ZURpbjliZkVQRDZ4aVZYcWdOWGVsd0hLR0U0UGx1RC05aXlSeEdrWjA3Vl9lNFpoUDg2UTBCTU5OWXYycV80ZzZuS3R4cTZvbHM2TEt4S2VhLTBzbHdraXJueWxQVlJXN29iN09pXzdPa3hSbDd0ajhLZFhPZw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">cancro</span>
@@ -119,6 +159,16 @@ Fonte: [Fanpage](https://news.google.com/rss/articles/CBMikwFBVV95cUxNRFpsdWt0NG
 <span class="news-basis">Collegamento: “cancro” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [Focus.it](https://news.google.com/rss/articles/CBMiWkFVX3lxTE94UDNrWTV2aVNCckxHd1U5TzhSSXVFRDBMZlpuSGIyblVJRDgzWWMwSEhMM3NPdEJfUHN3ZC12c1hlQ0N3blk4QTBRdTI4V2s4LXllOVBMeUV0QQ?oc=5)
+
+---
+
+### [La Banda di Topolino APS porta la magia di Pinocchio nell’oncologia pediatrica di Bari: al via il tour “Ospedali da Favola”](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUERvRVNRQnRtRzVZaE14VUtHTjVWT1hqa3MtS1l0UXBKeWVubDNTdlV0Y2l0eTg1T1I4YTRRMHFXWkk2MUY3OU5udXlHdFNSNE1FeWZ0X0E4aDJlQXpxWTNBMlE3RURRaDlFRVRxbnVBVnFlVlVURUJwRldtREh6VjlsYm13YjZuVjMxYjM1SlRXcU5teDFyQnFXQTY1OVRGZnFySWJoQUUybDA4OTItWUtYTWlPX0lXVXRFalVMb3NmN1l5WnBnRHVZU2dYLUl5NmRsMHZqZWwxR2U1WklpNjdNOF9ZVzV1VHc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">oncologia</span>
+
+<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Gofasano](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUERvRVNRQnRtRzVZaE14VUtHTjVWT1hqa3MtS1l0UXBKeWVubDNTdlV0Y2l0eTg1T1I4YTRRMHFXWkk2MUY3OU5udXlHdFNSNE1FeWZ0X0E4aDJlQXpxWTNBMlE3RURRaDlFRVRxbnVBVnFlVlVURUJwRldtREh6VjlsYm13YjZuVjMxYjM1SlRXcU5teDFyQnFXQTY1OVRGZnFySWJoQUUybDA4OTItWUtYTWlPX0lXVXRFalVMb3NmN1l5WnBnRHVZU2dYLUl5NmRsMHZqZWwxR2U1WklpNjdNOF9ZVzV1VHc?oc=5)
 
 ---
 
@@ -169,6 +219,26 @@ Fonte: [upday News](https://news.google.com/rss/articles/CBMisgFBVV95cUxORHVXTFg
 <span class="news-basis">Collegamento: “cancro” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [Focus.it](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDFwUVcxSC1oY3dGS2hnckw5ZFlUaUNSXzNmUEpieFRMSUNFSFJsSE5YT3kxNjZ2blJzN3NBdk5qTHF2WWJac1d1bkUzM2dEVEFiaDRlSFh1R3JZVnBMdHBGZW5EdC1vYlJJTUp1ZXY0QktyNGJLT25TcGxNbkpKOXNXSWY3cUNjZ3pSVG11Um9OdE44WVNkWUp4WllZejJYQmlFbDhXeHdHcjNyMXA0R1hvaW0xR0Jl?oc=5)
+
+---
+
+### [Valle d’Aosta, oncologia e cure palliative premiate da ESMO - La Sentinella del Canavese](https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVFCQXU3RVJ0NU9saTZXYTJ4cjVMSFJDVGFNRnZSV3VLdkdDWlg5aVB1MnA4WGdpOXpid0t3TEU0eWdLenY4ZE9GYXpHbjE2OHB4LUJkcE1lT1VDUF9NLWJ4cDdXRGRYdmtSLVY5LUhuVnpLOVNBWGZxb0tpVV9KN0llTU5Sb3lqQVNrYXp2cUxhVkxVTGJiaElYYTBpdlNGM09INmh0WnpoV1RIbjBnZlNTV0hvQ3JPRFE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">oncologia</span>
+
+<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [La Sentinella del Canavese](https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVFCQXU3RVJ0NU9saTZXYTJ4cjVMSFJDVGFNRnZSV3VLdkdDWlg5aVB1MnA4WGdpOXpid0t3TEU0eWdLenY4ZE9GYXpHbjE2OHB4LUJkcE1lT1VDUF9NLWJ4cDdXRGRYdmtSLVY5LUhuVnpLOVNBWGZxb0tpVV9KN0llTU5Sb3lqQVNrYXp2cUxhVkxVTGJiaElYYTBpdlNGM09INmh0WnpoV1RIbjBnZlNTV0hvQ3JPRFE?oc=5)
+
+---
+
+### [Tumore al pancreas, in Toscana è prescrivibile il farmaco daraxonrasib - Radio Siena Tv](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWHA0XzA3QVhLS1g2RkE2dFZkc1VKSHdWUkpITTZ0a2Y2SzUzbjhmU25idGVuS0kyQkZyb2luUnFTSDR1ZjEyaFVfWlE5d2JzcFZ3b19qbkJISlVhdURVYkxiREJaOUhEM0pET1FMeXVzT2I5SXk4Z3BvZnI4VG8yZjd0cERhQWpBODJ5R0FVT1NlWGNyT0ptZllaRmt4N2vSAaQBQVVfeXFMTzRwQk4zTklsb2J1NTBNb0EtZy1ZdzFwdWFEam9BRGhIN3hNalJyblI3Unowb0czRmlSQUVaa0prRS00bGpHNTVLUlVhZ0NyUmhmX2ZQbnBRWGZkWlA2ZUNEeVRZd1lDRmkwemRpUEZ0YXVQYldGTUpUbG1rX2JOb3BYOTNqd3p1M005TDA0XzEyNjBlYS05NzJRcGhNQ0o4Q2Yyd3E?oc=5)
+
+2026-12-26 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Radio Siena Tv](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWHA0XzA3QVhLS1g2RkE2dFZkc1VKSHdWUkpITTZ0a2Y2SzUzbjhmU25idGVuS0kyQkZyb2luUnFTSDR1ZjEyaFVfWlE5d2JzcFZ3b19qbkJISlVhdURVYkxiREJaOUhEM0pET1FMeXVzT2I5SXk4Z3BvZnI4VG8yZjd0cERhQWpBODJ5R0FVT1NlWGNyT0ptZllaRmt4N2vSAaQBQVVfeXFMTzRwQk4zTklsb2J1NTBNb0EtZy1ZdzFwdWFEam9BRGhIN3hNalJyblI3Unowb0czRmlSQUVaa0prRS00bGpHNTVLUlVhZ0NyUmhmX2ZQbnBRWGZkWlA2ZUNEeVRZd1lDRmkwemRpUEZ0YXVQYldGTUpUbG1rX2JOb3BYOTNqd3p1M005TDA0XzEyNjBlYS05NzJRcGhNQ0o4Q2Yyd3E?oc=5)
 
 ---
 
@@ -469,76 +539,6 @@ Fonte: [LaC News24](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMnFCall
 <span class="news-basis">Collegamento: “carcinoma” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [Securities.io](https://news.google.com/rss/articles/CBMinwFBVV95cUxNY2otUDlXd3BMVW5LYWd6THp4NjVyUGl6b0x6WVkzOUFGT0JLalVmNDhkalRkUER6cHp4S2VQZXdObHJGeEJUTGpSNHBmZUN1YTcxa0w1Nk43Q09uTHgwcE1jelFvZFJidmtmX0w1QnRiMEJURDVFRVZsdngwSE1ESWMwbFZPczVQSHR4b29sX0ZhZ0dwTmZLVUpHVFA2OVE?oc=5)
-
----
-
-### [10 scoperte scientifiche rivoluzionarie nel 2026: dalla rivoluzione dell'IA in matematica alle terapie contro il cancro.](https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ1FrQjNlQ1ZYRlJKTlRqdGxud1RHRk45NTlvMUJUSC1rYTc0TFNHeWJIbW9vOVJuSnZXT1ZNUVNsUk5wekRRMTVzZHRYbV9iT1FKTGlSRTRjb2luV1E2ZGMtcjFzM1BWSDBSRFZxd3BHTTlXakFXalp6MlB4UjM4aVM3RWxuWFRpX1hlbHRSZi1MWkRxYTJoN25BOXFUNE1PUmpFb2I4NlVHUS1Ddjh2WC1QWXU?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ1FrQjNlQ1ZYRlJKTlRqdGxud1RHRk45NTlvMUJUSC1rYTc0TFNHeWJIbW9vOVJuSnZXT1ZNUVNsUk5wekRRMTVzZHRYbV9iT1FKTGlSRTRjb2luV1E2ZGMtcjFzM1BWSDBSRFZxd3BHTTlXakFXalp6MlB4UjM4aVM3RWxuWFRpX1hlbHRSZi1MWkRxYTJoN25BOXFUNE1PUmpFb2I4NlVHUS1Ddjh2WC1QWXU?oc=5)
-
----
-
-### [Tumore del pancreas, nuovo farmaco disponibile da oggi: Siena tra i tre centri autorizzati in Toscana - Siena News](https://news.google.com/rss/articles/CBMiekFVX3lxTE1VRE80T21pcW5VYmEtWlJpUDVqR1RETXBJcS1URE1LVDRJNEdraWdTUVVZaUs0TFk2dGdLMndxYml6aWR2ajZsbWp1eENlUk00ZUY0X0Y1TDI3OFhhNmM2bm1UZ2p3bHdsZURQdEx2R0RzemJHTF8tRzRR?oc=5)
-
-2026-12-23 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Siena News](https://news.google.com/rss/articles/CBMiekFVX3lxTE1VRE80T21pcW5VYmEtWlJpUDVqR1RETXBJcS1URE1LVDRJNEdraWdTUVVZaUs0TFk2dGdLMndxYml6aWR2ajZsbWp1eENlUk00ZUY0X0Y1TDI3OFhhNmM2bm1UZ2p3bHdsZURQdEx2R0RzemJHTF8tRzRR?oc=5)
-
----
-
-### [Tumore al colon-retto, 6mila diagnosi ogni anno sotto i 50 anni: i sintomi da non ignorare · LaC News24 - LaC News24](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSmIwT21RVC15TnU2S3doZmJyVUM2YkNuY2dyalZITkdTWWM1b1lJYnhfZ3RHUFFrRmNqeFBzS1ByT0FGeERfNzdTQ0syZFI5T0pheWduRlh4dGFCQ3dlbS1pcDRoWWFXVVRVajIzZmdXNVZGWThQNURtUmdmVnNxbldsY0dYVEViVWhtYy1GTmpsTFkxODJSOGlTVUtHTW10UEJfemFMSzgyV1dKR0prZ25jSHFKVmc2eXNnaGhnSjRrODd0QVVLTdIBzgFBVV95cUxOaUhwUmVZbXk4aFN6NnZ1aktUUTducGFYVEpMVWJvb0RnN1BZWjRNbDdSZmhVR1lDLVZNdVV6aXZ1WUh1RWlDUElRdWdXai1hZElnYVRvUE1lQXMwNmsyU2J3WnpQX2Myd3dkU3BlWGM1R1QxbThoc0Y3M0FqdEJOTjBqaHZobVI0M3Q2ZjFCNTI3STlLTENEVTBSQUV0aFhTTVYtbmhYclduSjVwdzBqWnlZdVlmNUotcTQwSjZlM1dIdzhZWTRicllzeWZkUQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [LaC News24](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSmIwT21RVC15TnU2S3doZmJyVUM2YkNuY2dyalZITkdTWWM1b1lJYnhfZ3RHUFFrRmNqeFBzS1ByT0FGeERfNzdTQ0syZFI5T0pheWduRlh4dGFCQ3dlbS1pcDRoWWFXVVRVajIzZmdXNVZGWThQNURtUmdmVnNxbldsY0dYVEViVWhtYy1GTmpsTFkxODJSOGlTVUtHTW10UEJfemFMSzgyV1dKR0prZ25jSHFKVmc2eXNnaGhnSjRrODd0QVVLTdIBzgFBVV95cUxOaUhwUmVZbXk4aFN6NnZ1aktUUTducGFYVEpMVWJvb0RnN1BZWjRNbDdSZmhVR1lDLVZNdVV6aXZ1WUh1RWlDUElRdWdXai1hZElnYVRvUE1lQXMwNmsyU2J3WnpQX2Myd3dkU3BlWGM1R1QxbThoc0Y3M0FqdEJOTjBqaHZobVI0M3Q2ZjFCNTI3STlLTENEVTBSQUV0aFhTTVYtbmhYclduSjVwdzBqWnlZdVlmNUotcTQwSjZlM1dIdzhZWTRicllzeWZkUQ?oc=5)
-
----
-
-### [Tumore al pancreas, in Toscana è prescrivibile il daraxonrasib](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdmhhWEg0YVBOUFVzSDQySElYWkpsclQ5U3pmQUdDUHBINm1rUjhqUVgtODN6NHRyZkg1NTBLSTZoUVpvaEhORFBVRHhfXzA2Y21RMlhIdlpTZjNRd2sxdXR2dkJ1cVZPeEJxbF9RUC1sZllBOE0zX0N3U1hkYTRTYWFQbFZ0eHhhdURHNUFMLW5paFUzYmc?oc=5)
-
-2026-12-23 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [ArezzoNotizie](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdmhhWEg0YVBOUFVzSDQySElYWkpsclQ5U3pmQUdDUHBINm1rUjhqUVgtODN6NHRyZkg1NTBLSTZoUVpvaEhORFBVRHhfXzA2Y21RMlhIdlpTZjNRd2sxdXR2dkJ1cVZPeEJxbF9RUC1sZllBOE0zX0N3U1hkYTRTYWFQbFZ0eHhhdURHNUFMLW5paFUzYmc?oc=5)
-
----
-
-### [Concerto di Natale in oncologia a Torrette: è "Music Day" | VIDEO](https://news.google.com/rss/articles/CBMifEFVX3lxTFBSRnlBYUpPTkphU2c1R3RfUkdMR0lCbzNmSFVhQnRGVW5jS0R6c0FGcGZkeW1mS2pqV3dic1ZiZ0dxdzlROW5JZ0lkbmxvc2tabFQtUWtkR2tSTUlkQWRfRnNJRUtGTXhXeWtDbGNUeTRlTnRhV0prdEg1SzA?oc=5)
-
-2026-12-23 <span class="news-indication-tag">oncologia</span>
-
-<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [AnconaToday](https://news.google.com/rss/articles/CBMifEFVX3lxTFBSRnlBYUpPTkphU2c1R3RfUkdMR0lCbzNmSFVhQnRGVW5jS0R6c0FGcGZkeW1mS2pqV3dic1ZiZ0dxdzlROW5JZ0lkbmxvc2tabFQtUWtkR2tSTUlkQWRfRnNJRUtGTXhXeWtDbGNUeTRlTnRhV0prdEg1SzA?oc=5)
-
----
-
-### [Tumore al seno triplo negativo, da anticorpo farmaco-coniugato in prima linea 'risultati importanti' - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaUd2WS10eVJBVlQtN2JvNktWdFlrd2pvaFgzRG5fREM2dWlqLWhHalJqN2RWTElPeHZhbGd2Yzc5UGNGTWE5c2FzUkNPMDBkY2JlNllhY200SEcya2VHQ0pXS0ZCUjh2SU1tRmFOanRIU01DUE5mREZ2Y2RiUFduMktuUmk0S0RyaVZWcXg4X2EwdUJmZTJHbU5RMTQxZWJRV1VNVUh5bkNoV3JpUFZIUURYNzZtdmVhWVZlbzE4Z0xfYU5aRmw3bDFOZnFKUk9ud1c0U1BEUlJVcngzNWlSZ2FwUVAtaE0xbVpKSVVSVWZUOUd6RXpoatIB9wFBVV95cUxPaFFwVW1HVEZ1S1FmZVdScnlTbndJVl9iMHd6VXI1cWJpd1haRF9MWDZaNG5jNVBWQUhVV0RLOTVKTmZBVVUtcWgxcUFmZ1QtbXRPTEYzS3dpTUpHcGhhcmswOXhjVTJnZ0xUNFR2cVBoWEVvT2lkQmdCUHpUVXR0bzYtdF9yamFQNlVWMUJ0T3RyNEYzVDFYcExzTGRHUFlla1hIb2hseVA1SmFPX3RhTERrYzFkT2QyanB1ZUI5RVlMNGJ2ZlRHaUt4RDBTVTJEWllYbnlReE1WVlFkVUtrM0dybi1TbXl5Qld5MzNpaXZuQVRWYmtF?oc=5)
-
-2026-12-23 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaUd2WS10eVJBVlQtN2JvNktWdFlrd2pvaFgzRG5fREM2dWlqLWhHalJqN2RWTElPeHZhbGd2Yzc5UGNGTWE5c2FzUkNPMDBkY2JlNllhY200SEcya2VHQ0pXS0ZCUjh2SU1tRmFOanRIU01DUE5mREZ2Y2RiUFduMktuUmk0S0RyaVZWcXg4X2EwdUJmZTJHbU5RMTQxZWJRV1VNVUh5bkNoV3JpUFZIUURYNzZtdmVhWVZlbzE4Z0xfYU5aRmw3bDFOZnFKUk9ud1c0U1BEUlJVcngzNWlSZ2FwUVAtaE0xbVpKSVVSVWZUOUd6RXpoatIB9wFBVV95cUxPaFFwVW1HVEZ1S1FmZVdScnlTbndJVl9iMHd6VXI1cWJpd1haRF9MWDZaNG5jNVBWQUhVV0RLOTVKTmZBVVUtcWgxcUFmZ1QtbXRPTEYzS3dpTUpHcGhhcmswOXhjVTJnZ0xUNFR2cVBoWEVvT2lkQmdCUHpUVXR0bzYtdF9yamFQNlVWMUJ0T3RyNEYzVDFYcExzTGRHUFlla1hIb2hseVA1SmFPX3RhTERrYzFkT2QyanB1ZUI5RVlMNGJ2ZlRHaUt4RDBTVTJEWllYbnlReE1WVlFkVUtrM0dybi1TbXl5Qld5MzNpaXZuQVRWYmtF?oc=5)
-
----
-
-### [Tumore del seno triplo negativo avanzato, positivi i risultati degli studi Ascent-03 e Ascent-04 - LO_SPECIALE »](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRzd4NkF4djRoTGwtcUt5blAza2Q2dWlrb241RWxwQlpPWVJyd2JXMVpPWVhGY2lGcjFhQmZxWXpaalZXWlBWWndiZjhtNWNobDR4M3VxR0dhcWh6RFZtdU9NYXVXWVgtZlJRdkNyMzQtWVNuNTRZckgyRk1lRUpTNDB4OC05cjlEMUVtY1NVNXdIUG9qSmVyOHE0ajdsTG9yNzZCWVRybHphZ0xyZjJJb2tFcDV4TmZnNzRhTkJfNmVHdHZTdTFObWlFYWJLQVpEeEREcUI0OUk?oc=5)
-
-2026-12-23 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [LO_SPECIALE »](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRzd4NkF4djRoTGwtcUt5blAza2Q2dWlrb241RWxwQlpPWVJyd2JXMVpPWVhGY2lGcjFhQmZxWXpaalZXWlBWWndiZjhtNWNobDR4M3VxR0dhcWh6RFZtdU9NYXVXWVgtZlJRdkNyMzQtWVNuNTRZckgyRk1lRUpTNDB4OC05cjlEMUVtY1NVNXdIUG9qSmVyOHE0ajdsTG9yNzZCWVRybHphZ0xyZjJJb2tFcDV4TmZnNzRhTkJfNmVHdHZTdTFObWlFYWJLQVpEeEREcUI0OUk?oc=5) · [vetrina tv](https://news.google.com/rss/articles/CBMivgFBVV95cUxNS1lfZHY2SFZYZV93NHNoX1Ytdjh1STI1X0h1NVdLNGtkZlJJRUJaODN2T2pQbUpLX0I1LXkxcktYTFpUMUw5blRFNXVEUWxqbjZMUXVEUWd6UWtnYVZvSUlzNHliSk5sTmEzSG04b3FWbF91NE1rcFRLVTRlWk9WUWtOWEtYY2llQlo1V3VCVVlzbWhiNUE0NE80el9ra0cwb1Z3cFRnN2h1cW92NlpOWk1pQ0JDTUZqSzFob09n?oc=5) · [Quotidiano di Foggia](https://news.google.com/rss/articles/CBMixAFBVV95cUxQdW5XSG8yT1BKM0JBdktYNmVPREYxWnAybWlVejNsX19tdnJEcDFVa21acUtqVXh4ZUdqSVhhV1JaMWNjUllwczJrRjF1M2JGY1BWSFJHX0JCTHVRYXhZdlF5R3pJMmJ5MFRLZTJxTnE4UWMxMF94Q1lRUjhWOEF6Tk9Mazh2Yy1IMWpaVy10N1U3Q3VCemdKNHVwb2dkVzIyTW4tWHkyaTctbGFxa2NNNnR4SGgxaXZVc0R5b2piaDhEQUxE?oc=5) · [Il Giorno](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU1lGaTM0ZGdHSnFWQW1jWWlnVDdoWWVQX251UnNRQ1dXNHROQVNyMkpfTkJwc0RsSWJXQlBVdUtmb1ItVzd4TWt0WXdBZzVxcGUzU3lrVjJOUEQyUVpmOUN3X1hYeHd3Q2hLMUNmSDlZUXlNZlRrOXJOU0NhN0FpNzJWY25hTG5pVlUyNkZZdzk0X0FCc1lqR1oxd20zb1Z6cFh0enNTdHdrRUd5V2FMaHlhR0tGMk9uZnpDamVCNTMzb1IzeDE4bDRVdDJyal9GNTIzX2J3?oc=5) · [Adnkronos](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWHNlU0NiVTAwRUZKQW5zdEh4RlU2Mm92aDZhYW9Pbm84aG10dV9pSUFRVURFWF9SbG5BUTZleFlRUXlCVl8yaXNFalFLMk13VnNKWGd2VTFlMVNqY1M5WllObWdDNXpnZzdTbGVkZzBYcUd5MU0xZ1NCRjhVMktUUC0yNS1WLXdHeTdlX2N0WmJPdl9MbHBLeHZnUVVuN2t5aUpKb0VQa1ZEcjROWjBsYzdOQVBFUk4wM1dHY3RRSmtVVFRBWXEtM1lKZkt3Wk5SZ2JzUmNyRlNsT3M2OENxMmtiRjVFQQ?oc=5)
 
 ---
 

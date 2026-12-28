@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Glimepiride. 9 indicazioni previste."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Glimepiride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Glimepiride?">
-<strong>Glimepiride</strong> conta attualmente <strong>47 notizie</strong> e 9 indicazioni previste.
+<strong>Glimepiride</strong> conta attualmente <strong>48 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Glimepiride con le u
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (47)
+## Notizie correlate (48)
 
 ### [Gli spinaci d'acqua sono poveri di amido, quindi come dovrebbero consumarli le persone con diabete?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZWlmWjVSRV94bzZ5VEx6VHc0SGx1aGNkZUpaNnNXN2FZZkF0bFZzUWFYellhZmczVG9DTGVaeFlXMHlDM2tQcXYzN3Y0Ync4emlENVdfLUZSLVh4bjNNX1YzdHpiT3JoeC1aZ0Uwb2g0U2NJX0VsR1hHUndqeVQzZ19DV3o3Zkg4bkJ3?oc=5)
 
@@ -180,6 +180,16 @@ Fonte: [Quotidiano La Voce](https://news.google.com/rss/articles/CBMivgFBVV95cUx
 <span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNGEwVVFicW5MODNuRkJwdGFnSlRrSHNHaU5tdG13UEp1ZV84WnpCbTNSRkdmUHpoZE5nRmFiY0V5U2RELTB4RmM0Mlp3aWxwM2QwcTNBVlZLLVR4dElYWk9kR21VdWJJUjdFMVlHUHF0NWdYTmUzVU1USkhTdjhLOV9TY2I3OHI4bndBdWZtYW9mcTRVaWE3cGVoeFVLczJhMzlhR2ZraVpudTlRNlczUC1YUV84aTh3eWlpdWM1V0VMLTlUMEtsZmJwbFU4ekxwRC1EbGk2MTJGbm10OTd1VWln?oc=5)
+
+---
+
+### [Diabete e danno renale, De Cosmo: "Intervenire presto protegge anche il cuore" - Quotidiano Sanità](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjhjaGlJVFg4cDgybjkxbjEyd2poZEx3MmpZNkdHQXNPOWNXYlBuUWo0aXduSlJ5VFU3bzVSVnEwSzBadG1VUk43R1JpbmhKWFBRN25DLVpfWnlSNlQzYURjUUNwa0FlLXh5X0ZRbGtDeWJFSDlvdlhKcmhTUnFpbGRxVHZWMzhBTGUzNjNxYTVhRW5TQjVYeENNR3RSc0hlSldmRnNvcjRpckdlNG9PYnRPWnNvem5RMDZVdnVuUnVHa1U?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjhjaGlJVFg4cDgybjkxbjEyd2poZEx3MmpZNkdHQXNPOWNXYlBuUWo0aXduSlJ5VFU3bzVSVnEwSzBadG1VUk43R1JpbmhKWFBRN25DLVpfWnlSNlQzYURjUUNwa0FlLXh5X0ZRbGtDeWJFSDlvdlhKcmhTUnFpbGRxVHZWMzhBTGUzNjNxYTVhRW5TQjVYeENNR3RSc0hlSldmRnNvcjRpckdlNG9PYnRPWnNvem5RMDZVdnVuUnVHa1U?oc=5)
 
 ---
 
