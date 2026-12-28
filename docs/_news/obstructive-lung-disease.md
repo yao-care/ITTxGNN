@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su BPCO (obstructive lung disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su BPCO (obstructive lung disease). 27 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su BPCO (obstructive lung disease). 26 notizie, 1 farmaci correlati."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su BPCO (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano BPCO (obstructive lung disease)?">
-<strong>BPCO (obstructive lung disease)</strong> conta attualmente <strong>27 notizie</strong> e 1 farmaci correlati.
+<strong>BPCO (obstructive lung disease)</strong> conta attualmente <strong>26 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «BPCO» ed e
 </ul>
 </div>
 
-## Notizie correlate (27)
+## Notizie correlate (26)
 
 ### [BPCO, l’ecografia guarda il diaframma mentre si respira: cosa ha rivelato nelle prime sei ore](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcE9IT2t1YXJ1SllyVUR2S1dJb2dVZ05rWEF5TTR5S1NVdU5Ja2gtYk5OeEUtb0ltOTZ2YlNXTzVmQkZwaWxHUGFkN3YxSzNCc0MwRFJfYnlicXdDX1dvYXNnSmRqVlBuMnUxRWNTUG1ENXFpTUtiWlgwN3ZjdzMxVUx4NDhrTHVTRUpPWk9lc0RhalpYN2xTZE1JN04tZExGZjRrUTBjUEd3N1Z4ZFJkcFllajJPQ1MzZW9ISkJtcTYya215dl9oMS1JczVScFhlZ3lJVUtWSkl5NUJ4Y2ltTE1aUHY?oc=5)
 
@@ -237,14 +237,6 @@ Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi3w
 2026-12-02
 
 Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNNjJBcXQ5UXhXSV9jYzNPMWVNbE1mNm9LaEVhaGJsTTVSckdkQlBIcGJzaktZc2lna3N2c1RsaU04amtvU1ZtSGhINVRnR2x1LUp0R0xmdWE2SU5SNzlTWGJwTF9mcWVzcmxiS3dWVnpsU19pSUpCdWlnRlBtR2ltTEFWeldwSy11T1RrMXhJMzhmZ3lhMGpmakNiTGt2UklibHlWRWhxMm4yalF3dE82Tk5BWERNQmlaZEFhVlVpUGNpNWxq?oc=5)
-
----
-
-### [BPCO, è la terza causa di morte al mondo ma molti non sanno di averla: come riconoscerla e quali sono le nuove cure](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTC1VbzlKVTNZRGpMVVdTTzlBQ3BlR0hGSzlOQ0VCNDEzWlA2Q2pNazVLVlZrMkVFS1pLZmZWeXA2cXVtNno0SGZMT29UR3ZTdFlXa01CU2tNOVpCT3RHWG15Vk5XY2dDZTgtRU1fMWllV1p6VUhHeFBqT1VMNkN4dUdYLXVYMkFSc05Ra2RPU2o5Z1ZPeHZBUzlPcnAyem5CT0s3d2FLc3FnVjBtbnVHN1Zfb01KdDlRbUEySDNVeElGcFZ4WkV4YkdGOFotTGRKaUlGWlRRdkNWT25qNlRrRzEwYlJ2bzlodFVEZHRvc1JlNEFIOUZz?oc=5)
-
-2026-11-28
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTC1VbzlKVTNZRGpMVVdTTzlBQ3BlR0hGSzlOQ0VCNDEzWlA2Q2pNazVLVlZrMkVFS1pLZmZWeXA2cXVtNno0SGZMT29UR3ZTdFlXa01CU2tNOVpCT3RHWG15Vk5XY2dDZTgtRU1fMWllV1p6VUhHeFBqT1VMNkN4dUdYLXVYMkFSc05Ra2RPU2o5Z1ZPeHZBUzlPcnAyem5CT0s3d2FLc3FnVjBtbnVHN1Zfb01KdDlRbUEySDNVeElGcFZ4WkV4YkdGOFotTGRKaUlGWlRRdkNWT25qNlRrRzEwYlJ2bzlodFVEZHRvc1JlNEFIOUZz?oc=5)
 
 ---
 

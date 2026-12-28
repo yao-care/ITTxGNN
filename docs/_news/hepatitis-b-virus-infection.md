@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su epatite B (hepatitis b virus infection)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su epatite B (hepatitis b virus infection). 10 notizie, 7 farmaci correlati."
+description: "Notizie sulla salute su epatite B (hepatitis b virus infection). 11 notizie, 7 farmaci correlati."
 permalink: /news/hepatitis-b-virus-infection/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su epatite B (hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano epatite B (hepatitis b virus infection)?">
-<strong>epatite B (hepatitis b virus infection)</strong> conta attualmente <strong>10 notizie</strong> e 7 farmaci correlati.
+<strong>epatite B (hepatitis b virus infection)</strong> conta attualmente <strong>11 notizie</strong> e 7 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «epatite B»
 </ul>
 </div>
 
-## Notizie correlate (10)
+## Notizie correlate (11)
+
+### [Tumore del pancreas, epatite B, interfacce cervello-computer: le scoperte del 2026 secondo Science - Fondazione Umberto Veronesi](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNU3lJWXp0OVRGbTYwRFJCRmVEcUo2ckZXbFdpcW15Zk90c1JzTGdLRWtKY1NKMTloMFRwTFR0MkVCbUdxVVY2Q1gwNDdZYjlqbnRhSU9lVmVYRENBZTNuaG5mbUpaWTlIZDJsUkZPVFF4bmpSc1drenZuREo1QnRwZHluTVVGX1FYUHFhUG1BclVhSjhiQzk5bmtKWENVODRzU2hTWDlPYmg3M3RKZFFnMV9BMlRMQkNSTmZ0N2dmQ04tUUVFeG9qckRobE9TVTUxXzN6MDZPU2k2dXhMdGh1Q21R?oc=5)
+
+2026-12-28
+
+Fonte: [Fondazione Umberto Veronesi](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNU3lJWXp0OVRGbTYwRFJCRmVEcUo2ckZXbFdpcW15Zk90c1JzTGdLRWtKY1NKMTloMFRwTFR0MkVCbUdxVVY2Q1gwNDdZYjlqbnRhSU9lVmVYRENBZTNuaG5mbUpaWTlIZDJsUkZPVFF4bmpSc1drenZuREo1QnRwZHluTVVGX1FYUHFhUG1BclVhSjhiQzk5bmtKWENVODRzU2hTWDlPYmg3M3RKZFFnMV9BMlRMQkNSTmZ0N2dmQ04tUUVFeG9qckRobE9TVTUxXzN6MDZPU2k2dXhMdGh1Q21R?oc=5)
+
+---
 
 ### [Un antivirale già usato contro l’epatite B fa regredire l’ipertensione polmonare nei ratti - The Wom Healthy](https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2lPVHlncDc1UklzYWd6X280WGlNYzJsZnU2QTR0VjRTSkZMYi15VGRMZG8yLWZxQ3pEczYtVXNzOU1vV2plVXZFWkhQUUIyWWE1N2xSX3JtZVIxWGh4UjR6LXdDZ1pEcy1GUDdPTm54NmxRalMtZVR4ejRWdkNWeVJxT2FGWVdJcnUyUkRuUHg0MEdpS0w4VjF3XzFfYlVBTER1a2Y4bE8yX2pzS3I3eWptV09UbllJZ3ByRFY1T3ZHTjVk?oc=5)
 

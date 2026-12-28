@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Moxifloxacin. 9 indicazioni previste."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Moxifloxacin
@@ -42,6 +42,16 @@ Questa pagina combina le indicazioni previste dall’IA per Moxifloxacin con le 
 </div>
 
 ## Notizie correlate (50)
+
+### [Veterani di Broadway correranno una mezza maratona in memoria di Bret Hanna-Shuford per la ricerca sui tumori del sangue](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLVNkTFFDS3RGZVQ2a2JaRGJHSDlTYTJWMDlham1sbkk4cW5QQVVUQzctRUhSMEJqc3lkUUx2bGtzMHNVclFTOUtUSWFTRmxqNzJkZEYxU3MxeWRsUkxnSktQYUZPR3FnRG1ldlFVNWdtakoxZHlCakxtWW9hQldYRkdobXY4RllNT3lfanNJT0dleVFEczZkM2NMbUpWTERxeVdpWkVHRFJPeFJadDlGT252VjcxeVJ1YzFjdEIzOWtOME9hWWVfbmlVd0xLR0RrbjlHTlFxVm1vTnZCQ21taHRNRWY?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tumori del sangue</span>
+
+<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fonte: [BroadwayWorld](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLVNkTFFDS3RGZVQ2a2JaRGJHSDlTYTJWMDlham1sbkk4cW5QQVVUQzctRUhSMEJqc3lkUUx2bGtzMHNVclFTOUtUSWFTRmxqNzJkZEYxU3MxeWRsUkxnSktQYUZPR3FnRG1ldlFVNWdtakoxZHlCakxtWW9hQldYRkdobXY4RllNT3lfanNJT0dleVFEczZkM2NMbUpWTERxeVdpWkVHRFJPeFJadDlGT252VjcxeVJ1YzFjdEIzOWtOME9hWWVfbmlVd0xLR0RrbjlHTlFxVm1vTnZCQ21taHRNRWY?oc=5)
+
+---
 
 ### [Una donna incinta di 29 settimane è in condizioni critiche a causa di complicazioni dovute all'influenza A, tra cui una grave polmonite.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbXNvNDE0bVA1VE1YYkFrU3BKOG51eUFtaHY0WkZHWWFuN0ZtZHNRZFNDbGlJRXpFdkkwcnlHSHdsblhwWVNqUjFya0Z3RDRaYUFtTm1TeUhEblMwY0pzUUZWUVJpaDI1Y1RveVRFRU04M0YteHppaTIxZlRSNDYxOFBSVk5JenEyRUZXMldnYV9EMHk2WFBHUlJldDE?oc=5)
 
@@ -140,6 +150,16 @@ Fonte: [Virgilio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZGNickRCS
 <span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
 
 Fonte: [Libero Quotidiano](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVV4em1OTDdNRElobFNXUHNMUVpvR3JtcWlKMGlwRE00SHNydFFkRnVpamdZN0tjWF9aZzNHdWhRV2tkOWNSanRjTFpoQTM2dy1YQS1mT0xNQ2xBajdyLUozeDRpTjdOc2g2dF9zY1hrc1gzSkNqTTNDMmtlbXZYS1gwYmppSWtaTTZGb05NY1B2aVRnenF3bU1jUjRuRk9ESzdtQ2thYnBvVVZScXdING16QU9LTVV6OHc?oc=5)
+
+---
+
+### [Le azioni Gilead guadagnano terreno dopo l'approvazione da parte della Food and Drug Administration della terapia CAR-T per i tumori del sangue - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZlctUW9mSk15SXlrWnpHV2ZGMXRoSV9nUklsNlhBSGw0NHRDTVlVZjNMWFdSZjYxQUt1dGowcEtHc3lLdEdFMUloaWRSRHZ2OFNCQ1dJRU5XU3FBd3VmakNjQWFSRk04LWQzUENSVWNVNmxYUF9rdi0yc0dMN2Z3eUdTRlJQTnRUR2lBX1VkNVJueGFtVW4xUzhJMGZnYXgzT2dFSFpSdV9QdHR1NUVEcWo2VFFYTnJPazNwdHRLQVRaSDlGaUJCdDEteWJkZE1WcnpoemU1ZkJSd05PUDVtcDZWaVJSOHhtUXVZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tumori del sangue</span>
+
+<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZlctUW9mSk15SXlrWnpHV2ZGMXRoSV9nUklsNlhBSGw0NHRDTVlVZjNMWFdSZjYxQUt1dGowcEtHc3lLdEdFMUloaWRSRHZ2OFNCQ1dJRU5XU3FBd3VmakNjQWFSRk04LWQzUENSVWNVNmxYUF9rdi0yc0dMN2Z3eUdTRlJQTnRUR2lBX1VkNVJueGFtVW4xUzhJMGZnYXgzT2dFSFpSdV9QdHR1NUVEcWo2VFFYTnJPazNwdHRLQVRaSDlGaUJCdDEteWJkZE1WcnpoemU1ZkJSd05PUDVtcDZWaVJSOHhtUXVZ?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi2wFBVV95cUx
 <span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
 
 Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbURZdWhXOUllaGlZZUd3aURZcWxmcmEyZm1NaDBTa1hnT1M3VEszcjFFVjJZdjM0LTNDblF0aEFHLW41elBzUnpOMkVVSEt6dDl3U1NJMHVCQ005ZzRuVnNoWmdvR1RCSlNzYVBNSE1qdHFrZThneEVTZmVGWk8teUhiOU92N1c2TURtaTVyajVpUUZnTW04YUZCS211NS1rT3U4RGE2blJqQzc1S25Ma3IyX0pJMEc1a0lna0VtelQ4QVBPTEtQUA?oc=5)
-
----
-
-### [RAINEWS * SALUTE: «STELLE DI NATALE AIL: DAL 4 ALL’8 DICEMBRE TORNA LA SOLIDARIETÀ CONTRO I TUMORI DEL SANGUE - agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOEl2aTdaYkNWZjRrekNOYWZGak0wdENWSEV0dXRoSDRVYXF2NFBjSGIzeWtFRkRib1F5eDNnZlk2NE9mY25pRWZuWXczSmRiX1Q1T3lnZkczaEgxd2UwUV9MZzAtTy1MZ0lHYlVCMlhqZE9wTlA3V0FhbjFkU3JNUEZGMHI5b2VVQ2tzY1FZSWtHWWExTVVaR0FQcFdCc2tXZUY4d3NqbjEycnJINnN1ZkktWDFpRTRNX3BEejVUOFZpWTJOUFBDZGJ5UFNyQ2ZSblltbUVTWWpLQ3JRQkl6WnJNS0FfdDQ1V0c5ZERHRWg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">tumori del sangue</span>
-
-<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
-
-Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOEl2aTdaYkNWZjRrekNOYWZGak0wdENWSEV0dXRoSDRVYXF2NFBjSGIzeWtFRkRib1F5eDNnZlk2NE9mY25pRWZuWXczSmRiX1Q1T3lnZkczaEgxd2UwUV9MZzAtTy1MZ0lHYlVCMlhqZE9wTlA3V0FhbjFkU3JNUEZGMHI5b2VVQ2tzY1FZSWtHWWExTVVaR0FQcFdCc2tXZUY4d3NqbjEycnJINnN1ZkktWDFpRTRNX3BEejVUOFZpWTJOUFBDZGJ5UFNyQ2ZSblltbUVTWWpLQ3JRQkl6WnJNS0FfdDQ1V0c5ZERHRWg?oc=5)
-
----
-
-### [Stelle di Natale AIL | dal 4 all’8 dicembre torna la solidarietà contro i tumori del sangue - Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHZ4UFhUdzhreE5GUmhoMk1mVVFlX1lwbEpDaFM0ck13UUF1cTN2VGI3TWNoY3NERnY3RlNCcXJ2SzhDQ3FyT3Z1R0htOVprUFd3c19fcGlZZDYySUV4R0dZdUZMZmdvYVJaczJyUWJVbFBPbXl0aDhwOTJ2ZmtuN25RZ2xGeWp5ZTZlTnBCLXNSQmpBZDdDSHh6X1RxQmlodlFCWDg1TFpGVS1ibG9OMkRXVU9HcTk5QU9uSHduakpSamkwc090aG50QQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">tumori del sangue</span>
-
-<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
-
-Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHZ4UFhUdzhreE5GUmhoMk1mVVFlX1lwbEpDaFM0ck13UUF1cTN2VGI3TWNoY3NERnY3RlNCcXJ2SzhDQ3FyT3Z1R0htOVprUFd3c19fcGlZZDYySUV4R0dZdUZMZmdvYVJaczJyUWJVbFBPbXl0aDhwOTJ2ZmtuN25RZ2xGeWp5ZTZlTnBCLXNSQmpBZDdDSHh6X1RxQmlodlFCWDg1TFpGVS1ibG9OMkRXVU9HcTk5QU9uSHduakpSamkwc090aG50QQ?oc=5)
 
 ---
 

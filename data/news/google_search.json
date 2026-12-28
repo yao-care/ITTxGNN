@@ -1,499 +1,564 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-28T12:25:05.196358+00:00",
-  "count": 61,
+  "fetched_at": "2026-12-28T19:24:16.101657+00:00",
+  "count": 55,
   "queries": [
-    "disturbo da tic transitorio",
-    "disturbo del metabolismo della tirosina",
-    "disturbo di personalità dipendente",
-    "disturbo dipendente di personalità",
-    "disturbo distimico",
-    "disturbo emicranico",
-    "disturbo fobico",
-    "disturbo maniaco-depressivo",
-    "disturbo narcisistico della personalità",
-    "disturbo narcisistico di personalità",
-    "disturbo ossessivo compulsivo",
-    "disturbo paranoide della personalità",
-    "disturbo paranoide di personalità",
-    "disturbo schizofreniforme",
-    "disturbo schizoide della personalità",
-    "disturbo schizotipico della personalità",
-    "disturbo schizotipico di personalità",
-    "disturbo specifico dello sviluppo",
-    "dolore miofasciale",
-    "echinococcosi",
-    "edema di Quincke",
-    "effluvio telogen",
-    "emangioendotelioma",
-    "emicrania basilare",
-    "emofilia C",
-    "emoglobinopatie",
-    "emorragia cerebrale",
-    "emorragia da varici esofagee",
-    "emorragia intracerebrale",
-    "encefalite di Rasmussen",
-    "encefalite subacuta di Rasmussen",
-    "encondroma",
-    "endocardite",
-    "epatite A",
-    "epatite B",
-    "epatite B cronica",
-    "epatite C",
-    "epatite C cronica",
-    "epatite E",
-    "epiglottite",
-    "epilessia occipitale benigna",
-    "episodio maniacale",
-    "epulide",
-    "eritroblastosi fetale",
-    "eritrodermia ittiosiforme congenita",
-    "exanthem",
-    "faringite",
-    "febbre catarrale maligna",
-    "febbre emorragica di Omsk",
-    "febbre tifoide",
-    "fenomeno di Raynaud",
-    "fibroma condromixoide",
-    "fibroma penduto",
-    "fibromatosi gengivale",
-    "fibromatosi palmare",
-    "fibromatosi plantare",
-    "fibromialgia",
-    "fistola arterovenosa polmonare",
-    "follicolite decalvante",
-    "follicolite pustolosa eosinofila"
+    "tendiniti",
+    "tendinopatia calcifica",
+    "teratoma cistico",
+    "testotossicosi",
+    "tetraparesi spastica",
+    "tic cronici",
+    "tic transitori",
+    "tifo",
+    "tigna del corpo",
+    "torcicollo parossistico benigno",
+    "torcicollo parossistico benigno dell'infanzia",
+    "tremore ortostatico",
+    "tremore ortostatico primario",
+    "tricuspid valve prolapse",
+    "tromboastenia di Glanzmann",
+    "trombocitopenia",
+    "trombocitopenia da distruzione immunitaria",
+    "tromboembolismo venoso",
+    "trombofilia",
+    "trombofilia ereditaria",
+    "tubercolosi addominale",
+    "tubercolosi genitourinaria",
+    "tubercolosi urogenitale",
+    "tumore",
+    "tumore benigno del polmone",
+    "tumore del nervo trigemino",
+    "tumore del polmone a piccole cellule",
+    "tumore dell'ipofisi",
+    "tumore della vulva",
+    "tumore delle ghiandole salivari maggiori",
+    "tumore di Brenner",
+    "tumore di Pancoast",
+    "tumore ipofisario",
+    "tumore retroperitoneale",
+    "tumori del sangue",
+    "ulcera esofagea",
+    "ulcera peptica",
+    "ulcera peptica perforata",
+    "ulcera perforata",
+    "ulcera vulvare",
+    "ulcere vulvari",
+    "uretrite da Ureaplasma",
+    "uretrite gonococcica",
+    "vaginite atrofica",
+    "valvulopatia mitralica",
+    "valvulopatia polmonare",
+    "varicella",
+    "varici",
+    "varici esofagee sanguinanti",
+    "vasculite reumatoide",
+    "vene varicose",
+    "verruche",
+    "vulvite",
+    "xanthomatosis",
+    "ADHD",
+    "ADHD disattento",
+    "AIDS del gatto",
+    "AIDS felina",
+    "Acidosi tubulare renale",
+    "Adenocarcinoma gastrico e poliposi gastrica prossimale"
   ],
-  "failed": 1,
+  "failed": 0,
   "news": [
     {
-      "id": "1a7cd1077559",
-      "title": "Stefania Noce, la studentessa femminista uccisa dall'ex: la balestra puntata, il nonno morto per difenderla, il piano diabolico a Natale - Leggo.it",
-      "published": "2026-12-28T11:29:41+00:00",
-      "summary": "Stefania Noce, la studentessa femminista uccisa dall'ex: la balestra puntata, il nonno morto per difenderla, il piano diabolico a Natale&nbsp;&nbsp;Leggo.it",
-      "sources": [
-        {
-          "name": "Leggo.it",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaG5PLW5TQWJyQUJ3YmFPRXFjd2RxdWdkcGh2T3pab0VGS2RydUZUUm1vQWJHUkpza05MVTRLM1lSLXZDeEk3RDQteGVDcFRkSW5kRVAtMEs3S2ZpUzNUQUJjSzlGMUFFRC1TWFkydGw2N2JtSkVjZEFsSVdWR25yWktpNEtnWVduVEk2RUc2djh4alpKT2xubjJUdFR3dVRfMmVkaHJUYmpleU9lZDZxMW94Wi1WSVcwYnZtTUI4V0drdWMxcUNfVllwZ0lkMHdTR1BKajlPZzU3bkxEeF85dE9NRGF1TVA5MzBXeEJVUnYwLXdTaXJkMThUONIB6gFBVV95cUxQeDljQVJvU1F5cDdIX1l5bjYxNEhIRmtKYm53azFlY2xhUV9OSUQ0SDdXQnV4X0xhc2VTM1dhLURKS1EwX1h3aDlOaU5jM2d0U2kyZWdGTXkyc1BfdHo4RjRWcG16SXI4cVFfcUtrR05TMkRDWVJjNzF4MHh3Q0hCU0JFRVRyNXR1WHVzVGZnSlJsUzlfbVZDZC1CRVlXclQtT2g1RV9tZFl2S0VwVlpoX3hOODhhSHdrNVVSeGVhVUp5QVhEb0xvYnVabGNjWDkwbHpoZkMxdHhBSzhOTWZrdUhJUmZTbHRicnc?oc=5"
-        }
-      ],
-      "query": "disturbo narcisistico di personalità"
-    },
-    {
-      "id": "ae0a7472ee0e",
-      "title": "Audio News SuperAbile: tutte le notizie del 28 dicembre 2026 - SuperAbile - Inail",
-      "published": "2026-12-28T07:41:13+00:00",
-      "summary": "Audio News SuperAbile: tutte le notizie del 28 dicembre 2026&nbsp;&nbsp;SuperAbile - Inail",
+      "id": "6e3a8d1ab353",
+      "title": "Eugenio, campione di wheelchair dance a 27 anni - SuperAbile - Inail",
+      "published": "2026-12-24T06:02:14+00:00",
+      "summary": "Eugenio, campione di wheelchair dance a 27 anni&nbsp;&nbsp;SuperAbile - Inail",
       "sources": [
         {
           "name": "SuperAbile - Inail",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbFRWa29DcFZvRDhUWHotd1Yyd0ZYblhNWEcycHJSc0ZSRE5xdjh1Z1BSb2JuNW1JcEZ5T2oyZWlHUmJxVUNaZkVIM2lxRmhkNGlsWlphRmdiTWZFSklKTjFBd0VTYUF6V1Q0RzhlcktqU092TUxwVC1CelpzSzU0WlcwM3lGUjFsXzBUTlpPWFgxTGRlRjRteGZ2RFJEdlc1OU9LZXAwZ2tkTVU2U3dWdGZQc2dpWm1PdXRmTl9CMHFDQmVWYWRweWEwaWJJaTRBcG0yclRLWkExOEQxYk9DbzNR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNFhQYXpaNm5sSS1lYVd3UnByNHoxMFk0NmI2TXZYTzZmazVGb041a3RJenJZT0ZJMjJWZWR1a1JQZDJTMnBYTmM2MG1sOUZzTGVwOGdfVHBOMV96YWxCVnQtcm1xdk9QZjVja0Rhc0dJcXpqTzROdnExbm1RUllTMHN6Zm0tZk9MeFI5NHRXR2UyNUpEWFNTdTZvVDQ5SVgwNUJUZjYzMmNjOGRGZmxFenV2NVA0NVJQOW1DcXFiY3h4ZlVTbDBEbkEyRGo?oc=5"
         }
       ],
-      "query": "disturbo ossessivo compulsivo"
+      "query": "tetraparesi spastica"
     },
     {
-      "id": "b7c745e4d0dd",
-      "title": "Ossessioni e tic: individuati 36 geni associati al rischio - SuperAbile - Inail",
-      "published": "2026-12-28T06:07:54+00:00",
-      "summary": "Ossessioni e tic: individuati 36 geni associati al rischio&nbsp;&nbsp;SuperAbile - Inail",
+      "id": "949cb7637706",
+      "title": "Vicenza: l’ex Cosenza Davide Dionigi verso l’esonero - Tifo Cosenza",
+      "published": "2026-12-28T18:16:00+00:00",
+      "summary": "Vicenza: l’ex Cosenza Davide Dionigi verso l’esonero&nbsp;&nbsp;Tifo Cosenza",
       "sources": [
         {
-          "name": "SuperAbile - Inail",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWVNvS3BWaW5FaDRDVzNmbW4tbXBZcWQ3UkdLSHZqVkszOUtMQnBndkRJUG45bVQyc0dEV2ZRWHhTVjJwTWE1UkVqaTVpMFJKNlVta3N4YTlhVEVzQmMzdFBoZkxIMFJEd3N4WEs5dDdjXzN5bGpHRlM3YjRjOVVJVXRROWhaNEtVbTBiTzdWVzBJSzhUMUJad2VBLWdrTVZ5MTNsbmpKMUFPSDkxMWhoTjJKUlU4eWh5cWhzdWVveUVnNVZ3aWNFSzdEV2lsRnVHMUVhMTNGMUcxTllXdU5LTWRCN3Nqdw?oc=5"
+          "name": "Tifo Cosenza",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRngwR3lrMnVBekhkUHFWSExKaWFYYWsxOXVkZ3FGSF8wMmZJT19YdWdmcWk1RzFpR1c5NUpzVGtkTTJSa2c3NlZSVDlwNHJlM1dJaTZ3TG9kbVdUdWY2eTZkXzZJQU14bGhjT1U0WGZDaktldXhZNlJEcjNUMnQwRldlR0xEWkhPYnFOaEdrMXlqdw?oc=5"
         }
       ],
-      "query": "disturbo ossessivo compulsivo"
+      "query": "tifo"
     },
     {
-      "id": "e1306862ed04",
-      "title": "Mercedes campione costruttori, ma Wolff: \"Traiettoria preoccupante\" dopo il Qatar - Motorcycle Sports",
-      "published": "2026-12-26T15:18:22+00:00",
-      "summary": "Mercedes campione costruttori, ma Wolff: \"Traiettoria preoccupante\" dopo il Qatar&nbsp;&nbsp;Motorcycle Sports",
+      "id": "00743838f151",
+      "title": "Cosenza, l’appello di Lucioni ai tifosi: “Riavviciniamoci al Marulla” - Tifo Cosenza",
+      "published": "2026-12-28T14:47:00+00:00",
+      "summary": "Cosenza, l’appello di Lucioni ai tifosi: “Riavviciniamoci al Marulla”&nbsp;&nbsp;Tifo Cosenza",
       "sources": [
         {
-          "name": "Motorcycle Sports",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWZ0RW0tWnpQay1Jd080TG1zVm4zTm5nWnlvbjdaOUlCQ2g0a3dWa29SRzZRMkdRcmNlMmdSLVJVQXVhbUplTmZmbVZrOXYwNW15R3NEcUlJaFZmMjVEdDJ0VU82S0puSjRSY2ZPWENKdWp5ZlE2ck1WNk11OW1BaVY4eW1iN3E3Vm5YckNUb1V5U3Nmckw2U3RTclZFYVVqU0RTQXRKSVM?oc=5"
+          "name": "Tifo Cosenza",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdTFsZXlVZlUwX3dsdDVadGtFTzNHN0diNWlvSklxUHBVdDB5d0o2eUh0djg4OFlpOWZIRDJnSWNSdTh6d0FRTkFPQ3hMODB1WWY4cGVSdnVxODZhQ3B2b01rUjJfZHc0V3RUMGFxcHFESExucHl0T1BuZEp1aEZjLVk3WXVJXzZrY1dJUG1Nd2NqN3JOc3plcEFpZm8xbmlwM3JjRFFB?oc=5"
         }
       ],
-      "query": "disturbo ossessivo compulsivo"
+      "query": "tifo"
     },
     {
-      "id": "8e5f1d4f540f",
-      "title": "Ricciardo: le lezioni di Vettel alla Red Bull, tra attenzione ai dettagli e schiettezza - Motorcycle Sports",
-      "published": "2026-12-26T15:17:58+00:00",
-      "summary": "Ricciardo: le lezioni di Vettel alla Red Bull, tra attenzione ai dettagli e schiettezza&nbsp;&nbsp;Motorcycle Sports",
+      "id": "4bcf9f8888ce",
+      "title": "PSG Yildiz, la clamorosa indiscrezione e la posizione Juve - Tifo Juventus",
+      "published": "2026-12-28T14:00:22+00:00",
+      "summary": "PSG Yildiz, la clamorosa indiscrezione e la posizione Juve&nbsp;&nbsp;Tifo Juventus",
       "sources": [
         {
-          "name": "Motorcycle Sports",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTUhoamFnaTVLeE5uZUJmdDNJRkFmeVdJaFFBeS1XTzlaSHhidVp6UTN2akZyb2k3bDZPT25GVHdvclpKcHY1N1l6Y3paSjI2QWpGZjRyRGF1RVJyMlRCa2VjbzNsQUFEYm9mOHYzbDAySUtxSXFjMmhjb3F0cmhWVnk4Tmt4WTd1Z3IxMlNRSEx2TkE?oc=5"
+          "name": "Tifo Juventus",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pweU9LbGVidEI2LThTcURVV1djRWFkUWh6TXRQRDNrMVZULXVrbHZ6UGlsRHRkc05Ed1RXMEpmcWN6Yzd0aHo1YmFjMG1lZmZIWDdMbUhzaFZSRHFnZzU0NVFUVHhINHctY2J4djF6NzM4ZDdidXIwdnJuZFVkTlBCZHdrV3J4Um83MmJPNWdsMlQxYjNtOEhiM3dYUQ?oc=5"
         }
       ],
-      "query": "disturbo ossessivo compulsivo"
+      "query": "tifo"
     },
     {
-      "id": "17f0efdc8c10",
-      "title": "Brett Gelman, l’attore che ha reso simpatici gli uomini insopportabili - Martin Cid Magazine",
-      "published": "2026-12-24T09:55:54+00:00",
-      "summary": "Brett Gelman, l’attore che ha reso simpatici gli uomini insopportabili&nbsp;&nbsp;Martin Cid Magazine",
+      "id": "aac43e69a7be",
+      "title": "Sabatini: “Donnarumma, se si riduce lo stipendio proprio all’Inter deve andare?” - Io Tifo Inter",
+      "published": "2026-12-28T13:49:40+00:00",
+      "summary": "Sabatini: “Donnarumma, se si riduce lo stipendio proprio all’Inter deve andare?”&nbsp;&nbsp;Io Tifo Inter",
       "sources": [
         {
-          "name": "Martin Cid Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWFlwUjloZW9XU2w4bWQtYVJyWXhSSDhBcndqSC1rMW9wOVhDeEVnNlplU2dsTG1FMmQxMTNvNjYwekRLV0V6RDlQUGJhSXFRdEFOd0pQRHAyWUI3aHIyUG5YRi1PNVFRRFFoNEZreERaMDNxMUlJYVFqdzNvZ0VfWWxnZW5zS1lEVVJRck9kN09kSWk0U056eHV6UEJvNW9hY2Zj?oc=5"
+          "name": "Io Tifo Inter",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORnkyTnVWMlR6ZEI3NEI3bEhZbjJ3TWhFWHU2ZlJWY01pNzh6bXVzY0xMSTNxaXRCQ3dzWHJTdTlQWGIwbXBOdlZDVkJTQ2pvOE9vVVFOOGk1ckdzNHNOODlFaWZaU3BlUExEU0U5S3JFMzMzY0ZtUUJmenIzbldRbGtyUnJHUmkweXFBNll4TWJqUTRKNV9yUlA1cUdoZ1lLcmZiWnExWlFZaTI5WlE?oc=5"
         }
       ],
-      "query": "disturbo ossessivo compulsivo"
+      "query": "tifo"
     },
     {
-      "id": "4565c679624a",
-      "title": "Zach Braff, il medico di Scrubs che al cinema torna sempre sul lutto - Martin Cid Magazine",
-      "published": "2026-12-23T20:18:44+00:00",
-      "summary": "Zach Braff, il medico di Scrubs che al cinema torna sempre sul lutto&nbsp;&nbsp;Martin Cid Magazine",
+      "id": "d9cd51fc530c",
+      "title": "Juventus, Romano: “Per Yildiz si parte da 120 milioni” - Tifo Juventus",
+      "published": "2026-12-28T13:00:32+00:00",
+      "summary": "Juventus, Romano: “Per Yildiz si parte da 120 milioni”&nbsp;&nbsp;Tifo Juventus",
       "sources": [
         {
-          "name": "Martin Cid Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUURjQzZRdFByQl80N0VwWG13a2JtZjI5bXlXZTJhRlRBRHQyS2xDQkF3MUFmUTdZdDhDTWNTc1RaYm5OTTNSRXlWaFJMRFdkR0VKdm9FNjdBazJCTFR5UkdubmFZMzMtaWVrVk1lSW1ha2pnRG90WG5wTzVSbmNyRjVuOWdXcG5IQ0poMmppYVpHUWlLSVZpdVpOVEs5Z2JtdkE?oc=5"
+          "name": "Tifo Juventus",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNzFWTnpEUm11UHBwM251bFB0ZUcwR3B0T1FYUk1qTkdQMndieUhDTkxtakgtQy1wVkwtdkNjNzNicHI2UFE0aEctTW9MczF1S1M4LTExQWt1a3BQMEV0aklPbGJvcU5GLUtzck5fdjMyWC1TYWZRRWMtZGJmdDdBdTI3RTNqUkVjOWNWdjdSSF9vTXk1?oc=5"
         }
       ],
-      "query": "disturbo ossessivo compulsivo"
+      "query": "tifo"
     },
     {
-      "id": "2c1a7c7f661b",
-      "title": "Autocritica eccessiva: come sviluppare l'autocompassione con la Compassion Focused Therapy (CFT) - IPSICO, Firenze",
-      "published": "2026-12-23T15:47:05+00:00",
-      "summary": "Autocritica eccessiva: come sviluppare l'autocompassione con la Compassion Focused Therapy (CFT)&nbsp;&nbsp;IPSICO, Firenze",
+      "id": "90d977b0843c",
+      "title": "Juventus in pole per Sulc, ma il Lione chiede 50 milioni - Tifo Juventus",
+      "published": "2026-12-28T12:30:33+00:00",
+      "summary": "Juventus in pole per Sulc, ma il Lione chiede 50 milioni&nbsp;&nbsp;Tifo Juventus",
       "sources": [
         {
-          "name": "IPSICO, Firenze",
-          "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1SVllaVG9NNVlPaFRBWEdjWVhwMUVZbDc5QUpDM0R4N21aRHJfaXpCRzE5ak1RWmtVM3M3Zi15aw?oc=5"
+          "name": "Tifo Juventus",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ2c3Z01tMnNFQVRSQWdlbEtOZ01idUMya3ZRLW41c05fdEg2SHBaZ0pxZ2tMdllCTXc1cE4tOFdWZzctV1c4d293NU5jcU1DVEJhX2E4WFZLUUhzRkc1RDYwajRyd1Nkci1SbUN5NlhJbEpoVmdhLURYT1FmSnYzT2pub25MYlB4YUFveFV0eEdMTFk4T05BTTlWOA?oc=5"
         }
       ],
-      "query": "disturbo ossessivo compulsivo"
+      "query": "tifo"
     },
     {
-      "id": "f136ca244662",
-      "title": "La superstizione e i riti scaramantici delle feste - Informatore Coop.fi",
-      "published": "2026-12-22T16:49:51+00:00",
-      "summary": "La superstizione e i riti scaramantici delle feste&nbsp;&nbsp;Informatore Coop.fi",
+      "id": "acedb9af302d",
+      "title": "LECCE – Calabro si presenta: “Orgoglio e responsabilità, alleno la squadra per cui tifo” - SalentoSport",
+      "published": "2026-12-28T11:32:00+00:00",
+      "summary": "LECCE – Calabro si presenta: “Orgoglio e responsabilità, alleno la squadra per cui tifo”&nbsp;&nbsp;SalentoSport",
       "sources": [
         {
-          "name": "Informatore Coop.fi",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnFjX1lzTjZCRlRPTVlwcUJTZjFCckJ4Q2RWNWZUV1U4Zm1fLW11UG9EN3dweVhBS2FmRHBlWHpWdjhyOUJSYUZ1Sm1hYUU0bE9XdGtGazQwVE1ZNHdVcFU3cDFkNV9xVkotUDFkQjhxUFdJUmxZLWE0WUV6d0NmVGFVZjNOSEM4X1dSeGRiZzJHSXNhZ3VVdWxIOVlvQ2ZseHI4Tk13?oc=5"
+          "name": "SalentoSport",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaXBLcVR6aDFRZGVQV0J2MGtJTlhROTQwUGc4S1ZqTm1jc2lyLVJiZFhYR2JKcmk1Unp3VFVja283VVNfQkpNcG1UWGp0SmpmVnNzUkZlVVA0eUt3NVFvcndEX3BxQ2ZwM3ZTb183ZGU1TENFeHVPRlBaVmxXeTJIWmJXQkRvT3BDeEYxaUlFYmZHSzNCM0xzQU1YQnh4cjU4R0ZrT3FpYW93VGdBR3BqTmhuVlRDYW9MWk1NcjUxcVY?oc=5"
         }
       ],
-      "query": "disturbo ossessivo compulsivo"
+      "query": "tifo"
     },
     {
-      "id": "43a2394a6ca6",
-      "title": "Emoglobinopatie e sanità pubblica: la forza del team multidisciplinare - .:Anaao - Assomed:.",
-      "published": "2026-12-22T09:04:52+00:00",
-      "summary": "Emoglobinopatie e sanità pubblica: la forza del team multidisciplinare&nbsp;&nbsp;.:Anaao - Assomed:.",
+      "id": "b9be472ea012",
+      "title": "Juventus, idea Koné dal Sassuolo: i dettagli dell’affare - Tifo Juventus",
+      "published": "2026-12-28T11:30:24+00:00",
+      "summary": "Juventus, idea Koné dal Sassuolo: i dettagli dell’affare&nbsp;&nbsp;Tifo Juventus",
       "sources": [
         {
-          "name": ".:Anaao - Assomed:.",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CMGxCTkc2ZkhaX3J4ZkowTzlSSHkzSEdzcHVTdUtWWWZZVmtrYXBaSGpid3ZMTU90ckJJbFQ4UDZoNDk3akU2TEtTekJoRHRPdlh0X0RR?oc=5"
+          "name": "Tifo Juventus",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUl9wVjRzNHhuX0ZHbWNzNS1LMUxNUTd5VXRVLTFCcTVKSzhUakxLMFRpZjhERkxYQi1USXBFWkt5aUI1T25vcFJINTk5clhSS3dsNHVocFoxSURDOHQzMTVtenlTVXRBRmd0VXNONHVKUy1pelU0NkVhaWY0azdrNjBVZ01MSjdValM2bWQ3aXNwb2tvNF9zbQ?oc=5"
         }
       ],
-      "query": "emoglobinopatie"
+      "query": "tifo"
     },
     {
-      "id": "4edbc872d565",
-      "title": "Francesco Vairano, voce di Piton e Gollum, operato d'urgenza a Napoli - Il Fatto Quotidiano",
-      "published": "2026-12-28T09:29:34+00:00",
-      "summary": "Francesco Vairano, voce di Piton e Gollum, operato d'urgenza a Napoli&nbsp;&nbsp;Il Fatto Quotidiano",
+      "id": "b3d8e098640e",
+      "title": "Juventus su Sorloth, c’è l’insidia del Fenerbahçe - Tifo Juventus",
+      "published": "2026-12-28T11:00:25+00:00",
+      "summary": "Juventus su Sorloth, c’è l’insidia del Fenerbahçe&nbsp;&nbsp;Tifo Juventus",
       "sources": [
         {
-          "name": "Il Fatto Quotidiano",
-          "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPUHByNG41VGdUX3VROEpmQk45M1d3QkxuTkZSd2NxSHFHZDhsM1Jsb1ZaQTNlWU5WN1R0ZzB2RkRWdTI2bTdSV3JuRkJ3UC1iTzBVX0VwS2NoTUJndEZDQ3Z4YkRfd0pRaW5OOEQtMVptQmdmX2w3NG5nX2R1SGVOaEVkckVkVUhYZUt2a2dzR3ljT05uOW8yaWQ2S3h6VFh4VVk3MXN3eVNkM1VMMVR0SHBCWi15TXFhdXZFU18yM2xxZTlpMlFyMW1uQnFtRWk4aTIzRDZmRUhEcUZFX0tqc001RC1HejAtUWpxcnctbmxST1cxcjhRY2tYWldGRUhmWUFpcVBwWlNhN3VOREw0YWE3Rnd4UlR4S1lnSGtRWlFiZm1w?oc=5"
+          "name": "Tifo Juventus",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORTlDYkhyQ20yX2dhcjFiaTRqQWlqb0pLTktCaGd4Z3ZBSzNsaGprVkpJWkZrNjdqQnd3LWxZZ3BZakpabGRieThxbUVFZU1XNDBEdURPMm5iLWx2aUtfd2tyRWR2OGhteGVzaU0wbm9qdU5ydGN2UTYxMDR5S09OazVQZUtrZVZfcGc1MXpDdw?oc=5"
         }
       ],
-      "query": "emorragia cerebrale"
+      "query": "tifo"
     },
     {
-      "id": "49a5a2444fca",
-      "title": "Emorragia cerebrale: come sta Francesco Vairano, voce di Gollum e Severus Piton - NapoliToday",
-      "published": "2026-12-28T09:15:39+00:00",
-      "summary": "Emorragia cerebrale: come sta Francesco Vairano, voce di Gollum e Severus Piton&nbsp;&nbsp;NapoliToday",
+      "id": "ff519f4609f3",
+      "title": "Inter, apprensione per Dimarco: gli esami slittano dopo Natale - Io Tifo Inter",
+      "published": "2026-12-28T10:38:23+00:00",
+      "summary": "Inter, apprensione per Dimarco: gli esami slittano dopo Natale&nbsp;&nbsp;Io Tifo Inter",
       "sources": [
         {
-          "name": "NapoliToday",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeDRiV0p4OEoxd1BUcndDRTI5WnlaUjNfMDN0Qmo0WmZnczhPWWNXX05tcVJRWktOQnd0WkFma0hQOVpqOElFYXNTRFB5RjBQc1NyZXZRT2xoZ1R3RXJaUlJjS3lscTViSklWeVpYbHhyWkQtMU5SN00tckJsOGp0TEp3UUsyY2ZhNXc?oc=5"
+          "name": "Io Tifo Inter",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3BMd2JMdGtVZ0pHWWpZel8tNHFZYUh3Slh5SF9xamM1VVdpMk1RVnNGS0dpQ3p2RTIxaDYySk5MS1FxUFB2NlQwQnRrRDZSODRvOXdOMUY3cm80NlFJTGpUVkxMa295XzNqUkpBNUhETlhNaGJheUU0eEM4Wl8yMFg4NDh3eGlvZ1BoXzBZYTVGdUY5WTFDdEJaYw?oc=5"
         }
       ],
-      "query": "emorragia cerebrale"
+      "query": "tifo"
     },
     {
-      "id": "4bd82974e351",
-      "title": "Francesco Vairano ricoverato d'urgenza in ospedale per emorragia cerebrale: come sta davvero la voce di Piton di Harry Potter dopo l’intervento - Libero",
-      "published": "2026-12-28T06:10:00+00:00",
-      "summary": "Francesco Vairano ricoverato d'urgenza in ospedale per emorragia cerebrale: come sta davvero la voce di Piton di Harry Potter dopo l’intervento&nbsp;&nbsp;Libero",
+      "id": "267661928b90",
+      "title": "Un ragazzo di 14 anni è stato ricoverato in ospedale a causa di un errore dei genitori. - Vietnam.vn",
+      "published": "2026-12-27T15:31:27+00:00",
+      "summary": "Un ragazzo di 14 anni è stato ricoverato in ospedale a causa di un errore dei genitori.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Libero",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS3dQUENnUjR0R29Jby1BeUs4d3BNa3QwaXJBajFOZVZzSnlFQ1VZbVhfZUVxMjJPWElkd3JWNk1ETmhtOWl5SE5rczlvTGwtdjlPa0lHcnZGakR2eDliQXJ5MGZiYmdkbDZRODdscGc1a082MGtIMDEtYW4wN1ptajVvNDJKTUtub3dlaUFZUDZEcHp6blE1dGZHbHpnWS1QdHFFeTNFV25uUjN2bVZ3RlBjZEpDbVRfTXZFVkY1d082RHBOLWZTSDQ1MUVfcmJa0gHWAUFVX3lxTE14cDhiaGNEVW9DMWRVNVpBclNqVnI5SGM2SHI0WFRHcF9UNlloOG0wbDY5dmthRjVYZ3h6angyWjh3Q05EUG56YjRJdnRjMVdTUUlrNXdBNC16azFSYmdXZTBXaUM2R0tYOW5yR1ljVG85UnFtSkRRVFdta0xjaktHWk9kQmVySHdDMmtsU1dmYkdialFrb1NlckFqdy1fT2tFYUpyNDRCRXJmeHhlX2NIeXoySTU3MnFaMm00MWJDdThNaU1MMzNHSlBIRDZKRm1mUTQ5TEE?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLUoxa2hpSEprU1VaTkthdE5uWkF3MDM2em9GRjRCUnhPVlVTVU53N1ZBTEJ3cTQyVWtmZ2JLN3JsV1Q0NHJVWUxMeUluUnZudW5XRTVjYlh6bmxSNkJma1ZjQmF2Nk5qTVFOcDNlUUNYV1R0WGc0Y2NKNVBpb0VxUDFB?oc=5"
         }
       ],
-      "query": "emorragia cerebrale"
+      "query": "trombocitopenia"
     },
     {
-      "id": "79ea829e1d00",
-      "title": "Francesco Vairano ricoverato a Napoli per emorragia cerebrale, è la voce di Piton in ‘Harry Potter’ e Gollum ne ‘Il Signore degli Anelli’ - Spot and Web",
-      "published": "2026-12-28T02:43:50+00:00",
-      "summary": "Francesco Vairano ricoverato a Napoli per emorragia cerebrale, è la voce di Piton in ‘Harry Potter’ e Gollum ne ‘Il Signore degli Anelli’&nbsp;&nbsp;Spot and Web",
+      "id": "9a66ac533319",
+      "title": "Che cosa succede a Novartis? - Startmag",
+      "published": "2026-12-22T10:02:00+00:00",
+      "summary": "Che cosa succede a Novartis?&nbsp;&nbsp;Startmag",
       "sources": [
         {
-          "name": "Spot and Web",
-          "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNb195ZWtUa2xTeDRhVE1GN0lGS19mZ2ZBVzh3MlZqRnpJOXBYLVF6cjRvX0tUcC1JLWZhYS1KQTJJSEJVWFZhMDNyY1Rnb2t2MEhZQmI3QS1fNmNtc3l4QTktbnBLYng4WnVhRzVPRzl1Wkk5eEROWmZyaTJ3STBURkVkRGtBWWJTTzluVU8xa0ExRTM5RFZiSG5fR3JUMGV3alFMbWUtYmpWcF9TazlXTlQ2SVN0VFZ3Y1RiSWVrN24waUx1dTYtNEtrWVhfeEFWVzg5U1V3WkNnYW1VOGZsazFqdENoUTZmc0VoOFh3Q2pLcGFjR1ZNRW5QV1BERG5LQzJ4NjRub2ZjUXFaVUlBZW10TzQxTS1rNVJtQ3FxNW1kMkluaTNGVUNabEtObEIyb3lIN2hxTkQ3MTcyNUY0MTY5R2pSakgxbFRJMU5rTGRpWExlUVBOcGhRQUpNY05YRWx1WWZZcmVPTEJqemxkZW9ZVDlNT0FSa3hrSHdNa2VGQ3dQYS1fM3lJU0JJemhXVm5ISjEzTGJybFdheVktSTBvUTVWTTVLcXFjdllIOHNBYzVWdW9fWDVn?oc=5"
+          "name": "Startmag",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UOG1nR1J0bExpNTdpVUtaeU1QWXpneXBIV1JWTTdCVjFYbHJUZG9BZlVrcTFUQnJRS2ZoT2NuUHFGU3RObHJsTURJN2JzLWlXMVFCYXZDbmowOEhUZWRSQzhVQlBXMHAtNFlSbEp3?oc=5"
         }
       ],
-      "query": "emorragia cerebrale"
+      "query": "trombocitopenia"
     },
     {
-      "id": "bf26f6ef6bed",
-      "title": "Francesco Vairano ricoverato a Napoli per un'emorragia cerebrale: è la voce italiana di Piton e Gollum - Associated Medias",
-      "published": "2026-12-27T22:37:33+00:00",
-      "summary": "Francesco Vairano ricoverato a Napoli per un'emorragia cerebrale: è la voce italiana di Piton e Gollum&nbsp;&nbsp;Associated Medias",
+      "id": "7e6c62a95ae5",
+      "title": "Premio \"Vitulano nel Mondo\" alla dottoressa Lucia Matarazzo - Fremondoweb",
+      "published": "2026-12-23T14:44:51+00:00",
+      "summary": "Premio \"Vitulano nel Mondo\" alla dottoressa Lucia Matarazzo&nbsp;&nbsp;Fremondoweb",
       "sources": [
         {
-          "name": "Associated Medias",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTG9Ld203bHJob0hxcmhzUTczbkFRNDJLWGxPdDlmaURTcno4QU5jTk5hclpYdE9uQldmdVNUR19GbndvY01lQlZ2MmZNVFlCNlBja3VUM3RRVzJ6UDBTZ1lhZzRMNk5rN3Y0WXJMb3FDMUF6eU1hTVpkWEFLQWFBSHE1RHI5MUhlOWlWUGNoaklWTzRDNExjWXhNNkptdW9EbGVkUUV0V2lFR2VWNG5CZzNJbW1jOE8zbmdPSW1ZaE9TRk9vT05DOGt0amhwQQ?oc=5"
+          "name": "Fremondoweb",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZFNFZmZvOEg2NlpVRGh5Y2tmQ09vQ190N2xqYkhBUHlNNnJja0x5VHZVM0Rud3pJRTlGbjh3LURWNVNXbnlLdzlBS2V0YnBRMkIxWnpEdVVSTlBEbmwzazlFT0dnQ2hwOVl5dGluVzlWalRyazdYV1VuanN5MDUxYUptUzBaZENoZW1ITmVjT1BBUTM1QXZoVHFlb2hYMkF6TmxN?oc=5"
         }
       ],
-      "query": "emorragia cerebrale"
+      "query": "tromboembolismo venoso"
     },
     {
-      "id": "5a18903f6064",
-      "title": "Francesco Vairano ricoverato per emorragia cerebrale, la voce di Severus Piton in Harry Potter - bigodino.it",
-      "published": "2026-12-27T21:57:12+00:00",
-      "summary": "Francesco Vairano ricoverato per emorragia cerebrale, la voce di Severus Piton in Harry Potter&nbsp;&nbsp;bigodino.it",
+      "id": "331ef31f4abd",
+      "title": "Da bagnino a scienziato: Francesco scopre come nasce il dolore del tumore al pancreas - MaremmaOggi",
+      "published": "2026-12-28T17:54:49+00:00",
+      "summary": "Da bagnino a scienziato: Francesco scopre come nasce il dolore del tumore al pancreas&nbsp;&nbsp;MaremmaOggi",
       "sources": [
         {
-          "name": "bigodino.it",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX3hNT1RyRVFXVjF6bnNURGp4ZGx6RUpvR3BKTGZweUtxSmY1eDI0M2dlX3Z1VXlLM0xCbThKSHhGSXJjbTdlS2NsTUhSVjZ4N1Z1NzJuTld1dlNkRl9mUWlTMHpJT1ZLQkhhQ2xLRm11bW5aRF84QXFIT211UHlGd1B0OExEc2htV2FHNXJETUFOYzZpOGdGZ093ZURZQ0d1aVAyT3pzN05SZW9lNU9QS3dR?oc=5"
+          "name": "MaremmaOggi",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWFRpV2otVlMtZGprd2MtbVk0ek9sMEVJRkdrYXUzQllyWmk1SlFlSXctMVNBeTFqcVU0YmNhbV9mUE1vWV9lLVhZVmZqQ0VSYjcySElKSW1wci05Y0l1dkk4U1dkMnp2OFBKLTFaNEtTMUdsYTV3NGxXb2NJYjhWSkt1aEhMWW9KN2lOZXJ6WF9ZQ0tXRHRZQXBxQ1VsQWh3ajQtdERSdHpiVnNKVmx2czNVaw?oc=5"
         }
       ],
-      "query": "emorragia cerebrale"
+      "query": "tumore"
     },
     {
-      "id": "f821b45984bc",
-      "title": "Il doppiatore Francesco Vairano ricoverato per emorragia cerebrale, sua la voce di Severus Piton in Harry Potter - Fanpage",
-      "published": "2026-12-27T21:33:48+00:00",
-      "summary": "Il doppiatore Francesco Vairano ricoverato per emorragia cerebrale, sua la voce di Severus Piton in Harry Potter&nbsp;&nbsp;Fanpage",
+      "id": "e83b736dd6e3",
+      "title": "Tumore del colon, il test molecolare sul Dna fecale può rivelare lo stadio iniziale - IlPiacenza",
+      "published": "2026-12-28T17:09:04+00:00",
+      "summary": "Tumore del colon, il test molecolare sul Dna fecale può rivelare lo stadio iniziale&nbsp;&nbsp;IlPiacenza",
       "sources": [
         {
-          "name": "Fanpage",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSzVYQm9UdVl4WEhhVWFQYy1Pa1kxdEQ4Q2xIaEwtRTNSQ2FaUjNyV0h0UW85ZFpFOXk1OXB3VEhXUGZubEJqZUtZUkJkNDNyNnpQR0VENnpFMWoxWU1uZ2Rja1VHdDB6VFhHSnBXT1hUZ3B1OEhQSnJJcm96RFJMMTR3a2pLR1JWV29pQVJ2Q2YyemtldHJyMWZ0N0ZuN2VwUmttMkJ0NVlkZzM5YXgtYk00bWE0OTJpYmpwc3Z5YndMdENWblMyNU5uNml5MTktakdPYUZpUDdPTHVma3lJclRKMA?oc=5"
+          "name": "IlPiacenza",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbEpuMnAxOGFKelFfdVhKRUlqek1iZzN5N0xWNDd0WHA4V2VieUljNHN0NVhVbERDOGdDb2pLUWpZMzg1Zm5USG5qcEVaSW1laWJvRWQwOGh6RmFqaGphbmVMYnJRT1N3NkI1WHhGMUpZMHk3dEpMWGxRaDMxSjhzNFphQ2hvU1Q0bi00dldqTS1xQ2xXVnpacWxCZDRHZjYzMEctRW00aVQ0dm8zdzc2YkMwSG1xQmFKRUlycXFWTERaRjRYeXY3RWVqRnhkNmxZaDBSZUxRR2dsTlhn?oc=5"
         }
       ],
-      "query": "emorragia cerebrale"
+      "query": "tumore"
     },
     {
-      "id": "86a69f1d34bc",
-      "title": "Francesco Vairano ricoverato a Napoli per emorragia cerebrale, è la voce di Piton in 'Harry Potter' e Gollum ne 'Il Signore degli Anelli' - Eventi e News",
-      "published": "2026-12-27T20:40:00+00:00",
-      "summary": "Francesco Vairano ricoverato a Napoli per emorragia cerebrale, è la voce di Piton in 'Harry Potter' e Gollum ne 'Il Signore degli Anelli'&nbsp;&nbsp;Eventi e News",
+      "id": "41644da490c2",
+      "title": "Tumore allo stomaco, a che punto è la ricerca sul vaccino per prevenirlo - LaPresse",
+      "published": "2026-12-28T14:53:08+00:00",
+      "summary": "Tumore allo stomaco, a che punto è la ricerca sul vaccino per prevenirlo&nbsp;&nbsp;LaPresse",
       "sources": [
         {
-          "name": "Eventi e News",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWjJ4Ql9odS1vcFVwdU5KSXVvOVFLSXdMR05PTHMzRVlmMjVNdWF2aktJb1JCSW14YmdLVEpiVFFwM3RLRUpXZzdTQ0ExaXhNenllanVucGRwZHprcXBhcnZRVlJvbjdoam1SZHNjMDRVV3k1aV9rYUsyOEluU3NFalBUM2EwZ1ctUzdOM2E4WFVSQlRGb3FYSDFudFVyNUc5WjZIUmc4U0lGVFhLbkV4T0Q1Vk5EVG1KRXU1VmppZDZBY2ZVNzNDbHJDTlI1WVhDNjhRd2xfYVNzNHhOYzZscmxnYlc1ZUFNYTVmcA?oc=5"
+          "name": "LaPresse",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT3FxWHRUdF9TWmlwUkpSUVNHR3hBTVFwa2lsbjRCdzhxVExzelQ2bGhyZEp4RVN0cUtQdG5CcEw3RXpUWjViRk1rekNrYVY3b3VpUEI1cnhZZk9IZ3VldFVxRlBuTW9kbW1KckdoX3FSTlM5TUFsRUduZjcyTV9aRDAxRVhCYWU0YTlSOFlWUTVVTTBIeU9KNzB5aWRMVHJCWkRuNUdVTjRUWHBVaDR0b0luWHVkTS14RlNCNExoOA?oc=5"
         }
       ],
-      "query": "emorragia cerebrale"
+      "query": "tumore"
     },
     {
-      "id": "4245be457e33",
-      "title": "Francesco Vairano operato d’urgenza a Napoli: come sta il doppiatore di Piton e Gollum - CinemaSerieTV.it",
-      "published": "2026-12-27T18:24:50+00:00",
-      "summary": "Francesco Vairano operato d’urgenza a Napoli: come sta il doppiatore di Piton e Gollum&nbsp;&nbsp;CinemaSerieTV.it",
+      "id": "694f38473e7d",
+      "title": "Tumore della cervice uterina, al Civile il riconoscimento europeo - Giornale di Brescia",
+      "published": "2026-12-28T14:41:29+00:00",
+      "summary": "Tumore della cervice uterina, al Civile il riconoscimento europeo&nbsp;&nbsp;Giornale di Brescia",
       "sources": [
         {
-          "name": "CinemaSerieTV.it",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcGdOcGhPczZITGJaZnk5U2JkTXdzN3hxa3VrRGR5d0p2bzVnUHdtNWw4V2JNNVdJZ21LLXpTTS1iM0hOaTRpN2RaYkloZi1hc1J3Y0ptTlBUT2k5NVBBWngweWZ4N3JPRWZoVE5GSDBzcFpxeTZRRm84aEQwYnA5WFZ3NXRDb0wzQU5UcThtNW1CaGszaU8ySlFsbXBfVGw5Ni1ERXQxY3F4azVQX3lHRzRJVzB6T0VCbDN2d1JR?oc=5"
+          "name": "Giornale di Brescia",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdUlJbTA1S0tHMWozcHNZdFZOR1ZQcVE1YkNwZjlwMWw5OHFadnZzY2JVWjd5N2xoOU9fckpKeW9SODI2YzBUQXQ1dDRHV05ieDNva2Q0SG1uODl3dGw4eVJYdHVWM3V1VFktd2dEdzJOeHhIeEpILUw3UEFYMkFaWVpUVFY3czZzZ1ZrTTlLWllCVEphcUdXYzBkWHJOSXNIZm1YdnhVbEd2LUp0a0NxdkNRUQ?oc=5"
         }
       ],
-      "query": "emorragia cerebrale"
+      "query": "tumore"
     },
     {
-      "id": "1528f0bab4f4",
-      "title": "Napoli: Francesco Vairano, voce italiana di Severus Piton e Gollum ricoverato per un'emorragia cerebrale - La Bussola TV",
-      "published": "2026-12-27T18:06:07+00:00",
-      "summary": "Napoli: Francesco Vairano, voce italiana di Severus Piton e Gollum ricoverato per un'emorragia cerebrale&nbsp;&nbsp;La Bussola TV",
+      "id": "9793f81ffbab",
+      "title": "Tumore del pancreas, epatite B, interfacce cervello-computer: le scoperte del 2026 secondo Science - Fondazione Umberto Veronesi",
+      "published": "2026-12-28T14:41:08+00:00",
+      "summary": "Tumore del pancreas, epatite B, interfacce cervello-computer: le scoperte del 2026 secondo Science&nbsp;&nbsp;Fondazione Umberto Veronesi",
       "sources": [
         {
-          "name": "La Bussola TV",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWnBXVUl0WmlUdkpybHBaakhmR211YXNPLVdHUDFlQUxxb2xYVW41RHEwQi11azdPcTJ1RHJtMjBPOXhjZ1VpTEVJbEYycnFrMk5pQ2xqdzE5cEVONldtWWNvTEd3OWhPTzYycENKcUlUSTdsRDY3cTl5aGRpSkJBNW5UQzFWaEJtWHJuck43c2o1MnlsbTVsQ0Z4ZGl2aHNSVkgwSEowNmVwMlgtalg4S3p4dTZpYnUza2hPNXVLb1JTMURtLWR6TU1kMnJjLUVuQkNNbS1UU2NLQQ?oc=5"
+          "name": "Fondazione Umberto Veronesi",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNU3lJWXp0OVRGbTYwRFJCRmVEcUo2ckZXbFdpcW15Zk90c1JzTGdLRWtKY1NKMTloMFRwTFR0MkVCbUdxVVY2Q1gwNDdZYjlqbnRhSU9lVmVYRENBZTNuaG5mbUpaWTlIZDJsUkZPVFF4bmpSc1drenZuREo1QnRwZHluTVVGX1FYUHFhUG1BclVhSjhiQzk5bmtKWENVODRzU2hTWDlPYmg3M3RKZFFnMV9BMlRMQkNSTmZ0N2dmQ04tUUVFeG9qckRobE9TVTUxXzN6MDZPU2k2dXhMdGh1Q21R?oc=5"
         }
       ],
-      "query": "emorragia cerebrale"
+      "query": "tumore"
     },
     {
-      "id": "d1ea3a1ea1b8",
-      "title": "Il 2026 si chiude come l'anno più mortale sotto custodia dell'ICE: 33 morti, tra cui diversi cubani - CiberCuba",
-      "published": "2026-12-27T14:28:08+00:00",
-      "summary": "Il 2026 si chiude come l'anno più mortale sotto custodia dell'ICE: 33 morti, tra cui diversi cubani&nbsp;&nbsp;CiberCuba",
+      "id": "1397f448bdb2",
+      "title": "Tumore in gola grande come una pallina da golf: Arnold operato al Sant’Orsola col robot Da Vinci - la Repubblica",
+      "published": "2026-12-28T14:03:30+00:00",
+      "summary": "Tumore in gola grande come una pallina da golf: Arnold operato al Sant’Orsola col robot Da Vinci&nbsp;&nbsp;la Repubblica",
       "sources": [
         {
-          "name": "CiberCuba",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSUxsWXlPdnRLWE1jaGxOYzRSejVhYVNVY1htUnBlMVZVQ2lVWS1vVXFHeEZpZTRmSHE5Mzh0YWo3V1haTlNlUXR3RFRmR19LVE9wX2RHZmc2Ui1PcGpQcndfT05VdEt4T1JhT1lobE9uUkhyTkpOSEc5d2JtVDVHczVaV2xQa0JvUFdwcHVoc2MtUDBQM3B0THJWTEF6Z3NXWERtNlZmTkp5WXRJZVY1NF9fWi1oV280UTdF?oc=5"
+          "name": "la Repubblica",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ0ludkU5Mmw2NDdJS2piNGJ2dGFWZGVUbEc5MjBpcU9EMHo5SVlibk5wZlRYTElpMzdzZjlOMXBZZDBxVEVSREs2ZFJ0Z1dEd3NUZkdEOVJhLUJ4ZmFUcDh0d1RUZFBSdEFhbms1N1JSamxJejBwdmpBYUFaallXWUxScElGVlB3eExrZ2JCdVg4NlR3aWRKdElYTmpfcVZCY3VrbENPZDhaTmppN2JTZ1hLeXM?oc=5"
         }
       ],
-      "query": "emorragia intracerebrale"
+      "query": "tumore"
     },
     {
-      "id": "54c86c4c6288",
-      "title": "Fondi e Terracina, risarcimenti non pagati dalla Asl: in gioco 675mila euro - Gazzettino del Golfo",
-      "published": "2026-12-26T16:23:00+00:00",
-      "summary": "Fondi e Terracina, risarcimenti non pagati dalla Asl: in gioco 675mila euro&nbsp;&nbsp;Gazzettino del Golfo",
+      "id": "8c38549fdbd6",
+      "title": "Tumore al polmone, un paziente su 8 non ha mai fumato: quali sono gli altri fattori di rischio - La Gazzetta dello Sport",
+      "published": "2026-12-28T13:38:37+00:00",
+      "summary": "Tumore al polmone, un paziente su 8 non ha mai fumato: quali sono gli altri fattori di rischio&nbsp;&nbsp;La Gazzetta dello Sport",
       "sources": [
         {
-          "name": "Gazzettino del Golfo",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZFpsNVFTUVYwaUNOaUZGbmMwMnRYeUZ2MWV1QU53NUNiR0paalBicWh1d2g0Mmw0S0hpdnlJYXh4X1lpRk9TSnZnVE1zTUtfbEI5NWZWVHIyNFBQWms0aEdsQWRxS1JoVWNXTExNU1hXSHllSEE1U2lFTzdRWjJ5elBzLXFIdlNpVmhzU0JIU1lFNmFDMHp2V3FIbXpQNEU3emk3ek1HbkJueEh4?oc=5"
+          "name": "La Gazzetta dello Sport",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV3Jhb0Z3VFZWNHlsUXlRWTBGaFV5R0lRZGx2VVg1YktSY3NmLTZ0dWRqdkt6bG0ydmd6aW5oZzhLVkhjM3RFYXhnT0NqYnI1X0ttc19sTVBIQ2RWSUFGTDVhVXJabGJicVUyV1ZLOXNjeXhZallJSkxuU3FxeFJPektKNmtJNXlWWVZqSkdHRTdLbXN1ejAxWWo5YXI2a1haaU04ZDVLM01BRHVlalBrblZUTUtGYmVzT3FsV0Zxb0p0eUlWcFd2R0hZMkVVR2RWYXZWamxVN0ZpcGs0UW9kcDN5YnU4UdIBvAFBVV95cUxQQ3BHdy1YTGF6VmcxdGxCUVMydTAzU0JoVlZRZ0VRTUxGaE9abGpPVGd4ZHYwVkNWUmJ2anhNRURGdkNTOWFiRWVDdkIwQTFWdEpGQzRhUElBSEM5UElma25FYVRZRkhCLUFNQ3ppWmZkakFDRUh5TksyLUU1bkJYR2h4bVBaQmw5dWF1RWJaaTJ5UEFObVQtZlVDMEdobjBxZ3NoUzRmSm14TFpBNkRzeEJhNWpEOGRCVUR1Sw?oc=5"
         }
       ],
-      "query": "endocardite"
+      "query": "tumore"
     },
     {
-      "id": "7c4de60b9e1c",
-      "title": "Silvia Bonolis festeggia 24 anni con tutta la famiglia allargata - Il Fatto Quotidiano",
-      "published": "2026-12-25T10:25:03+00:00",
-      "summary": "Silvia Bonolis festeggia 24 anni con tutta la famiglia allargata&nbsp;&nbsp;Il Fatto Quotidiano",
+      "id": "07c15b709971",
+      "title": "Via il tumore, salvo l’intestino trapiantato. L’intervento senza precedenti al Sant’Orsola - BolognaToday",
+      "published": "2026-12-28T12:51:05+00:00",
+      "summary": "Via il tumore, salvo l’intestino trapiantato. L’intervento senza precedenti al Sant’Orsola&nbsp;&nbsp;BolognaToday",
       "sources": [
         {
-          "name": "Il Fatto Quotidiano",
-          "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOV29XMnRZdmxzMUxoMjN4aVNZbWNoRC1oVHN0MkhnU3pOZFZfZzZQM1h0UVR0eW01QkpRa0w2NnBLV3ltSGRrSDdKcHlSUnN0a2M3SklhbzJGSVhkX2RkSzdvZEVKV3IxU1B6eGM4dFBIdUFORDlrSWVFRHBoUi1hU2VMZEZGNmpJZDNVTXFnM0FBcUF4MWE0V2xqMTB6b09GaEt0ZHl3eTNHYy1uT2xOZzlfZG9adDZVYWxEdzBTb1B0UkEwejk2VlM0TFl3TVhTN3BXeDJxVTFNREJqOGpSWE9IZjY1Z2xUbXNpcXhsYzdRYnFlMldBUWJIOG0zMEJxVmJkQUVjNlBLSHFkMGdtODVONHdLRGtmLUZaemlZRDVyXzhZN0M3M1ptbDJmNHNtc0xDOURXWUFzMXI0M0dXcldkYkdvREVWckE3cXQzUy1HMDgxc2lWSV9YSVMtWnc?oc=5"
+          "name": "BolognaToday",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcGQzTldCSmhqUXJBT1N1bmIweDBsTWU0MDlkOE9yU20xbFdBTkFpbzJubDktNngzNkF0dlNjR1JvXzNOMlY2NzIzMW41MkstWjd4aEVBaFZwcWJWRXNfS1JiZ1lWeVdraGI4WU8tUUFhNHJSQlpIT0JIZS1IQnIzdWVybmhZQQ?oc=5"
         }
       ],
-      "query": "endocardite"
+      "query": "tumore"
     },
     {
-      "id": "70ea41268cfc",
-      "title": "Silvia Bonolis festeggia 24 anni con tutta la famiglia allargata - Il Fatto Quotidiano",
-      "published": "2026-12-25T10:25:03+00:00",
-      "summary": "Silvia Bonolis festeggia 24 anni con tutta la famiglia allargata&nbsp;&nbsp;Il Fatto Quotidiano",
+      "id": "0ae1907a8e45",
+      "title": "Un tumore di oltre 5 centimetri in gola. Salvato al Sant’Orsola con un intervento robotico d’urgenza - Policlinico SantOrsola",
+      "published": "2026-12-28T12:49:41+00:00",
+      "summary": "Un tumore di oltre 5 centimetri in gola. Salvato al Sant’Orsola con un intervento robotico d’urgenza&nbsp;&nbsp;Policlinico SantOrsola",
       "sources": [
         {
-          "name": "Il Fatto Quotidiano",
-          "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPY2kxSktwVFpBMFBDMmxZMEQ0Tk5LbnozOXp0Wnl4NVRKLUF5dEJFQnhFZzU4SWVzd2d5U0tZZXNMSEpsSmprTkJObGZtUHJZSlM1LVlveVVNQUFaakN0RU45SllyZG9WM29Vc2RrRV9lUk1xQmZkdmFZTlV5U2doXzJtV0dpWmdpV3JQSFA3cU5HeVRkNEhrT2VpUVRmUVdWNkN1cXI2T0JmdkNpX1JRcTRwT1RkTWEzY3Z0azBSdnFJVzZCUWgyX09CNXZtOGZFQklFakx6d3VZRmFGTUNtUmxEOUZGZUR1QWJRNTdaM3JwWWtZN05QbGw1Zk1NSWZWVTBtT3EzNlMybDR0STJiczZoOUZDM29DOFdqTE96N2Y0Q09mQ1lBbDUyU251VTRmYlE4dUxwSTY1UXJjZEJVWUhOeUdONlNoQ2VEQXFfNXJVazJmUDg5Wl9USUNaSW8?oc=5"
+          "name": "Policlinico SantOrsola",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYm9qOEZKSl9IcXBTN2Z0RENoQkxKbnVXY1ZXRDJXdzVZcWh2YlZuMVFuY2M5bnBzNy12aXBrN1h3cE5oRm96cEtGUnBtTldJMmpBTmVzSkNpYkltRWJZT05ZYjdKUF9uZ0g0bjlEc0hBMEhMdGRnRzh2WC0xcTN3cWJaUkxhU2UzNlZQZzd4TnUzcXJrdXNJeXdDaDJhVHF0Q2ttWU4tVF9hd2JMTjNpLVozRWpOTTNjUjQzZnpDRHlUcEVELS1YVW9SeExJTzJ3aV9heWVaTQ?oc=5"
         }
       ],
-      "query": "endocardite"
+      "query": "tumore"
     },
     {
-      "id": "576208a099f2",
-      "title": "Silvia Bonolis festeggia 24 anni con tutta la famiglia allargata - Il Fatto Quotidiano",
-      "published": "2026-12-25T10:25:03+00:00",
-      "summary": "Silvia Bonolis festeggia 24 anni con tutta la famiglia allargata&nbsp;&nbsp;Il Fatto Quotidiano",
+      "id": "b9e3f173032d",
+      "title": "Un tumore di oltre 5 centimetri in gola, salvato con un intervento robotico d'urgenza: il video - Il Resto del Carlino",
+      "published": "2026-12-28T12:01:04+00:00",
+      "summary": "Un tumore di oltre 5 centimetri in gola, salvato con un intervento robotico d'urgenza: il video&nbsp;&nbsp;Il Resto del Carlino",
       "sources": [
         {
-          "name": "Il Fatto Quotidiano",
-          "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPS1hKVnhLRkljaVRFdDNJU0FUeDljVjlzeWxtaTVOZWpTRzZCOGRnaXh2U0FoY3NySjktdG91S19VMFFpcGdxVzlKSVl4d0JjcEJ3Y1E4cTNSQXlidm1vXzhFZHVFNjBaMkhvcldCdHNhMkVSV29uWndYakJjbEt3R21CSlNqRWFFMEZ0NkF2Qk4zLWlLN1pjc0RJZ3BXa0xqSUplbW5hTG1ienhrZEhWUWUtSEtKVWVkbjI3T0VqeGpTWWNRVUMtUXZFdmtkMWRXTzJZU2VXTzRZbVB5dnRLUGdVZkUySHJYVGh0bVVNSk9ROWU3ejJ4WXZqVTlJblpSWXlxSE81R19pRUN2Q2xlMmdPTEF3ZnlBNFBZMkdIaDdWNWN6VDVpVVZscGNaelFHTnltbDlxa1F6Mkk1T25IQnlIOUNJTENIOHNDa203ZTMyajE2UHpLZWhEM3Q?oc=5"
+          "name": "Il Resto del Carlino",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa1JlYk9aN1R4b1BQZmgzOG9ONDU5OUUyM0gyZi1uYUxPbWpBeTNSaE1yTUtDaTZSRWxEZ1FBTXhiLWhfYUFkT3Y4NTFiSEE3bTdVM1hxVmR0Qmh2ZEhiTDRNeFlOdTFYcWJzNERneHpNd2c4WW8wLU9QSi1GemFPMThKbmtUWlY3eHI2MFdDYVJwX1hGUTJtdF8zV1lrT2hIUUtXYU1qQjdyaEdKMFNQMG1MM1ZCY0Nkb1VEWTJ0NVNPNWVya3JPblFtdEc5dE41akdZMkJNOA?oc=5"
         }
       ],
-      "query": "endocardite"
+      "query": "tumore"
     },
     {
-      "id": "14778c48acf6",
-      "title": "Oms: 'Dall'epatite alla malaria, molti Paesi hanno eliminato le malattie' - ANSA",
-      "published": "2026-12-27T14:48:00+00:00",
-      "summary": "Oms: 'Dall'epatite alla malaria, molti Paesi hanno eliminato le malattie'&nbsp;&nbsp;ANSA",
-      "sources": [
-        {
-          "name": "ANSA",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPUEJMcF8yRW5kclBiS0Z6OUFMeU1oeDFPb2d4aTYtaVg0ZU9VS0JrVkF2MllhZk0yYWpEUjVQTHlYajZhQVA4Q1FJcXNXX1l2RVE5Ml93VG5vbThkUnRqc1BESDB6VVRRcVRnTlVaN096LTREdXcybWFNYk0wUVgwbzUwOWhIY1YtRWlHVy12dVI0c1RKRUVSZjB5emJobVBtdGVrOWdzeFhvZmxSNS03UlBzanFKUlRWTVBjQVRRcHB1eDRVZDA2Q3ZQUjRfODc2dzV5YVhuWWExMi16NUpzcVRmX0xVeDZLV3NaYlRhaFJfZ3pONDlWVExNOXVJeTZudGx4bEdIRTMwQdIBjwJBVV95cUxQWGRaREtfSWJRMkpxMnhlZHU3MHdSWUMyLTM4ckNxNUlrVW1BOE4xd2ludmUtdVNqUXFyOTA3Yy1KVEJZZG1oWE1oN202NGpRRkRVVVFUQzlOeEUwUmpxUFFMTy1HQVBqSDd2MmtVRWo5ajFqeXFBUnNvYmVmdG9vRXBpTG9FNFkyUEpZZmdsTmNEQ0M0MEYtYWZodW9Qc1d1djdSejFsR3FOTHhyV2lRajZNbTNScUR3dkxPbDlPWVdPZWtGQmhmaGUxMGgxZkc4RFRMV0FfcHVha0JBSlByMXZZb25GQkhoc3dKX2xhUlhLMWh0elVmdkxZeUFEU0VtR0MwdUFZQ2JNUnl6dF9v?oc=5"
-        }
-      ],
-      "query": "epatite A"
-    },
-    {
-      "id": "f7c37a894b44",
-      "title": "Dopo Natale, quando la solitudine ritorna: come proteggere la salute psicologica e ritrovare le relazioni - Mondosanità",
-      "published": "2026-12-26T09:46:00+00:00",
-      "summary": "Dopo Natale, quando la solitudine ritorna: come proteggere la salute psicologica e ritrovare le relazioni&nbsp;&nbsp;Mondosanità",
+      "id": "92f21c988ce1",
+      "title": "Clostridioides difficile, dopo i farmaci a base di batteri quali disturbi vengono segnalati? - Mondosanità",
+      "published": "2026-12-28T17:03:00+00:00",
+      "summary": "Clostridioides difficile, dopo i farmaci a base di batteri quali disturbi vengono segnalati?&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
           "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOS296OElNRDlnaE5rbGR0WVZhY1Y2dXlnWWh4bDRWS1p2VV9HRDk4Uk1UVEZURTBkV0dtT0NraExSNzB0YmNNOFVjQ3EtZWpYY0o4NlR5UFktWTVYNTdhdnl2TV8yb3BVVkNxWVVYbHQyNW1PZUVnUGJLTnJ5bXkycTZCMkotTmVub283aEtveWxKdzM1MGZsbUk2ZWVXeDhGOHFDU0VHZ0wwNlR1VDdRbnhRVkZzVWo0N2x0cTdtY3FoQko2ZUlMdktQSFplM0ZFWVRmTHV5RHNHdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOY2k1cGVkeElaSWIwam5UN003aGNEakxVWWw4U201LW50dU9TY01TdmhIeEpNaUhrT1luU1FReHc1X0lqeFVBeFktLVBNcUxqZUdpeXBBekUtQUg5U2FjejZ0TDZtWFpRS2FtalF2dm1jWk5ETHVEbXBoTjQzTXBnSnUyR0I1aWNJemFNVE53TmNvQlk2ZzhIdmx4R1hqTWNoYUVDSXo1ajM5N2tQalhpLWQtU2pFcFZaMjZWYjFqbFVwTV9KS2xGaDhpRlNnRGdFTkFMcnBVNDdMVnhrWEN6T0dMaVY?oc=5"
         }
       ],
-      "query": "epatite A"
+      "query": "tumori del sangue"
     },
     {
-      "id": "aca57f661c2c",
-      "title": "Buone feste a tavola: le regole di Ats Brianza per mangiare pesce in sicurezza - Il Cittadino di Monza e Brianza",
-      "published": "2026-12-24T11:00:00+00:00",
-      "summary": "Buone feste a tavola: le regole di Ats Brianza per mangiare pesce in sicurezza&nbsp;&nbsp;Il Cittadino di Monza e Brianza",
+      "id": "ab6a767f8281",
+      "title": "Veterani di Broadway correranno una mezza maratona in memoria di Bret Hanna-Shuford per la ricerca sui tumori del sangue - BroadwayWorld",
+      "published": "2026-12-28T14:59:10+00:00",
+      "summary": "Veterani di Broadway correranno una mezza maratona in memoria di Bret Hanna-Shuford per la ricerca sui tumori del sangue&nbsp;&nbsp;BroadwayWorld",
       "sources": [
         {
-          "name": "Il Cittadino di Monza e Brianza",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVFQ3ODhoMS1nOXoxZF9sUWk5alFXd19BQzZjbzBiLTljdHhnc0NhQnVWNllDSEU2UGRpWGZuN0I2M1otLTVXRmFyYm9LSkRUekV2aUVOb3pfcVkwdFU0VEQtdldqWkVhZ0xYbmY1TjZ0R1huREtoSmFfdlROT0F0dmV3YzFsbGNnMEdzQUM0UVVNT19zUHozdmIzTkstMW1KRUZoRi1TMzNxeS1LZTBhNExBVkU1Zmw0ZnB6WA?oc=5"
+          "name": "BroadwayWorld",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLVNkTFFDS3RGZVQ2a2JaRGJHSDlTYTJWMDlham1sbkk4cW5QQVVUQzctRUhSMEJqc3lkUUx2bGtzMHNVclFTOUtUSWFTRmxqNzJkZEYxU3MxeWRsUkxnSktQYUZPR3FnRG1ldlFVNWdtakoxZHlCakxtWW9hQldYRkdobXY4RllNT3lfanNJT0dleVFEczZkM2NMbUpWTERxeVdpWkVHRFJPeFJadDlGT252VjcxeVJ1YzFjdEIzOWtOME9hWWVfbmlVd0xLR0RrbjlHTlFxVm1vTnZCQ21taHRNRWY?oc=5"
         }
       ],
-      "query": "epatite A"
+      "query": "tumori del sangue"
     },
     {
-      "id": "3f857292d347",
-      "title": "Top 10 delle isole più belle del mondo nel 2026 - Pixidia",
-      "published": "2026-12-24T08:00:00+00:00",
-      "summary": "Top 10 delle isole più belle del mondo nel 2026&nbsp;&nbsp;Pixidia",
+      "id": "4f6dc94b2641",
+      "title": "Dalla Bassa 14mila euro al Grade: il sostegno del Team Volontari Master Day - Reggionline",
+      "published": "2026-12-25T09:50:48+00:00",
+      "summary": "Dalla Bassa 14mila euro al Grade: il sostegno del Team Volontari Master Day&nbsp;&nbsp;Reggionline",
       "sources": [
         {
-          "name": "Pixidia",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50TkJsc3dDcG9KX1owSEluMUhlRjJzQldsb2Z6MnRRVzFwUVJGVm53ekhoYTlJU3NuMEZDSEZNXzRfOTktRTdrdFkwNFd6eTVvemJydGZ5OTEzVDc5YlV2SE1fZ0JwdGVW?oc=5"
+          "name": "Reggionline",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CcnBsbFE0NThDLTlnM2JZYjF3dWhIczdOZzE4Y2RhMWZFUkZPejc5YWNWMC1wZEctT2F0LWxJLWNhVDRyeTIxeWRKZDU5SUk?oc=5"
         }
       ],
-      "query": "epatite A"
+      "query": "tumori del sangue"
     },
     {
-      "id": "791e1ec354dd",
-      "title": "Le autorità di Basilea, in Svizzera, hanno messo in quarantena 73 persone dopo che sono entrate in contatto con persone malate di morbillo - Informat.ro",
-      "published": "2026-12-23T09:45:50+00:00",
-      "summary": "Le autorità di Basilea, in Svizzera, hanno messo in quarantena 73 persone dopo che sono entrate in contatto con persone malate di morbillo&nbsp;&nbsp;Informat.ro",
+      "id": "d221680ae2e6",
+      "title": "In un libro i quindici anni dell’Irccs, nato dalla ferita di Casale Monferrato - La Stampa",
+      "published": "2026-12-23T17:41:00+00:00",
+      "summary": "In un libro i quindici anni dell’Irccs, nato dalla ferita di Casale Monferrato&nbsp;&nbsp;La Stampa",
       "sources": [
         {
-          "name": "Informat.ro",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNkVTNjdHaWlSOFlHNEFBNXcyZmpuaXNzVHdtNjRoUlhHMUFYOWd5SExERHlIcG44c29qeUpIQVJWMHRILVByWVNQMnNjR3BGVXcwRWN0Rm8yRTRjbnNaVEVMVHBvMVNQekZsRUZQYU5TS3V0bkxqbG9iRlUzVC0wOU54UWcyNmk4Qno5anRZWEZrQURzZ2NVR0o4cHlYVVhzbnVsY1dXdE83WnVuR0E?oc=5"
+          "name": "La Stampa",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSTJPTWFWMG9pTEFFRG9GME1XTnZSb18tQkdZV3MxMVpHZUJ1MTVaV2M4WWRCd3QyN0tUcWJmaFhYb2ZPSnBOT3pIX2pQNXktZ19qZmhxaFBPNExiVW9GYkhBU0x5TklndlRlLV9iZURYQmlFeGJlQTVZWTVwNnNLQ3F3Nnp0aEJGTExmZHE5UVNrYUFCc0xYS1VqTS1hUUN4RWJEeGlxU09DVHhSWnlUaQ?oc=5"
         }
       ],
-      "query": "epatite A"
+      "query": "tumori del sangue"
     },
     {
-      "id": "fb661c035ae8",
-      "title": "Come lavare bene le mani - Non Sprecare",
-      "published": "2026-12-22T16:00:24+00:00",
-      "summary": "Come lavare bene le mani&nbsp;&nbsp;Non Sprecare",
+      "id": "b606b624a7b7",
+      "title": "Franco Locatelli: “Una bambina torna a camminare dopo la terapia, che sorpresa queste Car-T” - la Repubblica",
+      "published": "2026-12-23T00:00:00+00:00",
+      "summary": "Franco Locatelli: “Una bambina torna a camminare dopo la terapia, che sorpresa queste Car-T”&nbsp;&nbsp;la Repubblica",
       "sources": [
         {
-          "name": "Non Sprecare",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSGtwOGJWOEFOX2o2WUQzMHByRDlNeU5lbmN5SmFPVmh5c0RVclJVOEJJYktTdW1qeE5ENkdpN3ZBejMtai0xdGZ6aG5jbUx4S0hObkxmTGtnRC0zMnQza0lFU1NNNExaUVgzQ1h5ZmRjcEVaX2xGc0FYd083bVJINC13eVVycFlRZHc?oc=5"
+          "name": "la Repubblica",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSklPcnpKWG1SXzQ4Tm1zQW9BMHJpalRJZkFsaHNoNWplNWltSEs2YjZrYzZ4SHNCbjdOY3JNbzNfbGpVZDZDUXZLMU9LcFhzR3VDekJYZFhqRXRvcHV4cFBjSjMycVpMc0l5SXVUakQ3MVRoUXFmV21kek9LTmpPaGg1TS1iOXNNZ2cycHN2anZZMWlEUkJ1bU9FNjNwWVV5Z1huYkpXQjhVcUVoU0xTeHpsMzE1X0lJMlVCS0VOQQ?oc=5"
         }
       ],
-      "query": "epatite A"
+      "query": "tumori del sangue"
     },
     {
-      "id": "0948e6361918",
-      "title": "Pesce in tavola per le feste: i 10 consigli di Ats per scegliere freschezza e qualità - LeccoToday",
-      "published": "2026-12-22T07:45:37+00:00",
-      "summary": "Pesce in tavola per le feste: i 10 consigli di Ats per scegliere freschezza e qualità&nbsp;&nbsp;LeccoToday",
+      "id": "75b07adbbf4a",
+      "title": "Linfoma diffuso a grandi cellule B . “Efficace terapia con mix di farmaci” - clicMedicina",
+      "published": "2026-12-22T23:01:09+00:00",
+      "summary": "Linfoma diffuso a grandi cellule B . “Efficace terapia con mix di farmaci”&nbsp;&nbsp;clicMedicina",
       "sources": [
         {
-          "name": "LeccoToday",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbzVIdkdCMmtVODV0Q3Q5ZTVQUVJMajNENHBtbVFldFpaZ1ZqeHM2N1ZQYzlxU015ZjV6WElMY3RvdmhrcVdBTTZSWEd4ZnRQU0EweWpYMUJnNlBYLVlmaWZYcXUxU2tsS2hOdXNaanEyT21rYW5XWEtCMElYa3pPMTRmM1doWFBJRVk5bHc0NnQ4Q0JFa3JN?oc=5"
+          "name": "clicMedicina",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQXgtYjRmS041c0xUd2drUkRsaEkxdVQ2cDJhTWpIU2daSFYtMnBCaEkxdFpSdEtpRFZ0T0F6ZmRSZG4teGhwVklZSXFYU3kzVkFJRVBTM2dfQWVxVVdnOE44cGNoNjZJeW9zNmFMMzdjRmlrNVN0UkhmUlQydDV4amd0SVBoRVlxb1VNNHMzbk9XU2t3WkV2Nzlrbm8?oc=5"
         }
       ],
-      "query": "epatite A"
+      "query": "tumori del sangue"
     },
     {
-      "id": "256d1f8e3794",
-      "title": "Le 10 scoperte scientifiche più importanti del 2026 - Sky TG24",
-      "published": "2026-12-28T05:56:24+00:00",
-      "summary": "Le 10 scoperte scientifiche più importanti del 2026&nbsp;&nbsp;Sky TG24",
+      "id": "b1a768f8eb2f",
+      "title": "Tumori del sangue, così le cellule malate ingannano il sistema immunitario - Libero Quotidiano",
+      "published": "2026-12-22T12:34:00+00:00",
+      "summary": "Tumori del sangue, così le cellule malate ingannano il sistema immunitario&nbsp;&nbsp;Libero Quotidiano",
       "sources": [
         {
-          "name": "Sky TG24",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUnZObnUxUVcwUHgzbnFrRHJxRTlMS3BTREFkZzN5UWRDamVxNWdXV1VvQkJ0TDhZYTh2YjlJeFpFNnU2NEpaa3NRaWItXzZmYllnRzFQR0otUDdfcE03SmdSRm9mVXFxNzViUTNCeUh0eU0tZlVGSkM5ZEpOVGI4TjNaQWxRX3M?oc=5"
+          "name": "Libero Quotidiano",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVV4em1OTDdNRElobFNXUHNMUVpvR3JtcWlKMGlwRE00SHNydFFkRnVpamdZN0tjWF9aZzNHdWhRV2tkOWNSanRjTFpoQTM2dy1YQS1mT0xNQ2xBajdyLUozeDRpTjdOc2g2dF9zY1hrc1gzSkNqTTNDMmtlbXZYS1gwYmppSWtaTTZGb05NY1B2aVRnenF3bU1jUjRuRk9ESzdtQ2thYnBvVVZScXdING16QU9LTVV6OHc?oc=5"
         }
       ],
-      "query": "epatite B"
+      "query": "tumori del sangue"
+    },
+    {
+      "id": "b6ef70487957",
+      "title": "Le azioni Gilead guadagnano terreno dopo l'approvazione da parte della Food and Drug Administration della terapia CAR-T per i tumori del sangue - MarketScreener Italia",
+      "published": "2026-12-22T12:14:14+00:00",
+      "summary": "Le azioni Gilead guadagnano terreno dopo l'approvazione da parte della Food and Drug Administration della terapia CAR-T per i tumori del sangue&nbsp;&nbsp;MarketScreener Italia",
+      "sources": [
+        {
+          "name": "MarketScreener Italia",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZlctUW9mSk15SXlrWnpHV2ZGMXRoSV9nUklsNlhBSGw0NHRDTVlVZjNMWFdSZjYxQUt1dGowcEtHc3lLdEdFMUloaWRSRHZ2OFNCQ1dJRU5XU3FBd3VmakNjQWFSRk04LWQzUENSVWNVNmxYUF9rdi0yc0dMN2Z3eUdTRlJQTnRUR2lBX1VkNVJueGFtVW4xUzhJMGZnYXgzT2dFSFpSdV9QdHR1NUVEcWo2VFFYTnJPazNwdHRLQVRaSDlGaUJCdDEteWJkZE1WcnpoemU1ZkJSd05PUDVtcDZWaVJSOHhtUXVZ?oc=5"
+        }
+      ],
+      "query": "tumori del sangue"
+    },
+    {
+      "id": "135242acb56f",
+      "title": "Tumori del sangue: storie di rinascita grazie alla terapia CAR T - Corriere della Sera",
+      "published": "2026-12-22T06:38:44+00:00",
+      "summary": "Tumori del sangue: storie di rinascita grazie alla terapia CAR T&nbsp;&nbsp;Corriere della Sera",
+      "sources": [
+        {
+          "name": "Corriere della Sera",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMTNMYTdNeUNyenBBVnQ5d29obU9tNHA5Zk8wWWhibE9vSWVpWk5XcGh1MnJMSk1KUE04R05zb2RaRWpNS0JUZTZxYkppUUtYM1lfRmg1SkxSSHZMMUFLaERQbURsZ1N2TTdNdnhKT2o3YnJtLVZpSlhDMEFrbTZhRGdjcjZ2bWxYc2xFWnNFbkpnb2ZCb2pzYThMR0ZfOERfY2oxV2xEcl8zQ28tXy1fWlVMZWQ?oc=5"
+        }
+      ],
+      "query": "tumori del sangue"
+    },
+    {
+      "id": "6e0f02dad8c9",
+      "title": "Il batterio che causa l’ulcera: Barry Marshall bevve una provetta per dimostrarlo - Microbiologia Italia",
+      "published": "2026-12-28T06:10:03+00:00",
+      "summary": "Il batterio che causa l’ulcera: Barry Marshall bevve una provetta per dimostrarlo&nbsp;&nbsp;Microbiologia Italia",
+      "sources": [
+        {
+          "name": "Microbiologia Italia",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTlhYjRlcWFXcFZnaXBSMWpVTmJFNi1mdWhtcUthS0QyTUs0UXFKSXVBc0phSXFnZUJvNEd1cE5DVVRmZmd1eWdrYTFteE4yTXAwYVBYZm51bVBmYkhsZUJmUVY4VjZFenItemZHcHR3WlZWNldTMGxfS1Q4aW14d1dhWG5wY3BDNUZuTmNVd2UtRW1Jd0lVTjFBMmQ4bGVsX0ptTjByd0p6OG90TjY2VFFBLVR6RE1RWE9OUFc1V1BjVmktRHJZRQ?oc=5"
+        }
+      ],
+      "query": "ulcera peptica"
+    },
+    {
+      "id": "792d17b3b823",
+      "title": "Uno studente maschio, che ha sofferto di mal di stomaco per 3 settimane durante il periodo di studio per gli esami, ha sviluppato una perforazione dello stomaco. - Vietnam.vn",
+      "published": "2026-12-23T15:13:37+00:00",
+      "summary": "Uno studente maschio, che ha sofferto di mal di stomaco per 3 settimane durante il periodo di studio per gli esami, ha sviluppato una perforazione dello stomaco.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaWxjNzZUcnRGazAtNVg1eFBfZW9vdWxfMHVZYmxIVlJFVXNRRE56WHpTZmJrOHR4SU1aeW5JZEpjdFd3dlE4SEpOT3JLaFJRVE9LYWhnNG10MXcxa2Jlam5NWndENElaVUlTNE1tY3l0LVJ4VGM4cFZKelV3Zm5DNm9BeGxPQUZmZ2c?oc=5"
+        }
+      ],
+      "query": "ulcera peptica"
+    },
+    {
+      "id": "15438971736a",
+      "title": "Quanti vaccini sono previsti dal calendario vaccinale italiano e a quale età - Microbiologia Italia",
+      "published": "2026-12-28T18:00:00+00:00",
+      "summary": "Quanti vaccini sono previsti dal calendario vaccinale italiano e a quale età&nbsp;&nbsp;Microbiologia Italia",
+      "sources": [
+        {
+          "name": "Microbiologia Italia",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpcGxEdUFZOGtHOWFxOHVqUDFpQkgyMlAwMU56RnNjYmtmdlBGNTZhSVhyU1NIU0RsV3NKY25wLURSSE95QzJZeVMyTW5fdTJ5UGpETHlfWHJmVHU0aDlPQk0yRS1FTDZZR0lKWkNfald0aGpjb2xBY2VmQ1hRdw?oc=5"
+        }
+      ],
+      "query": "varicella"
+    },
+    {
+      "id": "9e106035da6b",
+      "title": "Herpes zoster, perché il fuoco di Sant’Antonio può avere conseguenze anche dopo la guarigione - Mondosanità",
+      "published": "2026-12-27T11:00:01+00:00",
+      "summary": "Herpes zoster, perché il fuoco di Sant’Antonio può avere conseguenze anche dopo la guarigione&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdVNCUjNYYnZwSFV6UTFBd1Z4NWJOOUMtV1B3b2JuaEY2Snl0N1pjbGVpYklRQzJaa3l3YVpORFFDeEdZMnFMNlFLRE1vbTJFU1lOR2FXZWNlLUVyc2lZdklMOTRSaUZnY0p2aVBfM0JzbFY2VUNabXlPQzZxMzVQTDkzd3huNDMyTjN6eDBpMXQzalNkVEVTZzFrWVltZjM2VHF4TTB4SHpiYzFsWHF1SkNzNTkwbHloWGdvMUN4VXVvbllPVWxfWUVhQ0dqb0VBUjA3eDdMODdvQ1U0ZjE5aGl6VEM?oc=5"
+        }
+      ],
+      "query": "varicella"
+    },
+    {
+      "id": "070886477c21",
+      "title": "Sembrava fuoco di Sant'Antonio, poi la febbre e gli ictus: la risposta era in due croste sulla schiena - Mondosanità",
+      "published": "2026-12-27T00:05:26+00:00",
+      "summary": "Sembrava fuoco di Sant'Antonio, poi la febbre e gli ictus: la risposta era in due croste sulla schiena&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYjJjejRrSnNjSzhLMEs0RXR0bXlGU2VLMVBqY09BaHZkOGNvdmM5SHlQUEM4b3I5amI5b0VIZnpocldWX2c4a0FoMWZJZ1lUZTZqdlVuVlVwSXJUQXE0LUpXcDJaVndrcHFQa0dqaWVTNnNPOUZvbU1BWDdDT2xmRjRXeFR6X3RySU85YXBWSTY0a0t5aUdQVVVmY29ibldRb1F2WkJPQUZZM09QeWFhYWxiT2NtYms1Q2s4a0U5eW1JQjBpWHYxQ0lUYUFNcVBIYUI1dHZFNFB3Y2dQZFg4VUJQVm52Zw?oc=5"
+        }
+      ],
+      "query": "varicella"
     },
     {
       "id": "bf2828fa28eb",
@@ -506,358 +571,215 @@
           "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa1N2S0NsQWZDOExMREtncnNlQk90bFplRXZRTkttWVAwLU5SM1htaEtWcnhZQmQ4ZnQyMktEcDNudlpXQU9uZ0JNbk9Jc3hoZjZsdXl2Ty1rdFF6eGFoeW5uaWJtQnMyYmktc2lhMC1iSmg4YmhURVNjdk5hMFlORXE2R3J5ZHFrQ0p1UkRXRnpsd2JTSGJLTHAyR1FaNTZGUTRRc3dfZGQ0NTdrSXpXaFhmbjlsNWJvQi16aUVycjY5Z3RzeEI1OGEzSG5hSUNNamJVOVRkQllRZkl1ZVd6bDYweTAzUFE?oc=5"
         }
       ],
-      "query": "epatite B"
+      "query": "varicella"
     },
     {
-      "id": "1b03fd24ddeb",
-      "title": "EPATITE C, 280MILA CASI NON DIAGNOSTICATI - 9Colonne",
-      "published": "2026-12-26T15:00:05+00:00",
-      "summary": "EPATITE C, 280MILA CASI NON DIAGNOSTICATI&nbsp;&nbsp;9Colonne",
+      "id": "a42530b32b29",
+      "title": "Calendario di vaccinazione e di immunizzazione passiva - Salute.gov.it",
+      "published": "2026-12-25T21:29:04+00:00",
+      "summary": "Calendario di vaccinazione e di immunizzazione passiva&nbsp;&nbsp;Salute.gov.it",
       "sources": [
         {
-          "name": "9Colonne",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zdEQ4RS1wMG11cXQ5YUEwcXJJUzNibkhIYW1HUUh4bjRhTlFTbzdFMmhPaGFiMFNkZGVnSndDdktoZEREcExTVGU3cDVIWnhjNEJJVE1FSjhZV0xlYllNS3dZaXFDWVctYlFyWktnSEdWX0liZUd1REtiQk5GRVE?oc=5"
+          "name": "Salute.gov.it",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObE12bDdWU1o4NG1aWWdVdjJCQUlGVlNYRHdlalJQcnhvd2lweEV5RmNHdllzUlVoREhLc1huTEQ4TWdKRzdEemdZTVBqRUFnV2FUc2E1MGt0bzdIUkpfU001MEhyOWhCLXdFbzNEYzhkNzFhNXp0a1FvOU1aR0haY1lDSkw4MExOcm5rMG5iWkJHem1zN2RTSE91YngwNEU4ZFQ3T3A0Z0xrdw?oc=5"
         }
       ],
-      "query": "epatite B"
+      "query": "varicella"
     },
     {
-      "id": "b54d49275c36",
-      "title": "A San Donà l’ambulatorio per le infezioni a trasmissione sessuale, senza impegnativa - Giornale Nord Est",
-      "published": "2026-12-26T01:51:35+00:00",
-      "summary": "A San Donà l’ambulatorio per le infezioni a trasmissione sessuale, senza impegnativa&nbsp;&nbsp;Giornale Nord Est",
+      "id": "106c97140ac7",
+      "title": "Vaccino MPRV in Calabria: protezione contro morbillo parotite rosolia e varicella - InfoOggi",
+      "published": "2026-12-24T09:09:00+00:00",
+      "summary": "Vaccino MPRV in Calabria: protezione contro morbillo parotite rosolia e varicella&nbsp;&nbsp;InfoOggi",
       "sources": [
         {
-          "name": "Giornale Nord Est",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeEpGLTN5SWg5R1pTZ09VVVUyVmEzTVYzeXJZeVVpdF84ZE9lTUpwSTNHZHhTZ2JPSUd6a3kwUzFXUnl2QXlHZ0U2UXpDS1pjMnZzNTJkSWdNVzgxQm1NTEFxalJNRFlLWGVYYUJ3M2pKNzhWeEFtTGNCeFg2eFc5T2lNR19EUlU4MVd4YzZ2cDQ1bDZUN1k5UHNndGdNRXYxWW5pNG1FX2Ntc3FZMEFvQUFESWU?oc=5"
+          "name": "InfoOggi",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTVgzeTc0T1RmTEpwbXM0cVVLbGMxN3Roa0ZpV2duNjVNU0k3VU1Zb3BtcThPRF9mcVhGbjdrdXhJemRCbUhhaFVlVk10LV9nZEtVOEwxbXBFQmV6OUV1QWxzMUprazdmLVZfZnJFX3RJeUtMY2JwNU1TWElJeC1jS0hnYkItWGNLenVZUkNDanY5eTl6OE1TMEFSdkZZZ1Z2RXZKVF8yUDE5RkZlQV9VcUVHZkZBYjVid01ITtIBwgFBVV95cUxNdkQ1SmIxUFozcEhlMm9TdlhqYlVOYmtGUzNqNWJvYkthTDZFRm9qREhSZGdXRU5Pdm1IeHNxbV9pSTl2RHZmN2t0MzJMUmdhS3kwWjdoUUhrS2JFczhYT3hwcnJDU0VCUjN6YzRUSUloaWQ1WUNFc015dWpTazlCM2FDNjdvQjBGRVBRNC0wcElCRG9DcndZZjNlZWxpTUg4ZVBneHUxX3ptVzlpYklJdkdHTlB4V0MtcXY0RHZGa2lPQQ?oc=5"
         }
       ],
-      "query": "epatite B"
+      "query": "varicella"
     },
     {
-      "id": "d5fd63adf70f",
-      "title": "Prevenzione del cancro attraverso lo stile di vita - Vietnam.vn",
-      "published": "2026-12-25T07:51:32+00:00",
-      "summary": "Prevenzione del cancro attraverso lo stile di vita&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RLS1OdTRDMl9uWDh1TzZpQ1BHTTNCUUp2LS1zYnhTSW9wa0V6elV6N3F4Rjg1N25wZ0txaDhhYTJmbmJlWUdPZXNPWmtBdXk2YU9UR2JtZEh0YWpSckxCTkRCOHNoYWJTSWc?oc=5"
-        }
-      ],
-      "query": "epatite B"
-    },
-    {
-      "id": "61899e9f3122",
-      "title": "Un antivirale già usato contro l’epatite B fa regredire l’ipertensione polmonare nei ratti - The Wom Healthy",
-      "published": "2026-12-24T12:53:27+00:00",
-      "summary": "Un antivirale già usato contro l’epatite B fa regredire l’ipertensione polmonare nei ratti&nbsp;&nbsp;The Wom Healthy",
-      "sources": [
-        {
-          "name": "The Wom Healthy",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2lPVHlncDc1UklzYWd6X280WGlNYzJsZnU2QTR0VjRTSkZMYi15VGRMZG8yLWZxQ3pEczYtVXNzOU1vV2plVXZFWkhQUUIyWWE1N2xSX3JtZVIxWGh4UjR6LXdDZ1pEcy1GUDdPTm54NmxRalMtZVR4ejRWdkNWeVJxT2FGWVdJcnUyUkRuUHg0MEdpS0w4VjF3XzFfYlVBTER1a2Y4bE8yX2pzS3I3eWptV09UbllJZ3ByRFY1T3ZHTjVk?oc=5"
-        }
-      ],
-      "query": "epatite B"
-    },
-    {
-      "id": "06ce54ff4dbb",
-      "title": "Tieni sotto controllo l'epatite B prima che sia troppo tardi. - Vietnam.vn",
-      "published": "2026-12-24T09:53:37+00:00",
-      "summary": "Tieni sotto controllo l'epatite B prima che sia troppo tardi.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44VFhFR1FUUVJFRFRJeExDemNmSWlJazJnWGxTWEkxUjlWWnBXQ05CMFdtLWU5T24yRk9Ga1JiWUpvdE4yTy1XbFdZWTBnQ0NicHcybjJRRVhENWpreEIyeU52SzR5WDA2ZXpvemdfSndsNGs?oc=5"
-        }
-      ],
-      "query": "epatite B"
-    },
-    {
-      "id": "1f63184706c0",
-      "title": "Le 10 scoperte scientifiche più interessanti del 2026 secondo Quotidiano Sanità - Quotidiano Sanità",
-      "published": "2026-12-23T11:41:44+00:00",
-      "summary": "Le 10 scoperte scientifiche più interessanti del 2026 secondo Quotidiano Sanità&nbsp;&nbsp;Quotidiano Sanità",
-      "sources": [
-        {
-          "name": "Quotidiano Sanità",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV3l4cm5odGJXUGYzVU41Y2d6QThaTF9Vem5iWEVQS3lBVUtzeC0wMjV4d0dRLWhnZGFpdXdKRG1YeWlHZnkxQmpZbENLQ3dId2Z6MDl1YzUzZGN3dVcyVFI4cGZHS0Q0WVhqQUYwbzZxOVpGT3JoeF9iVWNMakFEOGJybW5ZYmdSa19QTXpBWUoyRWZ2Q0Rfc1dkR21DX21xamVEemdTenJsMEk1SUQtRmFaWHU3OFJ1WlNOc2U1QjkySDhP?oc=5"
-        }
-      ],
-      "query": "epatite B"
-    },
-    {
-      "id": "53a129c7cfeb",
-      "title": "10 scoperte scientifiche rivoluzionarie nel 2026: dalla rivoluzione dell'IA in matematica alle terapie contro il cancro. - Vietnam.vn",
-      "published": "2026-12-24T01:54:48+00:00",
-      "summary": "10 scoperte scientifiche rivoluzionarie nel 2026: dalla rivoluzione dell'IA in matematica alle terapie contro il cancro.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ1FrQjNlQ1ZYRlJKTlRqdGxud1RHRk45NTlvMUJUSC1rYTc0TFNHeWJIbW9vOVJuSnZXT1ZNUVNsUk5wekRRMTVzZHRYbV9iT1FKTGlSRTRjb2luV1E2ZGMtcjFzM1BWSDBSRFZxd3BHTTlXakFXalp6MlB4UjM4aVM3RWxuWFRpX1hlbHRSZi1MWkRxYTJoN25BOXFUNE1PUmpFb2I4NlVHUS1Ddjh2WC1QWXU?oc=5"
-        }
-      ],
-      "query": "epatite B cronica"
-    },
-    {
-      "id": "12539492653f",
-      "title": "Capodanno 2027 a Castelsardo: Tommaso Paradiso e Gabry Ponte - https://web.sassaresemedio.it/",
-      "published": "2026-12-27T10:08:00+00:00",
-      "summary": "Capodanno 2027 a Castelsardo: Tommaso Paradiso e Gabry Ponte&nbsp;&nbsp;https://web.sassaresemedio.it/",
-      "sources": [
-        {
-          "name": "https://web.sassaresemedio.it/",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWUxPaE5SeHNMdXJqc3o0STBIVk50d1ZlMVFmY0NPVktYd2JGYXMtTjVhZ3Q3d2dSYmdmNW5XSjFiWGUweGp2Wjc3c2wwSGhBMGNMeHZwT1lfRC1IVGZ3MDhZYi0zZzRaUURQT2dNVU90TkpUcUxJd2lLVmNTMU9SbmxLVHlUZ1JOV1lIb2sxbDRfLWhxbjh4T1p3?oc=5"
-        }
-      ],
-      "query": "epatite C"
-    },
-    {
-      "id": "742f04d3d67a",
-      "title": "Epatite C, a Sassari screening gratuito prorogato fino al 2028 - https://web.sassaresemedio.it/",
-      "published": "2026-12-27T09:58:00+00:00",
-      "summary": "Epatite C, a Sassari screening gratuito prorogato fino al 2028&nbsp;&nbsp;https://web.sassaresemedio.it/",
-      "sources": [
-        {
-          "name": "https://web.sassaresemedio.it/",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRWhDcmpTVzlrOVd3dkJNTGxscENoWU5SSGFtT3h2UDB5dFJfUHU1ZWJWVHJrVFZaTmRyd0h0WWw3djUxNFdlRWR5M1I1dWFlWm10a0Nzc2NTTUZ3cG5RbWZPR0lkdVlzTDZKVVAyNnNxRnl3Mmtxc0lQc1JkaEY1dk4wNzhodmlzUU9udGsyelNFdw?oc=5"
-        }
-      ],
-      "query": "epatite C"
-    },
-    {
-      "id": "f897bd615e70",
-      "title": "Sassari, prorogato al 2028 il progetto per lo screening dell’epatite C - Sassari Oggi",
-      "published": "2026-12-26T10:54:04+00:00",
-      "summary": "Sassari, prorogato al 2028 il progetto per lo screening dell’epatite C&nbsp;&nbsp;Sassari Oggi",
-      "sources": [
-        {
-          "name": "Sassari Oggi",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdE82M3B3VTF5NGVXMUh1M3RFOFBOdlBBbDhvaVItSGFFcVM5MlBKZWJ2OXMzRTNCRy02VWNoMm1VUk03ZjN0cTREc25LVkRfZXR2U21pX3EzZXNnTDg3bElUX2NRNnNLZkJ5ZFVibmgtd0l6T3l3Ul9EYmhxMVRSYXpFTGFxejFNSk91NEY5a2JlWkhlbVdLTw?oc=5"
-        }
-      ],
-      "query": "epatite C"
-    },
-    {
-      "id": "00ebbc8325d1",
-      "title": "Carica virale dell’epatite C dopo il trattamento: risultati SVR12 - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-23T18:21:12+00:00",
-      "summary": "Carica virale dell’epatite C dopo il trattamento: risultati SVR12&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeXNVUUdQYmZXTEZKSXpRbDNEaXV5RUNlVERGZ3FzMXI3alh1N0hWdnV6Nkt5Wk5kaVpDMVNPNnVxTG5aSHRzVkZraW9QQm1YMzBPNmpJOElraHd2aVd1MVBNZGZSSDBCN3NycEFxRmxZZy1oajVCeVpOU2o1dDMtVXk1VWJ0UnNLYzlEUm40ZFpXSlFMaGxubjF5MjZLSFBpeW1wa1hNUXpvbTg?oc=5"
-        }
-      ],
-      "query": "epatite C"
-    },
-    {
-      "id": "8854aba97460",
-      "title": "Il CSIC sviluppa un biosensore di grafene per rilevare una proteina collegata alla sepsi - Demócrata",
-      "published": "2026-12-22T10:34:29+00:00",
-      "summary": "Il CSIC sviluppa un biosensore di grafene per rilevare una proteina collegata alla sepsi&nbsp;&nbsp;Demócrata",
-      "sources": [
-        {
-          "name": "Demócrata",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd0o3OUhBTTVteFk0ZmU4SldCampPQXJjekhFV3VGSmJHdnUyM2xzV21KNVoyRjZiVDM2MmhtZkxIUzhObHduRm5LU3ZRS3FjRU5DX1MtQmhhMHlEajZFb21EaVNoX1B2NEpNdXlNYjgzQ08zVExHamdWZUY1akdTQjJFVjZTVE9IXzlFaVRhLXZFb2lmeFJMNzFKR2Q3ZzluaGx6U0lDaHkyQWRYUG9TM3FuSVAyeFMxTExsNXA0eE8wUdIBxwFBVV95cUxQWVQyZmNvdDRZWnFvUnhOaFpVcGFuNi1FZGVGTm1lLXpyYUdfdVdOcE9xcUNOZWM3QXJJaTFpN1Z2eC04SFpJdnBuSHBaSjlwSVJyUC12NEVjNlBtT0dJUlY2WXhjQ1hlekxSU3J5dG9rRTdreWJsZGU1dFJtdlhXMTBzNENLekhHTHhRT0g2Y0RhQ3N1Q0c2ZUg1Qk1oZ1Q5NnB3Z1JUb3ZpcjdoeVRSMzJ3bVY4TW5UbGVqRXIwclVZMFBzVjlF?oc=5"
-        }
-      ],
-      "query": "epatite C"
-    },
-    {
-      "id": "7f0c6a133970",
-      "title": "Morbillo, 47enne non vaccinato ricoverato al San Martino con una grave epatite: è il 22esimo caso da fine estate - Lavocedigenova.it",
-      "published": "2026-12-22T15:57:29+00:00",
-      "summary": "Morbillo, 47enne non vaccinato ricoverato al San Martino con una grave epatite: è il 22esimo caso da fine estate&nbsp;&nbsp;Lavocedigenova.it",
-      "sources": [
-        {
-          "name": "Lavocedigenova.it",
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQMnpiM0Y2WFBRNkFJVWZsME9uS1FTaHdUaWg3c0hOcTVNUUJiUGNRa2FDQjZVbmpzRmhNTUJ3WkJLREs3clBEaE8wZlQ0M09rNFg5Rk45bkM1MjVqOWIzaHBuaGloZlZMVV91V0RJZjNWWnRHWXB2b21SaEpwVEdNUElIYWdSUXNSVEUwYXc0YUZtUTJYYmxSS1RQTHFiVUdYaC1aQ0p5X2Q0V0diUnZua0xBdjRkMzdkUW02RTlFSkRFdDZQNG16eWVXVnIybTZ5YjVIVU9IcXl0cUtsWEswbXdFcVZORFpuajloYjBYQ084RzBlWWNVdFh1aHZyZnJiUTk3VUh5Z092M2ExakpGYklHVdIBhgJBVV95cUxNck1GQ2MtUzY3ZWszNFJReXB3OXZyeDVnT1MzUEhpcC1PaHd0alhpMWs2OU54ODA5RmFTWElTTzlmSXoxdXdrVUR2ZFBEaUo4ZXhjSzQ1NTgtbE9PYnN3bTJ5OUlwQmtoV01oRVU3T1BHVl9RWXlMb3JJN0JIcHh5MXBXVEZlOW8xVXF6YzdBSkR1dTcwTXAzNHNDZWNjdE5lUGxUT0lPa3BXZ3l6RkRidlpEYlVmMXF3MTZrbzVKdGlrMjhlMGhWeWVQR1NsbnFlQ0hPOHNiVlk2cVZLZ0NTQUE5N3gyUjRLRkNTOE9Nci1nU253SjV6TzVQODRmZWxBN3NmY1l3?oc=5"
-        }
-      ],
-      "query": "epatite E"
-    },
-    {
-      "id": "e31ccd1eec73",
-      "title": "L’Aquila, donato un nuovo capillaroscopio al reparto di Reumatologia del San Salvatore - Notizie d'Abruzzo",
-      "published": "2026-12-23T14:49:20+00:00",
-      "summary": "L’Aquila, donato un nuovo capillaroscopio al reparto di Reumatologia del San Salvatore&nbsp;&nbsp;Notizie d'Abruzzo",
-      "sources": [
-        {
-          "name": "Notizie d'Abruzzo",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM0ZTeDB1eDlNZnpRY2I0T0ZWMzFRVjBwV3phdDM0eFozX2FrNEp5QTBxUDlYM2VMY2g2Q01ZdUF3Z0dhTm9VXzBrc2p4Wlk4Z2VGVXZDRlVCclE2RlZScHhldmVVcTluSXZsRDVCbEw1eGY0SVNCa08zVW5pWW0teUVPYjNpV2dCb1l5dmVlSml3a1NJZFNlVC1WNmZ0RzRXczFkNk04UmlSVU8xODhPQTBnVVRtTkFyazV2N2drY0p4M01WX29nVFlPMVFpcmdLYnc?oc=5"
-        }
-      ],
-      "query": "fenomeno di Raynaud"
-    },
-    {
-      "id": "f831323129b5",
-      "title": "L’Aquila, donato un nuovo capillaroscopio alla Reumatologia del San Salvatore - ConfineLive",
-      "published": "2026-12-22T17:20:00+00:00",
-      "summary": "L’Aquila, donato un nuovo capillaroscopio alla Reumatologia del San Salvatore&nbsp;&nbsp;ConfineLive",
-      "sources": [
-        {
-          "name": "ConfineLive",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcnl6UFlmaGladW0wVkpfYXg1b1FzNUpWWXQ2clR6Q2R6U09SVjZ6dDRwZnZQRTRZemNDVXJibG93LVJQaTQ2UTdkWE9DWFkwb3JvNDZFaFlka1RBZi1QcnVPdXpwLTB0R0NwZXg3Wk9BZEg2Vng0WXRSRm5jTVFQcEpXbjZkZDNEVkFQbUNqWXVsRzlkbTh3SmIwYkpxeUhCcTUxeWVR?oc=5"
-        }
-      ],
-      "query": "fenomeno di Raynaud"
-    },
-    {
-      "id": "7adbf6fe7f29",
-      "title": "L’Aquila, donato un nuovo capillaroscopio alla Reumatologia del San Salvatore per la diagnosi precoce delle malattie del connettivo - Terre Marsicane",
-      "published": "2026-12-22T14:40:43+00:00",
-      "summary": "L’Aquila, donato un nuovo capillaroscopio alla Reumatologia del San Salvatore per la diagnosi precoce delle malattie del connettivo&nbsp;&nbsp;Terre Marsicane",
-      "sources": [
-        {
-          "name": "Terre Marsicane",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaVNMeXhOZlA4MFJtamxuejU1R21Qb3loUUllRmh4WFlUUzFkUFUzRUp3R0NPMTFHbmVuNEgwTTlPbDFWY3FFQlVkZmFrR1J2RW5FZW1KUWRINTZoQ1Btd1Vkbkg5NF8wSlo4WXd6cS03VmpHSHE4djlRTWlBS3AwZXp5QUpPVHZpSGFUVm02Zk8tRVpfaEE3cXZnYnA3dmswY2w2YTEydTI?oc=5"
-        }
-      ],
-      "query": "fenomeno di Raynaud"
-    },
-    {
-      "id": "31ff313e0ebb",
-      "title": "Donato un capillaroscopio alla Reumatologia dell'ospedale dell'Aquila - ANSA",
-      "published": "2026-12-22T12:24:00+00:00",
-      "summary": "Donato un capillaroscopio alla Reumatologia dell'ospedale dell'Aquila&nbsp;&nbsp;ANSA",
-      "sources": [
-        {
-          "name": "ANSA",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxORDdUNS1PeGxsTEtKYTRIM1A4WHVMUTVxWXU1SWVydVBEX191Nm1BOG53TUNFdkJpcU55eVI3S2I3WFd4SlU0bGpmNXBuMVlBS3F2RVNnd1Qya1d6UnhPcVlQdkFPMFJ4a0Q0dDdzTXBFdktDdDl4VWpDalNUYkE5Mk1lNFpVN0taWmhJQS1tUFBVMWFqUkQzdW9XTTI1bzFSdnQwQU9mamxBU3pRWFJPVDViRGZXZnh3NHUtTWdwMFNOVUUwQ3JaRWNwVG9pT1dVMi1iYzMxd05sMnl2Z2s4ZFVIV2xhY21nTEdZaF9jdm9tNUlaSlo2ZTJ4bUJDVEnSAYQCQVVfeXFMT0V1N3R4cE9GT2Q3QUota3ZPeXBJcF9CWU9fZ2JBQ1Y4aEFuS0NfT1V5VHEyUGVfaC12U2dnbUNBZkpXdnBkYUxVLXQ3cG5vQjhVaTEtbXpZV0NZRlJjc0FOMjRzQkRNTnVzZDE1QUs1NVBVaGstZkJVdXdqUEdzc3pUVnFtbTl5RHEybzlmUUlBLVExRDBYNGlPdnBnVVdCMGtkY0IwMU83XzBCYVdNUGotWUppU05vZXNsZURxZGRMV29oZnpCSVJQTHdXWmZ1NUFCbTR0TXZmNVBCVGtURGNxVTY4MHE2NENfNXJxNU5JN3l6N0ZPUlMySURXUjFRM3l4X1E?oc=5"
-        }
-      ],
-      "query": "fenomeno di Raynaud"
-    },
-    {
-      "id": "06e59a28d32e",
-      "title": "Nuovo capillaroscopio alla Reumatologia del San Salvatore - L'Aquila Blog",
-      "published": "2026-12-22T11:51:21+00:00",
-      "summary": "Nuovo capillaroscopio alla Reumatologia del San Salvatore&nbsp;&nbsp;L'Aquila Blog",
-      "sources": [
-        {
-          "name": "L'Aquila Blog",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVE5UUV9pMW93SHIzenVoemktTmRpSHl1aTRHbTFFRW45R1h0WE9OWXR0cnNfVk9aTEpxQnNkVFN3cUhJczNkTTl4aFBNQWV5eEhUQmtMM2g4dWZVMTVIZThGckJmYVVtejdGVS1EcS0zUzdMeXF5SEdNaExyZ1g4VnplMkJhWFR1SG5xYnV3?oc=5"
-        }
-      ],
-      "query": "fenomeno di Raynaud"
-    },
-    {
-      "id": "1eb8c6279e9b",
-      "title": "Quando il dolore diventa una malattia: come riconoscerlo e quali sono le strategie per affrontarlo - Men's Health",
-      "published": "2026-12-28T07:10:54+00:00",
-      "summary": "Quando il dolore diventa una malattia: come riconoscerlo e quali sono le strategie per affrontarlo&nbsp;&nbsp;Men's Health",
-      "sources": [
-        {
-          "name": "Men's Health",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZG1od0gwWWpIa3lybjEybVc5RG9PcEJremFsTlA4TVk3eEVwcFM2bnNDXzdNWjFnZmRKMFZUa2FiTVBPc2tGTFBUVm43anNRcTh0N0J5cXNTS1dQaDZzYmRGTmhJSzMwNDZuM3ZmUURVS084X0E2X2RCX1pZWm05Yi1pNnZCS0NORHhublRXaV81LWJJLVExQy1lVQ?oc=5"
-        }
-      ],
-      "query": "fibromialgia"
-    },
-    {
-      "id": "060dac0821ae",
-      "title": "Acetil-L-carnitina, dal mal di schiena alla depressione e alla memoria: dove si trova e quando può essere utile - Mondosanità",
-      "published": "2026-12-27T19:50:47+00:00",
-      "summary": "Acetil-L-carnitina, dal mal di schiena alla depressione e alla memoria: dove si trova e quando può essere utile&nbsp;&nbsp;Mondosanità",
+      "id": "265ac3a7991c",
+      "title": "Fuoco di Sant'Antonio, chi soffre di artrite reumatoide corre un rischio maggiore? Le novità sul vaccino - Mondosanità",
+      "published": "2026-12-22T22:40:38+00:00",
+      "summary": "Fuoco di Sant'Antonio, chi soffre di artrite reumatoide corre un rischio maggiore? Le novità sul vaccino&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
           "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaC1nVTUwSzRtdW5fVVE5aG9mQkQxT3owcFVHY0RsY0FuemVDY1ZMXzhKUVRWQWdiX0IwaGo1akJLX1hTelB3T2JVcTBQSXZhVTc2aW05UlVadkotMFJPcDZMcGpPNGk5TlY4aHZ3dzZweUM3TkxXc3Y5M2l5b09QVGx2b3AwUE1PUmF5ZjFMeE1aQ0MzandINDl0eHFXaXF5VEhNMmZKNlQ1OTNXMXRzUEJ0NmNKWHpGTURITFB1dlcyZW1kQndZejk0dHNfOVRablV1MXpkRjE1ZFdHX2VfODJxNXZ6WHBxWGVjaDhJQzU0Zw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNc2s1azVzMGVZVXRjMDVkSzdaemRHQ3FIdExZWDNJMkN3WVB6UVNrYXpCcFdjVlhGMFlpbmU0SnpoMXF5ZXlBVW1XQUVmc2NJeDQ0LU1KZ0NNREkzWndXUUZ0SHhwZXJBZ2RyMFpmRDhLeHVjS0hncmJPT2puTmVKVVJLalc4bjR2bmFrbEt6ejBvdEVxb1N6VUpzTm5iOEQwMDBQdmEtMVc2T3NYU2hUcHZmalF4VTZtdDFrZ2tlSXhrRTlkb1prSHBhOFJnRkxIbTJtck1rSW90OTk0VEtia1lCTUpNYm9z?oc=5"
         }
       ],
-      "query": "fibromialgia"
+      "query": "varicella"
     },
     {
-      "id": "7fb197413ee2",
-      "title": "Fibromialgia, anche la pausa conta: Tai Chi e Qigong nell’intervista a Biundo - Mondosanità",
-      "published": "2026-12-26T10:30:00+00:00",
-      "summary": "Fibromialgia, anche la pausa conta: Tai Chi e Qigong nell’intervista a Biundo&nbsp;&nbsp;Mondosanità",
+      "id": "9922df180661",
+      "title": "Rischia di morire dissanguato, paziente salvato all’Ospedale di Lodi: “È la prima volta che interveniamo in urgenza e in piena notte” - Il Giorno",
+      "published": "2026-12-22T04:25:52+00:00",
+      "summary": "Rischia di morire dissanguato, paziente salvato all’Ospedale di Lodi: “È la prima volta che interveniamo in urgenza e in piena notte”&nbsp;&nbsp;Il Giorno",
+      "sources": [
+        {
+          "name": "Il Giorno",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SSHM2SHFDd3ZtZmt1eWtaRkhadzdpeENLaENBakowc1BKMlJocldQUVNELURBMEtwRmVfOXItMEt5aHYwRDRlajN0bHRJbzVYVUN1Ym0tLVZpVHdaVlJOTVV4RGVjSkFaQWlUOUs4ZGRxRWZDYTBZOHU2aVU?oc=5"
+        }
+      ],
+      "query": "varici"
+    },
+    {
+      "id": "c6dbb2040cb3",
+      "title": "Gambe gonfie, dal piatto alla passeggiata: i consigli della nutrizionista - Mondosanità",
+      "published": "2026-12-26T11:00:00+00:00",
+      "summary": "Gambe gonfie, dal piatto alla passeggiata: i consigli della nutrizionista&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
           "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0hqYllSMUlfMXdqX2tXUWFnQmtaNFFlRVNmcGYtUFA4YWVaODh6NWpwTVdLLVpKUnpzYnFWU05WX2tXeURITGRpejBRQXpMVDVRa1dhSHVzNnVONkNSWmpPb3pfTjlGMU1Lb1p1T2FvaC1GeDQtV1R3cklfZUIyX0ItY0hvT1ZzaTJxWmQ2LVkwcXlCMW1SRWFFc0ptM0kzdTcyTFJTZmtoODhrbk9hQjJQNXBHR3RpbFoyV0IwX2FvcTQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMmNiRjlWVFdzYm9wRXpZY3gwQkJpamhBbkFwWUhTTUYxRlVfQXI0Uks3alExN0hzTDJXUU5weGJmcGlha01oQXo4dGNCaXd1U2lScERlbG43SEh1bWZNa2FxZkVMY3NfdXFsWXE4UlRuUlY1QnJlOVBFUFlxbU1hMmJRR0NRNlVPOWtyblBTODZ6MzRrQnNEUW9YT2Q3Tm9oakc5ek1NMzVDcUhJdHlBMTRtWjVFaUdEMC1ZbXJ0VQ?oc=5"
         }
       ],
-      "query": "fibromialgia"
+      "query": "vene varicose"
     },
     {
-      "id": "6eeb0bb6e239",
-      "title": "Codroipo, annunciato un Punto Fibro in via Pola: accesso e orari da chiarire - Diario FVG",
-      "published": "2026-12-24T12:29:06+00:00",
-      "summary": "Codroipo, annunciato un Punto Fibro in via Pola: accesso e orari da chiarire&nbsp;&nbsp;Diario FVG",
+      "id": "371f09ca1f7b",
+      "title": "Dolore e gonfiore alle gambe nei giorni di stitichezza: non è una coincidenza, ecco cosa succede alle vene - My-personaltrainer",
+      "published": "2026-12-22T12:15:00+00:00",
+      "summary": "Dolore e gonfiore alle gambe nei giorni di stitichezza: non è una coincidenza, ecco cosa succede alle vene&nbsp;&nbsp;My-personaltrainer",
       "sources": [
         {
-          "name": "Diario FVG",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HWmdNNDVzQ0ZjQVFFQjZPUDlHNEZiV1IwZVEyZzdXT0MxNHVOUUgzMnR5Rm5NVjV4WTRmSXpzd3NUTWNIcUdQaGx6RnRzWFM0RDdad3FHSGdLb3pCWnB0MV9keVBHMlRCWV9zdk9DcWtCcVdBbmhKUjh4QQ?oc=5"
+          "name": "My-personaltrainer",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY3JIcXFNLVRJcDdubHluTS1BWnVUbFNJRUR2OFk2SEZMMXpic2hoVWVZN00xS2pRdERsSnBLaVlBNnZFMUtqVG82VUpkakhHb2ZaV09LdEFIeW80TFlUUXFSalpyb1V4ZVRnTlhGUXVWZG5RMU9XZG02alF1YnV2MW9OZGhrX19CUVh2NmIxejRyN01QRzA1Y0VTbk1sRnRua3BJZDVkSTl3SmpLZ1o0LWRkRWFxdFhoSGpRQTlSNHlzQWpjcVFPNFp5YU1OWnBpZWNuWnNsNDJZeHowUG1HQkRudGM3UHlyR3dXWjIxMmg2UQ?oc=5"
         }
       ],
-      "query": "fibromialgia"
+      "query": "vene varicose"
     },
     {
-      "id": "4c40839549bf",
-      "title": "Punto Fibro a Codroipo, Pellegrino (AVS): ‘Potenziare i servizi sociosanitari sul territorio’ - TRIESTE.news",
-      "published": "2026-12-23T16:33:32+00:00",
-      "summary": "Punto Fibro a Codroipo, Pellegrino (AVS): ‘Potenziare i servizi sociosanitari sul territorio’&nbsp;&nbsp;TRIESTE.news",
+      "id": "9d6d627bbff7",
+      "title": "Cinque nuovi alleati per il Patto educativo di comunità - La Fedeltà",
+      "published": "2026-12-28T11:00:01+00:00",
+      "summary": "Cinque nuovi alleati per il Patto educativo di comunità&nbsp;&nbsp;La Fedeltà",
       "sources": [
         {
-          "name": "TRIESTE.news",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNEtHdHNiaEJyVzFnbVcwdkxYZmhxakhTZXV5UVBlOVF1bzJ0elJjUHJ0OGRINXVPaThLa19XXzhhVWNsbG1hXzdYbVI3bVJKMWNBOWxON3R3NlJ0el9BZ1R0YU9ZcUgzSHlIMExkZHlyWmlvVEVMbWtnLTdUeTlaazdITTJyZG1sajVUMjJVc1QwazdKc1I4ZGM3SG96LXVuNng0OTh4LVFLbFQ5Mkh4TDhDeVRUV1lrZzdtVElpS0dJQml3?oc=5"
+          "name": "La Fedeltà",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdU5Cb2VIbXJmQTFOT3lNUnBBOUtpVnRteGg2WU5KbmVjYmt2OVRLeHVwdDFIUm9wOE9NT3RGeVNEZ3N4OGxvUWtQQVBJd3BkWXh5LXVORWhZS0JzNGozTnhERGNZZHlsbDh5NENZWWhyUUVRUm83YUVGa1NOWjdNc2JIVG5DRnRoSFNVNkFGS2NZeG1BVWd3NEMwc09OLXFhQVN0YUE1bVBXV1k?oc=5"
         }
       ],
-      "query": "fibromialgia"
+      "query": "ADHD"
     },
     {
-      "id": "56a13c150cf4",
-      "title": "Casaluce, 80 anni di autonomia comunale: il ricordo del Sindaco in Consiglio Comunale - BelvedereNews",
-      "published": "2026-12-23T13:58:47+00:00",
-      "summary": "Casaluce, 80 anni di autonomia comunale: il ricordo del Sindaco in Consiglio Comunale&nbsp;&nbsp;BelvedereNews",
+      "id": "3c089dcddd7a",
+      "title": "Laura Chiatti e la diagnosi di ADHD a 42 anni: «Scoprirsi neurodivergente è stato un sollievo - Notizie.it",
+      "published": "2026-12-28T10:51:00+00:00",
+      "summary": "Laura Chiatti e la diagnosi di ADHD a 42 anni: «Scoprirsi neurodivergente è stato un sollievo&nbsp;&nbsp;Notizie.it",
       "sources": [
         {
-          "name": "BelvedereNews",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRExOWXVsV3pBM19rZEZQSGRaOWVlRmhkZHFUUTVYRmc0cGg4ZDRlanJOSXJudDY2UjB2RWZqTFdCWUxBVHhRd0VMOVItYWVYTWFyZHlhUzVTQUMzRDFvVmg1eXBwTFdjelUtVk9sUHM1MHlGQlY4Qzk3V1RPcDJpSGlROVBYQ3o3RV9mdzZNRldQZm90VDRPa2hLRFhZNHdmQjBoYVVDVVBRUEJjNlhUZmNhUEc?oc=5"
+          "name": "Notizie.it",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUhpbE9xRndpMmJQaTZqVURJMVY3ZVE3dUdwWHdHY0FHZGlET2d0U0d0ak85eDE1OUFwTWhHZUNKSGtPbFdaY1ZXQnBkTVVsS3VwWTBqakZxSWZFRF9XYkFCYWJsSDUzaGd1Y0c4LTVkTkZFcGsySllHaFNVQ0R3bWpJS2pxYVk?oc=5"
         }
       ],
-      "query": "fibromialgia"
+      "query": "ADHD"
     },
     {
-      "id": "4035a9aa8a51",
-      "title": "Linda Rea presenta \"Fibromialgia: insieme per stare meglio\". Il 29 gennaio grande manifestazione di solidarietà a Caserta - BelvedereNews",
-      "published": "2026-12-22T08:53:44+00:00",
-      "summary": "Linda Rea presenta \"Fibromialgia: insieme per stare meglio\". Il 29 gennaio grande manifestazione di solidarietà a Caserta&nbsp;&nbsp;BelvedereNews",
+      "id": "a71a51ce3426",
+      "title": "La diagnosi di ADHD e il peso dei sensi di colpa: la confessione di Laura Chiatti - ControCopertina",
+      "published": "2026-12-28T10:31:01+00:00",
+      "summary": "La diagnosi di ADHD e il peso dei sensi di colpa: la confessione di Laura Chiatti&nbsp;&nbsp;ControCopertina",
       "sources": [
         {
-          "name": "BelvedereNews",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY1g2Y2JiWDNGY3ZxS2tSM1V5aTFHRDJ4bjFkS0tvd1ZCX1pQcHppZGZJeXc1ZUdHUkplVUFleXdGMzlxTW9QT1NpUmRFVFZ2LW8wRnVoVW9RN2dqMGhGWVVDd1pNUUltMXBuQlNnZVlPaVFaMlotdEczWWEyTmpHMzdiYWpnUWdwUUpWeGdmMk5TdWs4UEVCNDlmdWVMa1pKelpqY0FwUF8tS2VZdzUxcGdJY2ItODFXXzFmYldKVHp6M0N4QVJfUXJKTjJ5bnhsSGdlX3gzOWpwM0hiQ2UzNzF3?oc=5"
+          "name": "ControCopertina",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVjRKUkxIclkweG9PbzRyajdTYVk2MDN2VVo0dFRwajNnOVZZeTNPaWZmWlJDQjV6czZBVHJxUWNabWFvQWR0ejNKZldjUVZMWDNoUU5lWlRBYjBtU0RHWE1SbWtDaW8zeFFxNENjMVpqTjJHeVlfb1U1LXQ4ZllndVUtcVNQUQ?oc=5"
         }
       ],
-      "query": "fibromialgia"
+      "query": "ADHD"
     },
     {
-      "id": "40976e1d6abc",
-      "title": "Stipendi arretrati sotto l’albero dei lavoratori del Policlinico - BelvedereNews",
-      "published": "2026-12-22T07:10:59+00:00",
-      "summary": "Stipendi arretrati sotto l’albero dei lavoratori del Policlinico&nbsp;&nbsp;BelvedereNews",
+      "id": "42b92315cd36",
+      "title": "Laura Chiatti: “Ho vissuto con ingiusti sensi di colpa” | La toccante confessione dopo la diagnosi di ADHD - IlSussidiario.net",
+      "published": "2026-12-28T10:21:29+00:00",
+      "summary": "Laura Chiatti: “Ho vissuto con ingiusti sensi di colpa” | La toccante confessione dopo la diagnosi di ADHD&nbsp;&nbsp;IlSussidiario.net",
       "sources": [
         {
-          "name": "BelvedereNews",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0hCczVfOHFieGlXQkx0MTM3MUxOX21FTlUxYllLVDZaWkIzT0x4OERPcjlJMUR1R1pGZ0JwWlRJc28xcTFHTzdoUHhVU3hzaGdjSDlnczBLdDluY0RFMFgxdnNaQlJrUUJpRmJJeGFRMTI3SS1XaWlxQTE4MTlnTlZFNnV4alAwYUZLS2ItOUZVWlI2aVVJZTdn?oc=5"
+          "name": "IlSussidiario.net",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEdORUJ3SzByUTNrZDFtYmNSZzJHVEJoVk1UOGdhMGNmenRrMGprdWxpZWJoVWtBMHpsalhUMUJYYTlNSVZrVDNJWkdfZ2U2NWJMd0JGMkRpbUVhTDJoZUZVQmQ4SU1qaXZtSzgtLVV0ZG41LVI3TEYwUWZTSFlmTC0ydF9fSzBlaTlkaTNQOGFBUUR2alo3emFmUm00dmdZTXZLbjdCX2dnU1o5QXlhQl9va3pqS001TjI1aF9zSkgzVTY3UEhtdTJ3ekNjcFhhNVRMRWdBbnVxdkRUMlHSAeMBQVVfeXFMUFQ1RjZlWE1FNnhXbGVWM3hJMXN4QW11cmNiRzBCeDJwVk1zcU1sX084YVhoNld1MVlzRTU4ejhTaHRXWi1PMHBiQXJweVhNM3ZDXzhkc3Ryb0tNN2FkdDRsM2FwejByd0dzQ0xUWEZTNXdlRmd4RHF4VEwxWEdUUHhMOUc2ZThZbERLUFNGa2tHcVBKQVJqbVRTN1lWNmx4VkJzX0h6dEJpN3RFMFlIRzBHQ25yNmRjeHoxelVsMGxXQnMxNndTNm95WnNnYTZyU3luSDF0SGsyYV9YSmo5U0g1OXc?oc=5"
         }
       ],
-      "query": "fibromialgia"
+      "query": "ADHD"
     },
     {
-      "id": "1afb8527bf4d",
-      "title": "Indennità Regionale Fibromialgia (IRF) – Annualità 2026. Rideterminazione dell'importo massimo rimborsabile e nuove modalità e termini per la presentazione della rendicontazione per l’annualità 2026. - Comune di Ittiri",
-      "published": "2026-12-21T18:54:21+00:00",
-      "summary": "Indennità Regionale Fibromialgia (IRF) – Annualità 2026. Rideterminazione dell'importo massimo rimborsabile e nuove modalità e termini per la presentazione della rendicontazione per l’annualità 2026.&nbsp;&nbsp;Comune di Ittiri",
+      "id": "7a12aa7f44a4",
+      "title": "Feste e cuore in Sicilia: tra brindisi, tavole imbandite e sbalzi termici, ecco i rischi della “Holiday Heart Syndrome” - Sanità in Sicilia",
+      "published": "2026-12-28T08:42:00+00:00",
+      "summary": "Feste e cuore in Sicilia: tra brindisi, tavole imbandite e sbalzi termici, ecco i rischi della “Holiday Heart Syndrome”&nbsp;&nbsp;Sanità in Sicilia",
       "sources": [
         {
-          "name": "Comune di Ittiri",
-          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOYTlFb1pTOFpJM1JCV2tiQVRsY1FMamlaMHJCdXRCazlqMjFZeEsxcmowcGNFZ2NxRmtObmZmRXFwUmZidUwzVnRLNHZBaUd0SHoxNWpBdEJKTGNqa0Z0Nms0MFdISnIyazROQ21yRURpUzV6TkNaT2xicGV5NklURXRQNUg1ZkRGM0dpbG5VbmRGWC1ueW5wNHVqQ2dCRnhMdlNQTEZ6MGw4TFpmS0QxVmVlejRTR05YRjA5ZTJJX2ljeW43MWxVZlZnSElEYzRmelZWbGhxbXB5X2NDNmQyT28yRDF0cjQ3eDJISWQ1aVVjcmszQ0U0c3pMaXI0V3BObFVaWFFZcGlNVzZlQlZnQTJKMnlHY1JhajA3ZU5qQ3ZwVExXclBPdzNkZzdwckNmMVRkTGl2bkEyQlMtSjlkWHBRYkJzQVhyY2RJYzE5dnRwUQ?oc=5"
+          "name": "Sanità in Sicilia",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPem8taFg1T2d1Q2ZRbkVFd0JpWkdDNGVZYkxzRmdvZ1dUT2E1NzlFSnd6OG4tZDk2b3p4RGR3YncySjhtdEs0ZktHcGhEQ1Jhc0I5NDdpSHhKQ2JvVXJ3c2djQ201WjhoaFdCRTJTVUQtT2NDcmJhNk55MHRHemlEWFh2el9xY0NtajdZN2FnQlJXamxuc1FwTmp1akozYzdvMkJnbG1ycks1UEd5d25yZktLNWhQX000UlNZMy1IVC02MVdQLTJwcUZNRFMycFY2YUhZYnFNa1ZpQQ?oc=5"
         }
       ],
-      "query": "fibromialgia"
+      "query": "ADHD"
+    },
+    {
+      "id": "361bb9f3ec38",
+      "title": "Caltagirone (CA), al “Gravina” impiantato un pacemaker senza fili per la prima volta - Sanità in Sicilia",
+      "published": "2026-12-28T07:00:05+00:00",
+      "summary": "Caltagirone (CA), al “Gravina” impiantato un pacemaker senza fili per la prima volta&nbsp;&nbsp;Sanità in Sicilia",
+      "sources": [
+        {
+          "name": "Sanità in Sicilia",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbGtpY21mU005bXJEazhMd0RqbVR6a19zUkJWNU45TEZHZEEyREhNR19kTkhIMy0xYmFrX3BRM19aTWM5YzVLbzhBenZYbVpCMEhzd1Y3T2VFTUNqcGdJbXo4NzkxekQtN3ZZU3BBNVhQVHpWbFpjeTNwSmQ5ajhFNW5CdEwxRmZDY0ptRmMxOWVjeVFTOFBSdTZQUDJOU0F1dHN2VVU5alZnX0U?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "e40b4a412230",
+      "title": "Regione: oltre 40 milioni per liste d’attesa, tariffe ed edilizia ospedaliera - Sanità in Sicilia",
+      "published": "2026-12-28T03:42:45+00:00",
+      "summary": "Regione: oltre 40 milioni per liste d’attesa, tariffe ed edilizia ospedaliera&nbsp;&nbsp;Sanità in Sicilia",
+      "sources": [
+        {
+          "name": "Sanità in Sicilia",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb0pVajdGMDV2MmIycExwM2VjS3M0SFRINmNWWEpCWFVXeUZLNVBGbFFUTDBCWnIxRHphcHFnVWxmUDhpT3ZBdlYtU01Ld3pVSi1vR0lKdDEzbXVORExiUC1fNzRWNDlBcEtyNnBkN2R2LWN0YlA3U3VvUkVJeG0xdUxEUlBzVjk1UWtVUzZ0UlRBN2x2ZXAwU2QxRHp2a0tKaWlVZA?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "5b2702042343",
+      "title": "Achille Costacurta: «Fumavo hashish tutti i giorni. L'Adhd? In Svizzera ho visto la luce. Papà Billy dice a mamma Martina di pensare più a sé e non a me, sempre» - Corriere della Sera",
+      "published": "2026-12-27T11:40:00+00:00",
+      "summary": "Achille Costacurta: «Fumavo hashish tutti i giorni. L'Adhd? In Svizzera ho visto la luce. Papà Billy dice a mamma Martina di pensare più a sé e non a me, sempre»&nbsp;&nbsp;Corriere della Sera",
+      "sources": [
+        {
+          "name": "Corriere della Sera",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSFVRaW9zczViUHRNYnFXMFhjb0Q0clZkekR0ZkVNRC02NGxrejBCR3VDZHhVUWNKcGZNenU5SENOMlhoWXBGV3NPNzg0aHVjYkFOQXp6TDBZM2dRVWl2WG1GVlE3YnhDTUYwb3pub1hQcWJBbVlTdk9rcFhhMXJEdXJDUHI3TTFmZVU5RjR1LUxKVWcyejVZSjdwXzJJSXhzcWlSNV9aZ1ZoWDk1RXp4eGVGMmlxcWhjTmh3UXhPRdIBxAFBVV95cUxOX29Pc29XQllwODJpVEk2VzA5SEVQbFlCR0JvenRMLUNvakRfdTk2dVctY3dLZU42UmhMcmJpR0haUWxtV2xHOHFuMHVTcTV6LW56ZjZwenVMNTdod1ZoSWQzSUlET29tNU1pVWJ6UVBpNU11c3h3M0N6UFZ6b0hDbkgzS2FoLTA5alpJbEJJTWhCY2hNdTEybW9ScE8zOEpfczNqNjA2by1YUmFHNGpTZVcxVTFlUV9zcmdlX0MyaXp6YUxX?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "d12dffb8548e",
+      "title": "Covid, in aumento i casi in Italia: ricoveri al 10%: l’allarme dei medici internisti - Sanità in Sicilia",
+      "published": "2026-12-26T16:24:00+00:00",
+      "summary": "Covid, in aumento i casi in Italia: ricoveri al 10%: l’allarme dei medici internisti&nbsp;&nbsp;Sanità in Sicilia",
+      "sources": [
+        {
+          "name": "Sanità in Sicilia",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdEdYYTAzMVFNZnZuc0x5R3l5bldkbWJsbVY4bkRyMGxvcWJrSjhWVDBjcUEzNWxLQl82Y0Y3U0M0RnpJbnQ3dDNYRWlzM0dkcnBJNHIxYzlhYzI4T0g1emlXaFVzV3BJbkpVUDk3bFM5bngyTlozZWlPSlczSTI4bXU3YmR0emFVVDJmMmZyOWxqV3BDcnV6Y1JPdGcwaTBORHJZcFIwUWZVbXM?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "17185d91967f",
+      "title": "Cuta annuncia ‘I sogni degli altri’: l’album esce l’8 gennaio - Soundsblog",
+      "published": "2026-12-26T15:30:00+00:00",
+      "summary": "Cuta annuncia ‘I sogni degli altri’: l’album esce l’8 gennaio&nbsp;&nbsp;Soundsblog",
+      "sources": [
+        {
+          "name": "Soundsblog",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NT1QzZGZmOXFQY2VmakhuSGtjak04MVU0djVES2N6R1E4dVc4T1lkdlJsQ3lnWW9LelAxQnVGOWx2cWZYMXpCVHJzRHVqNHdacEI0Q25sNzhXb3Q1UTBhS1pFQWFSQmJwYWJ3?oc=5"
+        }
+      ],
+      "query": "ADHD"
     }
   ]
 }

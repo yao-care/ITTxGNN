@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Biperiden. 10 indicazioni previste."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Biperiden
@@ -43,6 +43,46 @@ Questa pagina combina le indicazioni previste dall’IA per Biperiden con le ult
 </div>
 
 ## Notizie correlate (50)
+
+### [Laura Chiatti e la diagnosi di ADHD a 42 anni: «Scoprirsi neurodivergente è stato un sollievo](https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUhpbE9xRndpMmJQaTZqVURJMVY3ZVE3dUdwWHdHY0FHZGlET2d0U0d0ak85eDE1OUFwTWhHZUNKSGtPbFdaY1ZXQnBkTVVsS3VwWTBqakZxSWZFRF9XYkFCYWJsSDUzaGd1Y0c4LTVkTkZFcGsySllHaFNVQ0R3bWpJS2pxYVk?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Notizie.it](https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUhpbE9xRndpMmJQaTZqVURJMVY3ZVE3dUdwWHdHY0FHZGlET2d0U0d0ak85eDE1OUFwTWhHZUNKSGtPbFdaY1ZXQnBkTVVsS3VwWTBqakZxSWZFRF9XYkFCYWJsSDUzaGd1Y0c4LTVkTkZFcGsySllHaFNVQ0R3bWpJS2pxYVk?oc=5)
+
+---
+
+### [La diagnosi di ADHD e il peso dei sensi di colpa: la confessione di Laura Chiatti](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVjRKUkxIclkweG9PbzRyajdTYVk2MDN2VVo0dFRwajNnOVZZeTNPaWZmWlJDQjV6czZBVHJxUWNabWFvQWR0ejNKZldjUVZMWDNoUU5lWlRBYjBtU0RHWE1SbWtDaW8zeFFxNENjMVpqTjJHeVlfb1U1LXQ4ZllndVUtcVNQUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [ControCopertina](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVjRKUkxIclkweG9PbzRyajdTYVk2MDN2VVo0dFRwajNnOVZZeTNPaWZmWlJDQjV6czZBVHJxUWNabWFvQWR0ejNKZldjUVZMWDNoUU5lWlRBYjBtU0RHWE1SbWtDaW8zeFFxNENjMVpqTjJHeVlfb1U1LXQ4ZllndVUtcVNQUQ?oc=5)
+
+---
+
+### [Laura Chiatti: “Ho vissuto con ingiusti sensi di colpa” | La toccante confessione dopo la diagnosi di ADHD](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEdORUJ3SzByUTNrZDFtYmNSZzJHVEJoVk1UOGdhMGNmenRrMGprdWxpZWJoVWtBMHpsalhUMUJYYTlNSVZrVDNJWkdfZ2U2NWJMd0JGMkRpbUVhTDJoZUZVQmQ4SU1qaXZtSzgtLVV0ZG41LVI3TEYwUWZTSFlmTC0ydF9fSzBlaTlkaTNQOGFBUUR2alo3emFmUm00dmdZTXZLbjdCX2dnU1o5QXlhQl9va3pqS001TjI1aF9zSkgzVTY3UEhtdTJ3ekNjcFhhNVRMRWdBbnVxdkRUMlHSAeMBQVVfeXFMUFQ1RjZlWE1FNnhXbGVWM3hJMXN4QW11cmNiRzBCeDJwVk1zcU1sX084YVhoNld1MVlzRTU4ejhTaHRXWi1PMHBiQXJweVhNM3ZDXzhkc3Ryb0tNN2FkdDRsM2FwejByd0dzQ0xUWEZTNXdlRmd4RHF4VEwxWEdUUHhMOUc2ZThZbERLUFNGa2tHcVBKQVJqbVRTN1lWNmx4VkJzX0h6dEJpN3RFMFlIRzBHQ25yNmRjeHoxelVsMGxXQnMxNndTNm95WnNnYTZyU3luSDF0SGsyYV9YSmo5U0g1OXc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [IlSussidiario.net](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEdORUJ3SzByUTNrZDFtYmNSZzJHVEJoVk1UOGdhMGNmenRrMGprdWxpZWJoVWtBMHpsalhUMUJYYTlNSVZrVDNJWkdfZ2U2NWJMd0JGMkRpbUVhTDJoZUZVQmQ4SU1qaXZtSzgtLVV0ZG41LVI3TEYwUWZTSFlmTC0ydF9fSzBlaTlkaTNQOGFBUUR2alo3emFmUm00dmdZTXZLbjdCX2dnU1o5QXlhQl9va3pqS001TjI1aF9zSkgzVTY3UEhtdTJ3ekNjcFhhNVRMRWdBbnVxdkRUMlHSAeMBQVVfeXFMUFQ1RjZlWE1FNnhXbGVWM3hJMXN4QW11cmNiRzBCeDJwVk1zcU1sX084YVhoNld1MVlzRTU4ejhTaHRXWi1PMHBiQXJweVhNM3ZDXzhkc3Ryb0tNN2FkdDRsM2FwejByd0dzQ0xUWEZTNXdlRmd4RHF4VEwxWEdUUHhMOUc2ZThZbERLUFNGa2tHcVBKQVJqbVRTN1lWNmx4VkJzX0h6dEJpN3RFMFlIRzBHQ25yNmRjeHoxelVsMGxXQnMxNndTNm95WnNnYTZyU3luSDF0SGsyYV9YSmo5U0g1OXc?oc=5)
+
+---
+
+### [Achille Costacurta: «Fumavo hashish tutti i giorni. L'Adhd? In Svizzera ho visto la luce. Papà Billy dice a mamma Martina di pensare più a sé e non a me, sempre» - Corriere della Sera](https://news.google.com/rss/articles/CBMivwFBVV95cUxNSFVRaW9zczViUHRNYnFXMFhjb0Q0clZkekR0ZkVNRC02NGxrejBCR3VDZHhVUWNKcGZNenU5SENOMlhoWXBGV3NPNzg0aHVjYkFOQXp6TDBZM2dRVWl2WG1GVlE3YnhDTUYwb3pub1hQcWJBbVlTdk9rcFhhMXJEdXJDUHI3TTFmZVU5RjR1LUxKVWcyejVZSjdwXzJJSXhzcWlSNV9aZ1ZoWDk1RXp4eGVGMmlxcWhjTmh3UXhPRdIBxAFBVV95cUxOX29Pc29XQllwODJpVEk2VzA5SEVQbFlCR0JvenRMLUNvakRfdTk2dVctY3dLZU42UmhMcmJpR0haUWxtV2xHOHFuMHVTcTV6LW56ZjZwenVMNTdod1ZoSWQzSUlET29tNU1pVWJ6UVBpNU11c3h3M0N6UFZ6b0hDbkgzS2FoLTA5alpJbEJJTWhCY2hNdTEybW9ScE8zOEpfczNqNjA2by1YUmFHNGpTZVcxVTFlUV9zcmdlX0MyaXp6YUxX?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMivwFBVV95cUxNSFVRaW9zczViUHRNYnFXMFhjb0Q0clZkekR0ZkVNRC02NGxrejBCR3VDZHhVUWNKcGZNenU5SENOMlhoWXBGV3NPNzg0aHVjYkFOQXp6TDBZM2dRVWl2WG1GVlE3YnhDTUYwb3pub1hQcWJBbVlTdk9rcFhhMXJEdXJDUHI3TTFmZVU5RjR1LUxKVWcyejVZSjdwXzJJSXhzcWlSNV9aZ1ZoWDk1RXp4eGVGMmlxcWhjTmh3UXhPRdIBxAFBVV95cUxOX29Pc29XQllwODJpVEk2VzA5SEVQbFlCR0JvenRMLUNvakRfdTk2dVctY3dLZU42UmhMcmJpR0haUWxtV2xHOHFuMHVTcTV6LW56ZjZwenVMNTdod1ZoSWQzSUlET29tNU1pVWJ6UVBpNU11c3h3M0N6UFZ6b0hDbkgzS2FoLTA5alpJbEJJTWhCY2hNdTEybW9ScE8zOEpfczNqNjA2by1YUmFHNGpTZVcxVTFlUV9zcmdlX0MyaXp6YUxX?oc=5)
+
+---
 
 ### [ADHD, la Sicilia stanzia oltre 3 milioni di euro: fondi per assistenza e formazione degli insegnanti - Orizzonte Scuola Notizie](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRHBwa1FWay1qb1RWb2pxZ2hUczg0azQ3Y24wcGNka0lBV3F1ZEtrWVhPT0wtZWxlTzlZbktYdUpwaTgtNUFYc0lfbDRnQk5XUmExNzZFX1BZODR0bUlvMmFpQUVSWTFRQTlkSUFLMDhTUXFSZHBweV9aS3dfRm9tOGpSa1RvdUJESm9tb3o3MGRJcGladDdhbzk2cEFuRGtLZGRXMVhYQ09JaFVCbndBMjZGcm10ZjAybXl2dHZnVzV0Sm1vX21ZTkJB?oc=5)
 
@@ -501,46 +541,6 @@ Fonte: [lavalledeitempli.net](https://news.google.com/rss/articles/CBMixwFBVV95c
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVmZwYXdjSDUydFBuR21FVEdhUkNvNFhGbjVRTHpkcTdKeWh3eGNqTng5cGVUb01kVTdhVEdqRzNidWg0MF9wQzBVY0k2aTBNamFoWmFxd29sdTMtUmJnRjU5RE1XUTMyeGhSd2JLeW9OX3lRTG9fc1JsejcxaUZ0cGkwZTF1ZjB5OGxmamtTUnZmMkNfSWhWM2Mya3p1THB6NDd4WFBYY1Q0Uk1jN3VDWWN0X1ExeTZ6WVE1YU9DYVRmTGtOMkpfSnhlTnFSOFBuUkNrQVZvWjJVX00xS3d0M0gtOVhfMEwyN0lMeHd0TGZ6cHFLQzV2Q0tGcw?oc=5) · [ScreenWorld.it](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQS3hQWXdVM2lZWVRoRE5JZk96UVVpLVczZVI2OGs5dFdYbVByNlhVUlhHekFicVNRbnM0b3Y3end5RFJEVWN2V3NkR3pNUjdEWmN4b2IydGZ4UVdUeGgwRkxhREtFS3pzNHFtdzBZUG5JekNBVVFLMjVLVGU5bUU1bmNQT0E3dVFJdlF3MndDM0E2cjdjT2xqcWF5TndfNTA5alJaNGhvdWVQY0VzWlZjTGEzU01JSk1yM25INzExd0JKVWdoeE9fU2c5bjZBSzJYbDU0WDJybDJMV29YZmpubmF6TzJPMmR5dFd3YUY4ZE4?oc=5)
-
----
-
-### [Bianca Balti e l’ADHD ‘da grandi’, che cos’è e come riconoscere il problema](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzQzLWtIdjFRaVdvb0pQUHUzXzNGOVV6Z0RlYThhMUVnbGJFc3NHWDM2UWtEMmtNN3VtaVFoSXEtajZBRGE1NVdmWWtQN0lveFBfcUJ3ZGZfSWF6cTgwb0h0aFNnN3pMSFM5R1FNZHdqdWVWTGl3U2FYd2dtVEpMMHpUMkRkN3F2UTJyUVp3WVB0SHFpVUtXODhxZEpGXzZ4MnBUNnhSODROUjFtcUJSMHMwWQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fonte: [LaPresse](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzQzLWtIdjFRaVdvb0pQUHUzXzNGOVV6Z0RlYThhMUVnbGJFc3NHWDM2UWtEMmtNN3VtaVFoSXEtajZBRGE1NVdmWWtQN0lveFBfcUJ3ZGZfSWF6cTgwb0h0aFNnN3pMSFM5R1FNZHdqdWVWTGl3U2FYd2dtVEpMMHpUMkRkN3F2UTJyUVp3WVB0SHFpVUtXODhxZEpGXzZ4MnBUNnhSODROUjFtcUJSMHMwWQ?oc=5)
-
----
-
-### [Bianca Balti si racconta | Ho l' ADHD; con Alessandro pensiamo a un altro figlio - Zazoom Social News](https://news.google.com/rss/articles/CBMiugFBVV95cUxNa3ZNZGh6dVFja1pDWU9mVHhGR19ONnZFcndnQUVFU0lPODU1a3gwOUk1eDRYbWVQakY2RlBYbWJNTW4xZkhEOXFWXy1PV3ZsQ0REOS1jRmR5NThibVNkNXVYcU94Sm55SksyNmpJNE1JaUcyMzdRNGg2UFhDXzVoVnJpVzhMQmgwbllCdHBKQVRneHNxTVQxU1FuYWRJZnZzMXlSdzZvUkRjTHJRV3d5SExRXzJZc1dMUXc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiugFBVV95cUxNa3ZNZGh6dVFja1pDWU9mVHhGR19ONnZFcndnQUVFU0lPODU1a3gwOUk1eDRYbWVQakY2RlBYbWJNTW4xZkhEOXFWXy1PV3ZsQ0REOS1jRmR5NThibVNkNXVYcU94Sm55SksyNmpJNE1JaUcyMzdRNGg2UFhDXzVoVnJpVzhMQmgwbllCdHBKQVRneHNxTVQxU1FuYWRJZnZzMXlSdzZvUkRjTHJRV3d5SExRXzJZc1dMUXc?oc=5) · [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMiywFBVV95cUxOOTQxSkVBX3YtV212VzJ4RW1OelRWVDBDR0dyRjY3YWJMbjIwbjFPX1dsQWdGRzNlaTNVVUhkV1R4aWwyaV9jLUFaZk5ONDF5NjdRTFhXZ2xESThuejBiRUVnWUNGMGY3aXRhSzBBWi1WMWVtUmFFaWczWTIwU2VodEZZaHZqSS1fY29fUVBMRHRGS3BlTkVheEcxUlVlRUlReURfNWthS0NNcUk0SnczWGVhLTI3Y08zaEw3ZzJaQkI5LUtPR2ZnQTdvNNIB0AFBVV95cUxNVE1rb2xSSTlnLTVNLXhLcnIyLWlQeFJlVE9zYXUtb1Jzak5jV0NHTWg5RDNUNk9qNTBoZ3dQU1NqTHB3N0k0ZGJTd1U0aUFXN0N6ODdQaFgzUDdIZ3lWVWtlRlB5M1lFSHVkWS1HY0xhNVdiSnhodVlCYzNLcmxKODRvOVk2aHg5WmhsV1gydmo1RDhwbTlvV252STk0bXYyeE5zQ3RXQ2gzOWJkQ1RWcjJPdnltNlQxQTdLY1h0Mjg2d0dPV2ZobTBJd3JTakpl?oc=5)
-
----
-
-### [Bianca Balti: «La menopausa fa schifo, l'ADHD l'ho ereditato anch'io» - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMiyAJBVV95cUxObVM0a2hWZm1CMWhJQnpkcVd3TDlrZkY0SnpOb0w3d3lEQkw5aHVDeVNxSXVWWjZiUFRCS3VndTNyaGJRWEY5cm1Mclh1aXFSUXlnWklOMGJsNDJhTlhtbHRXUFVzeU5PV0NIT1c3NzRSMFRvTWZtOU9ESlY1eFU4dk1ETDNQSGVCZWF0b0NwcHRqcFRfNFdNOXMtVlBFV3NZVjFqbkU3WXd6WVFHOENKLW94R1VoU2RpbVVDZndpU00yQ3ZpeHBnMzY4bjFMcEZrbTVLelh1LTFiYUZWSFJaam1qLVhGTDhjUmdmR2RtY0kxd3Z6ZFVKcUFpNDcxR3VmdnFDNzR1dGVtamxJVmZ4TjFIeU9iX1VtSmhQS3QzMzluSFVpYzlkY2JPa0hOM3lEOExhNzczTG9vY0w5cE94V05tejMyN25k?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fonte: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMiyAJBVV95cUxObVM0a2hWZm1CMWhJQnpkcVd3TDlrZkY0SnpOb0w3d3lEQkw5aHVDeVNxSXVWWjZiUFRCS3VndTNyaGJRWEY5cm1Mclh1aXFSUXlnWklOMGJsNDJhTlhtbHRXUFVzeU5PV0NIT1c3NzRSMFRvTWZtOU9ESlY1eFU4dk1ETDNQSGVCZWF0b0NwcHRqcFRfNFdNOXMtVlBFV3NZVjFqbkU3WXd6WVFHOENKLW94R1VoU2RpbVVDZndpU00yQ3ZpeHBnMzY4bjFMcEZrbTVLelh1LTFiYUZWSFJaam1qLVhGTDhjUmdmR2RtY0kxd3Z6ZFVKcUFpNDcxR3VmdnFDNzR1dGVtamxJVmZ4TjFIeU9iX1VtSmhQS3QzMzluSFVpYzlkY2JPa0hOM3lEOExhNzczTG9vY0w5cE94V05tejMyN25k?oc=5) · [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMiywJBVV95cUxNSkNaM19QVlNUbXVtS1NSM0ZHaVZSLWxhSUFXaE9ZN0ZoLVVYM1JnbERvRWhWSzMzZzRaRnBvWGNxSjFvdXY1TEd3cm1DSWRYd0VTcW9aQ3I2eS1YVndVY3ZHZVpSWkQtdzZ0M3RqYmZ2NTJibjVybTY4cUJkSURTM0twcGxvUU1zUHEySXZIN3kxd2xLRFRvMVE5M0lNUWthR2FtQnN3enREMGFSVFgtbjJ5RHpPQlBOajFNempxdTlZdUJFSlh1QjJ3bTdrY1JFMTY1aHNwNmpkclVpaFVyMXJiY1RfWEtEeGtMMWNLSlFVWkRXS3pOWldXd3JwQWVuLUVsYlFSc0ZQNS03aFZOZ2xLajhfUTZoWFFOeDhOT0h3SkxTcTE4MlVoS1JfX01ERnBURVNVT19BM01uUG9mdTJjcUF3alAteFhZ?oc=5)
-
----
-
-### [Nebius Lost 60% in Three Months. Its $45 Billion 2027 Plan Has to Get Funded First](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYlo5d2daQ3VJcnJLdXBuU3ByczRNZjNVSFpXRmd5TFNJanhKZzNtOS1DUW5UWVAwdFdFdm5FU3dPVHU5MDBBVjR1cnJVZl96R1duOEpEcWFDbm1Edi01SWFVa1h0cVRXUmlxLUpqSnkwd2xESVFnazJPRlJHZUR5cWtIcUhUODJjZTExLXRLQmx4Y013UlQ2dm5NR2FJUXhmUHZ4b1gtUVQ5Mmcy?oc=5)
-
-2026-12-16 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [TIKR.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYlo5d2daQ3VJcnJLdXBuU3ByczRNZjNVSFpXRmd5TFNJanhKZzNtOS1DUW5UWVAwdFdFdm5FU3dPVHU5MDBBVjR1cnJVZl96R1duOEpEcWFDbm1Edi01SWFVa1h0cVRXUmlxLUpqSnkwd2xESVFnazJPRlJHZUR5cWtIcUhUODJjZTExLXRLQmx4Y013UlQ2dm5NR2FJUXhmUHZ4b1gtUVQ5Mmcy?oc=5)
 
 ---
 

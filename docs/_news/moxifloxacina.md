@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Moxifloxacina. 9 indicazioni previste."
 permalink: /news/moxifloxacina/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Moxifloxacina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Moxifloxacina?">
-<strong>Moxifloxacina</strong> conta attualmente <strong>23 notizie</strong> e 9 indicazioni previste.
+<strong>Moxifloxacina</strong> conta attualmente <strong>25 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Moxifloxacina con le
 <p><a href="{{ '/drugs/moxifloxacina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (23)
+## Notizie correlate (25)
+
+### [Veterani di Broadway correranno una mezza maratona in memoria di Bret Hanna-Shuford per la ricerca sui tumori del sangue](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLVNkTFFDS3RGZVQ2a2JaRGJHSDlTYTJWMDlham1sbkk4cW5QQVVUQzctRUhSMEJqc3lkUUx2bGtzMHNVclFTOUtUSWFTRmxqNzJkZEYxU3MxeWRsUkxnSktQYUZPR3FnRG1ldlFVNWdtakoxZHlCakxtWW9hQldYRkdobXY4RllNT3lfanNJT0dleVFEczZkM2NMbUpWTERxeVdpWkVHRFJPeFJadDlGT252VjcxeVJ1YzFjdEIzOWtOME9hWWVfbmlVd0xLR0RrbjlHTlFxVm1vTnZCQ21taHRNRWY?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tumori del sangue</span>
+
+<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fonte: [BroadwayWorld](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLVNkTFFDS3RGZVQ2a2JaRGJHSDlTYTJWMDlham1sbkk4cW5QQVVUQzctRUhSMEJqc3lkUUx2bGtzMHNVclFTOUtUSWFTRmxqNzJkZEYxU3MxeWRsUkxnSktQYUZPR3FnRG1ldlFVNWdtakoxZHlCakxtWW9hQldYRkdobXY4RllNT3lfanNJT0dleVFEczZkM2NMbUpWTERxeVdpWkVHRFJPeFJadDlGT252VjcxeVJ1YzFjdEIzOWtOME9hWWVfbmlVd0xLR0RrbjlHTlFxVm1vTnZCQ21taHRNRWY?oc=5)
+
+---
 
 ### [Tumori del sangue, così le cellule malate ingannano il sistema immunitario - Libero Quotidiano](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVV4em1OTDdNRElobFNXUHNMUVpvR3JtcWlKMGlwRE00SHNydFFkRnVpamdZN0tjWF9aZzNHdWhRV2tkOWNSanRjTFpoQTM2dy1YQS1mT0xNQ2xBajdyLUozeDRpTjdOc2g2dF9zY1hrc1gzSkNqTTNDMmtlbXZYS1gwYmppSWtaTTZGb05NY1B2aVRnenF3bU1jUjRuRk9ESzdtQ2thYnBvVVZScXdING16QU9LTVV6OHc?oc=5)
 
@@ -50,6 +60,16 @@ Questa pagina combina le indicazioni previste dall’IA per Moxifloxacina con le
 <span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
 
 Fonte: [Libero Quotidiano](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVV4em1OTDdNRElobFNXUHNMUVpvR3JtcWlKMGlwRE00SHNydFFkRnVpamdZN0tjWF9aZzNHdWhRV2tkOWNSanRjTFpoQTM2dy1YQS1mT0xNQ2xBajdyLUozeDRpTjdOc2g2dF9zY1hrc1gzSkNqTTNDMmtlbXZYS1gwYmppSWtaTTZGb05NY1B2aVRnenF3bU1jUjRuRk9ESzdtQ2thYnBvVVZScXdING16QU9LTVV6OHc?oc=5)
+
+---
+
+### [Le azioni Gilead guadagnano terreno dopo l'approvazione da parte della Food and Drug Administration della terapia CAR-T per i tumori del sangue - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZlctUW9mSk15SXlrWnpHV2ZGMXRoSV9nUklsNlhBSGw0NHRDTVlVZjNMWFdSZjYxQUt1dGowcEtHc3lLdEdFMUloaWRSRHZ2OFNCQ1dJRU5XU3FBd3VmakNjQWFSRk04LWQzUENSVWNVNmxYUF9rdi0yc0dMN2Z3eUdTRlJQTnRUR2lBX1VkNVJueGFtVW4xUzhJMGZnYXgzT2dFSFpSdV9QdHR1NUVEcWo2VFFYTnJPazNwdHRLQVRaSDlGaUJCdDEteWJkZE1WcnpoemU1ZkJSd05PUDVtcDZWaVJSOHhtUXVZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tumori del sangue</span>
+
+<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZlctUW9mSk15SXlrWnpHV2ZGMXRoSV9nUklsNlhBSGw0NHRDTVlVZjNMWFdSZjYxQUt1dGowcEtHc3lLdEdFMUloaWRSRHZ2OFNCQ1dJRU5XU3FBd3VmakNjQWFSRk04LWQzUENSVWNVNmxYUF9rdi0yc0dMN2Z3eUdTRlJQTnRUR2lBX1VkNVJueGFtVW4xUzhJMGZnYXgzT2dFSFpSdV9QdHR1NUVEcWo2VFFYTnJPazNwdHRLQVRaSDlGaUJCdDEteWJkZE1WcnpoemU1ZkJSd05PUDVtcDZWaVJSOHhtUXVZ?oc=5)
 
 ---
 

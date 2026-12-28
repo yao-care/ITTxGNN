@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clozapina. 9 indicazioni previste."
 permalink: /news/clozapina/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Clozapina
@@ -42,6 +42,46 @@ Questa pagina combina le indicazioni previste dall’IA per Clozapina con le ult
 </div>
 
 ## Notizie correlate (50)
+
+### [Laura Chiatti e la diagnosi di ADHD a 42 anni: «Scoprirsi neurodivergente è stato un sollievo](https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUhpbE9xRndpMmJQaTZqVURJMVY3ZVE3dUdwWHdHY0FHZGlET2d0U0d0ak85eDE1OUFwTWhHZUNKSGtPbFdaY1ZXQnBkTVVsS3VwWTBqakZxSWZFRF9XYkFCYWJsSDUzaGd1Y0c4LTVkTkZFcGsySllHaFNVQ0R3bWpJS2pxYVk?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fonte: [Notizie.it](https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUhpbE9xRndpMmJQaTZqVURJMVY3ZVE3dUdwWHdHY0FHZGlET2d0U0d0ak85eDE1OUFwTWhHZUNKSGtPbFdaY1ZXQnBkTVVsS3VwWTBqakZxSWZFRF9XYkFCYWJsSDUzaGd1Y0c4LTVkTkZFcGsySllHaFNVQ0R3bWpJS2pxYVk?oc=5)
+
+---
+
+### [La diagnosi di ADHD e il peso dei sensi di colpa: la confessione di Laura Chiatti](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVjRKUkxIclkweG9PbzRyajdTYVk2MDN2VVo0dFRwajNnOVZZeTNPaWZmWlJDQjV6czZBVHJxUWNabWFvQWR0ejNKZldjUVZMWDNoUU5lWlRBYjBtU0RHWE1SbWtDaW8zeFFxNENjMVpqTjJHeVlfb1U1LXQ4ZllndVUtcVNQUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fonte: [ControCopertina](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVjRKUkxIclkweG9PbzRyajdTYVk2MDN2VVo0dFRwajNnOVZZeTNPaWZmWlJDQjV6czZBVHJxUWNabWFvQWR0ejNKZldjUVZMWDNoUU5lWlRBYjBtU0RHWE1SbWtDaW8zeFFxNENjMVpqTjJHeVlfb1U1LXQ4ZllndVUtcVNQUQ?oc=5)
+
+---
+
+### [Laura Chiatti: “Ho vissuto con ingiusti sensi di colpa” | La toccante confessione dopo la diagnosi di ADHD](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEdORUJ3SzByUTNrZDFtYmNSZzJHVEJoVk1UOGdhMGNmenRrMGprdWxpZWJoVWtBMHpsalhUMUJYYTlNSVZrVDNJWkdfZ2U2NWJMd0JGMkRpbUVhTDJoZUZVQmQ4SU1qaXZtSzgtLVV0ZG41LVI3TEYwUWZTSFlmTC0ydF9fSzBlaTlkaTNQOGFBUUR2alo3emFmUm00dmdZTXZLbjdCX2dnU1o5QXlhQl9va3pqS001TjI1aF9zSkgzVTY3UEhtdTJ3ekNjcFhhNVRMRWdBbnVxdkRUMlHSAeMBQVVfeXFMUFQ1RjZlWE1FNnhXbGVWM3hJMXN4QW11cmNiRzBCeDJwVk1zcU1sX084YVhoNld1MVlzRTU4ejhTaHRXWi1PMHBiQXJweVhNM3ZDXzhkc3Ryb0tNN2FkdDRsM2FwejByd0dzQ0xUWEZTNXdlRmd4RHF4VEwxWEdUUHhMOUc2ZThZbERLUFNGa2tHcVBKQVJqbVRTN1lWNmx4VkJzX0h6dEJpN3RFMFlIRzBHQ25yNmRjeHoxelVsMGxXQnMxNndTNm95WnNnYTZyU3luSDF0SGsyYV9YSmo5U0g1OXc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fonte: [IlSussidiario.net](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEdORUJ3SzByUTNrZDFtYmNSZzJHVEJoVk1UOGdhMGNmenRrMGprdWxpZWJoVWtBMHpsalhUMUJYYTlNSVZrVDNJWkdfZ2U2NWJMd0JGMkRpbUVhTDJoZUZVQmQ4SU1qaXZtSzgtLVV0ZG41LVI3TEYwUWZTSFlmTC0ydF9fSzBlaTlkaTNQOGFBUUR2alo3emFmUm00dmdZTXZLbjdCX2dnU1o5QXlhQl9va3pqS001TjI1aF9zSkgzVTY3UEhtdTJ3ekNjcFhhNVRMRWdBbnVxdkRUMlHSAeMBQVVfeXFMUFQ1RjZlWE1FNnhXbGVWM3hJMXN4QW11cmNiRzBCeDJwVk1zcU1sX084YVhoNld1MVlzRTU4ejhTaHRXWi1PMHBiQXJweVhNM3ZDXzhkc3Ryb0tNN2FkdDRsM2FwejByd0dzQ0xUWEZTNXdlRmd4RHF4VEwxWEdUUHhMOUc2ZThZbERLUFNGa2tHcVBKQVJqbVRTN1lWNmx4VkJzX0h6dEJpN3RFMFlIRzBHQ25yNmRjeHoxelVsMGxXQnMxNndTNm95WnNnYTZyU3luSDF0SGsyYV9YSmo5U0g1OXc?oc=5)
+
+---
+
+### [Achille Costacurta: «Fumavo hashish tutti i giorni. L'Adhd? In Svizzera ho visto la luce. Papà Billy dice a mamma Martina di pensare più a sé e non a me, sempre» - Corriere della Sera](https://news.google.com/rss/articles/CBMivwFBVV95cUxNSFVRaW9zczViUHRNYnFXMFhjb0Q0clZkekR0ZkVNRC02NGxrejBCR3VDZHhVUWNKcGZNenU5SENOMlhoWXBGV3NPNzg0aHVjYkFOQXp6TDBZM2dRVWl2WG1GVlE3YnhDTUYwb3pub1hQcWJBbVlTdk9rcFhhMXJEdXJDUHI3TTFmZVU5RjR1LUxKVWcyejVZSjdwXzJJSXhzcWlSNV9aZ1ZoWDk1RXp4eGVGMmlxcWhjTmh3UXhPRdIBxAFBVV95cUxOX29Pc29XQllwODJpVEk2VzA5SEVQbFlCR0JvenRMLUNvakRfdTk2dVctY3dLZU42UmhMcmJpR0haUWxtV2xHOHFuMHVTcTV6LW56ZjZwenVMNTdod1ZoSWQzSUlET29tNU1pVWJ6UVBpNU11c3h3M0N6UFZ6b0hDbkgzS2FoLTA5alpJbEJJTWhCY2hNdTEybW9ScE8zOEpfczNqNjA2by1YUmFHNGpTZVcxVTFlUV9zcmdlX0MyaXp6YUxX?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMivwFBVV95cUxNSFVRaW9zczViUHRNYnFXMFhjb0Q0clZkekR0ZkVNRC02NGxrejBCR3VDZHhVUWNKcGZNenU5SENOMlhoWXBGV3NPNzg0aHVjYkFOQXp6TDBZM2dRVWl2WG1GVlE3YnhDTUYwb3pub1hQcWJBbVlTdk9rcFhhMXJEdXJDUHI3TTFmZVU5RjR1LUxKVWcyejVZSjdwXzJJSXhzcWlSNV9aZ1ZoWDk1RXp4eGVGMmlxcWhjTmh3UXhPRdIBxAFBVV95cUxOX29Pc29XQllwODJpVEk2VzA5SEVQbFlCR0JvenRMLUNvakRfdTk2dVctY3dLZU42UmhMcmJpR0haUWxtV2xHOHFuMHVTcTV6LW56ZjZwenVMNTdod1ZoSWQzSUlET29tNU1pVWJ6UVBpNU11c3h3M0N6UFZ6b0hDbkgzS2FoLTA5alpJbEJJTWhCY2hNdTEybW9ScE8zOEpfczNqNjA2by1YUmFHNGpTZVcxVTFlUV9zcmdlX0MyaXp6YUxX?oc=5)
+
+---
 
 ### [ADHD, la Sicilia stanzia oltre 3 milioni di euro: fondi per assistenza e formazione degli insegnanti - Orizzonte Scuola Notizie](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRHBwa1FWay1qb1RWb2pxZ2hUczg0azQ3Y24wcGNka0lBV3F1ZEtrWVhPT0wtZWxlTzlZbktYdUpwaTgtNUFYc0lfbDRnQk5XUmExNzZFX1BZODR0bUlvMmFpQUVSWTFRQTlkSUFLMDhTUXFSZHBweV9aS3dfRm9tOGpSa1RvdUJESm9tb3o3MGRJcGladDdhbzk2cEFuRGtLZGRXMVhYQ09JaFVCbndBMjZGcm10ZjAybXl2dHZnVzV0Sm1vX21ZTkJB?oc=5)
 
@@ -500,46 +540,6 @@ Fonte: [il Salvagente](https://news.google.com/rss/articles/CBMisAFBVV95cUxQamV2
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fonte: [d la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxPVTNGaDB2R0dYMl9GR1dGZkw4RGxtTl8tLWN3aWZlOWZMdEt6eHZ4VXZFMEhQVVFUZG83R2hxOTNHdXFxOTVGRWw0Z2xHMzZqc1dGem1EZVdRdjc5ZHExWlJxRms5dHdNalE5cFV3N3MwT19vSEU4MEdLQjY1ZTBHcVJfUXpKTl9laGJ2NW5od2VSb3dMb0t3ZjVJQ2tVMm45WWJzT0NtVnl5UlVYVDl5NFNJZVFFVGp4OTdvbFhOT280VmVaWnc?oc=5)
-
----
-
-### [Sindrome di Tourette: un film riporta sotto i riflettori un disturbo trascurato - Donna Moderna](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlpNcDA1MURjSzFJcmVfMmtBa3JkNlNvNzZvdHFGb3RHbUpPZFF1WXR5dXRBaVBJZmp5VXhkSXBBZjJmQUJyTVVQYWdtaXhaZlV5VWFxVnZrNGplQzRNblpRUlR2TmRDNHU0Q1V0Qk5wd045clNBNlRQM1lwVzZzQkxfVGJjcFpXeFJFQ1haVVI5cGJWUnJwVXNCc3NmRmNmRldhSFpwdHh4VEtFeG1fQkRqTS1RUEMwWm0xc2M1aWpQZw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">Sindrome di Tourette</span>
-
-<span class="news-basis">Collegamento: “Sindrome di Tourette” → indicazione prevista «Tourette syndrome» (L5)</span>
-
-Fonte: [Donna Moderna](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlpNcDA1MURjSzFJcmVfMmtBa3JkNlNvNzZvdHFGb3RHbUpPZFF1WXR5dXRBaVBJZmp5VXhkSXBBZjJmQUJyTVVQYWdtaXhaZlV5VWFxVnZrNGplQzRNblpRUlR2TmRDNHU0Q1V0Qk5wd045clNBNlRQM1lwVzZzQkxfVGJjcFpXeFJFQ1haVVI5cGJWUnJwVXNCc3NmRmNmRldhSFpwdHh4VEtFeG1fQkRqTS1RUEMwWm0xc2M1aWpQZw?oc=5)
-
----
-
-### [John Davidson, storia vera: chi è l'uomo con la sindrome di Tourette che ha ispirato il film I Swear](https://news.google.com/rss/articles/CBMizAFBVV95cUxNand2dXc0OXk4UDc3bTZMQjFKd1d0Ym5ZS19ISS1ORTZFU29NVDRQVENqZ3pRa2lOSlJBVDBxQ3pnNE1HbzVCMWpfRzJ6c3ZfeS1EQ09WOGlKay1NSEVIb3BCeDI1MFIzbzF3QzlQSWhtNDRITmY1RTlPSWNLcGNxOURkNmhuSjNmclFDNVdzaWw5VmlJbGlfNzNpY3hLSGZEejN1ZE5EeTQ4OEhvVUwwWEljTTgxbjZPZm85cjMzUV9qeHh6dzBGaVB1Y2E?oc=5)
-
-2026-12-06 <span class="news-indication-tag">Tourette</span>
-
-<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Tourette syndrome» (L5)</span>
-
-Fonte: [Spettegolando](https://news.google.com/rss/articles/CBMizAFBVV95cUxNand2dXc0OXk4UDc3bTZMQjFKd1d0Ym5ZS19ISS1ORTZFU29NVDRQVENqZ3pRa2lOSlJBVDBxQ3pnNE1HbzVCMWpfRzJ6c3ZfeS1EQ09WOGlKay1NSEVIb3BCeDI1MFIzbzF3QzlQSWhtNDRITmY1RTlPSWNLcGNxOURkNmhuSjNmclFDNVdzaWw5VmlJbGlfNzNpY3hLSGZEejN1ZE5EeTQ4OEhvVUwwWEljTTgxbjZPZm85cjMzUV9qeHh6dzBGaVB1Y2E?oc=5)
-
----
-
-### [Sindrome di Tourette al cinema: il film che insegna a non giudicare di fretta](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMUlNNUl2SGpTUURiTE02U0h2Z1YyZTdCaXZVX2t0STBjdG1tNFVYM0c5RDBheTlvV1NoOGE4MENjcHIyYml5UUtkSnhDWjBWeHZvRF9Cb01UUEFjUkhLWDQ2RUVtMURmVDZwek5wZXNJcy05NFRTdUxfNWZMQWphV2plc0ItVmtfR29ReHhyZnFqa3ZNX1RLWGhremxtWTV5cWo5US1WNEI?oc=5)
-
-2026-12-06 <span class="news-indication-tag">Sindrome di Tourette</span>
-
-<span class="news-basis">Collegamento: “Sindrome di Tourette” → indicazione prevista «Tourette syndrome» (L5)</span>
-
-Fonte: [Studenti.it](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMUlNNUl2SGpTUURiTE02U0h2Z1YyZTdCaXZVX2t0STBjdG1tNFVYM0c5RDBheTlvV1NoOGE4MENjcHIyYml5UUtkSnhDWjBWeHZvRF9Cb01UUEFjUkhLWDQ2RUVtMURmVDZwek5wZXNJcy05NFRTdUxfNWZMQWphV2plc0ItVmtfR29ReHhyZnFqa3ZNX1RLWGhremxtWTV5cWo5US1WNEI?oc=5)
-
----
-
-### [Ostetricia, psicoterapia e doposcuola per ragazzi con Dsa e Adhd: i servizi dell'associazione per le famiglie](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMThPLWt0OEQxNl9TLUFCbmkyYk5Dc0RTRGUxOVc4aVNoT1BqS0stS19GckZFVmNjR05zd3Zfb2V6UXhsNHlvX3lhQnhoclU3Z3hzSUhTaVVkaEVlbFVua01hay1zUy1CWmdzTTdfQjZONDBEUUlDUjNRUXVrUlFIQldCWEhtNkNDcnhSQ1JuenI5WlZYdHFFRjAwLXBQVjU5Sm9YNEZ3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fonte: [ForlìToday](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMThPLWt0OEQxNl9TLUFCbmkyYk5Dc0RTRGUxOVc4aVNoT1BqS0stS19GckZFVmNjR05zd3Zfb2V6UXhsNHlvX3lhQnhoclU3Z3hzSUhTaVVkaEVlbFVua01hay1zUy1CWmdzTTdfQjZONDBEUUlDUjNRUXVrUlFIQldCWEhtNkNDcnhSQ1JuenI5WlZYdHFFRjAwLXBQVjU5Sm9YNEZ3?oc=5)
 
 ---
 

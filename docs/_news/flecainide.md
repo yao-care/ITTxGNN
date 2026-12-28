@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Flecainide. 9 indicazioni previste."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Flecainide
@@ -42,6 +42,16 @@ Questa pagina combina le indicazioni previste dall’IA per Flecainide con le ul
 </div>
 
 ## Notizie correlate (50)
+
+### [Sembrava fuoco di Sant'Antonio, poi la febbre e gli ictus: la risposta era in due croste sulla schiena](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYjJjejRrSnNjSzhLMEs0RXR0bXlGU2VLMVBqY09BaHZkOGNvdmM5SHlQUEM4b3I5amI5b0VIZnpocldWX2c4a0FoMWZJZ1lUZTZqdlVuVlVwSXJUQXE0LUpXcDJaVndrcHFQa0dqaWVTNnNPOUZvbU1BWDdDT2xmRjRXeFR6X3RySU85YXBWSTY0a0t5aUdQVVVmY29ibldRb1F2WkJPQUZZM09QeWFhYWxiT2NtYms1Q2s4a0U5eW1JQjBpWHYxQ0lUYUFNcVBIYUI1dHZFNFB3Y2dQZFg4VUJQVm52Zw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L2)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYjJjejRrSnNjSzhLMEs0RXR0bXlGU2VLMVBqY09BaHZkOGNvdmM5SHlQUEM4b3I5amI5b0VIZnpocldWX2c4a0FoMWZJZ1lUZTZqdlVuVlVwSXJUQXE0LUpXcDJaVndrcHFQa0dqaWVTNnNPOUZvbU1BWDdDT2xmRjRXeFR6X3RySU85YXBWSTY0a0t5aUdQVVVmY29ibldRb1F2WkJPQUZZM09QeWFhYWxiT2NtYms1Q2s4a0U5eW1JQjBpWHYxQ0lUYUFNcVBIYUI1dHZFNFB3Y2dQZFg4VUJQVm52Zw?oc=5)
+
+---
 
 ### [Ictus in climi freddi: chi deve stare attento e come si può ridurre il rischio?](https://news.google.com/rss/articles/CBMilAFBVV95cUxPYXNpYUJmdnMxLTYtT2o0dE1VZ3pTNzRjNzZmMDJjbC04SWlGTkxwcjVWZDhjMTJITTgxc01FVXdsY0JEVnh5U25BYkFtaER5QkZwcTlOMnlZNERDM2Jza0tmNXRpb1hXcFBEbUdKMm9pbkE2S193eXR3N3J0R0lQWG9YNjJzdzhpa2ZLVmMyY090U0xx?oc=5)
 
@@ -530,16 +540,6 @@ Fonte: [Il Resto del Carlino](https://news.google.com/rss/articles/CBMijwFBVV95c
 <span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L2)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3gydFhKLWtPeWUtZUNyTXBiSHVKcWdiWTJwNlFqYXZqOG5DeUI2ay1RSmVZNEpXbS1vOFBjVmZPZmRJdjVPNW11dzBtYVlEcVFLTktFOXhjMHhNZjlJSzM0dEwzTm13LUg1YVJCSFpTamtsSWo3QVh1SXRnWTg0Vk4tR2dfMWN6UGJydEhjUE1EOVY2T1JZNklDUU84MUYwR1NzbG9uZzlOQQ?oc=5)
-
----
-
-### [Sanremo, al Palasalute un mini appartamento per recuperare l’autonomia dopo ictus e malattie degenerative](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMHptN0VjcHc3QlRwYm1jTFBQYUc0THNIeW9ZdEY4LTlaSVVkZldmZnNOaFRQWGR6LUJ3RjFiMDd4RTNOZnh5bkNBQWR6dmVfdkJpbnJ3bEFyX0cydE5oTVA4dFU3X3lQR211cktBWnNGSWRLdTY2YzhxZ3JNT3REV1Y4elB1al9RREo4bk53OW1IVWxIMG85cjdEQWV0UWdqTlFib01oY1dPOFdXNHRiSmRwVXBzaEhDSlRnaEUxTWNqRWZOaEh1bUFUSkQ3Y1FtV25VSF9PM29XNUlX?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L2)</span>
-
-Fonte: [Riviera24](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMHptN0VjcHc3QlRwYm1jTFBQYUc0THNIeW9ZdEY4LTlaSVVkZldmZnNOaFRQWGR6LUJ3RjFiMDd4RTNOZnh5bkNBQWR6dmVfdkJpbnJ3bEFyX0cydE5oTVA4dFU3X3lQR211cktBWnNGSWRLdTY2YzhxZ3JNT3REV1Y4elB1al9RREo4bk53OW1IVWxIMG85cjdEQWV0UWdqTlFib01oY1dPOFdXNHRiSmRwVXBzaEhDSlRnaEUxTWNqRWZOaEh1bUFUSkQ3Y1FtV25VSF9PM29XNUlX?oc=5)
 
 ---
 

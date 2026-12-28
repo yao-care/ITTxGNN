@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Rotigotine?">
-<strong>Rotigotine</strong> conta attualmente <strong>45 notizie</strong> e 10 indicazioni previste.
+<strong>Rotigotine</strong> conta attualmente <strong>49 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Questa pagina combina le indicazioni previste dall’IA per Rotigotine con le ul
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (45)
+## Notizie correlate (49)
+
+### [Laura Chiatti e la diagnosi di ADHD a 42 anni: «Scoprirsi neurodivergente è stato un sollievo](https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUhpbE9xRndpMmJQaTZqVURJMVY3ZVE3dUdwWHdHY0FHZGlET2d0U0d0ak85eDE1OUFwTWhHZUNKSGtPbFdaY1ZXQnBkTVVsS3VwWTBqakZxSWZFRF9XYkFCYWJsSDUzaGd1Y0c4LTVkTkZFcGsySllHaFNVQ0R3bWpJS2pxYVk?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Notizie.it](https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUhpbE9xRndpMmJQaTZqVURJMVY3ZVE3dUdwWHdHY0FHZGlET2d0U0d0ak85eDE1OUFwTWhHZUNKSGtPbFdaY1ZXQnBkTVVsS3VwWTBqakZxSWZFRF9XYkFCYWJsSDUzaGd1Y0c4LTVkTkZFcGsySllHaFNVQ0R3bWpJS2pxYVk?oc=5)
+
+---
+
+### [La diagnosi di ADHD e il peso dei sensi di colpa: la confessione di Laura Chiatti](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVjRKUkxIclkweG9PbzRyajdTYVk2MDN2VVo0dFRwajNnOVZZeTNPaWZmWlJDQjV6czZBVHJxUWNabWFvQWR0ejNKZldjUVZMWDNoUU5lWlRBYjBtU0RHWE1SbWtDaW8zeFFxNENjMVpqTjJHeVlfb1U1LXQ4ZllndVUtcVNQUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [ControCopertina](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVjRKUkxIclkweG9PbzRyajdTYVk2MDN2VVo0dFRwajNnOVZZeTNPaWZmWlJDQjV6czZBVHJxUWNabWFvQWR0ejNKZldjUVZMWDNoUU5lWlRBYjBtU0RHWE1SbWtDaW8zeFFxNENjMVpqTjJHeVlfb1U1LXQ4ZllndVUtcVNQUQ?oc=5)
+
+---
+
+### [Laura Chiatti: “Ho vissuto con ingiusti sensi di colpa” | La toccante confessione dopo la diagnosi di ADHD](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEdORUJ3SzByUTNrZDFtYmNSZzJHVEJoVk1UOGdhMGNmenRrMGprdWxpZWJoVWtBMHpsalhUMUJYYTlNSVZrVDNJWkdfZ2U2NWJMd0JGMkRpbUVhTDJoZUZVQmQ4SU1qaXZtSzgtLVV0ZG41LVI3TEYwUWZTSFlmTC0ydF9fSzBlaTlkaTNQOGFBUUR2alo3emFmUm00dmdZTXZLbjdCX2dnU1o5QXlhQl9va3pqS001TjI1aF9zSkgzVTY3UEhtdTJ3ekNjcFhhNVRMRWdBbnVxdkRUMlHSAeMBQVVfeXFMUFQ1RjZlWE1FNnhXbGVWM3hJMXN4QW11cmNiRzBCeDJwVk1zcU1sX084YVhoNld1MVlzRTU4ejhTaHRXWi1PMHBiQXJweVhNM3ZDXzhkc3Ryb0tNN2FkdDRsM2FwejByd0dzQ0xUWEZTNXdlRmd4RHF4VEwxWEdUUHhMOUc2ZThZbERLUFNGa2tHcVBKQVJqbVRTN1lWNmx4VkJzX0h6dEJpN3RFMFlIRzBHQ25yNmRjeHoxelVsMGxXQnMxNndTNm95WnNnYTZyU3luSDF0SGsyYV9YSmo5U0g1OXc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [IlSussidiario.net](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEdORUJ3SzByUTNrZDFtYmNSZzJHVEJoVk1UOGdhMGNmenRrMGprdWxpZWJoVWtBMHpsalhUMUJYYTlNSVZrVDNJWkdfZ2U2NWJMd0JGMkRpbUVhTDJoZUZVQmQ4SU1qaXZtSzgtLVV0ZG41LVI3TEYwUWZTSFlmTC0ydF9fSzBlaTlkaTNQOGFBUUR2alo3emFmUm00dmdZTXZLbjdCX2dnU1o5QXlhQl9va3pqS001TjI1aF9zSkgzVTY3UEhtdTJ3ekNjcFhhNVRMRWdBbnVxdkRUMlHSAeMBQVVfeXFMUFQ1RjZlWE1FNnhXbGVWM3hJMXN4QW11cmNiRzBCeDJwVk1zcU1sX084YVhoNld1MVlzRTU4ejhTaHRXWi1PMHBiQXJweVhNM3ZDXzhkc3Ryb0tNN2FkdDRsM2FwejByd0dzQ0xUWEZTNXdlRmd4RHF4VEwxWEdUUHhMOUc2ZThZbERLUFNGa2tHcVBKQVJqbVRTN1lWNmx4VkJzX0h6dEJpN3RFMFlIRzBHQ25yNmRjeHoxelVsMGxXQnMxNndTNm95WnNnYTZyU3luSDF0SGsyYV9YSmo5U0g1OXc?oc=5)
+
+---
+
+### [Achille Costacurta: «Fumavo hashish tutti i giorni. L'Adhd? In Svizzera ho visto la luce. Papà Billy dice a mamma Martina di pensare più a sé e non a me, sempre» - Corriere della Sera](https://news.google.com/rss/articles/CBMivwFBVV95cUxNSFVRaW9zczViUHRNYnFXMFhjb0Q0clZkekR0ZkVNRC02NGxrejBCR3VDZHhVUWNKcGZNenU5SENOMlhoWXBGV3NPNzg0aHVjYkFOQXp6TDBZM2dRVWl2WG1GVlE3YnhDTUYwb3pub1hQcWJBbVlTdk9rcFhhMXJEdXJDUHI3TTFmZVU5RjR1LUxKVWcyejVZSjdwXzJJSXhzcWlSNV9aZ1ZoWDk1RXp4eGVGMmlxcWhjTmh3UXhPRdIBxAFBVV95cUxOX29Pc29XQllwODJpVEk2VzA5SEVQbFlCR0JvenRMLUNvakRfdTk2dVctY3dLZU42UmhMcmJpR0haUWxtV2xHOHFuMHVTcTV6LW56ZjZwenVMNTdod1ZoSWQzSUlET29tNU1pVWJ6UVBpNU11c3h3M0N6UFZ6b0hDbkgzS2FoLTA5alpJbEJJTWhCY2hNdTEybW9ScE8zOEpfczNqNjA2by1YUmFHNGpTZVcxVTFlUV9zcmdlX0MyaXp6YUxX?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMivwFBVV95cUxNSFVRaW9zczViUHRNYnFXMFhjb0Q0clZkekR0ZkVNRC02NGxrejBCR3VDZHhVUWNKcGZNenU5SENOMlhoWXBGV3NPNzg0aHVjYkFOQXp6TDBZM2dRVWl2WG1GVlE3YnhDTUYwb3pub1hQcWJBbVlTdk9rcFhhMXJEdXJDUHI3TTFmZVU5RjR1LUxKVWcyejVZSjdwXzJJSXhzcWlSNV9aZ1ZoWDk1RXp4eGVGMmlxcWhjTmh3UXhPRdIBxAFBVV95cUxOX29Pc29XQllwODJpVEk2VzA5SEVQbFlCR0JvenRMLUNvakRfdTk2dVctY3dLZU42UmhMcmJpR0haUWxtV2xHOHFuMHVTcTV6LW56ZjZwenVMNTdod1ZoSWQzSUlET29tNU1pVWJ6UVBpNU11c3h3M0N6UFZ6b0hDbkgzS2FoLTA5alpJbEJJTWhCY2hNdTEybW9ScE8zOEpfczNqNjA2by1YUmFHNGpTZVcxVTFlUV9zcmdlX0MyaXp6YUxX?oc=5)
+
+---
 
 ### [ADHD, la Sicilia stanzia oltre 3 milioni di euro: fondi per assistenza e formazione degli insegnanti - Orizzonte Scuola Notizie](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRHBwa1FWay1qb1RWb2pxZ2hUczg0azQ3Y24wcGNka0lBV3F1ZEtrWVhPT0wtZWxlTzlZbktYdUpwaTgtNUFYc0lfbDRnQk5XUmExNzZFX1BZODR0bUlvMmFpQUVSWTFRQTlkSUFLMDhTUXFSZHBweV9aS3dfRm9tOGpSa1RvdUJESm9tb3o3MGRJcGladDdhbzk2cEFuRGtLZGRXMVhYQ09JaFVCbndBMjZGcm10ZjAybXl2dHZnVzV0Sm1vX21ZTkJB?oc=5)
 

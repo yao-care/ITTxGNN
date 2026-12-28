@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Zonisamide?">
-<strong>Zonisamide</strong> conta attualmente <strong>41 notizie</strong> e 9 indicazioni previste.
+<strong>Zonisamide</strong> conta attualmente <strong>40 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Zonisamide con le ul
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (41)
+## Notizie correlate (40)
 
 ### [Scambiandola per una comune congiuntivite, il medico ha avvertito del rischio di ulcera corneale.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1E3eGxNNVVrWDZoOXFJS1hHV2ZPYjlXejFkUzJBRG9IZFBERXJUaXRiN3RRYW93OUhrbkQ2YzZVVzlEUTBKRE5FZkVHbXdWS0FzMUY4dGM3VVhXMU02UDBiVVNZRDdmT0lNYlM0cTRSdlRFSnM2Nmx2cnJ6aDMzTjQtZTZtb3liVG5jUG5ZNF9MRVh6WVhaRw?oc=5)
 
@@ -440,16 +440,6 @@ Fonte: [clicMedicina](https://news.google.com/rss/articles/CBMitwFBVV95cUxOWmVhM
 <span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
 
 Fonte: [Spettacolo.eu](https://news.google.com/rss/articles/CBMicEFVX3lxTE1DLVFVWDB2X3ZaMmtUbVFkZjg3VFBGQXgxSHBDQ2FScUpZdlBXZUNobHBVZnBXMGluTnJGc3o1cmZ1R0FSek5vTWZyYlVvVUJHVzU1N0dBaDNWMy12Ull2ZVRaQy0xZnQwR3IxazhpUlU?oc=5)
-
----
-
-### [Fibromialgia, scienza e testimonianze a confronto: a Catanzaro una giornata per dare voce al dolore invisibile - Calabria Diretta News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQXZUOERId3h4V1dobTRkOFlIaHlVRzlreWtOQ2I0MWNGLVlSLW5kcGFvNjFfeUhuamRxLWNtMHNlNzNuc1VFaEpxTDNGQ3h2LTJhVFJfb0U0M3ZzZnVRRjExUWI1TTctMWJiVVFpay1GYU1XX2V5b01WZVYyb3FFM2tMc2xEaEtob1JoZVFqSGl3aU1tSUROU2VTVjFXS2NBaWgzQlJGUFp6SldESGtRSldSNFh2TGRuM2V6VU0wVWFTRXo2dE54c0I3ZFg3MGZDUTlTV1VWdERQa3E4SHMzNTVUcGZtYVNoRnNrTQ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">fibromialgia</span>
-
-<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
-
-Fonte: [Calabria Diretta News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQXZUOERId3h4V1dobTRkOFlIaHlVRzlreWtOQ2I0MWNGLVlSLW5kcGFvNjFfeUhuamRxLWNtMHNlNzNuc1VFaEpxTDNGQ3h2LTJhVFJfb0U0M3ZzZnVRRjExUWI1TTctMWJiVVFpay1GYU1XX2V5b01WZVYyb3FFM2tMc2xEaEtob1JoZVFqSGl3aU1tSUROU2VTVjFXS2NBaWgzQlJGUFp6SldESGtRSldSNFh2TGRuM2V6VU0wVWFTRXo2dE54c0I3ZFg3MGZDUTlTV1VWdERQa3E4SHMzNTVUcGZtYVNoRnNrTQ?oc=5)
 
 ---
 

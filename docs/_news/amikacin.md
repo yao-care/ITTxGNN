@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Amikacin. 10 indicazioni previste."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Amikacin
@@ -43,6 +43,106 @@ Questa pagina combina le indicazioni previste dall’IA per Amikacin con le ulti
 </div>
 
 ## Notizie correlate (50)
+
+### [Vicenza: l’ex Cosenza Davide Dionigi verso l’esonero - Tifo Cosenza](https://news.google.com/rss/articles/CBMikgFBVV95cUxNRngwR3lrMnVBekhkUHFWSExKaWFYYWsxOXVkZ3FGSF8wMmZJT19YdWdmcWk1RzFpR1c5NUpzVGtkTTJSa2c3NlZSVDlwNHJlM1dJaTZ3TG9kbVdUdWY2eTZkXzZJQU14bGhjT1U0WGZDaktldXhZNlJEcjNUMnQwRldlR0xEWkhPYnFOaEdrMXlqdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMikgFBVV95cUxNRngwR3lrMnVBekhkUHFWSExKaWFYYWsxOXVkZ3FGSF8wMmZJT19YdWdmcWk1RzFpR1c5NUpzVGtkTTJSa2c3NlZSVDlwNHJlM1dJaTZ3TG9kbVdUdWY2eTZkXzZJQU14bGhjT1U0WGZDaktldXhZNlJEcjNUMnQwRldlR0xEWkhPYnFOaEdrMXlqdw?oc=5)
+
+---
+
+### [Cosenza, l’appello di Lucioni ai tifosi: “Riavviciniamoci al Marulla” - Tifo Cosenza](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdTFsZXlVZlUwX3dsdDVadGtFTzNHN0diNWlvSklxUHBVdDB5d0o2eUh0djg4OFlpOWZIRDJnSWNSdTh6d0FRTkFPQ3hMODB1WWY4cGVSdnVxODZhQ3B2b01rUjJfZHc0V3RUMGFxcHFESExucHl0T1BuZEp1aEZjLVk3WXVJXzZrY1dJUG1Nd2NqN3JOc3plcEFpZm8xbmlwM3JjRFFB?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdTFsZXlVZlUwX3dsdDVadGtFTzNHN0diNWlvSklxUHBVdDB5d0o2eUh0djg4OFlpOWZIRDJnSWNSdTh6d0FRTkFPQ3hMODB1WWY4cGVSdnVxODZhQ3B2b01rUjJfZHc0V3RUMGFxcHFESExucHl0T1BuZEp1aEZjLVk3WXVJXzZrY1dJUG1Nd2NqN3JOc3plcEFpZm8xbmlwM3JjRFFB?oc=5)
+
+---
+
+### [PSG Yildiz, la clamorosa indiscrezione e la posizione Juve - Tifo Juventus](https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pweU9LbGVidEI2LThTcURVV1djRWFkUWh6TXRQRDNrMVZULXVrbHZ6UGlsRHRkc05Ed1RXMEpmcWN6Yzd0aHo1YmFjMG1lZmZIWDdMbUhzaFZSRHFnZzU0NVFUVHhINHctY2J4djF6NzM4ZDdidXIwdnJuZFVkTlBCZHdrV3J4Um83MmJPNWdsMlQxYjNtOEhiM3dYUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Juventus](https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pweU9LbGVidEI2LThTcURVV1djRWFkUWh6TXRQRDNrMVZULXVrbHZ6UGlsRHRkc05Ed1RXMEpmcWN6Yzd0aHo1YmFjMG1lZmZIWDdMbUhzaFZSRHFnZzU0NVFUVHhINHctY2J4djF6NzM4ZDdidXIwdnJuZFVkTlBCZHdrV3J4Um83MmJPNWdsMlQxYjNtOEhiM3dYUQ?oc=5)
+
+---
+
+### [Sabatini: “Donnarumma, se si riduce lo stipendio proprio all’Inter deve andare?” - Io Tifo Inter](https://news.google.com/rss/articles/CBMirgFBVV95cUxORnkyTnVWMlR6ZEI3NEI3bEhZbjJ3TWhFWHU2ZlJWY01pNzh6bXVzY0xMSTNxaXRCQ3dzWHJTdTlQWGIwbXBOdlZDVkJTQ2pvOE9vVVFOOGk1ckdzNHNOODlFaWZaU3BlUExEU0U5S3JFMzMzY0ZtUUJmenIzbldRbGtyUnJHUmkweXFBNll4TWJqUTRKNV9yUlA1cUdoZ1lLcmZiWnExWlFZaTI5WlE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Io Tifo Inter](https://news.google.com/rss/articles/CBMirgFBVV95cUxORnkyTnVWMlR6ZEI3NEI3bEhZbjJ3TWhFWHU2ZlJWY01pNzh6bXVzY0xMSTNxaXRCQ3dzWHJTdTlQWGIwbXBOdlZDVkJTQ2pvOE9vVVFOOGk1ckdzNHNOODlFaWZaU3BlUExEU0U5S3JFMzMzY0ZtUUJmenIzbldRbGtyUnJHUmkweXFBNll4TWJqUTRKNV9yUlA1cUdoZ1lLcmZiWnExWlFZaTI5WlE?oc=5)
+
+---
+
+### [Juventus, Romano: “Per Yildiz si parte da 120 milioni” - Tifo Juventus](https://news.google.com/rss/articles/CBMilAFBVV95cUxNNzFWTnpEUm11UHBwM251bFB0ZUcwR3B0T1FYUk1qTkdQMndieUhDTkxtakgtQy1wVkwtdkNjNzNicHI2UFE0aEctTW9MczF1S1M4LTExQWt1a3BQMEV0aklPbGJvcU5GLUtzck5fdjMyWC1TYWZRRWMtZGJmdDdBdTI3RTNqUkVjOWNWdjdSSF9vTXk1?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Juventus](https://news.google.com/rss/articles/CBMilAFBVV95cUxNNzFWTnpEUm11UHBwM251bFB0ZUcwR3B0T1FYUk1qTkdQMndieUhDTkxtakgtQy1wVkwtdkNjNzNicHI2UFE0aEctTW9MczF1S1M4LTExQWt1a3BQMEV0aklPbGJvcU5GLUtzck5fdjMyWC1TYWZRRWMtZGJmdDdBdTI3RTNqUkVjOWNWdjdSSF9vTXk1?oc=5)
+
+---
+
+### [Juventus in pole per Sulc, ma il Lione chiede 50 milioni - Tifo Juventus](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ2c3Z01tMnNFQVRSQWdlbEtOZ01idUMya3ZRLW41c05fdEg2SHBaZ0pxZ2tMdllCTXc1cE4tOFdWZzctV1c4d293NU5jcU1DVEJhX2E4WFZLUUhzRkc1RDYwajRyd1Nkci1SbUN5NlhJbEpoVmdhLURYT1FmSnYzT2pub25MYlB4YUFveFV0eEdMTFk4T05BTTlWOA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Juventus](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ2c3Z01tMnNFQVRSQWdlbEtOZ01idUMya3ZRLW41c05fdEg2SHBaZ0pxZ2tMdllCTXc1cE4tOFdWZzctV1c4d293NU5jcU1DVEJhX2E4WFZLUUhzRkc1RDYwajRyd1Nkci1SbUN5NlhJbEpoVmdhLURYT1FmSnYzT2pub25MYlB4YUFveFV0eEdMTFk4T05BTTlWOA?oc=5)
+
+---
+
+### [LECCE – Calabro si presenta: “Orgoglio e responsabilità, alleno la squadra per cui tifo”](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaXBLcVR6aDFRZGVQV0J2MGtJTlhROTQwUGc4S1ZqTm1jc2lyLVJiZFhYR2JKcmk1Unp3VFVja283VVNfQkpNcG1UWGp0SmpmVnNzUkZlVVA0eUt3NVFvcndEX3BxQ2ZwM3ZTb183ZGU1TENFeHVPRlBaVmxXeTJIWmJXQkRvT3BDeEYxaUlFYmZHSzNCM0xzQU1YQnh4cjU4R0ZrT3FpYW93VGdBR3BqTmhuVlRDYW9MWk1NcjUxcVY?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [SalentoSport](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaXBLcVR6aDFRZGVQV0J2MGtJTlhROTQwUGc4S1ZqTm1jc2lyLVJiZFhYR2JKcmk1Unp3VFVja283VVNfQkpNcG1UWGp0SmpmVnNzUkZlVVA0eUt3NVFvcndEX3BxQ2ZwM3ZTb183ZGU1TENFeHVPRlBaVmxXeTJIWmJXQkRvT3BDeEYxaUlFYmZHSzNCM0xzQU1YQnh4cjU4R0ZrT3FpYW93VGdBR3BqTmhuVlRDYW9MWk1NcjUxcVY?oc=5)
+
+---
+
+### [Juventus, idea Koné dal Sassuolo: i dettagli dell’affare - Tifo Juventus](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUl9wVjRzNHhuX0ZHbWNzNS1LMUxNUTd5VXRVLTFCcTVKSzhUakxLMFRpZjhERkxYQi1USXBFWkt5aUI1T25vcFJINTk5clhSS3dsNHVocFoxSURDOHQzMTVtenlTVXRBRmd0VXNONHVKUy1pelU0NkVhaWY0azdrNjBVZ01MSjdValM2bWQ3aXNwb2tvNF9zbQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Juventus](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUl9wVjRzNHhuX0ZHbWNzNS1LMUxNUTd5VXRVLTFCcTVKSzhUakxLMFRpZjhERkxYQi1USXBFWkt5aUI1T25vcFJINTk5clhSS3dsNHVocFoxSURDOHQzMTVtenlTVXRBRmd0VXNONHVKUy1pelU0NkVhaWY0azdrNjBVZ01MSjdValM2bWQ3aXNwb2tvNF9zbQ?oc=5)
+
+---
+
+### [Juventus su Sorloth, c’è l’insidia del Fenerbahçe - Tifo Juventus](https://news.google.com/rss/articles/CBMijwFBVV95cUxORTlDYkhyQ20yX2dhcjFiaTRqQWlqb0pLTktCaGd4Z3ZBSzNsaGprVkpJWkZrNjdqQnd3LWxZZ3BZakpabGRieThxbUVFZU1XNDBEdURPMm5iLWx2aUtfd2tyRWR2OGhteGVzaU0wbm9qdU5ydGN2UTYxMDR5S09OazVQZUtrZVZfcGc1MXpDdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Tifo Juventus](https://news.google.com/rss/articles/CBMijwFBVV95cUxORTlDYkhyQ20yX2dhcjFiaTRqQWlqb0pLTktCaGd4Z3ZBSzNsaGprVkpJWkZrNjdqQnd3LWxZZ3BZakpabGRieThxbUVFZU1XNDBEdURPMm5iLWx2aUtfd2tyRWR2OGhteGVzaU0wbm9qdU5ydGN2UTYxMDR5S09OazVQZUtrZVZfcGc1MXpDdw?oc=5)
+
+---
+
+### [Inter, apprensione per Dimarco: gli esami slittano dopo Natale - Io Tifo Inter](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3BMd2JMdGtVZ0pHWWpZel8tNHFZYUh3Slh5SF9xamM1VVdpMk1RVnNGS0dpQ3p2RTIxaDYySk5MS1FxUFB2NlQwQnRrRDZSODRvOXdOMUY3cm80NlFJTGpUVkxMa295XzNqUkpBNUhETlhNaGJheUU0eEM4Wl8yMFg4NDh3eGlvZ1BoXzBZYTVGdUY5WTFDdEJaYw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tifo</span>
+
+<span class="news-basis">Collegamento: “tifo” → indicazione prevista «typhoid fever» (L5)</span>
+
+Fonte: [Io Tifo Inter](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3BMd2JMdGtVZ0pHWWpZel8tNHFZYUh3Slh5SF9xamM1VVdpMk1RVnNGS0dpQ3p2RTIxaDYySk5MS1FxUFB2NlQwQnRrRDZSODRvOXdOMUY3cm80NlFJTGpUVkxMa295XzNqUkpBNUhETlhNaGJheUU0eEM4Wl8yMFg4NDh3eGlvZ1BoXzBZYTVGdUY5WTFDdEJaYw?oc=5)
+
+---
 
 ### [Salmonella negli allevamenti di un fornitore di McDonald’s e KFC: l’inchiesta](https://news.google.com/rss/articles/CBMimwFBVV95cUxOelI3aUF3THJ5LU13QXlCYjlZdzg3M2JMUENKai1RMFhuWXpVR1dSQlN5WFZwcHF2V0ctZ2h2Zld6dDZVZDIwU1RiTHdVSHhtWVB2V3MzbTJSeERQVnVHT1gxMFY5cXVtVlI3N0NrenV5STJka2tpU3ZibXFBb3FTSk9DZXVOV3QxZ1l1Tk4wdFUzSmFzUzBUblRGSQ?oc=5)
 
@@ -441,106 +541,6 @@ Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3dYN
 <span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
 
 Fonte: [La Sicilia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZXNMZ1ctcWlZRUd2YzdPREFVNWxGbjJNd2gweEVSeXgyUS1NVHBBeUVjMFlwWm9GdTBQMFFTc0VZcWpSejJxaXpwYjF3ZWp5Vnprc2RHY2ZCRTl4TTMxeFhzWUs2Y0ZHMmN5SFVRZURKamRkMExEeXRiSGwxdWtnOGJleXdCZVhLZ1JlSjI3RGx3bHZjWnhSUklWS05lN0NwOHd1cFBYOUpFM1N3TmRheVBwSTZsZTBRczlHZmFlNUd5YjRjRXFWYXdvUC1SaW9ldkxZbktHYkhjU21P?oc=5)
-
----
-
-### [Vittoria, l’acqua torna potabile: revocata l’ordinanza dopo la salmonella - Ragusa Oggi](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVkYwVkUzQTdjQ2QxUUVtdldaaVAyY0twWlFXM0RpV3BGVUVjLWt3Y2JQVUwybzVOQldZU2hGc2NOck4tVTJlREktLWxpazVZRDZnV3VnWTdqcnJmQUIwV09YS3l5Zi1hTjlMVE5TS29qbEhpaWh3XzJMdVhtTUtqVVpQczFncUFWYmZVal9iODUwbmc0bWk1MG1saWE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [Ragusa Oggi](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVkYwVkUzQTdjQ2QxUUVtdldaaVAyY0twWlFXM0RpV3BGVUVjLWt3Y2JQVUwybzVOQldZU2hGc2NOck4tVTJlREktLWxpazVZRDZnV3VnWTdqcnJmQUIwV09YS3l5Zi1hTjlMVE5TS29qbEhpaWh3XzJMdVhtTUtqVVpQczFncUFWYmZVal9iODUwbmc0bWk1MG1saWE?oc=5)
-
----
-
-### [Salmonella resistente agli antibiotici negli allevamenti che riforniscono McDonald’s e KFC: l’inchiesta sul pollo dei fast food](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOb0IzV2ZGOUJmOEpoVm9xdVNYaXY5YXk1V2lCRjk0S0d2SktyS1gxS1ZCbDNlTktodEJhMTlHdmZyVkt5bW5wMlBfRkQyVlNzbmk2ZERlOFZ2NXhZeXpyYjBmUTR6U051eDFMcUFjTUdXbkFnbFVPSEEtVGtURGdQXzQzZXVTbWctZFBVV0dWVHc1dmt0RF9DR1hVblg0Mm9NTXlBcV9vYkVIMkNDdkxJdWJQUlVGNWliaGxTZEwzZUdwSGlfVTYtX0FUSnNzMzFOd0JyMFREMTNpN1U5UW5xM2s5c1RYUmQxeDJ0dXZEWVZmdmZpakpDOXA4OS0?oc=5)
-
-2026-12-15 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [greenMe](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOb0IzV2ZGOUJmOEpoVm9xdVNYaXY5YXk1V2lCRjk0S0d2SktyS1gxS1ZCbDNlTktodEJhMTlHdmZyVkt5bW5wMlBfRkQyVlNzbmk2ZERlOFZ2NXhZeXpyYjBmUTR6U051eDFMcUFjTUdXbkFnbFVPSEEtVGtURGdQXzQzZXVTbWctZFBVV0dWVHc1dmt0RF9DR1hVblg0Mm9NTXlBcV9vYkVIMkNDdkxJdWJQUlVGNWliaGxTZEwzZUdwSGlfVTYtX0FUSnNzMzFOd0JyMFREMTNpN1U5UW5xM2s5c1RYUmQxeDJ0dXZEWVZmdmZpakpDOXA4OS0?oc=5)
-
----
-
-### [Revocato a Gela il divieto temporaneo di utilizzo dell’acqua: esclusa la presenza di salmonella](https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFdlc04za2tDQzE4NHBkYWVReGpxRGtmakxsNWpBQXBaQXNSb1JvV29hR1pkS1d4cFN2ZlhhbGFOSHV3dy1iSlp1eUZvQjNzTkVITU9CbzExNEl6Mm50OWNqUHdWTXdqMERDcVc1c1d0X2tzd2JfQWRvMTdtd2ZLQ0pvanR4ZU8tOXZ1dklUcHZWdkNNUG90NEhfbUpESUtCMl81MS1lUUN6MjR4MFVVOEpLaXpvUmVXQXpJNG5qRGNxT09f?oc=5)
-
-2026-12-15 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [www.edacommunication.it](https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFdlc04za2tDQzE4NHBkYWVReGpxRGtmakxsNWpBQXBaQXNSb1JvV29hR1pkS1d4cFN2ZlhhbGFOSHV3dy1iSlp1eUZvQjNzTkVITU9CbzExNEl6Mm50OWNqUHdWTXdqMERDcVc1c1d0X2tzd2JfQWRvMTdtd2ZLQ0pvanR4ZU8tOXZ1dklUcHZWdkNNUG90NEhfbUpESUtCMl81MS1lUUN6MjR4MFVVOEpLaXpvUmVXQXpJNG5qRGNxT09f?oc=5)
-
----
-
-### [Salmonella. L’Oms rinnova la collaborazione con l’Istituto Pasteur per rafforzare la sorveglianza globale - Quotidiano Sanità](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOWlUOGpQRm0zbWxmSE8zd0ZlZ0lOTzFCa0Jsb2dCeWdUNDFNNk1nMEhLdV9yUEltblNsdmRjcUhsNTQxNU1xVlMyZHRramRmelNORHIxTW5oVjNXNjBSekF3d1o5UDgySlFPb1ZobTVuaWdNY0J6NE51QmNKSGJVYl9NZXZhUnQ2ZEhYQ2FMNFRUbE4tX3gxSWlXbHBQQ3lmaWxvSi0yb3pLanFyemZFNk9KS2NaN2tuLXVCck9wU0FFaGctaE4zRnBRZ0NUMVl5SlFVcGtPdklEMlpyTkFMYVh2aw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOWlUOGpQRm0zbWxmSE8zd0ZlZ0lOTzFCa0Jsb2dCeWdUNDFNNk1nMEhLdV9yUEltblNsdmRjcUhsNTQxNU1xVlMyZHRramRmelNORHIxTW5oVjNXNjBSekF3d1o5UDgySlFPb1ZobTVuaWdNY0J6NE51QmNKSGJVYl9NZXZhUnQ2ZEhYQ2FMNFRUbE4tX3gxSWlXbHBQQ3lmaWxvSi0yb3pLanFyemZFNk9KS2NaN2tuLXVCck9wU0FFaGctaE4zRnBRZ0NUMVl5SlFVcGtPdklEMlpyTkFMYVh2aw?oc=5)
-
----
-
-### [Vittoria, salmonella sparita da Molinello: si attende il secondo prelievo per l’acqua - Ragusa Oggi](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRDFwMU1LU2RPWG1zZFlHdWNpZzZlNnllUE1aVENwdkMzWTMyeFFIX0NGaHNweGdvejBsTmFXbGRWSUlUMWNFdzVLUFFRUU1qRko0OW1rUnZsQjA4LXNWSGtjZHZ1a1NBbjI2aUpqMDlTQW9xM3dKTkRhWmpzd2p1WlJHRXFYb1Q0UEd1dmE5OTloNzlZNEtHcmU4VnlYdEtFNkhranlKSTJaTDlwT0E?oc=5)
-
-2026-12-14 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [Ragusa Oggi](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRDFwMU1LU2RPWG1zZFlHdWNpZzZlNnllUE1aVENwdkMzWTMyeFFIX0NGaHNweGdvejBsTmFXbGRWSUlUMWNFdzVLUFFRUU1qRko0OW1rUnZsQjA4LXNWSGtjZHZ1a1NBbjI2aUpqMDlTQW9xM3dKTkRhWmpzd2p1WlJHRXFYb1Q0UEd1dmE5OTloNzlZNEtHcmU4VnlYdEtFNkhranlKSTJaTDlwT0E?oc=5)
-
----
-
-### [Salmonella antibiotico-resistente negli allevamenti di pollo di Moy Park, fornitore di Kfc e McDonald’s - il Salvagente](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWmI3WWdkRS1GZnNYWjNwZExWbzEwMVMtQkg1TjlzSHRnTGp5cURPNlJhdUVkcVBfSTV6Y2ZQRDVYR29mTndOVVJ1NmZXRTFZOFkzX0owbklfekF1bkt5MGFyU1NmLXRNc2ItZzQ1cGRLT0pDVllhLTEwS3BpLWU2ZURZWUNUOGpFOE4xeUVITWdId3c3WlNZcHpyLU1QTnZxTUZBdGtnUmNFR0ltSEJuYWc4SU50Qk14ZkxzTUNVRHE0ckRuc3hHX2NiMHRweFpCOWVj?oc=5)
-
-2026-12-14 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [il Salvagente](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWmI3WWdkRS1GZnNYWjNwZExWbzEwMVMtQkg1TjlzSHRnTGp5cURPNlJhdUVkcVBfSTV6Y2ZQRDVYR29mTndOVVJ1NmZXRTFZOFkzX0owbklfekF1bkt5MGFyU1NmLXRNc2ItZzQ1cGRLT0pDVllhLTEwS3BpLWU2ZURZWUNUOGpFOE4xeUVITWdId3c3WlNZcHpyLU1QTnZxTUZBdGtnUmNFR0ltSEJuYWc4SU50Qk14ZkxzTUNVRHE0ckRuc3hHX2NiMHRweFpCOWVj?oc=5)
-
----
-
-### [Salmonella nell'acqua a Vittoria, l'allarme sembra rientrato - La Sicilia](https://news.google.com/rss/articles/CBMitgFBVV95cUxOck55VkR1Z1hRMEtvNm4xWjRPdVpkNnFTNXhqSG50T2lIbFpBbzFyRlloUVJMVGxtRndiZS00Zmt0QTJ4U01wa2FHQTVaS09sTTZXNzRsT2xRdTBRT1M0R0ZUaTZfbWdxUGdVSnJSdGF0WWltcEpYaEhXYUF0QzlaTkZHSHM2cFAxSUUxd3RfdTVVMUVIeXNHSFBmd3o0MFMyMEU0N0pldjJhbjZ5R2RCamVONk1MQQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [La Sicilia](https://news.google.com/rss/articles/CBMitgFBVV95cUxOck55VkR1Z1hRMEtvNm4xWjRPdVpkNnFTNXhqSG50T2lIbFpBbzFyRlloUVJMVGxtRndiZS00Zmt0QTJ4U01wa2FHQTVaS09sTTZXNzRsT2xRdTBRT1M0R0ZUaTZfbWdxUGdVSnJSdGF0WWltcEpYaEhXYUF0QzlaTkZHSHM2cFAxSUUxd3RfdTVVMUVIeXNHSFBmd3o0MFMyMEU0N0pldjJhbjZ5R2RCamVONk1MQQ?oc=5)
-
----
-
-### [Zoonosi: in Italia crescono campilobatteriosi e salmonellosi, dalla listeria i casi più gravi - Frosinone News](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MNHJESEJPdGh6X3cxZTFkOU4yMHJsQU5CaXFiLWkyLUNvNVRPdWRCSEhVUnEzdElURDRiZzkwWXBmNnlSUUJFUDFjQnFDSTDSAcYBQVVfeXFMTjdXcFpYbmZmQUhlTV9ROXBDSk0zcTIwMnVYdlBzVHh5MnlidUFhYWFwY2xuamxGaEFJNHo0YVFRY21XZ0FLd3phOFBNQVhFN0k0WVZ3ZFZNaHB4WGVSNW4zR1dyaGpwRFpwa3JsZXdoR3RmWnRQZTdPOG5wb3VQNkhOTEtIVjE3a0RSY0JRN0llQnp5VnZfeG5qaVphcWhUQjdwXy1FN2dPUTNOTVp1TUVCX3NYeG5Nc1Bob2RvMlN5LTJPV0hB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">salmonellosi</span>
-
-<span class="news-basis">Collegamento: “salmonellosi” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [Frosinone News](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MNHJESEJPdGh6X3cxZTFkOU4yMHJsQU5CaXFiLWkyLUNvNVRPdWRCSEhVUnEzdElURDRiZzkwWXBmNnlSUUJFUDFjQnFDSTDSAcYBQVVfeXFMTjdXcFpYbmZmQUhlTV9ROXBDSk0zcTIwMnVYdlBzVHh5MnlidUFhYWFwY2xuamxGaEFJNHo0YVFRY21XZ0FLd3phOFBNQVhFN0k0WVZ3ZFZNaHB4WGVSNW4zR1dyaGpwRFpwa3JsZXdoR3RmWnRQZTdPOG5wb3VQNkhOTEtIVjE3a0RSY0JRN0llQnp5VnZfeG5qaVphcWhUQjdwXy1FN2dPUTNOTVp1TUVCX3NYeG5Nc1Bob2RvMlN5LTJPV0hB?oc=5)
-
----
-
-### [Salmonella nelle uova, 83 focolai in Europa. Quanto rischiamo in Italia? - La Gazzetta del Gusto](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmNmb3g0OVBLOUl3MTRDZHBNdzZWMnJzb3dBTlk0VGhuRGstaExIWUoyODFRNXVPcU8wMEYtcXVwN0w3MUdTckhzVDJZYkJEYXNud1k1elcxaEIyaVBubmdsbVlEZ0NkUy1fOS1RMlpuYmZ5bGVIZF94YThSZ0cxRTVIcUR4aG8w?oc=5)
-
-2026-12-13 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [La Gazzetta del Gusto](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmNmb3g0OVBLOUl3MTRDZHBNdzZWMnJzb3dBTlk0VGhuRGstaExIWUoyODFRNXVPcU8wMEYtcXVwN0w3MUdTckhzVDJZYkJEYXNud1k1elcxaEIyaVBubmdsbVlEZ0NkUy1fOS1RMlpuYmZ5bGVIZF94YThSZ0cxRTVIcUR4aG8w?oc=5)
-
----
-
-### [Tiramisù, maionese e creme di Natale: attenzione alle uova crude, la salmonella non si vede e non si sente](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUWRZT080MzRDblNQSGExNlJQMUVKWURWZlc0WnAwbnByRzBUQ2ZnSVdMelpwUDUySXdHanlhcEczUmdLLXZIcW1FVVQyV2hkdzdMUW1UOFJuRWlqbllOV0l1MV8zTzhjQm9xbUs3QXdzNFd3RGdTaHh1NzVydGsybm5WS19KcktsU1J5WUcxYzJYTDNROV9QNnNxdEd1NElSakM3UkttZm4tRWk1ekExRVU5U0VPOHFGOE9uOFdWT1haQnQyLXNtRnRjZElBS29VbUFFU052S0NMSmdSTlROcFU2bUEtcGJfRnc?oc=5)
-
-2026-12-12 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Collegamento: “salmonella” → indicazione prevista «salmonellosis» (L5)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUWRZT080MzRDblNQSGExNlJQMUVKWURWZlc0WnAwbnByRzBUQ2ZnSVdMelpwUDUySXdHanlhcEczUmdLLXZIcW1FVVQyV2hkdzdMUW1UOFJuRWlqbllOV0l1MV8zTzhjQm9xbUs3QXdzNFd3RGdTaHh1NzVydGsybm5WS19KcktsU1J5WUcxYzJYTDNROV9QNnNxdEd1NElSakM3UkttZm4tRWk1ekExRVU5U0VPOHFGOE9uOFdWT1haQnQyLXNtRnRjZElBS29VbUFFU052S0NMSmdSTlROcFU2bUEtcGJfRnc?oc=5)
 
 ---
 

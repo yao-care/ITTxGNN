@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su Insonnia (insomnia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Insonnia (insomnia). 23 notizie, 10 farmaci correlati."
+description: "Notizie sulla salute su Insonnia (insomnia). 22 notizie, 10 farmaci correlati."
 permalink: /news/insomnia/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Insonnia (insomnia)?">
-<strong>Insonnia (insomnia)</strong> conta attualmente <strong>23 notizie</strong> e 10 farmaci correlati.
+<strong>Insonnia (insomnia)</strong> conta attualmente <strong>22 notizie</strong> e 10 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Insonnia» 
 </ul>
 </div>
 
-## Notizie correlate (23)
+## Notizie correlate (22)
 
 ### [Farmaco per l’asma nei bambini: più rischio di insonnia e incubi con montelukast - OK Salute e Benessere](https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0VMbG1UdVA5eUhBYVJQc2hTWENYSnQ3MFRPclBtR2JNZ3RuOTZ2b0l0YnBtYms2VmdxX2xWQmFPZDVOZ3JmbkhVamtMWDJfQmEzQVBVWU16aGE2dkJFYzNMbGxHdDRKeWN3MVFzZnBwZU5RMmJTRVBwLUljQUxLeU0zZHZ3QzNYQXUtSTd5VDhCQVNlMVBYc2lGbjRydDdEbTNJSDhzaUZudzlfM3FxTmNn?oc=5)
 
@@ -214,14 +214,6 @@ Fonte: [IndexBox](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONzBoNjduZ
 2026-11-28
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjRIS3BRdWZzSE9BT3BoazJ0N1FWWWc2NGV0dUVXU1dEX2Iyd3pPb05wTW9pNXU1Nk02U0VlTDUxTjZod29hZmpJNDNQQm83YlpfV3gzVzBFZGdTOWVNRWp1a2pPS293c2h5QXBKanNlbzBLV01ldXBBaFBMTl9BSWFyQUtJSW1FX3ZsU0pvUTJ6NTBFTG5B?oc=5)
-
----
-
-### [Insonnia gli errori da evitare prima di andare a letto - Zazoom Social News](https://news.google.com/rss/articles/CBMingFBVV95cUxQMzExT3Bub1NJSGJiYVhMUnVCcGlkUFY2NmQ4TndDS0xxdG5UT2JyMkpKMDJDQlFkaWNuSzMtZEZGR180aVZkQ2laX2JOLVFZbXpwN2lBaG93Q0VUSjBPcnpIVFRjbndkM0NvNUhYSy1NQTUwWXpBeEdVTlJqcW9oUElmMUZJdUl2Q2NUUDRpSEVqQ3JnalBFVm9yZk0yQQ?oc=5)
-
-2026-11-28
-
-Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMingFBVV95cUxQMzExT3Bub1NJSGJiYVhMUnVCcGlkUFY2NmQ4TndDS0xxdG5UT2JyMkpKMDJDQlFkaWNuSzMtZEZGR180aVZkQ2laX2JOLVFZbXpwN2lBaG93Q0VUSjBPcnpIVFRjbndkM0NvNUhYSy1NQTUwWXpBeEdVTlJqcW9oUElmMUZJdUl2Q2NUUDRpSEVqQ3JnalBFVm9yZk0yQQ?oc=5) · [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYWFoYmNvajVCVF9zZExrWko5bzFQcVFXdV9TUk5fR2lzU1hzSEd6RDFvdUhUeXlxTnUxOTlxODNEWWtxaDkyLVdJa2FmUFNRMGpZMXFnSW84NENtTDAwRGZsLWVNSWRzUFNQQUVLSzZwdndwY1U1ZjhEWUhrbFdJUTZIVGRmWlI2bG80?oc=5)
 
 ---
 

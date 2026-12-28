@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su fibromialgia (fibromyalgia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su fibromialgia (fibromyalgia). 18 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su fibromialgia (fibromyalgia). 17 notizie, 1 farmaci correlati."
 permalink: /news/fibromyalgia/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano fibromialgia (fibromyalgia)?">
-<strong>fibromialgia (fibromyalgia)</strong> conta attualmente <strong>18 notizie</strong> e 1 farmaci correlati.
+<strong>fibromialgia (fibromyalgia)</strong> conta attualmente <strong>17 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «fibromialgi
 </ul>
 </div>
 
-## Notizie correlate (18)
+## Notizie correlate (17)
 
 ### [Fibromialgia, anche la pausa conta: Tai Chi e Qigong nell’intervista a Biundo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0hqYllSMUlfMXdqX2tXUWFnQmtaNFFlRVNmcGYtUFA4YWVaODh6NWpwTVdLLVpKUnpzYnFWU05WX2tXeURITGRpejBRQXpMVDVRa1dhSHVzNnVONkNSWmpPb3pfTjlGMU1Lb1p1T2FvaC1GeDQtV1R3cklfZUIyX0ItY0hvT1ZzaTJxWmQ2LVkwcXlCMW1SRWFFc0ptM0kzdTcyTFJTZmtoODhrbk9hQjJQNXBHR3RpbFoyV0IwX2FvcTQ?oc=5)
 
@@ -165,14 +165,6 @@ Fonte: [La Novità Online](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQ
 2026-12-01
 
 Fonte: [clicMedicina](https://news.google.com/rss/articles/CBMitwFBVV95cUxOWmVhM1dSVWRJTGZvNjQzWnllVE5rRUcxYVpzWDlUY2lKSGctaVpDQVRFcWhNZmlwUG1OeEx6TVlqc2YxZTQxSnA3Um95NnFQbzQ3dWY0TFREcnhsTE0ydnV2NmpNSTFrQzZueWZhb0JzaVlPSEphN25UWXpLOHdxTGFPc1U1bDliM2JjV3V1ZnhFWUgtVVUyOXpZODJsRzVqbVc2NDB1UDlXMTFjaFJnZk1ZS1dJVnM?oc=5)
-
----
-
-### [Fibromialgia, scienza e testimonianze a confronto: a Catanzaro una giornata per dare voce al dolore invisibile - Calabria Diretta News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQXZUOERId3h4V1dobTRkOFlIaHlVRzlreWtOQ2I0MWNGLVlSLW5kcGFvNjFfeUhuamRxLWNtMHNlNzNuc1VFaEpxTDNGQ3h2LTJhVFJfb0U0M3ZzZnVRRjExUWI1TTctMWJiVVFpay1GYU1XX2V5b01WZVYyb3FFM2tMc2xEaEtob1JoZVFqSGl3aU1tSUROU2VTVjFXS2NBaWgzQlJGUFp6SldESGtRSldSNFh2TGRuM2V6VU0wVWFTRXo2dE54c0I3ZFg3MGZDUTlTV1VWdERQa3E4SHMzNTVUcGZtYVNoRnNrTQ?oc=5)
-
-2026-11-28
-
-Fonte: [Calabria Diretta News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQXZUOERId3h4V1dobTRkOFlIaHlVRzlreWtOQ2I0MWNGLVlSLW5kcGFvNjFfeUhuamRxLWNtMHNlNzNuc1VFaEpxTDNGQ3h2LTJhVFJfb0U0M3ZzZnVRRjExUWI1TTctMWJiVVFpay1GYU1XX2V5b01WZVYyb3FFM2tMc2xEaEtob1JoZVFqSGl3aU1tSUROU2VTVjFXS2NBaWgzQlJGUFp6SldESGtRSldSNFh2TGRuM2V6VU0wVWFTRXo2dE54c0I3ZFg3MGZDUTlTV1VWdERQa3E4SHMzNTVUcGZtYVNoRnNrTQ?oc=5)
 
 ---
 

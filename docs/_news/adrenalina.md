@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Adrenalina. 3 indicazioni previste."
 permalink: /news/adrenalina/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Notizie su Adrenalina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Adrenalina?">
-<strong>Adrenalina</strong> conta attualmente <strong>33 notizie</strong> e 3 indicazioni previste.
+<strong>Adrenalina</strong> conta attualmente <strong>32 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Questa pagina combina le indicazioni previste dall’IA per Adrenalina con le ul
 <p><a href="{{ '/drugs/adrenalina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (33)
+## Notizie correlate (32)
 
 ### [BPCO, l’ecografia guarda il diaframma mentre si respira: cosa ha rivelato nelle prime sei ore](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcE9IT2t1YXJ1SllyVUR2S1dJb2dVZ05rWEF5TTR5S1NVdU5Ja2gtYk5OeEUtb0ltOTZ2YlNXTzVmQkZwaWxHUGFkN3YxSzNCc0MwRFJfYnlicXdDX1dvYXNnSmRqVlBuMnUxRWNTUG1ENXFpTUtiWlgwN3ZjdzMxVUx4NDhrTHVTRUpPWk9lc0RhalpYN2xTZE1JN04tZExGZjRrUTBjUEd3N1Z4ZFJkcFllajJPQ1MzZW9ISkJtcTYya215dl9oMS1JczVScFhlZ3lJVUtWSkl5NUJ4Y2ltTE1aUHY?oc=5)
 
@@ -354,16 +354,6 @@ Fonte: [Il Mattino](https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmdoNlZ
 <span class="news-basis">Collegamento: “adrenalina” → la notizia menziona questo farmaco</span>
 
 Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUhYaFZTb2ViMkt4NWplVXlvUnA2aERHU01sZ2F4dXpGay1CMVp6Z0E4WmdoeXR5WUcwQUg4LVcyUmE4ZWRDRFJacWdmYXNFQWIxWDBmMXlEMkhpSUlRLW9yVnVZMXBfem1mWnhiM2ZWdmN1TmZXUnQ3Qm53NDlxVHJNMlRMdmw1R1l3TmpIakNhZHhZRzQ5b0hIeUFZTnRlTkp6SlctYUN1NXpEZ2fSAbMBQVVfeXFMUDZ6V0t2eUJaT2hKM2wwbG9rSlVwOTFKUEVmLXh3eV9CU2FjOWVWT0RZeE1uQTk0NlFLc2ttUlpjbXFqb2JyMm1oUzJ6OGFFSW5kMnhMR01qX3NscjhBc2hVS1lsVkllMjN1Sm1UQ050MnhZNUNNNm5TLXF4RWhGandUYjV1d3ZhRUNPcm12Ylk0anAtRG94MFlPMWFLZEtTc3M0XzU4UXUtTGtvWXBXSU9WS3M?oc=5)
-
----
-
-### [BPCO, è la terza causa di morte al mondo ma molti non sanno di averla: come riconoscerla e quali sono le nuove cure](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTC1VbzlKVTNZRGpMVVdTTzlBQ3BlR0hGSzlOQ0VCNDEzWlA2Q2pNazVLVlZrMkVFS1pLZmZWeXA2cXVtNno0SGZMT29UR3ZTdFlXa01CU2tNOVpCT3RHWG15Vk5XY2dDZTgtRU1fMWllV1p6VUhHeFBqT1VMNkN4dUdYLXVYMkFSc05Ra2RPU2o5Z1ZPeHZBUzlPcnAyem5CT0s3d2FLc3FnVjBtbnVHN1Zfb01KdDlRbUEySDNVeElGcFZ4WkV4YkdGOFotTGRKaUlGWlRRdkNWT25qNlRrRzEwYlJ2bzlodFVEZHRvc1JlNEFIOUZz?oc=5)
-
-2026-11-28 <span class="news-indication-tag">BPCO</span>
-
-<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTC1VbzlKVTNZRGpMVVdTTzlBQ3BlR0hGSzlOQ0VCNDEzWlA2Q2pNazVLVlZrMkVFS1pLZmZWeXA2cXVtNno0SGZMT29UR3ZTdFlXa01CU2tNOVpCT3RHWG15Vk5XY2dDZTgtRU1fMWllV1p6VUhHeFBqT1VMNkN4dUdYLXVYMkFSc05Ra2RPU2o5Z1ZPeHZBUzlPcnAyem5CT0s3d2FLc3FnVjBtbnVHN1Zfb01KdDlRbUEySDNVeElGcFZ4WkV4YkdGOFotTGRKaUlGWlRRdkNWT25qNlRrRzEwYlJ2bzlodFVEZHRvc1JlNEFIOUZz?oc=5)
 
 ---
 
