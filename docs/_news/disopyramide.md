@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Disopyramide. 10 indicazioni previste."
 permalink: /news/disopyramide/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su Disopyramide
@@ -43,6 +43,16 @@ Questa pagina combina le indicazioni previste dall’IA per Disopyramide con le 
 </div>
 
 ## Notizie correlate (50)
+
+### [ADHD, compiere 18 anni non significa guarire: in Italia servono più centri, farmaci e continuità delle cure](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZ2JLdEF6dWRGeHhUU0k1UF9KSWV2T1JXbV9CYUlpMjRLWlQ3c01OOTBSZG1HWXRQbzdva0pHWk5aLUdRN2lld0dLcTVKc19NWXNKT084aDJSZm1LNjlFNVZXUTZhQ1doZy1xQTFWY2x5bWJmZ3pPVWFyTFN6Nms3MW1jc0xoemhGTmNaNHRCUFFWTUJCWjdVbGFMdWtUUF9oVERaalphSkxjWHBmUXpxaDcxNGY3VGlHWmtOVnNQSnFhUnpoWlMtMHhyQmF5dldaY0Rfd2FxQzhPR2s4aTdqdUR2X0FoRGtUWnZ4aFV2czd6azdBMGhv?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZ2JLdEF6dWRGeHhUU0k1UF9KSWV2T1JXbV9CYUlpMjRLWlQ3c01OOTBSZG1HWXRQbzdva0pHWk5aLUdRN2lld0dLcTVKc19NWXNKT084aDJSZm1LNjlFNVZXUTZhQ1doZy1xQTFWY2x5bWJmZ3pPVWFyTFN6Nms3MW1jc0xoemhGTmNaNHRCUFFWTUJCWjdVbGFMdWtUUF9oVERaalphSkxjWHBmUXpxaDcxNGY3VGlHWmtOVnNQSnFhUnpoWlMtMHhyQmF5dldaY0Rfd2FxQzhPR2s4aTdqdUR2X0FoRGtUWnZ4aFV2czd6azdBMGhv?oc=5)
+
+---
 
 ### [Laura Chiatti e la diagnosi di ADHD a 42 anni: «Scoprirsi neurodivergente è stato un sollievo](https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUhpbE9xRndpMmJQaTZqVURJMVY3ZVE3dUdwWHdHY0FHZGlET2d0U0d0ak85eDE1OUFwTWhHZUNKSGtPbFdaY1ZXQnBkTVVsS3VwWTBqakZxSWZFRF9XYkFCYWJsSDUzaGd1Y0c4LTVkTkZFcGsySllHaFNVQ0R3bWpJS2pxYVk?oc=5)
 
@@ -531,16 +541,6 @@ Fonte: [Studenti.it](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMUlNNU
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [ForlìToday](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMThPLWt0OEQxNl9TLUFCbmkyYk5Dc0RTRGUxOVc4aVNoT1BqS0stS19GckZFVmNjR05zd3Zfb2V6UXhsNHlvX3lhQnhoclU3Z3hzSUhTaVVkaEVlbFVua01hay1zUy1CWmdzTTdfQjZONDBEUUlDUjNRUXVrUlFIQldCWEhtNkNDcnhSQ1JuenI5WlZYdHFFRjAwLXBQVjU5Sm9YNEZ3?oc=5)
-
----
-
-### [I Swear, il film sulla sindrome di Tourette: Robert Aramayo parla dell'incontro con John Davidson - FRAMED Magazine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd1NYWE16MXZKdmZnT05kckZmeDJxN3UwbWpMcEtRdDRFTjRvMUFOSGpnRHQyd1d4M29zUHBWWkpfQ2ZuNmc4MG5Ld2NFUy1OR1hfUnhZZV8zOVdPc1ZzVWVtUnNQZjU2U3FGWi1TeHpTdFRQRWdzaVJ6RGtmOUhQRURBMWdBRGtTeklGMFJ2YVFCUUtCRUFPMnptWHBibEV3VUpVZE9zSElXLVVNaHJ6WGhqQURGTEJFVjFEUWdpRVBfVnM?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Tourette</span>
-
-<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
-
-Fonte: [FRAMED Magazine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd1NYWE16MXZKdmZnT05kckZmeDJxN3UwbWpMcEtRdDRFTjRvMUFOSGpnRHQyd1d4M29zUHBWWkpfQ2ZuNmc4MG5Ld2NFUy1OR1hfUnhZZV8zOVdPc1ZzVWVtUnNQZjU2U3FGWi1TeHpTdFRQRWdzaVJ6RGtmOUhQRURBMWdBRGtTeklGMFJ2YVFCUUtCRUFPMnptWHBibEV3VUpVZE9zSElXLVVNaHJ6WGhqQURGTEJFVjFEUWdpRVBfVnM?oc=5)
 
 ---
 

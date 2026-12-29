@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Indacaterol?">
-<strong>Indacaterol</strong> conta attualmente <strong>33 notizie</strong> e 10 indicazioni previste.
+<strong>Indacaterol</strong> conta attualmente <strong>30 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,14 @@ Questa pagina combina le indicazioni previste dall’IA per Indacaterol con le u
 <li>Ipertricosi (hypertrichosis (disease))</li>
 <li>Malattia bronchiale (bronchial disease)</li>
 <li>myositis</li>
-<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 shock anafilattico</span></li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anafilassi</span></li>
 <li>Ipertricosi universale congenita di tipo Ambras (Ambras type hypertrichosis universalis congenita)</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (33)
+## Notizie correlate (30)
 
 ### [Smartphone, 4 ore o più al giorno si associano a forti mal di testa - Tom's Hardware](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTc3MXpJMDR6OVgybk5GSTdOaUtac3NLdEs3eXNJZXZDZGEtRV9fdjBTOU9GZXZGTUJsMk84N1Vqaktfa0ZxNWN5REU0cmE0c1Z3OV8xSVQ1NV9HOWRLWGhidlh2UnY5NHFIQUdERjlvc2JrdlRCdUF0ODRjSHRydm1pYjFSV280a1ZJdzVCMjA3ZlNUQ21KVkE2R2JtR0VW?oc=5)
 
@@ -341,36 +341,6 @@ Fonte: [Ore12](https://news.google.com/rss/articles/CBMilAFBVV95cUxOT2hjWWZOdWYy
 <span class="news-basis">Collegamento: “anafilassi” → indicazione prevista «anaphylaxis» (L5)</span>
 
 Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMivAJBVV95cUxNdEFRUXUxRV9LYnM0UERmNWpuMWpaVnpRRUU2dDBBcWwyckpMaGJrNVRJd0NGNWZ6cGl5ZVNXZFo1ajhjZDBBbGtPWi1MWUF1SlpadEJRMUtMbEhpM0NmYjloeVlaa3FNREFkRk9jck9NQjc3dnVRTmNwVlVQS1lhc1kxTnY2U0tGbTV1U2FwOWNEOFZ3U1NYOGZDVDhlbklxa0hPeGl2RVdWRTMwcG9OaUwzTDdvSFE4TXh5X2dtWFVqUzU1MFhtSmF6dS13dXlGRVpoVU5WWU5LLXZCdVMxUVd4YlRKa1c3b194OFNKTFNnQ1B4X0FkVmpfdk9SMWZHNGFuTHFtVjd1eGNxYlhDMDNBb215RzVHQzczMi1zOWVzVTZiOW9nazItRmt6SXBTOVg5TVVqLWNxR1JS0gHCAkFVX3lxTE1mSGxwY0hKWS1oR2pfOG1WY2FHS1JhWjJSOGpaWjl5bFREZmMxOThNbUxuMnZ0Um1YT2J3Um8zVlFjOWN2OVlwZ0VreTRWTTJ4RWZBOGNRVk5odnVCLVFtS3RfTXk2S2NHUjVZTm8tRlV0LTNwcjdBbktaakFMWEEzbW55UE5zVVFQWnBBMmhrSW1Jbl9PWW1xTDVwdE82NUQ2a1VGZ201QnRSd3FJd092THZjRERxV3B0amRiYVRSenY5WU82Ti1OU0VlOVRrZk1QdUwwdW4tYlFHU093eWdObFYxVGFOY1VuQW83bG8xOTFhSlJMNURHUEhXZVBVNWI1RFFta1hDSVpGTXprZjB2T3Z0YnhzYVdCWXItZG1pMnJxSk8wQ1VqX3VZZGFNRVQxMGhzWUNNTVBLSTVOanFiWnc?oc=5)
-
----
-
-### [Michelle Valentino, morta a 14 anni dopo una pizza: l’ipotesi di una reazione anafilattica](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWFBPVXRqZG5sRTcyOEtCbUhGREo0NG1IdmxVUi1BMkpVMlI1OXBxMG1VTEgydjR6Z1RIOFBNUlNsSkpxbzZuZ2hCNHJrMHpnNFNPelBXMWc5azZpMGdkb1Z4eFRQMmFwWk41YjRWSTBaeFVQNXg1T1R6ck5aZEE3YWhvc0xTdS16WGZmb1VocFhYQmw2SHFvMnUxR0xSdVlFeWlEOEFwbFFscFpLT3VQekpRdjdDdHdUOXFuclVycmE0S0VfRnFoMlRFeFdndlV0eXd3bQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">reazione anafilattica</span>
-
-<span class="news-basis">Collegamento: “reazione anafilattica” → indicazione prevista «anaphylaxis» (L5)</span>
-
-Fonte: [Civonline](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWFBPVXRqZG5sRTcyOEtCbUhGREo0NG1IdmxVUi1BMkpVMlI1OXBxMG1VTEgydjR6Z1RIOFBNUlNsSkpxbzZuZ2hCNHJrMHpnNFNPelBXMWc5azZpMGdkb1Z4eFRQMmFwWk41YjRWSTBaeFVQNXg1T1R6ck5aZEE3YWhvc0xTdS16WGZmb1VocFhYQmw2SHFvMnUxR0xSdVlFeWlEOEFwbFFscFpLT3VQekpRdjdDdHdUOXFuclVycmE0S0VfRnFoMlRFeFdndlV0eXd3bQ?oc=5)
-
----
-
-### [Anafilassi, muore a 14 anni dopo la pizza: i segnali da riconoscere e il vademecum che può salvare la vita](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSXpRQzlZSVFYM1NEck51cmlabU41WFE1c1pWQjlBY05QWGlOanhPb3lXZE1IV3MtcHlsOWk3ZzkzR1g3aVhiRkpUZUpxemRpdWNUV2JzeGNKLVFKRkl6dmtXTlZ4WWlHSl9oU0RqNS1wNTZvd1lCMzZFT2dpaEpxeHJuYklVX29JR3hTcW5KRHRJWWJjQjBweW04cTNBMDdkamtXQVBub2NQNGlNZmZ2aHp4aVFWZmwxUURVak5ydFlyVEFzOXo0MmRfVHRfZV80T0VwWjdGSVQzWmpJLWZzM3B1NXNmV0pUMVk3LWFfYTJNMnR4LXJibFU3LVlsdUlTTGd2QnpkQQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">anafilassi</span>
-
-<span class="news-basis">Collegamento: “anafilassi” → indicazione prevista «anaphylaxis» (L5)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSXpRQzlZSVFYM1NEck51cmlabU41WFE1c1pWQjlBY05QWGlOanhPb3lXZE1IV3MtcHlsOWk3ZzkzR1g3aVhiRkpUZUpxemRpdWNUV2JzeGNKLVFKRkl6dmtXTlZ4WWlHSl9oU0RqNS1wNTZvd1lCMzZFT2dpaEpxeHJuYklVX29JR3hTcW5KRHRJWWJjQjBweW04cTNBMDdkamtXQVBub2NQNGlNZmZ2aHp4aVFWZmwxUURVak5ydFlyVEFzOXo0MmRfVHRfZV80T0VwWjdGSVQzWmpJLWZzM3B1NXNmV0pUMVk3LWFfYTJNMnR4LXJibFU3LVlsdUlTTGd2QnpkQQ?oc=5)
-
----
-
-### [Michelle morta a 14 anni, la ricostruzione: la pizza con le amiche, lo shock anafilattico, la dose di adrenalina e la corsa (disperata)... - Il Messaggero](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUhYaFZTb2ViMkt4NWplVXlvUnA2aERHU01sZ2F4dXpGay1CMVp6Z0E4WmdoeXR5WUcwQUg4LVcyUmE4ZWRDRFJacWdmYXNFQWIxWDBmMXlEMkhpSUlRLW9yVnVZMXBfem1mWnhiM2ZWdmN1TmZXUnQ3Qm53NDlxVHJNMlRMdmw1R1l3TmpIakNhZHhZRzQ5b0hIeUFZTnRlTkp6SlctYUN1NXpEZ2fSAbMBQVVfeXFMUDZ6V0t2eUJaT2hKM2wwbG9rSlVwOTFKUEVmLXh3eV9CU2FjOWVWT0RZeE1uQTk0NlFLc2ttUlpjbXFqb2JyMm1oUzJ6OGFFSW5kMnhMR01qX3NscjhBc2hVS1lsVkllMjN1Sm1UQ050MnhZNUNNNm5TLXF4RWhGandUYjV1d3ZhRUNPcm12Ylk0anAtRG94MFlPMWFLZEtTc3M0XzU4UXUtTGtvWXBXSU9WS3M?oc=5)
-
-2026-11-29 <span class="news-drug-tag">Adrenalina</span> <span class="news-indication-tag">shock anafilattico</span>
-
-<span class="news-basis">Collegamento: “shock anafilattico” → indicazione prevista «anaphylaxis» (L5)</span>
-
-Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUhYaFZTb2ViMkt4NWplVXlvUnA2aERHU01sZ2F4dXpGay1CMVp6Z0E4WmdoeXR5WUcwQUg4LVcyUmE4ZWRDRFJacWdmYXNFQWIxWDBmMXlEMkhpSUlRLW9yVnVZMXBfem1mWnhiM2ZWdmN1TmZXUnQ3Qm53NDlxVHJNMlRMdmw1R1l3TmpIakNhZHhZRzQ5b0hIeUFZTnRlTkp6SlctYUN1NXpEZ2fSAbMBQVVfeXFMUDZ6V0t2eUJaT2hKM2wwbG9rSlVwOTFKUEVmLXh3eV9CU2FjOWVWT0RZeE1uQTk0NlFLc2ttUlpjbXFqb2JyMm1oUzJ6OGFFSW5kMnhMR01qX3NscjhBc2hVS1lsVkllMjN1Sm1UQ050MnhZNUNNNm5TLXF4RWhGandUYjV1d3ZhRUNPcm12Ylk0anAtRG94MFlPMWFLZEtTc3M0XzU4UXUtTGtvWXBXSU9WS3M?oc=5)
 
 ---
 

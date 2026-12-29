@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su BPCO (obstructive lung disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su BPCO (obstructive lung disease). 26 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su BPCO (obstructive lung disease). 27 notizie, 1 farmaci correlati."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su BPCO (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano BPCO (obstructive lung disease)?">
-<strong>BPCO (obstructive lung disease)</strong> conta attualmente <strong>26 notizie</strong> e 1 farmaci correlati.
+<strong>BPCO (obstructive lung disease)</strong> conta attualmente <strong>27 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «BPCO» ed e
 </ul>
 </div>
 
-## Notizie correlate (26)
+## Notizie correlate (27)
+
+### [BPCO eosinofilica, mepolizumab riduce le riacutizzazioni del 19%: studio su 2.089 pazienti](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWlqOF9iTmFtcHNhNEtBcFVRdHRRNlpSOFZCaGJiUFVzWWtFc3ZwWlR2VXAzUVliV2tzNmp0RGt0QnFlaU16eDVQSHJKMXZfMGZjaExhNFozQjY4NXNBZ245d2VJMzNXVVo5MmRaZzNRZlF4eHNnNl9DNkRjUWhXUFk2dDhOdmcwM243bDZLOWtSZw?oc=5)
+
+2026-12-28
+
+Fonte: [salute33](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWlqOF9iTmFtcHNhNEtBcFVRdHRRNlpSOFZCaGJiUFVzWWtFc3ZwWlR2VXAzUVliV2tzNmp0RGt0QnFlaU16eDVQSHJKMXZfMGZjaExhNFozQjY4NXNBZ245d2VJMzNXVVo5MmRaZzNRZlF4eHNnNl9DNkRjUWhXUFk2dDhOdmcwM243bDZLOWtSZw?oc=5)
+
+---
 
 ### [BPCO, l’ecografia guarda il diaframma mentre si respira: cosa ha rivelato nelle prime sei ore](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcE9IT2t1YXJ1SllyVUR2S1dJb2dVZ05rWEF5TTR5S1NVdU5Ja2gtYk5OeEUtb0ltOTZ2YlNXTzVmQkZwaWxHUGFkN3YxSzNCc0MwRFJfYnlicXdDX1dvYXNnSmRqVlBuMnUxRWNTUG1ENXFpTUtiWlgwN3ZjdzMxVUx4NDhrTHVTRUpPWk9lc0RhalpYN2xTZE1JN04tZExGZjRrUTBjUEd3N1Z4ZFJkcFllajJPQ1MzZW9ISkJtcTYya215dl9oMS1JczVScFhlZ3lJVUtWSkl5NUJ4Y2ltTE1aUHY?oc=5)
 

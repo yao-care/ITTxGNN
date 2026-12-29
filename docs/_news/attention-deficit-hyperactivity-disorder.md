@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su ADHD (attention deficit-hyperactivity disorder)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su ADHD (attention deficit-hyperactivity disorder). 40 notizie, 16 farmaci correlati."
+description: "Notizie sulla salute su ADHD (attention deficit-hyperactivity disorder). 41 notizie, 16 farmaci correlati."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su ADHD (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> conta attualmente <strong>40 notizie</strong> e 16 farmaci correlati.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> conta attualmente <strong>41 notizie</strong> e 16 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ADHD» ed e
 </ul>
 </div>
 
-## Notizie correlate (40)
+## Notizie correlate (41)
+
+### [ADHD, compiere 18 anni non significa guarire: in Italia servono più centri, farmaci e continuità delle cure](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZ2JLdEF6dWRGeHhUU0k1UF9KSWV2T1JXbV9CYUlpMjRLWlQ3c01OOTBSZG1HWXRQbzdva0pHWk5aLUdRN2lld0dLcTVKc19NWXNKT084aDJSZm1LNjlFNVZXUTZhQ1doZy1xQTFWY2x5bWJmZ3pPVWFyTFN6Nms3MW1jc0xoemhGTmNaNHRCUFFWTUJCWjdVbGFMdWtUUF9oVERaalphSkxjWHBmUXpxaDcxNGY3VGlHWmtOVnNQSnFhUnpoWlMtMHhyQmF5dldaY0Rfd2FxQzhPR2s4aTdqdUR2X0FoRGtUWnZ4aFV2czd6azdBMGhv?oc=5)
+
+2026-12-29
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZ2JLdEF6dWRGeHhUU0k1UF9KSWV2T1JXbV9CYUlpMjRLWlQ3c01OOTBSZG1HWXRQbzdva0pHWk5aLUdRN2lld0dLcTVKc19NWXNKT084aDJSZm1LNjlFNVZXUTZhQ1doZy1xQTFWY2x5bWJmZ3pPVWFyTFN6Nms3MW1jc0xoemhGTmNaNHRCUFFWTUJCWjdVbGFMdWtUUF9oVERaalphSkxjWHBmUXpxaDcxNGY3VGlHWmtOVnNQSnFhUnpoWlMtMHhyQmF5dldaY0Rfd2FxQzhPR2s4aTdqdUR2X0FoRGtUWnZ4aFV2czd6azdBMGhv?oc=5)
+
+---
 
 ### [Laura Chiatti e la diagnosi di ADHD a 42 anni: «Scoprirsi neurodivergente è stato un sollievo](https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUhpbE9xRndpMmJQaTZqVURJMVY3ZVE3dUdwWHdHY0FHZGlET2d0U0d0ak85eDE1OUFwTWhHZUNKSGtPbFdaY1ZXQnBkTVVsS3VwWTBqakZxSWZFRF9XYkFCYWJsSDUzaGd1Y0c4LTVkTkZFcGsySllHaFNVQ0R3bWpJS2pxYVk?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su POTS (postural orthostatic tachycardia syndrome)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su POTS (postural orthostatic tachycardia syndrome). 2 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su POTS (postural orthostatic tachycardia syndrome). 1 notizie, 2 farmaci correlati."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
 last_modified_at: 2026-12-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> conta attualmente <strong>2 notizie</strong> e 2 farmaci correlati.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> conta attualmente <strong>1 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,21 +31,13 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «POTS» ed e
 </ul>
 </div>
 
-## Notizie correlate (2)
+## Notizie correlate (1)
 
 ### [Il progetto POTS Money colpito da un attacco da $5,71 milioni — il prezzo di IBS crolla del 100%](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS21XVTNZalc2NEswcG4tMXhaM1JFZjJURzNjUTNmSGVuNzFna3BFUENnSnZWYzEzN09Wc0p0U21aSHlVS2daalgxNGw2MzVuQng3eTNrTGxiYWwtMkFzWnlfc3dQc0xjS0VzWDhrT3VZX19ETGIxQjFCb3BxbjB2cU9oMDJ5RzJkY1IzUUhWWG5NNDhEMFBBUVRpclRleEcyUWQ3NkpQZjdQUWw5Nnc0eXhJN2ZVTXly?oc=5)
 
 2026-11-30
 
 Fonte: [Incrypted](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS21XVTNZalc2NEswcG4tMXhaM1JFZjJURzNjUTNmSGVuNzFna3BFUENnSnZWYzEzN09Wc0p0U21aSHlVS2daalgxNGw2MzVuQng3eTNrTGxiYWwtMkFzWnlfc3dQc0xjS0VzWDhrT3VZX19ETGIxQjFCb3BxbjB2cU9oMDJ5RzJkY1IzUUhWWG5NNDhEMFBBUVRpclRleEcyUWQ3NkpQZjdQUWw5Nnc0eXhJN2ZVTXly?oc=5)
-
----
-
-### [Il token IBS di Pots Money crolla del 100% dopo exploit da 5,71 milioni di dollari su BNB Chain](https://news.google.com/rss/articles/CBMikgFBVV95cUxPamdBaUFwQTR1MzQ1aUJ2UHlGRTBreTFxbm0wRExTZXA3SmxZQml6NjFWX0tyVzN3T2FRUHM3WG0zMDVUUUdnSDZWYXhHLXBaVlFIVFJ0Wm5lT003YkZ6WU02N2hnT3J6c216eWFHYTZhdGdJa0E0MjQtR0lQS2dvOGpaOGw3cDRlakpDbnlsSmIxZw?oc=5)
-
-2026-11-29
-
-Fonte: [FinanceFeeds](https://news.google.com/rss/articles/CBMikgFBVV95cUxPamdBaUFwQTR1MzQ1aUJ2UHlGRTBreTFxbm0wRExTZXA3SmxZQml6NjFWX0tyVzN3T2FRUHM3WG0zMDVUUUdnSDZWYXhHLXBaVlFIVFJ0Wm5lT003YkZ6WU02N2hnT3J6c216eWFHYTZhdGdJa0E0MjQtR0lQS2dvOGpaOGw3cDRlakpDbnlsSmIxZw?oc=5)
 
 ---
 

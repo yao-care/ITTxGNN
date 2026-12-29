@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Mepolizumab. 5 indicazioni previste."
 permalink: /news/mepolizumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su Mepolizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Mepolizumab?">
-<strong>Mepolizumab</strong> conta attualmente <strong>1 notizie</strong> e 5 indicazioni previste.
+<strong>Mepolizumab</strong> conta attualmente <strong>2 notizie</strong> e 5 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Questa pagina combina le indicazioni previste dall’IA per Mepolizumab con le u
 <p><a href="{{ '/drugs/mepolizumab/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (2)
+
+### [BPCO eosinofilica, mepolizumab riduce le riacutizzazioni del 19%: studio su 2.089 pazienti](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWlqOF9iTmFtcHNhNEtBcFVRdHRRNlpSOFZCaGJiUFVzWWtFc3ZwWlR2VXAzUVliV2tzNmp0RGt0QnFlaU16eDVQSHJKMXZfMGZjaExhNFozQjY4NXNBZ245d2VJMzNXVVo5MmRaZzNRZlF4eHNnNl9DNkRjUWhXUFk2dDhOdmcwM243bDZLOWtSZw?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Mepolizumab</span> <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “mepolizumab” → la notizia menziona questo farmaco</span>
+
+Fonte: [salute33](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWlqOF9iTmFtcHNhNEtBcFVRdHRRNlpSOFZCaGJiUFVzWWtFc3ZwWlR2VXAzUVliV2tzNmp0RGt0QnFlaU16eDVQSHJKMXZfMGZjaExhNFozQjY4NXNBZ245d2VJMzNXVVo5MmRaZzNRZlF4eHNnNl9DNkRjUWhXUFk2dDhOdmcwM243bDZLOWtSZw?oc=5)
+
+---
 
 ### [BPCO eosinofila, mepolizumab riduce le riacutizzazioni - Medico e paziente](https://news.google.com/rss/articles/CBMijwFBVV95cUxPT09ZT0xJTENLdk5LT3hDMWdmWVVtbldpQkQxaEJQbjJObnZNWHZpcWs4d0tJWFdXY1J3U2JhWVktVUN2T0hQbEVZWUg5Yl9ob0FvUGtzeER5LVVxREpuUWlTd0F1M21ucVZfdC1Qbl9Nazl5Vzk2VEVTTGYyeXZ4Z1QwbWhneU02TTBvWXp4aw?oc=5)
 

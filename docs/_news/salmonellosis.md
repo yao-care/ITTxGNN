@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su salmonella (salmonellosis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su salmonella (salmonellosis). 31 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su salmonella (salmonellosis). 30 notizie, 3 farmaci correlati."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su salmonella (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>31 notizie</strong> e 3 farmaci correlati.
+<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>30 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «salmonella�
 </ul>
 </div>
 
-## Notizie correlate (31)
+## Notizie correlate (30)
 
 ### [Salmonella negli allevamenti di un fornitore di McDonald’s e KFC: l’inchiesta](https://news.google.com/rss/articles/CBMimwFBVV95cUxOelI3aUF3THJ5LU13QXlCYjlZdzg3M2JMUENKai1RMFhuWXpVR1dSQlN5WFZwcHF2V0ctZ2h2Zld6dDZVZDIwU1RiTHdVSHhtWVB2V3MzbTJSeERQVnVHT1gxMFY5cXVtVlI3N0NrenV5STJka2tpU3ZibXFBb3FTSk9DZXVOV3QxZ1l1Tk4wdFUzSmFzUzBUblRGSQ?oc=5)
 
@@ -271,14 +271,6 @@ Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMirAJBVV95cUx
 2026-11-29
 
 Fonte: [Quinto Potere](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbHE2SkQyQ3p6d3VuaWJWQmZ4dno3Z2NwRnhyb1d5M1FGeGRrRmNhNnpEa0pBMFk2a1JtZ0VENmVnSk1wNXVheEl2VWRCcExMRFpGQ1pKRjRrVjBqMGkwYTdJaU91cGJPTG1tWllxRjJGYlVXY2tVcmdrd3lQY1VCTGJ1bWhjX3VFRWg2TmhGR0Z6VExoZnc2cHREaXNqTWlCUWhBanRoLUxlQkFaRXpyekdOR1dpYXEyMFNlWl9zQk5fZw?oc=5)
-
----
-
-### [Salmonellosi, tornano i pomodori crudi nelle mense: esclusi quelli provenienti da Caltanissetta e Ragusa - La Gazzetta di San Severo](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazVtUTF2N0l3Nm9IQ3dVUUxZcFhxZ01tZW03Wmh0by1MUk4zZWUyaWFVejliT3F0bGNqNXNpd2FSTjB6a25UVFVHNFR5a2diQm5WaE1UUVRWSkFwTlVjc0xmZW8zYUlYNUNSMjZ3LTRSWVBxQXN2bmRVRDJTak93N0MzRlpDbGNVbjlaQVZLa2VobE9zYWdhLWQ1MmEtUnFHTHFGZEIwWW0wX05pOXNJLXN3anVSZW91Xy1pdDR1NnpTTmFJUGlEUUZJcGpWamtGbHFESE9JUQ?oc=5)
-
-2026-11-29
-
-Fonte: [La Gazzetta di San Severo](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazVtUTF2N0l3Nm9IQ3dVUUxZcFhxZ01tZW03Wmh0by1MUk4zZWUyaWFVejliT3F0bGNqNXNpd2FSTjB6a25UVFVHNFR5a2diQm5WaE1UUVRWSkFwTlVjc0xmZW8zYUlYNUNSMjZ3LTRSWVBxQXN2bmRVRDJTak93N0MzRlpDbGNVbjlaQVZLa2VobE9zYWdhLWQ1MmEtUnFHTHFGZEIwWW0wX05pOXNJLXN3anVSZW91Xy1pdDR1NnpTTmFJUGlEUUZJcGpWamtGbHFESE9JUQ?oc=5)
 
 ---
 

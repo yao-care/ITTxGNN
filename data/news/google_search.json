@@ -1,512 +1,538 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-29T13:57:08.958892+00:00",
-  "count": 81,
+  "fetched_at": "2026-12-29T21:31:31.362553+00:00",
+  "count": 49,
   "queries": [
-    "deficit isolato di ormone della crescita",
-    "demenza a corpi di Lewy",
-    "demenza con corpi di Lewy",
-    "dentinogenesi imperfetta",
-    "dermatite",
-    "dermatite da contatto",
-    "dermatofibrosarcoma",
-    "dermatomiosite amiopatica",
-    "difetto del setto",
-    "difetto interatriale",
-    "difetto interventricolare",
-    "dipendenza da nicotina",
-    "displasia aritmogena del ventricolo destro",
-    "displasia mammaria",
-    "dissezione spontanea coronarica",
-    "distimia",
-    "distrofia neuroassonale infantile",
-    "disturbi d'ansia",
-    "disturbi del movimento funzionali",
-    "disturbi del movimento psicogeni",
-    "disturbi fobici",
-    "disturbo bipolare",
-    "disturbo bipolare maniacale",
-    "disturbo da tic cronico",
-    "disturbo da tic transitorio",
-    "disturbo del metabolismo della tirosina",
-    "disturbo di personalità dipendente",
-    "disturbo dipendente di personalità",
-    "disturbo distimico",
-    "disturbo emicranico",
-    "disturbo fobico",
-    "disturbo maniaco-depressivo",
-    "disturbo narcisistico della personalità",
-    "disturbo narcisistico di personalità",
-    "disturbo ossessivo compulsivo",
-    "disturbo paranoide della personalità",
-    "disturbo paranoide di personalità",
-    "disturbo schizofreniforme",
-    "disturbo schizoide della personalità",
-    "disturbo schizotipico della personalità",
-    "disturbo schizotipico di personalità",
-    "disturbo specifico dello sviluppo",
-    "dolore miofasciale",
-    "echinococcosi",
-    "edema di Quincke",
-    "effluvio telogen",
-    "emangioendotelioma",
-    "emicrania basilare",
-    "emofilia C",
-    "emoglobinopatie",
-    "emorragia cerebrale",
-    "emorragia da varici esofagee",
-    "emorragia intracerebrale",
-    "encefalite di Rasmussen",
-    "encefalite subacuta di Rasmussen",
-    "encondroma",
-    "endocardite",
-    "epatite A",
-    "epatite B",
-    "epatite B cronica"
+    "ulcera peptica",
+    "ulcera peptica perforata",
+    "ulcera perforata",
+    "ulcera vulvare",
+    "ulcere vulvari",
+    "uretrite da Ureaplasma",
+    "uretrite gonococcica",
+    "vaginite atrofica",
+    "valvulopatia mitralica",
+    "valvulopatia polmonare",
+    "varicella",
+    "varici",
+    "varici esofagee sanguinanti",
+    "vasculite reumatoide",
+    "vene varicose",
+    "verruche",
+    "vulvite",
+    "xanthomatosis",
+    "ADHD",
+    "ADHD disattento",
+    "AIDS del gatto",
+    "AIDS felina",
+    "Acidosi tubulare renale",
+    "Adenocarcinoma gastrico e poliposi gastrica prossimale",
+    "Adenoma villoso del cieco",
+    "Amenorrea",
+    "Angina di Prinzmetal",
+    "Arteriosclerosi intracranica",
+    "Artrite batterica",
+    "Atrofoderma vermicolare",
+    "BPCO",
+    "BPES",
+    "Bronchite",
+    "CPVT",
+    "Candidiasi orale",
+    "Candidosi vulvovaginale",
+    "Carcinoma mammario femminile",
+    "Carenza di cofattore eparinico II",
+    "Carenza di potassio",
+    "Cefalea",
+    "Cenurosi",
+    "Cheratite da esposizione",
+    "Cheratocongiuntivite epiteliale puntata",
+    "Cheratosi seborroica",
+    "Congiuntivite",
+    "Congiuntivite contagiosa acuta",
+    "Congiuntivite da rosacea",
+    "Congiuntivite rosacea",
+    "Coronaropatia",
+    "Deficit congenito di protrombina",
+    "Deficit di C1 inibitore",
+    "Dermatite seborroica",
+    "Displasia acromesomelica tipo Hunter-Thompson",
+    "Disturbo affettivo bipolare maniacale",
+    "Disturbo affettivo maggiore",
+    "Disturbo bipolare affettivo maniacale",
+    "Disturbo d'ansia",
+    "Disturbo nevrotico",
+    "Disturbo ossessivo-compulsivo",
+    "Disturbo primario di rilascio piastrinico"
   ],
-  "failed": 0,
+  "failed": 2,
   "news": [
     {
-      "id": "62bf78ef7c5a",
-      "title": "Demenza e perdita dei denti: qual è il legame e come proteggere la salute orale - My-personaltrainer",
-      "published": "2026-12-29T11:02:00+00:00",
-      "summary": "Demenza e perdita dei denti: qual è il legame e come proteggere la salute orale&nbsp;&nbsp;My-personaltrainer",
+      "id": "15438971736a",
+      "title": "Quanti vaccini sono previsti dal calendario vaccinale italiano e a quale età - Microbiologia Italia",
+      "published": "2026-12-28T18:00:00+00:00",
+      "summary": "Quanti vaccini sono previsti dal calendario vaccinale italiano e a quale età&nbsp;&nbsp;Microbiologia Italia",
       "sources": [
         {
-          "name": "My-personaltrainer",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb293bFBMYjlaZ1JSQlZ3VERZaHllTmNfV2xORFY1MTVQdTA4aW9La2ROMEpBeGl3YzcwUGxZTTVGVDVhMDd1T3ZEX2Zvclh2UjQ3UXRuS1AwQ19iRDYxNnJZeUo1Y1BiQzFMZUsyQmlBMEFVMEVSUE9BNnY4aU5kQnl2OFJIdWJZYzhOdzR5SFJxMXhDRF9CUE5YVk1KeEZmM2ptNnhMREZhaGhBNHFSTGRKV2JUR2toUEtpanZZbXM3YmNMc0J4dFZDOUxiQmg4V3h3R3F0YXRxNHRWQmRpa293aTc?oc=5"
+          "name": "Microbiologia Italia",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpcGxEdUFZOGtHOWFxOHVqUDFpQkgyMlAwMU56RnNjYmtmdlBGNTZhSVhyU1NIU0RsV3NKY25wLURSSE95QzJZeVMyTW5fdTJ5UGpETHlfWHJmVHU0aDlPQk0yRS1FTDZZR0lKWkNfald0aGpjb2xBY2VmQ1hRdw?oc=5"
         }
       ],
-      "query": "demenza a corpi di Lewy"
+      "query": "varicella"
     },
     {
-      "id": "0afb5312d195",
-      "title": "Addio a Patrick Stewart, il gigante della scena che ha dato un volto alla speranza - L'Urlo | News e Lifestyle",
-      "published": "2026-12-27T14:31:15+00:00",
-      "summary": "Addio a Patrick Stewart, il gigante della scena che ha dato un volto alla speranza&nbsp;&nbsp;L'Urlo | News e Lifestyle",
-      "sources": [
-        {
-          "name": "L'Urlo | News e Lifestyle",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BNkUzQ19BV3h6UVF4ejczVFdpMzE3b2NwZVFNV0VrSXI1SXg1M18wLWV0MkZyOHhZWUJWVGhySURjdmdlcW5FWmIzN29hSnJVbzhHMnJpMlZiVVJZejJMQU9VdmpNeXZoMW5oaHM4Q3hzclk?oc=5"
-        }
-      ],
-      "query": "demenza a corpi di Lewy"
-    },
-    {
-      "id": "8dd3091c07ea",
-      "title": "Simon Russell Beale, l’attore che dopo il cancro è tornato in scena da Liberace - Martin Cid Magazine",
-      "published": "2026-12-27T10:50:12+00:00",
-      "summary": "Simon Russell Beale, l’attore che dopo il cancro è tornato in scena da Liberace&nbsp;&nbsp;Martin Cid Magazine",
-      "sources": [
-        {
-          "name": "Martin Cid Magazine",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLW5qeTFvNUJ3YXlvSmtLT1dFWUc0TFNpT0ZYY0hqZGxUY0FOOGY5ZUl3Z2V0X2JkaTJBZWFhMkpWWTV3NnpTSUdGbHNsZHVBczA4Z1NrZE43czdpY3REYkVBNmFoUUpVY0NNMmpSQVR6dWtvYl9jU3A5WHVQRDJmNWM3cWlHSU5fbmJTMExER0dUQUhOLWJjYmx5TExvQ2NmanNMY1FROFM2bkNkYVNV?oc=5"
-        }
-      ],
-      "query": "demenza a corpi di Lewy"
-    },
-    {
-      "id": "eabf01e2d3d9",
-      "title": "La testarda storia di Jacklyn Gise la madre di Jeff Bezos che investì tutti i risparmi su un'idea del figlio - Marie Claire",
-      "published": "2026-12-24T09:06:14+00:00",
-      "summary": "La testarda storia di Jacklyn Gise la madre di Jeff Bezos che investì tutti i risparmi su un'idea del figlio&nbsp;&nbsp;Marie Claire",
-      "sources": [
-        {
-          "name": "Marie Claire",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMjlwY2dSak1halVJUUJROHo5R0tiQ2RiY0FzZnNyMVlhcXRGTzRwNlczQkZxb1UwQ2swckZySGlGOTc3SFFtcm9IczVVNGVnbVE2Y2NFMDNCWWJlVGlRZkpWSE5peUQyU3pTazJ6bV9WR0RlbGsteW5OTUdHamFmNWF5ZGhNWDVfOGI1Rl9kNjdnVUdrOFE?oc=5"
-        }
-      ],
-      "query": "demenza a corpi di Lewy"
-    },
-    {
-      "id": "44ece89e8a34",
-      "title": "Il leggendario Clint Eastwood è morto a 96 anni: tutte le icone che ci hanno lasciato nel 2026 - Corriere Style",
-      "published": "2026-12-23T08:00:00+00:00",
-      "summary": "Il leggendario Clint Eastwood è morto a 96 anni: tutte le icone che ci hanno lasciato nel 2026&nbsp;&nbsp;Corriere Style",
-      "sources": [
-        {
-          "name": "Corriere Style",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR3VINmVpUVF0eUktSFhxNXo1UUZpR3RQU0NSdnRCVzc1RHFCODcwMV9TRW9uN2FYMVlQSDQzNUtMQWtoOGVUcDNGbzU0QUhnQmVmSGJsR1kzUHV1UnJ3UzBjLUF5am1YNFFCMUNURlI0VHNRV0FKTnVlUV9weFBDUHE1QU5QYkpQUk4xOTluWVI?oc=5"
-        }
-      ],
-      "query": "demenza a corpi di Lewy"
-    },
-    {
-      "id": "53c57aaa4575",
-      "title": "Robin Williams, dodici anni senza il genio che trasformava il dolore in un sorriso - L'Urlo | News e Lifestyle",
-      "published": "2026-12-23T01:21:45+00:00",
-      "summary": "Robin Williams, dodici anni senza il genio che trasformava il dolore in un sorriso&nbsp;&nbsp;L'Urlo | News e Lifestyle",
-      "sources": [
-        {
-          "name": "L'Urlo | News e Lifestyle",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mdXc2TEhDWWpsNHFBZFNXc1dpbWZLUlYyRjNMWUZQeHZjNWV3b2RWSHhIU0gzRW1FSE8zSjlkTHp0bjZpaG9IU1VGdU85bHVPYllNMEpjQ2dDdHFqSU03SE5jaVI2T3IyNzEyd2JkRWhJZVhKVDY0?oc=5"
-        }
-      ],
-      "query": "demenza a corpi di Lewy"
-    },
-    {
-      "id": "8afa95475321",
-      "title": "Eczema e psoriasi, perché tornano proprio lì? L’indizio nascosto nelle ghiandole della pelle - Mondosanità",
-      "published": "2026-12-29T07:30:01+00:00",
-      "summary": "Eczema e psoriasi, perché tornano proprio lì? L’indizio nascosto nelle ghiandole della pelle&nbsp;&nbsp;Mondosanità",
+      "id": "9e106035da6b",
+      "title": "Herpes zoster, perché il fuoco di Sant’Antonio può avere conseguenze anche dopo la guarigione - Mondosanità",
+      "published": "2026-12-27T11:00:01+00:00",
+      "summary": "Herpes zoster, perché il fuoco di Sant’Antonio può avere conseguenze anche dopo la guarigione&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
           "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRm1ncWxqdlg2WUM5VUtfMUt5X1Y5RVNwNUpkLWRiTm1xdW9ySjRLdUozTG00dVBLRzd1ckpKa1A5TFFUdjdBZm9vWUJyVlhRRVNnYWFFRzJtS1NqUnVzWG5YZXh1NVJiNGs4UDJQWEhVSksxaFVmQTFvZDRka0RCczd1Y3hSYWhYbFhHMjZpaUxYWm1DRTJxSzZUemptRVE0OHBIYkl5bE9MTS04VFpPRjNiQThIMXQ5LVpHVEhqOEIxOC10SEwtdEFqX1pqeTFnV2lKSVBKaw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdVNCUjNYYnZwSFV6UTFBd1Z4NWJOOUMtV1B3b2JuaEY2Snl0N1pjbGVpYklRQzJaa3l3YVpORFFDeEdZMnFMNlFLRE1vbTJFU1lOR2FXZWNlLUVyc2lZdklMOTRSaUZnY0p2aVBfM0JzbFY2VUNabXlPQzZxMzVQTDkzd3huNDMyTjN6eDBpMXQzalNkVEVTZzFrWVltZjM2VHF4TTB4SHpiYzFsWHF1SkNzNTkwbHloWGdvMUN4VXVvbllPVWxfWUVhQ0dqb0VBUjA3eDdMODdvQ1U0ZjE5aGl6VEM?oc=5"
         }
       ],
-      "query": "dermatite"
+      "query": "varicella"
     },
     {
-      "id": "9de9a6a7ccb5",
-      "title": "Dermatite bovina, un mese dopo il blocco di Olbia - OmniTrattore.it",
-      "published": "2026-12-28T07:57:33+00:00",
-      "summary": "Dermatite bovina, un mese dopo il blocco di Olbia&nbsp;&nbsp;OmniTrattore.it",
-      "sources": [
-        {
-          "name": "OmniTrattore.it",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd1AxNnVRMUZFblhVS2Q5NF9KYV8zOHFFUkZJTGVpT1M1ZVFCelVqdU05ajl0ZEpZZ1FPTEMzdkROU1RKU0QwZmVtSFhpN2JYMDdsUndCZURMRXpDWUlPdEpoUWNocW9yc1RyVFpVVGJZM3M5QlRCeEc3S2JwcU5FZ2xXVXdGQ00?oc=5"
-        }
-      ],
-      "query": "dermatite"
-    },
-    {
-      "id": "d21f17ae1f9a",
-      "title": "Dermatite atopica delle mani, con tralokinumab pelle pulita - Corriere Nazionale",
-      "published": "2026-12-28T04:26:54+00:00",
-      "summary": "Dermatite atopica delle mani, con tralokinumab pelle pulita&nbsp;&nbsp;Corriere Nazionale",
-      "sources": [
-        {
-          "name": "Corriere Nazionale",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORlhBcVNHZE5hRXBhbkE1dnBQZjZmd25Tb0dFenJNbHppMERSTUV6b1hWaXZDRlNsOGZ6Tl80d2ZGNEFURFdlTVBaMGNpQWVEODFDSmd5aGRlekw0SDlrUi1LeGUwZWdveXNiTnUxUXBfd3YwMXZ1RUlaZV8zaVNDaE51a1JJMWcwT1VBVXE4YXI1VkZsUkNBV1ZfbGFKejZCQWF1ZFh3?oc=5"
-        }
-      ],
-      "query": "dermatite"
-    },
-    {
-      "id": "08c3c2570ae5",
-      "title": "La pelle conserva una memoria dell’infiammazione? Una nuova mappa cellulare aiuta a capire perché le malattie ritornano - Mondosanità",
-      "published": "2026-12-27T22:27:00+00:00",
-      "summary": "La pelle conserva una memoria dell’infiammazione? Una nuova mappa cellulare aiuta a capire perché le malattie ritornano&nbsp;&nbsp;Mondosanità",
+      "id": "070886477c21",
+      "title": "Sembrava fuoco di Sant'Antonio, poi la febbre e gli ictus: la risposta era in due croste sulla schiena - Mondosanità",
+      "published": "2026-12-27T00:00:00+00:00",
+      "summary": "Sembrava fuoco di Sant'Antonio, poi la febbre e gli ictus: la risposta era in due croste sulla schiena&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
           "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNc3RlX0dqWlJsdmRKMUVlVDdDNnNkVDhUMDFMUFlKR1V4eW9kSzBOc2hPOEVueVBidDhCVndkMlh3X1I3MllicVdIUWtPbmhwQXQwV2Ftd2wzNjJZOGIyZUVucllJM25vME45aWYzZVZ1WEJBOEJxRHI2dnBCcFJjd3hiQTNwX3hoc3ozM0FCX3Rkd0ZnNWk1NENFS09SX2tONnllMDNRazdNdFNRSlphYVhpUnRQME5EdmZla0RVMjRtczZZcUM3U1czZGZ5VjlYZGhIY1plbUJub2ZuTWZxLUdGVUEzQ291M0pfS3VFNXhRLUwzWVZhdVBKcUY?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYjJjejRrSnNjSzhLMEs0RXR0bXlGU2VLMVBqY09BaHZkOGNvdmM5SHlQUEM4b3I5amI5b0VIZnpocldWX2c4a0FoMWZJZ1lUZTZqdlVuVlVwSXJUQXE0LUpXcDJaVndrcHFQa0dqaWVTNnNPOUZvbU1BWDdDT2xmRjRXeFR6X3RySU85YXBWSTY0a0t5aUdQVVVmY29ibldRb1F2WkJPQUZZM09QeWFhYWxiT2NtYms1Q2s4a0U5eW1JQjBpWHYxQ0lUYUFNcVBIYUI1dHZFNFB3Y2dQZFg4VUJQVm52Zw?oc=5"
         }
       ],
-      "query": "dermatite"
+      "query": "varicella"
     },
     {
-      "id": "91d92d4106d3",
-      "title": "Dermatite atopica, degradatore orale di STAT6 KT-621 migliora lesioni e prurito - Corriere Nazionale",
-      "published": "2026-12-27T04:13:22+00:00",
-      "summary": "Dermatite atopica, degradatore orale di STAT6 KT-621 migliora lesioni e prurito&nbsp;&nbsp;Corriere Nazionale",
-      "sources": [
-        {
-          "name": "Corriere Nazionale",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSDZ5eUlJVWZLdm5ucUFPeEFZNm0yX1QwVU1jMUEyWWQtWVRCUXlKVlBpWS1vQUFDdVFLWXJCbVdLenZnRUE4dlFkRjlTQnRRMG56TGlqck1GcW9uMGdiU1NFUVVCLVVqZ3FZOWpGTFBrbTNpdS1DMVpVaXo4RTRzemlXVUstTVk3enVFUzJfZEZTUW9ZSDA1TndEaGplcTQxb1JZR211dXRpQUpSQ1JmbzFmVmR6bEt6TGQ4WXBNcmQ?oc=5"
-        }
-      ],
-      "query": "dermatite"
-    },
-    {
-      "id": "729b8475f6e6",
-      "title": "Dermatite nodulare: nel 2027 via libera all’estivazione dei bovini svizzeri nelle Alpi francesi - Nos Alpes - Le nostre Alpi",
-      "published": "2026-12-23T10:00:00+00:00",
-      "summary": "Dermatite nodulare: nel 2027 via libera all’estivazione dei bovini svizzeri nelle Alpi francesi&nbsp;&nbsp;Nos Alpes - Le nostre Alpi",
-      "sources": [
-        {
-          "name": "Nos Alpes - Le nostre Alpi",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOenZSSHRpOFRhU3RYM0w5Ujlhd2JVcHB4YzZzb2pJM1VuVHM0aGVRRHhyUVRmWUNTbzdfczBhUGdGX0l1dVVOWGZpXzNwRGxPVHYxNkdfcGhON0xHdDBjMmN1UXh2VlBhYTM4cEcxRzVHZDVQQy10Smp1RWxpaVRWbDBuN0FNX2JES2FrbGhIekU4b09KS2V4M2pCNnI1OGprNjR2dmtOLWEtN0c0UnpIc3VydFkyVlZFMUxjZGRjV19xLXc?oc=5"
-        }
-      ],
-      "query": "dermatite"
-    },
-    {
-      "id": "a8a330110fc8",
-      "title": "Il fumo passivo può entrare nell’organismo dei bambini anche attraverso la pelle - Sanità Informazione",
-      "published": "2026-12-23T08:29:00+00:00",
-      "summary": "Il fumo passivo può entrare nell’organismo dei bambini anche attraverso la pelle&nbsp;&nbsp;Sanità Informazione",
-      "sources": [
-        {
-          "name": "Sanità Informazione",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWkZJeDBNT3NEYjR4c0lXVXJ1NU5VV09sQVVJb1VIMTJRNGprOVRfOUd3amxsckdfaGNWS3lpcHNEbFItdjdRazlaN2ZkYmFza24xLVQ2NEdtTkRIQ1BUaGJxUmh4NGhxbm44YV9vN21lU0hYanZYZ0hkZTFSY0dzaXNsZ0FpSXFCQ0stNHpTZmNMV2NUdEJwOVlYOExpaDZnSko4WnltdTRONkhiRGhKazNjcTU?oc=5"
-        }
-      ],
-      "query": "dermatite"
-    },
-    {
-      "id": "9e72bd2408c3",
-      "title": "Labbra screpolate: perché leccarle le rende ancora più secche? - Mondosanità",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "Labbra screpolate: perché leccarle le rende ancora più secche?&nbsp;&nbsp;Mondosanità",
+      "id": "bf2828fa28eb",
+      "title": "Vaccini, il nuovo calendario nazionale 2026-2030: che cosa cambia dalla nascita alla terza età - Mondosanità",
+      "published": "2026-12-26T21:38:00+00:00",
+      "summary": "Vaccini, il nuovo calendario nazionale 2026-2030: che cosa cambia dalla nascita alla terza età&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
           "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRHVkbmhJam0tcGVjN1Rxb2JKX0FWakk1T1M1TUxKbTBkdzRiY0ZKSUxNNWphTkR4cWd0aDZJT3JUM3o5S3pLQTh0WDRWbVVkY242UDJiSmQxZi1MLTlWZHo3Q1lJYWxUeEZ0ZFE5c3ZRSFQ3TVBiZTJTUWVZcGhkTHI0M25scDIzMXY0RkhnNER6ckFISFlqVlVmSmVkSXpYM1JlaVVleGdLNHA2bFRRZg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa1N2S0NsQWZDOExMREtncnNlQk90bFplRXZRTkttWVAwLU5SM1htaEtWcnhZQmQ4ZnQyMktEcDNudlpXQU9uZ0JNbk9Jc3hoZjZsdXl2Ty1rdFF6eGFoeW5uaWJtQnMyYmktc2lhMC1iSmg4YmhURVNjdk5hMFlORXE2R3J5ZHFrQ0p1UkRXRnpsd2JTSGJLTHAyR1FaNTZGUTRRc3dfZGQ0NTdrSXpXaFhmbjlsNWJvQi16aUVycjY5Z3RzeEI1OGEzSG5hSUNNamJVOVRkQllRZkl1ZVd6bDYweTAzUFE?oc=5"
         }
       ],
-      "query": "dermatite"
+      "query": "varicella"
     },
     {
-      "id": "651d5690f80a",
-      "title": "I migliori detersivi lavatrice per pelli con dermatite atopica - Gente IT",
-      "published": "2026-12-22T18:09:20+00:00",
-      "summary": "I migliori detersivi lavatrice per pelli con dermatite atopica&nbsp;&nbsp;Gente IT",
+      "id": "106c97140ac7",
+      "title": "Vaccino MPRV in Calabria: protezione contro morbillo parotite rosolia e varicella - InfoOggi",
+      "published": "2026-12-24T09:09:00+00:00",
+      "summary": "Vaccino MPRV in Calabria: protezione contro morbillo parotite rosolia e varicella&nbsp;&nbsp;InfoOggi",
       "sources": [
         {
-          "name": "Gente IT",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOC12VmpRcm11WDUxcWxHcXV6azI5UjRfUS1DVFpkellxS2pGRFkxb2ZYb25OQjNnSkhsMy1RZFA5Q2FtNG03NkN2eTFLeWd5T0F6QnY1NnZiZVNDVjMxWS00bUZLQzNXQVd6dmFXNjZZb2VuR2c2ZEhyeFR2TlNBMnVrd0piMTNPZ2RZeQ?oc=5"
+          "name": "InfoOggi",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTVgzeTc0T1RmTEpwbXM0cVVLbGMxN3Roa0ZpV2duNjVNU0k3VU1Zb3BtcThPRF9mcVhGbjdrdXhJemRCbUhhaFVlVk10LV9nZEtVOEwxbXBFQmV6OUV1QWxzMUprazdmLVZfZnJFX3RJeUtMY2JwNU1TWElJeC1jS0hnYkItWGNLenVZUkNDanY5eTl6OE1TMEFSdkZZZ1Z2RXZKVF8yUDE5RkZlQV9VcUVHZkZBYjVid01ITtIBwgFBVV95cUxNdkQ1SmIxUFozcEhlMm9TdlhqYlVOYmtGUzNqNWJvYkthTDZFRm9qREhSZGdXRU5Pdm1IeHNxbV9pSTl2RHZmN2t0MzJMUmdhS3kwWjdoUUhrS2JFczhYT3hwcnJDU0VCUjN6YzRUSUloaWQ1WUNFc015dWpTazlCM2FDNjdvQjBGRVBRNC0wcElCRG9DcndZZjNlZWxpTUg4ZVBneHUxX3ptVzlpYklJdkdHTlB4V0MtcXY0RHZGa2lPQQ?oc=5"
         }
       ],
-      "query": "dermatite"
+      "query": "varicella"
     },
     {
-      "id": "de4b6a9f4dc9",
-      "title": "Bambine e make-up: quando il desiderio di essere belle arriva troppo presto - Mondosanità",
-      "published": "2026-12-25T13:30:00+00:00",
-      "summary": "Bambine e make-up: quando il desiderio di essere belle arriva troppo presto&nbsp;&nbsp;Mondosanità",
+      "id": "265ac3a7991c",
+      "title": "Fuoco di Sant'Antonio, chi soffre di artrite reumatoide corre un rischio maggiore? Le novità sul vaccino - Mondosanità",
+      "published": "2026-12-22T22:40:38+00:00",
+      "summary": "Fuoco di Sant'Antonio, chi soffre di artrite reumatoide corre un rischio maggiore? Le novità sul vaccino&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
           "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPREtMRG9EQWFDU3lFdU5xVVV4LV80MUJDSTdPeDVBYVdFTUNhT3V3aHZCa3JudlgzODdYb1gzWkRiUjZoSGR1eWY4YUx0S2I3cDFCWVNKWFdjY19YVEFyWHdCem1FeVZqdFB5Tk5RUmVUcGRORW1oc0JuOVZXNU5fd3Uwa3V0RnNjZlY5SU82WkhZenhqZndEVE9meWJpd1NYd1Mxd0ZGcmtLUGY1azdQa3VnZTdYeTJHTjBaR2JNekR4aVk?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNc2s1azVzMGVZVXRjMDVkSzdaemRHQ3FIdExZWDNJMkN3WVB6UVNrYXpCcFdjVlhGMFlpbmU0SnpoMXF5ZXlBVW1XQUVmc2NJeDQ0LU1KZ0NNREkzWndXUUZ0SHhwZXJBZ2RyMFpmRDhLeHVjS0hncmJPT2puTmVKVVJLalc4bjR2bmFrbEt6ejBvdEVxb1N6VUpzTm5iOEQwMDBQdmEtMVc2T3NYU2hUcHZmalF4VTZtdDFrZ2tlSXhrRTlkb1prSHBhOFJnRkxIbTJtck1rSW90OTk0VEtia1lCTUpNYm9z?oc=5"
         }
       ],
-      "query": "dermatite da contatto"
+      "query": "varicella"
     },
     {
-      "id": "974d5fcd7c9e",
-      "title": "Primo intervento di cardiochirurgia con tecnica Nikaidoh su un neonato di 20 giorni. - Vietnam.vn",
-      "published": "2026-12-24T03:10:56+00:00",
-      "summary": "Primo intervento di cardiochirurgia con tecnica Nikaidoh su un neonato di 20 giorni.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c6dbb2040cb3",
+      "title": "Gambe gonfie, dal piatto alla passeggiata: i consigli della nutrizionista - Mondosanità",
+      "published": "2026-12-26T11:00:00+00:00",
+      "summary": "Gambe gonfie, dal piatto alla passeggiata: i consigli della nutrizionista&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMmNiRjlWVFdzYm9wRXpZY3gwQkJpamhBbkFwWUhTTUYxRlVfQXI0Uks3alExN0hzTDJXUU5weGJmcGlha01oQXo4dGNCaXd1U2lScERlbG43SEh1bWZNa2FxZkVMY3NfdXFsWXE4UlRuUlY1QnJlOVBFUFlxbU1hMmJRR0NRNlVPOWtyblBTODZ6MzRrQnNEUW9YT2Q3Tm9oakc5ek1NMzVDcUhJdHlBMTRtWjVFaUdEMC1ZbXJ0VQ?oc=5"
+        }
+      ],
+      "query": "vene varicose"
+    },
+    {
+      "id": "dd7bb16c8990",
+      "title": "ADHD, compiere 18 anni non significa guarire: in Italia servono più centri, farmaci e continuità delle cure - Mondosanità",
+      "published": "2026-12-29T20:31:00+00:00",
+      "summary": "ADHD, compiere 18 anni non significa guarire: in Italia servono più centri, farmaci e continuità delle cure&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZ2JLdEF6dWRGeHhUU0k1UF9KSWV2T1JXbV9CYUlpMjRLWlQ3c01OOTBSZG1HWXRQbzdva0pHWk5aLUdRN2lld0dLcTVKc19NWXNKT084aDJSZm1LNjlFNVZXUTZhQ1doZy1xQTFWY2x5bWJmZ3pPVWFyTFN6Nms3MW1jc0xoemhGTmNaNHRCUFFWTUJCWjdVbGFMdWtUUF9oVERaalphSkxjWHBmUXpxaDcxNGY3VGlHWmtOVnNQSnFhUnpoWlMtMHhyQmF5dldaY0Rfd2FxQzhPR2s4aTdqdUR2X0FoRGtUWnZ4aFV2czd6azdBMGhv?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "49c9a3047503",
+      "title": "Tornano a crescere i ricoveri covid, un paziente su dieci nei reparti monitorati: cosa succede in Sicilia - Sanità in Sicilia",
+      "published": "2026-12-29T08:09:00+00:00",
+      "summary": "Tornano a crescere i ricoveri covid, un paziente su dieci nei reparti monitorati: cosa succede in Sicilia&nbsp;&nbsp;Sanità in Sicilia",
+      "sources": [
+        {
+          "name": "Sanità in Sicilia",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOXzQ0cWN2bE9lcWFUZUJhd2pxdF8tOWdhR29zX2hvQTJJT21fbjd2QjF1dGxvcDdCclNxTzdkZ2d4TGlmcjBmaHIzaXYzckljLV8tRG5DTUNRclF6ZjUxYjFlWW41RXVFWUJLdnhhbUZQVURIdzJaVXhTZmZVakRzbGlHaVVzcUMwTTJIcG54TzNMS1BFRlNkazZuNnVMMmxXdnhTUzY2dk13cXpRWm56dFBVZ25qVTNwRXdMTVIxWDRoeUo2WVRZaUF2bw?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "b3aa1fd4db50",
+      "title": "Case della Comunità a Corviale e Ponte Galeria: orari e servizi - RadioRoma.it",
+      "published": "2026-12-29T07:03:35+00:00",
+      "summary": "Case della Comunità a Corviale e Ponte Galeria: orari e servizi&nbsp;&nbsp;RadioRoma.it",
+      "sources": [
+        {
+          "name": "RadioRoma.it",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWU5WdU56OElXbzJUVUxGVzZWMmRYaDJjQWRZSnZQZHM4bmJYbDdVeVlGWk1iWWhLS0ZzRXRXY1FDcU1rMzJ0eGtiOGlDRGQ4OXBibmxORDZPdjFiT3p3TnJ3Y05uNVhTSGpfSk1TQWczMzlRdk1RMzhxb3NIVlU5QTRreFF1SmdvR25YT2JBdDY2LUEtUjVrUGVfWS0?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "0da07955b384",
+      "title": "Case della Comunità a Corviale e Ponte Galeria, orari - Vivere Roma",
+      "published": "2026-12-29T06:22:00+00:00",
+      "summary": "Case della Comunità a Corviale e Ponte Galeria, orari&nbsp;&nbsp;Vivere Roma",
+      "sources": [
+        {
+          "name": "Vivere Roma",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlMzZmlkeVhfX1BQNzU0ZUw4elhRQ0tIdXBFa3FrVkE2Z3M3VFNDS011X3NrUTNOWWR0R2JkQVUwNWlfYU95aVBNcGMxZXZtZDVyeGJnYktVSEZvNmlKQUNsTU9XQkFmWEdBZWV6WFk1R3h1dGpJdkJPMG54bkZJcldHVEJoaGYzNzRUVHJoVl9RRmFLT3V0U2lUX2JWZw?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "430edb96be46",
+      "title": "Immunologia Asl di Teramo, premio internazionale per Ernesto Aitella - NUOVO Cityrumors Abruzzo",
+      "published": "2026-12-28T19:10:46+00:00",
+      "summary": "Immunologia Asl di Teramo, premio internazionale per Ernesto Aitella&nbsp;&nbsp;NUOVO Cityrumors Abruzzo",
+      "sources": [
+        {
+          "name": "NUOVO Cityrumors Abruzzo",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZGtERThkSWxsbFJuS0Qxa3lOZWg0YjQwZHd1aDEwTmEtWjQ3RlRkckNyNFU3U1RuVkhsRV9tTFNrcUE1NHg4MEM4NlpWQTcyRWZaRE5rUDBlZ3RwTWxuNFN5eFhHYWFvMWxjZVAzbnp2S3dxS3pMN29adnI4NFpnbDNhOHZnRnk2MmM1cm1RUEhCWWtvMTJFTkNReGkzMU5TRkVlTlgzOWU4N2N4RVV5TnFn?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "34290cd6fe77",
+      "title": "Marina La Rosa e Guendalina Tavassi, il siparietto virale - Angolo delle Notizie",
+      "published": "2026-12-28T13:19:19+00:00",
+      "summary": "Marina La Rosa e Guendalina Tavassi, il siparietto virale&nbsp;&nbsp;Angolo delle Notizie",
+      "sources": [
+        {
+          "name": "Angolo delle Notizie",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPODJRWkVDWWJHaEVlYVRjNFJqRVZ6ZzZOYjRaaGg0ZUo2VmE2SGpiZ0VHTGU2RS1VMTI0OHFMUEc0OV9kX05Nc203WVF5ZHNZRDFMTHlMb3Vta2tVWi1DU1p3TXdKT19UN0R4RFlVQnBhc3ljWGlmLS0tUGdqU2RFRHFzd0xGZmVrZU44WURFMlEtVVZYRllKN3ZTbjdWTmQ2?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "9d6d627bbff7",
+      "title": "Cinque nuovi alleati per il Patto educativo di comunità - La Fedeltà",
+      "published": "2026-12-28T11:00:01+00:00",
+      "summary": "Cinque nuovi alleati per il Patto educativo di comunità&nbsp;&nbsp;La Fedeltà",
+      "sources": [
+        {
+          "name": "La Fedeltà",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdU5Cb2VIbXJmQTFOT3lNUnBBOUtpVnRteGg2WU5KbmVjYmt2OVRLeHVwdDFIUm9wOE9NT3RGeVNEZ3N4OGxvUWtQQVBJd3BkWXh5LXVORWhZS0JzNGozTnhERGNZZHlsbDh5NENZWWhyUUVRUm83YUVGa1NOWjdNc2JIVG5DRnRoSFNVNkFGS2NZeG1BVWd3NEMwc09OLXFhQVN0YUE1bVBXV1k?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "3c089dcddd7a",
+      "title": "Laura Chiatti e la diagnosi di ADHD a 42 anni: «Scoprirsi neurodivergente è stato un sollievo - Notizie.it",
+      "published": "2026-12-28T10:51:00+00:00",
+      "summary": "Laura Chiatti e la diagnosi di ADHD a 42 anni: «Scoprirsi neurodivergente è stato un sollievo&nbsp;&nbsp;Notizie.it",
+      "sources": [
+        {
+          "name": "Notizie.it",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUhpbE9xRndpMmJQaTZqVURJMVY3ZVE3dUdwWHdHY0FHZGlET2d0U0d0ak85eDE1OUFwTWhHZUNKSGtPbFdaY1ZXQnBkTVVsS3VwWTBqakZxSWZFRF9XYkFCYWJsSDUzaGd1Y0c4LTVkTkZFcGsySllHaFNVQ0R3bWpJS2pxYVk?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "361bb9f3ec38",
+      "title": "Caltagirone (CA), al “Gravina” impiantato un pacemaker senza fili per la prima volta - Sanità in Sicilia",
+      "published": "2026-12-28T10:32:21+00:00",
+      "summary": "Caltagirone (CA), al “Gravina” impiantato un pacemaker senza fili per la prima volta&nbsp;&nbsp;Sanità in Sicilia",
+      "sources": [
+        {
+          "name": "Sanità in Sicilia",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbGtpY21mU005bXJEazhMd0RqbVR6a19zUkJWNU45TEZHZEEyREhNR19kTkhIMy0xYmFrX3BRM19aTWM5YzVLbzhBenZYbVpCMEhzd1Y3T2VFTUNqcGdJbXo4NzkxekQtN3ZZU3BBNVhQVHpWbFpjeTNwSmQ5ajhFNW5CdEwxRmZDY0ptRmMxOWVjeVFTOFBSdTZQUDJOU0F1dHN2VVU5alZnX0U?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "42b92315cd36",
+      "title": "Laura Chiatti: “Ho vissuto con ingiusti sensi di colpa” | La toccante confessione dopo la diagnosi di ADHD - IlSussidiario.net",
+      "published": "2026-12-28T10:21:29+00:00",
+      "summary": "Laura Chiatti: “Ho vissuto con ingiusti sensi di colpa” | La toccante confessione dopo la diagnosi di ADHD&nbsp;&nbsp;IlSussidiario.net",
+      "sources": [
+        {
+          "name": "IlSussidiario.net",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEdORUJ3SzByUTNrZDFtYmNSZzJHVEJoVk1UOGdhMGNmenRrMGprdWxpZWJoVWtBMHpsalhUMUJYYTlNSVZrVDNJWkdfZ2U2NWJMd0JGMkRpbUVhTDJoZUZVQmQ4SU1qaXZtSzgtLVV0ZG41LVI3TEYwUWZTSFlmTC0ydF9fSzBlaTlkaTNQOGFBUUR2alo3emFmUm00dmdZTXZLbjdCX2dnU1o5QXlhQl9va3pqS001TjI1aF9zSkgzVTY3UEhtdTJ3ekNjcFhhNVRMRWdBbnVxdkRUMlHSAeMBQVVfeXFMUFQ1RjZlWE1FNnhXbGVWM3hJMXN4QW11cmNiRzBCeDJwVk1zcU1sX084YVhoNld1MVlzRTU4ejhTaHRXWi1PMHBiQXJweVhNM3ZDXzhkc3Ryb0tNN2FkdDRsM2FwejByd0dzQ0xUWEZTNXdlRmd4RHF4VEwxWEdUUHhMOUc2ZThZbERLUFNGa2tHcVBKQVJqbVRTN1lWNmx4VkJzX0h6dEJpN3RFMFlIRzBHQ25yNmRjeHoxelVsMGxXQnMxNndTNm95WnNnYTZyU3luSDF0SGsyYV9YSmo5U0g1OXc?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "1a011e9dfced",
+      "title": "Le abitudini comuni durante il Tet (Capodanno vietnamita) possono danneggiare i polmoni. - Vietnam.vn",
+      "published": "2026-12-29T09:30:24+00:00",
+      "summary": "Le abitudini comuni durante il Tet (Capodanno vietnamita) possono danneggiare i polmoni.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTm9oVWV0VGRzZlRIQ2FWVUpUa3Y2SDBCU093XzRibkxJZ0hMdU1DY1g0cEtpVTdfMUdOVzZXVFk2ZGZDajV1NXo0QVF2cUpMWFVLNnpNeDc4dzRER0FmSmEwY2NZZ1RTUUplWUVvLWVjdWVXR3RRNE5QS3BpbXA3dTBOSktsQzZzLUZ0ZGpQVnZqejNwVlA0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOczRMa29FQS15SmJhb3hjV2ZVUXlPTmJqaWlWRUFXQ3hHLXY1LTBlTVpCOG0zcmY3SEhNQTI1aTB0WXlWQlpMVzVTXzhkSExSUHdxOFZZWnBRQUZab3FuVVFPUk54VVhQWk1wWmRRRmg2RUZ4X3JVbTU4czJoaVJvclFLQ1pIaXc?oc=5"
         }
       ],
-      "query": "difetto del setto"
+      "query": "BPCO"
     },
     {
-      "id": "4148b554126c",
-      "title": "A Pordenone chiuso un difetto cardiaco complesso senza riaprire il torace - Diario FVG",
-      "published": "2026-12-24T19:22:35+00:00",
-      "summary": "A Pordenone chiuso un difetto cardiaco complesso senza riaprire il torace&nbsp;&nbsp;Diario FVG",
+      "id": "26d8b0084171",
+      "title": "Oncologia alla Spezia: confronto scientifico internazionale, ricerca clinica e innovazione assistenziale - Gazzetta della Spezia",
+      "published": "2026-12-28T17:20:00+00:00",
+      "summary": "Oncologia alla Spezia: confronto scientifico internazionale, ricerca clinica e innovazione assistenziale&nbsp;&nbsp;Gazzetta della Spezia",
       "sources": [
         {
-          "name": "Diario FVG",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1SGpGMnc0dkdwV2lJR3dRd05uR2d0bkdsSnFtUGZWT05kaWhrM2NVc2hIZzl2cFhzckVpUjhmeFBRZXg1VW1YV01PaENqc2QtMnJieGhVQksxcXlOZkNRNjAtMHlhTkI4aGVFTVZuTDhJOUt2UnVpbmtTYkU?oc=5"
+          "name": "Gazzetta della Spezia",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORzhTdXNQcWN0WkwxZjdpc2FYMV9YLUx6TFg4ZWRNcVFESjh0MHFaTGM3NTJCNzQwWTBxLWloTHBjY0xlYWI3QkRHWk9rcjNzSWFBWldhVTRWeXhPdF9lZl9HZk82cko1UURNWWVYZ3NjX1kxd2I5ZngwLVpVQ0lkSDBvckNRem9oV0tfdjNIb0JVdUhaVkNiWGliemtteGlNLUhEMGJvX19LNzNVbkg5OHVmZzRXQlBEdW1FV3VkRklvck8yY21OY0tlQ01nei1PZlBoNFpMV05FNWJDejJrTVZFVXlzUQ?oc=5"
         }
       ],
-      "query": "difetto interatriale"
+      "query": "BPCO"
     },
     {
-      "id": "641d350eb83f",
-      "title": "Il cuore riparato dopo 55 anni senza riaprire il torace: tecnica innovativa a Pordenone - Friuli Oggi",
-      "published": "2026-12-23T16:46:36+00:00",
-      "summary": "Il cuore riparato dopo 55 anni senza riaprire il torace: tecnica innovativa a Pordenone&nbsp;&nbsp;Friuli Oggi",
+      "id": "e4d3d07d3801",
+      "title": "BPCO eosinofilica, mepolizumab riduce le riacutizzazioni del 19%: studio su 2.089 pazienti - salute33",
+      "published": "2026-12-28T09:00:39+00:00",
+      "summary": "BPCO eosinofilica, mepolizumab riduce le riacutizzazioni del 19%: studio su 2.089 pazienti&nbsp;&nbsp;salute33",
       "sources": [
         {
-          "name": "Friuli Oggi",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaFM1Znp6bkJudFNNeDVmVVFxX1h4QjYxcHpKYm9vbS1teWJUUmJvVkQ1dll3bEluejR1X3g5N19YNjk4WlZsTkQyN0MzWUJhQ0NtRzgyb1p1MG42QlZoYjh0NXFKZzEyQ05jeExFMGRVV0Zld29taUx4YUJOd2lGWFBDa01NdDFNUHlxMUVfd0VJTHM?oc=5"
+          "name": "salute33",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWlqOF9iTmFtcHNhNEtBcFVRdHRRNlpSOFZCaGJiUFVzWWtFc3ZwWlR2VXAzUVliV2tzNmp0RGt0QnFlaU16eDVQSHJKMXZfMGZjaExhNFozQjY4NXNBZ245d2VJMzNXVVo5MmRaZzNRZlF4eHNnNl9DNkRjUWhXUFk2dDhOdmcwM243bDZLOWtSZw?oc=5"
         }
       ],
-      "query": "difetto interatriale"
+      "query": "BPCO"
     },
     {
-      "id": "db3ea0ace612",
-      "title": "Intervento innovativo a Pordenone: riparato senza riaprire il torace un cuore operato 55 anni fa - Messaggero Veneto",
-      "published": "2026-12-23T16:04:15+00:00",
-      "summary": "Intervento innovativo a Pordenone: riparato senza riaprire il torace un cuore operato 55 anni fa&nbsp;&nbsp;Messaggero Veneto",
-      "sources": [
-        {
-          "name": "Messaggero Veneto",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObk14VElBQkp5TTVWRFBteEZ2dkU1V3I2MmhMSVBjS1lRV3ZJS042MVM1Q1F0VHpIeWpyQWVReFRYNTVURjlpNF9yYnZtX1lLdmlaS09aNU9LbEdkTElNMHhLdEhzeWprcjJ5eXk3aFBiZ3QxVFJwUlhzaVAtV3l3MzJMbTR6WHRIMTBxYmxLYUU2Y1N0SktHQl9BRXBRYy1pOGhRa1NzNmpiczFfLUxB?oc=5"
-        }
-      ],
-      "query": "difetto interatriale"
-    },
-    {
-      "id": "c372c8a4c3ff",
-      "title": "Cardiologia, intervento su un cuore già operato 55 anni - PordenoneToday",
-      "published": "2026-12-23T09:53:54+00:00",
-      "summary": "Cardiologia, intervento su un cuore già operato 55 anni&nbsp;&nbsp;PordenoneToday",
-      "sources": [
-        {
-          "name": "PordenoneToday",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSUhwOVNTZHFBalV5OXdZdDRQcTdnVTBWd1hsa3h0Rjh3eWprcHR2LVRRSlNURENkc0IwQXFfQ0RrMGQwaWd2RWt4SjY5a0dwRktYcDE4TkNGVzR5MUFNd1Bid3B3SnRjMUVFa1dCU05uWG1kaDlSdVU5YWcwQlVYdHZHci10dmUyVVhNM21lYS1lWlRua2JCVHM1cTRQc0J3SXpKZi1takxtZw?oc=5"
-        }
-      ],
-      "query": "difetto interatriale"
-    },
-    {
-      "id": "9fd4ff5faa9f",
-      "title": "Smettere di fumare con un’app: come la tecnologia può aiutare a dire addio alle sigarette - Corriere Style",
-      "published": "2026-12-28T08:11:44+00:00",
-      "summary": "Smettere di fumare con un’app: come la tecnologia può aiutare a dire addio alle sigarette&nbsp;&nbsp;Corriere Style",
-      "sources": [
-        {
-          "name": "Corriere Style",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM3A1MEVXV240MmtvbjR5TGY4T0pWS0pfNTZKVlNRUUc2bzQyWWFxWHFFVUxzUXFNaXdtd2tCRVlMbFVuSTVIVG5HRnFVZDlSLVVpZjhKNXdZcVI1WHZFTFpjMlY1UnBfbl83bEFnLXd1QW5KbzM0ZE51V1pCR1E1RzRKMnlTemxMbldBVFV3a1ExY2JqTTc4?oc=5"
-        }
-      ],
-      "query": "dipendenza da nicotina"
-    },
-    {
-      "id": "0b6771e7c93b",
-      "title": "Ha introdotto il divieto di vendita di prodotti del tabacco alle persone nate dopo il 2009. - Vietnam.vn",
-      "published": "2026-12-26T11:12:21+00:00",
-      "summary": "Ha introdotto il divieto di vendita di prodotti del tabacco alle persone nate dopo il 2009.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8fc17d7b067f",
+      "title": "Consultazione online: il vaccino antinfluenzale specifico protegge gli anziani e le persone con patologie preesistenti. - Vietnam.vn",
+      "published": "2026-12-28T01:58:58+00:00",
+      "summary": "Consultazione online: il vaccino antinfluenzale specifico protegge gli anziani e le persone con patologie preesistenti.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaGtaODdwM0VES1R1NlpYVnZWeG5BSktKTG1mLXp2LWtoWUxlM19VRjRxdUxINE93dS1uTzhVZFJxanVOTzU4aXN0ZHpIQWhJSXdZbjNFbkZ5dVItQUtQQlhCMHoyaXRFRW9aTFVvRjNDME9jb3FJb1RGLUV2TmhOSkxLVWdMQXo2dDVpYnZvWQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOczZiWk9XbUNQdWtLX1FWMmFmeUVkcDFTdkVYVW9fbWhOUmhYRlI5M3RYOFd5U1Bmdk83bHNCa2JKVjk4UGUyR1NVZWM1b0dYaEdxSEk4MUpQZEZjV0dkZU5YNlBONFhid2FvcXJjcHJPUUNXbUdkRGJCTnd1NkUyN3FwZ3g2Y2xlQl91NHUxeXBySDQ4Z1RzdXlLdjJ1VVU?oc=5"
         }
       ],
-      "query": "dipendenza da nicotina"
+      "query": "BPCO"
     },
     {
-      "id": "bc35cac9303e",
-      "title": "Giornata mondiale senza tabacco, Medici Firenze e Lilt: ‘Cresce dipendenza da nicotina tra i giovani’ - 055 Firenze",
-      "published": "2026-12-24T12:27:40+00:00",
-      "summary": "Giornata mondiale senza tabacco, Medici Firenze e Lilt: ‘Cresce dipendenza da nicotina tra i giovani’&nbsp;&nbsp;055 Firenze",
+      "id": "2dca8f41d6aa",
+      "title": "First winter meeting on AOPD treatment & management - Azienda Ospedale - Università Padova",
+      "published": "2026-12-24T11:45:11+00:00",
+      "summary": "First winter meeting on AOPD treatment & management&nbsp;&nbsp;Azienda Ospedale - Università Padova",
       "sources": [
         {
-          "name": "055 Firenze",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQekw4ZU53a1BCRHljMHlpenhJQzZnWlVmeUVSb0FiSkREXzBYanNEd2l5cmplMDdqUnhXaXhJU09IbnZWWmUwWTdMX3djMEg5QVpwc185RkZtSG5pWS1DOVZpYzNnTWRtOE4wV2RNVXlFNHBoUlZWaDhZMjlHdmRTb20ta0NoUTZSVUdlY3dPSFVabXJSb1dVY2REVHhxbm5vQ21fUXR3QVlmUVVKczFuSU1zT1NnQ3huVUhIVmhfdEJyMnhHRF9nTk1R?oc=5"
+          "name": "Azienda Ospedale - Università Padova",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX3U1WlpVc2gyeEtVREVYOGxva29fT1dDTFJxalNORFJ3ZkhnZUVGVXc3QmNqME5rSlR5Z2JyRnJ1aWlJdHhYby1IeTZreTdVU0VtODNYUDFjR1lwQm5KM0dNWTM1RkxEVWZhaThHVVl4R2pVdlk4dEE1M1plM21Sb1ZVMWcxbUk?oc=5"
         }
       ],
-      "query": "dipendenza da nicotina"
+      "query": "BPCO"
     },
     {
-      "id": "682d5d4704a4",
-      "title": "Le migliori frasi di Euphoria, la popolare serie TV della HBO - non son solo film",
-      "published": "2026-12-29T06:20:00+00:00",
-      "summary": "Le migliori frasi di Euphoria, la popolare serie TV della HBO&nbsp;&nbsp;non son solo film",
-      "sources": [
-        {
-          "name": "non son solo film",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lZjNRRm8zcmwzNzdtVlZiaW5MbENVQUlXYzJzOVR0NUd0UG5ldVFJcU1PN0cxUHd0YU1ZYjVlQ0JOUzJfRHI3TExhOWNuWnNpTnpkVndtNmRWcmFx?oc=5"
-        }
-      ],
-      "query": "disturbi d'ansia"
-    },
-    {
-      "id": "1dcb77f84da9",
-      "title": "Insonnia e salute mentale: rischio di depressione 3,5 volte più alto in 53.362 giovani, con cautela - salute33",
-      "published": "2026-12-28T14:31:32+00:00",
-      "summary": "Insonnia e salute mentale: rischio di depressione 3,5 volte più alto in 53.362 giovani, con cautela&nbsp;&nbsp;salute33",
-      "sources": [
-        {
-          "name": "salute33",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ubHFjYjJrRmRFbG1SQlQ1RG9UTmViOUFBWnhqcFBraEFZSmpRRUVUY2V2eVNHOFNqaUxRT0JjcGxTcVViU1Z0bm9ITzFmdHpvcHdhVFRRMXY2bllDZFI4YWd4NzFhNGhGVTRSakVlVmljTV8xZ1E?oc=5"
-        }
-      ],
-      "query": "disturbi d'ansia"
-    },
-    {
-      "id": "c4582246c122",
-      "title": "Non serve un giardino: curare le piante in casa per mezz’ora può ridurre l’ansia - Mondosanità",
-      "published": "2026-12-28T10:00:00+00:00",
-      "summary": "Non serve un giardino: curare le piante in casa per mezz’ora può ridurre l’ansia&nbsp;&nbsp;Mondosanità",
+      "id": "555472e1e352",
+      "title": "BPCO, l’ecografia guarda il diaframma mentre si respira: cosa ha rivelato nelle prime sei ore - Mondosanità",
+      "published": "2026-12-24T05:11:00+00:00",
+      "summary": "BPCO, l’ecografia guarda il diaframma mentre si respira: cosa ha rivelato nelle prime sei ore&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
           "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONlN0a2NkY1p1TUdsX0M3bEIwY2hmNFd6N1RKbkZ0TjM0SklPMGd0S2FvQWUtSU9KODdnZ2xpUW14ZWR3OTlkdlI3OHplbFpzcUk5b1BOSVpyaWI2SEdkUjJBYWI3RVlVRFRYbnJSd21HQkZZamR0LXduMnJabzZ4b3U5bWluU1pzSXVXTjktYWNUNjVjbGNIVUpVeG9BQW1Gb3BWbTUyTEI5anNnYUtsbGt0RVdVSjlwWXJNMEtoNmM3cXdyVFlR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcE9IT2t1YXJ1SllyVUR2S1dJb2dVZ05rWEF5TTR5S1NVdU5Ja2gtYk5OeEUtb0ltOTZ2YlNXTzVmQkZwaWxHUGFkN3YxSzNCc0MwRFJfYnlicXdDX1dvYXNnSmRqVlBuMnUxRWNTUG1ENXFpTUtiWlgwN3ZjdzMxVUx4NDhrTHVTRUpPWk9lc0RhalpYN2xTZE1JN04tZExGZjRrUTBjUEd3N1Z4ZFJkcFllajJPQ1MzZW9ISkJtcTYya215dl9oMS1JczVScFhlZ3lJVUtWSkl5NUJ4Y2ltTE1aUHY?oc=5"
         }
       ],
-      "query": "disturbi d'ansia"
+      "query": "BPCO"
     },
     {
-      "id": "9674d7e585a0",
-      "title": "Farmaci, dove il test del DNA potrebbe essere più utile? La mappa dei medicinali prescritti in Inghilterra - Mondosanità",
-      "published": "2026-12-27T19:40:35+00:00",
-      "summary": "Farmaci, dove il test del DNA potrebbe essere più utile? La mappa dei medicinali prescritti in Inghilterra&nbsp;&nbsp;Mondosanità",
+      "id": "7876f6697010",
+      "title": "Vaccinazioni, dalla campagna stagionale alla presa in carico, la roadmap lombarda della prevenzione - WebMagazine24",
+      "published": "2026-12-23T14:00:05+00:00",
+      "summary": "Vaccinazioni, dalla campagna stagionale alla presa in carico, la roadmap lombarda della prevenzione&nbsp;&nbsp;WebMagazine24",
+      "sources": [
+        {
+          "name": "WebMagazine24",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM2lLUWVPUUJBVmdEV3NSU2ZSMW9UaXFGNHM0dURkVmM5cGZDcktvUHdfN0hrM3JoWWtJWVhEMEhoNEpyR1pBeG1oOUJ2ZkR0NlRScE01YmNaeGNlMWxoSDJKYmtqQS1NSGRmenRLNURxdHpIT08wRm40SGZQeC1keHFvUGpKSExtRklLTVdCc1NPSVBsbEROSi1uR2dqMFVvelN4aUtWd09JbWJjeVlzMU9CYlpaSUZRTEdRUEcyUWR2QzBFNlE?oc=5"
+        }
+      ],
+      "query": "BPCO"
+    },
+    {
+      "id": "3bf14fa1d8cc",
+      "title": "Influenza (dicembre 2026): sintomi, durata e cura - The Wom Healthy",
+      "published": "2026-12-26T08:00:00+00:00",
+      "summary": "Influenza (dicembre 2026): sintomi, durata e cura&nbsp;&nbsp;The Wom Healthy",
+      "sources": [
+        {
+          "name": "The Wom Healthy",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTZkpSZlVCQlVvcWhRSVZEeGMxQTBrdzYtRENmZ0pNbFpCS3hTbHJqcVNPM2tpd2VMcHBUZDMwa3BjQU05LWh1QWRhclZUQllLcmJtcGFLT2hDUllnREd1WFRUTHc?oc=5"
+        }
+      ],
+      "query": "Bronchite"
+    },
+    {
+      "id": "5124ee72dbae",
+      "title": "Fiordaliso: \"Buon Natale con la bronchite\": lo scatto con l'aerosol nel giorno di Natale - Tgcom24",
+      "published": "2026-12-25T16:02:44+00:00",
+      "summary": "Fiordaliso: \"Buon Natale con la bronchite\": lo scatto con l'aerosol nel giorno di Natale&nbsp;&nbsp;Tgcom24",
+      "sources": [
+        {
+          "name": "Tgcom24",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWUpvNlBCUUduS3RUSUhMcmR2d0dxd1VHQmNCZm03dDBtY082aW5rWDRuRUIzV2hMcmg4LWM2VXNzTVN3cGprcjYwUnpIUlA4TVZpQXhhdFhWYWxRZEZNVlhrYUp6dlVDSklENEx0Q19nUmJncE1jUkhkaU12UW5tc3haTDFZZHkxbV9oZlNmN05NZG0xZlBRRzhBYmNKQzRjTXVJU1NNVm1kdlE4WW53LUJBaGJoTldDTmJGRGxQUURXbUtTN3VXWW92Y0RtZHh4aUhuRkphY0Q4WlNpbEwwVmVMNmpRZUNhRXBfSNIBb0FVX3lxTE9HYVp0RE9OZmY5bWQyOE9lY3Q0NS15QTh4dkdRQzdVYU5ueEJEYUhMeGhhSlE0dGlaR19jVFJ2ZXFiQ3pBajRoWTloNkh1RXA5aVB3aUo3NnJ5cFpETVkxWlVGa1lvbW5qYVBxNnRCdw?oc=5"
+        }
+      ],
+      "query": "Bronchite"
+    },
+    {
+      "id": "5dfdd18b5b16",
+      "title": "Influenza H1N1, picco atteso in due o tre settimane: cresce anche il Covid con la variante Perijove - Il Mattino",
+      "published": "2026-12-28T16:07:54+00:00",
+      "summary": "Influenza H1N1, picco atteso in due o tre settimane: cresce anche il Covid con la variante Perijove&nbsp;&nbsp;Il Mattino",
+      "sources": [
+        {
+          "name": "Il Mattino",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVEdUX05Hc0tSR3ZCMmlSdHV3Qi1rY2FYZ3d1MFl0Mm1pckxJWXduY0hycEMyNkVUXzlZenk1a2lEUU9LNVg2Y0pEZWc4ODlnand4Mk9jc2pZMG9wY0VjQnY4TlBYYUhhUENETzMzNE1IT2ZGVW5BSEstUnNGVHE0OEUxemFPa2UycVFia0FQTUtsaGNjV1Jud01EZXh0V0phTHVwUnowR3VtQVM3Rk5fZGIxeTIyS1FVUHpVVmNTVU5YSnY2TTJid0VOcDdZeldlbThZWTQ5el9GR2V1WDJYRWYzSGpOM0RtQWIyQlYxLVd2UVZa0gH6AUFVX3lxTFBJd1lEQXVsWFlXWWpacUxXU3A0VDhpOEV4Z3Y2Tl9nSU53MkN2UlZGZEhtSDVvZmFFR1pmUXA0TXJnajJtR2NPYjZkeTAyTTgxd0lUTnlZN0Z1VkRCSWNsMHdtNUZ6N1pxeXE2b3ZaZWVoV3FtbGtWVWhuaTJIbFB4Nlk2NGhUcnZ4anpwTjFEa3JIcFd3SkdZZHc4b0JmY2JJYS1aYVM3X1psU3A3bE4wZS1rWFVvdE9SSlJhdVU0Z3ZHRmNnaDIxNndoY2VZcndhYlR5RHcxWTVoeE94WjBNeUlxbjR2VGhfd3NqS3dvdGtsSXFZdGlncUE?oc=5"
+        }
+      ],
+      "query": "Cefalea"
+    },
+    {
+      "id": "1eb8c6279e9b",
+      "title": "Quando il dolore diventa una malattia: come riconoscerlo e quali sono le strategie per affrontarlo - Men's Health",
+      "published": "2026-12-28T09:49:55+00:00",
+      "summary": "Quando il dolore diventa una malattia: come riconoscerlo e quali sono le strategie per affrontarlo&nbsp;&nbsp;Men's Health",
+      "sources": [
+        {
+          "name": "Men's Health",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZG1od0gwWWpIa3lybjEybVc5RG9PcEJremFsTlA4TVk3eEVwcFM2bnNDXzdNWjFnZmRKMFZUa2FiTVBPc2tGTFBUVm43anNRcTh0N0J5cXNTS1dQaDZzYmRGTmhJSzMwNDZuM3ZmUURVS084X0E2X2RCX1pZWm05Yi1pNnZCS0NORHhublRXaV81LWJJLVExQy1lVQ?oc=5"
+        }
+      ],
+      "query": "Cefalea"
+    },
+    {
+      "id": "15401aeb8389",
+      "title": "Smartphone e dolori: lo studio giapponese sui rischi dell’uso prolungato - ChiccheInformatiche",
+      "published": "2026-12-25T16:50:58+00:00",
+      "summary": "Smartphone e dolori: lo studio giapponese sui rischi dell’uso prolungato&nbsp;&nbsp;ChiccheInformatiche",
+      "sources": [
+        {
+          "name": "ChiccheInformatiche",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWThLd1owS2FONHhtSFVGMEx2eFR5YVhCenRjYTJ0SnZuYTJXNG56ZHp1bUMtTGVhTjlzXzJWNGJXc3JGMUYzQllRdEFVeEJ4U2I0SkZlOTBlZDljUDkyYjZUQkI3a3V3R0JwRUdPZm1uNlpPcUM2SXdSQXozaDNEMWpVSGlDVUxJUVEyRC05U2RPN1llVXJMTm1ubnhrdXpON0Vta1prLTBUWWvSAbABQVVfeXFMTjhvMWNYbGVvZWQwV0NtYjFCV1hzWS1jUVBkUTJMU0x5LVVsMHpXTVR4NGJ5Sy12YXo1Qm1xTjAtX0M5Rm9DRHk2QnZueUJVNUpSRl9feGRSUG9GWkNXbXlWeFNNQXBkVEluOTQyRm95UFJKRDZHaHpwVmVNSFIzMURUQmJxZmMydWI4U2pFbW5SRlVuMWxIUjhLenNVdzRCa19NSnlpNlZMZFdDZ1dRWHQ?oc=5"
+        }
+      ],
+      "query": "Cefalea"
+    },
+    {
+      "id": "b65a8b692545",
+      "title": "Smartphone, 4 ore o più al giorno si associano a forti mal di testa - Tom's Hardware",
+      "published": "2026-12-25T16:10:37+00:00",
+      "summary": "Smartphone, 4 ore o più al giorno si associano a forti mal di testa&nbsp;&nbsp;Tom's Hardware",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTc3MXpJMDR6OVgybk5GSTdOaUtac3NLdEs3eXNJZXZDZGEtRV9fdjBTOU9GZXZGTUJsMk84N1Vqaktfa0ZxNWN5REU0cmE0c1Z3OV8xSVQ1NV9HOWRLWGhidlh2UnY5NHFIQUdERjlvc2JrdlRCdUF0ODRjSHRydm1pYjFSV280a1ZJdzVCMjA3ZlNUQ21KVkE2R2JtR0VW?oc=5"
+        }
+      ],
+      "query": "Cefalea"
+    },
+    {
+      "id": "04eb1a7b610b",
+      "title": "I viaggi del buon respiro: 5 mete all’insegna dell’aria buona e dei paesaggi d’autore da vivere (anche) a primavera - Paesi on Line",
+      "published": "2026-12-26T05:23:44+00:00",
+      "summary": "I viaggi del buon respiro: 5 mete all’insegna dell’aria buona e dei paesaggi d’autore da vivere (anche) a primavera&nbsp;&nbsp;Paesi on Line",
+      "sources": [
+        {
+          "name": "Paesi on Line",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMlVWRG9XUzRQcWdfN2h2clpvRm1fQ0RoUmJGUGtFVlR5WGFzTzZ1ejQtN3BUczhkaEFRbEh1a0pUVjNRY2hvbEptLWVpWUpZWjRRUEZtTGhTQTlxYVh5SXVTWWJfaDdzT19iaG9tOVRldFJlc0ZNWXVwQWJfRXMtR1JDOFpiYkNvOERwM0IyNmJEcmJXdDBkN2ZiOHJnb19WX055b1V1N1liOFFycEpBUzVQUmhJVDVUd013WDhRZVUtUGtYRmF6dmNHVTYtZGhYamwxODRBUDczamdTQ1E4QkV3?oc=5"
+        }
+      ],
+      "query": "Congiuntivite"
+    },
+    {
+      "id": "b08933d128d7",
+      "title": "Per Simona Ventura un nuovo problema all’occhio, questa volta non è la paralisi di Bell - Ultime Notizie Flash",
+      "published": "2026-12-25T22:53:08+00:00",
+      "summary": "Per Simona Ventura un nuovo problema all’occhio, questa volta non è la paralisi di Bell&nbsp;&nbsp;Ultime Notizie Flash",
+      "sources": [
+        {
+          "name": "Ultime Notizie Flash",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYWJDZVhXUkVWQmM5d1liWWU1X1R0dzN0MDFBX2lvWG1xeVhtWXd2QXJWMHNVSld6UWZoRmxtZ092Vk9nSW9Kd1RGeFVmUWM0NkZSMmRsVWFKVXh3T3k0S01ZZXUtOFlwdnVranpEd1I2UVdqWXVKRHZjNDV0YUtpc0J2cG1acU9JTFI2YVZCamlqY3phdnBJczh3REJ2QlNabVQ2NFh1V3RCNlFIelUtbnZuZmxnWTE4cm5JdEIweHJVMFNjOWVyYTRYTFY2UHc5MHhKNWplSQ?oc=5"
+        }
+      ],
+      "query": "Congiuntivite"
+    },
+    {
+      "id": "9be902014d31",
+      "title": "Huawei Watch Air appare nell’app Innovation Research: tre colori e nuovi progetti sulla salute - XiaomiToday.it",
+      "published": "2026-12-29T11:21:59+00:00",
+      "summary": "Huawei Watch Air appare nell’app Innovation Research: tre colori e nuovi progetti sulla salute&nbsp;&nbsp;XiaomiToday.it",
+      "sources": [
+        {
+          "name": "XiaomiToday.it",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd0lDOUNkVXo1WUtLWFJWVENIWHNfSXVrLUFQQWlaMVFSNm9PbUZqWmhRdGQ1cnQ0U2g3dzRGdjJPR1dmU3M3S3R1eXFhTjdpbVhydHMxNFY1cnhyWG9JT2Y5dHZNNjlPRFN3N3pkdFB2VkJyNkk2QzhaQ2VYNF9rZFhuU1ZwWUY3YnRrQ1F4a0dJeUlfTVlReDIzbkMyOG8xamthTlByY2hkUzE5NE1IRnpXT00ySUN0VWttQnJvY2tQQQ?oc=5"
+        }
+      ],
+      "query": "Coronaropatia"
+    },
+    {
+      "id": "86a5e3e49cd1",
+      "title": "Infarto, angioplastica e bypass: a “Cuore in Onda” si parla di malattie coronariche - MalpensaNews",
+      "published": "2026-12-29T09:18:44+00:00",
+      "summary": "Infarto, angioplastica e bypass: a “Cuore in Onda” si parla di malattie coronariche&nbsp;&nbsp;MalpensaNews",
+      "sources": [
+        {
+          "name": "MalpensaNews",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPem1KMHhNOU5lQ19vbjNwbG9XVWMyclNHWVEtdENQYUNHNlpWOWdPeF9fVTNLR3gxR09OMGNFeWw3UXdUcS00SFZ2TUVGMlA3TndpZEZXaXd4VjBLWU94T0pLZWZIckxSeGV1bWlIQS04NzZaellaZEp4N2JVZFF5d2xEOXUzOG5fVHY2NjI2V2JzZzNxa2lXTzI0c0toVXV2ekhvMmZRbHdIS2NGNExoTTh1NlJMbmUxbHhLaFJpYlo?oc=5"
+        }
+      ],
+      "query": "Coronaropatia"
+    },
+    {
+      "id": "c077ceab00b4",
+      "title": "Cure termali con il Servizio sanitario nazionale: quali malattie danno diritto ai trattamenti in convenzione - Mondosanità",
+      "published": "2026-12-29T05:50:00+00:00",
+      "summary": "Cure termali con il Servizio sanitario nazionale: quali malattie danno diritto ai trattamenti in convenzione&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
           "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNlFDdjRqQWZCX3RtOEZXN3VyUlZRUm5nQ1E3c3RfVXdOQVNOOWdlMHRuQ1ZmeC1URzZ6ekpyMXUwdnZ6NmNmdGs4LTRuWGFwUG5DQkRCWEZaY085TXhILTFjWUFkNm5YUGV5UGtYb0x4RjhGbVctUVpkZjNuVjhQUHdtZjhNa1VMR2dKZVZFakY0OV9hWXl0OWpVeUt3ei0xOXNwVnIxMU9WMGFnNEJ5TnNKMFdTNzctMGtWMER5UGxNcXZ3cXF0MGVnYldJTFF5dFA4UTVYRTVJd1pLTEYyNENPQ0JKYXBuZDJVaElVY1V1RU5GTnoyb3BB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQY01lQUlaVElwckllYjlhRWc1UkRQdFpMaGxLV01mbzdUSzV1Q1ZTdC1jUVFwWnpIN2RYcWNsR0dsM3NnYjQ2YllSRE96Qk9oWEJhVHZreUZWMFZDUWh5WnV0cjVZSFpsR0gxdG9ZeVZfUjNsZ2ZNeXNuRkJ4blh3Nk9uNVdXNXZjX2VLeTFQY3RXRlctYzNJX3p3eVp5SEpfUVRlV1lxdXZobUdfdDFvSHFKelNQbDFOZjdMNzdtSmRmajBWYmtkS0VCUWloS3Y3RnJHazFSUkMyQnpqMTd4cVVKRjFMOWFrNmNVcWZ6Zw?oc=5"
         }
       ],
-      "query": "disturbi d'ansia"
+      "query": "Dermatite seborroica"
     },
     {
-      "id": "8efe2bd6c7f0",
-      "title": "Gestione dello stress e realtà virtuale: in 106 giovani il biofeedback alza la variabilità cardiaca del 50% circa, ma serve cautela - salute33",
-      "published": "2026-12-27T14:56:49+00:00",
-      "summary": "Gestione dello stress e realtà virtuale: in 106 giovani il biofeedback alza la variabilità cardiaca del 50% circa, ma serve cautela&nbsp;&nbsp;salute33",
+      "id": "132a04ff87c0",
+      "title": "Cambiare scuola superiore durante l'anno: la richiesta va fatta entro il 31 gennaio. Chi è in seconda poi dovrà sostenere gli esami - Informazione Scuola",
+      "published": "2026-12-29T08:39:56+00:00",
+      "summary": "Cambiare scuola superiore durante l'anno: la richiesta va fatta entro il 31 gennaio. Chi è in seconda poi dovrà sostenere gli esami&nbsp;&nbsp;Informazione Scuola",
       "sources": [
         {
-          "name": "salute33",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTG8ybkJIc29DQk1UQzdxemkwaXdPM2tCU0tWbEdhQlZiQUItWWdRQVhGYUt6R0Exd2wwTXBCc1lxdHIydGxrNDN1ckoxRTlZaTRVelVpSlFoaUQ1TGdJaHdMdGZfNnJiU1JJSzVwa2ZKVXQtM2JLSkI0UHlSZGlUMGxQYnU0QQ?oc=5"
+          "name": "Informazione Scuola",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpYjZMYXJvY2NjTVBlS01JZDRESzFQSGctZWdNeUNPUUFaZlBHM0gzdWdzTFpHNm9wNkFQMUhWU0J4bWZVOE5MeDlFZXEwZlN3R05jdWdocUMxQVNMQXo0LVRxUzNGWnRWYTQxUS01NGJfMkF0ZGttclJlem14QQ?oc=5"
         }
       ],
-      "query": "disturbi d'ansia"
-    },
-    {
-      "id": "1c249f6fdb9a",
-      "title": "Quanto fa bene la natura: toccare l’erba contrasta lo stress e migliora il benessere psicofisico - Today",
-      "published": "2026-12-26T11:29:00+00:00",
-      "summary": "Quanto fa bene la natura: toccare l’erba contrasta lo stress e migliora il benessere psicofisico&nbsp;&nbsp;Today",
-      "sources": [
-        {
-          "name": "Today",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRG9YcmFvczAzb2M3TUdkQ0NVQXZ4cmpHUHJjQ0FMY0NRcEIwRmgwNGNXeko3VUtlLTJIOVIzcGFmQ1BSdHVNNFY4Y281WldaWTU1RjZ3S0NZQmhYamVwSWh1VEJZYWl4N2NoS0hUU1BHaFNjYXg2RU1waGZkTW9Ta05vOExFNWY5WWfSAYoBQVVfeXFMTlFaT3BVamNocEkweFZFeXZJa0FoOVZyZnNkOUc1QnZDMHBuWDFjWGFYOHhLRWY0SXlrVnZxS053S1Bfd1NJRkdieFNybVU0QzhDYzhwM0pUUEV4YTdwYmpvVTJ4M1lLYV8xNFhjNUxlNDBBX252eF9Zamo0ZWxsejdNUWRyUjBJSVhR?oc=5"
-        }
-      ],
-      "query": "disturbi d'ansia"
-    },
-    {
-      "id": "2c1a7c7f661b",
-      "title": "Autocritica eccessiva: come sviluppare l'autocompassione con la Compassion Focused Therapy (CFT) - IPSICO, Firenze",
-      "published": "2026-12-23T15:47:05+00:00",
-      "summary": "Autocritica eccessiva: come sviluppare l'autocompassione con la Compassion Focused Therapy (CFT)&nbsp;&nbsp;IPSICO, Firenze",
-      "sources": [
-        {
-          "name": "IPSICO, Firenze",
-          "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1SVllaVG9NNVlPaFRBWEdjWVhwMUVZbDc5QUpDM0R4N21aRHJfaXpCRzE5ak1RWmtVM3M3Zi15aw?oc=5"
-        }
-      ],
-      "query": "disturbi d'ansia"
-    },
-    {
-      "id": "146d7eac9fc6",
-      "title": "Glifosato, non solo tumori: il nuovo studio italiano rivela che può alterare anche il comportamento (e aumentare l'ansia) - greenMe",
-      "published": "2026-12-23T15:06:01+00:00",
-      "summary": "Glifosato, non solo tumori: il nuovo studio italiano rivela che può alterare anche il comportamento (e aumentare l'ansia)&nbsp;&nbsp;greenMe",
-      "sources": [
-        {
-          "name": "greenMe",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRXRNSy1OaDV5V3VsMEZLcFhrY3RGaHZXdXZGcGJuT0JFVC1JYmFDZHZZVFRiSzdzYTFkYlBZMkU1cGo3QnhIeGEtYnhfVmZDZmtjajdDUTFWeUNuNlk4dDctNHVNOXhLOHk0N3lmRlBJdmZFRzNERngzZmhLd3ZLUTdGczFFQ1Eza090TmhJamZkUXN1NVB0TXhMX196Uk5KeVJQUVVDS3EzUGtDTGVmMlp3VXJHejdMMTlreGNUY000ZDNiSGpYbU9ma1JDNkp0b3dwUXliY1pxWGFHbVU0ZjJMV3ZoeHlWdUlhUXUzeWlXV2x2bjVueXkwaGRYazA?oc=5"
-        }
-      ],
-      "query": "disturbi d'ansia"
-    },
-    {
-      "id": "bd59119377ef",
-      "title": "Un ragno virtuale contro l'aracnofobia - RaiNews",
-      "published": "2026-12-22T14:19:00+00:00",
-      "summary": "Un ragno virtuale contro l'aracnofobia&nbsp;&nbsp;RaiNews",
-      "sources": [
-        {
-          "name": "RaiNews",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeHp6UlRjODlNcFlxQTBGVlpzZzlDRHQ5UjQxX1hhd2ljdnFKY2k4RE05aWVpcENGSFJYcXZBbHFFbDlGZkU1Wm45dEpWQm5BYU5fNlk5NkRsYklTQU82RjdRdDRlV3NLRFJyM2M4VHVadXVkUjFTMlZaVlFtZ201enZSLWFXMXlnN3Q4NUE2VlF6VTBmeVZQaUpJQkwzVGJMdGNWc0lVVmhRaEUzS0NYQU5FTTRLQUNLLVRtZ3BKaWhJcUVTb3JtOWprQ2syUdIB0wFBVV95cUxPWV90Q0o5TTFwa01aYlBSV0ZLRTgtZk90OHJzUTkyVlZXSUFyRGVob2lpTDd2NkVrQnlWcktsOE9PcWp6N2tmSUZ0M29BM1NVQlN1WkkxNXBJOFA4cmRNdW05T0FjQ1o1YUNRTWhXQ2I2ejd6ZnEtQ2laVE5COTZhWVIxaUNRU3lnSkZfU2xTQU1laklkNnFrODlHQ3JwS0VkY3JFQ3E5X05WU2VBVHJVcjdpRnVrMi1fYWZRejFmUFlWZkdBM3lJbE9Tb2pjdl9DcjBR?oc=5"
-        }
-      ],
-      "query": "disturbi d'ansia"
-    },
-    {
-      "id": "6be171e55ad7",
-      "title": "Non basta più lo stipendio: gli italiani vogliono un lavoro che lasci spazio alla vita - Mondosanità",
-      "published": "2026-12-28T18:30:01+00:00",
-      "summary": "Non basta più lo stipendio: gli italiani vogliono un lavoro che lasci spazio alla vita&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOanZyWXNxdjJ5azN2V2Q1N0R3clplUkN0QW50Z0luNGhXQmV5NzNON3VJT1NVVFNEYzBYRGVQZ1hsWEZxVkxnVkxJODdIakNEVGtRazdtWmxaa01JaldmY2FYLVJvNUtrMlhjWFczNWJuckRpSXpiZ3lZbnFvRmFja1hFSXpVLXdXanJGblRZazRHTnJrSkxydmkxeXlubUdUMnoyWVlHeHo0UENXNmFPZ3h0cVlsZ08xWTliUndNRUp4X0dFVzh3enJreFoyRjZrMXc?oc=5"
-        }
-      ],
-      "query": "disturbo bipolare"
+      "query": "Disturbo d'ansia"
     },
     {
       "id": "053a55a5093e",
@@ -519,124 +545,98 @@
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZXI2Qk1HWkV2SFctX0N6cXZEdFpVR0xzQkdSMVotR3JLVFliUTljekQ5bmF3eFJybGpUbS1KNXhucjNaSUpFMVJoRjAwMU14S05iekFZQ2lOQzYwMHJVR2VkYzFVMDYxYXZRQ0VoUkhNR1NPQ2FfdVZXMU1FYkduQVB0dllQUzdOWWszcVp4R0tyOTJVQmtlN2RERkE1T29qWThreUIwaTdSbnl6cGVfZ01fcHpTUExZNzB1TEw5RUN5VHZ1eHRORlZ3elVVQQ?oc=5"
         }
       ],
-      "query": "disturbo bipolare"
+      "query": "Disturbo d'ansia"
     },
     {
-      "id": "9100be390da3",
-      "title": "Carrie Fisher, 10 anni fa l'addio: la madre attrice, il matrimonio con Paul Simon, l'urna a forma di pillola di Prozac - Corriere della Sera",
-      "published": "2026-12-27T06:46:28+00:00",
-      "summary": "Carrie Fisher, 10 anni fa l'addio: la madre attrice, il matrimonio con Paul Simon, l'urna a forma di pillola di Prozac&nbsp;&nbsp;Corriere della Sera",
+      "id": "1dcb77f84da9",
+      "title": "Insonnia e salute mentale: rischio di depressione 3,5 volte più alto in 53.362 giovani, con cautela - salute33",
+      "published": "2026-12-28T14:31:32+00:00",
+      "summary": "Insonnia e salute mentale: rischio di depressione 3,5 volte più alto in 53.362 giovani, con cautela&nbsp;&nbsp;salute33",
       "sources": [
         {
-          "name": "Corriere della Sera",
-          "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQSWhlSjJCWlJSUXV6WkZCaksybUt0SFhLVnVrMHIzN3E0NGVQZkJSRE9qM25CQzZYZGk1N1ZDeDk3UFlaMURnQWVXVDJhelNyTDZsX1pPaWdCUzRqSjUydHdJZ0pKdnJIaTBnQS1NaWkzMU1PY0pRZjZzSEJ0TFE3aWZFYUhOc3hGSGZUbnk2cnQ5LTBhU2tUOXVCQS1EZy15bTNLcGE2WGJmTm9WZkZzRkFzWUhNZUNLRWlMb2dsT2haazdPdTk5ZTJ6OUxUMjlTSFBfMkVsLUhrTkY2TVhRZkVZMHFXZkZqaXNWX2ZOVVA3cDl2VEUyaUJmVWdvUmRhRDVhRlJNZHNsV1NVZW5iWU9PLVRsZjJMYnpyTjhKdWVpc0xlXzkyTlI3WFppZlpj0gGoAkFVX3lxTE9qU19iT3FYUGllNGhHSnBVME11MDVRamY4azlaVlhCWlBJQ0hzMk9FSE9XdXVOX3FYZVdjVjFwVE9XeDRDQzZ4ZzM2UTRXS2FyU290bWg0amFfa3NNR205LVZPM244RU1xZE8wSmtSaEpydkZsbHg3Njd1SW5yR1BXaW10Z1VnSmgtMml5VGtra3Z3ZmZyb1NRTnM5TXRiUks1QjdfY0tLU3BBN1pVem9RbjgyWDRCX3dpbTd3ZGpYTmpSTTV6cGNTVEFWWnBFcS01amJQd2VYdW04NXlXeU5idU9EWENUZGM4MUoxalM5UUJLaVVBckRsdmc0NUktSEltM0hINV82ejBIeVBJZnk2NGZLaWgtWk9CNWFhY3pzcXpMVEZzTEVq?oc=5"
+          "name": "salute33",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ubHFjYjJrRmRFbG1SQlQ1RG9UTmViOUFBWnhqcFBraEFZSmpRRUVUY2V2eVNHOFNqaUxRT0JjcGxTcVViU1Z0bm9ITzFmdHpvcHdhVFRRMXY2bllDZFI4YWd4NzFhNGhGVTRSakVlVmljTV8xZ1E?oc=5"
         }
       ],
-      "query": "disturbo bipolare"
+      "query": "Disturbo d'ansia"
     },
     {
-      "id": "11eb0ddfbace",
-      "title": "Speciale Carrie Fisher, dieci anni senza la principessa che insegnò al mondo a ribellarsi - The Walk of Fame",
-      "published": "2026-12-26T11:09:03+00:00",
-      "summary": "Speciale Carrie Fisher, dieci anni senza la principessa che insegnò al mondo a ribellarsi&nbsp;&nbsp;The Walk of Fame",
+      "id": "58d148e4f110",
+      "title": "Dipendenza dai film horror: uno \"spuntino psicologico\" che aiuta gli adolescenti ad alleviare lo stress o a creare più problemi? - Vietnam.vn",
+      "published": "2026-12-27T02:37:32+00:00",
+      "summary": "Dipendenza dai film horror: uno \"spuntino psicologico\" che aiuta gli adolescenti ad alleviare lo stress o a creare più problemi?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "The Walk of Fame",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSUY1S1BxbzFHZ1MtUTNoV2VhN21rNklSbjIwVG9iakg4SnFiQVdxZWREQlcwb2xpaFJJWmwzaFBYMjFyNTlDNkRTUjFtUXl5c19MeVNWcU9HdGY4a0VETTd3SEtJR1hDSURoUGR6SFBjVVl2MTFnYzhBdlZVYlNFUlZEUktqcHBVeGRHQ3NYTjZwNVN3bWN2Mm10Z1o3Sm5jSjFQQXRwY3pNU1Z5eVhzQW9mcFhiSl92UEVCM2x1d0g?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcjd1WG1HYmFNb3cyTjVVbVNqTTM0MTZ4Y2dQVFhNdEtvSDJjU29wNlZJbGVzdmVjMld1UXZYVjRwWFIxZFhiQ1BwNHNUOUFreXRqVnVEYzFJb1l3b29VRlUzbmRETHJmRnptaGI5T1hDWWVMX0VhTWRpR3AxdVNaNnh2a3dsaFEzM3ZCZHRlU292TFhhejhDQUd4LUFfeHg2enc?oc=5"
         }
       ],
-      "query": "disturbo bipolare"
+      "query": "Disturbo d'ansia"
     },
     {
-      "id": "c4aae5c8f5f3",
-      "title": "Disturbi mentali, fino a 15 anni di vita in meno: i farmaci per dimagrire potrebbero cambiare le cose - Mondosanità",
-      "published": "2026-12-25T09:30:00+00:00",
-      "summary": "Disturbi mentali, fino a 15 anni di vita in meno: i farmaci per dimagrire potrebbero cambiare le cose&nbsp;&nbsp;Mondosanità",
+      "id": "e7ec6cfb2814",
+      "title": "“È come vivere in un film”. Cos’è la depersonalizzazione, il disturbo di cui soffre Della Valle. Sintomi e cura - Il Giorno",
+      "published": "2026-12-26T13:24:10+00:00",
+      "summary": "“È come vivere in un film”. Cos’è la depersonalizzazione, il disturbo di cui soffre Della Valle. Sintomi e cura&nbsp;&nbsp;Il Giorno",
       "sources": [
         {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaEV3Mk5YRHNsQ2I3WngyUlBBb2E4VEJ5b0FKWWJ0T1lkV19qdGtwNlJ6di1maGhWSUR6U2R6Qm1oa3F6SkJmQ2VSam1tR1FaUTA1c19kejFsSHRnNFNJbUhpckgxemtKdEhBeWhCd1BiMGFQa1htdl9YQzk3RkdhYWlXT2ZhRENIUVc5ZVRTYzNwcURNSERUbGU4UEJyU096WFl0TXVjTklySEV1RGdoNUZPMUhRNjV1UXluM1RLT0RQMklzcE1DcmVucmM5RW9vYURPVnBzX3h6SXEzTVpqMVYxUHVqNlFicHlGdkJaMGk?oc=5"
+          "name": "Il Giorno",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZFd3UEFBdDdPYktzTlh1dXJpWDQydmYyejVHeV83MllydFdrSU9OXzBwVndlS05Ia3pFa0hVOFVHejlRUWlhRjdZRjFycmlWd2czU0lOOTlONS0tU2pfWXhVdjdzak5FMU1DRTZMY2JSMnhzcldzUDVrRmV2azRVMjR3aXBhUDY2OVRPSWRoX2xRRFJRQXlzODdQTDZLZw?oc=5"
         }
       ],
-      "query": "disturbo bipolare"
+      "query": "Disturbo d'ansia"
     },
     {
-      "id": "5a9a4841cd43",
-      "title": "Giulio Gargiullo: ritrovare se stessi a Celleno - SuperAbile - Inail",
-      "published": "2026-12-24T06:02:14+00:00",
-      "summary": "Giulio Gargiullo: ritrovare se stessi a Celleno&nbsp;&nbsp;SuperAbile - Inail",
+      "id": "1c249f6fdb9a",
+      "title": "Quanto fa bene la natura: toccare l’erba contrasta lo stress e migliora il benessere psicofisico - Today",
+      "published": "2026-12-26T11:29:00+00:00",
+      "summary": "Quanto fa bene la natura: toccare l’erba contrasta lo stress e migliora il benessere psicofisico&nbsp;&nbsp;Today",
       "sources": [
         {
-          "name": "SuperAbile - Inail",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORDcwV0R4aDBDRWFza0t4MTZJUTdkWVR4R000TjN1akwwYkYzU3hNT0d4WlpLaHdDTWxIZjU3ajhlZHhWeVVQdHRNZHJCYktIRjFrR2E5VlhlZHpvcnBsWnFibFgzMUJDYkw3VHZBbDVnZVYzellVb1B0cGFzcWo1cnNNa0l5M1B4bHhsVnlBRHpFNHpVQUdHVkJtRnNfdC1Ld0lfSW1JeDQ4NkhfY3JvSnlWRUdPU19BeF9iZ0hSby1DMHpLOE42SDJNOUdqdW40UzJEc3dKX2VLUQ?oc=5"
+          "name": "Today",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRG9YcmFvczAzb2M3TUdkQ0NVQXZ4cmpHUHJjQ0FMY0NRcEIwRmgwNGNXeko3VUtlLTJIOVIzcGFmQ1BSdHVNNFY4Y281WldaWTU1RjZ3S0NZQmhYamVwSWh1VEJZYWl4N2NoS0hUU1BHaFNjYXg2RU1waGZkTW9Ta05vOExFNWY5WWfSAYoBQVVfeXFMTlFaT3BVamNocEkweFZFeXZJa0FoOVZyZnNkOUc1QnZDMHBuWDFjWGFYOHhLRWY0SXlrVnZxS053S1Bfd1NJRkdieFNybVU0QzhDYzhwM0pUUEV4YTdwYmpvVTJ4M1lLYV8xNFhjNUxlNDBBX252eF9Zamo0ZWxsejdNUWRyUjBJSVhR?oc=5"
         }
       ],
-      "query": "disturbo bipolare"
+      "query": "Disturbo d'ansia"
     },
     {
-      "id": "86c954b0a319",
-      "title": "La famiglia di Robert Carradine raggiunge un importante punto di svolta nella battaglia legale con l’UCLA per la sua morte - Porta da Estrela",
-      "published": "2026-12-23T22:15:12+00:00",
-      "summary": "La famiglia di Robert Carradine raggiunge un importante punto di svolta nella battaglia legale con l’UCLA per la sua morte&nbsp;&nbsp;Porta da Estrela",
+      "id": "824981353a84",
+      "title": "L'ascensore si ferma sotto il piano terra e il condominio risarcisce la passeggera per il disturbo d'ansia - Condominio web",
+      "published": "2026-12-25T10:12:02+00:00",
+      "summary": "L'ascensore si ferma sotto il piano terra e il condominio risarcisce la passeggera per il disturbo d'ansia&nbsp;&nbsp;Condominio web",
       "sources": [
         {
-          "name": "Porta da Estrela",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdTMtZEtmS19SLXNBQklxb0pITjYzYjhDallnRV9MU0t0VW5wbkx1bHhzTG1yMlRGellJYUtuWHBzZXJrenp4bnFJNFZzZUhYSXFYMWJSaUNTNUVRRUpkRTFIYS1OaVptaXM0S2x0UDhQYmRCMllSZG1xVTZoZHRYbkR1QkZHVDdQZmlmOXRVZzVhYTlvTURJZkpHQVFrNmQyUFNYUm1XNlVpX01Xb0U1bWVOeXNlVnRoQXktMF9yX2pLa3hxV0M5WDVQSnl5c1J6TGF1cFM0SUFiVEIwT0lMYy1hQUh5Z0o3Q2gwbG9JM1RSTmFQQXdya2hCaEQ?oc=5"
+          "name": "Condominio web",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYk9Uc3MxTTQtNWxKRkVRd2FFeHVQTWdoUU9KTWZfU3plaUxYMGZoaHA2YXFnUlNvb0dUdWRTS3NpaFNKYkFORkxyajQ3QTUzU21JUU1qSjdUQ2k2cUpxQnZjaTNxbjlCVGdwa05IR1lJZ1VhNWsxSVFBRFlOVFZNcldocjhveUZ6bk5XSVVHZkxpUlZsY3QzT3NqWUlOcWt0Sl81UzZENUctTTVfdDBuSWFUUkJ1OHdFMDFRaTVYLUM?oc=5"
         }
       ],
-      "query": "disturbo bipolare"
+      "query": "Disturbo d'ansia"
     },
     {
-      "id": "30f9dc80fa68",
-      "title": "Diabete, pressione alta e anticoagulanti al brindisi delle feste: le 4 aree da gestire per proteggere cuore, glicemia e salute mentale - My-personaltrainer",
-      "published": "2026-12-23T11:14:00+00:00",
-      "summary": "Diabete, pressione alta e anticoagulanti al brindisi delle feste: le 4 aree da gestire per proteggere cuore, glicemia e salute mentale&nbsp;&nbsp;My-personaltrainer",
+      "id": "2c1a7c7f661b",
+      "title": "Autocritica eccessiva: come sviluppare l'autocompassione con la Compassion Focused Therapy (CFT) - IPSICO, Firenze",
+      "published": "2026-12-23T15:47:05+00:00",
+      "summary": "Autocritica eccessiva: come sviluppare l'autocompassione con la Compassion Focused Therapy (CFT)&nbsp;&nbsp;IPSICO, Firenze",
       "sources": [
         {
-          "name": "My-personaltrainer",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOY3VqRm0yVzJUMVhGbzJlX1pldG1WVHJNN0laNmNjSzhJV1d5Sm15QjJXWndCMGxKSk1uWERGYTRGaFJzWWg5TG0yQmFVZEhMNUVUbzZjM3dVTVZnVzk1OGVCazQwM3NhR2R3TV9rbHpWS0NxYjRHTjBHbUlQSkZUVGpZdEpxUjRmZkc5cTZZb2tYeHhLc0VYVTg2cHFsX1dMU25IZEkwVmJFRFFudFdNdkZXVXNrTEhGOGJUZDNNZEpza1hXRy1LdF96ek5PMG9Vd3BWOE1ENjk5LWVNX2dWYzR5TVRISDNfd3JuSnhxSmUwR2xlSGROMC15ZEtibUg5UllYVVhB?oc=5"
+          "name": "IPSICO, Firenze",
+          "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1SVllaVG9NNVlPaFRBWEdjWVhwMUVZbDc5QUpDM0R4N21aRHJfaXpCRzE5ak1RWmtVM3M3Zi15aw?oc=5"
         }
       ],
-      "query": "disturbo bipolare"
+      "query": "Disturbo d'ansia"
     },
     {
-      "id": "f53de530e8a9",
-      "title": "Ladispoli, l’ultimo saluto a Grazia Rascallà: funerali in forma riservata. Resta il mistero sul movente - Quotidiano La Voce",
-      "published": "2026-12-23T04:05:27+00:00",
-      "summary": "Ladispoli, l’ultimo saluto a Grazia Rascallà: funerali in forma riservata. Resta il mistero sul movente&nbsp;&nbsp;Quotidiano La Voce",
+      "id": "146d7eac9fc6",
+      "title": "Glifosato, non solo tumori: il nuovo studio italiano rivela che può alterare anche il comportamento (e aumentare l'ansia) - greenMe",
+      "published": "2026-12-23T15:06:01+00:00",
+      "summary": "Glifosato, non solo tumori: il nuovo studio italiano rivela che può alterare anche il comportamento (e aumentare l'ansia)&nbsp;&nbsp;greenMe",
       "sources": [
         {
-          "name": "Quotidiano La Voce",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGNVM3NKU19VekY4YVI1RU1jVWpzV3hlV0t6OW5pcElGOF9nOXdrdGxCWE1fcjh5cWJNZlBZeGVCZU8xcXBHTmwzNHlKX0VVNmhDSEYtbmd6TXNGbjc3bU05V3h6c2dOZXp5ZS1Vb29xWHZ3MzNGQklsUFRwV21ZZHJfQWVhclg5T2NJbjIwclk5VkFHdkxGcTAzSDFnOUFxOXZLcGZaNlhXaHU1dGdhRldOTjVhY2I4TTRfVzZDYUx3d29HdU9NMFZPREdFbHVrUVFOanZiN0tmTGNwREExbGp2dF9wVlQyWkNTZtIB8gFBVV95cUxPSGNRcTJKV2FZeEFTWV9NZGFrejJBU1ZwLWJaNFpFQlBoY0xxTzVmTG9QNThvVC1QUDdRRE1UdGRwRDJWRmFRN0ZxU05kdjdNd0luMnRNOTdCRlJsczh6NmFpWDVZaHh1b0I0S3djRXVaeUdlX0dOMHVGSEFNdGJCSW1jZDQ3dGpCZFN1NFRjcjBKVTlLeHVOa2lldTJacGJzNEJncWZJcE5ybG0wT252NkxMX3lYQWhoUFNFcGpiV0s2ZERLVFpEQ3lhNWhvOHp3bERHb01QYW9Cbll6YmRabG5IdGtaLWdtdUFQZUwwTTltQQ?oc=5"
+          "name": "greenMe",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRXRNSy1OaDV5V3VsMEZLcFhrY3RGaHZXdXZGcGJuT0JFVC1JYmFDZHZZVFRiSzdzYTFkYlBZMkU1cGo3QnhIeGEtYnhfVmZDZmtjajdDUTFWeUNuNlk4dDctNHVNOXhLOHk0N3lmRlBJdmZFRzNERngzZmhLd3ZLUTdGczFFQ1Eza090TmhJamZkUXN1NVB0TXhMX196Uk5KeVJQUVVDS3EzUGtDTGVmMlp3VXJHejdMMTlreGNUY000ZDNiSGpYbU9ma1JDNkp0b3dwUXliY1pxWGFHbVU0ZjJMV3ZoeHlWdUlhUXUzeWlXV2x2bjVueXkwaGRYazA?oc=5"
         }
       ],
-      "query": "disturbo bipolare"
-    },
-    {
-      "id": "eb306f722e55",
-      "title": "Morte di Maradona, chi sono i sei condannati: perché non andranno in carcere. Le figlie pronte a nuove denunce «chi lo ha spinto alla morte - Open",
-      "published": "2026-12-22T16:25:33+00:00",
-      "summary": "Morte di Maradona, chi sono i sei condannati: perché non andranno in carcere. Le figlie pronte a nuove denunce «chi lo ha spinto alla morte&nbsp;&nbsp;Open",
-      "sources": [
-        {
-          "name": "Open",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrNHBCWW5ONDFlTl9jY3BRajVZdkJTdWl0ODhnOVpYRDJQV00xQ1Ixdm1ad1hFek9aTmRCUmNvQlNsdS1KQkd3NVRoRkpyWUNFRWNGR24xaGlDMTFjVjZPWlNQMDI3M2lXRnRwYU94VjdJMERPeDNTZUdZUnRobDQ?oc=5"
-        }
-      ],
-      "query": "disturbo bipolare"
-    },
-    {
-      "id": "1a7cd1077559",
-      "title": "Stefania Noce, la studentessa femminista uccisa dall'ex: la balestra puntata, il nonno morto per difenderla, il piano diabolico a Natale - Leggo.it",
-      "published": "2026-12-28T04:00:04+00:00",
-      "summary": "Stefania Noce, la studentessa femminista uccisa dall'ex: la balestra puntata, il nonno morto per difenderla, il piano diabolico a Natale&nbsp;&nbsp;Leggo.it",
-      "sources": [
-        {
-          "name": "Leggo.it",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaG5PLW5TQWJyQUJ3YmFPRXFjd2RxdWdkcGh2T3pab0VGS2RydUZUUm1vQWJHUkpza05MVTRLM1lSLXZDeEk3RDQteGVDcFRkSW5kRVAtMEs3S2ZpUzNUQUJjSzlGMUFFRC1TWFkydGw2N2JtSkVjZEFsSVdWR25yWktpNEtnWVduVEk2RUc2djh4alpKT2xubjJUdFR3dVRfMmVkaHJUYmpleU9lZDZxMW94Wi1WSVcwYnZtTUI4V0drdWMxcUNfVllwZ0lkMHdTR1BKajlPZzU3bkxEeF85dE9NRGF1TVA5MzBXeEJVUnYwLXdTaXJkMThUONIB6gFBVV95cUxQeDljQVJvU1F5cDdIX1l5bjYxNEhIRmtKYm53azFlY2xhUV9OSUQ0SDdXQnV4X0xhc2VTM1dhLURKS1EwX1h3aDlOaU5jM2d0U2kyZWdGTXkyc1BfdHo4RjRWcG16SXI4cVFfcUtrR05TMkRDWVJjNzF4MHh3Q0hCU0JFRVRyNXR1WHVzVGZnSlJsUzlfbVZDZC1CRVlXclQtT2g1RV9tZFl2S0VwVlpoX3hOODhhSHdrNVVSeGVhVUp5QVhEb0xvYnVabGNjWDkwbHpoZkMxdHhBSzhOTWZrdUhJUmZTbHRicnc?oc=5"
-        }
-      ],
-      "query": "disturbo narcisistico di personalità"
+      "query": "Disturbo d'ansia"
     },
     {
       "id": "ae0a7472ee0e",
@@ -649,7 +649,7 @@
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbFRWa29DcFZvRDhUWHotd1Yyd0ZYblhNWEcycHJSc0ZSRE5xdjh1Z1BSb2JuNW1JcEZ5T2oyZWlHUmJxVUNaZkVIM2lxRmhkNGlsWlphRmdiTWZFSklKTjFBd0VTYUF6V1Q0RzhlcktqU092TUxwVC1CelpzSzU0WlcwM3lGUjFsXzBUTlpPWFgxTGRlRjRteGZ2RFJEdlc1OU9LZXAwZ2tkTVU2U3dWdGZQc2dpWm1PdXRmTl9CMHFDQmVWYWRweWEwaWJJaTRBcG0yclRLWkExOEQxYk9DbzNR?oc=5"
         }
       ],
-      "query": "disturbo ossessivo compulsivo"
+      "query": "Disturbo ossessivo-compulsivo"
     },
     {
       "id": "e1306862ed04",
@@ -662,7 +662,7 @@
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWZ0RW0tWnpQay1Jd080TG1zVm4zTm5nWnlvbjdaOUlCQ2g0a3dWa29SRzZRMkdRcmNlMmdSLVJVQXVhbUplTmZmbVZrOXYwNW15R3NEcUlJaFZmMjVEdDJ0VU82S0puSjRSY2ZPWENKdWp5ZlE2ck1WNk11OW1BaVY4eW1iN3E3Vm5YckNUb1V5U3Nmckw2U3RTclZFYVVqU0RTQXRKSVM?oc=5"
         }
       ],
-      "query": "disturbo ossessivo compulsivo"
+      "query": "Disturbo ossessivo-compulsivo"
     },
     {
       "id": "8e5f1d4f540f",
@@ -675,7 +675,7 @@
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTUhoamFnaTVLeE5uZUJmdDNJRkFmeVdJaFFBeS1XTzlaSHhidVp6UTN2akZyb2k3bDZPT25GVHdvclpKcHY1N1l6Y3paSjI2QWpGZjRyRGF1RVJyMlRCa2VjbzNsQUFEYm9mOHYzbDAySUtxSXFjMmhjb3F0cmhWVnk4Tmt4WTd1Z3IxMlNRSEx2TkE?oc=5"
         }
       ],
-      "query": "disturbo ossessivo compulsivo"
+      "query": "Disturbo ossessivo-compulsivo"
     },
     {
       "id": "17f0efdc8c10",
@@ -688,7 +688,7 @@
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWFlwUjloZW9XU2w4bWQtYVJyWXhSSDhBcndqSC1rMW9wOVhDeEVnNlplU2dsTG1FMmQxMTNvNjYwekRLV0V6RDlQUGJhSXFRdEFOd0pQRHAyWUI3aHIyUG5YRi1PNVFRRFFoNEZreERaMDNxMUlJYVFqdzNvZ0VfWWxnZW5zS1lEVVJRck9kN09kSWk0U056eHV6UEJvNW9hY2Zj?oc=5"
         }
       ],
-      "query": "disturbo ossessivo compulsivo"
+      "query": "Disturbo ossessivo-compulsivo"
     },
     {
       "id": "4565c679624a",
@@ -701,423 +701,7 @@
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUURjQzZRdFByQl80N0VwWG13a2JtZjI5bXlXZTJhRlRBRHQyS2xDQkF3MUFmUTdZdDhDTWNTc1RaYm5OTTNSRXlWaFJMRFdkR0VKdm9FNjdBazJCTFR5UkdubmFZMzMtaWVrVk1lSW1ha2pnRG90WG5wTzVSbmNyRjVuOWdXcG5IQ0poMmppYVpHUWlLSVZpdVpOVEs5Z2JtdkE?oc=5"
         }
       ],
-      "query": "disturbo ossessivo compulsivo"
-    },
-    {
-      "id": "f136ca244662",
-      "title": "La superstizione e i riti scaramantici delle feste - Informatore Coop.fi",
-      "published": "2026-12-22T16:49:51+00:00",
-      "summary": "La superstizione e i riti scaramantici delle feste&nbsp;&nbsp;Informatore Coop.fi",
-      "sources": [
-        {
-          "name": "Informatore Coop.fi",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnFjX1lzTjZCRlRPTVlwcUJTZjFCckJ4Q2RWNWZUV1U4Zm1fLW11UG9EN3dweVhBS2FmRHBlWHpWdjhyOUJSYUZ1Sm1hYUU0bE9XdGtGazQwVE1ZNHdVcFU3cDFkNV9xVkotUDFkQjhxUFdJUmxZLWE0WUV6d0NmVGFVZjNOSEM4X1dSeGRiZzJHSXNhZ3VVdWxIOVlvQ2ZseHI4Tk13?oc=5"
-        }
-      ],
-      "query": "disturbo ossessivo compulsivo"
-    },
-    {
-      "id": "bad5f9abcded",
-      "title": "Francesco Vairano stabile in ospedale a Napoli dopo un'emorragia cerebrale - Blasting News",
-      "published": "2026-12-28T19:03:48+00:00",
-      "summary": "Francesco Vairano stabile in ospedale a Napoli dopo un'emorragia cerebrale&nbsp;&nbsp;Blasting News",
-      "sources": [
-        {
-          "name": "Blasting News",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaVRrMC1XV2o2S0hMcjE1RjNLLXZxU3l0V2NEaHktUE51Z0xFR3VtM1RxcWZvZEZBcnpyYzkzRC0ydDNrUEFOb01iS3FLYmNYVVhYYjBNY1lDUXE2azNfbnFkcmNTa2tTOWVjMGlBTHF5MmoxVlR1dUEza2xhdlZsdkFJQmpOUFFQdVRXaTUtRG5taWN2WHNIbThMOGI2Mm1TTTJmUlM0bTA4aTEzaW9CREpSSkZPR0pXcEF4WWpGRTAzbjduUGd4akUzRl9LVWhyTG1PQmctRTVYWDQ?oc=5"
-        }
-      ],
-      "query": "emorragia cerebrale"
-    },
-    {
-      "id": "3ed7e652c582",
-      "title": "\"Emorragia cerebrale\": ansia per una delle voci più iconiche del cinema - News Mondo",
-      "published": "2026-12-28T14:00:00+00:00",
-      "summary": "\"Emorragia cerebrale\": ansia per una delle voci più iconiche del cinema&nbsp;&nbsp;News Mondo",
-      "sources": [
-        {
-          "name": "News Mondo",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1oVklZa1QwWVJYTVloZjNpaE9xNHdaY19wTUNlRDhJRkNhWE1lU08tU1pxeXRuZER3QnJ1emZPTC04RnZa?oc=5"
-        }
-      ],
-      "query": "emorragia cerebrale"
-    },
-    {
-      "id": "4edbc872d565",
-      "title": "Francesco Vairano, voce di Piton e Gollum, operato d'urgenza a Napoli - Il Fatto Quotidiano",
-      "published": "2026-12-28T09:29:34+00:00",
-      "summary": "Francesco Vairano, voce di Piton e Gollum, operato d'urgenza a Napoli&nbsp;&nbsp;Il Fatto Quotidiano",
-      "sources": [
-        {
-          "name": "Il Fatto Quotidiano",
-          "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPUHByNG41VGdUX3VROEpmQk45M1d3QkxuTkZSd2NxSHFHZDhsM1Jsb1ZaQTNlWU5WN1R0ZzB2RkRWdTI2bTdSV3JuRkJ3UC1iTzBVX0VwS2NoTUJndEZDQ3Z4YkRfd0pRaW5OOEQtMVptQmdmX2w3NG5nX2R1SGVOaEVkckVkVUhYZUt2a2dzR3ljT05uOW8yaWQ2S3h6VFh4VVk3MXN3eVNkM1VMMVR0SHBCWi15TXFhdXZFU18yM2xxZTlpMlFyMW1uQnFtRWk4aTIzRDZmRUhEcUZFX0tqc001RC1HejAtUWpxcnctbmxST1cxcjhRY2tYWldGRUhmWUFpcVBwWlNhN3VOREw0YWE3Rnd4UlR4S1lnSGtRWlFiZm1w?oc=5"
-        }
-      ],
-      "query": "emorragia cerebrale"
-    },
-    {
-      "id": "49a5a2444fca",
-      "title": "Emorragia cerebrale: come sta Francesco Vairano, voce di Gollum e Severus Piton - NapoliToday",
-      "published": "2026-12-28T09:15:39+00:00",
-      "summary": "Emorragia cerebrale: come sta Francesco Vairano, voce di Gollum e Severus Piton&nbsp;&nbsp;NapoliToday",
-      "sources": [
-        {
-          "name": "NapoliToday",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeDRiV0p4OEoxd1BUcndDRTI5WnlaUjNfMDN0Qmo0WmZnczhPWWNXX05tcVJRWktOQnd0WkFma0hQOVpqOElFYXNTRFB5RjBQc1NyZXZRT2xoZ1R3RXJaUlJjS3lscTViSklWeVpYbHhyWkQtMU5SN00tckJsOGp0TEp3UUsyY2ZhNXc?oc=5"
-        }
-      ],
-      "query": "emorragia cerebrale"
-    },
-    {
-      "id": "4bd82974e351",
-      "title": "Francesco Vairano ricoverato d'urgenza in ospedale per emorragia cerebrale: come sta davvero la voce di Piton di Harry Potter dopo l’intervento - Libero",
-      "published": "2026-12-28T06:10:00+00:00",
-      "summary": "Francesco Vairano ricoverato d'urgenza in ospedale per emorragia cerebrale: come sta davvero la voce di Piton di Harry Potter dopo l’intervento&nbsp;&nbsp;Libero",
-      "sources": [
-        {
-          "name": "Libero",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS3dQUENnUjR0R29Jby1BeUs4d3BNa3QwaXJBajFOZVZzSnlFQ1VZbVhfZUVxMjJPWElkd3JWNk1ETmhtOWl5SE5rczlvTGwtdjlPa0lHcnZGakR2eDliQXJ5MGZiYmdkbDZRODdscGc1a082MGtIMDEtYW4wN1ptajVvNDJKTUtub3dlaUFZUDZEcHp6blE1dGZHbHpnWS1QdHFFeTNFV25uUjN2bVZ3RlBjZEpDbVRfTXZFVkY1d082RHBOLWZTSDQ1MUVfcmJa0gHWAUFVX3lxTE14cDhiaGNEVW9DMWRVNVpBclNqVnI5SGM2SHI0WFRHcF9UNlloOG0wbDY5dmthRjVYZ3h6angyWjh3Q05EUG56YjRJdnRjMVdTUUlrNXdBNC16azFSYmdXZTBXaUM2R0tYOW5yR1ljVG85UnFtSkRRVFdta0xjaktHWk9kQmVySHdDMmtsU1dmYkdialFrb1NlckFqdy1fT2tFYUpyNDRCRXJmeHhlX2NIeXoySTU3MnFaMm00MWJDdThNaU1MMzNHSlBIRDZKRm1mUTQ5TEE?oc=5"
-        }
-      ],
-      "query": "emorragia cerebrale"
-    },
-    {
-      "id": "79ea829e1d00",
-      "title": "Francesco Vairano ricoverato a Napoli per emorragia cerebrale, è la voce di Piton in ‘Harry Potter’ e Gollum ne ‘Il Signore degli Anelli’ - Spot and Web",
-      "published": "2026-12-28T02:43:50+00:00",
-      "summary": "Francesco Vairano ricoverato a Napoli per emorragia cerebrale, è la voce di Piton in ‘Harry Potter’ e Gollum ne ‘Il Signore degli Anelli’&nbsp;&nbsp;Spot and Web",
-      "sources": [
-        {
-          "name": "Spot and Web",
-          "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNb195ZWtUa2xTeDRhVE1GN0lGS19mZ2ZBVzh3MlZqRnpJOXBYLVF6cjRvX0tUcC1JLWZhYS1KQTJJSEJVWFZhMDNyY1Rnb2t2MEhZQmI3QS1fNmNtc3l4QTktbnBLYng4WnVhRzVPRzl1Wkk5eEROWmZyaTJ3STBURkVkRGtBWWJTTzluVU8xa0ExRTM5RFZiSG5fR3JUMGV3alFMbWUtYmpWcF9TazlXTlQ2SVN0VFZ3Y1RiSWVrN24waUx1dTYtNEtrWVhfeEFWVzg5U1V3WkNnYW1VOGZsazFqdENoUTZmc0VoOFh3Q2pLcGFjR1ZNRW5QV1BERG5LQzJ4NjRub2ZjUXFaVUlBZW10TzQxTS1rNVJtQ3FxNW1kMkluaTNGVUNabEtObEIyb3lIN2hxTkQ3MTcyNUY0MTY5R2pSakgxbFRJMU5rTGRpWExlUVBOcGhRQUpNY05YRWx1WWZZcmVPTEJqemxkZW9ZVDlNT0FSa3hrSHdNa2VGQ3dQYS1fM3lJU0JJemhXVm5ISjEzTGJybFdheVktSTBvUTVWTTVLcXFjdllIOHNBYzVWdW9fWDVn?oc=5"
-        }
-      ],
-      "query": "emorragia cerebrale"
-    },
-    {
-      "id": "bf26f6ef6bed",
-      "title": "Francesco Vairano ricoverato a Napoli per un'emorragia cerebrale: è la voce italiana di Piton e Gollum - Associated Medias",
-      "published": "2026-12-27T22:37:33+00:00",
-      "summary": "Francesco Vairano ricoverato a Napoli per un'emorragia cerebrale: è la voce italiana di Piton e Gollum&nbsp;&nbsp;Associated Medias",
-      "sources": [
-        {
-          "name": "Associated Medias",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTG9Ld203bHJob0hxcmhzUTczbkFRNDJLWGxPdDlmaURTcno4QU5jTk5hclpYdE9uQldmdVNUR19GbndvY01lQlZ2MmZNVFlCNlBja3VUM3RRVzJ6UDBTZ1lhZzRMNk5rN3Y0WXJMb3FDMUF6eU1hTVpkWEFLQWFBSHE1RHI5MUhlOWlWUGNoaklWTzRDNExjWXhNNkptdW9EbGVkUUV0V2lFR2VWNG5CZzNJbW1jOE8zbmdPSW1ZaE9TRk9vT05DOGt0amhwQQ?oc=5"
-        }
-      ],
-      "query": "emorragia cerebrale"
-    },
-    {
-      "id": "5a18903f6064",
-      "title": "Francesco Vairano ricoverato per emorragia cerebrale, la voce di Severus Piton in Harry Potter - bigodino.it",
-      "published": "2026-12-27T21:57:12+00:00",
-      "summary": "Francesco Vairano ricoverato per emorragia cerebrale, la voce di Severus Piton in Harry Potter&nbsp;&nbsp;bigodino.it",
-      "sources": [
-        {
-          "name": "bigodino.it",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX3hNT1RyRVFXVjF6bnNURGp4ZGx6RUpvR3BKTGZweUtxSmY1eDI0M2dlX3Z1VXlLM0xCbThKSHhGSXJjbTdlS2NsTUhSVjZ4N1Z1NzJuTld1dlNkRl9mUWlTMHpJT1ZLQkhhQ2xLRm11bW5aRF84QXFIT211UHlGd1B0OExEc2htV2FHNXJETUFOYzZpOGdGZ093ZURZQ0d1aVAyT3pzN05SZW9lNU9QS3dR?oc=5"
-        }
-      ],
-      "query": "emorragia cerebrale"
-    },
-    {
-      "id": "f821b45984bc",
-      "title": "Il doppiatore Francesco Vairano ricoverato per emorragia cerebrale, sua la voce di Severus Piton in Harry Potter - Fanpage",
-      "published": "2026-12-27T21:33:48+00:00",
-      "summary": "Il doppiatore Francesco Vairano ricoverato per emorragia cerebrale, sua la voce di Severus Piton in Harry Potter&nbsp;&nbsp;Fanpage",
-      "sources": [
-        {
-          "name": "Fanpage",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSzVYQm9UdVl4WEhhVWFQYy1Pa1kxdEQ4Q2xIaEwtRTNSQ2FaUjNyV0h0UW85ZFpFOXk1OXB3VEhXUGZubEJqZUtZUkJkNDNyNnpQR0VENnpFMWoxWU1uZ2Rja1VHdDB6VFhHSnBXT1hUZ3B1OEhQSnJJcm96RFJMMTR3a2pLR1JWV29pQVJ2Q2YyemtldHJyMWZ0N0ZuN2VwUmttMkJ0NVlkZzM5YXgtYk00bWE0OTJpYmpwc3Z5YndMdENWblMyNU5uNml5MTktakdPYUZpUDdPTHVma3lJclRKMA?oc=5"
-        }
-      ],
-      "query": "emorragia cerebrale"
-    },
-    {
-      "id": "86a69f1d34bc",
-      "title": "Francesco Vairano ricoverato a Napoli per emorragia cerebrale, è la voce di Piton in 'Harry Potter' e Gollum ne 'Il Signore degli Anelli' - Eventi e News",
-      "published": "2026-12-27T20:40:00+00:00",
-      "summary": "Francesco Vairano ricoverato a Napoli per emorragia cerebrale, è la voce di Piton in 'Harry Potter' e Gollum ne 'Il Signore degli Anelli'&nbsp;&nbsp;Eventi e News",
-      "sources": [
-        {
-          "name": "Eventi e News",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWjJ4Ql9odS1vcFVwdU5KSXVvOVFLSXdMR05PTHMzRVlmMjVNdWF2aktJb1JCSW14YmdLVEpiVFFwM3RLRUpXZzdTQ0ExaXhNenllanVucGRwZHprcXBhcnZRVlJvbjdoam1SZHNjMDRVV3k1aV9rYUsyOEluU3NFalBUM2EwZ1ctUzdOM2E4WFVSQlRGb3FYSDFudFVyNUc5WjZIUmc4U0lGVFhLbkV4T0Q1Vk5EVG1KRXU1VmppZDZBY2ZVNzNDbHJDTlI1WVhDNjhRd2xfYVNzNHhOYzZscmxnYlc1ZUFNYTVmcA?oc=5"
-        }
-      ],
-      "query": "emorragia cerebrale"
-    },
-    {
-      "id": "54c86c4c6288",
-      "title": "Fondi e Terracina, risarcimenti non pagati dalla Asl: in gioco 675mila euro - Gazzettino del Golfo",
-      "published": "2026-12-26T16:23:00+00:00",
-      "summary": "Fondi e Terracina, risarcimenti non pagati dalla Asl: in gioco 675mila euro&nbsp;&nbsp;Gazzettino del Golfo",
-      "sources": [
-        {
-          "name": "Gazzettino del Golfo",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZFpsNVFTUVYwaUNOaUZGbmMwMnRYeUZ2MWV1QU53NUNiR0paalBicWh1d2g0Mmw0S0hpdnlJYXh4X1lpRk9TSnZnVE1zTUtfbEI5NWZWVHIyNFBQWms0aEdsQWRxS1JoVWNXTExNU1hXSHllSEE1U2lFTzdRWjJ5elBzLXFIdlNpVmhzU0JIU1lFNmFDMHp2V3FIbXpQNEU3emk3ek1HbkJueEh4?oc=5"
-        }
-      ],
-      "query": "endocardite"
-    },
-    {
-      "id": "7c4de60b9e1c",
-      "title": "Silvia Bonolis festeggia 24 anni con tutta la famiglia allargata - Il Fatto Quotidiano",
-      "published": "2026-12-25T10:25:03+00:00",
-      "summary": "Silvia Bonolis festeggia 24 anni con tutta la famiglia allargata&nbsp;&nbsp;Il Fatto Quotidiano",
-      "sources": [
-        {
-          "name": "Il Fatto Quotidiano",
-          "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOV29XMnRZdmxzMUxoMjN4aVNZbWNoRC1oVHN0MkhnU3pOZFZfZzZQM1h0UVR0eW01QkpRa0w2NnBLV3ltSGRrSDdKcHlSUnN0a2M3SklhbzJGSVhkX2RkSzdvZEVKV3IxU1B6eGM4dFBIdUFORDlrSWVFRHBoUi1hU2VMZEZGNmpJZDNVTXFnM0FBcUF4MWE0V2xqMTB6b09GaEt0ZHl3eTNHYy1uT2xOZzlfZG9adDZVYWxEdzBTb1B0UkEwejk2VlM0TFl3TVhTN3BXeDJxVTFNREJqOGpSWE9IZjY1Z2xUbXNpcXhsYzdRYnFlMldBUWJIOG0zMEJxVmJkQUVjNlBLSHFkMGdtODVONHdLRGtmLUZaemlZRDVyXzhZN0M3M1ptbDJmNHNtc0xDOURXWUFzMXI0M0dXcldkYkdvREVWckE3cXQzUy1HMDgxc2lWSV9YSVMtWnc?oc=5"
-        }
-      ],
-      "query": "endocardite"
-    },
-    {
-      "id": "70ea41268cfc",
-      "title": "Silvia Bonolis festeggia 24 anni con tutta la famiglia allargata - Il Fatto Quotidiano",
-      "published": "2026-12-25T10:25:03+00:00",
-      "summary": "Silvia Bonolis festeggia 24 anni con tutta la famiglia allargata&nbsp;&nbsp;Il Fatto Quotidiano",
-      "sources": [
-        {
-          "name": "Il Fatto Quotidiano",
-          "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPY2kxSktwVFpBMFBDMmxZMEQ0Tk5LbnozOXp0Wnl4NVRKLUF5dEJFQnhFZzU4SWVzd2d5U0tZZXNMSEpsSmprTkJObGZtUHJZSlM1LVlveVVNQUFaakN0RU45SllyZG9WM29Vc2RrRV9lUk1xQmZkdmFZTlV5U2doXzJtV0dpWmdpV3JQSFA3cU5HeVRkNEhrT2VpUVRmUVdWNkN1cXI2T0JmdkNpX1JRcTRwT1RkTWEzY3Z0azBSdnFJVzZCUWgyX09CNXZtOGZFQklFakx6d3VZRmFGTUNtUmxEOUZGZUR1QWJRNTdaM3JwWWtZN05QbGw1Zk1NSWZWVTBtT3EzNlMybDR0STJiczZoOUZDM29DOFdqTE96N2Y0Q09mQ1lBbDUyU251VTRmYlE4dUxwSTY1UXJjZEJVWUhOeUdONlNoQ2VEQXFfNXJVazJmUDg5Wl9USUNaSW8?oc=5"
-        }
-      ],
-      "query": "endocardite"
-    },
-    {
-      "id": "576208a099f2",
-      "title": "Silvia Bonolis festeggia 24 anni con tutta la famiglia allargata - Il Fatto Quotidiano",
-      "published": "2026-12-25T10:25:03+00:00",
-      "summary": "Silvia Bonolis festeggia 24 anni con tutta la famiglia allargata&nbsp;&nbsp;Il Fatto Quotidiano",
-      "sources": [
-        {
-          "name": "Il Fatto Quotidiano",
-          "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPS1hKVnhLRkljaVRFdDNJU0FUeDljVjlzeWxtaTVOZWpTRzZCOGRnaXh2U0FoY3NySjktdG91S19VMFFpcGdxVzlKSVl4d0JjcEJ3Y1E4cTNSQXlidm1vXzhFZHVFNjBaMkhvcldCdHNhMkVSV29uWndYakJjbEt3R21CSlNqRWFFMEZ0NkF2Qk4zLWlLN1pjc0RJZ3BXa0xqSUplbW5hTG1ienhrZEhWUWUtSEtKVWVkbjI3T0VqeGpTWWNRVUMtUXZFdmtkMWRXTzJZU2VXTzRZbVB5dnRLUGdVZkUySHJYVGh0bVVNSk9ROWU3ejJ4WXZqVTlJblpSWXlxSE81R19pRUN2Q2xlMmdPTEF3ZnlBNFBZMkdIaDdWNWN6VDVpVVZscGNaelFHTnltbDlxa1F6Mkk1T25IQnlIOUNJTENIOHNDa203ZTMyajE2UHpLZWhEM3Q?oc=5"
-        }
-      ],
-      "query": "endocardite"
-    },
-    {
-      "id": "2cd912bc4b7d",
-      "title": "Natale alle Maldive: come godersi le vacanze senza trascurare la salute - Mondosanità",
-      "published": "2026-12-29T13:30:00+00:00",
-      "summary": "Natale alle Maldive: come godersi le vacanze senza trascurare la salute&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRUxTdUhGbnlaVTVsWExlWEpKWGJDbXROOHlNMERKSURKNU4yVkRZMDN1empTQTd3TjJkb3puWnBRUW1nak9tLV81NFo1ZDFUZllwVVFhSmhwdmFITWhxSVRPb3JiRV9pQjJTRTk3Z2NPbFdaU1F5OW92QmFQcWY3eU5haUJpOG5BalVtU1ZvWEpZQ21xdV8td0xrcVYzY1RmU1dHcUVoZHdEOGR1YTR2RkJFUGFhcmd3LTJrQ0Fn?oc=5"
-        }
-      ],
-      "query": "epatite A"
-    },
-    {
-      "id": "3db5a3b18299",
-      "title": "Malaria, epatite e tumori: i Paesi che hanno eliminato le malattie - Microbiologia Italia",
-      "published": "2026-12-29T07:22:13+00:00",
-      "summary": "Malaria, epatite e tumori: i Paesi che hanno eliminato le malattie&nbsp;&nbsp;Microbiologia Italia",
-      "sources": [
-        {
-          "name": "Microbiologia Italia",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbzZDS3VMd281RVJJcUJXSl9sTG94TnlCYjJ5SnE1QmlnSnJYZG4wS2lOMEtjcmdONG1UZkl1WDJwbTl5SEVVTTgzc2JPZk5oTEtOZFlYd09zTUxWNHlZTzJkRTJ3TktGX0wzXzZaYzhaMzV2bWU5Rl9Bbi1idnM1VkJ3NXk4UTR5U2dUSnhTdnp4ZkYzRTNr?oc=5"
-        }
-      ],
-      "query": "epatite A"
-    },
-    {
-      "id": "81310608fd5c",
-      "title": "Malattie eliminate nel 2026: l'elenco Oms Paese per Paese - Dossier Salute",
-      "published": "2026-12-29T05:05:27+00:00",
-      "summary": "Malattie eliminate nel 2026: l'elenco Oms Paese per Paese&nbsp;&nbsp;Dossier Salute",
-      "sources": [
-        {
-          "name": "Dossier Salute",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORXY1QzVOUDg1MF83X1BMVGMzb3NIRjVHS1E0Y1hGTVZfR25xTFhDYjJoeFV3SGpldzlzYWsxUHR6YXZiYXN5QzlXNGFUdFlFdTJvR2hDZWRVTWZLTi1aYXQ5Q2tsOWozbU5nV3VtX3pydGV2OEgyRXpuWUhCMVlwbGxmTDhMdHlj?oc=5"
-        }
-      ],
-      "query": "epatite A"
-    },
-    {
-      "id": "f6ee8268390f",
-      "title": "A Cuba blackout e poche notizie dai media di Stato dopo raid Usa - Primaonline",
-      "published": "2026-12-28T15:26:14+00:00",
-      "summary": "A Cuba blackout e poche notizie dai media di Stato dopo raid Usa&nbsp;&nbsp;Primaonline",
-      "sources": [
-        {
-          "name": "Primaonline",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSTZ6OFlGUG44T0E0LWhWdk5mdXJJLURvQVlVbzd0Qy1pbHpMRnZFSGgwZmMwdWxmNzR0aG9pb2ZZRHBFb19SUjZKN0E4Yjltc2VMb0lsaE5TY184cFFwZXFFR0NuX3R2SHNPZXpJRnBkcVAzdURtWGJPWGVQcHpVdVlpaF9hUlVzQWpEQ0swVTU1NWlkTko5VWxsdVVqY2dRLXNGUzV0R0I0WmVoTU1pZ0NOM1FNZGN4bE9EdmMtbzVQY3p2ZDlEbTB5VXZiUDd4N19HdFhQNHA?oc=5"
-        }
-      ],
-      "query": "epatite A"
-    },
-    {
-      "id": "14778c48acf6",
-      "title": "Oms: 'Dall'epatite alla malaria, molti Paesi hanno eliminato le malattie' - ANSA",
-      "published": "2026-12-27T14:48:00+00:00",
-      "summary": "Oms: 'Dall'epatite alla malaria, molti Paesi hanno eliminato le malattie'&nbsp;&nbsp;ANSA",
-      "sources": [
-        {
-          "name": "ANSA",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPUEJMcF8yRW5kclBiS0Z6OUFMeU1oeDFPb2d4aTYtaVg0ZU9VS0JrVkF2MllhZk0yYWpEUjVQTHlYajZhQVA4Q1FJcXNXX1l2RVE5Ml93VG5vbThkUnRqc1BESDB6VVRRcVRnTlVaN096LTREdXcybWFNYk0wUVgwbzUwOWhIY1YtRWlHVy12dVI0c1RKRUVSZjB5emJobVBtdGVrOWdzeFhvZmxSNS03UlBzanFKUlRWTVBjQVRRcHB1eDRVZDA2Q3ZQUjRfODc2dzV5YVhuWWExMi16NUpzcVRmX0xVeDZLV3NaYlRhaFJfZ3pONDlWVExNOXVJeTZudGx4bEdIRTMwQdIBjwJBVV95cUxQWGRaREtfSWJRMkpxMnhlZHU3MHdSWUMyLTM4ckNxNUlrVW1BOE4xd2ludmUtdVNqUXFyOTA3Yy1KVEJZZG1oWE1oN202NGpRRkRVVVFUQzlOeEUwUmpxUFFMTy1HQVBqSDd2MmtVRWo5ajFqeXFBUnNvYmVmdG9vRXBpTG9FNFkyUEpZZmdsTmNEQ0M0MEYtYWZodW9Qc1d1djdSejFsR3FOTHhyV2lRajZNbTNScUR3dkxPbDlPWVdPZWtGQmhmaGUxMGgxZkc4RFRMV0FfcHVha0JBSlByMXZZb25GQkhoc3dKX2xhUlhLMWh0elVmdkxZeUFEU0VtR0MwdUFZQ2JNUnl6dF9v?oc=5"
-        }
-      ],
-      "query": "epatite A"
-    },
-    {
-      "id": "f7c37a894b44",
-      "title": "Dopo Natale, quando la solitudine ritorna: come proteggere la salute psicologica e ritrovare le relazioni - Mondosanità",
-      "published": "2026-12-26T09:46:00+00:00",
-      "summary": "Dopo Natale, quando la solitudine ritorna: come proteggere la salute psicologica e ritrovare le relazioni&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOS296OElNRDlnaE5rbGR0WVZhY1Y2dXlnWWh4bDRWS1p2VV9HRDk4Uk1UVEZURTBkV0dtT0NraExSNzB0YmNNOFVjQ3EtZWpYY0o4NlR5UFktWTVYNTdhdnl2TV8yb3BVVkNxWVVYbHQyNW1PZUVnUGJLTnJ5bXkycTZCMkotTmVub283aEtveWxKdzM1MGZsbUk2ZWVXeDhGOHFDU0VHZ0wwNlR1VDdRbnhRVkZzVWo0N2x0cTdtY3FoQko2ZUlMdktQSFplM0ZFWVRmTHV5RHNHdw?oc=5"
-        }
-      ],
-      "query": "epatite A"
-    },
-    {
-      "id": "aca57f661c2c",
-      "title": "Buone feste a tavola: le regole di Ats Brianza per mangiare pesce in sicurezza - Il Cittadino di Monza e Brianza",
-      "published": "2026-12-24T11:00:00+00:00",
-      "summary": "Buone feste a tavola: le regole di Ats Brianza per mangiare pesce in sicurezza&nbsp;&nbsp;Il Cittadino di Monza e Brianza",
-      "sources": [
-        {
-          "name": "Il Cittadino di Monza e Brianza",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVFQ3ODhoMS1nOXoxZF9sUWk5alFXd19BQzZjbzBiLTljdHhnc0NhQnVWNllDSEU2UGRpWGZuN0I2M1otLTVXRmFyYm9LSkRUekV2aUVOb3pfcVkwdFU0VEQtdldqWkVhZ0xYbmY1TjZ0R1huREtoSmFfdlROT0F0dmV3YzFsbGNnMEdzQUM0UVVNT19zUHozdmIzTkstMW1KRUZoRi1TMzNxeS1LZTBhNExBVkU1Zmw0ZnB6WA?oc=5"
-        }
-      ],
-      "query": "epatite A"
-    },
-    {
-      "id": "3f857292d347",
-      "title": "Top 10 delle isole più belle del mondo nel 2026 - Pixidia",
-      "published": "2026-12-24T08:00:00+00:00",
-      "summary": "Top 10 delle isole più belle del mondo nel 2026&nbsp;&nbsp;Pixidia",
-      "sources": [
-        {
-          "name": "Pixidia",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50TkJsc3dDcG9KX1owSEluMUhlRjJzQldsb2Z6MnRRVzFwUVJGVm53ekhoYTlJU3NuMEZDSEZNXzRfOTktRTdrdFkwNFd6eTVvemJydGZ5OTEzVDc5YlV2SE1fZ0JwdGVW?oc=5"
-        }
-      ],
-      "query": "epatite A"
-    },
-    {
-      "id": "fb661c035ae8",
-      "title": "Come lavare bene le mani - Non Sprecare",
-      "published": "2026-12-22T16:00:24+00:00",
-      "summary": "Come lavare bene le mani&nbsp;&nbsp;Non Sprecare",
-      "sources": [
-        {
-          "name": "Non Sprecare",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSGtwOGJWOEFOX2o2WUQzMHByRDlNeU5lbmN5SmFPVmh5c0RVclJVOEJJYktTdW1qeE5ENkdpN3ZBejMtai0xdGZ6aG5jbUx4S0hObkxmTGtnRC0zMnQza0lFU1NNNExaUVgzQ1h5ZmRjcEVaX2xGc0FYd083bVJINC13eVVycFlRZHc?oc=5"
-        }
-      ],
-      "query": "epatite A"
-    },
-    {
-      "id": "61d2eda2c78e",
-      "title": "Tumore del pancreas, epatite B, interfacce cervello-computer: le scoperte del 2026 secondo Science - Fondazione Umberto Veronesi",
-      "published": "2026-12-28T14:41:08+00:00",
-      "summary": "Tumore del pancreas, epatite B, interfacce cervello-computer: le scoperte del 2026 secondo Science&nbsp;&nbsp;Fondazione Umberto Veronesi",
-      "sources": [
-        {
-          "name": "Fondazione Umberto Veronesi",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMmNWREswOWtfTENvVUtKMVpOWFkxakY3UnY4Wm1yZktwekI1WHBHVWl3dHlzUzBmT1ZXM045bkpYbFdUenkwc1VRTVZqTHN3TFBKcGw2Tk96YjNwcnpfYXBybDB3SDJKc0w1NnVRcm1ya1J3Wk5sdVFiMWpLeElpcVNBYWNaeVo1YngyMEJaT2dTUkZ0cEgxcjdKWm5zVGpBNTFCY2VXLTdGXzUwUXQ5MmpiRGZnM3JfdDlneGg4SXZxd2taWVcyTVBrMGRpakw2ZnhrUlRPTmtyeEw1ZWFDT3ppZw?oc=5"
-        }
-      ],
-      "query": "epatite B"
-    },
-    {
-      "id": "2a62e0a84aef",
-      "title": "Epatite B, una variante immunitaria associata alla perdita dell’antigene virale - Federazione Nazionale degli Ordini dei Biologi",
-      "published": "2026-12-28T13:00:44+00:00",
-      "summary": "Epatite B, una variante immunitaria associata alla perdita dell’antigene virale&nbsp;&nbsp;Federazione Nazionale degli Ordini dei Biologi",
-      "sources": [
-        {
-          "name": "Federazione Nazionale degli Ordini dei Biologi",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOFJwb01NQ1U0QUF4cjl5NWkwdDZWYWl2ZzVkS3pGSmstTW42cENxdVBZYk1UOVhLN2F5NzNEblA4Rncwb3pMalpYSzN2LURGZTl0b0dLbVpaN2M2Nm1xbjlBRnJuUDZoRUVtN3hsZlE5cEUyb05KN29WaS0zMUp6NWx1OVMta1k5X2lMXzlWaTg5TlJDb1BDcDZhV2VrWXcxbm15eUZOZ2d6UERvbkE?oc=5"
-        }
-      ],
-      "query": "epatite B"
-    },
-    {
-      "id": "256d1f8e3794",
-      "title": "Le 10 scoperte scientifiche più importanti del 2026 - Sky TG24",
-      "published": "2026-12-28T05:56:24+00:00",
-      "summary": "Le 10 scoperte scientifiche più importanti del 2026&nbsp;&nbsp;Sky TG24",
-      "sources": [
-        {
-          "name": "Sky TG24",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUnZObnUxUVcwUHgzbnFrRHJxRTlMS3BTREFkZzN5UWRDamVxNWdXV1VvQkJ0TDhZYTh2YjlJeFpFNnU2NEpaa3NRaWItXzZmYllnRzFQR0otUDdfcE03SmdSRm9mVXFxNzViUTNCeUh0eU0tZlVGSkM5ZEpOVGI4TjNaQWxRX3M?oc=5"
-        }
-      ],
-      "query": "epatite B"
-    },
-    {
-      "id": "b54d49275c36",
-      "title": "A San Donà l’ambulatorio per le infezioni a trasmissione sessuale, senza impegnativa - Giornale Nord Est",
-      "published": "2026-12-26T01:51:35+00:00",
-      "summary": "A San Donà l’ambulatorio per le infezioni a trasmissione sessuale, senza impegnativa&nbsp;&nbsp;Giornale Nord Est",
-      "sources": [
-        {
-          "name": "Giornale Nord Est",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeEpGLTN5SWg5R1pTZ09VVVUyVmEzTVYzeXJZeVVpdF84ZE9lTUpwSTNHZHhTZ2JPSUd6a3kwUzFXUnl2QXlHZ0U2UXpDS1pjMnZzNTJkSWdNVzgxQm1NTEFxalJNRFlLWGVYYUJ3M2pKNzhWeEFtTGNCeFg2eFc5T2lNR19EUlU4MVd4YzZ2cDQ1bDZUN1k5UHNndGdNRXYxWW5pNG1FX2Ntc3FZMEFvQUFESWU?oc=5"
-        }
-      ],
-      "query": "epatite B"
-    },
-    {
-      "id": "61899e9f3122",
-      "title": "Un antivirale già usato contro l’epatite B fa regredire l’ipertensione polmonare nei ratti - The Wom Healthy",
-      "published": "2026-12-24T12:53:27+00:00",
-      "summary": "Un antivirale già usato contro l’epatite B fa regredire l’ipertensione polmonare nei ratti&nbsp;&nbsp;The Wom Healthy",
-      "sources": [
-        {
-          "name": "The Wom Healthy",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2lPVHlncDc1UklzYWd6X280WGlNYzJsZnU2QTR0VjRTSkZMYi15VGRMZG8yLWZxQ3pEczYtVXNzOU1vV2plVXZFWkhQUUIyWWE1N2xSX3JtZVIxWGh4UjR6LXdDZ1pEcy1GUDdPTm54NmxRalMtZVR4ejRWdkNWeVJxT2FGWVdJcnUyUkRuUHg0MEdpS0w4VjF3XzFfYlVBTER1a2Y4bE8yX2pzS3I3eWptV09UbllJZ3ByRFY1T3ZHTjVk?oc=5"
-        }
-      ],
-      "query": "epatite B"
-    },
-    {
-      "id": "06ce54ff4dbb",
-      "title": "Tieni sotto controllo l'epatite B prima che sia troppo tardi. - Vietnam.vn",
-      "published": "2026-12-24T09:53:37+00:00",
-      "summary": "Tieni sotto controllo l'epatite B prima che sia troppo tardi.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44VFhFR1FUUVJFRFRJeExDemNmSWlJazJnWGxTWEkxUjlWWnBXQ05CMFdtLWU5T24yRk9Ga1JiWUpvdE4yTy1XbFdZWTBnQ0NicHcybjJRRVhENWpreEIyeU52SzR5WDA2ZXpvemdfSndsNGs?oc=5"
-        }
-      ],
-      "query": "epatite B"
-    },
-    {
-      "id": "1f63184706c0",
-      "title": "Le 10 scoperte scientifiche più interessanti del 2026 secondo Quotidiano Sanità - Quotidiano Sanità",
-      "published": "2026-12-23T11:41:44+00:00",
-      "summary": "Le 10 scoperte scientifiche più interessanti del 2026 secondo Quotidiano Sanità&nbsp;&nbsp;Quotidiano Sanità",
-      "sources": [
-        {
-          "name": "Quotidiano Sanità",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV3l4cm5odGJXUGYzVU41Y2d6QThaTF9Vem5iWEVQS3lBVUtzeC0wMjV4d0dRLWhnZGFpdXdKRG1YeWlHZnkxQmpZbENLQ3dId2Z6MDl1YzUzZGN3dVcyVFI4cGZHS0Q0WVhqQUYwbzZxOVpGT3JoeF9iVWNMakFEOGJybW5ZYmdSa19QTXpBWUoyRWZ2Q0Rfc1dkR21DX21xamVEemdTenJsMEk1SUQtRmFaWHU3OFJ1WlNOc2U1QjkySDhP?oc=5"
-        }
-      ],
-      "query": "epatite B"
-    },
-    {
-      "id": "53a129c7cfeb",
-      "title": "10 scoperte scientifiche rivoluzionarie nel 2026: dalla rivoluzione dell'IA in matematica alle terapie contro il cancro. - Vietnam.vn",
-      "published": "2026-12-24T01:54:48+00:00",
-      "summary": "10 scoperte scientifiche rivoluzionarie nel 2026: dalla rivoluzione dell'IA in matematica alle terapie contro il cancro.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ1FrQjNlQ1ZYRlJKTlRqdGxud1RHRk45NTlvMUJUSC1rYTc0TFNHeWJIbW9vOVJuSnZXT1ZNUVNsUk5wekRRMTVzZHRYbV9iT1FKTGlSRTRjb2luV1E2ZGMtcjFzM1BWSDBSRFZxd3BHTTlXakFXalp6MlB4UjM4aVM3RWxuWFRpX1hlbHRSZi1MWkRxYTJoN25BOXFUNE1PUmpFb2I4NlVHUS1Ddjh2WC1QWXU?oc=5"
-        }
-      ],
-      "query": "epatite B cronica"
+      "query": "Disturbo ossessivo-compulsivo"
     }
   ]
 }
