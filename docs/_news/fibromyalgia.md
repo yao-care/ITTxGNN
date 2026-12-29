@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su fibromialgia (fibromyalgia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su fibromialgia (fibromyalgia). 17 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su fibromialgia (fibromyalgia). 18 notizie, 1 farmaci correlati."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su fibromialgia (fibromyalgia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano fibromialgia (fibromyalgia)?">
-<strong>fibromialgia (fibromyalgia)</strong> conta attualmente <strong>17 notizie</strong> e 1 farmaci correlati.
+<strong>fibromialgia (fibromyalgia)</strong> conta attualmente <strong>18 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «fibromialgi
 </ul>
 </div>
 
-## Notizie correlate (17)
+## Notizie correlate (18)
+
+### [Fibromialgia, quel movimento della mano che può suggerire un approfondimento neurologico](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZGRtV1FmcjBnUkk4OElXa3dtWjh3YVBjdmtNbWYyOWpJc0RPVGw5ZnloMXEzNzRLY2l3c0VubWw3aHN5UkJzRzBNVTJZcXNmYVRxREZzSmlBV2lZWlRLOWVibkJzaEpZdWp1dE90dDFqeUZIeVM3bTE1emRvdXZfd05lQ042UV9wTnpJNG1wVEFERUx4Z0hxb0JDSnRUYU5PRDYzelAtWkluVkVGOHoxZ1IybjFvNG9sTjd6NGNWY3JuVHhNVlRPODkyaFVEdVpGdXpyelJlTGJXVENJdE9BSA?oc=5)
+
+2026-12-28
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZGRtV1FmcjBnUkk4OElXa3dtWjh3YVBjdmtNbWYyOWpJc0RPVGw5ZnloMXEzNzRLY2l3c0VubWw3aHN5UkJzRzBNVTJZcXNmYVRxREZzSmlBV2lZWlRLOWVibkJzaEpZdWp1dE90dDFqeUZIeVM3bTE1emRvdXZfd05lQ042UV9wTnpJNG1wVEFERUx4Z0hxb0JDSnRUYU5PRDYzelAtWkluVkVGOHoxZ1IybjFvNG9sTjd6NGNWY3JuVHhNVlRPODkyaFVEdVpGdXpyelJlTGJXVENJdE9BSA?oc=5)
+
+---
 
 ### [Fibromialgia, anche la pausa conta: Tai Chi e Qigong nell’intervista a Biundo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0hqYllSMUlfMXdqX2tXUWFnQmtaNFFlRVNmcGYtUFA4YWVaODh6NWpwTVdLLVpKUnpzYnFWU05WX2tXeURITGRpejBRQXpMVDVRa1dhSHVzNnVONkNSWmpPb3pfTjlGMU1Lb1p1T2FvaC1GeDQtV1R3cklfZUIyX0ItY0hvT1ZzaTJxWmQ2LVkwcXlCMW1SRWFFc0ptM0kzdTcyTFJTZmtoODhrbk9hQjJQNXBHR3RpbFoyV0IwX2FvcTQ?oc=5)
 

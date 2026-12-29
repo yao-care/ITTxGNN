@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Zonisamide. 9 indicazioni previste."
 permalink: /news/zonisamide/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su Zonisamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Zonisamide?">
-<strong>Zonisamide</strong> conta attualmente <strong>40 notizie</strong> e 9 indicazioni previste.
+<strong>Zonisamide</strong> conta attualmente <strong>41 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Zonisamide con le ul
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (40)
+## Notizie correlate (41)
+
+### [Fibromialgia, quel movimento della mano che può suggerire un approfondimento neurologico](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZGRtV1FmcjBnUkk4OElXa3dtWjh3YVBjdmtNbWYyOWpJc0RPVGw5ZnloMXEzNzRLY2l3c0VubWw3aHN5UkJzRzBNVTJZcXNmYVRxREZzSmlBV2lZWlRLOWVibkJzaEpZdWp1dE90dDFqeUZIeVM3bTE1emRvdXZfd05lQ042UV9wTnpJNG1wVEFERUx4Z0hxb0JDSnRUYU5PRDYzelAtWkluVkVGOHoxZ1IybjFvNG9sTjd6NGNWY3JuVHhNVlRPODkyaFVEdVpGdXpyelJlTGJXVENJdE9BSA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZGRtV1FmcjBnUkk4OElXa3dtWjh3YVBjdmtNbWYyOWpJc0RPVGw5ZnloMXEzNzRLY2l3c0VubWw3aHN5UkJzRzBNVTJZcXNmYVRxREZzSmlBV2lZWlRLOWVibkJzaEpZdWp1dE90dDFqeUZIeVM3bTE1emRvdXZfd05lQ042UV9wTnpJNG1wVEFERUx4Z0hxb0JDSnRUYU5PRDYzelAtWkluVkVGOHoxZ1IybjFvNG9sTjd6NGNWY3JuVHhNVlRPODkyaFVEdVpGdXpyelJlTGJXVENJdE9BSA?oc=5)
+
+---
 
 ### [Scambiandola per una comune congiuntivite, il medico ha avvertito del rischio di ulcera corneale.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1E3eGxNNVVrWDZoOXFJS1hHV2ZPYjlXejFkUzJBRG9IZFBERXJUaXRiN3RRYW93OUhrbkQ2YzZVVzlEUTBKRE5FZkVHbXdWS0FzMUY4dGM3VVhXMU02UDBiVVNZRDdmT0lNYlM0cTRSdlRFSnM2Nmx2cnJ6aDMzTjQtZTZtb3liVG5jUG5ZNF9MRVh6WVhaRw?oc=5)
 

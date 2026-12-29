@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Flecainide. 9 indicazioni previste."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su Flecainide
@@ -43,13 +43,13 @@ Questa pagina combina le indicazioni previste dall’IA per Flecainide con le ul
 
 ## Notizie correlate (50)
 
-### [Cuore, due farmaci sperimentali non hanno portato una riduzione di infarti, ictus e decessi cardiovascolari - Giornale di Sicilia](https://news.google.com/rss/articles/CBMiowJBVV95cUxQQUpiakNHWVJPSkROaGMxNVlwYlNWMTVkM3QtZ2F0SS1pd2hRR2ZTTXFpWWxBMXJNZW5OOWQwZEZfZDlqOWRmV2dGQXN0R1ZpbXpDLXNIZEF5ZVFxdDI0Zkx5YXRLQTBjcU5STVhrcy0zakttY3NIUXB5YzZDbDlFcXlZZXBHTGRxXzJKN09FVUtyOWZNM3FWekZOUkUxZmZUZzI1Y1R1djE1OVZGenlsRXo3dTFwMVczREVhbmxFNWwtU2FISzVSdWdDeWlHR3Brcnh4c0VYajlrTVZ1c1pzMWV0dTF6NlFXcGoyV3F4WDNCNFh0dkVqd2MwamJIbTEycWRUTlVxbmxZckZEWkV0a2puam0zUG50dUZKOEc0czFuM2s?oc=5)
+### [Cuore, due farmaci sperimentali non hanno portato una riduzione di infarti, ictus e decessi cardiovascolari](https://news.google.com/rss/articles/CBMizAFBVV95cUxNOEN2M1JmamFVS1NBVUJuZks2Ty1ZUDh2THZOaHVHTzVickZHdGtBVThMS01Wam43em13bmdNcEVGZW9ManZCd2lpM3pDYnA2QVlKTDAyQVhtdXdzeGl4X2N4RGpXOWpwT0NBbUd1ZEZUb1cxcjhXZGJQUlFITV9LNFotX2VRRC1XUnlnU3JicHNSTnNSWm5vNTI2aUpZZ3VCVHJhYklQcW1tNWo3cGIwR3g1ZERXNUg5UVNiYk52Z05iQnp6b1ZOYlcxcC0?oc=5)
 
 2026-12-28 <span class="news-indication-tag">ictus</span>
 
 <span class="news-basis">Collegamento: “ictus” → indicazione prevista «Ictus (stroke disorder)» (L2)</span>
 
-Fonte: [Giornale di Sicilia](https://news.google.com/rss/articles/CBMiowJBVV95cUxQQUpiakNHWVJPSkROaGMxNVlwYlNWMTVkM3QtZ2F0SS1pd2hRR2ZTTXFpWWxBMXJNZW5OOWQwZEZfZDlqOWRmV2dGQXN0R1ZpbXpDLXNIZEF5ZVFxdDI0Zkx5YXRLQTBjcU5STVhrcy0zakttY3NIUXB5YzZDbDlFcXlZZXBHTGRxXzJKN09FVUtyOWZNM3FWekZOUkUxZmZUZzI1Y1R1djE1OVZGenlsRXo3dTFwMVczREVhbmxFNWwtU2FISzVSdWdDeWlHR3Brcnh4c0VYajlrTVZ1c1pzMWV0dTF6NlFXcGoyV3F4WDNCNFh0dkVqd2MwamJIbTEycWRUTlVxbmxZckZEWkV0a2puam0zUG50dUZKOEc0czFuM2s?oc=5)
+Fonte: [Italpress](https://news.google.com/rss/articles/CBMizAFBVV95cUxNOEN2M1JmamFVS1NBVUJuZks2Ty1ZUDh2THZOaHVHTzVickZHdGtBVThMS01Wam43em13bmdNcEVGZW9ManZCd2lpM3pDYnA2QVlKTDAyQVhtdXdzeGl4X2N4RGpXOWpwT0NBbUd1ZEZUb1cxcjhXZGJQUlFITV9LNFotX2VRRC1XUnlnU3JicHNSTnNSWm5vNTI2aUpZZ3VCVHJhYklQcW1tNWo3cGIwR3g1ZERXNUg5UVNiYk52Z05iQnp6b1ZOYlcxcC0?oc=5) · [Giornale di Sicilia](https://news.google.com/rss/articles/CBMiowJBVV95cUxQQUpiakNHWVJPSkROaGMxNVlwYlNWMTVkM3QtZ2F0SS1pd2hRR2ZTTXFpWWxBMXJNZW5OOWQwZEZfZDlqOWRmV2dGQXN0R1ZpbXpDLXNIZEF5ZVFxdDI0Zkx5YXRLQTBjcU5STVhrcy0zakttY3NIUXB5YzZDbDlFcXlZZXBHTGRxXzJKN09FVUtyOWZNM3FWekZOUkUxZmZUZzI1Y1R1djE1OVZGenlsRXo3dTFwMVczREVhbmxFNWwtU2FISzVSdWdDeWlHR3Brcnh4c0VYajlrTVZ1c1pzMWV0dTF6NlFXcGoyV3F4WDNCNFh0dkVqd2MwamJIbTEycWRUTlVxbmxZckZEWkV0a2puam0zUG50dUZKOEc0czFuM2s?oc=5)
 
 ---
 

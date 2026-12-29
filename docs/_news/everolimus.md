@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Everolimus. 8 indicazioni previste."
 permalink: /news/everolimus/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su Everolimus
@@ -42,6 +42,26 @@ Questa pagina combina le indicazioni previste dall’IA per Everolimus con le ul
 
 ## Notizie correlate (50)
 
+### ["Tony il Pony" e i supereroi portano sorrisi e doni ai bimbi dell’oncologia pediatrica del Gemelli](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTU5USkdEQmlMYklHNXJrbjRNaEJpMDlReTZNR3RETHU2X2piVFU3T0tyUmJ2MGc3eHp4SzhmZTFYVnZES3pFalAyUHJWOUgwMFRhUmZKUzE2VzFoWWNSVFZ2NEl5Ymd5ODFaTnE5OEpMVWhQRGVyNkZNaDg3dHhZT1pENkJXMk5hb0Q1TTRYd2JlU1puSG1rRGtMbWY2cFdSSFBoWVpFNWttM05WSFZNcTU2cjR3aFhnNmg5S1NKOFVaSXh5T01zeFRQU0lueUlIdHVGNHEtbUdQMmFybWJnTzZLWmwzTUpoclVMa2QxblVmRTNyUVJlekRnNnd0WkNnak05ZDJWQlLSAY4CQVVfeXFMTVM3YUFFQ2F4X3N1RnFqQUUyNlZjVjFHa1FlYXdlRmVyUnBCY21IVVpqT2V1Y1gtRFJGWUxaVXJ4dlVjY3NWSEZKUjJhaGdEMzZmdnhUaVEzaW4tdnVDRGhfdkYxaG92d0phTndsM0pXdWlRV0QzRVA4dE03MEVtZ21xTWExaGlGaDQwOWVuVXdVa2Nxdi1ZVjl3ZEFXMWlfT0NqWkQxRklnNm5DcVhGSGlaV28ySkR2YlZBcFk5SkhvV0tBT3ZWby13bjhkQVpQYk83WEhLVEV1Y0haUGJNSDh1UHlQVk1jdk0xRE1HcU9ZS3RiSGxYVkljVGJ6c0VGYVp3TEFIMlYxdTRPQ1hB?oc=5)
+
+2026-12-28 <span class="news-indication-tag">oncologia</span>
+
+<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [RaiNews](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTU5USkdEQmlMYklHNXJrbjRNaEJpMDlReTZNR3RETHU2X2piVFU3T0tyUmJ2MGc3eHp4SzhmZTFYVnZES3pFalAyUHJWOUgwMFRhUmZKUzE2VzFoWWNSVFZ2NEl5Ymd5ODFaTnE5OEpMVWhQRGVyNkZNaDg3dHhZT1pENkJXMk5hb0Q1TTRYd2JlU1puSG1rRGtMbWY2cFdSSFBoWVpFNWttM05WSFZNcTU2cjR3aFhnNmg5S1NKOFVaSXh5T01zeFRQU0lueUlIdHVGNHEtbUdQMmFybWJnTzZLWmwzTUpoclVMa2QxblVmRTNyUVJlekRnNnd0WkNnak05ZDJWQlLSAY4CQVVfeXFMTVM3YUFFQ2F4X3N1RnFqQUUyNlZjVjFHa1FlYXdlRmVyUnBCY21IVVpqT2V1Y1gtRFJGWUxaVXJ4dlVjY3NWSEZKUjJhaGdEMzZmdnhUaVEzaW4tdnVDRGhfdkYxaG92d0phTndsM0pXdWlRV0QzRVA4dE03MEVtZ21xTWExaGlGaDQwOWVuVXdVa2Nxdi1ZVjl3ZEFXMWlfT0NqWkQxRklnNm5DcVhGSGlaV28ySkR2YlZBcFk5SkhvV0tBT3ZWby13bjhkQVpQYk83WEhLVEV1Y0haUGJNSDh1UHlQVk1jdk0xRE1HcU9ZS3RiSGxYVkljVGJ6c0VGYVp3TEFIMlYxdTRPQ1hB?oc=5)
+
+---
+
+### [Tumori nei gatti, da Napoli una nuova speranza: sviluppato un anticorpo contro il cancro - Italia Report USA](https://news.google.com/rss/articles/CBMiywFBVV95cUxOSnNGTnQzOGo2a2w5TGNPTTM5TEhCbU5TTTFvM3Vpb251N3FmcXdvYTVWdWhYbHpaTlEzcWNoUFVmQzVMYTNIUXh4OEhiQkVUWFpMRXF0d1VNakhaMVhWVXNDYXJFZHRtRTF3cEdjbC1YOWY3Sl9IRWNTc01PM0pFSDFRNjdZZG5WQVprRnNUeGdsbXVCdE1vVEdRRkVSOV9tbExCd1MyVXVYbVhneHZHTmYyUGNsaU1uMWtQRklCdnVhOEpSWFFIWGUtQdIB0AFBVV95cUxNcEtFLXNTYXowNFZHQWhadWQ5Uk1GY0RPemNsLXhad2RkdTlJQkM1T2RkN3MyY0dBb1BFQTM2VWlLSnYyNC03WkNLRDBWRUZNcjdmQTM3UWlDUFd1SEpCbjY4RS1EQjNDZ1pzNDB5aXRyOFNRSUJxbnl5QVhlU1UwM0RTQ090bU9Ud1NHd09KN1FqeGFMeDcwb2V4NkNiSjdrbnhDdUNKTU5UcWw4eFpsT29HN1lOU3d0LVZJcHI3V21aZ0h4d09naVNOOVZaRjUt?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Italia Report USA](https://news.google.com/rss/articles/CBMiywFBVV95cUxOSnNGTnQzOGo2a2w5TGNPTTM5TEhCbU5TTTFvM3Vpb251N3FmcXdvYTVWdWhYbHpaTlEzcWNoUFVmQzVMYTNIUXh4OEhiQkVUWFpMRXF0d1VNakhaMVhWVXNDYXJFZHRtRTF3cEdjbC1YOWY3Sl9IRWNTc01PM0pFSDFRNjdZZG5WQVprRnNUeGdsbXVCdE1vVEdRRkVSOV9tbExCd1MyVXVYbVhneHZHTmYyUGNsaU1uMWtQRklCdnVhOEpSWFFIWGUtQdIB0AFBVV95cUxNcEtFLXNTYXowNFZHQWhadWQ5Uk1GY0RPemNsLXhad2RkdTlJQkM1T2RkN3MyY0dBb1BFQTM2VWlLSnYyNC03WkNLRDBWRUZNcjdmQTM3UWlDUFd1SEpCbjY4RS1EQjNDZ1pzNDB5aXRyOFNRSUJxbnl5QVhlU1UwM0RTQ090bU9Ud1NHd09KN1FqeGFMeDcwb2V4NkNiSjdrbnhDdUNKTU5UcWw4eFpsT29HN1lOU3d0LVZJcHI3V21aZ0h4d09naVNOOVZaRjUt?oc=5)
+
+---
+
 ### [Da bagnino a scienziato: Francesco scopre come nasce il dolore del tumore al pancreas](https://news.google.com/rss/articles/CBMiswFBVV95cUxOWFRpV2otVlMtZGprd2MtbVk0ek9sMEVJRkdrYXUzQllyWmk1SlFlSXctMVNBeTFqcVU0YmNhbV9mUE1vWV9lLVhZVmZqQ0VSYjcySElKSW1wci05Y0l1dkk4U1dkMnp2OFBKLTFaNEtTMUdsYTV3NGxXb2NJYjhWSkt1aEhMWW9KN2lOZXJ6WF9ZQ0tXRHRZQXBxQ1VsQWh3ajQtdERSdHpiVnNKVmx2czNVaw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">tumore</span>
@@ -49,6 +69,26 @@ Questa pagina combina le indicazioni previste dall’IA per Everolimus con le ul
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
 
 Fonte: [MaremmaOggi](https://news.google.com/rss/articles/CBMiswFBVV95cUxOWFRpV2otVlMtZGprd2MtbVk0ek9sMEVJRkdrYXUzQllyWmk1SlFlSXctMVNBeTFqcVU0YmNhbV9mUE1vWV9lLVhZVmZqQ0VSYjcySElKSW1wci05Y0l1dkk4U1dkMnp2OFBKLTFaNEtTMUdsYTV3NGxXb2NJYjhWSkt1aEhMWW9KN2lOZXJ6WF9ZQ0tXRHRZQXBxQ1VsQWh3ajQtdERSdHpiVnNKVmx2czNVaw?oc=5)
+
+---
+
+### [Donati 7.880,00 Euro all’Oncologia di Savigliano grazie alla manifestazione “Cammino per me & te” - Comune di Barge](https://news.google.com/rss/articles/CBMiywFBVV95cUxNN0RnYU9MM2xrMkh0TWhFSG02a1ZvdFFyZ21Cc0Q4TURiSUgwalNCUC1rWk5CMDhGUWlWdDBHUmNmYVE0bTRKTXJtVUZJQ1lFVmRTSms3MXp4VGR2ajRzajNBVGwxMHIySDZoczROM0hvd2Noem0xRmUtZHlBSXhpSEZ1TlRRRWU5aEZFTzVZVEJoTWswaUlyLXphOGZrelpOellwTVJUanpVbHZZQ21Sb2QwM2JtYnRVbTJpUFJOLXAycjVNS3RTbWh1RQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">oncologia</span>
+
+<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Comune di Barge](https://news.google.com/rss/articles/CBMiywFBVV95cUxNN0RnYU9MM2xrMkh0TWhFSG02a1ZvdFFyZ21Cc0Q4TURiSUgwalNCUC1rWk5CMDhGUWlWdDBHUmNmYVE0bTRKTXJtVUZJQ1lFVmRTSms3MXp4VGR2ajRzajNBVGwxMHIySDZoczROM0hvd2Noem0xRmUtZHlBSXhpSEZ1TlRRRWU5aEZFTzVZVEJoTWswaUlyLXphOGZrelpOellwTVJUanpVbHZZQ21Sb2QwM2JtYnRVbTJpUFJOLXAycjVNS3RTbWh1RQ?oc=5)
+
+---
+
+### [Oncologia alla Spezia: confronto scientifico internazionale, ricerca clinica e innovazione assistenziale - Gazzetta della Spezia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxORzhTdXNQcWN0WkwxZjdpc2FYMV9YLUx6TFg4ZWRNcVFESjh0MHFaTGM3NTJCNzQwWTBxLWloTHBjY0xlYWI3QkRHWk9rcjNzSWFBWldhVTRWeXhPdF9lZl9HZk82cko1UURNWWVYZ3NjX1kxd2I5ZngwLVpVQ0lkSDBvckNRem9oV0tfdjNIb0JVdUhaVkNiWGliemtteGlNLUhEMGJvX19LNzNVbkg5OHVmZzRXQlBEdW1FV3VkRklvck8yY21OY0tlQ01nei1PZlBoNFpMV05FNWJDejJrTVZFVXlzUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">oncologia</span>
+
+<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Gazzetta della Spezia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxORzhTdXNQcWN0WkwxZjdpc2FYMV9YLUx6TFg4ZWRNcVFESjh0MHFaTGM3NTJCNzQwWTBxLWloTHBjY0xlYWI3QkRHWk9rcjNzSWFBWldhVTRWeXhPdF9lZl9HZk82cko1UURNWWVYZ3NjX1kxd2I5ZngwLVpVQ0lkSDBvckNRem9oV0tfdjNIb0JVdUhaVkNiWGliemtteGlNLUhEMGJvX19LNzNVbkg5OHVmZzRXQlBEdW1FV3VkRklvck8yY21OY0tlQ01nei1PZlBoNFpMV05FNWJDejJrTVZFVXlzUQ?oc=5)
 
 ---
 
@@ -69,6 +109,26 @@ Fonte: [IlPiacenza](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbEpuMnA
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
 
 Fonte: [Il Giornale dei Castelli Romani](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZU42SUEtQTZwN053WEhxa1g5OTFyUlV6Wmc0RGZjTXlaRllVTjR5OGVMWEJ3ajVwRVhlZWxVS3ZCLUVONDdIRHBsdVJqb1ptczRFM2J6dUQwNm9faG15OHI2NEotZFpYUVp3am9OWEExekVFNU1FajFyM1hWQkVhanotV3k4RUJTaVRFckEtNXQ2LUEzRW1vNXh6SXhEa3pTSGlsUXhFSnhBcm1TamxlV0czTUhIcS0tX1FHd2RETmVzdi1VZVRnT2cyYURsaVR6MURhUzdZOA?oc=5)
+
+---
+
+### [Oncologia e cure palliative, l'Aou di Novara conferma il riconoscimento europeo ESMO per il triennio 2027-2029 - Corriere di Novara](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRERhUDlVdldhSGxqY2FPZ1dNYm9ET1lteWNIeGR3V0phWS1KYVRmLUxnQzlROTVMdG5famJxN1p0eUlnbXBqVFVLZHZGRUFTZFJZMy0tS1ozQU1KS0ZMakI3QW0zMjNtOThjcXlsb3ZSLUh4NkVXa1o5MXpyZXUwUTVPalRsSGNHaUhtRll0Q3Y4emVFLXFaXzJGTGxDZ0dDb0tzYTFmZHJBNWl1Q0hIc0xSNTJJV3VpRkEwcEtpSE1MV0pUdWYtWEtJUHNxeno2X1hFLXZpTHAwUjRP?oc=5)
+
+2026-12-28 <span class="news-indication-tag">oncologia</span>
+
+<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Corriere di Novara](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRERhUDlVdldhSGxqY2FPZ1dNYm9ET1lteWNIeGR3V0phWS1KYVRmLUxnQzlROTVMdG5famJxN1p0eUlnbXBqVFVLZHZGRUFTZFJZMy0tS1ozQU1KS0ZMakI3QW0zMjNtOThjcXlsb3ZSLUh4NkVXa1o5MXpyZXUwUTVPalRsSGNHaUhtRll0Q3Y4emVFLXFaXzJGTGxDZ0dDb0tzYTFmZHJBNWl1Q0hIc0xSNTJJV3VpRkEwcEtpSE1MV0pUdWYtWEtJUHNxeno2X1hFLXZpTHAwUjRP?oc=5)
+
+---
+
+### [Asportato tumore alla gola grazie alla tecnologia robotica - èTV Rete 7](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN00yWlZQXzRqbHMtdWdBb0JxbDdVWFQwR1ZkY0p4T0pkYTVic2FVdFJxZk1nVE9uZFVnZHNfWjRSZFFLSFdqeTBUMDJrS3RPNlozT2xZYUpDYUxzU1lrb2prbGVmVERYTkVXTDdrLUVqSG13b3FjNzQ3UGtlRmR6a2tFYy04OTBOZFVR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [èTV Rete 7](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN00yWlZQXzRqbHMtdWdBb0JxbDdVWFQwR1ZkY0p4T0pkYTVic2FVdFJxZk1nVE9uZFVnZHNfWjRSZFFLSFdqeTBUMDJrS3RPNlozT2xZYUpDYUxzU1lrb2prbGVmVERYTkVXTDdrLUVqSG13b3FjNzQ3UGtlRmR6a2tFYy04OTBOZFVR?oc=5)
 
 ---
 
@@ -122,13 +182,13 @@ Fonte: [Giornale di Brescia](https://news.google.com/rss/articles/CBMiswFBVV95cU
 
 ---
 
-### [Tumore del pancreas, epatite B, interfacce cervello-computer: le scoperte del 2026 secondo Science - Fondazione Umberto Veronesi](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNU3lJWXp0OVRGbTYwRFJCRmVEcUo2ckZXbFdpcW15Zk90c1JzTGdLRWtKY1NKMTloMFRwTFR0MkVCbUdxVVY2Q1gwNDdZYjlqbnRhSU9lVmVYRENBZTNuaG5mbUpaWTlIZDJsUkZPVFF4bmpSc1drenZuREo1QnRwZHluTVVGX1FYUHFhUG1BclVhSjhiQzk5bmtKWENVODRzU2hTWDlPYmg3M3RKZFFnMV9BMlRMQkNSTmZ0N2dmQ04tUUVFeG9qckRobE9TVTUxXzN6MDZPU2k2dXhMdGh1Q21R?oc=5)
+### [Dall'associazione Sintini doni per l'oncologia pediatrica dell'ospedale di Perugia](https://news.google.com/rss/articles/CBMikgJBVV95cUxPSmdVQWZncjBMaWthbTM4cHR5SDljUWR0T3NsOGwyLTVjUFVoSEE5SkxZeFVfSG5EZGhJUUo0dU94VEJlZW9IZjR0akFjM2FlMGRBS0Z6TzdXdHZEdmV0S1pqOHVsNDRuZC1DZXNQVnFKLTlmQUxQampxRE9YLURxaThLNUhBb05OQVlCNWhPX0JYcEhlSngzX1pXNFBxTE1HUzgtZ1gyQm9XRXZRV3UxOGJRREpjNlVQNHFocHVaRTZ1ek1xaVZ6dS16QUJwbzdzMHNiTEdQWEpqeG1hTDJDSjlwSFVPdXp1TEUzaXdDX3d2cGRGSkgtc3VxMkU4RGRIWEVYdU14eTNYVWZRRE9JeXpB0gGXAkFVX3lxTE9wMjVaY21YVklrblFDYnJLM3JzczlQNE9pUkZ6TG9ERE96RWJSTnY5ZUN2cC1NOGtnbVVwcGlHRENmYVdGSjRRNG1RN3pZMWkxMGJxYlp5TkNiQzVmNGlCeDNnUXJjS3BUUE1UQV9ac3kyV0QtUDBkQ1BwXzdJa21ZSUVUMXV3cE5QYWxHX0RxMUJrMEtnT0dESXF6RkZ4QzhzNHpuVnN4aGdrdWFIU0VPVURYU0pEU2puTDFGZkVzalEwMXpXbTRMcXdnMGZZeWs4TE53SW1TVmduV2ZBZ2lEemdHanloQTNTWVJaaW94cWhKSExJUEVjR1UzaWVxek1Ud05IMlZrNERaT3ROVmNsWjdWNGxFSQ?oc=5)
 
-2026-12-28 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">epatite B</span>
+2026-12-28 <span class="news-indication-tag">oncologia</span>
 
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
+<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «liposarcoma» (L2)</span>
 
-Fonte: [Fondazione Umberto Veronesi](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNU3lJWXp0OVRGbTYwRFJCRmVEcUo2ckZXbFdpcW15Zk90c1JzTGdLRWtKY1NKMTloMFRwTFR0MkVCbUdxVVY2Q1gwNDdZYjlqbnRhSU9lVmVYRENBZTNuaG5mbUpaWTlIZDJsUkZPVFF4bmpSc1drenZuREo1QnRwZHluTVVGX1FYUHFhUG1BclVhSjhiQzk5bmtKWENVODRzU2hTWDlPYmg3M3RKZFFnMV9BMlRMQkNSTmZ0N2dmQ04tUUVFeG9qckRobE9TVTUxXzN6MDZPU2k2dXhMdGh1Q21R?oc=5)
+Fonte: [ANSA](https://news.google.com/rss/articles/CBMikgJBVV95cUxPSmdVQWZncjBMaWthbTM4cHR5SDljUWR0T3NsOGwyLTVjUFVoSEE5SkxZeFVfSG5EZGhJUUo0dU94VEJlZW9IZjR0akFjM2FlMGRBS0Z6TzdXdHZEdmV0S1pqOHVsNDRuZC1DZXNQVnFKLTlmQUxQampxRE9YLURxaThLNUhBb05OQVlCNWhPX0JYcEhlSngzX1pXNFBxTE1HUzgtZ1gyQm9XRXZRV3UxOGJRREpjNlVQNHFocHVaRTZ1ek1xaVZ6dS16QUJwbzdzMHNiTEdQWEpqeG1hTDJDSjlwSFVPdXp1TEUzaXdDX3d2cGRGSkgtc3VxMkU4RGRIWEVYdU14eTNYVWZRRE9JeXpB0gGXAkFVX3lxTE9wMjVaY21YVklrblFDYnJLM3JzczlQNE9pUkZ6TG9ERE96RWJSTnY5ZUN2cC1NOGtnbVVwcGlHRENmYVdGSjRRNG1RN3pZMWkxMGJxYlp5TkNiQzVmNGlCeDNnUXJjS3BUUE1UQV9ac3kyV0QtUDBkQ1BwXzdJa21ZSUVUMXV3cE5QYWxHX0RxMUJrMEtnT0dESXF6RkZ4QzhzNHpuVnN4aGdrdWFIU0VPVURYU0pEU2puTDFGZkVzalEwMXpXbTRMcXdnMGZZeWs4TE53SW1TVmduV2ZBZ2lEemdHanloQTNTWVJaaW94cWhKSExJUEVjR1UzaWVxek1Ud05IMlZrNERaT3ROVmNsWjdWNGxFSQ?oc=5)
 
 ---
 
@@ -229,6 +289,16 @@ Fonte: [Tgcom24](https://news.google.com/rss/articles/CBMipAFBVV95cUxQcXZsZHpvMk
 <span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
 
 Fonte: [Virgilio](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlbnAzazZpcFROY2FCMVotVmFUdGhZaXNtVW5Tb05vVU9BWmI0NWtVcl9OQWdfZjdwblVxRzFyOU1SMXk4b09PZ0swMlRiNGgtS0dtYUF3ZXZtRzM0eHhaN3pRY3gycVVyNGJNWUZtc3A?oc=5)
+
+---
+
+### [Tumore del testicolo, quattro valori del sangue possono raccontare il rischio di recidiva?](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPM3o3Q0pPYnkwVTZXSTNwSTBlNVRLM01HRURYS2pNYzk1ZXhzZDlHX3o3b2NnSXZjQ0hXT1lXNXJEQjMycHlkLWpXR2lNU0Jha1RrbEhuSE9XSDc0MlpUbHpDNk52WFFsYjg2UVlIdVRtNjIwRUtiZDdSakNTQUVMLUQxTlhzSzhReTBWM3AzcjhVTHpVS1FDN3V5a2dWczNENHdiRFNmbU1sTi1LWGRBSEhqMmtITndPRFY4c09qNllUSzU1cVZITElJMWlXQ2lGTDNLVUNGU1NBTm1TMFpyS1JtUWZYbFlIcUU0MVd3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPM3o3Q0pPYnkwVTZXSTNwSTBlNVRLM01HRURYS2pNYzk1ZXhzZDlHX3o3b2NnSXZjQ0hXT1lXNXJEQjMycHlkLWpXR2lNU0Jha1RrbEhuSE9XSDc0MlpUbHpDNk52WFFsYjg2UVlIdVRtNjIwRUtiZDdSakNTQUVMLUQxTlhzSzhReTBWM3AzcjhVTHpVS1FDN3V5a2dWczNENHdiRFNmbU1sTi1LWGRBSEhqMmtITndPRFY4c09qNllUSzU1cVZITElJMWlXQ2lGTDNLVUNGU1NBTm1TMFpyS1JtUWZYbFlIcUU0MVd3?oc=5)
 
 ---
 
@@ -469,76 +539,6 @@ Fonte: [L'Eco di Bergamo](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdEJLQkxydmljUnFwOWtzT2tCUjJvTHlHVkxjdnJ4cy10emhlVXhYR19sUFF1aWtJOU11cldSODdZZzgwN2kwcUs5QmlEc1ZxaXpJQTU4T2JCbEV5ZWM2b19jbkI3QjFZek53ODI2Y2ZUV2xTaldRVFBCRjFuQTZUTmRsbU9iYlhFUkY3bFhyVTBoOXVtNHJaenRzUXM3SUZPWjVsSnJUcjJFam5KX0w5VDdvMDBoclhLX0l1VE0zdUF5QjBrajRiTENHbFRtM0x5Y080WEphc0pIdw?oc=5)
-
----
-
-### [L'oroscopo di domenica 20 dicembre: Sagittario combattivo, Cancro sensuale, Bilancia capriccioso - Il Messaggero](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFRTVFRZNDlCdUxBYzI2aU50a2lJNzVya2RBdDN6ck9rMHc0amRLeWhyVE1jTHFQUzNSeG5NUzMxTkk5VXk0QUlwWjFENS1BVGttRk9JcWw4bC1RVXJjNy0xRnVva0NTZmZGODNIZFdRQ3hxN1RaUGFRbWttUlpNWDR5SURVcnhycjNpN1NXMjNIUDBsN3RZemg4RmJnN0dXMkNDb2dVWEFaZVBC0gGyAUFVX3lxTE9ybVZCRi1mSlRSMzItNk9tLWllMjdkcThwZHdPWHpvVmpGMmpvZXJOOXhLT0dXS3NGZGhIaHZQaFNvR3hjeHptWGJaSjBibU1CVERJUm01RUtRbFBiNWd4aHBwZ3o4SHNCRW5tVGVfdDFMYThqajQ4ekQtWTRPT1FjNU52QUdSQUFINll3WVNGdXhsQ1pVcW1UeHg3di1sdTMzWGxRaHhRZS02QlgxWExjanc?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFRTVFRZNDlCdUxBYzI2aU50a2lJNzVya2RBdDN6ck9rMHc0amRLeWhyVE1jTHFQUzNSeG5NUzMxTkk5VXk0QUlwWjFENS1BVGttRk9JcWw4bC1RVXJjNy0xRnVva0NTZmZGODNIZFdRQ3hxN1RaUGFRbWttUlpNWDR5SURVcnhycjNpN1NXMjNIUDBsN3RZemg4RmJnN0dXMkNDb2dVWEFaZVBC0gGyAUFVX3lxTE9ybVZCRi1mSlRSMzItNk9tLWllMjdkcThwZHdPWHpvVmpGMmpvZXJOOXhLT0dXS3NGZGhIaHZQaFNvR3hjeHptWGJaSjBibU1CVERJUm01RUtRbFBiNWd4aHBwZ3o4SHNCRW5tVGVfdDFMYThqajQ4ekQtWTRPT1FjNU52QUdSQUFINll3WVNGdXhsQ1pVcW1UeHg3di1sdTMzWGxRaHhRZS02QlgxWExjanc?oc=5)
-
----
-
-### [Pancreas, in laboratorio la difesa del tumore diventa un punto debole - The Wom Healthy](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQmxrMnQ0TUpOVXVaOFgtV0pCeEx0Vi0tLWNFaC1WSEdDNVBiT1ZtdGtkV1lLTlE1bV9IdDluOEJ5TFVqd2dKQ2ViUzZCdGg0MjVyNmNHWGo1X0JkVGx4VWRKbzdtLXQxazRIeF9ZYVhiS3RUYloxSXJRNXB2THN0aGFUMkRUMnlEWVM5RV9PVkxoYXN1cmZoS1VLZDBMSDZhb2pRSE1BYUJLbVF1SUY3XzNZSnV6R1U?oc=5)
-
-2026-12-24 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [The Wom Healthy](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQmxrMnQ0TUpOVXVaOFgtV0pCeEx0Vi0tLWNFaC1WSEdDNVBiT1ZtdGtkV1lLTlE1bV9IdDluOEJ5TFVqd2dKQ2ViUzZCdGg0MjVyNmNHWGo1X0JkVGx4VWRKbzdtLXQxazRIeF9ZYVhiS3RUYloxSXJRNXB2THN0aGFUMkRUMnlEWVM5RV9PVkxoYXN1cmZoS1VLZDBMSDZhb2pRSE1BYUJLbVF1SUY3XzNZSnV6R1U?oc=5)
-
----
-
-### [Tumore al seno metastatico, il confronto fra due terapie: perché non tutti i mesi hanno lo stesso significato](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQ2JEUUE2dC0xR0xUQVhmSUpfYUJzTDFiQ2VYZ1R2dXF0MnIxSHJGYlhuZ3dwcDNVUDNic2wzRkZzanAyMkFFc0xNNk5fd0ItdVE1cHpVSVhfRUNqWURnbHJMeGRNZ2xUNll1SXR0V1dNX0NuRlJnWTlwclRZSlhxZi1iaG1jQ2U2M0JIY18tYTJ6TXhPZ29TTXJja1ZuVFY1akFXeW9pUE82MzJrZ3RrNm4xaEIzSUpCbHE5NF9BMWNnRVJqRlBJUHh5UW9ZLUg3RG5aOXhQTjhaWnNWY2c2MlU1U1lHc05vLV8yQjFVZkQ2a2RqNm1GaHVQQQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQ2JEUUE2dC0xR0xUQVhmSUpfYUJzTDFiQ2VYZ1R2dXF0MnIxSHJGYlhuZ3dwcDNVUDNic2wzRkZzanAyMkFFc0xNNk5fd0ItdVE1cHpVSVhfRUNqWURnbHJMeGRNZ2xUNll1SXR0V1dNX0NuRlJnWTlwclRZSlhxZi1iaG1jQ2U2M0JIY18tYTJ6TXhPZ29TTXJja1ZuVFY1akFXeW9pUE82MzJrZ3RrNm4xaEIzSUpCbHE5NF9BMWNnRVJqRlBJUHh5UW9ZLUg3RG5aOXhQTjhaWnNWY2c2MlU1U1lHc05vLV8yQjFVZkQ2a2RqNm1GaHVQQQ?oc=5)
-
----
-
-### [Natale di solidarietà all’Oncologia del Veneziale - PrimoPiano Molise](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRWVudDdCWElEZlZpa1JsSXc4TzdWUHpJSGhEMmZyTWk5LXREeVcya25XSktqTjFqV2h3dWkxdzNqaTEtWWNFQ3hITm8tVktZeDhLSUJ0OXozQTdYNFYyYmpPNGZCUDBTYm1qUGwxUFhVMHZacUtFZ3FqTEJBRWhScmRqU3BQcHJKUzhmZUlHNm0yYTBYZVF6U1NoQXBQQlk?oc=5)
-
-2026-12-24 <span class="news-indication-tag">oncologia</span>
-
-<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [PrimoPiano Molise](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRWVudDdCWElEZlZpa1JsSXc4TzdWUHpJSGhEMmZyTWk5LXREeVcya25XSktqTjFqV2h3dWkxdzNqaTEtWWNFQ3hITm8tVktZeDhLSUJ0OXozQTdYNFYyYmpPNGZCUDBTYm1qUGwxUFhVMHZacUtFZ3FqTEJBRWhScmRqU3BQcHJKUzhmZUlHNm0yYTBYZVF6U1NoQXBQQlk?oc=5)
-
----
-
-### [Tumore del polmone, perché la prognosi del microcitoma va riletta dopo i primi anni](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR0ZHdGJRdE9QNmh3Wk1Pal82MkhKY0NTNXFUQzVkVFBRN194ODN0X0trT2RFeEViNkcwNXVVem52T0gxaTlTTmRMb3ZXRHFnd2cwY0N4Um9TdktLWFo0YjBnQno5MkJTbW5iVUxfQjV4NHZNakRwMUpUc3NLWXVHTVFGZDZmR3R1Y09GcnV4NVUxak03SXV2czAybXFmZ3JWVEtBLWF5czNkc2xUU0NmZHY3RkpVeUM2c1FOUmpkQ2syMzd5RXBNU2pDNVd2TXhnNmowajFWZ29zZw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR0ZHdGJRdE9QNmh3Wk1Pal82MkhKY0NTNXFUQzVkVFBRN194ODN0X0trT2RFeEViNkcwNXVVem52T0gxaTlTTmRMb3ZXRHFnd2cwY0N4Um9TdktLWFo0YjBnQno5MkJTbW5iVUxfQjV4NHZNakRwMUpUc3NLWXVHTVFGZDZmR3R1Y09GcnV4NVUxak03SXV2czAybXFmZ3JWVEtBLWF5czNkc2xUU0NmZHY3RkpVeUM2c1FOUmpkQ2syMzd5RXBNU2pDNVd2TXhnNmowajFWZ29zZw?oc=5)
-
----
-
-### [Tumore del polmone, perché la prognosi del microcitoma va riletta dopo i primi anni](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN1VIQVZlM3paTzJYRUJxNS1lLVFEa2Y5bnRYMVA3cFNCcklSYlI4eFAzWHppNVlYeG9sWkJNeGFia2lrR1NhNjRpdXJ6Rko3U1B5b1pPbTNCR2xDRnZGREthRlBqSGtlTGR2Ti03SG84WElQNFlKcURsN2NsOHBUSTZZbllRaHh4b0FKY1JDMi1pU21PY3hRVzFJc21aUjFGT2NPbm54NjROYjgyc1BneTVYZEJGUEt1NHVUTE5JUS1zS2JaMk81elhMYVhTNi1nd09tTkwwLXZEeU1nM2k2c19FNTJBdw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN1VIQVZlM3paTzJYRUJxNS1lLVFEa2Y5bnRYMVA3cFNCcklSYlI4eFAzWHppNVlYeG9sWkJNeGFia2lrR1NhNjRpdXJ6Rko3U1B5b1pPbTNCR2xDRnZGREthRlBqSGtlTGR2Ti03SG84WElQNFlKcURsN2NsOHBUSTZZbllRaHh4b0FKY1JDMi1pU21PY3hRVzFJc21aUjFGT2NPbm54NjROYjgyc1BneTVYZEJGUEt1NHVUTE5JUS1zS2JaMk81elhMYVhTNi1nd09tTkwwLXZEeU1nM2k2c19FNTJBdw?oc=5)
-
----
-
-### [Oroscopo di Natale 2026 di Ginny: Cancro e Scorpione scrivono i biglietti più dolci](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlVsc2dhVlFKX0dVM1RTYUpUcG9oMi1sU1NBdHRLUzVUaGl0M0VDd2t6U01mQXZ0WHZiREN6UnlrTkN1Rmtsbk9yZndpeWhQb3NxYjZCTjg3Q1hlUVdPSjZZNlBSZUxqMXgzYjczNm5QbUgydkhlamN5V0ZuWlNHa1B3NGtnRlVicmVxMXc2NmN5VEJ6amdYMUVYY3A3a2h3TDE4U1NLRDI1eWxqcUlGdl9TR3cyVjg?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «liposarcoma» (L2)</span>
-
-Fonte: [Fanpage](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlVsc2dhVlFKX0dVM1RTYUpUcG9oMi1sU1NBdHRLUzVUaGl0M0VDd2t6U01mQXZ0WHZiREN6UnlrTkN1Rmtsbk9yZndpeWhQb3NxYjZCTjg3Q1hlUVdPSjZZNlBSZUxqMXgzYjczNm5QbUgydkhlamN5V0ZuWlNHa1B3NGtnRlVicmVxMXc2NmN5VEJ6amdYMUVYY3A3a2h3TDE4U1NLRDI1eWxqcUlGdl9TR3cyVjg?oc=5)
 
 ---
 

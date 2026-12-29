@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Sacubitril. 5 indicazioni previste."
 permalink: /news/sacubitril/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su Sacubitril
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Sacubitril?">
-<strong>Sacubitril</strong> conta attualmente <strong>1 notizie</strong> e 5 indicazioni previste.
+<strong>Sacubitril</strong> conta attualmente <strong>2 notizie</strong> e 5 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Questa pagina combina le indicazioni previste dall’IA per Sacubitril con le ul
 <li><strong>Indicazioni previste (5)</strong>:<ul>
 <li>brain small vessel disease 1 with or without ocular anomalies</li>
 <li>autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome</li>
-<li>diabetic nephropathy</li>
+<li class="indication-matched">diabetic nephropathy<span class="indication-tag">📰 nefropatia diabetica</span></li>
 <li>artrite reumatoide (rheumatoid arthritis)</li>
 <li>Emoglobinopatia (hemoglobinopathy)</li>
 </ul></li>
@@ -37,7 +37,17 @@ Questa pagina combina le indicazioni previste dall’IA per Sacubitril con le ul
 <p><a href="{{ '/drugs/sacubitril/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (2)
+
+### [Diabete di tipo 2 e nefropatia diabetica: il legame con le ore di sonno](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWmlCb0hzakc5WTU3N2pHLXdTUldfWUdzT20wNTBPNG1leGxvUTVueG5za19HRVBTd241MUJDd081V3lPUWpuUmZBdE9Pdmp3OEFTTjBoZTktOWJnWUNJS2twODVnSjhLQjROLVZhbDVqU1o4eTBnQ0dOWEs2VFloQm1FQkdyZEpPZDJ6VnNtVnJRZFZ5N3I5VjhkSDEwQWNYdGdXVXAxblgzVloxVkQ2TXlPM0xmYU9PendiNzc0MW1HT2hNYWF0ZkhvWUdZZUNXZUF5OTJtZERYMlo3X2hN?oc=5)
+
+2026-12-28 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">nefropatia diabetica</span>
+
+<span class="news-basis">Collegamento: “nefropatia diabetica” → indicazione prevista «diabetic nephropathy» (L5)</span>
+
+Fonte: [My-personaltrainer](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWmlCb0hzakc5WTU3N2pHLXdTUldfWUdzT20wNTBPNG1leGxvUTVueG5za19HRVBTd241MUJDd081V3lPUWpuUmZBdE9Pdmp3OEFTTjBoZTktOWJnWUNJS2twODVnSjhLQjROLVZhbDVqU1o4eTBnQ0dOWEs2VFloQm1FQkdyZEpPZDJ6VnNtVnJRZFZ5N3I5VjhkSDEwQWNYdGdXVXAxblgzVloxVkQ2TXlPM0xmYU9PendiNzc0MW1HT2hNYWF0ZkhvWUdZZUNXZUF5OTJtZERYMlo3X2hN?oc=5)
+
+---
 
 ### [Emoglobinopatie e sanità pubblica: la forza del team multidisciplinare - .:Anaao](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CMGxCTkc2ZkhaX3J4ZkowTzlSSHkzSEdzcHVTdUtWWWZZVmtrYXBaSGpid3ZMTU90ckJJbFQ4UDZoNDk3akU2TEtTekJoRHRPdlh0X0RR?oc=5)
 

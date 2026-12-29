@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Glecaprevir. 10 indicazioni previste."
 permalink: /news/glecaprevir/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su Glecaprevir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Glecaprevir?">
-<strong>Glecaprevir</strong> conta attualmente <strong>11 notizie</strong> e 10 indicazioni previste.
+<strong>Glecaprevir</strong> conta attualmente <strong>10 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,17 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Glecaprevir con le u
 <p><a href="{{ '/drugs/glecaprevir/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (11)
-
-### [Tumore del pancreas, epatite B, interfacce cervello-computer: le scoperte del 2026 secondo Science - Fondazione Umberto Veronesi](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNU3lJWXp0OVRGbTYwRFJCRmVEcUo2ckZXbFdpcW15Zk90c1JzTGdLRWtKY1NKMTloMFRwTFR0MkVCbUdxVVY2Q1gwNDdZYjlqbnRhSU9lVmVYRENBZTNuaG5mbUpaWTlIZDJsUkZPVFF4bmpSc1drenZuREo1QnRwZHluTVVGX1FYUHFhUG1BclVhSjhiQzk5bmtKWENVODRzU2hTWDlPYmg3M3RKZFFnMV9BMlRMQkNSTmZ0N2dmQ04tUUVFeG9qckRobE9TVTUxXzN6MDZPU2k2dXhMdGh1Q21R?oc=5)
-
-2026-12-28 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">epatite B</span>
-
-<span class="news-basis">Collegamento: “epatite B” → indicazione prevista «infezione da virus dell'epatite B (hepatitis B virus infection)» (L5)</span>
-
-Fonte: [Fondazione Umberto Veronesi](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNU3lJWXp0OVRGbTYwRFJCRmVEcUo2ckZXbFdpcW15Zk90c1JzTGdLRWtKY1NKMTloMFRwTFR0MkVCbUdxVVY2Q1gwNDdZYjlqbnRhSU9lVmVYRENBZTNuaG5mbUpaWTlIZDJsUkZPVFF4bmpSc1drenZuREo1QnRwZHluTVVGX1FYUHFhUG1BclVhSjhiQzk5bmtKWENVODRzU2hTWDlPYmg3M3RKZFFnMV9BMlRMQkNSTmZ0N2dmQ04tUUVFeG9qckRobE9TVTUxXzN6MDZPU2k2dXhMdGh1Q21R?oc=5)
-
----
+## Notizie correlate (10)
 
 ### [Un antivirale già usato contro l’epatite B fa regredire l’ipertensione polmonare nei ratti - The Wom Healthy](https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2lPVHlncDc1UklzYWd6X280WGlNYzJsZnU2QTR0VjRTSkZMYi15VGRMZG8yLWZxQ3pEczYtVXNzOU1vV2plVXZFWkhQUUIyWWE1N2xSX3JtZVIxWGh4UjR6LXdDZ1pEcy1GUDdPTm54NmxRalMtZVR4ejRWdkNWeVJxT2FGWVdJcnUyUkRuUHg0MEdpS0w4VjF3XzFfYlVBTER1a2Y4bE8yX2pzS3I3eWptV09UbllJZ3ByRFY1T3ZHTjVk?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Piperacillin. 8 indicazioni previste."
 permalink: /news/piperacillin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su Piperacillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Piperacillin?">
-<strong>Piperacillin</strong> conta attualmente <strong>2 notizie</strong> e 8 indicazioni previste.
+<strong>Piperacillin</strong> conta attualmente <strong>3 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -33,14 +33,24 @@ Questa pagina combina le indicazioni previste dall’IA per Piperacillin con le 
 <li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 colangite sclerosante</span></li>
 <li>autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome</li>
 <li>brain small vessel disease 1 with or without ocular anomalies</li>
-<li>diabetic nephropathy</li>
+<li class="indication-matched">diabetic nephropathy<span class="indication-tag">📰 nefropatia diabetica</span></li>
 <li>WHIM syndrome</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/piperacillin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (2)
+## Notizie correlate (3)
+
+### [Diabete di tipo 2 e nefropatia diabetica: il legame con le ore di sonno](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWmlCb0hzakc5WTU3N2pHLXdTUldfWUdzT20wNTBPNG1leGxvUTVueG5za19HRVBTd241MUJDd081V3lPUWpuUmZBdE9Pdmp3OEFTTjBoZTktOWJnWUNJS2twODVnSjhLQjROLVZhbDVqU1o4eTBnQ0dOWEs2VFloQm1FQkdyZEpPZDJ6VnNtVnJRZFZ5N3I5VjhkSDEwQWNYdGdXVXAxblgzVloxVkQ2TXlPM0xmYU9PendiNzc0MW1HT2hNYWF0ZkhvWUdZZUNXZUF5OTJtZERYMlo3X2hN?oc=5)
+
+2026-12-28 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">nefropatia diabetica</span>
+
+<span class="news-basis">Collegamento: “nefropatia diabetica” → indicazione prevista «diabetic nephropathy» (L5)</span>
+
+Fonte: [My-personaltrainer](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWmlCb0hzakc5WTU3N2pHLXdTUldfWUdzT20wNTBPNG1leGxvUTVueG5za19HRVBTd241MUJDd081V3lPUWpuUmZBdE9Pdmp3OEFTTjBoZTktOWJnWUNJS2twODVnSjhLQjROLVZhbDVqU1o4eTBnQ0dOWEs2VFloQm1FQkdyZEpPZDJ6VnNtVnJRZFZ5N3I5VjhkSDEwQWNYdGdXVXAxblgzVloxVkQ2TXlPM0xmYU9PendiNzc0MW1HT2hNYWF0ZkhvWUdZZUNXZUF5OTJtZERYMlo3X2hN?oc=5)
+
+---
 
 ### [Colangite sclerosante primitiva e acido norcolico (Yorlivi): come funziona il nuovo farmaco che favorisce il lavaggio delle vie biliari](https://news.google.com/rss/articles/CBMihwJBVV95cUxNcVExbkd1cTQ2YVZfNlV2UDhMbjJONUR1WWl1ZGs5OC1VY0lSbEh1dlhCUHdKbm5CZ0dZOHphUHZwenRFeUo5cXE2NFJHVS1uTWV1R1YwWHZzOFQ4em5LdXhHb04tM3BiMmZVamg0ZXNjNXNCa2FzWXMzV25PUm4tRGpVQ0U1X1NuUkRSR1dLNjE2R3pCRXNvY05ONm1RTVdTempTMWNTMDFpZDZOUmJGcGZxeHV5MF9vVW1wMk42b0d4SVRrZFFhQ1RJRVZoSTFDd1lRRDRUMTRaN3NYM1YwenJPbXdueS1hdWg2NDd6ZV9wVUtQNVlWNnZUNXFiSkVnTkJ3endIdw?oc=5)
 

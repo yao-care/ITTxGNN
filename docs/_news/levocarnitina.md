@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Levocarnitina. 10 indicazioni previste."
 permalink: /news/levocarnitina/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su Levocarnitina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Levocarnitina?">
-<strong>Levocarnitina</strong> conta attualmente <strong>23 notizie</strong> e 10 indicazioni previste.
+<strong>Levocarnitina</strong> conta attualmente <strong>24 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Questa pagina combina le indicazioni previste dall’IA per Levocarnitina con le
 <li><strong>Indicazioni previste (10)</strong>:<ul>
 <li>Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome</li>
 <li>brain small vessel disease 1 with or without ocular anomalies</li>
-<li>diabetic nephropathy</li>
+<li class="indication-matched">diabetic nephropathy<span class="indication-tag">📰 nefropatia diabetica</span></li>
 <li>rheumatoid arthritis</li>
 <li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 colangite sclerosante</span></li>
 <li class="indication-matched">gout<span class="indication-tag">📰 Gotta</span></li>
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Levocarnitina con le
 <p><a href="{{ '/drugs/levocarnitina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (23)
+## Notizie correlate (24)
+
+### [Diabete di tipo 2 e nefropatia diabetica: il legame con le ore di sonno](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWmlCb0hzakc5WTU3N2pHLXdTUldfWUdzT20wNTBPNG1leGxvUTVueG5za19HRVBTd241MUJDd081V3lPUWpuUmZBdE9Pdmp3OEFTTjBoZTktOWJnWUNJS2twODVnSjhLQjROLVZhbDVqU1o4eTBnQ0dOWEs2VFloQm1FQkdyZEpPZDJ6VnNtVnJRZFZ5N3I5VjhkSDEwQWNYdGdXVXAxblgzVloxVkQ2TXlPM0xmYU9PendiNzc0MW1HT2hNYWF0ZkhvWUdZZUNXZUF5OTJtZERYMlo3X2hN?oc=5)
+
+2026-12-28 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">nefropatia diabetica</span>
+
+<span class="news-basis">Collegamento: “nefropatia diabetica” → indicazione prevista «diabetic nephropathy» (L5)</span>
+
+Fonte: [My-personaltrainer](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWmlCb0hzakc5WTU3N2pHLXdTUldfWUdzT20wNTBPNG1leGxvUTVueG5za19HRVBTd241MUJDd081V3lPUWpuUmZBdE9Pdmp3OEFTTjBoZTktOWJnWUNJS2twODVnSjhLQjROLVZhbDVqU1o4eTBnQ0dOWEs2VFloQm1FQkdyZEpPZDJ6VnNtVnJRZFZ5N3I5VjhkSDEwQWNYdGdXVXAxblgzVloxVkQ2TXlPM0xmYU9PendiNzc0MW1HT2hNYWF0ZkhvWUdZZUNXZUF5OTJtZERYMlo3X2hN?oc=5)
+
+---
 
 ### [Pensando che la sua gotta si fosse riacutizzata, l'uomo rimase sconvolto nello scoprire di avere la leucemia.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNSHJ5bjVMbHo4ZWpMa2VtTEVqMU5NT3l2dGJhVmlTWjgxMkZVcVBkbUFyQ3RkVHJNcGd0N3ZtRnpPVTQwWjJqQXJ0NENDR2V4UGFuUXBtelNxUC0zejFYWXpKTWI3WmVUeHk0N09KMDhfQlBHcXY1aFdiYkpyZWt6RGpKMURENHVPQS10UXM3YVc2TFk1dTZmR2xmcEYtOFU?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su mieloma multiplo (plasma cell myeloma)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su mieloma multiplo (plasma cell myeloma). 2 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su mieloma multiplo (plasma cell myeloma). 5 notizie, 1 farmaci correlati."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su mieloma multiplo (plasma cell myeloma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano mieloma multiplo (plasma cell myeloma)?">
-<strong>mieloma multiplo (plasma cell myeloma)</strong> conta attualmente <strong>2 notizie</strong> e 1 farmaci correlati.
+<strong>mieloma multiplo (plasma cell myeloma)</strong> conta attualmente <strong>5 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,37 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «mieloma mul
 </ul>
 </div>
 
-## Notizie correlate (2)
+## Notizie correlate (5)
+
+### [EMN2027: I più recenti progressi nella ricerca e le sfide terapeutiche emergenti per il Mieloma Multiplo protagonisti in Germania dall'8 al 10 aprile 2027. Aperta fino al 10 gennaio la Call for Abstract](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQN1piTnFRR2pJZkQ2SlJJVDNSRHQtYTlFTzdNRE9Qek1LV3JjRlpWazhBckVNMUx3amM1QTR4NU9wS1hId0pTU0VZTjUxSnZlalZnaVBZZmRJSGZMVUZ0TmNGOVIxSnN0Q1E3bGo4a25KZVRpdlEzU3JqcUtrWjVBOXJ5QW9jaXljeENyakd2UldxQXVaSnZlbk0tdzJZX1VVVEtTMi1WdDI4M3VwcnRoQTRpWHpZenpKbUhTWWRYY3ZvSG1DMUJrS1hMVzVhOU14UUl2MWNiWTB2eFV1VFFIbGFybFhLN2wtYXAxSW52ZFQtaVF4ZVUzVTl1eDVJSjBjUmxrV1k4dlFNS1luYjUxREJrcDAyODhvZWdrZVNudmYxOENlSkRQT3NfSkpEc01VSHptZXRjS0J5ZElSVWJ1LVdBLXNnaE5hRE9ZcGVCUjc?oc=5)
+
+2026-12-28
+
+Fonte: [Comunicati-Stampa.net](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQN1piTnFRR2pJZkQ2SlJJVDNSRHQtYTlFTzdNRE9Qek1LV3JjRlpWazhBckVNMUx3amM1QTR4NU9wS1hId0pTU0VZTjUxSnZlalZnaVBZZmRJSGZMVUZ0TmNGOVIxSnN0Q1E3bGo4a25KZVRpdlEzU3JqcUtrWjVBOXJ5QW9jaXljeENyakd2UldxQXVaSnZlbk0tdzJZX1VVVEtTMi1WdDI4M3VwcnRoQTRpWHpZenpKbUhTWWRYY3ZvSG1DMUJrS1hMVzVhOU14UUl2MWNiWTB2eFV1VFFIbGFybFhLN2wtYXAxSW52ZFQtaVF4ZVUzVTl1eDVJSjBjUmxrV1k4dlFNS1luYjUxREJrcDAyODhvZWdrZVNudmYxOENlSkRQT3NfSkpEc01VSHptZXRjS0J5ZElSVWJ1LVdBLXNnaE5hRE9ZcGVCUjc?oc=5)
+
+---
 
 ### [Mieloma multiplo, CAR-T anito-cel: i dati iMMagine-1 - Dossier Salute](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeE93YlN6VmZLdXppbkZOSVJvSTJ6a3FIY1UxRDhSYzE4d05mZmhPYXhBUHd5WEk5WUhBTFB4dDNTNkZpOXBJcU1UVFBSX2F1MmpMSGpHcEh1ZzFIR0lUYVQ4TW1DWHVUcENUVDBsN1hwWmIzRDdwbFZCQ0NOOVlQN2owWkZ0bmEw?oc=5)
 
 2026-12-27
 
 Fonte: [Dossier Salute](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeE93YlN6VmZLdXppbkZOSVJvSTJ6a3FIY1UxRDhSYzE4d05mZmhPYXhBUHd5WEk5WUhBTFB4dDNTNkZpOXBJcU1UVFBSX2F1MmpMSGpHcEh1ZzFIR0lUYVQ4TW1DWHVUcENUVDBsN1hwWmIzRDdwbFZCQ0NOOVlQN2owWkZ0bmEw?oc=5)
+
+---
+
+### [Mieloma multiplo, una nuova CAR-T negli Stati Uniti: risponde il 95%, ma la prova decisiva deve ancora arrivare](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWHQ2eGdZR2NVZjdnQ3d1eU9BRWdjZkNBVUJ0OEdXYURhS1Vmb0xubXRIZG5KUG1leFhaS1pwUXc5TW9fZWxXNUN3d25WQmlJNjBCOEQ2c0NpMUJUZzRxNnFQMXEzTlpjUUUwY3laa3NwMEM5S2hHVWxxMTA5cU5uS1NtT05ZdG5Xakx3MGR1UTdxVDdrMDRnS3BOeWhWNmNnaDQ0dHFYMEw4eEltZW93a2F3R3oyeVhMT29PenpyUmRkeEx2WUowMTVyZ1RHaXhHZXZqOGg5RC1saFJkNmJ4bWlSMk5vTWpiZFBxUlVrbDJ6MnltdUp1Uk95Zw?oc=5)
+
+2026-12-23
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWHQ2eGdZR2NVZjdnQ3d1eU9BRWdjZkNBVUJ0OEdXYURhS1Vmb0xubXRIZG5KUG1leFhaS1pwUXc5TW9fZWxXNUN3d25WQmlJNjBCOEQ2c0NpMUJUZzRxNnFQMXEzTlpjUUUwY3laa3NwMEM5S2hHVWxxMTA5cU5uS1NtT05ZdG5Xakx3MGR1UTdxVDdrMDRnS3BOeWhWNmNnaDQ0dHFYMEw4eEltZW93a2F3R3oyeVhMT29PenpyUmRkeEx2WUowMTVyZ1RHaXhHZXZqOGg5RC1saFJkNmJ4bWlSMk5vTWpiZFBxUlVrbDJ6MnltdUp1Uk95Zw?oc=5)
+
+---
+
+### [Mieloma multiplo, gli anticorpi bispecifici mostrano benefici già dalla prima recidiva. I dati ASH](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeWd6bnYyd21VWkVQSGU4TnZZNjN5eDJ4ZGFwQlhyM1l3LVNEYUdQdnhVUExCTGtXMkRadzQ5NTQxb1FIT191bS1WazJvOS1Ic0tOT2lzRVRiQ1BKVzQ0NjlqVkhMOGh3dVlpdzl1VGFBSGczQWlGdU9HSFhITXdKUjRtTjZvUG1wRzhkaFVYWXYxaWg0ZGN5cXJtUWV5T2R5TTJsQl9RLXN4UEY0eGtsQ0FWOVZVWkoyejBKRm9LX0x3cERmaFVFVER5Z2VDVlNLRURR?oc=5)
+
+2026-12-23
+
+Fonte: [Doctor33](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeWd6bnYyd21VWkVQSGU4TnZZNjN5eDJ4ZGFwQlhyM1l3LVNEYUdQdnhVUExCTGtXMkRadzQ5NTQxb1FIT191bS1WazJvOS1Ic0tOT2lzRVRiQ1BKVzQ0NjlqVkhMOGh3dVlpdzl1VGFBSGczQWlGdU9HSFhITXdKUjRtTjZvUG1wRzhkaFVYWXYxaWg0ZGN5cXJtUWV5T2R5TTJsQl9RLXN4UEY0eGtsQ0FWOVZVWkoyejBKRm9LX0x3cERmaFVFVER5Z2VDVlNLRURR?oc=5)
 
 ---
 

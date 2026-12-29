@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Insonnia (insomnia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Insonnia (insomnia). 22 notizie, 10 farmaci correlati."
+description: "Notizie sulla salute su Insonnia (insomnia). 21 notizie, 10 farmaci correlati."
 permalink: /news/insomnia/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su Insonnia (insomnia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Insonnia (insomnia)?">
-<strong>Insonnia (insomnia)</strong> conta attualmente <strong>22 notizie</strong> e 10 farmaci correlati.
+<strong>Insonnia (insomnia)</strong> conta attualmente <strong>21 notizie</strong> e 10 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Insonnia» 
 </ul>
 </div>
 
-## Notizie correlate (22)
+## Notizie correlate (21)
 
 ### [Farmaco per l’asma nei bambini: più rischio di insonnia e incubi con montelukast - OK Salute e Benessere](https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0VMbG1UdVA5eUhBYVJQc2hTWENYSnQ3MFRPclBtR2JNZ3RuOTZ2b0l0YnBtYms2VmdxX2xWQmFPZDVOZ3JmbkhVamtMWDJfQmEzQVBVWU16aGE2dkJFYzNMbGxHdDRKeWN3MVFzZnBwZU5RMmJTRVBwLUljQUxLeU0zZHZ3QzNYQXUtSTd5VDhCQVNlMVBYc2lGbjRydDdEbTNJSDhzaUZudzlfM3FxTmNn?oc=5)
 
@@ -206,14 +206,6 @@ Fonte: [ANSA](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTHpLN0JBMnBWM
 2026-11-30
 
 Fonte: [IndexBox](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONzBoNjduZ1I0UldjQTdUUzVGTWp4MW9QZVZFdklmRGx2aFM5T21jcThPM3VUa0RaaHRPbnAtOXJ3Q2VOTFM3ZnNNTFJpVm5CUW9TYTYyQU9YdWtHZjhNLU94aFprYXphS3djM29lNFBHMU9wdWRwcFhrVzFKNG1YcVZTOUdycFRZZjAxbFZVcmZEdFhvd0Z4QXhjNmhwcmdacXdjQ1NreUV2WkNIVnlnTE0tNS1QUHlyTkpxY0o0R3ZLLThEMGRHVkVSUTB1YmpzS0VELWlIYmp6MEVKSHliQWNLQVVhUDQ?oc=5)
-
----
-
-### [I pazienti considerano il magnesio una "cura miracolosa" per l'insonnia; un medico lancia un avvertimento urgente.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjRIS3BRdWZzSE9BT3BoazJ0N1FWWWc2NGV0dUVXU1dEX2Iyd3pPb05wTW9pNXU1Nk02U0VlTDUxTjZod29hZmpJNDNQQm83YlpfV3gzVzBFZGdTOWVNRWp1a2pPS293c2h5QXBKanNlbzBLV01ldXBBaFBMTl9BSWFyQUtJSW1FX3ZsU0pvUTJ6NTBFTG5B?oc=5)
-
-2026-11-28
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjRIS3BRdWZzSE9BT3BoazJ0N1FWWWc2NGV0dUVXU1dEX2Iyd3pPb05wTW9pNXU1Nk02U0VlTDUxTjZod29hZmpJNDNQQm83YlpfV3gzVzBFZGdTOWVNRWp1a2pPS293c2h5QXBKanNlbzBLV01ldXBBaFBMTl9BSWFyQUtJSW1FX3ZsU0pvUTJ6NTBFTG5B?oc=5)
 
 ---
 
