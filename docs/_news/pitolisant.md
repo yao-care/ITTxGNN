@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Pitolisant. 3 indicazioni previste."
 permalink: /news/pitolisant/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su Pitolisant
@@ -36,6 +36,16 @@ Questa pagina combina le indicazioni previste dall’IA per Pitolisant con le ul
 </div>
 
 ## Notizie correlate (50)
+
+### [Insonnia e salute mentale: rischio di depressione 3,5 volte più alto in 53.362 giovani, con cautela](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ubHFjYjJrRmRFbG1SQlQ1RG9UTmViOUFBWnhqcFBraEFZSmpRRUVUY2V2eVNHOFNqaUxRT0JjcGxTcVViU1Z0bm9ITzFmdHpvcHdhVFRRMXY2bllDZFI4YWd4NzFhNGhGVTRSakVlVmljTV8xZ1E?oc=5)
+
+2026-12-28 <span class="news-indication-tag">depressione</span> <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [salute33](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ubHFjYjJrRmRFbG1SQlQ1RG9UTmViOUFBWnhqcFBraEFZSmpRRUVUY2V2eVNHOFNqaUxRT0JjcGxTcVViU1Z0bm9ITzFmdHpvcHdhVFRRMXY2bllDZFI4YWd4NzFhNGhGVTRSakVlVmljTV8xZ1E?oc=5)
+
+---
 
 ### [Laura Chiatti e la diagnosi di ADHD a 42 anni: «Scoprirsi neurodivergente è stato un sollievo](https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUhpbE9xRndpMmJQaTZqVURJMVY3ZVE3dUdwWHdHY0FHZGlET2d0U0d0ak85eDE1OUFwTWhHZUNKSGtPbFdaY1ZXQnBkTVVsS3VwWTBqakZxSWZFRF9XYkFCYWJsSDUzaGd1Y0c4LTVkTkZFcGsySllHaFNVQ0R3bWpJS2pxYVk?oc=5)
 
@@ -524,16 +534,6 @@ Fonte: [ForlìToday](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMThPLW
 <span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSGtXQWNYZWNsVDJWUW5WYnBJdnVick1ScFpwSjgtY1U5UURIRmZ3NmJrZjlsRlU3WDdKRFM1Z0FaSUFqamdPX3E3WUJIajE3N3BCakI5MjB6RzZybUZXekRGTHNyMm5TN1QxQXFSRzhYWTFBaUpGUFBxN081TjlrWmd2TnUzOGVkR1Uwaks2dktidXdPeEFRVGtMYWtKSUdWdU9OdkY2Rmt6TDhQZTNFUm1ZS1NIWEJFS0NzUVpzVnFDWDJtVGxhV0NFcUdCWWJ6UUJ6RA?oc=5)
-
----
-
-### [Gli studenti contribuiscono a rendere più accessibili ai giovani le informazioni sull'ADHD.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSTZPTVNsUmFMRklNTThOdVJLRThqQkZzVHJUaGxYWkJJREM2REU1MF9uM2hDYlpia1VGSTI1ckFja0FDT2dac1RkQVVKUk9keGthWE00dlA2ako2SDhwLWhaUGhmaWNXX3NMU0FUOFpOLVBrdW1KUnhldW9Yb2ZhRQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSTZPTVNsUmFMRklNTThOdVJLRThqQkZzVHJUaGxYWkJJREM2REU1MF9uM2hDYlpia1VGSTI1ckFja0FDT2dac1RkQVVKUk9keGthWE00dlA2ako2SDhwLWhaUGhmaWNXX3NMU0FUOFpOLVBrdW1KUnhldW9Yb2ZhRQ?oc=5)
 
 ---
 

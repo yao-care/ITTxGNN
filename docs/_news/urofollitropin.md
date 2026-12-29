@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Urofollitropin. 9 indicazioni previste."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su Urofollitropin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Urofollitropin?">
-<strong>Urofollitropin</strong> conta attualmente <strong>38 notizie</strong> e 9 indicazioni previste.
+<strong>Urofollitropin</strong> conta attualmente <strong>35 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Urofollitropin con l
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (38)
+## Notizie correlate (35)
 
 ### [Emicrania, meno dolore con l’auricoloterapia: il nodo placebo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGpKM2ZiWHU0em1DMy1wWUdBb2JXWWJ0Z2wwRTZ1bTlKczVoanRSdEkwRjZwRHNLc19FR052U3p1bW1SdURhRnpPYWd4WDZoa3d5UWtBODc2X2pocTVrLThudC1aN2FlRnd2WGxEdjZrRVBrcDBPX0l2Q21ZSkJNQzNmaXFqODFo?oc=5)
 
@@ -390,36 +390,6 @@ Fonte: [FinanceFeeds](https://news.google.com/rss/articles/CBMikgFBVV95cUxPamdBa
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
-
----
-
-### [L’exploit di Pots Money IBS prosciuga 5,71 milioni di dollari in USDT sulla BNB Chain](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMzZmNC0tUUE4Q25QY0t1YmpEbS1Qekl6RU9OTzhqLXotMVJmTHBuSVBvclg1ODJ6S1BtRVNDeklkd053akN6dWhweEFqeTBTYklQRGJTXzlZa2hjUjlMR1JUVG90azl2NXVNbXYxWERDWVphX2pGdUNwVzJrd2lRM19Ja1pPZE81d3c?oc=5)
-
-2026-11-29 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Collegamento: “POTS” → indicazione prevista «postural orthostatic tachycardia syndrome» (L5)</span>
-
-Fonte: [TradingView](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMzZmNC0tUUE4Q25QY0t1YmpEbS1Qekl6RU9OTzhqLXotMVJmTHBuSVBvclg1ODJ6S1BtRVNDeklkd053akN6dWhweEFqeTBTYklQRGJTXzlZa2hjUjlMR1JUVG90azl2NXVNbXYxWERDWVphX2pGdUNwVzJrd2lRM19Ja1pPZE81d3c?oc=5)
-
----
-
-### [L’exploit di Pots Money IBS prosciuga 5,71 milioni di dollari in USDT sulla BNB Chain](https://news.google.com/rss/articles/CBMib0FVX3lxTE9LTmFCSEtkOXkzamJlRmw2YkNvYW9oY3diQzQ2dmM3VnJiNXhPSGZTM3NLbUV0SGVWTi1ld2E2QVc2MWdWakhfR0N6QUh2UDBSNGRZaXcwTU5xd081NGFiSjFGUG44bEhiYjItRVVXOA?oc=5)
-
-2026-11-29 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Collegamento: “POTS” → indicazione prevista «postural orthostatic tachycardia syndrome» (L5)</span>
-
-Fonte: [TradingView](https://news.google.com/rss/articles/CBMib0FVX3lxTE9LTmFCSEtkOXkzamJlRmw2YkNvYW9oY3diQzQ2dmM3VnJiNXhPSGZTM3NLbUV0SGVWTi1ld2E2QVc2MWdWakhfR0N6QUh2UDBSNGRZaXcwTU5xd081NGFiSjFGUG44bEhiYjItRVVXOA?oc=5)
-
----
-
-### [Pots Money IBS exploit drains $5.71M in USDT on BNB Chain](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzRpV0FHT2JPY3VPSFl0LWgxZ1dnbG5NUVNwLTJqYlNxMGJVNW03Rk5pZ0lfWXhCXy1zc0tDcUNmNTBMNklOUDlPcU1lVlFmVHNua0ZDSEd4SUpwNTgzWEFNZDB2X3JRdWN5VVBrcm9Zb0k1bERSM1N2YVJOUndZMnFTc3FPdTFfOU5RUTFRLXhnNEVKRW5SNllPTF9EaUlpU2FMVGVKcVJ0VUMwTkdEYUdnSF9ReW5ZU0w0?oc=5)
-
-2026-11-29 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Collegamento: “POTS” → indicazione prevista «postural orthostatic tachycardia syndrome» (L5)</span>
-
-Fonte: [TradingView](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzRpV0FHT2JPY3VPSFl0LWgxZ1dnbG5NUVNwLTJqYlNxMGJVNW03Rk5pZ0lfWXhCXy1zc0tDcUNmNTBMNklOUDlPcU1lVlFmVHNua0ZDSEd4SUpwNTgzWEFNZDB2X3JRdWN5VVBrcm9Zb0k1bERSM1N2YVJOUndZMnFTc3FPdTFfOU5RUTFRLXhnNEVKRW5SNllPTF9EaUlpU2FMVGVKcVJ0VUMwTkdEYUdnSF9ReW5ZU0w0?oc=5)
 
 ---
 

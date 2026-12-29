@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Midazolam?">
-<strong>Midazolam</strong> conta attualmente <strong>21 notizie</strong> e 1 indicazioni previste.
+<strong>Midazolam</strong> conta attualmente <strong>22 notizie</strong> e 1 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Questa pagina combina le indicazioni previste dall’IA per Midazolam con le ult
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (21)
+## Notizie correlate (22)
+
+### [Insonnia e salute mentale: rischio di depressione 3,5 volte più alto in 53.362 giovani, con cautela](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ubHFjYjJrRmRFbG1SQlQ1RG9UTmViOUFBWnhqcFBraEFZSmpRRUVUY2V2eVNHOFNqaUxRT0JjcGxTcVViU1Z0bm9ITzFmdHpvcHdhVFRRMXY2bllDZFI4YWd4NzFhNGhGVTRSakVlVmljTV8xZ1E?oc=5)
+
+2026-12-28 <span class="news-indication-tag">depressione</span> <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L3)</span>
+
+Fonte: [salute33](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ubHFjYjJrRmRFbG1SQlQ1RG9UTmViOUFBWnhqcFBraEFZSmpRRUVUY2V2eVNHOFNqaUxRT0JjcGxTcVViU1Z0bm9ITzFmdHpvcHdhVFRRMXY2bllDZFI4YWd4NzFhNGhGVTRSakVlVmljTV8xZ1E?oc=5)
+
+---
 
 ### [Farmaco per l’asma nei bambini: più rischio di insonnia e incubi con montelukast - OK Salute e Benessere](https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0VMbG1UdVA5eUhBYVJQc2hTWENYSnQ3MFRPclBtR2JNZ3RuOTZ2b0l0YnBtYms2VmdxX2xWQmFPZDVOZ3JmbkhVamtMWDJfQmEzQVBVWU16aGE2dkJFYzNMbGxHdDRKeWN3MVFzZnBwZU5RMmJTRVBwLUljQUxLeU0zZHZ3QzNYQXUtSTd5VDhCQVNlMVBYc2lGbjRydDdEbTNJSDhzaUZudzlfM3FxTmNn?oc=5)
 

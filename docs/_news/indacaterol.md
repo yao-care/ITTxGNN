@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Indacaterol. 10 indicazioni previste."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Indacaterol?">
-<strong>Indacaterol</strong> conta attualmente <strong>36 notizie</strong> e 10 indicazioni previste.
+<strong>Indacaterol</strong> conta attualmente <strong>34 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Indacaterol con le u
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (36)
+## Notizie correlate (34)
 
 ### [Smartphone, 4 ore o più al giorno si associano a forti mal di testa - Tom's Hardware](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTc3MXpJMDR6OVgybk5GSTdOaUtac3NLdEs3eXNJZXZDZGEtRV9fdjBTOU9GZXZGTUJsMk84N1Vqaktfa0ZxNWN5REU0cmE0c1Z3OV8xSVQ1NV9HOWRLWGhidlh2UnY5NHFIQUdERjlvc2JrdlRCdUF0ODRjSHRydm1pYjFSV280a1ZJdzVCMjA3ZlNUQ21KVkE2R2JtR0VW?oc=5)
 
@@ -381,26 +381,6 @@ Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUhY
 <span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
-
----
-
-### [Michelle Valentino, come è morta a 14 anni mangiando la pizza. L'allergologo: «Shock anafilattico, ecco cosa fare in questi casi»](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTGdPM0lIOTBtSTAwMHpPckZzWjMxVEdPY3gxNEs4czVQaGU4ZUo1QXd1Z3NiYzE1R1RUS3h5TDltMGsweUxnWm9YYjlvS3BFRDd4cFZvOEVmdFQwMDFGdlI2aDNuTnNjOXc3X2VGU3ZJdHNJa2ZlRTZTVmducFhxQ2kyR0NYSTl3Mk94SUJ1a3JHSnN5RFlrWFNwSWJZTmE4V2c3M0E0c0VYWG5kSjYxVjNoVmdDdmoxZVhTMGtB0gGgAUFVX3lxTE1tMjlfMkJtZWR5dHNNU0VMMmd3dllNVVdpa2Q5c3BJRHlfUHR6bVJVN2JiUzdvOXF3eW04MGpFeUVmQl9XZFlyQjBOdkNvSUE4T2NNSGF3RVM2UWw2OGZxUTdiUXA1WC02cURrNmFkZ3ZhcGQwVzdpQlNsMGtNdTBzS3NqT2VjcDBYZHM3S3JLS2VZSWpBVEZJUG9CY19lMTg?oc=5)
-
-2026-11-29 <span class="news-indication-tag">shock anafilattico</span>
-
-<span class="news-basis">Collegamento: “shock anafilattico” → indicazione prevista «anaphylaxis» (L5)</span>
-
-Fonte: [Leggo.it](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTGdPM0lIOTBtSTAwMHpPckZzWjMxVEdPY3gxNEs4czVQaGU4ZUo1QXd1Z3NiYzE1R1RUS3h5TDltMGsweUxnWm9YYjlvS3BFRDd4cFZvOEVmdFQwMDFGdlI2aDNuTnNjOXc3X2VGU3ZJdHNJa2ZlRTZTVmducFhxQ2kyR0NYSTl3Mk94SUJ1a3JHSnN5RFlrWFNwSWJZTmE4V2c3M0E0c0VYWG5kSjYxVjNoVmdDdmoxZVhTMGtB0gGgAUFVX3lxTE1tMjlfMkJtZWR5dHNNU0VMMmd3dllNVVdpa2Q5c3BJRHlfUHR6bVJVN2JiUzdvOXF3eW04MGpFeUVmQl9XZFlyQjBOdkNvSUE4T2NNSGF3RVM2UWw2OGZxUTdiUXA1WC02cURrNmFkZ3ZhcGQwVzdpQlNsMGtNdTBzS3NqT2VjcDBYZHM3S3JLS2VZSWpBVEZJUG9CY19lMTg?oc=5)
-
----
-
-### [Come è morta Michelle Valentino, l'allergologo: «Shock anafilattico mortale, ma poteva salvarsi: esiste un salvavita» - Il Mattino](https://news.google.com/rss/articles/CBMiggJBVV95cUxQNXd3UjkxbklqLWxMZnRuelp0bGxkVDlXVGpPbzdvNzhWT2prZzdEaHhSRHFkc2ZJSFVhYm5qLUJDZFhDUUY1bmtOaEdoSGpXLVJEZnEyWS1zUHlWb2MtNUk3Z2Y3UnR0cWg4bm9YcVFDVXg5OGR3UTljZU5NX0pwbDJLel9RYThBV2NUT2MtUVdKSXFHWWpMRGN3LVQySUJfR3FyWTFlaldxNEFIUG1KZTJnNnI3WG1GN29ZY3lqbzdfdzJ5UEJhVUR5Y19GckxXM0Y1LU54c0xZSk5JVnllZ3ZJX0JJTHZvUE4wMmpIQnJfRV9VMmxKMkFFb29KT09MOHfSAYICQVVfeXFMUDV3d1I5MW5Jai1sTGZ0bnpadGxsZFQ5V1RqT283bzc4Vk9qa2c3RGh4UkRxZHNmSUhVYWJuai1CQ2RYQ1FGNW5rTmhHaEhqVy1SRGZxMlktc1B5Vm9jLTVJN2dmN1J0dHFoOG5vWHFRQ1V4OThkd1E5Y2VOTV9KcGwyS3pfUWE4QVdjVE9jLVFXSklxR1lqTERjdy1UMklCX0dxclkxZWpXcTRBSFBtSmUyZzZyN1htRjdvWWN5am83X3cyeVBCYVVEeWNfRnJMVzNGNS1OeHNMWUpOSVZ5ZWd2SV9CSUx2b1BOMDJqSEJyX0VfVTJsSjJBRW9vSk9PTDh3?oc=5)
-
-2026-11-29 <span class="news-indication-tag">shock anafilattico</span>
-
-<span class="news-basis">Collegamento: “shock anafilattico” → indicazione prevista «anaphylaxis» (L5)</span>
-
-Fonte: [Il Mattino](https://news.google.com/rss/articles/CBMiggJBVV95cUxQNXd3UjkxbklqLWxMZnRuelp0bGxkVDlXVGpPbzdvNzhWT2prZzdEaHhSRHFkc2ZJSFVhYm5qLUJDZFhDUUY1bmtOaEdoSGpXLVJEZnEyWS1zUHlWb2MtNUk3Z2Y3UnR0cWg4bm9YcVFDVXg5OGR3UTljZU5NX0pwbDJLel9RYThBV2NUT2MtUVdKSXFHWWpMRGN3LVQySUJfR3FyWTFlaldxNEFIUG1KZTJnNnI3WG1GN29ZY3lqbzdfdzJ5UEJhVUR5Y19GckxXM0Y1LU54c0xZSk5JVnllZ3ZJX0JJTHZvUE4wMmpIQnJfRV9VMmxKMkFFb29KT09MOHfSAYICQVVfeXFMUDV3d1I5MW5Jai1sTGZ0bnpadGxsZFQ5V1RqT283bzc4Vk9qa2c3RGh4UkRxZHNmSUhVYWJuai1CQ2RYQ1FGNW5rTmhHaEhqVy1SRGZxMlktc1B5Vm9jLTVJN2dmN1J0dHFoOG5vWHFRQ1V4OThkd1E5Y2VOTV9KcGwyS3pfUWE4QVdjVE9jLVFXSklxR1lqTERjdy1UMklCX0dxclkxZWpXcTRBSFBtSmUyZzZyN1htRjdvWWN5am83X3cyeVBCYVVEeWNfRnJMVzNGNS1OeHNMWUpOSVZ5ZWd2SV9CSUx2b1BOMDJqSEJyX0VfVTJsSjJBRW9vSk9PTDh3?oc=5)
 
 ---
 

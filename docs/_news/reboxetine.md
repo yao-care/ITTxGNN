@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Reboxetine. 7 indicazioni previste."
 permalink: /news/reboxetine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su Reboxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Reboxetine?">
-<strong>Reboxetine</strong> conta attualmente <strong>13 notizie</strong> e 7 indicazioni previste.
+<strong>Reboxetine</strong> conta attualmente <strong>15 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Questa pagina combina le indicazioni previste dall’IA per Reboxetine con le ul
 <p><a href="{{ '/drugs/reboxetine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (13)
+## Notizie correlate (15)
+
+### [Il rischio genetico di depressione è costantemente collegato a due tipi di malattie: la scoperta](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZXI2Qk1HWkV2SFctX0N6cXZEdFpVR0xzQkdSMVotR3JLVFliUTljekQ5bmF3eFJybGpUbS1KNXhucjNaSUpFMVJoRjAwMU14S05iekFZQ2lOQzYwMHJVR2VkYzFVMDYxYXZRQ0VoUkhNR1NPQ2FfdVZXMU1FYkduQVB0dllQUzdOWWszcVp4R0tyOTJVQmtlN2RERkE1T29qWThreUIwaTdSbnl6cGVfZ01fcHpTUExZNzB1TEw5RUN5VHZ1eHRORlZ3elVVQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">depressione</span>
+
+<span class="news-basis">Collegamento: “depressione” → indicazione originale</span>
+
+Fonte: [Brevenews](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZXI2Qk1HWkV2SFctX0N6cXZEdFpVR0xzQkdSMVotR3JLVFliUTljekQ5bmF3eFJybGpUbS1KNXhucjNaSUpFMVJoRjAwMU14S05iekFZQ2lOQzYwMHJVR2VkYzFVMDYxYXZRQ0VoUkhNR1NPQ2FfdVZXMU1FYkduQVB0dllQUzdOWWszcVp4R0tyOTJVQmtlN2RERkE1T29qWThreUIwaTdSbnl6cGVfZ01fcHpTUExZNzB1TEw5RUN5VHZ1eHRORlZ3elVVQQ?oc=5)
+
+---
+
+### [Insonnia e salute mentale: rischio di depressione 3,5 volte più alto in 53.362 giovani, con cautela](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ubHFjYjJrRmRFbG1SQlQ1RG9UTmViOUFBWnhqcFBraEFZSmpRRUVUY2V2eVNHOFNqaUxRT0JjcGxTcVViU1Z0bm9ITzFmdHpvcHdhVFRRMXY2bllDZFI4YWd4NzFhNGhGVTRSakVlVmljTV8xZ1E?oc=5)
+
+2026-12-28 <span class="news-indication-tag">depressione</span> <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “depressione” → indicazione originale</span>
+
+Fonte: [salute33](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ubHFjYjJrRmRFbG1SQlQ1RG9UTmViOUFBWnhqcFBraEFZSmpRRUVUY2V2eVNHOFNqaUxRT0JjcGxTcVViU1Z0bm9ITzFmdHpvcHdhVFRRMXY2bllDZFI4YWd4NzFhNGhGVTRSakVlVmljTV8xZ1E?oc=5)
+
+---
 
 ### [Acetil-L-carnitina, dal mal di schiena alla depressione e alla memoria: dove si trova e quando può essere utile](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaC1nVTUwSzRtdW5fVVE5aG9mQkQxT3owcFVHY0RsY0FuemVDY1ZMXzhKUVRWQWdiX0IwaGo1akJLX1hTelB3T2JVcTBQSXZhVTc2aW05UlVadkotMFJPcDZMcGpPNGk5TlY4aHZ3dzZweUM3TkxXc3Y5M2l5b09QVGx2b3AwUE1PUmF5ZjFMeE1aQ0MzandINDl0eHFXaXF5VEhNMmZKNlQ1OTNXMXRzUEJ0NmNKWHpGTURITFB1dlcyZW1kQndZejk0dHNfOVRablV1MXpkRjE1ZFdHX2VfODJxNXZ6WHBxWGVjaDhJQzU0Zw?oc=5)
 

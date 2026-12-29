@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Moxonidine. 9 indicazioni previste."
 permalink: /news/moxonidine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su Moxonidine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Moxonidine?">
-<strong>Moxonidine</strong> conta attualmente <strong>7 notizie</strong> e 9 indicazioni previste.
+<strong>Moxonidine</strong> conta attualmente <strong>6 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Moxonidine con le ul
 <p><a href="{{ '/drugs/moxonidine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (7)
+## Notizie correlate (6)
 
 ### [Calvizie, la ricerca di Taiwan apre una possibile nuova strada: due acidi grassi riattivano i follicoli piliferi nei topi](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeV9pSFlHa3BfNGpDdV91WlpWNVBwSl96RWNDV29kVTlFMmRzZUpweE51aXVVYkRBSlRPelFVV01qOHdyQjY2R3R0cGdfTlJZVWdYTXRiTXZ3Rk05N2ZZOGRoempMR0tESXRrcHRSTTZqTWtFN0tfa0FXYlVFZkI1UERoZlFCY1M1ZU9QcXdnTldVLW5RYTVPejVrVEZXTV80VmktcHVrSXVCbnpReHVBbmhEOVg5WGxBcE5nUVZlVW9rRU9aUlFzaEhZX1pBWWhmSnVtRmR1YUdpRG5XZUVpcVNleVlFTjBqY0hrc1poNnU1cnVKYUNlMDNuYw?oc=5)
 
@@ -100,16 +100,6 @@ Fonte: [Donne Magazine](https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTV
 <span class="news-basis">Collegamento: “calvizie” → indicazione prevista «alopecia» (L5)</span>
 
 Fonte: [Everyeye Tech](https://news.google.com/rss/articles/CBMivgFBVV95cUxPT1pDWkowTDJxRnZOOENhT19CSUQtcFkxb3dHQ0VyUFBnZVhtdkZLdTVwY2dNOXJ2OTlUbU9wa0FOMlozU2lpaWFSRzlSNlZmRURZUThGbC1RWm14Tm9OU0tWWHdSMWNWeENVU3lCMzlPd1JWOWJhRGg1bkNVanhKejBVTXVZNGs5cThqMm1FUk9PVjEyVUdPRW5qZ0VkaFdRZXF6cjhtQkxOanZYVnNaYnU3Ym11dFlneWxNWjNB?oc=5)
-
----
-
-### [Un pettine elettrico contro la calvizie? Cosa dice lo studio che ha fatto ricrescere il pelo nei topi in 28 giorni](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaXQwZ2FQdF8wcmExanNnMUhKcGFTQXA1SVBnY0Nld3d2eUNsYkhRQmZicFdEU0lQOERkckVrVy1rTkR2TTFZUVR5QmttUWJxVk5HNWxxUjVoUWl1aDhxRngxLUZfZ0NhZW5HZHpPbFVqYk5mUWdnTkJFYVhSRzRoTk9KSXZVNEhiYTFRX3hzSGJRMWFTRXl1V0Y4WUtBSzVUYzIyUGlldExuZ0xGNHZYcGgtNlhvei1XbDBscWZMbUVMYkRjdUFIS2lROVZrbnVYanE0Zi1mcUc5V29kZlhvSXFUYlZfZGhmLXA2WkJOSzZINUJZYmFv?oc=5)
-
-2026-11-29 <span class="news-indication-tag">calvizie</span>
-
-<span class="news-basis">Collegamento: “calvizie” → indicazione prevista «alopecia» (L5)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaXQwZ2FQdF8wcmExanNnMUhKcGFTQXA1SVBnY0Nld3d2eUNsYkhRQmZicFdEU0lQOERkckVrVy1rTkR2TTFZUVR5QmttUWJxVk5HNWxxUjVoUWl1aDhxRngxLUZfZ0NhZW5HZHpPbFVqYk5mUWdnTkJFYVhSRzRoTk9KSXZVNEhiYTFRX3hzSGJRMWFTRXl1V0Y4WUtBSzVUYzIyUGlldExuZ0xGNHZYcGgtNlhvei1XbDBscWZMbUVMYkRjdUFIS2lROVZrbnVYanE0Zi1mcUc5V29kZlhvSXFUYlZfZGhmLXA2WkJOSzZINUJZYmFv?oc=5)
 
 ---
 

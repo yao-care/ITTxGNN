@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Glimepiride?">
-<strong>Glimepiride</strong> conta attualmente <strong>49 notizie</strong> e 9 indicazioni previste.
+<strong>Glimepiride</strong> conta attualmente <strong>50 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Glimepiride con le u
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (49)
+## Notizie correlate (50)
+
+### [Diabete di tipo 2, la prevenzione inizia dove meno te lo aspetti - The Wom Healthy](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVUY4SzRYVGljWEZfN25wWFFFVEh3NS0wRW9wUi0yRWlUUzB4SnBQWWtnS3BMR0xjbDdpTTltYm9HVERnUlhyVTlwUGNyUDlTT3VHdDNtSzkyaXNveU5aZHBCOEZva3RJaG05QjBRU1FPaXMxYkFDMlpOdlg1cTZIRmNQazFOcFNIQnpJSnRkRmdpaHVOSy10SjByOG42UFJXMDl5V2JrbEdUQWxUUFZmLWFXWWM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [The Wom Healthy](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVUY4SzRYVGljWEZfN25wWFFFVEh3NS0wRW9wUi0yRWlUUzB4SnBQWWtnS3BMR0xjbDdpTTltYm9HVERnUlhyVTlwUGNyUDlTT3VHdDNtSzkyaXNveU5aZHBCOEZva3RJaG05QjBRU1FPaXMxYkFDMlpOdlg1cTZIRmNQazFOcFNIQnpJSnRkRmdpaHVOSy10SjByOG42UFJXMDl5V2JrbEdUQWxUUFZmLWFXWWM?oc=5)
+
+---
 
 ### [Diabete di tipo 2 e nefropatia diabetica: il legame con le ore di sonno](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWmlCb0hzakc5WTU3N2pHLXdTUldfWUdzT20wNTBPNG1leGxvUTVueG5za19HRVBTd241MUJDd081V3lPUWpuUmZBdE9Pdmp3OEFTTjBoZTktOWJnWUNJS2twODVnSjhLQjROLVZhbDVqU1o4eTBnQ0dOWEs2VFloQm1FQkdyZEpPZDJ6VnNtVnJRZFZ5N3I5VjhkSDEwQWNYdGdXVXAxblgzVloxVkQ2TXlPM0xmYU9PendiNzc0MW1HT2hNYWF0ZkhvWUdZZUNXZUF5OTJtZERYMlo3X2hN?oc=5)
 
@@ -50,6 +60,16 @@ Questa pagina combina le indicazioni previste dall’IA per Glimepiride con le u
 <span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
 
 Fonte: [My-personaltrainer](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWmlCb0hzakc5WTU3N2pHLXdTUldfWUdzT20wNTBPNG1leGxvUTVueG5za19HRVBTd241MUJDd081V3lPUWpuUmZBdE9Pdmp3OEFTTjBoZTktOWJnWUNJS2twODVnSjhLQjROLVZhbDVqU1o4eTBnQ0dOWEs2VFloQm1FQkdyZEpPZDJ6VnNtVnJRZFZ5N3I5VjhkSDEwQWNYdGdXVXAxblgzVloxVkQ2TXlPM0xmYU9PendiNzc0MW1HT2hNYWF0ZkhvWUdZZUNXZUF5OTJtZERYMlo3X2hN?oc=5)
+
+---
+
+### [Toscana: rinnovato accordo per ritiro dispositivi medici per diabete in farmacia - Firenze e dintorni](https://news.google.com/rss/articles/CBMijwNBVV95cUxOSXZDSEE2WHlvOHUwdW1Yc3pjZzBITDFpRXB2QWdOckJBTktBVmpaTUxyeDFfQkMxazVtU21mZHpPdjB1bGIyY3pTN2p6MnNFeUdUYl9TeFpWcW9OSFJicDhVV0xiUS15SDVWamlRUXIwbUY3Mlo4WEY4aFFPNTgyd05wenlNbnpueHJSb3pmOTd2V09MYktuNWpDY00tZDJDdWs0Z01VU1AxMFZwem1HRERiTmtsREJYa28yM3hfSkdNNjVYV3lMTzFZcy1wc2tVdnpZcWRjUXNrSHdSWXF5Vlc2bHE5SGlNWXl1UGtHNy1CNXlhbTdLcnRpQzRJWEpONEp6TnZVQ0MxNUt2UWpRZ05OdTdDRE9pSGpqU2pyMUc0bXBIbFpGMjQ2LXh2aWhGcDlKUDJuLXBpTWJLak9lUUdGZHBrUFZrb2JnWUVjbkp3MzhsR19KUEMtb1pRQVVYVjh6Y3czSXpMb2lNUVpXUGR4RUZrMzZPM3N6eXZKWE12RE5xNFRtMkpkNWxGc2M?oc=5)
+
+2026-12-28 <span class="news-indication-tag">diabete</span>
+
+<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
+
+Fonte: [Firenze e dintorni](https://news.google.com/rss/articles/CBMijwNBVV95cUxOSXZDSEE2WHlvOHUwdW1Yc3pjZzBITDFpRXB2QWdOckJBTktBVmpaTUxyeDFfQkMxazVtU21mZHpPdjB1bGIyY3pTN2p6MnNFeUdUYl9TeFpWcW9OSFJicDhVV0xiUS15SDVWamlRUXIwbUY3Mlo4WEY4aFFPNTgyd05wenlNbnpueHJSb3pmOTd2V09MYktuNWpDY00tZDJDdWs0Z01VU1AxMFZwem1HRERiTmtsREJYa28yM3hfSkdNNjVYV3lMTzFZcy1wc2tVdnpZcWRjUXNrSHdSWXF5Vlc2bHE5SGlNWXl1UGtHNy1CNXlhbTdLcnRpQzRJWEpONEp6TnZVQ0MxNUt2UWpRZ05OdTdDRE9pSGpqU2pyMUc0bXBIbFpGMjQ2LXh2aWhGcDlKUDJuLXBpTWJLak9lUUdGZHBrUFZrb2JnWUVjbkp3MzhsR19KUEMtb1pRQVVYVjh6Y3czSXpMb2lNUVpXUGR4RUZrMzZPM3N6eXZKWE12RE5xNFRtMkpkNWxGc2M?oc=5)
 
 ---
 
@@ -520,16 +540,6 @@ Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMizAFBVV95cUxQUG43eU
 <span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
 
 Fonte: [Il Tirreno](https://news.google.com/rss/articles/CBMigwJBVV95cUxOOFA4cVNoU242NG5jYnJMck8wWjg2cEVXNGVmQmNOeEYwV2IycUUtU2RPY1FOcE5zU200MlpWWjdvcmxoRUVpelNVeDlXUzNiM185SWtEZC1LZmhYVFJ0ZFgxTVgzcDVmY3cxNktxNml2Q0NtNGQzTTV3cUptZFpHQXRXbjRERXRFWF9tUENTSzQzOGtNdWFncGF3aHMyYUJERF9Fb2J3U2xSZUtrZEJtWmRzZldvVkQzQ0xFTy1CbnFJTGx1aGRGOFRqYWhid01FOEhZRHRNSndwd0tOUGt2dE5kLXUtSmxaQUNsYkxpTzM0Q1BsX01fSFBhZVBnVVlRank0?oc=5)
-
----
-
-### [Farmaci per diabete e obesità: dopo un anno migliora la qualità degli spermatozoi, cosa rivela lo studio](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5)
-
-2026-12-02 <span class="news-indication-tag">diabete</span>
-
-<span class="news-basis">Collegamento: “diabete” → indicazione originale</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal96UFhnUWpwVFFZSjczMDNKYWE5Tnp0ODlMVXJlcHdSTjhuR1ZYWkdmdENHcXhmTjVLMF9EdmR2ZVplUUpLZmFNWl9maDV5d0Y4dWVlOFZkZmZvQjIwbDh1Q19UMjJyc0FUcG0zNko4Z0VEV2dyNC1vQTc0NjRUbmJ6R2lZVnNkN19aVEhGcUNKUWxaZFVjcjhMMGhsZF9QaDZsTGp4Nk5wU2RRb2R1aHF4RktCVEh6c1RfYXV2eUJ6cTBlckpkbUJlRGZqSUlNQl9vYVJKc3lSUE0yTThPTU80NlhMWm1P?oc=5)
 
 ---
 

@@ -194,6 +194,16 @@ Fonte: [Giornale di Brescia](https://news.google.com/rss/articles/CBMiswFBVV95cU
 
 ---
 
+### [Tumore del pancreas, epatite B, interfacce cervello-computer: le scoperte del 2026 secondo Science - Fondazione Umberto Veronesi](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMmNWREswOWtfTENvVUtKMVpOWFkxakY3UnY4Wm1yZktwekI1WHBHVWl3dHlzUzBmT1ZXM045bkpYbFdUenkwc1VRTVZqTHN3TFBKcGw2Tk96YjNwcnpfYXBybDB3SDJKc0w1NnVRcm1ya1J3Wk5sdVFiMWpLeElpcVNBYWNaeVo1YngyMEJaT2dTUkZ0cEgxcjdKWm5zVGpBNTFCY2VXLTdGXzUwUXQ5MmpiRGZnM3JfdDlneGg4SXZxd2taWVcyTVBrMGRpakw2ZnhrUlRPTmtyeEw1ZWFDT3ppZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">epatite B</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
+
+Fonte: [Fondazione Umberto Veronesi](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMmNWREswOWtfTENvVUtKMVpOWFkxakY3UnY4Wm1yZktwekI1WHBHVWl3dHlzUzBmT1ZXM045bkpYbFdUenkwc1VRTVZqTHN3TFBKcGw2Tk96YjNwcnpfYXBybDB3SDJKc0w1NnVRcm1ya1J3Wk5sdVFiMWpLeElpcVNBYWNaeVo1YngyMEJaT2dTUkZ0cEgxcjdKWm5zVGpBNTFCY2VXLTdGXzUwUXQ5MmpiRGZnM3JfdDlneGg4SXZxd2taWVcyTVBrMGRpakw2ZnhrUlRPTmtyeEw1ZWFDT3ppZw?oc=5)
+
+---
+
 ### [Dall'associazione Sintini doni per l'oncologia pediatrica dell'ospedale di Perugia](https://news.google.com/rss/articles/CBMikgJBVV95cUxPSmdVQWZncjBMaWthbTM4cHR5SDljUWR0T3NsOGwyLTVjUFVoSEE5SkxZeFVfSG5EZGhJUUo0dU94VEJlZW9IZjR0akFjM2FlMGRBS0Z6TzdXdHZEdmV0S1pqOHVsNDRuZC1DZXNQVnFKLTlmQUxQampxRE9YLURxaThLNUhBb05OQVlCNWhPX0JYcEhlSngzX1pXNFBxTE1HUzgtZ1gyQm9XRXZRV3UxOGJRREpjNlVQNHFocHVaRTZ1ek1xaVZ6dS16QUJwbzdzMHNiTEdQWEpqeG1hTDJDSjlwSFVPdXp1TEUzaXdDX3d2cGRGSkgtc3VxMkU4RGRIWEVYdU14eTNYVWZRRE9JeXpB0gGXAkFVX3lxTE9wMjVaY21YVklrblFDYnJLM3JzczlQNE9pUkZ6TG9ERE96RWJSTnY5ZUN2cC1NOGtnbVVwcGlHRENmYVdGSjRRNG1RN3pZMWkxMGJxYlp5TkNiQzVmNGlCeDNnUXJjS3BUUE1UQV9ac3kyV0QtUDBkQ1BwXzdJa21ZSUVUMXV3cE5QYWxHX0RxMUJrMEtnT0dESXF6RkZ4QzhzNHpuVnN4aGdrdWFIU0VPVURYU0pEU2puTDFGZkVzalEwMXpXbTRMcXdnMGZZeWs4TE53SW1TVmduV2ZBZ2lEemdHanloQTNTWVJaaW94cWhKSExJUEVjR1UzaWVxek1Ud05IMlZrNERaT3ROVmNsWjdWNGxFSQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">oncologia</span>
@@ -341,6 +351,16 @@ Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMiwgJBVV95cU
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
 
 Fonte: [DonnaPOP](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaDU0c2NkbmtkcHFhb1ZTN3ZUMXZUbEc2d05fVTVsTUZWUHJlZXFqSU0zZmFSVVdrWklhN1Y4NWNaOEcweGJoU0RiWTZENEl1WVA1WEpnSFQ4dk9XOHNXZjBPMmhmWU9jUHBqX3c3U2dIdDAydXV5QzM5a09wd3JqdlVVU3B2VGtONURIaVNUbm83MzY5MlVwTXFUajN6d2EwQ0FFR3RFalB3RWZNZUdxNDhtOFdFQWZ0b1JLalBCZUl5ZWZ1?oc=5)
+
+---
+
+### [Simon Russell Beale, l’attore che dopo il cancro è tornato in scena da Liberace - Martin Cid Magazine](https://news.google.com/rss/articles/CBMirwFBVV95cUxOLW5qeTFvNUJ3YXlvSmtLT1dFWUc0TFNpT0ZYY0hqZGxUY0FOOGY5ZUl3Z2V0X2JkaTJBZWFhMkpWWTV3NnpTSUdGbHNsZHVBczA4Z1NrZE43czdpY3REYkVBNmFoUUpVY0NNMmpSQVR6dWtvYl9jU3A5WHVQRDJmNWM3cWlHSU5fbmJTMExER0dUQUhOLWJjYmx5TExvQ2NmanNMY1FROFM2bkNkYVNV?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
+
+Fonte: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMirwFBVV95cUxOLW5qeTFvNUJ3YXlvSmtLT1dFWUc0TFNpT0ZYY0hqZGxUY0FOOGY5ZUl3Z2V0X2JkaTJBZWFhMkpWWTV3NnpTSUdGbHNsZHVBczA4Z1NrZE43czdpY3REYkVBNmFoUUpVY0NNMmpSQVR6dWtvYl9jU3A5WHVQRDJmNWM3cWlHSU5fbmJTMExER0dUQUhOLWJjYmx5TExvQ2NmanNMY1FROFM2bkNkYVNV?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fonte: [La Sentinella del Canavese](https://news.google.com/rss/articles/CBMiugF
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
 
 Fonte: [Radio Siena Tv](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWHA0XzA3QVhLS1g2RkE2dFZkc1VKSHdWUkpITTZ0a2Y2SzUzbjhmU25idGVuS0kyQkZyb2luUnFTSDR1ZjEyaFVfWlE5d2JzcFZ3b19qbkJISlVhdURVYkxiREJaOUhEM0pET1FMeXVzT2I5SXk4Z3BvZnI4VG8yZjd0cERhQWpBODJ5R0FVT1NlWGNyT0ptZllaRmt4N2vSAaQBQVVfeXFMTzRwQk4zTklsb2J1NTBNb0EtZy1ZdzFwdWFEam9BRGhIN3hNalJyblI3Unowb0czRmlSQUVaa0prRS00bGpHNTVLUlVhZ0NyUmhmX2ZQbnBRWGZkWlA2ZUNEeVRZd1lDRmkwemRpUEZ0YXVQYldGTUpUbG1rX2JOb3BYOTNqd3p1M005TDA0XzEyNjBlYS05NzJRcGhNQ0o4Q2Yyd3E?oc=5)
-
----
-
-### [Prevenzione del cancro attraverso lo stile di vita](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RLS1OdTRDMl9uWDh1TzZpQ1BHTTNCUUp2LS1zYnhTSW9wa0V6elV6N3F4Rjg1N25wZ0txaDhhYTJmbmJlWUdPZXNPWmtBdXk2YU9UR2JtZEh0YWpSckxCTkRCOHNoYWJTSWc?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RLS1OdTRDMl9uWDh1TzZpQ1BHTTNCUUp2LS1zYnhTSW9wa0V6elV6N3F4Rjg1N25wZ0txaDhhYTJmbmJlWUdPZXNPWmtBdXk2YU9UR2JtZEh0YWpSckxCTkRCOHNoYWJTSWc?oc=5)
-
----
-
-### [Tumore dell'endometrio, il segnale che molte donne faticano a riconoscere](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHZUcXJmN24tYzk2SXZreUVHN3hQcm13bjBvam5hS2VJaEdMUGhhWDJWbWRORmpEMHV5eEg3Y2NHaVRtNUgzMElfaFJaMGhLdDNubEpnNFZlVUMxNUNtTG4zODdiVDcxNTByTkhmNWdqUG03dnY5ZzBxNWlwSXVNQVNXSS1PWFhQeWIzdWVIZFAzai1yLVgyZWNmUVllZ3RGV08zWGJoZ2pvNjF1R1JiYy1PWmRBYnNxUEE4ei0zekdRUFlYeG9STkFnN0Q?oc=5)
-
-2026-12-25 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHZUcXJmN24tYzk2SXZreUVHN3hQcm13bjBvam5hS2VJaEdMUGhhWDJWbWRORmpEMHV5eEg3Y2NHaVRtNUgzMElfaFJaMGhLdDNubEpnNFZlVUMxNUNtTG4zODdiVDcxNTByTkhmNWdqUG03dnY5ZzBxNWlwSXVNQVNXSS1PWFhQeWIzdWVIZFAzai1yLVgyZWNmUVllZ3RGV08zWGJoZ2pvNjF1R1JiYy1PWmRBYnNxUEE4ei0zekdRUFlYeG9STkFnN0Q?oc=5)
 
 ---
 

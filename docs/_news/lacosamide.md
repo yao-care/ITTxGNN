@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Lacosamide. 10 indicazioni previste."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su Lacosamide
@@ -43,6 +43,16 @@ Questa pagina combina le indicazioni previste dall’IA per Lacosamide con le ul
 </div>
 
 ## Notizie correlate (50)
+
+### [Insonnia e salute mentale: rischio di depressione 3,5 volte più alto in 53.362 giovani, con cautela](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ubHFjYjJrRmRFbG1SQlQ1RG9UTmViOUFBWnhqcFBraEFZSmpRRUVUY2V2eVNHOFNqaUxRT0JjcGxTcVViU1Z0bm9ITzFmdHpvcHdhVFRRMXY2bllDZFI4YWd4NzFhNGhGVTRSakVlVmljTV8xZ1E?oc=5)
+
+2026-12-28 <span class="news-indication-tag">depressione</span> <span class="news-indication-tag">Insonnia</span>
+
+<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
+
+Fonte: [salute33](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ubHFjYjJrRmRFbG1SQlQ1RG9UTmViOUFBWnhqcFBraEFZSmpRRUVUY2V2eVNHOFNqaUxRT0JjcGxTcVViU1Z0bm9ITzFmdHpvcHdhVFRRMXY2bllDZFI4YWd4NzFhNGhGVTRSakVlVmljTV8xZ1E?oc=5)
+
+---
 
 ### [Emicrania, meno dolore con l’auricoloterapia: il nodo placebo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGpKM2ZiWHU0em1DMy1wWUdBb2JXWWJ0Z2wwRTZ1bTlKczVoanRSdEkwRjZwRHNLc19FR052U3p1bW1SdURhRnpPYWd4WDZoa3d5UWtBODc2X2pocTVrLThudC1aN2FlRnd2WGxEdjZrRVBrcDBPX0l2Q21ZSkJNQzNmaXFqODFo?oc=5)
 
@@ -531,16 +541,6 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSGtXQ
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [IndexBox](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmkxUmJWLWZWRWtLNXc3bVBuNV9TcHVVOU9uU0N5b2E2N25ZN1Zib2kwZTVOVGZxaGc5TTl3MzAxQ0xhbDhlZVpEUklqWVZkLXpZbTZfWG1CRzE5S1p6OUJaeUxkeGpQNUJycnlTTXEtakhEZjRlNUV1TU5zRDFrWGFZczdDVEZXa0Y4Q1Z0am54eEdZWWU3TGhVR3czUm5RU3pJ?oc=5)
-
----
-
-### [Allenamento via smartphone riduce gli attacchi di emicrania, studio norvegese](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMDBRUmpxOEJIZHFqNGxyOU9WMnh5dHNFMzFLOGo3TEVQRFZCYnFfQkE5dXZrN2lfdW16OWd4MVJGS0E3NXJwMzVZYjFtb0xGUHlZQmI0alB4cVJzaDdXQnNrMno0U0R6Y0ZOY0xKN1FVU21UcjdKUmdGR1BiWnN5UkJ5Y3dodHFWV0tyMVAzczdMWUlEeWhHVjVXOGZacDlOQU03N1FrZ0tIalkzZ1pncg?oc=5)
-
-2026-12-05 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
-
-Fonte: [Euronews.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMDBRUmpxOEJIZHFqNGxyOU9WMnh5dHNFMzFLOGo3TEVQRFZCYnFfQkE5dXZrN2lfdW16OWd4MVJGS0E3NXJwMzVZYjFtb0xGUHlZQmI0alB4cVJzaDdXQnNrMno0U0R6Y0ZOY0xKN1FVU21UcjdKUmdGR1BiWnN5UkJ5Y3dodHFWV0tyMVAzczdMWUlEeWhHVjVXOGZacDlOQU03N1FrZ0tIalkzZ1pncg?oc=5)
 
 ---
 

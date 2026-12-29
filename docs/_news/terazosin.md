@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Terazosin. 10 indicazioni previste."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su Terazosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Terazosin?">
-<strong>Terazosin</strong> conta attualmente <strong>39 notizie</strong> e 10 indicazioni previste.
+<strong>Terazosin</strong> conta attualmente <strong>38 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Terazosin con le ult
 <p><a href="{{ '/drugs/terazosin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (39)
+## Notizie correlate (38)
 
 ### [Calvizie, la ricerca di Taiwan apre una possibile nuova strada: due acidi grassi riattivano i follicoli piliferi nei topi](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeV9pSFlHa3BfNGpDdV91WlpWNVBwSl96RWNDV29kVTlFMmRzZUpweE51aXVVYkRBSlRPelFVV01qOHdyQjY2R3R0cGdfTlJZVWdYTXRiTXZ3Rk05N2ZZOGRoempMR0tESXRrcHRSTTZqTWtFN0tfa0FXYlVFZkI1UERoZlFCY1M1ZU9QcXdnTldVLW5RYTVPejVrVEZXTV80VmktcHVrSXVCbnpReHVBbmhEOVg5WGxBcE5nUVZlVW9rRU9aUlFzaEhZX1pBWWhmSnVtRmR1YUdpRG5XZUVpcVNleVlFTjBqY0hrc1poNnU1cnVKYUNlMDNuYw?oc=5)
 
@@ -421,16 +421,6 @@ Fonte: [SISMED - Società Italiana Scienze Mediche](https://news.google.com/rss/
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L4)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
-
----
-
-### [Un pettine elettrico contro la calvizie? Cosa dice lo studio che ha fatto ricrescere il pelo nei topi in 28 giorni](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaXQwZ2FQdF8wcmExanNnMUhKcGFTQXA1SVBnY0Nld3d2eUNsYkhRQmZicFdEU0lQOERkckVrVy1rTkR2TTFZUVR5QmttUWJxVk5HNWxxUjVoUWl1aDhxRngxLUZfZ0NhZW5HZHpPbFVqYk5mUWdnTkJFYVhSRzRoTk9KSXZVNEhiYTFRX3hzSGJRMWFTRXl1V0Y4WUtBSzVUYzIyUGlldExuZ0xGNHZYcGgtNlhvei1XbDBscWZMbUVMYkRjdUFIS2lROVZrbnVYanE0Zi1mcUc5V29kZlhvSXFUYlZfZGhmLXA2WkJOSzZINUJZYmFv?oc=5)
-
-2026-11-29 <span class="news-indication-tag">calvizie</span>
-
-<span class="news-basis">Collegamento: “calvizie” → indicazione prevista «alopecia» (L5)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaXQwZ2FQdF8wcmExanNnMUhKcGFTQXA1SVBnY0Nld3d2eUNsYkhRQmZicFdEU0lQOERkckVrVy1rTkR2TTFZUVR5QmttUWJxVk5HNWxxUjVoUWl1aDhxRngxLUZfZ0NhZW5HZHpPbFVqYk5mUWdnTkJFYVhSRzRoTk9KSXZVNEhiYTFRX3hzSGJRMWFTRXl1V0Y4WUtBSzVUYzIyUGlldExuZ0xGNHZYcGgtNlhvei1XbDBscWZMbUVMYkRjdUFIS2lROVZrbnVYanE0Zi1mcUc5V29kZlhvSXFUYlZfZGhmLXA2WkJOSzZINUJZYmFv?oc=5)
 
 ---
 

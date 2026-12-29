@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su emorragia cerebrale (intracerebral hemorrhage)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su emorragia cerebrale (intracerebral hemorrhage). 19 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su emorragia cerebrale (intracerebral hemorrhage). 21 notizie, 3 farmaci correlati."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su emorragia cerebrale (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano emorragia cerebrale (intracerebral hemorrhage)?">
-<strong>emorragia cerebrale (intracerebral hemorrhage)</strong> conta attualmente <strong>19 notizie</strong> e 3 farmaci correlati.
+<strong>emorragia cerebrale (intracerebral hemorrhage)</strong> conta attualmente <strong>21 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «emorragia c
 </ul>
 </div>
 
-## Notizie correlate (19)
+## Notizie correlate (21)
+
+### [Francesco Vairano stabile in ospedale a Napoli dopo un'emorragia cerebrale - Blasting News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaVRrMC1XV2o2S0hMcjE1RjNLLXZxU3l0V2NEaHktUE51Z0xFR3VtM1RxcWZvZEZBcnpyYzkzRC0ydDNrUEFOb01iS3FLYmNYVVhYYjBNY1lDUXE2azNfbnFkcmNTa2tTOWVjMGlBTHF5MmoxVlR1dUEza2xhdlZsdkFJQmpOUFFQdVRXaTUtRG5taWN2WHNIbThMOGI2Mm1TTTJmUlM0bTA4aTEzaW9CREpSSkZPR0pXcEF4WWpGRTAzbjduUGd4akUzRl9LVWhyTG1PQmctRTVYWDQ?oc=5)
+
+2026-12-28
+
+Fonte: [Blasting News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaVRrMC1XV2o2S0hMcjE1RjNLLXZxU3l0V2NEaHktUE51Z0xFR3VtM1RxcWZvZEZBcnpyYzkzRC0ydDNrUEFOb01iS3FLYmNYVVhYYjBNY1lDUXE2azNfbnFkcmNTa2tTOWVjMGlBTHF5MmoxVlR1dUEza2xhdlZsdkFJQmpOUFFQdVRXaTUtRG5taWN2WHNIbThMOGI2Mm1TTTJmUlM0bTA4aTEzaW9CREpSSkZPR0pXcEF4WWpGRTAzbjduUGd4akUzRl9LVWhyTG1PQmctRTVYWDQ?oc=5)
+
+---
+
+### ["Emorragia cerebrale": ansia per una delle voci più iconiche del cinema - News Mondo](https://news.google.com/rss/articles/CBMiREFVX3lxTE1oVklZa1QwWVJYTVloZjNpaE9xNHdaY19wTUNlRDhJRkNhWE1lU08tU1pxeXRuZER3QnJ1emZPTC04RnZa?oc=5)
+
+2026-12-28
+
+Fonte: [News Mondo](https://news.google.com/rss/articles/CBMiREFVX3lxTE1oVklZa1QwWVJYTVloZjNpaE9xNHdaY19wTUNlRDhJRkNhWE1lU08tU1pxeXRuZER3QnJ1emZPTC04RnZa?oc=5)
+
+---
 
 ### [Emorragia cerebrale: come sta Francesco Vairano, voce di Gollum e Severus Piton](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeDRiV0p4OEoxd1BUcndDRTI5WnlaUjNfMDN0Qmo0WmZnczhPWWNXX05tcVJRWktOQnd0WkFma0hQOVpqOElFYXNTRFB5RjBQc1NyZXZRT2xoZ1R3RXJaUlJjS3lscTViSklWeVpYbHhyWkQtMU5SN00tckJsOGp0TEp3UUsyY2ZhNXc?oc=5)
 
