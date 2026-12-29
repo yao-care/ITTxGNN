@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Siponimod. 7 indicazioni previste."
 permalink: /news/siponimod/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su Siponimod
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Siponimod?">
-<strong>Siponimod</strong> conta attualmente <strong>45 notizie</strong> e 7 indicazioni previste.
+<strong>Siponimod</strong> conta attualmente <strong>44 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Questa pagina combina le indicazioni previste dall’IA per Siponimod con le ult
 <p><a href="{{ '/drugs/siponimod/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (45)
+## Notizie correlate (44)
 
 ### [Emicrania, meno dolore con l’auricoloterapia: il nodo placebo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGpKM2ZiWHU0em1DMy1wWUdBb2JXWWJ0Z2wwRTZ1bTlKczVoanRSdEkwRjZwRHNLc19FR052U3p1bW1SdURhRnpPYWd4WDZoa3d5UWtBODc2X2pocTVrLThudC1aN2FlRnd2WGxEdjZrRVBrcDBPX0l2Q21ZSkJNQzNmaXFqODFo?oc=5)
 
@@ -478,16 +478,6 @@ Fonte: [vetrina tv](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcEJudGl
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [SISMED - Società Italiana Scienze Mediche](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbU5ENkVxLUtPSHh4cFRJZUgwU0dMUUNqU3RXSTJLQllxYnZ2bXNyMHJuT0c5Qy1QS210YlpIdFQ0dlR3MzctYjVKejdBVUs1VVNQTWI3U0hCa3pGRkd5aE85OThfNlYzNHl0aHFPU2lUX3phMEUzT3RyN2JlXzBHbHByQ0dndnI3ZFBGVWtRYnhzaG5xR2c4?oc=5)
-
----
-
-### [Emicrania. Non posso mica prendere una pastiglia ogni volta che ho mal di testa](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">Emicrania</span> <span class="news-indication-tag">mal di testa</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
 
 ---
 

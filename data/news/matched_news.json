@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-29T13:02:52.364419+00:00",
-  "total_count": 1503,
-  "matched_count": 1395,
+  "last_updated": "2026-12-29T14:01:39.079275+00:00",
+  "total_count": 1505,
+  "matched_count": 1394,
   "news": [
+    {
+      "id": "2cd912bc4b7d",
+      "title": "Natale alle Maldive: come godersi le vacanze senza trascurare la salute",
+      "published": "2026-12-29T13:30:00+00:00",
+      "summary": "Natale alle Maldive: come godersi le vacanze senza trascurare la salute&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRUxTdUhGbnlaVTVsWExlWEpKWGJDbXROOHlNMERKSURKNU4yVkRZMDN1empTQTd3TjJkb3puWnBRUW1nak9tLV81NFo1ZDFUZllwVVFhSmhwdmFITWhxSVRPb3JiRV9pQjJTRTk3Z2NPbFdaU1F5OW92QmFQcWY3eU5haUJpOG5BalVtU1ZvWEpZQ21xdV8td0xrcVYzY1RmU1dHcUVoZHdEOGR1YTR2RkJFUGFhcmd3LTJrQ0Fn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "ad7afec0a76e",
       "title": "La Salute Vien Mangiando - I farmaci sono sempre più innovativi e mirati - La Gazzetta del Mezzogiorno",
@@ -60,19 +73,6 @@
       "matched_keywords": []
     },
     {
-      "id": "3a25cea4de98",
-      "title": "Lo stress prolungato può causare problemi di salute.",
-      "published": "2026-12-29T10:49:56+00:00",
-      "summary": "Lo stress prolungato può causare problemi di salute.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pb19Sb0llMldUVWlPRG1xanVCbm56cThzUVprMjBpTUhrTEJJRnVfZFFZcEV2VnNFZnJmbUxXR1dvUjNtVV9WcHhRSDdJOExiQ0NHeEFXZUplQzVUanA1cUtheUZtTFZqamhV?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "605820c29ea7",
       "title": "La rivoluzione gentile della sanità comincia sotto casa (in farmacia)",
       "published": "2026-12-29T09:50:37+00:00",
@@ -105,14 +105,14 @@
       ]
     },
     {
-      "id": "ea5db0d6a79d",
+      "id": "8afa95475321",
       "title": "Eczema e psoriasi, perché tornano proprio lì? L’indizio nascosto nelle ghiandole della pelle",
-      "published": "2026-12-29T07:30:00+00:00",
+      "published": "2026-12-29T07:30:01+00:00",
       "summary": "Eczema e psoriasi, perché tornano proprio lì? L’indizio nascosto nelle ghiandole della pelle&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
           "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdHRoQ1RrUlJHWTZfRXlEWFQtTm01VW9pOFpFczc5b0F3UVl1MVpZSXNkQWV1TDBmYjZHYTBRaGJ5NHBFb3dJaTA3WVc1VzE0aWl4QkJSQ1JoOGdab0kxVXcxSF9XOW8tVUpoeHpuNGtHang2LTlFOVhIY1BVX19XaEtNQURXemwzMTJET3NZekNwNzFJN1hQaXJiNDA5SXNPZE9ZUzBhWDdnQUxEbGNSXzFYRFNEOHZUY0M1Y3RFekN5ZTlydGF1LVZTYkg2TkhOQko3SkJobE13dExsOFAwT1Ewbw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRm1ncWxqdlg2WUM5VUtfMUt5X1Y5RVNwNUpkLWRiTm1xdW9ySjRLdUozTG00dVBLRzd1ckpKa1A5TFFUdjdBZm9vWUJyVlhRRVNnYWFFRzJtS1NqUnVzWG5YZXh1NVJiNGs4UDJQWEhVSksxaFVmQTFvZDRka0RCczd1Y3hSYWhYbFhHMjZpaUxYWm1DRTJxSzZUemptRVE0OHBIYkl5bE9MTS04VFpPRjNiQThIMXQ5LVpHVEhqOEIxOC10SEwtdEFqX1pqeTFnV2lKSVBKaw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -126,6 +126,19 @@
         {
           "name": "Microbiologia Italia",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbzZDS3VMd281RVJJcUJXSl9sTG94TnlCYjJ5SnE1QmlnSnJYZG4wS2lOMEtjcmdONG1UZkl1WDJwbTl5SEVVTTgzc2JPZk5oTEtOZFlYd09zTUxWNHlZTzJkRTJ3TktGX0wzXzZaYzhaMzV2bWU5Rl9Bbi1idnM1VkJ3NXk4UTR5U2dUSnhTdnp4ZkYzRTNr?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "682d5d4704a4",
+      "title": "Le migliori frasi di Euphoria, la popolare serie TV della HBO - non son solo film",
+      "published": "2026-12-29T06:20:00+00:00",
+      "summary": "Le migliori frasi di Euphoria, la popolare serie TV della HBO&nbsp;&nbsp;non son solo film",
+      "sources": [
+        {
+          "name": "non son solo film",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lZjNRRm8zcmwzNzdtVlZiaW5MbENVQUlXYzJzOVR0NUd0UG5ldVFJcU1PN0cxUHd0YU1ZYjVlQ0JOUzJfRHI3TExhOWNuWnNpTnpkVndtNmRWcmFx?oc=5"
         }
       ],
       "matched_keywords": []
@@ -356,25 +369,6 @@
       "matched_keywords": []
     },
     {
-      "id": "2891e38b58c1",
-      "title": "Tumore al seno triplo negativo, da anticorpo farmaco-coniugato in prima linea 'risultati importanti' - Il Giornale dei Castelli Romani",
-      "published": "2026-12-28T16:43:29+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Il Giornale dei Castelli Romani",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZU42SUEtQTZwN053WEhxa1g5OTFyUlV6Wmc0RGZjTXlaRllVTjR5OGVMWEJ3ajVwRVhlZWxVS3ZCLUVONDdIRHBsdVJqb1ptczRFM2J6dUQwNm9faG15OHI2NEotZFpYUVp3am9OWEExekVFNU1FajFyM1hWQkVhanotV3k4RUJTaVRFckEtNXQ2LUEzRW1vNXh6SXhEa3pTSGlsUXhFSnhBcm1TamxlV0czTUhIcS0tX1FHd2RETmVzdi1VZVRnT2cyYURsaVR6MURhUzdZOA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore"
-        }
-      ]
-    },
-    {
       "id": "f6ee8268390f",
       "title": "A Cuba blackout e poche notizie dai media di Stato dopo raid Usa",
       "published": "2026-12-28T15:26:14+00:00",
@@ -386,25 +380,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "cbc4ae08346a",
-      "title": "Toscana: rinnovato accordo per ritiro dispositivi medici per diabete in farmacia - Firenze e dintorni",
-      "published": "2026-12-28T15:01:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Firenze e dintorni",
-          "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOSXZDSEE2WHlvOHUwdW1Yc3pjZzBITDFpRXB2QWdOckJBTktBVmpaTUxyeDFfQkMxazVtU21mZHpPdjB1bGIyY3pTN2p6MnNFeUdUYl9TeFpWcW9OSFJicDhVV0xiUS15SDVWamlRUXIwbUY3Mlo4WEY4aFFPNTgyd05wenlNbnpueHJSb3pmOTd2V09MYktuNWpDY00tZDJDdWs0Z01VU1AxMFZwem1HRERiTmtsREJYa28yM3hfSkdNNjVYV3lMTzFZcy1wc2tVdnpZcWRjUXNrSHdSWXF5Vlc2bHE5SGlNWXl1UGtHNy1CNXlhbTdLcnRpQzRJWEpONEp6TnZVQ0MxNUt2UWpRZ05OdTdDRE9pSGpqU2pyMUc0bXBIbFpGMjQ2LXh2aWhGcDlKUDJuLXBpTWJLak9lUUdGZHBrUFZrb2JnWUVjbkp3MzhsR19KUEMtb1pRQVVYVjh6Y3czSXpMb2lNUVpXUGR4RUZrMzZPM3N6eXZKWE12RE5xNFRtMkpkNWxGc2M?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete"
-        }
-      ]
     },
     {
       "id": "61d2eda2c78e",
@@ -926,6 +901,19 @@
       ]
     },
     {
+      "id": "9a0e6ac447fc",
+      "title": "Quali domande dovrebbero porre le persone anziane al proprio medico quando assumono più farmaci?",
+      "published": "2026-12-27T00:42:35+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEJuTktHandYc1RUcklaenU4SThVOUM0Wk1oQTJ6eFRKdmtjZW4tdW1RQWxKMzlqM1N5anlEakdoYlhtWkd0WGU5dHdOZnNOS1BVUVh6Skx1OXNyWnRjWlRpQXNjQmJ6U0FMSHhKSGtOTEJrWGdoaXJWZnNQcmJLN2J3dXJ6Nzg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "01bfaa36c328",
       "title": "Isotretinoina contro l’acne, le segnalazioni di disturbi sessuali anche dopo la terapia: cosa sappiamo",
       "published": "2026-12-26T23:36:00+00:00",
@@ -1371,6 +1359,25 @@
       "matched_keywords": []
     },
     {
+      "id": "53a129c7cfeb",
+      "title": "10 scoperte scientifiche rivoluzionarie nel 2026: dalla rivoluzione dell'IA in matematica alle terapie contro il cancro.",
+      "published": "2026-12-24T01:54:48+00:00",
+      "summary": "10 scoperte scientifiche rivoluzionarie nel 2026: dalla rivoluzione dell'IA in matematica alle terapie contro il cancro.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ1FrQjNlQ1ZYRlJKTlRqdGxud1RHRk45NTlvMUJUSC1rYTc0TFNHeWJIbW9vOVJuSnZXT1ZNUVNsUk5wekRRMTVzZHRYbV9iT1FKTGlSRTRjb2luV1E2ZGMtcjFzM1BWSDBSRFZxd3BHTTlXakFXalp6MlB4UjM4aVM3RWxuWFRpX1hlbHRSZi1MWkRxYTJoN25BOXFUNE1PUmpFb2I4NlVHUS1Ddjh2WC1QWXU?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancro"
+        }
+      ]
+    },
+    {
       "id": "86c954b0a319",
       "title": "La famiglia di Robert Carradine raggiunge un importante punto di svolta nella battaglia legale con l’UCLA per la sua morte - Porta da Estrela",
       "published": "2026-12-23T22:15:12+00:00",
@@ -1790,19 +1797,6 @@
       "matched_keywords": []
     },
     {
-      "id": "2b71b1f86163",
-      "title": "Catena del freddo e cybersicurezza: un confronto per tutelare i farmaci - Farmacia News",
-      "published": "2026-12-11T11:28:19+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Farmacia News",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNczFtMk1ISGZIdUplaFVnWTBJZmtxQXVrd015b29ZWVBzNVl3VVVBSURSdVFrUElEUFRXZWRCNVZpcHotYVIyYUNRS244QkVNZGlKckxWYlJGeHBlZGdMZ3dzMWNUbG9RNFoxZHptM0dUbUU0aU9XQTdYZ3E1NG5hS3I1MWt3TFM4aXhQTVZTSUlMT0hnNHdUNS1CakFtX2tU?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "eea65fb61318",
       "title": "Natale in salute. Dall’Iss le tre regole della dieta mediterranea: varietà, vicinanza e vita attiva - Quotidiano Sanità",
       "published": "2026-12-11T08:00:00+00:00",
@@ -1824,6 +1818,19 @@
         {
           "name": "Mondosanità",
           "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTjR5dzEzYTRiZXNOd2NLM3ZLN18teG1lQXM5T2ZxZDN1Tkd0V1c0LWF0bl83c3FTSEU0Yl8yckhjUzZIS0hRT0xFLUZtZFBCY1QxaWFEWFJiMzhCdUx3YU5LVF9nZzZyV25FMHViQUlJdDJSb19TWTFpOFF1Tjc1SDhsanc4clRub29ZVUZKNEgyamdWQmh0SDd6M1QwbVY5VWlFbzRlRkp3SVllcnB4eFlpczFsVjJ1dUJPcV9rWW9sZXBZTEU2V2JNdUYyOGM5Zml0VXFYTVRxeVpicVJ5cXF3elNzQUZNZjlxRHVYN19xVVdBVGc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2b71b1f86163",
+      "title": "Catena del freddo e cybersicurezza: un confronto per tutelare i farmaci - Farmacia News",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Farmacia News",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNczFtMk1ISGZIdUplaFVnWTBJZmtxQXVrd015b29ZWVBzNVl3VVVBSURSdVFrUElEUFRXZWRCNVZpcHotYVIyYUNRS244QkVNZGlKckxWYlJGeHBlZGdMZ3dzMWNUbG9RNFoxZHptM0dUbUU0aU9XQTdYZ3E1NG5hS3I1MWt3TFM4aXhQTVZTSUlMT0hnNHdUNS1CakFtX2tU?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1924,6 +1931,19 @@
           "keyword": "tumore"
         }
       ]
+    },
+    {
+      "id": "d159d7dee9ff",
+      "title": "Farmaci dimagranti: il peso scende ma anche i muscoli. Lo sport però li salva",
+      "published": "2026-12-04T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUmgzcEpvTVVtY2tqRHBOLTV2Si1Ta2NxY3Y1Z2tyT2RCMmdrUXJMUlZDLURPSXdCN0gyMmlJNF9uUWJvZHRTUFp1UE1jSTE3V1VHTDExZUtoeXNGeWJRdkdxQmpPMDZLOW8xR0lmVlBXNFdtS0xsdEc1V2R3YXowdHRacXlQNzNNQUVZcFZwNXJ0STUwRlpLU243bUtpMUtKR19qU2Jzc1U3UnhvQ3I0RG1Ld205d0VaTjU1eFB0QTE1SUtw?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "30266c01015a",
@@ -2034,6 +2054,44 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "2891e38b58c1",
+      "title": "Tumore al seno triplo negativo, da anticorpo farmaco-coniugato in prima linea 'risultati importanti' - Il Giornale dei Castelli Romani",
+      "published": "2026-12-28T16:43:29+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Il Giornale dei Castelli Romani",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZU42SUEtQTZwN053WEhxa1g5OTFyUlV6Wmc0RGZjTXlaRllVTjR5OGVMWEJ3ajVwRVhlZWxVS3ZCLUVONDdIRHBsdVJqb1ptczRFM2J6dUQwNm9faG15OHI2NEotZFpYUVp3am9OWEExekVFNU1FajFyM1hWQkVhanotV3k4RUJTaVRFckEtNXQ2LUEzRW1vNXh6SXhEa3pTSGlsUXhFSnhBcm1TamxlV0czTUhIcS0tX1FHd2RETmVzdi1VZVRnT2cyYURsaVR6MURhUzdZOA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore"
+        }
+      ]
+    },
+    {
+      "id": "cbc4ae08346a",
+      "title": "Toscana: rinnovato accordo per ritiro dispositivi medici per diabete in farmacia - Firenze e dintorni",
+      "published": "2026-12-28T15:01:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Firenze e dintorni",
+          "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOSXZDSEE2WHlvOHUwdW1Yc3pjZzBITDFpRXB2QWdOckJBTktBVmpaTUxyeDFfQkMxazVtU21mZHpPdjB1bGIyY3pTN2p6MnNFeUdUYl9TeFpWcW9OSFJicDhVV0xiUS15SDVWamlRUXIwbUY3Mlo4WEY4aFFPNTgyd05wenlNbnpueHJSb3pmOTd2V09MYktuNWpDY00tZDJDdWs0Z01VU1AxMFZwem1HRERiTmtsREJYa28yM3hfSkdNNjVYV3lMTzFZcy1wc2tVdnpZcWRjUXNrSHdSWXF5Vlc2bHE5SGlNWXl1UGtHNy1CNXlhbTdLcnRpQzRJWEpONEp6TnZVQ0MxNUt2UWpRZ05OdTdDRE9pSGpqU2pyMUc0bXBIbFpGMjQ2LXh2aWhGcDlKUDJuLXBpTWJLak9lUUdGZHBrUFZrb2JnWUVjbkp3MzhsR19KUEMtb1pRQVVYVjh6Y3czSXpMb2lNUVpXUGR4RUZrMzZPM3N6eXZKWE12RE5xNFRtMkpkNWxGc2M?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete"
+        }
+      ]
     },
     {
       "id": "342bad5d2bde",
@@ -3468,25 +3526,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RLS1OdTRDMl9uWDh1TzZpQ1BHTTNCUUp2LS1zYnhTSW9wa0V6elV6N3F4Rjg1N25wZ0txaDhhYTJmbmJlWUdPZXNPWmtBdXk2YU9UR2JtZEh0YWpSckxCTkRCOHNoYWJTSWc?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancro"
-        }
-      ]
-    },
-    {
-      "id": "53a129c7cfeb",
-      "title": "10 scoperte scientifiche rivoluzionarie nel 2026: dalla rivoluzione dell'IA in matematica alle terapie contro il cancro.",
-      "published": "2026-12-24T01:54:48+00:00",
-      "summary": "10 scoperte scientifiche rivoluzionarie nel 2026: dalla rivoluzione dell'IA in matematica alle terapie contro il cancro.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ1FrQjNlQ1ZYRlJKTlRqdGxud1RHRk45NTlvMUJUSC1rYTc0TFNHeWJIbW9vOVJuSnZXT1ZNUVNsUk5wekRRMTVzZHRYbV9iT1FKTGlSRTRjb2luV1E2ZGMtcjFzM1BWSDBSRFZxd3BHTTlXakFXalp6MlB4UjM4aVM3RWxuWFRpX1hlbHRSZi1MWkRxYTJoN25BOXFUNE1PUmpFb2I4NlVHUS1Ddjh2WC1QWXU?oc=5"
         }
       ],
       "matched_keywords": [
@@ -28114,30 +28153,6 @@
           "type": "indication",
           "name": "migraine disorder",
           "keyword": "Emicrania"
-        }
-      ]
-    },
-    {
-      "id": "ad585bd5c9d7",
-      "title": "Emicrania. Non posso mica prendere una pastiglia ogni volta che ho mal di testa",
-      "published": "2026-11-29T13:45:00+00:00",
-      "summary": "Emicrania. Non posso mica prendere una pastiglia ogni volta che ho mal di testa&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Emicrania"
-        },
-        {
-          "type": "indication",
-          "name": "headache disorder",
-          "keyword": "mal di testa"
         }
       ]
     },

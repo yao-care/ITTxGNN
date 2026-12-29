@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Methadone. 7 indicazioni previste."
 permalink: /news/methadone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Notizie su Methadone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Methadone?">
-<strong>Methadone</strong> conta attualmente <strong>33 notizie</strong> e 7 indicazioni previste.
+<strong>Methadone</strong> conta attualmente <strong>32 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Questa pagina combina le indicazioni previste dall’IA per Methadone con le ult
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (33)
+## Notizie correlate (32)
 
 ### [Smartphone, 4 ore o più al giorno si associano a forti mal di testa - Tom's Hardware](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTc3MXpJMDR6OVgybk5GSTdOaUtac3NLdEs3eXNJZXZDZGEtRV9fdjBTOU9GZXZGTUJsMk84N1Vqaktfa0ZxNWN5REU0cmE0c1Z3OV8xSVQ1NV9HOWRLWGhidlh2UnY5NHFIQUdERjlvc2JrdlRCdUF0ODRjSHRydm1pYjFSV280a1ZJdzVCMjA3ZlNUQ21KVkE2R2JtR0VW?oc=5)
 
@@ -358,16 +358,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcEVYUl9
 <span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L4)</span>
 
 Fonte: [Spettacolo.eu](https://news.google.com/rss/articles/CBMicEFVX3lxTE1DLVFVWDB2X3ZaMmtUbVFkZjg3VFBGQXgxSHBDQ2FScUpZdlBXZUNobHBVZnBXMGluTnJGc3o1cmZ1R0FSek5vTWZyYlVvVUJHVzU1N0dBaDNWMy12Ull2ZVRaQy0xZnQwR3IxazhpUlU?oc=5)
-
----
-
-### [Emicrania. Non posso mica prendere una pastiglia ogni volta che ho mal di testa](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">Emicrania</span> <span class="news-indication-tag">mal di testa</span>
-
-<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWJ3a2diZjJTN0l4cWpjS05FMURmcVIwdnUxd21jMFFIaDlqMjktSk1iZS1ZRG5UUFdnQzB2cm84YmdhWUpxQ2FJTzF6QXlxTlRpSXpIdmVZU05PSVM4bW50RDUycjFMczRiWXFPVl9PcS1sRE91MEI2dHdnb1VGazRYSjZRQmswS2pjNS1mUmNqcVdob2p3QXg4MDNaeDhuUUx2X0VtMFFzMEgxM05UQzZMaloxME51WkZ3NTlwVlpweUZrU1M2cQ?oc=5)
 
 ---
 

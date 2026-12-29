@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T13:00:05.970435+00:00",
+  "fetched_at": "2026-12-29T13:57:04.552579+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -14,16 +14,6 @@
       }
     },
     {
-      "id": "605820c29ea7",
-      "title": "La rivoluzione gentile della sanità comincia sotto casa (in farmacia) - Panorama",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYm1UN2cwaUNGMElGNm9CSmNLYUw0T2tCMmN6VFRySGFtemVRUFdrWFB3dks2b2VtMmM5Y0FOakF5RzFmdTRqb0hrMVBtY296cnhxSW9HYzctd19YQUNMQWxBaUpmRmRTYXhkenB3akppdVVhUmNvaFJXTHVuU0lJNV93UDB3a1FTSHVlRXZUTFBKbnBjcjN3b3czY25Zdy1VQTY4bjdmVzYwQUxQ?oc=5",
-      "published": "2026-12-29T09:50:37+00:00",
-      "source": {
-        "name": "Panorama",
-        "url": "https://www.panorama.it"
-      }
-    },
-    {
       "id": "c81559e16b7b",
       "title": "La Salute Vien Mangiando - I farmaci sono sempre più innovativi e mirati - La Gazzetta del Mezzogiorno",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWVZkRVpQSDhPSGxrWmp3NlFmbTcxcmhpQTktaENld1JvazUyZjZTUjdMak1DRkJ6ODl3eTB4czZVbElKaklKQTVvVkoyRW1oSUQwWEtSQXpVSFQ3cDV5Mnp5WUZMMWNXZGRSVHlGQzNXQmtqZkNUYW91SFIyVVNDNVQ3WlBqaU1OYkgtUjJiemJIWkJqdHZLTFFpTzRmVFcxX3k1elFUc2prRXFLZzVpY0NQOGlNWFBnYWphOFhZaExBQVlncTg5S3FFOVlRVVpSU0JmSE93?oc=5",
@@ -31,6 +21,16 @@
       "source": {
         "name": "La Gazzetta del Mezzogiorno",
         "url": "https://www.lagazzettadelmezzogiorno.it"
+      }
+    },
+    {
+      "id": "605820c29ea7",
+      "title": "La rivoluzione gentile della sanità comincia sotto casa (in farmacia) - Panorama",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYm1UN2cwaUNGMElGNm9CSmNLYUw0T2tCMmN6VFRySGFtemVRUFdrWFB3dks2b2VtMmM5Y0FOakF5RzFmdTRqb0hrMVBtY296cnhxSW9HYzctd19YQUNMQWxBaUpmRmRTYXhkenB3akppdVVhUmNvaFJXTHVuU0lJNV93UDB3a1FTSHVlRXZUTFBKbnBjcjN3b3czY25Zdy1VQTY4bjdmVzYwQUxQ?oc=5",
+      "published": "2026-12-29T09:50:37+00:00",
+      "source": {
+        "name": "Panorama",
+        "url": "https://www.panorama.it"
       }
     },
     {
@@ -54,16 +54,6 @@
       }
     },
     {
-      "id": "4890ed64da9d",
-      "title": "Voucher per i farmaci, al via 2mila card da 150 euro per gli anziani. Ecco a chi spetta e come richiederlo - Il Messaggero",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVHY1dEpGTUlQT3pKNnZTeGIzdE8xTmJSRFBDcHRaXzFzWUx3V3V2VVZwdjFsODJoaXJER3hxbmE2VnNhaFlJX1lUYWNVYUNHb1c1aGd2eXBITlpCTU9BTWpLdG1DUXZsX0FkV2h1OHlzNkE3VW9lZ180aDNmTm1WTkNsU1Z6SWlsMHhpSUZ6Umt5cDZLVW1QSFdCTGgwSkZ6RWhRVllJeUdmWTjSAaMBQVVfeXFMTTZrWDR3WnRuMVhyakxYUVhORWI5d1hVMFJuV1FlMDRpZDZ3eDQ4N1V4aWVYNUJPY2JRRWZuNzBvQVhNaUVQTDh1Nl9fM2dtbmM3ZkljY2xVeFFuODR0cGc5Y042MWQyZk5XQVhzMUJwS2E2emt6cUVxeWt3Q3Z6RlZWaFpHMkdvWUVDRTh2Z0QxSzhKN1JEU1dVa3ZsYUFvZ2Mwaw?oc=5",
-      "published": "2026-12-26T23:15:14+00:00",
-      "source": {
-        "name": "Il Messaggero",
-        "url": "https://www.ilmessaggero.it"
-      }
-    },
-    {
       "id": "58998a1c4530",
       "title": "Covid, non per tutti è un'infezione lieve: chi rischia di più e come curarsi - iO Donna",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR2RMa0trM3FaZXRsekxYWTNMQXBEVHdwdVkyNEZJUUpLQVd1R1NkeUJadHhnMjhybUpITkVGWVhkZmRJYmtpSXN0bnpfWUd3TURsdmFPY1ZqaUhPMlBBWHdTZmowZzJWS3dZT1pRQkt4QnItZUdPUllpTU0zT0hYSEVvVXp5Sm1NRk5sREtNMG9vZndWWC1EVy1xMWdIRHVOYlR2Zmw0Y1R1dw?oc=5",
@@ -71,6 +61,16 @@
       "source": {
         "name": "iO Donna",
         "url": "https://www.iodonna.it"
+      }
+    },
+    {
+      "id": "4890ed64da9d",
+      "title": "Voucher per i farmaci, al via 2mila card da 150 euro per gli anziani. Ecco a chi spetta e come richiederlo - Il Messaggero",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVHY1dEpGTUlQT3pKNnZTeGIzdE8xTmJSRFBDcHRaXzFzWUx3V3V2VVZwdjFsODJoaXJER3hxbmE2VnNhaFlJX1lUYWNVYUNHb1c1aGd2eXBITlpCTU9BTWpLdG1DUXZsX0FkV2h1OHlzNkE3VW9lZ180aDNmTm1WTkNsU1Z6SWlsMHhpSUZ6Umt5cDZLVW1QSFdCTGgwSkZ6RWhRVllJeUdmWTjSAaMBQVVfeXFMTTZrWDR3WnRuMVhyakxYUVhORWI5d1hVMFJuV1FlMDRpZDZ3eDQ4N1V4aWVYNUJPY2JRRWZuNzBvQVhNaUVQTDh1Nl9fM2dtbmM3ZkljY2xVeFFuODR0cGc5Y042MWQyZk5XQVhzMUJwS2E2emt6cUVxeWt3Q3Z6RlZWaFpHMkdvWUVDRTh2Z0QxSzhKN1JEU1dVa3ZsYUFvZ2Mwaw?oc=5",
+      "published": "2026-12-26T23:15:14+00:00",
+      "source": {
+        "name": "Il Messaggero",
+        "url": "https://www.ilmessaggero.it"
       }
     },
     {
@@ -174,16 +174,6 @@
       }
     },
     {
-      "id": "8c7de5ccbf01",
-      "title": "Stupefacenti, tre mesi in più per adeguarsi alle nuove misure di sicurezza: il decreto in Gazzetta - Farmacista33",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaVZncXNvUUw2R1REeUdkanhQeFM4bkF6N1JDWkJHbDZPSU4wT01CanBXSGNraHZOeTJCWXN0NUowTmxfTlBUb1I3X3l0V1ZkZFdac1FBdXBOZG9ka0dETllZX2ROa2taS3lDNjBwdjQ2VlhyOWR5MFQzaVFWQzZqRUJGeU5GdWxIYjBORjZmN1p1VTdoSGpiZXRSTWVxU3RkTHl6QjZxRUpRWHRYSEppdlpPQlhiWkxhbjNjMHQ3R1JIN1U3c3k1eUlNeDBSa3VxSzlYTV9vU1hJZlZDMVo3WnFIMzFtMVlGdUwxZlh2RUNuNHRQM1E?oc=5",
-      "published": "2026-12-28T00:00:00+00:00",
-      "source": {
-        "name": "Farmacista33",
-        "url": "https://www.farmacista33.it"
-      }
-    },
-    {
       "id": "e91bad14e325",
       "title": "USA, un metodo (facile) per ridurre le prescrizioni di oppioidi - Focus.it",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUjFXeEt0dWdwVm9IZDFEZDFsWngzVDZKclBUb2VQVklrcVpnWUloMXNVSk5hNFVjSEJHMWlEcUhGLWloLW9BdEVrODV3WmhHb3dpaHpmTGRMcDN4QUVJSkRIanlTektYQXo4RXpaM2xlX2pVb0NpTUNzazhUUmZPYm9CanU0Z2RjbTF5N2NYSWEwcUprcTF3SkhtWkQ?oc=5",
@@ -191,6 +181,16 @@
       "source": {
         "name": "Focus.it",
         "url": "https://www.focus.it"
+      }
+    },
+    {
+      "id": "8c7de5ccbf01",
+      "title": "Stupefacenti, tre mesi in più per adeguarsi alle nuove misure di sicurezza: il decreto in Gazzetta - Farmacista33",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaVZncXNvUUw2R1REeUdkanhQeFM4bkF6N1JDWkJHbDZPSU4wT01CanBXSGNraHZOeTJCWXN0NUowTmxfTlBUb1I3X3l0V1ZkZFdac1FBdXBOZG9ka0dETllZX2ROa2taS3lDNjBwdjQ2VlhyOWR5MFQzaVFWQzZqRUJGeU5GdWxIYjBORjZmN1p1VTdoSGpiZXRSTWVxU3RkTHl6QjZxRUpRWHRYSEppdlpPQlhiWkxhbjNjMHQ3R1JIN1U3c3k1eUlNeDBSa3VxSzlYTV9vU1hJZlZDMVo3WnFIMzFtMVlGdUwxZlh2RUNuNHRQM1E?oc=5",
+      "published": "2026-12-28T00:00:00+00:00",
+      "source": {
+        "name": "Farmacista33",
+        "url": "https://www.farmacista33.it"
       }
     },
     {
@@ -354,16 +354,6 @@
       }
     },
     {
-      "id": "85a288ffa6c3",
-      "title": "Farmaci: 91% paga di tasca propria Glp-1 per il peso, da Milano Agenda 2030 chiede accesso equo - Il Giornale dei Castelli Romani",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVzFoYmk3YnRobVNNWDZkRFVRclFYOHhzdXNvVWhxVC1STmFvSldiWERlLUFKSGhvQ3J3eTNnaUtUZ2w1NWR1M053UTAzeUZpRVE2NmFDU0ZBQ014QjlwVFRSVHRwVGtYUTNDZlktSUFOcmdhMTM0TC1LNjlYMEZsNVhtNDEtcmJzZDJhQkJmUW93VWRJcmVmQWRwdW5FRE0wLUNsOWpKNmdlTXRaQ1QzdWlzbUZ0YWtlcjVQbVFRYzJGN2ZaaXFjNThzYjctWmli?oc=5",
-      "published": "2026-12-28T16:46:55+00:00",
-      "source": {
-        "name": "Il Giornale dei Castelli Romani",
-        "url": "https://www.giornaleinfocastelliromani.it"
-      }
-    },
-    {
       "id": "01bfaa36c328",
       "title": "Isotretinoina contro l’acne, le segnalazioni di disturbi sessuali anche dopo la terapia: cosa sappiamo - Mondosanità",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTFJWTU9wRERNZ0ROZU0xTm1MWVlEV3prUW9WdGdpdnFZZnU0eEFKc0lXX1RLTVdjZVYxdU1mcDR3YUlIVFdSOVNGcmVBcUVrNzhFY056U2Z4QXZBeWppVHJTNXNsb0hzOHNDMmQtOHljR0lIME1CbmJ0N1hKUl9MOFhvX0JmQlpWSmZmaXZ1UjlBVWdDZDVaZ2x1T1p5TmN5ZVBwVjJwZW5SVjZxc1pob0lZemVmUVNPZmx5eExjV201RFlySXZib0dIZEpfWEVXaHZmMWp3WUNmb2t3OTZiWVJVOGs2T2E4ZmEwTUlNQVg?oc=5",
@@ -371,6 +361,16 @@
       "source": {
         "name": "Mondosanità",
         "url": "https://www.mondosanita.it"
+      }
+    },
+    {
+      "id": "85a288ffa6c3",
+      "title": "Farmaci: 91% paga di tasca propria Glp-1 per il peso, da Milano Agenda 2030 chiede accesso equo - Il Giornale dei Castelli Romani",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVzFoYmk3YnRobVNNWDZkRFVRclFYOHhzdXNvVWhxVC1STmFvSldiWERlLUFKSGhvQ3J3eTNnaUtUZ2w1NWR1M053UTAzeUZpRVE2NmFDU0ZBQ014QjlwVFRSVHRwVGtYUTNDZlktSUFOcmdhMTM0TC1LNjlYMEZsNVhtNDEtcmJzZDJhQkJmUW93VWRJcmVmQWRwdW5FRE0wLUNsOWpKNmdlTXRaQ1QzdWlzbUZ0YWtlcjVQbVFRYzJGN2ZaaXFjNThzYjctWmli?oc=5",
+      "published": "2026-12-28T16:46:55+00:00",
+      "source": {
+        "name": "Il Giornale dei Castelli Romani",
+        "url": "https://www.giornaleinfocastelliromani.it"
       }
     },
     {
@@ -494,16 +494,6 @@
       }
     },
     {
-      "id": "cbc4ae08346a",
-      "title": "Toscana: rinnovato accordo per ritiro dispositivi medici per diabete in farmacia - Firenze e dintorni",
-      "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOSXZDSEE2WHlvOHUwdW1Yc3pjZzBITDFpRXB2QWdOckJBTktBVmpaTUxyeDFfQkMxazVtU21mZHpPdjB1bGIyY3pTN2p6MnNFeUdUYl9TeFpWcW9OSFJicDhVV0xiUS15SDVWamlRUXIwbUY3Mlo4WEY4aFFPNTgyd05wenlNbnpueHJSb3pmOTd2V09MYktuNWpDY00tZDJDdWs0Z01VU1AxMFZwem1HRERiTmtsREJYa28yM3hfSkdNNjVYV3lMTzFZcy1wc2tVdnpZcWRjUXNrSHdSWXF5Vlc2bHE5SGlNWXl1UGtHNy1CNXlhbTdLcnRpQzRJWEpONEp6TnZVQ0MxNUt2UWpRZ05OdTdDRE9pSGpqU2pyMUc0bXBIbFpGMjQ2LXh2aWhGcDlKUDJuLXBpTWJLak9lUUdGZHBrUFZrb2JnWUVjbkp3MzhsR19KUEMtb1pRQVVYVjh6Y3czSXpMb2lNUVpXUGR4RUZrMzZPM3N6eXZKWE12RE5xNFRtMkpkNWxGc2M?oc=5",
-      "published": "2026-12-28T15:01:00+00:00",
-      "source": {
-        "name": "Firenze e dintorni",
-        "url": "https://www.firenzedintorni.it"
-      }
-    },
-    {
       "id": "30266c01015a",
       "title": "Salute, oltre mezzo milione di italiani non può permettersi di pagare cure e farmaci - Sky TG24",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWkl4ZnFWS1Y0N3lMWXVsRXZzMExqaEszQWhaa25fR2lhaU0tVFl2MDhaU2duajY2RmlVWmNPNjg3RzgwYk1yY1h5RXVtMTBnbVdqYkMxR2x5bmZVSVM0LWlFSW9DQ3BTYmpYZnl3Q3ZOdUlvUE9vYndiWEtZWWtJd0lnb2FiTFhHWXAyNg?oc=5",
@@ -527,7 +517,7 @@
       "id": "2b71b1f86163",
       "title": "Catena del freddo e cybersicurezza: un confronto per tutelare i farmaci - Farmacia News",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNczFtMk1ISGZIdUplaFVnWTBJZmtxQXVrd015b29ZWVBzNVl3VVVBSURSdVFrUElEUFRXZWRCNVZpcHotYVIyYUNRS244QkVNZGlKckxWYlJGeHBlZGdMZ3dzMWNUbG9RNFoxZHptM0dUbUU0aU9XQTdYZ3E1NG5hS3I1MWt3TFM4aXhQTVZTSUlMT0hnNHdUNS1CakFtX2tU?oc=5",
-      "published": "2026-12-11T11:28:19+00:00",
+      "published": "2026-12-11T08:00:00+00:00",
       "source": {
         "name": "Farmacia News",
         "url": "https://www.farmacianews.it"
@@ -554,6 +544,16 @@
       }
     },
     {
+      "id": "1916b279cc0b",
+      "title": "Farmaci, al via la riforma europea: più strumenti contro le carenze - GazzettaSarda.com",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLV85cFBDN1I5VmJDNGs4aGNDUUgyaGZ0bXJia2YwaUx5ZVpaYnJoc0hVSDR4RW5GNWUtcGp5b2RocU9kTDBjUkM4VjQ4YnJ3X1dhM2Y2VzdGeWZSX1VjMEYtSS05bllQYzZYUllXZE5vaW5Kc0dyVWhMVzFMRi1iaWw4eE5SR3ppRmI1R2RPZy05S1o3bTFqaGd6d3RJamJ5M0s2aVYwRGczNzE5Y05XcnRkVTZDLW8?oc=5",
+      "published": "2026-12-28T09:59:00+00:00",
+      "source": {
+        "name": "GazzettaSarda.com",
+        "url": "https://www.gazzettasarda.com"
+      }
+    },
+    {
       "id": "44aee65e8210",
       "title": "Leucemia linfatica cronica: nuova combinazione di farmaci - Sanihelp.it",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUFJwR0tIa2V6eUlaajBIcGZ1U1lCUzlzMVAyUlAzZ0lYQzFvN1NBRFR2a1pJNllmQ0RDX0d5X21HT2RRNEJENk9TTUg4Qk5vQi1vTHFFU2pSVFVqUVowSlFnZkx1WTI4M3JNU3pCM2ZvaUpIcG0zdU5fZk5YR1NoeVBPNTlIWVpqX09kTDlkQVlYSkc3aWxfakNMVm1MWVgyZTNnZFJRcWJWanF6M245WllDYw?oc=5",
@@ -571,16 +571,6 @@
       "source": {
         "name": "fnovi",
         "url": "https://fnovi.it"
-      }
-    },
-    {
-      "id": "1916b279cc0b",
-      "title": "Farmaci, al via la riforma europea: più strumenti contro le carenze - GazzettaSarda.com",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLV85cFBDN1I5VmJDNGs4aGNDUUgyaGZ0bXJia2YwaUx5ZVpaYnJoc0hVSDR4RW5GNWUtcGp5b2RocU9kTDBjUkM4VjQ4YnJ3X1dhM2Y2VzdGeWZSX1VjMEYtSS05bllQYzZYUllXZE5vaW5Kc0dyVWhMVzFMRi1iaWw4eE5SR3ppRmI1R2RPZy05S1o3bTFqaGd6d3RJamJ5M0s2aVYwRGczNzE5Y05XcnRkVTZDLW8?oc=5",
-      "published": "2026-12-28T09:59:00+00:00",
-      "source": {
-        "name": "GazzettaSarda.com",
-        "url": "https://www.gazzettasarda.com"
       }
     },
     {
@@ -614,16 +604,6 @@
       }
     },
     {
-      "id": "78649c8db960",
-      "title": "Giornata mondiale contro l'AIDS: farmaci, lenacapavir e vaccini HIV - Focus.it",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMnM1bVVwTld3Z1M2clhEbW1tMGdwekhxQkZSSV93WHQ3RnU3VnVjWG9DbEZsLVpaLU40dDdFQm9faW1lRnhEUDFZbjcwTXhJU1FDbngwQk5OOFlDMGJZSmtkRVE3X3JCamNMc3JLRzZ6Sy1iN1J0Um1PeXpQdmx2WlppdTNXRzMteWdKUC02dW1obXJv?oc=5",
-      "published": "2026-12-01T08:00:00+00:00",
-      "source": {
-        "name": "Focus.it",
-        "url": "https://www.focus.it"
-      }
-    },
-    {
       "id": "d91bd812a029",
       "title": "Il ministero della Salute: “Farmaci per dimagrire, troppe ricette in Liguria” - Il Secolo XIX",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ2xKSUFVX0hnek1JeVYzNWYyMzh4dmNNcUI2UXdzZzJrQXowZ0NhZm5ZSmpsX0tBU25pOEVvSDg1Zk9Ca0l0eXNEanRvcHRWVW1OeTA1UDFFVnMxdEtHdnN0cExfTXBRNXNXSUZCOUI2alpSaHBJSVZFbm94UF9EMUQzWkVMb19wdUFSSjFYUzVaUFd0VkdEMTF3djVDZw?oc=5",
@@ -631,6 +611,16 @@
       "source": {
         "name": "Il Secolo XIX",
         "url": "https://www.ilsecoloxix.it"
+      }
+    },
+    {
+      "id": "78649c8db960",
+      "title": "Giornata mondiale contro l'AIDS: farmaci, lenacapavir e vaccini HIV - Focus.it",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMnM1bVVwTld3Z1M2clhEbW1tMGdwekhxQkZSSV93WHQ3RnU3VnVjWG9DbEZsLVpaLU40dDdFQm9faW1lRnhEUDFZbjcwTXhJU1FDbngwQk5OOFlDMGJZSmtkRVE3X3JCamNMc3JLRzZ6Sy1iN1J0Um1PeXpQdmx2WlppdTNXRzMteWdKUC02dW1obXJv?oc=5",
+      "published": "2026-12-01T08:00:00+00:00",
+      "source": {
+        "name": "Focus.it",
+        "url": "https://www.focus.it"
       }
     },
     {
@@ -694,16 +684,6 @@
       }
     },
     {
-      "id": "c18d9c7c3794",
-      "title": "Farmaci e salute delle donne, l’Ema prepara una roadmap per colmare i gap nella ricerca - Quotidiano Sanità",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSUMxN1E5ZENYOGUyUDRsZGsxdmk0VW1wT1FyeTZ0ZGdDZ0NuQXRTakFSY09KMlRNVTdYQjY2QWhYYVVFQnRjSUptbnRaSmRQalpsaXhnVFlXakdsaUdfMFh5S2xMTkoxaUlsMEJ3STV2V05LWmxsQ3VlemlnY1RzQU0xcjhGTVZIRVJXUGp4OE8teGs4N1lMVUFRVHZmXzZhNEh5b2pZcEswczFXNVBEOGhMb3lCeHZ0emhzeGJveXRXcUwyb3hoS05pTk0?oc=5",
-      "published": "2026-09-30T07:00:00+00:00",
-      "source": {
-        "name": "Quotidiano Sanità",
-        "url": "https://www.quotidianosanita.it"
-      }
-    },
-    {
       "id": "eea3101154d3",
       "title": "Farmaci online, perché conviene cliccare sul logo prima di pagare - Mondosanità",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb3VpdlVhbC1jNHlRaUhVSTVYQmkzbVFFbDlZajA3M2RRMWlucmpWdk1mWTBlZERzNGNQMmVOc2JsYm9mQk1fdWRQMXdBaldjM0JIMDNJQ2pNNTZoa19NT0YxZ0J2S1k0bFdLZEhuYlFtSHhDLU9Qdi0xdWpjSmQwWm1iVFZSWUtfNllQdFRkTzJBd0hWMERBUFlPdHV4QmR1SE9UcTJYOW5BYmpBSGJvUEtqOHI1QQ?oc=5",
@@ -711,6 +691,16 @@
       "source": {
         "name": "Mondosanità",
         "url": "https://www.mondosanita.it"
+      }
+    },
+    {
+      "id": "c18d9c7c3794",
+      "title": "Farmaci e salute delle donne, l’Ema prepara una roadmap per colmare i gap nella ricerca - Quotidiano Sanità",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSUMxN1E5ZENYOGUyUDRsZGsxdmk0VW1wT1FyeTZ0ZGdDZ0NuQXRTakFSY09KMlRNVTdYQjY2QWhYYVVFQnRjSUptbnRaSmRQalpsaXhnVFlXakdsaUdfMFh5S2xMTkoxaUlsMEJ3STV2V05LWmxsQ3VlemlnY1RzQU0xcjhGTVZIRVJXUGp4OE8teGs4N1lMVUFRVHZmXzZhNEh5b2pZcEswczFXNVBEOGhMb3lCeHZ0emhzeGJveXRXcUwyb3hoS05pTk0?oc=5",
+      "published": "2026-09-30T07:00:00+00:00",
+      "source": {
+        "name": "Quotidiano Sanità",
+        "url": "https://www.quotidianosanita.it"
       }
     },
     {
@@ -734,6 +724,16 @@
       }
     },
     {
+      "id": "73eb2b0c5f7c",
+      "title": "Semaglutide e salute mentale: un’associazione da approfondire - Fondazione Umberto Veronesi",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYVJpR0lYeFV6ZVQxWngzZkJ5TzJOSDE5TlhBVTZ5MmxtSW1jakh4N0wxRmxhdTl4ZG5VNFRRYVY3TFZIRldpSDh2R285VlRncFNQbHo4SzlKalBxTE51NTQ2U1NESW1qZHREOVlTNS1nU1dzTFBTdFVGWC1xRkhDODZqUDRMUDdWWFZHWi12cTNTTDFZLTdtZkhkd3JlQlBSbUVmalpOT2l3ZmJiS2VrWGV4aGdVUQ?oc=5",
+      "published": "2026-11-17T08:00:00+00:00",
+      "source": {
+        "name": "Fondazione Umberto Veronesi",
+        "url": "https://www.fondazioneveronesi.it"
+      }
+    },
+    {
       "id": "3bffd18111bf",
       "title": "Tumori resistenti ai farmaci: il ruolo del butirrato - Scienza in rete",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rdTFZM0dKZmFaRzZBYXlyWnI2b1lqLWtGeUt4UGJ5bHdIVUJHQzU5WGhFcFBSMEo1eFRlVXJDb2U2Ymk0V0FaU3RZUnlCVmUzQkpsWXNFa3pReUl5NzlmRC1RWmRNX3B1Mm1yTlBGeXdHakZVeDg1NjhmNHhaQWc?oc=5",
@@ -744,13 +744,13 @@
       }
     },
     {
-      "id": "73eb2b0c5f7c",
-      "title": "Semaglutide e salute mentale: un’associazione da approfondire - Fondazione Umberto Veronesi",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYVJpR0lYeFV6ZVQxWngzZkJ5TzJOSDE5TlhBVTZ5MmxtSW1jakh4N0wxRmxhdTl4ZG5VNFRRYVY3TFZIRldpSDh2R285VlRncFNQbHo4SzlKalBxTE51NTQ2U1NESW1qZHREOVlTNS1nU1dzTFBTdFVGWC1xRkhDODZqUDRMUDdWWFZHWi12cTNTTDFZLTdtZkhkd3JlQlBSbUVmalpOT2l3ZmJiS2VrWGV4aGdVUQ?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
+      "id": "0747cc9cfddc",
+      "title": "Farmaci per dimagrire: come agiscono semaglutide e tirzepatide - Centro di Medicina",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOHdCSTA0YXBGRFFYa2UyMU1hc090cHpfZHcyd1NiLV9KMTBKVlo1YTRVZGtueF9ZbW1ESkU2V01ZLUhUdHhCV1BDZzRrVU9zREdqYmFwQ1A3ZnlOMEJzWkRmaWZ3Y093aHVIRTZhVlFmMnNVUHc1dXpfTWpmam43Z1Vrd1Z0M3RrYWNvNFhhcUhkS3FPZFE?oc=5",
+      "published": "2026-12-17T09:27:09+00:00",
       "source": {
-        "name": "Fondazione Umberto Veronesi",
-        "url": "https://www.fondazioneveronesi.it"
+        "name": "Centro di Medicina",
+        "url": "https://centrodimedicina.com"
       }
     },
     {
@@ -794,16 +794,6 @@
       }
     },
     {
-      "id": "0747cc9cfddc",
-      "title": "Farmaci per dimagrire: come agiscono semaglutide e tirzepatide - Centro di Medicina",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOHdCSTA0YXBGRFFYa2UyMU1hc090cHpfZHcyd1NiLV9KMTBKVlo1YTRVZGtueF9ZbW1ESkU2V01ZLUhUdHhCV1BDZzRrVU9zREdqYmFwQ1A3ZnlOMEJzWkRmaWZ3Y093aHVIRTZhVlFmMnNVUHc1dXpfTWpmam43Z1Vrd1Z0M3RrYWNvNFhhcUhkS3FPZFE?oc=5",
-      "published": "2026-12-17T09:27:09+00:00",
-      "source": {
-        "name": "Centro di Medicina",
-        "url": "https://centrodimedicina.com"
-      }
-    },
-    {
       "id": "d28ded44b612",
       "title": "Farmaci e salute delle donne, Ema prepara una nuova strategia per ricerca e studi clinici - Doctor33",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUzJqT2lJRnF5ejhUX3M2Qi1mX0NSbGttSXZUWHFFc1JWX0lnZW5ILURiNUN3aUtUQVBKckV4OWREVXRYNG1xS2kzbXVvbmJpbF9LcUpvbkhqbVpQUGVyZG5YY0lTQVZSNnNBSGxrTW5ERGZseEVqa3ZiUkJITFQtSk9SNlVXd3oxc1JFbkJ3bXNRWmd0NFd0dDMxaDc0OUZjcmhid19sRVVKM01majh5NExxV2xfUW5RQnJoOG1UQnJXV19VVkE?oc=5",
@@ -811,16 +801,6 @@
       "source": {
         "name": "Doctor33",
         "url": "https://www.doctor33.it"
-      }
-    },
-    {
-      "id": "f2d6f2f93a25",
-      "title": "Prediabete, i farmaci per il peso proteggono anche il cuore? Il grande studio che apre nuove prospettive - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU2pTaWthRjdlMk1RTnB4WklMcEdvaXYxOUhMVVpYZ2t0cU5mS2U3dTN3Vm5LR3doRk9GTnlXelJubnVUTDBJaXkzaEVyenE0MUNtUzFyaVo3eWF5cVZGVzJsRng3ekd1WEFyMVVXUVpOMldXYVdDQ1ZQZExfRk5vTm1IbEdPWVVTa19UTmFfX0RsTWhSNHdPdHNFQVZlbC1lbk5Qd09Qa0w0WG92SVNSVDFPY2RwNjNJQUNPWlBCWHhob3pxVFd5QVp2MzFMVlQ4alVsbWxaYXFRWVgtalJMenBXZ05hVG1G?oc=5",
-      "published": "2026-11-03T08:00:00+00:00",
-      "source": {
-        "name": "Mondosanità",
-        "url": "https://www.mondosanita.it"
       }
     },
     {
@@ -834,6 +814,16 @@
       }
     },
     {
+      "id": "f2d6f2f93a25",
+      "title": "Prediabete, i farmaci per il peso proteggono anche il cuore? Il grande studio che apre nuove prospettive - Mondosanità",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU2pTaWthRjdlMk1RTnB4WklMcEdvaXYxOUhMVVpYZ2t0cU5mS2U3dTN3Vm5LR3doRk9GTnlXelJubnVUTDBJaXkzaEVyenE0MUNtUzFyaVo3eWF5cVZGVzJsRng3ekd1WEFyMVVXUVpOMldXYVdDQ1ZQZExfRk5vTm1IbEdPWVVTa19UTmFfX0RsTWhSNHdPdHNFQVZlbC1lbk5Qd09Qa0w0WG92SVNSVDFPY2RwNjNJQUNPWlBCWHhob3pxVFd5QVp2MzFMVlQ4alVsbWxaYXFRWVgtalJMenBXZ05hVG1G?oc=5",
+      "published": "2026-11-03T08:00:00+00:00",
+      "source": {
+        "name": "Mondosanità",
+        "url": "https://www.mondosanita.it"
+      }
+    },
+    {
       "id": "258b1afd5a11",
       "title": "Dalla farmacia al sistema salute: il contributo di 30 anni di Teva Italia all’accesso alle cure - Il Farmacista Online",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbUNMSzJ5MHB0UkNRUTM3RnZGTEl0ejdzZ1pJRUtXQmo3Q1NJdkhTaDRBRjJvZ3JILW1hSUdkZ1JKcFRMMTFQVU4waTY5SG5MWFpGbkNxV055UmIwTnlZeUFoa3V1NW9teXhQRFktTE0wTkJtMVU3NGRQUEhzN2NyTzVSc0NwY2MzU2Fv?oc=5",
@@ -844,20 +834,10 @@
       }
     },
     {
-      "id": "9d1b1a88921b",
-      "title": "Campagna sull'uso consapevole degli antibiotici 2026 - Agenzia Italiana del Farmaco",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSFpXZzRDNXMwWEdxUmxGWGhwZU5YalpYOGVDTEhVUXZMczM3R1Y4bWZQcE1Ub293NzZQRi0yM0xJX2dJMm1xbVVKcndKMHZlVkdUYm9HRHkxY2hGRjVYN3ZDZGVNMVg3TjdpSUI0aThWekVCVUcxWEhSVkRPQmNoUk1n?oc=5",
-      "published": "2026-11-23T02:36:06+00:00",
-      "source": {
-        "name": "Agenzia Italiana del Farmaco",
-        "url": "https://www.aifa.gov.it"
-      }
-    },
-    {
-      "id": "29ad0a4c5e71",
-      "title": "Farmaci contro l’obesità: costano troppo o fanno risparmiare? La risposta arriva dagli Stati Uniti - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbkRUcmtqWmlRSmxNOHdHeEp4U2VHdy1kSjlTeFhVTExjY0JuZkRTdXFkd0xRbFp6cDFiOUEyZjFITDhvcWVGeWJJckxGTzd2UzZLR1QxQ2ZMYnBkVzdyZndZR2xhRE5FRGxta3Y5T3hRcnN1STZsR2w2ZWM4dWJnMUlxcE82bF9talNERWFYYjRSSzlrU3RPTERYOWlKM1dBMHNNUHVPM1lweWgwZkhBamFEWFRJSzZ5cm02c1pQVEJXbGFSSWVXRVpKWkJEVTY3Mzd4dVNScXVRUHQwajNR?oc=5",
-      "published": "2026-11-16T08:00:00+00:00",
+      "id": "def5f0c0035a",
+      "title": "Pressione, farmaci e piccoli segnali: quando il farmacista può accorgersi che qualcosa non va - Mondosanità",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNEpQWm1QcWZ5MnMzUlFheC1FaXhzb0JibUVEbU9aQ2czN1NFWHlSNGM5VTJvbGwtcHZVOW8zcXZiLVpsX1h3N3RWREZqZnQyRzRwUDZYUGE5MXJldXZfQzFIRTdkNlB1QUJMM041NC13QnFWZUxoS0pKX0kyUm00SXdhbzA2alNLdU1qWWdmSkNuM1owWHdlQktlbC1wNzh4YVRmUE1ua2p4SnhQQzRJR0RPdWYyVHB4bnhrQXU3MVR4R1E0akh0c2tBaXJXUEdxaWdGd0NSUkRVUQ?oc=5",
+      "published": "2026-09-25T07:00:00+00:00",
       "source": {
         "name": "Mondosanità",
         "url": "https://www.mondosanita.it"
@@ -874,23 +854,13 @@
       }
     },
     {
-      "id": "def5f0c0035a",
-      "title": "Pressione, farmaci e piccoli segnali: quando il farmacista può accorgersi che qualcosa non va - Mondosanità",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNEpQWm1QcWZ5MnMzUlFheC1FaXhzb0JibUVEbU9aQ2czN1NFWHlSNGM5VTJvbGwtcHZVOW8zcXZiLVpsX1h3N3RWREZqZnQyRzRwUDZYUGE5MXJldXZfQzFIRTdkNlB1QUJMM041NC13QnFWZUxoS0pKX0kyUm00SXdhbzA2alNLdU1qWWdmSkNuM1owWHdlQktlbC1wNzh4YVRmUE1ua2p4SnhQQzRJR0RPdWYyVHB4bnhrQXU3MVR4R1E0akh0c2tBaXJXUEdxaWdGd0NSUkRVUQ?oc=5",
-      "published": "2026-09-25T07:00:00+00:00",
+      "id": "29ad0a4c5e71",
+      "title": "Farmaci contro l’obesità: costano troppo o fanno risparmiare? La risposta arriva dagli Stati Uniti - Mondosanità",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbkRUcmtqWmlRSmxNOHdHeEp4U2VHdy1kSjlTeFhVTExjY0JuZkRTdXFkd0xRbFp6cDFiOUEyZjFITDhvcWVGeWJJckxGTzd2UzZLR1QxQ2ZMYnBkVzdyZndZR2xhRE5FRGxta3Y5T3hRcnN1STZsR2w2ZWM4dWJnMUlxcE82bF9talNERWFYYjRSSzlrU3RPTERYOWlKM1dBMHNNUHVPM1lweWgwZkhBamFEWFRJSzZ5cm02c1pQVEJXbGFSSWVXRVpKWkJEVTY3Mzd4dVNScXVRUHQwajNR?oc=5",
+      "published": "2026-11-16T08:00:00+00:00",
       "source": {
         "name": "Mondosanità",
         "url": "https://www.mondosanita.it"
-      }
-    },
-    {
-      "id": "2891e38b58c1",
-      "title": "Tumore al seno triplo negativo, da anticorpo farmaco-coniugato in prima linea 'risultati importanti' - Il Giornale dei Castelli Romani",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZU42SUEtQTZwN053WEhxa1g5OTFyUlV6Wmc0RGZjTXlaRllVTjR5OGVMWEJ3ajVwRVhlZWxVS3ZCLUVONDdIRHBsdVJqb1ptczRFM2J6dUQwNm9faG15OHI2NEotZFpYUVp3am9OWEExekVFNU1FajFyM1hWQkVhanotV3k4RUJTaVRFckEtNXQ2LUEzRW1vNXh6SXhEa3pTSGlsUXhFSnhBcm1TamxlV0czTUhIcS0tX1FHd2RETmVzdi1VZVRnT2cyYURsaVR6MURhUzdZOA?oc=5",
-      "published": "2026-12-28T16:43:29+00:00",
-      "source": {
-        "name": "Il Giornale dei Castelli Romani",
-        "url": "https://www.giornaleinfocastelliromani.it"
       }
     },
     {
@@ -901,6 +871,16 @@
       "source": {
         "name": "Mondosanità",
         "url": "https://www.mondosanita.it"
+      }
+    },
+    {
+      "id": "9d1b1a88921b",
+      "title": "Campagna sull'uso consapevole degli antibiotici 2026 - Agenzia Italiana del Farmaco",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSFpXZzRDNXMwWEdxUmxGWGhwZU5YalpYOGVDTEhVUXZMczM3R1Y4bWZQcE1Ub293NzZQRi0yM0xJX2dJMm1xbVVKcndKMHZlVkdUYm9HRHkxY2hGRjVYN3ZDZGVNMVg3TjdpSUI0aThWekVCVUcxWEhSVkRPQmNoUk1n?oc=5",
+      "published": "2026-11-23T02:36:06+00:00",
+      "source": {
+        "name": "Agenzia Italiana del Farmaco",
+        "url": "https://www.aifa.gov.it"
       }
     },
     {
@@ -934,16 +914,6 @@
       }
     },
     {
-      "id": "a31005e80cbe",
-      "title": "Piante medicinali e inflammaging - Università di Padova",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DcXFpWDNfemVsZGhxYUg2RnhrYXZ5MmtmaTNjUVZ6NTJBOEZWWlR3X3VneDAtb0VpODJVclZkekRBTDU5M1NmSE8xZzZ4WVM2SzZzb1Q0N09TWUpHT0NJcFQtSjhHazFQVklKZg?oc=5",
-      "published": "2026-10-13T07:23:53+00:00",
-      "source": {
-        "name": "Università di Padova",
-        "url": "https://www.unipd.it"
-      }
-    },
-    {
       "id": "4dc514db2292",
       "title": "Farmaci innovativi senza attendere il rimborso del SSN: cosa prevede la Manovra 2027 - Mondosanità",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRTlmUXdiaE9VcHZIVG1ObHczd1d6WktCVGFBdkZCRnRVVjRORnc3VTl3ekV1bUJHY0IzamkwbGxvMmtjbWI5QnhKbTZBUFNZQ3BKbkVhZnEwSjFIR2ozR3NRZ2pPcFNYaUFWdnZTV2hrM0dHTHRpRWFNcEk1S3gxOXZQdU5PTXJZMGJ4MTBnZ0hlLXRKdEZObmgxR3hQelpoNXlBMGNoamRaTnM4YkFYenVJQ0psb0VLMWJVOE9McE5keVZhRGl2QVQyNHUtNXc?oc=5",
@@ -951,6 +921,16 @@
       "source": {
         "name": "Mondosanità",
         "url": "https://www.mondosanita.it"
+      }
+    },
+    {
+      "id": "a31005e80cbe",
+      "title": "Piante medicinali e inflammaging - Università di Padova",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DcXFpWDNfemVsZGhxYUg2RnhrYXZ5MmtmaTNjUVZ6NTJBOEZWWlR3X3VneDAtb0VpODJVclZkekRBTDU5M1NmSE8xZzZ4WVM2SzZzb1Q0N09TWUpHT0NJcFQtSjhHazFQVklKZg?oc=5",
+      "published": "2026-10-13T07:23:53+00:00",
+      "source": {
+        "name": "Università di Padova",
+        "url": "https://www.unipd.it"
       }
     },
     {
@@ -974,13 +954,13 @@
       }
     },
     {
-      "id": "f7ac4cd8131a",
-      "title": "AIFA a Genova. Il 16 ottobre confronto sul valore dell’innovazione farmaceutica - Agenzia Italiana del Farmaco",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2FRZXpyOEFJczd0MENESHotUEliMzFnc2psNTVqWWhRR2FPTXB2UldRbEMwYVJleFdpd1FDVkIwUWZVbHV5c0VQeU1sWW1uSUpZQndCaDdVWjRrWXo2ZkJ5alk4V085UTZ1RWhzNEdQS3h2a2xlM29jVUJQQ3pvMjlLVmR5cGd2THdzb0g1N3pYS0t1X3BObHUteHNZVGJiVm1WbWFTYXk?oc=5",
-      "published": "2026-10-01T10:52:00+00:00",
+      "id": "d159d7dee9ff",
+      "title": "Farmaci dimagranti: il peso scende ma anche i muscoli. Lo sport però li salva - Mondosanità",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUmgzcEpvTVVtY2tqRHBOLTV2Si1Ta2NxY3Y1Z2tyT2RCMmdrUXJMUlZDLURPSXdCN0gyMmlJNF9uUWJvZHRTUFp1UE1jSTE3V1VHTDExZUtoeXNGeWJRdkdxQmpPMDZLOW8xR0lmVlBXNFdtS0xsdEc1V2R3YXowdHRacXlQNzNNQUVZcFZwNXJ0STUwRlpLU243bUtpMUtKR19qU2Jzc1U3UnhvQ3I0RG1Ld205d0VaTjU1eFB0QTE1SUtw?oc=5",
+      "published": "2026-12-04T08:00:00+00:00",
       "source": {
-        "name": "Agenzia Italiana del Farmaco",
-        "url": "https://www.aifa.gov.it"
+        "name": "Mondosanità",
+        "url": "https://www.mondosanita.it"
       }
     },
     {
@@ -1001,6 +981,26 @@
       "source": {
         "name": "Mondosanità",
         "url": "https://www.mondosanita.it"
+      }
+    },
+    {
+      "id": "f7ac4cd8131a",
+      "title": "AIFA a Genova. Il 16 ottobre confronto sul valore dell’innovazione farmaceutica - Agenzia Italiana del Farmaco",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2FRZXpyOEFJczd0MENESHotUEliMzFnc2psNTVqWWhRR2FPTXB2UldRbEMwYVJleFdpd1FDVkIwUWZVbHV5c0VQeU1sWW1uSUpZQndCaDdVWjRrWXo2ZkJ5alk4V085UTZ1RWhzNEdQS3h2a2xlM29jVUJQQ3pvMjlLVmR5cGd2THdzb0g1N3pYS0t1X3BObHUteHNZVGJiVm1WbWFTYXk?oc=5",
+      "published": "2026-10-01T10:52:00+00:00",
+      "source": {
+        "name": "Agenzia Italiana del Farmaco",
+        "url": "https://www.aifa.gov.it"
+      }
+    },
+    {
+      "id": "9a0e6ac447fc",
+      "title": "Quali domande dovrebbero porre le persone anziane al proprio medico quando assumono più farmaci? - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEJuTktHandYc1RUcklaenU4SThVOUM0Wk1oQTJ6eFRKdmtjZW4tdW1RQWxKMzlqM1N5anlEakdoYlhtWkd0WGU5dHdOZnNOS1BVUVh6Skx1OXNyWnRjWlRpQXNjQmJ6U0FMSHhKSGtOTEJrWGdoaXJWZnNQcmJLN2J3dXJ6Nzg?oc=5",
+      "published": "2026-12-27T00:42:35+00:00",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
       }
     }
   ]
