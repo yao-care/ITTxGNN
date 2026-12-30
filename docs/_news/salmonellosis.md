@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su salmonella (salmonellosis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su salmonella (salmonellosis). 30 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su salmonella (salmonellosis). 29 notizie, 3 farmaci correlati."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su salmonella (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>30 notizie</strong> e 3 farmaci correlati.
+<strong>salmonella (salmonellosis)</strong> conta attualmente <strong>29 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «salmonella�
 </ul>
 </div>
 
-## Notizie correlate (30)
+## Notizie correlate (29)
 
 ### [Salmonella negli allevamenti di un fornitore di McDonald’s e KFC: l’inchiesta](https://news.google.com/rss/articles/CBMimwFBVV95cUxOelI3aUF3THJ5LU13QXlCYjlZdzg3M2JMUENKai1RMFhuWXpVR1dSQlN5WFZwcHF2V0ctZ2h2Zld6dDZVZDIwU1RiTHdVSHhtWVB2V3MzbTJSeERQVnVHT1gxMFY5cXVtVlI3N0NrenV5STJka2tpU3ZibXFBb3FTSk9DZXVOV3QxZ1l1Tk4wdFUzSmFzUzBUblRGSQ?oc=5)
 
@@ -263,14 +263,6 @@ Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBM
 2026-12-10
 
 Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMirAJBVV95cUxQRDV2SnJDdTB2Sm15a2pVSXI3eHRGRnZMVng2QU54YmFOb2pNNVQyQ0E5YUNFbGNUTjhGNXp1SWkyLWZXbFF6bk9oMmhXbi12YkNIc1E4bXBsUjVmcEM0ekhPeDl5RU0ySjVJNjdPY0VRZGV2b3FaSlAzSTB3RkhGdUVTRXc1RmoybkNiekNTcWZWbzJ6VF9EeVlzR1N6THFGZGloR2ItR1JaNW1wVlZ2LUs5dk1RWFFHREV4eDRSMGFJM1p0emxOVFZ4b1ZuSGZaZTVfSjg0SUIxYThXMHdCZFhDZGJsbHgyZ0dBVUlWeDF1cXRHSG4zZW9QTlU3S2hNcE5ZcldnWWpoNFdHQUpQWkxwZXJCYWg2WG0yWDROV2FobVlHT2otRmNWWm8?oc=5)
-
----
-
-### [Brindisi, possibile focolaio di salmonella al nido: quattro bambini positivi. Accertamenti dell'Asl - Quinto Potere](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbHE2SkQyQ3p6d3VuaWJWQmZ4dno3Z2NwRnhyb1d5M1FGeGRrRmNhNnpEa0pBMFk2a1JtZ0VENmVnSk1wNXVheEl2VWRCcExMRFpGQ1pKRjRrVjBqMGkwYTdJaU91cGJPTG1tWllxRjJGYlVXY2tVcmdrd3lQY1VCTGJ1bWhjX3VFRWg2TmhGR0Z6VExoZnc2cHREaXNqTWlCUWhBanRoLUxlQkFaRXpyekdOR1dpYXEyMFNlWl9zQk5fZw?oc=5)
-
-2026-11-29
-
-Fonte: [Quinto Potere](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbHE2SkQyQ3p6d3VuaWJWQmZ4dno3Z2NwRnhyb1d5M1FGeGRrRmNhNnpEa0pBMFk2a1JtZ0VENmVnSk1wNXVheEl2VWRCcExMRFpGQ1pKRjRrVjBqMGkwYTdJaU91cGJPTG1tWllxRjJGYlVXY2tVcmdrd3lQY1VCTGJ1bWhjX3VFRWg2TmhGR0Z6VExoZnc2cHREaXNqTWlCUWhBanRoLUxlQkFaRXpyekdOR1dpYXEyMFNlWl9zQk5fZw?oc=5)
 
 ---
 

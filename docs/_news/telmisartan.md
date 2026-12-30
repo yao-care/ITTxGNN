@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Telmisartan. 9 indicazioni previste."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Telmisartan?">
-<strong>Telmisartan</strong> conta attualmente <strong>21 notizie</strong> e 9 indicazioni previste.
+<strong>Telmisartan</strong> conta attualmente <strong>25 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ Questa pagina combina le indicazioni previste dall’IA per Telmisartan con le u
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (21)
+## Notizie correlate (25)
+
+### [Vairano, voce italiana di Gollum e Piton, ricoverato al Cardarelli di Napoli per un’emorragia cerebrale - La Voce di Venezia](https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFBIV1JKQTBTcUJuZkFsU2dzR2hGUVZNZldjczE5c1FQZGR2d3dicU9TTU9jVXBuSkV5NVhoWnUtVlk2Q21rVnlIRnViVGRkODhya3ZCSFVIM3ZYZ3V5RkFobkFRbk9PN1VicVk5RDczWHNNbjBpWlVaWHZkZ0hfdGxvY1FER1hJdmJKSmllQTBXdC1ZZHA2b0JqOGE0dGhkSVprNndJM0h4a1JFampoZVMtUU9HemRWR1MySlhWSHFyT0JZMGEyNl9xOTk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">emorragia cerebrale</span>
+
+<span class="news-basis">Collegamento: “emorragia cerebrale” → indicazione prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [La Voce di Venezia](https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFBIV1JKQTBTcUJuZkFsU2dzR2hGUVZNZldjczE5c1FQZGR2d3dicU9TTU9jVXBuSkV5NVhoWnUtVlk2Q21rVnlIRnViVGRkODhya3ZCSFVIM3ZYZ3V5RkFobkFRbk9PN1VicVk5RDczWHNNbjBpWlVaWHZkZ0hfdGxvY1FER1hJdmJKSmllQTBXdC1ZZHA2b0JqOGE0dGhkSVprNndJM0h4a1JFampoZVMtUU9HemRWR1MySlhWSHFyT0JZMGEyNl9xOTk?oc=5)
+
+---
+
+### [Francesco Vairano ricoverato per emorragia cerebrale: come sta il doppiatore di Piton e Gollum](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUdhUUlVQmpwalhVXzZmek9ibTZhbkRydFJUNkU5cVlCWmYwblhMNFRQS2x1dFJtazQzdnN2VUNLeXM1TFRmOS00aWlIbTNKUlBuOW5FMTRyYVhDcFdJUFVkbmVWSWZDUmFRMDVvcXdtZU5ZdG9TdF9DT0xFWDZMWG8yV3BsY1Z6a2RyeGhvVVhjb2RJZ1huazZCOE8xMF83cWNSN2QyR3BZN3BGRHc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">emorragia cerebrale</span>
+
+<span class="news-basis">Collegamento: “emorragia cerebrale” → indicazione prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [bigodino.it](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUdhUUlVQmpwalhVXzZmek9ibTZhbkRydFJUNkU5cVlCWmYwblhMNFRQS2x1dFJtazQzdnN2VUNLeXM1TFRmOS00aWlIbTNKUlBuOW5FMTRyYVhDcFdJUFVkbmVWSWZDUmFRMDVvcXdtZU5ZdG9TdF9DT0xFWDZMWG8yV3BsY1Z6a2RyeGhvVVhjb2RJZ1huazZCOE8xMF83cWNSN2QyR3BZN3BGRHc?oc=5)
+
+---
+
+### [Francesco Vairano ricoverato per emorragia cerebrale, è il doppiatore di Piton in "Harry Potter" e Gollum - Eventi e News](https://news.google.com/rss/articles/CBMixAFBVV95cUxOdzhJRTA3UHV2djM0RUMxRm05R242OWhTZ2U1T08xeVBpWEhacU9PTWFXbkluX1BURDBWalY1bThHMTE1MzZtdzU3REI4dG5BY1Rfc2V6YTNsZURzS3BKWng4MDFjYWg5QlEzVzhWellBR0puVFk1Mm9PdVRESjRtV09VeEdvSU8xbzNHa2J1Z3pOYS1NYk00RHNEQVJ5c3M3azlOSU5GR25yQXNJUTdxQUVfZDdsUTQza3BfMHlJUVJDSVNx?oc=5)
+
+2026-12-29 <span class="news-indication-tag">emorragia cerebrale</span>
+
+<span class="news-basis">Collegamento: “emorragia cerebrale” → indicazione prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [Eventi e News](https://news.google.com/rss/articles/CBMixAFBVV95cUxOdzhJRTA3UHV2djM0RUMxRm05R242OWhTZ2U1T08xeVBpWEhacU9PTWFXbkluX1BURDBWalY1bThHMTE1MzZtdzU3REI4dG5BY1Rfc2V6YTNsZURzS3BKWng4MDFjYWg5QlEzVzhWellBR0puVFk1Mm9PdVRESjRtV09VeEdvSU8xbzNHa2J1Z3pOYS1NYk00RHNEQVJ5c3M3azlOSU5GR25yQXNJUTdxQUVfZDdsUTQza3BfMHlJUVJDSVNx?oc=5) · [Virgilio](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOHRfbUV3UlNsZTlmeUFiWXJLVXFDQTRDNVZ4UFFCYkNsRE8xc2wwY2lYVGp1eXV6cVFiSDFmUGZnWkx0Qng3R2xaVjZ5NmJFY2ozd3B3cXAzWDRIbjNQNzZOeVF0QmN6YlpCUW1PbmJCSjF0S3hiV1NmUzVPSjMzeHBwb1NjT1lDaUpTNHpabkRuelRGZ2tvRnpBcVRTUUh5R2ZwaVpOdmxYVmNQbV9Zd3RUWEdCQmx6QVc1ZGJSeEJDbzlnQnJ5SW1zWWMtWU56bGo0RUZVd3JPQdIB3wFBVV95cUxNLUNUaFZObTgwVGxrS2U0RUN0dVlZenRheTA1QkJHR0FSaUM2LW16UHk4Ym10OUtGZlZxYnFkTXhqOHY2ZndrNkt0eWt6NmtjS29NUW9zQnpLdWphS1JEMmwydUNoSkIzTDNnRVVZbFhjSjJKMmVFNFB4RWVaSGZFWlZ4UTcwTXZuTjI2Nm13YnZlT05mRjRIeUxaRjhrR2JnakFndTVyZjFGYjFsRjJiOW43ejZfYkc2ZC1LZExFRHc0YkxwX2RYdjNVbmRjUHBKc1hQelVSXzNPWXZnRlJr?oc=5)
+
+---
+
+### [Francesco Vairano migliora dopo l'emorragia cerebrale, il doppiatore resta al Cardarelli](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcF9BenktLVhQZmFmUmpNdDlOVVZRbFYzcVQ2Q3RGM3NtRG9FYTdtTnhLd2xnX2dmSVFrVkZkQ3c1UkpfVzMtdTA5YkFxWGdYaTkycjRURkVWLXJMdUl0YWRXVFFtOHJITTFzbjA0RWgwSGJZYkFlbmM5RWpzdlBXUWU3ci1PSGh2S3Q3d3hfUWFZVERfY2x4bldrSzZJMHh5XzhaSE9nSHYxcEdNUlUxanpKNTZTdk5TUTVIVTNIQkMwbzljcjZzZElJYmthdVAzd0FHY3dhOEZfenhDMkE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">emorragia cerebrale</span>
+
+<span class="news-basis">Collegamento: “emorragia cerebrale” → indicazione prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [Zazoom.it](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcF9BenktLVhQZmFmUmpNdDlOVVZRbFYzcVQ2Q3RGM3NtRG9FYTdtTnhLd2xnX2dmSVFrVkZkQ3c1UkpfVzMtdTA5YkFxWGdYaTkycjRURkVWLXJMdUl0YWRXVFFtOHJITTFzbjA0RWgwSGJZYkFlbmM5RWpzdlBXUWU3ci1PSGh2S3Q3d3hfUWFZVERfY2x4bldrSzZJMHh5XzhaSE9nSHYxcEdNUlUxanpKNTZTdk5TUTVIVTNIQkMwbzljcjZzZElJYmthdVAzd0FHY3dhOEZfenhDMkE?oc=5)
+
+---
 
 ### [Francesco Vairano stabile in ospedale a Napoli dopo un'emorragia cerebrale - Blasting News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaVRrMC1XV2o2S0hMcjE1RjNLLXZxU3l0V2NEaHktUE51Z0xFR3VtM1RxcWZvZEZBcnpyYzkzRC0ydDNrUEFOb01iS3FLYmNYVVhYYjBNY1lDUXE2azNfbnFkcmNTa2tTOWVjMGlBTHF5MmoxVlR1dUEza2xhdlZsdkFJQmpOUFFQdVRXaTUtRG5taWN2WHNIbThMOGI2Mm1TTTJmUlM0bTA4aTEzaW9CREpSSkZPR0pXcEF4WWpGRTAzbjduUGd4akUzRl9LVWhyTG1PQmctRTVYWDQ?oc=5)
 

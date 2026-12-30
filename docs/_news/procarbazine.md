@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Procarbazine. 5 indicazioni previste."
 permalink: /news/procarbazine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su Procarbazine
@@ -38,6 +38,16 @@ Questa pagina combina le indicazioni previste dall’IA per Procarbazine con le 
 </div>
 
 ## Notizie correlate (50)
+
+### [Dolore nel tumore del pancreas: scoperto il sensore che lo scatena - Microbiologia Italia](https://news.google.com/rss/articles/CBMiggFBVV95cUxPenUzQ3VUaldYVlVpQm9WUG04NlFxN1dYMVlQbG9peTFsS3ZnMHhxQ0NmVTBRVHJIVlZLZzM1NVc5ZUJzSWZROFR5ZlROQlhLNUl5eWhxMnBaTlJtN0FIbnM4MlJRQVNvcF8wTlVLX21WTXM5S0t3THY3b1lEcmpEdVNn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
+
+Fonte: [Microbiologia Italia](https://news.google.com/rss/articles/CBMiggFBVV95cUxPenUzQ3VUaldYVlVpQm9WUG04NlFxN1dYMVlQbG9peTFsS3ZnMHhxQ0NmVTBRVHJIVlZLZzM1NVc5ZUJzSWZROFR5ZlROQlhLNUl5eWhxMnBaTlJtN0FIbnM4MlJRQVNvcF8wTlVLX21WTXM5S0t3THY3b1lEcmpEdVNn?oc=5)
+
+---
 
 ### ["Tony il Pony" e i supereroi portano sorrisi e doni ai bimbi dell’oncologia pediatrica del Gemelli](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTU5USkdEQmlMYklHNXJrbjRNaEJpMDlReTZNR3RETHU2X2piVFU3T0tyUmJ2MGc3eHp4SzhmZTFYVnZES3pFalAyUHJWOUgwMFRhUmZKUzE2VzFoWWNSVFZ2NEl5Ymd5ODFaTnE5OEpMVWhQRGVyNkZNaDg3dHhZT1pENkJXMk5hb0Q1TTRYd2JlU1puSG1rRGtMbWY2cFdSSFBoWVpFNWttM05WSFZNcTU2cjR3aFhnNmg5S1NKOFVaSXh5T01zeFRQU0lueUlIdHVGNHEtbUdQMmFybWJnTzZLWmwzTUpoclVMa2QxblVmRTNyUVJlekRnNnd0WkNnak05ZDJWQlLSAY4CQVVfeXFMTVM3YUFFQ2F4X3N1RnFqQUUyNlZjVjFHa1FlYXdlRmVyUnBCY21IVVpqT2V1Y1gtRFJGWUxaVXJ4dlVjY3NWSEZKUjJhaGdEMzZmdnhUaVEzaW4tdnVDRGhfdkYxaG92d0phTndsM0pXdWlRV0QzRVA4dE03MEVtZ21xTWExaGlGaDQwOWVuVXdVa2Nxdi1ZVjl3ZEFXMWlfT0NqWkQxRklnNm5DcVhGSGlaV28ySkR2YlZBcFk5SkhvV0tBT3ZWby13bjhkQVpQYk83WEhLVEV1Y0haUGJNSDh1UHlQVk1jdk0xRE1HcU9ZS3RiSGxYVkljVGJ6c0VGYVp3TEFIMlYxdTRPQ1hB?oc=5)
 
@@ -526,16 +536,6 @@ Fonte: [Vanity Fair Italia](https://news.google.com/rss/articles/CBMi_wFBVV95cUx
 <span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RLS1OdTRDMl9uWDh1TzZpQ1BHTTNCUUp2LS1zYnhTSW9wa0V6elV6N3F4Rjg1N25wZ0txaDhhYTJmbmJlWUdPZXNPWmtBdXk2YU9UR2JtZEh0YWpSckxCTkRCOHNoYWJTSWc?oc=5)
-
----
-
-### [Tumore dell'endometrio, il segnale che molte donne faticano a riconoscere](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHZUcXJmN24tYzk2SXZreUVHN3hQcm13bjBvam5hS2VJaEdMUGhhWDJWbWRORmpEMHV5eEg3Y2NHaVRtNUgzMElfaFJaMGhLdDNubEpnNFZlVUMxNUNtTG4zODdiVDcxNTByTkhmNWdqUG03dnY5ZzBxNWlwSXVNQVNXSS1PWFhQeWIzdWVIZFAzai1yLVgyZWNmUVllZ3RGV08zWGJoZ2pvNjF1R1JiYy1PWmRBYnNxUEE4ei0zekdRUFlYeG9STkFnN0Q?oc=5)
-
-2026-12-25 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma follicolare (follicular lymphoma)» (L3)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHZUcXJmN24tYzk2SXZreUVHN3hQcm13bjBvam5hS2VJaEdMUGhhWDJWbWRORmpEMHV5eEg3Y2NHaVRtNUgzMElfaFJaMGhLdDNubEpnNFZlVUMxNUNtTG4zODdiVDcxNTByTkhmNWdqUG03dnY5ZzBxNWlwSXVNQVNXSS1PWFhQeWIzdWVIZFAzai1yLVgyZWNmUVllZ3RGV08zWGJoZ2pvNjF1R1JiYy1PWmRBYnNxUEE4ei0zekdRUFlYeG9STkFnN0Q?oc=5)
 
 ---
 

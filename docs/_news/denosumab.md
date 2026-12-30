@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Denosumab. 2 indicazioni previste."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su Denosumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Denosumab?">
-<strong>Denosumab</strong> conta attualmente <strong>16 notizie</strong> e 2 indicazioni previste.
+<strong>Denosumab</strong> conta attualmente <strong>15 notizie</strong> e 2 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Questa pagina combina le indicazioni previste dall’IA per Denosumab con le ult
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (16)
+## Notizie correlate (15)
 
 ### [La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxQanRJeGlhb18yTmxyZHY5U3U4SDV3ZjAtaHpGZWNZeTJ5RHpma09sMmJJZy12emtLMThlWmxUOWlSTGY3VUs0N09QN0ZVeXRuN09BVW9QeVpWanJMM1RYZGpBT1JQNUNBQmxjVHdySEJLckZyRm1VYXFzaHNoZDBlT2lIS25zU1pYMUpPQk5EN2hzeGdEdWdMRThkZFc2c3I4N1ZqTzR3aWhGVDRXUkNGX0pnZ2lFM2EzZ1E?oc=5)
 
@@ -183,16 +183,6 @@ Fonte: [Torino Top News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMT
 <span class="news-basis">Collegamento: “retinopatia diabetica” → indicazione prevista «diabetic retinopathy» (L5)</span>
 
 Fonte: [Torino Oggi](https://news.google.com/rss/articles/CBMijAJBVV95cUxNcldwem5xMnh1dUFPa1N5a3JwSDZOWFdoUnlNV05SSWJTM0NRcXYtQVh2cTBndnJ2NWo3QmJ3NWp4Z0JicGRCSGpZSmZfcW44ejNVMGF2OGFUYmVZalVCV0ZQZFh2OFktbm9rdTdEMmtEbDVraldXbFhMVmRRbDRwdDVCcFFfckd5SklXV0R6ZlZIX0k1cFZTMkprRHlrQnoyTUR0allfQl8wN25aWGZ4VVFKUk5SYU1JcFJkcjFnUmxTRU9SNVAteU1iajZjR2lXdi1ubTBmSF9rd1FwWWVGUzlkTUxHcVE4d0NfZnBDU1lXQ1YzS0xhX1ZsVHFtYmJJb2I3M1BvTlNBaVNL0gH_AUFVX3lxTFB5UWhXOVlyY1lxeFBpMG1KX3N0cExDbHcyRWZCcWIwNEFscHpRb0MwY1R5RHdhbWJuSnRtTnd2Uy0wVTNrd25sdzk1aE0xem1pMHlFNERrU205cXNhaEZzRXN1NWszNXZCa3czejZfQ1cyRG51dWpFX2pOLWxYQmtfTmRmSDdJUnY0ZDB5RkhpbG9fUmlFR1Y5QTQ3cE5pRGE0WGxkaTJYclZRa3BFM1ZDMl9JODJIeUdsNUJKWFhUSnN1TFg4TnNLNEc2QTNnN2UtQUdDRWk5NEtPS3o1RGRmSXZ6VzMzeUUyRXB0RGlHTHB2STZKRm03bEVOMGJsYw?oc=5)
-
----
-
-### [La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWDBkc2VjZU5OYmRiVFdEaDVLLV9kZ0hhdXptQ19CdFEyU25HS2gwd2FIcmZPXzJEenNkb0RaRWRZeHMtNXBRVW82ZEdUSFlMcFlXaGVnYXJUVmFTeDNYUkdMVXlmNXVEZTB6TTRGbzlmVW9XQ2xPbm5nWlc1LVlzaXFmaUJCWGoxWENPVFAzaUpyQjZsUEJQWEc3ZnJJVGp6RThCWmxDNXEwT3pMWUoyRXk4YkhqT25RUWc?oc=5)
-
-2026-11-29 <span class="news-indication-tag">retinopatia diabetica</span>
-
-<span class="news-basis">Collegamento: “retinopatia diabetica” → indicazione prevista «diabetic retinopathy» (L5)</span>
-
-Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWDBkc2VjZU5OYmRiVFdEaDVLLV9kZ0hhdXptQ19CdFEyU25HS2gwd2FIcmZPXzJEenNkb0RaRWRZeHMtNXBRVW82ZEdUSFlMcFlXaGVnYXJUVmFTeDNYUkdMVXlmNXVEZTB6TTRGbzlmVW9XQ2xPbm5nWlc1LVlzaXFmaUJCWGoxWENPVFAzaUpyQjZsUEJQWEc3ZnJJVGp6RThCWmxDNXEwT3pMWUoyRXk4YkhqT25RUWc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Vinorelbina. 8 indicazioni previste."
 permalink: /news/vinorelbina/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su Vinorelbina
@@ -41,6 +41,16 @@ Questa pagina combina le indicazioni previste dall’IA per Vinorelbina con le u
 </div>
 
 ## Notizie correlate (50)
+
+### [Dolore nel tumore del pancreas: scoperto il sensore che lo scatena - Microbiologia Italia](https://news.google.com/rss/articles/CBMiggFBVV95cUxPenUzQ3VUaldYVlVpQm9WUG04NlFxN1dYMVlQbG9peTFsS3ZnMHhxQ0NmVTBRVHJIVlZLZzM1NVc5ZUJzSWZROFR5ZlROQlhLNUl5eWhxMnBaTlJtN0FIbnM4MlJRQVNvcF8wTlVLX21WTXM5S0t3THY3b1lEcmpEdVNn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
+
+Fonte: [Microbiologia Italia](https://news.google.com/rss/articles/CBMiggFBVV95cUxPenUzQ3VUaldYVlVpQm9WUG04NlFxN1dYMVlQbG9peTFsS3ZnMHhxQ0NmVTBRVHJIVlZLZzM1NVc5ZUJzSWZROFR5ZlROQlhLNUl5eWhxMnBaTlJtN0FIbnM4MlJRQVNvcF8wTlVLX21WTXM5S0t3THY3b1lEcmpEdVNn?oc=5)
+
+---
 
 ### ["Tony il Pony" e i supereroi portano sorrisi e doni ai bimbi dell’oncologia pediatrica del Gemelli](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTU5USkdEQmlMYklHNXJrbjRNaEJpMDlReTZNR3RETHU2X2piVFU3T0tyUmJ2MGc3eHp4SzhmZTFYVnZES3pFalAyUHJWOUgwMFRhUmZKUzE2VzFoWWNSVFZ2NEl5Ymd5ODFaTnE5OEpMVWhQRGVyNkZNaDg3dHhZT1pENkJXMk5hb0Q1TTRYd2JlU1puSG1rRGtMbWY2cFdSSFBoWVpFNWttM05WSFZNcTU2cjR3aFhnNmg5S1NKOFVaSXh5T01zeFRQU0lueUlIdHVGNHEtbUdQMmFybWJnTzZLWmwzTUpoclVMa2QxblVmRTNyUVJlekRnNnd0WkNnak05ZDJWQlLSAY4CQVVfeXFMTVM3YUFFQ2F4X3N1RnFqQUUyNlZjVjFHa1FlYXdlRmVyUnBCY21IVVpqT2V1Y1gtRFJGWUxaVXJ4dlVjY3NWSEZKUjJhaGdEMzZmdnhUaVEzaW4tdnVDRGhfdkYxaG92d0phTndsM0pXdWlRV0QzRVA4dE03MEVtZ21xTWExaGlGaDQwOWVuVXdVa2Nxdi1ZVjl3ZEFXMWlfT0NqWkQxRklnNm5DcVhGSGlaV28ySkR2YlZBcFk5SkhvV0tBT3ZWby13bjhkQVpQYk83WEhLVEV1Y0haUGJNSDh1UHlQVk1jdk0xRE1HcU9ZS3RiSGxYVkljVGJ6c0VGYVp3TEFIMlYxdTRPQ1hB?oc=5)
 
@@ -529,16 +539,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RLS1OdTR
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHZUcXJmN24tYzk2SXZreUVHN3hQcm13bjBvam5hS2VJaEdMUGhhWDJWbWRORmpEMHV5eEg3Y2NHaVRtNUgzMElfaFJaMGhLdDNubEpnNFZlVUMxNUNtTG4zODdiVDcxNTByTkhmNWdqUG03dnY5ZzBxNWlwSXVNQVNXSS1PWFhQeWIzdWVIZFAzai1yLVgyZWNmUVllZ3RGV08zWGJoZ2pvNjF1R1JiYy1PWmRBYnNxUEE4ei0zekdRUFlYeG9STkFnN0Q?oc=5)
-
----
-
-### [Tumore della prostata, tornare al lavoro dopo l’intervento: le difficoltà che possono durare mesi](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeXFXNVFpa3E1elFMMUo5aV9od3hXUXhQZDdkN0FjMWE5RzBZZzE3WTR6X2xFMGVxbkhKLW5PckZLZ1RzZWFDZTkydU1WZ0RpbzBUbVQ5Ukg3WThJWTlSTzBuQXlXa2tyM1BYVWd4UV9CUXZVbFItSU95ZGxtNUxBeEFQNzdlTmFEeGsxd3Y0WEhIMnY1S1BjX184T24taTJWWUdOZmxFcldIX19fc0FYQUFoTEtuVVc2eEVCQzVMbVpyT3VXQjhFWC1lYkROMkJqNG9UUnFIeTdWMmJVQ1V2THlQeW5MVnhyMkE?oc=5)
-
-2026-12-25 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Sarcoma di Ewing (Ewing sarcoma)» (L2)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeXFXNVFpa3E1elFMMUo5aV9od3hXUXhQZDdkN0FjMWE5RzBZZzE3WTR6X2xFMGVxbkhKLW5PckZLZ1RzZWFDZTkydU1WZ0RpbzBUbVQ5Ukg3WThJWTlSTzBuQXlXa2tyM1BYVWd4UV9CUXZVbFItSU95ZGxtNUxBeEFQNzdlTmFEeGsxd3Y0WEhIMnY1S1BjX184T24taTJWWUdOZmxFcldIX19fc0FYQUFoTEtuVVc2eEVCQzVMbVpyT3VXQjhFWC1lYkROMkJqNG9UUnFIeTdWMmJVQ1V2THlQeW5MVnhyMkE?oc=5)
 
 ---
 

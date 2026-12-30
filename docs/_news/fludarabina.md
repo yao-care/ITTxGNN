@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Fludarabina. 10 indicazioni previste."
 permalink: /news/fludarabina/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su Fludarabina
@@ -43,6 +43,16 @@ Questa pagina combina le indicazioni previste dall’IA per Fludarabina con le u
 </div>
 
 ## Notizie correlate (50)
+
+### [Dolore nel tumore del pancreas: scoperto il sensore che lo scatena - Microbiologia Italia](https://news.google.com/rss/articles/CBMiggFBVV95cUxPenUzQ3VUaldYVlVpQm9WUG04NlFxN1dYMVlQbG9peTFsS3ZnMHhxQ0NmVTBRVHJIVlZLZzM1NVc5ZUJzSWZROFR5ZlROQlhLNUl5eWhxMnBaTlJtN0FIbnM4MlJRQVNvcF8wTlVLX21WTXM5S0t3THY3b1lEcmpEdVNn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
+
+Fonte: [Microbiologia Italia](https://news.google.com/rss/articles/CBMiggFBVV95cUxPenUzQ3VUaldYVlVpQm9WUG04NlFxN1dYMVlQbG9peTFsS3ZnMHhxQ0NmVTBRVHJIVlZLZzM1NVc5ZUJzSWZROFR5ZlROQlhLNUl5eWhxMnBaTlJtN0FIbnM4MlJRQVNvcF8wTlVLX21WTXM5S0t3THY3b1lEcmpEdVNn?oc=5)
+
+---
 
 ### ["Tony il Pony" e i supereroi portano sorrisi e doni ai bimbi dell’oncologia pediatrica del Gemelli](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTU5USkdEQmlMYklHNXJrbjRNaEJpMDlReTZNR3RETHU2X2piVFU3T0tyUmJ2MGc3eHp4SzhmZTFYVnZES3pFalAyUHJWOUgwMFRhUmZKUzE2VzFoWWNSVFZ2NEl5Ymd5ODFaTnE5OEpMVWhQRGVyNkZNaDg3dHhZT1pENkJXMk5hb0Q1TTRYd2JlU1puSG1rRGtMbWY2cFdSSFBoWVpFNWttM05WSFZNcTU2cjR3aFhnNmg5S1NKOFVaSXh5T01zeFRQU0lueUlIdHVGNHEtbUdQMmFybWJnTzZLWmwzTUpoclVMa2QxblVmRTNyUVJlekRnNnd0WkNnak05ZDJWQlLSAY4CQVVfeXFMTVM3YUFFQ2F4X3N1RnFqQUUyNlZjVjFHa1FlYXdlRmVyUnBCY21IVVpqT2V1Y1gtRFJGWUxaVXJ4dlVjY3NWSEZKUjJhaGdEMzZmdnhUaVEzaW4tdnVDRGhfdkYxaG92d0phTndsM0pXdWlRV0QzRVA4dE03MEVtZ21xTWExaGlGaDQwOWVuVXdVa2Nxdi1ZVjl3ZEFXMWlfT0NqWkQxRklnNm5DcVhGSGlaV28ySkR2YlZBcFk5SkhvV0tBT3ZWby13bjhkQVpQYk83WEhLVEV1Y0haUGJNSDh1UHlQVk1jdk0xRE1HcU9ZS3RiSGxYVkljVGJ6c0VGYVp3TEFIMlYxdTRPQ1hB?oc=5)
 
@@ -531,16 +541,6 @@ Fonte: [Focus.it](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDFwUVcxS
 <span class="news-basis">Collegamento: “oncologia” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
 
 Fonte: [La Sentinella del Canavese](https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVFCQXU3RVJ0NU9saTZXYTJ4cjVMSFJDVGFNRnZSV3VLdkdDWlg5aVB1MnA4WGdpOXpid0t3TEU0eWdLenY4ZE9GYXpHbjE2OHB4LUJkcE1lT1VDUF9NLWJ4cDdXRGRYdmtSLVY5LUhuVnpLOVNBWGZxb0tpVV9KN0llTU5Sb3lqQVNrYXp2cUxhVkxVTGJiaElYYTBpdlNGM09INmh0WnpoV1RIbjBnZlNTV0hvQ3JPRFE?oc=5)
-
----
-
-### [Tumore al pancreas, in Toscana è prescrivibile il farmaco daraxonrasib - Radio Siena Tv](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWHA0XzA3QVhLS1g2RkE2dFZkc1VKSHdWUkpITTZ0a2Y2SzUzbjhmU25idGVuS0kyQkZyb2luUnFTSDR1ZjEyaFVfWlE5d2JzcFZ3b19qbkJISlVhdURVYkxiREJaOUhEM0pET1FMeXVzT2I5SXk4Z3BvZnI4VG8yZjd0cERhQWpBODJ5R0FVT1NlWGNyT0ptZllaRmt4N2vSAaQBQVVfeXFMTzRwQk4zTklsb2J1NTBNb0EtZy1ZdzFwdWFEam9BRGhIN3hNalJyblI3Unowb0czRmlSQUVaa0prRS00bGpHNTVLUlVhZ0NyUmhmX2ZQbnBRWGZkWlA2ZUNEeVRZd1lDRmkwemRpUEZ0YXVQYldGTUpUbG1rX2JOb3BYOTNqd3p1M005TDA0XzEyNjBlYS05NzJRcGhNQ0o4Q2Yyd3E?oc=5)
-
-2026-12-26 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
-
-Fonte: [Radio Siena Tv](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWHA0XzA3QVhLS1g2RkE2dFZkc1VKSHdWUkpITTZ0a2Y2SzUzbjhmU25idGVuS0kyQkZyb2luUnFTSDR1ZjEyaFVfWlE5d2JzcFZ3b19qbkJISlVhdURVYkxiREJaOUhEM0pET1FMeXVzT2I5SXk4Z3BvZnI4VG8yZjd0cERhQWpBODJ5R0FVT1NlWGNyT0ptZllaRmt4N2vSAaQBQVVfeXFMTzRwQk4zTklsb2J1NTBNb0EtZy1ZdzFwdWFEam9BRGhIN3hNalJyblI3Unowb0czRmlSQUVaa0prRS00bGpHNTVLUlVhZ0NyUmhmX2ZQbnBRWGZkWlA2ZUNEeVRZd1lDRmkwemRpUEZ0YXVQYldGTUpUbG1rX2JOb3BYOTNqd3p1M005TDA0XzEyNjBlYS05NzJRcGhNQ0o4Q2Yyd3E?oc=5)
 
 ---
 
