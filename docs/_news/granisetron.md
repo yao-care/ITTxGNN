@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Granisetron. 10 indicazioni previste."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su Granisetron
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Granisetron?">
-<strong>Granisetron</strong> conta attualmente <strong>37 notizie</strong> e 10 indicazioni previste.
+<strong>Granisetron</strong> conta attualmente <strong>36 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Granisetron con le u
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (37)
+## Notizie correlate (36)
 
 ### [Scambiandola per una comune congiuntivite, il medico ha avvertito del rischio di ulcera corneale.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1E3eGxNNVVrWDZoOXFJS1hHV2ZPYjlXejFkUzJBRG9IZFBERXJUaXRiN3RRYW93OUhrbkQ2YzZVVzlEUTBKRE5FZkVHbXdWS0FzMUY4dGM3VVhXMU02UDBiVVNZRDdmT0lNYlM0cTRSdlRFSnM2Nmx2cnJ6aDMzTjQtZTZtb3liVG5jUG5ZNF9MRVh6WVhaRw?oc=5)
 
@@ -401,16 +401,6 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywJBVV95cUx
 <span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
 
 Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMirgJBVV95cUxOZEUyU29QRmc2d1JTR3B4SjdOMWJzLS0zdlppVXBqZ2RTc0Z5MlJDY1AtcVV5dnJsczBDdTBpdGRpbVJjdXRIZzdBbzYxZXY3WGxiUWVyX1U1T0x1ZjB4a0tvRGI0c09yVnRlMURpNTV2dVRyRGo4bHVTbExsYnJWb0VSNGlrMkR5YVAwZEE2RnZpUW9YRmJJTHVsX2toZFg2QWphYWdIQ0xwTG1hb0NFWEdPd2dTUU1fTU9JWTRmYlNfMmxobFRuRG9MZ1NkUXRoeU8xZFNBelZJWVJFYWZUZkJ4Q1RwelB0TEFZREIxbEE3Z2YtWFFiaFNqY0FxNV9kYU1oUVNnZW1KQ21Sck1Daml6b3VrSUZIa09ocWFSOG5ucmF1YnlENTcyakt2Zw?oc=5)
-
----
-
-### [I Swear - È più forte di me, recensione: uno straordinario Robert Aramayo racconta la Tourette](https://news.google.com/rss/articles/CBMicEFVX3lxTE1DLVFVWDB2X3ZaMmtUbVFkZjg3VFBGQXgxSHBDQ2FScUpZdlBXZUNobHBVZnBXMGluTnJGc3o1cmZ1R0FSek5vTWZyYlVvVUJHVzU1N0dBaDNWMy12Ull2ZVRaQy0xZnQwR3IxazhpUlU?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Tourette</span>
-
-<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
-
-Fonte: [Spettacolo.eu](https://news.google.com/rss/articles/CBMicEFVX3lxTE1DLVFVWDB2X3ZaMmtUbVFkZjg3VFBGQXgxSHBDQ2FScUpZdlBXZUNobHBVZnBXMGluTnJGc3o1cmZ1R0FSek5vTWZyYlVvVUJHVzU1N0dBaDNWMy12Ull2ZVRaQy0xZnQwR3IxazhpUlU?oc=5)
 
 ---
 

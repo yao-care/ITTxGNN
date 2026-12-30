@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Dienogest. 10 indicazioni previste."
 permalink: /news/dienogest/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su Dienogest
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Dienogest?">
-<strong>Dienogest</strong> conta attualmente <strong>2 notizie</strong> e 10 indicazioni previste.
+<strong>Dienogest</strong> conta attualmente <strong>3 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Dienogest con le ult
 <p><a href="{{ '/drugs/dienogest/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (2)
+## Notizie correlate (3)
+
+### [Menopausa precoce dopo un tumore: cos’è e cosa dicono gli studi - Donne Magazine](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMVUzVEx1UnVCWVh3N3JJVEFhVHJTWV9DejBtNmdNNGZ3YkhfUnBMRXR4NnZMZlJCVEo1TnJXaEpkTzFkOEpsN2NybHVQUEtIUXhmWXhmTmt4Uld6WU0zRF9ta0NocGpUb3VvUHNxVGxGMzcxUkdwUUFWWlY4R1RuZTJycGg4U25BMUVPMjZZLUw1VEpfcXc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">menopausa precoce</span>
+
+<span class="news-basis">Collegamento: “menopausa precoce” → indicazione prevista «primary ovarian failure» (L5)</span>
+
+Fonte: [Donne Magazine](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMVUzVEx1UnVCWVh3N3JJVEFhVHJTWV9DejBtNmdNNGZ3YkhfUnBMRXR4NnZMZlJCVEo1TnJXaEpkTzFkOEpsN2NybHVQUEtIUXhmWXhmTmt4Uld6WU0zRF9ta0NocGpUb3VvUHNxVGxGMzcxUkdwUUFWWlY4R1RuZTJycGg4U25BMUVPMjZZLUw1VEpfcXc?oc=5)
+
+---
 
 ### [Amenorrea cosa significa vivere senza ciclo mestruale dai 20 anni - Eventi e News](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdlVpd29WakZhZjBUYmMxZjkxQ2hjUWJPUnl1MlZ3NUo2RThWaXpQWm55QTliMTFfcm1ZR0xRMGRzVVFINy1ZR1hfM0E5T0hrUUtCT3FKZ2wyNmNMSTZOVjY1alhaMExUbzB1eko0S0YtMWQ0UzVNRzkwRWJNZFNlT0h3SWlwcm9HRzVjcWstTnhtNEU?oc=5)
 

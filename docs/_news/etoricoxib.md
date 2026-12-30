@@ -43,13 +43,23 @@ Questa pagina combina le indicazioni previste dall’IA per Etoricoxib con le ul
 
 ## Notizie correlate (50)
 
-### [L’emicrania è molto più che un mal di testa - La Provincia di Como](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSWVpaWYxT2JKZVFoemV2Z0h2cHp2MEJfUUlEcmRYN2JlZUpDYlFiWXd2Ti1PMElySFhIZVN5NkhZVDhQQ1FzV0RMSkJUdWhOeWxYUXdHQTd4V0NReGtwb0hxVGUweEFxbnZoQVltaXd3LV9UMmxyYVdneTI5bnQ4a1REcjlDWENkOTJPT3ZBRFBVSDZmb0lyMk9Gb1ZkcUlNakNVWkJyLVpfdmNqOTdnMGxoYWQ1MkptM2JkaDY4cTVZbXlyajdkUlFrOTJNVzFKbWtEdFRES3J1SnZXMndKU0RKa1JFRVNCS3lCaEo3ejBhcENfOHUwelNJd2I5LW4xTVdjakphVQ?oc=5)
+### [Mal di testa e perdita dell' udito | il legame inaspettato emerso da un nuovo studio - Zazoom Social News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTXUzWUo0c3drTlNIWm9MSDU4bnFHMDQtaWFlNXBxbVhaajd5QWw3VXlHSzcyZGxlY0JNV0s1bmNFTHhEZFR5NWpJSWxtTHUxX1IzSFB0ckZ2WUI2Y3lYd3d3LTV0SW8wemxYc3Y2U1l4ODNDb2pPX0FKQUpIdVVZTFNSTjdKQ280SDN5RTZSczA1YjNwSWJWYjNTY0RpS3d4ZXA5MTM4UUZJZm42eFFPVTZ2VEpHeUpLVnlObHhtbHI?oc=5)
+
+2026-12-30 <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTXUzWUo0c3drTlNIWm9MSDU4bnFHMDQtaWFlNXBxbVhaajd5QWw3VXlHSzcyZGxlY0JNV0s1bmNFTHhEZFR5NWpJSWxtTHUxX1IzSFB0ckZ2WUI2Y3lYd3d3LTV0SW8wemxYc3Y2U1l4ODNDb2pPX0FKQUpIdVVZTFNSTjdKQ280SDN5RTZSczA1YjNwSWJWYjNTY0RpS3d4ZXA5MTM4UUZJZm42eFFPVTZ2VEpHeUpLVnlObHhtbHI?oc=5)
+
+---
+
+### [L’emicrania è molto più che un mal di testa - La Provincia di Como](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMHhpaThVaTI1Q3NmX2xfR3Zvd2FZOXdrWndqVzdnb2YybXByTVQ5am9Iam04OVZtTXFMV1lwd0Y4SVBuN0pTdWRXZ2F5UGtDNzNFUkxoelNxdmN5THlsY3BPMEdxYVhMdkhKOV9sUE1vVUdUWWxPMmszLTloOEE3NVRiU2MtNTBtQWNDNk9qdUtSdFlKTzVFYzBvTGlsZThrYXU2UWhBaDBadXp5S2RfQmFGTQ?oc=5)
 
 2026-12-30 <span class="news-indication-tag">Emicrania</span> <span class="news-indication-tag">mal di testa</span>
 
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5); “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
 
-Fonte: [La Provincia di Como](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSWVpaWYxT2JKZVFoemV2Z0h2cHp2MEJfUUlEcmRYN2JlZUpDYlFiWXd2Ti1PMElySFhIZVN5NkhZVDhQQ1FzV0RMSkJUdWhOeWxYUXdHQTd4V0NReGtwb0hxVGUweEFxbnZoQVltaXd3LV9UMmxyYVdneTI5bnQ4a1REcjlDWENkOTJPT3ZBRFBVSDZmb0lyMk9Gb1ZkcUlNakNVWkJyLVpfdmNqOTdnMGxoYWQ1MkptM2JkaDY4cTVZbXlyajdkUlFrOTJNVzFKbWtEdFRES3J1SnZXMndKU0RKa1JFRVNCS3lCaEo3ejBhcENfOHUwelNJd2I5LW4xTVdjakphVQ?oc=5)
+Fonte: [La Provincia di Como](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMHhpaThVaTI1Q3NmX2xfR3Zvd2FZOXdrWndqVzdnb2YybXByTVQ5am9Iam04OVZtTXFMV1lwd0Y4SVBuN0pTdWRXZ2F5UGtDNzNFUkxoelNxdmN5THlsY3BPMEdxYVhMdkhKOV9sUE1vVUdUWWxPMmszLTloOEE3NVRiU2MtNTBtQWNDNk9qdUtSdFlKTzVFYzBvTGlsZThrYXU2UWhBaDBadXp5S2RfQmFGTQ?oc=5) · [La Provincia di Como](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSWVpaWYxT2JKZVFoemV2Z0h2cHp2MEJfUUlEcmRYN2JlZUpDYlFiWXd2Ti1PMElySFhIZVN5NkhZVDhQQ1FzV0RMSkJUdWhOeWxYUXdHQTd4V0NReGtwb0hxVGUweEFxbnZoQVltaXd3LV9UMmxyYVdneTI5bnQ4a1REcjlDWENkOTJPT3ZBRFBVSDZmb0lyMk9Gb1ZkcUlNakNVWkJyLVpfdmNqOTdnMGxoYWQ1MkptM2JkaDY4cTVZbXlyajdkUlFrOTJNVzFKbWtEdFRES3J1SnZXMndKU0RKa1JFRVNCS3lCaEo3ejBhcENfOHUwelNJd2I5LW4xTVdjakphVQ?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Fonte: [Padova24Ore](https://news.google.com/rss/articles/CBMimAJBVV95cUxOOU1scF
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [Doctor33](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHhOWnB4SGNJNGtFNzdsaE1tb2sySkROWDYyX3Y4STM1ZVg1Tkp1YnlsWWZjU1FrTkk0YklPa2hTZ1laUV9uUkh2LUpiWUV1WkhQLXM1SkZPZVFIalVXMXdmY0hQX0JBZmZKMVM2MWE3a003WEF0WHJ4ZldNbUc0cEJIWVJFc1gzanh3c0VkWTNiV2ttaUZMdjFFM2hxVTBZZzU3TWExZmFLdVU2UmU4OGZBa1FWcHM4QktzN2FUNA?oc=5)
-
----
-
-### [Ipertensione polmonare, Vivenzio (Amip), ‘con Aria di vita i pazienti non sono soli’](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZlVrRElYdkQ5VXlsMFJZVHZYc05hRVRVTU5WVVEzMW1OcUNVTUFlMk4yTHBRNXdjREtqMG0xRmRuZlkyU1Q2TWRiZWVTcGthNE9INlVmd2pQMnpldDkwQlVRZjBaRjVqLUdMdlNjUFFGOUs3WGVlMHN6Um5EZzdBZno2bEd1MGQ0MWdMNHpaOHFfc2RmVTRSMURGRWRMaW5zNlk5U1pVUW41UkpGX2lIaFpKUTlhTjltOHdTUWxCbVZJZXVOVzJDZXY0WGxZUTZPdE1aMzlValZaQWpWU0FTcVB6UnppOXgwWXRfVjZhMFJ0RVp4NkdqeHdPNUcxSFg3Z1dlNjRoa0Mtdm5RMGVRZG1SZzVyQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
-
-<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
-
-Fonte: [Padova24Ore](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZlVrRElYdkQ5VXlsMFJZVHZYc05hRVRVTU5WVVEzMW1OcUNVTUFlMk4yTHBRNXdjREtqMG0xRmRuZlkyU1Q2TWRiZWVTcGthNE9INlVmd2pQMnpldDkwQlVRZjBaRjVqLUdMdlNjUFFGOUs3WGVlMHN6Um5EZzdBZno2bEd1MGQ0MWdMNHpaOHFfc2RmVTRSMURGRWRMaW5zNlk5U1pVUW41UkpGX2lIaFpKUTlhTjltOHdTUWxCbVZJZXVOVzJDZXY0WGxZUTZPdE1aMzlValZaQWpWU0FTcVB6UnppOXgwWXRfVjZhMFJ0RVp4NkdqeHdPNUcxSFg3Z1dlNjRoa0Mtdm5RMGVRZG1SZzVyQQ?oc=5)
 
 ---
 

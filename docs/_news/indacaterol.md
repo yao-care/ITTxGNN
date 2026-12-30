@@ -35,7 +35,7 @@ Questa pagina combina le indicazioni previste dall’IA per Indacaterol con le u
 <li>Ipertricosi (hypertrichosis (disease))</li>
 <li>Malattia bronchiale (bronchial disease)</li>
 <li>myositis</li>
-<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 shock anafilattico</span></li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anafilassi</span></li>
 <li>Ipertricosi universale congenita di tipo Ambras (Ambras type hypertrichosis universalis congenita)</li>
 </ul></li>
 </ul>
@@ -44,13 +44,23 @@ Questa pagina combina le indicazioni previste dall’IA per Indacaterol con le u
 
 ## Notizie correlate (30)
 
-### [L’emicrania è molto più che un mal di testa - La Provincia di Como](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSWVpaWYxT2JKZVFoemV2Z0h2cHp2MEJfUUlEcmRYN2JlZUpDYlFiWXd2Ti1PMElySFhIZVN5NkhZVDhQQ1FzV0RMSkJUdWhOeWxYUXdHQTd4V0NReGtwb0hxVGUweEFxbnZoQVltaXd3LV9UMmxyYVdneTI5bnQ4a1REcjlDWENkOTJPT3ZBRFBVSDZmb0lyMk9Gb1ZkcUlNakNVWkJyLVpfdmNqOTdnMGxoYWQ1MkptM2JkaDY4cTVZbXlyajdkUlFrOTJNVzFKbWtEdFRES3J1SnZXMndKU0RKa1JFRVNCS3lCaEo3ejBhcENfOHUwelNJd2I5LW4xTVdjakphVQ?oc=5)
+### [Mal di testa e perdita dell' udito | il legame inaspettato emerso da un nuovo studio - Zazoom Social News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTXUzWUo0c3drTlNIWm9MSDU4bnFHMDQtaWFlNXBxbVhaajd5QWw3VXlHSzcyZGxlY0JNV0s1bmNFTHhEZFR5NWpJSWxtTHUxX1IzSFB0ckZ2WUI2Y3lYd3d3LTV0SW8wemxYc3Y2U1l4ODNDb2pPX0FKQUpIdVVZTFNSTjdKQ280SDN5RTZSczA1YjNwSWJWYjNTY0RpS3d4ZXA5MTM4UUZJZm42eFFPVTZ2VEpHeUpLVnlObHhtbHI?oc=5)
+
+2026-12-30 <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTXUzWUo0c3drTlNIWm9MSDU4bnFHMDQtaWFlNXBxbVhaajd5QWw3VXlHSzcyZGxlY0JNV0s1bmNFTHhEZFR5NWpJSWxtTHUxX1IzSFB0ckZ2WUI2Y3lYd3d3LTV0SW8wemxYc3Y2U1l4ODNDb2pPX0FKQUpIdVVZTFNSTjdKQ280SDN5RTZSczA1YjNwSWJWYjNTY0RpS3d4ZXA5MTM4UUZJZm42eFFPVTZ2VEpHeUpLVnlObHhtbHI?oc=5)
+
+---
+
+### [L’emicrania è molto più che un mal di testa - La Provincia di Como](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMHhpaThVaTI1Q3NmX2xfR3Zvd2FZOXdrWndqVzdnb2YybXByTVQ5am9Iam04OVZtTXFMV1lwd0Y4SVBuN0pTdWRXZ2F5UGtDNzNFUkxoelNxdmN5THlsY3BPMEdxYVhMdkhKOV9sUE1vVUdUWWxPMmszLTloOEE3NVRiU2MtNTBtQWNDNk9qdUtSdFlKTzVFYzBvTGlsZThrYXU2UWhBaDBadXp5S2RfQmFGTQ?oc=5)
 
 2026-12-30 <span class="news-indication-tag">Emicrania</span> <span class="news-indication-tag">mal di testa</span>
 
 <span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
 
-Fonte: [La Provincia di Como](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSWVpaWYxT2JKZVFoemV2Z0h2cHp2MEJfUUlEcmRYN2JlZUpDYlFiWXd2Ti1PMElySFhIZVN5NkhZVDhQQ1FzV0RMSkJUdWhOeWxYUXdHQTd4V0NReGtwb0hxVGUweEFxbnZoQVltaXd3LV9UMmxyYVdneTI5bnQ4a1REcjlDWENkOTJPT3ZBRFBVSDZmb0lyMk9Gb1ZkcUlNakNVWkJyLVpfdmNqOTdnMGxoYWQ1MkptM2JkaDY4cTVZbXlyajdkUlFrOTJNVzFKbWtEdFRES3J1SnZXMndKU0RKa1JFRVNCS3lCaEo3ejBhcENfOHUwelNJd2I5LW4xTVdjakphVQ?oc=5)
+Fonte: [La Provincia di Como](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMHhpaThVaTI1Q3NmX2xfR3Zvd2FZOXdrWndqVzdnb2YybXByTVQ5am9Iam04OVZtTXFMV1lwd0Y4SVBuN0pTdWRXZ2F5UGtDNzNFUkxoelNxdmN5THlsY3BPMEdxYVhMdkhKOV9sUE1vVUdUWWxPMmszLTloOEE3NVRiU2MtNTBtQWNDNk9qdUtSdFlKTzVFYzBvTGlsZThrYXU2UWhBaDBadXp5S2RfQmFGTQ?oc=5) · [La Provincia di Como](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSWVpaWYxT2JKZVFoemV2Z0h2cHp2MEJfUUlEcmRYN2JlZUpDYlFiWXd2Ti1PMElySFhIZVN5NkhZVDhQQ1FzV0RMSkJUdWhOeWxYUXdHQTd4V0NReGtwb0hxVGUweEFxbnZoQVltaXd3LV9UMmxyYVdneTI5bnQ4a1REcjlDWENkOTJPT3ZBRFBVSDZmb0lyMk9Gb1ZkcUlNakNVWkJyLVpfdmNqOTdnMGxoYWQ1MkptM2JkaDY4cTVZbXlyajdkUlFrOTJNVzFKbWtEdFRES3J1SnZXMndKU0RKa1JFRVNCS3lCaEo3ejBhcENfOHUwelNJd2I5LW4xTVdjakphVQ?oc=5)
 
 ---
 
@@ -331,16 +341,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcEVYUl9
 <span class="news-basis">Collegamento: “anafilassi” → indicazione prevista «anaphylaxis» (L5)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiowFBVV95cUxQR191TGFrSnFyTGtmQUNvVlk4ejc4MTkzTG16NFh2S25nN0tlc3g3Y3EycmFzWVNxemJGa2RaalJZbEl1cmRnT2xPZjBUY0tMQXJicVpFcjhVQVMyZGVQdDJnN0RKTlRIUmZUNU5LdkJIbzFTOS03d1djTHBvQWtaQV8wTTRtM1R2cXh6SXpxSW1ScEtjOFVGQVNNclJ3c09SNkF3?oc=5)
-
----
-
-### [Napoli: 14enne muore dopo pizza con amici, ipotesi shock anafilattico](https://news.google.com/rss/articles/CBMilAFBVV95cUxOT2hjWWZOdWYyYm42d2xkRVVWeTNzaDF6MWt4NFNESloxb21tQmVrUUFQUTVJMWc5QVBKMHdfaWtRVVg2dmhmTG9TU1U4emR0bUZXUE5CZWZNVzUxVnJfMTktanRyazZzb2F1c19HSjBjRjRiMGZLZU9tOGxMRlBvaDVNRkVXNDdSSEhNalRpYVQtaU8z?oc=5)
-
-2026-11-30 <span class="news-indication-tag">shock anafilattico</span>
-
-<span class="news-basis">Collegamento: “shock anafilattico” → indicazione prevista «anaphylaxis» (L5)</span>
-
-Fonte: [Ore12](https://news.google.com/rss/articles/CBMilAFBVV95cUxOT2hjWWZOdWYyYm42d2xkRVVWeTNzaDF6MWt4NFNESloxb21tQmVrUUFQUTVJMWc5QVBKMHdfaWtRVVg2dmhmTG9TU1U4emR0bUZXUE5CZWZNVzUxVnJfMTktanRyazZzb2F1c19HSjBjRjRiMGZLZU9tOGxMRlBvaDVNRkVXNDdSSEhNalRpYVQtaU8z?oc=5)
 
 ---
 

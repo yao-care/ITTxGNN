@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Modafinil. 1 indicazioni previste."
 permalink: /news/modafinil/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su Modafinil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Modafinil?">
-<strong>Modafinil</strong> conta attualmente <strong>22 notizie</strong> e 1 indicazioni previste.
+<strong>Modafinil</strong> conta attualmente <strong>21 notizie</strong> e 1 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Questa pagina combina le indicazioni previste dall’IA per Modafinil con le ult
 <p><a href="{{ '/drugs/modafinil/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (22)
+## Notizie correlate (21)
 
 ### [Insonnia e salute mentale: rischio di depressione 3,5 volte più alto in 53.362 giovani, con cautela](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ubHFjYjJrRmRFbG1SQlQ1RG9UTmViOUFBWnhqcFBraEFZSmpRRUVUY2V2eVNHOFNqaUxRT0JjcGxTcVViU1Z0bm9ITzFmdHpvcHdhVFRRMXY2bllDZFI4YWd4NzFhNGhGVTRSakVlVmljTV8xZ1E?oc=5)
 
@@ -242,16 +242,6 @@ Fonte: [In Terris](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlgtd0JI
 <span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «insonnia (insomnia (disease))» (L5)</span>
 
 Fonte: [ANSA](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTHpLN0JBMnBWM1JvVE9iLUl5anZqSHNmWnJHNzdjdXNPN2wydVlwdUdUa2syX0hCcWNJYjZGbUxYal96ZzFJanV1emNOVTdqUVJMYlRFSnpPMHhNZnFYalo5SUQ4SUVSY04zbmVocDZSNGpGZjdReXNVcUJyVUlwQkt3bzNQeWR4ZHIyZnZZY1hJTWNfSWhfRGcxd21rRV91LWNfcG45cDlUQ19lOThKX3oyazFyWVc1YUp3amRqN3ctSlZZRllObVlObHBHU0NjX2NyNFpZNmxKMmVYdkJvVjVuNm5QeXNyZ3hyQ3NiX2xsNGpMZXNNWl9oM0Vhd9IBgwJBVV95cUxNR29RXy1XWFJCZTREOFg3WlJaRjNfaEtPSG8wbGNLdDZTeTFkczgwVk00bmkwb0VyM2YzSVRsZjFuUDgwOEJGY245aEVtNzJVSFpFRHpTT203TmRFQ3Rxem96b3RfY040SUNxSWJQYUt1ZG0zdEE2c0RDazFka2ZVRHptZm9Pemk5QS0talpTOEI0NFdINEdkeFdLWTBIdGhaRmNJa2s2c0EtdnZaLVVqVmlvb0lYZkVCUDQ1TFRaRUZQbWRvcDg5RHYyQ1phNUFoajVQSzJWSXRYU2piTk0xYXc1bWpXa24zYWFabW5nVUU3eWVPb3lVTlNTRDVXOGw3VF9n?oc=5)
-
----
-
-### [Integratori per l'insonnia al 2035: la crescita passa dalla consapevolezza del sonno e dall'invecchiamento della popolazione - Notizie e Statistiche](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONzBoNjduZ1I0UldjQTdUUzVGTWp4MW9QZVZFdklmRGx2aFM5T21jcThPM3VUa0RaaHRPbnAtOXJ3Q2VOTFM3ZnNNTFJpVm5CUW9TYTYyQU9YdWtHZjhNLU94aFprYXphS3djM29lNFBHMU9wdWRwcFhrVzFKNG1YcVZTOUdycFRZZjAxbFZVcmZEdFhvd0Z4QXhjNmhwcmdacXdjQ1NreUV2WkNIVnlnTE0tNS1QUHlyTkpxY0o0R3ZLLThEMGRHVkVSUTB1YmpzS0VELWlIYmp6MEVKSHliQWNLQVVhUDQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [IndexBox](https://news.google.com/rss/articles/CBMi5wFBVV95cUxONzBoNjduZ1I0UldjQTdUUzVGTWp4MW9QZVZFdklmRGx2aFM5T21jcThPM3VUa0RaaHRPbnAtOXJ3Q2VOTFM3ZnNNTFJpVm5CUW9TYTYyQU9YdWtHZjhNLU94aFprYXphS3djM29lNFBHMU9wdWRwcFhrVzFKNG1YcVZTOUdycFRZZjAxbFZVcmZEdFhvd0Z4QXhjNmhwcmdacXdjQ1NreUV2WkNIVnlnTE0tNS1QUHlyTkpxY0o0R3ZLLThEMGRHVkVSUTB1YmpzS0VELWlIYmp6MEVKSHliQWNLQVVhUDQ?oc=5)
 
 ---
 

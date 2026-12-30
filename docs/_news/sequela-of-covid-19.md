@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su long covid (sequela of covid-19)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su long covid (sequela of covid-19). 11 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su long covid (sequela of covid-19). 12 notizie, 2 farmaci correlati."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su long covid (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> conta attualmente <strong>11 notizie</strong> e 2 farmaci correlati.
+<strong>long covid (sequela of covid-19)</strong> conta attualmente <strong>12 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «long covid�
 </ul>
 </div>
 
-## Notizie correlate (11)
+## Notizie correlate (12)
+
+### [Long Covid, la battaglia di Laura Rizzinelli: “Porto i segni della malattia e siamo stati lasciati soli” - Il Giorno](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jYkx5eDN3SGNjN0JwOHRJbTYzUkJxMlh6ZXZSUEVXN1MxTXRoaTVOb2ZvMnF3YVRpdWh5dFBfWDY3cWc3SDNZLTFhS19HLW90cFRBT3Q2d0xxTjV2VTFPb05hX2ZLQjRuaXFz?oc=5)
+
+2026-12-28
+
+Fonte: [Il Giorno](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jYkx5eDN3SGNjN0JwOHRJbTYzUkJxMlh6ZXZSUEVXN1MxTXRoaTVOb2ZvMnF3YVRpdWh5dFBfWDY3cWc3SDNZLTFhS19HLW90cFRBT3Q2d0xxTjV2VTFPb05hX2ZLQjRuaXFz?oc=5)
+
+---
 
 ### [Long COVID, la ketamina potrebbe alleviare la stanchezza cronica e la nebbia mentale](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYU1RNnltQm5vdUx4T29mOEZ2Slp0QWQxa3RFNk1tYmZiX1NySThwOFQ4R0dDOEdQcE03VnRGMWRvV2VXSU4zamExNEUyS1BOcjEwaW8ydG1iNGpnUjFucUFOV19VcjVJUzRHR1UxcmhhMm1UNmoxUndCZ0tnTWgtU1JoWlRxVGN3SXVZ?oc=5)
 

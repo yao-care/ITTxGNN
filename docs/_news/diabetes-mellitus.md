@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute su diabete (diabetes mellitus). 50 notizie, 2 farmaci correlati."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su diabete (diabetes mellitus)
@@ -57,6 +57,14 @@ Fonte: [Firenze e dintorni](https://news.google.com/rss/articles/CBMijwNBVV95cUx
 
 ---
 
+### [Dieta mediterranea, attività fisica e controllo del peso: il rischio di diabete di tipo 2 scende del 31%](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOX2VPQ0JTN2ZsM3JHNUpNdjNfVGE0Snk3WnNKeUY4T3owUUFwNkx3WGQtcEI3cmpqbWhZRVBxU0xaZUJVT3E3SEdxMTBudXNNQUxVaC1ZQWZxRkdKUE8xb1BSekstRXFfVkNZdlZQTGNBa2VGeExKZWZKU2I2TzExQ2k3c2duVVZ1dnJBY0VIUUdBWTZYaDBkaXBOQmNaV0FmczFWWjFaVndUYlI3Q2NuQVFyUWhMMlF5WkdYQjdmLVFwWFZabURxbWZSZzV1ZGVUQm41UFZ1Mm5zXzI2M0xtX2h2MDU2UzExaWc?oc=5)
+
+2026-12-28
+
+Fonte: [TeatroNaturale.it](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOX2VPQ0JTN2ZsM3JHNUpNdjNfVGE0Snk3WnNKeUY4T3owUUFwNkx3WGQtcEI3cmpqbWhZRVBxU0xaZUJVT3E3SEdxMTBudXNNQUxVaC1ZQWZxRkdKUE8xb1BSekstRXFfVkNZdlZQTGNBa2VGeExKZWZKU2I2TzExQ2k3c2duVVZ1dnJBY0VIUUdBWTZYaDBkaXBOQmNaV0FmczFWWjFaVndUYlI3Q2NuQVFyUWhMMlF5WkdYQjdmLVFwWFZabURxbWZSZzV1ZGVUQm41UFZ1Mm5zXzI2M0xtX2h2MDU2UzExaWc?oc=5)
+
+---
+
 ### [Gli spinaci d'acqua sono poveri di amido, quindi come dovrebbero consumarli le persone con diabete?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZWlmWjVSRV94bzZ5VEx6VHc0SGx1aGNkZUpaNnNXN2FZZkF0bFZzUWFYellhZmczVG9DTGVaeFlXMHlDM2tQcXYzN3Y0Ync4emlENVdfLUZSLVh4bjNNX1YzdHpiT3JoeC1aZ0Uwb2g0U2NJX0VsR1hHUndqeVQzZ19DV3o3Zkg4bkJ3?oc=5)
 
 2026-12-27
@@ -70,6 +78,14 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZWlmWjV
 2026-12-27
 
 Fonte: [salute33](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWWtXcy1ibGhXdlM3QXZSenV6VDJlajlrT21vNVV4b1dRb0dxS0JXVy1sMVBhTzY1bllwNnNJUTZ1YVlFODBFU2s2XzBWVWVoX2dPRURlZVFPSGFqVmxTaW1BVTBLTmxQTThNYzNnLUlVSnpQXzdLakNiVlYzeThOMUVYcmJyM3dBRGxJ?oc=5)
+
+---
+
+### [Digiuno intermittente: uno studio inverte il diabete nei topi in sole cinque settimane](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYW1HYjMwM1VObHFEMlZtSDd6WTJER25hYzhoTEp1alJkeVZCa1RoVWk4X3BHZE1qYmRjUUxfNW9oT25CZlNUMFNnV192RDV1SVlaeTV5X242Rlg1cDFScGktRlR3d1UzWG9RTk1vRVFzXzVhR25TcnJxUXlLaVV4dHdQSTJ0UVFVWWpBSDNPLVU1ZWc?oc=5)
+
+2026-12-26
+
+Fonte: [FocusTECH](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYW1HYjMwM1VObHFEMlZtSDd6WTJER25hYzhoTEp1alJkeVZCa1RoVWk4X3BHZE1qYmRjUUxfNW9oT25CZlNUMFNnV192RDV1SVlaeTV5X242Rlg1cDFScGktRlR3d1UzWG9RTk1vRVFzXzVhR25TcnJxUXlLaVV4dHdQSTJ0UVFVWWpBSDNPLVU1ZWc?oc=5)
 
 ---
 
@@ -414,22 +430,6 @@ Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMinAFBVV95cUxORzhj
 2026-12-03
 
 Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMi0gJBVV95cUxONzh2M2Etd0tXSnI4OHJfSjg2czdOdTltR2JEMjkwY09IUHRGOVlCOGtFNjh0eUY4Wmh3Tl80eHhZMzlvMWtXWDlNMTMxT2dnaXRqWGZWeEZ5WG5WQ0FoUWl2S1BTeFh6QjdDa21sQy1TeXRodHA1a1E1WjhZakFzZ05xMDI0aFRRZU1MWUZCdmdQN19nMU91SWswazQ5RWVxZS1MMWN4LU9mUVVZWTRSVGRLSlM0QmxfMmgzeThJYk9zNWhxdktyWjhzMXpMYXpidkM3SS1UbnU2QWszNEQyN3pDVHNGbHUyVzRLbTAxT3o3bmtFVFpVQmFnRHd2RHZPR0lCakpqV183QjFHbDQ3ZmxrOU5LSm5lZVBZb0Vrd2o5dkRZT2p6dkRmRExnYm0xWGRyRzJpRDVYVTFqN01USWFQZmY2YWtjVjIxdTB3VW56Zw?oc=5)
-
----
-
-### [Diabete e malanni d'inverno: perché la glicemia può salire anche quando si mangia poco](https://news.google.com/rss/articles/CBMizAFBVV95cUxQUG43eUpVS2s0RVdwTUZkVjZHVVJtbW81VEx4TVFhazVaeko1NlhQTDJKcDg1NHgzOEgyOUIzRmNVaGk5dVBpRVhnQTB3MW9LV2lVUmkteDktVzJUX2hWTTAxNk1KejRjZGk0UDhPclltOTBUU2owZElfNDV2X3RxVllDQ3p1cC1TVnR3djNycVBzS1g5SEdjc2hTb0otR0RiQ3pfZkw3LXNjQkNTQnJxbUZfWE9IdDM4b1NYVjRHQkh4dVlRMFhOcF9GZk0?oc=5)
-
-2026-12-02
-
-Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMizAFBVV95cUxQUG43eUpVS2s0RVdwTUZkVjZHVVJtbW81VEx4TVFhazVaeko1NlhQTDJKcDg1NHgzOEgyOUIzRmNVaGk5dVBpRVhnQTB3MW9LV2lVUmkteDktVzJUX2hWTTAxNk1KejRjZGk0UDhPclltOTBUU2owZElfNDV2X3RxVllDQ3p1cC1TVnR3djNycVBzS1g5SEdjc2hTb0otR0RiQ3pfZkw3LXNjQkNTQnJxbUZfWE9IdDM4b1NYVjRHQkh4dVlRMFhOcF9GZk0?oc=5)
-
----
-
-### [Diabete e vista, il rischio invisibile: «Può danneggiare gli occhi anche senza sintomi» – I segnali pericolosi - Il Tirreno](https://news.google.com/rss/articles/CBMigwJBVV95cUxOOFA4cVNoU242NG5jYnJMck8wWjg2cEVXNGVmQmNOeEYwV2IycUUtU2RPY1FOcE5zU200MlpWWjdvcmxoRUVpelNVeDlXUzNiM185SWtEZC1LZmhYVFJ0ZFgxTVgzcDVmY3cxNktxNml2Q0NtNGQzTTV3cUptZFpHQXRXbjRERXRFWF9tUENTSzQzOGtNdWFncGF3aHMyYUJERF9Fb2J3U2xSZUtrZEJtWmRzZldvVkQzQ0xFTy1CbnFJTGx1aGRGOFRqYWhid01FOEhZRHRNSndwd0tOUGt2dE5kLXUtSmxaQUNsYkxpTzM0Q1BsX01fSFBhZVBnVVlRank0?oc=5)
-
-2026-12-02
-
-Fonte: [Il Tirreno](https://news.google.com/rss/articles/CBMigwJBVV95cUxOOFA4cVNoU242NG5jYnJMck8wWjg2cEVXNGVmQmNOeEYwV2IycUUtU2RPY1FOcE5zU200MlpWWjdvcmxoRUVpelNVeDlXUzNiM185SWtEZC1LZmhYVFJ0ZFgxTVgzcDVmY3cxNktxNml2Q0NtNGQzTTV3cUptZFpHQXRXbjRERXRFWF9tUENTSzQzOGtNdWFncGF3aHMyYUJERF9Fb2J3U2xSZUtrZEJtWmRzZldvVkQzQ0xFTy1CbnFJTGx1aGRGOFRqYWhid01FOEhZRHRNSndwd0tOUGt2dE5kLXUtSmxaQUNsYkxpTzM0Q1BsX01fSFBhZVBnVVlRank0?oc=5)
 
 ---
 

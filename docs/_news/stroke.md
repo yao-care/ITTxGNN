@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute su ictus (stroke). 50 notizie, 2 farmaci correlati."
 permalink: /news/stroke/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su ictus (stroke)
@@ -32,6 +32,22 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ictus» ed 
 </div>
 
 ## Notizie correlate (50)
+
+### [Ictus il giorno dopo il vaccino anti-Covid: lo Stato le pagherà un vitalizio - POP - Il Giornale Popolare](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZXItVzkzWVlFaUs0NVR6c0NQbElGS0owMFRTOHp4ZjdqLUJxSkhBcEJ1dnBNVm5HOXpBWmp1VmdIX2Vya2VtR3l4S3QzamtpRHpNdDJyX1pvMmktV2UyTXRETHVOT2M0VmVYUVY1cURkSVJWdUpoYlJ5MWNjUFZjWjY1MmY3UzFYS19SU1VhSEhDQzJnYTA4SUh2akNHLXc0UVZyb1A3eXNaUQ?oc=5)
+
+2026-12-29
+
+Fonte: [POP - Il Giornale Popolare](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZXItVzkzWVlFaUs0NVR6c0NQbElGS0owMFRTOHp4ZjdqLUJxSkhBcEJ1dnBNVm5HOXpBWmp1VmdIX2Vya2VtR3l4S3QzamtpRHpNdDJyX1pvMmktV2UyTXRETHVOT2M0VmVYUVY1cURkSVJWdUpoYlJ5MWNjUFZjWjY1MmY3UzFYS19SU1VhSEhDQzJnYTA4SUh2akNHLXc0UVZyb1A3eXNaUQ?oc=5)
+
+---
+
+### [Non perdete l'occasione d'oro per intervenire tempestivamente in caso di emergenze neurologiche e ictus, quando le temperature si abbassano.](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUZFRFQxRG5MQkIwS3VyNUdkMDJoQkpzdlJJR2IwTEROakF0R2dqVDIweUhhakJlNFpza0tndmRhM3VqRGdGTnpWNC1zYW5wTlMxODM5c2loY2xjMHBiTnZqR09JSUZzVUZ1eUNVWGhWOG1jN1dBOVNTUEpKa3dmT1VucEw4WE85ZmpCdG14clM1YWNma3hHd0ZRQTZzY2g2VlVaNE9tSU15cXBnV2tDd19UdnA?oc=5)
+
+2026-12-29
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUZFRFQxRG5MQkIwS3VyNUdkMDJoQkpzdlJJR2IwTEROakF0R2dqVDIweUhhakJlNFpza0tndmRhM3VqRGdGTnpWNC1zYW5wTlMxODM5c2loY2xjMHBiTnZqR09JSUZzVUZ1eUNVWGhWOG1jN1dBOVNTUEpKa3dmT1VucEw4WE85ZmpCdG14clM1YWNma3hHd0ZRQTZzY2g2VlVaNE9tSU15cXBnV2tDd19UdnA?oc=5)
+
+---
 
 ### [Cuore, due farmaci sperimentali non hanno portato una riduzione di infarti, ictus e decessi cardiovascolari](https://news.google.com/rss/articles/CBMizAFBVV95cUxNOEN2M1JmamFVS1NBVUJuZks2Ty1ZUDh2THZOaHVHTzVickZHdGtBVThMS01Wam43em13bmdNcEVGZW9ManZCd2lpM3pDYnA2QVlKTDAyQVhtdXdzeGl4X2N4RGpXOWpwT0NBbUd1ZEZUb1cxcjhXZGJQUlFITV9LNFotX2VRRC1XUnlnU3JicHNSTnNSWm5vNTI2aUpZZ3VCVHJhYklQcW1tNWo3cGIwR3g1ZERXNUg5UVNiYk52Z05iQnp6b1ZOYlcxcC0?oc=5)
 
@@ -86,6 +102,14 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPaTZnZjZ
 2026-12-25
 
 Fonte: [The Wom Healthy](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnhzeUwydlJkR2txbDlCQmU0cHJVcTdJQnlBVklrWU05Y2QtcjRZOVRPSXB4Y2VndVpjMnlPQTRJcmpMY2JlX01iQk1rakhKZTB4cUZNY19GSFJ5Z1VrY3VmUXhUeDJiWHJxRWl1OEo1SjRPbF9FUS1oS21Bdnp0c01URjQxYkREM2lEVGVOcVBybk51SEtHRkpDWmlOTzQ3bjlYRmZ1UW0tSW9hRXAtVDdpalg1UjND?oc=5)
+
+---
+
+### [Segnali premonitori dell'ictus](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01SkJFQ1BUTmEwSC12dU1wZXlBTkhyRFF0N1JiQ2tXTkRVV3NPcllpb2ZURS01aFhfWmx5X25NY3hyXzY1eXF6bUYxaWxwdXcxTmJ2dWUxRldoWld3NGY5NjdGUXAxQms?oc=5)
+
+2026-12-24
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01SkJFQ1BUTmEwSC12dU1wZXlBTkhyRFF0N1JiQ2tXTkRVV3NPcllpb2ZURS01aFhfWmx5X25NY3hyXzY1eXF6bUYxaWxwdXcxTmJ2dWUxRldoWld3NGY5NjdGUXAxQms?oc=5)
 
 ---
 
@@ -406,30 +430,6 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQb0lhS
 2026-12-17
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeF9DaE94RjFTN1FLaVVmMG5aMDl0VHpLZV9ZLUdoWmx5ZGQyUEo4aW94ZGs0eDNOeGVXb3BROFRkUnRnM2k2TnV4VlloMXdsdjVBVVA5eS1nTmNIWU5RZ0hMbHBqYU5fRGlSeVBuczNlWGRwdzZkRUN2cXJrek5vV25HM0s4azZvV3QzeXA5cllDdGNmOTBmRHAyc1A3amloN1QyeXA5MVZDSjhoaEE5Tk5mQTNpU1ZBTjByS1pqWXhkRWxpY1VpZFV2TEtzWC1nOXZnbThR?oc=5)
-
----
-
-### [Combinazione di medicina tradizionale e moderna nel trattamento della gotta e dell'ictus.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOThNck4xcWFBY1VhVVpSS1FRajB5bWZqV285N2dnOW56ZVVYX3k3MlFpeGNXWFA4a2ZvNkJVTDRJd05MRjRfRzNuMXF6d3g2ZnZoWEdyYXZLeUtHYTQxcXFyeHJMcjdzc05PcUJ1SUNaN2pxSklmUndLemlRbUNHeXR0QndyWmNTVDhsSmcwZ0ZpNUU?oc=5)
-
-2026-12-17
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOThNck4xcWFBY1VhVVpSS1FRajB5bWZqV285N2dnOW56ZVVYX3k3MlFpeGNXWFA4a2ZvNkJVTDRJd05MRjRfRzNuMXF6d3g2ZnZoWEdyYXZLeUtHYTQxcXFyeHJMcjdzc05PcUJ1SUNaN2pxSklmUndLemlRbUNHeXR0QndyWmNTVDhsSmcwZ0ZpNUU?oc=5)
-
----
-
-### [Mille ictus all’anno L’80% sono ischemie | Prevenire è cruciale - Zazoom Social News](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSnZqOTJoWHhFQVlpTjhzaVNBeVZQaFFNZVVXLWhrYy1Lb2txTlhlNlZzOGFWb01JRjl4aDJmVWNGajNsYnNueTZxS0xpc09oWnpDblRBZFMxd2ROV3kxS25UR0xTS1NsVXpibS1yYmVKdWR5Y3VYbW04dlVOMkFaeWpXbFd0SldpMVRiYkNST0xIZDZ4WW5TdHhvZmFoQkk2VHd3?oc=5)
-
-2026-12-17
-
-Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSnZqOTJoWHhFQVlpTjhzaVNBeVZQaFFNZVVXLWhrYy1Lb2txTlhlNlZzOGFWb01JRjl4aDJmVWNGajNsYnNueTZxS0xpc09oWnpDblRBZFMxd2ROV3kxS25UR0xTS1NsVXpibS1yYmVKdWR5Y3VYbW04dlVOMkFaeWpXbFd0SldpMVRiYkNST0xIZDZ4WW5TdHhvZmFoQkk2VHd3?oc=5)
-
----
-
-### [Mille ictus all’anno. L’80% sono ischemie: "Prevenire è cruciale" - Il Resto del Carlino](https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTFrNGhlM00tdVdfaXNoY0xHWXF5X3BNdVFxUlFJUEpWdlE4Y1UtdzE3akZ1N1RtZ2Y0UnJ1MUJ6VUdFXzkySWJxZmRvdFNab0YtanFrenNfV250UzVYOGlILTJWaEEtWlBjelBTNWNlMmxwbFhmQUxVeUZTcm4yYTB5bFZjTHcxZDBkNjBJZw?oc=5)
-
-2026-12-17
-
-Fonte: [Il Resto del Carlino](https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTFrNGhlM00tdVdfaXNoY0xHWXF5X3BNdVFxUlFJUEpWdlE4Y1UtdzE3akZ1N1RtZ2Y0UnJ1MUJ6VUdFXzkySWJxZmRvdFNab0YtanFrenNfV250UzVYOGlILTJWaEEtWlBjelBTNWNlMmxwbFhmQUxVeUZTcm4yYTB5bFZjTHcxZDBkNjBJZw?oc=5)
 
 ---
 

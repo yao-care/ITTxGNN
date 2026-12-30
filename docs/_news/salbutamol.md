@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Salbutamol?">
-<strong>Salbutamol</strong> conta attualmente <strong>16 notizie</strong> e 8 indicazioni previste.
+<strong>Salbutamol</strong> conta attualmente <strong>15 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Questa pagina combina le indicazioni previste dall’IA per Salbutamol con le ul
 <li>malattia della cavità nasale (nasal cavity disease)</li>
 <li>pharyngitis</li>
 <li>acute laryngopharyngitis</li>
-<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 shock anafilattico</span></li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anafilassi</span></li>
 <li class="indication-matched">common cold<span class="indication-tag">📰 raffreddore comune</span></li>
 <li>atopic conjunctivitis</li>
 <li>anorectal stricture</li>
@@ -40,7 +40,7 @@ Questa pagina combina le indicazioni previste dall’IA per Salbutamol con le ul
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (16)
+## Notizie correlate (15)
 
 ### [Nelle persone affette da orticaria da freddo, fare una doccia fredda può scatenare una reazione anafilattica.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2ZTdjZzVTNqU1kzeWdxZ0FoZG5oMnBpaFM4VEs3Ylc0Z1k1aEl6V3VEZi1vaFJIZk1NNEs4WW5VLWptbG9vRWY0VFlvLWNRa2U1M2MydVctQnM3Sy1mVUsxLXlQRUpYLWlhZHl6VUpwZmsxOXFvQ3paMTRZcWRhaWlIOU9INzd0czVlWm9UbnFtSTducTZn?oc=5)
 
@@ -189,16 +189,6 @@ Fonte: [CataniaToday](https://news.google.com/rss/articles/CBMilwFBVV95cUxOelNTY
 <span class="news-basis">Collegamento: “anafilassi” → indicazione prevista «anaphylaxis» (L5)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiowFBVV95cUxQR191TGFrSnFyTGtmQUNvVlk4ejc4MTkzTG16NFh2S25nN0tlc3g3Y3EycmFzWVNxemJGa2RaalJZbEl1cmRnT2xPZjBUY0tMQXJicVpFcjhVQVMyZGVQdDJnN0RKTlRIUmZUNU5LdkJIbzFTOS03d1djTHBvQWtaQV8wTTRtM1R2cXh6SXpxSW1ScEtjOFVGQVNNclJ3c09SNkF3?oc=5)
-
----
-
-### [Napoli: 14enne muore dopo pizza con amici, ipotesi shock anafilattico](https://news.google.com/rss/articles/CBMilAFBVV95cUxOT2hjWWZOdWYyYm42d2xkRVVWeTNzaDF6MWt4NFNESloxb21tQmVrUUFQUTVJMWc5QVBKMHdfaWtRVVg2dmhmTG9TU1U4emR0bUZXUE5CZWZNVzUxVnJfMTktanRyazZzb2F1c19HSjBjRjRiMGZLZU9tOGxMRlBvaDVNRkVXNDdSSEhNalRpYVQtaU8z?oc=5)
-
-2026-11-30 <span class="news-indication-tag">shock anafilattico</span>
-
-<span class="news-basis">Collegamento: “shock anafilattico” → indicazione prevista «anaphylaxis» (L5)</span>
-
-Fonte: [Ore12](https://news.google.com/rss/articles/CBMilAFBVV95cUxOT2hjWWZOdWYyYm42d2xkRVVWeTNzaDF6MWt4NFNESloxb21tQmVrUUFQUTVJMWc5QVBKMHdfaWtRVVg2dmhmTG9TU1U4emR0bUZXUE5CZWZNVzUxVnJfMTktanRyazZzb2F1c19HSjBjRjRiMGZLZU9tOGxMRlBvaDVNRkVXNDdSSEhNalRpYVQtaU8z?oc=5)
 
 ---
 

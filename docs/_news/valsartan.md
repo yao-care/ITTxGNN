@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Valsartan. 6 indicazioni previste."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Valsartan?">
-<strong>Valsartan</strong> conta attualmente <strong>34 notizie</strong> e 6 indicazioni previste.
+<strong>Valsartan</strong> conta attualmente <strong>31 notizie</strong> e 6 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Questa pagina combina le indicazioni previste dall’IA per Valsartan con le ult
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (34)
+## Notizie correlate (31)
+
+### [Pressione alta: una delle cause quasi sempre ignorata](https://news.google.com/rss/articles/CBMia0FVX3lxTFBYNW5BRVlOVjlybUpZcV9mcXROVUJvRklxZDVhQ0EwQTBVN1RkeVpBNHdTbXl0MlFLRXFkbllVcmx5cmRSNG13UG5kN0FDaVljN0tfODQwaFZWSmhYcnNoeE14SU1Zb1ZPcG84?oc=5)
+
+2026-12-27 <span class="news-indication-tag">pressione alta</span>
+
+<span class="news-basis">Collegamento: “pressione alta” → indicazione originale</span>
+
+Fonte: [FocusTECH](https://news.google.com/rss/articles/CBMia0FVX3lxTFBYNW5BRVlOVjlybUpZcV9mcXROVUJvRklxZDVhQ0EwQTBVN1RkeVpBNHdTbXl0MlFLRXFkbllVcmx5cmRSNG13UG5kN0FDaVljN0tfODQwaFZWSmhYcnNoeE14SU1Zb1ZPcG84?oc=5)
+
+---
 
 ### [Pressione alta e integratori: quali evitare a colazione se prendi già la terapia](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTG9PVXVyRUdiQ0JKNlQ0UXBjamw2X3dKNUVhZHpGcmFzTVlOd29yWUk1dlAxZTUyeGIyZlV4X2JucGJWQzFxVmMzdFloLUM2cXVGcF9WdS0xSEExdzNGRXp0aVZqdFFxNzEybHd0VnZtNHVJMEx2Y3g1Z2J1aTNhYzJqSWsxU1k4TTlMLXBYRGlXMnhlNTQ1RWlMVTgyVVlRUVdYQWhaUUtLa1FSWk9SalBOVW1DUU40UFp3WEJaem9VOHk5clROU2Nzek55S2Jr?oc=5)
 
@@ -337,46 +347,6 @@ Fonte: [Padova24Ore](https://news.google.com/rss/articles/CBMimAJBVV95cUxOOU1scF
 <span class="news-basis">Collegamento: “ipertensione” → indicazione originale</span>
 
 Fonte: [Padova24Ore](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZlVrRElYdkQ5VXlsMFJZVHZYc05hRVRVTU5WVVEzMW1OcUNVTUFlMk4yTHBRNXdjREtqMG0xRmRuZlkyU1Q2TWRiZWVTcGthNE9INlVmd2pQMnpldDkwQlVRZjBaRjVqLUdMdlNjUFFGOUs3WGVlMHN6Um5EZzdBZno2bEd1MGQ0MWdMNHpaOHFfc2RmVTRSMURGRWRMaW5zNlk5U1pVUW41UkpGX2lIaFpKUTlhTjltOHdTUWxCbVZJZXVOVzJDZXY0WGxZUTZPdE1aMzlValZaQWpWU0FTcVB6UnppOXgwWXRfVjZhMFJ0RVp4NkdqeHdPNUcxSFg3Z1dlNjRoa0Mtdm5RMGVRZG1SZzVyQQ?oc=5)
-
----
-
-### [Ipertensione polmonare, Vivenzio (Amip), ‘con Aria di vita i pazienti non sono soli’ - LO_SPECIALE »](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1Ixcnl3aTR2aUd5aFlOZEFyWURKY0pmY3g4V1VON1VOTGRyVDhRWkxNdVJob2N6WDJHQmNuQ1Y2enBuODZCWjNiWU14NTZTT1dEeUsyTTVQSGhybEJBMEp5Mzl2LVNWZnVBSU5hckpYRExITzBMUzUxSEJKek4zUXEyaXhERmQ5TjlER1oxZWtjaG5BeW1KcC1Ga1d3ZFcxOWtWSXVpdTNvQU9MSTlOMXF5R1FUbnNRc2NtdmRMVlBZdw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
-
-<span class="news-basis">Collegamento: “ipertensione” → indicazione originale</span>
-
-Fonte: [LO_SPECIALE »](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1Ixcnl3aTR2aUd5aFlOZEFyWURKY0pmY3g4V1VON1VOTGRyVDhRWkxNdVJob2N6WDJHQmNuQ1Y2enBuODZCWjNiWU14NTZTT1dEeUsyTTVQSGhybEJBMEp5Mzl2LVNWZnVBSU5hckpYRExITzBMUzUxSEJKek4zUXEyaXhERmQ5TjlER1oxZWtjaG5BeW1KcC1Ga1d3ZFcxOWtWSXVpdTNvQU9MSTlOMXF5R1FUbnNRc2NtdmRMVlBZdw?oc=5)
-
----
-
-### [‘Aria di Vita’, a Napoli la campagna Msd sull’ipertensione polmonare diventa musica - Quotidiano di Foggia](https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3NQeXpablF5Yi1KVGhRcmVKWXd1ejdMUjNBem9Ma1lwQ0l4Yld2cU9raGgxNHR3a29GVjUwWmh3dDdTekp1UktiOXkyWWNzOW12eDJVUEhFU2w3cGMyZjhaX2F1R0N3eVoyaVdoZE9vS0NCbTZ5TFpPSTBTcUJmMzYwWEVyNlZLWUIzWHJFQTJTdHZtU2I0Mzh4dDRJUXZ0Ukwxc2ExVDExUzdVcVdN?oc=5)
-
-2026-11-30 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
-
-<span class="news-basis">Collegamento: “ipertensione” → indicazione originale</span>
-
-Fonte: [Quotidiano di Foggia](https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3NQeXpablF5Yi1KVGhRcmVKWXd1ejdMUjNBem9Ma1lwQ0l4Yld2cU9raGgxNHR3a29GVjUwWmh3dDdTekp1UktiOXkyWWNzOW12eDJVUEhFU2w3cGMyZjhaX2F1R0N3eVoyaVdoZE9vS0NCbTZ5TFpPSTBTcUJmMzYwWEVyNlZLWUIzWHJFQTJTdHZtU2I0Mzh4dDRJUXZ0Ukwxc2ExVDExUzdVcVdN?oc=5) · [Zazoom Social News](https://news.google.com/rss/articles/CBMivwFBVV95cUxPR1BLNjRpNldfNEVNcnhOdmpXc3RZZGhzUWFxNkJiQnNPN1hDTGd4Q3NzenlXZXBDZGtaejFfcFNRUmJtbHppOE1aVjdrMFNjSm8yYjg3YnhFUDhzV1N1LUhvSjV0WFIzZkxZVVkzQ0dhYjZFbnoyb284WVlYaVd4bXRpX0tWUlRFd25WQ0pjU1N5RWM3RmVyaThwZ1Rja09RTW5zanJHdWtlUFN2NHF6OFdtYUlVa1VCdE5SOXFSWQ?oc=5)
-
----
-
-### [‘Aria di vita’ per ipertensione polmonare Santagada comune Napoli ' investire su formazione e informazione' - Zazoom Social News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVWo0QWg2MnR2SXBfa0ZMcXB2VGlmNVRweUw4OGZwX25ROXNoSEdvdkZkZkdpVEdOLUtrekhLSUpTZ2hzREhUR2ZDY2Y5NUNlcmRvTU1QUkp2MzlTSDZadUMzMElCb3hnZmo5anNzangyblVVRVBpQm5FOXJhLTVhNXg5SlZFa2hMd1hTUTk2bEdTV3BjRDVQMkMyX3NEeWNjMnVBWWt2MkQ0cEUxOFhWWklaUGhncG9hMFVGS3lRMWtUSFdtM2NKVzBiWnFrc2xpeFo3VUdfQ1FSUlRubmc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
-
-<span class="news-basis">Collegamento: “ipertensione” → indicazione originale</span>
-
-Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVWo0QWg2MnR2SXBfa0ZMcXB2VGlmNVRweUw4OGZwX25ROXNoSEdvdkZkZkdpVEdOLUtrekhLSUpTZ2hzREhUR2ZDY2Y5NUNlcmRvTU1QUkp2MzlTSDZadUMzMElCb3hnZmo5anNzangyblVVRVBpQm5FOXJhLTVhNXg5SlZFa2hMd1hTUTk2bEdTV3BjRDVQMkMyX3NEeWNjMnVBWWt2MkQ0cEUxOFhWWklaUGhncG9hMFVGS3lRMWtUSFdtM2NKVzBiWnFrc2xpeFo3VUdfQ1FSUlRubmc?oc=5) · [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQV3Rqckd1OTBsM3FnZjFVN1ZGNUI4Sy0yOERLb3hGRVJFdm9QMUlSbHIwYnRnVnphR1haaGlEZUdjWEhOVnZJTHZaSTVJd0ZIQlNlVWd1ZkdZRV9kdExHd0tmd055Sm14OUhDU1h5UFhoN3d4dHRVZHpWOXlKVEk3OEJWa3lwQ205bkVpcXdUbldFbVRvVUc5T0FJeUluZFhJZ2I3QkpqdEgzZm4zbkxDSWZwM010TkZfWmNET0FiYUNJV3czaGNQMjZnUVBQeTc4UkhpcVh6NE96NFk1?oc=5)
-
----
-
-### [Ipertensione polmonare, maestro Melozzi ‘Aria di vita un brano che parte dal respiro’ - vetrina tv](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcEJudGl3NlpiRVVtb0RmNW5GeXdtQzNacEZtNHowTG1GZ3YzZ0cxNkhpNjdXQ0VCcXpyZTBSQzFfckZDZEt0QXRCLTZFX29DaVA3bUIxQ3doWjBabUZDelo0M1dOd2U5OHFqdk9DcWxnUlpZVS1MVkFfYURycW9nZGYtdEJvZ2R1ZXIweUZpdUFfOFJsdkdVSVRKOUtrOHMwcUpVWmFKaVQ4UjRO?oc=5)
-
-2026-11-30 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
-
-<span class="news-basis">Collegamento: “ipertensione” → indicazione originale</span>
-
-Fonte: [vetrina tv](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcEJudGl3NlpiRVVtb0RmNW5GeXdtQzNacEZtNHowTG1GZ3YzZ0cxNkhpNjdXQ0VCcXpyZTBSQzFfckZDZEt0QXRCLTZFX29DaVA3bUIxQ3doWjBabUZDelo0M1dOd2U5OHFqdk9DcWxnUlpZVS1MVkFfYURycW9nZGYtdEJvZ2R1ZXIweUZpdUFfOFJsdkdVSVRKOUtrOHMwcUpVWmFKaVQ4UjRO?oc=5) · [Il Resto del Carlino](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLXRzN0hjMllBcWVqS0tVeW1ZQ0NCSU5XY3BweTgyNWNDbmNNdmJPbHRJcEo1R0liV1luYWdkRTNZcVBsOVpDNzhGaE5kQjdkMHFZRjI4cEpmY3NFd2xFS2pCWVE1SVVUeTJHcmdhQzhqb3VHZkZBenJmV2dCNHRSWGVtOHJlWFdzWS1OVHlxd2t5Zk9odDBPcUYzbnR0VEkwTGdpRFFIeWpsUTI5Wkh2OUxVTzBNRldhcjdnckxVWkpBcGtuTWJrOTlCbWNXMGZf?oc=5)
 
 ---
 

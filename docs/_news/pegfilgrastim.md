@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Pegfilgrastim?">
-<strong>Pegfilgrastim</strong> conta attualmente <strong>14 notizie</strong> e 2 indicazioni previste.
+<strong>Pegfilgrastim</strong> conta attualmente <strong>13 notizie</strong> e 2 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Questa pagina combina le indicazioni previste dall’IA per Pegfilgrastim con le
 <p><a href="{{ '/drugs/pegfilgrastim/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (14)
+## Notizie correlate (13)
 
 ### [La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxQanRJeGlhb18yTmxyZHY5U3U4SDV3ZjAtaHpGZWNZeTJ5RHpma09sMmJJZy12emtLMThlWmxUOWlSTGY3VUs0N09QN0ZVeXRuN09BVW9QeVpWanJMM1RYZGpBT1JQNUNBQmxjVHdySEJLckZyRm1VYXFzaHNoZDBlT2lIS25zU1pYMUpPQk5EN2hzeGdEdWdMRThkZFc2c3I4N1ZqTzR3aWhGVDRXUkNGX0pnZ2lFM2EzZ1E?oc=5)
 
@@ -163,16 +163,6 @@ Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiug
 <span class="news-basis">Collegamento: “retinopatia diabetica” → indicazione prevista «diabetic retinopathy» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRS1CYXVOb2hzdTg1S0lQaTNyTXlJenh6UXFOY0t1Ui16UEg1YjRHenFySUgyZmRKdEQ4NkZVeVoxdGFRRDVWOFhHdk1JRE9Hc0l3Z0YxUjJQZTRGakJyNU1VVnJ0M0haeE1uNEhDSUJpN0ZRNVpwU3J4bW5CSmJBTXRDX2QzNEtNTTVR?oc=5)
-
----
-
-### [Retinopatia diabetica, l’intelligenza artificiale aiuta la prevenzione: premiata l’ASL TO5 - Torino Top News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMThTWVBPdG1HS0FVQmtKWTJmX2Nub1B2S2VUdDV0TlhIZWJvQzFERnZuYWlFdExZUTNUcjk4d2JlTUhxOHVHU01vMjc5UWlFem00Nktub3NZc0ZQQ3pSMUVQUlFQZFJZX3otOGVYbndsTjRHYUtZenF2UFJXSlJSV1BYOWNZX3B2UlYxM3VEdw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">retinopatia diabetica</span>
-
-<span class="news-basis">Collegamento: “retinopatia diabetica” → indicazione prevista «diabetic retinopathy» (L5)</span>
-
-Fonte: [Torino Top News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMThTWVBPdG1HS0FVQmtKWTJmX2Nub1B2S2VUdDV0TlhIZWJvQzFERnZuYWlFdExZUTNUcjk4d2JlTUhxOHVHU01vMjc5UWlFem00Nktub3NZc0ZQQ3pSMUVQUlFQZFJZX3otOGVYbndsTjRHYUtZenF2UFJXSlJSV1BYOWNZX3B2UlYxM3VEdw?oc=5)
 
 ---
 

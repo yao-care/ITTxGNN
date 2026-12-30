@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su meningite meningococcica (meningococcal infection)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su meningite meningococcica (meningococcal infection). 14 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su meningite meningococcica (meningococcal infection). 15 notizie, 1 farmaci correlati."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su meningite meningococcica (meningococcal infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano meningite meningococcica (meningococcal infection)?">
-<strong>meningite meningococcica (meningococcal infection)</strong> conta attualmente <strong>14 notizie</strong> e 1 farmaci correlati.
+<strong>meningite meningococcica (meningococcal infection)</strong> conta attualmente <strong>15 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «meningite m
 </ul>
 </div>
 
-## Notizie correlate (14)
+## Notizie correlate (15)
+
+### [Prevenire la minaccia della meningite meningococcica attraverso una difesa immunitaria attiva.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNzNRTmduNHI0eFQ1WHp4X1RGdEo4WlAwWF9wRl91WmdhS3E0V3BTa2NQb3ppaDJwaElyVWRYM2ZYamtldVpTanRJSDFhMWNmUlpCdE1hTHkwaFQ3dDN5TkdKcUxPZHBKSk9sVkpfVFR1NDdJcnVYWXZqZWhhVXU4dUZISEl1NklJNzQycHFPZm53Zw?oc=5)
+
+2026-12-30
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNzNRTmduNHI0eFQ1WHp4X1RGdEo4WlAwWF9wRl91WmdhS3E0V3BTa2NQb3ppaDJwaElyVWRYM2ZYamtldVpTanRJSDFhMWNmUlpCdE1hTHkwaFQ3dDN5TkdKcUxPZHBKSk9sVkpfVFR1NDdJcnVYWXZqZWhhVXU4dUZISEl1NklJNzQycHFPZm53Zw?oc=5)
+
+---
 
 ### [Proteggere proattivamente i bambini dal rischio di meningite meningococcica.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ3daY2tFdkJjeXR4cUpZM2hYd1QwZE1ZcnV5ZTFZbnh5RjhyOThKbWUyU2c4b1BFZThBa0ZpUm5HX2xKTmNqYkpqSk01VjhIejIwOGFTQm5vbkp2aUJiZjVpV1N2ZG1wTmNHSVVGSkN6VVNzakVkVFVpbFRUcHJBUjgzTWtDdw?oc=5)
 

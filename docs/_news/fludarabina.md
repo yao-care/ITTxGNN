@@ -44,6 +44,76 @@ Questa pagina combina le indicazioni previste dall’IA per Fludarabina con le u
 
 ## Notizie correlate (50)
 
+### [Farmaco Pfizer promettente per il mieloma multiplo recidivante - Italia Informa](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWm5HbzZLSVV3OTlhYXVzNHVaYXNrc1FyRWZBcjBSU2tVLS1rNTU3ckhSRXhrWXlaNUtSRWpGM3RiLU5PLVNQbDNQZEhsMnRxRWxtdXE3a1FJYTBzVWljUVE2OXBCMDhlUE5MUW1EUDJMeHE1aE5pQ0FlRWpZdFRhMA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">mieloma multiplo</span>
+
+<span class="news-basis">Collegamento: “mieloma multiplo” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
+
+Fonte: [Italia Informa](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWm5HbzZLSVV3OTlhYXVzNHVaYXNrc1FyRWZBcjBSU2tVLS1rNTU3ckhSRXhrWXlaNUtSRWpGM3RiLU5PLVNQbDNQZEhsMnRxRWxtdXE3a1FJYTBzVWljUVE2OXBCMDhlUE5MUW1EUDJMeHE1aE5pQ0FlRWpZdFRhMA?oc=5)
+
+---
+
+### [Tumore al pancreas, in Sicilia le prime dosi del nuovo farmaco](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMjByYVdTaldqLVA5OWxRTVB1OXNMRDVDUDRad00xVEZyM0NOaDVsSW1FUlVWXzUwX2Z2U1dqMmQtYnlzbjB5bFc1YXVOTUEtOS0wNEZHdGRYcGRvTGU2NG1yRFZZSFljZ1h2T21ZU0xwMHNPaXdsT2N0XzBDUF8zajNic2poY2Vjb0x6a2d1NWFBN0M0SWstQzZlVGVFRHRxeVl1THh6bkZzVlE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
+
+Fonte: [SiciliaWeb](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMjByYVdTaldqLVA5OWxRTVB1OXNMRDVDUDRad00xVEZyM0NOaDVsSW1FUlVWXzUwX2Z2U1dqMmQtYnlzbjB5bFc1YXVOTUEtOS0wNEZHdGRYcGRvTGU2NG1yRFZZSFljZ1h2T21ZU0xwMHNPaXdsT2N0XzBDUF8zajNic2poY2Vjb0x6a2d1NWFBN0M0SWstQzZlVGVFRHRxeVl1THh6bkZzVlE?oc=5)
+
+---
+
+### [Oncologia, Aou di Sassari prima in Europa nella sperimentazione del nuovo farmaco contro il tumore al seno](https://news.google.com/rss/articles/CBMi3AFBVV95cUxONDhLdTJocFdBLXN0NVc0WlVLOTJ3ZGJ6VTZTRDY4R2pBZXBOWDdBMXFuamNXZ0hLdG9BT3NlN3VpNFo0UmduSHZsTmdOZk5ITF9HMGpLRGRaSTE3SDBPX1BVVFd5TXR4MXExNjlwbGtaNllkRWxJbjZPaHA3a1RteDIwTUk5REpKNmZGOWpaemxPaFhqR1Q0dWJlbktKRURrY0o3SjNiNVhHZGhiQmtFMW5WTkhOU0tmWDZqN0hiRERMLUp6V0ZlSGVxSW5HU3dQdS05ajZ0NVRRdWtB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
+
+Fonte: [insalutenews.it](https://news.google.com/rss/articles/CBMi3AFBVV95cUxONDhLdTJocFdBLXN0NVc0WlVLOTJ3ZGJ6VTZTRDY4R2pBZXBOWDdBMXFuamNXZ0hLdG9BT3NlN3VpNFo0UmduSHZsTmdOZk5ITF9HMGpLRGRaSTE3SDBPX1BVVFd5TXR4MXExNjlwbGtaNllkRWxJbjZPaHA3a1RteDIwTUk5REpKNmZGOWpaemxPaFhqR1Q0dWJlbktKRURrY0o3SjNiNVhHZGhiQmtFMW5WTkhOU0tmWDZqN0hiRERMLUp6V0ZlSGVxSW5HU3dQdS05ajZ0NVRRdWtB?oc=5)
+
+---
+
+### [Farmaco tumore al Pancreas: AOU G. Martino di Messina potrà somministrarlo](https://news.google.com/rss/articles/CBMisgFBVV95cUxONEt6ZUc5NHBBaHp6NG9ZSDk5eWFHQi1Ta3NtWUk3RUZ6UzdjamxZZ2VZa0dUcURpLVBzTkxFNlgwSjJrazU0RDRJNUdBWUFPdkJUV1VlcXphbVpLRld5SkZobW90Z0FwRjVXajRXU3B0ZkRuSnFpZXR5bkNjZ09SNlBFMlM2NnlWREYxYkE4R1dibmtDMy1BazI0SmFfSFFiVFZDQlM2aEQwM3VnVnNoMnd3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
+
+Fonte: [Stampalibera.it](https://news.google.com/rss/articles/CBMisgFBVV95cUxONEt6ZUc5NHBBaHp6NG9ZSDk5eWFHQi1Ta3NtWUk3RUZ6UzdjamxZZ2VZa0dUcURpLVBzTkxFNlgwSjJrazU0RDRJNUdBWUFPdkJUV1VlcXphbVpLRld5SkZobW90Z0FwRjVXajRXU3B0ZkRuSnFpZXR5bkNjZ09SNlBFMlM2NnlWREYxYkE4R1dibmtDMy1BazI0SmFfSFFiVFZDQlM2aEQwM3VnVnNoMnd3?oc=5)
+
+---
+
+### [I dirigenti dell'ospedale Bach Mai sono preoccupati per i "colpevoli" che causano il cancro e le malattie cardiovascolari.](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXN4S0dfN2YwMjFobktDeFYyNENQbTlUUlMza3JQdnZiNWZNNGxxdGlpTDBQUmpZekdPM1FLYW1qNFhmeHVGOUd6Yl84ajRzVmh4TnVZWDNONnJ0RWVURy1mNk5pc1JwajlMaHU5dmxIazFhQU1WY0Nib3dYa2h6eEQ0Vy1vYTJLdy13VmVUTzJ6QjRxdk9jYmRWYw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancro</span> <span class="news-indication-tag">malattie cardiovascolari</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXN4S0dfN2YwMjFobktDeFYyNENQbTlUUlMza3JQdnZiNWZNNGxxdGlpTDBQUmpZekdPM1FLYW1qNFhmeHVGOUd6Yl84ajRzVmh4TnVZWDNONnJ0RWVURy1mNk5pc1JwajlMaHU5dmxIazFhQU1WY0Nib3dYa2h6eEQ0Vy1vYTJLdy13VmVUTzJ6QjRxdk9jYmRWYw?oc=5)
+
+---
+
+### [Tumore del pancreas: l’Asp di Catania potrò somministrare il farmaco Daraxonrasib - in sanitas](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNG4ya201R0hIcjVRb29pdk93b1BGTjRSM0dMbVIyMW43ejZmempRbmxMd0xudXN1NmYxbUVHLWU4ZkVMQV9DM21MR29hN0VrbUNiNkRjRUNXWElSNWZLeXVhNlh1a1J4WWhwV3o2RXpkMVRXazY4MzhJNDlVTjVuVENRSGNWZEFpdXNRNzVZQm5yeGJ2Y3hnOFJmM0F6NHZNMGNTNGoxcFlsTEpwM1pONFcydVVYWUVqRzdudEpNX2p0aDdBNTlSNzBmUXRkSDNZWF9VS1dR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
+
+Fonte: [in sanitas](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNG4ya201R0hIcjVRb29pdk93b1BGTjRSM0dMbVIyMW43ejZmempRbmxMd0xudXN1NmYxbUVHLWU4ZkVMQV9DM21MR29hN0VrbUNiNkRjRUNXWElSNWZLeXVhNlh1a1J4WWhwV3o2RXpkMVRXazY4MzhJNDlVTjVuVENRSGNWZEFpdXNRNzVZQm5yeGJ2Y3hnOFJmM0F6NHZNMGNTNGoxcFlsTEpwM1pONFcydVVYWUVqRzdudEpNX2p0aDdBNTlSNzBmUXRkSDNZWF9VS1dR?oc=5)
+
+---
+
+### [Tumore al pancreas, nuova opportunità di cura nel Catanese: chi può accedere al farmaco daraxonrasib](https://news.google.com/rss/articles/CBMieEFVX3lxTE1yMFl2dmtpSFZ1Q295eFg4QjdkR2xlQURyalBva0tJQ3ZWV3Fha00wMW5iREZ3OGgzZndWTWxmWE9YbjVJeURnSVhhNy1YQTJ1X1BmbWpkeExEelRXaGpXNGNITTltbW0zYWZsNUlNWXRHQWFYVkhfSw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
+
+Fonte: [LiveSicilia](https://news.google.com/rss/articles/CBMieEFVX3lxTE1yMFl2dmtpSFZ1Q295eFg4QjdkR2xlQURyalBva0tJQ3ZWV3Fha00wMW5iREZ3OGgzZndWTWxmWE9YbjVJeURnSVhhNy1YQTJ1X1BmbWpkeExEelRXaGpXNGNITTltbW0zYWZsNUlNWXRHQWFYVkhfSw?oc=5)
+
+---
+
 ### [Falso medico inventa un tumore in cambio di denaro, denunciato per truffa](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQS2g5ZERIVmdqdWpudUhqWHJjWU5HY0pVN0hWTmNHTll6SkVHbjlERWNhRnZvYUpCaG95TGJOSDl0YWVKUnNNT2ZvcVcwbVRrTFd4X21zXzFmYjd1YTdkNkdxOXBFQzBCclhWcWhBYTctZUtCN3d1V1ZGdkdSNjhyanJ6Uk5sbXhHWEpQVFhiU1JwSC1zbXJzYkdyQnViRlRzbnk2S3kxaHZ2eUREVUZ1VnpMTWM4SFhmb1lmVGVMVG14QURFME9NZ2tUd1RzNVVQWWZkcGpGSGlIS2g0c0xoeDFsLUNBVXZVY2ZSa1pMWTUzRmRaLXfSAfsBQVVfeXFMT1JVWjhnMVoxSjV1eFlCNDA5LThOTExRRkNGbm1IQ29zaXVjVW9WMWpHckZaY1FZLUdXRUVzVXRWeVhVYk5RUnRZd1ZxdHh6WUpUN0FSMVd3RkhHUnZEUTIzMk05TldmWXM2dldqdHd1T0xLVnpzNzRxckJ1M0M1dWN2RDNxUmF0MlEyMExwR2NJNTZGcW01NlNJRjYxenAwWmptMGdPZWRtR2o2YlQwTlRMOG5xM3RxUmgxNlhlbThEdHdlZjYwdG5pa2Y1YklpODMwVGZYX0RfeTBWRUV1WTRnMWpBcDhmWGRiZE9YVU1jMG5KLTNFZ1h1Y3M?oc=5)
 
 2026-12-30 <span class="news-indication-tag">tumore</span>
@@ -134,6 +204,16 @@ Fonte: [ANSA](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUmNzRzRudndIZ
 
 ---
 
+### [Tumore a forma di cuore nel cervello di una bimba di 5 anni | il macchinario per operarla è fuori uso scatta la raccolta fondi - Zazoom Social News](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbFVodVQ2clAwV29GU3pVeHlLbzg0N0xEQjNWWDBROUhkX0hLRVpFbDRaTjUwajhxMEtGXzc2ZXV5ZlByVHZmdnJWX25VbW5UYjdwWnE0LUdJcF9KMk9nWnJfZnY5RW03eGk4aWFDdE9sTW85dkZRclJrc20tZ2hHTFJjbDRrTnRpN25CbDZXNzhOZ1IwdUNPUjhCeVRkUk5aOU5mNGRsSDFHYXRMdTlvUFowX1I1dmFLOVMtRUpELXFleDZzRnh2cEEwUzhnZDNJOWYycTJaWXV4dWdNUEpYa3BiM3dtSVIzRGRiUG1PQjctWm9YaTVRamVKcw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
+
+Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbFVodVQ2clAwV29GU3pVeHlLbzg0N0xEQjNWWDBROUhkX0hLRVpFbDRaTjUwajhxMEtGXzc2ZXV5ZlByVHZmdnJWX25VbW5UYjdwWnE0LUdJcF9KMk9nWnJfZnY5RW03eGk4aWFDdE9sTW85dkZRclJrc20tZ2hHTFJjbDRrTnRpN25CbDZXNzhOZ1IwdUNPUjhCeVRkUk5aOU5mNGRsSDFHYXRMdTlvUFowX1I1dmFLOVMtRUpELXFleDZzRnh2cEEwUzhnZDNJOWYycTJaWXV4dWdNUEpYa3BiM3dtSVIzRGRiUG1PQjctWm9YaTVRamVKcw?oc=5)
+
+---
+
 ### [Tumore a forma di cuore nel cervello di una bimba di 5 anni: il macchinario per operarla è fuori uso, scatta la raccolta fondi - Corriere Adriatico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVktvRmtpd3lOOFNXak55djcwazNwaExkRVVnMWNWUFhoMUJScFFKMVJ6LXFQNnV6VkJibm1uRE56UnFManhKMHdtSW8xRlAzZktqOE10bkhndDFhV2lRZ1BTSW1Hb2Y2a1pxQ24tZi1ib19qTXhLcWpKbV80WTc0bGtBREdod3ZxRVBoQUhENGZjelFzTDVOeEN2dHBHVVM2bHFtZDR3VkZuNUw1NFFjSnpYTENUWFZKcUM1UUlKaWvSAcYBQVVfeXFMTVpmZUVmRXQ3dFhHelRmckN4dkh3NWNSdmhpd0QxRHF2djl3VFdJXzBvLXpZNnpZems1dTFjb2JIMW1jRWY3RFZNNWhuRHBmX1JlbnJZWEZJYk5ZWDR3LTZFS1NiMnMyMTNDU2lkSVhFWlBCN2duRjJLOHBYN1VkeXhfR1dvRlJXbnVhVnpGSi01NEdJQmFsd0JJZ0VnQjl2OHh0NlhxWWd0Q1JacFFTbVJvWVYwX1dFYVJzYzlXbUQyTDVGQS13?oc=5)
 
 2026-12-30 <span class="news-indication-tag">tumore</span>
@@ -151,6 +231,16 @@ Fonte: [Corriere Adriatico](https://news.google.com/rss/articles/CBMiwAFBVV95cUx
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
 
 Fonte: [Microbiologia Italia](https://news.google.com/rss/articles/CBMiggFBVV95cUxPenUzQ3VUaldYVlVpQm9WUG04NlFxN1dYMVlQbG9peTFsS3ZnMHhxQ0NmVTBRVHJIVlZLZzM1NVc5ZUJzSWZROFR5ZlROQlhLNUl5eWhxMnBaTlJtN0FIbnM4MlJRQVNvcF8wTlVLX21WTXM5S0t3THY3b1lEcmpEdVNn?oc=5)
+
+---
+
+### [Menopausa precoce dopo un tumore: cos’è e cosa dicono gli studi - Donne Magazine](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMVUzVEx1UnVCWVh3N3JJVEFhVHJTWV9DejBtNmdNNGZ3YkhfUnBMRXR4NnZMZlJCVEo1TnJXaEpkTzFkOEpsN2NybHVQUEtIUXhmWXhmTmt4Uld6WU0zRF9ta0NocGpUb3VvUHNxVGxGMzcxUkdwUUFWWlY4R1RuZTJycGg4U25BMUVPMjZZLUw1VEpfcXc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">menopausa precoce</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
+
+Fonte: [Donne Magazine](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMVUzVEx1UnVCWVh3N3JJVEFhVHJTWV9DejBtNmdNNGZ3YkhfUnBMRXR4NnZMZlJCVEo1TnJXaEpkTzFkOEpsN2NybHVQUEtIUXhmWXhmTmt4Uld6WU0zRF9ta0NocGpUb3VvUHNxVGxGMzcxUkdwUUFWWlY4R1RuZTJycGg4U25BMUVPMjZZLUw1VEpfcXc?oc=5)
 
 ---
 
@@ -211,6 +301,16 @@ Fonte: [Gazzetta della Spezia](https://news.google.com/rss/articles/CBMi5gFBVV95
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
 
 Fonte: [IlPiacenza](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbEpuMnAxOGFKelFfdVhKRUlqek1iZzN5N0xWNDd0WHA4V2VieUljNHN0NVhVbERDOGdDb2pLUWpZMzg1Zm5USG5qcEVaSW1laWJvRWQwOGh6RmFqaGphbmVMYnJRT1N3NkI1WHhGMUpZMHk3dEpMWGxRaDMxSjhzNFphQ2hvU1Q0bi00dldqTS1xQ2xXVnpacWxCZDRHZjYzMEctRW00aVQ0dm8zdzc2YkMwSG1xQmFKRUlycXFWTERaRjRYeXY3RWVqRnhkNmxZaDBSZUxRR2dsTlhn?oc=5)
+
+---
+
+### [Cancro, perché l’incidenza è in aumento nelle donne ma non negli uomini: le possibili cause](https://news.google.com/rss/articles/CBMiugFBVV95cUxNRGtvckdueXR6el9kZkFlUVRBVkdNVmc3al9MbWw2cUVFUG5qQ29lVThST0ZHblRySzJxSjJHTXJjVTVrazlUQVhjR0Fhd3AwSjhNaEF5QXdjWkxLY212YV90SDFYUjBEVzYxalhsc295ZXk0dm1uMVNHMTZER3pMLXdjb3NfSV9jY1dINnRLVjFwRU43MG55czAwY25JN25BZGRFRVpKRlA5Sm9uQTVIZDdvVUZQbkNobEE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
+
+Fonte: [FocusTECH](https://news.google.com/rss/articles/CBMiugFBVV95cUxNRGtvckdueXR6el9kZkFlUVRBVkdNVmc3al9MbWw2cUVFUG5qQ29lVThST0ZHblRySzJxSjJHTXJjVTVrazlUQVhjR0Fhd3AwSjhNaEF5QXdjWkxLY212YV90SDFYUjBEVzYxalhsc295ZXk0dm1uMVNHMTZER3pMLXdjb3NfSV9jY1dINnRLVjFwRU43MG55czAwY25JN25BZGRFRVpKRlA5Sm9uQTVIZDdvVUZQbkNobEE?oc=5)
 
 ---
 
@@ -441,106 +541,6 @@ Fonte: [Comunicati-Stampa.net](https://news.google.com/rss/articles/CBMi0AJBVV95
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPM3o3Q0pPYnkwVTZXSTNwSTBlNVRLM01HRURYS2pNYzk1ZXhzZDlHX3o3b2NnSXZjQ0hXT1lXNXJEQjMycHlkLWpXR2lNU0Jha1RrbEhuSE9XSDc0MlpUbHpDNk52WFFsYjg2UVlIdVRtNjIwRUtiZDdSakNTQUVMLUQxTlhzSzhReTBWM3AzcjhVTHpVS1FDN3V5a2dWczNENHdiRFNmbU1sTi1LWGRBSEhqMmtITndPRFY4c09qNllUSzU1cVZITElJMWlXQ2lGTDNLVUNGU1NBTm1TMFpyS1JtUWZYbFlIcUU0MVd3?oc=5)
-
----
-
-### [Vaccino contro il cancro: anche per il tumore della vescica le aziende produttrici annunciano risultati promettenti - Corriere della Sera](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOaW1ZYW5nWW5KWFNnbnlkSjdlNGlkSFJNOGhoQ193RWdna1NKbEVxeW84bE9iSExhY25OZW5hYnNXSzFmNFNHU2hRdEl4N2Y2RlcxSWN4cms4bGhFVzY2b0tiZFBkTDlNeDVnUVFfekd2cjZ2R2RYLXZxX2dSQ0lBVHlyVURMUnVwbENyR0JMUHZuVXVHSXFpMk9raVVscVJqekw1VS04VVROT2FzYU1MNnFVRmJHZ25aOE9EM2dGMUhmQnRTY1JEX0dIWEhwVnlXWU9LRklhVktZMjItZklENk1PMnBzZGhxVG12R1k2Y196UkVwMHZKVXNWM2wtcmx3b29lTUdhTjRRN1ladW8tRUpaSUFJNlM5MnFDZC05UzhLRnpjWEVhbHRwSzBvRUc5bmtvT1phZHlFU3hGNko3Z0d30gHHAkFVX3lxTE5XNlVDWmNmT2lzNHFFdmNlSGVYVjAyTDU2THV2NHE1Nm02cHZyWVhzcGhUbXVRZGNhbVZDWDJJSktKVldRMjRiTUVKNmJKYjdPTVROZFB2dXdNZUx6X1pwN0NEN2lSZHVXVk5SM2Fha1BIc0djbGFhYUExUGZjcG1SdHVsMDl0ajJtblNYcXFfQVFkZU8xMlctblJoSXRmdmtKOWJzOTg5d09JWnNDOUVSX0V2N21IbXhpYzZSQU1ucmNxS0ZOX3NYcXlvSTVlenZFX3NqdU5paF9nWkY0TzVFTHRnTWhfOXQ1SjJVcEZOYW4xTGNIUGl1N1ZUVENYYXpPYmd1ekVid1lQdERPeWNVTlJjM3AzUGVRMF9YSnJ2SjV4WVVUOE1LR2drZUdFSm9IMHdVQ001QXlwbHJOZGczSTJUaWl0MA?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
-
-Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOaW1ZYW5nWW5KWFNnbnlkSjdlNGlkSFJNOGhoQ193RWdna1NKbEVxeW84bE9iSExhY25OZW5hYnNXSzFmNFNHU2hRdEl4N2Y2RlcxSWN4cms4bGhFVzY2b0tiZFBkTDlNeDVnUVFfekd2cjZ2R2RYLXZxX2dSQ0lBVHlyVURMUnVwbENyR0JMUHZuVXVHSXFpMk9raVVscVJqekw1VS04VVROT2FzYU1MNnFVRmJHZ25aOE9EM2dGMUhmQnRTY1JEX0dIWEhwVnlXWU9LRklhVktZMjItZklENk1PMnBzZGhxVG12R1k2Y196UkVwMHZKVXNWM2wtcmx3b29lTUdhTjRRN1ladW8tRUpaSUFJNlM5MnFDZC05UzhLRnpjWEVhbHRwSzBvRUc5bmtvT1phZHlFU3hGNko3Z0d30gHHAkFVX3lxTE5XNlVDWmNmT2lzNHFFdmNlSGVYVjAyTDU2THV2NHE1Nm02cHZyWVhzcGhUbXVRZGNhbVZDWDJJSktKVldRMjRiTUVKNmJKYjdPTVROZFB2dXdNZUx6X1pwN0NEN2lSZHVXVk5SM2Fha1BIc0djbGFhYUExUGZjcG1SdHVsMDl0ajJtblNYcXFfQVFkZU8xMlctblJoSXRmdmtKOWJzOTg5d09JWnNDOUVSX0V2N21IbXhpYzZSQU1ucmNxS0ZOX3NYcXlvSTVlenZFX3NqdU5paF9nWkY0TzVFTHRnTWhfOXQ1SjJVcEZOYW4xTGNIUGl1N1ZUVENYYXpPYmd1ekVid1lQdERPeWNVTlJjM3AzUGVRMF9YSnJ2SjV4WVVUOE1LR2drZUdFSm9IMHdVQ001QXlwbHJOZGczSTJUaWl0MA?oc=5)
-
----
-
-### [Bianca Balti racconta la menopausa arrivata dopo il tumore e il desiderio del terzo figlio](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaDU0c2NkbmtkcHFhb1ZTN3ZUMXZUbEc2d05fVTVsTUZWUHJlZXFqSU0zZmFSVVdrWklhN1Y4NWNaOEcweGJoU0RiWTZENEl1WVA1WEpnSFQ4dk9XOHNXZjBPMmhmWU9jUHBqX3c3U2dIdDAydXV5QzM5a09wd3JqdlVVU3B2VGtONURIaVNUbm83MzY5MlVwTXFUajN6d2EwQ0FFR3RFalB3RWZNZUdxNDhtOFdFQWZ0b1JLalBCZUl5ZWZ1?oc=5)
-
-2026-12-27 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
-
-Fonte: [DonnaPOP](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaDU0c2NkbmtkcHFhb1ZTN3ZUMXZUbEc2d05fVTVsTUZWUHJlZXFqSU0zZmFSVVdrWklhN1Y4NWNaOEcweGJoU0RiWTZENEl1WVA1WEpnSFQ4dk9XOHNXZjBPMmhmWU9jUHBqX3c3U2dIdDAydXV5QzM5a09wd3JqdlVVU3B2VGtONURIaVNUbm83MzY5MlVwTXFUajN6d2EwQ0FFR3RFalB3RWZNZUdxNDhtOFdFQWZ0b1JLalBCZUl5ZWZ1?oc=5)
-
----
-
-### [Simon Russell Beale, l’attore che dopo il cancro è tornato in scena da Liberace - Martin Cid Magazine](https://news.google.com/rss/articles/CBMirwFBVV95cUxOLW5qeTFvNUJ3YXlvSmtLT1dFWUc0TFNpT0ZYY0hqZGxUY0FOOGY5ZUl3Z2V0X2JkaTJBZWFhMkpWWTV3NnpTSUdGbHNsZHVBczA4Z1NrZE43czdpY3REYkVBNmFoUUpVY0NNMmpSQVR6dWtvYl9jU3A5WHVQRDJmNWM3cWlHSU5fbmJTMExER0dUQUhOLWJjYmx5TExvQ2NmanNMY1FROFM2bkNkYVNV?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
-
-Fonte: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMirwFBVV95cUxOLW5qeTFvNUJ3YXlvSmtLT1dFWUc0TFNpT0ZYY0hqZGxUY0FOOGY5ZUl3Z2V0X2JkaTJBZWFhMkpWWTV3NnpTSUdGbHNsZHVBczA4Z1NrZE43czdpY3REYkVBNmFoUUpVY0NNMmpSQVR6dWtvYl9jU3A5WHVQRDJmNWM3cWlHSU5fbmJTMExER0dUQUhOLWJjYmx5TExvQ2NmanNMY1FROFM2bkNkYVNV?oc=5)
-
----
-
-### [Mieloma multiplo, CAR-T anito-cel: i dati iMMagine-1 - Dossier Salute](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeE93YlN6VmZLdXppbkZOSVJvSTJ6a3FIY1UxRDhSYzE4d05mZmhPYXhBUHd5WEk5WUhBTFB4dDNTNkZpOXBJcU1UVFBSX2F1MmpMSGpHcEh1ZzFIR0lUYVQ4TW1DWHVUcENUVDBsN1hwWmIzRDdwbFZCQ0NOOVlQN2owWkZ0bmEw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">mieloma multiplo</span>
-
-<span class="news-basis">Collegamento: “mieloma multiplo” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
-
-Fonte: [Dossier Salute](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeE93YlN6VmZLdXppbkZOSVJvSTJ6a3FIY1UxRDhSYzE4d05mZmhPYXhBUHd5WEk5WUhBTFB4dDNTNkZpOXBJcU1UVFBSX2F1MmpMSGpHcEh1ZzFIR0lUYVQ4TW1DWHVUcENUVDBsN1hwWmIzRDdwbFZCQ0NOOVlQN2owWkZ0bmEw?oc=5)
-
----
-
-### [Tumori del gatto, dalla Federico II di Napoli il farmaco Cetuximab contro il carcinoma squamoso, prossimo step i test clinici - Il Giornale d'Italia](https://news.google.com/rss/articles/CBMijgJBVV95cUxQSkdEaTNNMWhvVlQ3YjhsR1BidW85SkZGQnF4THNBLVJ5OXZWWkYwNzFtZ1dIY3pPSmhtc1ZzbTZYdXVjb2hUUFJrVml2NEt0R1JFVnRyOUEwMmt4cEI3WEtuVUh3OGRwNUd1N1BCVGVXRGN4bGp4Sk5NSzVTVXJfZ2JMUGpNTnhTQlVpbUhjYXNVN2UtU1NYaG9MTDJUdmdEY2pCWUlwdVJHYmdteG4wTzVmcEVBTkExclRSSHNCQjlHT2RqcmxQMEdtRUhUeVNKaTRXY0Fwa19HN2dxVnVZSi1vMWpwRTRRdXQ4MGJ5aVlnSHhzUG0zN3NqLVdKSEtDOVhLNGR5MHVwZnFSZFE?oc=5)
-
-2026-12-27 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Collegamento: “carcinoma” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
-
-Fonte: [Il Giornale d'Italia](https://news.google.com/rss/articles/CBMijgJBVV95cUxQSkdEaTNNMWhvVlQ3YjhsR1BidW85SkZGQnF4THNBLVJ5OXZWWkYwNzFtZ1dIY3pPSmhtc1ZzbTZYdXVjb2hUUFJrVml2NEt0R1JFVnRyOUEwMmt4cEI3WEtuVUh3OGRwNUd1N1BCVGVXRGN4bGp4Sk5NSzVTVXJfZ2JMUGpNTnhTQlVpbUhjYXNVN2UtU1NYaG9MTDJUdmdEY2pCWUlwdVJHYmdteG4wTzVmcEVBTkExclRSSHNCQjlHT2RqcmxQMEdtRUhUeVNKaTRXY0Fwa19HN2dxVnVZSi1vMWpwRTRRdXQ4MGJ5aVlnSHhzUG0zN3NqLVdKSEtDOVhLNGR5MHVwZnFSZFE?oc=5)
-
----
-
-### [Malattie cardiovascolari e rischio di cancro: in 108.735 adulti il diabete aumenta ulteriormente il rischio](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWWtXcy1ibGhXdlM3QXZSenV6VDJlajlrT21vNVV4b1dRb0dxS0JXVy1sMVBhTzY1bllwNnNJUTZ1YVlFODBFU2s2XzBWVWVoX2dPRURlZVFPSGFqVmxTaW1BVTBLTmxQTThNYzNnLUlVSnpQXzdLakNiVlYzeThOMUVYcmJyM3dBRGxJ?oc=5)
-
-2026-12-27 <span class="news-indication-tag">diabete</span> <span class="news-indication-tag">cancro</span> <span class="news-indication-tag">malattie cardiovascolari</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
-
-Fonte: [salute33](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWWtXcy1ibGhXdlM3QXZSenV6VDJlajlrT21vNVV4b1dRb0dxS0JXVy1sMVBhTzY1bllwNnNJUTZ1YVlFODBFU2s2XzBWVWVoX2dPRURlZVFPSGFqVmxTaW1BVTBLTmxQTThNYzNnLUlVSnpQXzdLakNiVlYzeThOMUVYcmJyM3dBRGxJ?oc=5)
-
----
-
-### [Donate all’Oncologia di Nottola copertine fatte a mano dall’Auser - La Nazione](https://news.google.com/rss/articles/CBMikgFBVV95cUxOaXk3YXIyNGR1RGpVcUwyZzFLZWtKYjlqWktmZWVzNHpCa29NUWtiRE1COUNPaWVfQ1diTmNENnBNaFRDa1liVkhFNFNlaFh0TVhyMWdyUXJaSGYxTGhFaTJXSG1XVWxwS2NxVTU3QkpNYUJMSE96Wi1idzdleDBZdWxoMWVuWG1FQ05UYTZsWWVYQQ?oc=5)
-
-2026-12-27 <span class="news-indication-tag">oncologia</span>
-
-<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
-
-Fonte: [La Nazione](https://news.google.com/rss/articles/CBMikgFBVV95cUxOaXk3YXIyNGR1RGpVcUwyZzFLZWtKYjlqWktmZWVzNHpCa29NUWtiRE1COUNPaWVfQ1diTmNENnBNaFRDa1liVkhFNFNlaFh0TVhyMWdyUXJaSGYxTGhFaTJXSG1XVWxwS2NxVTU3QkpNYUJMSE96Wi1idzdleDBZdWxoMWVuWG1FQ05UYTZsWWVYQQ?oc=5)
-
----
-
-### [Tribunale di Genova, risarcimento da 84mila euro all’ex moglie che assistette l’ex marito malato di tumore](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVFFVUXlOT0Q4Z2E0cHktSm9PYlh6V3V2b2xES2txTE9RVFNGU0ZETC1obFBLMGV4M3JLSl9Pel9hOTdsYmlBQ1FMY3Q5bXRBWkZDUnBxNzZKUWV0dm5vaHZmMWJQSk5QVWRIZGFtenNnUFl0ZHVESmNwSUZDbUNDbDMzUzVuck13UDNzdVVrSjlBeEFyQnlpMFlvZVVLOWlkdG5yeWdGbWppUQ?oc=5)
-
-2026-12-26 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
-
-Fonte: [bigodino.it](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVFFVUXlOT0Q4Z2E0cHktSm9PYlh6V3V2b2xES2txTE9RVFNGU0ZETC1obFBLMGV4M3JLSl9Pel9hOTdsYmlBQ1FMY3Q5bXRBWkZDUnBxNzZKUWV0dm5vaHZmMWJQSk5QVWRIZGFtenNnUFl0ZHVESmNwSUZDbUNDbDMzUzVuck13UDNzdVVrSjlBeEFyQnlpMFlvZVVLOWlkdG5yeWdGbWppUQ?oc=5)
-
----
-
-### [Assiste l'ex marito malato di tumore fino alla morte, ora il Tribunale le riconosce un risarcimento da 84mila euro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRTV5d2VTMlZzeVVBakozNjEza1BxRktYYnRyM1NIRGhaUkxCemNEUWYwYXJIbDFaVThGWUlDbTlnOUNGcC15T3B3SVJYYndNZFdna0NiMWZWM3dvSTBFTHlVZE9sbkpwMEZaRERRT2FOLUtmcmFXWWJvQl9hU09YSE1JbDhPRnlZX0VJWjdsR0o4bDJGUTl1TnlsMC0zQlpxeGVoTmhFTGx3Mk1janhrMVNnM1p5cS03d1ZIV2Q5VWlPeGJMb19PSXNyNnA3LTE3NzJxMUdTT1Z3bElZbno0?oc=5)
-
-2026-12-26 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
-
-Fonte: [Fanpage](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRTV5d2VTMlZzeVVBakozNjEza1BxRktYYnRyM1NIRGhaUkxCemNEUWYwYXJIbDFaVThGWUlDbTlnOUNGcC15T3B3SVJYYndNZFdna0NiMWZWM3dvSTBFTHlVZE9sbkpwMEZaRERRT2FOLUtmcmFXWWJvQl9hU09YSE1JbDhPRnlZX0VJWjdsR0o4bDJGUTl1TnlsMC0zQlpxeGVoTmhFTGx3Mk1janhrMVNnM1p5cS03d1ZIV2Q5VWlPeGJMb19PSXNyNnA3LTE3NzJxMUdTT1Z3bElZbno0?oc=5)
-
----
-
-### [Pedalate di speranza per la riabilitazione e l’oncologia - La Difesa del Popolo](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2F3amh3M1A3RF80REZCV001MVkzQkt1emxaOUQxRmxHSTVjN2xrWjVDWGNzMWpYT1VSVlJyeWU2RkMwLVhpN3N4VDhURWJMWmFQNmlMaEZ5ZVFrWnlWVVdfLU1XU1dqRDBtUTN0ZHZMbFpNSWdjVGJnQkVUbmlNUGpFTlZuazNob3dPSg?oc=5)
-
-2026-12-26 <span class="news-indication-tag">oncologia</span>
-
-<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
-
-Fonte: [La Difesa del Popolo](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2F3amh3M1A3RF80REZCV001MVkzQkt1emxaOUQxRmxHSTVjN2xrWjVDWGNzMWpYT1VSVlJyeWU2RkMwLVhpN3N4VDhURWJMWmFQNmlMaEZ5ZVFrWnlWVVdfLU1XU1dqRDBtUTN0ZHZMbFpNSWdjVGJnQkVUbmlNUGpFTlZuazNob3dPSg?oc=5)
 
 ---
 

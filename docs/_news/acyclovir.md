@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Acyclovir. 10 indicazioni previste."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su Acyclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Acyclovir?">
-<strong>Acyclovir</strong> conta attualmente <strong>12 notizie</strong> e 10 indicazioni previste.
+<strong>Acyclovir</strong> conta attualmente <strong>13 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Acyclovir con le ult
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (12)
+## Notizie correlate (13)
+
+### [Long Covid, la battaglia di Laura Rizzinelli: “Porto i segni della malattia e siamo stati lasciati soli” - Il Giorno](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jYkx5eDN3SGNjN0JwOHRJbTYzUkJxMlh6ZXZSUEVXN1MxTXRoaTVOb2ZvMnF3YVRpdWh5dFBfWDY3cWc3SDNZLTFhS19HLW90cFRBT3Q2d0xxTjV2VTFPb05hX2ZLQjRuaXFz?oc=5)
+
+2026-12-28 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Collegamento: “long covid” → indicazione prevista «sequela of COVID-19» (L5)</span>
+
+Fonte: [Il Giorno](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jYkx5eDN3SGNjN0JwOHRJbTYzUkJxMlh6ZXZSUEVXN1MxTXRoaTVOb2ZvMnF3YVRpdWh5dFBfWDY3cWc3SDNZLTFhS19HLW90cFRBT3Q2d0xxTjV2VTFPb05hX2ZLQjRuaXFz?oc=5)
+
+---
 
 ### [Long COVID, la ketamina potrebbe alleviare la stanchezza cronica e la nebbia mentale](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYU1RNnltQm5vdUx4T29mOEZ2Slp0QWQxa3RFNk1tYmZiX1NySThwOFQ4R0dDOEdQcE03VnRGMWRvV2VXSU4zamExNEUyS1BOcjEwaW8ydG1iNGpnUjFucUFOV19VcjVJUzRHR1UxcmhhMm1UNmoxUndCZ0tnTWgtU1JoWlRxVGN3SXVZ?oc=5)
 

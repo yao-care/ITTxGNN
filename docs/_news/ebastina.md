@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Ebastina. 2 indicazioni previste."
 permalink: /news/ebastina/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su Ebastina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Ebastina?">
-<strong>Ebastina</strong> conta attualmente <strong>3 notizie</strong> e 2 indicazioni previste.
+<strong>Ebastina</strong> conta attualmente <strong>4 notizie</strong> e 2 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Questa pagina combina le indicazioni previste dall’IA per Ebastina con le ulti
 <p><a href="{{ '/drugs/ebastina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (3)
+## Notizie correlate (4)
+
+### [Padronanza della tecnica IVUS e intervento efficace in un caso complesso di malattia coronarica.](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaDQ4VkdlLUN4MzhXbDRiLVdOZmVTcHI1ajNqU3I2QU1sMkRNb243X0p1QWoyMTBzODRRQV9lMUp3Z3ZlVWFMRXI4eGc1ZlFWMnp2QlFWZUpNeVEyQXU4WThMT1lpbm5hck1HdG5DLXFrT1lBMmhrcDMwbk5xUmVDbGFhQlZpLUZacUUySl8wZDJLSlRXSlNfa3hRVQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">malattia coronarica</span>
+
+<span class="news-basis">Collegamento: “malattia coronarica” → indicazione prevista «Coronaropatia (coronary artery disease)» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaDQ4VkdlLUN4MzhXbDRiLVdOZmVTcHI1ajNqU3I2QU1sMkRNb243X0p1QWoyMTBzODRRQV9lMUp3Z3ZlVWFMRXI4eGc1ZlFWMnp2QlFWZUpNeVEyQXU4WThMT1lpbm5hck1HdG5DLXFrT1lBMmhrcDMwbk5xUmVDbGFhQlZpLUZacUUySl8wZDJLSlRXSlNfa3hRVQ?oc=5)
+
+---
 
 ### [Esposoma ambientale e cardiopatia ischemica: uno studio europeo su oltre 29 milioni di persone](https://news.google.com/rss/articles/CBMivgFBVV95cUxPVGV1aWNheFhXYmdzV0pYT09mbG9EalRJR1ByNThIM2lrUkQxUmxtSTE5bDBFZmV3SUJzSGJsc2VUMG5oU2VxZHNxRk5YWWZRTUFDSU0yWGxCMG1YRGc5ODd3eVRLcEhuZ3FHRDI0R1gwb1BmOXRFNkZxM3lLV2o3clB1SzVwSThsU2dZTkxvZGpZZ1VDenE2LTlhOUJTQll4a0R2Y1ZDcktzUklPNFpMOFBvSWEyMHljNXIzazJB?oc=5)
 

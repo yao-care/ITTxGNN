@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Ethambutol. 5 indicazioni previste."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su Ethambutol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Ethambutol?">
-<strong>Ethambutol</strong> conta attualmente <strong>15 notizie</strong> e 5 indicazioni previste.
+<strong>Ethambutol</strong> conta attualmente <strong>16 notizie</strong> e 5 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Questa pagina combina le indicazioni previste dall’IA per Ethambutol con le ul
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (15)
+## Notizie correlate (16)
+
+### [Prevenire la minaccia della meningite meningococcica attraverso una difesa immunitaria attiva.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNzNRTmduNHI0eFQ1WHp4X1RGdEo4WlAwWF9wRl91WmdhS3E0V3BTa2NQb3ppaDJwaElyVWRYM2ZYamtldVpTanRJSDFhMWNmUlpCdE1hTHkwaFQ3dDN5TkdKcUxPZHBKSk9sVkpfVFR1NDdJcnVYWXZqZWhhVXU4dUZISEl1NklJNzQycHFPZm53Zw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">meningite meningococcica</span>
+
+<span class="news-basis">Collegamento: “meningite meningococcica” → indicazione prevista «meningococcal infection» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNzNRTmduNHI0eFQ1WHp4X1RGdEo4WlAwWF9wRl91WmdhS3E0V3BTa2NQb3ppaDJwaElyVWRYM2ZYamtldVpTanRJSDFhMWNmUlpCdE1hTHkwaFQ3dDN5TkdKcUxPZHBKSk9sVkpfVFR1NDdJcnVYWXZqZWhhVXU4dUZISEl1NklJNzQycHFPZm53Zw?oc=5)
+
+---
 
 ### [Proteggere proattivamente i bambini dal rischio di meningite meningococcica.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ3daY2tFdkJjeXR4cUpZM2hYd1QwZE1ZcnV5ZTFZbnh5RjhyOThKbWUyU2c4b1BFZThBa0ZpUm5HX2xKTmNqYkpqSk01VjhIejIwOGFTQm5vbkp2aUJiZjVpV1N2ZG1wTmNHSVVGSkN6VVNzakVkVFVpbFRUcHJBUjgzTWtDdw?oc=5)
 

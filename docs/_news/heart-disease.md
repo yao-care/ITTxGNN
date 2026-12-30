@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su malattie cardiovascolari (heart disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su malattie cardiovascolari (heart disease). 23 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su malattie cardiovascolari (heart disease). 25 notizie, 3 farmaci correlati."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano malattie cardiovascolari (heart disease)?">
-<strong>malattie cardiovascolari (heart disease)</strong> conta attualmente <strong>23 notizie</strong> e 3 farmaci correlati.
+<strong>malattie cardiovascolari (heart disease)</strong> conta attualmente <strong>25 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,31 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «malattie ca
 </ul>
 </div>
 
-## Notizie correlate (23)
+## Notizie correlate (25)
+
+### [I dirigenti dell'ospedale Bach Mai sono preoccupati per i "colpevoli" che causano il cancro e le malattie cardiovascolari.](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXN4S0dfN2YwMjFobktDeFYyNENQbTlUUlMza3JQdnZiNWZNNGxxdGlpTDBQUmpZekdPM1FLYW1qNFhmeHVGOUd6Yl84ajRzVmh4TnVZWDNONnJ0RWVURy1mNk5pc1JwajlMaHU5dmxIazFhQU1WY0Nib3dYa2h6eEQ0Vy1vYTJLdy13VmVUTzJ6QjRxdk9jYmRWYw?oc=5)
+
+2026-12-30
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXN4S0dfN2YwMjFobktDeFYyNENQbTlUUlMza3JQdnZiNWZNNGxxdGlpTDBQUmpZekdPM1FLYW1qNFhmeHVGOUd6Yl84ajRzVmh4TnVZWDNONnJ0RWVURy1mNk5pc1JwajlMaHU5dmxIazFhQU1WY0Nib3dYa2h6eEQ0Vy1vYTJLdy13VmVUTzJ6QjRxdk9jYmRWYw?oc=5)
+
+---
+
+### [Abbott collabora con medici vietnamiti per applicare tecnologie avanzate al trattamento delle malattie cardiovascolari.](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUlNiVkdxOGNaY3BpWVpyMW44RmV4TEJuWkZLQkRhOFF0YlJhbFpkQ0ltX1ZHTi1iQ25IbXRjX2ZkT1FaQVg5YlltMmZpT0dSRDhlLXRfQjEzc2tmQnNnaG1OYzZVYkgwelhpM2FpZEdxaFBSdzUyWUZLUV9EcDM3clkwN19XVUlmams4RVl1SzhVYk1rbHlaZ0U3dEJ1TnRFOFlhWjZES3hLemt5NzhGQTVrYWRfMms?oc=5)
+
+2026-12-30
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUlNiVkdxOGNaY3BpWVpyMW44RmV4TEJuWkZLQkRhOFF0YlJhbFpkQ0ltX1ZHTi1iQ25IbXRjX2ZkT1FaQVg5YlltMmZpT0dSRDhlLXRfQjEzc2tmQnNnaG1OYzZVYkgwelhpM2FpZEdxaFBSdzUyWUZLUV9EcDM3clkwN19XVUlmams4RVl1SzhVYk1rbHlaZ0U3dEJ1TnRFOFlhWjZES3hLemt5NzhGQTVrYWRfMms?oc=5)
+
+---
+
+### [malattie cardiache](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOMXllQlR2bW9ucXNFWWRSUVFfQV9fUC1oaWgzbW12MGNQaVFfNlVsN2YwTC1qTHpFd2ViaEJxemowWEZYRUJ6T2xraTJDcXhLbGY5bGxJVFVPZw?oc=5)
+
+2026-12-29
+
+Fonte: [Telemia](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOMXllQlR2bW9ucXNFWWRSUVFfQV9fUC1oaWgzbW12MGNQaVFfNlVsN2YwTC1qTHpFd2ViaEJxemowWEZYRUJ6T2xraTJDcXhLbGY5bGxJVFVPZw?oc=5)
+
+---
 
 ### [Nella provincia di Lam Dong, i residenti possono usufruire di screening gratuiti per le malattie cardiovascolari.](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZUpqVkNJeXZ1Njk5d2dWQllObGpnV2IwVUxoenN2T2swemF2ekxFeElvdDFkNXVMMHpxbVdLTFJzZDN2Tk9oSFpvTGFzd0pvbjZpS2x6WFFmSm9JcTZub0lYbC1xb1FMOVVHU2NTWGhwMEFUM1dHZ0ZPLXY4VVpXWnNyTmttMUlmNmFOVVFxaWZkdw?oc=5)
 
@@ -207,14 +231,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOM1lfV0N
 2026-12-03
 
 Fonte: [il Fatto Vesuviano](https://news.google.com/rss/articles/CBMipAFBVV95cUxNUzRYaGJaLWhzcUg5TXpCWnRVVVpQNlByUXpIa1hpdGMwMUhPTHR3Q3hpR1pwMGVRaVdIUWFfVDJGYTZEaEVhWkhUU05lTHBkYkZ2MDdTTzZJSnRWLThsZzBaUldkWFdvQXZEUmNVdENMYzR3LXdFVnctREpZMG9QZTZITnhPcmZEZWM1M2VKWlFmTm1GSVc4S0hwNy04MkFPRTNtNg?oc=5)
-
----
-
-### [Malattie cardiache e sonno lungo: lo studio osservazionale segnala un’associazione](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ0l0OS1FaGVlbWdZOXE5Nlk3RHlMV3RQblJrVTJ0eVFvSHVkS0VUV1JaTWNadHhzWVpjZzVtczhBZWhER201cTg5cHFGNG1QUUZqVlI2YXFGVlhtMlJBa0xYYk9UMkw0bHExZjM5X1FYc2NnTmJkVVIyWldMUE9GWWpqcDFpWXBQcFg4?oc=5)
-
-2026-11-30
-
-Fonte: [WebMagazine24](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ0l0OS1FaGVlbWdZOXE5Nlk3RHlMV3RQblJrVTJ0eVFvSHVkS0VUV1JaTWNadHhzWVpjZzVtczhBZWhER201cTg5cHFGNG1QUUZqVlI2YXFGVlhtMlJBa0xYYk9UMkw0bHExZjM5X1FYc2NnTmJkVVIyWldMUE9GWWpqcDFpWXBQcFg4?oc=5)
 
 ---
 
