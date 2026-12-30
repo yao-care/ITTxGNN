@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Aminophylline. 9 indicazioni previste."
 permalink: /news/aminophylline/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su Aminophylline
@@ -42,6 +42,16 @@ Questa pagina combina le indicazioni previste dall’IA per Aminophylline con le
 </div>
 
 ## Notizie correlate (45)
+
+### [L’emicrania è molto più che un mal di testa - La Provincia di Como](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSWVpaWYxT2JKZVFoemV2Z0h2cHp2MEJfUUlEcmRYN2JlZUpDYlFiWXd2Ti1PMElySFhIZVN5NkhZVDhQQ1FzV0RMSkJUdWhOeWxYUXdHQTd4V0NReGtwb0hxVGUweEFxbnZoQVltaXd3LV9UMmxyYVdneTI5bnQ4a1REcjlDWENkOTJPT3ZBRFBVSDZmb0lyMk9Gb1ZkcUlNakNVWkJyLVpfdmNqOTdnMGxoYWQ1MkptM2JkaDY4cTVZbXlyajdkUlFrOTJNVzFKbWtEdFRES3J1SnZXMndKU0RKa1JFRVNCS3lCaEo3ejBhcENfOHUwelNJd2I5LW4xTVdjakphVQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Emicrania</span> <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L4)</span>
+
+Fonte: [La Provincia di Como](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSWVpaWYxT2JKZVFoemV2Z0h2cHp2MEJfUUlEcmRYN2JlZUpDYlFiWXd2Ti1PMElySFhIZVN5NkhZVDhQQ1FzV0RMSkJUdWhOeWxYUXdHQTd4V0NReGtwb0hxVGUweEFxbnZoQVltaXd3LV9UMmxyYVdneTI5bnQ4a1REcjlDWENkOTJPT3ZBRFBVSDZmb0lyMk9Gb1ZkcUlNakNVWkJyLVpfdmNqOTdnMGxoYWQ1MkptM2JkaDY4cTVZbXlyajdkUlFrOTJNVzFKbWtEdFRES3J1SnZXMndKU0RKa1JFRVNCS3lCaEo3ejBhcENfOHUwelNJd2I5LW4xTVdjakphVQ?oc=5)
+
+---
 
 ### [Emicrania, meno dolore con l’auricoloterapia: il nodo placebo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGpKM2ZiWHU0em1DMy1wWUdBb2JXWWJ0Z2wwRTZ1bTlKczVoanRSdEkwRjZwRHNLc19FR052U3p1bW1SdURhRnpPYWd4WDZoa3d5UWtBODc2X2pocTVrLThudC1aN2FlRnd2WGxEdjZrRVBrcDBPX0l2Q21ZSkJNQzNmaXFqODFo?oc=5)
 
@@ -480,16 +490,6 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi3gFBVV95cUx
 <span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
 
 Fonte: [vetrina tv](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcEJudGl3NlpiRVVtb0RmNW5GeXdtQzNacEZtNHowTG1GZ3YzZ0cxNkhpNjdXQ0VCcXpyZTBSQzFfckZDZEt0QXRCLTZFX29DaVA3bUIxQ3doWjBabUZDelo0M1dOd2U5OHFqdk9DcWxnUlpZVS1MVkFfYURycW9nZGYtdEJvZ2R1ZXIweUZpdUFfOFJsdkdVSVRKOUtrOHMwcUpVWmFKaVQ4UjRO?oc=5) · [Il Resto del Carlino](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLXRzN0hjMllBcWVqS0tVeW1ZQ0NCSU5XY3BweTgyNWNDbmNNdmJPbHRJcEo1R0liV1luYWdkRTNZcVBsOVpDNzhGaE5kQjdkMHFZRjI4cEpmY3NFd2xFS2pCWVE1SVVUeTJHcmdhQzhqb3VHZkZBenJmV2dCNHRSWGVtOHJlWFdzWS1OVHlxd2t5Zk9odDBPcUYzbnR0VEkwTGdpRFFIeWpsUTI5Wkh2OUxVTzBNRldhcjdnckxVWkpBcGtuTWJrOTlCbWNXMGZf?oc=5)
-
----
-
-### [Il medico di famiglia davanti all’emicrania: guardare oltre l’attacco - SISMED - Società Italiana Scienze Mediche](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbU5ENkVxLUtPSHh4cFRJZUgwU0dMUUNqU3RXSTJLQllxYnZ2bXNyMHJuT0c5Qy1QS210YlpIdFQ0dlR3MzctYjVKejdBVUs1VVNQTWI3U0hCa3pGRkd5aE85OThfNlYzNHl0aHFPU2lUX3phMEUzT3RyN2JlXzBHbHByQ0dndnI3ZFBGVWtRYnhzaG5xR2c4?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L4)</span>
-
-Fonte: [SISMED - Società Italiana Scienze Mediche](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbU5ENkVxLUtPSHh4cFRJZUgwU0dMUUNqU3RXSTJLQllxYnZ2bXNyMHJuT0c5Qy1QS210YlpIdFQ0dlR3MzctYjVKejdBVUs1VVNQTWI3U0hCa3pGRkd5aE85OThfNlYzNHl0aHFPU2lUX3phMEUzT3RyN2JlXzBHbHByQ0dndnI3ZFBGVWtRYnhzaG5xR2c4?oc=5)
 
 ---
 

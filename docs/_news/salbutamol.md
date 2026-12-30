@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Salbutamol. 8 indicazioni previste."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Salbutamol?">
-<strong>Salbutamol</strong> conta attualmente <strong>17 notizie</strong> e 8 indicazioni previste.
+<strong>Salbutamol</strong> conta attualmente <strong>16 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Questa pagina combina le indicazioni previste dall’IA per Salbutamol con le ul
 <li>malattia della cavità nasale (nasal cavity disease)</li>
 <li>pharyngitis</li>
 <li>acute laryngopharyngitis</li>
-<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anafilassi</span></li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 shock anafilattico</span></li>
 <li class="indication-matched">common cold<span class="indication-tag">📰 raffreddore comune</span></li>
 <li>atopic conjunctivitis</li>
 <li>anorectal stricture</li>
@@ -40,7 +40,7 @@ Questa pagina combina le indicazioni previste dall’IA per Salbutamol con le ul
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (17)
+## Notizie correlate (16)
 
 ### [Nelle persone affette da orticaria da freddo, fare una doccia fredda può scatenare una reazione anafilattica.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2ZTdjZzVTNqU1kzeWdxZ0FoZG5oMnBpaFM4VEs3Ylc0Z1k1aEl6V3VEZi1vaFJIZk1NNEs4WW5VLWptbG9vRWY0VFlvLWNRa2U1M2MydVctQnM3Sy1mVUsxLXlQRUpYLWlhZHl6VUpwZmsxOXFvQ3paMTRZcWRhaWlIOU9INzd0czVlWm9UbnFtSTducTZn?oc=5)
 
@@ -199,16 +199,6 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiowFBVV95cUxQR191T
 <span class="news-basis">Collegamento: “shock anafilattico” → indicazione prevista «anaphylaxis» (L5)</span>
 
 Fonte: [Ore12](https://news.google.com/rss/articles/CBMilAFBVV95cUxOT2hjWWZOdWYyYm42d2xkRVVWeTNzaDF6MWt4NFNESloxb21tQmVrUUFQUTVJMWc5QVBKMHdfaWtRVVg2dmhmTG9TU1U4emR0bUZXUE5CZWZNVzUxVnJfMTktanRyazZzb2F1c19HSjBjRjRiMGZLZU9tOGxMRlBvaDVNRkVXNDdSSEhNalRpYVQtaU8z?oc=5)
-
----
-
-### [Allergia al latte, il caso di Michelle Valentino: quali sono i sintomi e come riconoscere l'anafilassi - Corriere della Sera](https://news.google.com/rss/articles/CBMivAJBVV95cUxNdEFRUXUxRV9LYnM0UERmNWpuMWpaVnpRRUU2dDBBcWwyckpMaGJrNVRJd0NGNWZ6cGl5ZVNXZFo1ajhjZDBBbGtPWi1MWUF1SlpadEJRMUtMbEhpM0NmYjloeVlaa3FNREFkRk9jck9NQjc3dnVRTmNwVlVQS1lhc1kxTnY2U0tGbTV1U2FwOWNEOFZ3U1NYOGZDVDhlbklxa0hPeGl2RVdWRTMwcG9OaUwzTDdvSFE4TXh5X2dtWFVqUzU1MFhtSmF6dS13dXlGRVpoVU5WWU5LLXZCdVMxUVd4YlRKa1c3b194OFNKTFNnQ1B4X0FkVmpfdk9SMWZHNGFuTHFtVjd1eGNxYlhDMDNBb215RzVHQzczMi1zOWVzVTZiOW9nazItRmt6SXBTOVg5TVVqLWNxR1JS0gHCAkFVX3lxTE1mSGxwY0hKWS1oR2pfOG1WY2FHS1JhWjJSOGpaWjl5bFREZmMxOThNbUxuMnZ0Um1YT2J3Um8zVlFjOWN2OVlwZ0VreTRWTTJ4RWZBOGNRVk5odnVCLVFtS3RfTXk2S2NHUjVZTm8tRlV0LTNwcjdBbktaakFMWEEzbW55UE5zVVFQWnBBMmhrSW1Jbl9PWW1xTDVwdE82NUQ2a1VGZ201QnRSd3FJd092THZjRERxV3B0amRiYVRSenY5WU82Ti1OU0VlOVRrZk1QdUwwdW4tYlFHU093eWdObFYxVGFOY1VuQW83bG8xOTFhSlJMNURHUEhXZVBVNWI1RFFta1hDSVpGTXprZjB2T3Z0YnhzYVdCWXItZG1pMnJxSk8wQ1VqX3VZZGFNRVQxMGhzWUNNTVBLSTVOanFiWnc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">anafilassi</span>
-
-<span class="news-basis">Collegamento: “anafilassi” → indicazione prevista «anaphylaxis» (L5)</span>
-
-Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMivAJBVV95cUxNdEFRUXUxRV9LYnM0UERmNWpuMWpaVnpRRUU2dDBBcWwyckpMaGJrNVRJd0NGNWZ6cGl5ZVNXZFo1ajhjZDBBbGtPWi1MWUF1SlpadEJRMUtMbEhpM0NmYjloeVlaa3FNREFkRk9jck9NQjc3dnVRTmNwVlVQS1lhc1kxTnY2U0tGbTV1U2FwOWNEOFZ3U1NYOGZDVDhlbklxa0hPeGl2RVdWRTMwcG9OaUwzTDdvSFE4TXh5X2dtWFVqUzU1MFhtSmF6dS13dXlGRVpoVU5WWU5LLXZCdVMxUVd4YlRKa1c3b194OFNKTFNnQ1B4X0FkVmpfdk9SMWZHNGFuTHFtVjd1eGNxYlhDMDNBb215RzVHQzczMi1zOWVzVTZiOW9nazItRmt6SXBTOVg5TVVqLWNxR1JS0gHCAkFVX3lxTE1mSGxwY0hKWS1oR2pfOG1WY2FHS1JhWjJSOGpaWjl5bFREZmMxOThNbUxuMnZ0Um1YT2J3Um8zVlFjOWN2OVlwZ0VreTRWTTJ4RWZBOGNRVk5odnVCLVFtS3RfTXk2S2NHUjVZTm8tRlV0LTNwcjdBbktaakFMWEEzbW55UE5zVVFQWnBBMmhrSW1Jbl9PWW1xTDVwdE82NUQ2a1VGZ201QnRSd3FJd092THZjRERxV3B0amRiYVRSenY5WU82Ti1OU0VlOVRrZk1QdUwwdW4tYlFHU093eWdObFYxVGFOY1VuQW83bG8xOTFhSlJMNURHUEhXZVBVNWI1RFFta1hDSVpGTXprZjB2T3Z0YnhzYVdCWXItZG1pMnJxSk8wQ1VqX3VZZGFNRVQxMGhzWUNNTVBLSTVOanFiWnc?oc=5)
 
 ---
 

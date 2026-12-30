@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su reazione anafilattica (anaphylaxis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su reazione anafilattica (anaphylaxis). 16 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su reazione anafilattica (anaphylaxis). 15 notizie, 2 farmaci correlati."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su reazione anafilattica (anaphylaxis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano reazione anafilattica (anaphylaxis)?">
-<strong>reazione anafilattica (anaphylaxis)</strong> conta attualmente <strong>16 notizie</strong> e 2 farmaci correlati.
+<strong>reazione anafilattica (anaphylaxis)</strong> conta attualmente <strong>15 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «reazione an
 </ul>
 </div>
 
-## Notizie correlate (16)
+## Notizie correlate (15)
 
 ### [Nelle persone affette da orticaria da freddo, fare una doccia fredda può scatenare una reazione anafilattica.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2ZTdjZzVTNqU1kzeWdxZ0FoZG5oMnBpaFM4VEs3Ylc0Z1k1aEl6V3VEZi1vaFJIZk1NNEs4WW5VLWptbG9vRWY0VFlvLWNRa2U1M2MydVctQnM3Sy1mVUsxLXlQRUpYLWlhZHl6VUpwZmsxOXFvQ3paMTRZcWRhaWlIOU9INzd0czVlWm9UbnFtSTducTZn?oc=5)
 
@@ -150,14 +150,6 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiowFBVV95cUxQR191T
 2026-11-30
 
 Fonte: [Ore12](https://news.google.com/rss/articles/CBMilAFBVV95cUxOT2hjWWZOdWYyYm42d2xkRVVWeTNzaDF6MWt4NFNESloxb21tQmVrUUFQUTVJMWc5QVBKMHdfaWtRVVg2dmhmTG9TU1U4emR0bUZXUE5CZWZNVzUxVnJfMTktanRyazZzb2F1c19HSjBjRjRiMGZLZU9tOGxMRlBvaDVNRkVXNDdSSEhNalRpYVQtaU8z?oc=5)
-
----
-
-### [Allergia al latte, il caso di Michelle Valentino: quali sono i sintomi e come riconoscere l'anafilassi - Corriere della Sera](https://news.google.com/rss/articles/CBMivAJBVV95cUxNdEFRUXUxRV9LYnM0UERmNWpuMWpaVnpRRUU2dDBBcWwyckpMaGJrNVRJd0NGNWZ6cGl5ZVNXZFo1ajhjZDBBbGtPWi1MWUF1SlpadEJRMUtMbEhpM0NmYjloeVlaa3FNREFkRk9jck9NQjc3dnVRTmNwVlVQS1lhc1kxTnY2U0tGbTV1U2FwOWNEOFZ3U1NYOGZDVDhlbklxa0hPeGl2RVdWRTMwcG9OaUwzTDdvSFE4TXh5X2dtWFVqUzU1MFhtSmF6dS13dXlGRVpoVU5WWU5LLXZCdVMxUVd4YlRKa1c3b194OFNKTFNnQ1B4X0FkVmpfdk9SMWZHNGFuTHFtVjd1eGNxYlhDMDNBb215RzVHQzczMi1zOWVzVTZiOW9nazItRmt6SXBTOVg5TVVqLWNxR1JS0gHCAkFVX3lxTE1mSGxwY0hKWS1oR2pfOG1WY2FHS1JhWjJSOGpaWjl5bFREZmMxOThNbUxuMnZ0Um1YT2J3Um8zVlFjOWN2OVlwZ0VreTRWTTJ4RWZBOGNRVk5odnVCLVFtS3RfTXk2S2NHUjVZTm8tRlV0LTNwcjdBbktaakFMWEEzbW55UE5zVVFQWnBBMmhrSW1Jbl9PWW1xTDVwdE82NUQ2a1VGZ201QnRSd3FJd092THZjRERxV3B0amRiYVRSenY5WU82Ti1OU0VlOVRrZk1QdUwwdW4tYlFHU093eWdObFYxVGFOY1VuQW83bG8xOTFhSlJMNURHUEhXZVBVNWI1RFFta1hDSVpGTXprZjB2T3Z0YnhzYVdCWXItZG1pMnJxSk8wQ1VqX3VZZGFNRVQxMGhzWUNNTVBLSTVOanFiWnc?oc=5)
-
-2026-11-30
-
-Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMivAJBVV95cUxNdEFRUXUxRV9LYnM0UERmNWpuMWpaVnpRRUU2dDBBcWwyckpMaGJrNVRJd0NGNWZ6cGl5ZVNXZFo1ajhjZDBBbGtPWi1MWUF1SlpadEJRMUtMbEhpM0NmYjloeVlaa3FNREFkRk9jck9NQjc3dnVRTmNwVlVQS1lhc1kxTnY2U0tGbTV1U2FwOWNEOFZ3U1NYOGZDVDhlbklxa0hPeGl2RVdWRTMwcG9OaUwzTDdvSFE4TXh5X2dtWFVqUzU1MFhtSmF6dS13dXlGRVpoVU5WWU5LLXZCdVMxUVd4YlRKa1c3b194OFNKTFNnQ1B4X0FkVmpfdk9SMWZHNGFuTHFtVjd1eGNxYlhDMDNBb215RzVHQzczMi1zOWVzVTZiOW9nazItRmt6SXBTOVg5TVVqLWNxR1JS0gHCAkFVX3lxTE1mSGxwY0hKWS1oR2pfOG1WY2FHS1JhWjJSOGpaWjl5bFREZmMxOThNbUxuMnZ0Um1YT2J3Um8zVlFjOWN2OVlwZ0VreTRWTTJ4RWZBOGNRVk5odnVCLVFtS3RfTXk2S2NHUjVZTm8tRlV0LTNwcjdBbktaakFMWEEzbW55UE5zVVFQWnBBMmhrSW1Jbl9PWW1xTDVwdE82NUQ2a1VGZ201QnRSd3FJd092THZjRERxV3B0amRiYVRSenY5WU82Ti1OU0VlOVRrZk1QdUwwdW4tYlFHU093eWdObFYxVGFOY1VuQW83bG8xOTFhSlJMNURHUEhXZVBVNWI1RFFta1hDSVpGTXprZjB2T3Z0YnhzYVdCWXItZG1pMnJxSk8wQ1VqX3VZZGFNRVQxMGhzWUNNTVBLSTVOanFiWnc?oc=5)
 
 ---
 

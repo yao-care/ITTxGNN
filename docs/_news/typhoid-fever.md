@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute su tifo (typhoid fever). 50 notizie, 3 farmaci correlati."
 permalink: /news/typhoid-fever/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su tifo (typhoid fever)
@@ -33,6 +33,86 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tifo» ed e
 </div>
 
 ## Notizie correlate (50)
+
+### [Juventus, Woltemade si riprende la scena e apre alla permane - Tifo Juventus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNS3JUc3VlVkZ2TVAzWVZtVTdxQk1FQk5WZHZkLTlueElRTlhGUHZjbWw5Y3F1b2hBbnNmLWdVVFBkbm5BUjRVdFdvcEZKNFNIczhPeThBNjZhcV9ZVUpzTFA5dE1QUzRZaVRuakg5TXR4R3ZpLWZOeUZvSXFJT0cxYXhralp4a1hKa0NJci1tM3R3VnBfVkpRNWRQN09RbElQSEQxeWljLU42alZGX0g0TXJWcm9PRzVIWW8zNXp2UngzY1VNQUUtdWJ3aHhmamxzMWlwNFFUUkdJNjA3QW1XWjlnalcwb3FoVkE?oc=5)
+
+2026-12-30
+
+Fonte: [Tifo Juventus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNS3JUc3VlVkZ2TVAzWVZtVTdxQk1FQk5WZHZkLTlueElRTlhGUHZjbWw5Y3F1b2hBbnNmLWdVVFBkbm5BUjRVdFdvcEZKNFNIczhPeThBNjZhcV9ZVUpzTFA5dE1QUzRZaVRuakg5TXR4R3ZpLWZOeUZvSXFJT0cxYXhralp4a1hKa0NJci1tM3R3VnBfVkpRNWRQN09RbElQSEQxeWljLU42alZGX0g0TXJWcm9PRzVIWW8zNXp2UngzY1VNQUUtdWJ3aHhmamxzMWlwNFFUUkdJNjA3QW1XWjlnalcwb3FoVkE?oc=5)
+
+---
+
+### [Lesmo, il tifo biancorosso incontra la solidarietà alla Lega del Filo d’Oro](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbTcyVFo1dlBsaUw1NEpaSGU1aWhXYVFTdlYwVE41WFQ4WUZPTHQxTkEtaWljT2pDaGRWaXpvcm5ES3lyQmlPV09pVXRlTFVKbFNtM1lQa2xGTUd3OEVETzhqcHc0NzFuOWozb2JCbmRMcmxOTGlyZHlQTDlZaHVsSXJlam9kaEVMUS15OWJhcHNELXZQSk1YeXRVckFWd1RScG9vQjFWTmwwRzdOVUE?oc=5)
+
+2026-12-30
+
+Fonte: [Quindicinews.it](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbTcyVFo1dlBsaUw1NEpaSGU1aWhXYVFTdlYwVE41WFQ4WUZPTHQxTkEtaWljT2pDaGRWaXpvcm5ES3lyQmlPV09pVXRlTFVKbFNtM1lQa2xGTUd3OEVETzhqcHc0NzFuOWozb2JCbmRMcmxOTGlyZHlQTDlZaHVsSXJlam9kaEVMUS15OWJhcHNELXZQSk1YeXRVckFWd1RScG9vQjFWTmwwRzdOVUE?oc=5)
+
+---
+
+### [Geppo e il mito del Commando Ultrà Curva Sud, la poesia del tifo romanista lontano dalla violenza](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcjVlREdteEszZXlnQjVGMGE5ODIxbTRQcWVqdmF3U180c0p4anFKUW9DSU1JNG1kMmlhTGVxdlZFZnV4aVhrU3BONzlhR3VHeElPbXd4YU1FNk44YktnaEFib2xlem5mTTduTGR6SGNpYjhLQk1uTllHdkNzUmJXS1BUV1lwWUhudWdBRktMWkhWSUNmVHlpajl1WFlKYkN3cDBJWEZMVVNxQlJ6NTRhN2tkbkJ0NWYzdUp0dWlROXU?oc=5)
+
+2026-12-30
+
+Fonte: [TUTTOmercatoWEB](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcjVlREdteEszZXlnQjVGMGE5ODIxbTRQcWVqdmF3U180c0p4anFKUW9DSU1JNG1kMmlhTGVxdlZFZnV4aVhrU3BONzlhR3VHeElPbXd4YU1FNk44YktnaEFib2xlem5mTTduTGR6SGNpYjhLQk1uTllHdkNzUmJXS1BUV1lwWUhudWdBRktMWkhWSUNmVHlpajl1WFlKYkN3cDBJWEZMVVNxQlJ6NTRhN2tkbkJ0NWYzdUp0dWlROXU?oc=5)
+
+---
+
+### [I cubani in esilio a Miami fanno il tifo per Trump: difendiamo anche chi è rimasto nell'isola](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdEc4Z2pqSmIzWnc4VnR4WFZNU0REYndaeEQ3ZGh2YURWU3hwSTNiTTRTdmFHWS1uX1c5dGdLVkVmUHBXTkxKNy1UdzhBNzZXUE9QX0tJV19CcDFMNDlVMjR4YzFtT0R2TnZMRzNjeVlTUUVMcVhnVmQxWUZYWHNieF9WR2lPTG83NGEtT1dpcTlWd25vMlNTNXg4QkIyT0pZZU5pUkY2Q0tkNW5Obm5OY2JKb3Zwd0pBT3RJWncxZmFFOW9SeXBnSEw2alNpdDBZSkE?oc=5)
+
+2026-12-30
+
+Fonte: [Avvenire](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdEc4Z2pqSmIzWnc4VnR4WFZNU0REYndaeEQ3ZGh2YURWU3hwSTNiTTRTdmFHWS1uX1c5dGdLVkVmUHBXTkxKNy1UdzhBNzZXUE9QX0tJV19CcDFMNDlVMjR4YzFtT0R2TnZMRzNjeVlTUUVMcVhnVmQxWUZYWHNieF9WR2lPTG83NGEtT1dpcTlWd25vMlNTNXg4QkIyT0pZZU5pUkY2Q0tkNW5Obm5OY2JKb3Zwd0pBT3RJWncxZmFFOW9SeXBnSEw2alNpdDBZSkE?oc=5)
+
+---
+
+### [Le FOTO-TIFO di Sampdoria-Verona - Settimana Sport](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdEhYYzJ0aEpZUExESnlGQ0JiWlA3ejhIZTAySXpvLUt5V1Y3MWV0Vm1QS3JkRDRsQU5lZU1ORHhUWFJQT3lDRzA3YmhCSlhzM29lLTNueXZLenpFczdjajgwalFrOFlNUndQZGRjSWIzdVhfeS1aQnBUckYxLVE2VEcxODkzcUlrX09MbTVheWRRaVc0cDNVVThocXRDODJoU2xDT1RwaHpPMUlEa2ZZVGNVSXlHTWxNTVE5cHJfYzdnUQ?oc=5)
+
+2026-12-29
+
+Fonte: [Settimana Sport](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdEhYYzJ0aEpZUExESnlGQ0JiWlA3ejhIZTAySXpvLUt5V1Y3MWV0Vm1QS3JkRDRsQU5lZU1ORHhUWFJQT3lDRzA3YmhCSlhzM29lLTNueXZLenpFczdjajgwalFrOFlNUndQZGRjSWIzdVhfeS1aQnBUckYxLVE2VEcxODkzcUlrX09MbTVheWRRaVc0cDNVVThocXRDODJoU2xDT1RwaHpPMUlEa2ZZVGNVSXlHTWxNTVE5cHJfYzdnUQ?oc=5)
+
+---
+
+### [Del Piero e la rivoluzione nel calcio: la proposta - Tifo Juventus](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRGNUcEYzRDByRm9NRHVEQlpfNXkzQzJOdTBaclRUYWF1UFdCVEdQOGVBdldtNTM2b2pDUUh6V2lrcGhqX1ZiMVFhbFpVTjE1QkwxQ2JtTk5ZZVdqVmh5czFBSFpKdUxRbXpXM04tOW14V0ZVcXJud291QnA4TU1PY0NfdWFabkxCVXhOZmphYk5QNGRRRFFOdmZwdkpCc3RNbmliX0dVS1JNbWdQV2hlY0tNcWkxVGJXNXZn?oc=5)
+
+2026-12-29
+
+Fonte: [Tifo Juventus](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRGNUcEYzRDByRm9NRHVEQlpfNXkzQzJOdTBaclRUYWF1UFdCVEdQOGVBdldtNTM2b2pDUUh6V2lrcGhqX1ZiMVFhbFpVTjE1QkwxQ2JtTk5ZZVdqVmh5czFBSFpKdUxRbXpXM04tOW14V0ZVcXJud291QnA4TU1PY0NfdWFabkxCVXhOZmphYk5QNGRRRFFOdmZwdkpCc3RNbmliX0dVS1JNbWdQV2hlY0tNcWkxVGJXNXZn?oc=5)
+
+---
+
+### [Juventus, Douglas Luiz in uscita: dubbi sull'ingaggio - Tifo Juventus](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObmN1S1VoY0YyVnU4TzVMNXljNzBDOXBXZkl4ODZkaWVxOTdpdDZWVFdScXQzYzZtVlJjVlJ4UU5zcm5SVV8yQVppRnJGQmE3bms2WDhHbmFnay05Ukd0RE1BNU03TlBDV1NtSTdPTm1nSWE1Wk9TZkhJMU5WcE9UOXZoQzFyYThvRGFlUGdOTEdoMFV0UV95RTlKcGVVNDlMNkFCTHBsVXRhOWQxdW9Rb3ZYalhhdlM0SVRtb1ZWN2MtMU1ibXBCcg?oc=5)
+
+2026-12-29
+
+Fonte: [Tifo Juventus](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObmN1S1VoY0YyVnU4TzVMNXljNzBDOXBXZkl4ODZkaWVxOTdpdDZWVFdScXQzYzZtVlJjVlJ4UU5zcm5SVV8yQVppRnJGQmE3bms2WDhHbmFnay05Ukd0RE1BNU03TlBDV1NtSTdPTm1nSWE1Wk9TZkhJMU5WcE9UOXZoQzFyYThvRGFlUGdOTEdoMFV0UV95RTlKcGVVNDlMNkFCTHBsVXRhOWQxdW9Rb3ZYalhhdlM0SVRtb1ZWN2MtMU1ibXBCcg?oc=5)
+
+---
+
+### [Caro sindaco Palumbo, noi facciamo il tifo per Favara](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQUZXUm9BaXdTeGRITGtkc3h1bkgyRlpmcWxtdGRCV0l3d0hCeHJSQXNYNnpyMkdfT0VmeXdaUFljWTF4d184X0RERlhkc05VSFNOczdiRnVNVUI4VGotV2s1ck5fZmpwOVpab09ZbklrMzdsVkpmLWN4WEJYb3ZGTUdMbjRZWVJxWHdiRHJ0UUFYSkMzanV5T1FrOA?oc=5)
+
+2026-12-29
+
+Fonte: [SiciliaOnPress](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQUZXUm9BaXdTeGRITGtkc3h1bkgyRlpmcWxtdGRCV0l3d0hCeHJSQXNYNnpyMkdfT0VmeXdaUFljWTF4d184X0RERlhkc05VSFNOczdiRnVNVUI4VGotV2s1ck5fZmpwOVpab09ZbklrMzdsVkpmLWN4WEJYb3ZGTUdMbjRZWVJxWHdiRHJ0UUFYSkMzanV5T1FrOA?oc=5)
+
+---
+
+### [Inter – Calhanoglu, fissato l’incontro decisivo per il rinnovo - Io Tifo Inter](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXNaM21HWTEwR0gwMXZESzhGNi02bHpBd2g1UldTUUx4U05lVGVYdFFHRVhlRzE1ZW5ydEU1WWNxVkpIalVvRUtYVVdnR29icFVldjJmeW0ydzlfa1ZMdGpKdmdYdldSQUxOVWkxYWRIR0pnanZCbTZhNmx4YldxLUJTcG5OWGYtenhfS1IxM0JETVFJVk9oSQ?oc=5)
+
+2026-12-29
+
+Fonte: [Io Tifo Inter](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXNaM21HWTEwR0gwMXZESzhGNi02bHpBd2g1UldTUUx4U05lVGVYdFFHRVhlRzE1ZW5ydEU1WWNxVkpIalVvRUtYVVdnR29icFVldjJmeW0ydzlfa1ZMdGpKdmdYdldSQUxOVWkxYWRIR0pnanZCbTZhNmx4YldxLUJTcG5OWGYtenhfS1IxM0JETVFJVk9oSQ?oc=5)
+
+---
+
+### [La partita del tifo (Catanzaro)](https://news.google.com/rss/articles/CBMibkFVX3lxTE53ZzRBS1pvOWNOcGRMeWZoOG1jVFVWdGpabUNfTENNRUJsd3BUMjI5TW11TUszcWx1b2ZqSHkyeHhCN3h3TWIxVFJrdnRhMzN2UlZ3bXhRSWhRUU9BalBkWWh2S0tQSkhsOG04aGJB?oc=5)
+
+2026-12-29
+
+Fonte: [PianetaEmpoli](https://news.google.com/rss/articles/CBMibkFVX3lxTE53ZzRBS1pvOWNOcGRMeWZoOG1jVFVWdGpabUNfTENNRUJsd3BUMjI5TW11TUszcWx1b2ZqSHkyeHhCN3h3TWIxVFJrdnRhMzN2UlZ3bXhRSWhRUU9BalBkWWh2S0tQSkhsOG04aGJB?oc=5)
+
+---
 
 ### [Vicenza: l’ex Cosenza Davide Dionigi verso l’esonero - Tifo Cosenza](https://news.google.com/rss/articles/CBMikgFBVV95cUxNRngwR3lrMnVBekhkUHFWSExKaWFYYWsxOXVkZ3FGSF8wMmZJT19YdWdmcWk1RzFpR1c5NUpzVGtkTTJSa2c3NlZSVDlwNHJlM1dJaTZ3TG9kbVdUdWY2eTZkXzZJQU14bGhjT1U0WGZDaktldXhZNlJEcjNUMnQwRldlR0xEWkhPYnFOaEdrMXlqdw?oc=5)
 
@@ -351,86 +431,6 @@ Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWW15M
 2026-12-18
 
 Fonte: [RietiLife](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcnk0YmFuTm5QMFVqNGR3V1JENjRRN2I2N2Ezb2k2UndCZXAwVDBtVGQ0b2RlUTlhQUd2Zks3LVY0QVBhMDkxSkg1RHYtaldObEtVcENmN2RseTEzd1V1TUtnM3MydVhQMTBIREJqZEFJbWJhTWVaSDZaWW9nOWlSX3B5RkswcVd4V2hzSmxrVk1Xa1dmNmZoV2VDbzRrVlg5NjFiQ0w2dWdLYjB2Rjlv?oc=5)
-
----
-
-### [Il pres del Barletta: "Appaiati a Cosenza e Salernitana, da metterci la firma" - Tifo Cosenza](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3dYN3JNZ3ViWUZoN1FBcTFmMGxublZPcmpJTWFfT1U1RVZoeUZmWHAtVXJGLTlWbmVHLTdlN2VYUXlGNVp2M2J1T3o5ZkFtRzBwZFprUmR5SzlSdE83Q2pJTzlwM3ljUE8wYTNMLTNXSVRSaEplc3I0cl9zZ1FXOFFCdXU0SldwLUFud0VSNjBoeGxRbjdEampMS0daMXJ5M0ZvZXJCMjJYU195TTlxUEt2MA?oc=5)
-
-2026-12-18
-
-Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3dYN3JNZ3ViWUZoN1FBcTFmMGxublZPcmpJTWFfT1U1RVZoeUZmWHAtVXJGLTlWbmVHLTdlN2VYUXlGNVp2M2J1T3o5ZkFtRzBwZFprUmR5SzlSdE83Q2pJTzlwM3ljUE8wYTNMLTNXSVRSaEplc3I0cl9zZ1FXOFFCdXU0SldwLUFud0VSNjBoeGxRbjdEampMS0daMXJ5M0ZvZXJCMjJYU195TTlxUEt2MA?oc=5)
-
----
-
-### [Serie C, gli squalificati per il prossimo turno - Tifo Brescia](https://news.google.com/rss/articles/CBMijgFBVV95cUxQQlpXd2ZCcGRCNzBnMkRaME00MkZyZ29NZWdsaTAwa3BTM1ltTTdodnJvS2RnVTJtWFh4b3d5cm5QcVV2SFNYb1QyVTdyYzcyRGRXX2dGNU1ZYzVCS2J1cVprdjBUUXl4T1M5RC1fOTkzRXh0ZkFSaVlxNUVRREFxejNWdjI3MlFXbHlSYzFB?oc=5)
-
-2026-12-08
-
-Fonte: [Tifo Brescia](https://news.google.com/rss/articles/CBMijgFBVV95cUxQQlpXd2ZCcGRCNzBnMkRaME00MkZyZ29NZWdsaTAwa3BTM1ltTTdodnJvS2RnVTJtWFh4b3d5cm5QcVV2SFNYb1QyVTdyYzcyRGRXX2dGNU1ZYzVCS2J1cVprdjBUUXl4T1M5RC1fOTkzRXh0ZkFSaVlxNUVRREFxejNWdjI3MlFXbHlSYzFB?oc=5)
-
----
-
-### [Tutti contro Chivu? Cassano lo difende: "La partita di Frosinone l’ha cambiata lui" - Io Tifo Inter](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHVXUER3QVU2aUhKbUVZYjF3bUVKOENpSmM0Sl9lS1hXbVROb216WWkzQmJ2dDBkcWlXenl1ZFd6ODdSNHpCaVdTbkYyT29CUHRucWxQNVBtQ0RsQXljSy1LS2pFcWxzelVqeUd3cmNKTE5MaWthZldIdXV2Rk5hYlFUVGtybXZXMUNCT1J1a0kxREhHbVlQWFplRGVmU251aEp0RE5ucG5lN3RUQ1NlZ2p4NA?oc=5)
-
-2026-12-08
-
-Fonte: [Io Tifo Inter](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHVXUER3QVU2aUhKbUVZYjF3bUVKOENpSmM0Sl9lS1hXbVROb216WWkzQmJ2dDBkcWlXenl1ZFd6ODdSNHpCaVdTbkYyT29CUHRucWxQNVBtQ0RsQXljSy1LS2pFcWxzelVqeUd3cmNKTE5MaWthZldIdXV2Rk5hYlFUVGtybXZXMUNCT1J1a0kxREhHbVlQWFplRGVmU251aEp0RE5ucG5lN3RUQ1NlZ2p4NA?oc=5)
-
----
-
-### [Inter, a gennaio serve un centrale pronto subito: la mossa di Marotta per Chivu - Io Tifo Inter](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3B4dUNZc0J0RXdqeURLb3A2UktuV0RYc3paTXU4SzJ1N1licjF2RXN0VDUwejYwYjhkOWQ1Q2xFcmVfRGJzQkFKTEZxOG1Va0x3aXY1YVI1UnkyRTBwNFVwclM5ZzkycWNfTFB2ZVZkeDQ3OF9SdE1RLWtZZXdzOVdZZTVKRGhxUWNjYmRGN191bmh1cUdXU2pNdlN2a0kxY1FDbm05YTU?oc=5)
-
-2026-12-08
-
-Fonte: [Io Tifo Inter](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3B4dUNZc0J0RXdqeURLb3A2UktuV0RYc3paTXU4SzJ1N1licjF2RXN0VDUwejYwYjhkOWQ1Q2xFcmVfRGJzQkFKTEZxOG1Va0x3aXY1YVI1UnkyRTBwNFVwclM5ZzkycWNfTFB2ZVZkeDQ3OF9SdE1RLWtZZXdzOVdZZTVKRGhxUWNjYmRGN191bmh1cUdXU2pNdlN2a0kxY1FDbm05YTU?oc=5)
-
----
-
-### [Giro del mondo in solitaria in bici con il tifo di Eros Ramazzotti: “Bravo, dì pure che siamo amici” - la Repubblica](https://news.google.com/rss/articles/CBMisgFBVV95cUxONy1XZEdfT1EtaHVSRGpKMGlfSzdEZWNwY3dGRGUyV19CMTFUWjlGTzg5aG9iSTJMR0RqaDJNck1JN1BBTDFacjdWeUN1elNlRENrTm13czJxVmlkb1ZkQ0tNb1RuQ2JpVXh0aTFmVEtWOGR5dkd5czh1RFhfYTgyMHVldEVwTkczVm1hQ1NycUVqcHVzWjNfd2FnWXVEUl9wekdOVXo3S1JjUXh6c3Z0eEhn?oc=5)
-
-2026-12-08
-
-Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMisgFBVV95cUxONy1XZEdfT1EtaHVSRGpKMGlfSzdEZWNwY3dGRGUyV19CMTFUWjlGTzg5aG9iSTJMR0RqaDJNck1JN1BBTDFacjdWeUN1elNlRENrTm13czJxVmlkb1ZkQ0tNb1RuQ2JpVXh0aTFmVEtWOGR5dkd5czh1RFhfYTgyMHVldEVwTkczVm1hQ1NycUVqcHVzWjNfd2FnWXVEUl9wekdOVXo3S1JjUXh6c3Z0eEhn?oc=5)
-
----
-
-### [Petrone: "Cosenza, un ottimo pari contro una squadra forte" - Tifo Cosenza](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFllQkdCR0R0RFpCSlFDbDBDYmhKSUVUUTl1Q2N1UTJuYmpNZThTRkJpVUd5RzdWQ2RxNTNoVE1oUzhCSEJ3alJQVGVIUk5SUmNGOUYtZTFsQW5Ga3h0c2ZLMDNGMHVLV3hELTdlRkdfM0Y0dHRFX2xIcHJuNTg3WEhLeTVOVVNlYzdHbDdVNE1KcTRtQjE1MjZ3?oc=5)
-
-2026-12-08
-
-Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFllQkdCR0R0RFpCSlFDbDBDYmhKSUVUUTl1Q2N1UTJuYmpNZThTRkJpVUd5RzdWQ2RxNTNoVE1oUzhCSEJ3alJQVGVIUk5SUmNGOUYtZTFsQW5Ga3h0c2ZLMDNGMHVLV3hELTdlRkdfM0Y0dHRFX2xIcHJuNTg3WEhLeTVOVVNlYzdHbDdVNE1KcTRtQjE1MjZ3?oc=5)
-
----
-
-### [Cosenza, Coppitelli eguaglia Alvini con 7 risultati utili consecutivi - Tifo Cosenza](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM2RKcTF6TWFiRmljeXF0cFRfLTBYVEFVdjRpZmpuU19QWlNDSWZuS0MwWmtHbUVzNV9YR1p5Slk3bEF0MkZzNk5ST0pqV05rblhrMGNfbVNBd1puaEd4N1djb3NKa01PaXF6YU9Ob1ZIRFdKOTdqYlJSTUFYb0t1bVl0R1gxRWNPQU43dHR0MTNXWnpkT3ZOYllISkx3WmNOTW5HWldkWmxTZE0?oc=5)
-
-2026-12-08
-
-Fonte: [Tifo Cosenza](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM2RKcTF6TWFiRmljeXF0cFRfLTBYVEFVdjRpZmpuU19QWlNDSWZuS0MwWmtHbUVzNV9YR1p5Slk3bEF0MkZzNk5ST0pqV05rblhrMGNfbVNBd1puaEd4N1djb3NKa01PaXF6YU9Ob1ZIRFdKOTdqYlJSTUFYb0t1bVl0R1gxRWNPQU43dHR0MTNXWnpkT3ZOYllISkx3WmNOTW5HWldkWmxTZE0?oc=5)
-
----
-
-### [Chiesa in corsa per il Consiglio federale: i lettori tra tifo, tattica e la “maledizione” di essere ticinese](https://news.google.com/rss/articles/CBMirgFBVV95cUxNX3A5MWxWQzg1cjRIRHJwQXJILVJSTHJuc040b3RKbGtDaEVHUU5QOTB4NURZZVAwQjA3MTctblQzZERfRjl4R2hsQlBacy1uZnlQYzlGQmZjT1l6VXVDb0ZfRkJ0NXRpTnJCRkNoeUJsNGFsUkpHWGpuNzRlVEUyNEhSenVmV3JtaHJ3U2tsT0JpZ2R5dHBuWXRrMGtKdnRzTzF3Y0ZQMXRsdUpiamc?oc=5)
-
-2026-12-08
-
-Fonte: [Ticinonline](https://news.google.com/rss/articles/CBMirgFBVV95cUxNX3A5MWxWQzg1cjRIRHJwQXJILVJSTHJuc040b3RKbGtDaEVHUU5QOTB4NURZZVAwQjA3MTctblQzZERfRjl4R2hsQlBacy1uZnlQYzlGQmZjT1l6VXVDb0ZfRkJ0NXRpTnJCRkNoeUJsNGFsUkpHWGpuNzRlVEUyNEhSenVmV3JtaHJ3U2tsT0JpZ2R5dHBuWXRrMGtKdnRzTzF3Y0ZQMXRsdUpiamc?oc=5)
-
----
-
-### [La partita del tifo (Entella)](https://news.google.com/rss/articles/CBMia0FVX3lxTE9QZW1nMHVLaGpFd3Z6T2s5RVdVeXJ2bDRybmxRckFNS3R4a3duNFgyeGloaUY2cTZzanB1ak1kdy1GVm9ydW4wTU8zcVBhNG5JVXJpNVhJYVZsMnlzVG9XV1hIbno0dF9iVWcw?oc=5)
-
-2026-12-08
-
-Fonte: [PianetaEmpoli](https://news.google.com/rss/articles/CBMia0FVX3lxTE9QZW1nMHVLaGpFd3Z6T2s5RVdVeXJ2bDRybmxRckFNS3R4a3duNFgyeGloaUY2cTZzanB1ak1kdy1GVm9ydW4wTU8zcVBhNG5JVXJpNVhJYVZsMnlzVG9XV1hIbno0dF9iVWcw?oc=5)
-
----
-
-### [Samp-Modena, in campo e sulle gradinate D'Angelo cerca entusiasmo: "Spinti da tifo incredibile" - Il Secolo XIX](https://news.google.com/rss/articles/CBMijAFBVV95cUxQc29TWDRGM2pyRzJ4ektENDVqVGlkV3ZSTVdRUTJUb0RiYjBCM3ZmRTRFUmFHUVJtY1Rod3BlQ2ZzZGtveEg2dTZ2UzV4aGdXN1djSUh5R0Q5bF9udE15LUhuaTFQUExIbnNJR3RUcFM1R1gwbkdQUlVXWXBiMlVYRDZkSVpNU0xXY1YtaQ?oc=5)
-
-2026-12-08
-
-Fonte: [Il Secolo XIX](https://news.google.com/rss/articles/CBMijAFBVV95cUxQc29TWDRGM2pyRzJ4ektENDVqVGlkV3ZSTVdRUTJUb0RiYjBCM3ZmRTRFUmFHUVJtY1Rod3BlQ2ZzZGtveEg2dTZ2UzV4aGdXN1djSUh5R0Q5bF9udE15LUhuaTFQUExIbnNJR3RUcFM1R1gwbkdQUlVXWXBiMlVYRDZkSVpNU0xXY1YtaQ?oc=5)
 
 ---
 

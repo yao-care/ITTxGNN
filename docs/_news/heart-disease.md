@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su malattie cardiovascolari (heart disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su malattie cardiovascolari (heart disease). 24 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su malattie cardiovascolari (heart disease). 23 notizie, 3 farmaci correlati."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su malattie cardiovascolari (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano malattie cardiovascolari (heart disease)?">
-<strong>malattie cardiovascolari (heart disease)</strong> conta attualmente <strong>24 notizie</strong> e 3 farmaci correlati.
+<strong>malattie cardiovascolari (heart disease)</strong> conta attualmente <strong>23 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «malattie ca
 </ul>
 </div>
 
-## Notizie correlate (24)
+## Notizie correlate (23)
 
 ### [Nella provincia di Lam Dong, i residenti possono usufruire di screening gratuiti per le malattie cardiovascolari.](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZUpqVkNJeXZ1Njk5d2dWQllObGpnV2IwVUxoenN2T2swemF2ekxFeElvdDFkNXVMMHpxbVdLTFJzZDN2Tk9oSFpvTGFzd0pvbjZpS2x6WFFmSm9JcTZub0lYbC1xb1FMOVVHU2NTWGhwMEFUM1dHZ0ZPLXY4VVpXWnNyTmttMUlmNmFOVVFxaWZkdw?oc=5)
 
@@ -215,14 +215,6 @@ Fonte: [il Fatto Vesuviano](https://news.google.com/rss/articles/CBMipAFBVV95cUx
 2026-11-30
 
 Fonte: [WebMagazine24](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ0l0OS1FaGVlbWdZOXE5Nlk3RHlMV3RQblJrVTJ0eVFvSHVkS0VUV1JaTWNadHhzWVpjZzVtczhBZWhER201cTg5cHFGNG1QUUZqVlI2YXFGVlhtMlJBa0xYYk9UMkw0bHExZjM5X1FYc2NnTmJkVVIyWldMUE9GWWpqcDFpWXBQcFg4?oc=5)
-
----
-
-### [Uno studio genetico della cardiopatia coronarica apre nuove prospettive - Corriere della Sera](https://news.google.com/rss/articles/CBMiggJBVV95cUxOeGctcVN5dEJVV1pkTDNNZ0xnX2tHa3ViNGkzeTNXM1hYb2hzZ1lnZ0FCbjBEUEd0MUpKZ0FMdHphM0NCZzFKdVo5RTVZelRkalNDQ2otVnN4eWl0YzYzdjZGTEhMNDVKOElhcTBVaS1SaTdIZ21PdXFsbzVSSWxid0xCYjFxUS1NWHI2YjhKc2xhRmhubXFiZlNUR01RSkYtd3ZWTi1fRVl3X2ZuQ0JfR1hOQW1pdUwwWERjUERmeU9BY25jTFEyQzQtRlUyelFmM3BaTUVrTnR1aGRnZjVtOGVPU0pIanZKM1VkSy1xaXRDX19WMXVWNTl0UmJySW9wQkHSAYcCQVVfeXFMTUxoV2NTV25ZWm9Bb0Z1VllHQ2FNRWVFdDRfcHpWRlJlZDMwYkhoVHBfejVQX2Q1VmhxMHNaRmNScWplNnlqRndQNER3dVNHdlpKdEhKWGxWZnpUVF9TeVBhcTNITGVpOWxmb09tN0EyV2J4TVhqemNtSHdEaHhTOUZDUjJHVFVrV0ZnSEltM0gzaWd5Qk5pRjYwMVRXcmFGdktFb2ZKSXZDNXdXN2xnUDlDTXd4TzlUX3RTMURxQVE1c1h0RWs4NXE0LU5fdDFyRHM0UGc3OGlwY0U3YUk4MkVxZ25DTHVDZWhGOHg2T2NhRnoxZGFfbVhoQnF6eUpTQmlCVmIwaFU?oc=5)
-
-2026-11-30
-
-Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMiggJBVV95cUxOeGctcVN5dEJVV1pkTDNNZ0xnX2tHa3ViNGkzeTNXM1hYb2hzZ1lnZ0FCbjBEUEd0MUpKZ0FMdHphM0NCZzFKdVo5RTVZelRkalNDQ2otVnN4eWl0YzYzdjZGTEhMNDVKOElhcTBVaS1SaTdIZ21PdXFsbzVSSWxid0xCYjFxUS1NWHI2YjhKc2xhRmhubXFiZlNUR01RSkYtd3ZWTi1fRVl3X2ZuQ0JfR1hOQW1pdUwwWERjUERmeU9BY25jTFEyQzQtRlUyelFmM3BaTUVrTnR1aGRnZjVtOGVPU0pIanZKM1VkSy1xaXRDX19WMXVWNTl0UmJySW9wQkHSAYcCQVVfeXFMTUxoV2NTV25ZWm9Bb0Z1VllHQ2FNRWVFdDRfcHpWRlJlZDMwYkhoVHBfejVQX2Q1VmhxMHNaRmNScWplNnlqRndQNER3dVNHdlpKdEhKWGxWZnpUVF9TeVBhcTNITGVpOWxmb09tN0EyV2J4TVhqemNtSHdEaHhTOUZDUjJHVFVrV0ZnSEltM0gzaWd5Qk5pRjYwMVRXcmFGdktFb2ZKSXZDNXdXN2xnUDlDTXd4TzlUX3RTMURxQVE1c1h0RWs4NXE0LU5fdDFyRHM0UGc3OGlwY0U3YUk4MkVxZ25DTHVDZWhGOHg2T2NhRnoxZGFfbVhoQnF6eUpTQmlCVmIwaFU?oc=5)
 
 ---
 

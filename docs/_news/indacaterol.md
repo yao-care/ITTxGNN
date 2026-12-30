@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Indacaterol. 10 indicazioni previste."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su Indacaterol
@@ -35,7 +35,7 @@ Questa pagina combina le indicazioni previste dall’IA per Indacaterol con le u
 <li>Ipertricosi (hypertrichosis (disease))</li>
 <li>Malattia bronchiale (bronchial disease)</li>
 <li>myositis</li>
-<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anafilassi</span></li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 shock anafilattico</span></li>
 <li>Ipertricosi universale congenita di tipo Ambras (Ambras type hypertrichosis universalis congenita)</li>
 </ul></li>
 </ul>
@@ -43,6 +43,16 @@ Questa pagina combina le indicazioni previste dall’IA per Indacaterol con le u
 </div>
 
 ## Notizie correlate (30)
+
+### [L’emicrania è molto più che un mal di testa - La Provincia di Como](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSWVpaWYxT2JKZVFoemV2Z0h2cHp2MEJfUUlEcmRYN2JlZUpDYlFiWXd2Ti1PMElySFhIZVN5NkhZVDhQQ1FzV0RMSkJUdWhOeWxYUXdHQTd4V0NReGtwb0hxVGUweEFxbnZoQVltaXd3LV9UMmxyYVdneTI5bnQ4a1REcjlDWENkOTJPT3ZBRFBVSDZmb0lyMk9Gb1ZkcUlNakNVWkJyLVpfdmNqOTdnMGxoYWQ1MkptM2JkaDY4cTVZbXlyajdkUlFrOTJNVzFKbWtEdFRES3J1SnZXMndKU0RKa1JFRVNCS3lCaEo3ejBhcENfOHUwelNJd2I5LW4xTVdjakphVQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Emicrania</span> <span class="news-indication-tag">mal di testa</span>
+
+<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
+
+Fonte: [La Provincia di Como](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSWVpaWYxT2JKZVFoemV2Z0h2cHp2MEJfUUlEcmRYN2JlZUpDYlFiWXd2Ti1PMElySFhIZVN5NkhZVDhQQ1FzV0RMSkJUdWhOeWxYUXdHQTd4V0NReGtwb0hxVGUweEFxbnZoQVltaXd3LV9UMmxyYVdneTI5bnQ4a1REcjlDWENkOTJPT3ZBRFBVSDZmb0lyMk9Gb1ZkcUlNakNVWkJyLVpfdmNqOTdnMGxoYWQ1MkptM2JkaDY4cTVZbXlyajdkUlFrOTJNVzFKbWtEdFRES3J1SnZXMndKU0RKa1JFRVNCS3lCaEo3ejBhcENfOHUwelNJd2I5LW4xTVdjakphVQ?oc=5)
+
+---
 
 ### [Smartphone, 4 ore o più al giorno si associano a forti mal di testa - Tom's Hardware](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTc3MXpJMDR6OVgybk5GSTdOaUtac3NLdEs3eXNJZXZDZGEtRV9fdjBTOU9GZXZGTUJsMk84N1Vqaktfa0ZxNWN5REU0cmE0c1Z3OV8xSVQ1NV9HOWRLWGhidlh2UnY5NHFIQUdERjlvc2JrdlRCdUF0ODRjSHRydm1pYjFSV280a1ZJdzVCMjA3ZlNUQ21KVkE2R2JtR0VW?oc=5)
 
@@ -331,16 +341,6 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiowFBVV95cUxQR191T
 <span class="news-basis">Collegamento: “shock anafilattico” → indicazione prevista «anaphylaxis» (L5)</span>
 
 Fonte: [Ore12](https://news.google.com/rss/articles/CBMilAFBVV95cUxOT2hjWWZOdWYyYm42d2xkRVVWeTNzaDF6MWt4NFNESloxb21tQmVrUUFQUTVJMWc5QVBKMHdfaWtRVVg2dmhmTG9TU1U4emR0bUZXUE5CZWZNVzUxVnJfMTktanRyazZzb2F1c19HSjBjRjRiMGZLZU9tOGxMRlBvaDVNRkVXNDdSSEhNalRpYVQtaU8z?oc=5)
-
----
-
-### [Allergia al latte, il caso di Michelle Valentino: quali sono i sintomi e come riconoscere l'anafilassi - Corriere della Sera](https://news.google.com/rss/articles/CBMivAJBVV95cUxNdEFRUXUxRV9LYnM0UERmNWpuMWpaVnpRRUU2dDBBcWwyckpMaGJrNVRJd0NGNWZ6cGl5ZVNXZFo1ajhjZDBBbGtPWi1MWUF1SlpadEJRMUtMbEhpM0NmYjloeVlaa3FNREFkRk9jck9NQjc3dnVRTmNwVlVQS1lhc1kxTnY2U0tGbTV1U2FwOWNEOFZ3U1NYOGZDVDhlbklxa0hPeGl2RVdWRTMwcG9OaUwzTDdvSFE4TXh5X2dtWFVqUzU1MFhtSmF6dS13dXlGRVpoVU5WWU5LLXZCdVMxUVd4YlRKa1c3b194OFNKTFNnQ1B4X0FkVmpfdk9SMWZHNGFuTHFtVjd1eGNxYlhDMDNBb215RzVHQzczMi1zOWVzVTZiOW9nazItRmt6SXBTOVg5TVVqLWNxR1JS0gHCAkFVX3lxTE1mSGxwY0hKWS1oR2pfOG1WY2FHS1JhWjJSOGpaWjl5bFREZmMxOThNbUxuMnZ0Um1YT2J3Um8zVlFjOWN2OVlwZ0VreTRWTTJ4RWZBOGNRVk5odnVCLVFtS3RfTXk2S2NHUjVZTm8tRlV0LTNwcjdBbktaakFMWEEzbW55UE5zVVFQWnBBMmhrSW1Jbl9PWW1xTDVwdE82NUQ2a1VGZ201QnRSd3FJd092THZjRERxV3B0amRiYVRSenY5WU82Ti1OU0VlOVRrZk1QdUwwdW4tYlFHU093eWdObFYxVGFOY1VuQW83bG8xOTFhSlJMNURHUEhXZVBVNWI1RFFta1hDSVpGTXprZjB2T3Z0YnhzYVdCWXItZG1pMnJxSk8wQ1VqX3VZZGFNRVQxMGhzWUNNTVBLSTVOanFiWnc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">anafilassi</span>
-
-<span class="news-basis">Collegamento: “anafilassi” → indicazione prevista «anaphylaxis» (L5)</span>
-
-Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMivAJBVV95cUxNdEFRUXUxRV9LYnM0UERmNWpuMWpaVnpRRUU2dDBBcWwyckpMaGJrNVRJd0NGNWZ6cGl5ZVNXZFo1ajhjZDBBbGtPWi1MWUF1SlpadEJRMUtMbEhpM0NmYjloeVlaa3FNREFkRk9jck9NQjc3dnVRTmNwVlVQS1lhc1kxTnY2U0tGbTV1U2FwOWNEOFZ3U1NYOGZDVDhlbklxa0hPeGl2RVdWRTMwcG9OaUwzTDdvSFE4TXh5X2dtWFVqUzU1MFhtSmF6dS13dXlGRVpoVU5WWU5LLXZCdVMxUVd4YlRKa1c3b194OFNKTFNnQ1B4X0FkVmpfdk9SMWZHNGFuTHFtVjd1eGNxYlhDMDNBb215RzVHQzczMi1zOWVzVTZiOW9nazItRmt6SXBTOVg5TVVqLWNxR1JS0gHCAkFVX3lxTE1mSGxwY0hKWS1oR2pfOG1WY2FHS1JhWjJSOGpaWjl5bFREZmMxOThNbUxuMnZ0Um1YT2J3Um8zVlFjOWN2OVlwZ0VreTRWTTJ4RWZBOGNRVk5odnVCLVFtS3RfTXk2S2NHUjVZTm8tRlV0LTNwcjdBbktaakFMWEEzbW55UE5zVVFQWnBBMmhrSW1Jbl9PWW1xTDVwdE82NUQ2a1VGZ201QnRSd3FJd092THZjRERxV3B0amRiYVRSenY5WU82Ti1OU0VlOVRrZk1QdUwwdW4tYlFHU093eWdObFYxVGFOY1VuQW83bG8xOTFhSlJMNURHUEhXZVBVNWI1RFFta1hDSVpGTXprZjB2T3Z0YnhzYVdCWXItZG1pMnJxSk8wQ1VqX3VZZGFNRVQxMGhzWUNNTVBLSTVOanFiWnc?oc=5)
 
 ---
 

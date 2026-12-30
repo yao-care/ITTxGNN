@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su depressione (depression)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su depressione (depression). 10 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su depressione (depression). 11 notizie, 2 farmaci correlati."
 permalink: /news/depression/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Notizie su depressione (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano depressione (depression)?">
-<strong>depressione (depression)</strong> conta attualmente <strong>10 notizie</strong> e 2 farmaci correlati.
+<strong>depressione (depression)</strong> conta attualmente <strong>11 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «depressione
 </ul>
 </div>
 
-## Notizie correlate (10)
+## Notizie correlate (11)
+
+### [Nel 2027 la FDA deciderà se approvare un farmaco psichedelico contro la depressione - Italia Informa](https://news.google.com/rss/articles/CBMibEFVX3lxTE42QUotaUtrMEY1VklaNmRhRHMwM25ka0FKaVZud1ZhbjlVTVgxRVJ1d0NXdC1MWE5jcXV6M0JIbVFjTjlGME93WUFqQjAtb3dPUHRiczJwNG8zZEd3MWhpRzc5NGVMZWJkOVRxNA?oc=5)
+
+2026-12-30
+
+Fonte: [Italia Informa](https://news.google.com/rss/articles/CBMibEFVX3lxTE42QUotaUtrMEY1VklaNmRhRHMwM25ka0FKaVZud1ZhbjlVTVgxRVJ1d0NXdC1MWE5jcXV6M0JIbVFjTjlGME93WUFqQjAtb3dPUHRiczJwNG8zZEd3MWhpRzc5NGVMZWJkOVRxNA?oc=5)
+
+---
 
 ### [Il rischio genetico di depressione è costantemente collegato a due tipi di malattie: la scoperta](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZXI2Qk1HWkV2SFctX0N6cXZEdFpVR0xzQkdSMVotR3JLVFliUTljekQ5bmF3eFJybGpUbS1KNXhucjNaSUpFMVJoRjAwMU14S05iekFZQ2lOQzYwMHJVR2VkYzFVMDYxYXZRQ0VoUkhNR1NPQ2FfdVZXMU1FYkduQVB0dllQUzdOWWszcVp4R0tyOTJVQmtlN2RERkE1T29qWThreUIwaTdSbnl6cGVfZ01fcHpTUExZNzB1TEw5RUN5VHZ1eHRORlZ3elVVQQ?oc=5)
 
