@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Zonisamide?">
-<strong>Zonisamide</strong> conta attualmente <strong>42 notizie</strong> e 9 indicazioni previste.
+<strong>Zonisamide</strong> conta attualmente <strong>43 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Zonisamide con le ul
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (42)
+## Notizie correlate (43)
+
+### [Fibromialgia, dai Lea al milione stanziato dall’Ars: criticità e prospettive in Sicilia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOW1iQnV0YUE4R0tnd2ZuUU9ZRTNQcmpkdzg4ZXB5RUZZdkJkdjF0RXZROGx0aDVwVUVzSkVLS3IteC1BS1pzVi1obE8xNXBjamJkQWdiWWZNVFJ4M0VqaW5GalJZSkpnMUJnbEtFZXVZWGdqSlpYYktVdUlpaUgxVWtlSmduOG9HLWhsZU95bHYwRUFQbDl1Qm1Yb0QxNmhXeTlGS0ZOVS14UQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
+
+Fonte: [ilSicilia.it](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOW1iQnV0YUE4R0tnd2ZuUU9ZRTNQcmpkdzg4ZXB5RUZZdkJkdjF0RXZROGx0aDVwVUVzSkVLS3IteC1BS1pzVi1obE8xNXBjamJkQWdiWWZNVFJ4M0VqaW5GalJZSkpnMUJnbEtFZXVZWGdqSlpYYktVdUlpaUgxVWtlSmduOG9HLWhsZU95bHYwRUFQbDl1Qm1Yb0QxNmhXeTlGS0ZOVS14UQ?oc=5)
+
+---
 
 ### [Fibromialgia, quel movimento della mano che può suggerire un approfondimento neurologico](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZGRtV1FmcjBnUkk4OElXa3dtWjh3YVBjdmtNbWYyOWpJc0RPVGw5ZnloMXEzNzRLY2l3c0VubWw3aHN5UkJzRzBNVTJZcXNmYVRxREZzSmlBV2lZWlRLOWVibkJzaEpZdWp1dE90dDFqeUZIeVM3bTE1emRvdXZfd05lQ042UV9wTnpJNG1wVEFERUx4Z0hxb0JDSnRUYU5PRDYzelAtWkluVkVGOHoxZ1IybjFvNG9sTjd6NGNWY3JuVHhNVlRPODkyaFVEdVpGdXpyelJlTGJXVENJdE9BSA?oc=5)
 

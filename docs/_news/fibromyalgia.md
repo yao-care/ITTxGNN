@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su fibromialgia (fibromyalgia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su fibromialgia (fibromyalgia). 17 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su fibromialgia (fibromyalgia). 18 notizie, 1 farmaci correlati."
 permalink: /news/fibromyalgia/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano fibromialgia (fibromyalgia)?">
-<strong>fibromialgia (fibromyalgia)</strong> conta attualmente <strong>17 notizie</strong> e 1 farmaci correlati.
+<strong>fibromialgia (fibromyalgia)</strong> conta attualmente <strong>18 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «fibromialgi
 </ul>
 </div>
 
-## Notizie correlate (17)
+## Notizie correlate (18)
+
+### [Fibromialgia, dai Lea al milione stanziato dall’Ars: criticità e prospettive in Sicilia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOW1iQnV0YUE4R0tnd2ZuUU9ZRTNQcmpkdzg4ZXB5RUZZdkJkdjF0RXZROGx0aDVwVUVzSkVLS3IteC1BS1pzVi1obE8xNXBjamJkQWdiWWZNVFJ4M0VqaW5GalJZSkpnMUJnbEtFZXVZWGdqSlpYYktVdUlpaUgxVWtlSmduOG9HLWhsZU95bHYwRUFQbDl1Qm1Yb0QxNmhXeTlGS0ZOVS14UQ?oc=5)
+
+2026-12-30
+
+Fonte: [ilSicilia.it](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOW1iQnV0YUE4R0tnd2ZuUU9ZRTNQcmpkdzg4ZXB5RUZZdkJkdjF0RXZROGx0aDVwVUVzSkVLS3IteC1BS1pzVi1obE8xNXBjamJkQWdiWWZNVFJ4M0VqaW5GalJZSkpnMUJnbEtFZXVZWGdqSlpYYktVdUlpaUgxVWtlSmduOG9HLWhsZU95bHYwRUFQbDl1Qm1Yb0QxNmhXeTlGS0ZOVS14UQ?oc=5)
+
+---
 
 ### [Fibromialgia, quel movimento della mano che può suggerire un approfondimento neurologico](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZGRtV1FmcjBnUkk4OElXa3dtWjh3YVBjdmtNbWYyOWpJc0RPVGw5ZnloMXEzNzRLY2l3c0VubWw3aHN5UkJzRzBNVTJZcXNmYVRxREZzSmlBV2lZWlRLOWVibkJzaEpZdWp1dE90dDFqeUZIeVM3bTE1emRvdXZfd05lQ042UV9wTnpJNG1wVEFERUx4Z0hxb0JDSnRUYU5PRDYzelAtWkluVkVGOHoxZ1IybjFvNG9sTjd6NGNWY3JuVHhNVlRPODkyaFVEdVpGdXpyelJlTGJXVENJdE9BSA?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su schizofrenia (schizophrenia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su schizofrenia (schizophrenia). 8 notizie, 12 farmaci correlati."
+description: "Notizie sulla salute su schizofrenia (schizophrenia). 7 notizie, 12 farmaci correlati."
 permalink: /news/schizophrenia/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano schizofrenia (schizophrenia)?">
-<strong>schizofrenia (schizophrenia)</strong> conta attualmente <strong>8 notizie</strong> e 12 farmaci correlati.
+<strong>schizofrenia (schizophrenia)</strong> conta attualmente <strong>7 notizie</strong> e 12 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -48,7 +48,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «schizofreni
 </ul>
 </div>
 
-## Notizie correlate (8)
+## Notizie correlate (7)
 
 ### [Brown, campione Nba nei Lakers di Kobe, in preda alla schizofrenia. L'ex moglie: "Rintracciatelo, va aiutato" - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZDRFZjFPRTdsOVBUWjJvcnpJNXJFTHVMR2Fma2xteERTdlNRRE1WUk4wa192SW5ZeUdScFhibWVSTmxjdzVoZ1NSWjZDcTBqOXllR3JwNDdFNlVUMGRyeUNicDBSWlFhUE5oTkRTWGtzQnlPLWk1WlEzdDlfWjVfclV2dHU2SnYyVF91aWhTMVlKVEFjcUHSAZsBQVVfeXFMTTRGZmpMRzRQVzZKU0tDV2hwdlFrTnR1WmJReHU2dHU3cks2REM3cG9GMFd6R0N4WUJTSW1ITkgyQ1BDV0dOczhOb0tmelAxeTlGdWhTdGpZb0Q0dXJDLXpTT2dzUzdlcmROU2VfdlA0aTFTam42VlpPN3R5clZrSE50TEh5aHZ4QXFGbDdUV1RWQTVFY0Z6UDY1VG8?oc=5)
 
@@ -103,14 +103,6 @@ Fonte: [Informat.ro](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWkQ2bW
 2026-12-07
 
 Fonte: [Viola News](https://news.google.com/rss/articles/CBMiugFBVV95cUxOQXBzLUhjWTAteXBUdzZSazE4c1VkU0xwS1VwNEtCMUlpNWhYNXpTLUNmMm8wSzBienNKQ3EyVnBoOURWajhSajZ3WjdBSGFWWkREbVFHTnpDMXVBNWJkVEhkcWRseHVDWnlKMmplR1YxN2JtY3lNQURGbjJnd2VCYW8zUldBVUQtYTUwN191TlBCdDdZYnBISlFiU0pPZ3JfR25MQ3FZbFlNU0MyNkM4ZW9NNG4xTDh1VUHSAb8BQVVfeXFMUDV6UllTLWxrSDRTNVpWS250T1dKX1huZlVFQ1Nha3NBNFA1QnFwb2xYcmJOXzZvX09CYkZEOU0xeUI3Z3RLRHVWY0ZncThOWUE3dFd4OTJ2czJnYkhPUmg1SjhGdUo5QjRQcUJaUHFvd2lxSGdOX2ZTRUtzZ3lPQzItWTEzaklZWFNGZFhzT0NzQ3BwODBLVllYcWo4X1BRbUhvcnJTWE03N2g2S2tzTHN4NldWeHFKYkpvMlJWU0E?oc=5)
-
----
-
-### [La moglie di Tyson Fury fa marcia indietro affermando che il pugile soffre di schizofrenia - Oltre la Linea](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHREd1lOZTN3NjZLd3BxX3BDVVl3RmNEODZ6d2hyeFhOZjdMRTRhNmtPb1VUcmhWajZKeXBsMFIwTjRBSkh4M2xlb0NicTZ3YXVmTk1oaVhTS0dveXRnb3NfODQyeEJuZ2gySk05SW5IemUzMlA1dWw1NFh5UUpjaWtFemVCNkpXX0plLTFvRmpxQ3ZIRlRRVEo5RmtjWVpYdlI0Y3R6Y0hBcTV5N2ZzcnVmb3NqUnVH?oc=5)
-
-2026-12-01
-
-Fonte: [Oltre la Linea](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHREd1lOZTN3NjZLd3BxX3BDVVl3RmNEODZ6d2hyeFhOZjdMRTRhNmtPb1VUcmhWajZKeXBsMFIwTjRBSkh4M2xlb0NicTZ3YXVmTk1oaVhTS0dveXRnb3NfODQyeEJuZ2gySk05SW5IemUzMlA1dWw1NFh5UUpjaWtFemVCNkpXX0plLTFvRmpxQ3ZIRlRRVEo5RmtjWVpYdlI0Y3R6Y0hBcTV5N2ZzcnVmb3NqUnVH?oc=5)
 
 ---
 

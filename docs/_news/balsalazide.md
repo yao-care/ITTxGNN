@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Balsalazide. 10 indicazioni previste."
 permalink: /news/balsalazide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su Balsalazide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Balsalazide?">
-<strong>Balsalazide</strong> conta attualmente <strong>22 notizie</strong> e 10 indicazioni previste.
+<strong>Balsalazide</strong> conta attualmente <strong>23 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Balsalazide con le u
 <p><a href="{{ '/drugs/balsalazide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (22)
+## Notizie correlate (23)
+
+### [Artrite psoriasica e spondiloartrite assiale, secukinumab efficace anche dopo 5 anni - Corriere Nazionale](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYThCTDE2TWN0dktzQVZoUUY2U1RYYzBQU0NuYXhfandycE1qbTlDT3d4b2R5MVF3Q25VMlRTVFEzVzE3VlRQWkdOcVk2OWNhYkpHdG0tN1M3N0FlYXNBSFhSVEYzY3FIbVJWWUNSZ1VGNS04RmFlX3JvV2w1Z0pBSnpTN3lyeXhqZWVFYS1Idmd1VVV1UGZEMDhENnBLMFJqa3VFTG5RaHBPazBrU1J6WmRZYnlCdTlEakJpUF9FOXBUaVg5Z0dR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">spondiloartrite</span>
+
+<span class="news-basis">Collegamento: “spondiloartrite” → indicazione prevista «Spondilopatia infiammatoria (inflammatory spondylopathy)» (L5)</span>
+
+Fonte: [Corriere Nazionale](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYThCTDE2TWN0dktzQVZoUUY2U1RYYzBQU0NuYXhfandycE1qbTlDT3d4b2R5MVF3Q25VMlRTVFEzVzE3VlRQWkdOcVk2OWNhYkpHdG0tN1M3N0FlYXNBSFhSVEYzY3FIbVJWWUNSZ1VGNS04RmFlX3JvV2w1Z0pBSnpTN3lyeXhqZWVFYS1Idmd1VVV1UGZEMDhENnBLMFJqa3VFTG5RaHBPazBrU1J6WmRZYnlCdTlEakJpUF9FOXBUaVg5Z0dR?oc=5)
+
+---
 
 ### [Pensando che la sua gotta si fosse riacutizzata, l'uomo rimase sconvolto nello scoprire di avere la leucemia.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNSHJ5bjVMbHo4ZWpMa2VtTEVqMU5NT3l2dGJhVmlTWjgxMkZVcVBkbUFyQ3RkVHJNcGd0N3ZtRnpPVTQwWjJqQXJ0NENDR2V4UGFuUXBtelNxUC0zejFYWXpKTWI3WmVUeHk0N09KMDhfQlBHcXY1aFdiYkpyZWt6RGpKMURENHVPQS10UXM3YVc2TFk1dTZmR2xmcEYtOFU?oc=5)
 

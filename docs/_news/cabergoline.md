@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cabergoline. 4 indicazioni previste."
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su Cabergoline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cabergoline?">
-<strong>Cabergoline</strong> conta attualmente <strong>7 notizie</strong> e 4 indicazioni previste.
+<strong>Cabergoline</strong> conta attualmente <strong>6 notizie</strong> e 4 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ Questa pagina combina le indicazioni previste dall’IA per Cabergoline con le u
 <li><strong>Livello di evidenza</strong>: L5</li>
 <li><strong>Indicazioni previste (4)</strong>:<ul>
 <li>sindrome progeria-bassa statura-nevi pigmentati (progeria-short stature-pigmented nevi syndrome)</li>
-<li class="indication-matched">pituitary cancer<span class="indication-tag">📰 tumore ipofisario</span></li>
+<li>pituitary cancer</li>
 <li>cerebral palsy, spastic quadriplegic</li>
 <li class="indication-matched">glaucoma<span class="indication-tag">📰 glaucoma</span></li>
 </ul></li>
@@ -36,7 +36,7 @@ Questa pagina combina le indicazioni previste dall’IA per Cabergoline con le u
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (7)
+## Notizie correlate (6)
 
 ### [Glaucoma da cortisone, le gocce oculari sviluppate con l’AI: lo studio](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZE1iM1JjNmhrQy1YMXZ4OXprdDFlMG9TWGl1YVR4OW9BZGltRHVMMGp3aG1IbWM4amJWUnFodGcxYnBYNW1ic202Szh5dVVzRmRSNi03NlVCYzBwNkF0VmZZOEFFbjF4VXZhSkp4RnV3TnVPWk1CNDQ3UjFSenJYS2F6QnhaNmYwcVdyV2hKeTJHazhZekdkNU9LblU2cjJybzNxWXhYc1p4d2tYbEtQVlM3QXJTcWROUnc?oc=5)
 
@@ -95,16 +95,6 @@ Fonte: [iO Donna](https://news.google.com/rss/articles/CBMipAFBVV95cUxQX2o0LWxMN
 <span class="news-basis">Collegamento: “glaucoma” → indicazione prevista «glaucoma» (L5)</span>
 
 Fonte: [Medicitalia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQkNKVXhVNnNmMERiUEhhTGdkZGFEWTZZdkRzdGtIM1JtMDhvRFFxcE5JOGl1MDB6QWxtQkdMbWNYbkF6VkZaMTUwejdfeG5SV3RqT1E0aTNlc2xZVlJFNmIxMl9ZY3YySUZlS01xZWNnZ0hFVFdTR3FBVG9qOGZ1a1lRMkZZeU1sOUFPeEM0TU9OSUdGOC1uU0dDVmw1OFVETXhZ?oc=5)
-
----
-
-### [Un uomo di 58 anni, che soffriva di mal di testa e vista offuscata, ha scoperto di avere un tumore ipofisario di 3 cm.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcEVYUl90QzMwNU5qQ1JIckMzSFVkZXB6UHlRZElBWjBka19fRXNTck5MdnN6bUUyUlFhakpQTzhzQkdIX09wZDJaMzNLM3ZzN0JEcnZCYUl6NGtPTVp4Ty1qdFJUdS1oQUROcTZ2d0p3ODlFZHJZcGZyZ2ZhY1ZWTjM3SjBuenJ4U0t4ME40M1hSdw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">tumore ipofisario</span> <span class="news-indication-tag">mal di testa</span>
-
-<span class="news-basis">Collegamento: “tumore ipofisario” → indicazione prevista «pituitary cancer» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcEVYUl90QzMwNU5qQ1JIckMzSFVkZXB6UHlRZElBWjBka19fRXNTck5MdnN6bUUyUlFhakpQTzhzQkdIX09wZDJaMzNLM3ZzN0JEcnZCYUl6NGtPTVp4Ty1qdFJUdS1oQUROcTZ2d0p3ODlFZHJZcGZyZ2ZhY1ZWTjM3SjBuenJ4U0t4ME40M1hSdw?oc=5)
 
 ---
 

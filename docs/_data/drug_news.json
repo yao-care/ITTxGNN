@@ -187,12 +187,12 @@
     {
       "url": "/news/apomorphine/",
       "title": "Notizie su Apomorphine",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/atomoxetina/": [
@@ -247,7 +247,7 @@
     {
       "url": "/news/balsalazide/",
       "title": "Notizie su Balsalazide",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/gout/",
@@ -255,13 +255,13 @@
       "count": 21
     },
     {
-      "url": "/news/ankylosing-spondylitis/",
-      "title": "Notizie su spondilite anchilosante (ankylosing spondylitis)",
-      "count": 1
+      "url": "/news/inflammatory-spondylopathy/",
+      "title": "Notizie su spondiloartrite (inflammatory spondylopathy)",
+      "count": 2
     },
     {
-      "url": "/news/inflammatory-spondylopathy/",
-      "title": "Notizie su spondilite (inflammatory spondylopathy)",
+      "url": "/news/ankylosing-spondylitis/",
+      "title": "Notizie su spondilite anchilosante (ankylosing spondylitis)",
       "count": 1
     }
   ],
@@ -298,12 +298,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Notizie su Bimatoprost",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/biperiden/": [
@@ -351,24 +351,24 @@
     {
       "url": "/news/bromocriptina/",
       "title": "Notizie su Bromocriptina",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/bromocriptine/": [
     {
       "url": "/news/bromocriptine/",
       "title": "Notizie su Bromocriptine",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/budesonide/": [
@@ -399,34 +399,24 @@
     {
       "url": "/news/cabergolina/",
       "title": "Notizie su Cabergolina",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/glaucoma/",
       "title": "Notizie su glaucoma",
       "count": 6
-    },
-    {
-      "url": "/news/pituitary-cancer/",
-      "title": "Notizie su tumore ipofisario (pituitary cancer)",
-      "count": 1
     }
   ],
   "/drugs/cabergoline/": [
     {
       "url": "/news/cabergoline/",
       "title": "Notizie su Cabergoline",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/glaucoma/",
       "title": "Notizie su glaucoma",
       "count": 6
-    },
-    {
-      "url": "/news/pituitary-cancer/",
-      "title": "Notizie su tumore ipofisario (pituitary cancer)",
-      "count": 1
     }
   ],
   "/drugs/calcipotriol/": [
@@ -747,7 +737,7 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Notizie su Dorzolamide",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/respiratory-failure/",
@@ -757,7 +747,7 @@
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/doxazosina/": [
@@ -950,7 +940,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Notizie su mal di testa (headache disorder)",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1254,12 +1244,12 @@
     {
       "url": "/news/glucagon/",
       "title": "Notizie su Glucagon",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
-      "title": "Notizie su colon irritabile (irritable bowel syndrome)",
-      "count": 1
+      "title": "Notizie su sindrome dell'intestino irritabile (irritable bowel syndrome)",
+      "count": 2
     }
   ],
   "/drugs/goserelin/": [
@@ -1363,12 +1353,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Notizie su Indacaterol",
-      "count": 29
+      "count": 28
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Notizie su mal di testa (headache disorder)",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1411,12 +1401,12 @@
     {
       "url": "/news/ketorolac/",
       "title": "Notizie su Ketorolac",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Notizie su mal di testa (headache disorder)",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/lacosamide/": [
@@ -1662,7 +1652,7 @@
     {
       "url": "/news/methadone/",
       "title": "Notizie su Methadone",
-      "count": 36
+      "count": 35
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1672,7 +1662,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Notizie su mal di testa (headache disorder)",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/common-cold/",
@@ -1872,24 +1862,24 @@
     {
       "url": "/news/moxonidina/",
       "title": "Notizie su Moxonidina",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/moxonidine/": [
     {
       "url": "/news/moxonidine/",
       "title": "Notizie su Moxonidine",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/niclosamide/": [
@@ -1983,24 +1973,24 @@
     {
       "url": "/news/orfenadrina/",
       "title": "Notizie su Orfenadrina",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/orphenadrine/": [
     {
       "url": "/news/orphenadrine/",
       "title": "Notizie su Orphenadrine",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/oxacillin/": [
@@ -2147,7 +2137,7 @@
     {
       "url": "/news/pramipexole/",
       "title": "Notizie su Pramipexole",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2157,7 +2147,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/prasugrel/": [
@@ -2449,7 +2439,7 @@
     {
       "url": "/news/ropinirole/",
       "title": "Notizie su Ropinirole",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2459,14 +2449,14 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/rotigotina/": [
     {
       "url": "/news/rotigotina/",
       "title": "Notizie su Rotigotina",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2476,14 +2466,14 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Notizie su Rotigotine",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2493,7 +2483,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/roxadustat/": [
@@ -2604,24 +2594,24 @@
     {
       "url": "/news/selegilina/",
       "title": "Notizie su Selegilina",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/selegiline/": [
     {
       "url": "/news/selegiline/",
       "title": "Notizie su Selegiline",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/siponimod/": [
@@ -2691,12 +2681,12 @@
     {
       "url": "/news/tamsulosin/",
       "title": "Notizie su Tamsulosin",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/tapentadol/": [
@@ -2727,24 +2717,24 @@
     {
       "url": "/news/tenoxicam/",
       "title": "Notizie su Tenoxicam",
-      "count": 21
+      "count": 19
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Notizie su mal di testa (headache disorder)",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/terazosin/": [
     {
       "url": "/news/terazosin/",
       "title": "Notizie su Terazosin",
-      "count": 35
+      "count": 34
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2754,7 +2744,7 @@
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/raynaud-disease/",
@@ -2891,12 +2881,12 @@
     {
       "url": "/news/trifluoperazine/",
       "title": "Notizie su Trifluoperazine",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Notizie su schizofrenia (schizophrenia)",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/urofollitropin/": [
@@ -2993,7 +2983,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Notizie su mal di testa (headache disorder)",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -3003,7 +2993,7 @@
     {
       "url": "/news/alopecia/",
       "title": "Notizie su calvizie (alopecia)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/velpatasvir/": [
@@ -3111,7 +3101,7 @@
     {
       "url": "/news/zonisamide/",
       "title": "Notizie su Zonisamide",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -3121,7 +3111,7 @@
     {
       "url": "/news/fibromyalgia/",
       "title": "Notizie su fibromialgia (fibromyalgia)",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/conjunctivitis/",

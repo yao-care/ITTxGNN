@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Glucagon. 1 indicazioni previste."
 permalink: /news/glucagon/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su Glucagon
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Glucagon?">
-<strong>Glucagon</strong> conta attualmente <strong>1 notizie</strong> e 1 indicazioni previste.
+<strong>Glucagon</strong> conta attualmente <strong>2 notizie</strong> e 1 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Questa pagina combina le indicazioni previste dall’IA per Glucagon con le ulti
 <p><a href="{{ '/drugs/glucagon/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (1)
+## Notizie correlate (2)
+
+### [L'uso di antibiotici nell'infanzia è collegato alla sindrome dell'intestino irritabile](https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0JCZFQxMk9QcjFvYUhnRnpZUE9lUHZrRnVoMnJHbjR2WGdzTzZtWUs4ZndYaFh3Sl9Kck53c0YyeXI4QlFJb2RIc0QxcGdienBwVmZCUEdOMlNyV3g1NVBEeFVzeEc5ZE1qYUVxeU9TUHpZLTBPbzFXemdlVzJQRk1OU3dnYWJwVEtLQnBmMWc2ZnU5QlhSR0sxQUZ1XzkxRHVNSkhaMmJCX201bUZpcXdkM1Jsa0ctU18wTDc4Yw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">sindrome dell'intestino irritabile</span>
+
+<span class="news-basis">Collegamento: “sindrome dell'intestino irritabile” → indicazione prevista «sindrome dell'intestino irritabile (irritable bowel syndrome)» (L5)</span>
+
+Fonte: [Focus.it](https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0JCZFQxMk9QcjFvYUhnRnpZUE9lUHZrRnVoMnJHbjR2WGdzTzZtWUs4ZndYaFh3Sl9Kck53c0YyeXI4QlFJb2RIc0QxcGdienBwVmZCUEdOMlNyV3g1NVBEeFVzeEc5ZE1qYUVxeU9TUHpZLTBPbzFXemdlVzJQRk1OU3dnYWJwVEtLQnBmMWc2ZnU5QlhSR0sxQUZ1XzkxRHVNSkhaMmJCX201bUZpcXdkM1Jsa0ctU18wTDc4Yw?oc=5)
+
+---
 
 ### [Colon irritabile, quando l’intestino sente lo stress](https://news.google.com/rss/articles/CBMikgFBVV95cUxPa3dyVzNxZm9HNmlEakphd0hQVWQ2LXd6TkFYU050cHduWkU0bEVJVUxJZUlObmNLMF9vcFNhY2l5ZkpKSTNWRVN4Y0VWd2RHVkxQZkc2NGkxRjlNWlNEOFoySFJTY21xUjNMZWFkN0t6ckFpRDZQWFpQZEhMYVl3dnZ6bERhc05jOHZ5UVZrX3diQQ?oc=5)
 

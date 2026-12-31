@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Tenoxicam?">
-<strong>Tenoxicam</strong> conta attualmente <strong>21 notizie</strong> e 8 indicazioni previste.
+<strong>Tenoxicam</strong> conta attualmente <strong>19 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Questa pagina combina le indicazioni previste dall’IA per Tenoxicam con le ult
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (21)
+## Notizie correlate (19)
 
 ### [Mal di testa e perdita dell' udito | il legame inaspettato emerso da un nuovo studio - Zazoom Social News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTXUzWUo0c3drTlNIWm9MSDU4bnFHMDQtaWFlNXBxbVhaajd5QWw3VXlHSzcyZGxlY0JNV0s1bmNFTHhEZFR5NWpJSWxtTHUxX1IzSFB0ckZ2WUI2Y3lYd3d3LTV0SW8wemxYc3Y2U1l4ODNDb2pPX0FKQUpIdVVZTFNSTjdKQ280SDN5RTZSczA1YjNwSWJWYjNTY0RpS3d4ZXA5MTM4UUZJZm42eFFPVTZ2VEpHeUpLVnlObHhtbHI?oc=5)
 
@@ -229,26 +229,6 @@ Fonte: [Montagna.TV](https://news.google.com/rss/articles/CBMijgFBVV95cUxNYWsxNm
 <span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdm5uc3N5N0hqbHBjQlU4NDlsVTY0VkY0c2IwVHlVV0FaaWdITkRCQ1ZYd2xXTUNBenNhYzMtOXBHZzdMTWlZX09JdFdQY0Q5ZDJoZVdLbUFfemhWT3RvOExpZUdiRWdnX1l4ZmNjSEpFamlERlBkalFjSXNCaFo5b2dGaWtVU0FZUnpyanVXbWVTdw?oc=5)
-
----
-
-### [Pettine elettrico contro la calvizie: cosa dice lo studio sui topi - Donne Magazine](https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTVHNlk5QWRMTkx5NS1iLVpkTWx1TDNlaGNaa180QzF6a3BoZjRZd1NaOFl4ZXhfRlBMUFFEYlFGbS1ZVHZPeFUyT3VNT1ZvMUZ1MEZiM0pjbU5NLXhJTlFPaEZsbjl6SU9lZHFoSE5yS2xmZFFETTRmYjhjUDZxMVA5dE9nZTdwYmEwbGxXaGFWRDc4QTJsNVNrUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">calvizie</span>
-
-<span class="news-basis">Collegamento: “calvizie” → indicazione prevista «alopecia» (L5)</span>
-
-Fonte: [Donne Magazine](https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTVHNlk5QWRMTkx5NS1iLVpkTWx1TDNlaGNaa180QzF6a3BoZjRZd1NaOFl4ZXhfRlBMUFFEYlFGbS1ZVHZPeFUyT3VNT1ZvMUZ1MEZiM0pjbU5NLXhJTlFPaEZsbjl6SU9lZHFoSE5yS2xmZFFETTRmYjhjUDZxMVA5dE9nZTdwYmEwbGxXaGFWRDc4QTJsNVNrUQ?oc=5)
-
----
-
-### [Un uomo di 58 anni, che soffriva di mal di testa e vista offuscata, ha scoperto di avere un tumore ipofisario di 3 cm.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcEVYUl90QzMwNU5qQ1JIckMzSFVkZXB6UHlRZElBWjBka19fRXNTck5MdnN6bUUyUlFhakpQTzhzQkdIX09wZDJaMzNLM3ZzN0JEcnZCYUl6NGtPTVp4Ty1qdFJUdS1oQUROcTZ2d0p3ODlFZHJZcGZyZ2ZhY1ZWTjM3SjBuenJ4U0t4ME40M1hSdw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">tumore ipofisario</span> <span class="news-indication-tag">mal di testa</span>
-
-<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcEVYUl90QzMwNU5qQ1JIckMzSFVkZXB6UHlRZElBWjBka19fRXNTck5MdnN6bUUyUlFhakpQTzhzQkdIX09wZDJaMzNLM3ZzN0JEcnZCYUl6NGtPTVp4Ty1qdFJUdS1oQUROcTZ2d0p3ODlFZHJZcGZyZ2ZhY1ZWTjM3SjBuenJ4U0t4ME40M1hSdw?oc=5)
 
 ---
 

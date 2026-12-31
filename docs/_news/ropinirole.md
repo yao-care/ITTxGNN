@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Ropinirole?">
-<strong>Ropinirole</strong> conta attualmente <strong>50 notizie</strong> e 10 indicazioni previste.
+<strong>Ropinirole</strong> conta attualmente <strong>49 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Ropinirole con le ul
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (50)
+## Notizie correlate (49)
 
 ### [Il nuovo Hagrid di Harry Potter racconta la diagnosi di autismo e ADHD arrivata a 48 anni](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZHpLQlZzcjRKQV9YbTlDUzhBTWtsbnlFMHBkczVja1Z3T2paeU5TdGJVMVgwWFhvNWU4cFJPWUFOQ1hkUHI3RXFlY011Z0Y4VTQzX2VlLUxsUWNUMlNDSEt1aFJOcEE3R3JEMnNPd2FLMDFicmVQVDYzYzRuU1F0WEkzSDNfTGZRemhwV2tKN2lCek1Yc1hINVd0bWxGZGJMR1BvRkZWOUpoRU9DNVBZX2ZnUG53UmQ0THFubG0zcUNUT19ucHlITjZzVTJ0YWJqX2I2bTlCWHd3aGJJUVN4UkJR?oc=5)
 
@@ -531,16 +531,6 @@ Fonte: [Latina Oggi](https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3g0TT
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L3)</span>
 
 Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMihgFBVV95cUxORmlnV2ZXMzFXb0FNTTlubm5jU1d2WDR5ejFUeEtzYVFLR2plMENtN1FSbDk5WlNWUGR1WUVVWnM4XzR2Y3hBbS1zVmNGaXgxS0Y3a1J4YzdyejFQVjlzM05UUERUS2plT240ZXFwaXVRbXUzaXpSYkE3V1RuUlFXUl81NmkwZ9IBiwFBVV95cUxQdXhfcXhQUjVfOHgtcTQzT21sYnU1VWtXZ3MzNVhKWXdmd0kteUZjMGF3VmFLUEwyZVFJdVJZaFhkaEVPSXlmTS0yWmI1bmtiNmZublkyWTVmRlQyUDhHdzZ2MzRDXzFLMkVkdFVuZDF5NllGYWNodjNsdzA4OVY1VE8zd3JkbGtwTlZF?oc=5)
-
----
-
-### [La moglie di Tyson Fury fa marcia indietro affermando che il pugile soffre di schizofrenia - Oltre la Linea](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHREd1lOZTN3NjZLd3BxX3BDVVl3RmNEODZ6d2hyeFhOZjdMRTRhNmtPb1VUcmhWajZKeXBsMFIwTjRBSkh4M2xlb0NicTZ3YXVmTk1oaVhTS0dveXRnb3NfODQyeEJuZ2gySk05SW5IemUzMlA1dWw1NFh5UUpjaWtFemVCNkpXX0plLTFvRmpxQ3ZIRlRRVEo5RmtjWVpYdlI0Y3R6Y0hBcTV5N2ZzcnVmb3NqUnVH?oc=5)
-
-2026-12-01 <span class="news-indication-tag">schizofrenia</span>
-
-<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
-
-Fonte: [Oltre la Linea](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHREd1lOZTN3NjZLd3BxX3BDVVl3RmNEODZ6d2hyeFhOZjdMRTRhNmtPb1VUcmhWajZKeXBsMFIwTjRBSkh4M2xlb0NicTZ3YXVmTk1oaVhTS0dveXRnb3NfODQyeEJuZ2gySk05SW5IemUzMlA1dWw1NFh5UUpjaWtFemVCNkpXX0plLTFvRmpxQ3ZIRlRRVEo5RmtjWVpYdlI0Y3R6Y0hBcTV5N2ZzcnVmb3NqUnVH?oc=5)
 
 ---
 
