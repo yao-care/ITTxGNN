@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Dorzolamide. 7 indicazioni previste."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su Dorzolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Dorzolamide?">
-<strong>Dorzolamide</strong> conta attualmente <strong>13 notizie</strong> e 7 indicazioni previste.
+<strong>Dorzolamide</strong> conta attualmente <strong>12 notizie</strong> e 7 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Questa pagina combina le indicazioni previste dall’IA per Dorzolamide con le u
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (13)
+## Notizie correlate (12)
 
 ### [Calvizie, la ricerca di Taiwan apre una possibile nuova strada: due acidi grassi riattivano i follicoli piliferi nei topi](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeV9pSFlHa3BfNGpDdV91WlpWNVBwSl96RWNDV29kVTlFMmRzZUpweE51aXVVYkRBSlRPelFVV01qOHdyQjY2R3R0cGdfTlJZVWdYTXRiTXZ3Rk05N2ZZOGRoempMR0tESXRrcHRSTTZqTWtFN0tfa0FXYlVFZkI1UERoZlFCY1M1ZU9QcXdnTldVLW5RYTVPejVrVEZXTV80VmktcHVrSXVCbnpReHVBbmhEOVg5WGxBcE5nUVZlVW9rRU9aUlFzaEhZX1pBWWhmSnVtRmR1YUdpRG5XZUVpcVNleVlFTjBqY0hrc1poNnU1cnVKYUNlMDNuYw?oc=5)
 
@@ -158,16 +158,6 @@ Fonte: [Pazienti.it](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXlfNW
 <span class="news-basis">Collegamento: “calvizie” → indicazione prevista «alopecia» (L5)</span>
 
 Fonte: [Donne Magazine](https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTVHNlk5QWRMTkx5NS1iLVpkTWx1TDNlaGNaa180QzF6a3BoZjRZd1NaOFl4ZXhfRlBMUFFEYlFGbS1ZVHZPeFUyT3VNT1ZvMUZ1MEZiM0pjbU5NLXhJTlFPaEZsbjl6SU9lZHFoSE5yS2xmZFFETTRmYjhjUDZxMVA5dE9nZTdwYmEwbGxXaGFWRDc4QTJsNVNrUQ?oc=5)
-
----
-
-### [Addio calvizie? Il pettine bioelettronico che rigenera i follicoli in un mese promette magie - Everyeye Tech](https://news.google.com/rss/articles/CBMivgFBVV95cUxPT1pDWkowTDJxRnZOOENhT19CSUQtcFkxb3dHQ0VyUFBnZVhtdkZLdTVwY2dNOXJ2OTlUbU9wa0FOMlozU2lpaWFSRzlSNlZmRURZUThGbC1RWm14Tm9OU0tWWHdSMWNWeENVU3lCMzlPd1JWOWJhRGg1bkNVanhKejBVTXVZNGs5cThqMm1FUk9PVjEyVUdPRW5qZ0VkaFdRZXF6cjhtQkxOanZYVnNaYnU3Ym11dFlneWxNWjNB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">calvizie</span>
-
-<span class="news-basis">Collegamento: “calvizie” → indicazione prevista «alopecia» (L5)</span>
-
-Fonte: [Everyeye Tech](https://news.google.com/rss/articles/CBMivgFBVV95cUxPT1pDWkowTDJxRnZOOENhT19CSUQtcFkxb3dHQ0VyUFBnZVhtdkZLdTVwY2dNOXJ2OTlUbU9wa0FOMlozU2lpaWFSRzlSNlZmRURZUThGbC1RWm14Tm9OU0tWWHdSMWNWeENVU3lCMzlPd1JWOWJhRGg1bkNVanhKejBVTXVZNGs5cThqMm1FUk9PVjEyVUdPRW5qZ0VkaFdRZXF6cjhtQkxOanZYVnNaYnU3Ym11dFlneWxNWjNB?oc=5)
 
 ---
 

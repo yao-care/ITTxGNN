@@ -1,59 +1,248 @@
 {
-  "last_updated": "2026-12-31T00:04:33.001256+00:00",
-  "total_count": 1501,
-  "matched_count": 1417,
+  "last_updated": "2026-12-31T07:22:02.391828+00:00",
+  "total_count": 1523,
+  "matched_count": 1429,
   "news": [
     {
-      "id": "3f9299863785",
-      "title": "Pres. Lumezzane: \"Vorrei qualche punto in più, la strada è giusta\" - Tutto C",
-      "published": "2026-12-30T21:00:17+00:00",
-      "summary": "Pres. Lumezzane: \"Vorrei qualche punto in più, la strada è giusta\"&nbsp;&nbsp;Tutto C",
+      "id": "38b693e94519",
+      "title": "Farmaci per dimagrire, attenzione alle iniezioni vendute online: \"\"Rischiate la vita\", l’allarme prima di Capodanno",
+      "published": "2026-12-31T07:04:27+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "Tutto C",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbHg3MTVmazRHR0djcTg1dHdjUUtYUTBoY3lWVmM1ZkptNm1ndmlnNGc0b095RVI3Mk52OExlMGlXckFWcEFSZ1VQTEdWOGplMDFRZVF0TEdLdlNad1d3dGZFQnVSNTRDdFVzOTZaVXF6dGFPQ08zN1c0MEwyVlVLTGJFZzI1dU5PRGtmQQ?oc=5"
+          "name": "greenMe",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbnRZa1p4OWJwRkNJaGpQVHhleU9hNExYNnV6aVhqaVlDQjVjTld5a0pwQ2RZdU1FLWJUdUtxdmZPeHhuTmpJX3NFb0VfMXIwV0lZS1NyamJ2VG1FY012c2hUUHJ5cFFNZkhDc3hMNXd0NFd1alQ4QUdHQWItOVBXMUtxSWlDdU5yNXVNRXluNjE1bF9qY1hsUzNicnQyX0Z4R1VNbXl0Nml3SnREcEpNc0JPU3VlaUVNd1F0cUhJa2dNMVAtbHpmQUtqUUpWTDZqbkl1cnYyT1luRUlpYUtHUHlLbDAyM2tIYW0wbEQzdmw4cW5f?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "97e3657bb00f",
+      "id": "88f4e03a1262",
+      "title": "Nel 2026 le Big Pharma hanno fatto una scorpacciata di farmaci cinesi",
+      "published": "2026-12-31T06:44:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Startmag",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2JhZUtxbi1GemxZVW8wTjM0UFZYUkhrU1FVSjJkdkZUY0hGRzc5eU4wV0ljU2w3V3lSajF0c0c0SlBmdWVwdWt3UFdNMHdXMnNvMkt0UUpCTDhNWFU5X1I1U29Gb3paSkFNNmlvV3QteFZuYkM0aFlsY2JOS1hJYVVjSXNlb2V0SVhMMW1HYVIxQUUwWVh5ZnpoRW5NQ0tWVDRsak55elBHTHBN?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e5a1be2488ae",
+      "title": "Oncologia, torna anche nel 2027 il premio \"Elisabetta Fabbrini\"",
+      "published": "2026-12-31T06:30:35+00:00",
+      "summary": "Oncologia, torna anche nel 2027 il premio \"Elisabetta Fabbrini\"&nbsp;&nbsp;TuttoSanità",
+      "sources": [
+        {
+          "name": "TuttoSanità",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSHBvVVV4Vm1makZPb2pSSF9aNlY5VzlTQ2tfcnYzU1FZY1hDQzQ3WndqVmE1QnB1QTV3RmlPWEh3WURvQUtqZ05jN2hKbTloWUV4UzB3TWdYZ1Zxb1VMYjE4NjEtUUU0d3N4WkRlb2VwbWRISjN6NXRRMW1vV0JDWm15T19tejVKbjJhNUVRSUpwMGc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncologia"
+        }
+      ]
+    },
+    {
+      "id": "73aa65245e91",
+      "title": "Farmaco tumore al Pancreas: il Policlinico di Messina potrà somministrarlo",
+      "published": "2026-12-30T13:08:56+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Tempostretto",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRTNQRC1PY3BYcmVQTUNhLVRwVlNKajJIOWYyOVRKY0ctTmJaUm43NzV5RFM0dnRralpxdmtsOFctbGphYWR2ZGNaTWJmLVdLRUU4M0xYLVNaSndnejJ6VF9VXzB3NGVlSk9oX1B3WlIwUk01WGVEVTJIYzREN045aE9VcWZ4cUpRZjlsSHdESG81eVRZUWMzOW81RVAzU1VxTWNqUVFLaGM5aFo4Mk5RXw?oc=5"
+        },
+        {
+          "name": "Stampalibera.it",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONEt6ZUc5NHBBaHp6NG9ZSDk5eWFHQi1Ta3NtWUk3RUZ6UzdjamxZZ2VZa0dUcURpLVBzTkxFNlgwSjJrazU0RDRJNUdBWUFPdkJUV1VlcXphbVpLRld5SkZobW90Z0FwRjVXajRXU3B0ZkRuSnFpZXR5bkNjZ09SNlBFMlM2NnlWREYxYkE4R1dibmtDMy1BazI0SmFfSFFiVFZDQlM2aEQwM3VnVnNoMnd3?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore"
+        }
+      ]
+    },
+    {
+      "id": "d86d87fe8a70",
+      "title": "Dipartimento medico dell’Asl. Il direttore Grazi va in pensione - La Nazione",
+      "published": "2026-12-31T05:41:42+00:00",
+      "summary": "Dipartimento medico dell’Asl. Il direttore Grazi va in pensione&nbsp;&nbsp;La Nazione",
+      "sources": [
+        {
+          "name": "La Nazione",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS2FiNnhKXzNfcnpoSFVYTHNHaTg1NzhTZHJjRGwzckIzNmhNajYzV1ItSlFjMGZNRFlEa2JWMDBMd05HQzh5RWE5TkI3Nnc0TnpsZEZJVXFOVzE4cWUzcE5VNFVyOE4wZHFDZl9fVzNTeFlOenBSWDlBMlkxeDZkZWZOY2ZRQWR5RHFGSmdIY1JhbzMxT2lR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3774584303be",
+      "title": "L’oncologia cambia look. Televisori e nuovi arredi al Versilia - La Nazione",
+      "published": "2026-12-31T05:41:22+00:00",
+      "summary": "L’oncologia cambia look. Televisori e nuovi arredi al Versilia&nbsp;&nbsp;La Nazione",
+      "sources": [
+        {
+          "name": "La Nazione",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWUdIcWNIb0NVN2ZFX040VnJ2SW44b3pDT1FCZEJrSmlDUHo5QlV4b2RyTnZGS2NTWVV1TmtzcFd4NGh2Nm4wQ0g2Wm01aG5kS0poMzdleTFvcU9ydFFxLTRCYXJodkVMM2ZTdFRCd0JDUXFxamtPMW1XekhCUE9YQUw3M0FReHZpdFNRdDNB?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncologia"
+        }
+      ]
+    },
+    {
+      "id": "8b5377fa4cf0",
+      "title": "Omeopatia: più di 1 italiano su 2 dà giudizio positivo - Terra Nuova",
+      "published": "2026-12-31T05:39:38+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Terra Nuova",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVmhtWHRXd3JBeFNBX1N5SVNNRmY3d3FCM0RQR3g1dlJWUUdGakxXVWJzQ0U3bGZYLXBkTEF0SXRib2YtaS1PbWMtamxDd1pJVUdaWDF2d0lTMGNHYlRsN0k5cENKQ3dOTFItcmx0NEZtWGJxTkZ5UjJvemZhNDE2aW9NWHR6dFRiT0VLNFJmMVg2dlROa0dNYWVQUHAtVnN3REwtbGpn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2b2380580835",
+      "title": "Il Dipartimento dei prodotti farmaceutici ha semplificato una serie di procedure e decentrato l'autorità a livello locale.",
+      "published": "2026-12-31T05:14:03+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWjl2RmhzTVJ0aGNCNHJsemxqaHRKRHVDbDR4ZllGYndiaTc4X0dsWlFFaG9lQldpX25NSG5hRjhKbXNJcFQ0QU1Oa3dVTGktSXlGRmoyVVFpTnZSZHVNNmdqNUpJN1JRTXdodURXMks4eFY3NXJBcjd6M1ROQVZ1TnJ0dldvZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4d59baa3675f",
+      "title": "Tumore al pancreas, attivo in Umbria il percorso per l’accesso gratuito al Daraxonrasib - USL Umbria 2",
+      "published": "2026-12-31T05:04:19+00:00",
+      "summary": "Tumore al pancreas, attivo in Umbria il percorso per l’accesso gratuito al Daraxonrasib&nbsp;&nbsp;USL Umbria 2",
+      "sources": [
+        {
+          "name": "USL Umbria 2",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOekpLXzYzQUVJUVVkdmJocnItemJHcnl6ZS1sNTFkNk84djkyRVZoQUVFVnZEampCSjRsQ2UtTzZVSkdqTkhYRkRHczJCNzB2Zi1seEJRT1ZXZHI1S0xWT0xZOUZwQmpmWTlmOFdhSzlNSHhMLVE4ODJFcXk1WmY3Z0Q1VzhnS2picTROTnlHNmJCRE5zRmlvNGJOa1NvN0Zhd21mdlUxd01WOTBmRWlKc0U0YkNmbldBTkFN?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore"
+        }
+      ]
+    },
+    {
+      "id": "31c8c268be16",
+      "title": "Tumore al seno: i principali successi del 2026 - Fondazione Umberto Veronesi",
+      "published": "2026-12-31T05:00:00+00:00",
+      "summary": "Tumore al seno: i principali successi del 2026&nbsp;&nbsp;Fondazione Umberto Veronesi",
+      "sources": [
+        {
+          "name": "Fondazione Umberto Veronesi",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQlBZRURlS09wRW1UaWl0YlJLbzlsSTZIaDJxQllGME1uTFVnTkd1MHowbWw2Nmlxc0FUZzBrbzBqRGJKVGRzZTJIVWhrOWpmYkhGWmtyMUM0aEdmR0hrRDNWUjNCUjN0eVBPMGo4UW1QX2VQWlhmRjh1UmI4a3FGU3FCeFh1NV8xclBkNFhPOENMSVJKV2NKazQwUXd6WVU?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore"
+        }
+      ]
+    },
+    {
+      "id": "8980131879ec",
       "title": "La Salute Vien Mangiando - I farmaci sono sempre più innovativi e mirati - La Gazzetta del Mezzogiorno",
-      "published": "2026-12-30T19:15:31+00:00",
+      "published": "2026-12-31T01:15:33+00:00",
       "summary": "",
       "sources": [
         {
           "name": "La Gazzetta del Mezzogiorno",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZkNYS3pSNEpWdGVTU2xGUUp2Z3pYaUtsbXptNEo1dkFVZ09SdjQ2cUJlWkxXcWlucHhJTENfNGF0QlN4VVhTWFllMWF4NXRiUEFMNzBsdGNEODRnVG9CRGdmRUNybk1abTIzM0VhVmx5TklEdHk0VkFYaGZyWFN5cTdLd3FLOXVTQ1kxRkdjYndobzg5aWhIclRLZEZUZDNZVk5WcVlqcUFvaGtTSTluQmFEZGl1UERUNTVKYTBoQVluaWpoWEpXcnRGSFdNSUl0ZWZWVTdn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUFJJWkptNFlfVWNka3ZEaXU0cklPdDh6MGdjQXg5NVl3Z3pwS1VFYTFDcE5QNEp6QUY3UnFKR2cxSkVINU1yV2NEbF82NDBxZ2NxT0R6Zzk1c1RGbUI1T3pVSXNLbElhdVZOUktzbXl2Q2lRWV9ueXdZVEZkVmQySEJoN3RJZlQ2QVBtM2MxUlAwMjZBOW9wRmNhZzNiLWlHTDNPRXJkNDhueHhsenhyemxCd1VkY2plSWZqTW5jQjBiZ2UzbWJVV0JGdlVLVm9KMVNKZkVB?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "9f9ba036d098",
-      "title": "Lazio, Zeljković (vice pres Borac): “Accordo vicino per Deket, ma…” - Solo la Lazio",
-      "published": "2026-12-30T19:00:00+00:00",
-      "summary": "Lazio, Zeljković (vice pres Borac): “Accordo vicino per Deket, ma…”&nbsp;&nbsp;Solo la Lazio",
+      "id": "14411e43ff57",
+      "title": "Brescia si interroga sul futuro delle farmacie: “Noi in prima linea per i cittadini. Pure con le televisite” - Il Giorno",
+      "published": "2026-12-31T01:00:00+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "Solo la Lazio",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPelAyT1FWQ0RJZDNOY01JeW1VTERWTUktZ2tZb3N2TkZhOWtUX2xlVS1GdXlVR3pwSlJYMHVJR1lQQW9INU8zMEt0NEZyODBjM1VLNVloUG95dF8xRXFOS3BMcEdkNHFYektyM1U4eGxXYXpTU3pZVEphanVJMjY4RjdNNnRWQjlJSGk0b1Y3Mm5TeDJSWnlrYThpQWpmcUk?oc=5"
+          "name": "Il Giorno",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95bEJodDdYX3MyNk9jTnV5cnNLc3BKZnhjNUNmaU5Od3lwNWNEcWdZd2Jaa3ZCX2dsUGY0Zm1NR1FyaXl5TkVkSmhYbTdnekQtTjB4QzdzR0FLazJ5LUdPX3IxVmFKZGFqSHVSX0FENi1tZw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "e6c8fc891486",
-      "title": "Legge bilancio: Pres. Meritocrazia Italia, Mauriello",
-      "published": "2026-12-30T19:00:00+00:00",
-      "summary": "Legge bilancio: Pres. Meritocrazia Italia, Mauriello&nbsp;&nbsp;www.ilgraffio.net",
+      "id": "19d457820001",
+      "title": "Il cane ingoia un osso di pollo: la sorpresa arriva quando i veterinari riescono finalmente a estrarlo",
+      "published": "2026-12-30T21:44:00+00:00",
+      "summary": "Il cane ingoia un osso di pollo: la sorpresa arriva quando i veterinari riescono finalmente a estrarlo&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
-          "name": "www.ilgraffio.net",
-          "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPcm9ZdkdZaUctUVlkYUhLNTFsMmtuakctNmxiZGFVYncyekFFcm85Zkg2TFdiajZLLWFNQzJ5NUdMTjR2bFZaZHJfU0s1Z1BDOVIwLU9ISnFGeFp0TkpPUkhfcnJwOFBUZnZmZHNyUlRIaXRnVG5Sc0hHX29MRzQ1YW5hRzV3SWFfbW9CQkdfRmQ2X05FRTBpRTZ1SjRUbUtPVGdmbk1YbDhrU1g2Umh3cUxoaGtPbUVzSFVDbGNUWTBHblhVS1VMMzhPQ0w3eWRqUFR6Mm1OY0l5LUF4TDFiekZFbWVIWjhJdzY4TjJLU3V4dlNjU1U5TGg4RV9OUUFweHNqQmFFR3FYdlJxMVZmbFRNbEhfaC1lWUJPVlRnOTNIMEc0VlhWOFpHd0FPSktIQ05XVldPRjJpeDZKTlhNMUo0WkNtMFRTYk9kSnpn?oc=5"
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZTVIZWwyeVhkc0dIS09BMVlydThfS3ZaNDNMVnNvclNQWDkzem03U3NqVm1OdE01ZWFUX3pab2NidFZxNmRCak1JN3JKUzA4Ri1QWWRzMnk5VEh0Qk5YZGxROENaMHVnck8tVTJlaDhBc3lqeGI5Ymoza0RfV1o4WVk2aUlkVkFpc0trd2JTVXFReFlCdW9RdGtHX2pMV05WNW5PWjM3V0RJQWY1MTA2d2gya00xTHhkX1hiRjNkZ19QMWFDVWk0Q1QyMGJ0RnkwMUk0TGcyV2d3UWQ2ZHYzeTBtTHBBczhBcVdPVnFhMlplTXpDVTZqMDk1bGV4dw?oc=5"
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "826c8af07ce1",
+      "title": "Sarcoma dei tessuti molli, quando il tumore ritorna: dopo la seconda operazione cambiano anche le domande dei medici",
+      "published": "2026-12-30T21:18:01+00:00",
+      "summary": "Sarcoma dei tessuti molli, quando il tumore ritorna: dopo la seconda operazione cambiano anche le domande dei medici&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOdzJtYmhpSHJJWWh2d0tIbE56ZzVrZGowS1VVZ18xTGVIWWRKWmxfaUtFdFZYNmVFRm85TUZ5dHBob1RUSXFXbjlDRURkZFNTbFN3X3dvVWQtdWV5bENXbU5lcFVFT0hkRnhqU2JQMEgwNWs3OTZEYk93WkgxSDl5dk8xZjBNR05iN3M3dnU0MHVzRHh5ZnlWSU1OZnEtdExneTRRak9qWTAyMzE5RDNnNURaMEY0YkxpdVdRUUJfejJvU1FIalNqVDQ1bDdha3hvMUtpMkRYVVlHZDQybUFRRVg0VlBxcmJyVjY0U1RoRXg3Mi1NVmpxNGRlaWJiZ1BGSElVY01LZ3o4Z1RfcFd1ag?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore"
+        }
+      ]
+    },
+    {
+      "id": "9e750503134a",
+      "title": "Alcol e tumori, esiste una quantità sicura? La risposta dell'oncologia - Everyeye Lifestyle",
+      "published": "2026-12-30T18:43:00+00:00",
+      "summary": "Alcol e tumori, esiste una quantità sicura? La risposta dell'oncologia&nbsp;&nbsp;Everyeye Lifestyle",
+      "sources": [
+        {
+          "name": "Everyeye Lifestyle",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRWdnN2cwWEllOWdtYkRnaXZKMUVMNmFaSVJSYUZBb1FXX2twZFg3blNqS1hvRFVGWHBDTzkxUGJCdmUtdWlqX1A1VXlwRVBOTFZvZU80cmVBTUhTLVhfOTV6Z0ZUcXZnUUpLTzRyTlBpejNEOS0zdVJBY09oSnd2aUtBaWU2aGVaOHhuOUNmRFRxRlVTa2k4dnRSdFBuU21HM2NJMGxXRQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncologia"
+        }
+      ]
     },
     {
       "id": "657dde7cf0b7",
@@ -84,6 +273,38 @@
           "type": "indication",
           "name": "plasma cell myeloma",
           "keyword": "mieloma multiplo"
+        }
+      ]
+    },
+    {
+      "id": "c2528c96748d",
+      "title": "Vitamina D e tumori: chi può averne un beneficio - Dossier Salute",
+      "published": "2026-12-30T16:49:29+00:00",
+      "summary": "Vitamina D e tumori: chi può averne un beneficio&nbsp;&nbsp;Dossier Salute",
+      "sources": [
+        {
+          "name": "Dossier Salute",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVU3YWxSdG5qdHZmMkZFbHBRQ0RQV2NMWi05aFVnVFVURHd5eHliSkxhb3ZKWUk3MFpPTTdpUk9fSkE5SG4tdERQS194WGdVd2hXQkg5c1NJRFlqRUpwcGhvNk50am5LWWVQU1pqa3paV0dWSUloUFB0X1dUTmk5Ul9CQ1lEODNjQ1NVN1RSU2NqQTg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b634b65b4c06",
+      "title": "Cancro nei gatti, una ricerca tutta italiana riprogetta un anticorpo per umani per colpire i tumori nei mici",
+      "published": "2026-12-30T16:49:21+00:00",
+      "summary": "Cancro nei gatti, una ricerca tutta italiana riprogetta un anticorpo per umani per colpire i tumori nei mici&nbsp;&nbsp;greenMe",
+      "sources": [
+        {
+          "name": "greenMe",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nTEEzUUM5MDFFeEN6eTJlZU9RUmY5UU9sejBkWkJxdGcxNWNja2Jabl9GSE1RSnZXdGRBMUhtT1VlUlR4Z1NSVVphYm91dUxsS2IxU1hWLTEzUzIyazVBN3VtSllfYmxYY294TQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancro"
         }
       ]
     },
@@ -122,6 +343,63 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "tumore"
+        }
+      ]
+    },
+    {
+      "id": "9020366ac34d",
+      "title": "\"Nel reparto di oncologia ho incontrato la vera umanità\", una paziente: \"Istituzioni pensino a potenziarlo\" - Quotidiano di Gela",
+      "published": "2026-12-30T15:00:00+00:00",
+      "summary": "\"Nel reparto di oncologia ho incontrato la vera umanità\", una paziente: \"Istituzioni pensino a potenziarlo\"&nbsp;&nbsp;Quotidiano di Gela",
+      "sources": [
+        {
+          "name": "Quotidiano di Gela",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcmlKQmlaWE5RaXhsQXhYUGVrUFk0SDNZSnNBamtMX1d5Q3JldFV5YUY0ZGs0aG8tbU43R0trZzdSTF9abHBRa0ZTb0hCbV9hc2c5bkU5VU12S3paSW0xZ21wSzlGRWp5b2lUalMwTmExelZZQ3ZEekFFcVlZTlkwdU9BV19teWFmUl8yVDgteU9VWFk0OHRCb1p3UllrbTdSa1JIaGtEQlU1MUJUTkxTUVRrUVVRZG1FNDBHVzRJa0lnOEt3bVJwQw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncologia"
+        }
+      ]
+    },
+    {
+      "id": "dd2f62123ad6",
+      "title": "Tumore al pancreas, l’Asp di Catania accreditata per il nuovo farmaco daraxonrasib - Corriere Etneo",
+      "published": "2026-12-30T14:50:52+00:00",
+      "summary": "Tumore al pancreas, l’Asp di Catania accreditata per il nuovo farmaco daraxonrasib&nbsp;&nbsp;Corriere Etneo",
+      "sources": [
+        {
+          "name": "Corriere Etneo",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSG1nNC1XZnp2b2pPM05DOWhTQi1ieC10M2RmbWNPQjF3RnhkMUNRd2w4UVZsd3h5TW4tejF4M1VkcER5TXJvQV9yT0FmZHphZTNJMm1ucWFpdThRNU9RYmd5blN2VHZjeFFLU0g4eTRvaENvdUdBMjhtSGlscDZvRU5wclAtT296R2lGZEg2VjhIclRFaHJ3d18wdG1RM1k?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore"
+        }
+      ]
+    },
+    {
+      "id": "c1b7626a810e",
+      "title": "Tumori, in Italia migliora la sopravvivenza, 71% donne è vivo a 5 anni. Neoplasia più diffusa al seno, poi polmone, colon-retto, prostata e vescica",
+      "published": "2026-12-30T14:28:41+00:00",
+      "summary": "Tumori, in Italia migliora la sopravvivenza, 71% donne è vivo a 5 anni. Neoplasia più diffusa al seno, poi polmone, colon-retto, prostata e vescica&nbsp;&nbsp;Sestopotere",
+      "sources": [
+        {
+          "name": "Sestopotere",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTVJvN1VkRDdUREQzQ0lxeWhNNy1FX1lHbjEtWTQ0dkZhamp0WFoydjNIVnRRVTdKc25TTkNBY2dkeFc0VDJGXzVHQ3BFZVdXQjEyMG95NFBhV2hKX0tYOElCR2FCMXJGME41V0pzNUVuUVVseV8xc19nU3hGSE0tbzk5Wl9NZV9FRWUzeE1Va0sxMElFTC1mNkVkcEJ6TUtCeDgtcXZTdzE0Z0ViSk1Fc0NfVzRNVjF3N2NhNWhLMjB5cVBzQ2NCWjRZVTFZb1Y3M1ZiOTV1YVZ3OW1fblUzYTVJS0R2YWRxeEdVeVRjc05BTzNIbzNfVg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "neoplasia"
         }
       ]
     },
@@ -178,6 +456,25 @@
       "matched_keywords": []
     },
     {
+      "id": "12a658105dc5",
+      "title": "Tumore al seno, Sassari prima in Europa - Sassari News",
+      "published": "2026-12-30T13:49:00+00:00",
+      "summary": "Tumore al seno, Sassari prima in Europa&nbsp;&nbsp;Sassari News",
+      "sources": [
+        {
+          "name": "Sassari News",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84alViRnVaOUNoTnl5X3Y5YXVwM1dsd3M3R011aFBDQm9KNkZ5NXIyMlp5T0NIeWZub0lGdWlkWHN3cnN2YnU3NHRkYWduZ24xaFE2Q29kaGMtQmgtdWhR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore"
+        }
+      ]
+    },
+    {
       "id": "6b387794a9ba",
       "title": "Ecco i farmaci Made in Italy che hanno segnato il 2026",
       "published": "2026-12-30T13:46:13+00:00",
@@ -204,23 +501,30 @@
       "matched_keywords": []
     },
     {
-      "id": "ec8f217811c8",
-      "title": "Farmaco tumore al Pancreas: AOU G. Martino di Messina potrà somministrarlo",
-      "published": "2026-12-30T13:08:56+00:00",
-      "summary": "",
+      "id": "8f60a5e93380",
+      "title": "Un tappo di spumante può raggiungere i 55 km h e provocare gravi danni alla vista L' oculista Luigi Marino spiega come prevenire gli incidenti di Capodanno - Zazoom Social News",
+      "published": "2026-12-30T12:59:01+00:00",
+      "summary": "Un tappo di spumante può raggiungere i 55 km h e provocare gravi danni alla vista L' oculista Luigi Marino spiega come prevenire gli incidenti di Capodanno&nbsp;&nbsp;Zazoom Social News",
       "sources": [
         {
-          "name": "Stampalibera.it",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONEt6ZUc5NHBBaHp6NG9ZSDk5eWFHQi1Ta3NtWUk3RUZ6UzdjamxZZ2VZa0dUcURpLVBzTkxFNlgwSjJrazU0RDRJNUdBWUFPdkJUV1VlcXphbVpLRld5SkZobW90Z0FwRjVXajRXU3B0ZkRuSnFpZXR5bkNjZ09SNlBFMlM2NnlWREYxYkE4R1dibmtDMy1BazI0SmFfSFFiVFZDQlM2aEQwM3VnVnNoMnd3?oc=5"
+          "name": "Zazoom Social News",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOUHF2OFlLbWF5dThzbzNLa2NPZm5PRl9fcDh1SVk4QXc4TXM5dVZKSmQ3RVRyUjBhQTVZREh6WGIzQXkzOVpHb1lkR19WcHcyUmxkR1h6QmtiekJFMGhBbTJPaFVJOUZSSVVUUXZ0U01va0QzOGZGUjlTaFdQRWpzOXJnMHhCZ210YlYycU9tMUdTMVdSR0JZTi1tajZ3cjFCcUMwdVdJNE55bXRwaUZ4SUFRZTlIZWxZODlSQUZKM3h0eUtMUWxsRGthZ3dZM0VlYkN2Y0hNUl9YMkxCSk0xZE5td0pLUlA4cFgzTlBDLVFLTGZNMk42aE9MNU9OajhPY3MydWVkN0NCZUc2b1otU2l3RkFqbmZuZ0J3VDUwRkd2Zw?oc=5"
         }
       ],
-      "matched_keywords": [
+      "matched_keywords": []
+    },
+    {
+      "id": "08833ba7a25e",
+      "title": "Trucco in aereo: cosa succede alla pelle a 10.000 metri di altezza?",
+      "published": "2026-12-30T12:30:00+00:00",
+      "summary": "Trucco in aereo: cosa succede alla pelle a 10.000 metri di altezza?&nbsp;&nbsp;Mondosanità",
+      "sources": [
         {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore"
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLTF5MGh5c3RheGhXS19vSmtydUdGVHFDS3FxRk94YTlIMUdhV2FnZ3Nici1lSnFCeXgtVmdoS0F1ZmVSRGVaUV9vWVVNbjBRQXpWUFFEdEtPS0w5d0E0VTYwYUNhalFQYzluWjV1aGIzU3NuQXgwOFNrX29XX1NJbnR3SWotRkNCT25jTWdSZzZNZ2JmNnVpcEx4OEhxUXRSc3V1RXRTR2tMYUdkMExtQnpFSEhWdHM?oc=5"
         }
-      ]
+      ],
+      "matched_keywords": []
     },
     {
       "id": "1630bfdb9a83",
@@ -249,14 +553,14 @@
       "matched_keywords": []
     },
     {
-      "id": "c76a6cec1bd2",
-      "title": "I Swear - | Comune di Pontassieve",
-      "published": "2026-12-30T11:29:00+00:00",
-      "summary": "I Swear&nbsp;&nbsp;| Comune di Pontassieve",
+      "id": "87769db72bc0",
+      "title": "Capodanno 2027, attenzione ai botti ma anche ai tappi di spumante: come proteggere gli occhi - iO Donna",
+      "published": "2026-12-30T12:00:17+00:00",
+      "summary": "Capodanno 2027, attenzione ai botti ma anche ai tappi di spumante: come proteggere gli occhi&nbsp;&nbsp;iO Donna",
       "sources": [
         {
-          "name": "| Comune di Pontassieve",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HSjBERGotaGp1dEJxSm9XNXJwdnlLNWFzQVJueWFXbG1yazJRZXlzNlBBQlFvYW9xWnB5R1l5dTZVNlREVWFWRVhWSXl1Zko5RTdwZHIzdFI3OURfSnItWVdtWU9OMWNia2UySzdRa0JDTkFsZWdV?oc=5"
+          "name": "iO Donna",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTnJJLXVsYTNyMTd0WHU3WkhyXzlfbWtrOWlmMGxZbnNWNHQ2dW5UNjAtRDM3UFFaM3ZERWwyNWdWZ3ZNSmRJaG53NEg5ODhzbTlBMXhBeTVVd2FsNy1SeWdDamFCa3FwUmhCSW44bHhaaFUwbXYyenJlLTRQRzlCQi03eURJSERJa05LSjJ2TVg4WFhrTXhySnJtSkRGZnUyaWl6SG1ueU1veWVBdkpv?oc=5"
         }
       ],
       "matched_keywords": []
@@ -423,43 +727,6 @@
       "matched_keywords": []
     },
     {
-      "id": "490a1f105c99",
-      "title": "Talassemia, UNITED: \"Estendere oltre 36 mesi copertura del Fondo per i farmaci innovativi\"",
-      "published": "2026-12-30T08:31:03+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Sicilianews",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWFh6Z1d2NTctcWZzWDI0NWtqVFFuWWRManZMTkJ5azNKZEQ0UERRZFQ3WTRJbmNoUXl2R09kMFlTMUlvWXlBWGhtWmFpVW90ZUpxNGthZkZ3YlZaOFdYRUlyT0x0ZXVWNEFWTU93LUFLakhvTzd5d0hWOGtjbUZZR19QLTJxVjd5ZlViM3Z5SmJHdDhzUVRxZEhteGQ5M0JTS0ZLekd5MkE3WWRqc2xvVkZIMnk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c5f54fd91c3c",
-      "title": "L’emicrania è molto più che un mal di testa - La Provincia di Como",
-      "published": "2026-12-30T07:40:23+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "La Provincia di Como",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSWVpaWYxT2JKZVFoemV2Z0h2cHp2MEJfUUlEcmRYN2JlZUpDYlFiWXd2Ti1PMElySFhIZVN5NkhZVDhQQ1FzV0RMSkJUdWhOeWxYUXdHQTd4V0NReGtwb0hxVGUweEFxbnZoQVltaXd3LV9UMmxyYVdneTI5bnQ4a1REcjlDWENkOTJPT3ZBRFBVSDZmb0lyMk9Gb1ZkcUlNakNVWkJyLVpfdmNqOTdnMGxoYWQ1MkptM2JkaDY4cTVZbXlyajdkUlFrOTJNVzFKbWtEdFRES3J1SnZXMndKU0RKa1JFRVNCS3lCaEo3ejBhcENfOHUwelNJd2I5LW4xTVdjakphVQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Emicrania"
-        },
-        {
-          "type": "indication",
-          "name": "headache disorder",
-          "keyword": "mal di testa"
-        }
-      ]
-    },
-    {
       "id": "d8f914fa7486",
       "title": "Stesso farmaco, stessa dose, effetti diversi: perché la medicina non può ignorare le differenze tra donne e uomini",
       "published": "2026-12-30T07:30:00+00:00",
@@ -468,19 +735,6 @@
         {
           "name": "Mondosanità",
           "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZm1RZXRlWFRRNjhnaS1IZ2wxN3pzYk41S1ZfV2ZaSUk0TzVkVEJwT2xURDZtc3ZZblVlekVocjloWnNFLXpYd0Q1SHVZTk9Lakh4bFhvRlNBdXI2c2RNTUlKc1laU1hwX2tkQ1A2TDB1NnByQlNfa192TElUNnRFRDB3VG9sNS1DMHFseGlkc1NhejZqTGQ1cG5LX0Y3RDA2ckd0OUw3Z01QZzJCS1QzcnpVWGpYV2RyQ2JJUWNYQW15NEpDZWxFWGZaNWJXbkllemxHcFNuVW1maUxrNzhUN1dsN2ZzNldZR3lZWmN3eXJCaGVhV29CNzZwNnRxR19z?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9b438b728b07",
-      "title": "Alexandru Rogobete annuncia un accesso più semplice alle cure per i pazienti con sclerosi multipla, a partire dal 1° gennaio 2027",
-      "published": "2026-12-30T07:22:17+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Informat.ro",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkRKTGViZzVTVGR2cTc3aWhtOGNIaTlPMGRqY3Z6SWlHTU9Gcm5GamowUkowc19SeXpiUExscDRMaEFINTlwNXVGWnNOMkQ2U0dDZTRYYzdieV90VlNnOS14WEZwNENKc05CNllxSEI0NDU4UWZYeVpQU1I1Z29Ic0lnQ0pLdlZJM3JGdnhvWXpWVWpNanhsQjdiRHppNlVkXzN4R29B?oc=5"
         }
       ],
       "matched_keywords": []
@@ -499,21 +753,21 @@
       "matched_keywords": []
     },
     {
-      "id": "7637182480e4",
-      "title": "Nel 2027 la FDA deciderà se approvare un farmaco psichedelico contro la depressione - Italia Informa",
-      "published": "2026-12-30T06:21:50+00:00",
-      "summary": "",
+      "id": "4966226df147",
+      "title": "Frasier-Pistole e nevrosi! su Comedy Central - Quotidiano Nazionale",
+      "published": "2026-12-30T05:09:46+00:00",
+      "summary": "Frasier-Pistole e nevrosi! su Comedy Central&nbsp;&nbsp;Quotidiano Nazionale",
       "sources": [
         {
-          "name": "Italia Informa",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42QUotaUtrMEY1VklaNmRhRHMwM25ka0FKaVZud1ZhbjlVTVgxRVJ1d0NXdC1MWE5jcXV6M0JIbVFjTjlGME93WUFqQjAtb3dPUHRiczJwNG8zZEd3MWhpRzc5NGVMZWJkOVRxNA?oc=5"
+          "name": "Quotidiano Nazionale",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVlI1TUpIVVg2bVJiZlZhMlFQQTc4MkVJdjNnUnhiZXh2SV9qVkFoR1pxeEJHU3F4dkhIaklZYUktNlExRmR2R3Z5VGVvZG5jM2NtQUtYQldRcnVzNkRPekZFN0V6cmlJbzY0TmpoRzZkRWxaYzVvS0JJSVE3bWtWY2VzTmNtbDVjbFIzeFA0czg0YmNPSVBV?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "depression",
-          "keyword": "depressione"
+          "name": "neurotic disorder",
+          "keyword": "nevrosi"
         }
       ]
     },
@@ -552,19 +806,6 @@
         {
           "name": "La Discussione",
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TVDBLbVRybzc5RDlfMmdSNDB1cDhBRFRhdllFSjl5WFBPUEh0d3BPUG9BM0UtQ1diSTF3Q1JvdUZBcGNiR0h5Sk9WMERuZ084QTRrZ3ZUeEV5eGNQRWJMNS10ZDV4enFzb1R3UW9fSW9Da1k?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d361e6334ea4",
-      "title": "I Swear – È più forte di me, la storia vera di John Davidson arriva al cinema",
-      "published": "2026-12-29T21:38:51+00:00",
-      "summary": "I Swear – È più forte di me, la storia vera di John Davidson arriva al cinema&nbsp;&nbsp;IMOVIEZ",
-      "sources": [
-        {
-          "name": "IMOVIEZ",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWN0SzNrNzBWd3pYU1hiOXJZZklyenlWZDNtNlFrUDIxVXdfRVNEVlRyYzFKQnhnWUFjalJDeVZiQjdhcTBILWNPTDlXVmllTmRONDRNNUJ1QmhrTXdOdUREa0Z0bW1KNUtkLXVKM0xtX3JWaGx4VWthMUpHalNPYzRxRjZiVjVnajdCSm1WcXZweWxCWktrZkZPc0FZRFU?oc=5"
         }
       ],
       "matched_keywords": []
@@ -628,27 +869,27 @@
       "matched_keywords": []
     },
     {
-      "id": "caed1d858b39",
-      "title": "Cavese, il pres. Lamberti annuncia: “La trasferta sarà vietata ai pugliesi. Col Bari mi aspetto tanta gente”",
-      "published": "2026-12-29T18:00:06+00:00",
-      "summary": "Cavese, il pres. Lamberti annuncia: “La trasferta sarà vietata ai pugliesi. Col Bari mi aspetto tanta gente”&nbsp;&nbsp;PianetaBari",
+      "id": "4d9d741e37c5",
+      "title": "Chirurgia mammaria, a Pescara evitati 40 interventi grazie alla tecnica mini-invasiva VAE - NUOVO Cityrumors Abruzzo",
+      "published": "2026-12-29T18:22:35+00:00",
+      "summary": "Chirurgia mammaria, a Pescara evitati 40 interventi grazie alla tecnica mini-invasiva VAE&nbsp;&nbsp;NUOVO Cityrumors Abruzzo",
       "sources": [
         {
-          "name": "PianetaBari",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95QXBjR2xWQU05UjlqS0lHTkptM1RTQWFmbDJFVEVpRDNaZkN5ZTlIdFVlRHJrem1LZkFWcFBkTldVLXo5c25VbXdFN3ZnbWFzY2JKZUhiUXB6OUVJclFkbW5OWWduRFI3ck1ETjc0VQ?oc=5"
+          "name": "NUOVO Cityrumors Abruzzo",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVG1rdWllWk5hY1E3TE9GbW5iQVpzSENQbDRlNW81ZTRkQjZJaXlSUUdYMTlNY2p5ZmZwU2U1Mk1HeU5XMGVTWVVoX0RtQTZGQ3lPOENDVnBvSFVKd2xRUGtxbUlkcHJUTlFhSm9mem1YcHN5Szlmc1JoVkF1WlBwTUl2TDJ6NTRCMk1ydE54bFZ1TWhTV0R3amV0aXd4S3BPVW1GZEFxaG5remFBaVBsRmpHZ2k0dDFLQVJibVo0QjNwcFZSVU10X1NDZlVVVHM?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "f308a4fa1b2a",
-      "title": "In casa Licata polemiche dopo le dimissioni del tecnico Russo, il pres.Massimino: \"Giacomarro è tra i profili seguiti, vogliamo tecnico esperto\" - Tutto Reggina",
-      "published": "2026-12-29T17:30:00+00:00",
-      "summary": "In casa Licata polemiche dopo le dimissioni del tecnico Russo, il pres.Massimino: \"Giacomarro è tra i profili seguiti, vogliamo tecnico esperto\"&nbsp;&nbsp;Tutto Reggina",
+      "id": "7a8071651e8c",
+      "title": "Attenzione: i bambini che ingeriscono magneti rischiano la perforazione dell'esofago e dell'intestino.",
+      "published": "2026-12-29T16:29:03+00:00",
+      "summary": "Attenzione: i bambini che ingeriscono magneti rischiano la perforazione dell'esofago e dell'intestino.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Tutto Reggina",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUHVnZUdJM2tLWi10THJ0VGQ2dTBHUFVmZ2plbktQUzVNRm81WjdxMTk2VDZaZF9TOFFXRk4wSC13UmlBRHBvTS1FOHlGemtfVDJBdTNxUUc4VjFYYndQNHBLVy1KZGZaWV9XTDlBTFZUTE9KTk16bWE4djA5MXVlamplcDVTNGJiQ09WNGx2MlBwYjBXMG41Y3o0RlNjVnVnVXdkcEFFWENMRVgxV05Ja08tSTdmQVVKX2VldlRCb2JUSHBjRmU0VkFDVDhfVE9qRkFtekJhbjhxZmFLMjBrekZSemNrQQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOE1hWDN4RFVxQmgzeXFTMmdPM1N4aW5uTHhnUjZsX3lrZWxrR0xqSVMyUnBrUlh6RWp2S0RFVFQ0OVhtejhKTk5Oa0c1Q2l5clI0MlEzOWFyUXZxMDlxWDhOX3E5Tk9VbFc3bFNCdVZkd29wYnBNdXZFNWtCZS1BaXltX2o2MUNXOWhDVElPVE43UXNoN1E?oc=5"
         }
       ],
       "matched_keywords": []
@@ -667,6 +908,19 @@
       "matched_keywords": []
     },
     {
+      "id": "20f59d761920",
+      "title": "Lesioni mammarie: al Santo Spirito 40 interventi chirurgici evitati grazie alla tecnica mini-invasiva Vae",
+      "published": "2026-12-29T16:06:28+00:00",
+      "summary": "Lesioni mammarie: al Santo Spirito 40 interventi chirurgici evitati grazie alla tecnica mini-invasiva Vae&nbsp;&nbsp;IlPescara",
+      "sources": [
+        {
+          "name": "IlPescara",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ2FPVjE1YWNGdk9XdWtIbS1LM2xrN283Y1dpXzdmVVRobU93TjNLcHJFaEp1eEdvcEdmQnREQ3RpWWF5U21ubG1JQTE5OTI0eWZod1Q2QzViNUdLNld1YkVZOHFwbS13N05IQ3pEcUYzWXZFUF9aWW9YUk1TZjI5OElWOGw2ZTBYQzlsLVRKVkU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "7f7f9e5cd548",
       "title": "Sanità 2027, bonus da 300 euro agli over 75, vaccino HPV e nuove esenzioni: cosa cambia",
       "published": "2026-12-29T16:00:00+00:00",
@@ -680,56 +934,106 @@
       "matched_keywords": []
     },
     {
-      "id": "6159b62dbcc5",
-      "title": "Cavese, pres. Lamberti: \"Campionato nostro in linea, ma si può anche migliorare\" - Rtc Quarta Rete",
-      "published": "2026-12-29T13:09:11+00:00",
-      "summary": "Cavese, pres. Lamberti: \"Campionato nostro in linea, ma si può anche migliorare\"&nbsp;&nbsp;Rtc Quarta Rete",
+      "id": "9b418888ae3a",
+      "title": "Tumore dell'ovaio, a Milano rete Fatebenefratelli Sacco-Policlinico per un polo pubblico di riferimento",
+      "published": "2026-12-29T14:59:25+00:00",
+      "summary": "Tumore dell'ovaio, a Milano rete Fatebenefratelli Sacco-Policlinico per un polo pubblico di riferimento&nbsp;&nbsp;Adnkronos",
       "sources": [
         {
-          "name": "Rtc Quarta Rete",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX1h0c1YzQXQ0bGZwRTZhdjdURDZBZnJVTWJ3TXB6dGZRQmt4cHdtS2V4UmZNQVVnYkZ2czFtZWpMRXlZUHp3T2Q5c3ZPUkhrWWJia0IyX3IwQkNtMlE3bFd2anlMbzB0a2cyWmN5WWRwU3pOdWVCWFpyLVhodHl6ZmdfQ2tPa3UwbDFyTFRVMVZVOXNvN2pzdGVHdUdOQmJmTFBQbHpmcw?oc=5"
+          "name": "Adnkronos",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOM2Y1ZWJtUTlIWVpCaE1KdTJtckZRaF9UazNreXBnU2htZEE4MmhjVVJJaTlBT3NVSWtmMW1SU1Y5ZzhOX09pSmxqb05LckN2c2hfZUF0SjZuRlBzR1Nyd19iSklzekpnejR0OU9wTW9JYUswaWxwMGQ5SjZydmN2dXV2NnJNV1M0R3pTTFhlSDA5MVZDTnhkNUpIdWx2YkthN1JONk15U1RiSXR2XzJtYWNuZTh6bUxDSUdTcVlOa3JCNVBKb2RQNDJLT0lpU0tBSVBPaUl4VFlxbFh2T0wxaXFvVDIycU5lVlhLUEl3?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore"
+        }
+      ]
+    },
+    {
+      "id": "a4c3cce351ed",
+      "title": "Tumori: lo studio, verso un vaccino protettivo contro il tumore allo stomaco",
+      "published": "2026-12-29T14:42:57+00:00",
+      "summary": "Tumori: lo studio, verso un vaccino protettivo contro il tumore allo stomaco&nbsp;&nbsp;Ore12",
+      "sources": [
+        {
+          "name": "Ore12",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNEZETXk1dEpaZ1VvQ1d6WEZIdlVjb0stRC1meWtQdGtkVDVGdUpXb1NST3lkdlREQUYyNFBoUVd0N1FlWXpXMjRsT0Uya1M4elhKTWhTMHk4VFI0cXEyQVJIVTJHeFdtdmRiTHBlcU5VQndWbGNtYmQzZHFoSTdzTmY5MXQydnA4ckY2RDV2UHhmQnFkNktpVkMxbGJ0Zw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore"
+        }
+      ]
+    },
+    {
+      "id": "fbf8e003e4e7",
+      "title": "Tumore dell’ovaio, a Milano nuova alleanza per cure d’eccellenza",
+      "published": "2026-12-29T14:32:17+00:00",
+      "summary": "Tumore dell’ovaio, a Milano nuova alleanza per cure d’eccellenza&nbsp;&nbsp;LaPresse",
+      "sources": [
+        {
+          "name": "LaPresse",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcHJkWUl0QnlLZ013UDhKaFlFbmQ4NnZvYUNTSG1TaU51TWpLbE5MOHBJT1h2dGo2YVFVRXpIaXRLVUJpSkN0UU9XZU5WQW9zUlhLeWRpenhFb0tBdkdfTTl0QV84cG95QmkxU1NkZmxjazdsUU9qMm5RWlkyTTNMaXZIaWJJcTJyV1lRQWJGbTVOYUNhZ3RqaEU5ZWhhQVd0YjRiaGJ3aEg4Rzk3SmxDbw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore"
+        }
+      ]
+    },
+    {
+      "id": "2cd912bc4b7d",
+      "title": "Natale alle Maldive: come godersi le vacanze senza trascurare la salute",
+      "published": "2026-12-29T13:30:00+00:00",
+      "summary": "Natale alle Maldive: come godersi le vacanze senza trascurare la salute&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRUxTdUhGbnlaVTVsWExlWEpKWGJDbXROOHlNMERKSURKNU4yVkRZMDN1empTQTd3TjJkb3puWnBRUW1nak9tLV81NFo1ZDFUZllwVVFhSmhwdmFITWhxSVRPb3JiRV9pQjJTRTk3Z2NPbFdaU1F5OW92QmFQcWY3eU5haUJpOG5BalVtU1ZvWEpZQ21xdV8td0xrcVYzY1RmU1dHcUVoZHdEOGR1YTR2RkJFUGFhcmd3LTJrQ0Fn?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "2cfd2cbb208f",
-      "title": "Lago Trasimeno: lotta ai chironomidi; Mencaroni (Pres. Confcommercio Umbria), accoglie con favore il protocollo approvato dalla Regione Umbria, “abbiamo sempre sostenuto la necessità di un approccio strutturato, che mettesse insieme programmazione, ri - Centritalia News",
-      "published": "2026-12-29T13:07:09+00:00",
-      "summary": "Lago Trasimeno: lotta ai chironomidi; Mencaroni (Pres. Confcommercio Umbria), accoglie con favore il protocollo approvato dalla Regione Umbria, “abbiamo sempre sostenuto la necessità di un approccio strutturato, che mettesse insieme programmazione, ri&nbsp;&nbsp;Centritalia News",
+      "id": "5cd5a780c2ba",
+      "title": "La SLA gli aveva tolto la voce, ma con gli occhi aveva scritto oltre 500 pagine: addio al tenore Dario Meneghetti",
+      "published": "2026-12-29T12:44:15+00:00",
+      "summary": "La SLA gli aveva tolto la voce, ma con gli occhi aveva scritto oltre 500 pagine: addio al tenore Dario Meneghetti&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
-          "name": "Centritalia News",
-          "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQOVNiQXZJSkxMU0xpaUo3VTl6TENveUU5bndHTVZiakF3MTdYajhQTUtEVDdNdWtjYUw0UFlUc0lwZmhHLXEwWVk2ZEs3MW9QVFNydmM1c1VzalRFeUJLY2RsZGZ2b01Ic2F6NXotTTFRdTFmbFFIRUZuU0F2RHNNcktZVmF5RWIyMWpIVTZ4Sm9oV0s2UUhLME5ZaFp4N3hGMzVod0pKMXZaWU95ekp6dFhuaVhsWDZJeDN6Tmp1NHNtWXdBalY5aFh0RmxUblJqaFotZGFidHhGblVhZktpeF9MclVzak5EczRlRnIwQkFVaW9pSjNvRmZiS2ZSLVY3Rk1qUEFqOVJXeFJ5VGk5bU83d0Z3bmljZ01qeUJiRzdVbVpGTGhheVVJVU56UEppSnhjWTAyakxjVl9r?oc=5"
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOHgtRUVFU0pxbkhIWGloS2E5ak1lWEs4UGJpOUV0ck92eHdiY1pqa0xYR2xYLXQwbmRfOFlhclJMMEZ2X1V6VGdVdGNyc3QxbjNEZE9Id0NsY0hGdEJVVmFSVFNwT0tSb21vVnpPVFZSMnpaMFVoMzlSc19SLXNDX1ZFc3JjLTRxV01SNzRGeHlMU1ZVaXl6SHpJSWhLdFNNa1RJcWpqM1NacEVvUVVDc2FpZHIwbDlpZ3U1U00weDVxUjdIdm93a2pCa2FCcHlPSDB1YTNTTDlJbkJuQnJsMlpwZ3VhS3RwS09GNEFZYktOeDd0?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "0957a076a28b",
-      "title": "Orbetello: laguna; pres. Prov. Grosseto Limatola, «contrari alla nomina di Berardi. La Laguna merita competenze, non logiche di appartenenza politica - Centritalia News",
-      "published": "2026-12-29T12:59:23+00:00",
-      "summary": "Orbetello: laguna; pres. Prov. Grosseto Limatola, «contrari alla nomina di Berardi. La Laguna merita competenze, non logiche di appartenenza politica&nbsp;&nbsp;Centritalia News",
+      "id": "24cc11493919",
+      "title": "Diabete di tipo 2, la prevenzione inizia dove meno te lo aspetti - The Wom Healthy",
+      "published": "2026-12-29T12:00:00+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "Centritalia News",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOM0diZUdRZ2RxZWVQbXFhYjV3LWJoT0hNUzkyZl9zd2doa1lPZlZ0dF8yc2JEOHNBS1FpYjBmamJoNGtQYWRxbURwNW0taTZYUnNfaGtfbmdRMmxLSVZjQ0tHTWQ0WW1yMFZKeXh6RVAtOTQwcVd1ODYyTm95RU5kbFV3TkJKbkJiY25uaEFtaHJBbkRWZ2hGMF9XdWktSld0cFM0ckVPMnVjcWJRVHl0U0FubWswRmI3bXZuakVHSXVMak1rd3VmN3ZLaGgtSUdFT0FUemxRSjE1Z0hVTEJ6Vk43VkVhZGZxY2x1ZWhrNHd6VTNrcURDbXVWRDVUZFJ3dEtJ?oc=5"
+          "name": "The Wom Healthy",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVUY4SzRYVGljWEZfN25wWFFFVEh3NS0wRW9wUi0yRWlUUzB4SnBQWWtnS3BMR0xjbDdpTTltYm9HVERnUlhyVTlwUGNyUDlTT3VHdDNtSzkyaXNveU5aZHBCOEZva3RJaG05QjBRU1FPaXMxYkFDMlpOdlg1cTZIRmNQazFOcFNIQnpJSnRkRmdpaHVOSy10SjByOG42UFJXMDl5V2JrbEdUQWxUUFZmLWFXWWM?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e9a2c757bec1",
-      "title": "Giocatori São Paulo 2026: rosa, numeri ed età - VAVEL Italia",
-      "published": "2026-12-29T11:02:47+00:00",
-      "summary": "Giocatori São Paulo 2026: rosa, numeri ed età&nbsp;&nbsp;VAVEL Italia",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "VAVEL Italia",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8ybllNd09rUHJTNVBDOGo4UXBod3BEb2pFTGw4dFU0ME0tdDMwU1l4TUNQbk1teEh1djE3MWV6T1VQWDJZOHNEbmpvZnc5dw?oc=5"
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete"
         }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
       "id": "58998a1c4530",
@@ -745,14 +1049,53 @@
       "matched_keywords": []
     },
     {
-      "id": "0acb7b390670",
-      "title": "Eredità Brigitte Bardot, il patrimonio fa discutere anche dopo la morte: cosa è successo",
-      "published": "2026-12-29T10:32:00+00:00",
-      "summary": "Eredità Brigitte Bardot, il patrimonio fa discutere anche dopo la morte: cosa è successo&nbsp;&nbsp;Notizie.it",
+      "id": "605820c29ea7",
+      "title": "La rivoluzione gentile della sanità comincia sotto casa (in farmacia)",
+      "published": "2026-12-29T09:50:37+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "Notizie.it",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOV96ejdhMy1VWWRrWWY5WHAyZXNLbVBraHBfdktVbGMxZ295UUJkTWV1azM0U0hieUFHanNncUpDT1dIOVZ1WGc4cmw3WjRCOUo1eV9STG1JMVVfS0k1T3VwWHdNeUllallGQ3hYdzNwR1dzM3FrUVJSOWpHSElSRUFHbVdYcXNQektVNEgtMThpMFNybi1BUWNB?oc=5"
+          "name": "Panorama",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYm1UN2cwaUNGMElGNm9CSmNLYUw0T2tCMmN6VFRySGFtemVRUFdrWFB3dks2b2VtMmM5Y0FOakF5RzFmdTRqb0hrMVBtY296cnhxSW9HYzctd19YQUNMQWxBaUpmRmRTYXhkenB3akppdVVhUmNvaFJXTHVuU0lJNV93UDB3a1FTSHVlRXZUTFBKbnBjcjN3b3czY25Zdy1VQTY4bjdmVzYwQUxQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "46c775970b5c",
+      "title": "Sigarette elettroniche, retina e coroide: cosa dice lo studio",
+      "published": "2026-12-29T09:27:21+00:00",
+      "summary": "Sigarette elettroniche, retina e coroide: cosa dice lo studio&nbsp;&nbsp;Medicitalia",
+      "sources": [
+        {
+          "name": "Medicitalia",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSTNWTU1NOUticS1ackh4NTJKb01BZFNnOXVidU5WOWFPZjN4WE9QQlB4MW94cVBPR3FpdGZUaGR0Zl9sb2VmNDFISFdfS2kzRG83X3Ayb1dDcmo1c1NNUzgzLWdhVWRvNTVZU1BFT3FHbE94d01CMEc4WWlFZmV0WVluNmRDNXF1VDZoRFNWR0xhOGhBQ3J0SnZGelRXZ1FqZ1lRRXdxbFo2NlBZRTZYeUFUODhTazJWeDJDTFVMbzFGbFFBZW5F?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9bf0740bdea6",
+      "title": "Monica Setta conduce 'Storie al bivio Natale': ospiti Conte, Brilli e Izzo - Blasting News",
+      "published": "2026-12-29T09:01:27+00:00",
+      "summary": "Monica Setta conduce 'Storie al bivio Natale': ospiti Conte, Brilli e Izzo&nbsp;&nbsp;Blasting News",
+      "sources": [
+        {
+          "name": "Blasting News",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcjZVaE1xd2ZPT1h0MkFYVU05RkJDbjJueWk0X3JMUklicExrbWw3TTVmWEVUQk5LVHRpRkhELVBZQ2NyZzV6emZlYzY3b29FdjNxQ3RJLXY0M2Uwb3pzQ0psLWoyZXotVFY3T044MWZKSlBYRGRwWF9pZUVici1fNHNFZUlPTGZYbXJYTWxSQVBkbzR1UzJPTHhjNXBjdXhhb3drb3dJUjVIRDJIVjdEay0tT19QTXk3WXg3S0VEMXNZY09nNDFRdW1EMNIB0AFBVV95cUxNZWxLZDl4cjA1NTFOQlNjM1gyTEpGWnJHemZpOVZrdV82OXBqTGQ5OFZUM1FCMEVXRTdSQ0xvbTZNLS1MTUhfaC1UanFJWkdEcm1LOTVCVGpWWmVKVHFvOGc4c2VfYWxqcE5PbWtlcWluSGFuRjlwaWp4cllGVWRuZXROZnlnNmdHMzhNN0hEM3k2VVNVbFdrUUxVZU1NQ0tOVy1JRDV1d2VKSlAyYXBZZk1QMGYyQ1F6alRPaWZiVVJPdHVBMmRrbzZvUzZVaWlE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4f674f156bff",
+      "title": "Dieta chetogenica e salute dei reni: tra benefici metabolici e possibili rischi",
+      "published": "2026-12-29T08:23:53+00:00",
+      "summary": "Dieta chetogenica e salute dei reni: tra benefici metabolici e possibili rischi&nbsp;&nbsp;Previdir",
+      "sources": [
+        {
+          "name": "Previdir",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQks1a19fc1VzZW9jZHR2MXM5Z19QTXdoT1cteTdwcF84WTJXUHowV2xUSFdjdFJ0LWlLSEZSbS1EdkV6RGVkRmVzc2J6TXVlV3RvUlMxZ29aTURvTHFGeVZQaDN4M09XSmlRQ05YbVNlLVd5SlpJTTRYMzJDZi1uLUs1NHNzeHZZc1VNQWppdzhiaU94SHBUWFRDRkJqdWpzd21IT0ZR?oc=5"
         }
       ],
       "matched_keywords": []
@@ -766,6 +1109,19 @@
         {
           "name": "LaPresse",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRkJPbmtRSHhtZTFtLXN4QzctRjhEUTZMbVU4VEJaeEZubzkzejlDSGZLbUgyTVN6dzZoVzhfNTN0YlNvbHVQeHNNdFV4NEhEd3pZNl84VDR1U2JDYWJZVjlpLXA3R050QVJTTEVXelFrZnFtQThieFFGWG14SGJvOWMyTTlSRFAzSnJMMjJpRmRsTU9weDUyTVBQM2d2ZUNJbGYtVXZZN1NiaXJoMGJfT0w4aWxLMkFtYXRnZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "312df41073b8",
+      "title": "Chirurgia robotica d'urgenza a Monastier: 24enne operato col robot \"da Vinci\"",
+      "published": "2026-12-29T05:36:00+00:00",
+      "summary": "Chirurgia robotica d'urgenza a Monastier: 24enne operato col robot \"da Vinci\"&nbsp;&nbsp;TrevisoToday",
+      "sources": [
+        {
+          "name": "TrevisoToday",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRktkTkJ0Y09weDZ4a28wUC1JUUM3SW9uUV9IeHl5eWdPVGloZ1BSYWVxUWN4cXdzOVJyV2Q0SXo2SEpxeUk4WGlhVHctUWZ1UDZ1ZFNLZEgwemx3MVpnY3JpWVd4blU4MjdmSGJYSnJOVWt5UVpXenNpandDY1V6UHRwTEpRc1JQNUY0R0N6WWRZNU1rWXpKVjN6bVhJV1F5NXdVekNLekpCTGJl?oc=5"
         }
       ],
       "matched_keywords": []
@@ -805,6 +1161,38 @@
       "matched_keywords": []
     },
     {
+      "id": "186508bb7764",
+      "title": "Cuore e reni: farmaci, prevenzione e controlli - Dossier Salute",
+      "published": "2026-12-28T20:31:11+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dossier Salute",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SNWlqZ2V5OHQ1NEhwRzE1YlBxZ2tEWUFyWjFyRkpxRmVJZHpVUTNWUmdueGpEOUVFdjVWZUItcHRiSVR1ajFpVnBYZUpoQ2pGOWp3STNyZUxGWVRHekZvQldLT3VxeGxfX1hfMWNR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6a0334385479",
+      "title": "Fibromialgia, quel movimento della mano che può suggerire un approfondimento neurologico",
+      "published": "2026-12-28T17:25:00+00:00",
+      "summary": "Fibromialgia, quel movimento della mano che può suggerire un approfondimento neurologico&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZGRtV1FmcjBnUkk4OElXa3dtWjh3YVBjdmtNbWYyOWpJc0RPVGw5ZnloMXEzNzRLY2l3c0VubWw3aHN5UkJzRzBNVTJZcXNmYVRxREZzSmlBV2lZWlRLOWVibkJzaEpZdWp1dE90dDFqeUZIeVM3bTE1emRvdXZfd05lQ042UV9wTnpJNG1wVEFERUx4Z0hxb0JDSnRUYU5PRDYzelAtWkluVkVGOHoxZ1IybjFvNG9sTjd6NGNWY3JuVHhNVlRPODkyaFVEdVpGdXpyelJlTGJXVENJdE9BSA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia"
+        }
+      ]
+    },
+    {
       "id": "c15f2840126e",
       "title": "Oscurati 84 siti web per la vendita illegale di farmaci e prodotti pericolosi per la salute",
       "published": "2026-12-28T17:20:27+00:00",
@@ -818,46 +1206,128 @@
       "matched_keywords": []
     },
     {
-      "id": "b7bfa573dc48",
-      "title": "I Swear - E' più forte di me - Comune di Modena",
-      "published": "2026-12-28T17:04:17+00:00",
-      "summary": "I Swear - E' più forte di me&nbsp;&nbsp;Comune di Modena",
+      "id": "e83b736dd6e3",
+      "title": "Tumore del colon, il test molecolare sul Dna fecale può rivelare lo stadio iniziale",
+      "published": "2026-12-28T17:09:04+00:00",
+      "summary": "Tumore del colon, il test molecolare sul Dna fecale può rivelare lo stadio iniziale&nbsp;&nbsp;IlPiacenza",
       "sources": [
         {
-          "name": "Comune di Modena",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONjRBU3I2NVk5amExTlo3aHFsd2hfdU5TMGZWS250b1dWOUNCQWpDTWQzMU51NVhWVnJNMnZTRWtoSXRGa1dMMmVBa09rY2NjdzIxUVV0XzFlM2JpOUdtSWJrX0NIR0wtMzVwb3ZmX1JQMElZcnJMNW9RbzBGcVpLWGZVVFFSbnZNRzJxNXg1Q2hVbkFCbkpqWEJzS3pqUTdReWhuenkxYWdkcnFNbUNtRmtoMA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4b4fe915ffff",
-      "title": "\"I swear\": la vera storia di John Davidson tra sindrome di Tourette, pregiudizi e riscatto",
-      "published": "2026-12-28T13:29:59+00:00",
-      "summary": "\"I swear\": la vera storia di John Davidson tra sindrome di Tourette, pregiudizi e riscatto&nbsp;&nbsp;Strisciarossa",
-      "sources": [
-        {
-          "name": "Strisciarossa",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONDdEZFdVOUhvOFdOdmd3YkVTMHdRUzNJRjBHRVdfcGNhWjFFTE14NGJacUF1RlVJWEdUWXFIRFVOQVRVM0dUU1lUaU5KLXFBbTFJN2dHNUxvUDdlZUVrd1doTkRGNkNyNVBrS2NrX0FxdFlKZmV6aFU5VXhrci1NWmVuR3I4bXNoOEZERDd1YmxiU1BsY1ByNWpoMF9NLVJPdC1vMHFObw?oc=5"
+          "name": "IlPiacenza",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbEpuMnAxOGFKelFfdVhKRUlqek1iZzN5N0xWNDd0WHA4V2VieUljNHN0NVhVbERDOGdDb2pLUWpZMzg1Zm5USG5qcEVaSW1laWJvRWQwOGh6RmFqaGphbmVMYnJRT1N3NkI1WHhGMUpZMHk3dEpMWGxRaDMxSjhzNFphQ2hvU1Q0bi00dldqTS1xQ2xXVnpacWxCZDRHZjYzMEctRW00aVQ0dm8zdzc2YkMwSG1xQmFKRUlycXFWTERaRjRYeXY3RWVqRnhkNmxZaDBSZUxRR2dsTlhn?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette"
+          "name": "cancer",
+          "keyword": "tumore"
         }
       ]
     },
     {
-      "id": "40dc59a4a381",
-      "title": "Robert Aramayo nel film I Swear-È più forte di me",
-      "published": "2026-12-28T13:06:39+00:00",
-      "summary": "Robert Aramayo nel film I Swear-È più forte di me&nbsp;&nbsp;ELLE",
+      "id": "93bcb52d9cee",
+      "title": "Asportato tumore alla gola grazie alla tecnologia robotica - èTV Rete 7",
+      "published": "2026-12-28T16:30:07+00:00",
+      "summary": "Asportato tumore alla gola grazie alla tecnologia robotica&nbsp;&nbsp;èTV Rete 7",
       "sources": [
         {
-          "name": "ELLE",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWVV5bFJ6RlFIMGprWllicTl1Zm96ODFkZ3Vwa2IxV1NwLUxXUG52U0JCWmhXREs2MW9uT1B0RFNheDZHRk5aOVZLUWRJVVh5UGhrOUczRE5VZGlIb2tBb2EteXhXbnF4UEZlT0hhZ2JZallsd1Q3OU45OGphWlp0Vw?oc=5"
+          "name": "èTV Rete 7",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN00yWlZQXzRqbHMtdWdBb0JxbDdVWFQwR1ZkY0p4T0pkYTVic2FVdFJxZk1nVE9uZFVnZHNfWjRSZFFLSFdqeTBUMDJrS3RPNlozT2xZYUpDYUxzU1lrb2prbGVmVERYTkVXTDdrLUVqSG13b3FjNzQ3UGtlRmR6a2tFYy04OTBOZFVR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumore"
+        }
+      ]
+    },
+    {
+      "id": "b499a597a5aa",
+      "title": "Diabete di tipo 2 e nefropatia diabetica: il legame con le ore di sonno",
+      "published": "2026-12-28T16:10:00+00:00",
+      "summary": "Diabete di tipo 2 e nefropatia diabetica: il legame con le ore di sonno&nbsp;&nbsp;My-personaltrainer",
+      "sources": [
+        {
+          "name": "My-personaltrainer",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWmlCb0hzakc5WTU3N2pHLXdTUldfWUdzT20wNTBPNG1leGxvUTVueG5za19HRVBTd241MUJDd081V3lPUWpuUmZBdE9Pdmp3OEFTTjBoZTktOWJnWUNJS2twODVnSjhLQjROLVZhbDVqU1o4eTBnQ0dOWEs2VFloQm1FQkdyZEpPZDJ6VnNtVnJRZFZ5N3I5VjhkSDEwQWNYdGdXVXAxblgzVloxVkQ2TXlPM0xmYU9PendiNzc0MW1HT2hNYWF0ZkhvWUdZZUNXZUF5OTJtZERYMlo3X2hN?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabete"
+        },
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "nefropatia diabetica"
+        }
+      ]
+    },
+    {
+      "id": "4e20ad4676b6",
+      "title": "Giovane di 24 anni salvato con un delicato intervento robotico",
+      "published": "2026-12-28T16:03:04+00:00",
+      "summary": "Giovane di 24 anni salvato con un delicato intervento robotico&nbsp;&nbsp;OggiTreviso",
+      "sources": [
+        {
+          "name": "OggiTreviso",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaUg4NW9uT0p6VGF4VGNWM1dmdmExbXBnOWhwUVdVbDJKSG90aEdhSkRlMUliVzRTXzBXaHpDRGlZVEc2LWZYdG00VEV5dkZFTkloU0RlU1REMjZQd29OS1dsdWN0am9PRXNVdzJ1dTFrSFZUV3pkNDRnaTVwYkw2Z3JVeF9BR2wzMjB4cE9sdk9VWGxCOFlEMHFXaXlaUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fa7dc051c847",
+      "title": "«Nella mia clinica “Zootropolis” curo leoni, orsi, tigri e foche. La bravura di un veterinario si vede dal numero di morti», la storia... - Il Messaggero",
+      "published": "2026-12-28T15:36:29+00:00",
+      "summary": "«Nella mia clinica “Zootropolis” curo leoni, orsi, tigri e foche. La bravura di un veterinario si vede dal numero di morti», la storia...&nbsp;&nbsp;Il Messaggero",
+      "sources": [
+        {
+          "name": "Il Messaggero",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOXNaUU1aZ3FFRUh5MkxXZFlIYmxCbWFPSlZmSVlvSG9MNGVNUFQ2ZWRXQmNFRkVwYlptSlBfa25GOUx2UzRUaEFHRU5tVV9mMFBkSWNaMlJFcnRqNEY1VGlWUGMzRGxJYUh1MnNDZWY2aTd4LTZaaG9zTmNpank2U2JjVTd6UnVGMzRQc3NkczRXYmpMVVRRU2ZR0gGfAUFVX3lxTE04a3RPdWRNamRyN1M4OHlVWXg0LWw1cU9NMjBROExraEMybURUVDF6YXBTWW1vR0FWM083Nm1NS1ZITkc5amdOMG1yQ0h5WjhDQ2RiWGszMVNDNFFpOGhDZWJENEJqbTNUMjdrSzZGNHdsM25qS29Bd0dOQlkyTTRBTG1ORmZWOElOY0hyT1RVQWh0bUVuWkR2TzNoa3h2dw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d8e8c42f287e",
+      "title": "Chirurgia robotica in urgenza per un’intervento ad alta complessità al Giovanni XXIII di Monastier - Giornale Nord Est",
+      "published": "2026-12-28T14:49:48+00:00",
+      "summary": "Chirurgia robotica in urgenza per un’intervento ad alta complessità al Giovanni XXIII di Monastier&nbsp;&nbsp;Giornale Nord Est",
+      "sources": [
+        {
+          "name": "Giornale Nord Est",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcmRDSjdtUXlqRHJjQk5RWXpRcGxLQXJpRk1ibDdZTDlCejdqUkZubHlSVEtkbnBycFA1TlpDMFE3S1NHX2pjX1o5VXVfQXBRcmJ4VWpCX0V5QzNxcy10WjJ6N21tZi1zOHZHOWJvNWh1NTJwRngyeDF3b3RuZjhQakFfTjEtc2VwT0FvZHNuRmlScVBLSVZpUUFlSmpYal9XQ21CTDljSHpiUjA2bURfeXB5ekJ2REY3SktNUmZZVjVjcjFRbEJkUg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "db3de5c547bf",
+      "title": "Cinquant’anni fa, a Pescara, il primo trapianto di midollo su un paziente leucemico - NUOVO Cityrumors Abruzzo",
+      "published": "2026-12-28T11:54:31+00:00",
+      "summary": "Cinquant’anni fa, a Pescara, il primo trapianto di midollo su un paziente leucemico&nbsp;&nbsp;NUOVO Cityrumors Abruzzo",
+      "sources": [
+        {
+          "name": "NUOVO Cityrumors Abruzzo",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZjRobWFsRUZGZTBBWDBKa1F1MEdLQ3U3TWp3dzlqOWtmcnU0LWVrWnJFTG9jalJwZ2RvWHR3Tk9VZ01BNERtZUVqWm1GSlQ1WHVYN283MjNWLXVhMDJfTnlaSDJsRGwzSEtyY3o4REp4b2pfTW9ocG1YZDcwR2NRMWp2dFVOYktYN1dKbjlwdGVOR0NXb1J0TWp5WWV3N2lvUktj?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c945307f9194",
+      "title": "Teatro delle Clarisse, il 30 dicembre arriva Enzo Paci con “Tutto quello che c’è”",
+      "published": "2026-12-28T11:08:37+00:00",
+      "summary": "Teatro delle Clarisse, il 30 dicembre arriva Enzo Paci con “Tutto quello che c’è”&nbsp;&nbsp;Genova3000",
+      "sources": [
+        {
+          "name": "Genova3000",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTnF4TmNQX0l5Qk1PTURmRnRsSjhmcEJwUnV6OGNJN1ZCM2dESVdzXy1ncUNBdjQyOGlfdVM3X3ZhakV3RFlySlZFcUEzV0o3N25URG1lUkVEUXZ6UzF6d0kxVU9IRHNFcHhHTFM2bmp4VDd3SlhzQWJzTVVhVkkxbjRMaTU5bUphN1huY0p2RF9zUUIxN1N6TVFnWlJTNXZHSzBueWg0R05YWHAzc0NMZzlIckJiSkZtSXBhb0pXRF80VUg1?oc=5"
         }
       ],
       "matched_keywords": []
@@ -876,27 +1346,46 @@
       "matched_keywords": []
     },
     {
-      "id": "6e0f02dad8c9",
-      "title": "Il batterio che causa l’ulcera: Barry Marshall bevve una provetta per dimostrarlo - Microbiologia Italia",
-      "published": "2026-12-28T06:10:03+00:00",
-      "summary": "Il batterio che causa l’ulcera: Barry Marshall bevve una provetta per dimostrarlo&nbsp;&nbsp;Microbiologia Italia",
+      "id": "c978b963174b",
+      "title": "EMN2027: I più recenti progressi nella ricerca e le sfide terapeutiche emergenti per il Mieloma Multiplo protagonisti in Germania dall'8 al 10 aprile 2027. Aperta fino al 10 gennaio la Call for Abstract",
+      "published": "2026-12-28T07:47:11+00:00",
+      "summary": "EMN2027: I più recenti progressi nella ricerca e le sfide terapeutiche emergenti per il Mieloma Multiplo protagonisti in Germania dall'8 al 10 aprile 2027. Aperta fino al 10 gennaio la Call for Abstract&nbsp;&nbsp;Comunicati-Stampa.net",
       "sources": [
         {
-          "name": "Microbiologia Italia",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTlhYjRlcWFXcFZnaXBSMWpVTmJFNi1mdWhtcUthS0QyTUs0UXFKSXVBc0phSXFnZUJvNEd1cE5DVVRmZmd1eWdrYTFteE4yTXAwYVBYZm51bVBmYkhsZUJmUVY4VjZFenItemZHcHR3WlZWNldTMGxfS1Q4aW14d1dhWG5wY3BDNUZuTmNVd2UtRW1Jd0lVTjFBMmQ4bGVsX0ptTjByd0p6OG90TjY2VFFBLVR6RE1RWE9OUFc1V1BjVmktRHJZRQ?oc=5"
+          "name": "Comunicati-Stampa.net",
+          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQN1piTnFRR2pJZkQ2SlJJVDNSRHQtYTlFTzdNRE9Qek1LV3JjRlpWazhBckVNMUx3amM1QTR4NU9wS1hId0pTU0VZTjUxSnZlalZnaVBZZmRJSGZMVUZ0TmNGOVIxSnN0Q1E3bGo4a25KZVRpdlEzU3JqcUtrWjVBOXJ5QW9jaXljeENyakd2UldxQXVaSnZlbk0tdzJZX1VVVEtTMi1WdDI4M3VwcnRoQTRpWHpZenpKbUhTWWRYY3ZvSG1DMUJrS1hMVzVhOU14UUl2MWNiWTB2eFV1VFFIbGFybFhLN2wtYXAxSW52ZFQtaVF4ZVUzVTl1eDVJSjBjUmxrV1k4dlFNS1luYjUxREJrcDAyODhvZWdrZVNudmYxOENlSkRQT3NfSkpEc01VSHptZXRjS0J5ZElSVWJ1LVdBLXNnaE5hRE9ZcGVCUjc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "mieloma multiplo"
+        }
+      ]
+    },
+    {
+      "id": "94c5863c649c",
+      "title": "Tumori in bambini e adulti, riconoscere la diversità",
+      "published": "2026-12-28T07:05:11+00:00",
+      "summary": "Tumori in bambini e adulti, riconoscere la diversità&nbsp;&nbsp;AIRC",
+      "sources": [
+        {
+          "name": "AIRC",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmLXgxUTdFWEVndHIzTXJLeWhMWjdHWmpZUThNVEhwbl9qNGhEV202VTdaLUhRWTU4cDltSF9fSFFpdVY2WTY0NVlDVnVLcWV0RkN1dkNiX250N2RWSHdRMXdjM0o2bjJl?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "8c7de5ccbf01",
-      "title": "Stupefacenti, tre mesi in più per adeguarsi alle nuove misure di sicurezza: il decreto in Gazzetta",
-      "published": "2026-12-28T00:00:00+00:00",
-      "summary": "",
+      "id": "2c61fee89db4",
+      "title": "«Gli occhi bruciano davanti al telefono»: il piccolo movimento che gli schermi ci fanno dimenticare",
+      "published": "2026-12-28T06:46:00+00:00",
+      "summary": "«Gli occhi bruciano davanti al telefono»: il piccolo movimento che gli schermi ci fanno dimenticare&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
-          "name": "Farmacista33",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaVZncXNvUUw2R1REeUdkanhQeFM4bkF6N1JDWkJHbDZPSU4wT01CanBXSGNraHZOeTJCWXN0NUowTmxfTlBUb1I3X3l0V1ZkZFdac1FBdXBOZG9ka0dETllZX2ROa2taS3lDNjBwdjQ2VlhyOWR5MFQzaVFWQzZqRUJGeU5GdWxIYjBORjZmN1p1VTdoSGpiZXRSTWVxU3RkTHl6QjZxRUpRWHRYSEppdlpPQlhiWkxhbjNjMHQ3R1JIN1U3c3k1eUlNeDBSa3VxSzlYTV9vU1hJZlZDMVo3WnFIMzFtMVlGdUwxZlh2RUNuNHRQM1E?oc=5"
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVWNfUTl5UkctdHpMN1BjQzFnVWFkSnBYeHM0SGlENEpLN3gxSVJ1LV9NVkVoWTJXN3VtWm1JdWFfaVNiVTRsTGtHTUlhRkpSNk5pYWNvYU13Ykt1S3NHeWJ2UnQyVlhVOUNFWVp4NG5yZTRQYmttd3d3NWctb1dLa0s2cGktYk5ZRkE2ejN3SFZicXlkaXJNZllWYkw3b25sQlhHa3FqejVFRm1ub20xREM5dzNDU0dqcjdkN3lTSzBoQVloQzFyd3V6YllhdVA2YWMxbC1rSjQtT0pWNzlUcQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -928,6 +1417,19 @@
       "matched_keywords": []
     },
     {
+      "id": "b6145eec344b",
+      "title": "Tumori negli under 50, perché in Italia i dati sono diversi da quelli degli Stati Uniti",
+      "published": "2026-12-27T21:17:00+00:00",
+      "summary": "Tumori negli under 50, perché in Italia i dati sono diversi da quelli degli Stati Uniti&nbsp;&nbsp;Mondosanità",
+      "sources": [
+        {
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRUoxWTZHUXJabVBtTjRLR3NKTDlXaDMyNXVOUFpQb0JNelJ2QUVFemZPWTMzS0ZKT1lnZDJ2dGU2VlhaZENwWnJVSjRkc01ZUFVjeFZkYTJQWUlqMjVaT0lZekRZeDBVUmdoSWdTcWNRLW9uMjFXRHdKWV93X0dwemZjdmxyb3pJQ0dxakk0elVYUFoxQ2NWamxpWU5weHVQeVo3Z2FFSkdNVGNzYTU4MWxvanFGLWFsSHFWRDB0VTlyZFc3VTVCa0o5dkFTSzdYd3Vr?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "9674d7e585a0",
       "title": "Farmaci, dove il test del DNA potrebbe essere più utile? La mappa dei medicinali prescritti in Inghilterra",
       "published": "2026-12-27T19:40:35+00:00",
@@ -941,81 +1443,75 @@
       "matched_keywords": []
     },
     {
-      "id": "89936de08dde",
-      "title": "La storia infinita e le novità delle feste. Una domenica al cinema: ecco le proposte - La Nazione",
-      "published": "2026-12-27T04:17:23+00:00",
-      "summary": "La storia infinita e le novità delle feste. Una domenica al cinema: ecco le proposte&nbsp;&nbsp;La Nazione",
+      "id": "330d73d3b1f2",
+      "title": "Morte di Mario Siffu, nuove indagini sulla detenzione a Bancali - Sassari Oggi",
+      "published": "2026-12-27T15:49:08+00:00",
+      "summary": "Morte di Mario Siffu, nuove indagini sulla detenzione a Bancali&nbsp;&nbsp;Sassari Oggi",
       "sources": [
         {
-          "name": "La Nazione",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kVzVqSmphTU5oLTRGTXpwd0NsSmVKaWEwYlR0bk54cU16MWV4MFc5RkhSVk8ta01PTHBxbGlKQ19Kd3R1V2F3ejcxVjNQenJZcF9GTkRBN2JJOVBwSGZ4Vzkwa0M2bWhSVnRRazlaZE5GeTlwbWhSU0Vydw?oc=5"
+          "name": "Sassari Oggi",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbElKdEhVeWpPLUtHenNlbTRnckxPYmpLbEZCTVR4UDY5R0lGcVdfbktQWm90MFBUaWttRFZMU2hkOVczVDBuOXcweERfbzMwUkpkYWJ2eTRzNThKZGJlVlEtZTJnejNPZk5ST0lJN29vTWhETFdhX3JTTnRaVElUTkwtak9qOG10YXRMWXpBUFJwb09YbjN1RnhhOVAwa0Q5bVZUVmdGXzlKNGd6R21id1dB?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "90123818f68e",
-      "title": "Abracadabra, la notte dei miracoli al Teatro Ghione | 26 dicembre 2026 - 10 gennaio 2027",
-      "published": "2026-12-26T11:04:03+00:00",
-      "summary": "Abracadabra, la notte dei miracoli al Teatro Ghione | 26 dicembre 2026 - 10 gennaio 2027&nbsp;&nbsp;RomaToday",
+      "id": "90f22ce47c46",
+      "title": "Il cane tiene gli occhi socchiusi? L’occhio secco può nascondersi dietro un dettaglio di razza",
+      "published": "2026-12-27T13:02:00+00:00",
+      "summary": "Il cane tiene gli occhi socchiusi? L’occhio secco può nascondersi dietro un dettaglio di razza&nbsp;&nbsp;Mondosanità",
       "sources": [
         {
-          "name": "RomaToday",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1kyRXJWeWdmNjZ3Y2tjWW5sRkZHaWU2azRBd21YcU1qTDlZY1N1MksyTFI5LXc5WUF6OUxWT3RwSGthSlRfeExkNjNjdkhmTlJzTi13T0NpcEJ5Rm9wOVJSbmVmODJaazh0WjBtQ1h3ZklYSlEydFcwZ0ZCX2FibHAydUd3LXExc0tLVnluOUc4QWctUlRQVHktcjJKSTQtS1JJUF9rVnE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bb6c131563c5",
-      "title": "Lewis Capaldi ferma il tour: \"La decisione più difficile della mia vita\" - Radio Zeta",
-      "published": "2026-12-26T10:00:00+00:00",
-      "summary": "Lewis Capaldi ferma il tour: \"La decisione più difficile della mia vita\"&nbsp;&nbsp;Radio Zeta",
-      "sources": [
-        {
-          "name": "Radio Zeta",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYkNDUm5LeldqeXNrdEdweTdZR0h4WDZ6d1N1VHlDVFZINkR3VDJjUzRhZDFrTldFbkM2RXlTVmNJN1dxLTlEUXAtcnVwQThlTTcwZjR6ckFKX2Zab2lDblh4MGdQNnRLVVU3aEVUUEJXZkdZUnIwR1ZFQmd4OERyamFTUmpUMk1kTU0yWkVuQ1BSTmdIZ2h1dGRwWm96OEM3X3dlVVlQclBYNjFLXzFRRUZ30gG3AUFVX3lxTE9iNl9LakZ2dmtYZ3I4RHhBZk9OS0dUcXlQNFdmZGJHSnZZZGpVOHpxeWJZZ1U3dFVVVFBQNEdkNHhNdjh6RVhTQ3lWdFVpUG5mUUI2a2RDQnE4SFI4SzZ2bUhBVk1DN1NndmlIZ2d0RTQ0N3ZQeTJRY1BFRUF4ZjZ6VG10UDl2VjFEUG5kM2lSMmhrbkdKQzhYVWFiQjE1SXNmOHZWUjhVXzBwVHY4V1QzaWdVN3hpaw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c53450205e81",
-      "title": "Sindrome di Tourette: uno studio sulla gravità dei tic - SuperAbile",
-      "published": "2026-12-26T08:36:42+00:00",
-      "summary": "Sindrome di Tourette: uno studio sulla gravità dei tic&nbsp;&nbsp;SuperAbile - Inail",
-      "sources": [
-        {
-          "name": "SuperAbile - Inail",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZm9CeXh0S1NJMHJUWG1kSklSVHFEaEI0QU8wTkVSR2ZObjBFTzc1OTk2azlZc2dncmNNcDlCQUdDUnBwaWtpVVFqNGVrX3FLdWx4WXdySjAwR3dJbVpMZ0N1eDA1QzhsV3UtM1N6OWF6WldGRHVNaVdQbW80VEdpNENlMWNCeWVFVFJBM2FnWUJ1S1c5VzdocUtyQzB2a1lsTnhaY2x6LUdab2Jpem5zaGhSYzQ0OW5FZHNNNkVqNTROSGVXLWtKQ2g2ZlRESTBaR1NNTWZhMi1Bb3BTM2RlS2lNcUZJTzZX?oc=5"
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUTMtQ05JbnN5cWVlTmdfSi1wdjJXVVp4MC1BT2R5V0t4NWZYd3NMVFNiNWo1UElKU3FSb3VLU2hXajQxeS1SY3dkZDY3TERWVjZWOHlMbk9JOUV6ZHlCMF9PZVZ4cWVjNklUTFM0WUotRXRraVZqWG04QTlzTG50OE1SWDcyVW5aU1BjZ1FjVk5XMUtHeGpXOEJ6b2lyODJLdnFXbmYydVR0STUwYjJhcHR0QmttWUE3NWkydlRpRy1wVjZEVjZQTUJRVnZIMW1lUE5oZFhkaGk1Z0lDaEt2QnA5UUp4Zw?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Sindrome di Tourette"
+          "name": "dry eye syndrome",
+          "keyword": "occhio secco"
         }
       ]
     },
     {
-      "id": "75911c2e5888",
-      "title": "Robert Aramayo: «“I Swear”? Un ritratto della Tourette oltre urla e parolacce. I film provocatori possono avere una forza educativa»",
-      "published": "2026-12-26T04:00:04+00:00",
-      "summary": "Robert Aramayo: «“I Swear”? Un ritratto della Tourette oltre urla e parolacce. I film provocatori possono avere una forza educativa»&nbsp;&nbsp;Leggo.it",
+      "id": "19663b56d341",
+      "title": "Il caso sulla morte di Mario Siffu resta aperto, il gip: nuove indagini - L'Unione Sarda",
+      "published": "2026-12-27T12:04:29+00:00",
+      "summary": "Il caso sulla morte di Mario Siffu resta aperto, il gip: nuove indagini&nbsp;&nbsp;L'Unione Sarda",
       "sources": [
         {
-          "name": "Leggo.it",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTU4NnZmUTFVM3NuRFdORGl5SjUwSkFBVXBfcnFBZXdwOGN0cDdMY3ZfRDl3S3VOVmVTYWJLSHE3VUt2VGNSRE0wTWV4NDZoamRxWS1MWGNFTWJqYmM2b2ZIdDdYZUNTcUlkd2NObVphbFg2eFlmcE9COC1VTjliWGFLZF9NakJLVlZ6ZUJ4Mk1nVEo4OWdFMXJ5MXA0SGZ1alhGR9IBigFBVV95cUxOQXdUR1psSEg5OFNrcXUzWGM3TDZhTTNOVmJkckNZRFE4VEdlSmJ2aUNZbkdXQVVPcVZWRzVDOGhTLUlVUGpnZnE1eVRGOEZ6SlllallCcnB3Vk5Ib2l5QWZ5NFZlWFVPTXF4aVNnS1A5TkFoUlNBVnNVUWNheFhfVFR1WGRMenh6WVE?oc=5"
+          "name": "L'Unione Sarda",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTjhiM1c1SzlTTnY1bjUwS1hjWHY0R19sMFFkMzEtcGZOckRTc1NmWm0xVHJOSWI2b1d2UWhSalV2TUpINUZxRUdnTXgwblJ4OGZ1MjgyLWZNZ2Z0ZlFoZ1JxSnowRWZjTDhzU0hHbXVJWmpWUTQzajlPTFFmbmQ4WXZvYWR2MjRiWG52WjNPX0h0aC1MTTRpbFE5TU5HUkc0UVVXU2lETW5jUXJiTTFDMnNjT1pxSG9WVXhQbThjajJXb1VPa3NkUzdQMVRReHBnVElV0gHbAUFVX3lxTE0zcFJNd1U0a1BVMXl6RXBpT1NKcVVSQ1dKek9KcVdmTXpBMGpuZEVMcHhvWXE5YzJQcXVGTFI5OGprYXZUcS0yeXRsV1RMMnBXNnZuWWRpdzlFUEk2NTc4NkNMczBiV2Z2RTRnd093aXFvZ0pRd3h1MkVFYmNOS1dKb0o0U0xSQi1RVHY3THZGNVp2c1kxRldTbjU4SGlvX3hpNi1wUlFkSm9iQ3Bxc1VrN05zUGd5dlV2bWp1cFB6NHVxdjB1alc3OWV5OWMydXdISkhzWWdfMERvTQ?oc=5"
         }
       ],
-      "matched_keywords": [
+      "matched_keywords": []
+    },
+    {
+      "id": "c3e9927ab917",
+      "title": "Morbo di Crohn, quando la malattia torna dopo l’intervento: il dettaglio anatomico studiato dai chirurghi",
+      "published": "2026-12-27T04:46:00+00:00",
+      "summary": "Morbo di Crohn, quando la malattia torna dopo l’intervento: il dettaglio anatomico studiato dai chirurghi&nbsp;&nbsp;Mondosanità",
+      "sources": [
         {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette"
+          "name": "Mondosanità",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNamVHRUlEd2YwNXBlQ2VzU0ZiWEE3a3Rwb1UxUXVBMk4zTVVMOEN1bkRMTlFmOExJTEpQaHJZNGd2eXdQODk4NTV2Qy16eUNRRjFmTHlmdmI4a3RzLXlidWpORnV4N1JhYzZaV0Y4a2Z1YUlubWtJZEtpT1F6WDhObFFGXzBhaFhPNURNRl9HSW1HcVhHaTdLNEVxaHFPeW9wUUQ1TXBGeWxOWHZkRFp5eXo1NGV3VXptamZaS2YwNkp4NHJpZEZKX1VRZDBaZG1yQTFOblM3VC1JamhQZzJ2dVZhRFZ5MDJiNkNmWHc4SUp5dnJB?oc=5"
         }
-      ]
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c4491d5d1f4a",
+      "title": "Polistena: Un altro caso di buona sanità per il reparto di chirurgia diretto dal Dott. Anastasio Palmanova",
+      "published": "2026-12-26T08:00:00+00:00",
+      "summary": "Polistena: Un altro caso di buona sanità per il reparto di chirurgia diretto dal Dott. Anastasio Palmanova&nbsp;&nbsp;Telemia",
+      "sources": [
+        {
+          "name": "Telemia",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbFVEb2VLcXM0djYwaWV5NGlVZnI1NUpLdWZNRW4yRmdoOWdJRzltZjZOMlN6M3FOQmhpaEJIeTN3dU5MZ1ZjQ1NfNk5VLVV4TGJ2NlE5ZDVna216dHNLUWhnRXlYMmdhZnVrSjVMV0VtR3Juc3ZrSklOV0NWYmRfVXh6MjJXQW5IX1NfT1lYSXZXQmk1YkVhRmQ4XzVfSFMwSXdRMERldUV1NUVWcTNsR3pRSVhZSHJubFp5dUpsQTVGcGdVUFNj?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "6267ddf1f07d",
@@ -1071,32 +1567,6 @@
         {
           "name": "Mondosanità",
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVldveGE4dW1ZYmJXaDFZWm55TnVaTjF4aThwNEZvYkF0Wi1vQ25hNnJWNGlEN3prVGgzTTAxSU5FZmd5cHA4LW5fMXlpNU01THBKellLZDBuM3pIQmMxN3FEc3dRSllpUGtDei1qQ2U4NU9QM0stSWhVZnowTFpkcy12enJ5bmpFY1ZPUnMtZlNCcXV2YkpiVGxjRk1NUVZWSVItNlkzdHQ5cF9Ic3BteWtwSmhvR2o3NWY0TzhTeUhlQ0JZd0pvOFVEaWVVOXlOVWdYTzNRbF82MzdxeTNBRw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bd7314afc658",
-      "title": "Al Terminale debutta La Venere elettrica. Pecci: ecco Nanni Moretti e La storia infinita - La Nazione",
-      "published": "2026-12-24T04:25:21+00:00",
-      "summary": "Al Terminale debutta La Venere elettrica. Pecci: ecco Nanni Moretti e La storia infinita&nbsp;&nbsp;La Nazione",
-      "sources": [
-        {
-          "name": "La Nazione",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY3kzbDh1MXdEU2djXzlwdjZpanZjV0R0b1pXWUdUUXEtNXY4S0RPTmRlNk81YWJkOEN3YmFPSzBNajF6V1lwZmczOGRId3M1eHZhb1h0S2ZleUFvMEkxdDFUUklrLXhPYlk4d05NVDZEMWJnWld1cVphODNWX1dwNi1QX1c?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6e0b581f0b65",
-      "title": "Medico assente durante le feste? Dai farmaci alle visite, ecco a chi rivolgersi",
-      "published": "2026-12-22T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb0hzN1ZUa3FiS0RHTWxzcDhxY1ZQaGZrVDVUVThQT3RTLXhXbFFTQUdpbTlPTHpIVzdkRWRsMTl5NXBxX1c4b0Mwdm1PVmk4NHdjV2QxeGpzXzVfUlZaVERtTlFqVkFlUUVVTTl5Yllra2hoaTVZV3NJQ25STlVLMXRhN3FENGMyN1BibER5c0hjT1prWkctaGhNU0FBWk16ZE5ScjVQYnNISlM3ekFJMGVHZ3RIY1QwTURUZDBsWTJVaWFPMFpoQk9oNy1uREhscVE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1451,17 +1921,104 @@
       "matched_keywords": []
     },
     {
-      "id": "78649c8db960",
-      "title": "Giornata mondiale contro l'AIDS: farmaci, lenacapavir e vaccini HIV",
-      "published": "2026-12-01T08:00:00+00:00",
+      "id": "c5f54fd91c3c",
+      "title": "L’emicrania è molto più che un mal di testa - La Provincia di Como",
+      "published": "2026-12-30T07:40:23+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "Focus.it",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMnM1bVVwTld3Z1M2clhEbW1tMGdwekhxQkZSSV93WHQ3RnU3VnVjWG9DbEZsLVpaLU40dDdFQm9faW1lRnhEUDFZbjcwTXhJU1FDbngwQk5OOFlDMGJZSmtkRVE3X3JCamNMc3JLRzZ6Sy1iN1J0Um1PeXpQdmx2WlppdTNXRzMteWdKUC02dW1obXJv?oc=5"
+          "name": "La Provincia di Como",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSWVpaWYxT2JKZVFoemV2Z0h2cHp2MEJfUUlEcmRYN2JlZUpDYlFiWXd2Ti1PMElySFhIZVN5NkhZVDhQQ1FzV0RMSkJUdWhOeWxYUXdHQTd4V0NReGtwb0hxVGUweEFxbnZoQVltaXd3LV9UMmxyYVdneTI5bnQ4a1REcjlDWENkOTJPT3ZBRFBVSDZmb0lyMk9Gb1ZkcUlNakNVWkJyLVpfdmNqOTdnMGxoYWQ1MkptM2JkaDY4cTVZbXlyajdkUlFrOTJNVzFKbWtEdFRES3J1SnZXMndKU0RKa1JFRVNCS3lCaEo3ejBhcENfOHUwelNJd2I5LW4xTVdjakphVQ?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Emicrania"
+        },
+        {
+          "type": "indication",
+          "name": "headache disorder",
+          "keyword": "mal di testa"
+        }
+      ]
+    },
+    {
+      "id": "7637182480e4",
+      "title": "Nel 2027 la FDA deciderà se approvare un farmaco psichedelico contro la depressione - Italia Informa",
+      "published": "2026-12-30T06:21:50+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Italia Informa",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42QUotaUtrMEY1VklaNmRhRHMwM25ka0FKaVZud1ZhbjlVTVgxRVJ1d0NXdC1MWE5jcXV6M0JIbVFjTjlGME93WUFqQjAtb3dPUHRiczJwNG8zZEd3MWhpRzc5NGVMZWJkOVRxNA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depressione"
+        }
+      ]
+    },
+    {
+      "id": "4b4fe915ffff",
+      "title": "\"I swear\": la vera storia di John Davidson tra sindrome di Tourette, pregiudizi e riscatto",
+      "published": "2026-12-28T13:29:59+00:00",
+      "summary": "\"I swear\": la vera storia di John Davidson tra sindrome di Tourette, pregiudizi e riscatto&nbsp;&nbsp;Strisciarossa",
+      "sources": [
+        {
+          "name": "Strisciarossa",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONDdEZFdVOUhvOFdOdmd3YkVTMHdRUzNJRjBHRVdfcGNhWjFFTE14NGJacUF1RlVJWEdUWXFIRFVOQVRVM0dUU1lUaU5KLXFBbTFJN2dHNUxvUDdlZUVrd1doTkRGNkNyNVBrS2NrX0FxdFlKZmV6aFU5VXhrci1NWmVuR3I4bXNoOEZERDd1YmxiU1BsY1ByNWpoMF9NLVJPdC1vMHFObw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette"
+        }
+      ]
+    },
+    {
+      "id": "c53450205e81",
+      "title": "Sindrome di Tourette: uno studio sulla gravità dei tic - SuperAbile",
+      "published": "2026-12-26T08:36:42+00:00",
+      "summary": "Sindrome di Tourette: uno studio sulla gravità dei tic&nbsp;&nbsp;SuperAbile - Inail",
+      "sources": [
+        {
+          "name": "SuperAbile - Inail",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZm9CeXh0S1NJMHJUWG1kSklSVHFEaEI0QU8wTkVSR2ZObjBFTzc1OTk2azlZc2dncmNNcDlCQUdDUnBwaWtpVVFqNGVrX3FLdWx4WXdySjAwR3dJbVpMZ0N1eDA1QzhsV3UtM1N6OWF6WldGRHVNaVdQbW80VEdpNENlMWNCeWVFVFJBM2FnWUJ1S1c5VzdocUtyQzB2a1lsTnhaY2x6LUdab2Jpem5zaGhSYzQ0OW5FZHNNNkVqNTROSGVXLWtKQ2g2ZlRESTBaR1NNTWZhMi1Bb3BTM2RlS2lNcUZJTzZX?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Sindrome di Tourette"
+        }
+      ]
+    },
+    {
+      "id": "75911c2e5888",
+      "title": "Robert Aramayo: «“I Swear”? Un ritratto della Tourette oltre urla e parolacce. I film provocatori possono avere una forza educativa»",
+      "published": "2026-12-26T04:00:04+00:00",
+      "summary": "Robert Aramayo: «“I Swear”? Un ritratto della Tourette oltre urla e parolacce. I film provocatori possono avere una forza educativa»&nbsp;&nbsp;Leggo.it",
+      "sources": [
+        {
+          "name": "Leggo.it",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTU4NnZmUTFVM3NuRFdORGl5SjUwSkFBVXBfcnFBZXdwOGN0cDdMY3ZfRDl3S3VOVmVTYWJLSHE3VUt2VGNSRE0wTWV4NDZoamRxWS1MWGNFTWJqYmM2b2ZIdDdYZUNTcUlkd2NObVphbFg2eFlmcE9COC1VTjliWGFLZF9NakJLVlZ6ZUJ4Mk1nVEo4OWdFMXJ5MXA0SGZ1alhGR9IBigFBVV95cUxOQXdUR1psSEg5OFNrcXUzWGM3TDZhTTNOVmJkckNZRFE4VEdlSmJ2aUNZbkdXQVVPcVZWRzVDOGhTLUlVUGpnZnE1eVRGOEZ6SlllallCcnB3Vk5Ib2l5QWZ5NFZlWFVPTXF4aVNnS1A5TkFoUlNBVnNVUWNheFhfVFR1WGRMenh6WVE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette"
+        }
+      ]
     },
     {
       "id": "5451bc317532",
@@ -1617,25 +2174,6 @@
           "type": "indication",
           "name": "stroke",
           "keyword": "ictus"
-        }
-      ]
-    },
-    {
-      "id": "24cc11493919",
-      "title": "Diabete di tipo 2, la prevenzione inizia dove meno te lo aspetti - The Wom Healthy",
-      "published": "2026-12-29T12:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "The Wom Healthy",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVUY4SzRYVGljWEZfN25wWFFFVEh3NS0wRW9wUi0yRWlUUzB4SnBQWWtnS3BMR0xjbDdpTTltYm9HVERnUlhyVTlwUGNyUDlTT3VHdDNtSzkyaXNveU5aZHBCOEZva3RJaG05QjBRU1FPaXMxYkFDMlpOdlg1cTZIRmNQazFOcFNIQnpJSnRkRmdpaHVOSy10SjByOG42UFJXMDl5V2JrbEdUQWxUUFZmLWFXWWM?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete"
         }
       ]
     },
@@ -3224,44 +3762,6 @@
       ]
     },
     {
-      "id": "6a0334385479",
-      "title": "Fibromialgia, quel movimento della mano che può suggerire un approfondimento neurologico",
-      "published": "2026-12-28T17:25:01+00:00",
-      "summary": "Fibromialgia, quel movimento della mano che può suggerire un approfondimento neurologico&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZGRtV1FmcjBnUkk4OElXa3dtWjh3YVBjdmtNbWYyOWpJc0RPVGw5ZnloMXEzNzRLY2l3c0VubWw3aHN5UkJzRzBNVTJZcXNmYVRxREZzSmlBV2lZWlRLOWVibkJzaEpZdWp1dE90dDFqeUZIeVM3bTE1emRvdXZfd05lQ042UV9wTnpJNG1wVEFERUx4Z0hxb0JDSnRUYU5PRDYzelAtWkluVkVGOHoxZ1IybjFvNG9sTjd6NGNWY3JuVHhNVlRPODkyaFVEdVpGdXpyelJlTGJXVENJdE9BSA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia"
-        }
-      ]
-    },
-    {
-      "id": "e83b736dd6e3",
-      "title": "Tumore del colon, il test molecolare sul Dna fecale può rivelare lo stadio iniziale",
-      "published": "2026-12-28T17:09:04+00:00",
-      "summary": "Tumore del colon, il test molecolare sul Dna fecale può rivelare lo stadio iniziale&nbsp;&nbsp;IlPiacenza",
-      "sources": [
-        {
-          "name": "IlPiacenza",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbEpuMnAxOGFKelFfdVhKRUlqek1iZzN5N0xWNDd0WHA4V2VieUljNHN0NVhVbERDOGdDb2pLUWpZMzg1Zm5USG5qcEVaSW1laWJvRWQwOGh6RmFqaGphbmVMYnJRT1N3NkI1WHhGMUpZMHk3dEpMWGxRaDMxSjhzNFphQ2hvU1Q0bi00dldqTS1xQ2xXVnpacWxCZDRHZjYzMEctRW00aVQ0dm8zdzc2YkMwSG1xQmFKRUlycXFWTERaRjRYeXY3RWVqRnhkNmxZaDBSZUxRR2dsTlhn?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore"
-        }
-      ]
-    },
-    {
       "id": "2e0b05365931",
       "title": "Oncologia e cure palliative, l'Aou di Novara conferma il riconoscimento europeo ESMO per il triennio 2027-2029 - Corriere di Novara",
       "published": "2026-12-28T16:34:02+00:00",
@@ -3277,49 +3777,6 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "oncologia"
-        }
-      ]
-    },
-    {
-      "id": "93bcb52d9cee",
-      "title": "Asportato tumore alla gola grazie alla tecnologia robotica - èTV Rete 7",
-      "published": "2026-12-28T16:30:07+00:00",
-      "summary": "Asportato tumore alla gola grazie alla tecnologia robotica&nbsp;&nbsp;èTV Rete 7",
-      "sources": [
-        {
-          "name": "èTV Rete 7",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN00yWlZQXzRqbHMtdWdBb0JxbDdVWFQwR1ZkY0p4T0pkYTVic2FVdFJxZk1nVE9uZFVnZHNfWjRSZFFLSFdqeTBUMDJrS3RPNlozT2xZYUpDYUxzU1lrb2prbGVmVERYTkVXTDdrLUVqSG13b3FjNzQ3UGtlRmR6a2tFYy04OTBOZFVR?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumore"
-        }
-      ]
-    },
-    {
-      "id": "b499a597a5aa",
-      "title": "Diabete di tipo 2 e nefropatia diabetica: il legame con le ore di sonno",
-      "published": "2026-12-28T16:10:00+00:00",
-      "summary": "Diabete di tipo 2 e nefropatia diabetica: il legame con le ore di sonno&nbsp;&nbsp;My-personaltrainer",
-      "sources": [
-        {
-          "name": "My-personaltrainer",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWmlCb0hzakc5WTU3N2pHLXdTUldfWUdzT20wNTBPNG1leGxvUTVueG5za19HRVBTd241MUJDd081V3lPUWpuUmZBdE9Pdmp3OEFTTjBoZTktOWJnWUNJS2twODVnSjhLQjROLVZhbDVqU1o4eTBnQ0dOWEs2VFloQm1FQkdyZEpPZDJ6VnNtVnJRZFZ5N3I5VjhkSDEwQWNYdGdXVXAxblgzVloxVkQ2TXlPM0xmYU9PendiNzc0MW1HT2hNYWF0ZkhvWUdZZUNXZUF5OTJtZERYMlo3X2hN?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabete"
-        },
-        {
-          "type": "indication",
-          "name": "diabetic nephropathy",
-          "keyword": "nefropatia diabetica"
         }
       ]
     },
@@ -3362,25 +3819,6 @@
       ]
     },
     {
-      "id": "c978b963174b",
-      "title": "EMN2027: I più recenti progressi nella ricerca e le sfide terapeutiche emergenti per il Mieloma Multiplo protagonisti in Germania dall'8 al 10 aprile 2027. Aperta fino al 10 gennaio la Call for Abstract",
-      "published": "2026-12-28T07:47:11+00:00",
-      "summary": "EMN2027: I più recenti progressi nella ricerca e le sfide terapeutiche emergenti per il Mieloma Multiplo protagonisti in Germania dall'8 al 10 aprile 2027. Aperta fino al 10 gennaio la Call for Abstract&nbsp;&nbsp;Comunicati-Stampa.net",
-      "sources": [
-        {
-          "name": "Comunicati-Stampa.net",
-          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQN1piTnFRR2pJZkQ2SlJJVDNSRHQtYTlFTzdNRE9Qek1LV3JjRlpWazhBckVNMUx3amM1QTR4NU9wS1hId0pTU0VZTjUxSnZlalZnaVBZZmRJSGZMVUZ0TmNGOVIxSnN0Q1E3bGo4a25KZVRpdlEzU3JqcUtrWjVBOXJ5QW9jaXljeENyakd2UldxQXVaSnZlbk0tdzJZX1VVVEtTMi1WdDI4M3VwcnRoQTRpWHpZenpKbUhTWWRYY3ZvSG1DMUJrS1hMVzVhOU14UUl2MWNiWTB2eFV1VFFIbGFybFhLN2wtYXAxSW52ZFQtaVF4ZVUzVTl1eDVJSjBjUmxrV1k4dlFNS1luYjUxREJrcDAyODhvZWdrZVNudmYxOENlSkRQT3NfSkpEc01VSHptZXRjS0J5ZElSVWJ1LVdBLXNnaE5hRE9ZcGVCUjc?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "mieloma multiplo"
-        }
-      ]
-    },
-    {
       "id": "5e2f367fdf6d",
       "title": "Tumore del testicolo, quattro valori del sangue possono raccontare il rischio di recidiva?",
       "published": "2026-12-28T05:11:00+00:00",
@@ -3396,25 +3834,6 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "tumore"
-        }
-      ]
-    },
-    {
-      "id": "90f22ce47c46",
-      "title": "Il cane tiene gli occhi socchiusi? L’occhio secco può nascondersi dietro un dettaglio di razza",
-      "published": "2026-12-27T13:02:00+00:00",
-      "summary": "Il cane tiene gli occhi socchiusi? L’occhio secco può nascondersi dietro un dettaglio di razza&nbsp;&nbsp;Mondosanità",
-      "sources": [
-        {
-          "name": "Mondosanità",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUTMtQ05JbnN5cWVlTmdfSi1wdjJXVVp4MC1BT2R5V0t4NWZYd3NMVFNiNWo1UElKU3FSb3VLU2hXajQxeS1SY3dkZDY3TERWVjZWOHlMbk9JOUV6ZHlCMF9PZVZ4cWVjNklUTFM0WUotRXRraVZqWG04QTlzTG50OE1SWDcyVW5aU1BjZ1FjVk5XMUtHeGpXOEJ6b2lyODJLdnFXbmYydVR0STUwYjJhcHR0QmttWUE3NWkydlRpRy1wVjZEVjZQTUJRVnZIMW1lUE5oZFhkaGk1Z0lDaEt2QnA5UUp4Zw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "occhio secco"
         }
       ]
     },
@@ -3465,25 +3884,6 @@
         {
           "name": "Exibart",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYm5TWEpIQVlMdTE4OEZLNVhCV19fbDlVcHV4QVlueXFvLXA4ZVNGamdmdjBzbVVhdG82MGpBVDB3bUd6NUtVOHZfSGFVSWd6Sm9JOVBqWk9tdF9ST1dqLXg2SXh1ODRQRkw2U1ZyejhVVFBlY25OcVpqOWZSVnZhOERTaXViYklubWJrMkc3NktNNDVyOE5xb003OXo5RGtFLXRyOXJNZm5zajdkWldCT1NUbXFzMUhlV3J4RGJ30gHDAUFVX3lxTE40NThGWWdhcmg5dTFieFpiVGd6c3E0OElucnZ2bGV6VkotbU80d1NSQkczZWFXWDJWVTBBX0NSVUJ6aHNVR0FoZlJ3SzNzSjVFOFhfUjFRNFVVRGdIQWk3R3JjdTlYb1lhemxGeXd2ek9YUnFTUFBlc2I0OXRxRzRCZUx4NF9mZndyVlR6YndRME9JLXRaWE91VUZLTE9odlZHa3ZZSjEzeE5rTjdMQzVYWWVKdV9YR3hqSmw3U3BnYzh4bw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "neurotic disorder",
-          "keyword": "nevrosi"
-        }
-      ]
-    },
-    {
-      "id": "4966226df147",
-      "title": "Frasier-Pistole e nevrosi! su Comedy Central - Quotidiano Nazionale",
-      "published": "2026-12-25T16:55:52+00:00",
-      "summary": "Frasier-Pistole e nevrosi! su Comedy Central&nbsp;&nbsp;Quotidiano Nazionale",
-      "sources": [
-        {
-          "name": "Quotidiano Nazionale",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVlI1TUpIVVg2bVJiZlZhMlFQQTc4MkVJdjNnUnhiZXh2SV9qVkFoR1pxeEJHU3F4dkhIaklZYUktNlExRmR2R3Z5VGVvZG5jM2NtQUtYQldRcnVzNkRPekZFN0V6cmlJbzY0TmpoRzZkRWxaYzVvS0JJSVE3bWtWY2VzTmNtbDVjbFIzeFA0czg0YmNPSVBV?oc=5"
         }
       ],
       "matched_keywords": [
@@ -24782,25 +25182,6 @@
       ]
     },
     {
-      "id": "e41459b41f0d",
-      "title": "Addio calvizie? Il pettine bioelettronico che rigenera i follicoli in un mese promette magie - Everyeye Tech",
-      "published": "2026-12-01T04:22:00+00:00",
-      "summary": "Addio calvizie? Il pettine bioelettronico che rigenera i follicoli in un mese promette magie&nbsp;&nbsp;Everyeye Tech",
-      "sources": [
-        {
-          "name": "Everyeye Tech",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT1pDWkowTDJxRnZOOENhT19CSUQtcFkxb3dHQ0VyUFBnZVhtdkZLdTVwY2dNOXJ2OTlUbU9wa0FOMlozU2lpaWFSRzlSNlZmRURZUThGbC1RWm14Tm9OU0tWWHdSMWNWeENVU3lCMzlPd1JWOWJhRGg1bkNVanhKejBVTXVZNGs5cThqMm1FUk9PVjEyVUdPRW5qZ0VkaFdRZXF6cjhtQkxOanZYVnNaYnU3Ym11dFlneWxNWjNB?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "calvizie"
-        }
-      ]
-    },
-    {
       "id": "ce7a807ae1ba",
       "title": "\"Vestibular Migraine in the Lifespan – Emicrania vestibolare nell’arco della vita\" - Auditorium dell’Ospedale Madonna delle Grazie - Matera",
       "published": "2026-12-05T18:52:42+00:00",
@@ -27063,25 +27444,6 @@
           "type": "indication",
           "name": "stroke",
           "keyword": "ictus"
-        }
-      ]
-    },
-    {
-      "id": "d6ba7ca07491",
-      "title": "Le azioni di Akeso volano ai massimi di quasi 7 settimane dopo dati positivi sul cancro al polmone - Investing.com - Quotazioni, Borsa, Economia e Finanza",
-      "published": "2026-12-01T02:21:00+00:00",
-      "summary": "Le azioni di Akeso volano ai massimi di quasi 7 settimane dopo dati positivi sul cancro al polmone&nbsp;&nbsp;Investing.com - Quotazioni, Borsa, Economia e Finanza",
-      "sources": [
-        {
-          "name": "Investing.com - Quotazioni, Borsa, Economia e Finanza",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSHBPYkRHNWlrMVByeS0xWTdrY3dGaW15NEV4YVBtYUZWV1dQcW1MYUdEcENNVy01Y3RZTWJRVEo1N1FsNjFOUUNYTlYtdkZIcjlnQjVFRlMwVjVmYTM5bU0xTGFJMjhHNmdfcEZCZHZtX0NOV29jZk5fSmhhZi03UWRIQVU5cy11V0o2WGFaemswT3UzU01MOEEyZ3VpTGtUeGEyREI1NmVwNnlSVUZfQUtmZ3lJRGNlQ1J2U0h6bHdqOG1zU1Z2UWxjTXA3ZGJlTHVRS0lORmVPTUVXdzVtTkpBeFNab0s4amc?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancro"
         }
       ]
     },

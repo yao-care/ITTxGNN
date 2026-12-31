@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Reboxetine. 7 indicazioni previste."
 permalink: /news/reboxetine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su Reboxetine
@@ -51,6 +51,16 @@ Fonte: [Italia Informa](https://news.google.com/rss/articles/CBMibEFVX3lxTE42QUo
 
 ---
 
+### [Frasier-Pistole e nevrosi! su Comedy Central - Quotidiano Nazionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVlI1TUpIVVg2bVJiZlZhMlFQQTc4MkVJdjNnUnhiZXh2SV9qVkFoR1pxeEJHU3F4dkhIaklZYUktNlExRmR2R3Z5VGVvZG5jM2NtQUtYQldRcnVzNkRPekZFN0V6cmlJbzY0TmpoRzZkRWxaYzVvS0JJSVE3bWtWY2VzTmNtbDVjbFIzeFA0czg0YmNPSVBV?oc=5)
+
+2026-12-30 <span class="news-indication-tag">nevrosi</span>
+
+<span class="news-basis">Collegamento: “nevrosi” → indicazione prevista «neurotic disorder» (L5)</span>
+
+Fonte: [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVlI1TUpIVVg2bVJiZlZhMlFQQTc4MkVJdjNnUnhiZXh2SV9qVkFoR1pxeEJHU3F4dkhIaklZYUktNlExRmR2R3Z5VGVvZG5jM2NtQUtYQldRcnVzNkRPekZFN0V6cmlJbzY0TmpoRzZkRWxaYzVvS0JJSVE3bWtWY2VzTmNtbDVjbFIzeFA0czg0YmNPSVBV?oc=5)
+
+---
+
 ### [Il rischio genetico di depressione è costantemente collegato a due tipi di malattie: la scoperta](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZXI2Qk1HWkV2SFctX0N6cXZEdFpVR0xzQkdSMVotR3JLVFliUTljekQ5bmF3eFJybGpUbS1KNXhucjNaSUpFMVJoRjAwMU14S05iekFZQ2lOQzYwMHJVR2VkYzFVMDYxYXZRQ0VoUkhNR1NPQ2FfdVZXMU1FYkduQVB0dllQUzdOWWszcVp4R0tyOTJVQmtlN2RERkE1T29qWThreUIwaTdSbnl6cGVfZ01fcHpTUExZNzB1TEw5RUN5VHZ1eHRORlZ3elVVQQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">depressione</span>
@@ -88,16 +98,6 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaC1nV
 <span class="news-basis">Collegamento: “nevrosi” → indicazione prevista «neurotic disorder» (L5)</span>
 
 Fonte: [Exibart](https://news.google.com/rss/articles/CBMivgFBVV95cUxOYm5TWEpIQVlMdTE4OEZLNVhCV19fbDlVcHV4QVlueXFvLXA4ZVNGamdmdjBzbVVhdG82MGpBVDB3bUd6NUtVOHZfSGFVSWd6Sm9JOVBqWk9tdF9ST1dqLXg2SXh1ODRQRkw2U1ZyejhVVFBlY25OcVpqOWZSVnZhOERTaXViYklubWJrMkc3NktNNDVyOE5xb003OXo5RGtFLXRyOXJNZm5zajdkWldCT1NUbXFzMUhlV3J4RGJ30gHDAUFVX3lxTE40NThGWWdhcmg5dTFieFpiVGd6c3E0OElucnZ2bGV6VkotbU80d1NSQkczZWFXWDJWVTBBX0NSVUJ6aHNVR0FoZlJ3SzNzSjVFOFhfUjFRNFVVRGdIQWk3R3JjdTlYb1lhemxGeXd2ek9YUnFTUFBlc2I0OXRxRzRCZUx4NF9mZndyVlR6YndRME9JLXRaWE91VUZLTE9odlZHa3ZZSjEzeE5rTjdMQzVYWWVKdV9YR3hqSmw3U3BnYzh4bw?oc=5)
-
----
-
-### [Frasier-Pistole e nevrosi! su Comedy Central - Quotidiano Nazionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVlI1TUpIVVg2bVJiZlZhMlFQQTc4MkVJdjNnUnhiZXh2SV9qVkFoR1pxeEJHU3F4dkhIaklZYUktNlExRmR2R3Z5VGVvZG5jM2NtQUtYQldRcnVzNkRPekZFN0V6cmlJbzY0TmpoRzZkRWxaYzVvS0JJSVE3bWtWY2VzTmNtbDVjbFIzeFA0czg0YmNPSVBV?oc=5)
-
-2026-12-25 <span class="news-indication-tag">nevrosi</span>
-
-<span class="news-basis">Collegamento: “nevrosi” → indicazione prevista «neurotic disorder» (L5)</span>
-
-Fonte: [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVlI1TUpIVVg2bVJiZlZhMlFQQTc4MkVJdjNnUnhiZXh2SV9qVkFoR1pxeEJHU3F4dkhIaklZYUktNlExRmR2R3Z5VGVvZG5jM2NtQUtYQldRcnVzNkRPekZFN0V6cmlJbzY0TmpoRzZkRWxaYzVvS0JJSVE3bWtWY2VzTmNtbDVjbFIzeFA0czg0YmNPSVBV?oc=5)
 
 ---
 
