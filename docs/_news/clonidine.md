@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clonidine. 10 indicazioni previste."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su Clonidine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Clonidine?">
-<strong>Clonidine</strong> conta attualmente <strong>46 notizie</strong> e 10 indicazioni previste.
+<strong>Clonidine</strong> conta attualmente <strong>49 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,15 +42,25 @@ Questa pagina combina le indicazioni previste dall’IA per Clonidine con le ult
 <p><a href="{{ '/drugs/clonidine/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (46)
+## Notizie correlate (49)
 
-### [L’emicrania è molto più che un mal di testa - La Provincia di Como](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMHhpaThVaTI1Q3NmX2xfR3Zvd2FZOXdrWndqVzdnb2YybXByTVQ5am9Iam04OVZtTXFMV1lwd0Y4SVBuN0pTdWRXZ2F5UGtDNzNFUkxoelNxdmN5THlsY3BPMEdxYVhMdkhKOV9sUE1vVUdUWWxPMmszLTloOEE3NVRiU2MtNTBtQWNDNk9qdUtSdFlKTzVFYzBvTGlsZThrYXU2UWhBaDBadXp5S2RfQmFGTQ?oc=5)
+### [L’emicrania è molto più che un mal di testa - La Provincia di Como](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSWVpaWYxT2JKZVFoemV2Z0h2cHp2MEJfUUlEcmRYN2JlZUpDYlFiWXd2Ti1PMElySFhIZVN5NkhZVDhQQ1FzV0RMSkJUdWhOeWxYUXdHQTd4V0NReGtwb0hxVGUweEFxbnZoQVltaXd3LV9UMmxyYVdneTI5bnQ4a1REcjlDWENkOTJPT3ZBRFBVSDZmb0lyMk9Gb1ZkcUlNakNVWkJyLVpfdmNqOTdnMGxoYWQ1MkptM2JkaDY4cTVZbXlyajdkUlFrOTJNVzFKbWtEdFRES3J1SnZXMndKU0RKa1JFRVNCS3lCaEo3ejBhcENfOHUwelNJd2I5LW4xTVdjakphVQ?oc=5)
 
 2026-12-30 <span class="news-indication-tag">Emicrania</span> <span class="news-indication-tag">mal di testa</span>
 
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
-Fonte: [La Provincia di Como](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMHhpaThVaTI1Q3NmX2xfR3Zvd2FZOXdrWndqVzdnb2YybXByTVQ5am9Iam04OVZtTXFMV1lwd0Y4SVBuN0pTdWRXZ2F5UGtDNzNFUkxoelNxdmN5THlsY3BPMEdxYVhMdkhKOV9sUE1vVUdUWWxPMmszLTloOEE3NVRiU2MtNTBtQWNDNk9qdUtSdFlKTzVFYzBvTGlsZThrYXU2UWhBaDBadXp5S2RfQmFGTQ?oc=5) · [La Provincia di Como](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSWVpaWYxT2JKZVFoemV2Z0h2cHp2MEJfUUlEcmRYN2JlZUpDYlFiWXd2Ti1PMElySFhIZVN5NkhZVDhQQ1FzV0RMSkJUdWhOeWxYUXdHQTd4V0NReGtwb0hxVGUweEFxbnZoQVltaXd3LV9UMmxyYVdneTI5bnQ4a1REcjlDWENkOTJPT3ZBRFBVSDZmb0lyMk9Gb1ZkcUlNakNVWkJyLVpfdmNqOTdnMGxoYWQ1MkptM2JkaDY4cTVZbXlyajdkUlFrOTJNVzFKbWtEdFRES3J1SnZXMndKU0RKa1JFRVNCS3lCaEo3ejBhcENfOHUwelNJd2I5LW4xTVdjakphVQ?oc=5)
+Fonte: [La Provincia di Como](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSWVpaWYxT2JKZVFoemV2Z0h2cHp2MEJfUUlEcmRYN2JlZUpDYlFiWXd2Ti1PMElySFhIZVN5NkhZVDhQQ1FzV0RMSkJUdWhOeWxYUXdHQTd4V0NReGtwb0hxVGUweEFxbnZoQVltaXd3LV9UMmxyYVdneTI5bnQ4a1REcjlDWENkOTJPT3ZBRFBVSDZmb0lyMk9Gb1ZkcUlNakNVWkJyLVpfdmNqOTdnMGxoYWQ1MkptM2JkaDY4cTVZbXlyajdkUlFrOTJNVzFKbWtEdFRES3J1SnZXMndKU0RKa1JFRVNCS3lCaEo3ejBhcENfOHUwelNJd2I5LW4xTVdjakphVQ?oc=5)
+
+---
+
+### ["I swear": la vera storia di John Davidson tra sindrome di Tourette, pregiudizi e riscatto](https://news.google.com/rss/articles/CBMipwFBVV95cUxONDdEZFdVOUhvOFdOdmd3YkVTMHdRUzNJRjBHRVdfcGNhWjFFTE14NGJacUF1RlVJWEdUWXFIRFVOQVRVM0dUU1lUaU5KLXFBbTFJN2dHNUxvUDdlZUVrd1doTkRGNkNyNVBrS2NrX0FxdFlKZmV6aFU5VXhrci1NWmVuR3I4bXNoOEZERDd1YmxiU1BsY1ByNWpoMF9NLVJPdC1vMHFObw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Strisciarossa](https://news.google.com/rss/articles/CBMipwFBVV95cUxONDdEZFdVOUhvOFdOdmd3YkVTMHdRUzNJRjBHRVdfcGNhWjFFTE14NGJacUF1RlVJWEdUWXFIRFVOQVRVM0dUU1lUaU5KLXFBbTFJN2dHNUxvUDdlZUVrd1doTkRGNkNyNVBrS2NrX0FxdFlKZmV6aFU5VXhrci1NWmVuR3I4bXNoOEZERDd1YmxiU1BsY1ByNWpoMF9NLVJPdC1vMHFObw?oc=5)
 
 ---
 
@@ -61,6 +71,26 @@ Fonte: [La Provincia di Como](https://news.google.com/rss/articles/CBMiswFBVV95c
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [MetroToday](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGpKM2ZiWHU0em1DMy1wWUdBb2JXWWJ0Z2wwRTZ1bTlKczVoanRSdEkwRjZwRHNLc19FR052U3p1bW1SdURhRnpPYWd4WDZoa3d5UWtBODc2X2pocTVrLThudC1aN2FlRnd2WGxEdjZrRVBrcDBPX0l2Q21ZSkJNQzNmaXFqODFo?oc=5)
+
+---
+
+### [Sindrome di Tourette: uno studio sulla gravità dei tic - SuperAbile](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZm9CeXh0S1NJMHJUWG1kSklSVHFEaEI0QU8wTkVSR2ZObjBFTzc1OTk2azlZc2dncmNNcDlCQUdDUnBwaWtpVVFqNGVrX3FLdWx4WXdySjAwR3dJbVpMZ0N1eDA1QzhsV3UtM1N6OWF6WldGRHVNaVdQbW80VEdpNENlMWNCeWVFVFJBM2FnWUJ1S1c5VzdocUtyQzB2a1lsTnhaY2x6LUdab2Jpem5zaGhSYzQ0OW5FZHNNNkVqNTROSGVXLWtKQ2g2ZlRESTBaR1NNTWZhMi1Bb3BTM2RlS2lNcUZJTzZX?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Sindrome di Tourette</span>
+
+<span class="news-basis">Collegamento: “Sindrome di Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [SuperAbile - Inail](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZm9CeXh0S1NJMHJUWG1kSklSVHFEaEI0QU8wTkVSR2ZObjBFTzc1OTk2azlZc2dncmNNcDlCQUdDUnBwaWtpVVFqNGVrX3FLdWx4WXdySjAwR3dJbVpMZ0N1eDA1QzhsV3UtM1N6OWF6WldGRHVNaVdQbW80VEdpNENlMWNCeWVFVFJBM2FnWUJ1S1c5VzdocUtyQzB2a1lsTnhaY2x6LUdab2Jpem5zaGhSYzQ0OW5FZHNNNkVqNTROSGVXLWtKQ2g2ZlRESTBaR1NNTWZhMi1Bb3BTM2RlS2lNcUZJTzZX?oc=5)
+
+---
+
+### [Robert Aramayo: «“I Swear”? Un ritratto della Tourette oltre urla e parolacce. I film provocatori possono avere una forza educativa»](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTU4NnZmUTFVM3NuRFdORGl5SjUwSkFBVXBfcnFBZXdwOGN0cDdMY3ZfRDl3S3VOVmVTYWJLSHE3VUt2VGNSRE0wTWV4NDZoamRxWS1MWGNFTWJqYmM2b2ZIdDdYZUNTcUlkd2NObVphbFg2eFlmcE9COC1VTjliWGFLZF9NakJLVlZ6ZUJ4Mk1nVEo4OWdFMXJ5MXA0SGZ1alhGR9IBigFBVV95cUxOQXdUR1psSEg5OFNrcXUzWGM3TDZhTTNOVmJkckNZRFE4VEdlSmJ2aUNZbkdXQVVPcVZWRzVDOGhTLUlVUGpnZnE1eVRGOEZ6SlllallCcnB3Vk5Ib2l5QWZ5NFZlWFVPTXF4aVNnS1A5TkFoUlNBVnNVUWNheFhfVFR1WGRMenh6WVE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Leggo.it](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTU4NnZmUTFVM3NuRFdORGl5SjUwSkFBVXBfcnFBZXdwOGN0cDdMY3ZfRDl3S3VOVmVTYWJLSHE3VUt2VGNSRE0wTWV4NDZoamRxWS1MWGNFTWJqYmM2b2ZIdDdYZUNTcUlkd2NObVphbFg2eFlmcE9COC1VTjliWGFLZF9NakJLVlZ6ZUJ4Mk1nVEo4OWdFMXJ5MXA0SGZ1alhGR9IBigFBVV95cUxOQXdUR1psSEg5OFNrcXUzWGM3TDZhTTNOVmJkckNZRFE4VEdlSmJ2aUNZbkdXQVVPcVZWRzVDOGhTLUlVUGpnZnE1eVRGOEZ6SlllallCcnB3Vk5Ib2l5QWZ5NFZlWFVPTXF4aVNnS1A5TkFoUlNBVnNVUWNheFhfVFR1WGRMenh6WVE?oc=5)
 
 ---
 

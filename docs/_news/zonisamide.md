@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Zonisamide. 9 indicazioni previste."
 permalink: /news/zonisamide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su Zonisamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Zonisamide?">
-<strong>Zonisamide</strong> conta attualmente <strong>40 notizie</strong> e 9 indicazioni previste.
+<strong>Zonisamide</strong> conta attualmente <strong>43 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Zonisamide con le ul
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (40)
+## Notizie correlate (43)
 
 ### [Fibromialgia, quel movimento della mano che può suggerire un approfondimento neurologico](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZGRtV1FmcjBnUkk4OElXa3dtWjh3YVBjdmtNbWYyOWpJc0RPVGw5ZnloMXEzNzRLY2l3c0VubWw3aHN5UkJzRzBNVTJZcXNmYVRxREZzSmlBV2lZWlRLOWVibkJzaEpZdWp1dE90dDFqeUZIeVM3bTE1emRvdXZfd05lQ042UV9wTnpJNG1wVEFERUx4Z0hxb0JDSnRUYU5PRDYzelAtWkluVkVGOHoxZ1IybjFvNG9sTjd6NGNWY3JuVHhNVlRPODkyaFVEdVpGdXpyelJlTGJXVENJdE9BSA?oc=5)
 
@@ -50,6 +50,16 @@ Questa pagina combina le indicazioni previste dall’IA per Zonisamide con le ul
 <span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZGRtV1FmcjBnUkk4OElXa3dtWjh3YVBjdmtNbWYyOWpJc0RPVGw5ZnloMXEzNzRLY2l3c0VubWw3aHN5UkJzRzBNVTJZcXNmYVRxREZzSmlBV2lZWlRLOWVibkJzaEpZdWp1dE90dDFqeUZIeVM3bTE1emRvdXZfd05lQ042UV9wTnpJNG1wVEFERUx4Z0hxb0JDSnRUYU5PRDYzelAtWkluVkVGOHoxZ1IybjFvNG9sTjd6NGNWY3JuVHhNVlRPODkyaFVEdVpGdXpyelJlTGJXVENJdE9BSA?oc=5)
+
+---
+
+### ["I swear": la vera storia di John Davidson tra sindrome di Tourette, pregiudizi e riscatto](https://news.google.com/rss/articles/CBMipwFBVV95cUxONDdEZFdVOUhvOFdOdmd3YkVTMHdRUzNJRjBHRVdfcGNhWjFFTE14NGJacUF1RlVJWEdUWXFIRFVOQVRVM0dUU1lUaU5KLXFBbTFJN2dHNUxvUDdlZUVrd1doTkRGNkNyNVBrS2NrX0FxdFlKZmV6aFU5VXhrci1NWmVuR3I4bXNoOEZERDd1YmxiU1BsY1ByNWpoMF9NLVJPdC1vMHFObw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Strisciarossa](https://news.google.com/rss/articles/CBMipwFBVV95cUxONDdEZFdVOUhvOFdOdmd3YkVTMHdRUzNJRjBHRVdfcGNhWjFFTE14NGJacUF1RlVJWEdUWXFIRFVOQVRVM0dUU1lUaU5KLXFBbTFJN2dHNUxvUDdlZUVrd1doTkRGNkNyNVBrS2NrX0FxdFlKZmV6aFU5VXhrci1NWmVuR3I4bXNoOEZERDd1YmxiU1BsY1ByNWpoMF9NLVJPdC1vMHFObw?oc=5)
 
 ---
 
@@ -70,6 +80,26 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1E3eGx
 <span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
 
 Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0hqYllSMUlfMXdqX2tXUWFnQmtaNFFlRVNmcGYtUFA4YWVaODh6NWpwTVdLLVpKUnpzYnFWU05WX2tXeURITGRpejBRQXpMVDVRa1dhSHVzNnVONkNSWmpPb3pfTjlGMU1Lb1p1T2FvaC1GeDQtV1R3cklfZUIyX0ItY0hvT1ZzaTJxWmQ2LVkwcXlCMW1SRWFFc0ptM0kzdTcyTFJTZmtoODhrbk9hQjJQNXBHR3RpbFoyV0IwX2FvcTQ?oc=5)
+
+---
+
+### [Sindrome di Tourette: uno studio sulla gravità dei tic - SuperAbile](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZm9CeXh0S1NJMHJUWG1kSklSVHFEaEI0QU8wTkVSR2ZObjBFTzc1OTk2azlZc2dncmNNcDlCQUdDUnBwaWtpVVFqNGVrX3FLdWx4WXdySjAwR3dJbVpMZ0N1eDA1QzhsV3UtM1N6OWF6WldGRHVNaVdQbW80VEdpNENlMWNCeWVFVFJBM2FnWUJ1S1c5VzdocUtyQzB2a1lsTnhaY2x6LUdab2Jpem5zaGhSYzQ0OW5FZHNNNkVqNTROSGVXLWtKQ2g2ZlRESTBaR1NNTWZhMi1Bb3BTM2RlS2lNcUZJTzZX?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Sindrome di Tourette</span>
+
+<span class="news-basis">Collegamento: “Sindrome di Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [SuperAbile - Inail](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZm9CeXh0S1NJMHJUWG1kSklSVHFEaEI0QU8wTkVSR2ZObjBFTzc1OTk2azlZc2dncmNNcDlCQUdDUnBwaWtpVVFqNGVrX3FLdWx4WXdySjAwR3dJbVpMZ0N1eDA1QzhsV3UtM1N6OWF6WldGRHVNaVdQbW80VEdpNENlMWNCeWVFVFJBM2FnWUJ1S1c5VzdocUtyQzB2a1lsTnhaY2x6LUdab2Jpem5zaGhSYzQ0OW5FZHNNNkVqNTROSGVXLWtKQ2g2ZlRESTBaR1NNTWZhMi1Bb3BTM2RlS2lNcUZJTzZX?oc=5)
+
+---
+
+### [Robert Aramayo: «“I Swear”? Un ritratto della Tourette oltre urla e parolacce. I film provocatori possono avere una forza educativa»](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTU4NnZmUTFVM3NuRFdORGl5SjUwSkFBVXBfcnFBZXdwOGN0cDdMY3ZfRDl3S3VOVmVTYWJLSHE3VUt2VGNSRE0wTWV4NDZoamRxWS1MWGNFTWJqYmM2b2ZIdDdYZUNTcUlkd2NObVphbFg2eFlmcE9COC1VTjliWGFLZF9NakJLVlZ6ZUJ4Mk1nVEo4OWdFMXJ5MXA0SGZ1alhGR9IBigFBVV95cUxOQXdUR1psSEg5OFNrcXUzWGM3TDZhTTNOVmJkckNZRFE4VEdlSmJ2aUNZbkdXQVVPcVZWRzVDOGhTLUlVUGpnZnE1eVRGOEZ6SlllallCcnB3Vk5Ib2l5QWZ5NFZlWFVPTXF4aVNnS1A5TkFoUlNBVnNVUWNheFhfVFR1WGRMenh6WVE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Leggo.it](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTU4NnZmUTFVM3NuRFdORGl5SjUwSkFBVXBfcnFBZXdwOGN0cDdMY3ZfRDl3S3VOVmVTYWJLSHE3VUt2VGNSRE0wTWV4NDZoamRxWS1MWGNFTWJqYmM2b2ZIdDdYZUNTcUlkd2NObVphbFg2eFlmcE9COC1VTjliWGFLZF9NakJLVlZ6ZUJ4Mk1nVEo4OWdFMXJ5MXA0SGZ1alhGR9IBigFBVV95cUxOQXdUR1psSEg5OFNrcXUzWGM3TDZhTTNOVmJkckNZRFE4VEdlSmJ2aUNZbkdXQVVPcVZWRzVDOGhTLUlVUGpnZnE1eVRGOEZ6SlllallCcnB3Vk5Ib2l5QWZ5NFZlWFVPTXF4aVNnS1A5TkFoUlNBVnNVUWNheFhfVFR1WGRMenh6WVE?oc=5)
 
 ---
 

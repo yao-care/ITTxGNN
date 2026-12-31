@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clobetasol. 1 indicazioni previste."
 permalink: /news/clobetasol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su Clobetasol
@@ -95,6 +95,16 @@ Fonte: [LiveSicilia](https://news.google.com/rss/articles/CBMieEFVX3lxTE1yMFl2dm
 
 ---
 
+### [Tumore al pancreas, via al nuovo farmaco all'ospedale "Gravina" - La Gazzetta del Calatino](https://news.google.com/rss/articles/CBMipwFBVV95cUxOMlJ2ZVZYcFJTcEJnanlITVF3bjdhUDFDSTY1VERFTDQzdm9zdmFCZEs2TEtqUUdIcmxycXBzU0Fhdkh6djVCVTI1ejIwSXVrNExlNWI3OGhoQXNtQ05TRUFSOHhMeWZvbE11SVE3dm1Pdnk2LW9yTkpkMm5rcE90MW8xbzdRc050cHp5UGdMWHNhLW5mODBYTjN1QjY0Y1NKVWl5ZFp3aw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [La Gazzetta del Calatino](https://news.google.com/rss/articles/CBMipwFBVV95cUxOMlJ2ZVZYcFJTcEJnanlITVF3bjdhUDFDSTY1VERFTDQzdm9zdmFCZEs2TEtqUUdIcmxycXBzU0Fhdkh6djVCVTI1ejIwSXVrNExlNWI3OGhoQXNtQ05TRUFSOHhMeWZvbE11SVE3dm1Pdnk2LW9yTkpkMm5rcE90MW8xbzdRc050cHp5UGdMWHNhLW5mODBYTjN1QjY0Y1NKVWl5ZFp3aw?oc=5)
+
+---
+
 ### [Falso medico inventa un tumore in cambio di denaro, denunciato per truffa](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQS2g5ZERIVmdqdWpudUhqWHJjWU5HY0pVN0hWTmNHTll6SkVHbjlERWNhRnZvYUpCaG95TGJOSDl0YWVKUnNNT2ZvcVcwbVRrTFd4X21zXzFmYjd1YTdkNkdxOXBFQzBCclhWcWhBYTctZUtCN3d1V1ZGdkdSNjhyanJ6Uk5sbXhHWEpQVFhiU1JwSC1zbXJzYkdyQnViRlRzbnk2S3kxaHZ2eUREVUZ1VnpMTWM4SFhmb1lmVGVMVG14QURFME9NZ2tUd1RzNVVQWWZkcGpGSGlIS2g0c0xoeDFsLUNBVXZVY2ZSa1pMWTUzRmRaLXfSAfsBQVVfeXFMT1JVWjhnMVoxSjV1eFlCNDA5LThOTExRRkNGbm1IQ29zaXVjVW9WMWpHckZaY1FZLUdXRUVzVXRWeVhVYk5RUnRZd1ZxdHh6WUpUN0FSMVd3RkhHUnZEUTIzMk05TldmWXM2dldqdHd1T0xLVnpzNzRxckJ1M0M1dWN2RDNxUmF0MlEyMExwR2NJNTZGcW01NlNJRjYxenAwWmptMGdPZWRtR2o2YlQwTlRMOG5xM3RxUmgxNlhlbThEdHdlZjYwdG5pa2Y1YklpODMwVGZYX0RfeTBWRUV1WTRnMWpBcDhmWGRiZE9YVU1jMG5KLTNFZ1h1Y3M?oc=5)
 
 2026-12-30 <span class="news-indication-tag">tumore</span>
@@ -115,13 +125,13 @@ Fonte: [L'Unione Sarda](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdVh
 
 ---
 
-### [Tumore pancreas, Asp Catania accreditata per accesso a terapia daraxonrasib](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUTJtTVdKUWQwYlpKQ2dxdkNROWxldmhsbVQ2c1E2aDFXX3ZWTS1SVWRQdmxjOFBmZHJKaC04YzM3QlJOTVVVWS1OUkM5NTMwTi03UFpGTFZaTXNOQ3hKbGVoaGxPcm50MzdXQVRQNFpxeDRQY05PZ0VZUnVDMGF0WVVhbFJrTjRoX3BHNmwyZjloVVQ0TnkteTFnN18ySFBmWk9vU2NrRk5XNjk5czhTWGtPZlprZDFGMmdBWWpxQ3pSdHFqZGl5Z3hIblNaMVlLdUdIZzMxWGN0U2pYVmtWMUFUdUxJYkgxckt1SnNiUlFnSV84dEHSAfsBQVVfeXFMT2ExSFhvRzNscVlJck40cFBLOGNsTXlXdkN6X2J5Y2ZZWG9LT1ZBcEgyQXhNOUJ3R3JnVEFHajUzUGJqaWYwaEVoTnlTbjI5bzEtcUZReGgwMEVKNTVpNDdXWGVqenRfbmVCZGhORlF5WVVWY3ROeUFJalROQVJuUi1CR2hVWlRqOHlxTE9LSkVFZE81dDR2cFBtbVRISUZIRUlCRllqTC1NWjk0NGNBYXdtZHZXNFhEWDFEcmRsOGF2bWxSNFM3WW40NktSeGpGVERtVUNVOUFNSnhEdFFwSXhVY1NOajRla0QtY2gwcmZwamNWT0FnWl9HZ0U?oc=5)
+### [Tumore del pancreas, l’Asp di Catania accreditata per l’accesso alla nuova terapia con daraxonrasib](https://news.google.com/rss/articles/CBMickFVX3lxTE9tSFJpVGJRQTlrUW8tdmRQQzhpVEZ1UTR6a0hsVUt3MFhGMnNBZzE3QmVDS3NOZmRSWlVzaGt3WXlubEJ1TVlDVlVyZXJGX2ozSEJ1ZkZGak54eXNHUzE3NDhIY3VvR1ctWFJEN1kyOUhvQQ?oc=5)
 
 2026-12-30 <span class="news-indication-tag">tumore</span>
 
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
-Fonte: [ANSA](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUTJtTVdKUWQwYlpKQ2dxdkNROWxldmhsbVQ2c1E2aDFXX3ZWTS1SVWRQdmxjOFBmZHJKaC04YzM3QlJOTVVVWS1OUkM5NTMwTi03UFpGTFZaTXNOQ3hKbGVoaGxPcm50MzdXQVRQNFpxeDRQY05PZ0VZUnVDMGF0WVVhbFJrTjRoX3BHNmwyZjloVVQ0TnkteTFnN18ySFBmWk9vU2NrRk5XNjk5czhTWGtPZlprZDFGMmdBWWpxQ3pSdHFqZGl5Z3hIblNaMVlLdUdIZzMxWGN0U2pYVmtWMUFUdUxJYkgxckt1SnNiUlFnSV84dEHSAfsBQVVfeXFMT2ExSFhvRzNscVlJck40cFBLOGNsTXlXdkN6X2J5Y2ZZWG9LT1ZBcEgyQXhNOUJ3R3JnVEFHajUzUGJqaWYwaEVoTnlTbjI5bzEtcUZReGgwMEVKNTVpNDdXWGVqenRfbmVCZGhORlF5WVVWY3ROeUFJalROQVJuUi1CR2hVWlRqOHlxTE9LSkVFZE81dDR2cFBtbVRISUZIRUlCRllqTC1NWjk0NGNBYXdtZHZXNFhEWDFEcmRsOGF2bWxSNFM3WW40NktSeGpGVERtVUNVOUFNSnhEdFFwSXhVY1NOajRla0QtY2gwcmZwamNWT0FnWl9HZ0U?oc=5) · [CataniaToday](https://news.google.com/rss/articles/CBMickFVX3lxTE9tSFJpVGJRQTlrUW8tdmRQQzhpVEZ1UTR6a0hsVUt3MFhGMnNBZzE3QmVDS3NOZmRSWlVzaGt3WXlubEJ1TVlDVlVyZXJGX2ozSEJ1ZkZGak54eXNHUzE3NDhIY3VvR1ctWFJEN1kyOUhvQQ?oc=5)
+Fonte: [CataniaToday](https://news.google.com/rss/articles/CBMickFVX3lxTE9tSFJpVGJRQTlrUW8tdmRQQzhpVEZ1UTR6a0hsVUt3MFhGMnNBZzE3QmVDS3NOZmRSWlVzaGt3WXlubEJ1TVlDVlVyZXJGX2ozSEJ1ZkZGak54eXNHUzE3NDhIY3VvR1ctWFJEN1kyOUhvQQ?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMiwgJBVV95cU
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fonte: [DonnaPOP](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaDU0c2NkbmtkcHFhb1ZTN3ZUMXZUbEc2d05fVTVsTUZWUHJlZXFqSU0zZmFSVVdrWklhN1Y4NWNaOEcweGJoU0RiWTZENEl1WVA1WEpnSFQ4dk9XOHNXZjBPMmhmWU9jUHBqX3c3U2dIdDAydXV5QzM5a09wd3JqdlVVU3B2VGtONURIaVNUbm83MzY5MlVwTXFUajN6d2EwQ0FFR3RFalB3RWZNZUdxNDhtOFdFQWZ0b1JLalBCZUl5ZWZ1?oc=5)
-
----
-
-### [Simon Russell Beale, l’attore che dopo il cancro è tornato in scena da Liberace - Martin Cid Magazine](https://news.google.com/rss/articles/CBMirwFBVV95cUxOLW5qeTFvNUJ3YXlvSmtLT1dFWUc0TFNpT0ZYY0hqZGxUY0FOOGY5ZUl3Z2V0X2JkaTJBZWFhMkpWWTV3NnpTSUdGbHNsZHVBczA4Z1NrZE43czdpY3REYkVBNmFoUUpVY0NNMmpSQVR6dWtvYl9jU3A5WHVQRDJmNWM3cWlHSU5fbmJTMExER0dUQUhOLWJjYmx5TExvQ2NmanNMY1FROFM2bkNkYVNV?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMirwFBVV95cUxOLW5qeTFvNUJ3YXlvSmtLT1dFWUc0TFNpT0ZYY0hqZGxUY0FOOGY5ZUl3Z2V0X2JkaTJBZWFhMkpWWTV3NnpTSUdGbHNsZHVBczA4Z1NrZE43czdpY3REYkVBNmFoUUpVY0NNMmpSQVR6dWtvYl9jU3A5WHVQRDJmNWM3cWlHSU5fbmJTMExER0dUQUhOLWJjYmx5TExvQ2NmanNMY1FROFM2bkNkYVNV?oc=5)
 
 ---
 

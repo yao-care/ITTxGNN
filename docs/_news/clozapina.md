@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clozapina. 9 indicazioni previste."
 permalink: /news/clozapina/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su Clozapina
@@ -53,6 +53,16 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZ2JLd
 
 ---
 
+### ["I swear": la vera storia di John Davidson tra sindrome di Tourette, pregiudizi e riscatto](https://news.google.com/rss/articles/CBMipwFBVV95cUxONDdEZFdVOUhvOFdOdmd3YkVTMHdRUzNJRjBHRVdfcGNhWjFFTE14NGJacUF1RlVJWEdUWXFIRFVOQVRVM0dUU1lUaU5KLXFBbTFJN2dHNUxvUDdlZUVrd1doTkRGNkNyNVBrS2NrX0FxdFlKZmV6aFU5VXhrci1NWmVuR3I4bXNoOEZERDd1YmxiU1BsY1ByNWpoMF9NLVJPdC1vMHFObw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [Strisciarossa](https://news.google.com/rss/articles/CBMipwFBVV95cUxONDdEZFdVOUhvOFdOdmd3YkVTMHdRUzNJRjBHRVdfcGNhWjFFTE14NGJacUF1RlVJWEdUWXFIRFVOQVRVM0dUU1lUaU5KLXFBbTFJN2dHNUxvUDdlZUVrd1doTkRGNkNyNVBrS2NrX0FxdFlKZmV6aFU5VXhrci1NWmVuR3I4bXNoOEZERDd1YmxiU1BsY1ByNWpoMF9NLVJPdC1vMHFObw?oc=5)
+
+---
+
 ### [Laura Chiatti e la diagnosi di ADHD a 42 anni: «Scoprirsi neurodivergente è stato un sollievo](https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUhpbE9xRndpMmJQaTZqVURJMVY3ZVE3dUdwWHdHY0FHZGlET2d0U0d0ak85eDE1OUFwTWhHZUNKSGtPbFdaY1ZXQnBkTVVsS3VwWTBqakZxSWZFRF9XYkFCYWJsSDUzaGd1Y0c4LTVkTkZFcGsySllHaFNVQ0R3bWpJS2pxYVk?oc=5)
 
 2026-12-28 <span class="news-indication-tag">ADHD</span>
@@ -93,6 +103,16 @@ Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMivwFBVV95cU
 
 ---
 
+### [Sindrome di Tourette: uno studio sulla gravità dei tic - SuperAbile](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZm9CeXh0S1NJMHJUWG1kSklSVHFEaEI0QU8wTkVSR2ZObjBFTzc1OTk2azlZc2dncmNNcDlCQUdDUnBwaWtpVVFqNGVrX3FLdWx4WXdySjAwR3dJbVpMZ0N1eDA1QzhsV3UtM1N6OWF6WldGRHVNaVdQbW80VEdpNENlMWNCeWVFVFJBM2FnWUJ1S1c5VzdocUtyQzB2a1lsTnhaY2x6LUdab2Jpem5zaGhSYzQ0OW5FZHNNNkVqNTROSGVXLWtKQ2g2ZlRESTBaR1NNTWZhMi1Bb3BTM2RlS2lNcUZJTzZX?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Sindrome di Tourette</span>
+
+<span class="news-basis">Collegamento: “Sindrome di Tourette” → indicazione prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [SuperAbile - Inail](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZm9CeXh0S1NJMHJUWG1kSklSVHFEaEI0QU8wTkVSR2ZObjBFTzc1OTk2azlZc2dncmNNcDlCQUdDUnBwaWtpVVFqNGVrX3FLdWx4WXdySjAwR3dJbVpMZ0N1eDA1QzhsV3UtM1N6OWF6WldGRHVNaVdQbW80VEdpNENlMWNCeWVFVFJBM2FnWUJ1S1c5VzdocUtyQzB2a1lsTnhaY2x6LUdab2Jpem5zaGhSYzQ0OW5FZHNNNkVqNTROSGVXLWtKQ2g2ZlRESTBaR1NNTWZhMi1Bb3BTM2RlS2lNcUZJTzZX?oc=5)
+
+---
+
 ### [ADHD, la Sicilia stanzia oltre 3 milioni di euro: fondi per assistenza e formazione degli insegnanti - Orizzonte Scuola Notizie](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRHBwa1FWay1qb1RWb2pxZ2hUczg0azQ3Y24wcGNka0lBV3F1ZEtrWVhPT0wtZWxlTzlZbktYdUpwaTgtNUFYc0lfbDRnQk5XUmExNzZFX1BZODR0bUlvMmFpQUVSWTFRQTlkSUFLMDhTUXFSZHBweV9aS3dfRm9tOGpSa1RvdUJESm9tb3o3MGRJcGladDdhbzk2cEFuRGtLZGRXMVhYQ09JaFVCbndBMjZGcm10ZjAybXl2dHZnVzV0Sm1vX21ZTkJB?oc=5)
 
 2026-12-26 <span class="news-indication-tag">ADHD</span>
@@ -100,6 +120,16 @@ Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMivwFBVV95cU
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fonte: [Orizzonte Scuola Notizie](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRHBwa1FWay1qb1RWb2pxZ2hUczg0azQ3Y24wcGNka0lBV3F1ZEtrWVhPT0wtZWxlTzlZbktYdUpwaTgtNUFYc0lfbDRnQk5XUmExNzZFX1BZODR0bUlvMmFpQUVSWTFRQTlkSUFLMDhTUXFSZHBweV9aS3dfRm9tOGpSa1RvdUJESm9tb3o3MGRJcGladDdhbzk2cEFuRGtLZGRXMVhYQ09JaFVCbndBMjZGcm10ZjAybXl2dHZnVzV0Sm1vX21ZTkJB?oc=5)
+
+---
+
+### [Robert Aramayo: «“I Swear”? Un ritratto della Tourette oltre urla e parolacce. I film provocatori possono avere una forza educativa»](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTU4NnZmUTFVM3NuRFdORGl5SjUwSkFBVXBfcnFBZXdwOGN0cDdMY3ZfRDl3S3VOVmVTYWJLSHE3VUt2VGNSRE0wTWV4NDZoamRxWS1MWGNFTWJqYmM2b2ZIdDdYZUNTcUlkd2NObVphbFg2eFlmcE9COC1VTjliWGFLZF9NakJLVlZ6ZUJ4Mk1nVEo4OWdFMXJ5MXA0SGZ1alhGR9IBigFBVV95cUxOQXdUR1psSEg5OFNrcXUzWGM3TDZhTTNOVmJkckNZRFE4VEdlSmJ2aUNZbkdXQVVPcVZWRzVDOGhTLUlVUGpnZnE1eVRGOEZ6SlllallCcnB3Vk5Ib2l5QWZ5NFZlWFVPTXF4aVNnS1A5TkFoUlNBVnNVUWNheFhfVFR1WGRMenh6WVE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Tourette syndrome» (L5)</span>
+
+Fonte: [Leggo.it](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTU4NnZmUTFVM3NuRFdORGl5SjUwSkFBVXBfcnFBZXdwOGN0cDdMY3ZfRDl3S3VOVmVTYWJLSHE3VUt2VGNSRE0wTWV4NDZoamRxWS1MWGNFTWJqYmM2b2ZIdDdYZUNTcUlkd2NObVphbFg2eFlmcE9COC1VTjliWGFLZF9NakJLVlZ6ZUJ4Mk1nVEo4OWdFMXJ5MXA0SGZ1alhGR9IBigFBVV95cUxOQXdUR1psSEg5OFNrcXUzWGM3TDZhTTNOVmJkckNZRFE4VEdlSmJ2aUNZbkdXQVVPcVZWRzVDOGhTLUlVUGpnZnE1eVRGOEZ6SlllallCcnB3Vk5Ib2l5QWZ5NFZlWFVPTXF4aVNnS1A5TkFoUlNBVnNVUWNheFhfVFR1WGRMenh6WVE?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Fonte: [Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUxCSFMzNUY1
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fonte: [ReggioTV](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNemZMSGMtcUFjM0NBY0IyejFXZzJ6dUVLZDVWRVlucWpXNzR6all3ZmtsdG1LTndGZmJoM0IyTW1fd2VIeTFla18zWGhpb3hsajdjUEtHS25KdTJzNDY3dngybUE0WjVFd0h5WTRfV3J3THFjU2lyTHZDY0Y5b2UyVzRvdUNvYWhnUlhISGpIT3UtWmlhaVF1cUlGRmJKMlNGVTFLdE9CazBnRUxWSUhWRFp2WFJMd1hoQWZ3bGdpMjBNMnhYNXFkaVhfWjFydFYzSVJHYlJCakVnVWdQQVdoU0t0a1ZYVTVXV2JaNWw1YzA0MHZBS25KcnotZkNpQQ?oc=5)
-
----
-
-### [Dalla diagnosi di Adhd alle scene: Francesca Falchi porta a teatro la sua storia](https://news.google.com/rss/articles/CBMipwFBVV95cUxQd3RNLThvUldUZFFLMWw4bUo2bHZnZmVHVWZSTXExTDRKLVZJZDZDOFdCOFRxNjdGVXAzUmc4cFFEQ2tpQWRma242NGVBX2ptdTQyQndUR0gzOWM1QXFLS1VBUzdtTk81OGZBNVR3Z29XUU9iNmtCc3BQSERFVVVraDBYSEJscXQ5Z2l1TkpVaWJjcTNkbTBfZTFPY2tsOVBkNTBTZG00Yw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fonte: [CagliariToday](https://news.google.com/rss/articles/CBMipwFBVV95cUxQd3RNLThvUldUZFFLMWw4bUo2bHZnZmVHVWZSTXExTDRKLVZJZDZDOFdCOFRxNjdGVXAzUmc4cFFEQ2tpQWRma242NGVBX2ptdTQyQndUR0gzOWM1QXFLS1VBUzdtTk81OGZBNVR3Z29XUU9iNmtCc3BQSERFVVVraDBYSEJscXQ5Z2l1TkpVaWJjcTNkbTBfZTFPY2tsOVBkNTBTZG00Yw?oc=5)
-
----
-
-### [Weekly Recap: Convertible-note pricing and ADHD products' 36% share](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcXRwSDl0UFUyaHZzUXRFSkRRZGpMQlAyTENVcDZMMUVncWZ0eERIUm5CbURVLVZtSWFKSldMeHB4VHBaTlFjYU5ILUJxdC1fcFp1X0QxbmJINnZVdWxKbzJiZW9hUWdtQ2ZUVWJwYXBKNV9TajZvam81UWNpeVhCVXhJUmlqRmR6ekJSMXJneUxOaU5tWVc3MS1vam5fN1hHeUNtUV9LczVKSDFjemJUSTFQX0FRTGFpOVJoak4zdzVQenc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fonte: [TradingView](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcXRwSDl0UFUyaHZzUXRFSkRRZGpMQlAyTENVcDZMMUVncWZ0eERIUm5CbURVLVZtSWFKSldMeHB4VHBaTlFjYU5ILUJxdC1fcFp1X0QxbmJINnZVdWxKbzJiZW9hUWdtQ2ZUVWJwYXBKNV9TajZvam81UWNpeVhCVXhJUmlqRmR6ekJSMXJneUxOaU5tWVc3MS1vam5fN1hHeUNtUV9LczVKSDFjemJUSTFQX0FRTGFpOVJoak4zdzVQenc?oc=5)
-
----
-
-### [Farmaci da evitare, quattro nuove bocciature di Prescrire: due sono per l’ADHD - il Salvagente](https://news.google.com/rss/articles/CBMisAFBVV95cUxQamV2U25HcjJJOFMtSGhnODdhWGFUaVdLTzdldGJRbVlZODlRcjZ4ZUc2UHNoUi1mdzdCUzF3eW03MVg0MlBnQzdaTk0wa1hlYzlaczg5QUlwbXVXX1pfVUlKQnZQS2xLaVNRTmJreEhFVkt4X3FzUkNpMnB4ZDNjVU5sbFQwRzdJUjZDam5SejluZTBvaEdScHlFc1VxYjBuUXZCZXo4aTRrRFI2T0NmMw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fonte: [il Salvagente](https://news.google.com/rss/articles/CBMisAFBVV95cUxQamV2U25HcjJJOFMtSGhnODdhWGFUaVdLTzdldGJRbVlZODlRcjZ4ZUc2UHNoUi1mdzdCUzF3eW03MVg0MlBnQzdaTk0wa1hlYzlaczg5QUlwbXVXX1pfVUlKQnZQS2xLaVNRTmJreEhFVkt4X3FzUkNpMnB4ZDNjVU5sbFQwRzdJUjZDam5SejluZTBvaEdScHlFc1VxYjBuUXZCZXo4aTRrRFI2T0NmMw?oc=5)
 
 ---
 

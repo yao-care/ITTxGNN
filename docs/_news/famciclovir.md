@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Famciclovir. 9 indicazioni previste."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Famciclovir?">
-<strong>Famciclovir</strong> conta attualmente <strong>18 notizie</strong> e 9 indicazioni previste.
+<strong>Famciclovir</strong> conta attualmente <strong>17 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Famciclovir con le u
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (18)
+## Notizie correlate (17)
 
 ### [Long Covid, la battaglia di Laura Rizzinelli: “Porto i segni della malattia e siamo stati lasciati soli” - Il Giorno](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jYkx5eDN3SGNjN0JwOHRJbTYzUkJxMlh6ZXZSUEVXN1MxTXRoaTVOb2ZvMnF3YVRpdWh5dFBfWDY3cWc3SDNZLTFhS19HLW90cFRBT3Q2d0xxTjV2VTFPb05hX2ZLQjRuaXFz?oc=5)
 
@@ -210,16 +210,6 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMitwFBVV95cUxPN2dSb
 <span class="news-basis">Collegamento: “varicella” → indicazione prevista «chickenpox» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWFwRjR4eUQtSjhMazQyZHRCRVhBYjFHUjV3UjVfa0dFWmF5aERDV3BXcERxenVqRkpqTGdHVzA0MV9WbkxRRDY5VmlrNW8zQjltanF1ckR4WUIySDc3UWRkWTFvYnZQTVlwSXlNYWJiWGwzQzdMVTRqcnFFU1BMVGxDYS0wa2dFT0FwWFE0ZFRsR28?oc=5)
-
----
-
-### [Perché la varicella tende a diventare più grave negli adulti?](https://news.google.com/rss/articles/CBMie0FVX3lxTFA4d0Y4bk96aXdMSzZucGlSblZEalNxN0xEaGRaaUx3c1ZsNjlGOFBnYWdJSjBPTjNoWGRpeUZKRXQ4bDk0LWtmdEtvN2NYQS1VdkhuSkN3ODdWeE9HMDZ5YTBLWTVPNG9VOURCdzVMWHFWcGR6OXdnUWFnSQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">varicella</span>
-
-<span class="news-basis">Collegamento: “varicella” → indicazione prevista «chickenpox» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTFA4d0Y4bk96aXdMSzZucGlSblZEalNxN0xEaGRaaUx3c1ZsNjlGOFBnYWdJSjBPTjNoWGRpeUZKRXQ4bDk0LWtmdEtvN2NYQS1VdkhuSkN3ODdWeE9HMDZ5YTBLWTVPNG9VOURCdzVMWHFWcGR6OXdnUWFnSQ?oc=5)
 
 ---
 

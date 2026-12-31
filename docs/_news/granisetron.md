@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Granisetron. 10 indicazioni previste."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su Granisetron
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Granisetron?">
-<strong>Granisetron</strong> conta attualmente <strong>36 notizie</strong> e 10 indicazioni previste.
+<strong>Granisetron</strong> conta attualmente <strong>39 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Questa pagina combina le indicazioni previste dall’IA per Granisetron con le u
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (36)
+## Notizie correlate (39)
+
+### ["I swear": la vera storia di John Davidson tra sindrome di Tourette, pregiudizi e riscatto](https://news.google.com/rss/articles/CBMipwFBVV95cUxONDdEZFdVOUhvOFdOdmd3YkVTMHdRUzNJRjBHRVdfcGNhWjFFTE14NGJacUF1RlVJWEdUWXFIRFVOQVRVM0dUU1lUaU5KLXFBbTFJN2dHNUxvUDdlZUVrd1doTkRGNkNyNVBrS2NrX0FxdFlKZmV6aFU5VXhrci1NWmVuR3I4bXNoOEZERDd1YmxiU1BsY1ByNWpoMF9NLVJPdC1vMHFObw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Strisciarossa](https://news.google.com/rss/articles/CBMipwFBVV95cUxONDdEZFdVOUhvOFdOdmd3YkVTMHdRUzNJRjBHRVdfcGNhWjFFTE14NGJacUF1RlVJWEdUWXFIRFVOQVRVM0dUU1lUaU5KLXFBbTFJN2dHNUxvUDdlZUVrd1doTkRGNkNyNVBrS2NrX0FxdFlKZmV6aFU5VXhrci1NWmVuR3I4bXNoOEZERDd1YmxiU1BsY1ByNWpoMF9NLVJPdC1vMHFObw?oc=5)
+
+---
 
 ### [Scambiandola per una comune congiuntivite, il medico ha avvertito del rischio di ulcera corneale.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1E3eGxNNVVrWDZoOXFJS1hHV2ZPYjlXejFkUzJBRG9IZFBERXJUaXRiN3RRYW93OUhrbkQ2YzZVVzlEUTBKRE5FZkVHbXdWS0FzMUY4dGM3VVhXMU02UDBiVVNZRDdmT0lNYlM0cTRSdlRFSnM2Nmx2cnJ6aDMzTjQtZTZtb3liVG5jUG5ZNF9MRVh6WVhaRw?oc=5)
 
@@ -51,6 +61,26 @@ Questa pagina combina le indicazioni previste dall’IA per Granisetron con le u
 <span class="news-basis">Collegamento: “Congiuntivite” → indicazione prevista «Congiuntivite (conjunctivitis)» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1E3eGxNNVVrWDZoOXFJS1hHV2ZPYjlXejFkUzJBRG9IZFBERXJUaXRiN3RRYW93OUhrbkQ2YzZVVzlEUTBKRE5FZkVHbXdWS0FzMUY4dGM3VVhXMU02UDBiVVNZRDdmT0lNYlM0cTRSdlRFSnM2Nmx2cnJ6aDMzTjQtZTZtb3liVG5jUG5ZNF9MRVh6WVhaRw?oc=5)
+
+---
+
+### [Sindrome di Tourette: uno studio sulla gravità dei tic - SuperAbile](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZm9CeXh0S1NJMHJUWG1kSklSVHFEaEI0QU8wTkVSR2ZObjBFTzc1OTk2azlZc2dncmNNcDlCQUdDUnBwaWtpVVFqNGVrX3FLdWx4WXdySjAwR3dJbVpMZ0N1eDA1QzhsV3UtM1N6OWF6WldGRHVNaVdQbW80VEdpNENlMWNCeWVFVFJBM2FnWUJ1S1c5VzdocUtyQzB2a1lsTnhaY2x6LUdab2Jpem5zaGhSYzQ0OW5FZHNNNkVqNTROSGVXLWtKQ2g2ZlRESTBaR1NNTWZhMi1Bb3BTM2RlS2lNcUZJTzZX?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Sindrome di Tourette</span>
+
+<span class="news-basis">Collegamento: “Sindrome di Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [SuperAbile - Inail](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZm9CeXh0S1NJMHJUWG1kSklSVHFEaEI0QU8wTkVSR2ZObjBFTzc1OTk2azlZc2dncmNNcDlCQUdDUnBwaWtpVVFqNGVrX3FLdWx4WXdySjAwR3dJbVpMZ0N1eDA1QzhsV3UtM1N6OWF6WldGRHVNaVdQbW80VEdpNENlMWNCeWVFVFJBM2FnWUJ1S1c5VzdocUtyQzB2a1lsTnhaY2x6LUdab2Jpem5zaGhSYzQ0OW5FZHNNNkVqNTROSGVXLWtKQ2g2ZlRESTBaR1NNTWZhMi1Bb3BTM2RlS2lNcUZJTzZX?oc=5)
+
+---
+
+### [Robert Aramayo: «“I Swear”? Un ritratto della Tourette oltre urla e parolacce. I film provocatori possono avere una forza educativa»](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTU4NnZmUTFVM3NuRFdORGl5SjUwSkFBVXBfcnFBZXdwOGN0cDdMY3ZfRDl3S3VOVmVTYWJLSHE3VUt2VGNSRE0wTWV4NDZoamRxWS1MWGNFTWJqYmM2b2ZIdDdYZUNTcUlkd2NObVphbFg2eFlmcE9COC1VTjliWGFLZF9NakJLVlZ6ZUJ4Mk1nVEo4OWdFMXJ5MXA0SGZ1alhGR9IBigFBVV95cUxOQXdUR1psSEg5OFNrcXUzWGM3TDZhTTNOVmJkckNZRFE4VEdlSmJ2aUNZbkdXQVVPcVZWRzVDOGhTLUlVUGpnZnE1eVRGOEZ6SlllallCcnB3Vk5Ib2l5QWZ5NFZlWFVPTXF4aVNnS1A5TkFoUlNBVnNVUWNheFhfVFR1WGRMenh6WVE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
+
+Fonte: [Leggo.it](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTU4NnZmUTFVM3NuRFdORGl5SjUwSkFBVXBfcnFBZXdwOGN0cDdMY3ZfRDl3S3VOVmVTYWJLSHE3VUt2VGNSRE0wTWV4NDZoamRxWS1MWGNFTWJqYmM2b2ZIdDdYZUNTcUlkd2NObVphbFg2eFlmcE9COC1VTjliWGFLZF9NakJLVlZ6ZUJ4Mk1nVEo4OWdFMXJ5MXA0SGZ1alhGR9IBigFBVV95cUxOQXdUR1psSEg5OFNrcXUzWGM3TDZhTTNOVmJkckNZRFE4VEdlSmJ2aUNZbkdXQVVPcVZWRzVDOGhTLUlVUGpnZnE1eVRGOEZ6SlllallCcnB3Vk5Ib2l5QWZ5NFZlWFVPTXF4aVNnS1A5TkFoUlNBVnNVUWNheFhfVFR1WGRMenh6WVE?oc=5)
 
 ---
 

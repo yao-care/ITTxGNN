@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute su Emicrania (migraine disorder). 30 notizie, 28 farmaci correlati."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su Emicrania (migraine disorder)
@@ -63,11 +63,11 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Emicrania»
 
 ## Notizie correlate (30)
 
-### [L’emicrania è molto più che un mal di testa - La Provincia di Como](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMHhpaThVaTI1Q3NmX2xfR3Zvd2FZOXdrWndqVzdnb2YybXByTVQ5am9Iam04OVZtTXFMV1lwd0Y4SVBuN0pTdWRXZ2F5UGtDNzNFUkxoelNxdmN5THlsY3BPMEdxYVhMdkhKOV9sUE1vVUdUWWxPMmszLTloOEE3NVRiU2MtNTBtQWNDNk9qdUtSdFlKTzVFYzBvTGlsZThrYXU2UWhBaDBadXp5S2RfQmFGTQ?oc=5)
+### [L’emicrania è molto più che un mal di testa - La Provincia di Como](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSWVpaWYxT2JKZVFoemV2Z0h2cHp2MEJfUUlEcmRYN2JlZUpDYlFiWXd2Ti1PMElySFhIZVN5NkhZVDhQQ1FzV0RMSkJUdWhOeWxYUXdHQTd4V0NReGtwb0hxVGUweEFxbnZoQVltaXd3LV9UMmxyYVdneTI5bnQ4a1REcjlDWENkOTJPT3ZBRFBVSDZmb0lyMk9Gb1ZkcUlNakNVWkJyLVpfdmNqOTdnMGxoYWQ1MkptM2JkaDY4cTVZbXlyajdkUlFrOTJNVzFKbWtEdFRES3J1SnZXMndKU0RKa1JFRVNCS3lCaEo3ejBhcENfOHUwelNJd2I5LW4xTVdjakphVQ?oc=5)
 
 2026-12-30
 
-Fonte: [La Provincia di Como](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMHhpaThVaTI1Q3NmX2xfR3Zvd2FZOXdrWndqVzdnb2YybXByTVQ5am9Iam04OVZtTXFMV1lwd0Y4SVBuN0pTdWRXZ2F5UGtDNzNFUkxoelNxdmN5THlsY3BPMEdxYVhMdkhKOV9sUE1vVUdUWWxPMmszLTloOEE3NVRiU2MtNTBtQWNDNk9qdUtSdFlKTzVFYzBvTGlsZThrYXU2UWhBaDBadXp5S2RfQmFGTQ?oc=5) · [La Provincia di Como](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSWVpaWYxT2JKZVFoemV2Z0h2cHp2MEJfUUlEcmRYN2JlZUpDYlFiWXd2Ti1PMElySFhIZVN5NkhZVDhQQ1FzV0RMSkJUdWhOeWxYUXdHQTd4V0NReGtwb0hxVGUweEFxbnZoQVltaXd3LV9UMmxyYVdneTI5bnQ4a1REcjlDWENkOTJPT3ZBRFBVSDZmb0lyMk9Gb1ZkcUlNakNVWkJyLVpfdmNqOTdnMGxoYWQ1MkptM2JkaDY4cTVZbXlyajdkUlFrOTJNVzFKbWtEdFRES3J1SnZXMndKU0RKa1JFRVNCS3lCaEo3ejBhcENfOHUwelNJd2I5LW4xTVdjakphVQ?oc=5)
+Fonte: [La Provincia di Como](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSWVpaWYxT2JKZVFoemV2Z0h2cHp2MEJfUUlEcmRYN2JlZUpDYlFiWXd2Ti1PMElySFhIZVN5NkhZVDhQQ1FzV0RMSkJUdWhOeWxYUXdHQTd4V0NReGtwb0hxVGUweEFxbnZoQVltaXd3LV9UMmxyYVdneTI5bnQ4a1REcjlDWENkOTJPT3ZBRFBVSDZmb0lyMk9Gb1ZkcUlNakNVWkJyLVpfdmNqOTdnMGxoYWQ1MkptM2JkaDY4cTVZbXlyajdkUlFrOTJNVzFKbWtEdFRES3J1SnZXMndKU0RKa1JFRVNCS3lCaEo3ejBhcENfOHUwelNJd2I5LW4xTVdjakphVQ?oc=5)
 
 ---
 
