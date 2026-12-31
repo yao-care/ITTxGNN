@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su fibromialgia (fibromyalgia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su fibromialgia (fibromyalgia). 18 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su fibromialgia (fibromyalgia). 17 notizie, 1 farmaci correlati."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su fibromialgia (fibromyalgia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano fibromialgia (fibromyalgia)?">
-<strong>fibromialgia (fibromyalgia)</strong> conta attualmente <strong>18 notizie</strong> e 1 farmaci correlati.
+<strong>fibromialgia (fibromyalgia)</strong> conta attualmente <strong>17 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «fibromialgi
 </ul>
 </div>
 
-## Notizie correlate (18)
+## Notizie correlate (17)
 
 ### [Fibromialgia, quel movimento della mano che può suggerire un approfondimento neurologico](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZGRtV1FmcjBnUkk4OElXa3dtWjh3YVBjdmtNbWYyOWpJc0RPVGw5ZnloMXEzNzRLY2l3c0VubWw3aHN5UkJzRzBNVTJZcXNmYVRxREZzSmlBV2lZWlRLOWVibkJzaEpZdWp1dE90dDFqeUZIeVM3bTE1emRvdXZfd05lQ042UV9wTnpJNG1wVEFERUx4Z0hxb0JDSnRUYU5PRDYzelAtWkluVkVGOHoxZ1IybjFvNG9sTjd6NGNWY3JuVHhNVlRPODkyaFVEdVpGdXpyelJlTGJXVENJdE9BSA?oc=5)
 
@@ -165,14 +165,6 @@ Fonte: [Calabria News 24](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa
 2026-12-03
 
 Fonte: [La Novità Online](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbXpRRXJ0eU5ZbHdoX1dfTXAtX3FyeGFqcjhYblJoamxWYU96d0E5RTQwOEs0aGZGVGtvQ2MwSXZCM0dCS2lIbXBCOUNWMUhuaXJyVmIweGQwRGxuSWtBWGc1c244cW9jbXctWl93ZEZsdnhHVzRxS2dxSThNdTBqU1RCSTlRTEVsVTZQc2RKUXhNSHNaalIyeWZRNXlDRFdaRnltd1ZFY09sdmM?oc=5)
-
----
-
-### [Fibromialgia terza condizione dolorosa reumatologica più diffusa dopo lombalgia e artrosi](https://news.google.com/rss/articles/CBMitwFBVV95cUxOWmVhM1dSVWRJTGZvNjQzWnllVE5rRUcxYVpzWDlUY2lKSGctaVpDQVRFcWhNZmlwUG1OeEx6TVlqc2YxZTQxSnA3Um95NnFQbzQ3dWY0TFREcnhsTE0ydnV2NmpNSTFrQzZueWZhb0JzaVlPSEphN25UWXpLOHdxTGFPc1U1bDliM2JjV3V1ZnhFWUgtVVUyOXpZODJsRzVqbVc2NDB1UDlXMTFjaFJnZk1ZS1dJVnM?oc=5)
-
-2026-12-01
-
-Fonte: [clicMedicina](https://news.google.com/rss/articles/CBMitwFBVV95cUxOWmVhM1dSVWRJTGZvNjQzWnllVE5rRUcxYVpzWDlUY2lKSGctaVpDQVRFcWhNZmlwUG1OeEx6TVlqc2YxZTQxSnA3Um95NnFQbzQ3dWY0TFREcnhsTE0ydnV2NmpNSTFrQzZueWZhb0JzaVlPSEphN25UWXpLOHdxTGFPc1U1bDliM2JjV3V1ZnhFWUgtVVUyOXpZODJsRzVqbVc2NDB1UDlXMTFjaFJnZk1ZS1dJVnM?oc=5)
 
 ---
 

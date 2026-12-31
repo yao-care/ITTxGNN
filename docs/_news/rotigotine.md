@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Rotigotine. 10 indicazioni previste."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su Rotigotine
@@ -43,6 +43,16 @@ Questa pagina combina le indicazioni previste dall’IA per Rotigotine con le ul
 </div>
 
 ## Notizie correlate (50)
+
+### [Il nuovo Hagrid di Harry Potter racconta la diagnosi di autismo e ADHD arrivata a 48 anni](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZHpLQlZzcjRKQV9YbTlDUzhBTWtsbnlFMHBkczVja1Z3T2paeU5TdGJVMVgwWFhvNWU4cFJPWUFOQ1hkUHI3RXFlY011Z0Y4VTQzX2VlLUxsUWNUMlNDSEt1aFJOcEE3R3JEMnNPd2FLMDFicmVQVDYzYzRuU1F0WEkzSDNfTGZRemhwV2tKN2lCek1Yc1hINVd0bWxGZGJMR1BvRkZWOUpoRU9DNVBZX2ZnUG53UmQ0THFubG0zcUNUT19ucHlITjZzVTJ0YWJqX2I2bTlCWHd3aGJJUVN4UkJR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZHpLQlZzcjRKQV9YbTlDUzhBTWtsbnlFMHBkczVja1Z3T2paeU5TdGJVMVgwWFhvNWU4cFJPWUFOQ1hkUHI3RXFlY011Z0Y4VTQzX2VlLUxsUWNUMlNDSEt1aFJOcEE3R3JEMnNPd2FLMDFicmVQVDYzYzRuU1F0WEkzSDNfTGZRemhwV2tKN2lCek1Yc1hINVd0bWxGZGJMR1BvRkZWOUpoRU9DNVBZX2ZnUG53UmQ0THFubG0zcUNUT19ucHlITjZzVTJ0YWJqX2I2bTlCWHd3aGJJUVN4UkJR?oc=5)
+
+---
 
 ### [ADHD, compiere 18 anni non significa guarire: in Italia servono più centri, farmaci e continuità delle cure](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZ2JLdEF6dWRGeHhUU0k1UF9KSWV2T1JXbV9CYUlpMjRLWlQ3c01OOTBSZG1HWXRQbzdva0pHWk5aLUdRN2lld0dLcTVKc19NWXNKT084aDJSZm1LNjlFNVZXUTZhQ1doZy1xQTFWY2x5bWJmZ3pPVWFyTFN6Nms3MW1jc0xoemhGTmNaNHRCUFFWTUJCWjdVbGFMdWtUUF9oVERaalphSkxjWHBmUXpxaDcxNGY3VGlHWmtOVnNQSnFhUnpoWlMtMHhyQmF5dldaY0Rfd2FxQzhPR2s4aTdqdUR2X0FoRGtUWnZ4aFV2czd6azdBMGhv?oc=5)
 
@@ -531,16 +541,6 @@ Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMihgFBVV95cUxORmln
 <span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
 
 Fonte: [Oltre la Linea](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHREd1lOZTN3NjZLd3BxX3BDVVl3RmNEODZ6d2hyeFhOZjdMRTRhNmtPb1VUcmhWajZKeXBsMFIwTjRBSkh4M2xlb0NicTZ3YXVmTk1oaVhTS0dveXRnb3NfODQyeEJuZ2gySk05SW5IemUzMlA1dWw1NFh5UUpjaWtFemVCNkpXX0plLTFvRmpxQ3ZIRlRRVEo5RmtjWVpYdlI0Y3R6Y0hBcTV5N2ZzcnVmb3NqUnVH?oc=5)
-
----
-
-### [Vivere in una città inquinata può lasciare il segno sulla mente: il legame con la schizofrenia - Sanità Informazione](https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1FHcS1HU3V0enI0LWFQeFpyMm95VlRxNldEa1ZNSEZBYVluZEFtc0lKdDVJRGV1SC00bXNSSE5lWVQ3OWlmRUhtTnJSTUtmcTVNYlVvRDQxRkJ2Vjlhcm9BUU95U1hZQ3IzYzN0LW5QMm5fUXIzWmtxc1U5WDRWUTRxb1pNbnFpM1gyTGlGRE1ZSTJPbU4wY1hHbkg5Y0l6WWRYbw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">schizofrenia</span>
-
-<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
-
-Fonte: [Sanità Informazione](https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1FHcS1HU3V0enI0LWFQeFpyMm95VlRxNldEa1ZNSEZBYVluZEFtc0lKdDVJRGV1SC00bXNSSE5lWVQ3OWlmRUhtTnJSTUtmcTVNYlVvRDQxRkJ2Vjlhcm9BUU95U1hZQ3IzYzN0LW5QMm5fUXIzWmtxc1U5WDRWUTRxb1pNbnFpM1gyTGlGRE1ZSTJPbU4wY1hHbkg5Y0l6WWRYbw?oc=5)
 
 ---
 

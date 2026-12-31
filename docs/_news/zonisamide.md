@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Zonisamide?">
-<strong>Zonisamide</strong> conta attualmente <strong>43 notizie</strong> e 9 indicazioni previste.
+<strong>Zonisamide</strong> conta attualmente <strong>42 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Zonisamide con le ul
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (43)
+## Notizie correlate (42)
 
 ### [Fibromialgia, quel movimento della mano che può suggerire un approfondimento neurologico](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZGRtV1FmcjBnUkk4OElXa3dtWjh3YVBjdmtNbWYyOWpJc0RPVGw5ZnloMXEzNzRLY2l3c0VubWw3aHN5UkJzRzBNVTJZcXNmYVRxREZzSmlBV2lZWlRLOWVibkJzaEpZdWp1dE90dDFqeUZIeVM3bTE1emRvdXZfd05lQ042UV9wTnpJNG1wVEFERUx4Z0hxb0JDSnRUYU5PRDYzelAtWkluVkVGOHoxZ1IybjFvNG9sTjd6NGNWY3JuVHhNVlRPODkyaFVEdVpGdXpyelJlTGJXVENJdE9BSA?oc=5)
 
@@ -460,16 +460,6 @@ Fonte: [La Novità Online](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQ
 <span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
 
 Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywJBVV95cUxQY0dpY3JyOUdTcklTOFF5NUJDWW41YkFTZEdKX2h0NGVwV3NCS2duWko0bWF4aFNoQWhiaTBNM2NuUWlEYkdvSDFKU1FkdjY1ZklmM3kxSmtmZ2JjMjRQNTJFRkxJN1JyQW9rcFZzVXB0QUxPbHNDSTc5U0h3OG5MYXlnRUVHdkIybm54N2ZwVm85M25zdW42SG9HbkNybnR3ajd6QXZ0aGtsdWxfN2VnVjlPOTE1bTAtZmVMR3l5eFllY2dTN1BXRDU0Z0lxTmZzOEgzbl9RQWtrNC16QjZKUGM1VGlnRnVrUXA1TGE4VHVzVDJyOWZWWUU5ZWZZUENxVS15UlBnNDI3eFlmQ1hiTWRaVTAwdERlUk5EV0VvZjE4TzZuYU91RVd4cHNhc1ZVaVkteGdhUW1OeXo5VUxUSnNvVGlka1dxUm9V?oc=5) · [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMi4gJBVV95cUxNLUtoSnhaeWhCX2VqUnZaYko1VWd1V0xPemdsQ004MWFIWmxJZjZQNDR5NzJka2t1dFhDYzRnTFVnU1M3WWQyV1RNNHRiSjdhTzUwSFpuUGo1eFJBVUZSbmREcmstTTgxOE1OMDBkZHZoYmw3ZWlfam9HWEgzcW1ZVXpESE5ZU0NvVnNxTVpDRHJGT0J6dWNlUVZYSTkxRlBvcVhCYjhjd25fUy1mTEhyeWZXSzVMdUFGLTZlV2tyeEMweXFqTW02WFNTeHAtVVNTUU03cmpOYWs0YVpiemNoell2Q3hRWmJ2MndxQm0zMlVmTUR1a1gtQk51Z3I2Szlka3NMSjhQX1ZBSTRvN2sybG4zUEZLcThlNzJnYzRNVnlxcXVIWmlHVXJOYnlqUmFXT2xMWWtCRE1pck1xS3dXcElsY2JEZ0VLVVVmVHFJOFdMeUE0elBpck1yemV6MHN1Umc?oc=5)
-
----
-
-### [Fibromialgia terza condizione dolorosa reumatologica più diffusa dopo lombalgia e artrosi](https://news.google.com/rss/articles/CBMitwFBVV95cUxOWmVhM1dSVWRJTGZvNjQzWnllVE5rRUcxYVpzWDlUY2lKSGctaVpDQVRFcWhNZmlwUG1OeEx6TVlqc2YxZTQxSnA3Um95NnFQbzQ3dWY0TFREcnhsTE0ydnV2NmpNSTFrQzZueWZhb0JzaVlPSEphN25UWXpLOHdxTGFPc1U1bDliM2JjV3V1ZnhFWUgtVVUyOXpZODJsRzVqbVc2NDB1UDlXMTFjaFJnZk1ZS1dJVnM?oc=5)
-
-2026-12-01 <span class="news-indication-tag">fibromialgia</span>
-
-<span class="news-basis">Collegamento: “fibromialgia” → indicazione prevista «fibromyalgia» (L5)</span>
-
-Fonte: [clicMedicina](https://news.google.com/rss/articles/CBMitwFBVV95cUxOWmVhM1dSVWRJTGZvNjQzWnllVE5rRUcxYVpzWDlUY2lKSGctaVpDQVRFcWhNZmlwUG1OeEx6TVlqc2YxZTQxSnA3Um95NnFQbzQ3dWY0TFREcnhsTE0ydnV2NmpNSTFrQzZueWZhb0JzaVlPSEphN25UWXpLOHdxTGFPc1U1bDliM2JjV3V1ZnhFWUgtVVUyOXpZODJsRzVqbVc2NDB1UDlXMTFjaFJnZk1ZS1dJVnM?oc=5)
 
 ---
 

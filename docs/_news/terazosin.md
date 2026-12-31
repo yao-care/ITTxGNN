@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Terazosin?">
-<strong>Terazosin</strong> conta attualmente <strong>36 notizie</strong> e 10 indicazioni previste.
+<strong>Terazosin</strong> conta attualmente <strong>35 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Terazosin con le ult
 <p><a href="{{ '/drugs/terazosin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (36)
+## Notizie correlate (35)
 
 ### [L’emicrania è molto più che un mal di testa - La Provincia di Como](https://news.google.com/rss/articles/CBMihwJBVV95cUxPSWVpaWYxT2JKZVFoemV2Z0h2cHp2MEJfUUlEcmRYN2JlZUpDYlFiWXd2Ti1PMElySFhIZVN5NkhZVDhQQ1FzV0RMSkJUdWhOeWxYUXdHQTd4V0NReGtwb0hxVGUweEFxbnZoQVltaXd3LV9UMmxyYVdneTI5bnQ4a1REcjlDWENkOTJPT3ZBRFBVSDZmb0lyMk9Gb1ZkcUlNakNVWkJyLVpfdmNqOTdnMGxoYWQ1MkptM2JkaDY4cTVZbXlyajdkUlFrOTJNVzFKbWtEdFRES3J1SnZXMndKU0RKa1JFRVNCS3lCaEo3ejBhcENfOHUwelNJd2I5LW4xTVdjakphVQ?oc=5)
 
@@ -391,16 +391,6 @@ Fonte: [Tom's Hardware](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXU
 <span class="news-basis">Collegamento: “calvizie” → indicazione prevista «alopecia» (L5)</span>
 
 Fonte: [Donne Magazine](https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTVHNlk5QWRMTkx5NS1iLVpkTWx1TDNlaGNaa180QzF6a3BoZjRZd1NaOFl4ZXhfRlBMUFFEYlFGbS1ZVHZPeFUyT3VNT1ZvMUZ1MEZiM0pjbU5NLXhJTlFPaEZsbjl6SU9lZHFoSE5yS2xmZFFETTRmYjhjUDZxMVA5dE9nZTdwYmEwbGxXaGFWRDc4QTJsNVNrUQ?oc=5)
-
----
-
-### [Ubrelvy di AbbVie centra tutti gli endpoint nello studio sull’emicrania mestruale - Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTFRYTVEyODRiY2VrWnFEa0VPRHdLRmNJWUNGMHRiWDhuaUVFb1dpZkdOUWlwV2NFcWhITm9lcFBrT1JUdExIN0RsQnRYelNIUVFCNi03dWItZjFpYUdEbktuT0g0UWNNUVRpRXFDZUVacEpMUk5YLXJBSlhEcVBST2ViaGlfZV9KbTVDMVBHalRPN2RIeTJKeEJmbnRJSzZJLWV2cDdiY2NaYUZOcE1jcGpmaEFQQlVrTExWTUxQZ0EzMzRCdVJRSzlvRXAzenV0WEE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L4)</span>
-
-Fonte: [Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTFRYTVEyODRiY2VrWnFEa0VPRHdLRmNJWUNGMHRiWDhuaUVFb1dpZkdOUWlwV2NFcWhITm9lcFBrT1JUdExIN0RsQnRYelNIUVFCNi03dWItZjFpYUdEbktuT0g0UWNNUVRpRXFDZUVacEpMUk5YLXJBSlhEcVBST2ViaGlfZV9KbTVDMVBHalRPN2RIeTJKeEJmbnRJSzZJLWV2cDdiY2NaYUZOcE1jcGpmaEFQQlVrTExWTUxQZ0EzMzRCdVJRSzlvRXAzenV0WEE?oc=5)
 
 ---
 

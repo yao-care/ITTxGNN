@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Nortriptyline. 2 indicazioni previste."
 permalink: /news/nortriptyline/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su Nortriptyline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Nortriptyline?">
-<strong>Nortriptyline</strong> conta attualmente <strong>41 notizie</strong> e 2 indicazioni previste.
+<strong>Nortriptyline</strong> conta attualmente <strong>42 notizie</strong> e 2 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Questa pagina combina le indicazioni previste dall’IA per Nortriptyline con le
 <p><a href="{{ '/drugs/nortriptyline/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (41)
+## Notizie correlate (42)
+
+### [Il nuovo Hagrid di Harry Potter racconta la diagnosi di autismo e ADHD arrivata a 48 anni](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZHpLQlZzcjRKQV9YbTlDUzhBTWtsbnlFMHBkczVja1Z3T2paeU5TdGJVMVgwWFhvNWU4cFJPWUFOQ1hkUHI3RXFlY011Z0Y4VTQzX2VlLUxsUWNUMlNDSEt1aFJOcEE3R3JEMnNPd2FLMDFicmVQVDYzYzRuU1F0WEkzSDNfTGZRemhwV2tKN2lCek1Yc1hINVd0bWxGZGJMR1BvRkZWOUpoRU9DNVBZX2ZnUG53UmQ0THFubG0zcUNUT19ucHlITjZzVTJ0YWJqX2I2bTlCWHd3aGJJUVN4UkJR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L2)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZHpLQlZzcjRKQV9YbTlDUzhBTWtsbnlFMHBkczVja1Z3T2paeU5TdGJVMVgwWFhvNWU4cFJPWUFOQ1hkUHI3RXFlY011Z0Y4VTQzX2VlLUxsUWNUMlNDSEt1aFJOcEE3R3JEMnNPd2FLMDFicmVQVDYzYzRuU1F0WEkzSDNfTGZRemhwV2tKN2lCek1Yc1hINVd0bWxGZGJMR1BvRkZWOUpoRU9DNVBZX2ZnUG53UmQ0THFubG0zcUNUT19ucHlITjZzVTJ0YWJqX2I2bTlCWHd3aGJJUVN4UkJR?oc=5)
+
+---
 
 ### [ADHD, compiere 18 anni non significa guarire: in Italia servono più centri, farmaci e continuità delle cure](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZ2JLdEF6dWRGeHhUU0k1UF9KSWV2T1JXbV9CYUlpMjRLWlQ3c01OOTBSZG1HWXRQbzdva0pHWk5aLUdRN2lld0dLcTVKc19NWXNKT084aDJSZm1LNjlFNVZXUTZhQ1doZy1xQTFWY2x5bWJmZ3pPVWFyTFN6Nms3MW1jc0xoemhGTmNaNHRCUFFWTUJCWjdVbGFMdWtUUF9oVERaalphSkxjWHBmUXpxaDcxNGY3VGlHWmtOVnNQSnFhUnpoWlMtMHhyQmF5dldaY0Rfd2FxQzhPR2s4aTdqdUR2X0FoRGtUWnZ4aFV2czd6azdBMGhv?oc=5)
 

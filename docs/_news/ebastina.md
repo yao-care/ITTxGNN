@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Ebastina. 2 indicazioni previste."
 permalink: /news/ebastina/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su Ebastina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Ebastina?">
-<strong>Ebastina</strong> conta attualmente <strong>4 notizie</strong> e 2 indicazioni previste.
+<strong>Ebastina</strong> conta attualmente <strong>5 notizie</strong> e 2 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -28,13 +28,23 @@ Questa pagina combina le indicazioni previste dall’IA per Ebastina con le ulti
 <li><strong>Livello di evidenza</strong>: L5</li>
 <li><strong>Indicazioni previste (2)</strong>:<ul>
 <li>Coronaropatia (coronary artery disease)</li>
-<li>myocardial ischemia</li>
+<li class="indication-matched">myocardial ischemia<span class="indication-tag">📰 ischemia miocardica</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ebastina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (4)
+## Notizie correlate (5)
+
+### [Nei pazienti con insufficienza cardiaca o ischemia miocardica, è opportuno monitorare la comparsa di dolore toracico e dispnea, che potrebbero far sospettare uno shock cardiogeno.](https://news.google.com/rss/articles/CBMimAFBVV95cUxOYmk4NkFRYjZZTVZDOGRjU3R1dV9TVjdNQ2JEQWhNcjZhMjFJM0FsX0p3LUVkd0dpdGdfajh5cEVLa2VUMnI4RDlfZFRwSnM1azJuVXdRQXFwRklaSktxdDhrWko4WFVjTGhRR1ZjaUwyTHo5SUE3OFFyVWxPY1diMVRnb2hGV09abkw4V2dGRlhjQVJMVFVUcg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">insufficienza cardiaca</span> <span class="news-indication-tag">ischemia miocardica</span> <span class="news-indication-tag">ischemia</span>
+
+<span class="news-basis">Collegamento: “ischemia miocardica” → indicazione prevista «myocardial ischemia» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOYmk4NkFRYjZZTVZDOGRjU3R1dV9TVjdNQ2JEQWhNcjZhMjFJM0FsX0p3LUVkd0dpdGdfajh5cEVLa2VUMnI4RDlfZFRwSnM1azJuVXdRQXFwRklaSktxdDhrWko4WFVjTGhRR1ZjaUwyTHo5SUE3OFFyVWxPY1diMVRnb2hGV09abkw4V2dGRlhjQVJMVFVUcg?oc=5)
+
+---
 
 ### [Padronanza della tecnica IVUS e intervento efficace in un caso complesso di malattia coronarica.](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaDQ4VkdlLUN4MzhXbDRiLVdOZmVTcHI1ajNqU3I2QU1sMkRNb243X0p1QWoyMTBzODRRQV9lMUp3Z3ZlVWFMRXI4eGc1ZlFWMnp2QlFWZUpNeVEyQXU4WThMT1lpbm5hck1HdG5DLXFrT1lBMmhrcDMwbk5xUmVDbGFhQlZpLUZacUUySl8wZDJLSlRXSlNfa3hRVQ?oc=5)
 

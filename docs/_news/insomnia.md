@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Insonnia (insomnia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Insonnia (insomnia). 21 notizie, 10 farmaci correlati."
+description: "Notizie sulla salute su Insonnia (insomnia). 18 notizie, 10 farmaci correlati."
 permalink: /news/insomnia/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su Insonnia (insomnia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Insonnia (insomnia)?">
-<strong>Insonnia (insomnia)</strong> conta attualmente <strong>21 notizie</strong> e 10 farmaci correlati.
+<strong>Insonnia (insomnia)</strong> conta attualmente <strong>18 notizie</strong> e 10 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Insonnia» 
 </ul>
 </div>
 
-## Notizie correlate (21)
+## Notizie correlate (18)
 
 ### [Insonnia e salute mentale: rischio di depressione 3,5 volte più alto in 53.362 giovani, con cautela](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ubHFjYjJrRmRFbG1SQlQ1RG9UTmViOUFBWnhqcFBraEFZSmpRRUVUY2V2eVNHOFNqaUxRT0JjcGxTcVViU1Z0bm9ITzFmdHpvcHdhVFRRMXY2bllDZFI4YWd4NzFhNGhGVTRSakVlVmljTV8xZ1E?oc=5)
 
@@ -182,30 +182,6 @@ Fonte: [ANSA](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYzNOSVEzdC1mQ
 2026-12-02
 
 Fonte: [ANSA](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWHB6dTRJQzdoTGRiaW9vUlBoeF8wdEFJaTJoeThFWDA4ZjQ4enJVX1FSTU1DSXpEQUFEX3dvT3ZwY2RnRlcyS28yQkR4aXM3MFFranRQMDdjS1gxMi03bmpXSkp6N1dxaXRhWlBjSWl5RFJQWS1NaXpHb3REaEhMdVpvN0NLQ21LM3ctUkkwcFdHWlh6TGxHeXEzeXRTQ1FiUG9ld21ob1BTUmRpay1HaFkzaTdLR0UyZEhyTzIybTY3NEg5d3c4eS1ZQ0NMbXY2bGxBclh6WXRhQmQzNW1wXzg0dXJHNTR5RlpYMGs4NG11RUk?oc=5)
-
----
-
-### [L'insonnia è una malattia, pesa sulla salute e sull'economia](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGR3UGdtMnVfMzhnSnBxSXZwZm5aMlk1WERsWGxvZ2trS0xXaVVNekJNQTBaZ19kVXhYYm03YWJqcW9hbnhZOXU4Z1ZDQ3pXNWlpaTNiT0VEQlFZV0dkdUxCM2FjaGZqMXlXeXF3UHVuejVJeGNiYm5kcGtSRGhLUHY3YnIwME56MEItRjRxY3p1Nm9CU3Nhel9OVzEtVDc4QkZvZWVFZTZhTjZ3b0paeGNXNWdfOVFiTUt1WnY4NmIxZjZHQlFOTFZpdzUzTFA4emNMMjdNVG5uRDBUemk3MFdpOXo5TWY4dk9VNGpB?oc=5)
-
-2026-12-01
-
-Fonte: [ANSA](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGR3UGdtMnVfMzhnSnBxSXZwZm5aMlk1WERsWGxvZ2trS0xXaVVNekJNQTBaZ19kVXhYYm03YWJqcW9hbnhZOXU4Z1ZDQ3pXNWlpaTNiT0VEQlFZV0dkdUxCM2FjaGZqMXlXeXF3UHVuejVJeGNiYm5kcGtSRGhLUHY3YnIwME56MEItRjRxY3p1Nm9CU3Nhel9OVzEtVDc4QkZvZWVFZTZhTjZ3b0paeGNXNWdfOVFiTUt1WnY4NmIxZjZHQlFOTFZpdzUzTFA4emNMMjdNVG5uRDBUemk3MFdpOXo5TWY4dk9VNGpB?oc=5)
-
----
-
-### [Dal riposo negato all’equilibrio quotidiano: l’impatto dell’insonnia cronica sulla salute - In Terris](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlgtd0JITExuX3FLZjBKSzRrN0t5djJUWFA5c3BMSEVTbzdBVlBJNWFZajV1aGVqNXBUZTR0ZkEzUC1uNmZ4OUM0cEtjcDBFV21GTzhveVNDSHdocVJnYXRvV3h1QkgwTEFmNVVJRVhqMWpzanJmV19ZbDJBZlphb3B0cmh4NEpjODlBdWtfYzVUNDJEb1YyQ284cG9WQTR5bkhXbFNITEo4cHk0YUtwcjJhTlFJaTRWVG1rRQ?oc=5)
-
-2026-12-01
-
-Fonte: [In Terris](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlgtd0JITExuX3FLZjBKSzRrN0t5djJUWFA5c3BMSEVTbzdBVlBJNWFZajV1aGVqNXBUZTR0ZkEzUC1uNmZ4OUM0cEtjcDBFV21GTzhveVNDSHdocVJnYXRvV3h1QkgwTEFmNVVJRVhqMWpzanJmV19ZbDJBZlphb3B0cmh4NEpjODlBdWtfYzVUNDJEb1YyQ284cG9WQTR5bkhXbFNITEo4cHk0YUtwcjJhTlFJaTRWVG1rRQ?oc=5)
-
----
-
-### [L'insonnia è una malattia, pesa sulla salute e sull'economia](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTHpLN0JBMnBWM1JvVE9iLUl5anZqSHNmWnJHNzdjdXNPN2wydVlwdUdUa2syX0hCcWNJYjZGbUxYal96ZzFJanV1emNOVTdqUVJMYlRFSnpPMHhNZnFYalo5SUQ4SUVSY04zbmVocDZSNGpGZjdReXNVcUJyVUlwQkt3bzNQeWR4ZHIyZnZZY1hJTWNfSWhfRGcxd21rRV91LWNfcG45cDlUQ19lOThKX3oyazFyWVc1YUp3amRqN3ctSlZZRllObVlObHBHU0NjX2NyNFpZNmxKMmVYdkJvVjVuNm5QeXNyZ3hyQ3NiX2xsNGpMZXNNWl9oM0Vhd9IBgwJBVV95cUxNR29RXy1XWFJCZTREOFg3WlJaRjNfaEtPSG8wbGNLdDZTeTFkczgwVk00bmkwb0VyM2YzSVRsZjFuUDgwOEJGY245aEVtNzJVSFpFRHpTT203TmRFQ3Rxem96b3RfY040SUNxSWJQYUt1ZG0zdEE2c0RDazFka2ZVRHptZm9Pemk5QS0talpTOEI0NFdINEdkeFdLWTBIdGhaRmNJa2s2c0EtdnZaLVVqVmlvb0lYZkVCUDQ1TFRaRUZQbWRvcDg5RHYyQ1phNUFoajVQSzJWSXRYU2piTk0xYXc1bWpXa24zYWFabW5nVUU3eWVPb3lVTlNTRDVXOGw3VF9n?oc=5)
-
-2026-12-01
-
-Fonte: [ANSA](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTHpLN0JBMnBWM1JvVE9iLUl5anZqSHNmWnJHNzdjdXNPN2wydVlwdUdUa2syX0hCcWNJYjZGbUxYal96ZzFJanV1emNOVTdqUVJMYlRFSnpPMHhNZnFYalo5SUQ4SUVSY04zbmVocDZSNGpGZjdReXNVcUJyVUlwQkt3bzNQeWR4ZHIyZnZZY1hJTWNfSWhfRGcxd21rRV91LWNfcG45cDlUQ19lOThKX3oyazFyWVc1YUp3amRqN3ctSlZZRllObVlObHBHU0NjX2NyNFpZNmxKMmVYdkJvVjVuNm5QeXNyZ3hyQ3NiX2xsNGpMZXNNWl9oM0Vhd9IBgwJBVV95cUxNR29RXy1XWFJCZTREOFg3WlJaRjNfaEtPSG8wbGNLdDZTeTFkczgwVk00bmkwb0VyM2YzSVRsZjFuUDgwOEJGY245aEVtNzJVSFpFRHpTT203TmRFQ3Rxem96b3RfY040SUNxSWJQYUt1ZG0zdEE2c0RDazFka2ZVRHptZm9Pemk5QS0talpTOEI0NFdINEdkeFdLWTBIdGhaRmNJa2s2c0EtdnZaLVVqVmlvb0lYZkVCUDQ1TFRaRUZQbWRvcDg5RHYyQ1phNUFoajVQSzJWSXRYU2piTk0xYXc1bWpXa24zYWFabW5nVUU3eWVPb3lVTlNTRDVXOGw3VF9n?oc=5)
 
 ---
 

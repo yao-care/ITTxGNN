@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Indacaterol?">
-<strong>Indacaterol</strong> conta attualmente <strong>30 notizie</strong> e 10 indicazioni previste.
+<strong>Indacaterol</strong> conta attualmente <strong>29 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Indacaterol con le u
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (30)
+## Notizie correlate (29)
 
 ### [Mal di testa e perdita dell' udito | il legame inaspettato emerso da un nuovo studio - Zazoom Social News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTXUzWUo0c3drTlNIWm9MSDU4bnFHMDQtaWFlNXBxbVhaajd5QWw3VXlHSzcyZGxlY0JNV0s1bmNFTHhEZFR5NWpJSWxtTHUxX1IzSFB0ckZ2WUI2Y3lYd3d3LTV0SW8wemxYc3Y2U1l4ODNDb2pPX0FKQUpIdVVZTFNSTjdKQ280SDN5RTZSczA1YjNwSWJWYjNTY0RpS3d4ZXA5MTM4UUZJZm42eFFPVTZ2VEpHeUpLVnlObHhtbHI?oc=5)
 
@@ -331,16 +331,6 @@ Fonte: [CataniaToday](https://news.google.com/rss/articles/CBMilwFBVV95cUxOelNTY
 <span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «Cefalea (headache disorder)» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcEVYUl90QzMwNU5qQ1JIckMzSFVkZXB6UHlRZElBWjBka19fRXNTck5MdnN6bUUyUlFhakpQTzhzQkdIX09wZDJaMzNLM3ZzN0JEcnZCYUl6NGtPTVp4Ty1qdFJUdS1oQUROcTZ2d0p3ODlFZHJZcGZyZ2ZhY1ZWTjM3SjBuenJ4U0t4ME40M1hSdw?oc=5)
-
----
-
-### [Anafilassi. Troppi giovani ne pagano le conseguenze](https://news.google.com/rss/articles/CBMiowFBVV95cUxQR191TGFrSnFyTGtmQUNvVlk4ejc4MTkzTG16NFh2S25nN0tlc3g3Y3EycmFzWVNxemJGa2RaalJZbEl1cmRnT2xPZjBUY0tMQXJicVpFcjhVQVMyZGVQdDJnN0RKTlRIUmZUNU5LdkJIbzFTOS03d1djTHBvQWtaQV8wTTRtM1R2cXh6SXpxSW1ScEtjOFVGQVNNclJ3c09SNkF3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">anafilassi</span>
-
-<span class="news-basis">Collegamento: “anafilassi” → indicazione prevista «anaphylaxis» (L5)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMiowFBVV95cUxQR191TGFrSnFyTGtmQUNvVlk4ejc4MTkzTG16NFh2S25nN0tlc3g3Y3EycmFzWVNxemJGa2RaalJZbEl1cmRnT2xPZjBUY0tMQXJicVpFcjhVQVMyZGVQdDJnN0RKTlRIUmZUNU5LdkJIbzFTOS03d1djTHBvQWtaQV8wTTRtM1R2cXh6SXpxSW1ScEtjOFVGQVNNclJ3c09SNkF3?oc=5)
 
 ---
 

@@ -43,7 +43,7 @@ Questa pagina combina le indicazioni previste dall’IA per Reboxetine con le ul
 
 ### [Nel 2027 la FDA deciderà se approvare un farmaco psichedelico contro la depressione - Italia Informa](https://news.google.com/rss/articles/CBMibEFVX3lxTE42QUotaUtrMEY1VklaNmRhRHMwM25ka0FKaVZud1ZhbjlVTVgxRVJ1d0NXdC1MWE5jcXV6M0JIbVFjTjlGME93WUFqQjAtb3dPUHRiczJwNG8zZEd3MWhpRzc5NGVMZWJkOVRxNA?oc=5)
 
-2026-12-30 <span class="news-indication-tag">depressione</span>
+2026-12-31 <span class="news-indication-tag">depressione</span>
 
 <span class="news-basis">Collegamento: “depressione” → indicazione originale</span>
 

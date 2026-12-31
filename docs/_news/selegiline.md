@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Selegiline. 4 indicazioni previste."
 permalink: /news/selegiline/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su Selegiline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Selegiline?">
-<strong>Selegiline</strong> conta attualmente <strong>9 notizie</strong> e 4 indicazioni previste.
+<strong>Selegiline</strong> conta attualmente <strong>8 notizie</strong> e 4 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Questa pagina combina le indicazioni previste dall’IA per Selegiline con le ul
 <p><a href="{{ '/drugs/selegiline/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (9)
+## Notizie correlate (8)
 
 ### [Brown, campione Nba nei Lakers di Kobe, in preda alla schizofrenia. L'ex moglie: "Rintracciatelo, va aiutato" - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZDRFZjFPRTdsOVBUWjJvcnpJNXJFTHVMR2Fma2xteERTdlNRRE1WUk4wa192SW5ZeUdScFhibWVSTmxjdzVoZ1NSWjZDcTBqOXllR3JwNDdFNlVUMGRyeUNicDBSWlFhUE5oTkRTWGtzQnlPLWk1WlEzdDlfWjVfclV2dHU2SnYyVF91aWhTMVlKVEFjcUHSAZsBQVVfeXFMTTRGZmpMRzRQVzZKU0tDV2hwdlFrTnR1WmJReHU2dHU3cks2REM3cG9GMFd6R0N4WUJTSW1ITkgyQ1BDV0dOczhOb0tmelAxeTlGdWhTdGpZb0Q0dXJDLXpTT2dzUzdlcmROU2VfdlA0aTFTam42VlpPN3R5clZrSE50TEh5aHZ4QXFGbDdUV1RWQTVFY0Z6UDY1VG8?oc=5)
 
@@ -115,16 +115,6 @@ Fonte: [Viola News](https://news.google.com/rss/articles/CBMiugFBVV95cUxOQXBzLUh
 <span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
 
 Fonte: [Oltre la Linea](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHREd1lOZTN3NjZLd3BxX3BDVVl3RmNEODZ6d2hyeFhOZjdMRTRhNmtPb1VUcmhWajZKeXBsMFIwTjRBSkh4M2xlb0NicTZ3YXVmTk1oaVhTS0dveXRnb3NfODQyeEJuZ2gySk05SW5IemUzMlA1dWw1NFh5UUpjaWtFemVCNkpXX0plLTFvRmpxQ3ZIRlRRVEo5RmtjWVpYdlI0Y3R6Y0hBcTV5N2ZzcnVmb3NqUnVH?oc=5)
-
----
-
-### [Vivere in una città inquinata può lasciare il segno sulla mente: il legame con la schizofrenia - Sanità Informazione](https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1FHcS1HU3V0enI0LWFQeFpyMm95VlRxNldEa1ZNSEZBYVluZEFtc0lKdDVJRGV1SC00bXNSSE5lWVQ3OWlmRUhtTnJSTUtmcTVNYlVvRDQxRkJ2Vjlhcm9BUU95U1hZQ3IzYzN0LW5QMm5fUXIzWmtxc1U5WDRWUTRxb1pNbnFpM1gyTGlGRE1ZSTJPbU4wY1hHbkg5Y0l6WWRYbw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">schizofrenia</span>
-
-<span class="news-basis">Collegamento: “schizofrenia” → indicazione prevista «schizophrenia» (L5)</span>
-
-Fonte: [Sanità Informazione](https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1FHcS1HU3V0enI0LWFQeFpyMm95VlRxNldEa1ZNSEZBYVluZEFtc0lKdDVJRGV1SC00bXNSSE5lWVQ3OWlmRUhtTnJSTUtmcTVNYlVvRDQxRkJ2Vjlhcm9BUU95U1hZQ3IzYzN0LW5QMm5fUXIzWmtxc1U5WDRWUTRxb1pNbnFpM1gyTGlGRE1ZSTJPbU4wY1hHbkg5Y0l6WWRYbw?oc=5)
 
 ---
 

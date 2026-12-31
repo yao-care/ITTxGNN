@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute su depressione (depression). 11 notizie, 2 farmaci correlati."
 permalink: /news/depression/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su depressione (depression)
@@ -35,7 +35,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «depressione
 
 ### [Nel 2027 la FDA deciderà se approvare un farmaco psichedelico contro la depressione - Italia Informa](https://news.google.com/rss/articles/CBMibEFVX3lxTE42QUotaUtrMEY1VklaNmRhRHMwM25ka0FKaVZud1ZhbjlVTVgxRVJ1d0NXdC1MWE5jcXV6M0JIbVFjTjlGME93WUFqQjAtb3dPUHRiczJwNG8zZEd3MWhpRzc5NGVMZWJkOVRxNA?oc=5)
 
-2026-12-30
+2026-12-31
 
 Fonte: [Italia Informa](https://news.google.com/rss/articles/CBMibEFVX3lxTE42QUotaUtrMEY1VklaNmRhRHMwM25ka0FKaVZud1ZhbjlVTVgxRVJ1d0NXdC1MWE5jcXV6M0JIbVFjTjlGME93WUFqQjAtb3dPUHRiczJwNG8zZEd3MWhpRzc5NGVMZWJkOVRxNA?oc=5)
 

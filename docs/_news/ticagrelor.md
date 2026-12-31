@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Ticagrelor. 9 indicazioni previste."
 permalink: /news/ticagrelor/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su Ticagrelor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Ticagrelor?">
-<strong>Ticagrelor</strong> conta attualmente <strong>6 notizie</strong> e 9 indicazioni previste.
+<strong>Ticagrelor</strong> conta attualmente <strong>7 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Ticagrelor con le ul
 <p><a href="{{ '/drugs/ticagrelor/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (6)
+## Notizie correlate (7)
+
+### [Nei pazienti con insufficienza cardiaca o ischemia miocardica, è opportuno monitorare la comparsa di dolore toracico e dispnea, che potrebbero far sospettare uno shock cardiogeno.](https://news.google.com/rss/articles/CBMimAFBVV95cUxOYmk4NkFRYjZZTVZDOGRjU3R1dV9TVjdNQ2JEQWhNcjZhMjFJM0FsX0p3LUVkd0dpdGdfajh5cEVLa2VUMnI4RDlfZFRwSnM1azJuVXdRQXFwRklaSktxdDhrWko4WFVjTGhRR1ZjaUwyTHo5SUE3OFFyVWxPY1diMVRnb2hGV09abkw4V2dGRlhjQVJMVFVUcg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">insufficienza cardiaca</span> <span class="news-indication-tag">ischemia miocardica</span> <span class="news-indication-tag">ischemia</span>
+
+<span class="news-basis">Collegamento: “ischemia” → indicazione prevista «ischemic disease» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOYmk4NkFRYjZZTVZDOGRjU3R1dV9TVjdNQ2JEQWhNcjZhMjFJM0FsX0p3LUVkd0dpdGdfajh5cEVLa2VUMnI4RDlfZFRwSnM1azJuVXdRQXFwRklaSktxdDhrWko4WFVjTGhRR1ZjaUwyTHo5SUE3OFFyVWxPY1diMVRnb2hGV09abkw4V2dGRlhjQVJMVFVUcg?oc=5)
+
+---
 
 ### [Daniela Corrado, 48 anni e tre figli: dimessa dall’ospedale, poi l’ischemia e la morte. L’ultimo gesto è la donazione degli organi - Cosenza 2.0](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQzBhYVJXNHo3SERZOUIzb1NudTgyZ3pyMEhBRlFPMkJmMFQ0UzlpX0RrbGxKYXVYR25pUUMyRzY5eWpOVU4ybVlHdHlGMnotWENiVkdFalk4a2tFalhaVUdZekRaN0txVFF1c2ZBenhlMDFEcUVzMGVhbkU4R0dEN0FqU1cyTVh6YU9ib09xUU11UFhpV2VMbEtIMmpCNzF6cThkWEk3SFVuQ290VjFEQVVVT0JYUDRTWUVlNzZqS09UNUNJUFVYUEQ2NkJuTGxwck9kWkNmM21pald1NHNMbXA4dUgyYXFaV1d1VWJsNk8?oc=5)
 

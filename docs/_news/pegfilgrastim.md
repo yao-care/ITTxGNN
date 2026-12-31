@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Pegfilgrastim. 2 indicazioni previste."
 permalink: /news/pegfilgrastim/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Notizie su Pegfilgrastim
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Pegfilgrastim?">
-<strong>Pegfilgrastim</strong> conta attualmente <strong>13 notizie</strong> e 2 indicazioni previste.
+<strong>Pegfilgrastim</strong> conta attualmente <strong>12 notizie</strong> e 2 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Questa pagina combina le indicazioni previste dall’IA per Pegfilgrastim con le
 <p><a href="{{ '/drugs/pegfilgrastim/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (13)
+## Notizie correlate (12)
 
 ### [La Salute Vien Mangiando - La retinopatia diabetica - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxQanRJeGlhb18yTmxyZHY5U3U4SDV3ZjAtaHpGZWNZeTJ5RHpma09sMmJJZy12emtLMThlWmxUOWlSTGY3VUs0N09QN0ZVeXRuN09BVW9QeVpWanJMM1RYZGpBT1JQNUNBQmxjVHdySEJLckZyRm1VYXFzaHNoZDBlT2lIS25zU1pYMUpPQk5EN2hzeGdEdWdMRThkZFc2c3I4N1ZqTzR3aWhGVDRXUkNGX0pnZ2lFM2EzZ1E?oc=5)
 
@@ -153,16 +153,6 @@ Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiug
 <span class="news-basis">Collegamento: “retinopatia diabetica” → indicazione prevista «diabetic retinopathy» (L5)</span>
 
 Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeE9SaTBhRkdwSS1vb0liRDVzb01JQjd5MkM4d1NEV3puRXlRaGViV2hRN3F5d2VnNTFURnlGNUdnR011bmpEUnlNaWx1Q0pvYm9jbG9mbzBEeU9Rd0V4RDNZN1VkOUYybV9XYWl5amVIbTZscDBmM3d0dHMtTm5rcDBhbzVBNFJSZXNHWXdpSzhkZE9vTWs4VHZoS01iM1prNkdNRkdqektkTGJTNkNfZTR2bjRic0hUbUE?oc=5)
-
----
-
-### [La diagnosi precoce della retinopatia diabetica protegge la vista.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRS1CYXVOb2hzdTg1S0lQaTNyTXlJenh6UXFOY0t1Ui16UEg1YjRHenFySUgyZmRKdEQ4NkZVeVoxdGFRRDVWOFhHdk1JRE9Hc0l3Z0YxUjJQZTRGakJyNU1VVnJ0M0haeE1uNEhDSUJpN0ZRNVpwU3J4bW5CSmJBTXRDX2QzNEtNTTVR?oc=5)
-
-2026-12-01 <span class="news-indication-tag">retinopatia diabetica</span>
-
-<span class="news-basis">Collegamento: “retinopatia diabetica” → indicazione prevista «diabetic retinopathy» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRS1CYXVOb2hzdTg1S0lQaTNyTXlJenh6UXFOY0t1Ui16UEg1YjRHenFySUgyZmRKdEQ4NkZVeVoxdGFRRDVWOFhHdk1JRE9Hc0l3Z0YxUjJQZTRGakJyNU1VVnJ0M0haeE1uNEhDSUJpN0ZRNVpwU3J4bW5CSmJBTXRDX2QzNEtNTTVR?oc=5)
 
 ---
 
