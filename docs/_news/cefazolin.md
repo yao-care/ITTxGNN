@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cefazolin. 8 indicazioni previste."
 permalink: /news/cefazolin/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Notizie su Cefazolin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cefazolin?">
-<strong>Cefazolin</strong> conta attualmente <strong>44 notizie</strong> e 8 indicazioni previste.
+<strong>Cefazolin</strong> conta attualmente <strong>43 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Questa pagina combina le indicazioni previste dall’IA per Cefazolin con le ult
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (44)
+## Notizie correlate (43)
 
 ### [Fiordaliso: "Buon Natale con la bronchite": lo scatto con l'aerosol nel giorno di Natale](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWUpvNlBCUUduS3RUSUhMcmR2d0dxd1VHQmNCZm03dDBtY082aW5rWDRuRUIzV2hMcmg4LWM2VXNzTVN3cGprcjYwUnpIUlA4TVZpQXhhdFhWYWxRZEZNVlhrYUp6dlVDSklENEx0Q19nUmJncE1jUkhkaU12UW5tc3haTDFZZHkxbV9oZlNmN05NZG0xZlBRRzhBYmNKQzRjTXVJU1NNVm1kdlE4WW53LUJBaGJoTldDTmJGRGxQUURXbUtTN3VXWW92Y0RtZHh4aUhuRkphY0Q4WlNpbEwwVmVMNmpRZUNhRXBfSNIBb0FVX3lxTE9HYVp0RE9OZmY5bWQyOE9lY3Q0NS15QTh4dkdRQzdVYU5ueEJEYUhMeGhhSlE0dGlaR19jVFJ2ZXFiQ3pBajRoWTloNkh1RXA5aVB3aUo3NnJ5cFpETVkxWlVGa1lvbW5qYVBxNnRCdw?oc=5)
 
@@ -469,16 +469,6 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMirgJBVV95cUx
 <span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
 
 Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Z9IB_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Zw?oc=5)
-
----
-
-### [Stroncato a 36 anni da una broncopolmonite: chi era Giovanni Galifi, papà di una bimba di 9 anni - Il Gazzettino](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVJ3ZkJBRGNYb05ScU5GNmtnSFc5NEI0TFVyc0RUaWNiRnVud1lxeEl1aTRhMS1rMXFPMmJKVFAyZ29yNGk4MGFjQW9MTldJT2dqMjVsQ2RRcEttczV3QmItNGRUNGp5V1J2NnBldXVnSEJsel95QlZSODBrN0lHZnhLVFBYakpaUHZCY0dEMVNMQzE4TVc5R3dIVGJXblpjaDdBSFRiMk9tZ9IBpgFBVV95cUxOb09tQklJbDE4aVhCdG9vY0hZN2FLcG9ldTZNbUFhblhMSk82U2FQeHRfM3ByNFF4QXlLUlVkVEdCNS1tM1N4eXNSbDc3U2stWU14M0VXdjc5a1dNUHFDSHYxSVdsMS1icGQtM3U1VXFoVU5od0phT0dSZG1rN3MyMDVucU9CbjRaTlVNSVpTd2VBNHVldnM4TkttMnVBYVZKdU1xUFZB?oc=5)
-
-2026-12-02 <span class="news-indication-tag">broncopolmonite</span>
-
-<span class="news-basis">Collegamento: “broncopolmonite” → indicazione originale</span>
-
-Fonte: [Il Gazzettino](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVJ3ZkJBRGNYb05ScU5GNmtnSFc5NEI0TFVyc0RUaWNiRnVud1lxeEl1aTRhMS1rMXFPMmJKVFAyZ29yNGk4MGFjQW9MTldJT2dqMjVsQ2RRcEttczV3QmItNGRUNGp5V1J2NnBldXVnSEJsel95QlZSODBrN0lHZnhLVFBYakpaUHZCY0dEMVNMQzE4TVc5R3dIVGJXblpjaDdBSFRiMk9tZ9IBpgFBVV95cUxOb09tQklJbDE4aVhCdG9vY0hZN2FLcG9ldTZNbUFhblhMSk82U2FQeHRfM3ByNFF4QXlLUlVkVEdCNS1tM1N4eXNSbDc3U2stWU14M0VXdjc5a1dNUHFDSHYxSVdsMS1icGQtM3U1VXFoVU5od0phT0dSZG1rN3MyMDVucU9CbjRaTlVNSVpTd2VBNHVldnM4TkttMnVBYVZKdU1xUFZB?oc=5)
 
 ---
 

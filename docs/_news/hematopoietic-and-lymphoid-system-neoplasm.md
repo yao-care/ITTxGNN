@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su tumori del sangue (hematopoietic and lymphoid system neoplasm)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su tumori del sangue (hematopoietic and lymphoid system neoplasm). 25 notizie, 2 farmaci correlati."
+description: "Notizie sulla salute su tumori del sangue (hematopoietic and lymphoid system neoplasm). 22 notizie, 2 farmaci correlati."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Notizie su tumori del sangue (hematopoietic and lymphoid system neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano tumori del sangue (hematopoietic and lymphoid system neoplasm)?">
-<strong>tumori del sangue (hematopoietic and lymphoid system neoplasm)</strong> conta attualmente <strong>25 notizie</strong> e 2 farmaci correlati.
+<strong>tumori del sangue (hematopoietic and lymphoid system neoplasm)</strong> conta attualmente <strong>22 notizie</strong> e 2 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «tumori del 
 </ul>
 </div>
 
-## Notizie correlate (25)
+## Notizie correlate (22)
 
 ### [Veterani di Broadway correranno una mezza maratona in memoria di Bret Hanna-Shuford per la ricerca sui tumori del sangue](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLVNkTFFDS3RGZVQ2a2JaRGJHSDlTYTJWMDlham1sbkk4cW5QQVVUQzctRUhSMEJqc3lkUUx2bGtzMHNVclFTOUtUSWFTRmxqNzJkZEYxU3MxeWRsUkxnSktQYUZPR3FnRG1ldlFVNWdtakoxZHlCakxtWW9hQldYRkdobXY4RllNT3lfanNJT0dleVFEczZkM2NMbUpWTERxeVdpWkVHRFJPeFJadDlGT252VjcxeVJ1YzFjdEIzOWtOME9hWWVfbmlVd0xLR0RrbjlHTlFxVm1vTnZCQ21taHRNRWY?oc=5)
 
@@ -206,30 +206,6 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUx
 2026-12-03
 
 Fonte: [CiaoComo](https://news.google.com/rss/articles/CBMizwFBVV95cUxQcDNqNlFBX1VKSE45cUFCLTk3Q05XX0Y1VnpBVkw0RWZ2V2ZEU2hxSkg4czNiWldXNF85cTNxMV9iX3h4TVBDMnY0UG1UbmxHUk8zUjRqdER1WHpjeERVZTl0b01USnR5N2llcDBMdGtHRG9DX1poR28tZTNSaEJtYTZLbjlMZ3FSbHZJY21uektFc1c0ZUJ3Q29XSG9YeHRHM3ZxNnFPR2hmTVh5MVBYWkl4VmtMaXlheHVrNUlHS3Z1d21Yd2Z4LVNpTEk2dk0?oc=5)
-
----
-
-### [Rodello, la musica dei Mistral per la ricerca sui tumori del sangue: il concerto per l'Ail](https://news.google.com/rss/articles/CBMivAFBVV95cUxPTDNJOTNYRmtVNGdvVzQ1bzNNaVVkbVlCaWRTWGJYQ2x6VWFHWFd0MGRHdGJCeHhfdEZjV280MVZDVUhYZ1lIc01abkhPLWFDWDIzXzQxTHRZY1hOY0RUQ1pGUHNaZTBtTktwV0JISW1aUmItUnl1MzItNEs2X3k1V196WHpjRzZ2TExCMlZhaXk0eHZCSVFnN3c2MlRiVnF5QVlXa0dfa0Z2TG1pVWp1cUpyQmpWaFFJajB6cg?oc=5)
-
-2026-12-02
-
-Fonte: [Cuneocronaca.it](https://news.google.com/rss/articles/CBMivAFBVV95cUxPTDNJOTNYRmtVNGdvVzQ1bzNNaVVkbVlCaWRTWGJYQ2x6VWFHWFd0MGRHdGJCeHhfdEZjV280MVZDVUhYZ1lIc01abkhPLWFDWDIzXzQxTHRZY1hOY0RUQ1pGUHNaZTBtTktwV0JISW1aUmItUnl1MzItNEs2X3k1V196WHpjRzZ2TExCMlZhaXk0eHZCSVFnN3c2MlRiVnF5QVlXa0dfa0Z2TG1pVWp1cUpyQmpWaFFJajB6cg?oc=5)
-
----
-
-### [Tumori del sangue, vivere vicino a siti contaminati può aumentare il rischio nei giovani adulti - Sanità Informazione](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNldxQzRQSVkxa3BrbDFMWVJia2pDdHg0MEJ2bzdWSkRfOU1GZHAyYmlpaUZDVlNwWkNtNU1MMmJhVkFDb0VwcXdsMXdKOWpQdEhzbV94WFFRUkxiek1BUlVnTVZGYXZIZnc4ZUljaTg0SmJpMDB3T3lRMlNqU2ttNXR5ek5vai02SmhCeV9rbDZKbmhNbGFqRjIxRVlMc0t6LUc5bkdLTFhFcXVKZkdUUWVZODBsUzJUbVFCaFVVVFVPVnVjaklieQ?oc=5)
-
-2026-12-02
-
-Fonte: [Sanità Informazione](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNldxQzRQSVkxa3BrbDFMWVJia2pDdHg0MEJ2bzdWSkRfOU1GZHAyYmlpaUZDVlNwWkNtNU1MMmJhVkFDb0VwcXdsMXdKOWpQdEhzbV94WFFRUkxiek1BUlVnTVZGYXZIZnc4ZUljaTg0SmJpMDB3T3lRMlNqU2ttNXR5ek5vai02SmhCeV9rbDZKbmhNbGFqRjIxRVlMc0t6LUc5bkdLTFhFcXVKZkdUUWVZODBsUzJUbVFCaFVVVFVPVnVjaklieQ?oc=5)
-
----
-
-### [Le Stelle di Natale AIL tornano ad Asti: tre giorni per sostenere la ricerca sui tumori del sangue - La voce di Asti](https://news.google.com/rss/articles/CBMilwJBVV95cUxOWG5OX3V5VGNrdHVYbHdqdFY3eUpIeGYwcVhsOFlyejl1cUN6dXN5VkdRNVhpV29ERFVhTld1aVNoaURYcmFnRy1Qbi05ejIyZDZLYXdSYi1nQkFpdWloeHk4cDhXYUh4OHFVSm9QdkFfd2lQVnFDZzBseXFmeUdsTWNJUFJYZjl6Rk9rVUM3TnMtd2tuUnc0eGdIOHJFcTdKUE9pTWcxeHNPX0g4d1V3MW5PYzJwRktjbFpDWlcxM2wtdktUWl9aUDAzR2ZDNTljVkpIeld3eGtxZmJleTFWZ21NaTNTaHVJaC1YbUpFMWU0bGxfbFdkRHp3M3Z1VmFlQVdQNGgzbDVmc2RpWXE1alRaY0xYR03SAYoCQVVfeXFMT2RMaGh3dE1BUVJaRDdqMlh3TkcxendFelA0Zm1pV2hEOXNfbGRrNVAzNzhWZmIwWFA4RzZNbnlSRmpJODNjZjIwd1RGTVo1NFBUVzFPY0ZJdlJ1TlZnYkhWV0hjMDRSLXJqT1g3OWZjdEQzRTl2UmI5b0w1b0VpVHM0UnJjaHgyS0pTZ2NvVThBTHc3U2NXcFY4OVYza3ZZaWlidllRUldRdXljX1lEdU9GTV84b3BxZTZ0S3ZmRk16WWZEeURESUhMUEZ2dWhGQmtTUjIxMnZZRWthUkl0U2h3QTVyZWhPcVIyZG1KdXFFX2ZzdXFMZHNVUDBrSnpTR2drNDlhMlBYN0E?oc=5)
-
-2026-12-02
-
-Fonte: [La voce di Asti](https://news.google.com/rss/articles/CBMilwJBVV95cUxOWG5OX3V5VGNrdHVYbHdqdFY3eUpIeGYwcVhsOFlyejl1cUN6dXN5VkdRNVhpV29ERFVhTld1aVNoaURYcmFnRy1Qbi05ejIyZDZLYXdSYi1nQkFpdWloeHk4cDhXYUh4OHFVSm9QdkFfd2lQVnFDZzBseXFmeUdsTWNJUFJYZjl6Rk9rVUM3TnMtd2tuUnc0eGdIOHJFcTdKUE9pTWcxeHNPX0g4d1V3MW5PYzJwRktjbFpDWlcxM2wtdktUWl9aUDAzR2ZDNTljVkpIeld3eGtxZmJleTFWZ21NaTNTaHVJaC1YbUpFMWU0bGxfbFdkRHp3M3Z1VmFlQVdQNGgzbDVmc2RpWXE1alRaY0xYR03SAYoCQVVfeXFMT2RMaGh3dE1BUVJaRDdqMlh3TkcxendFelA0Zm1pV2hEOXNfbGRrNVAzNzhWZmIwWFA4RzZNbnlSRmpJODNjZjIwd1RGTVo1NFBUVzFPY0ZJdlJ1TlZnYkhWV0hjMDRSLXJqT1g3OWZjdEQzRTl2UmI5b0w1b0VpVHM0UnJjaHgyS0pTZ2NvVThBTHc3U2NXcFY4OVYza3ZZaWlidllRUldRdXljX1lEdU9GTV84b3BxZTZ0S3ZmRk16WWZEeURESUhMUEZ2dWhGQmtTUjIxMnZZRWthUkl0U2h3QTVyZWhPcVIyZG1KdXFFX2ZzdXFMZHNVUDBrSnpTR2drNDlhMlBYN0E?oc=5)
 
 ---
 

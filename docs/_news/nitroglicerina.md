@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Nitroglicerina. 4 indicazioni previste."
 permalink: /news/nitroglicerina/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Notizie su Nitroglicerina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Nitroglicerina?">
-<strong>Nitroglicerina</strong> conta attualmente <strong>10 notizie</strong> e 4 indicazioni previste.
+<strong>Nitroglicerina</strong> conta attualmente <strong>8 notizie</strong> e 4 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Questa pagina combina le indicazioni previste dall’IA per Nitroglicerina con l
 <p><a href="{{ '/drugs/nitroglicerina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (10)
+## Notizie correlate (8)
 
 ### [Un antivirale già usato contro l’epatite B fa regredire l’ipertensione polmonare nei ratti - The Wom Healthy](https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2lPVHlncDc1UklzYWd6X280WGlNYzJsZnU2QTR0VjRTSkZMYi15VGRMZG8yLWZxQ3pEczYtVXNzOU1vV2plVXZFWkhQUUIyWWE1N2xSX3JtZVIxWGh4UjR6LXdDZ1pEcy1GUDdPTm54NmxRalMtZVR4ejRWdkNWeVJxT2FGWVdJcnUyUkRuUHg0MEdpS0w4VjF3XzFfYlVBTER1a2Y4bE8yX2pzS3I3eWptV09UbllJZ3ByRFY1T3ZHTjVk?oc=5)
 
@@ -115,26 +115,6 @@ Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95
 <span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L3)</span>
 
 Fonte: [RTN Web Radio-TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVlfMkFSeGpiM3NCUUdhRUtkSDVGbnp5MldnSjE3ZUc3Nmd3cFZWLWVobHN6MmhZSVc3Qm5xZlVPWXlQb0dBSmptcFBmaG9WVGtRY1BkYXNyY2NwQndnbnFoSjBkbjJtaDBBUl9jbE9pMEhITktObGxwdDBsM2s4c19LdTBmQ2dISnhTSUI4bU40ZUE0dTQyQzVfX1lvdVFFRXp6ZUhGam90aGJHZW8xdzdn?oc=5)
-
----
-
-### [‘Aria di Vita’, a Napoli la campagna Msd sull’ipertensione polmonare diventa musica](https://news.google.com/rss/articles/CBMimAJBVV95cUxOOU1scFYxNDhXb3VXTkRhXzU0akxWU1JNTFpPSUN0YTBObGdQMU9LaElmT3gwX3VoT2RWVkw0QmVmNEtGWVd6MjhXTTZaZEVuajJ5RU44VlRhcUVWdkpvNmpsRnNqM0VJUFQ3QUpXT0RIWmY1Ujg2am1GVnJYUjhUVjgzNG84YzRlRHJJVTcteHhycE5ieC0tM2FNUWREYkRUYVFsMVBhanJ4SDltVmNhX1FJZUhOVm9USldNaWYwdVpJa0lCeWRkdUNabTNWUHJqbjFUeTNPZjNLV2Y0c0tTTXJwTkpGeEczT01wbTMxNVJYal9sdUxBTWEyRnlGNV9FbTVtXy14VnB6TTFNYjJkdWtSazhUV0l4?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
-
-<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L3)</span>
-
-Fonte: [Padova24Ore](https://news.google.com/rss/articles/CBMimAJBVV95cUxOOU1scFYxNDhXb3VXTkRhXzU0akxWU1JNTFpPSUN0YTBObGdQMU9LaElmT3gwX3VoT2RWVkw0QmVmNEtGWVd6MjhXTTZaZEVuajJ5RU44VlRhcUVWdkpvNmpsRnNqM0VJUFQ3QUpXT0RIWmY1Ujg2am1GVnJYUjhUVjgzNG84YzRlRHJJVTcteHhycE5ieC0tM2FNUWREYkRUYVFsMVBhanJ4SDltVmNhX1FJZUhOVm9USldNaWYwdVpJa0lCeWRkdUNabTNWUHJqbjFUeTNPZjNLV2Y0c0tTTXJwTkpGeEczT01wbTMxNVJYal9sdUxBTWEyRnlGNV9FbTVtXy14VnB6TTFNYjJkdWtSazhUV0l4?oc=5)
-
----
-
-### [Ipertensione polmonare, Vivenzio (Amip), ‘con Aria di vita i pazienti non sono soli’](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZlVrRElYdkQ5VXlsMFJZVHZYc05hRVRVTU5WVVEzMW1OcUNVTUFlMk4yTHBRNXdjREtqMG0xRmRuZlkyU1Q2TWRiZWVTcGthNE9INlVmd2pQMnpldDkwQlVRZjBaRjVqLUdMdlNjUFFGOUs3WGVlMHN6Um5EZzdBZno2bEd1MGQ0MWdMNHpaOHFfc2RmVTRSMURGRWRMaW5zNlk5U1pVUW41UkpGX2lIaFpKUTlhTjltOHdTUWxCbVZJZXVOVzJDZXY0WGxZUTZPdE1aMzlValZaQWpWU0FTcVB6UnppOXgwWXRfVjZhMFJ0RVp4NkdqeHdPNUcxSFg3Z1dlNjRoa0Mtdm5RMGVRZG1SZzVyQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
-
-<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L3)</span>
-
-Fonte: [Padova24Ore](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZlVrRElYdkQ5VXlsMFJZVHZYc05hRVRVTU5WVVEzMW1OcUNVTUFlMk4yTHBRNXdjREtqMG0xRmRuZlkyU1Q2TWRiZWVTcGthNE9INlVmd2pQMnpldDkwQlVRZjBaRjVqLUdMdlNjUFFGOUs3WGVlMHN6Um5EZzdBZno2bEd1MGQ0MWdMNHpaOHFfc2RmVTRSMURGRWRMaW5zNlk5U1pVUW41UkpGX2lIaFpKUTlhTjltOHdTUWxCbVZJZXVOVzJDZXY0WGxZUTZPdE1aMzlValZaQWpWU0FTcVB6UnppOXgwWXRfVjZhMFJ0RVp4NkdqeHdPNUcxSFg3Z1dlNjRoa0Mtdm5RMGVRZG1SZzVyQQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Vareniclina. 10 indicazioni previste."
 permalink: /news/vareniclina/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notizie su Vareniclina
@@ -43,6 +43,16 @@ Questa pagina combina le indicazioni previste dall’IA per Vareniclina con le u
 </div>
 
 ## Notizie correlate (50)
+
+### [Emicrania, i farmaci intelligenti dimezzano gli attacchi fino a 7 pazienti su 10: come funzionano - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjdxa2dGNHFvUmZycWhhMWZsSzNOWGJQSjlhNnNmLS15NnR4RXVFbEN1UDJpLU9OTjFJV0NHcVNaOWxaM1dtd0l4NXZmMDYtRDVTSlRTZnVjRmM3eERzOVBuOGhXZUhWVC1OWGdqQ1FwU2NuZlJEOFJKR3BSVjdBNVhGOTJnZGlPLVhDamNvcndkTjRvei02aEM5dG44dUpjaGwwclY4dmhnbHAwWmFTRzdjSkkxTXRS0gG-AUFVX3lxTE1aX2hCTm1tZDVaSENveUpjSmRFMjdWejN5QkpvQXhjcWFoNVJwdnN6d3lGQTFFQmtobkp1ZlFWeGlweFF6THlnWGNFZlFSajB1czgwQmRuakxwQnVTakFaZ3dBaGEzaXQtaGU1eWFnZWdlQkY3UVdNTGlQbXBOQ29WeWVnWEZ5dWlMTW1aMVM3S2Z5djVOcER6bXhubjVWOXNpNTVpaHNIZThVeGJqckt2N2RLWV9hZkF3QVpEd0E?oc=5)
+
+2027-01-01 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «disturbo emicranico (migraine disorder)» (L5)</span>
+
+Fonte: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjdxa2dGNHFvUmZycWhhMWZsSzNOWGJQSjlhNnNmLS15NnR4RXVFbEN1UDJpLU9OTjFJV0NHcVNaOWxaM1dtd0l4NXZmMDYtRDVTSlRTZnVjRmM3eERzOVBuOGhXZUhWVC1OWGdqQ1FwU2NuZlJEOFJKR3BSVjdBNVhGOTJnZGlPLVhDamNvcndkTjRvei02aEM5dG44dUpjaGwwclY4dmhnbHAwWmFTRzdjSkkxTXRS0gG-AUFVX3lxTE1aX2hCTm1tZDVaSENveUpjSmRFMjdWejN5QkpvQXhjcWFoNVJwdnN6d3lGQTFFQmtobkp1ZlFWeGlweFF6THlnWGNFZlFSajB1czgwQmRuakxwQnVTakFaZ3dBaGEzaXQtaGU1eWFnZWdlQkY3UVdNTGlQbXBOQ29WeWVnWEZ5dWlMTW1aMVM3S2Z5djVOcER6bXhubjVWOXNpNTVpaHNIZThVeGJqckt2N2RLWV9hZkF3QVpEd0E?oc=5)
+
+---
 
 ### [Mal di testa e perdita dell' udito | il legame inaspettato emerso da un nuovo studio - Zazoom Social News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTXUzWUo0c3drTlNIWm9MSDU4bnFHMDQtaWFlNXBxbVhaajd5QWw3VXlHSzcyZGxlY0JNV0s1bmNFTHhEZFR5NWpJSWxtTHUxX1IzSFB0ckZ2WUI2Y3lYd3d3LTV0SW8wemxYc3Y2U1l4ODNDb2pPX0FKQUpIdVVZTFNSTjdKQ280SDN5RTZSczA1YjNwSWJWYjNTY0RpS3d4ZXA5MTM4UUZJZm42eFFPVTZ2VEpHeUpLVnlObHhtbHI?oc=5)
 
@@ -531,16 +541,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdm5uc3N
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «disturbo emicranico (migraine disorder)» (L5)</span>
 
 Fonte: [My Personal Trainer](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWlhXM2tkUlZTa0pPWlQ1WWR1VkNsRGRlU2pma1lzT0xmYno1OWRoVEhOUzVqRDFDUnI5a0M4YnVXT01FZ01QdW1TeVJtb3RTaEFkRGFPdkgzTUpkbjd1TlBOVjVOOV9lcVlJdVlXcW9aakFoeWNaN0xQMU9ISzNwaVZ3NV82N19QSG8yRHhCWG8zUXNZdVQyM002Mk1vbzY0ZGhTVHR1WnVpMWNnOFJoZFRGNUFDSG9uU0JrU3BwTWVJS0dMWnNTSHQxSmxhTlVjbG1UbEw1clJOZw?oc=5)
-
----
-
-### [Experta sottolinea il ruolo essenziale dell’Infermieristica nella emicrania, con supporto tecnico ed emotivo al paziente](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNGhvbXhNLXRXZ3J1WjFuMlJLalEwcEdNZDBRWnZfRlY2cXBTeVJmMThRUDdXemVLWlpGSUc1eFZoOXB2eTN4V3N3eURnc0tSVm5HazNCdlBkS1pGQnJTY2w4ZjJzcHFjaG5leENUU0c0OC10c2xBbU5pYk1EczhkYXZmdzlkZDBOeXlXcGh5RW50bmdHYnlXdHY1VDNSNV8zVnBvRzFjTFIxSGFhOGE3QWhVRElCWHhGbzFZc0h4LUYzQTFVZ2xqLVU3UnFHRmdlRjVBb3RQbDhySEtDZ0xndWdXdl9WZjlOczFQODVZaVnSAfABQVVfeXFMTTRob214TS10V2dydVoxbjJSS2pRMHBHTWQwUVp2X0ZWNnFwU3lSZjE4UVA3V3plS1paRklHNXhWaDlwdnkzeFdzd3lEZ3NLUlZuR2szQnZQZEtaRkJyU2NsOGYyc3BxY2huZXhDVFNHNDgtdHNsQW1OaWJNRHM4ZGF2Znc5ZGQwTnl5V3BoeUVudG5nR2J5V3R2NVQzUjVfM1Zwb0cxY0xSMUhhYThhN0FoVURJQlh4Rm8xWXNIeC1GM0ExVWdsai1VN1JxR0ZnZUY1QW90UGw4ckhLQ2dMZ3VnV3ZfVmY5TnMxUDg1WWlZ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «disturbo emicranico (migraine disorder)» (L5)</span>
-
-Fonte: [Demócrata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNGhvbXhNLXRXZ3J1WjFuMlJLalEwcEdNZDBRWnZfRlY2cXBTeVJmMThRUDdXemVLWlpGSUc1eFZoOXB2eTN4V3N3eURnc0tSVm5HazNCdlBkS1pGQnJTY2w4ZjJzcHFjaG5leENUU0c0OC10c2xBbU5pYk1EczhkYXZmdzlkZDBOeXlXcGh5RW50bmdHYnlXdHY1VDNSNV8zVnBvRzFjTFIxSGFhOGE3QWhVRElCWHhGbzFZc0h4LUYzQTFVZ2xqLVU3UnFHRmdlRjVBb3RQbDhySEtDZ0xndWdXdl9WZjlOczFQODVZaVnSAfABQVVfeXFMTTRob214TS10V2dydVoxbjJSS2pRMHBHTWQwUVp2X0ZWNnFwU3lSZjE4UVA3V3plS1paRklHNXhWaDlwdnkzeFdzd3lEZ3NLUlZuR2szQnZQZEtaRkJyU2NsOGYyc3BxY2huZXhDVFNHNDgtdHNsQW1OaWJNRHM4ZGF2Znc5ZGQwTnl5V3BoeUVudG5nR2J5V3R2NVQzUjVfM1Zwb0cxY0xSMUhhYThhN0FoVURJQlh4Rm8xWXNIeC1GM0ExVWdsai1VN1JxR0ZnZUY1QW90UGw4ckhLQ2dMZ3VnV3ZfVmY5TnMxUDg1WWlZ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Etoricoxib. 9 indicazioni previste."
 permalink: /news/etoricoxib/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notizie su Etoricoxib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Etoricoxib?">
-<strong>Etoricoxib</strong> conta attualmente <strong>50 notizie</strong> e 9 indicazioni previste.
+<strong>Etoricoxib</strong> conta attualmente <strong>49 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Questa pagina combina le indicazioni previste dall’IA per Etoricoxib con le ul
 <p><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (50)
+## Notizie correlate (49)
+
+### [Emicrania, i farmaci intelligenti dimezzano gli attacchi fino a 7 pazienti su 10: come funzionano - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjdxa2dGNHFvUmZycWhhMWZsSzNOWGJQSjlhNnNmLS15NnR4RXVFbEN1UDJpLU9OTjFJV0NHcVNaOWxaM1dtd0l4NXZmMDYtRDVTSlRTZnVjRmM3eERzOVBuOGhXZUhWVC1OWGdqQ1FwU2NuZlJEOFJKR3BSVjdBNVhGOTJnZGlPLVhDamNvcndkTjRvei02aEM5dG44dUpjaGwwclY4dmhnbHAwWmFTRzdjSkkxTXRS0gG-AUFVX3lxTE1aX2hCTm1tZDVaSENveUpjSmRFMjdWejN5QkpvQXhjcWFoNVJwdnN6d3lGQTFFQmtobkp1ZlFWeGlweFF6THlnWGNFZlFSajB1czgwQmRuakxwQnVTakFaZ3dBaGEzaXQtaGU1eWFnZWdlQkY3UVdNTGlQbXBOQ29WeWVnWEZ5dWlMTW1aMVM3S2Z5djVOcER6bXhubjVWOXNpNTVpaHNIZThVeGJqckt2N2RLWV9hZkF3QVpEd0E?oc=5)
+
+2027-01-01 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjdxa2dGNHFvUmZycWhhMWZsSzNOWGJQSjlhNnNmLS15NnR4RXVFbEN1UDJpLU9OTjFJV0NHcVNaOWxaM1dtd0l4NXZmMDYtRDVTSlRTZnVjRmM3eERzOVBuOGhXZUhWVC1OWGdqQ1FwU2NuZlJEOFJKR3BSVjdBNVhGOTJnZGlPLVhDamNvcndkTjRvei02aEM5dG44dUpjaGwwclY4dmhnbHAwWmFTRzdjSkkxTXRS0gG-AUFVX3lxTE1aX2hCTm1tZDVaSENveUpjSmRFMjdWejN5QkpvQXhjcWFoNVJwdnN6d3lGQTFFQmtobkp1ZlFWeGlweFF6THlnWGNFZlFSajB1czgwQmRuakxwQnVTakFaZ3dBaGEzaXQtaGU1eWFnZWdlQkY3UVdNTGlQbXBOQ29WeWVnWEZ5dWlMTW1aMVM3S2Z5djVOcER6bXhubjVWOXNpNTVpaHNIZThVeGJqckt2N2RLWV9hZkF3QVpEd0E?oc=5)
+
+---
 
 ### [Mal di testa e perdita dell' udito | il legame inaspettato emerso da un nuovo studio - Zazoom Social News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTXUzWUo0c3drTlNIWm9MSDU4bnFHMDQtaWFlNXBxbVhaajd5QWw3VXlHSzcyZGxlY0JNV0s1bmNFTHhEZFR5NWpJSWxtTHUxX1IzSFB0ckZ2WUI2Y3lYd3d3LTV0SW8wemxYc3Y2U1l4ODNDb2pPX0FKQUpIdVVZTFNSTjdKQ280SDN5RTZSczA1YjNwSWJWYjNTY0RpS3d4ZXA5MTM4UUZJZm42eFFPVTZ2VEpHeUpLVnlObHhtbHI?oc=5)
 
@@ -520,26 +530,6 @@ Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95
 <span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
 
 Fonte: [RTN Web Radio-TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVlfMkFSeGpiM3NCUUdhRUtkSDVGbnp5MldnSjE3ZUc3Nmd3cFZWLWVobHN6MmhZSVc3Qm5xZlVPWXlQb0dBSmptcFBmaG9WVGtRY1BkYXNyY2NwQndnbnFoSjBkbjJtaDBBUl9jbE9pMEhITktObGxwdDBsM2s4c19LdTBmQ2dISnhTSUI4bU40ZUE0dTQyQzVfX1lvdVFFRXp6ZUhGam90aGJHZW8xdzdn?oc=5)
-
----
-
-### [‘Aria di Vita’, a Napoli la campagna Msd sull’ipertensione polmonare diventa musica](https://news.google.com/rss/articles/CBMimAJBVV95cUxOOU1scFYxNDhXb3VXTkRhXzU0akxWU1JNTFpPSUN0YTBObGdQMU9LaElmT3gwX3VoT2RWVkw0QmVmNEtGWVd6MjhXTTZaZEVuajJ5RU44VlRhcUVWdkpvNmpsRnNqM0VJUFQ3QUpXT0RIWmY1Ujg2am1GVnJYUjhUVjgzNG84YzRlRHJJVTcteHhycE5ieC0tM2FNUWREYkRUYVFsMVBhanJ4SDltVmNhX1FJZUhOVm9USldNaWYwdVpJa0lCeWRkdUNabTNWUHJqbjFUeTNPZjNLV2Y0c0tTTXJwTkpGeEczT01wbTMxNVJYal9sdUxBTWEyRnlGNV9FbTVtXy14VnB6TTFNYjJkdWtSazhUV0l4?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
-
-<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
-
-Fonte: [Padova24Ore](https://news.google.com/rss/articles/CBMimAJBVV95cUxOOU1scFYxNDhXb3VXTkRhXzU0akxWU1JNTFpPSUN0YTBObGdQMU9LaElmT3gwX3VoT2RWVkw0QmVmNEtGWVd6MjhXTTZaZEVuajJ5RU44VlRhcUVWdkpvNmpsRnNqM0VJUFQ3QUpXT0RIWmY1Ujg2am1GVnJYUjhUVjgzNG84YzRlRHJJVTcteHhycE5ieC0tM2FNUWREYkRUYVFsMVBhanJ4SDltVmNhX1FJZUhOVm9USldNaWYwdVpJa0lCeWRkdUNabTNWUHJqbjFUeTNPZjNLV2Y0c0tTTXJwTkpGeEczT01wbTMxNVJYal9sdUxBTWEyRnlGNV9FbTVtXy14VnB6TTFNYjJkdWtSazhUV0l4?oc=5)
-
----
-
-### [Emicrania cronica, oltre un paziente su due usa troppo spesso i farmaci per le crisi](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHhOWnB4SGNJNGtFNzdsaE1tb2sySkROWDYyX3Y4STM1ZVg1Tkp1YnlsWWZjU1FrTkk0YklPa2hTZ1laUV9uUkh2LUpiWUV1WkhQLXM1SkZPZVFIalVXMXdmY0hQX0JBZmZKMVM2MWE3a003WEF0WHJ4ZldNbUc0cEJIWVJFc1gzanh3c0VkWTNiV2ttaUZMdjFFM2hxVTBZZzU3TWExZmFLdVU2UmU4OGZBa1FWcHM4QktzN2FUNA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Emicrania</span>
-
-<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
-
-Fonte: [Doctor33](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHhOWnB4SGNJNGtFNzdsaE1tb2sySkROWDYyX3Y4STM1ZVg1Tkp1YnlsWWZjU1FrTkk0YklPa2hTZ1laUV9uUkh2LUpiWUV1WkhQLXM1SkZPZVFIalVXMXdmY0hQX0JBZmZKMVM2MWE3a003WEF0WHJ4ZldNbUc0cEJIWVJFc1gzanh3c0VkWTNiV2ttaUZMdjFFM2hxVTBZZzU3TWExZmFLdVU2UmU4OGZBa1FWcHM4QktzN2FUNA?oc=5)
 
 ---
 

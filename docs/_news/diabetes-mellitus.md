@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute su diabete (diabetes mellitus). 50 notizie, 2 farmaci correlati."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Notizie su diabete (diabetes mellitus)
@@ -32,6 +32,14 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «diabete» e
 </div>
 
 ## Notizie correlate (50)
+
+### [valore del colesterolo (31/12/2026) | Forum Diabete | Il Medico Risponde - Corriere della Sera](https://news.google.com/rss/articles/CBMilAFBVV95cUxPenVvVk1jV2pJNTQyQ0VON2lnZGEwX1dQTlRON185Um02akhxY21uRjI0MW5NM2M1UXRTb2VHY3BHUnlMV0NMbmd5M3dUMDNWcHVoekt4ZF9hS0o3Wi1FZS1IYmpRbnlUcW5xeWZDeHk4T2dUU3B0VGU4UXBaYzJfblRLd2o5VTFpSVlJLWZVaEpkTTNm?oc=5)
+
+2026-12-31
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMilAFBVV95cUxPenVvVk1jV2pJNTQyQ0VON2lnZGEwX1dQTlRON185Um02akhxY21uRjI0MW5NM2M1UXRTb2VHY3BHUnlMV0NMbmd5M3dUMDNWcHVoekt4ZF9hS0o3Wi1FZS1IYmpRbnlUcW5xeWZDeHk4T2dUU3B0VGU4UXBaYzJfblRLd2o5VTFpSVlJLWZVaEpkTTNm?oc=5)
+
+---
 
 ### [Diabete di tipo 2, la prevenzione inizia dove meno te lo aspetti - The Wom Healthy](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVUY4SzRYVGljWEZfN25wWFFFVEh3NS0wRW9wUi0yRWlUUzB4SnBQWWtnS3BMR0xjbDdpTTltYm9HVERnUlhyVTlwUGNyUDlTT3VHdDNtSzkyaXNveU5aZHBCOEZva3RJaG05QjBRU1FPaXMxYkFDMlpOdlg1cTZIRmNQazFOcFNIQnpJSnRkRmdpaHVOSy10SjByOG42UFJXMDl5V2JrbEdUQWxUUFZmLWFXWWM?oc=5)
 
@@ -422,14 +430,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQX3ZjVFR
 2026-12-03
 
 Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMinAFBVV95cUxORzhjblNnX0puZVFyRWgtdzlfVnlfeGhHQXozNnNLTXBFaVE1T2p4enptZFBkWEQ2THRIQ1lndW8zcDFfcXhjOVlvVDd3bFFjX242T0xxSjJoTzY5TzNmZDJ4cFl4NUU2RF9BRENvMU1MV3ZTV2Q5LXNQSXV6YW9zTW1hMHdMdGc3eWNiQWFQX3A3dGlDdFBEdFJxcnQ?oc=5)
-
----
-
-### [Diabete. Il Registro nazionale è in dirittura d’arrivo. Dai farmaci alle tecnologie, dal monitoraggio delle complicanze alla qualità delle cure. Ecco cosa cambia per pazienti e medici - Quotidiano Sanità](https://news.google.com/rss/articles/CBMi0gJBVV95cUxONzh2M2Etd0tXSnI4OHJfSjg2czdOdTltR2JEMjkwY09IUHRGOVlCOGtFNjh0eUY4Wmh3Tl80eHhZMzlvMWtXWDlNMTMxT2dnaXRqWGZWeEZ5WG5WQ0FoUWl2S1BTeFh6QjdDa21sQy1TeXRodHA1a1E1WjhZakFzZ05xMDI0aFRRZU1MWUZCdmdQN19nMU91SWswazQ5RWVxZS1MMWN4LU9mUVVZWTRSVGRLSlM0QmxfMmgzeThJYk9zNWhxdktyWjhzMXpMYXpidkM3SS1UbnU2QWszNEQyN3pDVHNGbHUyVzRLbTAxT3o3bmtFVFpVQmFnRHd2RHZPR0lCakpqV183QjFHbDQ3ZmxrOU5LSm5lZVBZb0Vrd2o5dkRZT2p6dkRmRExnYm0xWGRyRzJpRDVYVTFqN01USWFQZmY2YWtjVjIxdTB3VW56Zw?oc=5)
-
-2026-12-03
-
-Fonte: [Quotidiano Sanità](https://news.google.com/rss/articles/CBMi0gJBVV95cUxONzh2M2Etd0tXSnI4OHJfSjg2czdOdTltR2JEMjkwY09IUHRGOVlCOGtFNjh0eUY4Wmh3Tl80eHhZMzlvMWtXWDlNMTMxT2dnaXRqWGZWeEZ5WG5WQ0FoUWl2S1BTeFh6QjdDa21sQy1TeXRodHA1a1E1WjhZakFzZ05xMDI0aFRRZU1MWUZCdmdQN19nMU91SWswazQ5RWVxZS1MMWN4LU9mUVVZWTRSVGRLSlM0QmxfMmgzeThJYk9zNWhxdktyWjhzMXpMYXpidkM3SS1UbnU2QWszNEQyN3pDVHNGbHUyVzRLbTAxT3o3bmtFVFpVQmFnRHd2RHZPR0lCakpqV183QjFHbDQ3ZmxrOU5LSm5lZVBZb0Vrd2o5dkRZT2p6dkRmRExnYm0xWGRyRzJpRDVYVTFqN01USWFQZmY2YWtjVjIxdTB3VW56Zw?oc=5)
 
 ---
 

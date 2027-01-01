@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Nitrofurantoina. 10 indicazioni previste."
 permalink: /news/nitrofurantoina/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Notizie su Nitrofurantoina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Nitrofurantoina?">
-<strong>Nitrofurantoina</strong> conta attualmente <strong>24 notizie</strong> e 10 indicazioni previste.
+<strong>Nitrofurantoina</strong> conta attualmente <strong>23 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Nitrofurantoina con 
 <p><a href="{{ '/drugs/nitrofurantoina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (24)
+## Notizie correlate (23)
 
 ### [Diabete di tipo 2 e nefropatia diabetica: il legame con le ore di sonno](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWmlCb0hzakc5WTU3N2pHLXdTUldfWUdzT20wNTBPNG1leGxvUTVueG5za19HRVBTd241MUJDd081V3lPUWpuUmZBdE9Pdmp3OEFTTjBoZTktOWJnWUNJS2twODVnSjhLQjROLVZhbDVqU1o4eTBnQ0dOWEs2VFloQm1FQkdyZEpPZDJ6VnNtVnJRZFZ5N3I5VjhkSDEwQWNYdGdXVXAxblgzVloxVkQ2TXlPM0xmYU9PendiNzc0MW1HT2hNYWF0ZkhvWUdZZUNXZUF5OTJtZERYMlo3X2hN?oc=5)
 
@@ -271,16 +271,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQM2J2Y0x
 <span class="news-basis">Collegamento: “Gotta” → indicazione prevista «gout» (L5)</span>
 
 Fonte: [Investing.com - Quotazioni, Borsa, Economia e Finanza](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc1VjemN5RU5SY3NvUURyUmJhZnRtc0VpYnFPZ09manY0cXlGaEpneV9NWFRWdy10VHJVLTVFWEs0cC1VU1ZlN01VVWZ2TERHVU1rMUtiSlBhUWl1RU1Ea3BaUHhYaTBWSzRUdHowZVlQSHhuUWNCR0pHUW9SSG5zUUo4R0k1WG5abnZXMXBrZzJLZllvRFdIbEFlRExJY2xSZ0Vua3JvYnQzVGFBNGI5OUpxUTFkT3d5VVl5S05qSnpmdw?oc=5)
-
----
-
-### [Mangiare solo verdure e brodo da una pentola calda può comunque scatenare un attacco acuto di gotta: perché?](https://news.google.com/rss/articles/CBMigAFBVV95cUxNRTdoaExfSmhNRjNodnBrQVV3SWFBZFIxYmgycFBWcWF6SFQ4UElNRUEtZ3NFQl90Z1FTeVZaSVRwMjZUaXlQU2ZsZVk4dEZuTFhsSUp1bUpySXV4Tm9ibWlBWUdvalp0MGlXMmpHMGUzTFNSeUdDLV83TWR2NnB3bg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Gotta</span>
-
-<span class="news-basis">Collegamento: “Gotta” → indicazione prevista «gout» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxNRTdoaExfSmhNRjNodnBrQVV3SWFBZFIxYmgycFBWcWF6SFQ4UElNRUEtZ3NFQl90Z1FTeVZaSVRwMjZUaXlQU2ZsZVk4dEZuTFhsSUp1bUpySXV4Tm9ibWlBWUdvalp0MGlXMmpHMGUzTFNSeUdDLV83TWR2NnB3bg?oc=5)
 
 ---
 

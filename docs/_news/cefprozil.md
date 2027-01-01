@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cefprozil. 10 indicazioni previste."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # Notizie su Cefprozil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cefprozil?">
-<strong>Cefprozil</strong> conta attualmente <strong>35 notizie</strong> e 10 indicazioni previste.
+<strong>Cefprozil</strong> conta attualmente <strong>34 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Cefprozil con le ult
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (35)
+## Notizie correlate (34)
 
 ### [Una donna incinta di 29 settimane è in condizioni critiche a causa di complicazioni dovute all'influenza A, tra cui una grave polmonite.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbXNvNDE0bVA1VE1YYkFrU3BKOG51eUFtaHY0WkZHWWFuN0ZtZHNRZFNDbGlJRXpFdkkwcnlHSHdsblhwWVNqUjFya0Z3RDRaYUFtTm1TeUhEblMwY0pzUUZWUVJpaDI1Y1RveVRFRU04M0YteHppaTIxZlRSNDYxOFBSVk5JenEyRUZXMldnYV9EMHk2WFBHUlJldDE?oc=5)
 
@@ -381,16 +381,6 @@ Fonte: [MetroToday](https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3VHVU5
 <span class="news-basis">Collegamento: “polmonite” → indicazione prevista «polmonite (pneumonia)» (L5)</span>
 
 Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Z9IB_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Zw?oc=5)
-
----
-
-### [Stroncato a 36 anni da una broncopolmonite: chi era Giovanni Galifi, papà di una bimba di 9 anni - Il Gazzettino](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVJ3ZkJBRGNYb05ScU5GNmtnSFc5NEI0TFVyc0RUaWNiRnVud1lxeEl1aTRhMS1rMXFPMmJKVFAyZ29yNGk4MGFjQW9MTldJT2dqMjVsQ2RRcEttczV3QmItNGRUNGp5V1J2NnBldXVnSEJsel95QlZSODBrN0lHZnhLVFBYakpaUHZCY0dEMVNMQzE4TVc5R3dIVGJXblpjaDdBSFRiMk9tZ9IBpgFBVV95cUxOb09tQklJbDE4aVhCdG9vY0hZN2FLcG9ldTZNbUFhblhMSk82U2FQeHRfM3ByNFF4QXlLUlVkVEdCNS1tM1N4eXNSbDc3U2stWU14M0VXdjc5a1dNUHFDSHYxSVdsMS1icGQtM3U1VXFoVU5od0phT0dSZG1rN3MyMDVucU9CbjRaTlVNSVpTd2VBNHVldnM4TkttMnVBYVZKdU1xUFZB?oc=5)
-
-2026-12-02 <span class="news-indication-tag">broncopolmonite</span>
-
-<span class="news-basis">Collegamento: “broncopolmonite” → indicazione prevista «polmonite (pneumonia)» (L5)</span>
-
-Fonte: [Il Gazzettino](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVJ3ZkJBRGNYb05ScU5GNmtnSFc5NEI0TFVyc0RUaWNiRnVud1lxeEl1aTRhMS1rMXFPMmJKVFAyZ29yNGk4MGFjQW9MTldJT2dqMjVsQ2RRcEttczV3QmItNGRUNGp5V1J2NnBldXVnSEJsel95QlZSODBrN0lHZnhLVFBYakpaUHZCY0dEMVNMQzE4TVc5R3dIVGJXblpjaDdBSFRiMk9tZ9IBpgFBVV95cUxOb09tQklJbDE4aVhCdG9vY0hZN2FLcG9ldTZNbUFhblhMSk82U2FQeHRfM3ByNFF4QXlLUlVkVEdCNS1tM1N4eXNSbDc3U2stWU14M0VXdjc5a1dNUHFDSHYxSVdsMS1icGQtM3U1VXFoVU5od0phT0dSZG1rN3MyMDVucU9CbjRaTlVNSVpTd2VBNHVldnM4TkttMnVBYVZKdU1xUFZB?oc=5)
 
 ---
 

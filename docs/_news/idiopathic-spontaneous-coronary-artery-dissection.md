@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su SCAD (idiopathic spontaneous coronary artery dissection)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su SCAD (idiopathic spontaneous coronary artery dissection). 50 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su SCAD (idiopathic spontaneous coronary artery dissection). 49 notizie, 1 farmaci correlati."
 permalink: /news/idiopathic-spontaneous-coronary-artery-dissection/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Notizie su SCAD (idiopathic spontaneous coronary artery dissection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano SCAD (idiopathic spontaneous coronary artery dissection)?">
-<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> conta attualmente <strong>50 notizie</strong> e 1 farmaci correlati.
+<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> conta attualmente <strong>49 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «SCAD» ed e
 </ul>
 </div>
 
-## Notizie correlate (50)
+## Notizie correlate (49)
 
 ### [[RISERVA FFAA] Concorso 1 posto funzionario di polizia locale (scad. 21/01/2027)](https://news.google.com/rss/articles/CBMingFBVV95cUxPWll2NlJJZmRJWEd1LXduVTd3TDhJVjRXdkluejl1bWl3N3M3ekV2RGxneUd0YXQxeTY1WUttNU8yRm1ZSUw5TXA4bm9hVi1OQ1JEcTNsYzFXT2RCNlhfMkJCRl9XZ2JsQjFJalNKSXM3R3A1alBDamVIV0dRTFBfSzAtRDZ4RUh0cnF2M010OUI0ZUlhRkJZUmNjd20xdw?oc=5)
 
@@ -421,14 +421,6 @@ Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMirwFBVV95cUxOT2NXbldaW
 2026-12-02
 
 Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMigwFBVV95cUxQeUxpRDhDU1JtUUNTV2dxVENBMWJnMS1aV01GY1lOcHpFZklTLWlUQVJEejBhQWltUmJKODktMGZsd2dBWUJGWHlZVHZDQVhFSXM1M2NzSWlpeFRsdHpEMkdqNGxqWnBfNXJvOUhiSDdHR3RaT3p0RTJLYmhsZUxhZk0yRQ?oc=5)
-
----
-
-### [[RISERVA FFAA] Concorso 1 posto Funz. Amm. contabile — Comune di Calolziocorte (scad. 03/12/2026)](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ09MdzJZb2lzc0JuMFZpT3dQRzY3aTZRcC1LTnRKdlppZklnTzItY0NMTUxydnNubktOOFZUdktWbUU2S3JYTEt2YVpRWTZoZjlpRkVhd0dtQl9oTDJKOHZOanBoTHZUNzJ4QVlLdE9BX3ZIb2dQc0I0aElNOXZOb2puQXZhbVFXTjJlT0JnaEx1UHQ1dDhEbVd3SkFZZnhQODlLSU5VcmMySTdnVVRj?oc=5)
-
-2026-12-02
-
-Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ09MdzJZb2lzc0JuMFZpT3dQRzY3aTZRcC1LTnRKdlppZklnTzItY0NMTUxydnNubktOOFZUdktWbUU2S3JYTEt2YVpRWTZoZjlpRkVhd0dtQl9oTDJKOHZOanBoTHZUNzJ4QVlLdE9BX3ZIb2dQc0I0aElNOXZOb2puQXZhbVFXTjJlT0JnaEx1UHQ1dDhEbVd3SkFZZnhQODlLSU5VcmMySTdnVVRj?oc=5)
 
 ---
 
