@@ -1,2 +1,3 @@
 # 推這個檔（改內容即可）會觸發 License refresh 排程（重算事實層與證據包，有變就發新的 data-* Release）。
 license-refresh request 2026-11-16 ITTxGNN：abacavir 正文已更正，重跑同步狀態列與快照
+2027-01-01T15:16Z check_dl_coverage 擋下的 4 個證據包已依原規則補收 DL 預測並推進 Release，請排程複跑
