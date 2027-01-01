@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cortisone. 7 indicazioni previste."
 permalink: /news/cortisone/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # Notizie su Cortisone
@@ -40,6 +40,76 @@ Questa pagina combina le indicazioni previste dall’IA per Cortisone con le ult
 </div>
 
 ## Notizie correlate (50)
+
+### [Rodi Garganico candida il progetto per l’ex mercato coperto: richiesta da 1,45 milioni di euro - Gazzetta H24](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdjNLTnBhMHZtOUswTDUtdWRpSEg1QU1sMEo1R0NpSjdWQnhsWFB4aXJxZGpBMkhQeV9XcnJZdlhNakN5RVdNeXkyNFNXWURsWnVLQlZWcXNSLXlrUUg5R2NVS2VXU0ZNSEEza2RsWENXeTFseUVITENUemRTckVGUnNYYlFFWUFrSkhlT3BrWk1tTDk3WlVvaTljOHI2bV9QRk5NNTZMTTdVMENMSFVtbUw5VWI4Y2hHelc4?oc=5)
+
+2026-12-31 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [Gazzetta H24](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdjNLTnBhMHZtOUswTDUtdWRpSEg1QU1sMEo1R0NpSjdWQnhsWFB4aXJxZGpBMkhQeV9XcnJZdlhNakN5RVdNeXkyNFNXWURsWnVLQlZWcXNSLXlrUUg5R2NVS2VXU0ZNSEEza2RsWENXeTFseUVITENUemRTckVGUnNYYlFFWUFrSkhlT3BrWk1tTDk3WlVvaTljOHI2bV9QRk5NNTZMTTdVMENMSFVtbUw5VWI4Y2hHelc4?oc=5)
+
+---
+
+### [Parma-Napoli, Romero spinge e si candida per un posto vicino a Elphege](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaHpUb3JUUy1QOHNFVUh5SUxmTHA5dUtQUjdCTFgyN1VWLUZiWHJxTXBYYzlKWHhfNHNaUkJPOHNXVXZjR040bU5iOTRyc1RTak0wcjBFZVBnMG5Mc3BHeThTZG1GYjcwOUpSMzN4QTlUUTRwcnBEQWhnS29UbUtfSFpyWHByMXZKZTFDbUFhVFlUZXdOYjdwRmtBb0F2NGlpR203QWdSOTdjQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [ParmaToday](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaHpUb3JUUy1QOHNFVUh5SUxmTHA5dUtQUjdCTFgyN1VWLUZiWHJxTXBYYzlKWHhfNHNaUkJPOHNXVXZjR040bU5iOTRyc1RTak0wcjBFZVBnMG5Mc3BHeThTZG1GYjcwOUpSMzN4QTlUUTRwcnBEQWhnS29UbUtfSFpyWHByMXZKZTFDbUFhVFlUZXdOYjdwRmtBb0F2NGlpR203QWdSOTdjQQ?oc=5)
+
+---
+
+### [Don Matteo, Alberto Ravagnani si candida al posto di Raoul Bova: la battuta sui social - Mister Movie](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa1BuMmVKZW5WeFBVeU9xcFcxeTE1cmM3b3QwMjctNGlVTGR0UndDQ1l0N21aYldXaGFkazVzVzhwc3V0b0tfWnd1OHVnYXVnVHZsZlM4cEp2UUhfR0VnQ01BM3hpSGpWcUI2dXphNTBKNlNNQUdZLTV1TXBZc1BxMmdOOHpnVjRLUEt5VWt6Znl5UWNtTTZTMlFITUg5bkpnMWNJeXpreVpObko3VEVGejhUcllmendIczNpR1FqQ1NhUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [Mister Movie](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa1BuMmVKZW5WeFBVeU9xcFcxeTE1cmM3b3QwMjctNGlVTGR0UndDQ1l0N21aYldXaGFkazVzVzhwc3V0b0tfWnd1OHVnYXVnVHZsZlM4cEp2UUhfR0VnQ01BM3hpSGpWcUI2dXphNTBKNlNNQUdZLTV1TXBZc1BxMmdOOHpnVjRLUEt5VWt6Znl5UWNtTTZTMlFITUg5bkpnMWNJeXpreVpObko3VEVGejhUcllmendIczNpR1FqQ1NhUQ?oc=5)
+
+---
+
+### [Petruzzi si candida per Ordine Avvocati](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4NjZRS1BEQnJRZnZmWW5faXQ2eTVlVFFsR1hvWWFQbHZNMy03ZGxIbFhpZEYzSHNXSTlVcnpaUkVjRWNIS0ZkcUVlWHpmeDdWRFdEeHBBekEtOWFTT1R5Sm8tRVpodW40?oc=5)
+
+2026-12-31 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [https://tvmtv.it/](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4NjZRS1BEQnJRZnZmWW5faXQ2eTVlVFFsR1hvWWFQbHZNMy03ZGxIbFhpZEYzSHNXSTlVcnpaUkVjRWNIS0ZkcUVlWHpmeDdWRFdEeHBBekEtOWFTT1R5Sm8tRVpodW40?oc=5)
+
+---
+
+### [Tabellino partita Play Selva Candida vs Urbe Academy](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWUJrY08xNmFQd3VqNGY1UlByUHh5enJ3cmdZNVhEV2FzOGNJckVnUkR6QUliQW4tLVU5OXgxWkVweDY4SXFwQ2MzSjh5elRlTk9TWmM1NzFfUjZKa3pDOG5vQTdjQXFpVnNvdnBUZE5YSnE1RnJobFZZV3ppcklrRFYwbnpDX0MyVFZjSktiMllzZTB0aUZCcWttQjQ0R0pielhESVZIU2hNZ2R6U0tJX2xGaTZNUW9Jc0NTMmdxQUZQalhjM0xrSQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [Tuttocampo](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWUJrY08xNmFQd3VqNGY1UlByUHh5enJ3cmdZNVhEV2FzOGNJckVnUkR6QUliQW4tLVU5OXgxWkVweDY4SXFwQ2MzSjh5elRlTk9TWmM1NzFfUjZKa3pDOG5vQTdjQXFpVnNvdnBUZE5YSnE1RnJobFZZV3ppcklrRFYwbnpDX0MyVFZjSktiMllzZTB0aUZCcWttQjQ0R0pielhESVZIU2hNZ2R6U0tJX2xGaTZNUW9Jc0NTMmdxQUZQalhjM0xrSQ?oc=5)
+
+---
+
+### [Alberto Ravagnani si 'candida' per Don Matteo dopo l'addio di Raoul Bova - Eventi e News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaGNZOHdscmViMm9LeXVmc0NCVkhCdkhwcUNlMUVFTHZndTlBRl9tZzctVGpyUzNuOExHdUZNVENmbTNNY3BQTVhoQWd0ay1lMGM2b1MxR2RSc1NGX3V0djBwNExGSXF5NFpzeXJLYVlRc09aa191WHJHZzVkRFEtLVJETFZWWXdidHo0Slo0am84T1daNGFzdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [Eventi e News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaGNZOHdscmViMm9LeXVmc0NCVkhCdkhwcUNlMUVFTHZndTlBRl9tZzctVGpyUzNuOExHdUZNVENmbTNNY3BQTVhoQWd0ay1lMGM2b1MxR2RSc1NGX3V0djBwNExGSXF5NFpzeXJLYVlRc09aa191WHJHZzVkRFEtLVJETFZWWXdidHo0Slo0am84T1daNGFzdw?oc=5) · [ComingSoon.it](https://news.google.com/rss/articles/CBMitAFBVV95cUxORVRLd25mSHZUWlFoQ2lObDBqaFdrdkQ0MHNHLTNTbVo0TTNmbTI2a3lfNkE5eTdlUk9MMmtUZDRuVW9DV1hhUkFLaDduVlN4cGt1aTgtcFpoOG9iSHBYQmcxM0NCcDVfUURveXlZS3E1YnBiazV1LUZBWjRKSW0yQkRIdHdTVTdBaUlQeURHdDZ6TUlxUzhYdmdWWWxTdjdqNGxVWTg0aVNneHlLUWlfSjVhcEI?oc=5)
+
+---
+
+### [Casalbuono si candida al fondo del Mit per le strade dei piccoli comuni: la giunta dà il via](https://news.google.com/rss/articles/CBMiekFVX3lxTE03UWd3bW1JX04zYTFYX2ZCMHBfSFpON0QtOFY4YXVNay1VOG80dUNuV2trRG5NS2pDeGJ6VkVXdG42aTc3QWdpQjEyX0VEUHZObjNmRFkzeGU2SHV4d1A0d0E2SHgtOXEzaWVPd184aURLYWpLY1VNTFF3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">candida</span>
+
+<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
+
+Fonte: [InfoCilento](https://news.google.com/rss/articles/CBMiekFVX3lxTE03UWd3bW1JX04zYTFYX2ZCMHBfSFpON0QtOFY4YXVNay1VOG80dUNuV2trRG5NS2pDeGJ6VkVXdG42aTc3QWdpQjEyX0VEUHZObjNmRFkzeGU2SHV4d1A0d0E2SHgtOXEzaWVPd184aURLYWpLY1VNTFF3?oc=5)
+
+---
 
 ### [Il nuovo progetto delle 100 strade più belle d’Italia: il Piemonte candida due itinerari - Torino Cronaca](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUldGQndFaGt0d3NSRVFhOV9kYk9iMEwzYmF0ZC1PQ2YzSEdxZ1NnamU4aVNwYmV2bDVSMHBtaFZTYVNESXV6bXJPLUxPQzlvTEZpMnNQNEZqRS1NMW5DNEJzQnpJMHhqT2NUYVlNVEM2QkY1bUhVU21YcUdENWVSNTNweFJra0FHVmdwZWZhTjQ4VU95Z3B2MVdMSk02bTF0MFNwNnpiTFdxVl9JNXRhdVpmZG9MUlZlekhfbmUyTWV0cWMzUFJCb2paUVhSMjZiWlVvVmVR?oc=5)
 
@@ -468,76 +538,6 @@ Fonte: [Made in Pompei](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWVM
 <span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
 
 Fonte: [Notizie Geopolitiche](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeXRNYmJvSU9ibXdDM2Nqb3JzZGRvNmkzS0hiQTRMZm1hR2N5eEtmOW5iWnV5dFgxckc5RFlnV3lUVmdhYWUzY1A1c3NVYmpHYVdWSENuZVdHWFNPdUxvSGVYWDVmZXU1WlBaVmRVN0VFSVhwNGRabnZ5V1poejhyYm9id3o1NVdoRk9VTGs5djJodVh5aU9aNnBKYkpXd2F0YVQ1NEdQaG5vR3VB?oc=5)
-
----
-
-### [Ocasio-Cortez si candida al Senato: è una rinuncia alla Casa Bianca? - Sky TG24](https://news.google.com/rss/articles/CBMigwFBVV95cUxPRHNRdTMtMVl1NG1ZcEsyU2UtTGF1a1d0V3lveTk2aEtrUHE0STJxUHExWUhGRTAzT01wMnJxNDNxbmUwUGU0b1oyVC1HQXZEeWhNMDdjY1hmSnZhLXNJeFpLS2kyTHR1OHlZdDl2azNnYmdtZWxYZV9GTDNJQ3YyX1Vpaw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">candida</span>
-
-<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
-
-Fonte: [Sky TG24](https://news.google.com/rss/articles/CBMigwFBVV95cUxPRHNRdTMtMVl1NG1ZcEsyU2UtTGF1a1d0V3lveTk2aEtrUHE0STJxUHExWUhGRTAzT01wMnJxNDNxbmUwUGU0b1oyVC1HQXZEeWhNMDdjY1hmSnZhLXNJeFpLS2kyTHR1OHlZdDl2azNnYmdtZWxYZV9GTDNJQ3YyX1Vpaw?oc=5)
-
----
-
-### [Thiago Silva si prende la licenza UEFA A e si candida come futuro allenatore del Milan: "Quando sarà, l'obiettivo è allenare tutte le squadre in cui ho giocato"](https://news.google.com/rss/articles/CBMiugJBVV95cUxOYjkwdzhBc0R1dkVfWE9mOFdXTnJ0c2hsTG5NZVBWTHVsZlpHbmE0a2dTZlAzSTNlakFrZU95Z2xIcjlQa0prNVRuUjV4b2RMX2hBNU5CWFNsdXI3cGU2VllVQkZ0U01HMnNHM3BGMkl1MDdBYllPcDVVV21KdWhFVEJkMzVWMXg5UlBuUTVERHhUQTBHYVA1Y3drdjhaa3hjZFVVU2Y0MzlvMkxja1ZqLWxSS1pBXzZkUHJYajB1eU0wMjJWNW01WFlHSU54MjgtNi1qNm4xMnhRS0VsTm5JQk01ZHNJTTd0bDlQQmZ3VDJ1dVRReFNlOF8xbU4zdVo4Ni1iNGlHYUpTMFh3ODluMThQM3o5dG1HM21MdWo0RmFCd0U3UzJ6Z0xNVkpNNW9yNGR1WkxMVXJkQQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">candida</span>
-
-<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
-
-Fonte: [Calciomercato](https://news.google.com/rss/articles/CBMiugJBVV95cUxOYjkwdzhBc0R1dkVfWE9mOFdXTnJ0c2hsTG5NZVBWTHVsZlpHbmE0a2dTZlAzSTNlakFrZU95Z2xIcjlQa0prNVRuUjV4b2RMX2hBNU5CWFNsdXI3cGU2VllVQkZ0U01HMnNHM3BGMkl1MDdBYllPcDVVV21KdWhFVEJkMzVWMXg5UlBuUTVERHhUQTBHYVA1Y3drdjhaa3hjZFVVU2Y0MzlvMkxja1ZqLWxSS1pBXzZkUHJYajB1eU0wMjJWNW01WFlHSU54MjgtNi1qNm4xMnhRS0VsTm5JQk01ZHNJTTd0bDlQQmZ3VDJ1dVRReFNlOF8xbU4zdVo4Ni1iNGlHYUpTMFh3ODluMThQM3o5dG1HM21MdWo0RmFCd0U3UzJ6Z0xNVkpNNW9yNGR1WkxMVXJkQQ?oc=5)
-
----
-
-### [Derby, Pisilli si candida e la formula potrebbe essere quella anti-PSG](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY2VyVUNvSlVKUmdhN2J5WThYZ01IanBpZHdZS0syaG15S00wQ29ZOGhhQW1MdEhlSVZ0RVNFNkUyVno1dDlUdW9ZNElMRk9oTmNQbTdJelNmRFhjdkF2ZXo2alRkWERDLWctLUNNRDQtS3lTRHZCVGYwQkRxZnRid292US1Sd3c1V3ZTUzd0ZUd5Ykg5bFVybnU2MmFGcHQ4Z1NVaHU3VG5Vdw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">candida</span>
-
-<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
-
-Fonte: [Retesport](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY2VyVUNvSlVKUmdhN2J5WThYZ01IanBpZHdZS0syaG15S00wQ29ZOGhhQW1MdEhlSVZ0RVNFNkUyVno1dDlUdW9ZNElMRk9oTmNQbTdJelNmRFhjdkF2ZXo2alRkWERDLWctLUNNRDQtS3lTRHZCVGYwQkRxZnRid292US1Sd3c1V3ZTUzd0ZUd5Ykg5bFVybnU2MmFGcHQ4Z1NVaHU3VG5Vdw?oc=5)
-
----
-
-### [Lanciano, Gaetano Di Corinto si candida alle Primarie del Centrosinistra con il progetto civico «Visione Lanciano»](https://news.google.com/rss/articles/CBMikgJBVV95cUxQaklhVFRyU2Vrb3dHeEhqOUNyd3VRd1BpN0xab0RscVJDbU9KYmdibkllY1pNaFRhOUVfMElibE1kdGI2WWNiaEZLR0V6X19yTF9xdjZ0Z0czMmFiVVNxakhNTDNwYmMyTE9WLVM3UGtGSW5XSEllOFNrTFRCOXlyaFhhaUZiWXFmTUpDRkdyRzZkcnVkX3RQNGJ3MTgwbUJnNWJZOEhwNXRDcGhHcFhLZ2pLam4yeUVvMm5oYXJiakNqS1Q0a1MxQ3dlSFE0bGE4YURpaHhLc19kOC1HOEJFc2NCXzhSU1ZpR183bzV4c1lzeTQwOUFyQ3c1c3UtYnN3OVpRUllmVHRzUG5FYnQ5bTFR?oc=5)
-
-2026-12-09 <span class="news-indication-tag">candida</span>
-
-<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
-
-Fonte: [Abruzzoinvideo](https://news.google.com/rss/articles/CBMikgJBVV95cUxQaklhVFRyU2Vrb3dHeEhqOUNyd3VRd1BpN0xab0RscVJDbU9KYmdibkllY1pNaFRhOUVfMElibE1kdGI2WWNiaEZLR0V6X19yTF9xdjZ0Z0czMmFiVVNxakhNTDNwYmMyTE9WLVM3UGtGSW5XSEllOFNrTFRCOXlyaFhhaUZiWXFmTUpDRkdyRzZkcnVkX3RQNGJ3MTgwbUJnNWJZOEhwNXRDcGhHcFhLZ2pLam4yeUVvMm5oYXJiakNqS1Q0a1MxQ3dlSFE0bGE4YURpaHhLc19kOC1HOEJFc2NCXzhSU1ZpR183bzV4c1lzeTQwOUFyQ3c1c3UtYnN3OVpRUllmVHRzUG5FYnQ5bTFR?oc=5) · [Abruzzo24ore](https://news.google.com/rss/articles/CBMiygFBVV95cUxQVWt2TENEX3BLM2liQWF3M2E1TzU5WVJNNVdoR1NIYmp6N3FTc2k4Uy1rVmJSR2gwWlRVUk1EajBtVDV3eUJ6STd5dHNQX0czUkdSSnJ3eVI5ZUhMSlYtRkIxU1hlUjBLYUdYek96QmRUY052S0wzOWVqM19zbnUyV2tSVmE5eVFPY0VubmNNdmluTlRnX3NveVRFQktTQXhlZ3p0Rk0wNWhQMmhjc0taSFpsTDVJYjN4bEJvYjFLV0UxMUxFNllnUXB3?oc=5) · [VastoWeb.com](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZHVlNG1xXzdvNEcwOUZ0SDhqMDd3R2hqNXc5YVM2MklPcGhWLUFYYUxjYUV0RzZBTEprczA0VkJXb2hJWExyQUVNLXk3UV9RNnZwZ2hVS0haeVNGRnQ5RVBtOXR0RFh5aktwQjJoM3RMaFVkblo5VTNpaXp4LWREbTBYWm5INk9naklFMGJWUjRKUDNxYmdXeW0wQ3JsYmJNWFA2SWRIN05HRG5VRTRpSUdTc0FXa0RRRG9iT3BsT2FneDB5UF9SRW10N1JBSl93dTZQWjlUTllTdVB6Wlln?oc=5)
-
----
-
-### [Le Pen, Mélenchon e l’outsider Lisnard: chi si candida alle presidenziali francesi - Policy Maker](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWWtZQXE0VU1oY2p2cVdENlB1bDhhektic3Z4c2FTZzZtbnh2S3YxQ0NuSXFrcjFucmx3ZjBZUkdfa0g2VGdPeUdsNDlvNE94VFpoWlo0Z1RkTTFjY1ltWDBZZ0FzbWZxUkl3dVVyTjl2ZXhoN0JZYjJVd21RZXg4VmxmdHB4OVp6UHE5bnpTS0U4UFNnbTk3Umd4S3lVYXpfQkNDX2RoTlc4bkdybENrN19VNnh6YmM1VXZnNmRkSQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">candida</span>
-
-<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
-
-Fonte: [Policy Maker](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWWtZQXE0VU1oY2p2cVdENlB1bDhhektic3Z4c2FTZzZtbnh2S3YxQ0NuSXFrcjFucmx3ZjBZUkdfa0g2VGdPeUdsNDlvNE94VFpoWlo0Z1RkTTFjY1ltWDBZZ0FzbWZxUkl3dVVyTjl2ZXhoN0JZYjJVd21RZXg4VmxmdHB4OVp6UHE5bnpTS0U4UFNnbTk3Umd4S3lVYXpfQkNDX2RoTlc4bkdybENrN19VNnh6YmM1VXZnNmRkSQ?oc=5)
-
----
-
-### [Emma Marrone sarà al Festival di Sanremo 2027: torna in gara e si candida alla vittoria finale - Quotidiano Nazionale](https://news.google.com/rss/articles/CBMizgFBVV95cUxPS3lUWmduc2stVV95VFlTTGREZTlSZU55T1JWVjBNa3JIV3Nya3VNclVYRHZuY2Z3dEM0UTM5LXlJcUNGc1d4OGt1RlZZcXV1UGhGWDZNRG5pSmlrOVp6bkFNRmNlenAyR256LTZSMEUwRUlhZnhhLXIwb1BtbVd1Nzg3X3BMakVWU0llZHFIOEE4QTIxNVUtWlNPY05uMFFEZEZYWE1DM1hFWHRQamFXQVY2T0YtLWVJbHFReUEzVWFYZk5TWGRXdWZ2UTNNQQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">candida</span>
-
-<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
-
-Fonte: [Quotidiano Nazionale](https://news.google.com/rss/articles/CBMizgFBVV95cUxPS3lUWmduc2stVV95VFlTTGREZTlSZU55T1JWVjBNa3JIV3Nya3VNclVYRHZuY2Z3dEM0UTM5LXlJcUNGc1d4OGt1RlZZcXV1UGhGWDZNRG5pSmlrOVp6bkFNRmNlenAyR256LTZSMEUwRUlhZnhhLXIwb1BtbVd1Nzg3X3BMakVWU0llZHFIOEE4QTIxNVUtWlNPY05uMFFEZEZYWE1DM1hFWHRQamFXQVY2T0YtLWVJbHFReUEzVWFYZk5TWGRXdWZ2UTNNQQ?oc=5)
-
----
-
-### [Elezioni amministrative a Saracena, Libertà è Democrazia candida a sindaco l'avvocato Vincenzo Chiaramonte - Cosenza Post](https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1BOd0R1S0tybjJ5RzI3cFA5LTlsV09KS2hydWFJTUE5M09sLW5Rc3RMUmkxaUo1b1JrMDVWMkt5SHJ0TlNwd2l3aHJhZ09IV3pzYjQ1eTlMYzdibFRhd0JQUXEwTTh1dFI3OC10d0R3bzVQMnBVeEZqN0RfUnQzMkpqc3M1UkRTemFLYzQwQTFsY3VPY1JGOEozdUIwLWdCX1hRSlBSMzJaTVB6bURUOGtibzhMZk9TTG9yTkZtOUlNY25RZUI0bHFfQnE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">candida</span>
-
-<span class="news-basis">Collegamento: “candida” → indicazione prevista «candidiasis» (L5)</span>
-
-Fonte: [Cosenza Post](https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1BOd0R1S0tybjJ5RzI3cFA5LTlsV09KS2hydWFJTUE5M09sLW5Rc3RMUmkxaUo1b1JrMDVWMkt5SHJ0TlNwd2l3aHJhZ09IV3pzYjQ1eTlMYzdibFRhd0JQUXEwTTh1dFI3OC10d0R3bzVQMnBVeEZqN0RfUnQzMkpqc3M1UkRTemFLYzQwQTFsY3VPY1JGOEozdUIwLWdCX1hRSlBSMzJaTVB6bURUOGtibzhMZk9TTG9yTkZtOUlNY25RZUI0bHFfQnE?oc=5)
 
 ---
 

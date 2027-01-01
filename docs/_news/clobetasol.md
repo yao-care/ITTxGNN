@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clobetasol. 1 indicazioni previste."
 permalink: /news/clobetasol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notizie su Clobetasol
@@ -35,6 +35,96 @@ Questa pagina combina le indicazioni previste dall’IA per Clobetasol con le ul
 
 ## Notizie correlate (50)
 
+### [Oroscopo Cancro del mese di Gennaio 2027 a cura di Paolo Fox - Corriere della Sera](https://news.google.com/rss/articles/CBMid0FVX3lxTE9qOWxjS2tJR1NyMlZZd3JYSlZ2a2lxTlNYc21vM2JETnlYUmZKWnl1dVJFdXYzYXoyYTBKVUNMZXJnUjNXalI1bnBjd2hmUkdkc0RMSzFkWGdaLXpvNmdYVHZZYnF1WkhubDdFbV84azhLcUIxOWVn?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMid0FVX3lxTE9qOWxjS2tJR1NyMlZZd3JYSlZ2a2lxTlNYc21vM2JETnlYUmZKWnl1dVJFdXYzYXoyYTBKVUNMZXJnUjNXalI1bnBjd2hmUkdkc0RMSzFkWGdaLXpvNmdYVHZZYnF1WkhubDdFbV84azhLcUIxOWVn?oc=5)
+
+---
+
+### [Oroscopo Cancro di domani: previsioni del giorno 02/01/2027](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UTEx2S2lmN1h6SFFpZWlIa3dsWmtNeklCbFBtX2dHLU13WVZSNHRObWJDRW1UMi1yNGY0eXlzLURNd2FaSVVMcmdlRHEwTmRWUFRTZEhwcEoydmthYjhSMWluOVR6QQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [www.amica.it](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UTEx2S2lmN1h6SFFpZWlIa3dsWmtNeklCbFBtX2dHLU13WVZSNHRObWJDRW1UMi1yNGY0eXlzLURNd2FaSVVMcmdlRHEwTmRWUFRTZEhwcEoydmthYjhSMWluOVR6QQ?oc=5)
+
+---
+
+### [Dave Mustaine e il nemico invisibile: cosa c’era davvero dietro il tumore alla gola del frontman - La Sicilia](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOc0cwbGxPLW1tbS1PYzdvUHRYdUJHUlJ2NXh3aTU3NnVYVkd3dFdrcnhXRlB3Y28zZWZVUVBlaFNEWndZcGlaMnljRzF4SUdBTTBNV0xlVXprTElzZmpUbEhsM01Pa05RcUkzREVXWVdVbXhGb3p0ZXRJZ29yR3VxQVVBNmFfUXdORVE1S1NUMDhPSjVIdlJKcDQyRXVGTmd1aS1BaldnRDd1bFZ3dF9mY1YxclE3dE9xX2VuWG8wbmJwZGJRMWpSMVFGRE9aeDNiRGlreWUxWG5DMGtTbnZZSVg4Z2ZtYnpDcnFNblBRaw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [La Sicilia](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOc0cwbGxPLW1tbS1PYzdvUHRYdUJHUlJ2NXh3aTU3NnVYVkd3dFdrcnhXRlB3Y28zZWZVUVBlaFNEWndZcGlaMnljRzF4SUdBTTBNV0xlVXprTElzZmpUbEhsM01Pa05RcUkzREVXWVdVbXhGb3p0ZXRJZ29yR3VxQVVBNmFfUXdORVE1S1NUMDhPSjVIdlJKcDQyRXVGTmd1aS1BaldnRDd1bFZ3dF9mY1YxclE3dE9xX2VuWG8wbmJwZGJRMWpSMVFGRE9aeDNiRGlreWUxWG5DMGtTbnZZSVg4Z2ZtYnpDcnFNblBRaw?oc=5)
+
+---
+
+### [Oroscopo Cancro Domani](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GdzNiMUlUOGhvN1B0ZjlwU1FyZDNpT2oyNmpKZVBicjlXSW5Od2FxOUx5TWt6OUY5RTdHYktuUkFiTWdXRmo0SjlLSjM3cThWX0psWXdQbEsyWU0?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [Virgilio](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GdzNiMUlUOGhvN1B0ZjlwU1FyZDNpT2oyNmpKZVBicjlXSW5Od2FxOUx5TWt6OUY5RTdHYktuUkFiTWdXRmo0SjlLSjM3cThWX0psWXdQbEsyWU0?oc=5)
+
+---
+
+### [Svuotato il conto dell’associazione che aiuta i bimbi malati di cancro, l'appello: “Ci serve sostegno” - Il Giorno](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdnpKSW1MeW90Q1RLRkxDOE53dThvUENLVF84YldENVRKTkx6b0Rsa3Y0Q1hVaUdhZVgwWXRkV3k3MGlTWmpFVnlaVGZrS1Zqa05mejQzQlhadVlZajdUb0R6Nk9sdUp5ZDFFc05QMEUyOVdsTjk1ZDMxUklWVXBIdUMydXpoY3g1?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [Il Giorno](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdnpKSW1MeW90Q1RLRkxDOE53dThvUENLVF84YldENVRKTkx6b0Rsa3Y0Q1hVaUdhZVgwWXRkV3k3MGlTWmpFVnlaVGZrS1Zqa05mejQzQlhadVlZajdUb0R6Nk9sdUp5ZDFFc05QMEUyOVdsTjk1ZDMxUklWVXBIdUMydXpoY3g1?oc=5)
+
+---
+
+### [Cancro, l'oroscopo del 2027: mantra dell'anno, amori, lavoro, affari e salute per il segno - Il Mattino](https://news.google.com/rss/articles/CBMif0FVX3lxTE5hamszX1ZRdVRSTVZxMk9zU3R5ZUVKMndFRWNTaHd6N3J1YjBMVG5wejNIazI1TGhFUXBvQUlzRFZZQkFNdnlicllySWRKZmxHQmt5aFVweW84UGFHb0tzVDFHbGlPVFA3WHNRMmdfbzFBWXNURklGbmZlU0xxMHfSAYQBQVVfeXFMTTdqZzVKMVpWYXRjTkc0RHlEbUFqNEJYSEEyXzcxekRLTGdVSjUteXQxc3ZpSF9TR2loUlRlaWtlOFVqbHNXMDhBSTg5amYtbV8tTTdmelUtQzNIWjJ2V0dsNWFIeTZyVlczN1lDU19CbngyLUI3UmdNdV9aOHpPdU5oS2ZR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [Il Mattino](https://news.google.com/rss/articles/CBMif0FVX3lxTE5hamszX1ZRdVRSTVZxMk9zU3R5ZUVKMndFRWNTaHd6N3J1YjBMVG5wejNIazI1TGhFUXBvQUlzRFZZQkFNdnlicllySWRKZmxHQmt5aFVweW84UGFHb0tzVDFHbGlPVFA3WHNRMmdfbzFBWXNURklGbmZlU0xxMHfSAYQBQVVfeXFMTTdqZzVKMVpWYXRjTkc0RHlEbUFqNEJYSEEyXzcxekRLTGdVSjUteXQxc3ZpSF9TR2loUlRlaWtlOFVqbHNXMDhBSTg5amYtbV8tTTdmelUtQzNIWjJ2V0dsNWFIeTZyVlczN1lDU19CbngyLUI3UmdNdV9aOHpPdU5oS2ZR?oc=5) · [Il Mattino](https://news.google.com/rss/articles/CBMic0FVX3lxTFA2M1dDNGpsajVJZmFpWm81Qktza0xVQjFOQWlJUjRxVng5dDJWSTh0elA5VnFhSVBSZzE1NUZpcEhaRDBaRFgtOUF5TWFEenJhOFFaX1BGV3VaWWZGNGpUN01LSnJLYlZSSFg4TFA1d3FCMGvSAXhBVV95cUxQRFZQNjRnUmJUX25XNDJLUUo5U2lIQXVkdzN0Yko1UVRqYndfZF9pVm9aUXdGUnIxOURTeFdENzFnTzJTbElrMXpvOWhtZzA5UHZhelR1ejI2clg2elpjVHZXTW9XaW5KRXhHbF9vdXEybS0yTkV6V3A?oc=5)
+
+---
+
+### [Truffatori svuotano il conto dell’associazione che aiuta i bimbi malati di cancro: “Via 135mila euro. Siamo disperati, aiutateci” - Il Giorno](https://news.google.com/rss/articles/CBMieEFVX3lxTE4zcnItQXNPOFVieGF4U2FEWGhKR1NtNmFleG1aUFJwN3QzeUpnOWhFMkVlamlaby1SekZrU2Q2UlpZdkhHbGliWXRGNTh1S080eXo5RGxHTGhtV0pHTURHZE0xNmJyZGpxZTFtcWlRbkJGSnVHWHRhSw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [Il Giorno](https://news.google.com/rss/articles/CBMieEFVX3lxTE4zcnItQXNPOFVieGF4U2FEWGhKR1NtNmFleG1aUFJwN3QzeUpnOWhFMkVlamlaby1SekZrU2Q2UlpZdkhHbGliWXRGNTh1S080eXo5RGxHTGhtV0pHTURHZE0xNmJyZGpxZTFtcWlRbkJGSnVHWHRhSw?oc=5)
+
+---
+
+### [Pinocchio | L'oroscopo by Simon and the star Cancro - Radio Deejay](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZVB3Qi1YVWVUVXU5c09WNGZZUVVnSTRGX2ZiXzZZNUs0RGJNYXhCWGVZLXRnR0VuMDNfMTJ6Tkw4MjU3NHh5bEFjNTZac1pidXBwNkF2Z0dLT0ZQSC1ZOGxCTzI3cU5vY1MzOGpNZFFjZmZ3amtpNlN6Rm00VWFraG5DQVJQRHNFbS16SkhRQW9GOEUxUUJz?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [Radio Deejay](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZVB3Qi1YVWVUVXU5c09WNGZZUVVnSTRGX2ZiXzZZNUs0RGJNYXhCWGVZLXRnR0VuMDNfMTJ6Tkw4MjU3NHh5bEFjNTZac1pidXBwNkF2Z0dLT0ZQSC1ZOGxCTzI3cU5vY1MzOGpNZFFjZmZ3amtpNlN6Rm00VWFraG5DQVJQRHNFbS16SkhRQW9GOEUxUUJz?oc=5)
+
+---
+
+### [Quarant'anni di ricerca contro il cancro, un 2027 da costruire insieme per vincere nuove sfide - Giornale La Voce](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWVlBaGQ1M1g3eWRENkZQanM2dGRCZTVUVTRRb2N5dDRST3JEazhSRVp2dHdRdGw2ZUNlSXRNbXpOT0ZzRkhsc25YVERnVERiRmZmQnAwVFdOTE1OaXRreXl4SkdTTW85RGlQUzZXZEdzWXY4MEx1MVNmVmVQZ1ViaGoyX25CQTlaalpWOUlST3o0Snpxa085X0NnaFQ5YUhKYnJMRnJUMmVxZTRRU0JtSklqMld1WXJRR1pzUjRVY0s1YkdTYTBwMHBERk5PNnMtVGVjbTV0WnFQWDhjVjlxTXk4T1c?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [Giornale La Voce](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWVlBaGQ1M1g3eWRENkZQanM2dGRCZTVUVTRRb2N5dDRST3JEazhSRVp2dHdRdGw2ZUNlSXRNbXpOT0ZzRkhsc25YVERnVERiRmZmQnAwVFdOTE1OaXRreXl4SkdTTW85RGlQUzZXZEdzWXY4MEx1MVNmVmVQZ1ViaGoyX25CQTlaalpWOUlST3o0Snpxa085X0NnaFQ5YUhKYnJMRnJUMmVxZTRRU0JtSklqMld1WXJRR1pzUjRVY0s1YkdTYTBwMHBERk5PNnMtVGVjbTV0WnFQWDhjVjlxTXk4T1c?oc=5)
+
+---
+
 ### [Tumore al pancreas, attivo in Umbria il percorso per l’accesso gratuito al farmaco - Radio Galileo](https://news.google.com/rss/articles/CBMizgFBVV95cUxOM1NZQ1N0MlNjUVBfRGt6al9aZkVOZXMwb2R4V0tpN2drbllXRmxIRC1NeVBreEdDLVotRUd6ZXU2VzlQd3RuUXNqaUNmMmFFZnh6clBQZTFOY3pBdmE0U01kcExNSDNWUjZZVlN0eGUyeEp6NjZRNWxZV2RqSklCeFJXYVRvMHhWenhiZjFZdHlBbk9QZVB2YkRPWjNIZGtaZnNWN0E4bkJRdVRYNl9CMWsxSkJwZlhWcTl1RTFUMTV1aFd6UGt0N2xETkw4UQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">tumore</span>
@@ -42,6 +132,16 @@ Questa pagina combina le indicazioni previste dall’IA per Clobetasol con le ul
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fonte: [Radio Galileo](https://news.google.com/rss/articles/CBMizgFBVV95cUxOM1NZQ1N0MlNjUVBfRGt6al9aZkVOZXMwb2R4V0tpN2drbllXRmxIRC1NeVBreEdDLVotRUd6ZXU2VzlQd3RuUXNqaUNmMmFFZnh6clBQZTFOY3pBdmE0U01kcExNSDNWUjZZVlN0eGUyeEp6NjZRNWxZV2RqSklCeFJXYVRvMHhWenhiZjFZdHlBbk9QZVB2YkRPWjNIZGtaZnNWN0E4bkJRdVRYNl9CMWsxSkJwZlhWcTl1RTFUMTV1aFd6UGt0N2xETkw4UQ?oc=5)
+
+---
+
+### [Tumore al pancreas, svolta anche in Sardegna: primo ordine per un farmaco innovativo](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObWd6R3dBcllaUlYwcFI2SV9UUlpPQnhEVC1fNjJJRzAza3NZZFN2eExld3NlWm9hbDVsT0pNbGdkWlZGeDQ2allmc09qS0Q1WG5tZzNHU3d2c1pybEttUGtVWjdqb1ZuR0RYVHBKNUpWendBWHRqZDV2UVVqaGUwaHp0TFFrSjMxYWVxNFBkV3AwU21uZDkxVHZtNFlma1hTdW5za2RWeW5FRmROOGpGclZXQ0cyUXFGcnZTdjU3M2o0NjFtLW1NVQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [YouTG.NET](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObWd6R3dBcllaUlYwcFI2SV9UUlpPQnhEVC1fNjJJRzAza3NZZFN2eExld3NlWm9hbDVsT0pNbGdkWlZGeDQ2allmc09qS0Q1WG5tZzNHU3d2c1pybEttUGtVWjdqb1ZuR0RYVHBKNUpWendBWHRqZDV2UVVqaGUwaHp0TFFrSjMxYWVxNFBkV3AwU21uZDkxVHZtNFlma1hTdW5za2RWeW5FRmROOGpGclZXQ0cyUXFGcnZTdjU3M2o0NjFtLW1NVQ?oc=5)
 
 ---
 
@@ -275,6 +375,16 @@ Fonte: [CataniaToday](https://news.google.com/rss/articles/CBMickFVX3lxTE9tSFJpV
 
 ---
 
+### [Ricerca oncologica, Sassari prima in Europa nello studio sul nuovo farmaco giredestrant per la lotta contro il tumore al seno - La Nuova Sardegna](https://news.google.com/rss/articles/CBMipgJBVV95cUxNX3Z3am1qcTF0VDB0Yi1xQlZqZjZfWHA2MkFCdS16UXI2ckJpV3N1UTRfaDBEeXZobnd3MTF5MUVIMk5tYTllZ3FqdUhuaXRkVzNLdkh1Tm1ibG5zc2ZXVkVhNS00OEJiVVVRNGZSYS1RWEJlZW5MbFBLUlg5TkF6UDZLb2FyS2Vvd1pCU052UThTZmwwYWxLN09LZ1d5a0RQU2hxejdsUWlmT2RqR2YwSk5PRjhTZWNtM2pDek9mYU9CVFVfYVdhTzZVdDlsTkxGRldzTVVvQjd5RXFldUFzYVRERktMTDVMZmVnU1R1b0ZXR0ZrVXpjTDBlNV9xcnlfb1duUEd5OFVyczdQUHVJN2p3NGV1a3p1aGY3MHRjbzRFZzBJUkE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [La Nuova Sardegna](https://news.google.com/rss/articles/CBMipgJBVV95cUxNX3Z3am1qcTF0VDB0Yi1xQlZqZjZfWHA2MkFCdS16UXI2ckJpV3N1UTRfaDBEeXZobnd3MTF5MUVIMk5tYTllZ3FqdUhuaXRkVzNLdkh1Tm1ibG5zc2ZXVkVhNS00OEJiVVVRNGZSYS1RWEJlZW5MbFBLUlg5TkF6UDZLb2FyS2Vvd1pCU052UThTZmwwYWxLN09LZ1d5a0RQU2hxejdsUWlmT2RqR2YwSk5PRjhTZWNtM2pDek9mYU9CVFVfYVdhTzZVdDlsTkxGRldzTVVvQjd5RXFldUFzYVRERktMTDVMZmVnU1R1b0ZXR0ZrVXpjTDBlNV9xcnlfb1duUEd5OFVyczdQUHVJN2p3NGV1a3p1aGY3MHRjbzRFZzBJUkE?oc=5)
+
+---
+
 ### [Corigliano-Rossano, dimensioneD contro l’isolamento delle donne che affrontano il tumore al seno](https://news.google.com/rss/articles/CBMi6AFBVV95cUxORlQ1NnpoNjJyWTNXcDZKcjc4b1NnLUpsMDhRWjI3dlV2X3VOSzNPOTJJSk9leWZQNU5nZERINWt5MHdwNXR2SVFHemhDeE9KSjNEQnUzaF8zdlI0Z291SkZCQ1ZxTTFSdC1OZFRuVl9rcTd5eldwalIzazh1c3pYN2Y4Y1RvTXBBekhjVzlpQVFORU83dzFXM05DZ2p4TFNWY2dsOG1NLS05Z1VsWHZBOFJmUTVKN2o2NWxRZnVtM1I0Q0JrUjdzUkdMTVkxTXZIWHBoajJmalFjZXpGMEdLUTQzV2NwWDdL?oc=5)
 
 2026-12-30 <span class="news-indication-tag">tumore</span>
@@ -285,7 +395,7 @@ Fonte: [EcoDelloJonio.it](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOR
 
 ---
 
-### [Tumore al seno, Sassari prima in Europa: arruolata la prima paziente per sperimentare un nuovo farmaco](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWNwbW5pUkFWUHc1ZjdkRTFQVnpDdk5aY1B0Z3JBb2psMUpIQ0VNMlR5R0tiMDZ3WjlXZ0MydnBZbW1aR3hLQ1lpTEgydFFfbGtqc3g4X2FQbWFMVnpsbVRFWFRkMVVBUm5rYS1Rcmt5UXoxb3JRcEIzdW8xR0QzcFpENmRYbi1YYndQbkVFczBmTk1aT0Rua0VxN1ZsZjhQVG8zY2VR?oc=5)
+### [Nuove speranze nella lotta al tumore al seno: Sassari prima in Europa](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWNwbW5pUkFWUHc1ZjdkRTFQVnpDdk5aY1B0Z3JBb2psMUpIQ0VNMlR5R0tiMDZ3WjlXZ0MydnBZbW1aR3hLQ1lpTEgydFFfbGtqc3g4X2FQbWFMVnpsbVRFWFRkMVVBUm5rYS1Rcmt5UXoxb3JRcEIzdW8xR0QzcFpENmRYbi1YYndQbkVFczBmTk1aT0Rua0VxN1ZsZjhQVG8zY2VR?oc=5)
 
 2026-12-30 <span class="news-indication-tag">tumore</span>
 
@@ -385,6 +495,16 @@ Fonte: [LaPresse](https://news.google.com/rss/articles/CBMisAFBVV95cUxNcHJkWUl0Q
 
 ---
 
+### [A seguito di un piccolo nodulo indolore, l'uomo ha scoperto di avere un tumore al pene.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbW1RTk12SVF6YXdUWnoxd1c3YXpEUDMwLUhCbENqczVyMFpEczBjclNiWHNic1hIX0RzZ3NFOTNiclNfZm5ldDBIWHV5X3lqbXJMd0hRNXprRlJ3a05JSTdCMGI1endHUmFhRVRvV1ZuUEwyekFmQmlVT1IyblBlQWVqM1RRUVB3RWdaSEVmOEtVMU12Nm5N?oc=5)
+
+2026-12-29 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbW1RTk12SVF6YXdUWnoxd1c3YXpEUDMwLUhCbENqczVyMFpEczBjclNiWHNic1hIX0RzZ3NFOTNiclNfZm5ldDBIWHV5X3lqbXJMd0hRNXprRlJ3a05JSTdCMGI1endHUmFhRVRvV1ZuUEwyekFmQmlVT1IyblBlQWVqM1RRUVB3RWdaSEVmOEtVMU12Nm5N?oc=5)
+
+---
+
 ### [Dolore nel tumore del pancreas: scoperto il sensore che lo scatena - Microbiologia Italia](https://news.google.com/rss/articles/CBMiggFBVV95cUxPenUzQ3VUaldYVlVpQm9WUG04NlFxN1dYMVlQbG9peTFsS3ZnMHhxQ0NmVTBRVHJIVlZLZzM1NVc5ZUJzSWZROFR5ZlROQlhLNUl5eWhxMnBaTlJtN0FIbnM4MlJRQVNvcF8wTlVLX21WTXM5S0t3THY3b1lEcmpEdVNn?oc=5)
 
 2026-12-29 <span class="news-indication-tag">tumore</span>
@@ -395,6 +515,16 @@ Fonte: [Microbiologia Italia](https://news.google.com/rss/articles/CBMiggFBVV95c
 
 ---
 
+### [Tumore dell’endometrio, perché quel numero nel referto potrebbe meritare più attenzione](https://news.google.com/rss/articles/CBMi6gFBVV95cUxON2xSZGtxNXZzbUlVMXVCUnJ2VjZKWWV5cXB5aGpLNnhESmpJRUlHbGJhR21VZXdCVDAtclhiUktFX1E0SGNfaE4xVkVhWW01c3hEYkROb2lTWDctM3BZblNwMThXYUtBM2t6Y2NIQWN4bE5SSk9MeUdsTkRRdVBGcnNBR3hTTVR5SGFlYUhPd1RhUkQyZEo4Umt4M3Y1SktxVnJnQkxjOUZmNHc4Y005TmxSaHZ1bFVhaFZST09vVE1KcU1wVTNMUTdBN05BT0Y1dzNMOU14azNlQXVNNHpqdlU1OVhOLTVPOXc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi6gFBVV95cUxON2xSZGtxNXZzbUlVMXVCUnJ2VjZKWWV5cXB5aGpLNnhESmpJRUlHbGJhR21VZXdCVDAtclhiUktFX1E0SGNfaE4xVkVhWW01c3hEYkROb2lTWDctM3BZblNwMThXYUtBM2t6Y2NIQWN4bE5SSk9MeUdsTkRRdVBGcnNBR3hTTVR5SGFlYUhPd1RhUkQyZEo4Umt4M3Y1SktxVnJnQkxjOUZmNHc4Y005TmxSaHZ1bFVhaFZST09vVE1KcU1wVTNMUTdBN05BT0Y1dzNMOU14azNlQXVNNHpqdlU1OVhOLTVPOXc?oc=5)
+
+---
+
 ### [Menopausa precoce dopo un tumore: cos’è e cosa dicono gli studi - Donne Magazine](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMVUzVEx1UnVCWVh3N3JJVEFhVHJTWV9DejBtNmdNNGZ3YkhfUnBMRXR4NnZMZlJCVEo1TnJXaEpkTzFkOEpsN2NybHVQUEtIUXhmWXhmTmt4Uld6WU0zRF9ta0NocGpUb3VvUHNxVGxGMzcxUkdwUUFWWlY4R1RuZTJycGg4U25BMUVPMjZZLUw1VEpfcXc?oc=5)
 
 2026-12-29 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">menopausa precoce</span>
@@ -402,136 +532,6 @@ Fonte: [Microbiologia Italia](https://news.google.com/rss/articles/CBMiggFBVV95c
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fonte: [Donne Magazine](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMVUzVEx1UnVCWVh3N3JJVEFhVHJTWV9DejBtNmdNNGZ3YkhfUnBMRXR4NnZMZlJCVEo1TnJXaEpkTzFkOEpsN2NybHVQUEtIUXhmWXhmTmt4Uld6WU0zRF9ta0NocGpUb3VvUHNxVGxGMzcxUkdwUUFWWlY4R1RuZTJycGg4U25BMUVPMjZZLUw1VEpfcXc?oc=5)
-
----
-
-### ["Tony il Pony" e i supereroi portano sorrisi e doni ai bimbi dell’oncologia pediatrica del Gemelli](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTU5USkdEQmlMYklHNXJrbjRNaEJpMDlReTZNR3RETHU2X2piVFU3T0tyUmJ2MGc3eHp4SzhmZTFYVnZES3pFalAyUHJWOUgwMFRhUmZKUzE2VzFoWWNSVFZ2NEl5Ymd5ODFaTnE5OEpMVWhQRGVyNkZNaDg3dHhZT1pENkJXMk5hb0Q1TTRYd2JlU1puSG1rRGtMbWY2cFdSSFBoWVpFNWttM05WSFZNcTU2cjR3aFhnNmg5S1NKOFVaSXh5T01zeFRQU0lueUlIdHVGNHEtbUdQMmFybWJnTzZLWmwzTUpoclVMa2QxblVmRTNyUVJlekRnNnd0WkNnak05ZDJWQlLSAY4CQVVfeXFMTVM3YUFFQ2F4X3N1RnFqQUUyNlZjVjFHa1FlYXdlRmVyUnBCY21IVVpqT2V1Y1gtRFJGWUxaVXJ4dlVjY3NWSEZKUjJhaGdEMzZmdnhUaVEzaW4tdnVDRGhfdkYxaG92d0phTndsM0pXdWlRV0QzRVA4dE03MEVtZ21xTWExaGlGaDQwOWVuVXdVa2Nxdi1ZVjl3ZEFXMWlfT0NqWkQxRklnNm5DcVhGSGlaV28ySkR2YlZBcFk5SkhvV0tBT3ZWby13bjhkQVpQYk83WEhLVEV1Y0haUGJNSDh1UHlQVk1jdk0xRE1HcU9ZS3RiSGxYVkljVGJ6c0VGYVp3TEFIMlYxdTRPQ1hB?oc=5)
-
-2026-12-28 <span class="news-indication-tag">oncologia</span>
-
-<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [RaiNews](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTU5USkdEQmlMYklHNXJrbjRNaEJpMDlReTZNR3RETHU2X2piVFU3T0tyUmJ2MGc3eHp4SzhmZTFYVnZES3pFalAyUHJWOUgwMFRhUmZKUzE2VzFoWWNSVFZ2NEl5Ymd5ODFaTnE5OEpMVWhQRGVyNkZNaDg3dHhZT1pENkJXMk5hb0Q1TTRYd2JlU1puSG1rRGtMbWY2cFdSSFBoWVpFNWttM05WSFZNcTU2cjR3aFhnNmg5S1NKOFVaSXh5T01zeFRQU0lueUlIdHVGNHEtbUdQMmFybWJnTzZLWmwzTUpoclVMa2QxblVmRTNyUVJlekRnNnd0WkNnak05ZDJWQlLSAY4CQVVfeXFMTVM3YUFFQ2F4X3N1RnFqQUUyNlZjVjFHa1FlYXdlRmVyUnBCY21IVVpqT2V1Y1gtRFJGWUxaVXJ4dlVjY3NWSEZKUjJhaGdEMzZmdnhUaVEzaW4tdnVDRGhfdkYxaG92d0phTndsM0pXdWlRV0QzRVA4dE03MEVtZ21xTWExaGlGaDQwOWVuVXdVa2Nxdi1ZVjl3ZEFXMWlfT0NqWkQxRklnNm5DcVhGSGlaV28ySkR2YlZBcFk5SkhvV0tBT3ZWby13bjhkQVpQYk83WEhLVEV1Y0haUGJNSDh1UHlQVk1jdk0xRE1HcU9ZS3RiSGxYVkljVGJ6c0VGYVp3TEFIMlYxdTRPQ1hB?oc=5)
-
----
-
-### [Tumori nei gatti, da Napoli una nuova speranza: sviluppato un anticorpo contro il cancro - Italia Report USA](https://news.google.com/rss/articles/CBMiywFBVV95cUxOSnNGTnQzOGo2a2w5TGNPTTM5TEhCbU5TTTFvM3Vpb251N3FmcXdvYTVWdWhYbHpaTlEzcWNoUFVmQzVMYTNIUXh4OEhiQkVUWFpMRXF0d1VNakhaMVhWVXNDYXJFZHRtRTF3cEdjbC1YOWY3Sl9IRWNTc01PM0pFSDFRNjdZZG5WQVprRnNUeGdsbXVCdE1vVEdRRkVSOV9tbExCd1MyVXVYbVhneHZHTmYyUGNsaU1uMWtQRklCdnVhOEpSWFFIWGUtQdIB0AFBVV95cUxNcEtFLXNTYXowNFZHQWhadWQ5Uk1GY0RPemNsLXhad2RkdTlJQkM1T2RkN3MyY0dBb1BFQTM2VWlLSnYyNC03WkNLRDBWRUZNcjdmQTM3UWlDUFd1SEpCbjY4RS1EQjNDZ1pzNDB5aXRyOFNRSUJxbnl5QVhlU1UwM0RTQ090bU9Ud1NHd09KN1FqeGFMeDcwb2V4NkNiSjdrbnhDdUNKTU5UcWw4eFpsT29HN1lOU3d0LVZJcHI3V21aZ0h4d09naVNOOVZaRjUt?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [Italia Report USA](https://news.google.com/rss/articles/CBMiywFBVV95cUxOSnNGTnQzOGo2a2w5TGNPTTM5TEhCbU5TTTFvM3Vpb251N3FmcXdvYTVWdWhYbHpaTlEzcWNoUFVmQzVMYTNIUXh4OEhiQkVUWFpMRXF0d1VNakhaMVhWVXNDYXJFZHRtRTF3cEdjbC1YOWY3Sl9IRWNTc01PM0pFSDFRNjdZZG5WQVprRnNUeGdsbXVCdE1vVEdRRkVSOV9tbExCd1MyVXVYbVhneHZHTmYyUGNsaU1uMWtQRklCdnVhOEpSWFFIWGUtQdIB0AFBVV95cUxNcEtFLXNTYXowNFZHQWhadWQ5Uk1GY0RPemNsLXhad2RkdTlJQkM1T2RkN3MyY0dBb1BFQTM2VWlLSnYyNC03WkNLRDBWRUZNcjdmQTM3UWlDUFd1SEpCbjY4RS1EQjNDZ1pzNDB5aXRyOFNRSUJxbnl5QVhlU1UwM0RTQ090bU9Ud1NHd09KN1FqeGFMeDcwb2V4NkNiSjdrbnhDdUNKTU5UcWw4eFpsT29HN1lOU3d0LVZJcHI3V21aZ0h4d09naVNOOVZaRjUt?oc=5)
-
----
-
-### [Da bagnino a scienziato: Francesco scopre come nasce il dolore del tumore al pancreas](https://news.google.com/rss/articles/CBMiswFBVV95cUxOWFRpV2otVlMtZGprd2MtbVk0ek9sMEVJRkdrYXUzQllyWmk1SlFlSXctMVNBeTFqcVU0YmNhbV9mUE1vWV9lLVhZVmZqQ0VSYjcySElKSW1wci05Y0l1dkk4U1dkMnp2OFBKLTFaNEtTMUdsYTV3NGxXb2NJYjhWSkt1aEhMWW9KN2lOZXJ6WF9ZQ0tXRHRZQXBxQ1VsQWh3ajQtdERSdHpiVnNKVmx2czNVaw?oc=5)
-
-2026-12-28 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [MaremmaOggi](https://news.google.com/rss/articles/CBMiswFBVV95cUxOWFRpV2otVlMtZGprd2MtbVk0ek9sMEVJRkdrYXUzQllyWmk1SlFlSXctMVNBeTFqcVU0YmNhbV9mUE1vWV9lLVhZVmZqQ0VSYjcySElKSW1wci05Y0l1dkk4U1dkMnp2OFBKLTFaNEtTMUdsYTV3NGxXb2NJYjhWSkt1aEhMWW9KN2lOZXJ6WF9ZQ0tXRHRZQXBxQ1VsQWh3ajQtdERSdHpiVnNKVmx2czNVaw?oc=5)
-
----
-
-### [Donati 7.880,00 Euro all’Oncologia di Savigliano grazie alla manifestazione “Cammino per me & te” - Comune di Barge](https://news.google.com/rss/articles/CBMiywFBVV95cUxNN0RnYU9MM2xrMkh0TWhFSG02a1ZvdFFyZ21Cc0Q4TURiSUgwalNCUC1rWk5CMDhGUWlWdDBHUmNmYVE0bTRKTXJtVUZJQ1lFVmRTSms3MXp4VGR2ajRzajNBVGwxMHIySDZoczROM0hvd2Noem0xRmUtZHlBSXhpSEZ1TlRRRWU5aEZFTzVZVEJoTWswaUlyLXphOGZrelpOellwTVJUanpVbHZZQ21Sb2QwM2JtYnRVbTJpUFJOLXAycjVNS3RTbWh1RQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">oncologia</span>
-
-<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [Comune di Barge](https://news.google.com/rss/articles/CBMiywFBVV95cUxNN0RnYU9MM2xrMkh0TWhFSG02a1ZvdFFyZ21Cc0Q4TURiSUgwalNCUC1rWk5CMDhGUWlWdDBHUmNmYVE0bTRKTXJtVUZJQ1lFVmRTSms3MXp4VGR2ajRzajNBVGwxMHIySDZoczROM0hvd2Noem0xRmUtZHlBSXhpSEZ1TlRRRWU5aEZFTzVZVEJoTWswaUlyLXphOGZrelpOellwTVJUanpVbHZZQ21Sb2QwM2JtYnRVbTJpUFJOLXAycjVNS3RTbWh1RQ?oc=5)
-
----
-
-### [Oncologia alla Spezia: confronto scientifico internazionale, ricerca clinica e innovazione assistenziale - Gazzetta della Spezia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxORzhTdXNQcWN0WkwxZjdpc2FYMV9YLUx6TFg4ZWRNcVFESjh0MHFaTGM3NTJCNzQwWTBxLWloTHBjY0xlYWI3QkRHWk9rcjNzSWFBWldhVTRWeXhPdF9lZl9HZk82cko1UURNWWVYZ3NjX1kxd2I5ZngwLVpVQ0lkSDBvckNRem9oV0tfdjNIb0JVdUhaVkNiWGliemtteGlNLUhEMGJvX19LNzNVbkg5OHVmZzRXQlBEdW1FV3VkRklvck8yY21OY0tlQ01nei1PZlBoNFpMV05FNWJDejJrTVZFVXlzUQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">oncologia</span>
-
-<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [Gazzetta della Spezia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxORzhTdXNQcWN0WkwxZjdpc2FYMV9YLUx6TFg4ZWRNcVFESjh0MHFaTGM3NTJCNzQwWTBxLWloTHBjY0xlYWI3QkRHWk9rcjNzSWFBWldhVTRWeXhPdF9lZl9HZk82cko1UURNWWVYZ3NjX1kxd2I5ZngwLVpVQ0lkSDBvckNRem9oV0tfdjNIb0JVdUhaVkNiWGliemtteGlNLUhEMGJvX19LNzNVbkg5OHVmZzRXQlBEdW1FV3VkRklvck8yY21OY0tlQ01nei1PZlBoNFpMV05FNWJDejJrTVZFVXlzUQ?oc=5)
-
----
-
-### [Tumore del colon, il test molecolare sul Dna fecale può rivelare lo stadio iniziale](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbEpuMnAxOGFKelFfdVhKRUlqek1iZzN5N0xWNDd0WHA4V2VieUljNHN0NVhVbERDOGdDb2pLUWpZMzg1Zm5USG5qcEVaSW1laWJvRWQwOGh6RmFqaGphbmVMYnJRT1N3NkI1WHhGMUpZMHk3dEpMWGxRaDMxSjhzNFphQ2hvU1Q0bi00dldqTS1xQ2xXVnpacWxCZDRHZjYzMEctRW00aVQ0dm8zdzc2YkMwSG1xQmFKRUlycXFWTERaRjRYeXY3RWVqRnhkNmxZaDBSZUxRR2dsTlhn?oc=5)
-
-2026-12-28 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [IlPiacenza](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbEpuMnAxOGFKelFfdVhKRUlqek1iZzN5N0xWNDd0WHA4V2VieUljNHN0NVhVbERDOGdDb2pLUWpZMzg1Zm5USG5qcEVaSW1laWJvRWQwOGh6RmFqaGphbmVMYnJRT1N3NkI1WHhGMUpZMHk3dEpMWGxRaDMxSjhzNFphQ2hvU1Q0bi00dldqTS1xQ2xXVnpacWxCZDRHZjYzMEctRW00aVQ0dm8zdzc2YkMwSG1xQmFKRUlycXFWTERaRjRYeXY3RWVqRnhkNmxZaDBSZUxRR2dsTlhn?oc=5)
-
----
-
-### [Cancro, perché l’incidenza è in aumento nelle donne ma non negli uomini: le possibili cause](https://news.google.com/rss/articles/CBMiugFBVV95cUxNRGtvckdueXR6el9kZkFlUVRBVkdNVmc3al9MbWw2cUVFUG5qQ29lVThST0ZHblRySzJxSjJHTXJjVTVrazlUQVhjR0Fhd3AwSjhNaEF5QXdjWkxLY212YV90SDFYUjBEVzYxalhsc295ZXk0dm1uMVNHMTZER3pMLXdjb3NfSV9jY1dINnRLVjFwRU43MG55czAwY25JN25BZGRFRVpKRlA5Sm9uQTVIZDdvVUZQbkNobEE?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [FocusTECH](https://news.google.com/rss/articles/CBMiugFBVV95cUxNRGtvckdueXR6el9kZkFlUVRBVkdNVmc3al9MbWw2cUVFUG5qQ29lVThST0ZHblRySzJxSjJHTXJjVTVrazlUQVhjR0Fhd3AwSjhNaEF5QXdjWkxLY212YV90SDFYUjBEVzYxalhsc295ZXk0dm1uMVNHMTZER3pMLXdjb3NfSV9jY1dINnRLVjFwRU43MG55czAwY25JN25BZGRFRVpKRlA5Sm9uQTVIZDdvVUZQbkNobEE?oc=5)
-
----
-
-### [Tumore al seno triplo negativo, da anticorpo farmaco-coniugato in prima linea 'risultati importanti' - Il Giornale dei Castelli Romani](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZU42SUEtQTZwN053WEhxa1g5OTFyUlV6Wmc0RGZjTXlaRllVTjR5OGVMWEJ3ajVwRVhlZWxVS3ZCLUVONDdIRHBsdVJqb1ptczRFM2J6dUQwNm9faG15OHI2NEotZFpYUVp3am9OWEExekVFNU1FajFyM1hWQkVhanotV3k4RUJTaVRFckEtNXQ2LUEzRW1vNXh6SXhEa3pTSGlsUXhFSnhBcm1TamxlV0czTUhIcS0tX1FHd2RETmVzdi1VZVRnT2cyYURsaVR6MURhUzdZOA?oc=5)
-
-2026-12-28 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [Il Giornale dei Castelli Romani](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZU42SUEtQTZwN053WEhxa1g5OTFyUlV6Wmc0RGZjTXlaRllVTjR5OGVMWEJ3ajVwRVhlZWxVS3ZCLUVONDdIRHBsdVJqb1ptczRFM2J6dUQwNm9faG15OHI2NEotZFpYUVp3am9OWEExekVFNU1FajFyM1hWQkVhanotV3k4RUJTaVRFckEtNXQ2LUEzRW1vNXh6SXhEa3pTSGlsUXhFSnhBcm1TamxlV0czTUhIcS0tX1FHd2RETmVzdi1VZVRnT2cyYURsaVR6MURhUzdZOA?oc=5)
-
----
-
-### [Oncologia e cure palliative, l'Aou di Novara conferma il riconoscimento europeo ESMO per il triennio 2027-2029 - Corriere di Novara](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRERhUDlVdldhSGxqY2FPZ1dNYm9ET1lteWNIeGR3V0phWS1KYVRmLUxnQzlROTVMdG5famJxN1p0eUlnbXBqVFVLZHZGRUFTZFJZMy0tS1ozQU1KS0ZMakI3QW0zMjNtOThjcXlsb3ZSLUh4NkVXa1o5MXpyZXUwUTVPalRsSGNHaUhtRll0Q3Y4emVFLXFaXzJGTGxDZ0dDb0tzYTFmZHJBNWl1Q0hIc0xSNTJJV3VpRkEwcEtpSE1MV0pUdWYtWEtJUHNxeno2X1hFLXZpTHAwUjRP?oc=5)
-
-2026-12-28 <span class="news-indication-tag">oncologia</span>
-
-<span class="news-basis">Collegamento: “oncologia” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [Corriere di Novara](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRERhUDlVdldhSGxqY2FPZ1dNYm9ET1lteWNIeGR3V0phWS1KYVRmLUxnQzlROTVMdG5famJxN1p0eUlnbXBqVFVLZHZGRUFTZFJZMy0tS1ozQU1KS0ZMakI3QW0zMjNtOThjcXlsb3ZSLUh4NkVXa1o5MXpyZXUwUTVPalRsSGNHaUhtRll0Q3Y4emVFLXFaXzJGTGxDZ0dDb0tzYTFmZHJBNWl1Q0hIc0xSNTJJV3VpRkEwcEtpSE1MV0pUdWYtWEtJUHNxeno2X1hFLXZpTHAwUjRP?oc=5)
-
----
-
-### [Asportato tumore alla gola grazie alla tecnologia robotica - èTV Rete 7](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN00yWlZQXzRqbHMtdWdBb0JxbDdVWFQwR1ZkY0p4T0pkYTVic2FVdFJxZk1nVE9uZFVnZHNfWjRSZFFLSFdqeTBUMDJrS3RPNlozT2xZYUpDYUxzU1lrb2prbGVmVERYTkVXTDdrLUVqSG13b3FjNzQ3UGtlRmR6a2tFYy04OTBOZFVR?oc=5)
-
-2026-12-28 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [èTV Rete 7](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN00yWlZQXzRqbHMtdWdBb0JxbDdVWFQwR1ZkY0p4T0pkYTVic2FVdFJxZk1nVE9uZFVnZHNfWjRSZFFLSFdqeTBUMDJrS3RPNlozT2xZYUpDYUxzU1lrb2prbGVmVERYTkVXTDdrLUVqSG13b3FjNzQ3UGtlRmR6a2tFYy04OTBOZFVR?oc=5)
-
----
-
-### [Cancro nei gatti, nuovo anticorpo dalla Federico II](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQUU2QnFjWnl3ZUE3OHVVZ0lKV3h0cTBnV2FZQ2xESFkxa0l2R3ExY1pVMnF5NFdaQjFSLVNVeWZYQWx6ZEotaEFvcW0xVl9fcmJNTnoxc2lLZ2cteDJlRURONkRWU1JZTEJESzJqR1E2Undodk9vaUFUUHBkNWc0eFpmalhsLXha?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [Emme24](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQUU2QnFjWnl3ZUE3OHVVZ0lKV3h0cTBnV2FZQ2xESFkxa0l2R3ExY1pVMnF5NFdaQjFSLVNVeWZYQWx6ZEotaEFvcW0xVl9fcmJNTnoxc2lLZ2cteDJlRURONkRWU1JZTEJESzJqR1E2Undodk9vaUFUUHBkNWc0eFpmalhsLXha?oc=5)
-
----
-
-### [Oroscopo Cancro Domani](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GdzNiMUlUOGhvN1B0ZjlwU1FyZDNpT2oyNmpKZVBicjlXSW5Od2FxOUx5TWt6OUY5RTdHYktuUkFiTWdXRmo0SjlLSjM3cThWX0psWXdQbEsyWU0?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [Virgilio](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GdzNiMUlUOGhvN1B0ZjlwU1FyZDNpT2oyNmpKZVBicjlXSW5Od2FxOUx5TWt6OUY5RTdHYktuUkFiTWdXRmo0SjlLSjM3cThWX0psWXdQbEsyWU0?oc=5)
-
----
-
-### [Cancro nei gatti, dalla Federico II di Napoli un anticorpo progettato per colpire il tumore](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmpvcnc4VkZSenlKZ0hOUFZVNVFvbnF4U1lJMmtKU1NhUlJmNFNyRVEyN25JVy1wbmhWcW5rY1RtVEVCMUFXb3p1UHZRWHJXb0ZhZUFLc24tT2JoZXQzUXVxMUY5S0VUN1dBQzNMU2pXazdtSWlnZ3g1a2NXMmMzZw?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancro</span>
-
-<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [QdS](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmpvcnc4VkZSenlKZ0hOUFZVNVFvbnF4U1lJMmtKU1NhUlJmNFNyRVEyN25JVy1wbmhWcW5rY1RtVEVCMUFXb3p1UHZRWHJXb0ZhZUFLc24tT2JoZXQzUXVxMUY5S0VUN1dBQzNMU2pXazdtSWlnZ3g1a2NXMmMzZw?oc=5) · [Tgcom24](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTnoyTEVyZVhJdzcwQkpmWDVZeloxRnNlalEweVRmcDZnWjNjVS1pS3pHcXFZNzJ2amRSQVVaWmhWeUNLdVloN1ozdVhpN3hRTW9NRnp4QWZBM3I4R3NJUmpXUWh6dkxEOXQ0SDhLODVGYlcya0Fnb2JrbXJyVlpYRm9rQ2hpajc3UC1kV1ZJSnBiTjJrYTNWRF9xaEdaTWJkRDhYWVNTQ0JycXlsYTJpZGtra3RsM0toaG9qTjZqY9IBaEFVX3lxTE9heERib1JmUFpiRjhXbm5FSTI4T3JrTk9VQ2lreGJ2UFNTZGg0U0ZsN21iMUtweTIwcnlSVkhXQWhBckhra1A4TDZVZV9MeEktM3V5alV0UllNUGZkQWNlT3hpdkVqeF81?oc=5)
 
 ---
 

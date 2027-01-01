@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Doxofylline. 10 indicazioni previste."
 permalink: /news/doxofylline/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Notizie su Doxofylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Doxofylline?">
-<strong>Doxofylline</strong> conta attualmente <strong>26 notizie</strong> e 10 indicazioni previste.
+<strong>Doxofylline</strong> conta attualmente <strong>27 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Doxofylline con le u
 <p><a href="{{ '/drugs/doxofylline/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (26)
+## Notizie correlate (27)
 
 ### [I dirigenti dell'ospedale Bach Mai sono preoccupati per i "colpevoli" che causano il cancro e le malattie cardiovascolari.](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXN4S0dfN2YwMjFobktDeFYyNENQbTlUUlMza3JQdnZiNWZNNGxxdGlpTDBQUmpZekdPM1FLYW1qNFhmeHVGOUd6Yl84ajRzVmh4TnVZWDNONnJ0RWVURy1mNk5pc1JwajlMaHU5dmxIazFhQU1WY0Nib3dYa2h6eEQ0Vy1vYTJLdy13VmVUTzJ6QjRxdk9jYmRWYw?oc=5)
 
@@ -61,6 +61,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXN4S0d
 <span class="news-basis">Collegamento: “malattie cardiovascolari” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUlNiVkdxOGNaY3BpWVpyMW44RmV4TEJuWkZLQkRhOFF0YlJhbFpkQ0ltX1ZHTi1iQ25IbXRjX2ZkT1FaQVg5YlltMmZpT0dSRDhlLXRfQjEzc2tmQnNnaG1OYzZVYkgwelhpM2FpZEdxaFBSdzUyWUZLUV9EcDM3clkwN19XVUlmams4RVl1SzhVYk1rbHlaZ0U3dEJ1TnRFOFlhWjZES3hLemt5NzhGQTVrYWRfMms?oc=5)
+
+---
+
+### [Rischia la morte improvvisa per grave cardiopatia: intervento d’avanguardia all’Agnelli](https://news.google.com/rss/articles/CBMihAJBVV95cUxPX1FXNHQtUWMxUm9ycHQybVpIcWo3QUFOTGl0aFZqSnl0ZWFQemEyOWJYS2JCVXN2VzhhWFFmUy1pYS1kMzdkVHczLTFUdVp5U1p4Z04yNVFsNVgxV0lNWC1zb2tSeTUzcHJKcEhQMGIwUHh0Sk9BRENGa2xFaXF3aVFGM2dVbnBtei1hMzIxRmZRaFkwd2dRbFMwcV84Tmp3WG1wdl93YWdyNG9ELWtNT2Y1QklvSWJQOUV2dDJtdHhobVh6elUxMzFJNGlaUW93a25ncmRkVS1iR2FWcUhnVnZhaUo1UlNuaHEyLVZXQW83cVBROXp4a19HT01ONFB6TmJxedIB9wFBVV95cUxNQ3JLVXVCUzJhWjlkRmFCVlYzelpReUlXVGlOb2Q4SG9IU2dOUkdfR29leVBrSXNJWFY5UzJFYkRVY3VjbU5GLTFrWU5wTWYxaThOWmhpYUw2NF9STU9QTDAyTHFhb2RiUHd6QzJPdEF2UlFBTlU1YnhabWRNU1paQnU1VzZFblozZkMtWHVwRVo4R2x2Vjl2dWJQejlVYXRGWWZ4TlY0MmZ5MEwtT1JXQnRYTGNJcDZmMWd1NG1rNHd5cU56bWdzUW1KTUFDYlVINFlicm5vOXJwRXpnV0I2MFMzeE9tQ3I2VUFoLTdOUWF6UlZsdTBF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cardiopatia</span>
+
+<span class="news-basis">Collegamento: “cardiopatia” → indicazione prevista «Malattia cardiaca (heart disease)» (L5)</span>
+
+Fonte: [Piazzapinerolese.it](https://news.google.com/rss/articles/CBMihAJBVV95cUxPX1FXNHQtUWMxUm9ycHQybVpIcWo3QUFOTGl0aFZqSnl0ZWFQemEyOWJYS2JCVXN2VzhhWFFmUy1pYS1kMzdkVHczLTFUdVp5U1p4Z04yNVFsNVgxV0lNWC1zb2tSeTUzcHJKcEhQMGIwUHh0Sk9BRENGa2xFaXF3aVFGM2dVbnBtei1hMzIxRmZRaFkwd2dRbFMwcV84Tmp3WG1wdl93YWdyNG9ELWtNT2Y1QklvSWJQOUV2dDJtdHhobVh6elUxMzFJNGlaUW93a25ncmRkVS1iR2FWcUhnVnZhaUo1UlNuaHEyLVZXQW83cVBROXp4a19HT01ONFB6TmJxedIB9wFBVV95cUxNQ3JLVXVCUzJhWjlkRmFCVlYzelpReUlXVGlOb2Q4SG9IU2dOUkdfR29leVBrSXNJWFY5UzJFYkRVY3VjbU5GLTFrWU5wTWYxaThOWmhpYUw2NF9STU9QTDAyTHFhb2RiUHd6QzJPdEF2UlFBTlU1YnhabWRNU1paQnU1VzZFblozZkMtWHVwRVo4R2x2Vjl2dWJQejlVYXRGWWZ4TlY0MmZ5MEwtT1JXQnRYTGNJcDZmMWd1NG1rNHd5cU56bWdzUW1KTUFDYlVINFlicm5vOXJwRXpnV0I2MFMzeE9tQ3I2VUFoLTdOUWF6UlZsdTBF?oc=5)
 
 ---
 
