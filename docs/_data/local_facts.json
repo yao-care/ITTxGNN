@@ -18,15 +18,15 @@
   "drugs_without_data": 119,
   "drugs_partial": 0,
   "items_total": 2323,
-  "items_current": 2256
+  "items_current": 2255
  },
  "reviews": {
-  "records": 928,
+  "records": 929,
   "pages": 418,
   "public_pages_with_records": 413,
   "by_action": {
    "annotate": 3,
-   "correct": 609,
+   "correct": 610,
    "mechanism": 316
   }
  },
@@ -176,6 +176,15 @@
    "i": "tipo Hunter-Thompson"
   },
   {
+   "t": "Nabumetone",
+   "u": "/drugs/nabumetone/",
+   "l": "L5",
+   "lt": 2,
+   "lv": 2,
+   "r": 5,
+   "i": "tipo Hunter-Thompson"
+  },
+  {
    "t": "Urofollitropin",
    "u": "/drugs/urofollitropin/",
    "l": "L5",
@@ -183,15 +192,6 @@
    "lv": 8,
    "r": 5,
    "i": "Emicrania"
-  },
-  {
-   "t": "Acitretin",
-   "u": "/drugs/acitretin/",
-   "l": "L4",
-   "lt": 4,
-   "lv": 4,
-   "r": 4,
-   "i": "acne (disease)"
   }
  ],
  "example": {

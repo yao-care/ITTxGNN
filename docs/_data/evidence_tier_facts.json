@@ -4598,17 +4598,6 @@
     "x": 0
    },
    {
-    "t": "Lanadelumab",
-    "u": "/drugs/lanadelumab/",
-    "l": "L5",
-    "i": "Malattia da polimerizzazione tossica delle serpine",
-    "lt": 2,
-    "lv": 2,
-    "r": 1,
-    "rs": "„Entrambe le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato…",
-    "x": 0
-   },
-   {
     "t": "Letermovir",
     "u": "/drugs/letermovir/",
     "l": "L5",
@@ -4736,7 +4725,7 @@
     "i": "tipo Hunter-Thompson",
     "lt": 2,
     "lv": 2,
-    "r": 4,
+    "r": 5,
     "rs": "Rimosso: «dato che tutte le autorizzazioni italiane sono cancellate»",
     "x": 0
    },
@@ -5388,6 +5377,17 @@
     "r": 0,
     "rs": "",
     "x": null
+   },
+   {
+    "t": "Lanadelumab",
+    "u": "/drugs/lanadelumab/",
+    "l": "L5",
+    "i": "Malattia da polimerizzazione tossica delle serpine",
+    "lt": 2,
+    "lv": 1,
+    "r": 1,
+    "rs": "„Entrambe le autorizzazioni risultano valide.“ → „Lo stato aggiornato di ciascuna autorizzazione è riportato…",
+    "x": 0
    },
    {
     "t": "Melphalan",
