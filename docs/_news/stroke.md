@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute su ictus (stroke). 50 notizie, 2 farmaci correlati."
 permalink: /news/stroke/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Notizie su ictus (stroke)
@@ -32,6 +32,22 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ictus» ed 
 </div>
 
 ## Notizie correlate (50)
+
+### [Perché i giovani continuano a essere colpiti da ictus?](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tOHc0RU45cS1lRk1qR01wYUhjQmJaSWxjNUZKbTVnNzd0SHBrRmZWWmRodHV0RkRkVEFBQjZzbGF3QWZNMkVueXA3dU8taDBodjF1bTFWQUN3VVlQMWpUZ244dGltU2xJ?oc=5)
+
+2027-01-01
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tOHc0RU45cS1lRk1qR01wYUhjQmJaSWxjNUZKbTVnNzd0SHBrRmZWWmRodHV0RkRkVEFBQjZzbGF3QWZNMkVueXA3dU8taDBodjF1bTFWQUN3VVlQMWpUZ244dGltU2xJ?oc=5)
+
+---
+
+### [Il presidente dell'Associazione per l'ictus spiega le cause delle morti improvvise nei giovani.](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZDNGM2otTWdIRnZmdFlPWUFJMmpMN3RhSTBmMmtyVFpsbjFSNVloaDFkcEJZSkVlUXU1cjAzN0NCZUd6ZzJWQ1JRSGcyanluTUdObWc4V3pmU0hTSlJtUWI2Z2g4cHlLZFNTcjVFSkUwbXVKbFpIclpRV3FNZmNYTnM4cl9GWDFIX3kyQ05TS09naWU5?oc=5)
+
+2026-12-31
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZDNGM2otTWdIRnZmdFlPWUFJMmpMN3RhSTBmMmtyVFpsbjFSNVloaDFkcEJZSkVlUXU1cjAzN0NCZUd6ZzJWQ1JRSGcyanluTUdObWc4V3pmU0hTSlJtUWI2Z2g4cHlLZFNTcjVFSkUwbXVKbFpIclpRV3FNZmNYTnM4cl9GWDFIX3kyQ05TS09naWU5?oc=5)
+
+---
 
 ### [Ictus il giorno dopo il vaccino anti-Covid: lo Stato le pagherà un vitalizio - POP - Il Giornale Popolare](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZXItVzkzWVlFaUs0NVR6c0NQbElGS0owMFRTOHp4ZjdqLUJxSkhBcEJ1dnBNVm5HOXpBWmp1VmdIX2Vya2VtR3l4S3QzamtpRHpNdDJyX1pvMmktV2UyTXRETHVOT2M0VmVYUVY1cURkSVJWdUpoYlJ5MWNjUFZjWjY1MmY3UzFYS19SU1VhSEhDQzJnYTA4SUh2akNHLXc0UVZyb1A3eXNaUQ?oc=5)
 
@@ -414,22 +430,6 @@ Fonte: [Frosinone News](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTU9
 2026-12-18
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWHdWei05WmVUc2JHTkdRMnpjajh6aXZJa2FDeHd3NFE0UXpDanRKMlZXQWRELV9WQ3pEZzZxWnVXNUh1YXBTTG1pRGRSQmU0SDcwWmw5UTBQUnBQSU9HUmNDTUVKSW53YTFGdEM1dWF3OXNjal9MSTgyUDRiUHdFLUNwem9nYTYwQmE4NzU0YTF1UQ?oc=5)
-
----
-
-### [Ictus, infarto, diabete e obesità: il ruolo degli zuccheri che beviamo ogni giorno](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQb0lhSUdBODBxUUZUVmszZGYzVFE1ektiSUMxY3NDSGFURFkyVmF5ZjNVMklIX1lrOXRBRUxlX0JoS3l6NzRzdThnOXNROVZ1dERqR1ZWOGxuYl9SY3A5S1lFVVBxZHY5VzVnZ3ZpbEhIaV9jVnR5Z1RnRlhRRnhnejBRdlE5Yk95UU5EYUU3Q0ZwSnlVd01Wd3RMNDRlLWc2R094alY5dGRyalQtSTBlOGZNUGNPeUdZQmV4Z0x1OXNVY3NiSE02OTY2RzhOanJlcWRtUE1JczdsaHpHT3FJZjNn?oc=5)
-
-2026-12-17
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQb0lhSUdBODBxUUZUVmszZGYzVFE1ektiSUMxY3NDSGFURFkyVmF5ZjNVMklIX1lrOXRBRUxlX0JoS3l6NzRzdThnOXNROVZ1dERqR1ZWOGxuYl9SY3A5S1lFVVBxZHY5VzVnZ3ZpbEhIaV9jVnR5Z1RnRlhRRnhnejBRdlE5Yk95UU5EYUU3Q0ZwSnlVd01Wd3RMNDRlLWc2R094alY5dGRyalQtSTBlOGZNUGNPeUdZQmV4Z0x1OXNVY3NiSE02OTY2RzhOanJlcWRtUE1JczdsaHpHT3FJZjNn?oc=5)
-
----
-
-### [Ictus, infarto, diabete e obesità: il ruolo degli zuccheri che beviamo ogni giorno](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeF9DaE94RjFTN1FLaVVmMG5aMDl0VHpLZV9ZLUdoWmx5ZGQyUEo4aW94ZGs0eDNOeGVXb3BROFRkUnRnM2k2TnV4VlloMXdsdjVBVVA5eS1nTmNIWU5RZ0hMbHBqYU5fRGlSeVBuczNlWGRwdzZkRUN2cXJrek5vV25HM0s4azZvV3QzeXA5cllDdGNmOTBmRHAyc1A3amloN1QyeXA5MVZDSjhoaEE5Tk5mQTNpU1ZBTjByS1pqWXhkRWxpY1VpZFV2TEtzWC1nOXZnbThR?oc=5)
-
-2026-12-17
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeF9DaE94RjFTN1FLaVVmMG5aMDl0VHpLZV9ZLUdoWmx5ZGQyUEo4aW94ZGs0eDNOeGVXb3BROFRkUnRnM2k2TnV4VlloMXdsdjVBVVA5eS1nTmNIWU5RZ0hMbHBqYU5fRGlSeVBuczNlWGRwdzZkRUN2cXJrek5vV25HM0s4azZvV3QzeXA5cllDdGNmOTBmRHAyc1A3amloN1QyeXA5MVZDSjhoaEE5Tk5mQTNpU1ZBTjByS1pqWXhkRWxpY1VpZFV2TEtzWC1nOXZnbThR?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Clonazepam?">
-<strong>Clonazepam</strong> conta attualmente <strong>17 notizie</strong> e 3 indicazioni previste.
+<strong>Clonazepam</strong> conta attualmente <strong>15 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Questa pagina combina le indicazioni previste dall’IA per Clonazepam con le ul
 <p><a href="{{ '/drugs/clonazepam/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (17)
+## Notizie correlate (15)
 
 ### [Insonnia e salute mentale: rischio di depressione 3,5 volte più alto in 53.362 giovani, con cautela](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ubHFjYjJrRmRFbG1SQlQ1RG9UTmViOUFBWnhqcFBraEFZSmpRRUVUY2V2eVNHOFNqaUxRT0JjcGxTcVViU1Z0bm9ITzFmdHpvcHdhVFRRMXY2bllDZFI4YWd4NzFhNGhGVTRSakVlVmljTV8xZ1E?oc=5)
 
@@ -184,26 +184,6 @@ Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSGtXQ
 <span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
 
 Fonte: [Nurse Times](https://news.google.com/rss/articles/CBMikwJBVV95cUxPOFJKay1HeTM5bTVSSTEzYU9vR1F1SDMxaUdkc1ZPUXcwbTE2VHVua3ZyVk9fcEtEWVJDbV8tN3F1RjUzTWJpaWRLOUJEY3FrYkpRQW1TM3k1ZVJxXzBYcWZmMlhKWGpRd0xsZ0NLTlBuTDF5dWJVRjREQ2FzNUttMk9TNW1BRHVHeVBjSmQ2cE1jczZFaWhVbnFCTV9iYjJEeEtqWk1tZFk3Y3BWcHJiVnRnWkI3V2tGOVZoQ0ZUVUZCbFdZZURvMGMzWDYwXzBRa3F3STIyS0t3UzFlX1ZnSkNaRkJoR0ZSeFlteWFPaUhjREpXZnBQd25mOEdEVlhwS0E4anhNYVJuVGdvdW16ekZhSQ?oc=5)
-
----
-
-### [Insonnia, un ddl per riconoscerla e inserirla nel Piano cronicità](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcTJ5bmxaWXg1VzAwY0hPUlNrZGFXNDJaVWJ0RXFUbmEzUDg4RHpzQzZwT0RZRWNZdkd4YjJ0TmU2UUFYSUhuQWQxZThjdW5mTGdwb3pCUXlNN2xSTkIzcUxIM2E5NV9KZVFTeVVjOUVOelBraWJjS2hLYUxnRGtObnAyMWE1UzJ6ZkdseDJ2aWdZa0tUeVFzUFFiMWZuQUt4bDZfWTV3THdSZEdxNC1iaHQyUXdkaXdGaGtGQWJSSDFPdG1RajUyaDc0RmlXcnJLblRLTUlnRUdRUHZIbm5icmMxVnV1RENXbllMamdUZ0tZWkt3SzczMWItWFc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [ANSA](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcTJ5bmxaWXg1VzAwY0hPUlNrZGFXNDJaVWJ0RXFUbmEzUDg4RHpzQzZwT0RZRWNZdkd4YjJ0TmU2UUFYSUhuQWQxZThjdW5mTGdwb3pCUXlNN2xSTkIzcUxIM2E5NV9KZVFTeVVjOUVOelBraWJjS2hLYUxnRGtObnAyMWE1UzJ6ZkdseDJ2aWdZa0tUeVFzUFFiMWZuQUt4bDZfWTV3THdSZEdxNC1iaHQyUXdkaXdGaGtGQWJSSDFPdG1RajUyaDc0RmlXcnJLblRLTUlnRUdRUHZIbm5icmMxVnV1RENXbllMamdUZ0tZWkt3SzczMWItWFc?oc=5)
-
----
-
-### [Insonnia, un ddl per riconoscerla e inserirla nel Piano cronicità](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYzNOSVEzdC1mQUZ1ZGFiOHdqdjlHbEJZb2hoY0dWSFZvN0pWc0ZJN0hCcGRsZlBoQU5jSWdrV0dVX0pHcDlYY2JaSC1IRFhoNkpPdFBDaC02WnlKWDFiS1UzbkZ2dWRqWDFHZUtycEJyRi1QYS1FelZBUGZJZnJ6TVJqWmRzYXhPa09CTXI5ckwwd2MwbVVPMGhyX3V2S3lXdG9aeWx0UjBjT0hKcUlmbEhWSjF5QWNDOHVDekNMZTNoU0JmQ2xTcVVQUGNqbldjM19JaHZhOGJmSmhnY25qajI2VzhYQ1p4aEtMWjdTTlN3eXJTQkVN?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [ANSA](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYzNOSVEzdC1mQUZ1ZGFiOHdqdjlHbEJZb2hoY0dWSFZvN0pWc0ZJN0hCcGRsZlBoQU5jSWdrV0dVX0pHcDlYY2JaSC1IRFhoNkpPdFBDaC02WnlKWDFiS1UzbkZ2dWRqWDFHZUtycEJyRi1QYS1FelZBUGZJZnJ6TVJqWmRzYXhPa09CTXI5ckwwd2MwbVVPMGhyX3V2S3lXdG9aeWx0UjBjT0hKcUlmbEhWSjF5QWNDOHVDekNMZTNoU0JmQ2xTcVVQUGNqbldjM19JaHZhOGJmSmhnY25qajI2VzhYQ1p4aEtMWjdTTlN3eXJTQkVN?oc=5)
 
 ---
 

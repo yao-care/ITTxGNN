@@ -35,6 +35,16 @@ Questa pagina combina le indicazioni previste dall’IA per Clobetasol con le ul
 
 ## Notizie correlate (50)
 
+### [Natalia Paragoni, l'addio al 2026 dopo la diagnosi di tumore: «Che bello, è l'ultimo giorno di questo anno di mer*a»](https://news.google.com/rss/articles/CBMiowFBVV95cUxONzdKZDhCUlpEMFo2SEoyU1QzZGNrLWw5YmZpQXRXbGJzbWpxUVZNNHU5aWprbWFEV0hkNjVUOGNUYVlxNnNzVVlDZGJpc3k5MHhzRlZ4RmRMUXFPZ3VZLWFYeW8yV1R1UnhtUUE5NGxsSzJNRHk2cTJKZGdwT1BiZWxFSWZKSW9Va1BYVG5Eb0VZdFN6SmFEWDRSRlRrUFRuam1n0gGMAUFVX3lxTE15WDdETWJHaFQ2UDlOTmxFak9IMGJCZ1hUb1RIT1RqYVlnYy1OTHRTMGQ0WC1IaTRpZ01wWGU5X3FYSklkVEEzSFgxT0p5Rm9XY1pxTTVWTnI5ZzBXZTdSWGRlU3o1Q2lHVk1KZ01GT3pCQk44VXpEZEpaVncxRThyOE4xcVRnVEItWnRt?oc=5)
+
+2027-01-01 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [Leggo.it](https://news.google.com/rss/articles/CBMiowFBVV95cUxONzdKZDhCUlpEMFo2SEoyU1QzZGNrLWw5YmZpQXRXbGJzbWpxUVZNNHU5aWprbWFEV0hkNjVUOGNUYVlxNnNzVVlDZGJpc3k5MHhzRlZ4RmRMUXFPZ3VZLWFYeW8yV1R1UnhtUUE5NGxsSzJNRHk2cTJKZGdwT1BiZWxFSWZKSW9Va1BYVG5Eb0VZdFN6SmFEWDRSRlRrUFRuam1n0gGMAUFVX3lxTE15WDdETWJHaFQ2UDlOTmxFak9IMGJCZ1hUb1RIT1RqYVlnYy1OTHRTMGQ0WC1IaTRpZ01wWGU5X3FYSklkVEEzSFgxT0p5Rm9XY1pxTTVWTnI5ZzBXZTdSWGRlU3o1Q2lHVk1KZ01GT3pCQk44VXpEZEpaVncxRThyOE4xcVRnVEItWnRt?oc=5)
+
+---
+
 ### [Oroscopo Cancro del mese di Gennaio 2027 a cura di Paolo Fox - Corriere della Sera](https://news.google.com/rss/articles/CBMid0FVX3lxTE9qOWxjS2tJR1NyMlZZd3JYSlZ2a2lxTlNYc21vM2JETnlYUmZKWnl1dVJFdXYzYXoyYTBKVUNMZXJnUjNXalI1bnBjd2hmUkdkc0RMSzFkWGdaLXpvNmdYVHZZYnF1WkhubDdFbV84azhLcUIxOWVn?oc=5)
 
 2027-01-01 <span class="news-indication-tag">cancro</span>
@@ -162,6 +172,16 @@ Fonte: [L'Unione Sarda](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzJ
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fonte: [Sardiniapost.it](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN3ljTFBrSldzazN4aGJTZlBCZmQ0LXdSRVRMS3l0NGhTX0tZY2ZIZG5wTk1vTTRPZEprZS1mNUlDc1BwMHM2TUNzZmdGa1ROOV9uV0RuaEJKMkhla3htSVc1b0xiLUVaSXJFekFzem0xSW8xb1FoV3MtdWpoRUdod2VsQnZFYW9Ra3hpd0FTb1l4NVpGbTh1a2pLUDBzMGlBTTV5NkhIUHp6cXlGanNfbnNrZzJwbjdVRVdGdHZDVS1semRhQ1RkNTlJX2k3dHZDeFBaUEhQbmJrRHQyR21DQjZQVm8?oc=5)
+
+---
+
+### [Dopo tre interventi chirurgici per un tumore al cervello, una bambina di 11 anni implora in lacrime: "Mamma, ti prego, non sacrificare più così tanto per me".](https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3M5Y1hIc3BiRUYtUU9uU0VZdG9NWjA5b3NXT2h1Yk9RU19Vd0p6S2h1UjM3eG15bUFaZm5iWjg3SFJaQlBpRUdzVTQ2QXR0b0ZoV2c3bmpiT2pwOWJ5V0tqNzFWZmJYSWl3N2c1UlQ1b1ZvTkFqOXN6S3p4Nlc0eTlsYlVqTjFrZFVFcmFSRFZVLUpIM2owcnUxZFhFeEQtYkJsaExma3NEdzZXYW9aRTFpUEhzUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">tumore</span>
+
+<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3M5Y1hIc3BiRUYtUU9uU0VZdG9NWjA5b3NXT2h1Yk9RU19Vd0p6S2h1UjM3eG15bUFaZm5iWjg3SFJaQlBpRUdzVTQ2QXR0b0ZoV2c3bmpiT2pwOWJ5V0tqNzFWZmJYSWl3N2c1UlQ1b1ZvTkFqOXN6S3p4Nlc0eTlsYlVqTjFrZFVFcmFSRFZVLUpIM2owcnUxZFhFeEQtYkJsaExma3NEdzZXYW9aRTFpUEhzUQ?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbW1RTk1
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fonte: [Microbiologia Italia](https://news.google.com/rss/articles/CBMiggFBVV95cUxPenUzQ3VUaldYVlVpQm9WUG04NlFxN1dYMVlQbG9peTFsS3ZnMHhxQ0NmVTBRVHJIVlZLZzM1NVc5ZUJzSWZROFR5ZlROQlhLNUl5eWhxMnBaTlJtN0FIbnM4MlJRQVNvcF8wTlVLX21WTXM5S0t3THY3b1lEcmpEdVNn?oc=5)
-
----
-
-### [Tumore dell’endometrio, perché quel numero nel referto potrebbe meritare più attenzione](https://news.google.com/rss/articles/CBMi6gFBVV95cUxON2xSZGtxNXZzbUlVMXVCUnJ2VjZKWWV5cXB5aGpLNnhESmpJRUlHbGJhR21VZXdCVDAtclhiUktFX1E0SGNfaE4xVkVhWW01c3hEYkROb2lTWDctM3BZblNwMThXYUtBM2t6Y2NIQWN4bE5SSk9MeUdsTkRRdVBGcnNBR3hTTVR5SGFlYUhPd1RhUkQyZEo4Umt4M3Y1SktxVnJnQkxjOUZmNHc4Y005TmxSaHZ1bFVhaFZST09vVE1KcU1wVTNMUTdBN05BT0Y1dzNMOU14azNlQXVNNHpqdlU1OVhOLTVPOXc?oc=5)
-
-2026-12-29 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi6gFBVV95cUxON2xSZGtxNXZzbUlVMXVCUnJ2VjZKWWV5cXB5aGpLNnhESmpJRUlHbGJhR21VZXdCVDAtclhiUktFX1E0SGNfaE4xVkVhWW01c3hEYkROb2lTWDctM3BZblNwMThXYUtBM2t6Y2NIQWN4bE5SSk9MeUdsTkRRdVBGcnNBR3hTTVR5SGFlYUhPd1RhUkQyZEo4Umt4M3Y1SktxVnJnQkxjOUZmNHc4Y005TmxSaHZ1bFVhaFZST09vVE1KcU1wVTNMUTdBN05BT0Y1dzNMOU14azNlQXVNNHpqdlU1OVhOLTVPOXc?oc=5)
-
----
-
-### [Menopausa precoce dopo un tumore: cos’è e cosa dicono gli studi - Donne Magazine](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMVUzVEx1UnVCWVh3N3JJVEFhVHJTWV9DejBtNmdNNGZ3YkhfUnBMRXR4NnZMZlJCVEo1TnJXaEpkTzFkOEpsN2NybHVQUEtIUXhmWXhmTmt4Uld6WU0zRF9ta0NocGpUb3VvUHNxVGxGMzcxUkdwUUFWWlY4R1RuZTJycGg4U25BMUVPMjZZLUw1VEpfcXc?oc=5)
-
-2026-12-29 <span class="news-indication-tag">tumore</span> <span class="news-indication-tag">menopausa precoce</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [Donne Magazine](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMVUzVEx1UnVCWVh3N3JJVEFhVHJTWV9DejBtNmdNNGZ3YkhfUnBMRXR4NnZMZlJCVEo1TnJXaEpkTzFkOEpsN2NybHVQUEtIUXhmWXhmTmt4Uld6WU0zRF9ta0NocGpUb3VvUHNxVGxGMzcxUkdwUUFWWlY4R1RuZTJycGg4U25BMUVPMjZZLUw1VEpfcXc?oc=5)
 
 ---
 

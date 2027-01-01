@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Valsartan?">
-<strong>Valsartan</strong> conta attualmente <strong>29 notizie</strong> e 6 indicazioni previste.
+<strong>Valsartan</strong> conta attualmente <strong>30 notizie</strong> e 6 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Questa pagina combina le indicazioni previste dall’IA per Valsartan con le ult
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (29)
+## Notizie correlate (30)
+
+### [Pressione alta: il medico mi ha espressamente detto di farlo ogni giorno.](https://news.google.com/rss/articles/CBMijwFBVV95cUxONVRGSjF1VVN6anM5b2JPYkY1a2dnTzFfdlN2V1BpTUNLZ2Jtd0p3ZjZIbW9nMUJ1U3VDSU92QXRWY011eGp6MFVKMnNkT3VRVDB0VmtCUWg5ZU80dS1meHBGT0l6SkZhbHR0aW44S3l3Q3NLOW1zdnhXQnhid2Z1RWJ0azZ4a0gyai05MzBtcw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">pressione alta</span>
+
+<span class="news-basis">Collegamento: “pressione alta” → indicazione originale</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxONVRGSjF1VVN6anM5b2JPYkY1a2dnTzFfdlN2V1BpTUNLZ2Jtd0p3ZjZIbW9nMUJ1U3VDSU92QXRWY011eGp6MFVKMnNkT3VRVDB0VmtCUWg5ZU80dS1meHBGT0l6SkZhbHR0aW44S3l3Q3NLOW1zdnhXQnhid2Z1RWJ0azZ4a0gyai05MzBtcw?oc=5)
+
+---
 
 ### [Pressione alta: una delle cause quasi sempre ignorata](https://news.google.com/rss/articles/CBMia0FVX3lxTFBYNW5BRVlOVjlybUpZcV9mcXROVUJvRklxZDVhQ0EwQTBVN1RkeVpBNHdTbXl0MlFLRXFkbllVcmx5cmRSNG13UG5kN0FDaVljN0tfODQwaFZWSmhYcnNoeE14SU1Zb1ZPcG84?oc=5)
 

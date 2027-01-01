@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su pressione alta (hypertension)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su pressione alta (hypertension). 29 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su pressione alta (hypertension). 30 notizie, 1 farmaci correlati."
 permalink: /news/hypertension/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano pressione alta (hypertension)?">
-<strong>pressione alta (hypertension)</strong> conta attualmente <strong>29 notizie</strong> e 1 farmaci correlati.
+<strong>pressione alta (hypertension)</strong> conta attualmente <strong>30 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «pressione a
 </ul>
 </div>
 
-## Notizie correlate (29)
+## Notizie correlate (30)
+
+### [Pressione alta: il medico mi ha espressamente detto di farlo ogni giorno.](https://news.google.com/rss/articles/CBMijwFBVV95cUxONVRGSjF1VVN6anM5b2JPYkY1a2dnTzFfdlN2V1BpTUNLZ2Jtd0p3ZjZIbW9nMUJ1U3VDSU92QXRWY011eGp6MFVKMnNkT3VRVDB0VmtCUWg5ZU80dS1meHBGT0l6SkZhbHR0aW44S3l3Q3NLOW1zdnhXQnhid2Z1RWJ0azZ4a0gyai05MzBtcw?oc=5)
+
+2027-01-01
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxONVRGSjF1VVN6anM5b2JPYkY1a2dnTzFfdlN2V1BpTUNLZ2Jtd0p3ZjZIbW9nMUJ1U3VDSU92QXRWY011eGp6MFVKMnNkT3VRVDB0VmtCUWg5ZU80dS1meHBGT0l6SkZhbHR0aW44S3l3Q3NLOW1zdnhXQnhid2Z1RWJ0azZ4a0gyai05MzBtcw?oc=5)
+
+---
 
 ### [Pressione alta: una delle cause quasi sempre ignorata](https://news.google.com/rss/articles/CBMia0FVX3lxTFBYNW5BRVlOVjlybUpZcV9mcXROVUJvRklxZDVhQ0EwQTBVN1RkeVpBNHdTbXl0MlFLRXFkbllVcmx5cmRSNG13UG5kN0FDaVljN0tfODQwaFZWSmhYcnNoeE14SU1Zb1ZPcG84?oc=5)
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Montelukast. 2 indicazioni previste."
 permalink: /news/montelukast/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Notizie su Montelukast
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Montelukast?">
-<strong>Montelukast</strong> conta attualmente <strong>13 notizie</strong> e 2 indicazioni previste.
+<strong>Montelukast</strong> conta attualmente <strong>14 notizie</strong> e 2 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Questa pagina combina le indicazioni previste dall’IA per Montelukast con le u
 <p><a href="{{ '/drugs/montelukast/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (13)
+## Notizie correlate (14)
+
+### [Asma, la nuova Nota AIFA N04 toglie il rimborso al montelukast 10 mg - Sbircia la Notizia](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZzZhTUN2eFBRdmpON0NPYVhsVTZuTElNYTVSZm1aZWNhV0gzTkp2WGgwWklObnNtanFUaEFaTW1EWGZyTWdTQnlMQ2hmQ2k3bE1ZYXB3TkZMUmQzQkFndHhlWVNTejBjdlQwSXRjNmFnNHRIODNoT09NQk9RSU8wRFozRGRTWjd5VUYzSURxbnJtcHdiczlhWVJB?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Montelukast</span>
+
+<span class="news-basis">Collegamento: “montelukast” → la notizia menziona questo farmaco</span>
+
+Fonte: [Sbircia la Notizia](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZzZhTUN2eFBRdmpON0NPYVhsVTZuTElNYTVSZm1aZWNhV0gzTkp2WGgwWklObnNtanFUaEFaTW1EWGZyTWdTQnlMQ2hmQ2k3bE1ZYXB3TkZMUmQzQkFndHhlWVNTejBjdlQwSXRjNmFnNHRIODNoT09NQk9RSU8wRFozRGRTWjd5VUYzSURxbnJtcHdiczlhWVJB?oc=5)
+
+---
 
 ### [Fiordaliso: "Buon Natale con la bronchite": lo scatto con l'aerosol nel giorno di Natale](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWUpvNlBCUUduS3RUSUhMcmR2d0dxd1VHQmNCZm03dDBtY082aW5rWDRuRUIzV2hMcmg4LWM2VXNzTVN3cGprcjYwUnpIUlA4TVZpQXhhdFhWYWxRZEZNVlhrYUp6dlVDSklENEx0Q19nUmJncE1jUkhkaU12UW5tc3haTDFZZHkxbV9oZlNmN05NZG0xZlBRRzhBYmNKQzRjTXVJU1NNVm1kdlE4WW53LUJBaGJoTldDTmJGRGxQUURXbUtTN3VXWW92Y0RtZHh4aUhuRkphY0Q4WlNpbEwwVmVMNmpRZUNhRXBfSNIBb0FVX3lxTE9HYVp0RE9OZmY5bWQyOE9lY3Q0NS15QTh4dkdRQzdVYU5ueEJEYUhMeGhhSlE0dGlaR19jVFJ2ZXFiQ3pBajRoWTloNkh1RXA5aVB3aUo3NnJ5cFpETVkxWlVGa1lvbW5qYVBxNnRCdw?oc=5)
 

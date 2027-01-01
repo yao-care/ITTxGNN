@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su BPCO (obstructive lung disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su BPCO (obstructive lung disease). 27 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su BPCO (obstructive lung disease). 25 notizie, 1 farmaci correlati."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Notizie su BPCO (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano BPCO (obstructive lung disease)?">
-<strong>BPCO (obstructive lung disease)</strong> conta attualmente <strong>27 notizie</strong> e 1 farmaci correlati.
+<strong>BPCO (obstructive lung disease)</strong> conta attualmente <strong>25 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «BPCO» ed e
 </ul>
 </div>
 
-## Notizie correlate (27)
+## Notizie correlate (25)
 
 ### [BPCO eosinofilica, mepolizumab riduce le riacutizzazioni del 19%: studio su 2.089 pazienti](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWlqOF9iTmFtcHNhNEtBcFVRdHRRNlpSOFZCaGJiUFVzWWtFc3ZwWlR2VXAzUVliV2tzNmp0RGt0QnFlaU16eDVQSHJKMXZfMGZjaExhNFozQjY4NXNBZ245d2VJMzNXVVo5MmRaZzNRZlF4eHNnNl9DNkRjUWhXUFk2dDhOdmcwM243bDZLOWtSZw?oc=5)
 
@@ -229,22 +229,6 @@ Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi4wFBVV95cUx
 2026-12-03
 
 Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcjI3cmlQVm5VLUdjWUtaamc3QUp5QU1GSHBKZzF3ZzhQd2xRUFpjLVpyN1dNZ19Ic3hSUTFtTjdON0d1SlA3SHNkUXZZaWU0Q3QwbkpyQXFnb1FCZTQ4OUhSWDVRblJJZ3VkRC13QXFaSkU3d2xVemtUbHlxOWZNR2JRc192SGY0eldqTVFCdkJNRHF0S0hpWjFWaG5BOEYzYVRFdVNtczZySGh0SWNEWVZvdDZad01mQ0xPR3liLTFlYjVJLUpxOFdBLURrQlBzeUpPdDln?oc=5) · [Adnkronos](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRDA4OTRJS0owcjYtdFJEN25PY1F2UFd2eU14Q1hBZUFlOVJ6UWVYaThlSkFHLUxPQnZfb0dlTVpaYkNzbnQtdGI5cTBJUnNaTXl1MWhmcWF1RVc3Q1pSZklON1hwbnNaOG96VTlIYVctczQybkx4Ulp6SmZ2bEppLXhqU09ob2xYM1lHNkg3M0N2aDhLWFhCdHpEUmxvNF9rZVBDVG1SbjRueW45VlZCWXFOOUE3Y2dtTFUtVnRtX3N1aVcwb0Z3YmZVWTRVRVJIWGw0OTMxOV8yQlBWdm9hMzFrcnpKZlE?oc=5)
-
----
-
-### [Bpco, Vultaggio (Aou Careggi): "Necessario individuare candidati alle nuove terapie" - La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa24zaEtWV0tUMkpCcFVubHdYMlc5cGhXc0hzSUxYSnZDSnFNa05CTFlxY1JvZTczOVpxa2V4UDBxZUQzeE91SU84N0R5bTZLbWpsLTlpaXFnV0pHTFYyR1FHNGxmYm9aMkpIR3ZOTzNNUl85X3huNGxBWXpkM2QwTHBWZmJWZzRtWkVPZGE4ZDF5b2NZb1ZQMDh2cC1vZmd3ZUdxNUdVNnhfNGFSa3libERFRkM1N0R5Vm9CcVFiTnpUZ3hmX3pEOEhKSEN6bS00ZVBhQ0pLM19HQ2NPclJz0gHeAUFVX3lxTE80TWx6bmxLTW8yY1hjMG5NeW92ZTQ5bFNWbmpWaEVvMENWYVI4WG45ZHpfM2FseHZydjB1RUVLbDZQbTY5T0thbVBoNXBzbTFBS2d3Rkh4UUJoMkgxaDZmOXBYclljOUdlQ0lHZUJBcW5vXzZMM3NoblZpM3EtY1FmZVZDYVo2dmJxQ3BjWFNBWldaUE9HZFdobXlUV2V6blExQTc2Q2J0azdfVkFoOGxhUE5PTlZHcFlRSWYwUWdnRlZ1MTFyUmRtQVdzbnJaVFFWdVhfM21VV2R5c2tDZw?oc=5)
-
-2026-12-02
-
-Fonte: [La Gazzetta del Mezzogiorno](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa24zaEtWV0tUMkpCcFVubHdYMlc5cGhXc0hzSUxYSnZDSnFNa05CTFlxY1JvZTczOVpxa2V4UDBxZUQzeE91SU84N0R5bTZLbWpsLTlpaXFnV0pHTFYyR1FHNGxmYm9aMkpIR3ZOTzNNUl85X3huNGxBWXpkM2QwTHBWZmJWZzRtWkVPZGE4ZDF5b2NZb1ZQMDh2cC1vZmd3ZUdxNUdVNnhfNGFSa3libERFRkM1N0R5Vm9CcVFiTnpUZ3hmX3pEOEhKSEN6bS00ZVBhQ0pLM19HQ2NPclJz0gHeAUFVX3lxTE80TWx6bmxLTW8yY1hjMG5NeW92ZTQ5bFNWbmpWaEVvMENWYVI4WG45ZHpfM2FseHZydjB1RUVLbDZQbTY5T0thbVBoNXBzbTFBS2d3Rkh4UUJoMkgxaDZmOXBYclljOUdlQ0lHZUJBcW5vXzZMM3NoblZpM3EtY1FmZVZDYVo2dmJxQ3BjWFNBWldaUE9HZFdobXlUV2V6blExQTc2Q2J0azdfVkFoOGxhUE5PTlZHcFlRSWYwUWdnRlZ1MTFyUmRtQVdzbnJaVFFWdVhfM21VV2R5c2tDZw?oc=5)
-
----
-
-### [Salute Bpco | pneumologo Braido identificare tipo di infiammazione per terapie mirate - Zazoom Social News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNNjJBcXQ5UXhXSV9jYzNPMWVNbE1mNm9LaEVhaGJsTTVSckdkQlBIcGJzaktZc2lna3N2c1RsaU04amtvU1ZtSGhINVRnR2x1LUp0R0xmdWE2SU5SNzlTWGJwTF9mcWVzcmxiS3dWVnpsU19pSUpCdWlnRlBtR2ltTEFWeldwSy11T1RrMXhJMzhmZ3lhMGpmakNiTGt2UklibHlWRWhxMm4yalF3dE82Tk5BWERNQmlaZEFhVlVpUGNpNWxq?oc=5)
-
-2026-12-02
-
-Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNNjJBcXQ5UXhXSV9jYzNPMWVNbE1mNm9LaEVhaGJsTTVSckdkQlBIcGJzaktZc2lna3N2c1RsaU04amtvU1ZtSGhINVRnR2x1LUp0R0xmdWE2SU5SNzlTWGJwTF9mcWVzcmxiS3dWVnpsU19pSUpCdWlnRlBtR2ltTEFWeldwSy11T1RrMXhJMzhmZ3lhMGpmakNiTGt2UklibHlWRWhxMm4yalF3dE82Tk5BWERNQmlaZEFhVlVpUGNpNWxq?oc=5)
 
 ---
 

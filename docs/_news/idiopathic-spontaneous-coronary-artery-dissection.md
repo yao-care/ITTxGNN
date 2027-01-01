@@ -3,7 +3,7 @@ layout: default
 title: "Notizie su SCAD (idiopathic spontaneous coronary artery dissection)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su SCAD (idiopathic spontaneous coronary artery dissection). 49 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su SCAD (idiopathic spontaneous coronary artery dissection). 47 notizie, 1 farmaci correlati."
 permalink: /news/idiopathic-spontaneous-coronary-artery-dissection/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano SCAD (idiopathic spontaneous coronary artery dissection)?">
-<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> conta attualmente <strong>49 notizie</strong> e 1 farmaci correlati.
+<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> conta attualmente <strong>47 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «SCAD» ed e
 </ul>
 </div>
 
-## Notizie correlate (49)
+## Notizie correlate (47)
 
 ### [[RISERVA FFAA] Concorso 1 posto funzionario di polizia locale (scad. 21/01/2027)](https://news.google.com/rss/articles/CBMingFBVV95cUxPWll2NlJJZmRJWEd1LXduVTd3TDhJVjRXdkluejl1bWl3N3M3ekV2RGxneUd0YXQxeTY1WUttNU8yRm1ZSUw5TXA4bm9hVi1OQ1JEcTNsYzFXT2RCNlhfMkJCRl9XZ2JsQjFJalNKSXM3R3A1alBDamVIV0dRTFBfSzAtRDZ4RUh0cnF2M010OUI0ZUlhRkJZUmNjd20xdw?oc=5)
 
@@ -405,22 +405,6 @@ Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFlGdDI4U
 2026-12-03
 
 Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWUk5YlB0NDVjTjRxMUVBdFE2WGk0d0tfSzJEVm85N0VfbGRGR3NtWjhUM2lGMWVuVWpuSEhBWWRUa0dMUDAtdWNENE5xY1dVNXVJelRLZ2ZHel90ekNkMXZSVGRiLUJCYkQ5MVl5RTJERnIyZ1ctSmdrX3ZXc19ZWThGbG9ySHByWXpJWjlvTURHMUQ0SmRFa0prVDJqdWE5RXBfRFU3VnlzcEd3dGRjYXhR?oc=5)
-
----
-
-### [[CARABINIERI] Concorso 20 posti Allievi in qualità di atleti per il Centro… (scad. 31/12/2026)](https://news.google.com/rss/articles/CBMirwFBVV95cUxOT2NXbldaWGt5bDVQNWZFRjRXN0lhU3JfQzNVdFdRMDJCRUZ6MThQSXNqeDBkWTBwT1ZZQmN5SkFnSElxVlRkNEszT0E3emlsMjI1UGhEUHBLTWxqVGhOclZEVWFOanl6dTlTTjZsNDN2QlMxU2l3ekk5M0pQTnR6aC0yUmVMVERwcG4tcll1X3ZDM003ZmIzREsxYl9QTXBBN3pkaFpBUE01VnBLSUIw?oc=5)
-
-2026-12-02
-
-Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMirwFBVV95cUxOT2NXbldaWGt5bDVQNWZFRjRXN0lhU3JfQzNVdFdRMDJCRUZ6MThQSXNqeDBkWTBwT1ZZQmN5SkFnSElxVlRkNEszT0E3emlsMjI1UGhEUHBLTWxqVGhOclZEVWFOanl6dTlTTjZsNDN2QlMxU2l3ekk5M0pQTnR6aC0yUmVMVERwcG4tcll1X3ZDM003ZmIzREsxYl9QTXBBN3pkaFpBUE01VnBLSUIw?oc=5)
-
----
-
-### [[RISERVA FFAA] Concorso 1 posto Operatore (scad. 31/12/2026)](https://news.google.com/rss/articles/CBMigwFBVV95cUxQeUxpRDhDU1JtUUNTV2dxVENBMWJnMS1aV01GY1lOcHpFZklTLWlUQVJEejBhQWltUmJKODktMGZsd2dBWUJGWHlZVHZDQVhFSXM1M2NzSWlpeFRsdHpEMkdqNGxqWnBfNXJvOUhiSDdHR3RaT3p0RTJLYmhsZUxhZk0yRQ?oc=5)
-
-2026-12-02
-
-Fonte: [GrNet.it](https://news.google.com/rss/articles/CBMigwFBVV95cUxQeUxpRDhDU1JtUUNTV2dxVENBMWJnMS1aV01GY1lOcHpFZklTLWlUQVJEejBhQWltUmJKODktMGZsd2dBWUJGWHlZVHZDQVhFSXM1M2NzSWlpeFRsdHpEMkdqNGxqWnBfNXJvOUhiSDdHR3RaT3p0RTJLYmhsZUxhZk0yRQ?oc=5)
 
 ---
 

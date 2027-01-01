@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Ramipril. 9 indicazioni previste."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Notizie su Ramipril
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Ramipril?">
-<strong>Ramipril</strong> conta attualmente <strong>25 notizie</strong> e 9 indicazioni previste.
+<strong>Ramipril</strong> conta attualmente <strong>27 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Questa pagina combina le indicazioni previste dall’IA per Ramipril con le ulti
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (25)
+## Notizie correlate (27)
+
+### [Un uomo di 27 anni ha subito un'emorragia cerebrale, con una pressione sanguigna che ha raggiunto i 200/120 mmHg.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRTh0dS1zYm1xT051WlJhVUtSZ3JWT3FuYWJrS2VGZDhyWGloYXJteXNIeE5QTmFZWm1RQTY4UGViQmcwel81c0w5c29PN2lFVHZmTVRKS3ByYkdhMVNmNDBNRHFIaWJxaVhkVjI2aXNlSmpaeTJvN0lwakhJVHhTd2VCOGw2R2NvVEZhRk1IU2dwaEVKOVE4UA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">emorragia cerebrale</span>
+
+<span class="news-basis">Collegamento: “emorragia cerebrale” → indicazione prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRTh0dS1zYm1xT051WlJhVUtSZ3JWT3FuYWJrS2VGZDhyWGloYXJteXNIeE5QTmFZWm1RQTY4UGViQmcwel81c0w5c29PN2lFVHZmTVRKS3ByYkdhMVNmNDBNRHFIaWJxaVhkVjI2aXNlSmpaeTJvN0lwakhJVHhTd2VCOGw2R2NvVEZhRk1IU2dwaEVKOVE4UA?oc=5)
+
+---
+
+### [Un uomo di 27 anni ha subito un'emorragia cerebrale a causa di un problema che i giovani spesso sottovalutano.](https://news.google.com/rss/articles/CBMingFBVV95cUxNQmZZV1lDOXVCYS1EWHNtZWpvX2FaR2dqSTV2QkN4dXV0aF9LcWk3RXdCQXBzYktuOEYtVGxCYkF3V1Ita1lKUGRKaEdoUkhEb0NOamRmYkppRjlaaUJIRDlfTVBLV19YNndTcnFMcnJSMTZYUDh1azJ2X2d1MVV5RXpPYVVVTUFYTDczd2h6MU5OYzFtOTlXNVZoMDRNUQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">emorragia cerebrale</span>
+
+<span class="news-basis">Collegamento: “emorragia cerebrale” → indicazione prevista «intracerebral hemorrhage» (L5)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNQmZZV1lDOXVCYS1EWHNtZWpvX2FaR2dqSTV2QkN4dXV0aF9LcWk3RXdCQXBzYktuOEYtVGxCYkF3V1Ita1lKUGRKaEdoUkhEb0NOamRmYkppRjlaaUJIRDlfTVBLV19YNndTcnFMcnJSMTZYUDh1azJ2X2d1MVV5RXpPYVVVTUFYTDczd2h6MU5OYzFtOTlXNVZoMDRNUQ?oc=5)
+
+---
 
 ### [Vairano, voce italiana di Gollum e Piton, ricoverato al Cardarelli di Napoli per un’emorragia cerebrale - La Voce di Venezia](https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFBIV1JKQTBTcUJuZkFsU2dzR2hGUVZNZldjczE5c1FQZGR2d3dicU9TTU9jVXBuSkV5NVhoWnUtVlk2Q21rVnlIRnViVGRkODhya3ZCSFVIM3ZYZ3V5RkFobkFRbk9PN1VicVk5RDczWHNNbjBpWlVaWHZkZ0hfdGxvY1FER1hJdmJKSmllQTBXdC1ZZHA2b0JqOGE0dGhkSVprNndJM0h4a1JFampoZVMtUU9HemRWR1MySlhWSHFyT0JZMGEyNl9xOTk?oc=5)
 
