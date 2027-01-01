@@ -31055,6 +31055,29 @@
    ],
    "checked": "2026-12-22",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "it-lang-20270101-nabumetone-1",
+   "drug": "nabumetone",
+   "file": "nabumetone.md",
+   "action": "correct",
+   "claim": "- **Controindicazioni segnalate dal grafo di conoscenza** (non derivano dal foglietto illustrativo): ipertensione/disturbi ipertensivi, malattie renali, pioureterе, malattie epatiche, malattie della colecisti, ulcera peptica (anche attiva), abuso/dipendenza da sostanze, disturbi della coagulazione, infarto miocardico, trombosi coronarica, emoglobinopatie, malattie cardiovascolari e cardiache.",
+   "replacement": "- **Controindicazioni segnalate dal grafo di conoscenza** (non derivano dal foglietto illustrativo): ipertensione/disturbi ipertensivi, malattie renali, piouretere, malattie epatiche, malattie della colecisti, ulcera peptica (anche attiva), abuso/dipendenza da sostanze, disturbi della coagulazione, infarto miocardico, trombosi coronarica, emoglobinopatie, malattie cardiovascolari e cardiache.",
+   "note": "Correzione: il testo conteneva parole in un'altra lingua, entrate durante la generazione del referto. È stata cambiata solo la formulazione; i fatti, la previsione del modello, il livello di evidenza e la decisione restano invariati.",
+   "finding": "2027-01-01 以兩條獨立規則全量掃 44 站公開藥物頁：A 整頁語言投票、B 書寫系統純度（本站不該出現的漢字／假名／諺文／西里爾字母）；命中 58 頁 104 處，逐處對照上下文後更正。",
+   "checked": "2027-01-01",
+   "sources": [
+    {
+     "title": "本站語言設定 ITTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）",
+     "url": "https://github.com/yao-care/ITTxGNN/blob/main/docs/_config.yml",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）",
+     "url": "https://github.com/yao-care/txgnn",
+     "accessed": "2027-01-01"
+    }
+   ]
   }
  ]
 }

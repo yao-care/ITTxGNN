@@ -105,10 +105,16 @@ Fonte: AIFA, elenco delle confezioni autorizzate (open data), stato amministrati
 
 ## Considerazioni sulla sicurezza
 
-- **Controindicazioni segnalate dal grafo di conoscenza** (non derivano dal foglietto illustrativo): ipertensione/disturbi ipertensivi, malattie renali, pioureterе, malattie epatiche, malattie della colecisti, ulcera peptica (anche attiva), abuso/dipendenza da sostanze, disturbi della coagulazione, infarto miocardico, trombosi coronarica, emoglobinopatie, malattie cardiovascolari e cardiache.
+- **Controindicazioni segnalate dal grafo di conoscenza** (non derivano dal foglietto illustrativo): ipertensione/disturbi ipertensivi, malattie renali, piouretere, malattie epatiche, malattie della colecisti, ulcera peptica (anche attiva), abuso/dipendenza da sostanze, disturbi della coagulazione, infarto miocardico, trombosi coronarica, emoglobinopatie, malattie cardiovascolari e cardiache.
 - **Interazioni farmacologiche**: sono state identificate 100 interazioni; tra quelle visualizzate:
   - Gravità moderata: acido acetilsalicilico, corticosteroidi (idrocortisone, desametasone, betametasone, budesonide, triamcinolone), metformina, glimepiride, clorpropamide, mesalazina, balsalazide, vancomicina, citrato e bicarbonato di potassio, acido picosolfurico, polietilenglicole con elettroliti, solfato di sodio.
   - Gravità lieve: ranitidina, cimetidina, linaclotide.
+
+<!-- review:begin it-lang-20270101-nabumetone-1 -->
+
+> **Correzione di verifica (2027-01-01)**: Testo originale: «**Controindicazioni segnalate dal grafo di conoscenza** (non derivano dal foglietto illustrativo): ipertensione/disturbi ipertensivi, malattie renali, pioureterе, malattie epatiche, malattie della colecisti, ulcera peptica (anche attiva), abuso/dipendenza da sostanze, disturbi della coagulazione, infarto miocardico, trombosi coronarica, emoglobinopatie, malattie cardiovascolari e cardiache.» Correzione: il testo conteneva parole in un'altra lingua, entrate durante la generazione del referto. È stata cambiata solo la formulazione; i fatti, la previsione del modello, il livello di evidenza e la decisione restano invariati. Fonte: [本站語言設定 ITTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/ITTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end it-lang-20270101-nabumetone-1 -->
 
 Per avvertenze e controindicazioni ufficiali si rimanda al foglietto illustrativo.
 
@@ -149,6 +155,7 @@ Di seguito il registro delle verifiche di questa pagina: affermazioni controllat
 | 2026-11-24 | Rimosso: «Inoltre, il farmaco non ha autorizzazioni valide in Italia» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-24 | Rimosso: «dato che tutte le autorizzazioni italiane sono cancellate» | Corretto (rivisto il 2026-11-24; versione precedente conservata nel registro) | [AIFA – Elenco confezioni (open data)](https://drive.aifa.gov.it/farmaci/confezioni.csv) |
 | 2026-11-19 | Frase «dati sul meccanismo d'azione non disponibili» sostituita da un estratto della banca dati ChEMBL | Frase sull'assenza di dati sul meccanismo d'azione sostituita da un estratto con fonte (rivisto il 2026-11-20; versione precedente conservata nel registro) | [ChEMBL CHEMBL1070 (nabumetone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1070) |
+| 2027-01-01 | **Controindicazioni segnalate dal grafo di conoscenza** (non derivano dal foglietto illustrativo): ipertensione/disturbi ipertensivi, malattie renali, pioureterе, malattie epatiche, malattie della colecisti, ulcera peptica (anche attiva), abuso/dipendenza da sostanze, disturbi della coagulazione, infarto miocardico, trombosi coronarica, emoglobinopatie, malattie cardiovascolari e cardiache. | Corretto | [本站語言設定 ITTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/ITTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 
