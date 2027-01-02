@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Etoricoxib. 9 indicazioni previste."
 permalink: /news/etoricoxib/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su Etoricoxib
@@ -60,6 +60,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSzF4R1o
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjdxa2dGNHFvUmZycWhhMWZsSzNOWGJQSjlhNnNmLS15NnR4RXVFbEN1UDJpLU9OTjFJV0NHcVNaOWxaM1dtd0l4NXZmMDYtRDVTSlRTZnVjRmM3eERzOVBuOGhXZUhWVC1OWGdqQ1FwU2NuZlJEOFJKR3BSVjdBNVhGOTJnZGlPLVhDamNvcndkTjRvei02aEM5dG44dUpjaGwwclY4dmhnbHAwWmFTRzdjSkkxTXRS0gG-AUFVX3lxTE1aX2hCTm1tZDVaSENveUpjSmRFMjdWejN5QkpvQXhjcWFoNVJwdnN6d3lGQTFFQmtobkp1ZlFWeGlweFF6THlnWGNFZlFSajB1czgwQmRuakxwQnVTakFaZ3dBaGEzaXQtaGU1eWFnZWdlQkY3UVdNTGlQbXBOQ29WeWVnWEZ5dWlMTW1aMVM3S2Z5djVOcER6bXhubjVWOXNpNTVpaHNIZThVeGJqckt2N2RLWV9hZkF3QVpEd0E?oc=5)
+
+---
+
+### [Emicrania, oltre 6 milioni di italiani ne soffrono. Pirro: «Creare una rete efficiente sul territorio](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZUlxTkVjT0FqUmhjbXdpMWRuOTllR3RzbUUtYXNzUWZ0b1NXQkJyeHZQWVhWbTF0eDFVcUJiOWxjVXhZbGR0bnlkYXhtSGEyc28xUDBfUktVcUhzT2I1eURvNGJ0LUNtX2Y4enJjOThDSTh5NkpIZm5DT2U5OWc4eTFHLVpLVW5uMXl2R21ieVZFTTB2TDRmWC1fM0FtVjFVN3h0Y19VNG1NV0pFeWJSSXladkNhMk9iVllDaWxDZGh6Z3Z6ZkY2T2NlQ053Mk1vYWpSV1Z5Q2luMld4VlY3ODN3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZUlxTkVjT0FqUmhjbXdpMWRuOTllR3RzbUUtYXNzUWZ0b1NXQkJyeHZQWVhWbTF0eDFVcUJiOWxjVXhZbGR0bnlkYXhtSGEyc28xUDBfUktVcUhzT2I1eURvNGJ0LUNtX2Y4enJjOThDSTh5NkpIZm5DT2U5OWc4eTFHLVpLVW5uMXl2R21ieVZFTTB2TDRmWC1fM0FtVjFVN3h0Y19VNG1NV0pFeWJSSXladkNhMk9iVllDaWxDZGh6Z3Z6ZkY2T2NlQ053Mk1vYWpSV1Z5Q2luMld4VlY3ODN3?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Fonte: [Demócrata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNGhvbXh
 <span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
 
 Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMlJPYnVDUzlkVzhCV0lxeFllWmFiQ0tYekJ4dDlwNVh2X2lLbDRaRnROQ0JZaFJnVFdhZHQ5SXlFY3VibEZ3ZFB4aGI1TnhZZm85NTJKMGF4VU9UZDhjUFJLVkNYNUJLeFVmd2xDQTNpX1M0YUwwblc2a0JaUGd5MXVqZjNaVFpETm82VGVFazVkVmNCd2ozWDlSLVF1S3ozYmxmWEZ5aHdkRGsyaG1VQXFrWUtneE15bjFwOUItWGFCRXlGRnlJMUY3VHpCTWJoY1ZlcWw1U21kdC1tanF1aEZDbTF3OGU1NEpV?oc=5)
-
----
-
-### [Ipertensione polmonare, Vivenzio (Amip): “Con Aria di vita pazienti capiscono di non essere soli” - RTN Web Radio](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVlfMkFSeGpiM3NCUUdhRUtkSDVGbnp5MldnSjE3ZUc3Nmd3cFZWLWVobHN6MmhZSVc3Qm5xZlVPWXlQb0dBSmptcFBmaG9WVGtRY1BkYXNyY2NwQndnbnFoSjBkbjJtaDBBUl9jbE9pMEhITktObGxwdDBsM2s4c19LdTBmQ2dISnhTSUI4bU40ZUE0dTQyQzVfX1lvdVFFRXp6ZUhGam90aGJHZW8xdzdn?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
-
-<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
-
-Fonte: [RTN Web Radio-TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVlfMkFSeGpiM3NCUUdhRUtkSDVGbnp5MldnSjE3ZUc3Nmd3cFZWLWVobHN6MmhZSVc3Qm5xZlVPWXlQb0dBSmptcFBmaG9WVGtRY1BkYXNyY2NwQndnbnFoSjBkbjJtaDBBUl9jbE9pMEhITktObGxwdDBsM2s4c19LdTBmQ2dISnhTSUI4bU40ZUE0dTQyQzVfX1lvdVFFRXp6ZUhGam90aGJHZW8xdzdn?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su ADHD (attention deficit-hyperactivity disorder)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su ADHD (attention deficit-hyperactivity disorder). 42 notizie, 16 farmaci correlati."
+description: "Notizie sulla salute su ADHD (attention deficit-hyperactivity disorder). 45 notizie, 16 farmaci correlati."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su ADHD (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> conta attualmente <strong>42 notizie</strong> e 16 farmaci correlati.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> conta attualmente <strong>45 notizie</strong> e 16 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,31 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «ADHD» ed e
 </ul>
 </div>
 
-## Notizie correlate (42)
+## Notizie correlate (45)
+
+### [Cos’è la centanafadina, il nuovo farmaco per l’ADHD approvato dalla FDA](https://news.google.com/rss/articles/CBMilgFBVV95cUxQYy1nTFlEOVgzZnBKMlpaUkRhTWJDdXV0ZkVtTHZWNUdBRGNDd2t4dEZqWHlHTlcySllYcFVzUG1RZVUtZEF5OUlrNkoxeWRkM2hjcnAzYTBVMmNpRlY5M3RJbnFMclRYN2dZV2l0c1E1cUFxcHd4M0RNQlc0V0hTX2ZVYnp4emlPZk96MEliUV9rTE9FaGc?oc=5)
+
+2027-01-01
+
+Fonte: [Geopop](https://news.google.com/rss/articles/CBMilgFBVV95cUxQYy1nTFlEOVgzZnBKMlpaUkRhTWJDdXV0ZkVtTHZWNUdBRGNDd2t4dEZqWHlHTlcySllYcFVzUG1RZVUtZEF5OUlrNkoxeWRkM2hjcnAzYTBVMmNpRlY5M3RJbnFMclRYN2dZV2l0c1E1cUFxcHd4M0RNQlc0V0hTX2ZVYnp4emlPZk96MEliUV9rTE9FaGc?oc=5)
+
+---
+
+### [Adhd, cos'è? Ogni studente ha tempi e modi diversi di apprendere: ecco cosa devono sapere i docenti - Tecnica della Scuola](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNER5UEdydXluVDAxeUV0RWhjajAyWXZYYU05V0dQQXZNYkpoelFKQ205VnpCU0RUZVZUR3F4aWxidy05cHRfYldqZENCYWZCSDlTemJFVC01eVhOTEc5ckFYSm5LLWppc0Rnby1SYmNWQXdnUmM5UGJId0F0dXVDMU82WXBkT2VNZ1Z3NHR5ZmhFTk9wTVN5d0hDYnRCeDYzaHhNTThUZUsyeF9ZSksxNl9sZF9DX2Rmb3ZmcUlUMUVmQi1JOEhRdA?oc=5)
+
+2027-01-01
+
+Fonte: [Tecnica della Scuola](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNER5UEdydXluVDAxeUV0RWhjajAyWXZYYU05V0dQQXZNYkpoelFKQ205VnpCU0RUZVZUR3F4aWxidy05cHRfYldqZENCYWZCSDlTemJFVC01eVhOTEc5ckFYSm5LLWppc0Rnby1SYmNWQXdnUmM5UGJId0F0dXVDMU82WXBkT2VNZ1Z3NHR5ZmhFTk9wTVN5d0hDYnRCeDYzaHhNTThUZUsyeF9ZSksxNl9sZF9DX2Rmb3ZmcUlUMUVmQi1JOEhRdA?oc=5)
+
+---
+
+### [TikTok e ADHD: il "prestito dei sintomi" che spinge alle autodiagnosi - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMisAJBVV95cUxPLXdhMF9tVHNBVkk4Z0c0Y3YwYlRiNjRTR0xDMDBTaU5JdTdaUzJNWUxOMzJabFJfdHgtZkh1WDZZMm9NVTF6cGhYM3Fqa1RXMmNiSUtwaGd1SXhYU2U0bWZUbS0zR2JWdWNOXzdXU2ozZlhINGxsVTlOSG5BRTFuNjZFMW5fV29jTFpMY1VEWXJhMFUxRGVFeTl1anNiVGFmMnl0dk9wTUNVc0tYNy01UFlORnBFRURacU9KX3Zpdm9wWnJ3d0IxYnlxWWFZVnUxU2J5UlFGcXhwbFZLOGowbUNhQk9JQVdrVHBQQjJoSmtJLVdnVVNTQjJWQkhVZ21QQ1hEQ09Kci1QVUl6UEFBVHB0bDVFNG5HWHYyb19TTzRnVUs3dFNOOElUSU03TXNV?oc=5)
+
+2026-12-30
+
+Fonte: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMisAJBVV95cUxPLXdhMF9tVHNBVkk4Z0c0Y3YwYlRiNjRTR0xDMDBTaU5JdTdaUzJNWUxOMzJabFJfdHgtZkh1WDZZMm9NVTF6cGhYM3Fqa1RXMmNiSUtwaGd1SXhYU2U0bWZUbS0zR2JWdWNOXzdXU2ozZlhINGxsVTlOSG5BRTFuNjZFMW5fV29jTFpMY1VEWXJhMFUxRGVFeTl1anNiVGFmMnl0dk9wTUNVc0tYNy01UFlORnBFRURacU9KX3Zpdm9wWnJ3d0IxYnlxWWFZVnUxU2J5UlFGcXhwbFZLOGowbUNhQk9JQVdrVHBQQjJoSmtJLVdnVVNTQjJWQkhVZ21QQ1hEQ09Kci1QVUl6UEFBVHB0bDVFNG5HWHYyb19TTzRnVUs3dFNOOElUSU03TXNV?oc=5)
+
+---
 
 ### [Il nuovo Hagrid di Harry Potter racconta la diagnosi di autismo e ADHD arrivata a 48 anni](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZHpLQlZzcjRKQV9YbTlDUzhBTWtsbnlFMHBkczVja1Z3T2paeU5TdGJVMVgwWFhvNWU4cFJPWUFOQ1hkUHI3RXFlY011Z0Y4VTQzX2VlLUxsUWNUMlNDSEt1aFJOcEE3R3JEMnNPd2FLMDFicmVQVDYzYzRuU1F0WEkzSDNfTGZRemhwV2tKN2lCek1Yc1hINVd0bWxGZGJMR1BvRkZWOUpoRU9DNVBZX2ZnUG53UmQ0THFubG0zcUNUT19ucHlITjZzVTJ0YWJqX2I2bTlCWHd3aGJJUVN4UkJR?oc=5)
 

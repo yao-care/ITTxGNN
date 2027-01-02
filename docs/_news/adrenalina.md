@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Adrenalina. 3 indicazioni previste."
 permalink: /news/adrenalina/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su Adrenalina
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Adrenalina?">
-<strong>Adrenalina</strong> conta attualmente <strong>29 notizie</strong> e 3 indicazioni previste.
+<strong>Adrenalina</strong> conta attualmente <strong>32 notizie</strong> e 3 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ Questa pagina combina le indicazioni previste dall’IA per Adrenalina con le ul
 <p><a href="{{ '/drugs/adrenalina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (29)
+## Notizie correlate (32)
+
+### [Bpco, psicologa Diso: “Chi è libero da riacutizzazioni può cogliere opportunità della vita” - RTN Web Radio](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcTFZUFNsbWFrMHdCcTlaT2VIQ2t3X1pzWXIyVDRWV0FfT1Q5Nzh2VVduQ2RDMVVkTnVBNVBVSXBOOUlHTml3aXB3TXVpZXZGUHZ6OHV2c1ZsWnFQcmVXSjF0NWtYN1UyTG5JZkdPODI4VDFINVpzcmFqUllBZzdHTHhMM05BX2FzbkxHVVFTWkpnb0JBeWZTSl81RHVHYkYxLVV6bzBzWF9pNXJE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [RTN Web Radio-TV](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcTFZUFNsbWFrMHdCcTlaT2VIQ2t3X1pzWXIyVDRWV0FfT1Q5Nzh2VVduQ2RDMVVkTnVBNVBVSXBOOUlHTml3aXB3TXVpZXZGUHZ6OHV2c1ZsWnFQcmVXSjF0NWtYN1UyTG5JZkdPODI4VDFINVpzcmFqUllBZzdHTHhMM05BX2FzbkxHVVFTWkpnb0JBeWZTSl81RHVHYkYxLVV6bzBzWF9pNXJE?oc=5)
+
+---
+
+### [Azienda Usl Valle d’Aosta: Bpco, la sanità va incontro al paziente - Panorama della Sanità](https://news.google.com/rss/articles/CBMiogFBVV95cUxPVlJWelAwSmtDbFBNOFdPOGx5NUdKQ25JRTdaRGR6X1c2R29PRXNsSzRCLWxfbmFYdjRqQlhYUWZKYTlhMDFGQ2x2SXl5NklaNG5tVzQ0djVDeWktaXp2cWhWdkJvX25FOUFRS2tQT0xiMDdoSlY1Zml6S18xRE0xTFZnTHQwM0pHRmtkOHBaZnVBdmp1X1RYaE14bVJaY25LWlE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [Panorama della Sanità](https://news.google.com/rss/articles/CBMiogFBVV95cUxPVlJWelAwSmtDbFBNOFdPOGx5NUdKQ25JRTdaRGR6X1c2R29PRXNsSzRCLWxfbmFYdjRqQlhYUWZKYTlhMDFGQ2x2SXl5NklaNG5tVzQ0djVDeWktaXp2cWhWdkJvX25FOUFRS2tQT0xiMDdoSlY1Zml6S18xRE0xTFZnTHQwM0pHRmtkOHBaZnVBdmp1X1RYaE14bVJaY25LWlE?oc=5)
+
+---
+
+### [CSPC Pharmaceutical ottiene l'autorizzazione in Cina per gli studi clinici su un farmaco inalatorio contro la BPCO - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLTJaNWg3eEx5aERuUUFJZHlmZkE3bDBETVQ2SDJWaENuWTlNMzAwWW9JSEREU0FlNFFHY3AyRUJNcmFmVG8xMjlTME1mbFpqZWY4V3BsZHpsUHBXU3c2YUktb3Zvc3ZQcklnOHBWWDN0WkdIR1lWOFJ4VjF1ZUlCMDJib1ZKN1g3eEZsTjc2ajZaYU5sV3BVNTY4OEk2M01ESXdEb3ZHa0xTS3VTV01sXy1xZGltcTFGdHpOWkViTkozZlQ1OFlaNUYzU3M1NV9NRVFwVDBWOXZGWXRaNVR3cVpYTUc2cE9WNlE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">BPCO</span>
+
+<span class="news-basis">Collegamento: “BPCO” → indicazione prevista «Malattia polmonare ostruttiva (obstructive lung disease)» (L5)</span>
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLTJaNWg3eEx5aERuUUFJZHlmZkE3bDBETVQ2SDJWaENuWTlNMzAwWW9JSEREU0FlNFFHY3AyRUJNcmFmVG8xMjlTME1mbFpqZWY4V3BsZHpsUHBXU3c2YUktb3Zvc3ZQcklnOHBWWDN0WkdIR1lWOFJ4VjF1ZUlCMDJib1ZKN1g3eEZsTjc2ajZaYU5sV3BVNTY4OEk2M01ESXdEb3ZHa0xTS3VTV01sXy1xZGltcTFGdHpOWkViTkozZlQ1OFlaNUYzU3M1NV9NRVFwVDBWOXZGWXRaNVR3cVpYTUc2cE9WNlE?oc=5)
+
+---
 
 ### [BPCO eosinofilica, mepolizumab riduce le riacutizzazioni del 19%: studio su 2.089 pazienti](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWlqOF9iTmFtcHNhNEtBcFVRdHRRNlpSOFZCaGJiUFVzWWtFc3ZwWlR2VXAzUVliV2tzNmp0RGt0QnFlaU16eDVQSHJKMXZfMGZjaExhNFozQjY4NXNBZ245d2VJMzNXVVo5MmRaZzNRZlF4eHNnNl9DNkRjUWhXUFk2dDhOdmcwM243bDZLOWtSZw?oc=5)
 

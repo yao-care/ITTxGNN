@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Doxazosina. 2 indicazioni previste."
 permalink: /news/doxazosina/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su Doxazosina
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Doxazosina?">
-<strong>Doxazosina</strong> conta attualmente <strong>28 notizie</strong> e 2 indicazioni previste.
+<strong>Doxazosina</strong> conta attualmente <strong>29 notizie</strong> e 2 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Questa pagina combina le indicazioni previste dall’IA per Doxazosina con le ul
 <p><a href="{{ '/drugs/doxazosina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (28)
+## Notizie correlate (29)
 
 ### [Emicrania, i farmaci intelligenti dimezzano gli attacchi fino a 7 pazienti su 10: come funzionano - La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjdxa2dGNHFvUmZycWhhMWZsSzNOWGJQSjlhNnNmLS15NnR4RXVFbEN1UDJpLU9OTjFJV0NHcVNaOWxaM1dtd0l4NXZmMDYtRDVTSlRTZnVjRmM3eERzOVBuOGhXZUhWVC1OWGdqQ1FwU2NuZlJEOFJKR3BSVjdBNVhGOTJnZGlPLVhDamNvcndkTjRvei02aEM5dG44dUpjaGwwclY4dmhnbHAwWmFTRzdjSkkxTXRS0gG-AUFVX3lxTE1aX2hCTm1tZDVaSENveUpjSmRFMjdWejN5QkpvQXhjcWFoNVJwdnN6d3lGQTFFQmtobkp1ZlFWeGlweFF6THlnWGNFZlFSajB1czgwQmRuakxwQnVTakFaZ3dBaGEzaXQtaGU1eWFnZWdlQkY3UVdNTGlQbXBOQ29WeWVnWEZ5dWlMTW1aMVM3S2Z5djVOcER6bXhubjVWOXNpNTVpaHNIZThVeGJqckt2N2RLWV9hZkF3QVpEd0E?oc=5)
 
@@ -43,6 +43,16 @@ Questa pagina combina le indicazioni previste dall’IA per Doxazosina con le ul
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «Emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjdxa2dGNHFvUmZycWhhMWZsSzNOWGJQSjlhNnNmLS15NnR4RXVFbEN1UDJpLU9OTjFJV0NHcVNaOWxaM1dtd0l4NXZmMDYtRDVTSlRTZnVjRmM3eERzOVBuOGhXZUhWVC1OWGdqQ1FwU2NuZlJEOFJKR3BSVjdBNVhGOTJnZGlPLVhDamNvcndkTjRvei02aEM5dG44dUpjaGwwclY4dmhnbHAwWmFTRzdjSkkxTXRS0gG-AUFVX3lxTE1aX2hCTm1tZDVaSENveUpjSmRFMjdWejN5QkpvQXhjcWFoNVJwdnN6d3lGQTFFQmtobkp1ZlFWeGlweFF6THlnWGNFZlFSajB1czgwQmRuakxwQnVTakFaZ3dBaGEzaXQtaGU1eWFnZWdlQkY3UVdNTGlQbXBOQ29WeWVnWEZ5dWlMTW1aMVM3S2Z5djVOcER6bXhubjVWOXNpNTVpaHNIZThVeGJqckt2N2RLWV9hZkF3QVpEd0E?oc=5)
+
+---
+
+### [Emicrania, oltre 6 milioni di italiani ne soffrono. Pirro: «Creare una rete efficiente sul territorio](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZUlxTkVjT0FqUmhjbXdpMWRuOTllR3RzbUUtYXNzUWZ0b1NXQkJyeHZQWVhWbTF0eDFVcUJiOWxjVXhZbGR0bnlkYXhtSGEyc28xUDBfUktVcUhzT2I1eURvNGJ0LUNtX2Y4enJjOThDSTh5NkpIZm5DT2U5OWc4eTFHLVpLVW5uMXl2R21ieVZFTTB2TDRmWC1fM0FtVjFVN3h0Y19VNG1NV0pFeWJSSXladkNhMk9iVllDaWxDZGh6Z3Z6ZkY2T2NlQ053Mk1vYWpSV1Z5Q2luMld4VlY3ODN3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «Emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZUlxTkVjT0FqUmhjbXdpMWRuOTllR3RzbUUtYXNzUWZ0b1NXQkJyeHZQWVhWbTF0eDFVcUJiOWxjVXhZbGR0bnlkYXhtSGEyc28xUDBfUktVcUhzT2I1eURvNGJ0LUNtX2Y4enJjOThDSTh5NkpIZm5DT2U5OWc4eTFHLVpLVW5uMXl2R21ieVZFTTB2TDRmWC1fM0FtVjFVN3h0Y19VNG1NV0pFeWJSSXladkNhMk9iVllDaWxDZGh6Z3Z6ZkY2T2NlQ053Mk1vYWpSV1Z5Q2luMld4VlY3ODN3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Fludarabina. 10 indicazioni previste."
 permalink: /news/fludarabina/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su Fludarabina
@@ -241,6 +241,16 @@ Fonte: [USL Umbria 2](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOekpLX
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
 
 Fonte: [Fondazione Umberto Veronesi](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQlBZRURlS09wRW1UaWl0YlJLbzlsSTZIaDJxQllGME1uTFVnTkd1MHowbWw2Nmlxc0FUZzBrbzBqRGJKVGRzZTJIVWhrOWpmYkhGWmtyMUM0aEdmR0hrRDNWUjNCUjN0eVBPMGo4UW1QX2VQWlhmRjh1UmI4a3FGU3FCeFh1NV8xclBkNFhPOENMSVJKV2NKazQwUXd6WVU?oc=5)
+
+---
+
+### [Israele sviluppa tecnologie per ampliare l'accesso alle cure contro il cancro.](https://news.google.com/rss/articles/CBMikAFBVV95cUxONzhrM09BM3loWXlDSWFzb2NfZnJ6RUZlQmd0aW1ONFJVQ182ay1GYTNNUlNkSTVWU0RTXzZ5TkZmMWNLUXhTQVo3am9IbnZDWGZCSXdfMTVXUzEyRS1xUE1hV2pXc0dqU004cjVZYmc2TDlmU1hhZWltMWVKMlBjR293S2Q2amlMVWZGUVMxakE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxONzhrM09BM3loWXlDSWFzb2NfZnJ6RUZlQmd0aW1ONFJVQ182ay1GYTNNUlNkSTVWU0RTXzZ5TkZmMWNLUXhTQVo3am9IbnZDWGZCSXdfMTVXUzEyRS1xUE1hV2pXc0dqU004cjVZYmc2TDlmU1hhZWltMWVKMlBjR293S2Q2amlMVWZGUVMxakE?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Fonte: [Ore12](https://news.google.com/rss/articles/CBMingFBVV95cUxQNEZETXk1dEpa
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
 
 Fonte: [LaPresse](https://news.google.com/rss/articles/CBMisAFBVV95cUxNcHJkWUl0QnlLZ013UDhKaFlFbmQ4NnZvYUNTSG1TaU51TWpLbE5MOHBJT1h2dGo2YVFVRXpIaXRLVUJpSkN0UU9XZU5WQW9zUlhLeWRpenhFb0tBdkdfTTl0QV84cG95QmkxU1NkZmxjazdsUU9qMm5RWlkyTTNMaXZIaWJJcTJyV1lRQWJGbTVOYUNhZ3RqaEU5ZWhhQVd0YjRiaGJ3aEg4Rzk3SmxDbw?oc=5)
-
----
-
-### [A seguito di un piccolo nodulo indolore, l'uomo ha scoperto di avere un tumore al pene.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbW1RTk12SVF6YXdUWnoxd1c3YXpEUDMwLUhCbENqczVyMFpEczBjclNiWHNic1hIX0RzZ3NFOTNiclNfZm5ldDBIWHV5X3lqbXJMd0hRNXprRlJ3a05JSTdCMGI1endHUmFhRVRvV1ZuUEwyekFmQmlVT1IyblBlQWVqM1RRUVB3RWdaSEVmOEtVMU12Nm5N?oc=5)
-
-2026-12-29 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Mieloma plasmacellulare (plasma cell myeloma)» (L3)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbW1RTk12SVF6YXdUWnoxd1c3YXpEUDMwLUhCbENqczVyMFpEczBjclNiWHNic1hIX0RzZ3NFOTNiclNfZm5ldDBIWHV5X3lqbXJMd0hRNXprRlJ3a05JSTdCMGI1endHUmFhRVRvV1ZuUEwyekFmQmlVT1IyblBlQWVqM1RRUVB3RWdaSEVmOEtVMU12Nm5N?oc=5)
 
 ---
 

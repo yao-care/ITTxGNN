@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Pramipexole. 10 indicazioni previste."
 permalink: /news/pramipexole/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su Pramipexole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Pramipexole?">
-<strong>Pramipexole</strong> conta attualmente <strong>49 notizie</strong> e 10 indicazioni previste.
+<strong>Pramipexole</strong> conta attualmente <strong>50 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Questa pagina combina le indicazioni previste dall’IA per Pramipexole con le u
 <p><a href="{{ '/drugs/pramipexole/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (49)
+## Notizie correlate (50)
+
+### [Cos’è la centanafadina, il nuovo farmaco per l’ADHD approvato dalla FDA](https://news.google.com/rss/articles/CBMilgFBVV95cUxQYy1nTFlEOVgzZnBKMlpaUkRhTWJDdXV0ZkVtTHZWNUdBRGNDd2t4dEZqWHlHTlcySllYcFVzUG1RZVUtZEF5OUlrNkoxeWRkM2hjcnAzYTBVMmNpRlY5M3RJbnFMclRYN2dZV2l0c1E1cUFxcHd4M0RNQlc0V0hTX2ZVYnp4emlPZk96MEliUV9rTE9FaGc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L4)</span>
+
+Fonte: [Geopop](https://news.google.com/rss/articles/CBMilgFBVV95cUxQYy1nTFlEOVgzZnBKMlpaUkRhTWJDdXV0ZkVtTHZWNUdBRGNDd2t4dEZqWHlHTlcySllYcFVzUG1RZVUtZEF5OUlrNkoxeWRkM2hjcnAzYTBVMmNpRlY5M3RJbnFMclRYN2dZV2l0c1E1cUFxcHd4M0RNQlc0V0hTX2ZVYnp4emlPZk96MEliUV9rTE9FaGc?oc=5)
+
+---
+
+### [Adhd, cos'è? Ogni studente ha tempi e modi diversi di apprendere: ecco cosa devono sapere i docenti - Tecnica della Scuola](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNER5UEdydXluVDAxeUV0RWhjajAyWXZYYU05V0dQQXZNYkpoelFKQ205VnpCU0RUZVZUR3F4aWxidy05cHRfYldqZENCYWZCSDlTemJFVC01eVhOTEc5ckFYSm5LLWppc0Rnby1SYmNWQXdnUmM5UGJId0F0dXVDMU82WXBkT2VNZ1Z3NHR5ZmhFTk9wTVN5d0hDYnRCeDYzaHhNTThUZUsyeF9ZSksxNl9sZF9DX2Rmb3ZmcUlUMUVmQi1JOEhRdA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L4)</span>
+
+Fonte: [Tecnica della Scuola](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNER5UEdydXluVDAxeUV0RWhjajAyWXZYYU05V0dQQXZNYkpoelFKQ205VnpCU0RUZVZUR3F4aWxidy05cHRfYldqZENCYWZCSDlTemJFVC01eVhOTEc5ckFYSm5LLWppc0Rnby1SYmNWQXdnUmM5UGJId0F0dXVDMU82WXBkT2VNZ1Z3NHR5ZmhFTk9wTVN5d0hDYnRCeDYzaHhNTThUZUsyeF9ZSksxNl9sZF9DX2Rmb3ZmcUlUMUVmQi1JOEhRdA?oc=5)
+
+---
+
+### [TikTok e ADHD: il "prestito dei sintomi" che spinge alle autodiagnosi - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMisAJBVV95cUxPLXdhMF9tVHNBVkk4Z0c0Y3YwYlRiNjRTR0xDMDBTaU5JdTdaUzJNWUxOMzJabFJfdHgtZkh1WDZZMm9NVTF6cGhYM3Fqa1RXMmNiSUtwaGd1SXhYU2U0bWZUbS0zR2JWdWNOXzdXU2ozZlhINGxsVTlOSG5BRTFuNjZFMW5fV29jTFpMY1VEWXJhMFUxRGVFeTl1anNiVGFmMnl0dk9wTUNVc0tYNy01UFlORnBFRURacU9KX3Zpdm9wWnJ3d0IxYnlxWWFZVnUxU2J5UlFGcXhwbFZLOGowbUNhQk9JQVdrVHBQQjJoSmtJLVdnVVNTQjJWQkhVZ21QQ1hEQ09Kci1QVUl6UEFBVHB0bDVFNG5HWHYyb19TTzRnVUs3dFNOOElUSU03TXNV?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L4)</span>
+
+Fonte: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMisAJBVV95cUxPLXdhMF9tVHNBVkk4Z0c0Y3YwYlRiNjRTR0xDMDBTaU5JdTdaUzJNWUxOMzJabFJfdHgtZkh1WDZZMm9NVTF6cGhYM3Fqa1RXMmNiSUtwaGd1SXhYU2U0bWZUbS0zR2JWdWNOXzdXU2ozZlhINGxsVTlOSG5BRTFuNjZFMW5fV29jTFpMY1VEWXJhMFUxRGVFeTl1anNiVGFmMnl0dk9wTUNVc0tYNy01UFlORnBFRURacU9KX3Zpdm9wWnJ3d0IxYnlxWWFZVnUxU2J5UlFGcXhwbFZLOGowbUNhQk9JQVdrVHBQQjJoSmtJLVdnVVNTQjJWQkhVZ21QQ1hEQ09Kci1QVUl6UEFBVHB0bDVFNG5HWHYyb19TTzRnVUs3dFNOOElUSU03TXNV?oc=5)
+
+---
 
 ### [Il nuovo Hagrid di Harry Potter racconta la diagnosi di autismo e ADHD arrivata a 48 anni](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZHpLQlZzcjRKQV9YbTlDUzhBTWtsbnlFMHBkczVja1Z3T2paeU5TdGJVMVgwWFhvNWU4cFJPWUFOQ1hkUHI3RXFlY011Z0Y4VTQzX2VlLUxsUWNUMlNDSEt1aFJOcEE3R3JEMnNPd2FLMDFicmVQVDYzYzRuU1F0WEkzSDNfTGZRemhwV2tKN2lCek1Yc1hINVd0bWxGZGJMR1BvRkZWOUpoRU9DNVBZX2ZnUG53UmQ0THFubG0zcUNUT19ucHlITjZzVTJ0YWJqX2I2bTlCWHd3aGJJUVN4UkJR?oc=5)
 
@@ -511,26 +541,6 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSTZPTVN
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L4)</span>
 
 Fonte: [XagenaSalute](https://news.google.com/rss/articles/CBMioAFBVV95cUxPWkNuVGdWTElhTDlJWHJuOGk4NkJfZWtGM3dCV2JMdmFuV2prVWt6T3hhTEV4bzFvUjhySmtocVBoOU5HZElBSjRUU0N5TUNXWnJuYTA4NHBvNWZaUl84ajVCdTNUdFg5eWVpYVRkNjNzaHZ3UEN0MjYxdnVwTjFFRUhpdFNrZEcwd25xRE01N056Vi1ValBCYTVEVzNfWldk?oc=5)
-
----
-
-### [Adhd, a Latina due incontri per cambiare punto di vista sul disturbo - Latina Oggi](https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3g0TThQRU5IUkRtLWNlVktNQXZsQ0E4ZGJUMDBFRXhUdWdNdkxBTXViVUtMYzMxRklDZGZKY1VSNjI2MmNQVXk4U3prYUkyOGwxNTJuNlRraGUtQlN6a1BxWUJGZEJEWlVDN1lZYmM5NjVpZDdHd3NZeUk3LTFSSC1NZkpVZ19HUHdTUXljOUFXX3ZLRjdEeG5YR2dlYjNnR2ZWcXloREZlajFqakN6UVAwcEY4SVQzU2Fqd2Z5WU1WNVVT?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L4)</span>
-
-Fonte: [Latina Oggi](https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3g0TThQRU5IUkRtLWNlVktNQXZsQ0E4ZGJUMDBFRXhUdWdNdkxBTXViVUtMYzMxRklDZGZKY1VSNjI2MmNQVXk4U3prYUkyOGwxNTJuNlRraGUtQlN6a1BxWUJGZEJEWlVDN1lZYmM5NjVpZDdHd3NZeUk3LTFSSC1NZkpVZ19HUHdTUXljOUFXX3ZLRjdEeG5YR2dlYjNnR2ZWcXloREZlajFqakN6UVAwcEY4SVQzU2Fqd2Z5WU1WNVVT?oc=5)
-
----
-
-### [“Adhd. Tra sintomo e ribellione: un'ipotesi dinamica”: due incontri nell'aula magna dell'Università - Il Messaggero](https://news.google.com/rss/articles/CBMihgFBVV95cUxORmlnV2ZXMzFXb0FNTTlubm5jU1d2WDR5ejFUeEtzYVFLR2plMENtN1FSbDk5WlNWUGR1WUVVWnM4XzR2Y3hBbS1zVmNGaXgxS0Y3a1J4YzdyejFQVjlzM05UUERUS2plT240ZXFwaXVRbXUzaXpSYkE3V1RuUlFXUl81NmkwZ9IBiwFBVV95cUxQdXhfcXhQUjVfOHgtcTQzT21sYnU1VWtXZ3MzNVhKWXdmd0kteUZjMGF3VmFLUEwyZVFJdVJZaFhkaEVPSXlmTS0yWmI1bmtiNmZublkyWTVmRlQyUDhHdzZ2MzRDXzFLMkVkdFVuZDF5NllGYWNodjNsdzA4OVY1VE8zd3JkbGtwTlZF?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L4)</span>
-
-Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMihgFBVV95cUxORmlnV2ZXMzFXb0FNTTlubm5jU1d2WDR5ejFUeEtzYVFLR2plMENtN1FSbDk5WlNWUGR1WUVVWnM4XzR2Y3hBbS1zVmNGaXgxS0Y3a1J4YzdyejFQVjlzM05UUERUS2plT240ZXFwaXVRbXUzaXpSYkE3V1RuUlFXUl81NmkwZ9IBiwFBVV95cUxQdXhfcXhQUjVfOHgtcTQzT21sYnU1VWtXZ3MzNVhKWXdmd0kteUZjMGF3VmFLUEwyZVFJdVJZaFhkaEVPSXlmTS0yWmI1bmtiNmZublkyWTVmRlQyUDhHdzZ2MzRDXzFLMkVkdFVuZDF5NllGYWNodjNsdzA4OVY1VE8zd3JkbGtwTlZF?oc=5)
 
 ---
 

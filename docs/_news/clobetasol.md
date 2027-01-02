@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clobetasol. 1 indicazioni previste."
 permalink: /news/clobetasol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su Clobetasol
@@ -232,6 +232,16 @@ Fonte: [USL Umbria 2](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOekpLX
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fonte: [Fondazione Umberto Veronesi](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQlBZRURlS09wRW1UaWl0YlJLbzlsSTZIaDJxQllGME1uTFVnTkd1MHowbWw2Nmlxc0FUZzBrbzBqRGJKVGRzZTJIVWhrOWpmYkhGWmtyMUM0aEdmR0hrRDNWUjNCUjN0eVBPMGo4UW1QX2VQWlhmRjh1UmI4a3FGU3FCeFh1NV8xclBkNFhPOENMSVJKV2NKazQwUXd6WVU?oc=5)
+
+---
+
+### [Israele sviluppa tecnologie per ampliare l'accesso alle cure contro il cancro.](https://news.google.com/rss/articles/CBMikAFBVV95cUxONzhrM09BM3loWXlDSWFzb2NfZnJ6RUZlQmd0aW1ONFJVQ182ay1GYTNNUlNkSTVWU0RTXzZ5TkZmMWNLUXhTQVo3am9IbnZDWGZCSXdfMTVXUzEyRS1xUE1hV2pXc0dqU004cjVZYmc2TDlmU1hhZWltMWVKMlBjR293S2Q2amlMVWZGUVMxakE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancro</span>
+
+<span class="news-basis">Collegamento: “cancro” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
+
+Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxONzhrM09BM3loWXlDSWFzb2NfZnJ6RUZlQmd0aW1ONFJVQ182ay1GYTNNUlNkSTVWU0RTXzZ5TkZmMWNLUXhTQVo3am9IbnZDWGZCSXdfMTVXUzEyRS1xUE1hV2pXc0dqU004cjVZYmc2TDlmU1hhZWltMWVKMlBjR293S2Q2amlMVWZGUVMxakE?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Fonte: [LaPresse](https://news.google.com/rss/articles/CBMisAFBVV95cUxNcHJkWUl0Q
 <span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbW1RTk12SVF6YXdUWnoxd1c3YXpEUDMwLUhCbENqczVyMFpEczBjclNiWHNic1hIX0RzZ3NFOTNiclNfZm5ldDBIWHV5X3lqbXJMd0hRNXprRlJ3a05JSTdCMGI1endHUmFhRVRvV1ZuUEwyekFmQmlVT1IyblBlQWVqM1RRUVB3RWdaSEVmOEtVMU12Nm5N?oc=5)
-
----
-
-### [Dolore nel tumore del pancreas: scoperto il sensore che lo scatena - Microbiologia Italia](https://news.google.com/rss/articles/CBMiggFBVV95cUxPenUzQ3VUaldYVlVpQm9WUG04NlFxN1dYMVlQbG9peTFsS3ZnMHhxQ0NmVTBRVHJIVlZLZzM1NVc5ZUJzSWZROFR5ZlROQlhLNUl5eWhxMnBaTlJtN0FIbnM4MlJRQVNvcF8wTlVLX21WTXM5S0t3THY3b1lEcmpEdVNn?oc=5)
-
-2026-12-29 <span class="news-indication-tag">tumore</span>
-
-<span class="news-basis">Collegamento: “tumore” → indicazione prevista «Linfoma cutaneo primario a cellule T (primary cutaneous T-cell lymphoma)» (L3)</span>
-
-Fonte: [Microbiologia Italia](https://news.google.com/rss/articles/CBMiggFBVV95cUxPenUzQ3VUaldYVlVpQm9WUG04NlFxN1dYMVlQbG9peTFsS3ZnMHhxQ0NmVTBRVHJIVlZLZzM1NVc5ZUJzSWZROFR5ZlROQlhLNUl5eWhxMnBaTlJtN0FIbnM4MlJRQVNvcF8wTlVLX21WTXM5S0t3THY3b1lEcmpEdVNn?oc=5)
 
 ---
 

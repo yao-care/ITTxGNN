@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Lacosamide. 10 indicazioni previste."
 permalink: /news/lacosamide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su Lacosamide
@@ -51,6 +51,16 @@ Questa pagina combina le indicazioni previste dall’IA per Lacosamide con le ul
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjdxa2dGNHFvUmZycWhhMWZsSzNOWGJQSjlhNnNmLS15NnR4RXVFbEN1UDJpLU9OTjFJV0NHcVNaOWxaM1dtd0l4NXZmMDYtRDVTSlRTZnVjRmM3eERzOVBuOGhXZUhWVC1OWGdqQ1FwU2NuZlJEOFJKR3BSVjdBNVhGOTJnZGlPLVhDamNvcndkTjRvei02aEM5dG44dUpjaGwwclY4dmhnbHAwWmFTRzdjSkkxTXRS0gG-AUFVX3lxTE1aX2hCTm1tZDVaSENveUpjSmRFMjdWejN5QkpvQXhjcWFoNVJwdnN6d3lGQTFFQmtobkp1ZlFWeGlweFF6THlnWGNFZlFSajB1czgwQmRuakxwQnVTakFaZ3dBaGEzaXQtaGU1eWFnZWdlQkY3UVdNTGlQbXBOQ29WeWVnWEZ5dWlMTW1aMVM3S2Z5djVOcER6bXhubjVWOXNpNTVpaHNIZThVeGJqckt2N2RLWV9hZkF3QVpEd0E?oc=5)
+
+---
+
+### [Emicrania, oltre 6 milioni di italiani ne soffrono. Pirro: «Creare una rete efficiente sul territorio](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZUlxTkVjT0FqUmhjbXdpMWRuOTllR3RzbUUtYXNzUWZ0b1NXQkJyeHZQWVhWbTF0eDFVcUJiOWxjVXhZbGR0bnlkYXhtSGEyc28xUDBfUktVcUhzT2I1eURvNGJ0LUNtX2Y4enJjOThDSTh5NkpIZm5DT2U5OWc4eTFHLVpLVW5uMXl2R21ieVZFTTB2TDRmWC1fM0FtVjFVN3h0Y19VNG1NV0pFeWJSSXladkNhMk9iVllDaWxDZGh6Z3Z6ZkY2T2NlQ053Mk1vYWpSV1Z5Q2luMld4VlY3ODN3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZUlxTkVjT0FqUmhjbXdpMWRuOTllR3RzbUUtYXNzUWZ0b1NXQkJyeHZQWVhWbTF0eDFVcUJiOWxjVXhZbGR0bnlkYXhtSGEyc28xUDBfUktVcUhzT2I1eURvNGJ0LUNtX2Y4enJjOThDSTh5NkpIZm5DT2U5OWc4eTFHLVpLVW5uMXl2R21ieVZFTTB2TDRmWC1fM0FtVjFVN3h0Y19VNG1NV0pFeWJSSXladkNhMk9iVllDaWxDZGh6Z3Z6ZkY2T2NlQ053Mk1vYWpSV1Z5Q2luMld4VlY3ODN3?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Fonte: [Donna Moderna](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlpN
 <span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
 
 Fonte: [Spettegolando](https://news.google.com/rss/articles/CBMizAFBVV95cUxNand2dXc0OXk4UDc3bTZMQjFKd1d0Ym5ZS19ISS1ORTZFU29NVDRQVENqZ3pRa2lOSlJBVDBxQ3pnNE1HbzVCMWpfRzJ6c3ZfeS1EQ09WOGlKay1NSEVIb3BCeDI1MFIzbzF3QzlQSWhtNDRITmY1RTlPSWNLcGNxOURkNmhuSjNmclFDNVdzaWw5VmlJbGlfNzNpY3hLSGZEejN1ZE5EeTQ4OEhvVUwwWEljTTgxbjZPZm85cjMzUV9qeHh6dzBGaVB1Y2E?oc=5)
-
----
-
-### [Sindrome di Tourette al cinema: il film che insegna a non giudicare di fretta](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMUlNNUl2SGpTUURiTE02U0h2Z1YyZTdCaXZVX2t0STBjdG1tNFVYM0c5RDBheTlvV1NoOGE4MENjcHIyYml5UUtkSnhDWjBWeHZvRF9Cb01UUEFjUkhLWDQ2RUVtMURmVDZwek5wZXNJcy05NFRTdUxfNWZMQWphV2plc0ItVmtfR29ReHhyZnFqa3ZNX1RLWGhremxtWTV5cWo5US1WNEI?oc=5)
-
-2026-12-06 <span class="news-indication-tag">Sindrome di Tourette</span>
-
-<span class="news-basis">Collegamento: “Sindrome di Tourette” → indicazione prevista «Sindrome di Tourette (Tourette syndrome)» (L5)</span>
-
-Fonte: [Studenti.it](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMUlNNUl2SGpTUURiTE02U0h2Z1YyZTdCaXZVX2t0STBjdG1tNFVYM0c5RDBheTlvV1NoOGE4MENjcHIyYml5UUtkSnhDWjBWeHZvRF9Cb01UUEFjUkhLWDQ2RUVtMURmVDZwek5wZXNJcy05NFRTdUxfNWZMQWphV2plc0ItVmtfR29ReHhyZnFqa3ZNX1RLWGhremxtWTV5cWo5US1WNEI?oc=5)
 
 ---
 

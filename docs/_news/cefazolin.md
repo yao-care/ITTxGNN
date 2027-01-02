@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Cefazolin. 8 indicazioni previste."
 permalink: /news/cefazolin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su Cefazolin
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Cefazolin?">
-<strong>Cefazolin</strong> conta attualmente <strong>43 notizie</strong> e 8 indicazioni previste.
+<strong>Cefazolin</strong> conta attualmente <strong>42 notizie</strong> e 8 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Questa pagina combina le indicazioni previste dall’IA per Cefazolin con le ult
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (43)
+## Notizie correlate (42)
 
 ### [Fiordaliso: "Buon Natale con la bronchite": lo scatto con l'aerosol nel giorno di Natale](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWUpvNlBCUUduS3RUSUhMcmR2d0dxd1VHQmNCZm03dDBtY082aW5rWDRuRUIzV2hMcmg4LWM2VXNzTVN3cGprcjYwUnpIUlA4TVZpQXhhdFhWYWxRZEZNVlhrYUp6dlVDSklENEx0Q19nUmJncE1jUkhkaU12UW5tc3haTDFZZHkxbV9oZlNmN05NZG0xZlBRRzhBYmNKQzRjTXVJU1NNVm1kdlE4WW53LUJBaGJoTldDTmJGRGxQUURXbUtTN3VXWW92Y0RtZHh4aUhuRkphY0Q4WlNpbEwwVmVMNmpRZUNhRXBfSNIBb0FVX3lxTE9HYVp0RE9OZmY5bWQyOE9lY3Q0NS15QTh4dkdRQzdVYU5ueEJEYUhMeGhhSlE0dGlaR19jVFJ2ZXFiQ3pBajRoWTloNkh1RXA5aVB3aUo3NnJ5cFpETVkxWlVGa1lvbW5qYVBxNnRCdw?oc=5)
 
@@ -459,16 +459,6 @@ Fonte: [Cavalierenews](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUVJx
 <span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
 
 Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMirgJBVV95cUxOZEUyU29QRmc2d1JTR3B4SjdOMWJzLS0zdlppVXBqZ2RTc0Z5MlJDY1AtcVV5dnJsczBDdTBpdGRpbVJjdXRIZzdBbzYxZXY3WGxiUWVyX1U1T0x1ZjB4a0tvRGI0c09yVnRlMURpNTV2dVRyRGo4bHVTbExsYnJWb0VSNGlrMkR5YVAwZEE2RnZpUW9YRmJJTHVsX2toZFg2QWphYWdIQ0xwTG1hb0NFWEdPd2dTUU1fTU9JWTRmYlNfMmxobFRuRG9MZ1NkUXRoeU8xZFNBelZJWVJFYWZUZkJ4Q1RwelB0TEFZREIxbEE3Z2YtWFFiaFNqY0FxNV9kYU1oUVNnZW1KQ21Sck1Daml6b3VrSUZIa09ocWFSOG5ucmF1YnlENTcyakt2Zw?oc=5)
-
----
-
-### [Grave polmonite, bimba di 2 anni trasferita d'urgenza al Gemelli di Roma](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Z9IB_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Zw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">polmonite</span>
-
-<span class="news-basis">Collegamento: “polmonite” → indicazione originale</span>
-
-Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Z9IB_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Zw?oc=5)
 
 ---
 

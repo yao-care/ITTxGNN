@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su polmonite (pneumonia)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su polmonite (pneumonia). 31 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su polmonite (pneumonia). 30 notizie, 3 farmaci correlati."
 permalink: /news/pneumonia/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su polmonite (pneumonia)
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano polmonite (pneumonia)?">
-<strong>polmonite (pneumonia)</strong> conta attualmente <strong>31 notizie</strong> e 3 farmaci correlati.
+<strong>polmonite (pneumonia)</strong> conta attualmente <strong>30 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «polmonite»
 </ul>
 </div>
 
-## Notizie correlate (31)
+## Notizie correlate (30)
 
 ### [Una donna incinta di 29 settimane è in condizioni critiche a causa di complicazioni dovute all'influenza A, tra cui una grave polmonite.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbXNvNDE0bVA1VE1YYkFrU3BKOG51eUFtaHY0WkZHWWFuN0ZtZHNRZFNDbGlJRXpFdkkwcnlHSHdsblhwWVNqUjFya0Z3RDRaYUFtTm1TeUhEblMwY0pzUUZWUVJpaDI1Y1RveVRFRU04M0YteHppaTIxZlRSNDYxOFBSVk5JenEyRUZXMldnYV9EMHk2WFBHUlJldDE?oc=5)
 
@@ -278,14 +278,6 @@ Fonte: [Il Gazzettino](https://news.google.com/rss/articles/CBMisAFBVV95cUxQanl0
 2026-12-04
 
 Fonte: [Cavalierenews](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUVJxZm5EcVFWUEstMnBZa0IxNFhQc3NLX3NnODNCMGhUQXNmMzJ0U3lpMG9lVGFVX29Zbkg2U0tQR0pkaXRuVEJ0LWNvcG1ScDJvSVJzLXdGQlZoZzM2TTB4S1pTT29xV1NpWDU2NjhVS0ZvZ01xZmNfdG9WZ1Y1aXljQjdRSFpSX2ZqNzB0b09QeGZDZTJjOC1RNEtaaGp4TDd3d1F1Yl8wdm9EemRIMGk3OERyNmt6U3F4NUNjLS1VSlc3b2JNa3diWWo3T09SMzlMQjdzV1N2TkNvTF9nRXdkc21PNklxX0Z4elBrQS05S3Y4WUZDNWkwQ2pWTU0?oc=5)
-
----
-
-### [Grave polmonite, bimba di 2 anni trasferita d'urgenza al Gemelli di Roma](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Z9IB_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Zw?oc=5)
-
-2026-12-02
-
-Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Z9IB_gFBVV95cUxQUlZMcFNBdWktamR2ZFNDcWo4ZDBtQWlsdm9DeFZBS2MwZmV4d01LUWVrVG1NRlkyZ0N2eXRvZFZKTHh4dzNtblhkQVg4ZmpWWGtxY0EyQk4ya1ctQi1VbkxQeTFrSkJEeDBCODRBOFdkUjBLdEF2QW15ZkhfQ1lXSFA1bEhNcTB3eXFDTGFaVklXTFVQRG02dnhyS3hDMUhJVVZIck04STJRekJOaW9SZG9zbVc3YWhaTE9iOUxpZHRoX1dtNFlXeDRmazhPdHlsRTZ4U0Rjb0J5a1lGRU1zYWg4ZnVwM2dUVUU4T3N3bFE5bm1Wem9pbXl1UXU3Zw?oc=5)
 
 ---
 

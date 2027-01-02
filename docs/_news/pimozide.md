@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Pimozide. 10 indicazioni previste."
 permalink: /news/pimozide/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su Pimozide
@@ -43,6 +43,36 @@ Questa pagina combina le indicazioni previste dall’IA per Pimozide con le ulti
 </div>
 
 ## Notizie correlate (50)
+
+### [Cos’è la centanafadina, il nuovo farmaco per l’ADHD approvato dalla FDA](https://news.google.com/rss/articles/CBMilgFBVV95cUxQYy1nTFlEOVgzZnBKMlpaUkRhTWJDdXV0ZkVtTHZWNUdBRGNDd2t4dEZqWHlHTlcySllYcFVzUG1RZVUtZEF5OUlrNkoxeWRkM2hjcnAzYTBVMmNpRlY5M3RJbnFMclRYN2dZV2l0c1E1cUFxcHd4M0RNQlc0V0hTX2ZVYnp4emlPZk96MEliUV9rTE9FaGc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Geopop](https://news.google.com/rss/articles/CBMilgFBVV95cUxQYy1nTFlEOVgzZnBKMlpaUkRhTWJDdXV0ZkVtTHZWNUdBRGNDd2t4dEZqWHlHTlcySllYcFVzUG1RZVUtZEF5OUlrNkoxeWRkM2hjcnAzYTBVMmNpRlY5M3RJbnFMclRYN2dZV2l0c1E1cUFxcHd4M0RNQlc0V0hTX2ZVYnp4emlPZk96MEliUV9rTE9FaGc?oc=5)
+
+---
+
+### [Adhd, cos'è? Ogni studente ha tempi e modi diversi di apprendere: ecco cosa devono sapere i docenti - Tecnica della Scuola](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNER5UEdydXluVDAxeUV0RWhjajAyWXZYYU05V0dQQXZNYkpoelFKQ205VnpCU0RUZVZUR3F4aWxidy05cHRfYldqZENCYWZCSDlTemJFVC01eVhOTEc5ckFYSm5LLWppc0Rnby1SYmNWQXdnUmM5UGJId0F0dXVDMU82WXBkT2VNZ1Z3NHR5ZmhFTk9wTVN5d0hDYnRCeDYzaHhNTThUZUsyeF9ZSksxNl9sZF9DX2Rmb3ZmcUlUMUVmQi1JOEhRdA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Tecnica della Scuola](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNER5UEdydXluVDAxeUV0RWhjajAyWXZYYU05V0dQQXZNYkpoelFKQ205VnpCU0RUZVZUR3F4aWxidy05cHRfYldqZENCYWZCSDlTemJFVC01eVhOTEc5ckFYSm5LLWppc0Rnby1SYmNWQXdnUmM5UGJId0F0dXVDMU82WXBkT2VNZ1Z3NHR5ZmhFTk9wTVN5d0hDYnRCeDYzaHhNTThUZUsyeF9ZSksxNl9sZF9DX2Rmb3ZmcUlUMUVmQi1JOEhRdA?oc=5)
+
+---
+
+### [TikTok e ADHD: il "prestito dei sintomi" che spinge alle autodiagnosi - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMisAJBVV95cUxPLXdhMF9tVHNBVkk4Z0c0Y3YwYlRiNjRTR0xDMDBTaU5JdTdaUzJNWUxOMzJabFJfdHgtZkh1WDZZMm9NVTF6cGhYM3Fqa1RXMmNiSUtwaGd1SXhYU2U0bWZUbS0zR2JWdWNOXzdXU2ozZlhINGxsVTlOSG5BRTFuNjZFMW5fV29jTFpMY1VEWXJhMFUxRGVFeTl1anNiVGFmMnl0dk9wTUNVc0tYNy01UFlORnBFRURacU9KX3Zpdm9wWnJ3d0IxYnlxWWFZVnUxU2J5UlFGcXhwbFZLOGowbUNhQk9JQVdrVHBQQjJoSmtJLVdnVVNTQjJWQkhVZ21QQ1hEQ09Kci1QVUl6UEFBVHB0bDVFNG5HWHYyb19TTzRnVUs3dFNOOElUSU03TXNV?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMisAJBVV95cUxPLXdhMF9tVHNBVkk4Z0c0Y3YwYlRiNjRTR0xDMDBTaU5JdTdaUzJNWUxOMzJabFJfdHgtZkh1WDZZMm9NVTF6cGhYM3Fqa1RXMmNiSUtwaGd1SXhYU2U0bWZUbS0zR2JWdWNOXzdXU2ozZlhINGxsVTlOSG5BRTFuNjZFMW5fV29jTFpMY1VEWXJhMFUxRGVFeTl1anNiVGFmMnl0dk9wTUNVc0tYNy01UFlORnBFRURacU9KX3Zpdm9wWnJ3d0IxYnlxWWFZVnUxU2J5UlFGcXhwbFZLOGowbUNhQk9JQVdrVHBQQjJoSmtJLVdnVVNTQjJWQkhVZ21QQ1hEQ09Kci1QVUl6UEFBVHB0bDVFNG5HWHYyb19TTzRnVUs3dFNOOElUSU03TXNV?oc=5)
+
+---
 
 ### [Il nuovo Hagrid di Harry Potter racconta la diagnosi di autismo e ADHD arrivata a 48 anni](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZHpLQlZzcjRKQV9YbTlDUzhBTWtsbnlFMHBkczVja1Z3T2paeU5TdGJVMVgwWFhvNWU4cFJPWUFOQ1hkUHI3RXFlY011Z0Y4VTQzX2VlLUxsUWNUMlNDSEt1aFJOcEE3R3JEMnNPd2FLMDFicmVQVDYzYzRuU1F0WEkzSDNfTGZRemhwV2tKN2lCek1Yc1hINVd0bWxGZGJMR1BvRkZWOUpoRU9DNVBZX2ZnUG53UmQ0THFubG0zcUNUT19ucHlITjZzVTJ0YWJqX2I2bTlCWHd3aGJJUVN4UkJR?oc=5)
 
@@ -511,36 +541,6 @@ Fonte: [CagliariToday](https://news.google.com/rss/articles/CBMipwFBVV95cUxQd3RN
 <span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fonte: [TradingView](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcXRwSDl0UFUyaHZzUXRFSkRRZGpMQlAyTENVcDZMMUVncWZ0eERIUm5CbURVLVZtSWFKSldMeHB4VHBaTlFjYU5ILUJxdC1fcFp1X0QxbmJINnZVdWxKbzJiZW9hUWdtQ2ZUVWJwYXBKNV9TajZvam81UWNpeVhCVXhJUmlqRmR6ekJSMXJneUxOaU5tWVc3MS1vam5fN1hHeUNtUV9LczVKSDFjemJUSTFQX0FRTGFpOVJoak4zdzVQenc?oc=5)
-
----
-
-### [Farmaci da evitare, quattro nuove bocciature di Prescrire: due sono per l’ADHD - il Salvagente](https://news.google.com/rss/articles/CBMisAFBVV95cUxQamV2U25HcjJJOFMtSGhnODdhWGFUaVdLTzdldGJRbVlZODlRcjZ4ZUc2UHNoUi1mdzdCUzF3eW03MVg0MlBnQzdaTk0wa1hlYzlaczg5QUlwbXVXX1pfVUlKQnZQS2xLaVNRTmJreEhFVkt4X3FzUkNpMnB4ZDNjVU5sbFQwRzdJUjZDam5SejluZTBvaEdScHlFc1VxYjBuUXZCZXo4aTRrRFI2T0NmMw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fonte: [il Salvagente](https://news.google.com/rss/articles/CBMisAFBVV95cUxQamV2U25HcjJJOFMtSGhnODdhWGFUaVdLTzdldGJRbVlZODlRcjZ4ZUc2UHNoUi1mdzdCUzF3eW03MVg0MlBnQzdaTk0wa1hlYzlaczg5QUlwbXVXX1pfVUlKQnZQS2xLaVNRTmJreEhFVkt4X3FzUkNpMnB4ZDNjVU5sbFQwRzdJUjZDam5SejluZTBvaEdScHlFc1VxYjBuUXZCZXo4aTRrRFI2T0NmMw?oc=5)
-
----
-
-### [“Scoprire di essere autistica e ADHD in età adulta mi ha aiutata a dare valore alla mia diversità” - d la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxPVTNGaDB2R0dYMl9GR1dGZkw4RGxtTl8tLWN3aWZlOWZMdEt6eHZ4VXZFMEhQVVFUZG83R2hxOTNHdXFxOTVGRWw0Z2xHMzZqc1dGem1EZVdRdjc5ZHExWlJxRms5dHdNalE5cFV3N3MwT19vSEU4MEdLQjY1ZTBHcVJfUXpKTl9laGJ2NW5od2VSb3dMb0t3ZjVJQ2tVMm45WWJzT0NtVnl5UlVYVDl5NFNJZVFFVGp4OTdvbFhOT280VmVaWnc?oc=5)
-
-2026-12-06 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fonte: [d la Repubblica](https://news.google.com/rss/articles/CBMixgFBVV95cUxPVTNGaDB2R0dYMl9GR1dGZkw4RGxtTl8tLWN3aWZlOWZMdEt6eHZ4VXZFMEhQVVFUZG83R2hxOTNHdXFxOTVGRWw0Z2xHMzZqc1dGem1EZVdRdjc5ZHExWlJxRms5dHdNalE5cFV3N3MwT19vSEU4MEdLQjY1ZTBHcVJfUXpKTl9laGJ2NW5od2VSb3dMb0t3ZjVJQ2tVMm45WWJzT0NtVnl5UlVYVDl5NFNJZVFFVGp4OTdvbFhOT280VmVaWnc?oc=5)
-
----
-
-### [Ansia e insonnia, dallo zafferano all’ashwagandha: quali rimedi naturali funzionano davvero secondo la scienza?](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZHRXSTFxLWdrRVV1ejFodEtVU3BSQV9tYlZRZVFCR05jcWxDbGJrV0o4X1ZOMXNGc2J2RGRLVjc4czJBRDNORzFGOFJCNjdTWEllWG5aaWp3QU1yX182Xy01WTlaOS1CT283ejNrTTNxLXMwODRHMWJ1bENjWmZxN3JMVTNxdktzWUlaSmg5SFNFZDhqbUl6SzVpUUlNRmxLNWczSmh2c0JuVmRTd2VUZnVjNnNiLTlZWExhaGRXZkVXVlREczROWjRnLWliNE1nbkZnTXJNQ0wxMk9ibGVWWkg3dENqQVg5eno3RWFicEp1Mi11QzE2TGVXNA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">Insonnia</span>
-
-<span class="news-basis">Collegamento: “Insonnia” → indicazione prevista «Insonnia (insomnia (disease))» (L5)</span>
-
-Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZHRXSTFxLWdrRVV1ejFodEtVU3BSQV9tYlZRZVFCR05jcWxDbGJrV0o4X1ZOMXNGc2J2RGRLVjc4czJBRDNORzFGOFJCNjdTWEllWG5aaWp3QU1yX182Xy01WTlaOS1CT283ejNrTTNxLXMwODRHMWJ1bENjWmZxN3JMVTNxdktzWUlaSmg5SFNFZDhqbUl6SzVpUUlNRmxLNWczSmh2c0JuVmRTd2VUZnVjNnNiLTlZWExhaGRXZkVXVlREczROWjRnLWliNE1nbkZnTXJNQ0wxMk9ibGVWWkg3dENqQVg5eno3RWFicEp1Mi11QzE2TGVXNA?oc=5)
 
 ---
 

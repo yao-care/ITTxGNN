@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Biperiden. 10 indicazioni previste."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su Biperiden
@@ -43,6 +43,36 @@ Questa pagina combina le indicazioni previste dall’IA per Biperiden con le ult
 </div>
 
 ## Notizie correlate (50)
+
+### [Cos’è la centanafadina, il nuovo farmaco per l’ADHD approvato dalla FDA](https://news.google.com/rss/articles/CBMilgFBVV95cUxQYy1nTFlEOVgzZnBKMlpaUkRhTWJDdXV0ZkVtTHZWNUdBRGNDd2t4dEZqWHlHTlcySllYcFVzUG1RZVUtZEF5OUlrNkoxeWRkM2hjcnAzYTBVMmNpRlY5M3RJbnFMclRYN2dZV2l0c1E1cUFxcHd4M0RNQlc0V0hTX2ZVYnp4emlPZk96MEliUV9rTE9FaGc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Geopop](https://news.google.com/rss/articles/CBMilgFBVV95cUxQYy1nTFlEOVgzZnBKMlpaUkRhTWJDdXV0ZkVtTHZWNUdBRGNDd2t4dEZqWHlHTlcySllYcFVzUG1RZVUtZEF5OUlrNkoxeWRkM2hjcnAzYTBVMmNpRlY5M3RJbnFMclRYN2dZV2l0c1E1cUFxcHd4M0RNQlc0V0hTX2ZVYnp4emlPZk96MEliUV9rTE9FaGc?oc=5)
+
+---
+
+### [Adhd, cos'è? Ogni studente ha tempi e modi diversi di apprendere: ecco cosa devono sapere i docenti - Tecnica della Scuola](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNER5UEdydXluVDAxeUV0RWhjajAyWXZYYU05V0dQQXZNYkpoelFKQ205VnpCU0RUZVZUR3F4aWxidy05cHRfYldqZENCYWZCSDlTemJFVC01eVhOTEc5ckFYSm5LLWppc0Rnby1SYmNWQXdnUmM5UGJId0F0dXVDMU82WXBkT2VNZ1Z3NHR5ZmhFTk9wTVN5d0hDYnRCeDYzaHhNTThUZUsyeF9ZSksxNl9sZF9DX2Rmb3ZmcUlUMUVmQi1JOEhRdA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Tecnica della Scuola](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNER5UEdydXluVDAxeUV0RWhjajAyWXZYYU05V0dQQXZNYkpoelFKQ205VnpCU0RUZVZUR3F4aWxidy05cHRfYldqZENCYWZCSDlTemJFVC01eVhOTEc5ckFYSm5LLWppc0Rnby1SYmNWQXdnUmM5UGJId0F0dXVDMU82WXBkT2VNZ1Z3NHR5ZmhFTk9wTVN5d0hDYnRCeDYzaHhNTThUZUsyeF9ZSksxNl9sZF9DX2Rmb3ZmcUlUMUVmQi1JOEhRdA?oc=5)
+
+---
+
+### [TikTok e ADHD: il "prestito dei sintomi" che spinge alle autodiagnosi - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMisAJBVV95cUxPLXdhMF9tVHNBVkk4Z0c0Y3YwYlRiNjRTR0xDMDBTaU5JdTdaUzJNWUxOMzJabFJfdHgtZkh1WDZZMm9NVTF6cGhYM3Fqa1RXMmNiSUtwaGd1SXhYU2U0bWZUbS0zR2JWdWNOXzdXU2ozZlhINGxsVTlOSG5BRTFuNjZFMW5fV29jTFpMY1VEWXJhMFUxRGVFeTl1anNiVGFmMnl0dk9wTUNVc0tYNy01UFlORnBFRURacU9KX3Zpdm9wWnJ3d0IxYnlxWWFZVnUxU2J5UlFGcXhwbFZLOGowbUNhQk9JQVdrVHBQQjJoSmtJLVdnVVNTQjJWQkhVZ21QQ1hEQ09Kci1QVUl6UEFBVHB0bDVFNG5HWHYyb19TTzRnVUs3dFNOOElUSU03TXNV?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fonte: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMisAJBVV95cUxPLXdhMF9tVHNBVkk4Z0c0Y3YwYlRiNjRTR0xDMDBTaU5JdTdaUzJNWUxOMzJabFJfdHgtZkh1WDZZMm9NVTF6cGhYM3Fqa1RXMmNiSUtwaGd1SXhYU2U0bWZUbS0zR2JWdWNOXzdXU2ozZlhINGxsVTlOSG5BRTFuNjZFMW5fV29jTFpMY1VEWXJhMFUxRGVFeTl1anNiVGFmMnl0dk9wTUNVc0tYNy01UFlORnBFRURacU9KX3Zpdm9wWnJ3d0IxYnlxWWFZVnUxU2J5UlFGcXhwbFZLOGowbUNhQk9JQVdrVHBQQjJoSmtJLVdnVVNTQjJWQkhVZ21QQ1hEQ09Kci1QVUl6UEFBVHB0bDVFNG5HWHYyb19TTzRnVUs3dFNOOElUSU03TXNV?oc=5)
+
+---
 
 ### [Il nuovo Hagrid di Harry Potter racconta la diagnosi di autismo e ADHD arrivata a 48 anni](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZHpLQlZzcjRKQV9YbTlDUzhBTWtsbnlFMHBkczVja1Z3T2paeU5TdGJVMVgwWFhvNWU4cFJPWUFOQ1hkUHI3RXFlY011Z0Y4VTQzX2VlLUxsUWNUMlNDSEt1aFJOcEE3R3JEMnNPd2FLMDFicmVQVDYzYzRuU1F0WEkzSDNfTGZRemhwV2tKN2lCek1Yc1hINVd0bWxGZGJMR1BvRkZWOUpoRU9DNVBZX2ZnUG53UmQ0THFubG0zcUNUT19ucHlITjZzVTJ0YWJqX2I2bTlCWHd3aGJJUVN4UkJR?oc=5)
 
@@ -511,36 +541,6 @@ Fonte: [L'Unione Sarda](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbmN
 <span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWDVJbWl1MmlsMFBRd25UVmNLX1dVbXgyQmtLcmlJWnJwN0IzSFUtNnVrdTRJYTJXZE5YRjFVdnZmdnpUS0Qzclp3Z2M2LTVJTm1JNGl2TEtpRFM0TFRsUVZoWG1RVFB4NXdKaF80YldyX3JNeTU3UU9zanh1MGxrQ0taMHlwSERNWXVnc2lWamd1Q1RXUXlDUXlWcFVsYVp5VUpvMlJmOTJtWUlWbXl0bWxJbzlKdER3SHAtLXZIRTdfLWZWZzJVenFGZVl2OGo5cmxZTWZYcWF0ekR0X1diT2dmdWw?oc=5)
-
----
-
-### [Plan de Corones: trëi porsones cioches sön pista é gnüdes straufades](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOalFzSjZsbEZrcmE5SHk2dEpfQVIxRXRwRjUtcm9tcVhDbWhnY1ZZanhrV3BTamg3aU1ySjhvc3NuRDNFb3k0T2lzQVYtb2d5bjF2cjZqbzFuOU5FYTFscHpBSU5FcHNQRHcteFVoajc1QXJoc3pKX1F4T09hTVFEREM4QjFvazVveVpsTENwaUQyZ1JrWGk2U2VMbDdUUEtxMkR4OVIyY1dKeFRzZVJfTW1hNTdyU1EwcThxd3dVZkdobXYyelZWX2RKd1hyU2ZMeWJHeE01emVqMmZ6WE5xUmZKdkFnaDZnNVhyR3B3SXfSAfYBQVVfeXFMTjliOE9qVF81NW5qUFBXNDRQTEl4eVYzYjVUakY1Z213RFFMNlJLbWg5dUxEOFZ6ZXFVb0xHZngxLUpQMk5oSEM5anBFbFJUMTdGeDBlQnVmb0F0Q283UnhTa21oTGpxNlg1d1l0NV9CQUo1S1BlT1VROWthZzBEQjRlM1NvZ1JQeGlsM1dKMm0yQll6YlJHMkhvMkhEYXVyT014aTY5T0k4NldQeXltdXhSRzRMYzlQdUF1Z3gtZEdHNDVLbmJfSmdQSHh2X0E1VkkwUTlNdnE3MjY2Z1ZOU3NVOWRwLVlYcFZrQWs0cG91dHRGeTln?oc=5)
-
-2026-12-17 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [RaiNews](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOalFzSjZsbEZrcmE5SHk2dEpfQVIxRXRwRjUtcm9tcVhDbWhnY1ZZanhrV3BTamg3aU1ySjhvc3NuRDNFb3k0T2lzQVYtb2d5bjF2cjZqbzFuOU5FYTFscHpBSU5FcHNQRHcteFVoajc1QXJoc3pKX1F4T09hTVFEREM4QjFvazVveVpsTENwaUQyZ1JrWGk2U2VMbDdUUEtxMkR4OVIyY1dKeFRzZVJfTW1hNTdyU1EwcThxd3dVZkdobXYyelZWX2RKd1hyU2ZMeWJHeE01emVqMmZ6WE5xUmZKdkFnaDZnNVhyR3B3SXfSAfYBQVVfeXFMTjliOE9qVF81NW5qUFBXNDRQTEl4eVYzYjVUakY1Z213RFFMNlJLbWg5dUxEOFZ6ZXFVb0xHZngxLUpQMk5oSEM5anBFbFJUMTdGeDBlQnVmb0F0Q283UnhTa21oTGpxNlg1d1l0NV9CQUo1S1BlT1VROWthZzBEQjRlM1NvZ1JQeGlsM1dKMm0yQll6YlJHMkhvMkhEYXVyT014aTY5T0k4NldQeXltdXhSRzRMYzlQdUF1Z3gtZEdHNDVLbmJfSmdQSHh2X0E1VkkwUTlNdnE3MjY2Z1ZOU3NVOWRwLVlYcFZrQWs0cG91dHRGeTln?oc=5)
-
----
-
-### [Plan de Corones, tre sciatori ubriachi fermati dai Carabinieri: allontanati dalle piste - Bolzano Quotidiano](https://news.google.com/rss/articles/CBMixgFBVV95cUxQU3Y2S3B5Sm90dUNkRUZPTFBsWWs0cmZPb2pVY2RsbjlkblhDTmwtd3RyeThHclNMZmhHY1o1RkZFeFMxOVdfLUhTMDFBUlJXdHZTcnNENWYtZVROXzFqeXRjakdRdkVkMUM4RFNGaDlKc0U0M0FXZERVZTE4d1MzZ0psWWo4VkJtZDU0cm9aQkpmQlpHQ2ZEczliSEYwZ2xONHlFeE1nMmc0TzVLbWhJUzJvbGlLTUhjSTJoM0ZiNTJUMnZtOVE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Collegamento: “PLAN” → indicazione prevista «Neurodegenerazione associata a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fonte: [Bolzano Quotidiano](https://news.google.com/rss/articles/CBMixgFBVV95cUxQU3Y2S3B5Sm90dUNkRUZPTFBsWWs0cmZPb2pVY2RsbjlkblhDTmwtd3RyeThHclNMZmhHY1o1RkZFeFMxOVdfLUhTMDFBUlJXdHZTcnNENWYtZVROXzFqeXRjakdRdkVkMUM4RFNGaDlKc0U0M0FXZERVZTE4d1MzZ0psWWo4VkJtZDU0cm9aQkpmQlpHQ2ZEczliSEYwZ2xONHlFeE1nMmc0TzVLbWhJUzJvbGlLTUhjSTJoM0ZiNTJUMnZtOVE?oc=5)
-
----
-
-### [Scuola, 500mila euro per formare i docenti sull’ADHD: via libera dalla Regione](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGlTTTFuUDhPNFZKS2J6NVlubFBpcU15bV9ESWhFUDI0QU9FODZkYUtVWUpKRUJHcG5ESUhKaC1uS1M0czVrRnJqOXE4NS1RdmVEMVQ1bE8yWkN4d1BFM0NKYTgxcjZqWGVnaElLcWFhcENDNW5iV2UxbmdvT3NmZzNFdmlxSDc2dDg1Ry0wQ09UbGl4M0lScG1YaV9pMlBFUHBkMEZMME1jbm8zcjRyVUVEQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «Disturbo da deficit di attenzione e iperattività (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fonte: [StartNews](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGlTTTFuUDhPNFZKS2J6NVlubFBpcU15bV9ESWhFUDI0QU9FODZkYUtVWUpKRUJHcG5ESUhKaC1uS1M0czVrRnJqOXE4NS1RdmVEMVQ1bE8yWkN4d1BFM0NKYTgxcjZqWGVnaElLcWFhcENDNW5iV2UxbmdvT3NmZzNFdmlxSDc2dDg1Ry0wQ09UbGl4M0lScG1YaV9pMlBFUHBkMEZMME1jbm8zcjRyVUVEQQ?oc=5)
 
 ---
 

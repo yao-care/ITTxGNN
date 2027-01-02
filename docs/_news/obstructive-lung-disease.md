@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su BPCO (obstructive lung disease)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su BPCO (obstructive lung disease). 25 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su BPCO (obstructive lung disease). 28 notizie, 1 farmaci correlati."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su BPCO (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano BPCO (obstructive lung disease)?">
-<strong>BPCO (obstructive lung disease)</strong> conta attualmente <strong>25 notizie</strong> e 1 farmaci correlati.
+<strong>BPCO (obstructive lung disease)</strong> conta attualmente <strong>28 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «BPCO» ed e
 </ul>
 </div>
 
-## Notizie correlate (25)
+## Notizie correlate (28)
+
+### [Bpco, psicologa Diso: “Chi è libero da riacutizzazioni può cogliere opportunità della vita” - RTN Web Radio](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcTFZUFNsbWFrMHdCcTlaT2VIQ2t3X1pzWXIyVDRWV0FfT1Q5Nzh2VVduQ2RDMVVkTnVBNVBVSXBOOUlHTml3aXB3TXVpZXZGUHZ6OHV2c1ZsWnFQcmVXSjF0NWtYN1UyTG5JZkdPODI4VDFINVpzcmFqUllBZzdHTHhMM05BX2FzbkxHVVFTWkpnb0JBeWZTSl81RHVHYkYxLVV6bzBzWF9pNXJE?oc=5)
+
+2026-12-31
+
+Fonte: [RTN Web Radio-TV](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcTFZUFNsbWFrMHdCcTlaT2VIQ2t3X1pzWXIyVDRWV0FfT1Q5Nzh2VVduQ2RDMVVkTnVBNVBVSXBOOUlHTml3aXB3TXVpZXZGUHZ6OHV2c1ZsWnFQcmVXSjF0NWtYN1UyTG5JZkdPODI4VDFINVpzcmFqUllBZzdHTHhMM05BX2FzbkxHVVFTWkpnb0JBeWZTSl81RHVHYkYxLVV6bzBzWF9pNXJE?oc=5)
+
+---
+
+### [Azienda Usl Valle d’Aosta: Bpco, la sanità va incontro al paziente - Panorama della Sanità](https://news.google.com/rss/articles/CBMiogFBVV95cUxPVlJWelAwSmtDbFBNOFdPOGx5NUdKQ25JRTdaRGR6X1c2R29PRXNsSzRCLWxfbmFYdjRqQlhYUWZKYTlhMDFGQ2x2SXl5NklaNG5tVzQ0djVDeWktaXp2cWhWdkJvX25FOUFRS2tQT0xiMDdoSlY1Zml6S18xRE0xTFZnTHQwM0pHRmtkOHBaZnVBdmp1X1RYaE14bVJaY25LWlE?oc=5)
+
+2026-12-31
+
+Fonte: [Panorama della Sanità](https://news.google.com/rss/articles/CBMiogFBVV95cUxPVlJWelAwSmtDbFBNOFdPOGx5NUdKQ25JRTdaRGR6X1c2R29PRXNsSzRCLWxfbmFYdjRqQlhYUWZKYTlhMDFGQ2x2SXl5NklaNG5tVzQ0djVDeWktaXp2cWhWdkJvX25FOUFRS2tQT0xiMDdoSlY1Zml6S18xRE0xTFZnTHQwM0pHRmtkOHBaZnVBdmp1X1RYaE14bVJaY25LWlE?oc=5)
+
+---
+
+### [CSPC Pharmaceutical ottiene l'autorizzazione in Cina per gli studi clinici su un farmaco inalatorio contro la BPCO - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLTJaNWg3eEx5aERuUUFJZHlmZkE3bDBETVQ2SDJWaENuWTlNMzAwWW9JSEREU0FlNFFHY3AyRUJNcmFmVG8xMjlTME1mbFpqZWY4V3BsZHpsUHBXU3c2YUktb3Zvc3ZQcklnOHBWWDN0WkdIR1lWOFJ4VjF1ZUlCMDJib1ZKN1g3eEZsTjc2ajZaYU5sV3BVNTY4OEk2M01ESXdEb3ZHa0xTS3VTV01sXy1xZGltcTFGdHpOWkViTkozZlQ1OFlaNUYzU3M1NV9NRVFwVDBWOXZGWXRaNVR3cVpYTUc2cE9WNlE?oc=5)
+
+2026-12-31
+
+Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLTJaNWg3eEx5aERuUUFJZHlmZkE3bDBETVQ2SDJWaENuWTlNMzAwWW9JSEREU0FlNFFHY3AyRUJNcmFmVG8xMjlTME1mbFpqZWY4V3BsZHpsUHBXU3c2YUktb3Zvc3ZQcklnOHBWWDN0WkdIR1lWOFJ4VjF1ZUlCMDJib1ZKN1g3eEZsTjc2ajZaYU5sV3BVNTY4OEk2M01ESXdEb3ZHa0xTS3VTV01sXy1xZGltcTFGdHpOWkViTkozZlQ1OFlaNUYzU3M1NV9NRVFwVDBWOXZGWXRaNVR3cVpYTUc2cE9WNlE?oc=5)
+
+---
 
 ### [BPCO eosinofilica, mepolizumab riduce le riacutizzazioni del 19%: studio su 2.089 pazienti](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWlqOF9iTmFtcHNhNEtBcFVRdHRRNlpSOFZCaGJiUFVzWWtFc3ZwWlR2VXAzUVliV2tzNmp0RGt0QnFlaU16eDVQSHJKMXZfMGZjaExhNFozQjY4NXNBZ245d2VJMzNXVVo5MmRaZzNRZlF4eHNnNl9DNkRjUWhXUFk2dDhOdmcwM243bDZLOWtSZw?oc=5)
 

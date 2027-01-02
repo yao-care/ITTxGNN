@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Clozapina. 9 indicazioni previste."
 permalink: /news/clozapina/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su Clozapina
@@ -42,6 +42,36 @@ Questa pagina combina le indicazioni previste dall’IA per Clozapina con le ult
 </div>
 
 ## Notizie correlate (50)
+
+### [Cos’è la centanafadina, il nuovo farmaco per l’ADHD approvato dalla FDA](https://news.google.com/rss/articles/CBMilgFBVV95cUxQYy1nTFlEOVgzZnBKMlpaUkRhTWJDdXV0ZkVtTHZWNUdBRGNDd2t4dEZqWHlHTlcySllYcFVzUG1RZVUtZEF5OUlrNkoxeWRkM2hjcnAzYTBVMmNpRlY5M3RJbnFMclRYN2dZV2l0c1E1cUFxcHd4M0RNQlc0V0hTX2ZVYnp4emlPZk96MEliUV9rTE9FaGc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fonte: [Geopop](https://news.google.com/rss/articles/CBMilgFBVV95cUxQYy1nTFlEOVgzZnBKMlpaUkRhTWJDdXV0ZkVtTHZWNUdBRGNDd2t4dEZqWHlHTlcySllYcFVzUG1RZVUtZEF5OUlrNkoxeWRkM2hjcnAzYTBVMmNpRlY5M3RJbnFMclRYN2dZV2l0c1E1cUFxcHd4M0RNQlc0V0hTX2ZVYnp4emlPZk96MEliUV9rTE9FaGc?oc=5)
+
+---
+
+### [Adhd, cos'è? Ogni studente ha tempi e modi diversi di apprendere: ecco cosa devono sapere i docenti - Tecnica della Scuola](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNER5UEdydXluVDAxeUV0RWhjajAyWXZYYU05V0dQQXZNYkpoelFKQ205VnpCU0RUZVZUR3F4aWxidy05cHRfYldqZENCYWZCSDlTemJFVC01eVhOTEc5ckFYSm5LLWppc0Rnby1SYmNWQXdnUmM5UGJId0F0dXVDMU82WXBkT2VNZ1Z3NHR5ZmhFTk9wTVN5d0hDYnRCeDYzaHhNTThUZUsyeF9ZSksxNl9sZF9DX2Rmb3ZmcUlUMUVmQi1JOEhRdA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fonte: [Tecnica della Scuola](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNER5UEdydXluVDAxeUV0RWhjajAyWXZYYU05V0dQQXZNYkpoelFKQ205VnpCU0RUZVZUR3F4aWxidy05cHRfYldqZENCYWZCSDlTemJFVC01eVhOTEc5ckFYSm5LLWppc0Rnby1SYmNWQXdnUmM5UGJId0F0dXVDMU82WXBkT2VNZ1Z3NHR5ZmhFTk9wTVN5d0hDYnRCeDYzaHhNTThUZUsyeF9ZSksxNl9sZF9DX2Rmb3ZmcUlUMUVmQi1JOEhRdA?oc=5)
+
+---
+
+### [TikTok e ADHD: il "prestito dei sintomi" che spinge alle autodiagnosi - Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMisAJBVV95cUxPLXdhMF9tVHNBVkk4Z0c0Y3YwYlRiNjRTR0xDMDBTaU5JdTdaUzJNWUxOMzJabFJfdHgtZkh1WDZZMm9NVTF6cGhYM3Fqa1RXMmNiSUtwaGd1SXhYU2U0bWZUbS0zR2JWdWNOXzdXU2ozZlhINGxsVTlOSG5BRTFuNjZFMW5fV29jTFpMY1VEWXJhMFUxRGVFeTl1anNiVGFmMnl0dk9wTUNVc0tYNy01UFlORnBFRURacU9KX3Zpdm9wWnJ3d0IxYnlxWWFZVnUxU2J5UlFGcXhwbFZLOGowbUNhQk9JQVdrVHBQQjJoSmtJLVdnVVNTQjJWQkhVZ21QQ1hEQ09Kci1QVUl6UEFBVHB0bDVFNG5HWHYyb19TTzRnVUs3dFNOOElUSU03TXNV?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «attention deficit-hyperactivity disorder» (L5)</span>
+
+Fonte: [Il Fatto Quotidiano](https://news.google.com/rss/articles/CBMisAJBVV95cUxPLXdhMF9tVHNBVkk4Z0c0Y3YwYlRiNjRTR0xDMDBTaU5JdTdaUzJNWUxOMzJabFJfdHgtZkh1WDZZMm9NVTF6cGhYM3Fqa1RXMmNiSUtwaGd1SXhYU2U0bWZUbS0zR2JWdWNOXzdXU2ozZlhINGxsVTlOSG5BRTFuNjZFMW5fV29jTFpMY1VEWXJhMFUxRGVFeTl1anNiVGFmMnl0dk9wTUNVc0tYNy01UFlORnBFRURacU9KX3Zpdm9wWnJ3d0IxYnlxWWFZVnUxU2J5UlFGcXhwbFZLOGowbUNhQk9JQVdrVHBQQjJoSmtJLVdnVVNTQjJWQkhVZ21QQ1hEQ09Kci1QVUl6UEFBVHB0bDVFNG5HWHYyb19TTzRnVUs3dFNOOElUSU03TXNV?oc=5)
+
+---
 
 ### [Il nuovo Hagrid di Harry Potter racconta la diagnosi di autismo e ADHD arrivata a 48 anni](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZHpLQlZzcjRKQV9YbTlDUzhBTWtsbnlFMHBkczVja1Z3T2paeU5TdGJVMVgwWFhvNWU4cFJPWUFOQ1hkUHI3RXFlY011Z0Y4VTQzX2VlLUxsUWNUMlNDSEt1aFJOcEE3R3JEMnNPd2FLMDFicmVQVDYzYzRuU1F0WEkzSDNfTGZRemhwV2tKN2lCek1Yc1hINVd0bWxGZGJMR1BvRkZWOUpoRU9DNVBZX2ZnUG53UmQ0THFubG0zcUNUT19ucHlITjZzVTJ0YWJqX2I2bTlCWHd3aGJJUVN4UkJR?oc=5)
 
@@ -510,36 +540,6 @@ Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVU3
 <span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Tourette syndrome» (L5)</span>
 
 Fonte: [Corriere della Sera](https://news.google.com/rss/articles/CBMixgJBVV95cUxNMnN3NkdVeFlna04zZHJOYkllY3hKN3pFYmRNYm1TOEdWWWt2V1RfQnJPSmFEczc3TjRTVGxqUG82S1NIUDdOTEtxZFZCZ2ptUm9xNlo3cndnVEJ6Y3kzekI1M3l2azhQY0swdnVWQW9PdEdXMjhNVXVfNnhXa0VCemJLdHV1Ui1uZlloU0ROUGsyYkk0M2hmMkRSUVVndHAtcVViLUx2Z2dUUmVaSDZNbFZTODgyN2RhNVlPZldqeFgwRHo1NjgwaERfc3JxVV9MbldoOW5fYzJ4TFk5am9SWXFtSGhLZXA0d3FfazZ3dV81bzF1VTBkQkxpYTQ2NzVWY1lhYWl4S0NiaDVfWXVJSkhyUXVTMjFDVTZtWnNyQ051VlQ3aFhoa2dzUG5hV2YtWjBYWTBoRmZCekNrbmhGVFJfenBMZ9IB0wJBVV95cUxPTHdCSWE4ekMzRkZmM2hfME5sMHZmckxYd0YzbjZxMERZY21rYW0zVVlJT2EzWUlwejYwSkRpd2VnS1VkMFBpLXVrMFk2T0NTSFczbzBsazFsay03MDBEcGxLWlE2cFdseDZ0VUg0SjdmN1BLY3VSWHE2dTFTUXZWTFc1VFRNMGI0TjktZVFyNDktclFOQnRWb3dHS3BqT1dkOU02Z0s4WTc1ZERrSjhKNWJ2elZGZ0xvUS16eXkxNXVYd0VNdFM1cTVyV3MxSTdQY0RqakxwWnBnZ3hsR1ppY1hPU0NqbEY5M2t2am1KTjRMZWs2RnJHcFJpcTlneTJnaXRneUpQbTlWajlQV05hY3huYkNSMkVRakZHaUUzeUZ6RS1TenNmaUh4NWlNaFp4TUhCZmE2T3V3Z3JPenExakkxYTBMT1VrNUt3SjR5MG45OGM?oc=5)
-
----
-
-### [Il QB dei Giants J.J. McCarthy tra geloni, ADHD e la sua rivincita](https://news.google.com/rss/articles/CBMizgFBVV95cUxPV05rRmx1dXROc2l2TUJBZzJrS2IwaEg4cUhwSzBGbl9EVllrVEJ0Yk00WGlQZWlaN25YaDZ2S1ViMG9oT3hXRHNCaV9ZM3dPU1FlXzhnVDVxVmlVVzh3cmw3STlRZ0ZxXzN4VHlWTlBIMHJRb05Xa3FKd0dOdjZyRDREVjJkNEV3RFd5MUtvN0VnRkhxeGhlMGRILUY3b1FsX3NnQWYxeU1JbVBZbGllWTFtRnl4M3F5ZWRZQ2pmTWRnaWVQYUVRNUVBMG9fQQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fonte: [DAZN](https://news.google.com/rss/articles/CBMizgFBVV95cUxPV05rRmx1dXROc2l2TUJBZzJrS2IwaEg4cUhwSzBGbl9EVllrVEJ0Yk00WGlQZWlaN25YaDZ2S1ViMG9oT3hXRHNCaV9ZM3dPU1FlXzhnVDVxVmlVVzh3cmw3STlRZ0ZxXzN4VHlWTlBIMHJRb05Xa3FKd0dOdjZyRDREVjJkNEV3RFd5MUtvN0VnRkhxeGhlMGRILUY3b1FsX3NnQWYxeU1JbVBZbGllWTFtRnl4M3F5ZWRZQ2pmTWRnaWVQYUVRNUVBMG9fQQ?oc=5)
-
----
-
-### [ADHD, la grande revisione su JAMA: in 2 casi su 3 continua da adulti - Dossier Salute](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRHl3Qml3TXdKOWxrcmZRdk1hWlFKVjNReHFEWTVVcmtnb2JKaEdaTFRPS3FGLVBCbjJZWG5GZER5S1VwdUxKREV6MVpNVWpwVkFiY2xQclFZaHY4alVaMEh3Z09pcDdHVkJ0OVN1eEw2SW0wRE42dlUzWXBoY2s?oc=5)
-
-2026-12-10 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Collegamento: “ADHD” → indicazione prevista «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fonte: [Dossier Salute](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRHl3Qml3TXdKOWxrcmZRdk1hWlFKVjNReHFEWTVVcmtnb2JKaEdaTFRPS3FGLVBCbjJZWG5GZER5S1VwdUxKREV6MVpNVWpwVkFiY2xQclFZaHY4alVaMEh3Z09pcDdHVkJ0OVN1eEw2SW0wRE42dlUzWXBoY2s?oc=5)
-
----
-
-### [Robert Aramayo, protagonista di 'I Swear': "La sindrome di Tourette non significa soltanto dire parolacce. Dobbiamo imparare a capire chi è diverso da noi"](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUxCSFMzNUY1SWhlS2wwWTBvVDNtZWZNUHpneGsxaXRQQjE3MHM2ay1ZaU84Q3gzV1JpLXlNaWEzQTJIeFJUcTc1Rmx2WGxSM2hULU5wOTJzV3RqNzFrRzdsOV9MajFzTVdOQ2dCWU94dDA2YkFDVmNsSHFpSUpqSUtWYUZCb2dBVmtMNGpSZllEbzI0ZmfSAZYBQVVfeXFMTkk2U2FSY20tUTV5ZzdlT01hTktPbVVQSkFTSE1sTGpPRWFlUlVua3BOQS0ydzFoeGhtelBYVWxnTTB3X0dOTUM1Mko5TlF1QjJReGJQM2JXdmVCNzc5dF9EQl90Mk13TElHaTZWUHVfRzYxNmtzTVZGekhrMkhLQ1Q0ZjUyVjExV0VLbDBycFJ5aDN5cW9n?oc=5)
-
-2026-12-09 <span class="news-indication-tag">Tourette</span>
-
-<span class="news-basis">Collegamento: “Tourette” → indicazione prevista «Tourette syndrome» (L5)</span>
-
-Fonte: [Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUxCSFMzNUY1SWhlS2wwWTBvVDNtZWZNUHpneGsxaXRQQjE3MHM2ay1ZaU84Q3gzV1JpLXlNaWEzQTJIeFJUcTc1Rmx2WGxSM2hULU5wOTJzV3RqNzFrRzdsOV9MajFzTVdOQ2dCWU94dDA2YkFDVmNsSHFpSUpqSUtWYUZCb2dBVmtMNGpSZllEbzI0ZmfSAZYBQVVfeXFMTkk2U2FSY20tUTV5ZzdlT01hTktPbVVQSkFTSE1sTGpPRWFlUlVua3BOQS0ydzFoeGhtelBYVWxnTTB3X0dOTUM1Mko5TlF1QjJReGJQM2JXdmVCNzc5dF9EQl90Mk13TElHaTZWUHVfRzYxNmtzTVZGekhrMkhLQ1Q0ZjUyVjExV0VLbDBycFJ5aDN5cW9n?oc=5)
 
 ---
 

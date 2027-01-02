@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Vareniclina. 10 indicazioni previste."
 permalink: /news/vareniclina/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su Vareniclina
@@ -61,6 +61,16 @@ Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSzF4R1o
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «disturbo emicranico (migraine disorder)» (L5)</span>
 
 Fonte: [La Gazzetta dello Sport](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjdxa2dGNHFvUmZycWhhMWZsSzNOWGJQSjlhNnNmLS15NnR4RXVFbEN1UDJpLU9OTjFJV0NHcVNaOWxaM1dtd0l4NXZmMDYtRDVTSlRTZnVjRmM3eERzOVBuOGhXZUhWVC1OWGdqQ1FwU2NuZlJEOFJKR3BSVjdBNVhGOTJnZGlPLVhDamNvcndkTjRvei02aEM5dG44dUpjaGwwclY4dmhnbHAwWmFTRzdjSkkxTXRS0gG-AUFVX3lxTE1aX2hCTm1tZDVaSENveUpjSmRFMjdWejN5QkpvQXhjcWFoNVJwdnN6d3lGQTFFQmtobkp1ZlFWeGlweFF6THlnWGNFZlFSajB1czgwQmRuakxwQnVTakFaZ3dBaGEzaXQtaGU1eWFnZWdlQkY3UVdNTGlQbXBOQ29WeWVnWEZ5dWlMTW1aMVM3S2Z5djVOcER6bXhubjVWOXNpNTVpaHNIZThVeGJqckt2N2RLWV9hZkF3QVpEd0E?oc=5)
+
+---
+
+### [Emicrania, oltre 6 milioni di italiani ne soffrono. Pirro: «Creare una rete efficiente sul territorio](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZUlxTkVjT0FqUmhjbXdpMWRuOTllR3RzbUUtYXNzUWZ0b1NXQkJyeHZQWVhWbTF0eDFVcUJiOWxjVXhZbGR0bnlkYXhtSGEyc28xUDBfUktVcUhzT2I1eURvNGJ0LUNtX2Y4enJjOThDSTh5NkpIZm5DT2U5OWc4eTFHLVpLVW5uMXl2R21ieVZFTTB2TDRmWC1fM0FtVjFVN3h0Y19VNG1NV0pFeWJSSXladkNhMk9iVllDaWxDZGh6Z3Z6ZkY2T2NlQ053Mk1vYWpSV1Z5Q2luMld4VlY3ODN3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Emicrania</span>
+
+<span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «disturbo emicranico (migraine disorder)» (L5)</span>
+
+Fonte: [Mondosanità](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZUlxTkVjT0FqUmhjbXdpMWRuOTllR3RzbUUtYXNzUWZ0b1NXQkJyeHZQWVhWbTF0eDFVcUJiOWxjVXhZbGR0bnlkYXhtSGEyc28xUDBfUktVcUhzT2I1eURvNGJ0LUNtX2Y4enJjOThDSTh5NkpIZm5DT2U5OWc4eTFHLVpLVW5uMXl2R21ieVZFTTB2TDRmWC1fM0FtVjFVN3h0Y19VNG1NV0pFeWJSSXladkNhMk9iVllDaWxDZGh6Z3Z6ZkY2T2NlQ053Mk1vYWpSV1Z5Q2luMld4VlY3ODN3?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Fonte: [IndexBox](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmkxUmJWL
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «disturbo emicranico (migraine disorder)» (L5)</span>
 
 Fonte: [Euronews.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMDBRUmpxOEJIZHFqNGxyOU9WMnh5dHNFMzFLOGo3TEVQRFZCYnFfQkE5dXZrN2lfdW16OWd4MVJGS0E3NXJwMzVZYjFtb0xGUHlZQmI0alB4cVJzaDdXQnNrMno0U0R6Y0ZOY0xKN1FVU21UcjdKUmdGR1BiWnN5UkJ5Y3dodHFWV0tyMVAzczdMWUlEeWhHVjVXOGZacDlOQU03N1FrZ0tIalkzZ1pncg?oc=5)
-
----
-
-### [I medici sconsigliano di sottovalutare il mal di testa persistente.](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdm5uc3N5N0hqbHBjQlU4NDlsVTY0VkY0c2IwVHlVV0FaaWdITkRCQ1ZYd2xXTUNBenNhYzMtOXBHZzdMTWlZX09JdFdQY0Q5ZDJoZVdLbUFfemhWT3RvOExpZUdiRWdnX1l4ZmNjSEpFamlERlBkalFjSXNCaFo5b2dGaWtVU0FZUnpyanVXbWVTdw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">mal di testa</span>
-
-<span class="news-basis">Collegamento: “mal di testa” → indicazione prevista «headache disorder» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdm5uc3N5N0hqbHBjQlU4NDlsVTY0VkY0c2IwVHlVV0FaaWdITkRCQ1ZYd2xXTUNBenNhYzMtOXBHZzdMTWlZX09JdFdQY0Q5ZDJoZVdLbUFfemhWT3RvOExpZUdiRWdnX1l4ZmNjSEpFamlERlBkalFjSXNCaFo5b2dGaWtVU0FZUnpyanVXbWVTdw?oc=5)
 
 ---
 
