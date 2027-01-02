@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Moxifloxacina. 9 indicazioni previste."
 permalink: /news/moxifloxacina/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su Moxifloxacina
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Moxifloxacina?">
-<strong>Moxifloxacina</strong> conta attualmente <strong>22 notizie</strong> e 9 indicazioni previste.
+<strong>Moxifloxacina</strong> conta attualmente <strong>21 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Moxifloxacina con le
 <p><a href="{{ '/drugs/moxifloxacina/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (22)
+## Notizie correlate (21)
 
 ### [Veterani di Broadway correranno una mezza maratona in memoria di Bret Hanna-Shuford per la ricerca sui tumori del sangue](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLVNkTFFDS3RGZVQ2a2JaRGJHSDlTYTJWMDlham1sbkk4cW5QQVVUQzctRUhSMEJqc3lkUUx2bGtzMHNVclFTOUtUSWFTRmxqNzJkZEYxU3MxeWRsUkxnSktQYUZPR3FnRG1ldlFVNWdtakoxZHlCakxtWW9hQldYRkdobXY4RllNT3lfanNJT0dleVFEczZkM2NMbUpWTERxeVdpWkVHRFJPeFJadDlGT252VjcxeVJ1YzFjdEIzOWtOME9hWWVfbmlVd0xLR0RrbjlHTlFxVm1vTnZCQ21taHRNRWY?oc=5)
 
@@ -250,16 +250,6 @@ Fonte: [agenzia giornalistica opinione](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
 
 Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHZ4UFhUdzhreE5GUmhoMk1mVVFlX1lwbEpDaFM0ck13UUF1cTN2VGI3TWNoY3NERnY3RlNCcXJ2SzhDQ3FyT3Z1R0htOVprUFd3c19fcGlZZDYySUV4R0dZdUZMZmdvYVJaczJyUWJVbFBPbXl0aDhwOTJ2ZmtuN25RZ2xGeWp5ZTZlTnBCLXNSQmpBZDdDSHh6X1RxQmlodlFCWDg1TFpGVS1ibG9OMkRXVU9HcTk5QU9uSHduakpSamkwc090aG50QQ?oc=5)
-
----
-
-### [Stelle di Natale AIL, nove banchetti nel Comasco per sostenere la lotta ai tumori del sangue](https://news.google.com/rss/articles/CBMizwFBVV95cUxQcDNqNlFBX1VKSE45cUFCLTk3Q05XX0Y1VnpBVkw0RWZ2V2ZEU2hxSkg4czNiWldXNF85cTNxMV9iX3h4TVBDMnY0UG1UbmxHUk8zUjRqdER1WHpjeERVZTl0b01USnR5N2llcDBMdGtHRG9DX1poR28tZTNSaEJtYTZLbjlMZ3FSbHZJY21uektFc1c0ZUJ3Q29XSG9YeHRHM3ZxNnFPR2hmTVh5MVBYWkl4VmtMaXlheHVrNUlHS3Z1d21Yd2Z4LVNpTEk2dk0?oc=5)
-
-2026-12-03 <span class="news-indication-tag">tumori del sangue</span>
-
-<span class="news-basis">Collegamento: “tumori del sangue” → indicazione prevista «hematopoietic and lymphoid system neoplasm» (L5)</span>
-
-Fonte: [CiaoComo](https://news.google.com/rss/articles/CBMizwFBVV95cUxQcDNqNlFBX1VKSE45cUFCLTk3Q05XX0Y1VnpBVkw0RWZ2V2ZEU2hxSkg4czNiWldXNF85cTNxMV9iX3h4TVBDMnY0UG1UbmxHUk8zUjRqdER1WHpjeERVZTl0b01USnR5N2llcDBMdGtHRG9DX1poR28tZTNSaEJtYTZLbjlMZ3FSbHZJY21uektFc1c0ZUJ3Q29XSG9YeHRHM3ZxNnFPR2hmTVh5MVBYWkl4VmtMaXlheHVrNUlHS3Z1d21Yd2Z4LVNpTEk2dk0?oc=5)
 
 ---
 

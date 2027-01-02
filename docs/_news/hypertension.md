@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su pressione alta (hypertension)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su pressione alta (hypertension). 30 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su pressione alta (hypertension). 28 notizie, 1 farmaci correlati."
 permalink: /news/hypertension/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su pressione alta (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano pressione alta (hypertension)?">
-<strong>pressione alta (hypertension)</strong> conta attualmente <strong>30 notizie</strong> e 1 farmaci correlati.
+<strong>pressione alta (hypertension)</strong> conta attualmente <strong>28 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «pressione a
 </ul>
 </div>
 
-## Notizie correlate (30)
+## Notizie correlate (28)
 
 ### [Pressione alta: il medico mi ha espressamente detto di farlo ogni giorno.](https://news.google.com/rss/articles/CBMijwFBVV95cUxONVRGSjF1VVN6anM5b2JPYkY1a2dnTzFfdlN2V1BpTUNLZ2Jtd0p3ZjZIbW9nMUJ1U3VDSU92QXRWY011eGp6MFVKMnNkT3VRVDB0VmtCUWg5ZU80dS1meHBGT0l6SkZhbHR0aW44S3l3Q3NLOW1zdnhXQnhid2Z1RWJ0azZ4a0gyai05MzBtcw?oc=5)
 
@@ -253,22 +253,6 @@ Fonte: [Corriere della Calabria](https://news.google.com/rss/articles/CBMisgFBVV
 2026-12-05
 
 Fonte: [www.trcarpegna.net](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM1V2M25rSXdnM1JpODRBNDU4c0ZaNFJYa2s5V0E0RHYtajhxYzh1QmMteV9BLUJWTjB2d2pJbWxUUzJvd04xV2FidFh1MVItRlpWS0lZb1FjUHZWUlZYZUhIMWpITmJ3RllNYm01RHZNc2V0WktFaG1sX21aRDM0Sm0zSzl3amtPeERLUnI5UHlCWFk1RXlHbm9CUjN1R2dQa0FKWXFveWtYc01NQ3RxQS1iYW9sVTFDLXg1M3IxZzU?oc=5)
-
----
-
-### [Cereno Scientific ottiene l'autorizzazione dall'Argentina per lo studio di fase 2b sull'ipertensione polmonare - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMlJPYnVDUzlkVzhCV0lxeFllWmFiQ0tYekJ4dDlwNVh2X2lLbDRaRnROQ0JZaFJnVFdhZHQ5SXlFY3VibEZ3ZFB4aGI1TnhZZm85NTJKMGF4VU9UZDhjUFJLVkNYNUJLeFVmd2xDQTNpX1M0YUwwblc2a0JaUGd5MXVqZjNaVFpETm82VGVFazVkVmNCd2ozWDlSLVF1S3ozYmxmWEZ5aHdkRGsyaG1VQXFrWUtneE15bjFwOUItWGFCRXlGRnlJMUY3VHpCTWJoY1ZlcWw1U21kdC1tanF1aEZDbTF3OGU1NEpV?oc=5)
-
-2026-12-03
-
-Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMlJPYnVDUzlkVzhCV0lxeFllWmFiQ0tYekJ4dDlwNVh2X2lLbDRaRnROQ0JZaFJnVFdhZHQ5SXlFY3VibEZ3ZFB4aGI1TnhZZm85NTJKMGF4VU9UZDhjUFJLVkNYNUJLeFVmd2xDQTNpX1M0YUwwblc2a0JaUGd5MXVqZjNaVFpETm82VGVFazVkVmNCd2ozWDlSLVF1S3ozYmxmWEZ5aHdkRGsyaG1VQXFrWUtneE15bjFwOUItWGFCRXlGRnlJMUY3VHpCTWJoY1ZlcWw1U21kdC1tanF1aEZDbTF3OGU1NEpV?oc=5)
-
----
-
-### [Ipertensione polmonare, Vivenzio (Amip): “Con Aria di vita pazienti capiscono di non essere soli” - RTN Web Radio](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVlfMkFSeGpiM3NCUUdhRUtkSDVGbnp5MldnSjE3ZUc3Nmd3cFZWLWVobHN6MmhZSVc3Qm5xZlVPWXlQb0dBSmptcFBmaG9WVGtRY1BkYXNyY2NwQndnbnFoSjBkbjJtaDBBUl9jbE9pMEhITktObGxwdDBsM2s4c19LdTBmQ2dISnhTSUI4bU40ZUE0dTQyQzVfX1lvdVFFRXp6ZUhGam90aGJHZW8xdzdn?oc=5)
-
-2026-12-03
-
-Fonte: [RTN Web Radio-TV](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVlfMkFSeGpiM3NCUUdhRUtkSDVGbnp5MldnSjE3ZUc3Nmd3cFZWLWVobHN6MmhZSVc3Qm5xZlVPWXlQb0dBSmptcFBmaG9WVGtRY1BkYXNyY2NwQndnbnFoSjBkbjJtaDBBUl9jbE9pMEhITktObGxwdDBsM2s4c19LdTBmQ2dISnhTSUI4bU40ZUE0dTQyQzVfX1lvdVFFRXp6ZUhGam90aGJHZW8xdzdn?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Etoricoxib?">
-<strong>Etoricoxib</strong> conta attualmente <strong>50 notizie</strong> e 9 indicazioni previste.
+<strong>Etoricoxib</strong> conta attualmente <strong>49 notizie</strong> e 9 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Questa pagina combina le indicazioni previste dall’IA per Etoricoxib con le ul
 <p><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (50)
+## Notizie correlate (49)
 
 ### [Perché non dovresti prendere il paracetamolo per il mal di testa da postumi di una sbornia?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSzF4R1o3bEY5czVJUXRmNVRTVEItOWhPemlxQnhFMjItYm9Ud3RmeVNFYUtrRHNkLVhmbUZmVzNtVjkya0VMd2NQVTVkNEkxXzdldTlQVzhoVDZfTnNkZlFXM1l4SHQ2Q2ZJajFSMDJ2S2ZMbjVPMW1ZMHl2OE1veUlDVXdSSEZ1bmVB?oc=5)
 
@@ -530,16 +530,6 @@ Fonte: [My Personal Trainer](https://news.google.com/rss/articles/CBMi2gFBVV95cU
 <span class="news-basis">Collegamento: “Emicrania” → indicazione prevista «emicrania (migraine disorder)» (L5)</span>
 
 Fonte: [Demócrata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNGhvbXhNLXRXZ3J1WjFuMlJLalEwcEdNZDBRWnZfRlY2cXBTeVJmMThRUDdXemVLWlpGSUc1eFZoOXB2eTN4V3N3eURnc0tSVm5HazNCdlBkS1pGQnJTY2w4ZjJzcHFjaG5leENUU0c0OC10c2xBbU5pYk1EczhkYXZmdzlkZDBOeXlXcGh5RW50bmdHYnlXdHY1VDNSNV8zVnBvRzFjTFIxSGFhOGE3QWhVRElCWHhGbzFZc0h4LUYzQTFVZ2xqLVU3UnFHRmdlRjVBb3RQbDhySEtDZ0xndWdXdl9WZjlOczFQODVZaVnSAfABQVVfeXFMTTRob214TS10V2dydVoxbjJSS2pRMHBHTWQwUVp2X0ZWNnFwU3lSZjE4UVA3V3plS1paRklHNXhWaDlwdnkzeFdzd3lEZ3NLUlZuR2szQnZQZEtaRkJyU2NsOGYyc3BxY2huZXhDVFNHNDgtdHNsQW1OaWJNRHM4ZGF2Znc5ZGQwTnl5V3BoeUVudG5nR2J5V3R2NVQzUjVfM1Zwb0cxY0xSMUhhYThhN0FoVURJQlh4Rm8xWXNIeC1GM0ExVWdsai1VN1JxR0ZnZUY1QW90UGw4ckhLQ2dMZ3VnV3ZfVmY5TnMxUDg1WWlZ?oc=5)
-
----
-
-### [Cereno Scientific ottiene l'autorizzazione dall'Argentina per lo studio di fase 2b sull'ipertensione polmonare - MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMlJPYnVDUzlkVzhCV0lxeFllWmFiQ0tYekJ4dDlwNVh2X2lLbDRaRnROQ0JZaFJnVFdhZHQ5SXlFY3VibEZ3ZFB4aGI1TnhZZm85NTJKMGF4VU9UZDhjUFJLVkNYNUJLeFVmd2xDQTNpX1M0YUwwblc2a0JaUGd5MXVqZjNaVFpETm82VGVFazVkVmNCd2ozWDlSLVF1S3ozYmxmWEZ5aHdkRGsyaG1VQXFrWUtneE15bjFwOUItWGFCRXlGRnlJMUY3VHpCTWJoY1ZlcWw1U21kdC1tanF1aEZDbTF3OGU1NEpV?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ipertensione</span> <span class="news-indication-tag">Ipertensione polmonare</span>
-
-<span class="news-basis">Collegamento: “Ipertensione polmonare” → indicazione prevista «Ipertensione polmonare (pulmonary hypertension)» (L5)</span>
-
-Fonte: [MarketScreener Italia](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMlJPYnVDUzlkVzhCV0lxeFllWmFiQ0tYekJ4dDlwNVh2X2lLbDRaRnROQ0JZaFJnVFdhZHQ5SXlFY3VibEZ3ZFB4aGI1TnhZZm85NTJKMGF4VU9UZDhjUFJLVkNYNUJLeFVmd2xDQTNpX1M0YUwwblc2a0JaUGd5MXVqZjNaVFpETm82VGVFazVkVmNCd2ozWDlSLVF1S3ozYmxmWEZ5aHdkRGsyaG1VQXFrWUtneE15bjFwOUItWGFCRXlGRnlJMUY3VHpCTWJoY1ZlcWw1U21kdC1tanF1aEZDbTF3OGU1NEpV?oc=5)
 
 ---
 

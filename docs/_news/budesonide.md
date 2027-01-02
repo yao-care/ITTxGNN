@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Budesonide. 10 indicazioni previste."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su Budesonide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Budesonide?">
-<strong>Budesonide</strong> conta attualmente <strong>12 notizie</strong> e 10 indicazioni previste.
+<strong>Budesonide</strong> conta attualmente <strong>11 notizie</strong> e 10 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Questa pagina combina le indicazioni previste dall’IA per Budesonide con le ul
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (12)
+## Notizie correlate (11)
 
 ### [Fiordaliso: "Buon Natale con la bronchite": lo scatto con l'aerosol nel giorno di Natale](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWUpvNlBCUUduS3RUSUhMcmR2d0dxd1VHQmNCZm03dDBtY082aW5rWDRuRUIzV2hMcmg4LWM2VXNzTVN3cGprcjYwUnpIUlA4TVZpQXhhdFhWYWxRZEZNVlhrYUp6dlVDSklENEx0Q19nUmJncE1jUkhkaU12UW5tc3haTDFZZHkxbV9oZlNmN05NZG0xZlBRRzhBYmNKQzRjTXVJU1NNVm1kdlE4WW53LUJBaGJoTldDTmJGRGxQUURXbUtTN3VXWW92Y0RtZHh4aUhuRkphY0Q4WlNpbEwwVmVMNmpRZUNhRXBfSNIBb0FVX3lxTE9HYVp0RE9OZmY5bWQyOE9lY3Q0NS15QTh4dkdRQzdVYU5ueEJEYUhMeGhhSlE0dGlaR19jVFJ2ZXFiQ3pBajRoWTloNkh1RXA5aVB3aUo3NnJ5cFpETVkxWlVGa1lvbW5qYVBxNnRCdw?oc=5)
 
@@ -151,16 +151,6 @@ Fonte: [Il Mattino](https://news.google.com/rss/articles/CBMivAFBVV95cUxQNmZEcE1
 <span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
 
 Fonte: [Il Messaggero](https://news.google.com/rss/articles/CBMivAFBVV95cUxPODdxWmFZT0M3TDMwRFQ4ZTduSGtBczN0V2ZZN1FsT1c3em1BMWM2SFhtcEd1MWI0UEhWTG0xMHBjTlRWMGxNSmRTWnlPblJkSWItcWd3M1NpVjkxdW9qU0ZKWE42aHZsYW9ubXB5eUs0cUdNRTdVZktRaTJBc0tlTGtsVkFzODVXWTlaT3lleTY5WUliMlc0NEs0a3JNbm1FS1VXMHU2ekNUc2dNWXdNaVJPM2FjWjJLWFljUNIBwgFBVV95cUxNTXRxQm05WFBqelFIMGI2S1lKVlZUTnhZUnBuM1RzanhhbTlYTlpOMGh2eVNhQWJ0Umtrak9ab3ptWWxicE14TmdOSVdiaXM4MmFLOEtJYXdrb0Fuck5oOFVsMnk4RnNsc2xLWVA0c09TN0JCYVVqSTJtRU1ERFVSb0o1UWZaZDFyLW5XOHlpU1ZEWE8wckRhbTBLY3A1ZEZDMmtsbUJoY25OYXZiWFJ1WVFYbWk1Ym1tUWhSSTlwaVh0dw?oc=5)
-
----
-
-### [Fa causa ad Avventure nel mondo per il viaggio da incubo in India | febbre bronchite acuta e occhiali rubati Ma il giudice la condanna a pagare 7 mila euro di spese - Zazoom Social News](https://news.google.com/rss/articles/CBMirgJBVV95cUxOZEUyU29QRmc2d1JTR3B4SjdOMWJzLS0zdlppVXBqZ2RTc0Z5MlJDY1AtcVV5dnJsczBDdTBpdGRpbVJjdXRIZzdBbzYxZXY3WGxiUWVyX1U1T0x1ZjB4a0tvRGI0c09yVnRlMURpNTV2dVRyRGo4bHVTbExsYnJWb0VSNGlrMkR5YVAwZEE2RnZpUW9YRmJJTHVsX2toZFg2QWphYWdIQ0xwTG1hb0NFWEdPd2dTUU1fTU9JWTRmYlNfMmxobFRuRG9MZ1NkUXRoeU8xZFNBelZJWVJFYWZUZkJ4Q1RwelB0TEFZREIxbEE3Z2YtWFFiaFNqY0FxNV9kYU1oUVNnZW1KQ21Sck1Daml6b3VrSUZIa09ocWFSOG5ucmF1YnlENTcyakt2Zw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Bronchite</span>
-
-<span class="news-basis">Collegamento: “Bronchite” → indicazione prevista «Bronchite (bronchitis)» (L5)</span>
-
-Fonte: [Zazoom Social News](https://news.google.com/rss/articles/CBMirgJBVV95cUxOZEUyU29QRmc2d1JTR3B4SjdOMWJzLS0zdlppVXBqZ2RTc0Z5MlJDY1AtcVV5dnJsczBDdTBpdGRpbVJjdXRIZzdBbzYxZXY3WGxiUWVyX1U1T0x1ZjB4a0tvRGI0c09yVnRlMURpNTV2dVRyRGo4bHVTbExsYnJWb0VSNGlrMkR5YVAwZEE2RnZpUW9YRmJJTHVsX2toZFg2QWphYWdIQ0xwTG1hb0NFWEdPd2dTUU1fTU9JWTRmYlNfMmxobFRuRG9MZ1NkUXRoeU8xZFNBelZJWVJFYWZUZkJ4Q1RwelB0TEFZREIxbEE3Z2YtWFFiaFNqY0FxNV9kYU1oUVNnZW1KQ21Sck1Daml6b3VrSUZIa09ocWFSOG5ucmF1YnlENTcyakt2Zw?oc=5)
 
 ---
 

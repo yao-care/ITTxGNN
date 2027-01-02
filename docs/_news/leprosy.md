@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su Lebbra (leprosy)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su Lebbra (leprosy). 2 notizie, 8 farmaci correlati."
+description: "Notizie sulla salute su Lebbra (leprosy). 1 notizie, 8 farmaci correlati."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-05
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su Lebbra (leprosy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Lebbra (leprosy)?">
-<strong>Lebbra (leprosy)</strong> conta attualmente <strong>2 notizie</strong> e 8 farmaci correlati.
+<strong>Lebbra (leprosy)</strong> conta attualmente <strong>1 notizie</strong> e 8 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -37,21 +37,13 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «Lebbra» ed
 </ul>
 </div>
 
-## Notizie correlate (2)
+## Notizie correlate (1)
 
 ### [Non bisogna abbassare la guardia riguardo alla lebbra, nonostante il numero di nuovi casi sia diminuito drasticamente.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOUzhEQk9ZMHZzSUFkUjY0MHltR0lWLU9yb253N0JYZmVfWUdFRUxUUHVsWEQ4V0lxdDZtQmtOTjB2bTFqUm9yQ2RhZDVPMjl5MFR1clhnZHdrOFdHSmhZN2dRUWFqemEwT0pRZDB6dGRTeTFaOTNyUE8zVmpuTWxGenRNbjdHZVJBanc?oc=5)
 
 2026-12-04
 
 Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOUzhEQk9ZMHZzSUFkUjY0MHltR0lWLU9yb253N0JYZmVfWUdFRUxUUHVsWEQ4V0lxdDZtQmtOTjB2bTFqUm9yQ2RhZDVPMjl5MFR1clhnZHdrOFdHSmhZN2dRUWFqemEwT0pRZDB6dGRTeTFaOTNyUE8zVmpuTWxGenRNbjdHZVJBanc?oc=5)
-
----
-
-### [La lebbra non è completamente "scomparsa" ed è facilmente confondibile con la dermatite.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjlUcVU1cnVSa1VDMmtjRkJ1ZDl2ekxFdkZlbU9BREVWU0djb0stMEVtRnBfSjJNdlQxeWM2YTZkRU5uekhFU2ZGaDlhX2ZUYlJSVkVKcWdRYmNTd3dnOXktRlZET09WVUIxWDdfTXJDRWlxX2dfSGtBZlUxNDZMNnNxeG96eU0?oc=5)
-
-2026-12-03
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjlUcVU1cnVSa1VDMmtjRkJ1ZDl2ekxFdkZlbU9BREVWU0djb0stMEVtRnBfSjJNdlQxeWM2YTZkRU5uekhFU2ZGaDlhX2ZUYlJSVkVKcWdRYmNTd3dnOXktRlZET09WVUIxWDdfTXJDRWlxX2dfSGtBZlUxNDZMNnNxeG96eU0?oc=5)
 
 ---
 

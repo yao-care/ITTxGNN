@@ -5,7 +5,7 @@ parent: Notizie sulla salute
 nav_exclude: true
 description: "Notizie sulla salute relative a Benralizumab. 5 indicazioni previste."
 permalink: /news/benralizumab/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su Benralizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano Benralizumab?">
-<strong>Benralizumab</strong> conta attualmente <strong>12 notizie</strong> e 5 indicazioni previste.
+<strong>Benralizumab</strong> conta attualmente <strong>11 notizie</strong> e 5 indicazioni previste.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Questa pagina combina le indicazioni previste dall’IA per Benralizumab con le 
 <p><a href="{{ '/drugs/benralizumab/' | relative_url }}">Vedi il rapporto completo sul farmaco →</a></p>
 </div>
 
-## Notizie correlate (12)
+## Notizie correlate (11)
 
 ### [Dermatite bovina, un mese dopo il blocco di Olbia](https://news.google.com/rss/articles/CBMihwFBVV95cUxOd1AxNnVRMUZFblhVS2Q5NF9KYV8zOHFFUkZJTGVpT1M1ZVFCelVqdU05ajl0ZEpZZ1FPTEMzdkROU1RKU0QwZmVtSFhpN2JYMDdsUndCZURMRXpDWUlPdEpoUWNocW9yc1RyVFpVVGJZM3M5QlRCeEc3S2JwcU5FZ2xXVXdGQ00?oc=5)
 
@@ -146,16 +146,6 @@ Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUVj
 <span class="news-basis">Collegamento: “dermatite” → indicazione prevista «dermatitis» (L5)</span>
 
 Fonte: [Ruminantia](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMnRMdFpGaW1NazY0WUVqMC1GQUt0eGl3LW5qUlh2bmRnQWRkNzJEdFVfUmhyTTY4dlIxRHBtZE5WVkxXbDBnbVRrQUNNVllrMF9NeVpmek81OTQyeDdFUjl6UXlZMEQ4enBwYkpQbXJPbDhwSkxQaF93WXViVENuSU9rZEF0UExRQndyTTdGMkpRSlg0a3VHWnhkdktuLXVrTVZFeGxIY24tYlZTbzRvalllMA?oc=5)
-
----
-
-### [La lebbra non è completamente "scomparsa" ed è facilmente confondibile con la dermatite.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjlUcVU1cnVSa1VDMmtjRkJ1ZDl2ekxFdkZlbU9BREVWU0djb0stMEVtRnBfSjJNdlQxeWM2YTZkRU5uekhFU2ZGaDlhX2ZUYlJSVkVKcWdRYmNTd3dnOXktRlZET09WVUIxWDdfTXJDRWlxX2dfSGtBZlUxNDZMNnNxeG96eU0?oc=5)
-
-2026-12-03 <span class="news-indication-tag">dermatite</span> <span class="news-indication-tag">Lebbra</span>
-
-<span class="news-basis">Collegamento: “dermatite” → indicazione prevista «dermatitis» (L5)</span>
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjlUcVU1cnVSa1VDMmtjRkJ1ZDl2ekxFdkZlbU9BREVWU0djb0stMEVtRnBfSjJNdlQxeWM2YTZkRU5uekhFU2ZGaDlhX2ZUYlJSVkVKcWdRYmNTd3dnOXktRlZET09WVUIxWDdfTXJDRWlxX2dfSGtBZlUxNDZMNnNxeG96eU0?oc=5)
 
 ---
 

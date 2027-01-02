@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su mieloma multiplo (plasma cell myeloma)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su mieloma multiplo (plasma cell myeloma). 6 notizie, 1 farmaci correlati."
+description: "Notizie sulla salute su mieloma multiplo (plasma cell myeloma). 7 notizie, 1 farmaci correlati."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su mieloma multiplo (plasma cell myeloma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano mieloma multiplo (plasma cell myeloma)?">
-<strong>mieloma multiplo (plasma cell myeloma)</strong> conta attualmente <strong>6 notizie</strong> e 1 farmaci correlati.
+<strong>mieloma multiplo (plasma cell myeloma)</strong> conta attualmente <strong>7 notizie</strong> e 1 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «mieloma mul
 </ul>
 </div>
 
-## Notizie correlate (6)
+## Notizie correlate (7)
 
 ### [Farmaco Pfizer promettente per il mieloma multiplo recidivante - Italia Informa](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWm5HbzZLSVV3OTlhYXVzNHVaYXNrc1FyRWZBcjBSU2tVLS1rNTU3ckhSRXhrWXlaNUtSRWpGM3RiLU5PLVNQbDNQZEhsMnRxRWxtdXE3a1FJYTBzVWljUVE2OXBCMDhlUE5MUW1EUDJMeHE1aE5pQ0FlRWpZdFRhMA?oc=5)
 
 2026-12-30
 
 Fonte: [Italia Informa](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWm5HbzZLSVV3OTlhYXVzNHVaYXNrc1FyRWZBcjBSU2tVLS1rNTU3ckhSRXhrWXlaNUtSRWpGM3RiLU5PLVNQbDNQZEhsMnRxRWxtdXE3a1FJYTBzVWljUVE2OXBCMDhlUE5MUW1EUDJMeHE1aE5pQ0FlRWpZdFRhMA?oc=5)
+
+---
+
+### [L’Arabia Saudita approva FUCASO di IASO Bio per il mieloma multiplo](https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3l2dlNPQTVicWZGNXpEbmxZdXhzbTAwSUNUaEQ4N1VFbnBkcW8yU091UDcxRTVqRDJ0WlJYY3BRUXZ0cFBWdjJzTUZTU0VXcnc4RTA3dVROUW5rQTVDLWNtNFZTc2tVTDVfeWZSVGl3NU5xcEx6U1Z1SXIxYlhpejctbzNqNXRZWU1RNGkyd2JJT28?oc=5)
+
+2026-12-29
+
+Fonte: [Securities.io](https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3l2dlNPQTVicWZGNXpEbmxZdXhzbTAwSUNUaEQ4N1VFbnBkcW8yU091UDcxRTVqRDJ0WlJYY3BRUXZ0cFBWdjJzTUZTU0VXcnc4RTA3dVROUW5rQTVDLWNtNFZTc2tVTDVfeWZSVGl3NU5xcEx6U1Z1SXIxYlhpejctbzNqNXRZWU1RNGkyd2JJT28?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Notizie su dermatite (dermatitis)"
 parent: Notizie sulla salute
 nav_exclude: true
-description: "Notizie sulla salute su dermatite (dermatitis). 12 notizie, 3 farmaci correlati."
+description: "Notizie sulla salute su dermatite (dermatitis). 11 notizie, 3 farmaci correlati."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # Notizie su dermatite (dermatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Quali notizie riguardano dermatite (dermatitis)?">
-<strong>dermatite (dermatitis)</strong> conta attualmente <strong>12 notizie</strong> e 3 farmaci correlati.
+<strong>dermatite (dermatitis)</strong> conta attualmente <strong>11 notizie</strong> e 3 farmaci correlati.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Questa pagina raccoglie le ultime notizie sulla salute riguardanti «dermatite»
 </ul>
 </div>
 
-## Notizie correlate (12)
+## Notizie correlate (11)
 
 ### [Dermatite bovina, un mese dopo il blocco di Olbia](https://news.google.com/rss/articles/CBMihwFBVV95cUxOd1AxNnVRMUZFblhVS2Q5NF9KYV8zOHFFUkZJTGVpT1M1ZVFCelVqdU05ajl0ZEpZZ1FPTEMzdkROU1RKU0QwZmVtSFhpN2JYMDdsUndCZURMRXpDWUlPdEpoUWNocW9yc1RyVFpVVGJZM3M5QlRCeEc3S2JwcU5FZ2xXVXdGQ00?oc=5)
 
@@ -126,14 +126,6 @@ Fonte: [la Repubblica](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUVj
 2026-12-21
 
 Fonte: [Ruminantia](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMnRMdFpGaW1NazY0WUVqMC1GQUt0eGl3LW5qUlh2bmRnQWRkNzJEdFVfUmhyTTY4dlIxRHBtZE5WVkxXbDBnbVRrQUNNVllrMF9NeVpmek81OTQyeDdFUjl6UXlZMEQ4enBwYkpQbXJPbDhwSkxQaF93WXViVENuSU9rZEF0UExRQndyTTdGMkpRSlg0a3VHWnhkdktuLXVrTVZFeGxIY24tYlZTbzRvalllMA?oc=5)
-
----
-
-### [La lebbra non è completamente "scomparsa" ed è facilmente confondibile con la dermatite.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjlUcVU1cnVSa1VDMmtjRkJ1ZDl2ekxFdkZlbU9BREVWU0djb0stMEVtRnBfSjJNdlQxeWM2YTZkRU5uekhFU2ZGaDlhX2ZUYlJSVkVKcWdRYmNTd3dnOXktRlZET09WVUIxWDdfTXJDRWlxX2dfSGtBZlUxNDZMNnNxeG96eU0?oc=5)
-
-2026-12-03
-
-Fonte: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjlUcVU1cnVSa1VDMmtjRkJ1ZDl2ekxFdkZlbU9BREVWU0djb0stMEVtRnBfSjJNdlQxeWM2YTZkRU5uekhFU2ZGaDlhX2ZUYlJSVkVKcWdRYmNTd3dnOXktRlZET09WVUIxWDdfTXJDRWlxX2dfSGtBZlUxNDZMNnNxeG96eU0?oc=5)
 
 ---
 
